@@ -113,6 +113,8 @@ const nextConfig = {
     // variants), so hero images stay small on every device.
     formats: ["image/avif", "image/webp"],
     deviceSizes: [640, 750, 828, 1080, 1200, 1920],
+    // 85 is used for text-heavy content diagrams (components/content-page).
+    qualities: [75, 85],
   },
 };
 

@@ -873,3 +873,9 @@ The build was run with no other server using `.next`. An orphaned `next start` f
 - **Checks:**
   - `check:titles` clean (485 pages);
   - `seo-validate`: 560 static and 1838 HTTP checks passed, 0 failed.
+
+### Re-audit of the remaining types (1 Dec 2026)
+
+The `city_under_faqs`, `template_outside_templates`, `case_study_under_faqs`, `build_notes` and `image_over_100kb` rows were re-checked over HTTP: **26 of 26 fixed**. Every redirect is a single 301 to an indexable, self-canonical 200 page. The build notes return 404, and the images are 32–94 KB as served. See [docs/seo-fix-2026-12/remaining-issues-audit-report.md](docs/seo-fix-2026-12/remaining-issues-audit-report.md) and its CSV.
+
+With [docs/seo-fix-2026-12/structure-audit-report.md](docs/seo-fix-2026-12/structure-audit-report.md), every one of the 13 issue types in `affected_urls.csv` is now fixed or, for 23 dated `year_in_url` news URLs, deliberately kept.
