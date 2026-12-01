@@ -364,7 +364,7 @@ export default function ComparisonSection({
                     Enterprise
                   </span>
                   <span className="ml-auto text-xs text-slate-500">
-                    * All prices in USD • Updated for 2025
+                    * Indicative USD estimates, not a quote • Reviewed Dec 2026
                   </span>
                 </div>
               </div>

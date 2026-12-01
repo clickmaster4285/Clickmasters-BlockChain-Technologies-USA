@@ -2,6 +2,7 @@ import { createPageMetadata } from "@/lib/cms/page-metadata";
 import Image from "next/image";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
+import SectionIndex from "@/components/SectionIndex";
 import BackToTop from "@/components/ui/BackToTop";
 import HowToCard from "@/components/howto/HowToCard";
 import { createMetadata } from "@/config/metadata";
@@ -219,6 +220,7 @@ export default async function HowToPage({ searchParams }: HowToPageProps) {
         </section>
       </main>
 
+      <SectionIndex type="howto" noun="how-to guides" />
       <Footer />
       <BackToTop />
     </div>

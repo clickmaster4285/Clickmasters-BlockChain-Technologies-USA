@@ -54,7 +54,15 @@ export default function NewsHero({
           {item.date && (
             <span className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-4 py-2 text-xs font-semibold text-silver">
               <CalendarDays className="h-4 w-4 text-amber-base" />
-              {item.date}
+              Published <time dateTime={item.date}>{item.date}</time>
+            </span>
+          )}
+
+          {item.dateModified && item.dateModified !== item.date && (
+            <span className="inline-flex items-center gap-2 rounded-full border border-amber-base/20 bg-amber-base/10 px-4 py-2 text-xs font-semibold text-amber-base">
+              <CalendarDays className="h-4 w-4" />
+              Updated{" "}
+              <time dateTime={item.dateModified}>{item.dateModified}</time>
             </span>
           )}
         </div>

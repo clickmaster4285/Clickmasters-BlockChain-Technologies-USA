@@ -2,6 +2,10 @@ import { NextResponse } from "next/server";
 import type { NextRequest } from "next/server";
 
 import { slugifyCategory } from "@/lib/pagination";
+import contentRedirects from "@/config/content-redirects.json";
+
+/** Consolidated / moved content (see config/content-redirects.json). */
+const CONTENT_REDIRECTS: Record<string, string> = contentRedirects.redirects;
 
 const FILTER_KEYS = new Set(["category", "letter", "search", "page"]);
 const QUERY_KEYS = ["page", "category", "letter", "search"] as const;
@@ -10,15 +14,18 @@ const LISTING_REWRITE_HEADER = "x-listing-path-rewrite";
 export function middleware(request: NextRequest) {
   const { pathname, searchParams } = request.nextUrl;
 
-  if (pathname !== pathname.toLowerCase()) {
-    const url = request.nextUrl.clone();
-    url.pathname = pathname.toLowerCase();
-    return NextResponse.redirect(url, 301);
-  }
+  // Resolve case and moved-content redirects in a single hop, so an
+  // upper-case variant of a moved URL never chains through two redirects.
+  const lowerPath = pathname.toLowerCase();
+  const movedTo =
+    CONTENT_REDIRECTS[
+      lowerPath.length > 1 ? lowerPath.replace(/\/+$/, "") : lowerPath
+    ];
 
-  if (pathname === "/comparison/cex-vs-dex-exchange") {
+  if (movedTo || pathname !== lowerPath) {
     const url = request.nextUrl.clone();
-    url.pathname = "/comparison/crypto-exchange-cex-vs-dex";
+    url.pathname = movedTo || lowerPath;
+    if (movedTo) url.search = "";
     return NextResponse.redirect(url, 301);
   }
 

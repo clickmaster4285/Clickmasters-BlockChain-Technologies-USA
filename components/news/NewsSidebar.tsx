@@ -83,6 +83,16 @@ export default function NewsSidebar({
               </div>
             )}
 
+            {item.dateModified && item.dateModified !== item.date && (
+              <div className="flex items-center justify-between gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-4">
+                <span className="inline-flex items-center gap-2">
+                  <CalendarDays className="h-4 w-4 text-amber-base" />
+                  Updated
+                </span>
+                <strong className="text-amber-base">{item.dateModified}</strong>
+              </div>
+            )}
+
             <div className="flex items-center justify-between gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-4">
               <span className="inline-flex items-center gap-2">
                 <Newspaper className="h-4 w-4 text-amber-base" />

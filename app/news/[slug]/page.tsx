@@ -9,7 +9,6 @@ import NewsContent from "@/components/news/NewsContent";
 import NewsSidebar from "@/components/news/NewsSidebar";
 import NewsFAQ from "@/components/news/NewsFAQ";
 import NewsCTA from "@/components/news/NewsCTA";
-import { createMetadata } from "@/config/metadata";
 import {
   estimateNewsReadTime,
   getAllNews,
@@ -39,9 +38,16 @@ export async function generateMetadata({
 
   return createPageMetadata({
     title: item.title,
-    description: item.excerpt || item.hero?.description || item.title,
+    description:
+      item.seoDescription ||
+      item.excerpt ||
+      item.hero?.description ||
+      item.title,
     path: `/news/${item.slug || slug}`,
+    image: item.image,
     type: "article",
+    publishedTime: item.date,
+    noIndex: item.noIndex,
   });
 }
 
@@ -71,7 +77,7 @@ export default async function SingleNewsPage({
             path: `/news/${item.slug || slug}`,
             image: item.image,
             datePublished: item.date,
-            dateModified: item.date,
+            dateModified: item.dateModified || item.date,
             author: item.author,
           }),
           faqPageSchema(item.faqs),
@@ -83,7 +89,10 @@ export default async function SingleNewsPage({
         <div className="pointer-events-none absolute right-[-12rem] top-80 h-[28rem] w-[28rem] rounded-full bg-amber-base/10 blur-3xl" />
 
         <section className="container relative mx-auto max-w-7xl px-4 sm:px-6">
-          <nav className="mb-6 flex flex-wrap items-center gap-2 text-sm text-silver">
+          <nav
+            aria-label="Breadcrumb"
+            className="mb-6 flex flex-wrap items-center gap-2 text-sm text-silver"
+          >
             <Link href="/" className="hover:text-amber-base">
               Home
             </Link>

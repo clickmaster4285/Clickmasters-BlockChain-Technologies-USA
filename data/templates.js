@@ -1,98 +1,5 @@
 export const templates = [
   {
-    id: 1,
-    slug: "blockchain-news-us-businesses",
-    title:
-      "Blockchain Industry News Hub — What Matters for US Businesses and Development Teams",
-    excerpt:
-      "We track US regulatory developments, DeFi security incidents, enterprise blockchain deployments, and tokenization news — filtered for what actually matters to builders and business leaders.",
-    category: "Blockchain News",
-    author: "ClickMasters Team",
-    date: "2026-07-16",
-    readTime: "10 min read",
-    image: "/assets/blockchain-news-hub.webp",
-
-    hero: {
-      badge: "NEWS HUB",
-      title:
-        "Blockchain Industry News Hub — What Matters for US Businesses and Development Teams",
-      description:
-        "We track US regulatory developments, DeFi security incidents, enterprise blockchain deployments, and tokenization news — filtered for what actually matters to builders and business leaders.",
-    },
-
-    credibility: [
-      "US regulatory tracking",
-      "Security incident analysis",
-      "Enterprise deployment insights",
-      "Tokenization market updates",
-    ],
-
-    content: [
-      {
-        type: "heading",
-        text: "What We Cover",
-      },
-      {
-        type: "heading",
-        text: "US Regulatory Developments:",
-      },
-      {
-        type: "paragraph",
-        text: "FinCEN guidance updates, SEC enforcement actions, CFTC crypto rule changes, OCC banking guidance, state-level blockchain legislation (Wyoming, Arizona, Nevada, Colorado). We explain the regulatory change and what it means for your specific project type.",
-      },
-      {
-        type: "heading",
-        text: "Security Incidents:",
-      },
-      {
-        type: "paragraph",
-        text: "Every major smart contract exploit — what happened, which vulnerability was exploited, what the preventative architecture would have looked like. DeFi security incidents are the industry's best educational resource.",
-      },
-      {
-        type: "heading",
-        text: "Enterprise Blockchain:",
-      },
-      {
-        type: "paragraph",
-        text: "New consortium deployments, institutional tokenization launches, government blockchain programs, supply chain network expansions.",
-      },
-      {
-        type: "heading",
-        text: "Tokenization:",
-      },
-      {
-        type: "paragraph",
-        text: "New RWA tokenization products (BlackRock, Franklin Templeton, Hamilton Lane), regulatory developments for security tokens, ATS and secondary market infrastructure updates.",
-      },
-      {
-        type: "heading",
-        text: "DeFi:",
-      },
-      {
-        type: "paragraph",
-        text: "Protocol launches, governance proposals that change protocol economics, TVL movements, new chain deployments.",
-      },
-      {
-        type: "heading",
-        text: "Subscribe to Our Regulatory Alerts",
-      },
-      {
-        type: "paragraph",
-        text: "Get notified when US blockchain regulation changes in ways that affect your project. We send one email per week maximum. No marketing. Unsubscribe at any time.",
-      },
-    ],
-
-    faqs: [],
-
-    cta: {
-      title: "Stay Ahead of the Curve",
-      description:
-        "Get the latest updates on US blockchain regulation and industry trends.",
-      primaryText: "Subscribe to Alerts",
-      secondaryText: "Book a Free Strategy Call",
-    },
-  },
-  {
     id: 2,
     slug: "blockchain-technology-partner-program",
     title:
@@ -1117,245 +1024,6 @@ export const templates = [
     },
   },
   {
-    id: 12,
-    slug: "blockchain-news-solana-ecosystem-2025",
-    title: "Solana in 2025 — DEX Volume Surpasses Ethereum, Ecosystem Matures",
-    excerpt:
-      "Solana DEX volume exceeded Ethereum's in 2024 for the first time. Jupiter became one of the most-used DeFi applications globally.",
-    category: "Blockchain News",
-    author: "ClickMasters Team",
-    date: "2026-07-16",
-    readTime: "6 min read",
-    image: "/assets/solana-2025.webp",
-
-    hero: {
-      badge: "NEWS",
-      title:
-        "Solana in 2025 — DEX Volume Surpasses Ethereum, Ecosystem Matures",
-      description:
-        "Solana DEX volume exceeded Ethereum's in 2024 for the first time. Jupiter became one of the most-used DeFi applications globally. Here is the current state of Solana's ecosystem and what it means for builders.",
-    },
-
-    credibility: [
-      "DEX volume data",
-      "Firedancer validator",
-      "Ecosystem comparison",
-      "Builder insights",
-    ],
-
-    content: [
-      {
-        type: "heading",
-        text: "What Happened",
-      },
-      {
-        type: "paragraph",
-        text: "Jupiter Exchange: Solana's DEX aggregator reached $300B+ in cumulative volume in 2024. The JUP airdrop to 1M+ wallets in January 2024 was one of the largest airdrops in history. Jupiter's volume validated Solana's DeFi ecosystem as a genuine competitor to Ethereum's.",
-      },
-      {
-        type: "paragraph",
-        text: "Meme coin supercycle: Solana's low fees ($0.00025/tx) made it the preferred chain for high-frequency meme coin trading. Pump.fun generated millions in revenue from token launches. The meme coin activity drove transaction counts but also network congestion.",
-      },
-      {
-        type: "paragraph",
-        text: "Firedancer validator client: Jump Trading's Firedancer client (released in parallel with the existing Agave client) aims to significantly increase Solana's throughput and decentralize validator software. Full deployment ongoing through 2025.",
-      },
-      {
-        type: "heading",
-        text: "Ecosystem Comparison: Where Solana Wins",
-      },
-      {
-        type: "paragraph",
-        text: "High-frequency trading: Solana's 400ms block time and $0.00025 fees make it the only viable chain for applications requiring thousands of transactions per second at near-zero cost.",
-      },
-      {
-        type: "paragraph",
-        text: "NFT volume: Magic Eden processes significant Solana NFT volume. The Solana NFT ecosystem (DeGods, Mad Lads, Tensorians) has produced high-value collections.",
-      },
-      {
-        type: "paragraph",
-        text: "Mobile: Solana Mobile (Saga phone, Chapter 2 phone) and the Solana Mobile Stack are unique in the blockchain ecosystem — Ethereum has no comparable mobile hardware initiative.",
-      },
-      {
-        type: "heading",
-        text: "What Builders Should Know",
-      },
-      {
-        type: "paragraph",
-        text: "Solana ≠ EVM: Rust/Anchor smart contract development requires learning a different programming model than Solidity. The account model, program-derived addresses, and transaction structure are fundamentally different. Budget 30–50% additional development time vs an EVM-equivalent project.",
-      },
-      {
-        type: "paragraph",
-        text: "Solana + EVM users: If your target audience includes both Solana-native users (Phantom wallet) and EVM users (MetaMask), a cross-chain approach (LayerZero, Wormhole) requires significant additional complexity.",
-      },
-    ],
-
-    faqs: [],
-
-    cta: {
-      title: "Building on Solana?",
-      description: "Our team has deep experience with Solana development.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Explore Our Solana Services",
-    },
-  },
-  {
-    id: 13,
-    slug: "blockchain-news-institutional-defi-2025",
-    title:
-      "Institutional DeFi in 2025 — Permissioned Pools and KYC'd DeFi Infrastructure",
-    excerpt:
-      "Banks and asset managers want DeFi yield but cannot participate in permissionless DeFi without regulatory concern.",
-    category: "Blockchain News",
-    author: "ClickMasters Team",
-    date: "2026-07-16",
-    readTime: "6 min read",
-    image: "/assets/institutional-defi.webp",
-
-    hero: {
-      badge: "NEWS",
-      title:
-        "Institutional DeFi in 2025 — Permissioned Pools and KYC'd DeFi Infrastructure",
-      description:
-        "Banks and asset managers want DeFi yield but cannot participate in permissionless DeFi without regulatory concern. Permissioned DeFi — KYC'd pools with institutional counterparties — is the bridge.",
-    },
-
-    credibility: [
-      "Institutional focus",
-      "Live products",
-      "Regulatory compliance",
-      "Builder guidance",
-    ],
-
-    content: [
-      {
-        type: "heading",
-        text: "What Institutional DeFi Is",
-      },
-      {
-        type: "paragraph",
-        text: "Institutional DeFi uses the same smart contract infrastructure as public DeFi (lending, yield, swaps) but with KYC and AML controls ensuring only approved counterparties participate. The business logic: A bank's treasury department can lend USDC in a permissioned Aave pool with counterparties that have all passed KYC — earning 5–7% yield on idle cash with smart contract security and transparency, without the regulatory risk of transacting with anonymous wallets.",
-      },
-      {
-        type: "heading",
-        text: "Live Institutional DeFi Products",
-      },
-      {
-        type: "paragraph",
-        text: "Aave Arc (now wound down, replaced by GHO/Aave V3 permissioned instances): The original institutional DeFi product — a permissioned Aave fork where all participants were KYC'd. Taught the market what institutional DeFi infrastructure looks like.",
-      },
-      {
-        type: "paragraph",
-        text: "Maple Finance: Institutional lending pools managed by approved pool delegates. Lenders provide capital; pool delegates underwrite borrowers (crypto-native firms, market makers). Default risk is real — Maple experienced defaults during the 2022 credit crunch.",
-      },
-      {
-        type: "paragraph",
-        text: "Centrifuge: On-chain credit for real-world assets. Banks and fintechs originate loans (invoices, mortgages, trade finance); Centrifuge tokenizes them; DeFi investors earn yield. Regulated in multiple jurisdictions.",
-      },
-      {
-        type: "paragraph",
-        text: "Clearpool: Institutional lending pools where only approved borrowers can draw capital. Borrowers include prominent trading firms and market makers.",
-      },
-      {
-        type: "heading",
-        text: "What Builders Should Know",
-      },
-      {
-        type: "paragraph",
-        text: "For DeFi protocol builders targeting institutional adoption: KYC/AML controls are now table stakes, not optional. Institutional investors will not participate in protocols without compliance controls regardless of yield. The architecture is proven: whitelisted counterparties + compliance oracle + transfer restrictions. Build it from day one if institutional capital is in your target market.",
-      },
-    ],
-
-    faqs: [],
-
-    cta: {
-      title: "Ready to Build Institutional DeFi?",
-      description: "We understand the compliance and technical requirements.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Learn More About Our DeFi Services",
-    },
-  },
-  {
-    id: 14,
-    slug: "blockchain-news-nft-market-2025",
-    title:
-      "NFT Market in 2025 — What Survived the Bear Market and What is Growing",
-    excerpt:
-      "From $25B in 2022 monthly volume to $400M in 2023. The NFT market is recovering selectively — art and gaming showing genuine activity while speculative PFPs remain depressed.",
-    category: "Blockchain News",
-    author: "ClickMasters Team",
-    date: "2026-07-16",
-    readTime: "6 min read",
-    image: "/assets/nft-market-2025.webp",
-
-    hero: {
-      badge: "NEWS",
-      title:
-        "NFT Market in 2025 — What Survived the Bear Market and What is Growing",
-      description:
-        "From $25B in 2022 monthly volume to $400M in 2023. The NFT market is recovering selectively — art and gaming showing genuine activity while speculative PFPs remain depressed.",
-    },
-
-    credibility: [
-      "Market data",
-      "Art vs utility",
-      "Survival analysis",
-      "Builder implications",
-    ],
-
-    content: [
-      {
-        type: "heading",
-        text: "What Is Genuinely Active",
-      },
-      {
-        type: "paragraph",
-        text: "1/1 art: Foundation, SuperRare, and Zora continue to facilitate genuine art market activity. Serious collectors are still active. The speculative overlay has reduced, leaving a genuine art market.",
-      },
-      {
-        type: "paragraph",
-        text: "Digital credentials and soulbound tokens: Enterprise adoption has grown — professional certifications, event tickets, membership badges, and loyalty programs implemented as non-transferable NFTs. The 'utility' application that PFP projects claimed to have but mostly didn't.",
-      },
-      {
-        type: "paragraph",
-        text: "Gaming assets: Immutable X's ecosystem (Gods Unchained, Guild of Guardians) maintains genuine player activity. The key: these games are genuinely fun — the NFTs are ownership tools, not the point.",
-      },
-      {
-        type: "paragraph",
-        text: "Ordinals (Bitcoin): Bitcoin NFTs via the Ordinals protocol captured significant activity in 2023–2024. Inscriptions of images, text, and other data directly into Bitcoin transactions. Different from Ethereum NFTs: Bitcoin-native, no smart contracts, different community.",
-      },
-      {
-        type: "heading",
-        text: "What Did Not Survive",
-      },
-      {
-        type: "paragraph",
-        text: "Speculative PFP collections: The 10,000-item PFP with vague utility promises. Floor prices have not recovered to 2022 peaks for most collections. The collections that survived are those with genuine communities and delivered utility.",
-      },
-      {
-        type: "paragraph",
-        text: "P2E speculation: Play-to-earn games where NFT purchase was driven by expected financial return rather than desire to play have mostly collapsed.",
-      },
-      {
-        type: "heading",
-        text: "Builder Implication",
-      },
-      {
-        type: "paragraph",
-        text: "The sustainable NFT market in 2025 rewards genuine utility: credentials, loyalty, gaming assets with actual gameplay, and 1/1 art. Building an NFT project around speculative PFP mechanics requires exceptional execution and community building. Building NFTs as infrastructure (loyalty programs, credentials, gaming ownership) continues to show positive ROI.",
-      },
-    ],
-
-    faqs: [],
-
-    cta: {
-      title: "Ready to Build Your NFT Project?",
-      description: "Let's build something that lasts beyond the hype cycle.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Explore Our NFT Services",
-    },
-  },
-  {
     id: 15,
     slug: "smart-contract-specification-template",
     title: "Smart Contract Specification Template — Define Before You Code",
@@ -1497,300 +1165,6 @@ export const templates = [
       description: "Let's build a sustainable economic model.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Spreadsheet Template",
-    },
-  },
-  {
-    id: 17,
-    slug: "blockchain-news-polkadot-2025",
-    title: "Polkadot Parachain Ecosystem — DOT Staking and Cross-Chain 2025",
-    excerpt:
-      "Polkadot's parachain auction model and cross-chain message passing (XCM) have matured significantly since 2022.",
-    category: "Blockchain News",
-    author: "ClickMasters Team",
-    date: "2026-07-16",
-    readTime: "5 min read",
-    image: "/assets/polkadot-2025.webp",
-
-    hero: {
-      badge: "NEWS",
-      title: "Polkadot Parachain Ecosystem — DOT Staking and Cross-Chain 2025",
-      description:
-        "Polkadot's parachain auction model and cross-chain message passing (XCM) have matured significantly since 2022. Here is where the ecosystem stands in 2025 and what builders should know.",
-    },
-
-    credibility: [
-      "Agile Coretime",
-      "XCM v3",
-      "Builder considerations",
-      "Ecosystem maturity",
-    ],
-
-    content: [
-      {
-        type: "heading",
-        text: "Polkadot 2.0 Agile Coretime",
-      },
-      {
-        type: "paragraph",
-        text: "Polkadot's original model: projects purchase parachain slots via 2-year crowdloan auctions (locking DOT). This worked but created high barriers (projects needed to lock $10M+ in DOT) and inefficient allocation.",
-      },
-      {
-        type: "paragraph",
-        text: "Agile Coretime (Polkadot 2.0): Compute time on the relay chain is sold as a commodity. Projects can purchase block-by-block coretime as needed, rather than committing to 2-year slots. This dramatically reduces the capital requirement for building on Polkadot.",
-      },
-      {
-        type: "paragraph",
-        text: "Impact on builders: Smaller projects can now deploy on Polkadot without crowdloan infrastructure. The Polkadot ecosystem becomes accessible to projects that need occasional relay chain security rather than continuous parachain operation.",
-      },
-      {
-        type: "heading",
-        text: "XCM v3 Cross-Chain Capabilities",
-      },
-      {
-        type: "paragraph",
-        text: "XCM (Cross-Consensus Message Format) allows parachains to communicate: send tokens, execute calls, and share data across the Polkadot ecosystem. XCM v3 added: conditional execution, asset fees in non-native tokens, error handling, and bridging to external chains.",
-      },
-      {
-        type: "paragraph",
-        text: "Builder use case: A DeFi protocol on Acala (Polkadot DeFi hub) can use XCM to accept collateral from Moonbeam (EVM parachain), execute a swap on HydraDX (liquidity parachain), and return assets — all cross-chain, in one transaction.",
-      },
-      {
-        type: "heading",
-        text: "Builder Consideration",
-      },
-      {
-        type: "paragraph",
-        text: "Substrate + Polkadot is the right choice when: (1) your application needs custom consensus or execution environment, (2) you want interoperability with the specific Polkadot DeFi ecosystem, (3) you are building infrastructure that other chains will connect to. For most DeFi applications targeting maximum liquidity: the Ethereum L2 ecosystem (Arbitrum, Base, Optimism) remains the higher-traffic environment.",
-      },
-    ],
-
-    faqs: [],
-
-    cta: {
-      title: "Building on Polkadot?",
-      description: "Our team has deep experience with Substrate and XCM.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Explore Our Polkadot Services",
-    },
-  },
-  {
-    id: 18,
-    slug: "blockchain-news-rwa-tokenization-2025",
-    title: "RWA (Real-World Assets) — The $10T Tokenization Opportunity",
-    excerpt:
-      "Real-world asset (RWA) tokenization — converting traditional financial assets into blockchain tokens — is the sector with the most institutional investment and clearest near-term path to $1T+ TVL.",
-    category: "Blockchain News",
-    author: "ClickMasters Team",
-    date: "2026-07-16",
-    readTime: "7 min read",
-    image: "/assets/rwa-tokenization.webp",
-
-    hero: {
-      badge: "NEWS",
-      title: "RWA (Real-World Assets) — The $10T Tokenization Opportunity",
-      description:
-        "Real-world asset (RWA) tokenization — converting traditional financial assets into blockchain tokens — is the sector with the most institutional investment and clearest near-term path to $1T+ TVL.",
-    },
-
-    credibility: [
-      "$10T projection",
-      "Live products",
-      "Institutional focus",
-      "Market analysis",
-    ],
-
-    content: [
-      {
-        type: "heading",
-        text: "What Is Currently Tokenized at Scale",
-      },
-      {
-        type: "paragraph",
-        text: "US Treasuries: $3B+ tokenized. Platforms: Ondo (USDY, OUSG), Superstate, Franklin Templeton FOBXX, BlackRock BUIDL, Mountain Protocol (USDM). These are the fastest-growing segment of RWA because institutional DeFi users want to earn risk-free rate on idle stablecoin capital.",
-      },
-      {
-        type: "paragraph",
-        text: "Private credit: $500M+ active. Platforms: Maple Finance, Goldfinch, Centrifuge. On-chain lending to off-chain businesses (trade finance, emerging market lending). Higher yields (8–15%) but real credit risk.",
-      },
-      {
-        type: "paragraph",
-        text: "Real estate: $200M+ tokenized. Platforms: RealT, Lofty, Roofstock onChain. Residential and commercial real estate fractionalized. Secondary market liquidity remains limited.",
-      },
-      {
-        type: "paragraph",
-        text: "Private equity: $100M+. Hamilton Lane SCOPE on Polygon. Requires accredited investor status. One of the first institutional PE products on public blockchain.",
-      },
-      {
-        type: "paragraph",
-        text: "Commodities: $1B+ (primarily gold). Paxos Gold (PAXG), Tether Gold (XAUT). Backed by allocated physical gold in institutional vaults.",
-      },
-      {
-        type: "heading",
-        text: "What Drives the $10T Projection",
-      },
-      {
-        type: "paragraph",
-        text: "McKinsey (2024) projected $4T–$16T in tokenized assets by 2030, with a central case of $10T. The drivers: $200T in traditional financial assets are illiquid or have poor price discovery; tokenization improves both. The largest opportunity: the $65T corporate bond market, where even 5% tokenization = $3.25T.",
-      },
-      {
-        type: "paragraph",
-        text: "For builders: The RWA opportunity requires deep intersection of legal/compliance and technical capability. The winning firms combine blockchain development with securities law expertise.",
-      },
-    ],
-
-    faqs: [],
-
-    cta: {
-      title: "Ready to Tokenize Real-World Assets?",
-      description: "We combine technical expertise with regulatory fluency.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Explore Our Tokenization Services",
-    },
-  },
-  {
-    id: 19,
-    slug: "blockchain-news-ai-blockchain-convergence-2025",
-    title: "AI and Blockchain Convergence — Verifiable AI Inference",
-    excerpt:
-      "AI and blockchain are converging in two meaningful ways: decentralized AI inference networks and using ZK proofs to verify AI model outputs on-chain.",
-    category: "Blockchain News",
-    author: "ClickMasters Team",
-    date: "2026-07-16",
-    readTime: "6 min read",
-    image: "/assets/ai-blockchain.webp",
-
-    hero: {
-      badge: "NEWS",
-      title: "AI and Blockchain Convergence — Verifiable AI Inference",
-      description:
-        "AI and blockchain are converging in two meaningful ways: decentralized AI inference networks and using ZK proofs to verify AI model outputs on-chain. Here is the real picture.",
-    },
-
-    credibility: [
-      "Decentralized AI",
-      "ZKML",
-      "Technical status",
-      "Builder implications",
-    ],
-
-    content: [
-      {
-        type: "heading",
-        text: "Decentralized AI Inference (Bittensor, Gensyn)",
-      },
-      {
-        type: "paragraph",
-        text: "Bittensor (TAO): A blockchain incentive layer for AI model training and inference. Miners compete to provide the best AI outputs; validators score miners; rewards distributed in TAO tokens. The theory: a token-incentivized network of ML engineers produces better models than any single company.",
-      },
-      {
-        type: "paragraph",
-        text: "Current reality: The models produced by Bittensor subnets are improving but remain below frontier model quality (GPT-4o, Claude 3). The token economics incentivize quantity of submissions over quality. Useful for: open-source model fine-tuning, specialized domain models, inference cost reduction.",
-      },
-      {
-        type: "paragraph",
-        text: "Gensyn: Distributed GPU compute for ML training. Uses a cryptographic proof system to verify that specific compute was performed correctly. Enables GPU owners to rent idle capacity for ML training with verifiable proof of work. Currently in testnet.",
-      },
-      {
-        type: "heading",
-        text: "Verifiable AI Inference (ZKML)",
-      },
-      {
-        type: "paragraph",
-        text: "Zero-knowledge ML (ZKML): generate a ZK proof that a specific AI model produced a specific output given a specific input. Enables: on-chain verification that an AI inference was performed correctly without revealing the model or input.",
-      },
-      {
-        type: "heading",
-        text: "Builder Implication",
-      },
-      {
-        type: "paragraph",
-        text: "ZKML is worth watching but not production-ready for large models. The Bittensor/Gensyn category is producing real infrastructure. The intersection to watch: AI agents that hold and manage on-chain assets — a model that can deploy capital, sign transactions, and optimize protocol parameters automatically.",
-      },
-    ],
-
-    faqs: [],
-
-    cta: {
-      title: "Building at the Intersection of AI and Blockchain?",
-      description: "We understand the technical and economic challenges.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Explore Our Web3 Services",
-    },
-  },
-  {
-    id: 20,
-    slug: "blockchain-news-institutional-defi-protocols-2025",
-    title: "Institutional DeFi Protocol Launches 2025 — Aave Pro, Compound v4",
-    excerpt:
-      "The major DeFi protocols are building institutional-grade permissioned variants alongside their public products.",
-    category: "Blockchain News",
-    author: "ClickMasters Team",
-    date: "2026-07-16",
-    readTime: "6 min read",
-    image: "/assets/defi-protocols-2025.webp",
-
-    hero: {
-      badge: "NEWS",
-      title:
-        "Institutional DeFi Protocol Launches 2025 — Aave Pro, Compound v4",
-      description:
-        "The major DeFi protocols are building institutional-grade permissioned variants alongside their public products. Here is the status of institutional DeFi protocol development in 2025.",
-    },
-
-    credibility: [
-      "Protocol analysis",
-      "Institutional features",
-      "Compliance focus",
-      "Builder relevance",
-    ],
-
-    content: [
-      {
-        type: "heading",
-        text: "Aave Institutional (Aave Arc Architecture)",
-      },
-      {
-        type: "paragraph",
-        text: "After the Aave Arc experiment (permissioned Aave pools), Aave's institutional strategy has evolved. The current architecture: Aave v3's 'Isolation Mode' and 'eMode' allow sophisticated risk parameters for specific asset pairs — enabling institutional-grade risk management without a full separate deployment.",
-      },
-      {
-        type: "paragraph",
-        text: "For truly permissioned institutional access: Aave's GHO stablecoin and Aave V3 can be deployed in a permissioned configuration where all participants must pass KYC via an on-chain attestation. The attestation oracle (deployed separately) gates protocol access.",
-      },
-      {
-        type: "heading",
-        text: "Compound v4 (Comet) Institutional Features",
-      },
-      {
-        type: "paragraph",
-        text: "Compound v4 (Comet) architecture: Per-market deployments (cleaner isolation than Compound v2/v3), Bulker contract for batch operations (reduce gas for institutional multi-step transactions), Governor Bravo governance with vetoer role (guardian for institutional governance requirements), and Direct integration with Coinbase Prime for institutional users (Compound is a Coinbase Labs product).",
-      },
-      {
-        type: "paragraph",
-        text: "Builder relevance: If building a DeFi protocol targeting institutional capital, study Compound v4's architecture for compliant institutional-grade DeFi patterns.",
-      },
-      {
-        type: "heading",
-        text: "Morpho Blue (Permissionless Lending Primitives)",
-      },
-      {
-        type: "paragraph",
-        text: "Morpho Blue (launched 2024) introduced an extremely minimal, permissionless lending primitive: any two assets, any oracle, any LTV — zero governance. Risk is entirely at the market curator/user level.",
-      },
-      {
-        type: "paragraph",
-        text: "Institutional adoption: MetaMorpho vaults — curated pools managed by professional risk managers (Gauntlet, B.Protocol) — provide institutional-grade risk management on top of Morpho's permissionless primitives. BlackRock deployed a MetaMorpho BUIDL vault. The architecture is influential for any new lending protocol design.",
-      },
-    ],
-
-    faqs: [],
-
-    cta: {
-      title: "Building Institutional DeFi?",
-      description:
-        "We can help you navigate the compliance and technical landscape.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Explore Our DeFi Services",
     },
   },
   {
@@ -2391,6 +1765,1243 @@ export const templates = [
         "Understanding the terms is the first step. Let's take the next one together.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Explore Our Services",
+    },
+  },
+  {
+    id: 29,
+    slug: "erc20-token-template",
+    title: "ERC-20 Token Contract Template — Production-Ready Implementation",
+    excerpt:
+      "A production-ready ERC-20 token contract including: fixed supply, permit (EIP-2612), capped minting, vesting integration hooks, and OpenZeppelin best practices.",
+    category: "Development",
+    author: "ClickMasters Team",
+    date: "2025-06-23",
+    readTime: "10 min read",
+    image: "/assets/erc20-template.webp",
+
+    hero: {
+      badge: "TEMPLATE",
+      title: "ERC-20 Token Contract Template — Production-Ready Implementation",
+      description:
+        "A production-ready ERC-20 token contract including: fixed supply, permit (EIP-2612), capped minting, vesting integration hooks, and OpenZeppelin best practices.",
+    },
+
+    credibility: [
+      "Production-ready code",
+      "OpenZeppelin best practices",
+      "Vesting integration",
+      "Audit-ready structure",
+    ],
+
+    content: [
+      {
+        type: "featuredAnswer",
+        text: "A production-ready ERC-20 token contract using OpenZeppelin 0.8.24 with fixed max supply, EIP-2612 permit, EIP-5805 votes, owner-controlled minting, pausable transfers, and vesting support. Includes: minting with MAX_SUPPLY cap, permanent mint disable, minter role management, emergency pause/unpause, and vesting vault contract with cliff and linear release. Always use OpenZeppelin for ERC-20 — their contracts are audited by leading firms and used in $100B+ of DeFi.",
+      },
+      {
+        type: "codeBlock",
+        language: "solidity",
+        code: `// SPDX-License-Identifier: MIT
+pragma solidity 0.8.24;
+
+import "@openzeppelin/contracts/token/ERC20/ERC20.sol";
+import "@openzeppelin/contracts/token/ERC20/extensions/ERC20Permit.sol";
+import "@openzeppelin/contracts/token/ERC20/extensions/ERC20Votes.sol";
+import "@openzeppelin/contracts/access/Ownable.sol";
+import "@openzeppelin/contracts/utils/Pausable.sol";
+
+/**
+ * @title ProtocolToken
+ * @notice Production-ready ERC-20 governance token
+ * @dev Includes: fixed max supply, EIP-2612 permit, EIP-5805 votes, 
+ *      owner-controlled minting, pausable transfers, vesting support
+ */
+contract ProtocolToken is ERC20, ERC20Permit, ERC20Votes, Ownable, Pausable {
+    
+    /// @notice Maximum total supply that can ever be minted
+    uint256 public immutable MAX_SUPPLY;
+    
+    /// @notice Whether minting has been permanently disabled
+    bool public mintingDisabled;
+    
+    /// @notice Addresses authorized to mint new tokens
+    mapping(address => bool) public minters;
+    
+    // ============ ERRORS ============
+    error MaxSupplyExceeded(uint256 requested, uint256 available);
+    error MintingDisabled();
+    error NotMinter(address caller);
+    error ZeroAddress();
+    error ZeroAmount();
+    
+    // ============ EVENTS ============
+    event MinterAdded(address indexed minter);
+    event MinterRemoved(address indexed minter);
+    event MintingPermanentlyDisabled();
+    
+    /**
+     * @param name_ Token name
+     * @param symbol_ Token symbol  
+     * @param maxSupply_ Maximum total supply (in wei, with 18 decimals)
+     * @param initialHolder_ Address receiving initial supply allocation
+     * @param initialAmount_ Initial mint amount
+     */
+    constructor(
+        string memory name_,
+        string memory symbol_,
+        uint256 maxSupply_,
+        address initialHolder_,
+        uint256 initialAmount_
+    ) ERC20(name_, symbol_) ERC20Permit(name_) Ownable(msg.sender) {
+        if (initialHolder_ == address(0)) revert ZeroAddress();
+        if (initialAmount_ > maxSupply_) revert MaxSupplyExceeded(initialAmount_, maxSupply_);
+        
+        MAX_SUPPLY = maxSupply_;
+        
+        if (initialAmount_ > 0) {
+            _mint(initialHolder_, initialAmount_);
+        }
+    }
+    
+    // ============ MINTING ============
+    
+    /**
+     * @notice Mint new tokens (up to MAX_SUPPLY)
+     * @dev Only callable by addresses with minter role
+     */
+    function mint(address to, uint256 amount) external {
+        if (mintingDisabled) revert MintingDisabled();
+        if (!minters[msg.sender] && msg.sender != owner()) revert NotMinter(msg.sender);
+        if (to == address(0)) revert ZeroAddress();
+        if (amount == 0) revert ZeroAmount();
+        
+        uint256 available = MAX_SUPPLY - totalSupply();
+        if (amount > available) revert MaxSupplyExceeded(amount, available);
+        
+        _mint(to, amount);
+    }
+    
+    /**
+     * @notice Permanently disable minting (irreversible)
+     * @dev Once called, no more tokens can ever be minted
+     */
+    function disableMintingPermanently() external onlyOwner {
+        mintingDisabled = true;
+        emit MintingPermanentlyDisabled();
+    }
+    
+    // ============ MINTER MANAGEMENT ============
+    
+    function addMinter(address minter) external onlyOwner {
+        if (minter == address(0)) revert ZeroAddress();
+        minters[minter] = true;
+        emit MinterAdded(minter);
+    }
+    
+    function removeMinter(address minter) external onlyOwner {
+        minters[minter] = false;
+        emit MinterRemoved(minter);
+    }
+    
+    // ============ EMERGENCY PAUSE ============
+    
+    function pause() external onlyOwner {
+        _pause();
+    }
+    
+    function unpause() external onlyOwner {
+        _unpause();
+    }
+    
+    // ============ OVERRIDES ============
+    
+    function _update(
+        address from,
+        address to,
+        uint256 amount
+    ) internal override(ERC20, ERC20Votes) whenNotPaused {
+        super._update(from, to, amount);
+    }
+    
+    function nonces(address owner_) 
+        public view override(ERC20Permit, Nonces) 
+        returns (uint256) 
+    {
+        return super.nonces(owner_);
+    }
+}`,
+      },
+      {
+        type: "heading",
+        text: "Vesting Contract Integration",
+      },
+      {
+        type: "codeBlock",
+        language: "solidity",
+        code: `// VestingVault.sol — holds tokens and releases per schedule
+contract VestingVault is Ownable {
+    
+    IERC20 public immutable token;
+    
+    struct VestingSchedule {
+        address beneficiary;
+        uint256 totalAmount;
+        uint256 startTime;
+        uint256 cliffDuration;  // seconds
+        uint256 vestingDuration; // total vesting seconds
+        uint256 released;
+        bool revocable;
+        bool revoked;
+    }
+    
+    mapping(bytes32 => VestingSchedule) public schedules;
+    bytes32[] public scheduleIds;
+    
+    constructor(address _token) Ownable(msg.sender) {
+        token = IERC20(_token);
+    }
+    
+    function createSchedule(
+        address beneficiary,
+        uint256 amount,
+        uint256 cliffSeconds,
+        uint256 vestingSeconds,
+        bool revocable
+    ) external onlyOwner returns (bytes32 scheduleId) {
+        token.transferFrom(msg.sender, address(this), amount);
+        
+        scheduleId = keccak256(abi.encodePacked(beneficiary, block.timestamp, amount));
+        
+        schedules[scheduleId] = VestingSchedule({
+            beneficiary: beneficiary,
+            totalAmount: amount,
+            startTime: block.timestamp,
+            cliffDuration: cliffSeconds,
+            vestingDuration: vestingSeconds,
+            released: 0,
+            revocable: revocable,
+            revoked: false
+        });
+        
+        scheduleIds.push(scheduleId);
+        emit ScheduleCreated(scheduleId, beneficiary, amount);
+    }
+    
+    function release(bytes32 scheduleId) external {
+        VestingSchedule storage s = schedules[scheduleId];
+        require(msg.sender == s.beneficiary || msg.sender == owner(), "Unauthorized");
+        require(!s.revoked, "Revoked");
+        
+        uint256 releasable = _computeReleasable(s);
+        require(releasable > 0, "Nothing to release");
+        
+        s.released += releasable;
+        token.transfer(s.beneficiary, releasable);
+        
+        emit TokensReleased(scheduleId, releasable);
+    }
+    
+    function _computeReleasable(VestingSchedule storage s) internal view returns (uint256) {
+        if (block.timestamp < s.startTime + s.cliffDuration) return 0;
+        
+        uint256 elapsed = block.timestamp - s.startTime;
+        uint256 vested;
+        
+        if (elapsed >= s.vestingDuration) {
+            vested = s.totalAmount;
+        } else {
+            vested = s.totalAmount * elapsed / s.vestingDuration;
+        }
+        
+        return vested - s.released;
+    }
+    
+    event ScheduleCreated(bytes32 scheduleId, address beneficiary, uint256 amount);
+    event TokensReleased(bytes32 scheduleId, uint256 amount);
+}`,
+      },
+    ],
+
+    faqs: [
+      {
+        question:
+          "Should we use OpenZeppelin Contracts or write our own ERC-20?",
+        answer:
+          "Always use OpenZeppelin. Their contracts are audited by the leading security firms, used in $100B+ of DeFi, and maintain backwards-compatible updates. Writing your own ERC-20 from scratch introduces risk without benefit. Customize via inheritance (add features on top of OZ base), not by rewriting the core standard.",
+      },
+    ],
+
+    cta: {
+      title: "Ready to Deploy Your Token?",
+      description:
+        "Get expert guidance on ERC-20 token development and deployment.",
+      primaryText: "Book a Free Strategy Call",
+      secondaryText: "Download the Token Template",
+    },
+  },
+  {
+    id: 30,
+    slug: "blockchain-analytics-templates",
+    title:
+      "Blockchain Data Analytics Templates — Dune Dashboards and On-Chain KPIs",
+    excerpt:
+      "Every production blockchain protocol needs on-chain analytics for transparency and decision-making. Here are the SQL query templates for Dune Analytics.",
+    category: "Development",
+    author: "ClickMasters Team",
+    date: "2025-06-23",
+    readTime: "8 min read",
+    image: "/assets/blockchain-analytics.webp",
+
+    hero: {
+      badge: "TEMPLATE",
+      title:
+        "Blockchain Data Analytics Templates — Dune Dashboards and On-Chain KPIs",
+      description:
+        "Every production blockchain protocol needs on-chain analytics for transparency and decision-making. Here are the SQL query templates for Dune Analytics.",
+    },
+
+    credibility: [
+      "SQL query templates",
+      "Dune Analytics compatibility",
+      "KPI tracking coverage",
+      "Dashboard template included",
+    ],
+
+    content: [
+      {
+        type: "featuredAnswer",
+        text: "Dune Analytics SQL query templates for blockchain protocols: Protocol TVL Dashboard (daily TVL tracking with USDC pricing), Unique Users Query (weekly depositor count and cumulative users), Protocol Revenue Query (daily fee revenue, annualized run rate). Shareable Dune Dashboard template with 6 panels: TVL (line chart), Daily Volume (bar chart), Unique Depositors (counter + line), Protocol Revenue (bar + cumulative), Top Depositors Table (whale concentration), Oracle Health (price feed staleness and divergence).",
+      },
+      {
+        type: "heading",
+        text: "Protocol TVL Dashboard Query (Dune Analytics)",
+      },
+      {
+        type: "codeBlock",
+        language: "sql",
+        code: `-- Dune SQL: Track protocol TVL over time
+-- Replace contract_address with your vault/pool address
+
+WITH daily_balances AS (
+    SELECT 
+        DATE_TRUNC('day', block_time) AS day,
+        SUM(CASE WHEN to = 0xYOUR_CONTRACT_ADDRESS 
+            THEN value ELSE -value END) 
+            / 1e6 AS usdc_delta  -- USDC has 6 decimals
+    FROM erc20_ethereum.evt_Transfer
+    WHERE (to = 0xYOUR_CONTRACT_ADDRESS 
+           OR "from" = 0xYOUR_CONTRACT_ADDRESS)
+      AND contract_address = 0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48  -- USDC
+      AND block_time >= DATE '2024-01-01'
+    GROUP BY 1
+),
+cumulative AS (
+    SELECT 
+        day,
+        SUM(usdc_delta) OVER (ORDER BY day) AS tvl_usdc
+    FROM daily_balances
+)
+SELECT 
+    day,
+    tvl_usdc,
+    tvl_usdc * eth_price.price AS tvl_usd
+FROM cumulative
+LEFT JOIN prices.usd eth_price 
+    ON eth_price.symbol = 'USDC'
+    AND eth_price.minute = DATE_TRUNC('minute', cumulative.day)
+ORDER BY day DESC`,
+      },
+      {
+        type: "heading",
+        text: "Unique Users Query",
+      },
+      {
+        type: "codeBlock",
+        language: "sql",
+        code: `-- Count unique depositors per week
+SELECT 
+    DATE_TRUNC('week', block_time) AS week,
+    COUNT(DISTINCT "from") AS new_depositors,
+    COUNT(DISTINCT "from") OVER (ORDER BY DATE_TRUNC('week', block_time)) AS cumulative_users
+FROM erc20_ethereum.evt_Transfer
+WHERE to = 0xYOUR_CONTRACT_ADDRESS
+  AND contract_address = 0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48
+  AND block_time >= DATE '2024-01-01'
+GROUP BY 1
+ORDER BY 1 DESC`,
+      },
+      {
+        type: "heading",
+        text: "Protocol Revenue Query",
+      },
+      {
+        type: "codeBlock",
+        language: "sql",
+        code: `-- Track fee revenue collected by protocol treasury
+WITH fee_events AS (
+    SELECT 
+        DATE_TRUNC('day', block_time) AS day,
+        SUM(CAST(data AS DOUBLE) / 1e6) AS daily_fees_usdc
+    FROM ethereum.logs
+    WHERE contract_address = 0xYOUR_CONTRACT
+      AND topic0 = 0xFEE_COLLECTED_EVENT_SIGNATURE
+      AND block_time >= DATE '2024-01-01'
+    GROUP BY 1
+)
+SELECT 
+    day,
+    daily_fees_usdc,
+    SUM(daily_fees_usdc) OVER (ORDER BY day) AS cumulative_fees_usdc,
+    daily_fees_usdc * 365 AS annualized_revenue_rate
+FROM fee_events
+ORDER BY day DESC`,
+      },
+      {
+        type: "heading",
+        text: "Shareable Dune Dashboard Template",
+      },
+      {
+        type: "paragraph",
+        text: "PROTOCOL NAME — Analytics Dashboard",
+      },
+      {
+        type: "list",
+        items: [
+          "PANEL 1: TVL (Line Chart) — X-axis: Date | Y-axis: TVL in USD",
+          "PANEL 2: Daily Volume (Bar Chart) — X-axis: Date | Y-axis: Volume USD",
+          "PANEL 3: Unique Depositors (Counter + Line) — Total unique depositors + New depositors per week",
+          "PANEL 4: Protocol Revenue (Bar + Cumulative Line) — Daily fee revenue + Cumulative + Annualized run rate",
+          "PANEL 5: Top Depositors Table — Address | Balance | % of TVL | First Deposit Date",
+          "PANEL 6: Oracle Health — Price feed last updated (must be < 1 hour ago), Divergence between Chainlink and TWAP (must be < 1%)",
+        ],
+      },
+    ],
+
+    faqs: [],
+
+    cta: {
+      title: "Ready to Build Your Analytics Dashboard?",
+      description:
+        "Get expert guidance on on-chain analytics and Dune dashboard setup.",
+      primaryText: "Book a Free Strategy Call",
+      secondaryText: "Download the Analytics Templates",
+    },
+  },
+  {
+    id: 31,
+    slug: "blockchain-scope-document-template",
+    title:
+      "Blockchain Project Scope Document Template — Define Before You Build",
+    excerpt:
+      "A scope document defines exactly what will be built, preventing scope creep and misaligned expectations. This template is used in every Clickmasters Blockchain Technologies engagement.",
+    category: "Consulting",
+    author: "ClickMasters Team",
+    date: "2025-06-23",
+    readTime: "8 min read",
+    image: "/assets/scope-document.webp",
+
+    hero: {
+      badge: "TEMPLATE",
+      title:
+        "Blockchain Project Scope Document Template — Define Before You Build",
+      description:
+        "A scope document defines exactly what will be built, preventing scope creep and misaligned expectations. This template is used in every Clickmasters Blockchain Technologies engagement.",
+    },
+
+    credibility: [
+      "Scope document template",
+      "In-scope/out-of-scope clarity",
+      "Deliverables and acceptance criteria",
+      "Change order process defined",
+    ],
+
+    content: [
+      {
+        type: "featuredAnswer",
+        text: "A blockchain project scope document template with 6 sections: Project Overview (problem statement, solution summary, success metric, stakeholders), In Scope (smart contracts, frontend/portal, integrations, blockchain network), Out of Scope (explicit exclusions), Deliverables and Acceptance Criteria (TSD approval, testnet deployment, audit, production deployment), Change Order Process (any feature not in scope requires signed change order), Payment Schedule (25% at signing, 25% at TSD approval, 25% at testnet deployment, 25% at production deployment).",
+      },
+      {
+        type: "heading",
+        text: "BLOCKCHAIN PROJECT SCOPE DOCUMENT",
+      },
+      {
+        type: "paragraph",
+        text: "Project: [Project Name]",
+      },
+      {
+        type: "paragraph",
+        text: "Client: [Company Name]",
+      },
+      {
+        type: "paragraph",
+        text: "Date: [Date]",
+      },
+      {
+        type: "paragraph",
+        text: "Version: 1.0 (requires mutual sign-off before development begins)",
+      },
+      {
+        type: "heading",
+        text: "SECTION 1: PROJECT OVERVIEW",
+      },
+      {
+        type: "paragraph",
+        text: "Problem statement: [1–2 sentences on the specific business problem being solved]",
+      },
+      {
+        type: "paragraph",
+        text: "Solution summary: [2–3 sentences on the blockchain-based solution]",
+      },
+      {
+        type: "paragraph",
+        text: 'Primary success metric: [Specific, measurable — e.g., "Supply chain query response time reduced from 5 days to under 1 minute"]',
+      },
+      {
+        type: "paragraph",
+        text: "Stakeholders:",
+      },
+      {
+        type: "list",
+        items: [
+          "Client technical lead: [Name, email]",
+          "Client business owner: [Name, email]",
+          "Clickmasters technical lead: [Name, email]",
+          "Clickmasters project manager: [Name, email]",
+        ],
+      },
+      {
+        type: "heading",
+        text: "SECTION 2: IN SCOPE",
+      },
+      {
+        type: "paragraph",
+        text: "Smart Contracts:",
+      },
+      {
+        type: "list",
+        items: [
+          "1. [Contract name] — [specific functions and their descriptions]",
+          "2. [Contract name] — [specific functions and their descriptions]",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Frontend/Portal:",
+      },
+      {
+        type: "list",
+        items: [
+          "1. [Page/feature] — [specific functionality]",
+          "2. [Page/feature] — [specific functionality]",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Integrations:",
+      },
+      {
+        type: "list",
+        items: [
+          '1. [System] — [specific integration type, e.g., "Read-only SAP event listener via REST API"]',
+          "2. [System] — [specific integration type]",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Blockchain Network:",
+      },
+      {
+        type: "list",
+        items: [
+          "Network: [Ethereum / Arbitrum / Hyperledger Fabric / etc.]",
+          "Environment: Sepolia testnet for development; [Mainnet/Production] for deployment",
+        ],
+      },
+      {
+        type: "heading",
+        text: "SECTION 3: OUT OF SCOPE",
+      },
+      {
+        type: "paragraph",
+        text: "The following are explicitly NOT included in this engagement:",
+      },
+      {
+        type: "list",
+        items: [
+          "Mobile application development",
+          "Ongoing infrastructure operations (client responsibility post-delivery)",
+          "Legal counsel for regulatory compliance",
+          "Third-party service costs (audit firm, oracle provider, RPC provider)",
+          "[Other explicit exclusions]",
+        ],
+      },
+      {
+        type: "heading",
+        text: "SECTION 4: DELIVERABLES AND ACCEPTANCE CRITERIA",
+      },
+      {
+        type: "table",
+        columns: ["Deliverable", "Acceptance Criteria", "Due Date"],
+        rows: [
+          [
+            "Technical Specification Document",
+            "Client approval, all function signatures defined",
+            "Week 6",
+          ],
+          [
+            "Smart contracts (testnet)",
+            "All unit tests passing, 95%+ coverage",
+            "Week 16",
+          ],
+          ["Frontend (staging)", "Client UAT sign-off", "Week 20"],
+          [
+            "Security audit report",
+            "All Critical/High findings resolved",
+            "Week 24",
+          ],
+          [
+            "Production deployment",
+            "Contract verified on explorer, client access confirmed",
+            "Week 28",
+          ],
+        ],
+      },
+      {
+        type: "heading",
+        text: "SECTION 5: CHANGE ORDER PROCESS",
+      },
+      {
+        type: "paragraph",
+        text: "Any feature or functionality not listed in Section 2 requires a Change Order:",
+      },
+      {
+        type: "list",
+        items: [
+          "1. Client identifies requested change",
+          "2. Clickmasters estimates impact (timeline, cost)",
+          "3. Both parties sign Change Order before implementation begins",
+          "4. Change Orders added to this document as appendices",
+        ],
+      },
+      {
+        type: "heading",
+        text: "SECTION 6: PAYMENT SCHEDULE",
+      },
+      {
+        type: "table",
+        columns: ["Milestone", "Amount", "Due"],
+        rows: [
+          ["Contract signing", "25%", "At signing"],
+          ["TSD approval", "25%", "Week 6"],
+          ["Testnet deployment", "25%", "Week 16"],
+          ["Production deployment", "25%", "Week 28"],
+        ],
+      },
+    ],
+
+    faqs: [],
+
+    cta: {
+      title: "Ready to Define Your Blockchain Project Scope?",
+      description:
+        "Get expert guidance on scoping and planning your blockchain project.",
+      primaryText: "Book a Free Strategy Call",
+      secondaryText: "Download the Scope Document Template",
+    },
+  },
+  {
+    id: 32,
+    slug: "technical-scope-document-template",
+    title:
+      "Blockchain Project Scope Document Template — Define What You Are Building Before You Build It",
+    excerpt:
+      "A scope document answers one question: what specifically are we building, and what are we not building? It prevents the most expensive blockchain project mistake: building the wrong thing.",
+    category: "Development",
+    author: "ClickMasters Team",
+    date: "2025-06-23",
+    readTime: "8 min read",
+    image: "/assets/scope-document.webp",
+    hero: {
+      badge: "TEMPLATE",
+      title:
+        "Blockchain Project Scope Document Template — Define What You Are Building Before You Build It",
+      description:
+        "A scope document answers one question: what specifically are we building, and what are we not building? It prevents the most expensive blockchain project mistake: building the wrong thing.",
+    },
+    credibility: [
+      "System overview",
+      "Smart contract scope",
+      "Front-end scope",
+      "Out of scope section",
+    ],
+    content: [
+      {
+        type: "featuredAnswer",
+        text: "A blockchain scope document defines the project with explicit sections: System Overview (what does it do in one paragraph), Smart Contract Scope (every contract and function), Front-End Scope (every screen and user action), Integration Scope (every system that must connect), Explicitly Out of Scope (what is NOT being built), Acceptance Criteria (how you know it's done), and Change Request Process. The out-of-scope section is as important as what IS in scope.",
+      },
+      {
+        type: "heading",
+        text: "BLOCKCHAIN PROJECT SCOPE DOCUMENT",
+      },
+      {
+        type: "heading",
+        text: "PART 1: SYSTEM OVERVIEW",
+      },
+      {
+        type: "paragraph",
+        text: "In one paragraph, describe what this system does: [Example: 'A Hyperledger Fabric network connecting 6 pharmaceutical distributors and 4 pharmacy chains that records lot-level custody transfer events and enables DSCSA-compliant traceability queries responding in under 500ms.']",
+      },
+      {
+        type: "heading",
+        text: "PART 2: SMART CONTRACT SCOPE",
+      },
+      {
+        type: "table",
+        headers: [
+          "Contract Name",
+          "Primary Function",
+          "Chain/Platform",
+          "Estimated Complexity",
+        ],
+        rows: [
+          ["[Name]", "[What it does]", "[Chain]", "[Simple/Medium/Complex]"],
+        ],
+      },
+      {
+        type: "heading",
+        text: "PART 3: FRONT-END SCOPE",
+      },
+      {
+        type: "list",
+        items: [
+          "[ ] Web application",
+          "[ ] iOS app",
+          "[ ] Android app",
+          "[ ] Admin dashboard",
+          "[ ] API only (no front-end)",
+        ],
+      },
+      {
+        type: "heading",
+        text: "PART 4: INTEGRATION SCOPE",
+      },
+      {
+        type: "table",
+        headers: [
+          "System",
+          "Direction",
+          "Events/Data Flowing",
+          "Integration Method",
+        ],
+        rows: [
+          [
+            "SAP S/4HANA",
+            "ERP → Blockchain",
+            "Goods receipt, shipment",
+            "SAP Integration Suite webhook",
+          ],
+        ],
+      },
+      {
+        type: "heading",
+        text: "PART 5: EXPLICITLY OUT OF SCOPE",
+      },
+      {
+        type: "paragraph",
+        text: "This section is as important as what IS in scope. List everything that will not be built in this engagement.",
+      },
+      {
+        type: "list",
+        items: [
+          "[Item 1: e.g., 'Mobile apps — web only in this phase']",
+          "[Item 2: e.g., 'Historical data migration — blockchain records begin at go-live']",
+        ],
+      },
+      {
+        type: "heading",
+        text: "PART 6: ACCEPTANCE CRITERIA",
+      },
+      {
+        type: "table",
+        headers: ["Deliverable", "Acceptance Criterion", "Test Method"],
+        rows: [
+          [
+            "Smart contracts",
+            "All functions pass specified test cases with 95%+ coverage",
+            "Foundry test report",
+          ],
+          [
+            "Security audit",
+            "All Critical and High findings remediated; published report",
+            "Audit report link",
+          ],
+          [
+            "Performance",
+            "[Specific query] responds in [X] seconds",
+            "Load test results",
+          ],
+        ],
+      },
+    ],
+    faqs: [],
+    cta: {
+      title: "Ready to Define Your Blockchain Project Scope?",
+      description:
+        "Let's create a scope document that prevents expensive mistakes.",
+      primaryText: "Book a Free Strategy Call",
+      secondaryText: "Download as Word Document",
+    },
+  },
+  {
+    id: 33,
+    slug: "blockchain-sow-template",
+    title: "Blockchain Development Contract Template — Statement of Work",
+    excerpt:
+      "A well-written blockchain development SOW protects both parties and prevents the disputes that consume post-project energy.",
+    category: "Legal",
+    author: "ClickMasters Team",
+    date: "2025-06-23",
+    readTime: "7 min read",
+    image: "/assets/sow-template.webp",
+    hero: {
+      badge: "TEMPLATE",
+      title: "Blockchain Development Contract Template — Statement of Work",
+      description:
+        "A well-written blockchain development SOW protects both parties and prevents the disputes that consume post-project energy. Here is the structure and key provisions to include.",
+    },
+    credibility: [
+      "Fixed scope definition",
+      "Milestone-based payment",
+      "IP ownership",
+      "Change order process",
+    ],
+    content: [
+      {
+        type: "featuredAnswer",
+        text: "A blockchain development SOW must include: Fixed Scope Definition (referencing the Technical Specification Document), Deliverables and Acceptance Criteria, Milestone-Based Payment (25% at signature, 25% at TSD approval, 25% at testnet deployment, 25% at mainnet deployment), Intellectual Property Ownership (client owns all custom code), Confidentiality, Warranties and Limitations, and Change Order Process. The TSD is the controlling document for project scope.",
+      },
+      {
+        type: "heading",
+        text: "STATEMENT OF WORK — BLOCKCHAIN DEVELOPMENT",
+      },
+      {
+        type: "heading",
+        text: "1. PROJECT DESCRIPTION",
+      },
+      {
+        type: "paragraph",
+        text: "Developer will design, develop, test, and deploy a [describe project] as described in the Technical Specification Document (TSD) attached hereto as Exhibit A, which is incorporated herein by reference. The TSD is the controlling document for project scope. Any functionality not described in the TSD is out of scope and may be addressed via Change Order per Section 7.",
+      },
+      {
+        type: "heading",
+        text: "2. DELIVERABLES AND ACCEPTANCE",
+      },
+      {
+        type: "table",
+        headers: [
+          "Deliverable",
+          "Description",
+          "Acceptance Criteria",
+          "Due Date",
+        ],
+        rows: [
+          [
+            "Technical Specification Document",
+            "Architecture, function specifications, data model",
+            "Client written approval",
+            "Week [N]",
+          ],
+          [
+            "Smart Contracts (Testnet)",
+            "All contracts deployed to testnet",
+            "Test suite passes; 95%+ coverage",
+            "Week [N]",
+          ],
+          [
+            "Frontend/Portal",
+            "Complete user interface",
+            "Client UAT sign-off",
+            "Week [N]",
+          ],
+          [
+            "Security Audit",
+            "External audit complete",
+            "All Critical/High resolved",
+            "Week [N]",
+          ],
+          [
+            "Production Deployment",
+            "Mainnet deployment",
+            "Contracts verified on Etherscan",
+            "Week [N]",
+          ],
+        ],
+      },
+      {
+        type: "heading",
+        text: "3. PAYMENT SCHEDULE",
+      },
+      {
+        type: "table",
+        headers: ["Milestone", "Amount", "Due"],
+        rows: [
+          ["Contract Execution", "25% of total", "Upon signing"],
+          [
+            "TSD Approval",
+            "25% of total",
+            "Upon Client written approval of TSD",
+          ],
+          [
+            "Testnet Deployment",
+            "25% of total",
+            "Upon delivery of testnet deployment",
+          ],
+          ["Production Deployment", "25% of total", "Upon mainnet deployment"],
+        ],
+      },
+    ],
+    faqs: [],
+    cta: {
+      title: "Ready to Protect Your Blockchain Project?",
+      description: "Let's build a contract that works for both parties.",
+      primaryText: "Book a Free Strategy Call",
+      secondaryText: "Download the SOW Template",
+    },
+  },
+  {
+    id: 34,
+    slug: "blockchain-project-brief-template",
+    title:
+      "Blockchain Project Brief Template — Describe Your Project Clearly Before the First Call",
+    excerpt:
+      "A one-page project brief helps development vendors understand your project before initial calls — saving time and getting to accurate estimates faster.",
+    category: "Consulting",
+    author: "ClickMasters Team",
+    date: "2025-06-23",
+    readTime: "5 min read",
+    image: "/assets/project-brief.webp",
+    hero: {
+      badge: "TEMPLATE",
+      title:
+        "Blockchain Project Brief Template — Describe Your Project Clearly Before the First Call",
+      description:
+        "A one-page project brief helps development vendors understand your project before initial calls — saving time and getting to accurate estimates faster. Here is the template.",
+    },
+    credibility: [
+      "One-page format",
+      "Problem-focused",
+      "Budget and timeline",
+      "Success criteria",
+    ],
+    content: [
+      {
+        type: "heading",
+        text: "BLOCKCHAIN PROJECT BRIEF",
+      },
+      {
+        type: "paragraph",
+        text: "Date: _______________",
+      },
+      {
+        type: "paragraph",
+        text: "Company: _______________",
+      },
+      {
+        type: "paragraph",
+        text: "Contact: _______________ | Email: _______________ | Phone: _______________",
+      },
+      {
+        type: "paragraph",
+        text: "NDA required before discussion? [ ] Yes [ ] No",
+      },
+      {
+        type: "heading",
+        text: "THE PROBLEM WE ARE SOLVING",
+      },
+      {
+        type: "paragraph",
+        text: "In 2–3 sentences: what current business process has a problem, and what specifically is wrong with it?",
+      },
+      {
+        type: "paragraph",
+        text: "Example: 'We process 800 cross-border vendor payments monthly. Wire fees cost $37,000/month, settlement takes 5–7 days, and 12 payments per month require manual dispute resolution costing $8,400/month in staff time.'",
+      },
+      {
+        type: "heading",
+        text: "THE SOLUTION WE ARE CONSIDERING",
+      },
+      {
+        type: "paragraph",
+        text: "In 2–3 sentences: what blockchain solution are you considering, and why do you think it addresses the problem?",
+      },
+      {
+        type: "heading",
+        text: "WHAT WE WANT TO BUILD",
+      },
+      {
+        type: "list",
+        items: [
+          "[ ] Smart contract(s) — describe: _______________",
+          "[ ] Web application (user interface)",
+          "[ ] Mobile app (iOS / Android / both)",
+          "[ ] Enterprise integration (SAP / Oracle / Dynamics / other: _______)",
+          "[ ] Token issuance",
+          "[ ] NFT system",
+          "[ ] DeFi protocol",
+          "[ ] Blockchain network (Hyperledger Fabric or private Ethereum)",
+        ],
+      },
+      {
+        type: "heading",
+        text: "BUDGET AND TIMELINE",
+      },
+      {
+        type: "paragraph",
+        text: "Budget range: [ ] Under $50,000 [ ] $50,000–$150,000 [ ] $150,000–$500,000 [ ] Over $500,000 [ ] Not yet determined",
+      },
+      {
+        type: "paragraph",
+        text: "Target launch date: _______________",
+      },
+      {
+        type: "heading",
+        text: "WHAT SUCCESS LOOKS LIKE IN 12 MONTHS",
+      },
+      {
+        type: "paragraph",
+        text: "Complete this sentence: 'We will know this project succeeded when _______________.'",
+      },
+    ],
+    faqs: [],
+    cta: {
+      title: "Ready to Start Your Project?",
+      description:
+        "Complete this brief and send it to us — we'll come prepared.",
+      primaryText: "Book a Free Strategy Call",
+      secondaryText: "Download the Project Brief",
+    },
+  },
+  {
+    id: 35,
+    slug: "blockchain-case-study-template",
+    title:
+      "Blockchain Case Study Template — Document Your Implementation Results",
+    excerpt:
+      "This template helps organizations document blockchain implementation results for internal reporting, vendor evaluation, and industry publication.",
+    category: "Consulting",
+    author: "ClickMasters Team",
+    date: "2025-06-23",
+    readTime: "6 min read",
+    image: "/assets/case-study-template.webp",
+    hero: {
+      badge: "TEMPLATE",
+      title:
+        "Blockchain Case Study Template — Document Your Implementation Results",
+      description:
+        "This template helps organizations document blockchain implementation results for internal reporting, vendor evaluation, and industry publication.",
+    },
+    credibility: [
+      "Quantified results",
+      "ROI summary",
+      "Lessons learned",
+      "Technology stack",
+    ],
+    content: [
+      {
+        type: "heading",
+        text: "BLOCKCHAIN IMPLEMENTATION CASE STUDY",
+      },
+      {
+        type: "paragraph",
+        text: "Organization: [Company Name] | Industry: [Industry]",
+      },
+      {
+        type: "paragraph",
+        text: "Implementation Date: [Month Year] | Platform: [Hyperledger Fabric / Ethereum / Polygon / etc.]",
+      },
+      {
+        type: "paragraph",
+        text: "Author: [Name, Title] | Review Date: [Date for annual update]",
+      },
+      {
+        type: "heading",
+        text: "EXECUTIVE SUMMARY (1 paragraph)",
+      },
+      {
+        type: "paragraph",
+        text: "[Organization] deployed a [blockchain solution type] in [year] to address [specific problem]. After [X months] in production with [Y participants] and [Z transactions], we achieved: [primary metric]. Total implementation cost was $[X]; projected annual savings are $[Y], yielding a payback period of [Z months].",
+      },
+      {
+        type: "heading",
+        text: "PROBLEM STATEMENT",
+      },
+      {
+        type: "heading",
+        text: "Before blockchain:",
+      },
+      {
+        type: "list",
+        items: [
+          "[Process] took [X days] and required [Y FTEs]",
+          "[Reconciliation activity] cost $[Z] annually",
+          "[Compliance process] required [A weeks] of preparation",
+          "[Error rate] was [B%], costing $[C] per incident",
+        ],
+      },
+      {
+        type: "heading",
+        text: "RESULTS (QUANTIFIED)",
+      },
+      {
+        type: "table",
+        headers: ["Metric", "Baseline", "6 Months Post", "12 Months Post"],
+        rows: [
+          ["[Primary metric]", "[Value]", "[Value]", "[Value]"],
+          ["[Secondary metric]", "[Value]", "[Value]", "[Value]"],
+          ["[Cost metric]", "$[Value]", "$[Value]", "$[Value]"],
+          ["[Time metric]", "[X days]", "[X hours]", "[X minutes]"],
+        ],
+      },
+      {
+        type: "heading",
+        text: "ROI Summary:",
+      },
+      {
+        type: "list",
+        items: [
+          "Total implementation cost: $[X]",
+          "Annual ongoing cost: $[Y]",
+          "Annual savings: $[Z]",
+          "Net annual benefit: $[Z - Y]",
+          "Payback period: [months]",
+          "3-year NPV: $[calculated]",
+        ],
+      },
+    ],
+    faqs: [],
+    cta: {
+      title: "Ready to Document Your Blockchain Success?",
+      description: "Let's capture your implementation results.",
+      primaryText: "Book a Free Strategy Call",
+      secondaryText: "Download the Case Study Template",
+    },
+  },
+  {
+    id: 36,
+    slug: "smart-contract-rfp-template",
+    title:
+      "Smart Contract RFP Template — Request for Proposal for Blockchain Development",
+    excerpt:
+      "A strong RFP for blockchain development prevents choosing the wrong vendor and establishes accountability.",
+    category: "Consulting",
+    author: "ClickMasters Team",
+    date: "2025-06-23",
+    readTime: "10 min read",
+    image: "/assets/rfp-template.webp",
+    hero: {
+      badge: "TEMPLATE",
+      title:
+        "Smart Contract RFP Template — Request for Proposal for Blockchain Development",
+      description:
+        "A strong RFP for blockchain development prevents choosing the wrong vendor and establishes accountability. Here is the complete template used by enterprise procurement teams.",
+    },
+    credibility: [
+      "Enterprise RFP structure",
+      "Vendor qualification requirements",
+      "Evaluation criteria",
+      "Disqualifying factors",
+    ],
+    content: [
+      {
+        type: "heading",
+        text: "REQUEST FOR PROPOSAL",
+      },
+      {
+        type: "paragraph",
+        text: "Blockchain Development Services",
+      },
+      {
+        type: "paragraph",
+        text: "Issuing Organization: [Your Company Name]",
+      },
+      {
+        type: "paragraph",
+        text: "RFP Reference Number: [YYYY-BLOCKCHAIN-001]",
+      },
+      {
+        type: "paragraph",
+        text: "Issue Date: [Date]",
+      },
+      {
+        type: "paragraph",
+        text: "Submission Deadline: [Date, Time, Timezone]",
+      },
+      {
+        type: "paragraph",
+        text: "Point of Contact: [Name, email, phone]",
+      },
+      {
+        type: "heading",
+        text: "SECTION 1: OVERVIEW AND OBJECTIVES",
+      },
+      {
+        type: "paragraph",
+        text: "1.1 Background: [Two to three paragraphs describing your organization, the current business process, and the problem you are trying to solve with blockchain technology.]",
+      },
+      {
+        type: "paragraph",
+        text: "1.2 Project Objectives: The primary objectives of this project are: [Objective 1: e.g., 'Reduce cross-border payment settlement time from 5 days to under 1 hour']",
+      },
+      {
+        type: "heading",
+        text: "SECTION 2: SCOPE OF WORK",
+      },
+      {
+        type: "paragraph",
+        text: "2.1 In Scope: The following deliverables are required: Technical Specification Document, Smart contract development, Front-end application, ERP integration, Security audit by independent firm, Deployment to [mainnet/testnet/private network], Documentation (technical and user), Training for [X] personnel",
+      },
+      {
+        type: "heading",
+        text: "SECTION 3: VENDOR QUALIFICATION REQUIREMENTS",
+      },
+      {
+        type: "paragraph",
+        text: "All respondents must demonstrate:",
+      },
+      {
+        type: "heading",
+        text: "3.1 Experience Requirements (All required — no exceptions)",
+      },
+      {
+        type: "list",
+        items: [
+          "Minimum 3 years of blockchain development experience",
+          "Minimum 5 completed blockchain projects in the past 36 months",
+          "At least 2 projects in [relevant industry: financial services / healthcare / supply chain]",
+          "At least 2 projects where independent security audit was performed",
+          "At least 1 project with deployed smart contracts verifiable on-chain",
+        ],
+      },
+      {
+        type: "heading",
+        text: "3.3 Disqualifying Factors",
+      },
+      {
+        type: "list",
+        items: [
+          "Inability to provide verifiable on-chain deployment addresses",
+          "Inability to provide 3 direct client references who can be contacted",
+          "Audit reports from firms not independently verifiable",
+          "Subcontracting core development to offshore teams without disclosure",
+        ],
+      },
+    ],
+    faqs: [],
+    cta: {
+      title: "Ready to Issue Your RFP?",
+      description: "Let's ensure your RFP attracts the right vendors.",
+      primaryText: "Book a Free Strategy Call",
+      secondaryText: "Download the RFP Template",
     },
   },
 ];

@@ -95,7 +95,7 @@ const TYPE_LABELS: Record<ContentType, string> = {
   technologies: "Technology",
 };
 
-const ROUTE_PREFIX: Record<ContentType, string> = {
+export const ROUTE_PREFIX: Record<ContentType, string> = {
   service: "/service",
   hire: "/hire",
   industries: "/industries",
@@ -293,6 +293,7 @@ type RawItem = {
   tags?: unknown;
   industry?: unknown;
   service?: unknown;
+  noIndex?: unknown;
 };
 
 const asItems = (value: unknown): RawItem[] =>
@@ -326,6 +327,8 @@ function collect(): IndexedEntry[] {
 
   for (const [type, items] of sources) {
     for (const item of asItems(items)) {
+      // noindex pages are not linked to from the contextual link graph.
+      if (item?.noIndex) continue;
       const rawSlug = item?.slug ? String(item.slug) : "";
       // Calculator routes use the normalised slug (see getCalculatorStaticParams).
       const slug =
@@ -496,9 +499,9 @@ export type RelatedLinkGroups = {
 const SERVICE_LIMIT = 5;
 const GUIDE_LIMIT = 6;
 /** Every page should be picked by at least this many other pages' modules. */
-const MIN_INBOUND = 3;
+const MIN_INBOUND = 6;
 /** Max reciprocal "also on this topic" links added to any one page. */
-const EXTRA_LIMIT = 3;
+const EXTRA_LIMIT = 4;
 
 type ComputedLinks = {
   services: IndexedEntry[];
@@ -677,6 +680,18 @@ function computeLinks(current: IndexedEntry): ComputedLinks {
     parent,
     ranked,
   };
+}
+
+/**
+ * Every indexable page of one section, A–Z. Used by the hub pages' complete
+ * index so no detail page is only reachable through page 2+ of a paginated
+ * (noindex) listing.
+ */
+export function getSectionLinks(type: ContentType): LinkEntry[] {
+  return getIndex()
+    .entries.filter((entry) => entry.type === type)
+    .map(toLink)
+    .sort((a, b) => a.title.localeCompare(b.title));
 }
 
 /** Services grouped under their core service — used for the /service category hub. */

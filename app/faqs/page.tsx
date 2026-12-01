@@ -5,6 +5,7 @@ import FAQCTA from "@/components/faqs/FAQCTA";
 import FAQHero from "@/components/faqs/FAQHero";
 import FAQsClient from "@/components/faqs/FAQsClient";
 import { Footer } from "@/components/landing/Footer";
+import SectionIndex from "@/components/SectionIndex";
 import { Navbar } from "@/components/landing/Navbar";
 import { createMetadata } from "@/config/metadata";
 import { getAllFAQs } from "@/lib/faqs";
@@ -80,6 +81,7 @@ export default async function FAQsPage({ searchParams }: FAQsPageProps) {
         <FAQCTA />
       </main>
 
+      <SectionIndex type="faqs" noun="FAQ guides" />
       <Footer />
     </>
   );

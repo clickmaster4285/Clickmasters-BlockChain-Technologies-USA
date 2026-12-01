@@ -2,6 +2,10 @@ const fs = require("fs");
 const path = require("path");
 
 const BASE_URL = "https://clickmastersblockchaintechnologies.com/";
+// Redirected URLs must never be listed (they are not canonical).
+const REDIRECTED_PATHS = new Set(
+  Object.keys(require("../config/content-redirects.json").redirects),
+);
 const DATA_DIR = path.join(__dirname, "..", "data");
 const PUBLIC_DIR = path.join(__dirname, "..", "public");
 
@@ -207,7 +211,6 @@ const CATEGORIES = [
     isTs: false,
     mainPath: "/comparison",
     route: (slug) => `/comparison/${slug}`,
-    excludeSlugs: ["cex-vs-dex-exchange"],
   },
   {
     key: "faqs",
@@ -434,6 +437,8 @@ function run() {
       if (cat.excludeSlugs && cat.excludeSlugs.includes(entry.slug)) {
         continue;
       }
+      // noindex pages stay out of sitemaps.
+      if (entry.noIndex) continue;
 
       let fullUrl = null;
 
@@ -446,6 +451,11 @@ function run() {
 
       if (fullUrl) {
         if (hasSpaceInUrl(fullUrl)) {
+          skippedRoutes++;
+          continue;
+        }
+
+        if (REDIRECTED_PATHS.has(new URL(fullUrl).pathname)) {
           skippedRoutes++;
           continue;
         }

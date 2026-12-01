@@ -3,9 +3,11 @@ import { ArrowUpRight } from "lucide-react";
 import {
   getRelatedLinks,
   getTypeLabel,
+  ROUTE_PREFIX,
   type ContentType,
   type LinkEntry,
 } from "@/lib/related-links";
+import { getClustersFor } from "@/config/topic-clusters";
 
 type RelatedLinksProps = {
   type: ContentType;
@@ -53,7 +55,15 @@ export default function RelatedLinks({
   className = "",
 }: RelatedLinksProps) {
   const { services, guides, children, extra } = getRelatedLinks(type, slug);
-  if (!services.length && !guides.length && !children.length && !extra.length)
+  const currentHref = `${ROUTE_PREFIX[type]}/${slug}`;
+  const clusters = getClustersFor(currentHref);
+  if (
+    !services.length &&
+    !guides.length &&
+    !children.length &&
+    !extra.length &&
+    !clusters.length
+  )
     return null;
 
   return (
@@ -61,6 +71,40 @@ export default function RelatedLinks({
       aria-label="Related content"
       className={`site-container relative px-6 py-16 ${className}`}
     >
+      {clusters.map((cluster) => (
+        <nav
+          key={cluster.id}
+          aria-labelledby={`cluster-${cluster.id}-${slug}`}
+          className="mb-6 rounded-2xl border border-amber-base/30 bg-surface p-6"
+        >
+          <h2
+            id={`cluster-${cluster.id}-${slug}`}
+            className="text-xl font-bold tracking-tight"
+          >
+            {cluster.title}: pages on this topic
+          </h2>
+          <ul className="mt-5 grid gap-3 sm:grid-cols-2">
+            {cluster.pages
+              .filter((page) => page.href !== currentHref)
+              .map((page) => (
+                <li key={page.href}>
+                  <Link
+                    href={page.href}
+                    className="group flex h-full flex-col rounded-xl border border-border bg-background/40 p-4 transition-colors hover:border-amber-base/50"
+                  >
+                    <span className="text-sm font-semibold leading-snug text-foreground group-hover:text-amber-base">
+                      {page.label}
+                    </span>
+                    <span className="mt-1 text-xs text-silver-base">
+                      {page.role}
+                    </span>
+                  </Link>
+                </li>
+              ))}
+          </ul>
+        </nav>
+      ))}
+
       <div className="grid gap-6 lg:grid-cols-2">
         {services.length > 0 && (
           <nav

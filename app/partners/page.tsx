@@ -28,6 +28,7 @@ import {
 
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
+import SectionIndex from "@/components/SectionIndex";
 import BackToTop from "@/components/ui/BackToTop";
 
 import PartnerPagination from "@/components/partners/PartnerPagination";
@@ -817,6 +818,7 @@ export default async function PartnersPage({
         </div>
       </main>
 
+      <SectionIndex type="partners" noun="partner pages" />
       <Footer />
 
       <BackToTop />

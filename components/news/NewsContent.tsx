@@ -1,6 +1,8 @@
 import {
+  BookMarked,
   CheckCircle2,
   Code2,
+  History,
   Lightbulb,
   ListChecks,
   Quote,
@@ -59,6 +61,36 @@ export default function NewsContent({
                       </div>
                     </div>
                   </div>
+                );
+
+              case "update":
+                return (
+                  <div
+                    key={index}
+                    className="rounded-3xl border border-emerald-500/25 bg-emerald-500/[0.06] p-6 md:p-7"
+                  >
+                    <div className="flex items-start gap-4">
+                      <History className="mt-1 h-6 w-6 shrink-0 text-emerald-400" />
+                      <div>
+                        <p className="text-xs font-bold uppercase tracking-[0.18em] text-emerald-400">
+                          {block.title || "Update"}
+                        </p>
+                        <p className="mt-3 text-base leading-8 text-silver md:text-lg">
+                          {block.text}
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                );
+
+              case "subheading":
+                return (
+                  <h3
+                    key={index}
+                    className="text-xl font-bold leading-tight text-text-primary sm:text-2xl"
+                  >
+                    {block.text}
+                  </h3>
                 );
 
               case "heading":
@@ -183,6 +215,43 @@ export default function NewsContent({
                 return null;
             }
           })}
+
+          {item.sources && item.sources.length > 0 && (
+            <section
+              aria-labelledby="news-sources"
+              className="rounded-3xl border border-white/10 bg-bg-base/40 p-6 md:p-7"
+            >
+              <h2
+                id="news-sources"
+                className="flex items-center gap-3 text-xl font-black text-text-primary"
+              >
+                <BookMarked className="h-5 w-5 text-amber-base" />
+                Sources
+              </h2>
+              <ol className="mt-4 list-decimal space-y-2 pl-6 text-sm leading-7 text-silver">
+                {item.sources.map((source) => (
+                  <li key={source.url}>
+                    <a
+                      href={source.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="underline decoration-amber-base/40 underline-offset-4 hover:text-amber-base"
+                    >
+                      {source.title}
+                    </a>
+                    {source.publisher ? ` — ${source.publisher}` : ""}
+                  </li>
+                ))}
+              </ol>
+            </section>
+          )}
+
+          {item.editorialNote && (
+            <p className="border-t border-white/10 pt-6 text-sm leading-7 text-text-muted">
+              <strong className="text-silver">Editorial note:</strong>{" "}
+              {item.editorialNote}
+            </p>
+          )}
         </div>
       </section>
     </article>

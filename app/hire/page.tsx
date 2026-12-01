@@ -27,6 +27,7 @@ import {
 
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
+import SectionIndex from "@/components/SectionIndex";
 import BackToTop from "@/components/ui/BackToTop";
 import { createMetadata } from "@/config/metadata";
 import { getFeaturedHirePages, getHireCards } from "@/lib/hire";
@@ -901,6 +902,7 @@ export default async function HirePage({ searchParams }: HirePageProps) {
         </div>
       </main>
 
+      <SectionIndex type="hire" noun="hiring guides" />
       <Footer />
       <BackToTop />
     </div>

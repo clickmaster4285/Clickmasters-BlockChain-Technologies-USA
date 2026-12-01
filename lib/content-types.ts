@@ -60,6 +60,7 @@ export type TextBlock = BlockOf<
   | "example"
   | "result"
   | "summary"
+  | "update"
   | "code",
   { text: string }
 >;
@@ -98,6 +99,12 @@ export type ContentBlock =
 /* ---------------------------------------------------------------------------
  * Item parts
  * ------------------------------------------------------------------------- */
+
+export interface ContentSource {
+  title: string;
+  url: string;
+  publisher?: string;
+}
 
 export interface FAQItem {
   question: string;
@@ -170,6 +177,20 @@ export interface ContentItem<Block = ContentBlock> {
   content: Block[];
   faqs: FAQItem[];
   cta: ContentCta;
+  /**
+   * Date of the last substantive editorial change (YYYY-MM-DD). Only set when
+   * the content was genuinely revised — never to make an old item look new.
+   * Drives "Updated" labels, Article dateModified and sitemap <lastmod>.
+   */
+  dateModified?: string;
+  /** Keep the page out of search indexes (robots noindex, sitemap, listings). */
+  noIndex?: boolean;
+  /** References for factual claims, rendered as a "Sources" list. */
+  sources?: ContentSource[];
+  /** Meta description (≤155 chars) when the excerpt is too long to use as one. */
+  seoDescription?: string;
+  /** Short public note describing what was revised and when. */
+  editorialNote?: string;
   /** Optional aliases read by the helpers/components. */
   published?: string;
   description?: string;

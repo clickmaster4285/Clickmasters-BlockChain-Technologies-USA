@@ -27,6 +27,7 @@ import {
 
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
+import SectionIndex from "@/components/SectionIndex";
 import BackToTop from "@/components/ui/BackToTop";
 
 import LocationPagination from "@/components/locations/LocationPagination";
@@ -822,6 +823,7 @@ export default async function LocationsPage({
         </div>
       </main>
 
+      <SectionIndex type="locations" noun="location pages" />
       <Footer />
 
       <BackToTop />

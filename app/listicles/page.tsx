@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
+import SectionIndex from "@/components/SectionIndex";
 import BackToTop from "@/components/ui/BackToTop";
 import ListicleCard from "@/components/listicles/ListicleCard";
 import { createMetadata } from "@/config/metadata";
@@ -260,6 +261,7 @@ export default async function ListiclesPage({
         </section>
       </main>
 
+      <SectionIndex type="listicles" noun="lists and explainers" />
       <Footer />
       <BackToTop />
     </div>

@@ -16,6 +16,7 @@ import {
 
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
+import SectionIndex from "@/components/SectionIndex";
 import BackToTop from "@/components/ui/BackToTop";
 
 import ProcessCard from "@/components/process/ProcessCard";
@@ -411,6 +412,7 @@ export default async function ProcessPage({ searchParams }: ProcessPageProps) {
         </section>
       </main>
 
+      <SectionIndex type="process" noun="process guides" />
       <Footer />
       <BackToTop />
     </>

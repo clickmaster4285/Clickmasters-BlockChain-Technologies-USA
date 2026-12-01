@@ -1,0 +1,377 @@
+/**
+ * Branded <title> values (December 2026 SEO fix for the title_too_long and
+ * title_no_brand audit issues).
+ *
+ * Each title is written from the page's own H1 and search intent, ends with
+ * " | Clickmasters", is at most 60 characters and at most ~555px wide in
+ * Arial 20px (search results truncate titles wider than ~561px). Checked by
+ * scripts/check-titles.cjs. Takes precedence over config/title-overrides.ts.
+ */
+export const TITLE_OVERRIDES_2026: Record<string, string> = {
+  "/calculators": "Blockchain Calculators & Planning Tools | Clickmasters",
+  "/templates/technical-scope-document-template":
+    "Technical Scope Document Template | Clickmasters",
+  "/templates/blockchain-sow-template":
+    "Blockchain Statement of Work Template | Clickmasters",
+  "/calculators/crypto-exchange-volume-calculator":
+    "Crypto Exchange Volume Calculator | Clickmasters",
+  "/calculators/nft-launch-cost-calculator":
+    "NFT Launch Cost Calculator | Clickmasters",
+  "/calculators/smart-contract-upgrade-patterns":
+    "Smart Contract Upgrade Patterns Guide | Clickmasters",
+  "/case-studies/case-study-clinical-trial-blockchain":
+    "Clinical Trial Data on Blockchain: Case Study | Clickmasters",
+  "/case-studies/case-study-defi-protocol-launch-arbitrum":
+    "DeFi Launch on Arbitrum: $15M TVL | Clickmasters",
+  "/case-studies/case-study-gamefi-tokenomics-bear-market":
+    "GameFi Tokenomics in a Bear Market | Clickmasters",
+  "/case-studies/case-study-manufacturing-supply-chain-blockchain":
+    "Auto Parts Supply Chain Case Study | Clickmasters",
+  "/case-studies/case-study-nft-ticketing-music-festival":
+    "NFT Ticketing for a Music Festival | Clickmasters",
+  "/case-studies/case-study-tokenized-real-estate-fund":
+    "Tokenized Real Estate Fund Case Study | Clickmasters",
+  "/comparison/arbitrum-vs-optimism-vs-base":
+    "Arbitrum vs Optimism vs Base Compared | Clickmasters",
+  "/comparison/blockchain-government-solutions":
+    "Blockchain for Government Use Cases | Clickmasters",
+  "/comparison/blockchain-media-entertainment":
+    "Blockchain for Media Rights & Royalties | Clickmasters",
+  "/comparison/blockchain-nonprofit-solutions":
+    "Blockchain for Nonprofit Transparency | Clickmasters",
+  "/comparison/blockchain-use-cases-proven-roi":
+    "Documented Blockchain Use Cases & Results | Clickmasters",
+  "/comparison/blockchain-vs-traditional-database":
+    "Blockchain vs Database: When Each Fits | Clickmasters",
+  "/comparison/blockchain-vs-traditional-database-comprehensive":
+    "Blockchain vs Traditional Database Guide | Clickmasters",
+  "/comparison/cbdc-vs-stablecoin":
+    "CBDC vs Stablecoin for Businesses | Clickmasters",
+  "/comparison/cbdc-vs-stablecoin-vs-cryptocurrency":
+    "CBDC vs Stablecoin vs Cryptocurrency | Clickmasters",
+  "/comparison/centralized-exchange-vs-dex":
+    "Centralized Exchange vs DEX Compared | Clickmasters",
+  "/comparison/chainlink-vs-band-vs-pyth":
+    "Chainlink vs Band vs Pyth Oracles | Clickmasters",
+  "/comparison/crypto-exchange-cex-vs-dex":
+    "CEX vs DEX: Which Exchange to Build | Clickmasters",
+  "/comparison/crypto-exchange-white-label-vs-custom":
+    "White Label vs Custom Crypto Exchange | Clickmasters",
+  "/comparison/defi-vs-cefi": "DeFi vs CeFi: Key Differences | Clickmasters",
+  "/comparison/defi-vs-traditional-finance-institutional":
+    "Institutional DeFi vs Traditional Finance | Clickmasters",
+  "/comparison/erc20-vs-erc721-vs-erc1155":
+    "ERC-20 vs ERC-721 vs ERC-1155 | Clickmasters",
+  "/comparison/ethereum-vs-bitcoin":
+    "Ethereum vs Bitcoin: Key Differences | Clickmasters",
+  "/comparison/ethereum-vs-hyperledger":
+    "Besu vs Hyperledger Fabric for Enterprise | Clickmasters",
+  "/comparison/ethereum-vs-hyperledger-fabric-enterprise":
+    "Ethereum vs Hyperledger for Enterprise | Clickmasters",
+  "/comparison/ethereum-vs-solana":
+    "Ethereum vs Solana: Platform Comparison | Clickmasters",
+  "/comparison/ethereum-vs-solana-dapp":
+    "Ethereum or Solana for Your dApp? | Clickmasters",
+  "/comparison/gamefi-vs-traditional-gaming":
+    "GameFi vs Traditional Gaming Economics | Clickmasters",
+  "/comparison/hardhat-vs-foundry":
+    "Hardhat vs Foundry for Solidity | Clickmasters",
+  "/comparison/hire-tokenomics-designer":
+    "Hire a Tokenomics Designer | Clickmasters",
+  "/comparison/how-to-launch-a-token":
+    "Token Launch: Design to Exchange Listing | Clickmasters",
+  "/comparison/hyperledger-vs-corda":
+    "Hyperledger Fabric vs Corda Compared | Clickmasters",
+  "/comparison/ipfs-vs-arweave-vs-on-chain-nft":
+    "IPFS vs Arweave vs On-Chain NFT Storage | Clickmasters",
+  "/comparison/layer1-vs-layer2-blockchain":
+    "Layer 1 vs Layer 2 Blockchain Architecture | Clickmasters",
+  "/comparison/multisig-vs-hardware-vs-mpc-wallet":
+    "Multisig vs Hardware vs MPC Wallets | Clickmasters",
+  "/comparison/nft-vs-traditional-digital-asset":
+    "NFTs vs Traditional Digital Assets | Clickmasters",
+  "/comparison/optimistic-rollup-vs-zk-rollup":
+    "Optimistic Rollup vs ZK Rollup | Clickmasters",
+  "/comparison/proof-of-work-vs-proof-of-stake-business":
+    "PoW vs PoS: A Guide for Businesses | Clickmasters",
+  "/comparison/proof-of-work-vs-proof-of-stake-detailed":
+    "PoW vs PoS: Technical Comparison | Clickmasters",
+  "/comparison/proof-of-work-vs-proof-of-stake-enterprise":
+    "Proof of Work vs Proof of Stake Explained | Clickmasters",
+  "/comparison/public-vs-private-blockchain":
+    "Public vs Private Blockchain for Business | Clickmasters",
+  "/comparison/public-vs-private-blockchain-enterprise":
+    "Public vs Private Blockchain: Enterprise | Clickmasters",
+  "/comparison/regulation-d-vs-regulation-a-plus-vs-cf":
+    "Regulation D vs A+ vs CF Compared | Clickmasters",
+  "/comparison/solidity-vs-rust-smart-contracts":
+    "Solidity vs Rust for Smart Contracts | Clickmasters",
+  "/comparison/solidity-vs-vyper":
+    "Solidity vs Vyper: Which to Use? | Clickmasters",
+  "/comparison/upgradeable-vs-immutable-smart-contracts":
+    "Upgradeable vs Immutable Smart Contracts | Clickmasters",
+  "/comparison/zksync-vs-arbitrum-vs-optimism":
+    "zkSync vs Arbitrum vs Optimism | Clickmasters",
+  "/comparison/zksync-vs-polygon-zkevm-vs-scroll":
+    "zkSync vs Polygon zkEVM vs Scroll | Clickmasters",
+  "/cost/blockchain-development-cost":
+    "Blockchain Development Cost Guide | Clickmasters",
+  "/cost/smart-contract-development-cost":
+    "Smart Contract Development Cost | Clickmasters",
+  "/faqs/blockchain-development-consulting-enterprise":
+    "Enterprise Blockchain Consulting FAQ | Clickmasters",
+  "/faqs/enterprise-blockchain-faq": "Enterprise Blockchain FAQ | Clickmasters",
+  "/faqs/gamefi-development-faq": "GameFi Development FAQ | Clickmasters",
+  "/glossary/advanced-blockchain-glossary":
+    "Advanced Blockchain Glossary: 50 Terms | Clickmasters",
+  "/glossary/cryptography-fundamentals-glossary":
+    "Cryptography & Security Glossary | Clickmasters",
+  "/glossary/ecosystem-glossary":
+    "Blockchain Ecosystem Glossary: 40 Terms | Clickmasters",
+  "/glossary/enterprise-regulatory-glossary":
+    "Enterprise Blockchain Regulatory Terms | Clickmasters",
+  "/glossary/regulatory-glossary":
+    "Blockchain Regulatory Glossary: 30 Terms | Clickmasters",
+  "/glossary/security-incident-response-glossary":
+    "Smart Contract Attack & Incident Terms | Clickmasters",
+  "/glossary/solidity-language-glossary":
+    "Solidity Language Glossary | Clickmasters",
+  "/hire/hire-gamefi-developer":
+    "Hire GameFi Developers: Tokenomics & NFTs | Clickmasters",
+  "/howto/how-to-accept-crypto-payments":
+    "How to Accept Crypto Payments | Clickmasters",
+  "/howto/how-to-build-crypto-wallet":
+    "How to Build a Crypto Wallet | Clickmasters",
+  "/howto/how-to-build-defi-protocol":
+    "DeFi Protocol Architecture Guide | Clickmasters",
+  "/howto/how-to-build-defi-protocol-step-by-step":
+    "How to Build a DeFi Protocol Step by Step | Clickmasters",
+  "/howto/how-to-build-token-launchpad":
+    "How to Build a Token Launchpad | Clickmasters",
+  "/howto/how-to-build-web3-app": "How to Build a Web3 App | Clickmasters",
+  "/howto/how-to-build-web3-application":
+    "Web3 Application Development: Idea to Launch | Clickmasters",
+  "/howto/how-to-choose-blockchain-development-company":
+    "Choosing a Blockchain Development Company | Clickmasters",
+  "/howto/how-to-conduct-smart-contract-audit":
+    "Smart Contract Audit: A Buyer's Guide | Clickmasters",
+  "/howto/how-to-conduct-smart-contract-audit-process":
+    "How to Conduct a Smart Contract Audit | Clickmasters",
+  "/howto/how-to-create-dao": "How to Create a DAO | Clickmasters",
+  "/howto/how-to-create-smart-contract":
+    "How to Create a Smart Contract | Clickmasters",
+  "/howto/how-to-deploy-smart-contract-multi-chain":
+    "Deploy a Smart Contract to Multiple Chains | Clickmasters",
+  "/howto/how-to-integrate-blockchain-existing-business":
+    "Integrate Blockchain Into Your Business | Clickmasters",
+  "/howto/how-to-integrate-crypto-payment-gateway":
+    "Crypto Payment Gateway Integration Guide | Clickmasters",
+  "/howto/how-to-launch-a-token":
+    "How to Launch a Token: Legal to Marketing | Clickmasters",
+  "/howto/how-to-launch-defi-protocol":
+    "How to Launch a DeFi Protocol | Clickmasters",
+  "/howto/how-to-launch-nft-collection":
+    "How to Launch an NFT Collection | Clickmasters",
+  "/howto/how-to-launch-token-checklist":
+    "How to Launch a Token Step by Step | Clickmasters",
+  "/howto/how-to-set-up-blockchain-monitoring":
+    "Blockchain Monitoring and Alerting Setup | Clickmasters",
+  "/howto/how-to-tokenize-real-estate":
+    "How to Tokenize Real Estate | Clickmasters",
+  "/howto/how-to-write-blockchain-technical-specification":
+    "Writing a Blockchain Technical Spec | Clickmasters",
+  "/industries/blockchain-development-fintech":
+    "Blockchain Development for FinTech | Clickmasters",
+  "/industries/blockchain-development-media":
+    "Blockchain for Media & Entertainment | Clickmasters",
+  "/industries/blockchain-for-small-business":
+    "Blockchain for Small Business | Clickmasters",
+  "/listicles/best-blockchain-developer-resources":
+    "Best Blockchain Courses for Developers | Clickmasters",
+  "/listicles/best-blockchain-platforms-enterprise":
+    "Best Enterprise Blockchain Platforms | Clickmasters",
+  "/listicles/best-crypto-payment-gateways":
+    "Best Crypto Payment Gateways | Clickmasters",
+  "/listicles/best-defi-protocols-study":
+    "DeFi Protocols to Study Before Building | Clickmasters",
+  "/listicles/biggest-smart-contract-exploits":
+    "10 Biggest Smart Contract Exploits | Clickmasters",
+  "/listicles/how-daos-work": "How DAOs Work | Clickmasters",
+  "/listicles/questions-before-hiring-blockchain-firm":
+    "Questions Before Hiring a Blockchain Firm | Clickmasters",
+  "/listicles/us-blockchain-regulations-complete":
+    "US Blockchain Regulations by Agency | Clickmasters",
+  "/locations/blockchain-development-atlanta":
+    "Blockchain Development Company in Atlanta | Clickmasters",
+  "/locations/blockchain-development-austin":
+    "Blockchain Development Company in Austin | Clickmasters",
+  "/locations/blockchain-development-boston":
+    "Blockchain Development Company in Boston | Clickmasters",
+  "/locations/blockchain-development-chicago":
+    "Blockchain Development Company in Chicago | Clickmasters",
+  "/locations/blockchain-development-dallas":
+    "Blockchain Development in Dallas-Fort Worth | Clickmasters",
+  "/locations/blockchain-development-denver":
+    "Blockchain Development Company in Denver | Clickmasters",
+  "/locations/blockchain-development-detroit":
+    "Blockchain Development Company in Detroit | Clickmasters",
+  "/locations/blockchain-development-houston":
+    "Blockchain Development Company in Houston | Clickmasters",
+  "/locations/blockchain-development-indianapolis":
+    "Blockchain Development in Indianapolis | Clickmasters",
+  "/locations/blockchain-development-las-vegas":
+    "Blockchain Development in Las Vegas | Clickmasters",
+  "/locations/blockchain-development-los-angeles":
+    "Blockchain Development in Los Angeles | Clickmasters",
+  "/locations/blockchain-development-miami":
+    "Blockchain Development Company in Miami | Clickmasters",
+  "/locations/blockchain-development-nashville":
+    "Blockchain Development Company in Nashville | Clickmasters",
+  "/locations/blockchain-development-phoenix":
+    "Blockchain Development Company in Phoenix | Clickmasters",
+  "/locations/blockchain-development-portland":
+    "Blockchain Development in Portland, OR | Clickmasters",
+  "/locations/blockchain-development-san-diego":
+    "Blockchain Development in San Diego | Clickmasters",
+  "/locations/blockchain-development-san-francisco":
+    "Blockchain Development in San Francisco | Clickmasters",
+  "/locations/blockchain-development-seattle":
+    "Blockchain Development Company in Seattle | Clickmasters",
+  "/news/blockchain-glossary-protocol-level":
+    "Blockchain Protocol Glossary: 50 Terms | Clickmasters",
+  "/news/cftc-digital-asset-rules-2025":
+    "CFTC Digital Asset Rules: 2025 and 2026 | Clickmasters",
+  "/news/enterprise-blockchain-faq-it-operations":
+    "Enterprise Blockchain FAQ for IT Teams | Clickmasters",
+  "/news/tokenized-treasuries-2025":
+    "Tokenized US Treasuries & Money Funds | Clickmasters",
+  "/news/us-stablecoin-legislation":
+    "GENIUS Act: US Stablecoin Law Explained | Clickmasters",
+  "/process/enterprise-blockchain-governance":
+    "Multi-Party Blockchain Governance | Clickmasters",
+  "/resources/blockchain-developer-communities":
+    "Blockchain Developer Communities | Clickmasters",
+  "/resources/blockchain-go-to-market-playbook":
+    "Blockchain Go-to-Market Playbook | Clickmasters",
+  "/resources/enterprise-blockchain-vendor-evaluation":
+    "Enterprise Blockchain Vendor Evaluation | Clickmasters",
+  "/resources/how-to-choose-blockchain-development-company":
+    "Blockchain Vendor Evaluation: 8-Point Guide | Clickmasters",
+  "/resources/smart-contract-audit-preparation":
+    "Smart Contract Audit Preparation Guide | Clickmasters",
+  "/resources/top-blockchain-conferences-2025":
+    "Blockchain Business Conferences: 2025 | Clickmasters",
+  "/service/asset-tokenization-multi-tranche-architecture":
+    "Multi-Tranche Tokenization Contracts | Clickmasters",
+  "/service/blockchain-consulting":
+    "Blockchain Consulting Services | Clickmasters",
+  "/service/blockchain-data-marketplace-platform":
+    "Blockchain Data Marketplace Development | Clickmasters",
+  "/service/blockchain-development-company-augusta":
+    "Blockchain Development Company in Augusta | Clickmasters",
+  "/service/blockchain-development-company-brownsville":
+    "Blockchain Development in Brownsville, TX | Clickmasters",
+  "/service/blockchain-development-company-chattanooga":
+    "Blockchain Development in Chattanooga, TN | Clickmasters",
+  "/service/blockchain-development-company-columbia-sc":
+    "Blockchain Development in Columbia, SC | Clickmasters",
+  "/service/blockchain-development-company-corpus-christi":
+    "Blockchain Development in Corpus Christi, TX | Clickmasters",
+  "/service/blockchain-development-company-fort-collins":
+    "Blockchain Development in Fort Collins, CO | Clickmasters",
+  "/service/blockchain-development-company-fort-lauderdale":
+    "Blockchain Development in Fort Lauderdale, FL | Clickmasters",
+  "/service/blockchain-development-company-fremont":
+    "Blockchain Development Company in Fremont | Clickmasters",
+  "/service/blockchain-development-company-greensboro":
+    "Blockchain Development in Greensboro, NC | Clickmasters",
+  "/service/blockchain-development-company-huntington-beach":
+    "Blockchain Development in Huntington Beach | Clickmasters",
+  "/service/blockchain-development-company-huntsville":
+    "Blockchain Development in Huntsville, AL | Clickmasters",
+  "/service/blockchain-development-company-knoxville":
+    "Blockchain Development Company in Knoxville | Clickmasters",
+  "/service/blockchain-development-company-laredo":
+    "Blockchain Development Company in Laredo | Clickmasters",
+  "/service/blockchain-development-company-ontario-ca":
+    "Blockchain Development in Ontario, CA | Clickmasters",
+  "/service/blockchain-development-company-savannah":
+    "Blockchain Development in Savannah, GA | Clickmasters",
+  "/service/blockchain-development-company-shreveport":
+    "Blockchain Development in Shreveport, LA | Clickmasters",
+  "/service/blockchain-development-company-tallahassee":
+    "Blockchain Development in Tallahassee, FL | Clickmasters",
+  "/service/blockchain-development-company-west-palm-beach":
+    "Blockchain Development in West Palm Beach | Clickmasters",
+  "/service/blockchain-development-company-winston-salem":
+    "Blockchain Development in Winston-Salem | Clickmasters",
+  "/service/blockchain-development-energy":
+    "Energy Blockchain: RECs & Carbon Credits | Clickmasters",
+  "/service/blockchain-development-hr":
+    "Blockchain for HR: Credentials & Payroll | Clickmasters",
+  "/service/blockchain-development-media":
+    "Blockchain for Media: Royalties & IP | Clickmasters",
+  "/service/blockchain-development-publishing-ebooks":
+    "Blockchain for Publishing and eBooks | Clickmasters",
+  "/service/blockchain-development-real-estate-agents":
+    "Blockchain for Real Estate Agents | Clickmasters",
+  "/service/blockchain-development-retail":
+    "Blockchain for Retail: Loyalty & Payments | Clickmasters",
+  "/service/blockchain-for-small-business":
+    "Small Business Blockchain Use Cases | Clickmasters",
+  "/service/blockchain-private-equity-venture-capital":
+    "Blockchain for Private Equity & VC | Clickmasters",
+  "/service/blockchain-regenerative-agriculture":
+    "Blockchain for Regenerative Agriculture | Clickmasters",
+  "/service/blockchain-vs-traditional-database":
+    "When to Use Blockchain Over a Database | Clickmasters",
+  "/service/complete-blockchain-services-overview":
+    "Blockchain Services Overview | Clickmasters",
+  "/service/crypto-exchange-customer-support":
+    "Crypto Exchange Customer Support Systems | Clickmasters",
+  "/service/defi-development-company":
+    "DeFi Development Company | Clickmasters",
+  "/service/defi-impermanent-loss-deep-dive":
+    "Impermanent Loss: Math and Mitigation | Clickmasters",
+  "/service/employee-stock-option-tokenization-esop":
+    "ESOP Tokenization Smart Contracts | Clickmasters",
+  "/service/enterprise-blockchain-governance":
+    "Blockchain Consortium Governance | Clickmasters",
+  "/service/hardware-wallet-dapp-integration":
+    "Hardware Wallet Integration for dApps | Clickmasters",
+  "/service/hire-gamefi-developer":
+    "GameFi Developers for Game Economies | Clickmasters",
+  "/service/nft-development-company": "NFT Development Company | Clickmasters",
+  "/service/sustainable-play-to-earn-design":
+    "Sustainable Play-to-Earn Game Design | Clickmasters",
+  "/service/web3-development-company":
+    "Web3 Development Company | Clickmasters",
+  "/service/web3-mobile-app-development":
+    "Web3 Mobile App Development | Clickmasters",
+  "/templates/blockchain-consulting-engagement-template":
+    "Consulting Engagement Letter Template | Clickmasters",
+  "/templates/blockchain-legal-glossary":
+    "Blockchain Legal Terms Glossary | Clickmasters",
+  "/templates/blockchain-whitepaper-template":
+    "Blockchain Whitepaper Template | Clickmasters",
+  "/templates/defi-protocol-one-pager":
+    "DeFi Protocol One-Pager Template | Clickmasters",
+  "/templates/defi-tokenomics-modeling-template":
+    "DeFi Tokenomics Model Spreadsheet | Clickmasters",
+  "/templates/nft-collection-launch-announcement":
+    "NFT Launch Announcement Template | Clickmasters",
+  "/templates/smart-contract-specification-template":
+    "Smart Contract Specification Template | Clickmasters",
+  "/templates/web3-pitch-deck-template":
+    "Web3 Pitch Deck Template: 12 Slides | Clickmasters",
+  "/tools/blockchain-development-by-industry":
+    "Blockchain Development by Industry | Clickmasters",
+  "/templates/blockchain-scope-document-template":
+    "Blockchain Project Scope Template | Clickmasters",
+  "/tools/enterprise-blockchain-business-case":
+    "Enterprise Blockchain Business Case | Clickmasters",
+  "/templates/erc20-token-template":
+    "ERC-20 Token Contract Template | Clickmasters",
+  "/tools/ethereum-vs-hyperledger-fabric":
+    "Ethereum or Hyperledger Fabric? Quick Guide | Clickmasters",
+};

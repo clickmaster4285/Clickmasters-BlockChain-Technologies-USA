@@ -158,7 +158,6 @@ const resourceTypeMap: Record<string, CalculatorResourceType> = {
   "blockchain-gas-calculator": "calculator",
   "defi-yield-calculator": "calculator",
   "nft-rarity-calculator": "calculator",
-  "blockchain-scope-document-template": "template",
   "smart-contract-audit-preparation": "checklist",
   "crypto-exchange-volume-calculator": "calculator",
   "smart-contract-upgrade-patterns": "guide",

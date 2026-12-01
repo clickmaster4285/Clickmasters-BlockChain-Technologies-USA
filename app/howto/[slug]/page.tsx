@@ -71,7 +71,7 @@ export default async function SingleHowToPage({
             path: `/howto/${item.slug || slug}`,
             image: item.image,
             datePublished: item.date,
-            dateModified: item.date,
+            dateModified: item.dateModified || item.date,
             author: item.author,
           }),
           faqPageSchema(item.faqs),

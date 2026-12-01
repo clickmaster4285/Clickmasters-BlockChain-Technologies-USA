@@ -1,7 +1,7 @@
 // ============================================================
 // NEWS DATA FILE
 // A comprehensive collection of blockchain industry news and analysis
-// Total: 34 articles (IDs 1-34)
+// Total: 35 articles (IDs 1-39, non-contiguous; consolidated/moved items are redirected — see config/content-redirects.json)
 // ============================================================
 
 export const news = [
@@ -193,6 +193,8 @@ export const news = [
   {
     id: 3,
     slug: "ethereum-l2-defi-volume",
+    seoDescription:
+      "Where Ethereum DeFi activity moved: Arbitrum, Base, Optimism and ZK rollups compared, sequencer centralization risks, and where to deploy your protocol.",
     title:
       "Ethereum L2 Ecosystem in 2025 — Where DeFi Volume Has Migrated and Why",
     excerpt:
@@ -202,7 +204,6 @@ export const news = [
     date: "2025-06-23",
     readTime: "7 min read",
     image: "/assets/ethereum-l2.webp",
-
     hero: {
       badge: "NEWS",
       title:
@@ -210,14 +211,12 @@ export const news = [
       description:
         "More than 60% of Ethereum DeFi activity by transaction count has moved to Layer 2 networks. Arbitrum, Base, and Optimism dominate. Here is the current state and what it means for protocol builders.",
     },
-
     credibility: [
       "Data-driven analysis",
       "L2 use case mapping",
       "Builder recommendations",
       "Multi-chain deployment guidance",
     ],
-
     content: [
       {
         type: "featuredAnswer",
@@ -260,11 +259,23 @@ export const news = [
       },
       {
         type: "paragraph",
-        text: "Polygon PoS: Payment, gaming, and NFT applications. Enterprise use (Starbucks, Nike). Not an L2 technically (a sidechain), but serves the same low-gas use case.",
+        text: "Polygon PoS: Payment, gaming, and NFT applications. Enterprise use (Nike; Starbucks' Odyssey program ran on Polygon until March 2024). Not an L2 technically (a sidechain), but serves the same low-gas use case.",
       },
       {
         type: "paragraph",
         text: "zkSync Era / Starknet: ZK-rollups with cryptographic validity proofs. Faster finality than optimistic rollups. Growing developer ecosystem.",
+      },
+      {
+        type: "heading",
+        text: "Sequencer Centralization",
+      },
+      {
+        type: "paragraph",
+        text: "Most major L2s (Arbitrum, Optimism, Base) have operated with a single sequencer — one entity orders transactions. The risks are censorship of specific transactions, MEV extraction by the sequencer, and a single point of failure for liveness. Fraud and validity proofs protect the correctness of withdrawals to L1, but not real-time ordering.",
+      },
+      {
+        type: "paragraph",
+        text: "Mitigations to look for when choosing an L2: a forced-inclusion path (users can submit transactions via L1 if the sequencer censors them), permissionless proof submission, and published plans for shared or decentralized sequencing. Sequencer decentralization matters most for DeFi and for applications whose users need strong censorship resistance.",
       },
       {
         type: "heading",
@@ -287,7 +298,6 @@ export const news = [
         text: "Deploy on L1 if: Your protocol specifically requires maximum security (blue-chip collateral, high-value settlement), or if your target users are institutions that prefer L1 for trust reasons.",
       },
     ],
-
     faqs: [
       {
         question: "Should we deploy on multiple L2s?",
@@ -295,7 +305,6 @@ export const news = [
           "Multi-chain deployment increases reach but fragments liquidity and multiplies operational complexity. For launch: pick one L2 and focus. Expand to additional chains when TVL growth plateaus on the first chain and the incremental cost of multi-chain operation is justified by expected new demand.",
       },
     ],
-
     cta: {
       title: "Ready to Deploy on L2?",
       description:
@@ -303,102 +312,180 @@ export const news = [
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the L2 Deployment Guide",
     },
+    dateModified: "2026-12-01",
+    editorialNote:
+      "Updated 2026-12-01: added a section on sequencer centralization (previously a separate resource page). Market figures in this article describe 2025 and have not been re-verified.",
   },
   {
     id: 4,
     slug: "rwa-tokenization-market-2025",
+    seoDescription:
+      "Real-world asset tokenization: asset classes at scale, institutions in production, what the BCG and McKinsey projections say, and adoption barriers.",
     title:
-      "Real-World Asset Tokenization Market Update — $10T by 2030 Projection and Current State",
+      "Real-World Asset Tokenization Market — 2025 State, Institutions and Projections",
     excerpt:
-      "Tokenized real-world assets have crossed $5B in AUM as of mid-2025. The market is real, the institutional participants are serious, and the infrastructure is maturing.",
+      "Tokenized real-world assets (excluding stablecoins) were about $24 billion in mid-2025, led by Treasuries, private credit and commodities. Here is what is tokenized at scale, which institutions are live, what the BCG and McKinsey projections actually say, and what still slows adoption.",
     category: "Tokenization",
     author: "ClickMasters Team",
     date: "2025-06-23",
     readTime: "7 min read",
     image: "/assets/rwa-tokenization.webp",
-
     hero: {
       badge: "NEWS",
       title:
-        "Real-World Asset Tokenization Market Update — $10T by 2030 Projection and Current State",
+        "Real-World Asset Tokenization Market — 2025 State, Institutions and Projections",
       description:
-        "Tokenized real-world assets have crossed $5B in AUM as of mid-2025. The market is real, the institutional participants are serious, and the infrastructure is maturing. Here is the current state by asset class.",
+        "Asset classes, institutional deployments and the realistic range of projections for real-world asset tokenization.",
     },
-
     credibility: [
-      "Market size data",
-      "Asset class breakdown",
-      "Adoption barriers identified",
-      "Future projections included",
+      "Asset-class breakdown",
+      "Institutional deployments",
+      "Projections attributed correctly",
+      "Primary sources linked",
     ],
-
     content: [
       {
         type: "featuredAnswer",
-        text: "Tokenized real-world assets have crossed $5B in AUM as of mid-2025. US Treasuries and money market funds ($3B+) lead the market with BlackRock BUIDL, Franklin Templeton BENJI, and Ondo Finance. Private credit ($1B+) and real estate ($500M+) follow. Barriers: secondary market liquidity, tax/legal standardization, and regulatory clarity. Boston Consulting Group projects $16T by 2030; McKinsey projects $2T (more conservative).",
+        text: "Tokenized real-world assets, excluding stablecoins, totalled about $24.3 billion in June 2025 (rwa.xyz data via RedStone), with tokenized Treasuries around $7.4 billion and private credit the other large category. Institutions are live in production — BlackRock (BUIDL), Franklin Templeton (BENJI), Hamilton Lane (tokenized private-markets access) and J.P. Morgan's Kinexys (formerly Onyx). Projections vary widely: BCG and ADDX (2022) estimated $16.1 trillion by 2030; McKinsey (2024) estimated about $2 trillion, with a $1–4 trillion range. The main barriers remain secondary liquidity, legal standardization and jurisdiction-by-jurisdiction rules.",
       },
       {
         type: "heading",
-        text: "Asset Classes Currently Tokenized at Scale",
+        text: "Asset Classes Tokenized at Scale",
       },
       {
         type: "paragraph",
-        text: "US Treasuries and money market funds ($3B+):",
+        text: "US Treasuries and money market funds: the largest and fastest-growing regulated category — BlackRock BUIDL, Franklin Templeton BENJI, Ondo OUSG and USDY, Superstate. See our tokenized Treasuries article for product-level detail.",
       },
       {
         type: "paragraph",
-        text: "The fastest-growing segment. BlackRock BUIDL, Franklin Templeton BENJI, Ondo Finance USDY and OUSG, Maple Finance, Mountain Protocol USDM. All built on Ethereum or Ethereum L2s. Yield: 4.5–5.5% APY (tracking Fed funds rate). Minimum: $5M (institutional) to $1 (retail-accessible products via Ondo).",
+        text: "Private credit: Maple Finance, Centrifuge, Goldfinch and others tokenize loans to businesses. Yields are higher than Treasuries because borrowers can default; secondary liquidity is limited.",
       },
       {
         type: "paragraph",
-        text: "Private credit ($1B+):",
+        text: "Commodities: gold is the most mature category (Paxos Gold, Tether Gold), backed by allocated physical metal.",
       },
       {
         type: "paragraph",
-        text: "Maple Finance, Goldfinch, Centrifuge tokenizing institutional loan pools. Yield: 8–12% APY. Higher yield than Treasuries but with credit risk and illiquidity risk.",
+        text: "Private equity and funds: Hamilton Lane tokenized access to private-markets funds on Polygon, cutting minimum investments far below traditional private-equity minimums for eligible investors.",
       },
       {
         type: "paragraph",
-        text: "Real estate ($500M+):",
-      },
-      {
-        type: "paragraph",
-        text: "Smaller than expected given the hype. Fragmented — many single-asset offerings under $20M each. Hamilton Lane SCOPE (private equity) and RealT (residential rental properties) are leading examples.",
-      },
-      {
-        type: "paragraph",
-        text: "Commodities ($200M+):",
-      },
-      {
-        type: "paragraph",
-        text: "Gold (PAXG, Tether Gold), carbon credits (Toucan, Flowcarbon), and oil-backed products. Gold is the most mature category.",
+        text: "Real estate: smaller than early hype suggested and fragmented into many single-asset offerings (RealT, Lofty and others); secondary liquidity remains limited.",
       },
       {
         type: "heading",
-        text: "What Is Slowing Broader Adoption",
+        text: "Institutions in Production",
+      },
+      {
+        type: "list",
+        items: [
+          "BlackRock BUIDL — tokenized money market fund launched March 2024; passed $1 billion in assets in March 2025.",
+          "Franklin Templeton BENJI — on a public blockchain since April 2021.",
+          "J.P. Morgan Kinexys — the bank's blockchain unit, renamed from Onyx in November 2024; used for tokenized collateral, repo and payments.",
+          "Hamilton Lane — tokenized private-markets fund access on Polygon.",
+        ],
       },
       {
         type: "paragraph",
-        text: "Secondary market liquidity: Most tokenized real estate and private credit has limited or no secondary market. Investors cannot sell their tokens without waiting for asset maturity or finding a direct buyer. ATS infrastructure is developing but not yet deep.",
+        text: "BlackRock CEO Larry Fink said in January 2024: 'The next generation for markets, the next generation for securities, will be the tokenization of securities.'",
+      },
+      {
+        type: "heading",
+        text: "What the Projections Actually Say",
       },
       {
         type: "paragraph",
-        text: "Tax and legal standardization: K-1 generation for LLC-structured offerings is not automated. Standardized subscription agreements for tokenized securities are not yet industry-standard.",
+        text: "Boston Consulting Group with ADDX (September 2022) estimated tokenized illiquid assets could reach $16.1 trillion by 2030. McKinsey (June 2024) estimated tokenized market capitalization of about $2 trillion by 2030 in its base case, with a range of roughly $1–4 trillion. Earlier versions of this article attributed a '$10 trillion central case' to McKinsey; that was incorrect and has been removed.",
+      },
+      {
+        type: "update",
+        title: "2026 update",
+        text: "US policy became more supportive of tokenized securities: the SEC and CFTC issued a joint token taxonomy in March 2026, and in September 2026 the SEC granted a conditional innovation exemption for permissioned on-chain trading of tokenized NMS stocks. For the current market total, use rwa.xyz's live data — we do not quote a 2026 figure we could not verify.",
+      },
+      {
+        type: "heading",
+        text: "What Still Slows Adoption",
       },
       {
         type: "paragraph",
-        text: "Regulatory clarity: The SEC's position on specific tokenized asset structures is still evolving through enforcement action and guidance. Lawyers are cautious.",
+        text: "Secondary liquidity: most tokenized private credit and real estate has no deep secondary market; investors wait for maturity or find a direct buyer. Alternative trading systems are developing but thin.",
+      },
+      {
+        type: "paragraph",
+        text: "Legal and tax standardization: subscription agreements, investor reporting (for example K-1s for LLC structures) and cross-border recognition of token-based ownership are not yet standardized.",
+      },
+      {
+        type: "paragraph",
+        text: "Jurisdictional rules: securities law still applies per jurisdiction. Builders need securities counsel and a compliance architecture (whitelists, transfer restrictions, investor accreditation checks) from day one.",
       },
     ],
-
     faqs: [],
-
     cta: {
       title: "Ready to Build RWA Tokenization Solutions?",
       description: "Get expert guidance on tokenizing real-world assets.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the RWA Tokenization Guide",
     },
+    dateModified: "2026-12-01",
+    sources: [
+      {
+        title: "Real-World Assets in On-chain Finance report (June 2025)",
+        url: "https://blog.redstone.finance/2025/06/26/real-world-assets-in-onchain-finance-report/",
+        publisher: "RedStone",
+      },
+      {
+        title:
+          "Tokenized US Treasuries reach $7.45B all-time high (rwa.xyz data)",
+        url: "https://cryptoslate.com/tokenized-us-treasuries-reach-7-45-billion-all-time-high-after-july-correction/",
+        publisher: "CryptoSlate",
+      },
+      {
+        title: "Tokenized Treasuries dashboard (live data)",
+        url: "https://app.rwa.xyz/treasuries",
+        publisher: "rwa.xyz",
+      },
+      {
+        title:
+          "BCG/ADDX estimate asset tokenization to reach $16 trillion by 2030 (2022)",
+        url: "https://ledgerinsights.com/bcg-addx-estimate-asset-tokenization-to-reach-16-trillion-by-2030/",
+        publisher: "Ledger Insights",
+      },
+      {
+        title:
+          "McKinsey estimates tokenization will be less than $2 trillion by 2030 (2024)",
+        url: "https://www.ledgerinsights.com/mckinsey-estimates-tokenization-will-be-less-than-2-trillion-by-2030/",
+        publisher: "Ledger Insights",
+      },
+      {
+        title: "Introducing Kinexys (Onyx rebrand, Nov 2024)",
+        url: "https://www.jpmorgan.com/insights/payments/blockchain-digital-assets/introducing-kinexys",
+        publisher: "J.P. Morgan",
+      },
+      {
+        title: "BlackRock's BUIDL passes $1 billion (March 2025)",
+        url: "https://www.theblock.co/post/346237",
+        publisher: "The Block",
+      },
+      {
+        title: "Franklin Templeton and SDF mark five years of BENJI",
+        url: "https://www.franklintempleton.com/press-releases/news-room/2026/franklin-templeton-stellar-development-foundation-mark-five-years-of-benji-the-first-u.s.-registered-tokenized-money-market-fund",
+        publisher: "Franklin Templeton",
+      },
+      {
+        title:
+          "SEC and CFTC joint interpretation on crypto assets (March 2026)",
+        url: "https://www.pillsburylaw.com/en/news-and-insights/sec-commodity-futures-trading-commission-joint-interpretation-crypto-assets.html",
+        publisher: "Pillsbury Winthrop Shaw Pittman",
+      },
+      {
+        title:
+          "SEC issues Innovation Exemption for tokenized securities (Sept 2026)",
+        url: "https://www.sullcrom.com/insights/memo/2026/September/SEC-Issues-Innovation-Exemption-for-Tokenized-Securities",
+        publisher: "Sullivan & Cromwell",
+      },
+    ],
+    editorialNote:
+      "Updated 2026-12-01: consolidated with our former 'Institutional Tokenization' news article and the 'RWA — The $10T Tokenization Opportunity' page. The mid-2025 market size was corrected from '$5B' to the rwa.xyz figure, and the McKinsey projection is now attributed correctly. Facts added in this revision are linked under Sources. The original publication date is unchanged.",
   },
   {
     id: 5,
@@ -627,86 +714,120 @@ export const news = [
   {
     id: 7,
     slug: "defi-regulation-us-2025",
+    seoDescription:
+      "US DeFi regulation in 2026: GENIUS Act in force, CLARITY Act stalled in the Senate, new SEC–CFTC token taxonomy, and what protocol builders should do.",
     title:
-      "DeFi Regulation in the US — The Current State and What Builders Must Know",
+      "DeFi Regulation in the US — 2025 Status and the 2026 Update for Builders",
     excerpt:
-      "US DeFi regulation is advancing on three fronts: SEC enforcement, CFTC jurisdiction claims, and congressional legislation. Here is the state of play in mid-2025 and the compliance architecture that gives DeFi protocols the strongest defensible position.",
+      "US DeFi regulation moved from enforcement-first in 2023–2024 to guidance and legislation in 2025–2026: the GENIUS Act became law, the House passed the CLARITY Act, and the SEC and CFTC issued a joint token taxonomy. The Senate market-structure bill has not passed. Here is what changed and what builders should do.",
     category: "Regulation",
     author: "ClickMasters Team",
     date: "2025-06-23",
     readTime: "8 min read",
     image: "/assets/defi-regulation.webp",
-
     hero: {
       badge: "NEWS",
       title:
-        "DeFi Regulation in the US — The Current State and What Builders Must Know",
+        "DeFi Regulation in the US — 2025 Status and the 2026 Update for Builders",
       description:
-        "US DeFi regulation is advancing on three fronts: SEC enforcement, CFTC jurisdiction claims, and congressional legislation. Here is the state of play in mid-2025 and the compliance architecture that gives DeFi protocols the strongest defensible position.",
+        "What changed in US DeFi regulation between mid-2025 and December 2026 — and what it means for protocol architecture, token design and compliance.",
     },
-
     credibility: [
-      "Three regulatory threads analyzed",
-      "Enforcement cases cited",
-      "FIT21 coverage included",
+      "SEC, CFTC and Congress tracked",
+      "Historical context preserved",
+      "Primary sources linked",
       "Builder action items",
     ],
-
     content: [
       {
         type: "featuredAnswer",
-        text: "US DeFi regulation is advancing on three fronts: SEC enforcement (tokens meeting Howey Test are securities, DeFi exchanges may be unregistered exchanges), CFTC jurisdiction (Bitcoin/Ethereum as commodities, perpetuals under CFTC), and FIT21 legislation (passed House, pending Senate — provides clearer classification and decentralization safe harbors). Builders should: engage securities counsel, design for genuine decentralization (no admin keys), and build compliance optionality (geo-blocking, KYC gateway).",
+        text: "As of December 2026: the GENIUS Act (payment stablecoins) became law on 18 July 2025; the House passed the CLARITY Act market-structure bill on 17 July 2025, but the Senate version failed a cloture vote 49–50 on 15 September 2026, so there is still no federal market-structure statute. The SEC dismissed its Coinbase case, closed its Uniswap Labs investigation, and in March 2026 issued a joint interpretation with the CFTC setting out a token taxonomy. Builders still need securities counsel, genuine decentralization and compliance optionality — but the regulatory direction is now guidance-led rather than enforcement-led.",
       },
       {
         type: "heading",
-        text: "Three Regulatory Threads",
+        text: "Where US DeFi Regulation Stands in December 2026",
+      },
+      {
+        type: "update",
+        title: "2026 update",
+        text: "Stablecoins have a federal statute (GENIUS Act). Market structure — which agency regulates which tokens, and how DeFi front-ends are treated — still depends on agency guidance because the Senate bill has not passed. Treat every 2026 position below as guidance that a future administration could revise.",
+      },
+      {
+        type: "subheading",
+        text: "Congress",
+      },
+      {
+        type: "list",
+        items: [
+          "GENIUS Act — signed 18 July 2025: licensing paths for payment-stablecoin issuers, 1:1 reserves in liquid assets such as cash and short-term Treasuries, monthly public reserve disclosure, and Bank Secrecy Act obligations for issuers.",
+          "CLARITY Act (H.R. 3633) — passed the House 294–134 on 17 July 2025. It is the successor to FIT21 and would split oversight of digital assets between the SEC and CFTC.",
+          "Senate market-structure bill — advanced by the Senate Agriculture Committee (29 January 2026) and the Senate Banking Committee (14 May 2026), then failed a motion-to-proceed cloture vote 49–50 on 15 September 2026. It is not law.",
+          "IRS DeFi broker rule — repealed under the Congressional Review Act; the resolution was signed on 10 April 2025.",
+        ],
+      },
+      {
+        type: "subheading",
+        text: "SEC",
+      },
+      {
+        type: "list",
+        items: [
+          "Crypto Task Force formed on 21 January 2025, led by Commissioner Hester Peirce.",
+          "Coinbase case dismissed by joint stipulation (27 February 2025); Uniswap Labs announced on 25 February 2025 that the SEC had closed its investigation without action.",
+          "Staff statements on meme coins (February 2025), protocol staking (May 2025) and liquid staking (August 2025).",
+          "Project Crypto launched by Chair Paul Atkins on 31 July 2025.",
+          "Joint SEC–CFTC interpretive release (March 2026): a five-category token taxonomy (digital commodities, collectibles, tools, stablecoins, digital securities) that treats protocol staking, liquid staking, mining and airdrops as generally not investment contracts.",
+        ],
+      },
+      {
+        type: "subheading",
+        text: "CFTC",
       },
       {
         type: "paragraph",
-        text: "Thread 1: SEC Enforcement",
-      },
-      {
-        type: "paragraph",
-        text: "The SEC under the current administration has maintained an active enforcement posture on DeFi. Key enforcement themes: tokens that meet the Howey Test are securities; DeFi exchanges trading securities may be operating unregistered exchanges; lending protocols may be offering unregistered securities.",
-      },
-      {
-        type: "paragraph",
-        text: "Notable cases: Coinbase (settled), Kraken staking (settled), Uniswap Labs (ongoing), various token issuers. The SEC's theory on DeFi front-ends: even if the contracts are decentralized, if there is a company operating a front-end that makes meaningful choices about the protocol, they may be regulable as an exchange.",
-      },
-      {
-        type: "paragraph",
-        text: "Thread 2: CFTC Jurisdiction",
-      },
-      {
-        type: "paragraph",
-        text: "Bitcoin and Ethereum are commodities under CFTC jurisdiction. Perpetuals and futures on crypto: clearly CFTC jurisdiction. Spot trading of non-securities: unclear. CFTC has argued for broader jurisdiction over DeFi in congressional testimony.",
-      },
-      {
-        type: "paragraph",
-        text: "Thread 3: FIT21 (Financial Innovation and Technology for the 21st Century Act)",
-      },
-      {
-        type: "paragraph",
-        text: "Passed the House with bipartisan support. Provides: clearer framework for classifying digital assets as securities vs commodities, safe harbors for token projects that meet decentralization criteria, a registration pathway for digital asset exchanges. Senate status: pending.",
+        text: "The CFTC launched a 'crypto sprint' in 2025, including a listed spot crypto trading initiative (August 2025) and a tokenized-collateral initiative (September 2025). The first leveraged spot crypto product on a CFTC-registered exchange was announced in December 2025. Michael Selig was sworn in as CFTC Chairman on 22 December 2025. Derivatives on crypto commodities remain CFTC-regulated — see our CFTC derivatives article for venue-level detail.",
       },
       {
         type: "heading",
-        text: "What Builders Should Do",
+        text: "How We Got Here: 2023–2025 (Historical Context)",
       },
       {
         type: "paragraph",
-        text: "Immediate: Engage securities counsel for any protocol that involves tokens, lending, trading, or staking. The cost of a legal opinion ($15,000–$50,000) is less than the cost of an SEC investigation.",
+        text: "This section is preserved from the mid-2025 edition of this article and describes the enforcement era that preceded the 2025–2026 policy shift.",
       },
       {
         type: "paragraph",
-        text: "Architecture: Decentralization is a legal defense, not just a product feature. Protocols that genuinely decentralize governance (no admin key, on-chain governance with no team veto) have a stronger defense than those with 'decentralized' branding but central control.",
+        text: "SEC enforcement: through 2024 the SEC argued that tokens meeting the Howey test are securities, that DeFi venues trading such tokens may be unregistered exchanges, and that lending products may be unregistered securities offerings. Coinbase sued the SEC seeking regulatory clarity, and the SEC issued Uniswap Labs a Wells Notice in 2024 alleging the Uniswap interface operated as an unregistered exchange — a signal that the SEC would target DeFi front-ends, not only smart contracts. Both matters ended in early 2025 without enforcement action.",
       },
       {
         type: "paragraph",
-        text: "KYC/AML consideration: Permissioned DeFi (Aave Arc, institutional Compound pools) is explicitly compliant. Public permissionless DeFi has evolving but unclear regulatory status. Building compliance optionality (geo-blocking, KYC gateway option) into the architecture from the start is cheaper than retrofitting.",
+        text: "CFTC jurisdiction: courts and the CFTC treated Bitcoin and Ether as commodities, putting futures and perpetuals on them under CFTC jurisdiction, while the status of spot trading in other tokens remained unclear.",
+      },
+      {
+        type: "paragraph",
+        text: "FIT21 (Financial Innovation and Technology for the 21st Century Act) passed the House 279–136 on 22 May 2024. It would have classified most decentralized digital assets as commodities under the CFTC, created a decentralization test and a registration path for digital-asset exchanges. The Senate never took it up; its approach carried forward into the CLARITY Act.",
+      },
+      {
+        type: "heading",
+        text: "What Builders Should Do Now",
+      },
+      {
+        type: "paragraph",
+        text: "Engage securities counsel early. The 2026 token taxonomy reduces uncertainty for many tokens, but it is agency guidance, not statute; a legal opinion on where your token sits in the taxonomy remains far cheaper than an investigation.",
+      },
+      {
+        type: "paragraph",
+        text: "Decentralization is still a legal defense. Every framework discussed since FIT21 — and the 2026 taxonomy — gives better treatment to systems without a controlling team. Remove admin keys on a published timeline, move upgrades behind on-chain governance with timelocks, and document it.",
+      },
+      {
+        type: "paragraph",
+        text: "Build compliance optionality into the architecture. Geo-blocking, an optional KYC gateway and permissioned pools are cheaper to design in than to retrofit — and they keep institutional distribution open regardless of how the Senate bill is resolved.",
+      },
+      {
+        type: "paragraph",
+        text: "Stablecoin integrations: if your protocol issues or depends on a payment stablecoin, review GENIUS Act implementing rules as regulators publish them; the Act takes effect at the earlier of 18 months after enactment or 120 days after final regulations.",
       },
     ],
-
     faqs: [
       {
         question:
@@ -714,98 +835,230 @@ export const news = [
         answer:
           "The SEC's theory is evolving. Deploying an open-source contract you have no control over is more defensible than operating a front-end with admin keys and upgradeability. The more control you retain over the protocol, the more exposure you have to exchange registration requirements. Genuinely decentralized protocols (no admin keys, full on-chain governance, no team control) are in a more defensible position.",
       },
+      {
+        question: "Did the CLARITY Act become law?",
+        answer:
+          "No. The House passed it on 17 July 2025 (294–134), and Senate committees advanced their own market-structure bill in 2026, but a Senate cloture vote failed 49–50 on 15 September 2026. As of December 2026 there is no federal crypto market-structure statute; the GENIUS Act (stablecoins) is law.",
+      },
     ],
-
     cta: {
       title: "Need Help Navigating DeFi Regulation?",
       description: "Get expert guidance on US DeFi regulatory compliance.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the DeFi Compliance Guide",
     },
+    dateModified: "2026-12-01",
+    sources: [
+      {
+        title:
+          "Fact sheet: President Trump signs GENIUS Act into law (18 July 2025)",
+        url: "https://www.whitehouse.gov/fact-sheets/2025/07/fact-sheet-president-donald-j-trump-signs-genius-act-into-law/",
+        publisher: "The White House",
+      },
+      {
+        title: "The GENIUS Act becomes law: key provisions",
+        url: "https://www.cov.com/en/news-and-insights/insights/2025/07/the-genius-act-becomes-law-key-provisions-from-the-federal-stablecoin-regulatory-framework",
+        publisher: "Covington & Burling",
+      },
+      {
+        title: "Roll call 199 — H.R. 3633 (CLARITY Act), 17 July 2025",
+        url: "https://clerk.house.gov/evs/2025/roll199",
+        publisher: "Office of the Clerk, US House",
+      },
+      {
+        title: "Crypto bill clears first Senate committee (29 Jan 2026)",
+        url: "https://www.coindesk.com/policy/2026/01/29/crypto-bill-clears-u-s-senate-milestone-as-effort-advanced-through-first-committee",
+        publisher: "CoinDesk",
+      },
+      {
+        title:
+          "Senate Banking approves crypto market structure bill (15 May 2026)",
+        url: "https://rollcall.com/2026/05/15/senate-banking-approves-crypto-market-structure-bill/",
+        publisher: "Roll Call",
+      },
+      {
+        title: "Crypto market structure bill fails in Senate vote, 49–50",
+        url: "https://www.americanbanker.com/news/crypto-market-structure-bill-fails-in-senate-vote-49-50",
+        publisher: "American Banker",
+      },
+      {
+        title: "Roll call 226 — H.R. 4763 (FIT21), 22 May 2024",
+        url: "https://clerk.house.gov/Votes/2024226",
+        publisher: "Office of the Clerk, US House",
+      },
+      {
+        title:
+          "President signs resolution overturning the IRS DeFi broker rule (10 April 2025)",
+        url: "https://waysandmeans.house.gov/2025/04/10/president-trump-signs-ways-means-resolution-overturning-biden-administrations-burdensome-irs-defi-broker-rule",
+        publisher: "House Ways and Means Committee",
+      },
+      {
+        title: "SEC Crypto Task Force announcement (press release 2025-30)",
+        url: "https://www.sec.gov/newsroom/press-releases/2025-30",
+        publisher: "US SEC",
+      },
+      {
+        title:
+          "SEC announces dismissal of Coinbase case (press release 2025-47)",
+        url: "https://www.sec.gov/newsroom/press-releases/2025-47",
+        publisher: "US SEC",
+      },
+      {
+        title: "SEC drops Uniswap Labs investigation",
+        url: "https://www.theblock.co/post/343353/sec-drops-uniswap-labs-investigation-as-agency-continues-crypto-friendly-push-wsj",
+        publisher: "The Block",
+      },
+      {
+        title: "Division of Corporation Finance — crypto asset statements",
+        url: "https://www.sec.gov/about/divisions-offices/division-corporation-finance/corpfin-crypto-assets",
+        publisher: "US SEC",
+      },
+      {
+        title: "SEC launches Project Crypto (31 July 2025)",
+        url: "https://www.sec.gov/about/sec-launches-project-crypto",
+        publisher: "US SEC",
+      },
+      {
+        title:
+          "SEC and CFTC joint interpretation on crypto assets (March 2026)",
+        url: "https://www.pillsburylaw.com/en/news-and-insights/sec-commodity-futures-trading-commission-joint-interpretation-crypto-assets.html",
+        publisher: "Pillsbury Winthrop Shaw Pittman",
+      },
+      {
+        title: "CFTC launches Listed Spot Crypto Trading Initiative (Aug 2025)",
+        url: "https://www.sullcrom.com/insights/memo/2025/August/CFTC-Launches-Listed-Spot-Crypto-Trading-Initiative",
+        publisher: "Sullivan & Cromwell",
+      },
+      {
+        title:
+          "CFTC announces first leveraged spot crypto product on a registered DCM (Dec 2025)",
+        url: "https://www.mofo.com/resources/insights/251210-cftc-announces-launch-of-first-leveraged-spot-cryptocurrency",
+        publisher: "Morrison Foerster",
+      },
+      {
+        title: "Michael S. Selig sworn in as CFTC Chairman (release 9164-25)",
+        url: "https://www.cftc.gov/PressRoom/PressReleases/9164-25",
+        publisher: "US CFTC",
+      },
+    ],
+    editorialNote:
+      "Updated 2026-12-01: consolidated with our former 'DeFi Regulation Update — Uniswap Labs, Coinbase, and SEC 2025' article and updated for developments through December 2026. 2023–2025 material is kept as historical context. Facts added in this revision are linked under Sources. The original publication date is unchanged.",
   },
   {
     id: 8,
     slug: "ethereum-roadmap-2025",
-    title: "Ethereum Roadmap 2025–2026 — The Verge and Purge Phases",
+    seoDescription:
+      "Ethereum roadmap status: Pectra and Fusaka shipped, Glamsterdam on testnets, Verkle replaced by a binary-tree draft. What each step means for builders.",
+    title:
+      "Ethereum Roadmap 2025–2026 — Pectra, Fusaka, Glamsterdam and What Comes Next",
     excerpt:
-      "Ethereum's post-Merge roadmap has multiple active phases. Here is where development stands in 2025 and what changes are coming for builders.",
+      "Pectra shipped in May 2025 and Fusaka (PeerDAS) in December 2025; Glamsterdam is on testnets with no mainnet date. Verkle trees have given way to a binary-tree proposal. Here is the Ethereum roadmap as it stands in December 2026 and what each step means for builders.",
     category: "Ethereum",
     author: "ClickMasters Team",
     date: "2025-06-23",
     readTime: "6 min read",
     image: "/assets/ethereum-roadmap.webp",
-
     hero: {
       badge: "NEWS",
-      title: "Ethereum Roadmap 2025–2026 — The Verge and Purge Phases",
+      title:
+        "Ethereum Roadmap 2025–2026 — Pectra, Fusaka, Glamsterdam and What Comes Next",
       description:
-        "Ethereum's post-Merge roadmap has multiple active phases. Here is where development stands in 2025 and what changes are coming for builders.",
+        "Shipped upgrades, upgrades in testing, and research still in draft — the Ethereum roadmap separated into what is live and what is not.",
     },
-
     credibility: [
-      "EIP-4844 delivered",
-      "Upcoming upgrades covered",
-      "Builder implications included",
-      "Technical accuracy verified",
+      "Mainnet dates verified",
+      "Shipped vs proposed separated",
+      "Primary sources linked",
+      "Builder implications",
     ],
-
     content: [
       {
         type: "featuredAnswer",
-        text: "Ethereum's roadmap in 2025 includes: EIP-4844 (Proto-Danksharding) delivered March 2024 — L2 fees dropped 90%+. Pectra upgrade (2025) includes EIP-7702 (EOA delegation for account abstraction) and EIP-7251 (increased validator staking limit). Full Danksharding (2026-2027) with 64+ blobs per block. Verkle Trees (2026-2027) enabling stateless clients. EIP-4444 (The Purge) allowing nodes to discard historical data older than 1 year. Builders should prepare for EIP-7702 compatibility and continued L2 fee reductions.",
+        text: "As of December 2026: Pectra (activated 7 May 2025) brought EIP-7702 smart-account code for EOAs, raised the validator max effective balance from 32 to 2,048 ETH (EIP-7251) and doubled blob capacity (EIP-7691). Fusaka (activated 3 December 2025) introduced PeerDAS (EIP-7594), followed by blob-parameter-only forks that raised the blob target/max to 14/21 by January 2026. Glamsterdam — headlined by enshrined proposer-builder separation (EIP-7732) and block-level access lists (EIP-7928) — is on testnets with no mainnet date. Verkle trees are no longer the favoured state-tree design; a unified binary tree (EIP-7864) is in draft.",
       },
       {
         type: "heading",
-        text: "The Surge: EIP-4844 Delivered, Full Danksharding Pending",
+        text: "Shipped: Dencun (March 2024) — Proto-Danksharding",
       },
       {
         type: "paragraph",
-        text: "EIP-4844 (Proto-Danksharding, March 2024) introduced blob transactions — L2s now post batch data as blobs with separate pricing from calldata. Result: L2 fees dropped 90%+ immediately.",
-      },
-      {
-        type: "paragraph",
-        text: "Next: Full Danksharding — instead of ~3–6 blobs per block (current), Danksharding enables 64+ blobs per block. This requires Data Availability Sampling (DAS): validators only need to sample a small portion of blob data rather than download everything, enabling massive scalability without increasing validator requirements. Timeline: 2026+ (significant cryptographic engineering remaining).",
+        text: "EIP-4844 introduced blob transactions: L2s post batch data as blobs that are priced separately from calldata and pruned after roughly 18 days. It was the most consequential upgrade for L2 costs since The Merge.",
       },
       {
         type: "heading",
-        text: "The Verge: Verkle Trees",
+        text: "Shipped: Pectra (7 May 2025)",
       },
       {
         type: "paragraph",
-        text: "Ethereum's current state trie uses Merkle Patricia Trees. Verkle Trees (a mathematically superior structure) would enable 'stateless clients' — validators that don't need to store the entire Ethereum state to verify blocks.",
+        text: "Pectra combined the Prague (execution layer) and Electra (consensus layer) upgrades. Key EIPs:",
       },
       {
-        type: "paragraph",
-        text: "Why it matters: currently, running a full Ethereum validator requires ~1TB of storage (growing). Stateless clients would reduce this dramatically, making home validation more accessible. This directly improves Ethereum's decentralization.",
-      },
-      {
-        type: "paragraph",
-        text: "Timeline: Verkle tree migration is complex (requires rewriting core EVM infrastructure). Best estimate: 2026–2027.",
+        type: "list",
+        items: [
+          "EIP-7702 — lets an EOA set smart-contract code, enabling batching, gas sponsorship and other smart-account features without migrating to a new address.",
+          "EIP-7251 — raises the maximum effective balance per validator from 32 ETH to 2,048 ETH, allowing large operators to consolidate validators.",
+          "EIP-7691 — raises the blob target/maximum from 3/6 to 6/9 per block.",
+          "EIP-6110 — moves validator deposits on-chain, shortening activation delays.",
+          "EIP-7002 — lets validators trigger exits from the execution layer (useful for staking contracts).",
+        ],
       },
       {
         type: "heading",
-        text: "The Purge: EIP-4444 (Historical Data Pruning)",
+        text: "Shipped: Fusaka (3 December 2025) — PeerDAS",
       },
       {
         type: "paragraph",
-        text: "EIP-4444 would allow nodes to discard historical data older than 1 year (while preserving access via distributed storage networks like the Portal Network). This would reduce full node storage requirements and make running a node more accessible.",
-      },
-      {
-        type: "paragraph",
-        text: "Builder impact: If your application queries historical Ethereum data, ensure you are using an archive node provider (Alchemy, Infura, QuickNode) — post-EIP-4444, regular nodes won't serve old data.",
+        text: "Fusaka's headline change is PeerDAS (EIP-7594): nodes sample pieces of blob data instead of downloading every blob, which is the first step toward the Danksharding design. Blob capacity is now raised through small blob-parameter-only (BPO) forks (EIP-7892): BPO1 on 9 December 2025 set the target/max to 10/15, and BPO2 on 7 January 2026 set it to 14/21.",
       },
       {
         type: "heading",
-        text: "Account Abstraction: EIP-7702 (Pectra)",
+        text: "In Testing: Glamsterdam",
       },
       {
         type: "paragraph",
-        text: "Pectra (scheduled 2025) includes EIP-7702, allowing EOAs to temporarily execute as smart contracts for one transaction. This enables batch transactions and gas sponsorship without full smart account migration. Most impactful near-term upgrade for user experience.",
+        text: "Glamsterdam's headline features are enshrined proposer-builder separation (ePBS, EIP-7732) and block-level access lists (EIP-7928), which enable parallel transaction execution. It went live on the Sepolia testnet on 6 October 2026, and core developers scheduled the Hoodi testnet fork for 15 December 2026. No mainnet date has been set.",
+      },
+      {
+        type: "heading",
+        text: "Research: State Trees and History Expiry",
+      },
+      {
+        type: "paragraph",
+        text: "The Verge: the roadmap originally planned Verkle trees to enable stateless clients. Research has since shifted toward a unified binary state tree using hash-based commitments (EIP-7864, still a draft), partly because hash-based designs are expected to hold up better against quantum attacks on elliptic-curve cryptography. No fork includes it yet.",
+      },
+      {
+        type: "paragraph",
+        text: "The Purge: partial history expiry was announced on 8 July 2025 — execution clients may drop pre-Merge block data, saving several hundred gigabytes. Full EIP-4444 history expiry remains future work. If your application reads old blocks or logs, use an archive-node provider or an indexer rather than assuming any full node will serve them.",
+      },
+      {
+        type: "heading",
+        text: "What Builders Should Do Now",
+      },
+      {
+        type: "paragraph",
+        text: "EIP-7702 is live: wallets and dApps should support delegated EOAs (batched approvals, sponsored gas) and review signature and phishing assumptions — a delegated EOA can run code. Our Pectra article covers implementation details.",
+      },
+      {
+        type: "paragraph",
+        text: "Plan for more blob capacity: with PeerDAS and BPO forks, L2 data costs have more headroom. Price L2 applications on the assumption that data availability gets cheaper over time, not that today's fees persist.",
+      },
+      {
+        type: "paragraph",
+        text: "Staking infrastructure: EIP-7251 consolidation and EIP-7002 execution-layer exits change validator operations for staking providers and restaking protocols; audit any logic that assumes 32 ETH validators.",
       },
     ],
-
-    faqs: [],
-
+    faqs: [
+      {
+        question: "Is Glamsterdam live on Ethereum mainnet?",
+        answer:
+          "No. As of December 2026 Glamsterdam has run on the Sepolia testnet (from 6 October 2026) and was scheduled for the Hoodi testnet on 15 December 2026. No mainnet date has been announced.",
+      },
+      {
+        question: "What did EIP-7251 change?",
+        answer:
+          "It raised the maximum effective balance of a validator from 32 ETH to 2,048 ETH, so operators can run fewer, larger validators. The minimum to activate a validator is still 32 ETH.",
+      },
+    ],
     cta: {
       title: "Ready to Build on Ethereum?",
       description:
@@ -813,91 +1066,54 @@ export const news = [
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Ethereum Developer Guide",
     },
-  },
-  {
-    id: 9,
-    slug: "tokenized-funds-2025",
-    title: "Blockchain News: Tokenized Fund Market — $5B and Growing",
-    excerpt:
-      "The tokenized fund market grew from $500M to $5B+ between mid-2023 and mid-2025. Tokenized money market funds, T-bills, and private credit are the fastest-growing categories.",
-    category: "Tokenization",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "6 min read",
-    image: "/assets/tokenized-funds.webp",
-
-    hero: {
-      badge: "NEWS",
-      title: "Blockchain News: Tokenized Fund Market — $5B and Growing",
-      description:
-        "The tokenized fund market grew from $500M to $5B+ between mid-2023 and mid-2025. Tokenized money market funds, T-bills, and private credit are the fastest-growing categories. Here is the market structure.",
-    },
-
-    credibility: [
-      "Market leaders identified",
-      "Growth drivers analyzed",
-      "DeFi integration covered",
-      "Future projections included",
-    ],
-
-    content: [
+    dateModified: "2026-12-01",
+    sources: [
       {
-        type: "featuredAnswer",
-        text: "The tokenized fund market has grown from $500M to $5B+ between mid-2023 and mid-2025. Market leaders: BlackRock BUIDL ($1.5B+), Franklin Templeton BENJI ($500M+), Ondo Finance USDY ($400M+), Superstate ($200M+), Maple Finance ($300M+). Growth drivers: DeFi demand for yield on idle stablecoin capital ($150B+ addressable market) and institutional infrastructure maturity. The $28T US Treasury market is 0.018% penetrated — enormous growth runway remains.",
+        title: "Pectra mainnet announcement",
+        url: "https://blog.ethereum.org/2025/04/23/pectra-mainnet",
+        publisher: "Ethereum Foundation",
       },
       {
-        type: "heading",
-        text: "Market Leaders",
+        title: "Pectra roadmap page",
+        url: "https://ethereum.org/roadmap/pectra",
+        publisher: "ethereum.org",
       },
       {
-        type: "paragraph",
-        text: "BlackRock BUIDL ($1.5B+): The largest tokenized fund. Institutional-only ($5M minimum). Distributed daily dividends in USDC. Ethereum-based. The most visible signal of institutional DeFi convergence.",
+        title: "Fusaka mainnet announcement",
+        url: "https://blog.ethereum.org/2025/11/06/fusaka-mainnet-announcement",
+        publisher: "Ethereum Foundation",
       },
       {
-        type: "paragraph",
-        text: "Franklin Templeton FOBXX ($500M+): The first tokenized money market fund on public blockchain (launched 2021). Ethereum + Polygon + Stellar. Unique feature: fund shares are ERC-20 tokens that retail investors can hold in any compatible wallet.",
+        title: "Glamsterdam testnet announcement (Sept 2026)",
+        url: "https://blog.ethereum.org/2026/09/17/glamsterdam-testnet-announcement",
+        publisher: "Ethereum Foundation",
       },
       {
-        type: "paragraph",
-        text: "Ondo Finance USDY ($400M+): Tokenized note backed by US Treasuries. Available to non-US accredited investors. Yield: 5%+. Composable with DeFi — used as collateral in some lending protocols.",
+        title: "Ethereum devs schedule Glamsterdam upgrade on Hoodi",
+        url: "https://www.theblock.co/news/ecosystems/2026-11-27-ethereum-devs-schedule-glamsterdam-upgrade-hoodi-447051",
+        publisher: "The Block",
       },
       {
-        type: "paragraph",
-        text: "Superstate ($200M+): Short Duration US Government Securities Fund tokenized on Ethereum. Founded by ex-Compound team members. Institutional focus.",
+        title: "EIP-7864: Ethereum state using a unified binary tree",
+        url: "https://eips.ethereum.org/EIPS/eip-7864",
+        publisher: "Ethereum Improvement Proposals",
       },
       {
-        type: "paragraph",
-        text: "Maple Finance ($300M+): On-chain corporate lending. Pool delegates (professional credit underwriters) manage lending pools. Yields 8–15% reflecting credit risk.",
-      },
-      {
-        type: "heading",
-        text: "What Drives Growth",
-      },
-      {
-        type: "paragraph",
-        text: "DeFi demand for yield on idle capital: $150B+ in stablecoins sits in DeFi with minimal yield (stablecoins earn 0% by themselves). Tokenized T-bills integrated into DeFi protocols allow this capital to earn 4–5% risk-free. The addressable market: every dollar of idle stablecoin in DeFi.",
-      },
-      {
-        type: "paragraph",
-        text: "Institutional blockchain infrastructure maturity: BlackRock running $1.5B on Ethereum signals that institutional compliance, custody, and legal structures are now established. Other asset managers following.",
+        title: "Partial history expiry announcement (8 July 2025)",
+        url: "https://blog.ethereum.org/2025/07/08/partial-history-exp",
+        publisher: "Ethereum Foundation",
       },
     ],
-
-    faqs: [],
-
-    cta: {
-      title: "Ready to Build Tokenized Fund Solutions?",
-      description:
-        "Get expert guidance on building tokenized fund infrastructure.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the Tokenized Fund Guide",
-    },
+    editorialNote:
+      "Updated 2026-12-01: consolidated with our former 'Ethereum Roadmap 2025 — The Surge, Scourge, and Verge' article (which misstated the old validator cap as 1 ETH; it was 32 ETH) and updated for Fusaka and Glamsterdam. Facts added in this revision are linked under Sources. The original publication date is unchanged.",
   },
   {
     id: 10,
     slug: "cross-chain-2025",
+    seoDescription:
+      "Cross-chain interoperability compared: Chainlink CCIP, LayerZero and Wormhole security models, recent exploits, and how to choose for your protocol.",
     title:
-      "Blockchain News: Cross-Chain Interoperability 2025 — CCIP, LayerZero, and Wormhole",
+      "Cross-Chain Interoperability in 2025 — CCIP, LayerZero and Wormhole (Updated 2026)",
     excerpt:
       "Cross-chain interoperability has matured significantly after $2B+ in bridge exploits drove security-first redesigns. Here is the current state of the three leading protocols.",
     category: "Interoperability",
@@ -905,26 +1121,28 @@ export const news = [
     date: "2025-06-23",
     readTime: "7 min read",
     image: "/assets/cross-chain-interoperability.webp",
-
     hero: {
       badge: "NEWS",
       title:
-        "Blockchain News: Cross-Chain Interoperability 2025 — CCIP, LayerZero, and Wormhole",
+        "Cross-Chain Interoperability in 2025 — CCIP, LayerZero and Wormhole (Updated 2026)",
       description:
         "Cross-chain interoperability has matured significantly after $2B+ in bridge exploits drove security-first redesigns. Here is the current state of the three leading protocols.",
     },
-
     credibility: [
       "Three protocols compared",
       "Security models explained",
       "Builder recommendations included",
       "Technical accuracy verified",
     ],
-
     content: [
       {
         type: "featuredAnswer",
         text: "Cross-chain interoperability leaders in 2025: Chainlink CCIP (oracle consensus model, 5-of-9 node attestation, institutional-grade), LayerZero v2 (Decentralized Verification Networks with modular security providers, highest cross-chain message volume), and Wormhole (post-exploit recovery with 19 guardians, Solana integration). Recommendation: CCIP for institutional/enterprise, LayerZero for consumer DeFi, Wormhole for Solana integration.",
+      },
+      {
+        type: "update",
+        title: "2026 update",
+        text: "Cross-chain risk remains concentrated in bridge and messaging configurations: in April 2026 roughly $290 million was drained in an exploit involving KelpDAO's LayerZero-based setup. Chainlink CCIP added Solana as its first non-EVM chain in 2025. Treat any bridge's security model as a per-deployment configuration to audit, not a property of the brand.",
       },
       {
         type: "heading",
@@ -975,96 +1193,29 @@ export const news = [
         text: "For new cross-chain deployments: CCIP for institutional/enterprise (highest security credibility), LayerZero for consumer DeFi (highest adoption and cheapest fees), Wormhole for Solana integration.",
       },
     ],
-
     faqs: [],
-
     cta: {
       title: "Ready to Build Cross-Chain Solutions?",
       description: "Get expert guidance on cross-chain interoperability.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Cross-Chain Guide",
     },
-  },
-  {
-    id: 11,
-    slug: "defi-regulation-2025",
-    title:
-      "Blockchain News: DeFi Regulation Update — Uniswap Labs, Coinbase, and SEC 2025",
-    excerpt:
-      "The SEC and CFTC both continued aggressive enforcement in 2024–2025, targeting centralized crypto entities first and DeFi second. Here is the current regulatory landscape.",
-    category: "Regulation",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "7 min read",
-    image: "/assets/defi-regulation-update.webp",
-
-    hero: {
-      badge: "NEWS",
-      title:
-        "Blockchain News: DeFi Regulation Update — Uniswap Labs, Coinbase, and SEC 2025",
-      description:
-        "The SEC and CFTC both continued aggressive enforcement in 2024–2025, targeting centralized crypto entities first and DeFi second. Here is the current regulatory landscape.",
-    },
-
-    credibility: [
-      "SEC actions analyzed",
-      "FIT21 framework covered",
-      "Builder implications included",
-      "Regulatory clarity guidance",
-    ],
-
-    content: [
+    dateModified: "2026-12-01",
+    sources: [
       {
-        type: "featuredAnswer",
-        text: "SEC enforcement in 2024-2025 focused on: Coinbase v. SEC (litigation over regulatory clarity), Uniswap Labs Wells Notice (SEC attempting to regulate DeFi front-ends), and FIT21 (passed House, progressing Senate — establishes most digital assets as commodities under CFTC, creates decentralization safe harbor). Builder implication: if FIT21 passes, most DeFi tokens become commodities (CFTC), significantly reducing SEC securities enforcement risk for new protocol launches.",
+        title:
+          "Crypto hack worth $290 million triggers DeFi contagion shock (Apr 2026)",
+        url: "https://www.bloomberg.com/news/articles/2026-04-19/crypto-hack-worth-290-million-triggers-defi-contagion-shock",
+        publisher: "Bloomberg",
       },
       {
-        type: "heading",
-        text: "SEC Actions and Industry Response",
-      },
-      {
-        type: "paragraph",
-        text: "Coinbase v. SEC: Coinbase sued the SEC in federal court arguing for regulatory clarity. The litigation continued through 2024; Congress passed FIT21 providing clearer jurisdictional boundaries. The core Coinbase argument — that most digital assets are not securities under Howey — gained traction in court and in Congressional hearings.",
-      },
-      {
-        type: "paragraph",
-        text: "Uniswap Labs Wells Notice: The SEC issued a Wells Notice (pre-enforcement warning) to Uniswap Labs in 2024, alleging the Uniswap Interface operated as an unregistered securities exchange. Uniswap contested the characterization vigorously. The outcome: important signal that the SEC would attempt to regulate the frontend of DeFi protocols, not just the underlying smart contracts.",
-      },
-      {
-        type: "paragraph",
-        text: "Broader implication: The SEC's theory — that operating a frontend giving access to DeFi constitutes exchange operation — would make front-end operators of DEXs liable for regulatory compliance. Most DeFi protocols geo-block certain tokens to reduce exposure.",
-      },
-      {
-        type: "heading",
-        text: "FIT21 Framework (Financial Innovation and Technology for the 21st Century Act)",
-      },
-      {
-        type: "paragraph",
-        text: "FIT21 passed the House in 2024 and progressed through the Senate. Key provisions:",
-      },
-      {
-        type: "list",
-        items: [
-          "Establishes that most digital assets are commodities under CFTC jurisdiction (not securities)",
-          "Creates a registration pathway for digital asset exchanges under CFTC",
-          "Defines 'decentralization' threshold above which assets move to commodity status",
-          "Grandfather clause for existing tokens with established networks",
-        ],
-      },
-      {
-        type: "paragraph",
-        text: "Builder implication: If FIT21 passes in final form: most DeFi tokens become commodities (CFTC), significantly reducing SEC securities enforcement risk for new protocol launches.",
+        title: "Chainlink in 2025",
+        url: "https://chain.link/blog/chainlink-in-2025",
+        publisher: "Chainlink",
       },
     ],
-
-    faqs: [],
-
-    cta: {
-      title: "Need Help Navigating DeFi Regulation?",
-      description: "Get expert guidance on US DeFi regulatory compliance.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the DeFi Compliance Guide",
-    },
+    editorialNote:
+      "Updated 2026-12-01: added 2025–2026 cross-chain developments. Security-model details below describe 2025 and are flagged for technical re-review. Facts added in this revision are linked under Sources. The original publication date is unchanged.",
   },
   {
     id: 12,
@@ -1272,227 +1423,36 @@ export const news = [
     },
   },
   {
-    id: 13,
-    slug: "location-pages-schema",
-    title: "Location Pages Schema — City-Level Blockchain Development Services",
-    excerpt:
-      "Location-level schema templates for Clickmasters Blockchain Technologies city pages.",
-    category: "SEO",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "4 min read",
-    image: "/assets/location-schema.webp",
-
-    hero: {
-      badge: "SCHEMA",
-      title:
-        "Location Pages Schema — City-Level Blockchain Development Services",
-      description:
-        "Location-level schema templates for Clickmasters Blockchain Technologies city pages.",
-    },
-
-    credibility: [
-      "JSON-LD template",
-      "LocalBusiness schema",
-      "City-specific variables",
-      "BreadcrumbList included",
-    ],
-
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Location page schema template for Clickmasters city pages using JSON-LD. Includes LocalBusiness schema with city-specific areaServed, serviceArea GeoCircle, and makesOffer for DeFi, enterprise blockchain, and asset tokenization services. BreadcrumbList included for SEO. Template variables: city slug, city display name, state name, coordinates.",
-      },
-      {
-        type: "codeBlock",
-        language: "json",
-        code: `{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "LocalBusiness",
-      "@id": "https://clickmastersblockchaintechnologies.com/blockchain-development-company-new-york/#business",
-      "name": "Clickmasters Blockchain Technologies — New York",
-      "description": "Blockchain development company serving New York City enterprises and startups. DeFi, NFT, enterprise blockchain, and tokenization platform development.",
-      "url": "https://clickmastersblockchaintechnologies.com/blockchain-development-company-new-york/",
-      "areaServed": {
-        "@type": "City",
-        "name": "New York City",
-        "containedIn": { "@type": "State", "name": "New York" }
-      },
-      "serviceArea": {
-        "@type": "GeoCircle",
-        "geoMidpoint": { "@type": "GeoCoordinates", "latitude": 40.7128, "longitude": -74.0060 },
-        "geoRadius": "50 mi"
-      },
-      "makesOffer": [
-        { "@type": "Offer", "name": "DeFi Protocol Development", "areaServed": "New York" },
-        { "@type": "Offer", "name": "Enterprise Blockchain", "areaServed": "New York" },
-        { "@type": "Offer", "name": "Asset Tokenization", "areaServed": "New York" }
-      ]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://clickmastersblockchaintechnologies.com/" },
-        { "@type": "ListItem", "position": 2, "name": "Locations", "item": "https://clickmastersblockchaintechnologies.com/locations/" },
-        { "@type": "ListItem", "position": 3, "name": "New York", "item": "https://clickmastersblockchaintechnologies.com/blockchain-development-company-new-york/" }
-      ]
-    }
-  ]
-}`,
-      },
-      {
-        type: "heading",
-        text: "Template Variables",
-      },
-      {
-        type: "list",
-        items: [
-          "`new-york` → city slug",
-          "`New York City` → city display name",
-          "`New York` → state name",
-          "`40.7128, -74.0060` → city coordinates",
-          "All `areaServed` references",
-        ],
-      },
-    ],
-
-    faqs: [],
-
-    cta: {
-      title: "Need Help with SEO?",
-      description:
-        "Get expert guidance on implementing structured data for blockchain services.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the Schema Guide",
-    },
-  },
-  {
-    id: 14,
-    slug: "ethereum-roadmap-2025-surge-scourge-verge",
-    title:
-      "Blockchain News: Ethereum Roadmap 2025 — The Surge, Scourge, and Verge",
-    excerpt:
-      "Ethereum's multi-year roadmap (The Merge → Surge → Scourge → Verge → Purge → Splurge) is actively progressing. Here is what 2025 brought and what is coming for builders.",
-    category: "Ethereum",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "6 min read",
-    image: "/assets/ethereum-roadmap-surge.webp",
-
-    hero: {
-      badge: "NEWS",
-      title:
-        "Ethereum Roadmap 2025 — What Builders Need to Know About the Upcoming Protocol Changes",
-      description:
-        "Ethereum's multi-year roadmap (The Merge → Surge → Scourge → Verge → Purge → Splurge) is actively progressing. Here is what 2025 brought and what is coming for builders.",
-    },
-
-    credibility: [
-      "EIP-4844 delivered",
-      "Pectra upgrade covered",
-      "Future roadmap included",
-      "Builder implications provided",
-    ],
-
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Ethereum's roadmap in 2025 includes: EIP-4844 (Proto-Danksharding, March 2024 — L2 fees dropped 90%+). Pectra upgrade (2025) with EIP-7702 (account abstraction for EOAs), EIP-7251 (increased validator staking limit), EIP-6110 (faster validator activation). Coming: Full Danksharding (2026-2027 — 64+ blobs per block), Verkle Trees (2026-2027 — enables stateless clients), EIP-4444 (The Purge — historical data pruning). Builders should prepare for EIP-7702 compatibility and continued L2 fee reductions.",
-      },
-      {
-        type: "heading",
-        text: "What Happened in 2024–2025",
-      },
-      {
-        type: "paragraph",
-        text: "EIP-4844 (Proto-danksharding, March 2024): The most impactful Ethereum upgrade for builders since The Merge. Introduced 'blob' transactions — a new transaction type where L2 data is stored in the beacon chain temporarily (18 days) rather than permanently in calldata. L2 fees dropped 90%+ immediately. Every L2 (Arbitrum, Optimism, Base) passed savings to users.",
-      },
-      {
-        type: "paragraph",
-        text: "Pectra upgrade (2025): Combined Prague (execution layer) + Electra (consensus layer). Key EIPs:",
-      },
-      {
-        type: "list",
-        items: [
-          "EIP-7702: Account abstraction for EOAs — allows ordinary wallets to temporarily execute smart contract code without full ERC-4337 migration",
-          "EIP-7251: Increased validator staking limit (1 ETH → 2,048 ETH maximum per validator)",
-          "EIP-6110: Faster validator activation",
-        ],
-      },
-      {
-        type: "heading",
-        text: "What Is Coming",
-      },
-      {
-        type: "paragraph",
-        text: "Full Danksharding: The complete version of EIP-4844. Instead of a few blobs per block: 64+ blobs, dramatically increasing L2 data throughput. Estimated: 2026–2027.",
-      },
-      {
-        type: "paragraph",
-        text: "Verkle Trees (The Verge): Replace Merkle Patricia Trees as Ethereum's state storage structure. Impact: enables stateless clients (nodes that don't need to store full state). Enables much cheaper state access in EVM.",
-      },
-      {
-        type: "paragraph",
-        text: "History expiry (The Purge): Nodes no longer required to store full transaction history. History stored in a distributed archive network. Reduces node storage requirements from 1+ TB to manageable levels.",
-      },
-      {
-        type: "heading",
-        text: "What Builders Should Do Now",
-      },
-      {
-        type: "paragraph",
-        text: "EIP-7702 compatibility: Smart account providers (Safe, Biconomy, Argent) are updating to support EIP-7702's EOA delegation. Wallet developers: prepare for users who will want to use ERC-4337-style features directly from MetaMask without deploying a smart account.",
-      },
-      {
-        type: "paragraph",
-        text: "Multi-blob strategy: With more blobs available per block, L2 sequencers can post data more frequently at lower cost. dApp developers: L2 transaction costs will continue falling — price your applications with this trajectory in mind.",
-      },
-    ],
-
-    faqs: [],
-
-    cta: {
-      title: "Ready to Build on Ethereum?",
-      description:
-        "Get expert guidance on leveraging Ethereum's latest upgrades.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the Ethereum Developer Guide",
-    },
-  },
-  {
     id: 15,
     slug: "tokenized-treasuries-2025",
+    seoDescription:
+      "How tokenized Treasury and money market funds work — BUIDL, BENJI, Ondo, Superstate — their 2025 growth, 2026 status and lessons for builders.",
     title:
-      "Blockchain News: Tokenized US Treasuries Cross $5B — BlackRock, Franklin Templeton, and Ondo Lead",
+      "Tokenized US Treasuries and Money Market Funds — 2025 Growth and 2026 Status",
     excerpt:
-      "The tokenized US Treasury market has become the fastest-growing segment of on-chain assets. Here is who is leading, what it means for institutional adoption, and what builders can learn.",
+      "Tokenized Treasury products grew to roughly $7.4 billion by mid-2025, led by BlackRock's BUIDL, Franklin Templeton's BENJI and Ondo. Here is how the products work, what changed in 2025–2026, and the infrastructure lessons for builders.",
     category: "Tokenization",
     author: "ClickMasters Team",
     date: "2025-06-23",
     readTime: "6 min read",
     image: "/assets/tokenized-treasuries.webp",
-
     hero: {
       badge: "NEWS",
       title:
-        "Tokenized US Treasuries Cross $5B — BlackRock, Franklin Templeton, and Ondo Lead",
+        "Tokenized US Treasuries and Money Market Funds — 2025 Growth and 2026 Status",
       description:
-        "The tokenized US Treasury market has become the fastest-growing segment of on-chain assets. Here is who is leading, what it means for institutional adoption, and what builders can learn from the infrastructure.",
+        "How tokenized Treasury and money market fund products are structured, who leads the market, and what builders can reuse from them.",
     },
-
     credibility: [
-      "Market leaders identified",
-      "Infrastructure lessons",
-      "Retail access explained",
-      "Growth opportunity quantified",
+      "Issuer-level detail",
+      "Dated, sourced figures",
+      "Regulatory context",
+      "Builder lessons",
     ],
-
     content: [
       {
         type: "featuredAnswer",
-        text: "Tokenized US Treasuries have grown to $5B+ AUM. Market leaders: BlackRock BUIDL ($1.5B+, institutional, $5M min, daily USDC dividends), Franklin Templeton BENJI ($400M+, retail accessible, Polygon/Stellar), Ondo Finance OUSG ($400M+, institutional), Ondo USDY ($400M+, retail accessible, 5%+ yield). Infrastructure lessons: SEC-registered products work on public blockchains, daily dividend distribution via smart contract works at scale, Polygon and Ethereum both support institutional use. The $28T Treasury market is 0.018% penetrated.",
+        text: "Tokenized US Treasury products — tokenized money market funds and Treasury-backed notes — reached about $7.4 billion in mid-2025 (rwa.xyz data), up from a few hundred million dollars in 2023. BlackRock's BUIDL passed $1 billion in March 2025; Franklin Templeton's BENJI has run since 2021 as the first US-registered fund to use a public blockchain as its system of record; Ondo's OUSG and USDY serve institutional and non-US investors. The pattern is proven: regulated fund wrapper, transfer-agent-controlled token, whitelisted transfers, and daily yield distribution on-chain. For the current market size, check rwa.xyz's live dashboard — we do not quote a 2026 total we cannot verify.",
       },
       {
         type: "heading",
@@ -1500,43 +1460,55 @@ export const news = [
       },
       {
         type: "paragraph",
-        text: "BlackRock BUIDL (Ethereum, Polygon): Launched March 2024. Institutional money market fund tokenized on-chain. $1.5B+ AUM. Requires minimum $5M investment. Built on Securitize's platform. Distributed USDC dividends daily directly to token holders.",
+        text: "BlackRock BUIDL (launched March 2024 on Ethereum, built with Securitize): a tokenized money market fund for qualified investors with a $5 million minimum. Yield accrues daily and is paid as additional tokens. BUIDL passed $1 billion in assets in March 2025 and expanded to Solana later that month — see our BUIDL analysis for the structure in detail.",
       },
       {
         type: "paragraph",
-        text: "Franklin Templeton BENJI (Polygon, Stellar): SEC-registered mutual fund (FOBXX). Polygon deployment processes transfers and records on-chain. $400M+ AUM. Available to retail investors through Apex Fintech.",
+        text: "Franklin Templeton BENJI / FOBXX (launched April 2021 on Stellar): an SEC-registered money market fund whose share register is kept on a public blockchain. It has since expanded to other chains including Polygon and Arbitrum.",
       },
       {
         type: "paragraph",
-        text: "Ondo Finance OUSG (Ethereum, Polygon, Arbitrum): Tokenized short-term US Treasuries and MBS. $400M+ AUM. Qualified purchaser institutional access. Daily yield distribution in USDC.",
+        text: "Ondo Finance OUSG and USDY: OUSG gives qualified purchasers exposure to short-term Treasury funds; USDY is a Treasury-backed note for non-US investors whose value accrues yield. In October 2025 Ondo completed its acquisition of the broker-dealer Oasis Pro, and in late 2025 the SEC ended its investigation of Ondo without charges.",
       },
       {
         type: "paragraph",
-        text: "Ondo USDY (Ethereum, Solana, multiple): USDY is a yield-bearing stablecoin backed by Treasuries. Retail accessible. 5%+ APY paid automatically by the token's value appreciation.",
+        text: "Superstate: tokenized short-duration US government securities fund on Ethereum, founded by members of the original Compound team, aimed at institutions.",
+      },
+      {
+        type: "paragraph",
+        text: "Not a Treasury product — private credit: platforms such as Maple Finance tokenize loans to businesses rather than government debt, offering higher yields with real credit risk. They are often grouped with 'tokenized funds' but should not be compared on yield with Treasury products.",
       },
       {
         type: "heading",
-        text: "Why This Matters for Builders",
+        text: "Why the Category Grew",
       },
       {
         type: "paragraph",
-        text: "Infrastructure lessons: BlackRock BUIDL and Franklin BENJI have demonstrated that:",
+        text: "Idle on-chain dollars: stablecoins pay holders no yield, so DAOs, treasuries and trading firms holding stablecoins moved part of their balances into tokenized Treasury products that are redeemable on-chain.",
+      },
+      {
+        type: "paragraph",
+        text: "Collateral use: tokenized Treasury products are increasingly accepted as collateral by trading venues and DeFi protocols, and the CFTC launched a tokenized-collateral initiative in September 2025 for derivatives markets.",
+      },
+      {
+        type: "update",
+        title: "2026 update",
+        text: "Regulatory direction improved for tokenized securities in 2025–2026: the GENIUS Act created a federal stablecoin framework (July 2025), and in September 2026 the SEC issued a conditional 'innovation exemption' for on-chain trading of tokenized NMS stocks. Neither changes the core structure of tokenized money market funds, which remain regulated funds with transfer restrictions.",
+      },
+      {
+        type: "heading",
+        text: "Infrastructure Lessons for Builders",
       },
       {
         type: "list",
         items: [
-          "SEC-registered investment products can live on public blockchains (with proper transfer restrictions)",
-          "Daily automated dividend distribution via smart contract works at institutional scale",
-          "Polygon and Ethereum both support institutional use cases",
-          "The compliance infrastructure (Securitize, transfer agent, custody) is now proven",
+          "Regulated investment products can live on public blockchains when transfers are restricted to whitelisted, KYC'd wallets.",
+          "Daily yield distribution by smart contract works at institutional scale.",
+          "The transfer agent and custodian stay in the loop: the token is the register, not the asset.",
+          "Multi-chain deployment is now normal; plan for bridging and consistent whitelists across chains.",
         ],
       },
-      {
-        type: "paragraph",
-        text: "The opportunity: $28T in US Treasury market vs. $5B tokenized = 0.018% penetrated. The infrastructure is proven; regulatory clarity is improving; the growth runway is enormous.",
-      },
     ],
-
     faqs: [
       {
         question: "Can a retail investor access tokenized US Treasuries?",
@@ -1544,7 +1516,6 @@ export const news = [
           "Ondo USDY: accessible to retail investors (not a registered security, structured as a yield-bearing stablecoin). Franklin BENJI via Apex: retail accessible, $1 minimum. BlackRock BUIDL: $5M minimum, qualified purchasers only.",
       },
     ],
-
     cta: {
       title: "Ready to Build Tokenized Treasury Solutions?",
       description:
@@ -1552,39 +1523,103 @@ export const news = [
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Tokenized Treasury Guide",
     },
+    dateModified: "2026-12-01",
+    sources: [
+      {
+        title:
+          "Tokenized US Treasuries reach $7.45B all-time high (rwa.xyz data)",
+        url: "https://cryptoslate.com/tokenized-us-treasuries-reach-7-45-billion-all-time-high-after-july-correction/",
+        publisher: "CryptoSlate",
+      },
+      {
+        title: "Tokenized Treasuries dashboard (live data)",
+        url: "https://app.rwa.xyz/treasuries",
+        publisher: "rwa.xyz",
+      },
+      {
+        title: "BlackRock's BUIDL passes $1 billion (March 2025)",
+        url: "https://www.theblock.co/post/346237",
+        publisher: "The Block",
+      },
+      {
+        title: "BUIDL expands to Solana, above $1.7 billion (March 2025)",
+        url: "https://www.theblock.co/post/348048",
+        publisher: "The Block",
+      },
+      {
+        title: "Franklin Templeton and SDF mark five years of BENJI",
+        url: "https://www.franklintempleton.com/press-releases/news-room/2026/franklin-templeton-stellar-development-foundation-mark-five-years-of-benji-the-first-u.s.-registered-tokenized-money-market-fund",
+        publisher: "Franklin Templeton",
+      },
+      {
+        title: "Ondo completes acquisition of Oasis Pro (Oct 2025)",
+        url: "https://www.theblock.co/post/373547",
+        publisher: "The Block",
+      },
+      {
+        title: "SEC ends investigation into Ondo",
+        url: "https://thedefiant.io/ondo-jumps-as-sec-ends-biden-era-probe",
+        publisher: "The Defiant",
+      },
+      {
+        title: "CFTC launches tokenized collateral initiative (Sept 2025)",
+        url: "https://www.theblock.co/post/372041/cftc-lunches-tokenized-initiative-allowing-derivatives-traders-to-post-stablecoins-as-collateral",
+        publisher: "The Block",
+      },
+      {
+        title:
+          "Fact sheet: President Trump signs GENIUS Act into law (18 July 2025)",
+        url: "https://www.whitehouse.gov/fact-sheets/2025/07/fact-sheet-president-donald-j-trump-signs-genius-act-into-law/",
+        publisher: "The White House",
+      },
+      {
+        title:
+          "SEC issues Innovation Exemption for tokenized securities (Sept 2026)",
+        url: "https://www.sullcrom.com/insights/memo/2026/September/SEC-Issues-Innovation-Exemption-for-Tokenized-Securities",
+        publisher: "Sullivan & Cromwell",
+      },
+      {
+        title: "Maple 2025 data review",
+        url: "https://maple.finance/insights/2025-data-review",
+        publisher: "Maple Finance",
+      },
+    ],
+    editorialNote:
+      "Updated 2026-12-01: consolidated with our former 'Tokenized Fund Market — $5B and Growing' article. The mid-2025 market size has been corrected to the rwa.xyz figure (about $7.4B); issuer AUM figures that we could not source have been removed. Facts added in this revision are linked under Sources. The original publication date is unchanged.",
   },
   {
     id: 16,
     slug: "defi-insurance-2025",
-    title:
-      "Blockchain News: DeFi Insurance in 2025 — Protocol Coverage for Smart Contract Risk",
+    title: "DeFi Insurance in 2025 — Protocol Coverage for Smart Contract Risk",
     excerpt:
-      "Nexus Mutual has paid $15M+ in claims. InsurAce, Risk Harbor, and Unslashed provide alternatives. DeFi insurance is the risk management layer that institutional DeFi participation requires.",
+      "Nexus Mutual reports more than $24.7M in claims paid since 2019. Other providers launched in 2020–2022, but check their current status before relying on them. DeFi insurance is the risk management layer that institutional DeFi participation requires.",
     category: "DeFi",
     author: "ClickMasters Team",
     date: "2025-06-23",
     readTime: "6 min read",
     image: "/assets/defi-insurance.webp",
-
     hero: {
       badge: "NEWS",
       title:
         "DeFi Insurance in 2025 — Protocol Coverage for Smart Contract Risk",
       description:
-        "Nexus Mutual has paid $15M+ in claims. InsurAce, Risk Harbor, and Unslashed provide alternatives. DeFi insurance is the risk management layer that institutional DeFi participation requires. Here is the market state.",
+        "Nexus Mutual reports more than $24.7M in claims paid since 2019. Other providers launched in 2020–2022, but check their current status before relying on them. DeFi insurance is the risk management layer that institutional DeFi participation requires. Here is the market state.",
     },
-
     credibility: [
       "Coverage mechanics explained",
       "Nexus Mutual architecture",
       "Claim examples provided",
       "Builder implications covered",
     ],
-
     content: [
       {
         type: "featuredAnswer",
-        text: "DeFi insurance provides coverage against smart contract exploits. Nexus Mutual (mutual structure, member-voted claims, premiums 1-5% annually) has paid $15M+ in claims. InsurAce (DAO-voted claims, multi-chain) and Risk Harbor (parametric — automatic payouts based on on-chain proof of incident) provide alternatives. Coverage TVL: ~$500M vs DeFi TVL $50B+ (1% coverage ratio). For new DeFi protocols, purchasing coverage is a trust signal to institutional investors.",
+        text: "DeFi insurance provides coverage against smart contract exploits. Nexus Mutual (mutual structure, member-voted claims, premiums 1-5% annually) reports more than $24.7M in claims paid since 2019. InsurAce (DAO-voted claims, multi-chain) and Risk Harbor (parametric — automatic payouts based on on-chain proof of incident) provide alternatives. Coverage TVL: ~$500M vs DeFi TVL $50B+ (1% coverage ratio). For new DeFi protocols, purchasing coverage is a trust signal to institutional investors.",
+      },
+      {
+        type: "update",
+        title: "2026 update",
+        text: "Nexus Mutual reports more than $24.7M in claims paid since 2019 and about $7B of cover written. Sherlock now offers Sherlock Shield coverage (up to $500,000) as a separate product rather than bundled with audits. The status of several earlier providers (InsurAce, Risk Harbor, Unslashed) could not be confirmed, so they are not presented as active alternatives. Premium ranges quoted below are 2025 estimates.",
       },
       {
         type: "heading",
@@ -1608,7 +1643,7 @@ export const news = [
       },
       {
         type: "paragraph",
-        text: "Nexus Mutual is a discretionary mutual (not technically insurance under UK/US law): a membership organization where members pool risk. wNXM token = member share. Stakers assess risk and commit capital to cover specific protocols.",
+        text: "Nexus Mutual is a discretionary mutual (not technically insurance under UK/US law): a membership organization where members pool risk. NXM is the member token (wNXM is a wrapped, tradable version). Stakers assess risk and commit capital to cover specific protocols.",
       },
       {
         type: "paragraph",
@@ -1631,7 +1666,6 @@ export const news = [
         text: "Builder implication: For new DeFi protocols, purchasing Nexus Mutual or Sherlock coverage is a trust signal — it tells users and institutional investors that the protocol is willing to stake its credibility on independent coverage underwriting.",
       },
     ],
-
     faqs: [
       {
         question: "Has DeFi insurance ever paid out for a major exploit?",
@@ -1639,19 +1673,40 @@ export const news = [
           "Yes. Nexus Mutual paid claims after several notable exploits: Cover Protocol, Yearn Finance, Anchor Protocol. The claims process (member vote on validity) adds delay but has generally worked for clearly documented exploits. Parametric coverage (Risk Harbor) pays faster but requires the exploit to trigger a specific on-chain metric.",
       },
     ],
-
     cta: {
       title: "Ready to Build DeFi Insurance Solutions?",
       description: "Get expert guidance on DeFi insurance and risk management.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the DeFi Insurance Guide",
     },
+    sources: [
+      {
+        title: "Nexus Mutual FAQ",
+        url: "https://nexusmutual.io/faq",
+        publisher: "Nexus Mutual",
+      },
+      {
+        title: "No one covers more onchain risk than Nexus Mutual",
+        url: "https://nexusmutual.io/blog/no-one-covers-more-onchain-risk-than-nexus-mutual-7-billion-covered",
+        publisher: "Nexus Mutual",
+      },
+      {
+        title: "Sherlock Shield",
+        url: "https://sherlock.xyz/solutions/sherlock-shield",
+        publisher: "Sherlock",
+      },
+    ],
+    dateModified: "2026-12-01",
+    editorialNote:
+      "Updated 2026-12-01: claims figures corrected from Nexus Mutual's own data and a 2026 update added. The original publication date is unchanged.",
   },
   {
     id: 17,
     slug: "cftc-crypto-derivatives-2025",
+    seoDescription:
+      "How the CFTC regulates crypto perpetuals, futures and options, the new US-regulated perps and spot products, and the options for derivatives venues.",
     title:
-      "Blockchain News: CFTC and Crypto Derivatives in 2025 — Regulatory Framework for Perpetuals and Options",
+      "CFTC and Crypto Derivatives in 2025 — Regulatory Framework for Perpetuals and Options",
     excerpt:
       "The CFTC has jurisdiction over most crypto derivatives (perpetual futures, options) in the US. Here is the current regulatory landscape for exchanges offering derivatives to US customers.",
     category: "Regulation",
@@ -1659,7 +1714,6 @@ export const news = [
     date: "2025-06-23",
     readTime: "6 min read",
     image: "/assets/cftc-crypto-derivatives.webp",
-
     hero: {
       badge: "NEWS",
       title:
@@ -1667,18 +1721,21 @@ export const news = [
       description:
         "The CFTC has jurisdiction over most crypto derivatives (perpetual futures, options) in the US. Here is the current regulatory landscape for exchanges offering derivatives to US customers.",
     },
-
     credibility: [
       "CFTC jurisdiction explained",
       "Registration options compared",
       "DeFi perpetuals guidance",
       "Regulatory compliance focus",
     ],
-
     content: [
       {
         type: "featuredAnswer",
         text: "The CFTC has jurisdiction over crypto derivatives (perpetual futures, options) in the US. Registered DCMs: CME Group (Bitcoin/Ether futures), Bakkt (physically-settled). Unregistered exchanges face enforcement (BitMEX $100M settlement, FTX/LedgerX violations). Options for derivatives exchanges: Exclude US customers entirely (geofencing), Register as DCM (full regulation, significant capital), Register as SEF (lower capital requirements), or Operate as 'prediction markets' (highly contested). DeFi perpetuals (dYdX, GMX) restrict US customer access in official front-ends.",
+      },
+      {
+        type: "update",
+        title: "2026 update",
+        text: "US venues now offer more crypto derivatives on-shore: Coinbase Derivatives launched 'perpetual-style' nano BTC and ETH futures with five-year expiries in July 2025, and in December 2025 the CFTC announced the first leveraged spot crypto product on a registered exchange (Bitnomial). The four options below remain the structural choices for venues serving US customers.",
       },
       {
         type: "heading",
@@ -1747,7 +1804,6 @@ export const news = [
         text: "Some protocols have argued perpetual futures are prediction markets rather than derivatives. The CFTC has challenged this characterization.",
       },
     ],
-
     faqs: [
       {
         question:
@@ -1756,7 +1812,6 @@ export const news = [
           "Legally uncertain. dYdX v3 (centralized order book) implemented US customer restrictions. dYdX v4 (Cosmos appchain) is decentralized — the protocol itself cannot geofence. GMX is a smart contract without centralized enforcement. The CFTC has stated it can bring action against developers and interfaces providing unregistered derivatives services to US customers. Both protocols restrict access for US customers in their official front-ends.",
       },
     ],
-
     cta: {
       title: "Need Help Navigating CFTC Regulations?",
       description:
@@ -1764,12 +1819,36 @@ export const news = [
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the CFTC Compliance Guide",
     },
+    dateModified: "2026-12-01",
+    sources: [
+      {
+        title:
+          "Coinbase launches perpetual-style futures in the US (July 2025)",
+        url: "https://www.theblock.co/post/363796/coinbase-launches-perpetual-futures",
+        publisher: "The Block",
+      },
+      {
+        title:
+          "CFTC announces first leveraged spot crypto product on a registered DCM (Dec 2025)",
+        url: "https://www.mofo.com/resources/insights/251210-cftc-announces-launch-of-first-leveraged-spot-cryptocurrency",
+        publisher: "Morrison Foerster",
+      },
+      {
+        title: "CFTC launches Listed Spot Crypto Trading Initiative (Aug 2025)",
+        url: "https://www.sullcrom.com/insights/memo/2025/August/CFTC-Launches-Listed-Spot-Crypto-Trading-Initiative",
+        publisher: "Sullivan & Cromwell",
+      },
+    ],
+    editorialNote:
+      "Updated 2026-12-01: added 2025–2026 changes in US-regulated crypto derivatives. Facts added in this revision are linked under Sources. The original publication date is unchanged.",
   },
   {
     id: 18,
     slug: "web3-social-2025",
+    seoDescription:
+      "Farcaster and Lens Protocol explained — architecture, Mini Apps, 2026 ownership changes — and the opportunities for builders in decentralized social.",
     title:
-      "Blockchain News: Web3 Social Media in 2025 — Farcaster, Lens Protocol, and Decentralized Identity",
+      "Web3 Social in 2025 — Farcaster, Lens Protocol and Decentralized Identity (Updated 2026)",
     excerpt:
       "Web3 social protocols give users ownership of their social graph. Farcaster has crossed 100,000 active users. Lens Protocol powers dozens of social applications. Here is the current state for builders.",
     category: "Social",
@@ -1777,26 +1856,28 @@ export const news = [
     date: "2025-06-23",
     readTime: "7 min read",
     image: "/assets/web3-social.webp",
-
     hero: {
       badge: "NEWS",
       title:
-        "Web3 Social Media in 2025 — Farcaster, Lens Protocol, and Decentralized Identity",
+        "Web3 Social in 2025 — Farcaster, Lens Protocol and Decentralized Identity (Updated 2026)",
       description:
         "Web3 social protocols give users ownership of their social graph. Farcaster has crossed 100,000 active users. Lens Protocol powers dozens of social applications. Here is the current state for builders.",
     },
-
     credibility: [
       "Farcaster architecture explained",
       "Lens Protocol covered",
       "Frames feature highlighted",
       "Builder opportunities identified",
     ],
-
     content: [
       {
         type: "featuredAnswer",
         text: "Web3 social protocols: Farcaster (sufficiently decentralized — identities on Ethereum, content on Hubs, 100,000+ active users) and Lens Protocol (on-chain social graph on Polygon — profiles, follows, posts as NFTs). Frames are the killer feature for Farcaster — interactive mini-apps running inside the social feed, enabling NFT mints, governance votes, and smart contract interactions without leaving the feed. Builder opportunity: niche social networks on Farcaster (developer communities, DeFi traders, music creators) and Frames for DeFi protocols ($10,000–$30,000 integration).",
+      },
+      {
+        type: "update",
+        title: "2026 update",
+        text: "Both protocols changed hands. Neynar announced its acquisition of Farcaster in January 2026, and Network School acquired Farcaster from Neynar in October 2026. Mask Network took over stewardship of Lens in January 2026; Lens had launched its own Lens Chain (a ZKsync-stack chain) in April 2025, so the Polygon-based description below is historical. Farcaster 'Frames' were renamed 'Mini Apps' in 2025. User counts below are from 2025 and have not been re-verified.",
       },
       {
         type: "heading",
@@ -1818,18 +1899,7 @@ export const news = [
       {
         type: "codeBlock",
         language: "typescript",
-        code: `import { NeynarAPIClient } from '@neynar/nodejs-sdk';
-
-const client = new NeynarAPIClient({ apiKey: process.env.NEYNAR_API_KEY! });
-
-// Fetch user's casts
-const { casts } = await client.fetchCastsForUser(fid);
-
-// Publish a cast from your app
-const { cast } = await client.publishCast(signerUuid, "Hello from my dApp!");
-
-// Frames: interactive mini-apps that run inside Farcaster clients
-// Users can interact with smart contracts without leaving their feed`,
+        code: "import { NeynarAPIClient } from '@neynar/nodejs-sdk';\n\nconst client = new NeynarAPIClient({ apiKey: process.env.NEYNAR_API_KEY! });\n\n// Fetch user's casts\nconst { casts } = await client.fetchCastsForUser(fid);\n\n// Publish a cast from your app\nconst { cast } = await client.publishCast(signerUuid, \"Hello from my dApp!\");\n\n// Frames: interactive mini-apps that run inside Farcaster clients\n// Users can interact with smart contracts without leaving their feed",
       },
       {
         type: "paragraph",
@@ -1841,7 +1911,7 @@ const { cast } = await client.publishCast(signerUuid, "Hello from my dApp!");
       },
       {
         type: "paragraph",
-        text: "Lens Protocol (Polygon) stores the social graph on-chain as NFTs:",
+        text: "Lens Protocol (originally on Polygon; Lens Chain since April 2025) stores the social graph on-chain:",
       },
       {
         type: "list",
@@ -1868,7 +1938,6 @@ const { cast } = await client.publishCast(signerUuid, "Hello from my dApp!");
         text: "Frames for DeFi protocols: A Frame showing your protocol's current rates, allowing one-click deposit — directly within a Farcaster feed post. Integration cost: $10,000–$30,000 to build a compelling interactive Frame.",
       },
     ],
-
     faqs: [
       {
         question: "Will decentralized social media replace Twitter/X?",
@@ -1876,7 +1945,6 @@ const { cast } = await client.publishCast(signerUuid, "Hello from my dApp!");
           "Probably not entirely — network effects favor incumbents, and most users will not choose a worse UX for ideological reasons. The opportunity is niche: developers, crypto-native users, and communities who value ownership and censorship resistance. Farcaster's 100,000+ active users represent a highly engaged, technical, high-spending audience even if it never reaches Twitter's scale.",
       },
     ],
-
     cta: {
       title: "Ready to Build on Web3 Social?",
       description:
@@ -1884,6 +1952,36 @@ const { cast } = await client.publishCast(signerUuid, "Hello from my dApp!");
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Web3 Social Guide",
     },
+    dateModified: "2026-12-01",
+    sources: [
+      {
+        title: "Farcaster Mini Apps FAQ",
+        url: "https://miniapps.farcaster.xyz/docs/guides/faq",
+        publisher: "Farcaster",
+      },
+      {
+        title: "Neynar is acquiring Farcaster (Jan 2026)",
+        url: "https://neynar.com/blog/neynar-is-acquiring-farcaster",
+        publisher: "Neynar",
+      },
+      {
+        title: "Network School acquires Farcaster from Neynar (Oct 2026)",
+        url: "https://www.theblock.co/news/ecosystems/2026-10-15-network-school-acquires-farcaster-from-neynar-418720",
+        publisher: "The Block",
+      },
+      {
+        title: "Lens Chain mainnet launches (April 2025)",
+        url: "https://www.theblock.co/post/349582",
+        publisher: "The Block",
+      },
+      {
+        title: "Mask Network takes over stewardship of Lens (Jan 2026)",
+        url: "https://www.theblock.co/post/386293",
+        publisher: "The Block",
+      },
+    ],
+    editorialNote:
+      "Updated 2026-12-01: added 2026 ownership and infrastructure changes for Farcaster and Lens. Facts added in this revision are linked under Sources. The original publication date is unchanged.",
   },
   {
     id: 19,
@@ -2084,7 +2182,8 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
   {
     id: 21,
     slug: "cftc-digital-asset-rules-2025",
-    title: "Blockchain News: CFTC Digital Asset Rules 2025 — What Changed",
+    title:
+      "CFTC Digital Asset Rules in 2025 — What Changed, and the 2026 Update",
     excerpt:
       "The CFTC has expanded its regulatory activity in digital asset markets through 2024–2025. Here is the current regulatory state for builders and exchanges.",
     category: "Regulation",
@@ -2092,25 +2191,28 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
     date: "2025-06-23",
     readTime: "6 min read",
     image: "/assets/cftc-rules.webp",
-
     hero: {
       badge: "NEWS",
-      title: "Blockchain News: CFTC Digital Asset Rules 2025 — What Changed",
+      title:
+        "CFTC Digital Asset Rules in 2025 — What Changed, and the 2026 Update",
       description:
         "The CFTC has expanded its regulatory activity in digital asset markets through 2024–2025. Here is the current regulatory state for builders and exchanges.",
     },
-
     credibility: [
       "CFTC developments covered",
       "DeFi enforcement actions",
       "Builder implications provided",
       "Practical guidance included",
     ],
-
     content: [
       {
         type: "featuredAnswer",
         text: "CFTC developments in 2024-2025: Digital commodity spot market jurisdiction established through court decisions and Congressional testimony. DeFi enforcement actions against Opyn, ZeroEx, Deridex for unregistered futures trading facilities. Proposed guidance distinguishing 'responsible DeFi' (genuine decentralized governance) from 'DeFi-labeled CeFi' (admin controls). Builders should: implement geographic restrictions for US users, structure genuine decentralization, remove admin upgrade keys on defined timeline, and obtain legal counsel for leveraged/derivatives mechanisms.",
+      },
+      {
+        type: "update",
+        title: "2026 update",
+        text: "Since this article was written the CFTC launched a 'crypto sprint': a listed spot crypto trading initiative (August 2025), a tokenized-collateral initiative allowing stablecoins and tokenized assets as derivatives collateral (September 2025), and the first leveraged spot crypto product on a CFTC-registered exchange (announced December 2025). Michael Selig became CFTC Chairman on 22 December 2025. In March 2026 the SEC and CFTC issued a joint token taxonomy. The FIT21 bill mentioned below died in the Senate; its successor, the CLARITY Act, passed the House in July 2025 but had not passed the Senate as of December 2026.",
       },
       {
         type: "heading",
@@ -2146,19 +2248,61 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
         ],
       },
     ],
-
     faqs: [],
-
     cta: {
       title: "Need Help Navigating CFTC Regulations?",
       description: "Get expert guidance on CFTC compliance for digital assets.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the CFTC Compliance Guide",
     },
+    dateModified: "2026-12-01",
+    sources: [
+      {
+        title: "CFTC launches Listed Spot Crypto Trading Initiative (Aug 2025)",
+        url: "https://www.sullcrom.com/insights/memo/2025/August/CFTC-Launches-Listed-Spot-Crypto-Trading-Initiative",
+        publisher: "Sullivan & Cromwell",
+      },
+      {
+        title: "CFTC launches tokenized collateral initiative (Sept 2025)",
+        url: "https://www.theblock.co/post/372041/cftc-lunches-tokenized-initiative-allowing-derivatives-traders-to-post-stablecoins-as-collateral",
+        publisher: "The Block",
+      },
+      {
+        title:
+          "CFTC announces first leveraged spot crypto product on a registered DCM (Dec 2025)",
+        url: "https://www.mofo.com/resources/insights/251210-cftc-announces-launch-of-first-leveraged-spot-cryptocurrency",
+        publisher: "Morrison Foerster",
+      },
+      {
+        title: "Michael S. Selig sworn in as CFTC Chairman (release 9164-25)",
+        url: "https://www.cftc.gov/PressRoom/PressReleases/9164-25",
+        publisher: "US CFTC",
+      },
+      {
+        title:
+          "SEC and CFTC joint interpretation on crypto assets (March 2026)",
+        url: "https://www.pillsburylaw.com/en/news-and-insights/sec-commodity-futures-trading-commission-joint-interpretation-crypto-assets.html",
+        publisher: "Pillsbury Winthrop Shaw Pittman",
+      },
+      {
+        title: "Roll call 199 — H.R. 3633 (CLARITY Act), 17 July 2025",
+        url: "https://clerk.house.gov/evs/2025/roll199",
+        publisher: "Office of the Clerk, US House",
+      },
+      {
+        title: "Crypto market structure bill fails in Senate vote, 49–50",
+        url: "https://www.americanbanker.com/news/crypto-market-structure-bill-fails-in-senate-vote-49-50",
+        publisher: "American Banker",
+      },
+    ],
+    editorialNote:
+      "Updated 2026-12-01: added CFTC developments from 2025 to 2026. Facts added in this revision are linked under Sources. The original publication date is unchanged.",
   },
   {
     id: 22,
     slug: "solana-mobile-chapter2-2025",
+    seoDescription:
+      "Solana Mobile's Chapter 2 device, shipped as the Seeker in 2025: the Solana Mobile Stack, dApp Store and what mobile-first Web3 means for builders.",
     title: "Blockchain News: Solana Mobile Chapter 2 and Mobile-First Web3",
     excerpt:
       "Solana Mobile Chapter 2 phone launched in 2025, building on the original Saga's unique approach: a Web3-native Android phone with a hardware-secured seed vault and pre-installed dApp Store.",
@@ -2167,25 +2311,27 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
     date: "2025-06-23",
     readTime: "5 min read",
     image: "/assets/solana-mobile.webp",
-
     hero: {
       badge: "NEWS",
       title: "Blockchain News: Solana Mobile Chapter 2 and Mobile-First Web3",
       description:
         "Solana Mobile Chapter 2 phone launched in 2025, building on the original Saga's unique approach: a Web3-native Android phone with a hardware-secured seed vault and pre-installed dApp Store.",
     },
-
     credibility: [
       "Seed Vault explained",
       "Mobile Wallet Adapter covered",
       "Dapp Store opportunity",
       "Chapter 2 adoption data",
     ],
-
     content: [
       {
         type: "featuredAnswer",
         text: "Solana Mobile Chapter 2 features: Seed Vault (hardware-secured private key storage in dedicated chip — similar to Apple's Secure Enclave but exposed to Android apps via API), Mobile Wallet Adapter (MWA — protocol for mobile app-to-wallet communication), Dapp Store (alternative to Google Play for Solana dApps — no policy restrictions on NFT/crypto apps). Builder opportunity: Apps banned from Google Play can distribute via Solana Mobile Dapp Store. MWA integration is a 1-2 day SDK integration. Chapter 2 preorders exceeded 100,000+.",
+      },
+      {
+        type: "update",
+        title: "2026 update",
+        text: "The Chapter 2 device shipped as the Solana Seeker, starting 4 August 2025 in more than 50 countries.",
       },
       {
         type: "heading",
@@ -2220,15 +2366,23 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
         text: "Chapter 2 preorders: The original Saga phone had 20,000+ preorders with strong developer community adoption. Chapter 2 preorders exceeded 100,000+ — the community is growing.",
       },
     ],
-
     faqs: [],
-
     cta: {
       title: "Ready to Build on Solana Mobile?",
       description: "Get expert guidance on Solana Mobile development.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Solana Mobile Guide",
     },
+    dateModified: "2026-12-01",
+    sources: [
+      {
+        title: "Solana Seeker starts shipping 4 August 2025",
+        url: "https://solanamobile.com/blog/solana-seeker-to-start-shipping-august-4-2025",
+        publisher: "Solana Mobile",
+      },
+    ],
+    editorialNote:
+      "Updated 2026-12-01: added the Seeker shipping date. Facts added in this revision are linked under Sources. The original publication date is unchanged.",
   },
   {
     id: 23,
@@ -2603,16 +2757,17 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
   {
     id: 25,
     slug: "mica-eu-regulation-2025",
+    seoDescription:
+      "MiCA from 2024 to the July 2026 end of the CASP transition: stablecoin rules, authorization, USDT delistings and options for US projects serving EU users.",
     title:
-      "Blockchain News: MiCA Regulation Implementation — EU Digital Asset Framework 2025",
+      "MiCA Regulation Implementation — EU Crypto Framework from 2024 to the 2026 Transition Deadline",
     excerpt:
-      "MiCA (Markets in Crypto Assets Regulation) became fully effective June 30, 2024 for stablecoins and December 30, 2024 for crypto asset service providers. Here is what it means for builders and enterprises.",
+      "MiCA's stablecoin rules applied from 30 June 2024 and the full regime from 30 December 2024; the CASP transitional period ended on 1 July 2026. Here is what the regulation requires and what it means for builders serving EU users.",
     category: "Regulation",
     author: "ClickMasters Team",
     date: "2025-06-23",
     readTime: "6 min read",
     image: "/assets/mica-eu-regulation.webp",
-
     hero: {
       badge: "NEWS",
       title:
@@ -2620,18 +2775,16 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       description:
         "MiCA (Markets in Crypto Assets Regulation) became fully effective June 30, 2024 for stablecoins and December 30, 2024 for crypto asset service providers. Here is what it means for builders and enterprises operating in or targeting EU markets.",
     },
-
     credibility: [
       "MiCA structure explained",
       "US builder implications",
       "Stablecoin guidance",
       "DeFi carve-out covered",
     ],
-
     content: [
       {
         type: "featuredAnswer",
-        text: "MiCA became fully effective in 2024: Title III (ARTs — multi-asset stablecoins) June 30, 2024. Title IV (EMTs — single-currency stablecoins like USDC) June 30, 2024. Title V (CASPs — exchanges, custodians, advisors) December 30, 2024. USDC (via Circle's EU entity) is MiCA-compliant. USDT faces uncertainty. DeFi protocols are carved out if 'fully decentralized' — but frontend operators may be caught. CASP registration required in one EU member state for exchanges/custodians serving EU users.",
+        text: "MiCA became fully effective in 2024: Title III (ARTs — multi-asset stablecoins) June 30, 2024. Title IV (EMTs — single-currency stablecoins like USDC) June 30, 2024. Title V (CASPs — exchanges, custodians, advisors) December 30, 2024. USDC (via Circle's EU entity) is MiCA-compliant. USDT has been delisted for EEA users on major exchanges. DeFi protocols are carved out if 'fully decentralized' — but frontend operators may be caught. CASP authorization required in one EU member state for exchanges/custodians serving EU users.",
       },
       {
         type: "heading",
@@ -2663,7 +2816,24 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       },
       {
         type: "paragraph",
-        text: "Exchanges and custodians: If you operate a centralized exchange or custody service for EU users: CASP registration required in one EU member state (typically Ireland, France, Germany, or Malta are most crypto-friendly).",
+        text: "Exchanges and custodians: If you operate a centralized exchange or custody service for EU users: CASP authorization required in one EU member state (typically Ireland, France, Germany, or Malta are most crypto-friendly).",
+      },
+      {
+        type: "heading",
+        text: "2025–2026: Transition Ends",
+      },
+      {
+        type: "update",
+        title: "2026 update",
+        text: "The CASP transitional ('grandfathering') period ended on 1 July 2026 with no extension. ESMA told firms without MiCA authorization to have orderly wind-down plans, and national regulators confirmed that unauthorized providers can no longer serve EU clients.",
+      },
+      {
+        type: "paragraph",
+        text: "Stablecoins in practice: major exchanges removed non-MiCA-compliant stablecoins from EEA trading — Coinbase Europe delisted USDT in December 2024, and Binance and Kraken removed EEA spot pairs for non-compliant stablecoins by 31 March 2025.",
+      },
+      {
+        type: "paragraph",
+        text: "Choices for US projects with EU users: obtain CASP authorization through an EU entity, restrict EU users, or take a documented legal position that the protocol falls within MiCA's carve-out for fully decentralized services. Institutional participants have generally welcomed MiCA's clarity despite compliance costs.",
       },
       {
         type: "heading",
@@ -2674,48 +2844,68 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
         text: "For US-based protocols targeting EU users: obtain legal opinion on whether your specific protocol falls under MiCA's carve-out for decentralized protocols. For stablecoin-integrated protocols: ensure you have MiCA-compliant stablecoin options (USDC, EUR Coin) available as alternatives.",
       },
     ],
-
     faqs: [],
-
     cta: {
       title: "Need Help Navigating MiCA?",
       description: "Get expert guidance on EU crypto regulatory compliance.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the MiCA Compliance Guide",
     },
+    dateModified: "2026-12-01",
+    sources: [
+      {
+        title: "ESMA public statement: MiCA transitional period ends",
+        url: "https://www.esma.europa.eu/sites/default/files/2026-06/ESMA75-113276571-1710_Public_Statement_MiCA_transitional_period_ends.pdf",
+        publisher: "ESMA",
+      },
+      {
+        title: "MiCA transition period for VASPs ended on 1 July 2026",
+        url: "https://cssf.lu/en/2026/07/mica-transition-period-for-virtual-asset-service-providers-ended-on-1-july-2026",
+        publisher: "CSSF Luxembourg",
+      },
+      {
+        title: "Exchanges remove non-MiCA stablecoin pairs for EEA users",
+        url: "https://www.theblock.co/post/344182",
+        publisher: "The Block",
+      },
+    ],
+    editorialNote:
+      "Updated 2026-12-01: consolidated with our former MiCA implementation resource page and updated for the end of the CASP transitional period. Facts added in this revision are linked under Sources. The original publication date is unchanged.",
   },
   {
     id: 26,
     slug: "ethereum-staking-yields-2025",
     title:
-      "Blockchain News: Ethereum Staking Yields — Post-Merge Economics 2025",
+      "Ethereum Staking Yields — Post-Merge Economics in 2025 (Updated 2026)",
     excerpt:
-      "Ethereum staking yields have stabilized at 3–5% APY post-Merge, with liquid staking protocols earning additional yield through MEV. Here is the current staking economics landscape.",
+      "Ethereum staking yields have trended down as more ETH is staked; liquid staking adds MEV and protocol rewards on top. Here is how staking economics work and what changed in 2025–2026.",
     category: "Ethereum",
     author: "ClickMasters Team",
     date: "2025-06-23",
     readTime: "5 min read",
     image: "/assets/ethereum-staking.webp",
-
     hero: {
       badge: "NEWS",
       title:
-        "Blockchain News: Ethereum Staking Yields — Post-Merge Economics 2025",
+        "Ethereum Staking Yields — Post-Merge Economics in 2025 (Updated 2026)",
       description:
-        "Ethereum staking yields have stabilized at 3–5% APY post-Merge, with liquid staking protocols earning additional yield through MEV. Here is the current staking economics landscape.",
+        "Ethereum staking yields have trended down as more ETH is staked; liquid staking adds MEV and protocol rewards on top. Here is how staking economics work and what changed in 2025–2026.",
     },
-
     credibility: [
       "Validator yield components",
       "Liquid staking comparison",
       "Restaking yield covered",
       "Risk assessment included",
     ],
-
     content: [
       {
         type: "featuredAnswer",
         text: "Ethereum staking yields: Consensus layer rewards (2-3% APY — decreases as more ETH is staked) + MEV (1-2% APY — variable). Total validator yield: 3-5% APY. Liquid staking protocols: Lido stETH (~3.5-4.0%), Rocket Pool rETH (~3.2-3.8%), Frax Ether sfrxETH (~4.0-4.5%), Coinbase cbETH (~3.0-3.5%). Restaking (EigenLayer): additional yield from AVSs (2-5% in early days) but adds slashing risk from AVSs beyond standard validator penalties.",
+      },
+      {
+        type: "update",
+        title: "2026 update",
+        text: "Pectra (7 May 2025) raised the maximum effective balance per validator from 32 to 2,048 ETH (EIP-7251), enabling validator consolidation and auto-compounding. In the US, Grayscale's spot Ether ETPs began staking on 6 October 2025. Yields in the table below are 2025 estimates and are not current.",
       },
       {
         type: "heading",
@@ -2731,7 +2921,7 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       },
       {
         type: "paragraph",
-        text: "Total validator yield (2025 estimate): 3–5% APY including MEV. Lower than early post-Merge period when fewer validators were competing.",
+        text: "Total validator yield (mid-2025 estimate at publication): 3–5% APY including MEV. Network-wide yields have since been lower; use a live source such as the CoinDesk Composite Ether Staking Rate or beaconcha.in for current figures. Lower than early post-Merge period when fewer validators were competing.",
       },
       {
         type: "heading",
@@ -2775,9 +2965,7 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
         text: "Risk: Restaking introduces 'slashing risk' from AVSs — if an AVS has a bug or malicious validator, restaked ETH can be slashed beyond standard validator penalties.",
       },
     ],
-
     faqs: [],
-
     cta: {
       title: "Ready to Build Staking Solutions?",
       description:
@@ -2785,12 +2973,32 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Staking Guide",
     },
+    sources: [
+      {
+        title: "Pectra mainnet announcement",
+        url: "https://blog.ethereum.org/2025/04/23/pectra-mainnet",
+        publisher: "Ethereum Foundation",
+      },
+      {
+        title: "Grayscale press release: staking in Ethereum ETPs (6 Oct 2025)",
+        url: "https://www.sec.gov/Archives/edgar/data/1725210/000119312525231048/press_release_10.6.2025.htm",
+        publisher: "SEC EDGAR",
+      },
+      {
+        title: "CoinDesk indices (CESR)",
+        url: "https://indices.coindesk.com/offerings",
+        publisher: "CoinDesk Indices",
+      },
+    ],
+    dateModified: "2026-12-01",
+    editorialNote:
+      "Updated 2026-12-01: added 2025–2026 staking changes; 2025 yield figures are labelled as historical estimates. The original publication date is unchanged.",
   },
   {
     id: 27,
     slug: "crypto-mergers-acquisitions-2025",
     title:
-      "Blockchain News: Crypto M&A Activity 2025 — Acquisitions and Consolidation",
+      "Crypto M&A in 2025 — The Deals, Buyers and What Consolidation Means",
     excerpt:
       "The crypto industry saw significant M&A activity through 2024–2025 as regulatory clarity improved and institutional investors consolidated positions.",
     category: "Business",
@@ -2798,26 +3006,36 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
     date: "2025-06-23",
     readTime: "5 min read",
     image: "/assets/crypto-ma.webp",
-
     hero: {
       badge: "NEWS",
       title:
-        "Blockchain News: Crypto M&A Activity 2025 — Acquisitions and Consolidation",
+        "Crypto M&A in 2025 — The Deals, Buyers and What Consolidation Means",
       description:
-        "The crypto industry saw significant M&A activity through 2024–2025 as regulatory clarity improved and institutional investors consolidating positions. Here is the current M&A landscape.",
+        "The crypto industry saw significant M&A activity through 2024–2025 as regulatory clarity improved and institutional investors consolidated positions. Here is the current M&A landscape.",
     },
-
     credibility: [
       "Notable acquisitions listed",
       "M&A drivers analyzed",
       "Builder implications included",
       "Market consolidation trends",
     ],
-
     content: [
       {
         type: "featuredAnswer",
-        text: "Crypto M&A activity in 2024-2025 includes: Ripple acquiring Standard Custody (regulated crypto custodian), Coinbase acquiring regulated entities in EU/UK/Asia-Pacific, Galaxy Digital acquiring GK8 (institutional custody), and DEX consolidation (smaller protocols acquired by Uniswap/Curve). Drivers: Regulatory licensing (acquiring a regulated entity shortcuts 12-24 month licensing timeline), Developer talent (acqui-hire), User bases (customer acquisition cost reduction). For builders: acqui-hire interest from larger players is real; DAO governance makes acquisitions complex.",
+        text: "The largest crypto acquisitions completed in 2025 were Coinbase's purchase of the derivatives exchange Deribit (about $2.9B, closed August 2025), Kraken's acquisition of NinjaTrader ($1.5B, closed May 2025), Ripple's acquisition of prime broker Hidden Road ($1.25B, closed October 2025) and Stripe's acquisition of stablecoin platform Bridge ($1.1B, closed February 2025). The common pattern: crypto firms buying regulated infrastructure and licenses, and payments companies buying stablecoin rails.",
+      },
+      {
+        type: "heading",
+        text: "Major Deals Completed in 2025",
+      },
+      {
+        type: "list",
+        items: [
+          "Stripe / Bridge — $1.1B; announced October 2024, completed February 2025 (stablecoin infrastructure).",
+          "Kraken / NinjaTrader — $1.5B; announced March 2025, completed 1 May 2025 (US futures brokerage).",
+          "Coinbase / Deribit — about $2.9B; announced 8 May 2025, completed 14 August 2025 (crypto options).",
+          "Ripple / Hidden Road — $1.25B; announced April 2025, completed October 2025, renamed Ripple Prime (prime brokerage).",
+        ],
       },
       {
         type: "heading",
@@ -2829,11 +3047,11 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       },
       {
         type: "paragraph",
-        text: "Coinbase expansion: Coinbase's strategy of building regulated infrastructure across multiple jurisdictions continued. Acquired regulated entities in EU (MiCA preparation), UK, and Asia-Pacific markets.",
+        text: "Coinbase / Deribit: Coinbase announced the acquisition of Deribit, the largest crypto options exchange, on 8 May 2025 and completed it on 14 August 2025 for about $2.9B in cash and stock — adding a major derivatives business.",
       },
       {
         type: "paragraph",
-        text: "Galaxy Digital / GK8: Institutional custody technology acquisitions continued.",
+        text: "Earlier precedent (2023): Galaxy Digital acquired custody-technology firm GK8, and Ripple acquired Standard Custody & Trust — the start of the 'buy regulated infrastructure' pattern.",
       },
       {
         type: "paragraph",
@@ -2864,19 +3082,44 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
         text: "For startups building regulated crypto infrastructure: acqui-hire interest from larger players is real. For protocol founders: governance structure matters — DAOs make acquisitions complex. For enterprise blockchain vendors: M&A validation means larger enterprises view blockchain as mature enough to acquire into.",
       },
     ],
-
     faqs: [],
-
     cta: {
       title: "Ready to Navigate Crypto M&A?",
       description: "Get expert guidance on crypto mergers and acquisitions.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the M&A Guide",
     },
+    sources: [
+      {
+        title: "Stripe completes Bridge acquisition",
+        url: "https://stripe.com/newsroom/news/stripe-completes-bridge-acquisition",
+        publisher: "Stripe",
+      },
+      {
+        title: "Kraken completes acquisition of NinjaTrader",
+        url: "https://www.businesswire.com/news/home/20250501627804/en/Kraken-Completes-Acquisition-of-NinjaTrader",
+        publisher: "Business Wire",
+      },
+      {
+        title: "Coinbase completes $2.9 billion acquisition of Deribit",
+        url: "https://www.theblock.co/post/366957/coinbase-completes-2-9-billion-cash-and-stock-acquisition-of-deribit",
+        publisher: "The Block",
+      },
+      {
+        title: "Ripple closes Hidden Road acquisition",
+        url: "https://ripple.com/insights/ripple-closes-hidden-road-acquisition/",
+        publisher: "Ripple",
+      },
+    ],
+    dateModified: "2026-12-01",
+    editorialNote:
+      "Updated 2026-12-01: the deal list was rebuilt around verified 2025 transactions; vague or unverifiable items (unnamed Coinbase acquisitions, 'DEX consolidation') were removed and 2023 deals are labelled as earlier precedent. The original publication date is unchanged.",
   },
   {
     id: 28,
     slug: "bitcoin-layer2-2025",
+    seoDescription:
+      "Bitcoin Layer 2s compared — Lightning, Stacks and sBTC, Babylon, Citrea and BitVM — and where Bitcoin programmability creates builder opportunities.",
     title:
       "Blockchain News: Bitcoin Layer 2 Networks — Lightning, Stacks, and Ordinals DeFi",
     excerpt:
@@ -2886,7 +3129,6 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
     date: "2025-06-23",
     readTime: "6 min read",
     image: "/assets/bitcoin-layer2.webp",
-
     hero: {
       badge: "NEWS",
       title:
@@ -2894,18 +3136,21 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       description:
         "Bitcoin historically had no programmability beyond basic scripts. Lightning Network, Stacks, and Ordinals-based DeFi are changing this — adding smart contract capability to the world's most secure blockchain.",
     },
-
     credibility: [
       "Lightning Network covered",
       "Stacks smart contracts",
       "Ordinals DeFi explained",
       "Builder opportunities identified",
     ],
-
     content: [
       {
         type: "featuredAnswer",
         text: "Bitcoin Layer 2s: Lightning Network (60,000+ nodes, 15,000+ BTC channel capacity — instant micropayments, pay-per-minute streaming), Stacks (Bitcoin L2 with Clarity smart contracts, $50M TVL — DeFi, NFTs, anchored to Bitcoin security), and Ordinals DeFi (BRC-20 tokens on Bitcoin via inscriptions — experimental, limited by lack of smart contracts, relies on off-chain indexers). Builder opportunity: Lightning integration for payments, Stacks for Bitcoin DeFi, watch BitVM for future Bitcoin smart contracts.",
+      },
+      {
+        type: "update",
+        title: "2026 update",
+        text: "Bitcoin programmability moved forward: Stacks' sBTC (a BTC-backed asset on Stacks) opened deposits in December 2024 and withdrawals on 30 April 2025; Babylon's Bitcoin-secured chain launched on mainnet in April 2025; and Citrea, a ZK rollup on Bitcoin, launched on mainnet in January 2026. Lightning and Stacks TVL figures below are from 2025 and have not been re-verified.",
       },
       {
         type: "heading",
@@ -2948,15 +3193,33 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
         text: "Bitcoin smart contract platforms (Stacks, upcoming BitVM-based systems) represent an interesting frontier. The appeal: Bitcoin's security model + programmability. The limitation: significantly less developer tooling and ecosystem vs Ethereum. Watch BitVM (enables Bitcoin smart contracts via cryptographic tricks) — if it matures, it could unlock significant DeFi on Bitcoin's security budget.",
       },
     ],
-
     faqs: [],
-
     cta: {
       title: "Ready to Build on Bitcoin L2?",
       description: "Get expert guidance on Bitcoin Layer 2 development.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Bitcoin L2 Guide",
     },
+    dateModified: "2026-12-01",
+    sources: [
+      {
+        title: "sBTC withdrawals are live",
+        url: "https://www.stacks.co/blog/sbtc-withdrawals-live",
+        publisher: "Stacks",
+      },
+      {
+        title: "Babylon Genesis mainnet launch (April 2025)",
+        url: "https://www.theblock.co/post/350427",
+        publisher: "The Block",
+      },
+      {
+        title: "Citrea mainnet launch (Jan 2026)",
+        url: "https://www.theblock.co/post/387140",
+        publisher: "The Block",
+      },
+    ],
+    editorialNote:
+      "Updated 2026-12-01: added Bitcoin L2 launches from 2025 to 2026. Facts added in this revision are linked under Sources. The original publication date is unchanged.",
   },
   {
     id: 29,
@@ -3154,118 +3417,11 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
     },
   },
   {
-    id: 30,
-    slug: "schema-organization",
-    title: "Blockchain Development Schema — Organization and About Page",
-    excerpt:
-      "JSON-LD schema markup for Clickmasters Blockchain Technologies organization and about pages.",
-    category: "SEO",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "4 min read",
-    image: "/assets/schema-organization.webp",
-
-    hero: {
-      badge: "SCHEMA",
-      title: "Blockchain Development Schema — Organization and About Page",
-      description:
-        "JSON-LD schema markup for Clickmasters Blockchain Technologies organization and about pages.",
-    },
-
-    credibility: [
-      "Organization schema",
-      "JSON-LD template",
-      "About page markup",
-      "SEO best practices",
-    ],
-
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Organization schema template for Clickmasters Blockchain Technologies using JSON-LD. Includes Organization name, description, founding date (2014), employee count (50), social profiles (LinkedIn, Twitter, GitHub), and OfferCatalog for blockchain development services (DeFi, NFT, Exchange, Enterprise, Tokenization).",
-      },
-      {
-        type: "codeBlock",
-        language: "json",
-        code: `{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Organization",
-      "@id": "https://clickmastersblockchaintechnologies.com/#organization",
-      "name": "Clickmasters Blockchain Technologies",
-      "alternateName": "Clickmasters",
-      "url": "https://clickmastersblockchaintechnologies.com",
-      "logo": {
-        "@type": "ImageObject",
-        "url": "https://clickmastersblockchaintechnologies.com/images/logo.png",
-        "width": 400,
-        "height": 100
-      },
-      "description": "Blockchain development company founded in 2014. 1,000+ delivered projects across DeFi, NFT, enterprise blockchain, crypto exchange, wallet, and asset tokenization.",
-      "foundingDate": "2014",
-      "numberOfEmployees": {
-        "@type": "QuantitativeValue",
-        "value": 50
-      },
-      "contactPoint": {
-        "@type": "ContactPoint",
-        "contactType": "sales",
-        "availableLanguage": "English",
-        "contactOption": "TollFree"
-      },
-      "sameAs": [
-        "https://www.linkedin.com/company/clickmasters-blockchain",
-        "https://twitter.com/clickmastersblockchain",
-        "https://github.com/clickmasters-blockchain"
-      ],
-      "areaServed": {
-        "@type": "Country",
-        "name": "United States"
-      },
-      "knowsAbout": [
-        "Smart Contract Development",
-        "DeFi Protocol Development",
-        "NFT Development",
-        "Crypto Exchange Development",
-        "Enterprise Blockchain",
-        "Asset Tokenization",
-        "Hyperledger Fabric",
-        "Ethereum",
-        "Solana",
-        "Polygon"
-      ],
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Blockchain Development Services",
-        "itemListElement": [
-          { "@type": "Offer", "name": "DeFi Protocol Development", "url": "https://clickmastersblockchaintechnologies.com/defi-development-company/" },
-          { "@type": "Offer", "name": "NFT Development", "url": "https://clickmastersblockchaintechnologies.com/nft-development-company/" },
-          { "@type": "Offer", "name": "Crypto Exchange Development", "url": "https://clickmastersblockchaintechnologies.com/crypto-exchange-development/" },
-          { "@type": "Offer", "name": "Enterprise Blockchain", "url": "https://clickmastersblockchaintechnologies.com/enterprise-blockchain-solutions/" },
-          { "@type": "Offer", "name": "Asset Tokenization", "url": "https://clickmastersblockchaintechnologies.com/asset-tokenization-platform/" }
-        ]
-      }
-    }
-  ]
-}`,
-      },
-    ],
-
-    faqs: [],
-
-    cta: {
-      title: "Need Help with SEO?",
-      description:
-        "Get expert guidance on implementing structured data for your website.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the Schema Guide",
-    },
-  },
-  {
     id: 31,
     slug: "sec-enforcement-2025",
-    title: "Blockchain News: SEC Crypto Enforcement Update | Clickmasters",
+    seoDescription:
+      "How SEC crypto policy shifted from enforcement in 2024 to guidance in 2025–2026, what still applies under Howey, and steps US token projects should take.",
+    title: "SEC Crypto Enforcement in 2025 — What Changed for US Builders",
     excerpt:
       "The SEC has accelerated enforcement of unregistered securities offerings in the crypto space. Here is a plain-English summary of the key enforcement actions and what they mean for your project.",
     category: "Regulation",
@@ -3273,26 +3429,27 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
     date: "2025-06-23",
     readTime: "6 min read",
     image: "/assets/sec-enforcement.webp",
-
     hero: {
       badge: "NEWS",
-      title:
-        "SEC Crypto Enforcement in 2025 — What US Blockchain Builders Must Know",
+      title: "SEC Crypto Enforcement in 2025 — and How Policy Shifted in 2026",
       description:
         "The SEC has accelerated enforcement of unregistered securities offerings in the crypto space. Here is a plain-English summary of the key enforcement actions and what they mean for your project.",
     },
-
     credibility: [
       "SEC position explained",
       "Enforcement themes covered",
       "Proactive steps provided",
       "Builder guidance included",
     ],
-
     content: [
       {
         type: "featuredAnswer",
         text: "SEC enforcement in 2025 focuses on: Token issuance (most tokens meet Howey Test and are securities), Exchange registration (crypto exchanges trading securities must register), and Staking products (retail staking-as-a-service constitutes unregistered securities). For US builders: engage securities counsel before token announcement, file Regulation D within 15 days of first sale, implement KYC/AML from day one, register FinCEN MSB if applicable, and document all legal opinions.",
+      },
+      {
+        type: "update",
+        title: "2026 update — the SEC's posture has changed",
+        text: "This article describes the SEC's enforcement-led approach as of mid-2025. Since then the SEC dismissed its Coinbase case (February 2025), closed investigations of Uniswap Labs and Ondo, launched Project Crypto (July 2025), issued staff statements that protocol staking and liquid staking generally are not securities offerings, and in March 2026 issued a joint interpretation with the CFTC setting out a five-category token taxonomy. The legal tests (Howey) and registration options (Regulation D, A+, CF) below still apply; the practical enforcement risk for many tokens is lower, but guidance can be revised and is not statute.",
       },
       {
         type: "heading",
@@ -3341,9 +3498,7 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
         ],
       },
     ],
-
     faqs: [],
-
     cta: {
       title: "Need Help Navigating SEC Regulations?",
       description:
@@ -3351,87 +3506,43 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the SEC Compliance Guide",
     },
-  },
-  {
-    id: 32,
-    slug: "institutional-tokenization-2025",
-    title:
-      "Blockchain News: Institutional Tokenization — $10T Projected Market, BlackRock and Franklin Templeton Leading",
-    excerpt:
-      "The institutional tokenization of real-world assets has moved from pilot to production. BlackRock, Franklin Templeton, JPMorgan, and Hamilton Lane have launched live tokenized fund products.",
-    category: "Tokenization",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "5 min read",
-    image: "/assets/institutional-tokenization.webp",
-
-    hero: {
-      badge: "NEWS",
-      title:
-        "Institutional Tokenization — $10T Projected Market, BlackRock and Franklin Templeton Leading",
-      description:
-        "The institutional tokenization of real-world assets has moved from pilot to production. BlackRock, Franklin Templeton, JPMorgan, and Hamilton Lane have launched live tokenized fund products. Here is the state of the market.",
-    },
-
-    credibility: [
-      "Live products identified",
-      "Market projections included",
-      "Business implications",
-      "Infrastructure maturity assessed",
-    ],
-
-    content: [
+    dateModified: "2026-12-01",
+    sources: [
       {
-        type: "featuredAnswer",
-        text: "Institutional tokenization live in 2024-2025: BlackRock BUIDL Fund ($1.5B+ on Ethereum), Franklin Templeton BENJI ($400M+ on Stellar), Hamilton Lane SCOPE (private equity tokenization on Polygon), JPMorgan Onyx ($1B+ daily settlement volume). Market projections: BCG $16T by 2030, McKinsey $2T by 2030, BlackRock CEO Larry Fink: 'The next generation for markets will be the tokenization of securities.' Institutional validation makes tokenization credibility easier to establish. Barriers remaining: secondary market liquidity, regulatory clarity, legal standardization.",
+        title:
+          "SEC announces dismissal of Coinbase case (press release 2025-47)",
+        url: "https://www.sec.gov/newsroom/press-releases/2025-47",
+        publisher: "US SEC",
       },
       {
-        type: "heading",
-        text: "What Is Actually Live (2024–2025)",
+        title: "SEC drops Uniswap Labs investigation",
+        url: "https://www.theblock.co/post/343353/sec-drops-uniswap-labs-investigation-as-agency-continues-crypto-friendly-push-wsj",
+        publisher: "The Block",
       },
       {
-        type: "paragraph",
-        text: "BlackRock BUIDL Fund (March 2024): BlackRock's tokenized money market fund on Ethereum. $1.5B+ in assets within months of launch. The world's largest asset manager entering the tokenization market was the most significant institutional signal to date.",
+        title: "SEC ends investigation into Ondo",
+        url: "https://thedefiant.io/ondo-jumps-as-sec-ends-biden-era-probe",
+        publisher: "The Defiant",
       },
       {
-        type: "paragraph",
-        text: "Franklin Templeton BENJI: Tokenized money market fund on Stellar blockchain. First SEC-registered fund recorded on a public blockchain. $400M+ AUM.",
+        title: "SEC launches Project Crypto (31 July 2025)",
+        url: "https://www.sec.gov/about/sec-launches-project-crypto",
+        publisher: "US SEC",
       },
       {
-        type: "paragraph",
-        text: "Hamilton Lane SCOPE: Tokenized private equity fund on Polygon. Opens previously minimum $5M private equity to $10,000+ investors via tokenization.",
+        title: "Division of Corporation Finance — crypto asset statements",
+        url: "https://www.sec.gov/about/divisions-offices/division-corporation-finance/corpfin-crypto-assets",
+        publisher: "US SEC",
       },
       {
-        type: "paragraph",
-        text: "JPMorgan Onyx: Institutional blockchain for tokenized collateral, cross-border settlement, and repo transactions. $1B+ per day in transaction volume.",
-      },
-      {
-        type: "heading",
-        text: "Market Projections",
-      },
-      {
-        type: "paragraph",
-        text: "Boston Consulting Group: $16T in tokenized assets by 2030. McKinsey: $2T by 2030 (more conservative). BlackRock CEO Larry Fink (January 2024): 'The next generation for markets, the next generation for securities, will be the tokenization of securities.'",
-      },
-      {
-        type: "heading",
-        text: "What This Means for Business",
-      },
-      {
-        type: "paragraph",
-        text: "The institutional validation makes tokenization credibility easier to establish with investors and regulators. The infrastructure is proven at scale. The primary remaining barriers: secondary market liquidity (ATS network is still developing), regulatory clarity in some jurisdictions, and legal standardization of tokenized security agreements.",
+        title:
+          "SEC and CFTC joint interpretation on crypto assets (March 2026)",
+        url: "https://www.pillsburylaw.com/en/news-and-insights/sec-commodity-futures-trading-commission-joint-interpretation-crypto-assets.html",
+        publisher: "Pillsbury Winthrop Shaw Pittman",
       },
     ],
-
-    faqs: [],
-
-    cta: {
-      title: "Ready to Build Institutional Tokenization Solutions?",
-      description:
-        "Get expert guidance on building tokenized fund infrastructure.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the Institutional Tokenization Guide",
-    },
+    editorialNote:
+      "Updated 2026-12-01: added a summary of SEC policy changes from 2025 to 2026. The original mid-2025 analysis is preserved below it. Facts added in this revision are linked under Sources. The original publication date is unchanged.",
   },
   {
     id: 33,
@@ -3445,7 +3556,6 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
     date: "2025-06-23",
     readTime: "4 min read",
     image: "/assets/ethereum-pectra.webp",
-
     hero: {
       badge: "NEWS",
       title:
@@ -3453,18 +3563,21 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       description:
         "Ethereum's Pectra upgrade introduces EIP-7702, which allows EOA wallets to temporarily behave like smart contract wallets — without migration. Here is what the upgrade changes and what builders should do.",
     },
-
     credibility: [
       "EIP-7702 explained",
       "Wallet developer implications",
       "Implementation guidance",
       "Feature convergence covered",
     ],
-
     content: [
       {
         type: "featuredAnswer",
         text: "EIP-7702 allows an EOA (standard MetaMask wallet) to point to a smart contract implementation for a single transaction, enabling batch transactions, gas sponsorship, and other ERC-4337 features without permanent migration. Impact: 500M+ existing Ethereum EOA wallets can access account abstraction features without migration friction. Wallet developers should support EIP-7702 delegation for existing users. The distinction between 'regular wallet' and 'smart wallet' becomes less meaningful.",
+      },
+      {
+        type: "update",
+        title: "Update",
+        text: "Pectra activated on Ethereum mainnet on 7 May 2025, so EIP-7702 is live. The next upgrade, Fusaka, followed on 3 December 2025 — see our Ethereum roadmap article.",
       },
       {
         type: "heading",
@@ -3499,9 +3612,7 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
         text: "For wallet developers: support EIP-7702 in addition to ERC-4337. For dApp developers: both wallet types will increasingly support the same features (batch transactions, sponsored gas, session keys) — design for the features, not the wallet type.",
       },
     ],
-
     faqs: [],
-
     cta: {
       title: "Ready to Build on Ethereum?",
       description:
@@ -3509,38 +3620,53 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Ethereum Developer Guide",
     },
+    dateModified: "2026-12-01",
+    sources: [
+      {
+        title: "Pectra mainnet announcement",
+        url: "https://blog.ethereum.org/2025/04/23/pectra-mainnet",
+        publisher: "Ethereum Foundation",
+      },
+    ],
+    editorialNote:
+      "Updated 2026-12-01: confirmed the mainnet activation date. Facts added in this revision are linked under Sources. The original publication date is unchanged.",
   },
   {
     id: 34,
     slug: "us-stablecoin-legislation",
-    title: "Blockchain News: US Stablecoin Legislation Update | Clickmasters",
+    seoDescription:
+      "The GENIUS Act became law in July 2025. What the US stablecoin framework requires — licensing, 1:1 reserves, disclosures — and what businesses should do.",
+    title:
+      "US Stablecoin Legislation — The GENIUS Act Is Law: What Businesses Should Know",
     excerpt:
-      "The US Congress is advancing stablecoin legislation. The GENIUS Act would create a federal regulatory framework for payment stablecoins. Here is what it would change and what businesses using USDC should know.",
+      "The GENIUS Act was signed into law on 18 July 2025, creating the first US federal framework for payment stablecoins. Here is what it requires and what businesses using stablecoins should do.",
     category: "Regulation",
     author: "ClickMasters Team",
     date: "2025-06-23",
     readTime: "5 min read",
     image: "/assets/us-stablecoin-legislation.webp",
-
     hero: {
       badge: "NEWS",
       title:
-        "US Stablecoin Legislation — GENIUS Act and What It Means for Businesses Using USDC",
+        "US Stablecoin Legislation — The GENIUS Act Is Law: What Businesses Should Know",
       description:
         "The US Congress is advancing stablecoin legislation. The GENIUS Act would create a federal regulatory framework for payment stablecoins. Here is what it would change and what businesses using USDC should know.",
     },
-
     credibility: [
       "GENIUS Act provisions",
       "USDC impact analysis",
       "Tether implications",
       "Business guidance included",
     ],
-
     content: [
       {
         type: "featuredAnswer",
         text: "The GENIUS Act (Guiding and Establishing National Innovation for US Stablecoins) would: establish federal framework for payment stablecoins, require 1:1 reserve backing (US dollars, T-bills, or Fed deposits), mandate monthly reserve attestations, and create licensing pathway through OCC or state regulators. USDC already largely complies (1:1 backed, monthly attested by Grant Thornton, Circle applied for national bank charter). USDT's reserve transparency and offshore domicile may not meet requirements. For businesses: GENIUS Act progress provides clarity for USDC payment infrastructure.",
+      },
+      {
+        type: "update",
+        title: "2026 update — GENIUS Act signed",
+        text: "The GENIUS Act was signed into law on 18 July 2025. It creates federal and state licensing paths for payment-stablecoin issuers, requires 1:1 reserves in liquid assets such as cash and short-term Treasuries with monthly public disclosure, puts holders first in an issuer insolvency, and applies Bank Secrecy Act obligations to issuers. It takes effect at the earlier of 18 months after enactment or 120 days after final regulations. The analysis below was written while the bill was pending.",
       },
       {
         type: "heading",
@@ -3567,15 +3693,511 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
         text: "For businesses that have deferred crypto payment adoption pending regulatory clarity: the GENIUS Act progress provides that clarity for USDC. Payment infrastructure using USDC that complies with AML requirements should be low regulatory risk under any likely final legislation.",
       },
     ],
-
     faqs: [],
-
     cta: {
       title: "Need Help Navigating Stablecoin Regulations?",
       description: "Get expert guidance on stablecoin regulatory compliance.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Stablecoin Compliance Guide",
     },
+    dateModified: "2026-12-01",
+    sources: [
+      {
+        title:
+          "Fact sheet: President Trump signs GENIUS Act into law (18 July 2025)",
+        url: "https://www.whitehouse.gov/fact-sheets/2025/07/fact-sheet-president-donald-j-trump-signs-genius-act-into-law/",
+        publisher: "The White House",
+      },
+      {
+        title: "The GENIUS Act becomes law: key provisions",
+        url: "https://www.cov.com/en/news-and-insights/insights/2025/07/the-genius-act-becomes-law-key-provisions-from-the-federal-stablecoin-regulatory-framework",
+        publisher: "Covington & Burling",
+      },
+    ],
+    editorialNote:
+      "Updated 2026-12-01: the GENIUS Act has since become law. The pre-enactment analysis is preserved below the update. Facts added in this revision are linked under Sources. The original publication date is unchanged.",
+  },
+  {
+    id: 35,
+    slug: "solana-ecosystem-2025",
+    seoDescription:
+      "The Solana ecosystem in 2024–2025: DEX volume, Jupiter, Firedancer, Seeker and Alpenglow, and the trade-offs of building on Solana versus the EVM.",
+    title:
+      "Solana Ecosystem in 2025 — DEX Volume, Firedancer and Builder Trade-offs",
+    excerpt:
+      "Solana passed Ethereum in monthly DEX volume for the first time in July 2024, and its ecosystem matured through 2025. Here is what happened, where Solana wins, and what builders should weigh.",
+    category: "Solana",
+    author: "ClickMasters Team",
+    date: "2026-07-16",
+    readTime: "6 min read",
+    image: "/assets/solana-2025.webp",
+    hero: {
+      badge: "NEWS",
+      title:
+        "Solana Ecosystem in 2025 — DEX Volume, Firedancer and Builder Trade-offs",
+      description:
+        "Solana passed Ethereum in monthly DEX volume for the first time in July 2024, and its ecosystem matured through 2025. Here is what happened and what it means for builders.",
+    },
+    credibility: [
+      "DEX volume data",
+      "Firedancer validator",
+      "Ecosystem comparison",
+      "Builder insights",
+    ],
+    content: [
+      {
+        type: "heading",
+        text: "What Happened",
+      },
+      {
+        type: "update",
+        title: "2026 update",
+        text: "Solana Mobile's Seeker began shipping on 4 August 2025, and validators approved the Alpenglow consensus upgrade (SIMD-0326) in a September 2025 governance vote; we have not confirmed its mainnet activation as of December 2026.",
+      },
+      {
+        type: "paragraph",
+        text: "Jupiter Exchange became Solana's dominant DEX aggregator. Its JUP airdrop on 31 January 2024 went to about 955,000 wallets, one of the largest airdrops to date. In July 2024 Solana passed Ethereum in monthly DEX volume for the first time (about $55.9B vs $53.9B, DefiLlama data).",
+      },
+      {
+        type: "paragraph",
+        text: "Meme coin supercycle: Solana's low fees ($0.00025/tx) made it the preferred chain for high-frequency meme coin trading. Pump.fun generated millions in revenue from token launches. The meme coin activity drove transaction counts but also network congestion.",
+      },
+      {
+        type: "paragraph",
+        text: "Firedancer validator client: Jump Crypto's independent Solana client, built to raise throughput and add client diversity alongside Agave. It was rolled out to mainnet in stages from 2024 onward.",
+      },
+      {
+        type: "heading",
+        text: "Ecosystem Comparison: Where Solana Wins",
+      },
+      {
+        type: "paragraph",
+        text: "High-frequency trading: Solana's 400ms block time and $0.00025 fees make it the only viable chain for applications requiring thousands of transactions per second at near-zero cost.",
+      },
+      {
+        type: "paragraph",
+        text: "NFT volume: Magic Eden processes significant Solana NFT volume. The Solana NFT ecosystem (DeGods, Mad Lads, Tensorians) has produced high-value collections.",
+      },
+      {
+        type: "paragraph",
+        text: "Mobile: Solana Mobile (Saga phone, and Seeker — announced as 'Chapter 2') and the Solana Mobile Stack are unique in the blockchain ecosystem — Ethereum has no comparable mobile hardware initiative.",
+      },
+      {
+        type: "heading",
+        text: "What Builders Should Know",
+      },
+      {
+        type: "paragraph",
+        text: "Solana ≠ EVM: Rust/Anchor smart contract development requires learning a different programming model than Solidity. The account model, program-derived addresses, and transaction structure are fundamentally different. Budget 30–50% additional development time vs an EVM-equivalent project.",
+      },
+      {
+        type: "paragraph",
+        text: "Solana + EVM users: If your target audience includes both Solana-native users (Phantom wallet) and EVM users (MetaMask), a cross-chain approach (LayerZero, Wormhole) requires significant additional complexity.",
+      },
+    ],
+    faqs: [],
+    cta: {
+      title: "Building on Solana?",
+      description: "Our team has deep experience with Solana development.",
+      primaryText: "Book a Free Strategy Call",
+      secondaryText: "Explore Our Solana Services",
+    },
+    editorialNote:
+      "Updated 2026-12-01: corrected the DEX-volume claim (Solana led in monthly, not annual, volume in 2024) and the JUP airdrop wallet count, removed an unsourced Jupiter volume figure, and added 2025 developments. Facts added in this revision are linked under Sources. The original publication date is unchanged.",
+    dateModified: "2026-12-01",
+    sources: [
+      {
+        title:
+          "Solana surpasses Ethereum in monthly DEX trading volume (July 2024)",
+        url: "https://forklog.com/en/solana-surpasses-ethereum-in-monthly-dex-trading-volume/",
+        publisher: "ForkLog",
+      },
+      {
+        title: "Jupiter JUP airdrop goes live (Jan 2024)",
+        url: "https://www.theblock.co/post/263283",
+        publisher: "The Block",
+      },
+      {
+        title: "Solana Seeker starts shipping 4 August 2025",
+        url: "https://solanamobile.com/blog/solana-seeker-to-start-shipping-august-4-2025",
+        publisher: "Solana Mobile",
+      },
+      {
+        title: "Solana's Alpenglow upgrade explained",
+        url: "https://www.kiln.fi/post/solanas-alpenglow-upgrade-what-it-means-for-stakers-and-validators",
+        publisher: "Kiln",
+      },
+    ],
+  },
+  {
+    id: 36,
+    slug: "nft-market-2025",
+    seoDescription:
+      "NFT market 2022–2025 by the numbers: what survived the downturn — art, credentials, gaming, Ordinals — what did not, and where NFTs still deliver ROI.",
+    title:
+      "NFT Market in 2025 — What Survived the Bear Market and What Is Growing",
+    excerpt:
+      "NFT trading volume fell from about $24.7 billion (organic, 2022) to $16.8 billion in 2023 and $13.7 billion in 2024, according to DappRadar. The market is recovering selectively — art, credentials and gaming show genuine activity while speculative PFPs remain depressed.",
+    category: "NFT",
+    author: "ClickMasters Team",
+    date: "2026-07-16",
+    readTime: "6 min read",
+    image: "/assets/nft-market-2025.webp",
+    hero: {
+      badge: "NEWS",
+      title:
+        "NFT Market in 2025 — What Survived the Bear Market and What Is Growing",
+      description:
+        "NFT trading volume fell from about $24.7 billion (organic, 2022) to $16.8 billion in 2023 and $13.7 billion in 2024, according to DappRadar. The market is recovering selectively — art, credentials and gaming show genuine activity while speculative PFPs remain depressed.",
+    },
+    credibility: [
+      "Market data",
+      "Art vs utility",
+      "Survival analysis",
+      "Builder implications",
+    ],
+    content: [
+      {
+        type: "heading",
+        text: "What Is Genuinely Active",
+      },
+      {
+        type: "paragraph",
+        text: "1/1 art: Foundation, SuperRare, and Zora continue to facilitate genuine art market activity. Serious collectors are still active. The speculative overlay has reduced, leaving a genuine art market.",
+      },
+      {
+        type: "paragraph",
+        text: "Digital credentials and soulbound tokens: Enterprise adoption has grown — professional certifications, event tickets, membership badges, and loyalty programs implemented as non-transferable NFTs. The 'utility' application that PFP projects claimed to have but mostly didn't.",
+      },
+      {
+        type: "paragraph",
+        text: "Gaming assets: Immutable X's ecosystem (Gods Unchained, Guild of Guardians) maintains genuine player activity. The key: these games are genuinely fun — the NFTs are ownership tools, not the point.",
+      },
+      {
+        type: "paragraph",
+        text: "Ordinals (Bitcoin): Bitcoin NFTs via the Ordinals protocol captured significant activity in 2023–2024. Inscriptions of images, text, and other data directly into Bitcoin transactions. Different from Ethereum NFTs: Bitcoin-native, no smart contracts, different community.",
+      },
+      {
+        type: "heading",
+        text: "What Did Not Survive",
+      },
+      {
+        type: "paragraph",
+        text: "Speculative PFP collections: The 10,000-item PFP with vague utility promises. Floor prices have not recovered to 2022 peaks for most collections. The collections that survived are those with genuine communities and delivered utility.",
+      },
+      {
+        type: "paragraph",
+        text: "P2E speculation: Play-to-earn games where NFT purchase was driven by expected financial return rather than desire to play have mostly collapsed.",
+      },
+      {
+        type: "heading",
+        text: "Builder Implication",
+      },
+      {
+        type: "paragraph",
+        text: "The sustainable NFT market in 2025 rewards genuine utility: credentials, loyalty, gaming assets with actual gameplay, and 1/1 art. Building an NFT project around speculative PFP mechanics requires exceptional execution and community building. Building NFTs as infrastructure (loyalty programs, credentials, gaming ownership) continues to show positive ROI.",
+      },
+    ],
+    faqs: [],
+    cta: {
+      title: "Ready to Build Your NFT Project?",
+      description: "Let's build something that lasts beyond the hype cycle.",
+      primaryText: "Book a Free Strategy Call",
+      secondaryText: "Explore Our NFT Services",
+    },
+    editorialNote:
+      "Updated 2026-12-01: replaced an incorrect volume claim ('$25B monthly in 2022 to $400M in 2023') with DappRadar's annual figures. Facts added in this revision are linked under Sources. The original publication date is unchanged.",
+    dateModified: "2026-12-01",
+    sources: [
+      {
+        title: "DappRadar dapp industry report 2022",
+        url: "https://dappradar.com/blog/dapp-industry-report-2022-dapp-industry-proves-resilient-in-crypto-winter",
+        publisher: "DappRadar",
+      },
+      {
+        title: "NFT trading volume in 2024 (DappRadar data)",
+        url: "https://www.theblock.co/post/334700/nft-trading-volume-2024",
+        publisher: "The Block",
+      },
+    ],
+  },
+  {
+    id: 37,
+    slug: "polkadot-ecosystem-2025",
+    title:
+      "Polkadot in 2025 — Agile Coretime, XCM and When to Build on Substrate",
+    excerpt:
+      "Polkadot's parachain auction model and cross-chain message passing (XCM) have matured significantly since 2022.",
+    category: "Polkadot",
+    author: "ClickMasters Team",
+    date: "2026-07-16",
+    readTime: "5 min read",
+    image: "/assets/polkadot-2025.webp",
+    hero: {
+      badge: "NEWS",
+      title:
+        "Polkadot in 2025 — Agile Coretime, XCM and When to Build on Substrate",
+      description:
+        "Polkadot's parachain auction model and cross-chain message passing (XCM) have matured significantly since 2022. Here is where the ecosystem stands in 2025 and what builders should know.",
+    },
+    credibility: [
+      "Agile Coretime",
+      "XCM v3",
+      "Builder considerations",
+      "Ecosystem maturity",
+    ],
+    content: [
+      {
+        type: "heading",
+        text: "Polkadot 2.0 Agile Coretime",
+      },
+      {
+        type: "update",
+        title: "2026 update",
+        text: "Agile Coretime went live on Polkadot in September 2024. XCM v5 is now the current XCM version (the v3 features described below remain available). In November 2025 the Asset Hub migration moved balances, staking and governance from the Relay Chain to Asset Hub — check current documentation before designing around Relay Chain accounts.",
+      },
+      {
+        type: "paragraph",
+        text: "Polkadot's original model: projects purchase parachain slots via 2-year crowdloan auctions (locking DOT). This worked but created high barriers (projects needed to lock $10M+ in DOT) and inefficient allocation.",
+      },
+      {
+        type: "paragraph",
+        text: "Agile Coretime (Polkadot 2.0): Compute time on the relay chain is sold as a commodity. Projects can purchase block-by-block coretime as needed, rather than committing to 2-year slots. This dramatically reduces the capital requirement for building on Polkadot.",
+      },
+      {
+        type: "paragraph",
+        text: "Impact on builders: Smaller projects can now deploy on Polkadot without crowdloan infrastructure. The Polkadot ecosystem becomes accessible to projects that need occasional relay chain security rather than continuous parachain operation.",
+      },
+      {
+        type: "heading",
+        text: "XCM Cross-Chain Capabilities",
+      },
+      {
+        type: "paragraph",
+        text: "XCM (Cross-Consensus Message Format) allows parachains to communicate: send tokens, execute calls, and share data across the Polkadot ecosystem. XCM v3 added: conditional execution, asset fees in non-native tokens, error handling, and bridging to external chains.",
+      },
+      {
+        type: "paragraph",
+        text: "Builder use case: A DeFi protocol on Acala (Polkadot DeFi hub) can use XCM to accept collateral from Moonbeam (EVM parachain), execute a swap on HydraDX (liquidity parachain), and return assets — all cross-chain, in one transaction.",
+      },
+      {
+        type: "heading",
+        text: "Builder Consideration",
+      },
+      {
+        type: "paragraph",
+        text: "Substrate + Polkadot is the right choice when: (1) your application needs custom consensus or execution environment, (2) you want interoperability with the specific Polkadot DeFi ecosystem, (3) you are building infrastructure that other chains will connect to. For most DeFi applications targeting maximum liquidity: the Ethereum L2 ecosystem (Arbitrum, Base, Optimism) remains the higher-traffic environment.",
+      },
+    ],
+    faqs: [],
+    cta: {
+      title: "Building on Polkadot?",
+      description: "Our team has deep experience with Substrate and XCM.",
+      primaryText: "Book a Free Strategy Call",
+      secondaryText: "Explore Our Polkadot Services",
+    },
+    dateModified: "2026-12-01",
+    sources: [
+      {
+        title: "Agile Coretime goes live on Polkadot (Sept 2024)",
+        url: "https://decrypt.co/250337",
+        publisher: "Decrypt",
+      },
+      {
+        title: "XCM v5",
+        url: "https://docs.polkadot.com/develop/interoperability/versions/v5",
+        publisher: "Polkadot Docs",
+      },
+      {
+        title: "Asset Hub migration 2025",
+        url: "https://forum.polkadot.network/t/asset-hub-migration-2025/11129",
+        publisher: "Polkadot Forum",
+      },
+    ],
+    editorialNote:
+      "Updated 2026-12-01: added Polkadot changes from 2024 to 2025 (Agile Coretime launch, XCM v5, Asset Hub migration). Facts added in this revision are linked under Sources. The original publication date is unchanged.",
+  },
+  {
+    id: 38,
+    slug: "ai-blockchain-convergence-2025",
+    title:
+      "AI and Blockchain Convergence — Decentralized Inference and Verifiable AI (2025)",
+    excerpt:
+      "AI and blockchain are converging in two meaningful ways: decentralized AI inference networks and using ZK proofs to verify AI model outputs on-chain.",
+    category: "AI & Blockchain",
+    author: "ClickMasters Team",
+    date: "2026-07-16",
+    readTime: "6 min read",
+    image: "/assets/ai-blockchain.webp",
+    hero: {
+      badge: "NEWS",
+      title:
+        "AI and Blockchain Convergence — Decentralized Inference and Verifiable AI (2025)",
+      description:
+        "AI and blockchain are converging in two meaningful ways: decentralized AI inference networks and using ZK proofs to verify AI model outputs on-chain. Here is the real picture.",
+    },
+    credibility: [
+      "Decentralized AI",
+      "ZKML",
+      "Technical status",
+      "Builder implications",
+    ],
+    content: [
+      {
+        type: "heading",
+        text: "Decentralized AI Inference (Bittensor, Gensyn)",
+      },
+      {
+        type: "paragraph",
+        text: "Bittensor (TAO): A blockchain incentive layer for AI model training and inference. Miners compete to provide the best AI outputs; validators score miners; rewards distributed in TAO tokens. The theory: a token-incentivized network of ML engineers produces better models than any single company.",
+      },
+      {
+        type: "paragraph",
+        text: "Current reality: The models produced by Bittensor subnets are improving but remain below the quality of leading proprietary frontier models. The token economics incentivize quantity of submissions over quality. Useful for: open-source model fine-tuning, specialized domain models, inference cost reduction.",
+      },
+      {
+        type: "paragraph",
+        text: "Gensyn: Distributed GPU compute for ML training. Uses a cryptographic proof system to verify that specific compute was performed correctly. Enables GPU owners to rent idle capacity for ML training with verifiable proof of work. Currently in testnet.",
+      },
+      {
+        type: "heading",
+        text: "Verifiable AI Inference (ZKML)",
+      },
+      {
+        type: "paragraph",
+        text: "Zero-knowledge ML (ZKML): generate a ZK proof that a specific AI model produced a specific output given a specific input. Enables: on-chain verification that an AI inference was performed correctly without revealing the model or input.",
+      },
+      {
+        type: "heading",
+        text: "Builder Implication",
+      },
+      {
+        type: "paragraph",
+        text: "ZKML is worth watching but not production-ready for large models. The Bittensor/Gensyn category is producing real infrastructure. The intersection to watch: AI agents that hold and manage on-chain assets — a model that can deploy capital, sign transactions, and optimize protocol parameters automatically.",
+      },
+    ],
+    faqs: [],
+    cta: {
+      title: "Building at the Intersection of AI and Blockchain?",
+      description: "We understand the technical and economic challenges.",
+      primaryText: "Book a Free Strategy Call",
+      secondaryText: "Explore Our Web3 Services",
+    },
+  },
+  {
+    id: 39,
+    slug: "institutional-defi-2025",
+    seoDescription:
+      "Institutional DeFi explained: permissioned pools, Aave Horizon, Morpho, Compound III and Maple, plus the compliance architecture builders should reuse.",
+    title:
+      "Institutional DeFi in 2025 — Permissioned Pools, Lending Primitives and Compliance Architecture",
+    excerpt:
+      "Banks and asset managers want on-chain yield and settlement but cannot transact with anonymous counterparties. Permissioned pools, curated lending markets and on-chain compliance controls are the bridge. Here is what is live and the architecture patterns behind it.",
+    category: "DeFi",
+    author: "ClickMasters Team",
+    date: "2026-07-16",
+    readTime: "6 min read",
+    image: "/assets/institutional-defi.webp",
+    hero: {
+      badge: "NEWS",
+      title:
+        "Institutional DeFi in 2025 — Permissioned Pools, Lending Primitives and Compliance Architecture",
+      description:
+        "Permissioned DeFi products, lending architectures institutions use, and the compliance patterns builders should design in from day one.",
+    },
+    credibility: [
+      "Live products only",
+      "Architecture patterns",
+      "Factual corrections applied",
+      "Builder guidance",
+    ],
+    content: [
+      {
+        type: "featuredAnswer",
+        text: "Institutional DeFi uses the same smart-contract infrastructure as public DeFi — lending, yield and swaps — but restricts who can participate through KYC/AML controls, whitelists and on-chain attestations. The first wave (Aave Arc) proved the concept but saw little use; the current wave includes Aave Horizon (launched August 2025: institutions borrow stablecoins against tokenized real-world assets), curated lending markets built on minimal primitives such as Morpho, and credit platforms such as Maple. For builders the lesson is consistent: compliance controls are table stakes for institutional capital.",
+      },
+      {
+        type: "heading",
+        text: "What Institutional DeFi Is",
+      },
+      {
+        type: "paragraph",
+        text: "Public DeFi lets any wallet participate. Institutions generally cannot lend to or trade with unknown counterparties, so institutional DeFi adds an access layer: participants are verified off-chain and recorded on-chain (via whitelists or attestations), and smart contracts enforce that only verified addresses can supply, borrow or receive tokens.",
+      },
+      {
+        type: "heading",
+        text: "Live Products and Designs",
+      },
+      {
+        type: "paragraph",
+        text: "Aave Arc: Aave's original permissioned market where all participants passed KYC through a whitelister. It demonstrated the architecture but attracted limited liquidity and is no longer Aave's institutional focus.",
+      },
+      {
+        type: "paragraph",
+        text: "Aave Horizon (launched 27 August 2025): a permissioned Aave v3 instance where qualified institutions borrow stablecoins against tokenized real-world assets as collateral, while stablecoin supply is open to anyone. It is a template for mixing permissioned borrowers with permissionless liquidity.",
+      },
+      {
+        type: "paragraph",
+        text: "Compound III (Comet, launched August 2022): single-borrowable-asset markets deployed per market, which isolates risk better than Compound v2's pooled design. Its architecture is a useful reference for risk-isolated lending.",
+      },
+      {
+        type: "paragraph",
+        text: "Morpho: a minimal, governance-free lending primitive in which anyone can create a market with chosen collateral, loan asset, oracle and LTV. Curated vaults managed by professional risk curators sit on top and allocate across markets — separating the immutable primitive from risk management.",
+      },
+      {
+        type: "paragraph",
+        text: "Maple Finance: credit pools underwritten by delegates who lend to institutional borrowers. Default risk is real — Maple pools suffered defaults in the 2022 credit crunch — and Maple's syrupUSDC product grew to roughly $3 billion by the end of 2025 according to Maple's own data.",
+      },
+      {
+        type: "paragraph",
+        text: "Centrifuge and Clearpool: on-chain credit where originators bring real-world loans (invoices, trade finance) or approved borrowers draw from pools.",
+      },
+      {
+        type: "heading",
+        text: "Architecture Patterns Builders Should Reuse",
+      },
+      {
+        type: "list",
+        items: [
+          "Access control: whitelist or attestation registry checked on every supply, borrow and transfer.",
+          "Risk isolation: separate markets per collateral type rather than one shared pool.",
+          "Separation of concerns: immutable core contracts, with risk parameters managed by accountable curators.",
+          "Mixed access: permissioned borrowers or collateral with open stablecoin liquidity where regulation allows.",
+          "Auditability: event logs and reporting designed for auditors and regulators, not only for users.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "If institutional capital is part of your go-to-market, build these controls from day one. Retrofitting compliance onto a permissionless protocol is significantly harder than designing a permissioned instance alongside it.",
+      },
+    ],
+    faqs: [],
+    cta: {
+      title: "Ready to Build Institutional DeFi?",
+      description: "We understand the compliance and technical requirements.",
+      primaryText: "Book a Free Strategy Call",
+      secondaryText: "Learn More About Our DeFi Services",
+    },
+    dateModified: "2026-12-01",
+    sources: [
+      {
+        title: "Aave Horizon launch",
+        url: "https://aave.com/blog/horizon-launch",
+        publisher: "Aave",
+      },
+      {
+        title: "Compound launches Compound III (Comet)",
+        url: "https://www.theblock.co/post/163788",
+        publisher: "The Block",
+      },
+      {
+        title: "Maple 2025 data review",
+        url: "https://maple.finance/insights/2025-data-review",
+        publisher: "Maple Finance",
+      },
+    ],
+    editorialNote:
+      "Updated 2026-12-01: this article merges two earlier pieces ('Institutional DeFi in 2025' and 'Institutional DeFi Protocol Launches 2025'). Corrections: Comet is Compound III, not 'v4'; Compound is not a Coinbase product; an unsupported claim that BlackRock deployed a Morpho vault was removed. Facts added in this revision are linked under Sources. The original publication date is unchanged.",
   },
 ];
 
