@@ -499,9 +499,9 @@ export type RelatedLinkGroups = {
 const SERVICE_LIMIT = 5;
 const GUIDE_LIMIT = 6;
 /** Every page should be picked by at least this many other pages' modules. */
-const MIN_INBOUND = 6;
+const MIN_INBOUND = 8;
 /** Max reciprocal "also on this topic" links added to any one page. */
-const EXTRA_LIMIT = 4;
+const EXTRA_LIMIT = 5;
 
 type ComputedLinks = {
   services: IndexedEntry[];

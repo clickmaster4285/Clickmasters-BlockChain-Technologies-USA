@@ -33,7 +33,9 @@ export async function generateMetadata({ searchParams }: ServicesIndexProps) {
     totalPages,
   );
   const metadata = withPageContext(
-    "Blockchain & Web3 Development Services",
+    currentPage > 1
+      ? "Blockchain & Web3 Services"
+      : "Blockchain & Web3 Development Services",
     "End-to-end blockchain engineering and product teams that ship secure, performant systems: smart contracts, indexers, wallets, and Web3 UX.",
     currentPage,
     totalPages,

@@ -56,7 +56,9 @@ export async function generateMetadata({ searchParams }: IndustriesPageProps) {
     totalPages,
   );
   const metadata = withPageContext(
-    "Blockchain Solutions by Industry",
+    currentPage > 1
+      ? "Blockchain by Industry"
+      : "Blockchain Solutions by Industry",
     "Explore blockchain applications across finance, healthcare, supply chain, real estate, insurance, energy, gaming, government, and enterprise operations.",
     currentPage,
     totalPages,

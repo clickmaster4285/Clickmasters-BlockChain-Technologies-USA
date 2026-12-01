@@ -234,6 +234,41 @@ function ContentLibraryPage({ title }: { title: string }) {
             </ol>
           </section>
 
+          <section className="mt-14" aria-labelledby="library-faq-heading">
+            <h2
+              id="library-faq-heading"
+              className="text-3xl font-bold tracking-tight text-slate-950 md:text-4xl"
+            >
+              Common questions about the library
+            </h2>
+            <dl className="mt-8 grid gap-5 md:grid-cols-3">
+              {[
+                [
+                  "Who is the library written for?",
+                  "Founders, product owners and enterprise teams who need to make blockchain decisions without a full in-house engineering team, plus developers who want a quick reference for patterns, terms and costs.",
+                ],
+                [
+                  "How current are the figures?",
+                  "Cost ranges are indicative estimates, not quotes, and protocol details change. Dated news and yearly editions are labelled as such, so check the publication date before relying on a figure.",
+                ],
+                [
+                  "Can I reuse the templates?",
+                  "Yes. The scope, statement-of-work, RFP and specification templates are starting points to adapt with your own legal and technical advisers before you send them to a vendor.",
+                ],
+              ].map(([question, answer]) => (
+                <div
+                  key={question}
+                  className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
+                >
+                  <dt className="text-lg font-bold text-slate-950">
+                    {question}
+                  </dt>
+                  <dd className="mt-2 leading-7 text-slate-700">{answer}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+
           <section className="mt-14 rounded-3xl bg-slate-900 px-8 py-10 text-white md:px-12 md:py-14">
             <div className="max-w-3xl">
               <p className="text-sm font-bold uppercase tracking-[0.18em] text-amber-300">

@@ -1,5 +1,6 @@
 import * as templatesData from "@/data/templates";
 import type { ContentListEntry, TemplateItem } from "@/lib/content-types";
+import { MIN_CATEGORY_ITEMS } from "@/config/listing-categories";
 
 function resolveTemplatesData() {
   const source = templatesData as Record<string, unknown>;
@@ -189,14 +190,20 @@ export function searchTemplates(query: string) {
   );
 }
 
+/**
+ * Categories offered as filters: only those with enough templates to be a
+ * useful landing page (see config/listing-categories.ts).
+ */
 export function getTemplateCategories() {
-  return Array.from(
-    new Set(
-      getTemplateCards()
-        .map((item) => item.category)
-        .filter(Boolean),
-    ),
-  ).sort();
+  const counts = new Map<string, number>();
+  for (const item of getTemplateCards()) {
+    if (item.category)
+      counts.set(item.category, (counts.get(item.category) ?? 0) + 1);
+  }
+  return [...counts]
+    .filter(([, count]) => count >= MIN_CATEGORY_ITEMS)
+    .map(([category]) => category)
+    .sort();
 }
 
 export function getFeaturedTemplates(limit = 3) {

@@ -6,6 +6,7 @@ import { TITLE_OVERRIDES_2026 } from "@/config/title-overrides-2026";
 import { buildKeywords } from "@/config/keywords";
 import { resolveSiteImage } from "@/lib/site-image";
 import { DESCRIPTION_OVERRIDES_2026 } from "@/config/description-overrides";
+import { INDEXABLE_LISTING_CATEGORIES } from "@/config/listing-categories";
 import { DESCRIPTION_MAX, fitDescription } from "@/lib/meta-description";
 
 type MetadataType = "website" | "article";
@@ -48,13 +49,34 @@ const TITLE_SOFT_BREAK = /(\s[—–|]\s|:\s|\s-\s|,\s)/;
 const TITLE_DANGLING =
   /\s+(?:and|or|for|the|of|in|to|with|a|an|on|at|by|from|vs\.?|while|which|that|where|when|how|why|&|—|–|-|:|\|)$/i;
 
-// Listing filter / pagination URLs, e.g. /tools/category/analytics or
-// /service/page/8. They are thin views of the main listing, so they are kept
-// out of the index (but links on them are still followed) and out of sitemaps.
+// Listing filter / pagination URLs, e.g. /tools/category/checklist,
+// /glossary/letter/a or /service/page/3.
 const LISTING_FILTER_PATH = /^\/[^/]+\/(?:category|letter|search|page)\/[^/]+/i;
 
 export function isListingFilterPath(path: string) {
   return LISTING_FILTER_PATH.test(normalizePath(path));
+}
+
+/**
+ * Whether a listing filter / pagination URL may be indexed.
+ * - Plain pagination (/x/page/N) is indexable with a self-referencing
+ *   canonical, as Google recommends for paginated series.
+ * - Category pages are indexable only for the real categories listed in
+ *   config/listing-categories.ts (optionally paginated).
+ * - Letter and search views stay noindex (links on them are still followed).
+ */
+export function isIndexableListingPath(path: string) {
+  const segments = normalizePath(path).split("/").filter(Boolean);
+  const [base, ...rest] = segments;
+  let category: string | undefined;
+  for (let i = 0; i < rest.length; i += 2) {
+    const key = rest[i]?.toLowerCase();
+    if (key === "page") continue;
+    if (key !== "category") return false;
+    category = rest[i + 1]?.toLowerCase();
+  }
+  if (!category) return true;
+  return (INDEXABLE_LISTING_CATEGORIES[`/${base}`] ?? []).includes(category);
 }
 
 function normalizePath(path: string) {
@@ -219,7 +241,8 @@ export function createMetadata({
   const canonicalUrl = absoluteUrl(path);
   const resolvedImage = resolveSiteImage(image);
   const imageUrl = absoluteUrl(resolvedImage.path);
-  const index = !noIndex && !isListingFilterPath(path);
+  const index =
+    !noIndex && (!isListingFilterPath(path) || isIndexableListingPath(path));
   const follow = !noIndex;
 
   return {

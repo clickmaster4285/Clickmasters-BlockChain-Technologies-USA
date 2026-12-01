@@ -56,7 +56,50 @@ async function loadCollections() {
     news: await load("news.js", "news"),
     templates: await load("templates.js", "templates"),
     resources: await load("resources.js", "resources"),
+    tools: await load("tools.js", "tools"),
   };
+}
+
+/**
+ * config/listing-categories.ts must list exactly the categories that have at
+ * least MIN_CATEGORY_ITEMS items: smaller ones 301 to the hub, larger ones are
+ * indexable landing pages.
+ */
+function listingCategoryChecks(cols) {
+  const src = fs.readFileSync(
+    path.join(ROOT, "config", "listing-categories.ts"),
+    "utf8",
+  );
+  const min = Number(src.match(/MIN_CATEGORY_ITEMS = (\d+)/)[1]);
+  const slug = (v) =>
+    String(v)
+      .toLowerCase()
+      .replace(/&/g, " and ")
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "");
+  for (const [hub, items] of [
+    ["/tools", cols.tools],
+    ["/templates", cols.templates],
+  ]) {
+    const listed =
+      (src.match(new RegExp(`"${hub}": \\[([^\\]]*)\\]`))?.[1] ?? "")
+        .match(/"[^"]+"/g)
+        ?.map((v) => v.slice(1, -1))
+        .sort() ?? [];
+    const counts = {};
+    for (const item of items)
+      if (item.category)
+        counts[slug(item.category)] = (counts[slug(item.category)] ?? 0) + 1;
+    const expected = Object.keys(counts)
+      .filter((c) => counts[c] >= min)
+      .sort();
+    if (JSON.stringify(listed) !== JSON.stringify(expected))
+      fail(
+        "listing-categories",
+        `${hub}: config lists [${listed}], data qualifies [${expected}]`,
+      );
+    else ok();
+  }
 }
 
 const LISTING_HUBS = new Set(["/", "/news", "/templates", "/resources"]);
@@ -572,6 +615,7 @@ async function fix2026HttpChecks() {
 (async () => {
   const cols = await loadCollections();
   staticChecks(cols);
+  listingCategoryChecks(cols);
   fix2026StaticChecks();
   if (BASE) {
     await httpChecks(cols);

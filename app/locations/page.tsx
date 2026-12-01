@@ -54,7 +54,9 @@ export async function generateMetadata({ searchParams }: LocationsPageProps) {
     totalPages,
   );
   const metadata = withPageContext(
-    "Blockchain Development Locations",
+    currentPage > 1
+      ? "Blockchain Locations"
+      : "Blockchain Development Locations",
     "Explore blockchain development topics for cities and regional markets, including local industries, regulations, integrations, and project requirements.",
     currentPage,
     totalPages,

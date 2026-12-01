@@ -784,8 +784,8 @@ Sections 1–12 covered `desc_truncated`, `year_in_title_or_h1`, `title_no_brand
 | Issue | Rows | Outcome |
 | --- | --- | --- |
 | `depth3` | 120 | Fixed structurally: every hub now ends with a complete A–Z index (`components/SectionIndex.tsx`), so each indexable item is one click from its hub and two from the homepage. Before, items only on `/x/page/2+` (noindex listings) were 3+ clicks deep. |
-| `inlinks_le5` | 61 | Fixed structurally: the related-links reciprocity floor (`lib/related-links.ts`) is raised from 3 to 6 contextual inbound links per page (4 "also on this topic" slots per page, up from 3), and each page also gains its hub index link. One narrow-topic page (`/howto/how-to-set-up-blockchain-monitoring`) needed a new "post-launch operations" topic cluster in `config/topic-clusters.ts`. |
-| `noindex` | 37 | **Intentional, no change.** All 37 are pagination (`/x/page/N`) or category-filter views. They stay `noindex, follow`, are excluded from sitemaps, and every item they list is now also linked from the hub index. |
+| `inlinks_le5` | 61 | Fixed structurally: the related-links reciprocity floor (`lib/related-links.ts`) is raised from 3 to 8 contextual inbound links per page (5 "also on this topic" slots per page, up from 3), and each page also gains its hub index link. One narrow-topic page (`/howto/how-to-set-up-blockchain-monitoring`) needed a new "post-launch operations" topic cluster in `config/topic-clusters.ts`. |
+| `noindex` | 37 | Fixed (second pass). 20 pagination URLs and 4 real categories (3+ items) are now indexable with self-canonicals and branded titles. 13 thin or retired categories 301 to their hub and are no longer offered as filters. No `noindex` page is linked anywhere. See [docs/seo-fix-2026-12/structure-audit-report.md](docs/seo-fix-2026-12/structure-audit-report.md). |
 | `year_in_url` | 32 | 9 already 301-redirected (sections 9 and the earlier pass). The other 23 are dated news articles or the two labelled dated editions (`/listicles/blockchain-news-government-2025`, `/resources/top-blockchain-conferences-2025`). Their year is accurate, and changing a published URL would cost link equity for no benefit. **Kept deliberately.** |
 | `under300words` | 28 | 24 service pages rewritten with researched, page-specific content (19 city pages and 5 topic pages, about 600–800 words each, plus FAQs). The 3 `/faqs/` city duplicates and the `/faqs/blockchain-content-library` duplicate now 301 to their `/service/` pages. The `/service/resources/blockchain-content-library` hub, which described five areas without linking to any, now links to the hubs for each area and adds a short "how to use this library" path. |
 | `image_over_100kb` | 10 | Sources resized to their real display size and re-encoded. Measured from `next start` (`/_next/image?…&w=1920&q=75`, WebP): now 33–97 KB for all 10, down from 98–393 KB. Transparency is kept. Originals were not committed anywhere else, so keep a copy if you want them. |
@@ -863,3 +863,13 @@ The build was run with no other server using `.next`. An orphaned `next start` f
   - all 25 live `under300words` pages now have **305–969 words** in `<main>`;
   - every other flagged URL returns its 301 or the intended 404.
 - **Not done:** nothing was committed, pushed or deployed. The live site shows these issues until the branch is deployed and recrawled.
+
+### Second pass (1 Dec 2026): noindex fixed, margins added, full re-audit
+
+- **`noindex`:** see the table row above.
+- **Link floor:** raised from 6 to 8 contextual inbound links.
+- **Content-library hub:** added a short FAQ, giving it 413 words.
+- **Re-audit:** all 246 `noindex`, `depth3`, `inlinks_le5` and `under300words` rows were re-measured on a clean build. 246 of 246 are fixed. Every live page is at depth 2 with at least 7 inbound links from indexable pages. Thin pages now have 413–969 words. The per-URL results are in [docs/seo-fix-2026-12/structure-audit-results.csv](docs/seo-fix-2026-12/structure-audit-results.csv).
+- **Checks:**
+  - `check:titles` clean (485 pages);
+  - `seo-validate`: 560 static and 1838 HTTP checks passed, 0 failed.

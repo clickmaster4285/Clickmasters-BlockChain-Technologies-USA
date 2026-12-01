@@ -3,6 +3,7 @@ import type { NextRequest } from "next/server";
 
 import { slugifyCategory } from "@/lib/pagination";
 import contentRedirects from "@/config/content-redirects.json";
+import { INDEXABLE_LISTING_CATEGORIES } from "@/config/listing-categories";
 
 /** Consolidated / moved content (see config/content-redirects.json). */
 const CONTENT_REDIRECTS: Record<string, string> = contentRedirects.redirects;
@@ -40,6 +41,8 @@ export function middleware(request: NextRequest) {
       const segment =
         key === "category" ? slugifyCategory(value) : encodeURIComponent(value);
       if (!segment) continue;
+      const allowed = INDEXABLE_LISTING_CATEGORIES[pathname.replace(/\/$/, "")];
+      if (key === "category" && allowed && !allowed.includes(segment)) continue;
       parts.push(key, segment);
     }
 
@@ -79,6 +82,15 @@ export function middleware(request: NextRequest) {
         if (!slug || slug === "all") {
           valid = false;
           break;
+        }
+        // Thin or retired categories are not landing pages: send them to
+        // the hub in one hop (see config/listing-categories.ts).
+        const allowed = INDEXABLE_LISTING_CATEGORIES[`/${segments[0]}`];
+        if (allowed && !allowed.includes(slug)) {
+          const url = request.nextUrl.clone();
+          url.pathname = `/${segments[0]}`;
+          url.search = "";
+          return NextResponse.redirect(url, 301);
         }
         if (value !== slug) redirectCategory = true;
         params.set(key, slug);
