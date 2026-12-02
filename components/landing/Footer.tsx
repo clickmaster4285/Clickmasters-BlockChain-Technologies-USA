@@ -1,157 +1,190 @@
+import Image from "next/image";
 import Link from "next/link";
-import { Hexagon } from "lucide-react";
+import { ArrowRight, Mail } from "lucide-react";
 import { CmsFooterLinks } from "@/components/cms/CmsNavigation";
 
-// The 12 core service pages — keep in sync with CORE_SERVICES in lib/related-links.ts.
-// Hardcoded here because the footer also renders inside client components.
-const CORE_SERVICE_LINKS = [
-  ["Blockchain Development", "/service/blockchain-development-services"],
-  ["Smart Contract Development", "/service/smart-contract-development"],
-  ["DeFi Development", "/service/defi-development-company"],
-  ["NFT Development", "/service/nft-development-company"],
-  ["Crypto Wallet Development", "/service/crypto-wallet-development"],
-  ["Crypto Exchange Development", "/service/crypto-exchange-development"],
-  ["Enterprise Blockchain", "/service/enterprise-blockchain-solutions"],
-  ["Asset Tokenization", "/service/asset-tokenization-platform"],
-  ["Web3 Development", "/service/web3-development-company"],
-  ["GameFi Development", "/service/gamefi-development-company"],
-  ["Blockchain Consulting", "/service/blockchain-consulting"],
-  ["Crypto Payment Gateway", "/service/crypto-payment-gateway-development"],
-] as const;
+/**
+ * Site-wide footer (used on every page). Every link below is an internal link
+ * search engines follow, so keep the lists complete when restyling.
+ *
+ * The `dark` class stays on <footer>: CmsFooterLinks uses theme tokens
+ * (text-foreground, border-border) that resolve to dark-mode colours here.
+ *
+ * Note: white-alpha colours use bracket values (border-white/[0.08]) on
+ * purpose; app/styles.css force-overrides the short forms (border-white/10).
+ */
 
-const RESOURCE_HUB_LINKS = [
-  ["All Services", "/service"],
-  ["Industries", "/industries"],
-  ["Locations", "/locations"],
-  ["Technologies", "/technologies"],
-  ["Hire Developers", "/hire"],
-  ["Partners", "/partners"],
-  ["Case Studies", "/case-studies"],
-  ["How-To Guides", "/howto"],
-  ["Comparisons", "/comparison"],
-  ["Development Process", "/process"],
-  ["Cost Guides", "/cost"],
-  ["Calculators", "/calculators"],
-  ["Tools", "/tools"],
-  ["Templates", "/templates"],
-  ["Resources", "/resources"],
-  [
-    "Blockchain Content Library",
-    "/service/resources/blockchain-content-library",
-  ],
-  ["Best-Of Lists", "/listicles"],
-  ["Glossary", "/glossary"],
-  ["FAQs", "/faqs"],
-  ["News", "/news"],
-] as const;
+// Footer link columns. Every link is an internal link search engines follow,
+// so keep all of them when regrouping. The service links are the 12 core
+// service pages — keep in sync with CORE_SERVICES in lib/related-links.ts.
+// Hardcoded here because the footer also renders inside client components.
+const FOOTER_COLUMNS: {
+  title: string;
+  links: readonly (readonly [string, string])[];
+}[] = [
+  {
+    title: "Blockchain",
+    links: [
+      ["Blockchain Development", "/service/blockchain-development-services"],
+      ["Smart Contract Development", "/service/smart-contract-development"],
+      ["Enterprise Blockchain", "/service/enterprise-blockchain-solutions"],
+      ["Blockchain Consulting", "/service/blockchain-consulting"],
+      ["DeFi Development", "/service/defi-development-company"],
+      ["Web3 Development", "/service/web3-development-company"],
+    ],
+  },
+  {
+    title: "Digital Assets",
+    links: [
+      ["NFT Development", "/service/nft-development-company"],
+      ["Crypto Wallet Development", "/service/crypto-wallet-development"],
+      ["Crypto Exchange Development", "/service/crypto-exchange-development"],
+      ["Asset Tokenization", "/service/asset-tokenization-platform"],
+      ["GameFi Development", "/service/gamefi-development-company"],
+      ["Crypto Payment Gateway", "/service/crypto-payment-gateway-development"],
+    ],
+  },
+  {
+    title: "Explore",
+    links: [
+      ["All Services", "/service"],
+      ["Industries", "/industries"],
+      ["Technologies", "/technologies"],
+      ["Locations", "/locations"],
+      ["Hire Developers", "/hire"],
+      ["Partners", "/partners"],
+    ],
+  },
+  {
+    title: "Learn",
+    links: [
+      ["How-To Guides", "/howto"],
+      ["Comparisons", "/comparison"],
+      ["Case Studies", "/case-studies"],
+      ["Cost Guides", "/cost"],
+      ["Development Process", "/process"],
+      ["Glossary", "/glossary"],
+    ],
+  },
+  {
+    title: "Resources",
+    links: [
+      ["Calculators", "/calculators"],
+      ["Tools", "/tools"],
+      ["Templates", "/templates"],
+      ["Resources", "/resources"],
+      ["Content Library", "/service/resources/blockchain-content-library"],
+      ["Best-Of Lists", "/listicles"],
+      ["FAQs", "/faqs"],
+      ["News", "/news"],
+    ],
+  },
+  {
+    title: "Company",
+    links: [
+      ["Solution", "/solution"],
+      ["About", "/about"],
+      ["Contact", "/contact"],
+    ],
+  },
+];
+
+const EMAIL = "sales@clickmastersblockchaintechnologies.com";
+
+const linkCls =
+  "text-[14px] text-slate-400 transition-colors hover:text-amber-300 focus-visible:text-amber-300 outline-none";
+const headingCls = "text-xs font-bold uppercase tracking-[0.16em] text-white";
 
 export function Footer() {
   return (
-    <footer className="dark relative overflow-hidden border-t border-white/10 bg-bg-elevated text-foreground">
-      <div className="bg-dots-light pointer-events-none absolute inset-0 opacity-40" />
-      <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-linear-to-r from-transparent via-amber-base to-transparent" />
-      <div className="site-container relative px-6 py-14">
-        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.1fr_1.3fr_1.5fr_0.7fr_1fr]">
-          <div>
-            <div className="flex items-center gap-2">
-              <span className="grid h-8 w-8 place-items-center rounded-lg bg-primary/10 text-primary">
-                <Hexagon className="h-4 w-4" />
-              </span>
-              <span className="font-display text-sm font-bold tracking-tight text-text-primary">
-                CLICKMASTERS
-              </span>
-            </div>
-            <p className="mt-4 max-w-sm text-sm text-muted-foreground">
+    <footer className="dark relative overflow-hidden bg-[#070b16] text-slate-300">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-0 h-px bg-linear-to-r from-transparent via-amber-500/70 to-transparent"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -left-40 -top-40 h-120 w-120 rounded-full bg-amber-500/[0.07] blur-[130px]"
+      />
+
+      <div className="site-container relative px-6 pt-16 pb-10 md:pt-20">
+        {/* Top: brand + contact */}
+        <div className="flex flex-col gap-10 border-b border-white/[0.08] pb-12 lg:flex-row lg:items-end lg:justify-between">
+          <div className="max-w-md">
+            <Link
+              href="/"
+              aria-label="ClickMasters home"
+              className="inline-block"
+            >
+              <Image
+                src="/media/logo-white-orange.webp"
+                alt="ClickMasters"
+                width={170}
+                height={45}
+                className="h-10 w-auto"
+              />
+            </Link>
+            <p className="mt-5 text-[15px] leading-7 text-slate-400">
               Blockchain &amp; Web3 development company. Engineering
               decentralized infrastructure for founders, protocols and
               enterprises.
             </p>
+            <a
+              href={`mailto:${EMAIL}`}
+              className="group mt-5 inline-flex items-center gap-2.5 text-sm font-medium text-slate-200 outline-none transition-colors hover:text-amber-300 focus-visible:text-amber-300"
+            >
+              <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-white/[0.06] text-amber-400 ring-1 ring-white/[0.1]">
+                <Mail className="h-4 w-4" aria-hidden="true" />
+              </span>
+              <span className="text-[13px] sm:text-sm">
+                sales@
+                <wbr />
+                clickmastersblockchaintechnologies.com
+              </span>
+            </a>
           </div>
-          <div>
-            <p className="font-mono text-[11px] uppercase tracking-widest text-muted-foreground">
-              Services
-            </p>
-            <ul className="mt-4 grid gap-x-4 gap-y-2 text-sm sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
-              {CORE_SERVICE_LINKS.map(([label, href]) => (
-                <li key={href}>
-                  <Link
-                    href={href}
-                    className="text-foreground/80 hover:text-primary"
-                  >
-                    {label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <p className="font-mono text-[11px] uppercase tracking-widest text-muted-foreground">
-              Resources
-            </p>
-            <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-2 text-sm">
-              {RESOURCE_HUB_LINKS.map(([label, href]) => (
-                <li key={href}>
-                  <Link
-                    href={href}
-                    className="text-foreground/80 hover:text-primary"
-                  >
-                    {label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-          <div>
-            <p className="font-mono text-[11px] uppercase tracking-widest text-muted-foreground">
-              Company
-            </p>
-            <ul className="mt-4 space-y-2 text-sm">
-              <li>
-                <Link
-                  href="/solution"
-                  className="text-foreground/80 hover:text-primary"
-                >
-                  Solution
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/about"
-                  className="text-foreground/80 hover:text-primary"
-                >
-                  About
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/contact"
-                  className="text-foreground/80 hover:text-primary"
-                >
-                  Contact
-                </Link>
-              </li>
-            </ul>
-          </div>
-          <div>
-            <p className="font-mono text-[11px] uppercase tracking-widest text-muted-foreground">
-              Contact
-            </p>
-            <ul className="mt-4 space-y-2 text-sm">
-              <li>
-                <a
-                  href="mailto:sales@clickmastersblockchaintechnologies.com"
-                  className="break-all text-foreground/80 hover:text-primary"
-                >
-                  sales@clickmastersblockchaintechnologies.com
-                </a>
-              </li>
-            </ul>
+
+          <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
+            <Link
+              href="/contact"
+              className="group inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-amber-base px-6 py-3 text-sm font-semibold text-white shadow-[0_10px_30px_-10px_rgba(217,119,6,0.8)] outline-none transition-all hover:-translate-y-0.5 hover:bg-amber-dim focus-visible:ring-2 focus-visible:ring-amber-300"
+            >
+              Start a conversation
+              <ArrowRight
+                className="h-4 w-4 transition-transform group-hover:translate-x-1"
+                aria-hidden="true"
+              />
+            </Link>
           </div>
         </div>
+
+        {/* Link columns */}
+        <nav
+          aria-label="Footer"
+          className="grid grid-cols-2 gap-x-8 gap-y-10 pt-12 md:grid-cols-3 lg:grid-cols-6"
+        >
+          {FOOTER_COLUMNS.map((col) => (
+            <div key={col.title}>
+              <p className={headingCls}>{col.title}</p>
+              <ul className="mt-5 space-y-3">
+                {col.links.map(([label, href]) => (
+                  <li key={href}>
+                    <Link href={href} className={linkCls}>
+                      {label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </nav>
+
         <CmsFooterLinks />
-        <div className="mt-12 flex flex-col items-start justify-between gap-3 border-t border-border pt-6 text-xs text-muted-foreground md:flex-row md:items-center">
+
+        {/* Bottom bar */}
+        <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-white/[0.08] pt-7 text-xs text-slate-500 md:flex-row md:items-center">
           <p>© {new Date().getFullYear()} ClickMasters. All rights reserved.</p>
-          <p className="font-mono uppercase tracking-widest">
+          <p className="font-mono uppercase tracking-[0.18em]">
             Beyond the code — beyond the chain
           </p>
         </div>

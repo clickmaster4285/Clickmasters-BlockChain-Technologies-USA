@@ -65,12 +65,12 @@ export default function Index() {
         </Reveal>
         <Reveal>
           <Portfolio />
-        </Reveal>
-        <Reveal>
-          <Process />
-        </Reveal>
+        </Reveal>  
         <Reveal>
           <Comparison />
+        </Reveal>
+         <Reveal>
+          <Process />
         </Reveal>
         <Reveal>
           <Testimonials />

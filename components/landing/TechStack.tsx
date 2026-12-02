@@ -1,236 +1,216 @@
-"use client";
+import Link from "next/link";
+import {
+  ArrowRight,
+  Cloud,
+  Code2,
+  Link2,
+  Server,
+  ShieldCheck,
+} from "lucide-react";
 
-import { Cloud, Code2, Link2, Server, ShieldCheck } from "lucide-react";
-
-type Logo = { slug: string; color: string };
+/**
+ * Technologies we work with (white section): four stack layers as
+ * hairline-divided columns, each technology with its logo where one exists.
+ * Logos are self-hosted in /public/media/logos (Simple Icons).
+ */
+type Logo = { slug: string; name: string; invert?: boolean };
 type TechItem = { name: string; logos: Logo[] };
-const logoNames: Record<string, string> = {
-  ethereum: "Ethereum",
-  polygon: "Polygon",
-  solana: "Solana",
-  optimism: "Optimism",
-  solidity: "Solidity",
-  openzeppelin: "OpenZeppelin",
-  react: "React",
-  nextdotjs: "Next.js",
-  ethers: "Ethers.js",
-  web3dotjs: "Web3.js",
-  nodedotjs: "Node.js",
-  graphql: "GraphQL",
-  ipfs: "IPFS",
-  docker: "Docker",
-  githubactions: "GitHub Actions",
-  postgresql: "PostgreSQL",
-  redis: "Redis",
-};
 type Category = {
   label: string;
   icon: typeof Code2;
-  accent: string;
+  blurb: string;
   items: TechItem[];
 };
 
 const categories: Category[] = [
   {
-    label: "Blockchain Networks",
+    label: "Blockchain networks",
     icon: Link2,
-    accent: "#D97706",
+    blurb: "Public chains, Layer 2s and permissioned ledgers.",
     items: [
       {
         name: "Ethereum and EVM-compatible chains",
-        logos: [{ slug: "ethereum", color: "3C3C3D" }],
+        logos: [{ slug: "ethereum", name: "Ethereum" }],
       },
-      { name: "Polygon", logos: [{ slug: "polygon", color: "7B3FE4" }] },
-      { name: "Solana", logos: [{ slug: "solana", color: "9945FF" }] },
+      { name: "Polygon", logos: [{ slug: "polygon", name: "Polygon" }] },
+      { name: "Solana", logos: [{ slug: "solana", name: "Solana" }] },
       {
         name: "Avalanche, Arbitrum, Optimism, Base",
-        logos: [{ slug: "optimism", color: "FF0420" }],
+        logos: [{ slug: "optimism", name: "Optimism" }],
       },
       { name: "Enterprise/permissioned ledger frameworks", logos: [] },
     ],
   },
   {
-    label: "Smart Contract Development",
+    label: "Smart contract development",
     icon: Code2,
-    accent: "#D97706",
+    blurb: "Languages, frameworks and audited libraries.",
     items: [
-      { name: "Solidity", logos: [{ slug: "solidity", color: "363636" }] },
+      { name: "Solidity", logos: [{ slug: "solidity", name: "Solidity" }] },
       { name: "Vyper", logos: [] },
       { name: "Hardhat and Foundry", logos: [] },
       {
         name: "OpenZeppelin standards",
-        logos: [{ slug: "openzeppelin", color: "4E5EE4" }],
+        logos: [{ slug: "openzeppelin", name: "OpenZeppelin" }],
       },
     ],
   },
   {
-    label: "Application & Integration Layer",
+    label: "Application & integration",
     icon: Server,
-    accent: "#64748B",
+    blurb: "Frontends, Web3 libraries, APIs and storage.",
     items: [
       {
         name: "React and Next.js",
         logos: [
-          { slug: "react", color: "61DAFB" },
-          { slug: "nextdotjs", color: "FFFFFF" },
+          { slug: "react", name: "React" },
+          { slug: "nextdotjs", name: "Next.js", invert: true },
         ],
       },
       {
         name: "Ethers.js and Web3 libraries",
         logos: [
-          { slug: "ethers", color: "2535A0" },
-          { slug: "web3dotjs", color: "F16822" },
+          { slug: "ethers", name: "Ethers.js" },
+          { slug: "web3dotjs", name: "Web3.js" },
         ],
       },
       {
         name: "Node.js and REST/GraphQL APIs",
         logos: [
-          { slug: "nodedotjs", color: "5FA04E" },
-          { slug: "graphql", color: "E10098" },
+          { slug: "nodedotjs", name: "Node.js" },
+          { slug: "graphql", name: "GraphQL" },
         ],
       },
       {
         name: "IPFS and decentralized storage",
-        logos: [{ slug: "ipfs", color: "65C2CB" }],
+        logos: [{ slug: "ipfs", name: "IPFS" }],
       },
     ],
   },
   {
     label: "Infrastructure",
     icon: Cloud,
-    accent: "#64748B",
+    blurb: "Cloud, delivery pipelines and data stores.",
     items: [
       { name: "AWS", logos: [] },
       {
         name: "Docker and CI/CD pipelines",
         logos: [
-          { slug: "docker", color: "2496ED" },
-          { slug: "githubactions", color: "2088FF" },
+          { slug: "docker", name: "Docker" },
+          { slug: "githubactions", name: "GitHub Actions" },
         ],
       },
       {
         name: "PostgreSQL and Redis",
         logos: [
-          { slug: "postgresql", color: "4169E1" },
-          { slug: "redis", color: "FF4438" },
+          { slug: "postgresql", name: "PostgreSQL" },
+          { slug: "redis", name: "Redis" },
         ],
       },
     ],
   },
 ];
 
-const marqueeRow = [
-  "Ethereum",
-  "Polygon",
-  "Solana",
-  "Avalanche",
-  "Arbitrum",
-  "Optimism",
-  "Base",
-  "Solidity",
-  "Vyper",
-  "Hardhat",
-  "Foundry",
-  "OpenZeppelin",
-  "React",
-  "Next.js",
-  "Ethers.js",
-  "Web3 libraries",
-  "IPFS",
-  "Node.js",
-  "GraphQL",
-  "AWS",
-  "Docker",
-  "PostgreSQL",
-  "Redis",
-];
-
 export function TechStack() {
   return (
     <section
       id="tech-stack"
-      className="relative overflow-hidden border-y border-border bg-bg-elevated py-24 md:py-32"
+      aria-labelledby="tech-stack-title"
+      className="relative border-t border-slate-200 bg-white py-24 md:py-32"
     >
-      {/* Radial glow */}
-      <div
-        aria-hidden="true"
-        className="pointer-events-none absolute inset-0"
-        style={{
-          background:
-            "radial-gradient(ellipse 80% 50% at 50% 50%, rgba(217,119,6,0.08), transparent 70%)",
-        }}
-      />
-
       <div className="site-container relative px-6">
         {/* Header */}
-        <div className="mx-auto max-w-2xl text-center">
-          <div className="inline-flex items-center gap-2 rounded-full bg-amber-glow/50 px-3.5 py-1 font-mono text-[10px] uppercase tracking-[0.2em] text-amber-base">
-            <span className="h-1.5 w-1.5 rounded-full bg-amber-base" />
-            Technologies We Work With
+        <div className="grid gap-8 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:items-end lg:gap-16">
+          <div>
+            <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-amber-700">
+              <span className="h-px w-8 bg-amber-500" aria-hidden="true" />
+              Technologies we work with
+            </p>
+            <h2
+              id="tech-stack-title"
+              className="mt-5 text-4xl font-extrabold leading-[1.08] tracking-tight text-slate-900 md:text-5xl"
+            >
+              Blockchain technology paired with a solid{" "}
+              <span className="text-amber-600">application layer</span>
+            </h2>
           </div>
-          <h2
-            className="mt-5 font-bold tracking-tight text-text-primary"
-            style={{ fontSize: "clamp(2rem, 4vw, 3.5rem)", lineHeight: 1.05 }}
-          >
-            Blockchain technology paired with a solid{" "}
-            <span className="text-gradient">application layer</span>
-          </h2>
-          <p className="mt-4 text-base leading-relaxed text-text-secondary md:text-lg">
-            Blockchain technology in web development only works well when it's
-            paired with a solid application layer. Our stack spans both sides of
-            that equation:
-          </p>
+          <div>
+            <p className="text-[17px] leading-8 text-slate-600">
+              Blockchain technology in web development only works well when
+              it&apos;s paired with a solid application layer. Our stack spans
+              both sides of that equation:
+            </p>
+            <p className="mt-5 inline-flex items-center gap-2 rounded-full border border-amber-200 bg-amber-50 px-3.5 py-1.5 text-sm font-semibold text-amber-800">
+              <ShieldCheck className="h-4 w-4" aria-hidden="true" />
+              All blockchain code undergoes security review before launch.
+            </p>
+          </div>
         </div>
 
-        {/* Categories grid */}
-        <div className="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        {/* Stack layers */}
+        <div className="mt-16 grid border-y border-slate-200 sm:grid-cols-2 lg:grid-cols-4">
           {categories.map((cat, ci) => {
             const Icon = cat.icon;
             return (
               <div
                 key={cat.label}
-                className="flex flex-col gap-4"
-                style={{ animation: `tech-in 0.6s ${ci * 0.1}s ease-out both` }}
+                className={`group relative px-1 py-9 sm:px-7 ${
+                  ci > 0 ? "border-t border-slate-200 sm:border-t-0" : ""
+                } ${ci % 2 === 1 ? "sm:border-l sm:border-slate-200" : ""} ${
+                  ci === 2 ? "sm:border-t lg:border-t-0 lg:border-l" : ""
+                } ${ci === 3 ? "sm:border-t lg:border-t-0" : ""} ${
+                  ci === 0 ? "sm:pl-0" : ""
+                }`}
               >
-                <div className="inline-flex w-fit items-center gap-2 rounded-full border border-amber-border bg-amber-glow px-3.5 py-1.5">
-                  <Icon className="h-3.5 w-3.5 text-amber-base" />
-                  <span className="font-mono text-[10px] font-bold uppercase tracking-[0.18em] text-silver-light">
-                    {cat.label}
+                <span
+                  aria-hidden="true"
+                  className="absolute -top-px left-0 h-0.5 w-0 bg-amber-500 transition-all duration-500 group-hover:w-full"
+                />
+                <div className="flex items-center justify-between">
+                  <span className="grid h-12 w-12 place-items-center rounded-xl bg-slate-900 text-amber-400 transition-transform duration-300 group-hover:scale-105">
+                    <Icon
+                      className="h-5 w-5"
+                      strokeWidth={1.8}
+                      aria-hidden="true"
+                    />
+                  </span>
+                  <span
+                    className="font-mono text-xs font-bold text-slate-300"
+                    aria-hidden="true"
+                  >
+                    {String(ci + 1).padStart(2, "0")}
                   </span>
                 </div>
-                <ul className="space-y-2">
-                  {cat.items.map((item, ii) => (
+                <h3 className="mt-6 text-lg font-bold tracking-tight text-slate-900">
+                  {cat.label}
+                </h3>
+                <p className="mt-1.5 text-sm leading-6 text-slate-500">
+                  {cat.blurb}
+                </p>
+
+                <ul className="mt-6 space-y-1">
+                  {cat.items.map((item) => (
                     <li
                       key={item.name}
-                      className="group flex items-center gap-3 rounded-xl border border-border bg-surface px-3.5 py-2.5 text-sm font-medium text-text-secondary transition-all hover:-translate-y-0.5 hover:border-amber-border hover:bg-amber-glow/30 hover:text-text-primary"
-                      style={{
-                        animation: `tech-in 0.4s ${ci * 0.1 + ii * 0.04}s ease-out both`,
-                      }}
+                      className="flex items-center gap-3 rounded-lg py-2 pr-2 text-[15px] font-medium text-slate-700 transition-colors hover:text-slate-950"
                     >
-                      <span
-                        className="grid h-7 w-7 shrink-0 place-items-center rounded-lg bg-surface"
-                        style={{
-                          border: `1px solid ${cat.accent}40`,
-                        }}
-                      >
+                      <span className="flex h-8 min-w-8 shrink-0 items-center justify-center gap-1 rounded-lg border border-slate-200 bg-white px-1.5 shadow-[0_1px_2px_rgba(15,23,42,0.05)]">
                         {item.logos.length > 0 ? (
-                          <span className="flex -space-x-1">
-                            {item.logos.map((logo) => (
-                              <img
-                                key={logo.slug}
-                                src={`/media/logos/${logo.slug}.svg`}
-                                alt={`${logoNames[logo.slug] ?? logo.slug} logo`}
-                                width={16}
-                                height={16}
-                                loading="lazy"
-                                className="h-4 w-4 rounded-sm bg-surface"
-                              />
-                            ))}
-                          </span>
+                          item.logos.map((logo) => (
+                            <img
+                              key={logo.slug}
+                              src={`/media/logos/${logo.slug}.svg`}
+                              alt={`${logo.name} logo`}
+                              width={16}
+                              height={16}
+                              loading="lazy"
+                              className={`h-4 w-4 ${logo.invert ? "invert" : ""}`}
+                            />
+                          ))
                         ) : (
-                          <Icon
+                          <span
+                            className="h-1.5 w-1.5 rounded-full bg-amber-500"
                             aria-hidden="true"
-                            className="h-4 w-4 text-amber-base"
                           />
                         )}
                       </span>
@@ -243,53 +223,35 @@ export function TechStack() {
           })}
         </div>
 
-        {/* Marquee */}
-        <div className="mt-16 space-y-3" aria-hidden="true">
-          <Marquee items={marqueeRow} reverse={false} />
-          <Marquee items={[...marqueeRow].reverse()} reverse={true} />
-        </div>
-
-        {/* Trust line */}
-        <div className="mt-10 flex items-center justify-center gap-2 text-center">
-          <ShieldCheck className="h-4 w-4 text-amber-base" />
-          <p className="text-sm font-medium text-text-muted">
-            All blockchain code undergoes security review before launch.
-          </p>
+        <div className="mt-12 flex flex-col items-start justify-between gap-5 rounded-2xl bg-slate-900 px-7 py-6 sm:flex-row sm:items-center">
+          <div>
+            <p className="text-lg font-bold tracking-tight text-white">
+              Not sure which stack fits your product?
+            </p>
+            <p className="mt-1 text-[15px] text-slate-300">
+              Get a chain and architecture recommendation before you commit.
+            </p>
+          </div>
+          <div className="flex shrink-0 flex-wrap items-center gap-x-6 gap-y-3">
+            <Link
+              href="/technologies"
+              className="text-sm font-semibold text-slate-200 outline-none hover:text-white focus-visible:ring-2 focus-visible:ring-amber-300"
+            >
+              Explore technologies
+            </Link>
+            <Link
+              href="/contact"
+              className="group inline-flex items-center gap-2 rounded-full bg-amber-base px-6 py-3 text-sm font-semibold text-white shadow-[0_10px_30px_-10px_rgba(217,119,6,0.8)] outline-none transition-all hover:-translate-y-0.5 hover:bg-amber-dim focus-visible:ring-2 focus-visible:ring-amber-300"
+            >
+              Get a stack recommendation
+              <ArrowRight
+                className="h-4 w-4 transition-transform group-hover:translate-x-1"
+                aria-hidden="true"
+              />
+            </Link>
+          </div>
         </div>
       </div>
-
-      <style>{`
-        @keyframes tech-in { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
-        @media (prefers-reduced-motion: reduce) { #tech-stack * { animation: none !important; transition: none !important; } }
-      `}</style>
     </section>
-  );
-}
-
-function Marquee({ items, reverse }: { items: string[]; reverse: boolean }) {
-  const doubled = [...items, ...items];
-  return (
-    <div
-      className="group relative overflow-hidden"
-      style={{
-        maskImage:
-          "linear-gradient(90deg, transparent, black 10%, black 90%, transparent)",
-      }}
-    >
-      <div
-        className={`tech-marquee flex w-max gap-8 whitespace-nowrap ${reverse ? "animate-marquee-right" : "animate-marquee-left"}`}
-        style={{ animationDuration: "40s" }}
-        onMouseEnter={(e) =>
-          (e.currentTarget.style.animationPlayState = "paused")
-        }
-        onMouseLeave={(e) =>
-          (e.currentTarget.style.animationPlayState = "running")
-        }
-      >
-        {doubled.map((t, i) => (
-          <span key={i}>{t}</span>
-        ))}
-      </div>
-    </div>
   );
 }

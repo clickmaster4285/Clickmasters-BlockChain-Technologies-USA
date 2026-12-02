@@ -1,170 +1,200 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { Rocket, Map, Wand2, Cog } from "lucide-react";
+import Link from "next/link";
+import { ArrowRight, Cog, Map, Rocket, Wand2 } from "lucide-react";
 
+/**
+ * Our process (white section). Desktop: a horizontal four-step stepper whose
+ * connecting line fills as the section scrolls into view; each step lights up
+ * when the fill reaches it. Mobile: the same steps stacked on a vertical line.
+ *
+ * Note: white-alpha colours use bracket values (bg-white/[0.06]) on purpose;
+ * app/styles.css force-overrides the short forms (bg-white/5, border-white/10).
+ */
 const steps = [
   {
     icon: Rocket,
-    title: "1. Discovery & Consulting",
+    title: "Discovery & Consulting",
     desc: "We start with your business goals, not the tech stack. Through our blockchain consulting services, we map requirements, choose the right chain, and define a scope and cost estimate before any development begins.",
-    duration: "Discovery",
+    phase: "Discovery",
   },
   {
     icon: Map,
-    title: "2. Architecture & Design",
+    title: "Architecture & Design",
     desc: "We document the technical architecture, data flow, and smart contract structure, and build wireframes or prototypes so you can see the product before it's fully built.",
-    duration: "Architecture",
+    phase: "Architecture",
   },
   {
     icon: Wand2,
-    title: "3. Development & Testing",
+    title: "Development & Testing",
     desc: "Our engineers build the application and smart contracts in parallel, with regular check-ins and staged testing rather than one long build with no visibility.",
-    duration: "Build & test",
+    phase: "Build & test",
   },
   {
     icon: Cog,
-    title: "4. Launch & Support",
+    title: "Launch & Support",
     desc: "Before launch, contracts and code go through a security review. After launch, we monitor performance and remain available for updates, scaling, or new features.",
-    duration: "Launch & support",
+    phase: "Launch & support",
   },
 ];
 
 export function Process() {
-  const sectionRef = useRef<HTMLElement>(null);
+  const timelineRef = useRef<HTMLOListElement>(null);
   const [progress, setProgress] = useState(0);
 
   useEffect(() => {
-    const el = sectionRef.current;
+    const el = timelineRef.current;
     if (!el) return;
+    const reduce = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+    if (reduce) {
+      setProgress(1);
+      return;
+    }
     const onScroll = () => {
       const rect = el.getBoundingClientRect();
       const vh = window.innerHeight;
-      const total = rect.height + vh;
-      const passed = Math.min(Math.max(vh - rect.top, 0), total);
-      setProgress(Math.min(1, passed / total));
+      // 0 when the timeline top reaches 85% of the viewport, 1 at 35%.
+      const p = (vh * 0.85 - rect.top) / (vh * 0.5);
+      setProgress(Math.min(1, Math.max(0, p)));
     };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  const reached = (i: number) => progress >= i / (steps.length - 1) - 0.02;
+
   return (
     <section
       id="process"
-      ref={sectionRef}
-      className="relative overflow-hidden bg-bg-elevated py-24 md:py-32"
+      aria-labelledby="process-title"
+      className="relative overflow-hidden border-t border-slate-200 bg-white py-24 md:py-32"
     >
-      {/* Star field */}
-      {/* Static file (public/media/starfield.svg) instead of 80 inline <circle>s */}
-      <div
-        className="pointer-events-none absolute inset-0 bg-[url('/media/starfield.svg')] bg-size-[100%_100%] bg-no-repeat opacity-40"
-        aria-hidden="true"
-      />
-      <div className="pointer-events-none absolute -left-32 top-1/4 h-[26rem] w-[26rem] rounded-full bg-amber-glow blur-[100px]" />
-      <div className="pointer-events-none absolute -right-32 bottom-1/4 h-[26rem] w-[26rem] rounded-full bg-amber-glow blur-[100px]" />
-
       <div className="site-container relative px-6">
-        <div className="mx-auto max-w-2xl text-center">
-          <div className="inline-flex items-center gap-2 rounded-full bg-amber-glow/50 px-3.5 py-1 font-mono text-[10px] uppercase tracking-[0.2em] text-amber-base">
-            <span className="h-1.5 w-1.5 rounded-full bg-amber-base" />
-            Our Process
+        {/* Header */}
+        <div className="grid gap-8 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:items-end lg:gap-16">
+          <div>
+            <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-amber-700">
+              <span className="h-px w-8 bg-amber-500" aria-hidden="true" />
+              Our process
+            </p>
+            <h2
+              id="process-title"
+              className="mt-5 text-4xl font-extrabold leading-[1.05] tracking-tight text-slate-900 md:text-5xl lg:text-6xl"
+            >
+              Our Blockchain Development{" "}
+              <span className="text-amber-600">Process</span>
+            </h2>
           </div>
-          <h2
-            className="mt-5 font-bold tracking-tight text-text-primary"
-            style={{
-              fontSize: "clamp(2.25rem, 5vw, 3.75rem)",
-              lineHeight: 1.05,
-            }}
-          >
-            Our Blockchain Development{" "}
-            <span className="text-gradient">Process</span>
-          </h2>
-          <p className="mt-4 text-base leading-relaxed text-text-secondary md:text-lg">
-            A clear process is part of what makes a blockchain development
-            company easy to work with. Here's how a project with Clickmasters
-            moves from idea to production:
-          </p>
+          <div>
+            <p className="text-[17px] leading-8 text-slate-600">
+              A clear process is part of what makes a blockchain development
+              company easy to work with. Here&apos;s how a project with
+              Clickmasters moves from idea to production:
+            </p>
+            <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
+              <Link
+                href="/contact"
+                className="group inline-flex items-center gap-2 rounded-full bg-amber-base px-6 py-3 text-sm font-semibold text-white shadow-[0_10px_30px_-10px_rgba(217,119,6,0.8)] outline-none transition-all hover:-translate-y-0.5 hover:bg-amber-dim focus-visible:ring-2 focus-visible:ring-amber-500"
+              >
+                Start with a discovery call
+                <ArrowRight
+                  className="h-4 w-4 transition-transform group-hover:translate-x-1"
+                  aria-hidden="true"
+                />
+              </Link>
+              <Link
+                href="/process"
+                className="group inline-flex items-center gap-2 text-sm font-semibold text-slate-900 outline-none hover:text-amber-700 focus-visible:ring-2 focus-visible:ring-amber-500"
+              >
+                See our full development process
+                <ArrowRight
+                  className="h-4 w-4 transition-transform group-hover:translate-x-1"
+                  aria-hidden="true"
+                />
+              </Link>
+            </div>
+          </div>
         </div>
 
-        {/* Timeline */}
-        <div className="relative mt-20">
-          {/* Spine */}
-          <div
+        {/* Stepper */}
+        <ol
+          ref={timelineRef}
+          className="relative mt-16 grid gap-10 lg:mt-20 lg:grid-cols-4 lg:gap-8"
+        >
+          {/* Track + fill: horizontal on desktop (through the step markers)… */}
+          <span
             aria-hidden="true"
-            className="absolute left-6 top-0 h-full w-0.5 -translate-x-1/2 overflow-hidden bg-border md:left-1/2"
+            className="absolute left-6 right-6 top-6 hidden h-0.5 rounded-full bg-slate-200 lg:block"
           >
-            <div
-              className="h-full w-full origin-top bg-linear-to-b from-amber-base via-amber-light to-silver-light"
-              style={{
-                transform: `scaleY(${progress})`,
-                transformOrigin: "top",
-                transition: "transform 100ms linear",
-              }}
+            <span
+              className="block h-full origin-left rounded-full bg-linear-to-r from-amber-500 via-amber-400 to-amber-500 transition-transform duration-150 ease-linear"
+              style={{ transform: `scaleX(${progress})` }}
             />
-          </div>
+          </span>
+          {/* …vertical on mobile */}
+          <span
+            aria-hidden="true"
+            className="absolute bottom-6 left-6 top-6 w-0.5 rounded-full bg-slate-200 lg:hidden"
+          >
+            <span
+              className="block h-full w-full origin-top rounded-full bg-linear-to-b from-amber-500 to-amber-400 transition-transform duration-150 ease-linear"
+              style={{ transform: `scaleY(${progress})` }}
+            />
+          </span>
 
-          <ol className="list-none space-y-10 p-0 md:space-y-16">
-            {steps.map((s, i) => {
-              const Icon = s.icon;
-              const right = i % 2 === 1;
-              return (
-                <li
-                  key={s.title}
-                  className="relative grid grid-cols-[3rem_1fr] gap-4 md:grid-cols-2 md:gap-0"
+          {steps.map((s, i) => {
+            const Icon = s.icon;
+            const on = reached(i);
+            return (
+              <li
+                key={s.title}
+                className="relative grid grid-cols-[3rem_minmax(0,1fr)] gap-5 lg:block"
+              >
+                {/* Marker */}
+                <span
+                  className={`relative z-10 grid h-12 w-12 place-items-center rounded-full font-mono text-sm font-bold transition-all duration-500 ${
+                    on
+                      ? "bg-slate-900 text-amber-400 shadow-[0_0_0_6px_rgba(245,158,11,0.18),0_12px_30px_-8px_rgba(217,119,6,0.45)]"
+                      : "border-2 border-slate-200 bg-white text-slate-400"
+                  }`}
                 >
-                  {/* Milestone dot */}
-                  <div className="relative md:col-span-2 md:flex md:justify-center">
-                    <span
-                      aria-hidden="true"
-                      className="absolute left-6 top-6 -translate-x-1/2 md:left-1/2 md:top-1/2 md:-translate-y-1/2"
-                    >
-                      <span className="block h-3 w-3 rounded-full bg-amber-base shadow-[0_0_0_4px_rgba(217,119,6,0.25),0_0_20px_rgba(217,119,6,0.35)]" />
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+
+                <div
+                  className={`transition-all duration-700 lg:mt-8 ${
+                    on ? "opacity-100" : "opacity-60 lg:translate-y-2"
+                  }`}
+                >
+                  <div className="flex items-center gap-3">
+                    <span className="grid h-10 w-10 place-items-center rounded-xl bg-slate-900 text-amber-400">
+                      <Icon
+                        className="h-5 w-5"
+                        strokeWidth={1.8}
+                        aria-hidden="true"
+                      />
+                    </span>
+                    <span className="rounded-full bg-amber-50 px-2.5 py-1 font-mono text-[11px] font-bold uppercase tracking-wider text-amber-700 ring-1 ring-amber-200/70">
+                      {s.phase}
                     </span>
                   </div>
-
-                  <div
-                    className={`relative col-start-2 ${right ? "md:col-start-2 md:pl-12" : "md:col-start-1 md:pr-12"}`}
-                    style={{
-                      animation: `journey-in 0.7s ${i * 0.1}s ease-out both`,
-                    }}
-                  >
-                    <article className="relative overflow-hidden rounded-2xl border border-border bg-surface p-6 shadow-soft md:p-8">
-                      {/* Ghosted step number */}
-                      <span
-                        aria-hidden="true"
-                        className="pointer-events-none absolute -right-2 -top-6 font-bold leading-none text-silver-dim/50"
-                        style={{ fontSize: "8rem" }}
-                      >
-                        0{i + 1}
-                      </span>
-
-                      <div className="grid h-12 w-12 place-items-center rounded-xl border border-amber-border bg-amber-glow text-amber-base">
-                        <Icon className="h-5 w-5" />
-                      </div>
-
-                      <h2 className="mt-4 text-xl font-bold tracking-tight text-text-primary md:text-2xl">
-                        {s.title}
-                      </h2>
-                      <p className="mt-2 text-sm leading-relaxed text-text-secondary md:text-[0.9375rem]">
-                        {s.desc}
-                      </p>
-                      <span className="mt-4 inline-block rounded-full border border-border bg-surface px-3 py-1 font-mono text-xs font-medium text-text-muted">
-                        {s.duration}
-                      </span>
-                    </article>
-                  </div>
-                </li>
-              );
-            })}
-          </ol>
-        </div>
+                  <h3 className="mt-5 text-xl font-bold tracking-tight text-slate-900">
+                    <span className="sr-only">Step {i + 1}: </span>
+                    {s.title}
+                  </h3>
+                  <p className="mt-3 text-[15px] leading-7 text-slate-600">
+                    {s.desc}
+                  </p>
+                </div>
+              </li>
+            );
+          })}
+        </ol>
       </div>
-
-      <style>{`
-        @keyframes journey-in { from { opacity: 0; transform: translateY(30px); } to { opacity: 1; transform: translateY(0); } }
-        @media (prefers-reduced-motion: reduce) { #process * { animation: none !important; transition: none !important; } }
-      `}</style>
     </section>
   );
 }

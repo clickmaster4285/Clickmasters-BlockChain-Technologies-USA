@@ -325,6 +325,15 @@
 .animate-marquee-left { animation: marquee-left 40s linear infinite both; }
 .animate-marquee-right { animation: marquee-right 40s linear infinite both; }
 
+/* Homepage services index (components/landing/Services.tsx) */
+@keyframes svc-panel-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes svc-row-in { from { opacity: 0; transform: translateX(-14px); } to { opacity: 1; transform: none; } }
+.svc-panel-in { animation: svc-panel-in 0.45s cubic-bezier(0.22, 1, 0.36, 1) both; }
+.svc-reveal .svc-row { animation: svc-row-in 0.5s cubic-bezier(0.22, 1, 0.36, 1) both; }
+@media (prefers-reduced-motion: reduce) {
+  .svc-panel-in, .svc-reveal .svc-row { animation: none; }
+}
+
 @keyframes pulse-ring { 0% { transform: scale(0.6); opacity: 0.8; } 100% { transform: scale(2.2); opacity: 0; } }
 .animate-pulse-ring { animation: pulse-ring 2.4s cubic-bezier(0.215, 0.61, 0.355, 1) infinite; }
 

@@ -1,66 +1,92 @@
 "use client";
 
-// Logos are self-hosted in /public/media/logos (sourced from Simple Icons).
-// Brands that Simple Icons no longer distributes have been removed.
+import Link from "next/link";
+
+/**
+ * Networks strip under the hero: one calm row of chain/protocol logos with
+ * names. Logos in full brand colour. These are the networks we
+ * build on, not clients, and the label says so.
+ *
+ * Logos are self-hosted in /public/media/logos (sourced from Simple Icons).
+ */
 const LOGOS = [
-  { name: "Ethereum", slug: "ethereum", color: "3C3C3D" },
-  { name: "Solana", slug: "solana", color: "9945FF" },
-  { name: "Polygon", slug: "polygon", color: "7B3FE4" },
-  { name: "Chainlink", slug: "chainlink", color: "375BD2" },
-  { name: "Polkadot", slug: "polkadot", color: "E6007A" },
-  { name: "Cardano", slug: "cardano", color: "0033AD" },
-  { name: "Optimism", slug: "optimism", color: "FF0420" },
-  { name: "OpenSea", slug: "opensea", color: "2081E2" },
-  { name: "Coinbase", slug: "coinbase", color: "0052FF" },
-  { name: "Binance", slug: "binance", color: "F0B90B" },
-  { name: "Near", slug: "near", color: "000000" },
-  { name: "Sui", slug: "sui", color: "4DA2FF" },
-  { name: "IPFS", slug: "ipfs", color: "65C2CB" },
+  { name: "Ethereum", slug: "ethereum" },
+  { name: "Solana", slug: "solana" },
+  { name: "Polygon", slug: "polygon" },
+  { name: "Chainlink", slug: "chainlink" },
+  { name: "Polkadot", slug: "polkadot" },
+  { name: "Cardano", slug: "cardano" },
+  { name: "Optimism", slug: "optimism" },
+  { name: "OpenSea", slug: "opensea" },
+  { name: "BNB Chain", slug: "binance" },
+  { name: "NEAR", slug: "near" },
+  { name: "Sui", slug: "sui" },
+  { name: "IPFS", slug: "ipfs" },
 ];
 
-function LogoCloud({ reverse }: { reverse?: boolean }) {
-  const items = [...LOGOS, ...LOGOS];
-
-  return (
-    <div className="relative overflow-hidden [mask-image:linear-gradient(90deg,transparent,black_10%,black_90%,transparent)]">
-      <div
-        className={`logo-cloud flex w-max items-center gap-14 py-2 ${
-          reverse ? "animate-marquee-right" : "animate-marquee-left"
-        } hover:[animation-play-state:paused]`}
-        style={{ animationDuration: "25s" }}
-      >
-        {items.map((logo, i) => (
-          <div key={`${logo.slug}-${i}`}>
-            <img
-              src={`/media/logos/${logo.slug}.svg`}
-              alt={`${logo.name} logo`}
-              width={36}
-              height={36}
-              loading="lazy"
-            />
-          </div>
-        ))}
-      </div>
-    </div>
-  );
-}
-
 export function TrustedMarquee() {
-  return (
-    <section className="relative overflow-hidden border-y border-border bg-bg-surface py-16">
-      <div className="bg-dots pointer-events-none absolute inset-0 opacity-30" />
+  // Rendered twice so the -50% marquee loop is seamless; the copy is hidden
+  // from assistive tech.
+  const row = (copy: boolean) =>
+    LOGOS.map((logo) => (
+      <li
+        key={`${logo.slug}-${copy ? "b" : "a"}`}
+        aria-hidden={copy || undefined}
+        className="group/logo flex shrink-0 items-center gap-2.5 px-7"
+      >
+        <img
+          src={`/media/logos/${logo.slug}.svg`}
+          alt=""
+          width={26}
+          height={26}
+          loading="lazy"
+          className="h-6.5 w-6.5 transition-transform duration-300 group-hover/logo:scale-110"
+        />
+        <span className="text-[15px] font-semibold tracking-tight text-slate-700 transition-colors duration-300 group-hover/logo:text-slate-950">
+          {logo.name}
+        </span>
+      </li>
+    ));
 
-      <div className="site-container relative px-6">
-        <div className="mx-auto mb-10 max-w-lg text-center">
-          <p className="font-mono text-[10px] uppercase tracking-[0.25em] text-text-muted">
-            Networks and protocols
-          </p>
-          <div className="mx-auto mt-2 h-px w-12 bg-linear-to-r from-transparent via-amber-base/40 to-transparent" />
+  return (
+    <section
+      id="networks"
+      aria-labelledby="networks-title"
+      className="relative border-b border-slate-200 bg-white"
+    >
+      <div className="site-container flex flex-col items-stretch gap-5 px-6 py-9 md:flex-row md:items-center md:gap-10">
+        <p
+          id="networks-title"
+          className="shrink-0 text-center text-xs font-bold uppercase leading-5 tracking-[0.16em] text-slate-500 md:w-44 md:border-r md:border-slate-200 md:pr-8 md:text-left"
+        >
+          Networks &amp; protocols
+          <span className="block font-medium normal-case tracking-normal text-slate-400">
+            we build on
+          </span>
+        </p>
+
+        <div className="relative min-w-0 flex-1 overflow-hidden mask-[linear-gradient(90deg,transparent,black_8%,black_92%,transparent)]">
+          <ul
+            className="flex w-max animate-marquee-left items-center py-1 hover:paused motion-reduce:animate-none"
+            style={{ animationDuration: "40s" }}
+          >
+            {row(false)}
+            {row(true)}
+          </ul>
         </div>
-        <div className="space-y-6">
-          <LogoCloud />
-          <LogoCloud reverse />
-        </div>
+
+        <Link
+          href="/technologies"
+          className="group inline-flex shrink-0 items-center justify-center gap-1.5 text-sm font-semibold text-slate-900 outline-none transition-colors hover:text-amber-700 focus-visible:ring-2 focus-visible:ring-amber-500 md:border-l md:border-slate-200 md:pl-8"
+        >
+          All technologies
+          <span
+            aria-hidden="true"
+            className="text-amber-600 transition-transform group-hover:translate-x-0.5"
+          >
+            →
+          </span>
+        </Link>
       </div>
     </section>
   );
