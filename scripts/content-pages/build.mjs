@@ -23,7 +23,8 @@ fs.mkdirSync(outDir, { recursive: true });
 /* ------------------------------------------------------------------ */
 
 const NOTE_START =
-  /\[(CONFIRM|VERIFY|PLACEHOLDER|EDITOR NOTE|LEGAL REVIEW|IMAGE:)/;
+  // Also unfilled writer placeholders: "[Add whether …]", "[… to be supplied …]".
+  /\[(CONFIRM|VERIFY|PLACEHOLDER|EDITOR NOTE|LEGAL REVIEW|IMAGE:|Add |[^\]\n]*to be supplied)/;
 
 /** Removes bracketed editorial notes, including multi-line ones. */
 function stripNotes(src) {
@@ -59,7 +60,11 @@ function stripNotes(src) {
 }
 
 function clean(raw, page) {
-  let s = raw.replace(/\r\n/g, "\n").replace(/<!--[\s\S]*?-->/g, "");
+  let s = raw
+    .replace(/\r\n/g, "\n")
+    .replace(/<!--[\s\S]*?-->/g, "")
+    // Links to our own site become relative internal links.
+    .replace(/\]\(https?:\/\/(www\.)?clickmastersblockchaintechnologies\.com(\/[^)\s]*)?\)/g, (_, _w, p) => `](${p || "/"})`);
   const lines0 = s.split("\n");
   const h1 = lines0.findIndex(
     (l) => l.startsWith("# ") && l.slice(2).trim().startsWith(page.h1),
@@ -97,6 +102,18 @@ function clean(raw, page) {
       .replace(/[ \t]+$/, "")
       .replace(/\s+([.,;])$/, "$1");
     if (/^→\s*link/i.test(line)) continue;
+    // Lines a page marks as unpublishable (e.g. a byline with blank fields).
+    if (page.dropLines?.some((re) => new RegExp(re).test(line))) continue;
+    // A line of bare "[Label] [Label]" button placeholders becomes CTA links
+    // (target from page.ctaLinks, default /contact).
+    if (/^(\s*\[[^\]]+\])+\s*$/.test(line)) {
+      line = line
+        .trim()
+        .replace(
+          /\[([^\]]+)\]/g,
+          (_, l) => `**[${l}](${page.ctaLinks?.[l] ?? "/contact"})**`,
+        );
+    }
     const aid = line.match(/^<a id="([^"]+)"><\/a>$/);
     if (aid) {
       pendingId = aid[1];
@@ -347,11 +364,32 @@ function build(page) {
   const heroBlocks = blocks.slice(0, firstH2);
   const body = blocks.slice(firstH2);
 
-  const sections = [];
+  let sections = [];
   for (const b of body) {
     if (b.t === "h" && b.level === 2)
       sections.push({ id: b.id, title: b.c, blocks: [] });
     else sections.at(-1).blocks.push(b);
+  }
+
+  // Internal review sections in the drafts are never published.
+  sections = sections.filter((s) => !/not for publication/i.test(plain(s.title)));
+
+  // Slots: a placeholder paragraph (matched by page.slots[name]) becomes a
+  // { t: "slot", name } block that the page fills with a live component,
+  // e.g. the /hire library grid with pagination.
+  for (const [name, re] of Object.entries(page.slots ?? {})) {
+    let found = false;
+    for (const sec of sections) {
+      const i = sec.blocks.findIndex(
+        (b) => b.t === "p" && new RegExp(re, "i").test(plain(b.c)),
+      );
+      if (i >= 0) {
+        sec.blocks.splice(i, 1, { t: "slot", name });
+        found = true;
+        break;
+      }
+    }
+    if (!found) throw new Error(`${page.key}: slot "${name}" placeholder not found`);
   }
 
   // Images: insert after the first paragraph that follows the matching heading.
@@ -400,15 +438,28 @@ function build(page) {
   }
 
   // FAQ
+  // page.faqHeading names the FAQ section when it isn't titled "FAQ…".
   const faqSec = sections.find((s) =>
-    /frequently asked|\bfaqs?\b/i.test(plain(s.title)),
+    page.faqHeading
+      ? plain(s.title).toLowerCase().startsWith(page.faqHeading.toLowerCase())
+      : /frequently asked|\bfaqs?\b/i.test(plain(s.title)),
   );
-  const faq = [];
+  let faq = [];
   if (faqSec) {
     for (const b of faqSec.blocks) {
+      // Questions are either "### Question" headings or a paragraph that
+      // opens with a bold question: "**Question?** Answer…".
+      const lead = b.t === "p" && b.c[0]?.t === "b" ? plain(b.c[0].c).trim() : "";
       if (b.t === "h" && b.level === 3) faq.push({ q: plain(b.c), a: [] });
-      else if (faq.length) faq.at(-1).a.push(b);
+      else if (lead.endsWith("?")) {
+        const rest = b.c.slice(1);
+        if (rest[0]?.t === "text") rest[0] = { t: "text", v: rest[0].v.replace(/^\s+/, "") };
+        const hasRest = rest.some((n) => n.t !== "text" || n.v.trim());
+        faq.push({ q: lead, a: hasRest ? [{ t: "p", c: rest }] : [] });
+      } else if (faq.length) faq.at(-1).a.push(b);
     }
+    // A question whose answer was an unfilled placeholder is not published.
+    faq = faq.filter((f) => f.a.length > 0);
     faqSec.kind = "faq";
   }
   for (const s of sections) {

@@ -1,5 +1,5 @@
 // Structured page data for the "What We Do → Blockchain Engineering" and
-// "Web3 & Digital Assets" pages.
+// "Web3 & Digital Assets" and "Advisory & Security" pages.
 // Generated from /content by `node scripts/content-pages/build.mjs`. Do not edit
 // the JSON files by hand; edit the source markdown and rebuild.
 import blockchainDevelopmentServices from "./blockchain-development-services.json";
@@ -15,6 +15,11 @@ import cryptoWalletDevelopment from "./crypto-wallet-development.json";
 import howToLaunchAToken from "./how-to-launch-a-token.json";
 import cryptoExchangeDevelopment from "./crypto-exchange-development.json";
 import assetTokenizationPlatform from "./asset-tokenization-platform.json";
+import smartContractAuditProcess from "./smart-contract-audit-process.json";
+import blockchainConsulting from "./blockchain-consulting.json";
+import blockchainSolutions from "./blockchain-solutions.json";
+import blockchainTechnologies from "./blockchain-technologies.json";
+import hireBlockchainDevelopers from "./hire-blockchain-developers.json";
 
 export type Inline =
   | { t: "text"; v: string }
@@ -33,7 +38,9 @@ export type Block =
   | { t: "code"; lang: string; v: string }
   | { t: "quote"; blocks: Block[] }
   | { t: "cta"; links: { label: string; href: string }[]; rest: Inline[] }
-  | { t: "img"; src: string; alt: string; w: number; h: number };
+  | { t: "img"; src: string; alt: string; w: number; h: number }
+  /** Placeholder filled by a live component passed to <ContentPage slots>. */
+  | { t: "slot"; name: string };
 
 export type ContentSection = {
   id: string;
@@ -71,6 +78,11 @@ const pages = [
   howToLaunchAToken,
   cryptoExchangeDevelopment,
   assetTokenizationPlatform,
+  smartContractAuditProcess,
+  blockchainConsulting,
+  blockchainSolutions,
+  blockchainTechnologies,
+  hireBlockchainDevelopers,
 ] as unknown as ContentPageData[];
 
 const byPath = new Map(pages.map((p) => [p.path, p]));

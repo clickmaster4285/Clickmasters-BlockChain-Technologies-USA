@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import Link from "next/link";
 import {
   ArrowUpRight,
@@ -29,7 +30,8 @@ const plain = (nodes: Inline[]): string =>
 
 type ListBlockT = Extract<Block, { t: "ul" | "ol" }>;
 
-const isNote = (b: Block) => b.t === "p" && b.c.length === 1 && b.c[0].t === "i";
+const isNote = (b: Block) =>
+  b.t === "p" && b.c.length === 1 && b.c[0].t === "i";
 
 /** Short trust points ("NDA before the first meeting") render as chips in the hero. */
 const isChipList = (b: Block): b is ListBlockT =>
@@ -63,7 +65,10 @@ function splitIntro(blocks: Block[]) {
           const tail = cut >= 0 ? last.v.slice(cut + 2) : last.v.trim();
           hero.push({
             t: "p",
-            c: [...b.c.slice(0, -1), ...(head ? [{ t: "text" as const, v: head }] : [])],
+            c: [
+              ...b.c.slice(0, -1),
+              ...(head ? [{ t: "text" as const, v: head }] : []),
+            ],
           });
           rest.push({ t: "p", c: [{ t: "text", v: tail }] });
           continue;
@@ -331,10 +336,13 @@ export default function ContentPage({
   page,
   relatedType,
   relatedSlug,
+  slots,
 }: {
   page: ContentPageData;
   relatedType: ContentType;
   relatedSlug: string;
+  /** Live components for slot placeholders in the content (e.g. a listing grid). */
+  slots?: Record<string, ReactNode>;
 }) {
   const main = page.sections.filter((s) => !s.kind);
   const faq = page.sections.find((s) => s.kind === "faq");
@@ -433,7 +441,7 @@ export default function ContentPage({
                       <Inlines nodes={s.title} />
                     </h2>
                     <div className="[&>*:first-child]:mt-4">
-                      <Blocks blocks={s.blocks} />
+                      <Blocks blocks={s.blocks} slots={slots} />
                     </div>
                   </ScrollReveal>
                 ))}

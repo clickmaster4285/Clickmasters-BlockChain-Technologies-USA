@@ -1,6 +1,6 @@
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Info } from "lucide-react";
+import { Fragment, type ReactNode } from "react";
 import type { Block, Inline, ListBlock } from "@/data/content-pages";
 
 const isExternal = (href: string) => /^(https?:|mailto:)/.test(href);
@@ -163,24 +163,36 @@ export function Figure({
 }) {
   return (
     <figure className="group my-8 overflow-hidden rounded-2xl border border-slate-200 bg-[#0a1020] shadow-[0_20px_50px_-24px_rgba(15,23,42,0.45)]">
-      <Image
-        src={block.src}
+      {/* Diagrams are lossless WebP (see scripts/content-images/generate.mjs):
+          a 1920px copy for most screens and the 3840px master for large
+          high-DPI displays. Served directly, not through next/image, whose
+          AVIF/WebP re-encode blurs fine coloured text. No hover zoom either:
+          scaling resamples the image and softens text. */}
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img
+        src={block.src.replace(/\.webp$/, "-1920.webp")}
+        srcSet={`${block.src.replace(/\.webp$/, "-1920.webp")} 1920w, ${block.src} 3840w`}
+        sizes="(min-width: 1024px) 1024px, 100vw"
         alt={block.alt}
         width={block.w}
         height={block.h}
-        // Sources are 4K masters; next/image serves a resized AVIF/WebP copy
-        // matched to the displayed width (figures are at most ~1024px wide).
-        sizes="(min-width: 1024px) 1024px, 100vw"
-        quality={85}
-        priority={priority}
-        loading={priority ? undefined : "lazy"}
-        className="h-auto w-full transition-transform duration-500 ease-out group-hover:scale-[1.015] motion-reduce:transition-none"
+        loading={priority ? "eager" : "lazy"}
+        fetchPriority={priority ? "high" : undefined}
+        decoding="async"
+        className="h-auto w-full"
       />
     </figure>
   );
 }
 
-export function Blocks({ blocks }: { blocks: Block[] }) {
+export function Blocks({
+  blocks,
+  slots,
+}: {
+  blocks: Block[];
+  /** Live components for { t: "slot" } blocks, keyed by slot name. */
+  slots?: Record<string, ReactNode>;
+}) {
   return (
     <>
       {blocks.map((b, i) => {
@@ -308,6 +320,8 @@ export function Blocks({ blocks }: { blocks: Block[] }) {
             );
           case "img":
             return <Figure key={i} block={b} />;
+          case "slot":
+            return <Fragment key={i}>{slots?.[b.name] ?? null}</Fragment>;
         }
       })}
     </>

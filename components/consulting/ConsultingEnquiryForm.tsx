@@ -43,7 +43,17 @@ function validate(values: {
  * Submits through the existing `sendContactMail` server action, which
  * validates on the server and only reports success once the lead is accepted.
  */
-export default function ConsultingEnquiryForm({ formId }: { formId: string }) {
+export default function ConsultingEnquiryForm({
+  formId,
+  embedded = false,
+}: {
+  formId: string;
+  /**
+   * Render only the form (no section wrapper, heading or side panel), for use
+   * inside a page section that already provides the heading and context.
+   */
+  embedded?: boolean;
+}) {
   const uid = useId();
   const [status, setStatus] = useState<Status>("idle");
   const [errorMessage, setErrorMessage] = useState("");
@@ -170,6 +180,228 @@ export default function ConsultingEnquiryForm({ formId }: { formId: string }) {
       .filter(Boolean)
       .join(" ") || undefined;
 
+  const formEl = (
+    <form
+      noValidate
+      onSubmit={handleSubmit}
+      onFocus={handleStart}
+      className="mt-6 grid gap-5"
+      aria-describedby={`${uid}-privacy`}
+    >
+      {/* Honeypot: hidden from people and assistive technology. */}
+      <div
+        aria-hidden="true"
+        className="absolute -left-[9999px] h-px w-px overflow-hidden"
+      >
+        <label htmlFor={`${uid}-website`}>Leave this field empty</label>
+        <input
+          id={`${uid}-website`}
+          name="website_url"
+          type="text"
+          tabIndex={-1}
+          autoComplete="off"
+        />
+      </div>
+
+      <div className="grid gap-5 sm:grid-cols-2">
+        <div className="grid gap-2">
+          <label
+            htmlFor={ids.name}
+            className="text-sm font-bold text-text-primary"
+          >
+            Name{" "}
+            <span className="font-medium text-text-secondary">(required)</span>
+          </label>
+          <input
+            id={ids.name}
+            name="name"
+            type="text"
+            autoComplete="name"
+            required
+            aria-invalid={Boolean(fieldErrors.name)}
+            aria-describedby={describedBy("name")}
+            className={inputClass}
+          />
+          {fieldErrors.name && (
+            <p
+              id={`${ids.name}-error`}
+              className="text-sm font-medium text-destructive"
+            >
+              {fieldErrors.name}
+            </p>
+          )}
+        </div>
+
+        <div className="grid gap-2">
+          <label
+            htmlFor={ids.email}
+            className="text-sm font-bold text-text-primary"
+          >
+            Email{" "}
+            <span className="font-medium text-text-secondary">(required)</span>
+          </label>
+          <input
+            id={ids.email}
+            name="email"
+            type="email"
+            inputMode="email"
+            autoComplete="email"
+            required
+            aria-invalid={Boolean(fieldErrors.email)}
+            aria-describedby={describedBy("email")}
+            className={inputClass}
+          />
+          {fieldErrors.email && (
+            <p
+              id={`${ids.email}-error`}
+              className="text-sm font-medium text-destructive"
+            >
+              {fieldErrors.email}
+            </p>
+          )}
+        </div>
+
+        <div className="grid gap-2">
+          <label
+            htmlFor={ids.company}
+            className="text-sm font-bold text-text-primary"
+          >
+            Company{" "}
+            <span className="font-medium text-text-secondary">(optional)</span>
+          </label>
+          <input
+            id={ids.company}
+            name="company"
+            type="text"
+            autoComplete="organization"
+            className={inputClass}
+          />
+        </div>
+
+        <div className="grid gap-2">
+          <label
+            htmlFor={ids.phone}
+            className="text-sm font-bold text-text-primary"
+          >
+            Phone{" "}
+            <span className="font-medium text-text-secondary">(optional)</span>
+          </label>
+          <input
+            id={ids.phone}
+            name="phone"
+            type="tel"
+            autoComplete="tel"
+            className={inputClass}
+          />
+        </div>
+      </div>
+
+      <div className="grid gap-2">
+        <label
+          htmlFor={ids.summary}
+          className="text-sm font-bold text-text-primary"
+        >
+          What decision do you need to make?{" "}
+          <span className="font-medium text-text-secondary">(required)</span>
+        </label>
+        <p
+          id={`${ids.summary}-hint`}
+          className="text-sm leading-6 text-text-secondary"
+        >
+          For example: blockchain or database, which platform, build or buy, or
+          a review of a vendor proposal. Please do not include private keys,
+          seed phrases, passwords or confidential documents.
+        </p>
+        <textarea
+          id={ids.summary}
+          name="summary"
+          rows={5}
+          required
+          aria-invalid={Boolean(fieldErrors.summary)}
+          aria-describedby={describedBy("summary", `${ids.summary}-hint`)}
+          className={inputClass}
+        />
+        {fieldErrors.summary && (
+          <p
+            id={`${ids.summary}-error`}
+            className="text-sm font-medium text-destructive"
+          >
+            {fieldErrors.summary}
+          </p>
+        )}
+      </div>
+
+      <div ref={statusRef} tabIndex={-1} className="outline-none">
+        <div role="status" aria-live="polite">
+          {status === "success" && (
+            <div className="flex items-start gap-3 rounded-2xl border border-emerald-base/30 bg-emerald-base/10 p-4">
+              <CircleCheckBig
+                className="mt-0.5 h-5 w-5 shrink-0 text-emerald-base"
+                aria-hidden="true"
+              />
+              <p className="text-sm font-semibold text-text-primary">
+                Thank you. Your consulting enquiry has been received.
+              </p>
+            </div>
+          )}
+        </div>
+        <div role="alert">
+          {status === "error" && (
+            <div className="flex items-start gap-3 rounded-2xl border border-destructive/30 bg-destructive/10 p-4">
+              <CircleAlert
+                className="mt-0.5 h-5 w-5 shrink-0 text-destructive"
+                aria-hidden="true"
+              />
+              <div>
+                <p className="text-sm font-semibold text-text-primary">
+                  Submission failed
+                </p>
+                <p className="mt-1 text-sm text-text-secondary">
+                  {errorMessage}
+                </p>
+              </div>
+            </div>
+          )}
+        </div>
+      </div>
+
+      <p
+        id={`${uid}-privacy`}
+        className="text-xs leading-6 text-text-secondary"
+      >
+        We use these details only to respond to your enquiry. Submitting this
+        form does not sign you up for marketing.
+      </p>
+
+      <button
+        type="submit"
+        disabled={status === "loading"}
+        aria-disabled={status === "loading"}
+        className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-amber-base px-6 py-3 text-sm font-black text-bg-base shadow-glow transition hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-base disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0 sm:justify-self-start"
+      >
+        {status === "loading" ? (
+          <>
+            <LoaderCircle className="h-4 w-4 animate-spin" aria-hidden="true" />
+            Sending…
+          </>
+        ) : (
+          <>
+            <Send className="h-4 w-4" aria-hidden="true" />
+            Request a Consulting Discussion
+          </>
+        )}
+      </button>
+    </form>
+  );
+
+  if (embedded) {
+    return (
+      <div id="contact" className="mt-6 scroll-mt-32">
+        {formEl}
+      </div>
+    );
+  }
+
   return (
     <section
       id="contact"
@@ -190,234 +422,7 @@ export default function ConsultingEnquiryForm({ formId }: { formId: string }) {
               existing systems or vendors involved.
             </p>
 
-            <form
-              noValidate
-              onSubmit={handleSubmit}
-              onFocus={handleStart}
-              className="mt-6 grid gap-5"
-              aria-describedby={`${uid}-privacy`}
-            >
-              {/* Honeypot: hidden from people and assistive technology. */}
-              <div
-                aria-hidden="true"
-                className="absolute -left-[9999px] h-px w-px overflow-hidden"
-              >
-                <label htmlFor={`${uid}-website`}>Leave this field empty</label>
-                <input
-                  id={`${uid}-website`}
-                  name="website_url"
-                  type="text"
-                  tabIndex={-1}
-                  autoComplete="off"
-                />
-              </div>
-
-              <div className="grid gap-5 sm:grid-cols-2">
-                <div className="grid gap-2">
-                  <label
-                    htmlFor={ids.name}
-                    className="text-sm font-bold text-text-primary"
-                  >
-                    Name{" "}
-                    <span className="font-medium text-text-secondary">
-                      (required)
-                    </span>
-                  </label>
-                  <input
-                    id={ids.name}
-                    name="name"
-                    type="text"
-                    autoComplete="name"
-                    required
-                    aria-invalid={Boolean(fieldErrors.name)}
-                    aria-describedby={describedBy("name")}
-                    className={inputClass}
-                  />
-                  {fieldErrors.name && (
-                    <p
-                      id={`${ids.name}-error`}
-                      className="text-sm font-medium text-destructive"
-                    >
-                      {fieldErrors.name}
-                    </p>
-                  )}
-                </div>
-
-                <div className="grid gap-2">
-                  <label
-                    htmlFor={ids.email}
-                    className="text-sm font-bold text-text-primary"
-                  >
-                    Email{" "}
-                    <span className="font-medium text-text-secondary">
-                      (required)
-                    </span>
-                  </label>
-                  <input
-                    id={ids.email}
-                    name="email"
-                    type="email"
-                    inputMode="email"
-                    autoComplete="email"
-                    required
-                    aria-invalid={Boolean(fieldErrors.email)}
-                    aria-describedby={describedBy("email")}
-                    className={inputClass}
-                  />
-                  {fieldErrors.email && (
-                    <p
-                      id={`${ids.email}-error`}
-                      className="text-sm font-medium text-destructive"
-                    >
-                      {fieldErrors.email}
-                    </p>
-                  )}
-                </div>
-
-                <div className="grid gap-2">
-                  <label
-                    htmlFor={ids.company}
-                    className="text-sm font-bold text-text-primary"
-                  >
-                    Company{" "}
-                    <span className="font-medium text-text-secondary">
-                      (optional)
-                    </span>
-                  </label>
-                  <input
-                    id={ids.company}
-                    name="company"
-                    type="text"
-                    autoComplete="organization"
-                    className={inputClass}
-                  />
-                </div>
-
-                <div className="grid gap-2">
-                  <label
-                    htmlFor={ids.phone}
-                    className="text-sm font-bold text-text-primary"
-                  >
-                    Phone{" "}
-                    <span className="font-medium text-text-secondary">
-                      (optional)
-                    </span>
-                  </label>
-                  <input
-                    id={ids.phone}
-                    name="phone"
-                    type="tel"
-                    autoComplete="tel"
-                    className={inputClass}
-                  />
-                </div>
-              </div>
-
-              <div className="grid gap-2">
-                <label
-                  htmlFor={ids.summary}
-                  className="text-sm font-bold text-text-primary"
-                >
-                  What decision do you need to make?{" "}
-                  <span className="font-medium text-text-secondary">
-                    (required)
-                  </span>
-                </label>
-                <p
-                  id={`${ids.summary}-hint`}
-                  className="text-sm leading-6 text-text-secondary"
-                >
-                  For example: blockchain or database, which platform, build or
-                  buy, or a review of a vendor proposal. Please do not include
-                  private keys, seed phrases, passwords or confidential
-                  documents.
-                </p>
-                <textarea
-                  id={ids.summary}
-                  name="summary"
-                  rows={5}
-                  required
-                  aria-invalid={Boolean(fieldErrors.summary)}
-                  aria-describedby={describedBy(
-                    "summary",
-                    `${ids.summary}-hint`,
-                  )}
-                  className={inputClass}
-                />
-                {fieldErrors.summary && (
-                  <p
-                    id={`${ids.summary}-error`}
-                    className="text-sm font-medium text-destructive"
-                  >
-                    {fieldErrors.summary}
-                  </p>
-                )}
-              </div>
-
-              <div ref={statusRef} tabIndex={-1} className="outline-none">
-                <div role="status" aria-live="polite">
-                  {status === "success" && (
-                    <div className="flex items-start gap-3 rounded-2xl border border-emerald-base/30 bg-emerald-base/10 p-4">
-                      <CircleCheckBig
-                        className="mt-0.5 h-5 w-5 shrink-0 text-emerald-base"
-                        aria-hidden="true"
-                      />
-                      <p className="text-sm font-semibold text-text-primary">
-                        Thank you. Your consulting enquiry has been received.
-                      </p>
-                    </div>
-                  )}
-                </div>
-                <div role="alert">
-                  {status === "error" && (
-                    <div className="flex items-start gap-3 rounded-2xl border border-destructive/30 bg-destructive/10 p-4">
-                      <CircleAlert
-                        className="mt-0.5 h-5 w-5 shrink-0 text-destructive"
-                        aria-hidden="true"
-                      />
-                      <div>
-                        <p className="text-sm font-semibold text-text-primary">
-                          Submission failed
-                        </p>
-                        <p className="mt-1 text-sm text-text-secondary">
-                          {errorMessage}
-                        </p>
-                      </div>
-                    </div>
-                  )}
-                </div>
-              </div>
-
-              <p
-                id={`${uid}-privacy`}
-                className="text-xs leading-6 text-text-secondary"
-              >
-                We use these details only to respond to your enquiry. Submitting
-                this form does not sign you up for marketing.
-              </p>
-
-              <button
-                type="submit"
-                disabled={status === "loading"}
-                aria-disabled={status === "loading"}
-                className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-amber-base px-6 py-3 text-sm font-black text-bg-base shadow-glow transition hover:-translate-y-0.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-base disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0 sm:justify-self-start"
-              >
-                {status === "loading" ? (
-                  <>
-                    <LoaderCircle
-                      className="h-4 w-4 animate-spin"
-                      aria-hidden="true"
-                    />
-                    Sending…
-                  </>
-                ) : (
-                  <>
-                    <Send className="h-4 w-4" aria-hidden="true" />
-                    Request a Consulting Discussion
-                  </>
-                )}
-              </button>
-            </form>
+            {formEl}
           </div>
 
           <aside className="space-y-4 lg:border-l lg:border-border-default lg:pl-8">

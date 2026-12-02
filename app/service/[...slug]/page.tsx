@@ -18,6 +18,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { faqPageSchema, serviceSchema } from "@/lib/structured-data";
 import ConsultingServicePage from "@/components/consulting/ConsultingServicePage";
+import ConsultingEnquiryForm from "@/components/consulting/ConsultingEnquiryForm";
 import { consultingService } from "@/data/consulting";
 import ContentPage from "@/components/content-page/ContentPage";
 import { getContentPage } from "@/data/content-pages";
@@ -358,9 +359,8 @@ export default async function ServicePage({
   if (slug === "resources/blockchain-content-library") {
     return <ContentLibraryPage title={service.title} />;
   }
-  if (slug === CONSULTING_SERVICE_SLUG) {
-    return <ConsultingServicePage image={service.image} />;
-  }
+  // Content-driven pages (from /content) take precedence over the legacy
+  // hand-built pages, including the old consulting page.
   const contentPage = getContentPage(`/service/${slug}`);
   if (contentPage) {
     return (
@@ -368,8 +368,25 @@ export default async function ServicePage({
         page={contentPage}
         relatedType="service"
         relatedSlug={slug}
+        // The consulting page keeps its existing enquiry form (same formId as
+        // before, so analytics continue).
+        slots={
+          slug === CONSULTING_SERVICE_SLUG
+            ? {
+                form: (
+                  <ConsultingEnquiryForm
+                    formId="consulting_service_enquiry"
+                    embedded
+                  />
+                ),
+              }
+            : undefined
+        }
       />
     );
+  }
+  if (slug === CONSULTING_SERVICE_SLUG) {
+    return <ConsultingServicePage image={service.image} />;
   }
 
   return (

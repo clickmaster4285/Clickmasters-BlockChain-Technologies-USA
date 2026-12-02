@@ -1,4 +1,6 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
+import ContentPage from "@/components/content-page/ContentPage";
+import { getContentPage } from "@/data/content-pages";
 import Link from "next/link";
 
 import {
@@ -18,13 +20,23 @@ import BackToTop from "@/components/ui/BackToTop";
 import { createMetadata } from "@/config/metadata";
 import { technologies } from "@/data/technologies";
 
-export const generateMetadata = () =>
-  createPageMetadata({
+export const generateMetadata = () => {
+  const contentPage = getContentPage("/technologies");
+  if (contentPage) {
+    return createPageMetadata({
+      title: contentPage.meta.title,
+      description: contentPage.meta.description,
+      path: contentPage.path,
+      image: contentPage.ogImage?.src ?? contentPage.hero.image.src,
+    });
+  }
+  return createPageMetadata({
     title: "Blockchain Technologies We Use",
     description:
       "Explore the blockchain platforms, smart contract tools, infrastructure, and Web3 technologies used by ClickMasters to build secure production-ready products.",
     path: "/technologies",
   });
+};
 
 const selectionPrinciples = [
   {
@@ -54,6 +66,18 @@ const selectionPrinciples = [
 ];
 
 export default function TechnologiesPage() {
+  // Content-driven hub (from /content) replaces the legacy layout when present.
+  const contentPage = getContentPage("/technologies");
+  if (contentPage) {
+    return (
+      <ContentPage
+        page={contentPage}
+        relatedType="technologies"
+        relatedSlug=""
+      />
+    );
+  }
+
   return (
     <div className="min-h-screen bg-bg-base text-text-primary">
       <Navbar />

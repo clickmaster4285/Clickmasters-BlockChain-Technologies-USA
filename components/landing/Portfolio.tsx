@@ -109,12 +109,15 @@ export function Portfolio() {
             >
               {/* Preview image */}
               <div className="relative aspect-[16/10] overflow-hidden bg-[#070b16]">
+                {/* Lossless UI mockups served as-is: the optimizer's AVIF
+                    re-encode blurs their small text. No hover zoom (resampling
+                    softens text). */}
                 <Image
                   src={p.image}
                   alt={p.alt}
                   fill
-                  sizes="(max-width: 768px) 100vw, 50vw"
-                  className="object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]"
+                  unoptimized
+                  className="object-cover"
                 />
                 <span className="absolute right-4 top-4 rounded-full border border-white/[0.15] bg-[#0a1020]/80 px-2.5 py-1 font-mono text-[10px] font-semibold uppercase tracking-wider text-slate-200 backdrop-blur">
                   Illustrative concept

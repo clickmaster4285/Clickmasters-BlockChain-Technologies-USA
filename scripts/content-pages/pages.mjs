@@ -873,4 +873,260 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "hire-blockchain-developers",
+    source: "hire-page-seo/07-new-hire-page-content.md",
+    h1: "Hire Blockchain Developers for Your Team or Project",
+    path: "/hire",
+    navLabel: "Hire Blockchain Developers",
+    kicker: "Hire Blockchain Developers",
+    breadcrumb: [
+      {
+        name: "Home",
+        path: "/"
+      }
+    ],
+    meta: {
+      title: "Hire Blockchain Developers & Dedicated Teams",
+      description: "Hire blockchain developers through a dedicated team or a fixed-scope project. See the roles we cover, how engagements work and what to send to get started."
+    },
+    imageDir: "hire-blockchain-developers",
+    og: "og-hire-blockchain-developers.webp",
+    hero: {
+      file: "hire-blockchain-developers-engagement-models.webp",
+      alt: "Three ways to hire blockchain developers through ClickMasters: dedicated developer, dedicated team, fixed-scope project"
+    },
+    slots: {
+      library: "Existing library grid"
+    },
+    images: [
+      {
+        heading: "Roles and expertise",
+        file: "blockchain-developer-roles-and-expertise-map.webp",
+        alt: "Map of blockchain developer roles: smart contracts, Web3 apps, Solana, Polkadot, Fabric, exchanges, startups, security"
+      },
+      {
+        heading: "How hiring with ClickMasters works",
+        file: "how-hiring-blockchain-developers-works-four-steps.webp",
+        alt: "Four steps to hire blockchain developers: share requirements, receive a recommendation, review before committing, start work"
+      },
+      {
+        heading: "In-house hire, freelancers or a delivery partner?",
+        file: "in-house-vs-freelancer-vs-blockchain-delivery-partner.webp",
+        alt: "Comparison of an in-house blockchain hire, a freelancer and a delivery partner: when each works well and what to watch for"
+      }
+    ]
+  },
+  {
+    key: "blockchain-consulting",
+    source: "blockchain-consulting-seo/08-new-blockchain-consulting-page-content.md",
+    h1: "Blockchain Consulting Services for Feasibility",
+    path: "/service/blockchain-consulting",
+    navLabel: "Blockchain Consulting",
+    kicker: "Blockchain Consulting",
+    breadcrumb: [
+      {
+        name: "Home",
+        path: "/"
+      },
+      {
+        name: "Services",
+        path: "/service"
+      }
+    ],
+    meta: {
+      title: "Blockchain Consulting Services: Feasibility, Platform & Vendor",
+      description: "Blockchain consulting for feasibility, platform selection, architecture planning and vendor evaluation. See deliverables, a sample assessment and how fees are set."
+    },
+    imageDir: "blockchain-consulting",
+    og: "blockchain-consulting-services-og.webp",
+    hero: {
+      file: "blockchain-consulting-services-hero.webp",
+      alt: "Blockchain consulting: feasibility, platform and vendor questions leading to a written recommendation"
+    },
+    faqHeading: "Questions before engaging",
+    ctaLinks: {
+      "View the sample assessment": "#sample-feasibility-assessment-shared-supplier-traceability-records"
+    },
+    slots: {
+      form: "Existing form"
+    },
+    images: [
+      {
+        heading: "Which decision are you facing?",
+        file: "blockchain-consulting-decision-map.webp",
+        alt: "Decision map pairing five blockchain questions with the consulting deliverable that answers each one"
+      },
+      {
+        heading: "Feasibility assessment",
+        file: "blockchain-feasibility-assessment-checks.webp",
+        alt: "Feasibility checks on participants, intermediaries, data integrity, alternatives and adoption leading to a recommendation"
+      },
+      {
+        heading: "Sample feasibility assessment: shared supplier traceability records",
+        file: "sample-feasibility-assessment-supplier-traceability.webp",
+        alt: "Fictional supplier traceability assessment comparing central database, permissioned blockchain and hybrid options"
+      },
+      {
+        heading: "How an engagement works",
+        file: "blockchain-consulting-engagement-process.webp",
+        alt: "Four-step consulting engagement: requirements discussion, agreed scope and terms, assessment, findings review"
+      },
+      {
+        heading: "Consulting, implementation and specialist advice",
+        file: "consulting-vs-development-vs-specialist-advice.webp",
+        alt: "Boundaries of blockchain consulting, separate development work, and legal, tax and independent audit specialists"
+      }
+    ]
+  },
+  {
+    key: "blockchain-solutions",
+    source: "blockchain-solutions-hub-seo/08-new-blockchain-solutions-hub-content.md",
+    h1: "Blockchain Solutions by Use Case",
+    path: "/solution",
+    navLabel: "Blockchain Solutions",
+    kicker: "Blockchain Solutions",
+    breadcrumb: [
+      {
+        name: "Home",
+        path: "/"
+      }
+    ],
+    meta: {
+      title: "Blockchain Solutions by Use Case & Industry",
+      description: "Find the blockchain solution that fits your business need, industry or project stage, from smart contracts to tokenization, and see when blockchain isn't needed."
+    },
+    imageDir: "blockchain-solutions",
+    og: "og-blockchain-solutions-by-use-case-industry.webp",
+    hero: {
+      file: "blockchain-solutions-by-need-industry-and-stage.webp",
+      alt: "Blockchain solutions hub: start from your problem, then browse by business need, industry or project stage"
+    },
+    images: [
+      {
+        heading: "Find a solution by business need",
+        file: "blockchain-solutions-by-business-need-map.webp",
+        alt: "Nine blockchain solution areas by business need, from deciding whether blockchain fits to secure launch"
+      },
+      {
+        heading: "Find a solution by industry",
+        file: "blockchain-solutions-by-industry.webp",
+        alt: "Blockchain use cases by industry: finance, banks, supply chain, healthcare, real estate, insurance, energy, more"
+      },
+      {
+        heading: "Find a solution by project stage",
+        file: "blockchain-solutions-by-project-stage-timeline.webp",
+        alt: "Five project stages for blockchain solutions: still deciding, planning, ready to build, launch and production"
+      },
+      {
+        heading: "When blockchain isn't the right tool",
+        file: "when-blockchain-isnt-the-right-tool-decision-flow.webp",
+        alt: "Decision flow: four checks showing when a conventional database fits better than a blockchain"
+      }
+    ]
+  },
+  {
+    key: "blockchain-technologies",
+    source: "blockchain-technologies-hub-seo/08-new-blockchain-technologies-hub-content.md",
+    h1: "Blockchain Platforms: Compare",
+    path: "/technologies",
+    navLabel: "Technologies We Work With",
+    kicker: "Blockchain Platforms",
+    breadcrumb: [
+      {
+        name: "Home",
+        path: "/"
+      }
+    ],
+    meta: {
+      title: "Blockchain Platforms Compared: How to Choose",
+      description: "Compare Ethereum, layer 2s, Solana, appchain frameworks and Hyperledger Fabric on security, finality, fees and tooling, and learn how to choose for your project."
+    },
+    imageDir: "blockchain-technologies",
+    og: "og-blockchain-platforms-compared.webp",
+    hero: {
+      file: "blockchain-platform-types-overview.webp",
+      alt: "Four blockchain platform types: Ethereum and layer 2s, other public networks, appchain frameworks, permissioned ledgers"
+    },
+    images: [
+      {
+        heading: "Ethereum and Ethereum layer 2s",
+        file: "ethereum-layer-2-rollup-settlement-finality.webp",
+        alt: "Base and Arbitrum rollups post data and proofs to Ethereum: soft confirmations, Ethereum finality and withdrawal delays"
+      },
+      {
+        heading: "Application-specific chain frameworks",
+        file: "appchain-frameworks-cosmos-avalanche-polkadot.webp",
+        alt: "Appchain frameworks compared: Cosmos SDK, Avalanche L1s and Polkadot SDK on security source, languages and finality"
+      },
+      {
+        heading: "How to choose a blockchain platform",
+        file: "how-to-choose-a-blockchain-platform-seven-steps.webp",
+        alt: "Seven steps to choose a blockchain platform, from confirming you need one to prototyping and planning an exit"
+      },
+      {
+        heading: "How to read throughput, fee and finality claims",
+        file: "reading-blockchain-throughput-fee-finality-claims.webp",
+        alt: "How to read blockchain claims: advertised TPS, fee quotes, block time, value locked and platform status vs what to check"
+      }
+    ]
+  },
+  {
+    key: "smart-contract-audit-process",
+    source: "smart-contract-audit-process-seo/08-new-smart-contract-audit-process-content.md",
+    h1: "Smart Contract Audit Process",
+    path: "/process/smart-contract-audit-process",
+    navLabel: "Blockchain Security Audits",
+    kicker: "Smart Contract Audits",
+    breadcrumb: [
+      {
+        name: "Home",
+        path: "/"
+      },
+      {
+        name: "Development Process",
+        path: "/process"
+      }
+    ],
+    meta: {
+      title: "Smart Contract Audit Process: Steps, Findings & Launch",
+      description: "How the smart contract audit process works, from scope and preparation to manual review, findings, fix review and launch readiness — and what an audit cannot guarantee."
+    },
+    imageDir: "smart-contract-audit-process",
+    og: "og-smart-contract-audit-process.webp",
+    hero: {
+      file: "smart-contract-audit-process-ten-stages.webp",
+      alt: "Ten stages of the smart contract audit process, from scope definition and preparation to the final report and launch"
+    },
+    dropLines: [
+      "^[*]Process guide · Last reviewed"
+    ],
+    images: [
+      {
+        heading: "3. Defining the audit scope",
+        file: "smart-contract-audit-scope-boundaries.webp",
+        alt: "Audit scope boundaries: reviewed contracts at a fixed commit, trusted dependencies assumed, off-chain systems not covered"
+      },
+      {
+        heading: "8. Automated and tool-assisted analysis",
+        file: "smart-contract-audit-analysis-techniques-limits.webp",
+        alt: "Smart contract analysis techniques compared: static analysis, fuzzing, invariant testing, symbolic execution and more"
+      },
+      {
+        heading: "Factors that determine severity",
+        file: "smart-contract-audit-finding-severity-factors.webp",
+        alt: "Factors that set audit finding severity: impact, likelihood, privileges, preconditions, funds at risk and reversibility"
+      },
+      {
+        heading: "12. Remediation",
+        file: "smart-contract-audit-remediation-finding-status-flow.webp",
+        alt: "Audit finding flow: triage, then fix, mitigate, accept or dispute; fixes are regression-tested and verified in fix review"
+      },
+      {
+        heading: "15. Launch readiness: what must be true before deployment",
+        file: "smart-contract-launch-readiness-checks.webp",
+        alt: "Smart contract launch readiness checks beyond the audit: code identity, configuration, keys, multisig, monitoring, response"
+      }
+    ]
+  },
 ];

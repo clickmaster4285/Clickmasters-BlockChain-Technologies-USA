@@ -1,4 +1,6 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
+import ContentPage from "@/components/content-page/ContentPage";
+import { getContentPage } from "@/data/content-pages";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -15,13 +17,23 @@ import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { createMetadata } from "@/config/metadata";
 
-export const generateMetadata = () =>
-  createPageMetadata({
+export const generateMetadata = () => {
+  const contentPage = getContentPage("/solution");
+  if (contentPage) {
+    return createPageMetadata({
+      title: contentPage.meta.title,
+      description: contentPage.meta.description,
+      path: contentPage.path,
+      image: contentPage.ogImage?.src ?? contentPage.hero.image.src,
+    });
+  }
+  return createPageMetadata({
     title: "Blockchain Solutions Hub",
     description:
       "Blockchain solutions by use case: smart contracts, DeFi, tokenization, wallets and payments, exchanges, enterprise ledgers, Web3 apps, and strategy.",
     path: "/solution",
   });
+};
 
 type Solution = {
   icon: typeof Wallet;
@@ -165,6 +177,14 @@ const solutions: Solution[] = [
 ];
 
 export default function SolutionPage() {
+  // Content-driven hub (from /content) replaces the legacy layout when present.
+  const contentPage = getContentPage("/solution");
+  if (contentPage) {
+    return (
+      <ContentPage page={contentPage} relatedType="service" relatedSlug="" />
+    );
+  }
+
   return (
     <div className="min-h-screen bg-background text-foreground">
       <Navbar />
