@@ -28,6 +28,10 @@ Every wallet we build gets the same core treatment:
 - One accountable project lead
 - Support after launch
 
+> - **What we build:** self-custody mobile and embedded wallets, custodial infrastructure for exchanges and payment platforms, MPC and multi-signature approval systems, and ERC-4337 smart account wallets.
+> - **Who it is for:** consumer apps, exchanges, payment platforms and businesses that need to hold, move or approve digital assets.
+> - **Key trade-off:** who controls the keys shapes your security model, your regulatory profile and how users recover access, so the custody model is chosen before anything else.
+
 ---
 
 ## What Is Crypto Wallet Development?

@@ -167,7 +167,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/howto/how-to-integrate-crypto-payment-gateway":
     "Crypto Payment Gateway Integration Guide | Clickmasters",
   "/howto/how-to-launch-a-token":
-    "How to Launch a Token: Legal to Marketing | Clickmasters",
+    "How to Launch a Token: Step-by-Step Guide | Clickmasters",
   "/howto/how-to-launch-defi-protocol":
     "How to Launch a DeFi Protocol | Clickmasters",
   "/howto/how-to-launch-nft-collection":

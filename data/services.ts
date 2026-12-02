@@ -10647,6 +10647,8 @@ const rawServices: RawService[] = [
     title:
       "Commodity Tokenization — Gold, Carbon Credits, and Renewable Energy Certificates on Blockchain",
     slug: "commodity-tokenization",
+    description:
+      "Commodity tokenization services for gold, silver, carbon credits and RECs: custodian-backed tokens, 1:1 reserves, redemption and audited attestations.",
     url: "/commodity-tokenization/",
     schema: ["Article", "FAQPage", "BreadcrumbList"],
     internalLinks: [
@@ -10660,7 +10662,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "What Makes a Commodity Token Real",
         content:
-          "Physical commodities (gold, silver, oil) and environmental credits (carbon, RECs) are being tokenized at scale. Here is the technical architecture that distinguishes real commodity tokens from marketing claims.\n\nA genuine commodity token must satisfy: (1) the underlying commodity actually exists and is held by a trusted custodian, (2) each token maps 1:1 to a specific quantity of the commodity, (3) the token holder can redeem for the physical commodity (or its cash equivalent), and (4) the custodian's holdings are independently audited.\n\n**PAXG (Pax Gold) — the model:** Each PAXG token represents one fine troy ounce of gold held in LBMA vaults. Monthly attestation by Withum (accounting firm). Token holders can redeem for gold bars or cash. $1.2B in gold backed as of 2024.",
+          "Physical commodities (gold, silver, oil) and environmental credits (carbon, RECs) are being tokenized at scale. Here is the technical architecture that distinguishes real commodity tokens from marketing claims, and the standard our commodity tokenization services are built to.\n\nA genuine commodity token must satisfy: (1) the underlying commodity actually exists and is held by a trusted custodian, (2) each token maps 1:1 to a specific quantity of the commodity, (3) the token holder can redeem for the physical commodity (or its cash equivalent), and (4) the custodian's holdings are independently audited.\n\n**PAXG (Pax Gold) — the model:** Each PAXG token represents one fine troy ounce of gold held in LBMA vaults. Monthly attestation by Withum (accounting firm). Token holders can redeem for gold bars or cash. $1.2B in gold backed as of 2024.",
       },
       {
         type: "code",
@@ -10676,8 +10678,19 @@ const rawServices: RawService[] = [
         content:
           'contract RECToken is ERC721 {\n    // Each REC = 1 MWh of verified renewable generation\n  \n    struct REC {\n        string generatorId;     // EIA facility ID\n        string fuelType;        // Solar, Wind, Hydro, etc.\n        string state;           // US state of generation\n        uint256 generationYear; // Vintage year\n        uint256 generationMonth;\n        bool retired;           // True = credit used/claimed, cannot be sold\n    }\n  \n    mapping(uint256 => REC) public recs;\n  \n    // Mint when MWh generation verified by NERC-certified issuer\n    function mintREC(\n        address recipient,\n        string calldata generatorId,\n        string calldata fuelType,\n        string calldata state,\n        uint256 year,\n        uint256 month\n    ) external onlyIssuer returns (uint256 tokenId) {\n        tokenId = ++_tokenIdCounter;\n      \n        recs[tokenId] = REC({\n            generatorId: generatorId,\n            fuelType: fuelType,\n            state: state,\n            generationYear: year,\n            generationMonth: month,\n            retired: false\n        });\n      \n        _mint(recipient, tokenId);\n        emit RECMinted(tokenId, generatorId, year, month);\n    }\n  \n    // Corporate claims renewable energy: retires REC permanently\n    function retireREC(uint256 tokenId, string calldata retiredBy) external {\n        require(ownerOf(tokenId) == msg.sender, "Not owner");\n        require(!recs[tokenId].retired, "Already retired");\n      \n        recs[tokenId].retired = true;\n      \n        // Burn — prevents any future sale or double-claiming\n        _burn(tokenId);\n      \n        emit RECRetired(tokenId, retiredBy, block.timestamp);\n    }\n}',
       },
+      {
+        type: "text",
+        heading: "Our Commodity Tokenization Services",
+        content:
+          "Our commodity tokenization services cover the full system around the token, not just the contract:\n\n- **Token design:** fungible tokens for metals and other bulk commodities, and non-fungible tokens for unique credits such as RECs and carbon credits.\n- **Custodian integration:** mint and burn controlled by the vault operator or registry, so supply always matches holdings.\n- **Proof of reserves:** published attestations and on-chain reserve data that holders can check.\n- **Redemption:** flows for physical delivery or cash settlement, with minimums and fees enforced in the contract.\n- **Compliance hooks:** KYC and transfer rules where your offering or jurisdiction requires them.\n\nCommodity tokenization services only work when the custodian, auditor and legal structure are in place. We build the software and integrations; licensed custodians and your counsel handle their own roles.",
+      },
     ],
     faqs: [
+      {
+        question: "What do your commodity tokenization services include?",
+        answer:
+          "Our commodity tokenization services include token contract design, custodian and registry integration, proof-of-reserve reporting, redemption flows, compliance controls and the issuer and holder dashboards around them.",
+      },
       {
         question: "What is the difference between a carbon credit and a REC?",
         answer:
@@ -11956,6 +11969,25 @@ const rawServices: RawService[] = [
       text: "Book a Free Strategy Call →",
       type: "primary",
     },
+  },
+  {
+    // Rendered from content/dapp-development-seo via data/content-pages;
+    // this entry registers the route and feeds listings and related links.
+    title: "DApp Development Services",
+    slug: "dapp-development",
+    category: "Web3",
+    description:
+      "DApp development from smart contracts to wallet onboarding: decentralized apps with clear transactions, fast data and production-grade UX.",
+    excerpt:
+      "Full-stack decentralized app development: smart contracts, Web3 frontends, indexing, wallet onboarding and the UX that makes DApps usable.",
+    sections: [
+      {
+        type: "text",
+        heading: "Overview",
+        content:
+          "We build decentralized applications end to end: smart contracts, frontends, indexing and wallet flows, designed so users understand every transaction.",
+      },
+    ],
   },
 ];
 

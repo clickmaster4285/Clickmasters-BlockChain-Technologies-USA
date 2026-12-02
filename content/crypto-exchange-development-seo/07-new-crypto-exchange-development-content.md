@@ -26,6 +26,10 @@ An exchange is a financial system before it's a website. Every order changes bal
 
 [IMAGE: Hero. A clean architecture illustration with a trader's screen on one side and a layered stack beneath it: API gateway → risk → matching engine → ledger → wallets/blockchains.]
 
+> - **What we build:** centralized, decentralized and hybrid exchanges: the matching engine, the ledger, wallet and withdrawal infrastructure, trading APIs, and web, mobile and admin applications.
+> - **Who it is for:** founders, fintech companies and trading businesses building a trading platform that handles real money.
+> - **Key trade-off:** we build and integrate the software; licences, banking, liquidity partners and operations stay with you as the operator.
+
 ---
 
 ## What Crypto Exchange Development Includes

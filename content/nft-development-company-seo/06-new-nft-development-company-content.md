@@ -25,6 +25,10 @@ ClickMasters is an NFT development company for brands, game studios, event organ
 
 [IMAGE: Hero. A clean illustration of one NFT shown four ways: a ticket, a membership card, a game item and an artwork, all linked to one smart contract.]
 
+> - **What we build:** ERC-721 and ERC-1155 contracts, collection and generative drops, minting sites, custom marketplaces, and utility NFTs for tickets, memberships and loyalty.
+> - **Who it is for:** brands, game studios, event organisers, creators and enterprises, including those whose customers have never owned crypto.
+> - **Key trade-off:** an NFT is only as durable as the storage behind its metadata, and ERC-2981 royalties are a signal marketplaces can ignore, so storage and royalty design are settled before the mint.
+
 ---
 
 ## What Is NFT Development?

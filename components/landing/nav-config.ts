@@ -150,9 +150,8 @@ export const primaryNav: MenuSection[] = [
             icon: Globe2,
           },
           {
-            // No standalone dApp page yet; the Web3 page covers full-stack dApps.
             label: "DApp Development",
-            href: "/service/web3-development-company",
+            href: "/service/dapp-development",
             desc: "Decentralized apps with production-grade UX.",
             icon: Layers,
           },

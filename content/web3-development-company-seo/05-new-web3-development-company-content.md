@@ -26,6 +26,10 @@ Some teams arrive with a whitepaper. Others have an existing app and want to add
 
 [IMAGE: Hero illustration. A layered diagram of a dApp (interface → wallet → contracts → chain), not stock "blockchain cubes".]
 
+> - **What we build:** full-stack decentralized applications: the smart contracts, the web app on top of them, the wallet experience, indexing, and the infrastructure that keeps it all running after launch.
+> - **Who it is for:** startups, protocols and established businesses, whether you're starting from a whitepaper or adding tokens, on-chain payments or wallet login to an existing app.
+> - **Key trade-off:** anything on-chain is public, costs fees and is hard to change, so we decide first what actually needs a blockchain and keep everything else conventional.
+
 ---
 
 ## What Is Web3 Development?

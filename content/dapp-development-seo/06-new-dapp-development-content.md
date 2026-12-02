@@ -21,6 +21,10 @@ The result is a DApp that behaves like a production product. Users understand wh
 - One accountable project lead
 - Support after launch
 
+> - **What we build:** smart contracts plus the Web3 frontend and backend around them, with wallet onboarding, transaction feedback, error recovery and fast on-chain data.
+> - **Who it is for:** teams launching a decentralized app for real users, who need to understand what they're signing, see what happened, and recover when something fails.
+> - **Key trade-off:** on-chain actions need a wallet, a signature and a fee, and can't simply be undone, so the UX has to make each step clear rather than leave users guessing.
+
 ---
 
 ## What Is DApp Development?

@@ -3,7 +3,8 @@
 // Output: data/content-pages/<key>.json (consumed by components/content-page)
 //
 // Editorial material is stripped: HTML comments, editor/file-note blockquotes,
-// [CONFIRM …], [VERIFY …], [PLACEHOLDER …] and [EDITOR NOTE …] notes, and
+// [CONFIRM …], [VERIFY …], [PLACEHOLDER …], [EDITOR NOTE …], [LEGAL REVIEW …]
+// and [IMAGE: …] notes, and
 // "→ link:" developer instructions.
 import fs from "node:fs";
 import path from "node:path";
@@ -21,7 +22,8 @@ fs.mkdirSync(outDir, { recursive: true });
 /* 1. Clean the raw markdown                                           */
 /* ------------------------------------------------------------------ */
 
-const NOTE_START = /\[(CONFIRM|VERIFY|PLACEHOLDER|EDITOR NOTE)/;
+const NOTE_START =
+  /\[(CONFIRM|VERIFY|PLACEHOLDER|EDITOR NOTE|LEGAL REVIEW|IMAGE:)/;
 
 /** Removes bracketed editorial notes, including multi-line ones. */
 function stripNotes(src) {
@@ -377,7 +379,18 @@ function build(page) {
         if (hi >= 0) idx = hi + 1;
       }
       if (idx < 0) continue;
-      if (sec.blocks[idx]?.t === "p") idx++;
+      if (f.after) {
+        // Place after the paragraph starting with `after` and the block it introduces.
+        const ai = sec.blocks.findIndex(
+          (b, k) =>
+            k >= idx &&
+            b.t === "p" &&
+            plain(b.c).toLowerCase().startsWith(f.after.toLowerCase()),
+        );
+        if (ai < 0) continue;
+        idx = ai + 1;
+        if (sec.blocks[idx] && sec.blocks[idx].t !== "h") idx++;
+      } else if (sec.blocks[idx]?.t === "p") idx++;
       sec.blocks.splice(idx, 0, img(f));
       placed = true;
       break;
@@ -388,7 +401,7 @@ function build(page) {
 
   // FAQ
   const faqSec = sections.find((s) =>
-    /frequently asked|^faq/i.test(plain(s.title)),
+    /frequently asked|\bfaqs?\b/i.test(plain(s.title)),
   );
   const faq = [];
   if (faqSec) {
@@ -464,7 +477,7 @@ for (const page of PAGES) {
       JSON.stringify(data),
     );
     const leftover = JSON.stringify(data).match(
-      /\[(CONFIRM|VERIFY|PLACEHOLDER|EDITOR)|→ link|Editor:/g,
+      /\[(CONFIRM|VERIFY|PLACEHOLDER|EDITOR|LEGAL REVIEW|IMAGE:)|→ link|Editor:/g,
     );
     console.log(
       `${page.key}: ${data.sections.length} sections, ${data.faq.length} FAQs${leftover ? `  ⚠ leftover: ${leftover.join(", ")}` : ""}`,

@@ -9,7 +9,11 @@ Last reviewed: 30 November 2026. Items marked [CONFIRM] / [LEGAL REVIEW] must be
 
 *Last reviewed: 30 November 2026 · Reading time: about 30 minutes*
 
-> **Important:** This guide is general educational information. It is not legal, financial, investment or tax advice. Token regulation depends on your jurisdiction, the token's rights, how it is distributed and how it is marketed, and the rules change often. Speak to qualified legal and tax advisers before you design, sell, distribute or promote a token. **[LEGAL REVIEW]**
+*Important: This guide is general educational information. It is not legal, financial, investment or tax advice. Token regulation depends on your jurisdiction, the token's rights, how it is distributed and how it is marketed, and the rules change often. Speak to qualified legal and tax advisers before you design, sell, distribute or promote a token.* **[LEGAL REVIEW]**
+
+> - **What this guide covers:** the 14 stages of a token launch, from deciding whether you need a token through tokenomics, vesting, legal advice, contracts, audits, the TGE, DEX liquidity and post-launch operations.
+> - **Who it is for:** founders and product teams planning a token for an existing or upcoming product.
+> - **Key point:** creating a token contract takes minutes; a launch is the economics, legal structure, security, distribution, liquidity and operations around it.
 
 ## Quick answer
 

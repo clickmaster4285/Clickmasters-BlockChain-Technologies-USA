@@ -12,7 +12,7 @@ Regulatory statements are current as of 1 December 2026. See 05 and 12.
 
 Tokenizing an asset doesn't mean minting a token. It means running a system that connects a legal structure, a set of verified investors, a compliance rulebook, an ownership register and a cash-flow engine, and keeps all of them in agreement for the life of the asset.
 
-ClickMasters provides **asset tokenization platform development** for real estate, fund interests, private credit, commodities and infrastructure. We build the full software stack:
+ClickMasters provides **asset tokenization platform development** and asset tokenization services for real estate, fund interests, private credit, commodities and infrastructure. We build the full software stack:
 - permissioned token contracts and the identity layer behind them;
 - investor onboarding and KYC integrations;
 - the ownership register and its reconciliation with your transfer agent;
@@ -24,6 +24,10 @@ ClickMasters provides **asset tokenization platform development** for real estat
 We're software engineers. We build what your securities counsel and licensed partners require, and we don't take on their roles. We aren't a broker-dealer, transfer agent, trading venue, custodian or law firm. That clear division is how regulated tokenization projects get built properly.
 
 **[Book a tokenization architecture call](/contact)** · [See what drives tokenization cost](/cost/asset-tokenization-cost)
+
+> - **What we build:** permissioned token contracts and identity, investor onboarding and KYC, the ownership register, distributions and redemptions, custody connections, portals and APIs.
+> - **Who it is for:** issuers and platforms tokenizing real estate, fund interests, private credit, commodities and infrastructure.
+> - **Key trade-off:** minting the token is the easy part; the platform has to keep the legal structure, investors, compliance rules, register and cash flows in agreement for the life of the asset, alongside counsel and licensed partners whose roles we don't take on.
 
 ---
 
@@ -88,7 +92,7 @@ Most projects start with stages 3–5 and find out in production that stages 6�
 
 ## Asset Classes We Build Tokenization Platforms For
 
-The core architecture stays the same across asset classes. The servicing logic, data sources and rules change a lot.
+Our asset tokenization services use the same core architecture across asset classes. The servicing logic, data sources and rules change a lot.
 
 ### Real Estate
 
@@ -551,7 +555,7 @@ The offering type, chosen by your counsel, determines the rules the platform enf
 
 ## Custom Build, White-Label or Hybrid?
 
-There's no single right answer. Here is how we'd give it to you.
+Our asset tokenization services cover all three options, and there's no single right answer. Here is how we'd give it to you.
 
 | | White-label / SaaS platform | Custom build | Hybrid |
 |---|---|---|---|
@@ -576,7 +580,7 @@ When a custom platform is justified, we build on open standards. You're not tied
 
 ## How We Develop Your Tokenization Platform
 
-Each phase produces something you can review and use, even if you stop there.
+Our asset tokenization services run in phases. Each phase produces something you can review and use, even if you stop there.
 
 | Phase | What happens | What you receive |
 |---|---|---|
@@ -659,6 +663,9 @@ For a single standard offering, a white-label platform or a licensed full-stack 
 ### Which blockchain is best for asset tokenization?
 There's no universal best. Ethereum and its layer-2 networks offer the broadest custody and standards support. Solana, Stellar, Hedera and XRPL have native permission controls. Canton and private EVM networks offer privacy and control. We recommend a network based on your regulators, custodians, investors, privacy needs and integration targets.
 
+### What do your asset tokenization services include?
+Our asset tokenization services cover the software side end to end: permissioned token contracts, investor onboarding and KYC integrations, the ownership register, distributions and redemptions, custody connections, issuer and investor portals, and APIs to your existing providers. Legal structuring, broker-dealer, transfer-agent and custody roles stay with your counsel and licensed partners.
+
 ### How long does it take and what does it cost?
 It depends on scope: the number of assets, the asset classes, the integrations, secondary-market needs and the audit scope. Our [asset tokenization cost guide](/cost/asset-tokenization-cost) gives indicative ranges, and discovery ends with a scoped plan.
 
@@ -669,7 +676,7 @@ You do. We deploy to your infrastructure and repositories, hand ownership and ag
 
 ## Plan Your Tokenization Platform
 
-Tell us about your asset and we'll show you how the platform should work: what goes on-chain, which standard and network fit, which providers you'll need, and what to build versus buy.
+Tell us about your asset and we'll show you how our asset tokenization services would apply and how the platform should work: what goes on-chain, which standard and network fit, which providers you'll need, and what to build versus buy.
 
 **To make the first call productive, send us:**
 1. **The asset**: type, number of assets planned, cash flows.

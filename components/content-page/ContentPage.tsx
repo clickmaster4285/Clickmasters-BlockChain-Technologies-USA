@@ -27,19 +27,70 @@ import TableOfContents from "./TableOfContents";
 const plain = (nodes: Inline[]): string =>
   nodes.map((n) => ("v" in n ? n.v : plain(n.c))).join("");
 
+type ListBlockT = Extract<Block, { t: "ul" | "ol" }>;
+
+const isNote = (b: Block) => b.t === "p" && b.c.length === 1 && b.c[0].t === "i";
+
+/** Short trust points ("NDA before the first meeting") render as chips in the hero. */
+const isChipList = (b: Block): b is ListBlockT =>
+  b.t === "ul" &&
+  b.items.every((it) => !it.children && plain(it.c).length <= 40);
+
+/**
+ * Splits the intro so the hero fits one screen: the hero keeps the lead
+ * paragraph, CTA buttons, short trust chips and small notes; longer intro
+ * copy (extra paragraphs, feature lists) moves just below the hero.
+ */
+function splitIntro(blocks: Block[]) {
+  const hero: Block[] = [];
+  const rest: Block[] = [];
+  let lead: Extract<Block, { t: "p" }> | null = null;
+  for (const b of blocks) {
+    if (b.t === "quote") continue; // rendered as "At a glance"
+    if (b.t === "cta" || isNote(b) || (lead && isChipList(b))) {
+      hero.push(b);
+    } else if (b.t === "p" && !lead) {
+      lead = b;
+      // A lead ending "…We engineer:" introduces a list that moves below the
+      // hero, so its last sentence moves with the list.
+      const last = b.c[b.c.length - 1];
+      if (last?.t === "text" && last.v.trimEnd().endsWith(":")) {
+        const cut = last.v.lastIndexOf(". ");
+        if (cut >= 0 || b.c.length > 1) {
+          // Split inside the text node, or (when the previous sentence ends in
+          // bold/link text) move the whole trailing text node.
+          const head = cut >= 0 ? last.v.slice(0, cut + 1) : "";
+          const tail = cut >= 0 ? last.v.slice(cut + 2) : last.v.trim();
+          hero.push({
+            t: "p",
+            c: [...b.c.slice(0, -1), ...(head ? [{ t: "text" as const, v: head }] : [])],
+          });
+          rest.push({ t: "p", c: [{ t: "text", v: tail }] });
+          continue;
+        }
+      }
+      hero.push(b);
+    } else {
+      rest.push(b);
+    }
+  }
+  return { hero, rest };
+}
+
 /** Shortens long H2s for the table of contents ("A: B" → "A"). */
 const tocLabel = (title: string) => {
   const short = title.split(/:\s|\s—\s/)[0];
   return short.length > 12 ? short : title;
 };
 
-function Hero({ page }: { page: ContentPageData }) {
-  const blocks = page.hero.blocks.filter((b) => b.t !== "quote");
-  const firstP = blocks.findIndex((b) => b.t === "p");
+function Hero({ page, blocks }: { page: ContentPageData; blocks: Block[] }) {
+  const firstP = blocks.findIndex((b) => b.t === "p" && !isNote(b));
   const crumbs = [...page.breadcrumb, { name: page.navLabel, path: page.path }];
 
   return (
-    <section className="relative overflow-hidden bg-[#0a1020] pb-16 pt-32 text-white lg:pb-20 lg:pt-36">
+    // Fills the first screen exactly (svh handles mobile browser bars), content
+    // centred vertically below the fixed navbar. Grows only if content is taller.
+    <section className="relative flex min-h-svh items-center overflow-hidden bg-[#0a1020] pb-12 pt-28 text-white">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.035)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.035)_1px,transparent_1px)] bg-[size:48px_48px]"
@@ -48,7 +99,7 @@ function Hero({ page }: { page: ContentPageData }) {
         aria-hidden="true"
         className="pointer-events-none absolute -right-40 -top-40 h-[560px] w-[560px] rounded-full bg-amber-500/20 blur-[120px]"
       />
-      <div className="site-container relative grid items-center gap-12 px-6 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)]">
+      <div className="site-container relative grid w-full items-center gap-12 px-6 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)]">
         <div>
           <nav aria-label="Breadcrumb" className="mb-6">
             <ol className="flex flex-wrap items-center gap-1.5 text-sm text-slate-400">
@@ -82,21 +133,21 @@ function Hero({ page }: { page: ContentPageData }) {
             {page.kicker}
           </p>
 
-          <h1 className="mt-5 text-4xl font-extrabold leading-[1.08] tracking-tight md:text-5xl xl:text-[3.4rem]">
+          {/* On desktop the size follows screen height so long titles still fit one screen. */}
+          <h1 className="mt-5 text-4xl font-extrabold leading-[1.08] tracking-tight md:text-5xl lg:text-[clamp(2.25rem,5.4vh,3.4rem)]">
             <Inlines nodes={page.title} />
           </h1>
 
           <div className="mt-6 space-y-4 [&_li_a]:text-amber-light [&_p_a]:text-amber-light [&_p_a:hover]:text-amber-200 [&_strong]:text-white">
             {blocks.map((b, i) => {
               if (b.t === "p") {
-                const isNote = b.c.length === 1 && b.c[0].t === "i";
                 return (
                   <p
                     key={i}
                     className={
                       i === firstP
                         ? "text-lg leading-8 text-slate-200"
-                        : isNote
+                        : isNote(b)
                           ? "text-sm text-slate-400"
                           : "leading-7 text-slate-300"
                     }
@@ -107,19 +158,17 @@ function Hero({ page }: { page: ContentPageData }) {
               }
               if (b.t === "ul") {
                 return (
-                  <ul key={i} className="grid gap-3 pt-2">
+                  <ul key={i} className="flex flex-wrap gap-2 pt-1">
                     {b.items.map((it, j) => (
                       <li
                         key={j}
-                        className="flex gap-3 rounded-xl border border-white/10 bg-white/[0.04] p-3.5 text-[15px] leading-6 text-slate-300"
+                        className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-white/[0.04] px-3 py-1.5 text-sm text-slate-300"
                       >
                         <CheckCircle2
-                          className="mt-0.5 h-5 w-5 shrink-0 text-amber-light"
+                          className="h-4 w-4 shrink-0 text-amber-light"
                           aria-hidden="true"
                         />
-                        <span>
-                          <Inlines nodes={it.c} />
-                        </span>
+                        <Inlines nodes={it.c} />
                       </li>
                     ))}
                   </ul>
@@ -292,6 +341,7 @@ export default function ContentPage({
   const cta = page.sections.find((s) => s.kind === "cta");
   const related = page.sections.filter((s) => s.kind === "related");
   const glance = page.hero.blocks.find((b) => b.t === "quote");
+  const intro = splitIntro(page.hero.blocks);
 
   const toc = [
     ...main.map((s) => ({ id: s.id, label: tocLabel(plain(s.title)) })),
@@ -320,9 +370,15 @@ export default function ContentPage({
       />
 
       <main>
-        <Hero page={page} />
+        <Hero page={page} blocks={intro.hero} />
 
         <div className="site-container px-6 py-14 lg:py-20">
+          {intro.rest.length > 0 && (
+            <div className="mb-10 rounded-3xl border border-slate-200 bg-white p-6 shadow-sm md:p-8 [&>*:first-child]:mt-0">
+              <Blocks blocks={intro.rest} />
+            </div>
+          )}
+
           {glance && glance.t === "quote" ? (
             <aside className="mb-14 grid items-center gap-8 rounded-3xl border border-amber-base/25 bg-gradient-to-br from-amber-50 via-white to-white p-6 shadow-sm md:p-8 xl:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] [&>*:first-child]:mt-0">
               <div className="relative min-w-0">

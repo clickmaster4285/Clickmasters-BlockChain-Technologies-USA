@@ -1,4 +1,5 @@
-// Page definitions for the "What We Do → Blockchain Engineering" pages.
+// Page definitions for the "What We Do → Blockchain Engineering" and
+// "Web3 & Digital Assets" pages.
 // SEO titles / descriptions come from each page's on-page SEO brief in /content.
 // `heading` = start of the H2/H3 the image is placed under (case-insensitive).
 
@@ -356,6 +357,519 @@ export const PAGES = [
         alt: "Eight-phase blockchain oracle integration process from assessment to monitoring",
         w: 1600,
         h: 760,
+      },
+    ],
+  },
+  // ---- What We Do → Web3 & Digital Assets ----
+  {
+    key: "web3-development-company",
+    source:
+      "web3-development-company-seo/05-new-web3-development-company-content.md",
+    h1: "Web3 Development Company for Products",
+    path: "/service/web3-development-company",
+    navLabel: "Web3 Development",
+    kicker: "Web3 Development",
+    breadcrumb: [
+      {
+        name: "Home",
+        path: "/",
+      },
+      {
+        name: "Services",
+        path: "/service",
+      },
+    ],
+    meta: {
+      title: "Web3 Development Company | Full-Stack dApps",
+      description:
+        "Web3 development company building full-stack dApps: smart contracts, wallet integration, indexing and post-launch support. Book a free strategy call.",
+    },
+    imageDir: "web3-development-company",
+    og: "og-web3-development-company.webp",
+    hero: {
+      file: "web3-development-company-hero.webp",
+      alt: "Layers of a Web3 application, from user interface and wallet to smart contracts and the blockchain network",
+    },
+    images: [
+      {
+        heading: "Web2 vs Web3",
+        file: "web2-vs-web3-application-comparison.webp",
+        alt: "Table comparing Web2 and Web3 apps on source of truth, identity, asset custody, rule changes, fees, data and interoperability",
+      },
+      {
+        heading: "Web3 Development Services",
+        file: "web3-development-services-overview.webp",
+        alt: "Grid of 12 Web3 development services, from custom dApp builds and smart contracts to wallets, DeFi, NFTs, DAOs and consulting",
+      },
+      {
+        heading: "How a Full-Stack Web3 Application",
+        file: "full-stack-web3-application-architecture.webp",
+        alt: "Full-stack Web3 architecture: frontend, wallet, RPC, smart contracts, indexer, backend, storage, oracles and monitoring",
+      },
+      {
+        heading: "Smart Contract Interaction and Transaction States",
+        file: "web3-transaction-lifecycle.webp",
+        alt: "Web3 transaction lifecycle: simulate, request signature, pending, confirmed, with a failed or rejected branch",
+      },
+      {
+        heading: "Choosing a Blockchain Network",
+        file: "choosing-a-blockchain-network.webp",
+        alt: "Matrix matching Web3 priorities to networks: Ethereum, Arbitrum, OP Mainnet, Base, Polygon PoS, BNB Chain, Solana, app-chains",
+      },
+      {
+        heading: "Our Web3 Development Process",
+        file: "web3-development-process.webp",
+        alt: "Eight-step Web3 development process from discovery and chain selection to deployment and monitoring",
+      },
+      {
+        heading: "Web3 Security and Quality Assurance",
+        file: "web3-security-and-quality-assurance-layers.webp",
+        alt: "Seven Web3 security layers: secure design, vulnerability testing, test depth, audits, wallet safety, infrastructure, monitoring",
+      },
+      {
+        heading: "Is Web3 the Right Fit",
+        file: "is-web3-right-fit-for-your-product.webp",
+        alt: "When Web3 fits, when a conventional architecture is better, and the hybrid design with a small on-chain core",
+      },
+    ],
+  },
+  {
+    key: "dapp-development",
+    source: "dapp-development-seo/06-new-dapp-development-content.md",
+    h1: "DApp Development Services",
+    path: "/service/dapp-development",
+    navLabel: "DApp Development",
+    kicker: "DApp Development",
+    breadcrumb: [
+      {
+        name: "Home",
+        path: "/",
+      },
+      {
+        name: "Services",
+        path: "/service",
+      },
+    ],
+    meta: {
+      title: "DApp Development Services | Production-Grade UX",
+      description:
+        "DApp development from smart contracts to wallet onboarding. ClickMasters builds decentralized apps with clear transactions, fast data and production-grade UX.",
+    },
+    imageDir: "dapp-development",
+    og: "og-dapp-development-services.webp",
+    hero: {
+      file: "dapp-development-services-production-grade-ux.webp",
+      alt: "DApp development: a decentralized app showing a transaction moving from wallet confirmation to confirmed",
+    },
+    images: [
+      {
+        heading: "How a DApp works",
+        file: "how-a-dapp-works-transaction-flow.webp",
+        alt: "Five-step DApp flow: connect wallet, read data, sign an action, network processes it, interface shows the result",
+      },
+      {
+        heading: "DApp vs traditional application",
+        file: "dapp-vs-traditional-application-comparison.webp",
+        alt: "Comparison of a DApp and a traditional application: logic, identity, rule changes, data, fees, speed and bug fixes",
+      },
+      {
+        heading: "1. Wallet Onboarding",
+        file: "dapp-wallet-onboarding-options.webp",
+        alt: "DApp wallet onboarding: browse read-only, then connect a browser, mobile or embedded wallet, sign in and start gasless",
+      },
+      {
+        heading: "2. Transactions Users Can Follow",
+        file: "dapp-transaction-states-preview-to-confirmed.webp",
+        alt: "DApp transaction states: simulate, preview, awaiting signature, pending, confirmed, plus cancelled, slow and failed",
+      },
+      {
+        heading: "DApp Architecture and Technology Stack",
+        file: "dapp-architecture-technology-stack.webp",
+        alt: "DApp architecture: frontend and wallet layer, RPC access, on-chain contracts and network, off-chain indexing and backend",
+      },
+      {
+        heading: "Choosing a Blockchain Network for Your DApp",
+        file: "dapp-blockchain-network-comparison.webp",
+        alt: "Comparison of blockchain networks for DApps: Ethereum, Layer 2s, Polygon, BNB, Avalanche, Solana, Cosmos, Fabric",
+      },
+      {
+        heading: "DApp Security and Quality Assurance",
+        file: "dapp-security-testing-layers.webp",
+        alt: "Layered DApp security: contract risks, testing layers, app and wallet security, reviews and audits, monitoring",
+      },
+      {
+        heading: "Our DApp Development Process",
+        file: "dapp-development-process-nine-stages.webp",
+        alt: "Nine-stage DApp development process from discovery and UX planning to deployment, monitoring and maintenance",
+      },
+    ],
+  },
+  {
+    key: "nft-development-company",
+    source:
+      "nft-development-company-seo/06-new-nft-development-company-content.md",
+    h1: "NFT Development Company for Tokens",
+    path: "/service/nft-development-company",
+    navLabel: "NFT Marketplace Development",
+    kicker: "NFT Development",
+    breadcrumb: [
+      {
+        name: "Home",
+        path: "/",
+      },
+      {
+        name: "Services",
+        path: "/service",
+      },
+    ],
+    meta: {
+      title: "NFT Development Company | Custom NFT Services",
+      description:
+        "NFT development company building ERC-721/1155 contracts, minting sites, marketplaces and utility NFTs for tickets, loyalty and games. Book a free call.",
+    },
+    imageDir: "nft-development-company",
+    og: "og-nft-development-company.webp",
+    hero: {
+      file: "nft-development-company-hero.webp",
+      alt: "NFT development use cases: one smart contract powering an event ticket, membership card, game item and artwork",
+    },
+    images: [
+      {
+        heading: "What Is NFT Development",
+        after: "How it works in practice",
+        file: "how-nft-works-contract-mint-metadata-transfer.webp",
+        alt: "How an NFT works in five steps: deploy contract, mint, attach metadata, transfer, and apps read ownership",
+        w: 1600,
+        h: 700,
+      },
+      {
+        heading: "Choosing the Right NFT Standard",
+        file: "nft-token-standards-erc721-erc1155-erc2981-comparison.webp",
+        alt: "Comparison of NFT standards ERC-721, ERC-721A, ERC-1155, ERC-2981 and soulbound ERC-5192 with best uses",
+      },
+      {
+        heading: "Royalties: What Code Can",
+        file: "nft-royalties-erc2981-vs-enforced-royalty-models.webp",
+        alt: "NFT royalty models compared: ERC-2981 signal only, transfer-restricting contracts, and your own marketplace",
+      },
+      {
+        heading: "NFT Minting and Collection Development",
+        after: "Delayed reveal",
+        file: "nft-generative-collection-minting-delayed-reveal-pipeline.webp",
+        alt: "Generative NFT collection pipeline from layered artwork and rarity report to allowlist mint and verifiable reveal",
+      },
+      {
+        heading: "NFT Marketplace Development",
+        file: "nft-marketplace-architecture.webp",
+        alt: "NFT marketplace architecture with wallet, frontend, API, order book, indexer, smart contracts, cache, search and admin",
+      },
+      {
+        heading: "NFT Metadata and Storage",
+        file: "nft-metadata-storage-flow-ipfs-arweave.webp",
+        alt: "How NFT metadata links from the smart contract to JSON and media, with IPFS, Arweave, on-chain and server storage",
+      },
+      {
+        heading: "NFT User Experience",
+        file: "nft-onboarding-email-login-gasless-minting.webp",
+        alt: "NFT onboarding compared: wallet, seed phrase and ETH versus email login, embedded wallet and gasless minting",
+      },
+      {
+        heading: "Our NFT Development Process",
+        file: "nft-development-process.webp",
+        alt: "Ten-step NFT development process from discovery and token-standard selection to deployment and maintenance",
+        w: 1600,
+        h: 760,
+      },
+    ],
+  },
+  {
+    key: "crypto-wallet-development",
+    source:
+      "crypto-wallet-development-seo/06-new-crypto-wallet-development-content.md",
+    h1: "Crypto Wallet Development",
+    path: "/service/crypto-wallet-development",
+    navLabel: "Crypto Wallet Development",
+    kicker: "Crypto Wallet Development",
+    breadcrumb: [
+      {
+        name: "Home",
+        path: "/",
+      },
+      {
+        name: "Services",
+        path: "/service",
+      },
+    ],
+    meta: {
+      title: "Crypto Wallet Development | Secure Multi-Chain",
+      description:
+        "Crypto wallet development for non-custodial, custodial, MPC and smart account wallets, with secure key management, multi-chain support and clear UX.",
+    },
+    imageDir: "crypto-wallet-development",
+    og: "crypto-wallet-development-og.webp",
+    hero: {
+      file: "crypto-wallet-development-hero.webp",
+      alt: "Crypto wallet development: wallet types by key control, plus a transaction preview with recipient, network and fee",
+    },
+    images: [
+      {
+        heading: "What Is Crypto Wallet Development",
+        file: "crypto-wallet-architecture-layers.webp",
+        alt: "The three layers of a crypto wallet: wallet interface, key management and blockchain connectivity",
+      },
+      {
+        heading: "Which model fits your product",
+        file: "crypto-wallet-custody-models-comparison.webp",
+        alt: "Comparison of who controls the keys in non-custodial, custodial, MPC and smart account crypto wallets",
+      },
+      {
+        heading: "MPC vs multisig",
+        file: "mpc-vs-multisig-wallet-signing.webp",
+        alt: "How 2-of-3 MPC threshold signing differs from a 2-of-3 on-chain multisig wallet",
+      },
+      {
+        heading: "How ERC-4337 works",
+        file: "erc-4337-smart-account-wallet-flow.webp",
+        alt: "ERC-4337 flow: wallet UserOperation to bundler, EntryPoint and smart account, with paymaster and account factory",
+      },
+      {
+        heading: "Multi-Chain Crypto Wallet Development",
+        file: "multi-chain-wallet-key-derivation.webp",
+        alt: "One BIP-39 recovery phrase deriving keys for Ethereum, Bitcoin and Solana, with each chain's path, signatures and fees",
+      },
+      {
+        heading: "Matching controls to risks",
+        file: "crypto-wallet-security-controls-vs-risks.webp",
+        alt: "Nine crypto wallet security controls, each showing the threat it protects against and what it doesn't do alone",
+      },
+      {
+        heading: "Transaction infrastructure that keeps working",
+        file: "crypto-wallet-transaction-lifecycle.webp",
+        alt: "Nine-step crypto wallet transaction pipeline: build, simulate, estimate fees, nonces, sign, broadcast, track, recover, reconcile",
+      },
+      {
+        heading: "Our Wallet Development Process",
+        file: "crypto-wallet-development-process.webp",
+        alt: "Eleven-stage crypto wallet development process from discovery to monitoring, with the deliverables of each stage",
+      },
+    ],
+  },
+  {
+    key: "how-to-launch-a-token",
+    source: "how-to-launch-a-token-seo/07-new-how-to-launch-a-token-article.md",
+    h1: "How to Launch a Token",
+    path: "/howto/how-to-launch-a-token",
+    navLabel: "Token Development",
+    kicker: "Token Development",
+    breadcrumb: [
+      {
+        name: "Home",
+        path: "/",
+      },
+      {
+        name: "How-To Guides",
+        path: "/howto",
+      },
+    ],
+    meta: {
+      title: "How to Launch a Token: Step-by-Step Guide",
+      description:
+        "How to launch a crypto token step by step: purpose, blockchain, tokenomics, vesting, legal review, smart contracts, audits, TGE, liquidity and post-launch.",
+    },
+    imageDir: "how-to-launch-a-token",
+    og: "how-to-launch-a-token-guide-og.webp",
+    hero: {
+      file: "how-to-launch-a-token-14-step-roadmap.webp",
+      alt: "Token launch roadmap in 14 steps, from deciding if you need a token to TGE, DEX liquidity and post-launch operations",
+    },
+    images: [
+      {
+        heading: "What launching a token actually involves",
+        file: "token-launch-five-workstreams-dependencies.webp",
+        alt: "Five token launch workstreams (product, economics, legal, engineering, market) and how they depend on each other",
+      },
+      {
+        heading: "A hypothetical allocation",
+        file: "hypothetical-token-allocation-and-fdv.webp",
+        alt: "Hypothetical token allocation donut: community 38%, treasury 20%, team 18%, investors 16%, liquidity 5%, advisors 3%",
+      },
+      {
+        heading: "Vesting terms",
+        file: "token-vesting-cliff-vs-delayed-linear-schedule.webp",
+        alt: "Two vesting schedules compared: nothing for 12 months then linear, vs 48-month linear with a 12-month cliff releasing 25%",
+      },
+      {
+        heading: "Hypothetical vesting schedule",
+        file: "hypothetical-token-unlock-calendar-circulating-supply.webp",
+        alt: "Hypothetical circulating token supply over 48 months: about 9% at TGE, 18.5% at month 12 and 43% at month 24",
+      },
+      {
+        heading: "8. Test, audit and harden",
+        file: "token-smart-contract-security-layers.webp",
+        alt: "Seven token security layers, from unit tests and fuzzing to an independent audit, bug bounty and monitoring",
+      },
+      {
+        heading: "10. Prepare the token generation event",
+        file: "token-generation-event-allocation-flow-runbook.webp",
+        alt: "Token generation event: tokens created on-chain and moved to vesting, treasury multisig, DEX liquidity and claim contracts",
+      },
+      {
+        heading: "Worked example: price impact",
+        file: "constant-product-amm-token-price-impact-example.webp",
+        alt: "Constant-product AMM curve: a 1,000 USDC buy moves the token price about 2%, a 10,000 USDC buy about 21%",
+      },
+      {
+        heading: "How long does a token launch take",
+        file: "token-launch-timeline-phases-dependencies.webp",
+        alt: "Token launch phases from foundation, design, build and audit to TGE and operations, with what each phase depends on",
+        w: 1600,
+        h: 800,
+      },
+    ],
+  },
+  {
+    key: "crypto-exchange-development",
+    source:
+      "crypto-exchange-development-seo/07-new-crypto-exchange-development-content.md",
+    h1: "Crypto Exchange Development Company for Platforms",
+    path: "/service/crypto-exchange-development",
+    navLabel: "Crypto Exchange Development",
+    kicker: "Crypto Exchange Development",
+    breadcrumb: [
+      {
+        name: "Home",
+        path: "/",
+      },
+      {
+        name: "Services",
+        path: "/service",
+      },
+    ],
+    meta: {
+      title: "Crypto Exchange Development Company | CEX, DEX & Hybrid",
+      description:
+        "Crypto exchange development for CEX, DEX and hybrid platforms: matching engines, ledgers, wallet custody, trading APIs and apps. Book an architecture call.",
+    },
+    imageDir: "crypto-exchange-development",
+    og: "crypto-exchange-development-og.webp",
+    hero: {
+      file: "crypto-exchange-development-hero.webp",
+      alt: "Crypto exchange platform architecture from trading interface to matching engine, ledger and wallets",
+    },
+    images: [
+      {
+        heading: "Comparing Exchange Models",
+        file: "cex-dex-hybrid-exchange-comparison.webp",
+        alt: "Comparison of centralized, decentralized, hybrid and P2P crypto exchange models by custody, execution, speed and risk",
+      },
+      {
+        heading: "How a Crypto Exchange Is Put Together",
+        file: "crypto-exchange-architecture.webp",
+        alt: "Crypto exchange architecture diagram: API gateway, risk check, matching engine, ledger, wallets and compliance systems",
+      },
+      {
+        heading: "How Orders Are Matched",
+        file: "crypto-exchange-order-matching-price-time-priority.webp",
+        alt: "Order book matching by price-time priority: a buy order fills the best ask first, earliest order first, then rests",
+      },
+      {
+        heading: "The Exchange Ledger",
+        file: "crypto-exchange-ledger-available-held-balances.webp",
+        alt: "Exchange ledger flow: placing an order moves funds from available to held, then a fill pays the counterparty and fees",
+      },
+      {
+        heading: "Hot, Warm and Cold Wallets",
+        file: "hot-warm-cold-wallet-tiers.webp",
+        alt: "Hot, warm and cold wallet tiers in a crypto exchange custody design, with MPC, HSM and multisig key protection",
+      },
+      {
+        heading: "The Withdrawal Pipeline",
+        file: "crypto-exchange-withdrawal-pipeline.webp",
+        alt: "Crypto exchange withdrawal pipeline from request and risk checks to approval, signing and settlement",
+      },
+      {
+        heading: "Software Supports Compliance",
+        file: "crypto-exchange-compliance-responsibilities.webp",
+        alt: "Table of crypto exchange compliance duties split between the software developer and the exchange operator",
+      },
+      {
+        heading: "Our Crypto Exchange Development Process",
+        file: "crypto-exchange-development-process.webp",
+        alt: "Eight-stage crypto exchange development process from discovery to handover",
+        w: 1600,
+        h: 800,
+      },
+    ],
+  },
+  {
+    key: "asset-tokenization-platform",
+    source:
+      "asset-tokenization-platform-seo/08-new-asset-tokenization-platform-content.md",
+    h1: "Asset Tokenization Platform Development Company",
+    path: "/service/asset-tokenization-platform",
+    navLabel: "Asset Tokenization",
+    kicker: "Asset Tokenization",
+    breadcrumb: [
+      {
+        name: "Home",
+        path: "/",
+      },
+      {
+        name: "Services",
+        path: "/service",
+      },
+    ],
+    meta: {
+      title: "Asset Tokenization Platform Development Company",
+      description:
+        "Asset tokenization platform development for real estate, funds, private credit and commodities: ERC-3643 tokens, KYC, registers, distributions and APIs.",
+    },
+    imageDir: "asset-tokenization-platform",
+    og: "og-asset-tokenization-platform-development.webp",
+    hero: {
+      file: "asset-tokenization-platform-development-hero.webp",
+      alt: "Asset tokenization platform linking legal structure, verified investors, compliance rules, ownership register and cash flows",
+    },
+    images: [
+      {
+        heading: "What an Asset Tokenization Platform Actually Does",
+        file: "asset-tokenization-platform-architecture.webp",
+        alt: "Seven-layer asset tokenization platform architecture from legal structure and identity to contracts, registers and APIs",
+      },
+      {
+        heading: "What Lives On-Chain",
+        file: "tokenization-on-chain-off-chain-data.webp",
+        alt: "Tokenization data map: personal data and legal documents stay off-chain; claims, hashes and balances go on-chain",
+      },
+      {
+        heading: "The Tokenized Asset Lifecycle",
+        file: "tokenized-asset-lifecycle.webp",
+        alt: "Nine-stage tokenized asset lifecycle from asset onboarding and issuance to distributions and redemption",
+      },
+      {
+        heading: "Token Issuance Architecture",
+        file: "erc-3643-token-issuance-architecture.webp",
+        alt: "ERC-3643 issuance: factory deploys token, identity registry, trusted issuers, claim topics and modular compliance",
+      },
+      {
+        heading: "Choosing a Token Standard",
+        file: "security-token-standards-erc-3643-erc-1400-comparison.webp",
+        alt: "Security token standards compared: ERC-3643, ERC-1400, ERC-20, ERC-7943, ERC-7540 and ERC-721/1155 status and best fit",
+      },
+      {
+        heading: "Permissioned Transfers and Compliance Rules",
+        file: "erc-3643-permissioned-transfer-flow.webp",
+        alt: "ERC-3643 permissioned transfer: token checks isVerified and canTransfer before balances update, or the transfer reverts",
+      },
+      {
+        heading: "Distributions",
+        file: "tokenized-asset-distribution-payment-flow.webp",
+        alt: "Tokenized asset distributions: record-date snapshot, off-chain calculation, approval, then push, claim, reinvest or fiat",
+      },
+      {
+        heading: "Who does what",
+        file: "tokenization-regulatory-roles-who-does-what.webp",
+        alt: "Who does what in a tokenization project: counsel, broker-dealer, transfer agent, custodian, venue and the software builder",
       },
     ],
   },

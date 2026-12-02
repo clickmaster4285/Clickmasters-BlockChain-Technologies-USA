@@ -6,7 +6,6 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "postbuild": "node scripts/generate-sitemaps.cjs",
     "start": "next start",
     "lint": "eslint .",
     "lint:code": "eslint . --rule \"prettier/prettier: off\"",
