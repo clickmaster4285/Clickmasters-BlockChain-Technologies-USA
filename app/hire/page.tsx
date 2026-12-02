@@ -1,6 +1,9 @@
 // app/hire/page.tsx
 
 import { createPageMetadata } from "@/lib/cms/page-metadata";
+import ContentPage from "@/components/content-page/ContentPage";
+import HireLibrary from "@/components/hire/HireLibrary";
+import { getContentPage } from "@/data/content-pages";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -57,9 +60,13 @@ export async function generateMetadata({ searchParams }: HirePageProps) {
     getRequestedPage(resolvedSearchParams?.page),
     totalPages,
   );
+  // Content-driven /hire (from /content) supplies the title and description;
+  // paginated library pages keep their "Page N of M" context.
+  const contentPage = getContentPage("/hire");
   const metadata = withPageContext(
-    "Hire Blockchain Developers",
-    "Find blockchain, Solidity, smart contract, Web3, DeFi, exchange, NFT, and enterprise development roles for product teams.",
+    contentPage?.meta.title ?? "Hire Blockchain Developers",
+    contentPage?.meta.description ??
+      "Find blockchain, Solidity, smart contract, Web3, DeFi, exchange, NFT, and enterprise development roles for product teams.",
     currentPage,
     totalPages,
   );
@@ -67,6 +74,9 @@ export async function generateMetadata({ searchParams }: HirePageProps) {
   return createPageMetadata({
     ...metadata,
     path: getPageHref("/hire", currentPage),
+    ...(contentPage
+      ? { image: contentPage.ogImage?.src ?? contentPage.hero.image.src }
+      : {}),
   });
 }
 
@@ -224,6 +234,20 @@ export default async function HirePage({ searchParams }: HirePageProps) {
     hireCards.length === 0 ? 0 : (safeCurrentPage - 1) * ITEMS_PER_PAGE + 1;
 
   const pageEnd = Math.min(safeCurrentPage * ITEMS_PER_PAGE, hireCards.length);
+
+  // Content-driven /hire: the new page copy, with the role-guide library and
+  // its pagination filling the "Hiring guides by role" section.
+  const contentPage = getContentPage("/hire");
+  if (contentPage) {
+    return (
+      <ContentPage
+        page={contentPage}
+        relatedType="hire"
+        relatedSlug=""
+        slots={{ library: <HireLibrary page={safeCurrentPage} /> }}
+      />
+    );
+  }
 
   return (
     <div className="min-h-screen bg-background text-foreground">
