@@ -2,7 +2,12 @@ import type { Metadata } from "next";
 
 import { siteConfig } from "@/config/site";
 import { TITLE_OVERRIDES } from "@/config/title-overrides";
+import { TITLE_OVERRIDES_2026 } from "@/config/title-overrides-2026";
+import { buildKeywords } from "@/config/keywords";
 import { resolveSiteImage } from "@/lib/site-image";
+import { DESCRIPTION_OVERRIDES_2026 } from "@/config/description-overrides";
+import { INDEXABLE_LISTING_CATEGORIES } from "@/config/listing-categories";
+import { DESCRIPTION_MAX, fitDescription } from "@/lib/meta-description";
 
 type MetadataType = "website" | "article";
 
@@ -19,7 +24,6 @@ type CreateMetadataOptions = {
 };
 
 const DESCRIPTION_MIN_LENGTH = 70;
-const DESCRIPTION_MAX_LENGTH = 155;
 const DESCRIPTION_EXTENSION =
   " Explore practical details, options, and key considerations.";
 
@@ -45,13 +49,34 @@ const TITLE_SOFT_BREAK = /(\s[—–|]\s|:\s|\s-\s|,\s)/;
 const TITLE_DANGLING =
   /\s+(?:and|or|for|the|of|in|to|with|a|an|on|at|by|from|vs\.?|while|which|that|where|when|how|why|&|—|–|-|:|\|)$/i;
 
-// Listing filter / pagination URLs, e.g. /tools/category/analytics or
-// /service/page/8. They are thin views of the main listing, so they are kept
-// out of the index (but links on them are still followed) and out of sitemaps.
+// Listing filter / pagination URLs, e.g. /tools/category/checklist,
+// /glossary/letter/a or /service/page/3.
 const LISTING_FILTER_PATH = /^\/[^/]+\/(?:category|letter|search|page)\/[^/]+/i;
 
 export function isListingFilterPath(path: string) {
   return LISTING_FILTER_PATH.test(normalizePath(path));
+}
+
+/**
+ * Whether a listing filter / pagination URL may be indexed.
+ * - Plain pagination (/x/page/N) is indexable with a self-referencing
+ *   canonical, as Google recommends for paginated series.
+ * - Category pages are indexable only for the real categories listed in
+ *   config/listing-categories.ts (optionally paginated).
+ * - Letter and search views stay noindex (links on them are still followed).
+ */
+export function isIndexableListingPath(path: string) {
+  const segments = normalizePath(path).split("/").filter(Boolean);
+  const [base, ...rest] = segments;
+  let category: string | undefined;
+  for (let i = 0; i < rest.length; i += 2) {
+    const key = rest[i]?.toLowerCase();
+    if (key === "page") continue;
+    if (key !== "category") return false;
+    category = rest[i + 1]?.toLowerCase();
+  }
+  if (!category) return true;
+  return (INDEXABLE_LISTING_CATEGORIES[`/${base}`] ?? []).includes(category);
 }
 
 function normalizePath(path: string) {
@@ -91,7 +116,9 @@ function titlePrefixes(topic: string, breakpoint: RegExp) {
  * automatic title would collide with another page's use TITLE_OVERRIDES.
  */
 export function buildPageTitle(title: string, path: string) {
-  const override = TITLE_OVERRIDES[normalizePath(path)];
+  const override =
+    TITLE_OVERRIDES_2026[normalizePath(path)] ??
+    TITLE_OVERRIDES[normalizePath(path)];
   if (override) return override;
 
   let topic = title
@@ -161,6 +188,11 @@ const DESCRIPTION_OVERRIDES: Record<string, string> = {
     "Evaluate blockchain feasibility, compare platforms and review vendors. Explore consulting deliverables and discuss enterprise requirements with ClickMasters.",
 };
 
+/**
+ * Normalises page copy into a meta description: whole sentences that fit, or
+ * a natural clause boundary ending in a full stop. Never an ellipsis (that
+ * produced ~230 visibly truncated snippets — December 2026 SEO fix).
+ */
 function normalizeDescription(description: string) {
   const normalized = description.trim().replace(/\s+/g, " ");
   const pageContextMatch = normalized.match(/\s+Page \d+ of \d+\.$/i);
@@ -178,17 +210,16 @@ function normalizeDescription(description: string) {
     body += DESCRIPTION_EXTENSION;
   }
 
-  const availableLength = DESCRIPTION_MAX_LENGTH - pageContext.length;
-  if (body.length <= availableLength) {
-    return `${body}${pageContext}`;
-  }
+  const max = DESCRIPTION_MAX - pageContext.length;
+  const fitted =
+    fitDescription(body, max) ??
+    // Last resort: end at a word boundary with a full stop (no ellipsis).
+    `${body
+      .slice(0, max - 1)
+      .replace(/\s+\S*$/, "")
+      .replace(/[\s,;:—–-]+$/, "")}.`;
 
-  const truncated = body
-    .slice(0, availableLength - 1)
-    .replace(/\s+\S*$/, "")
-    .trimEnd();
-
-  return `${truncated}…${pageContext}`;
+  return `${fitted}${pageContext}`;
 }
 
 export function createMetadata({
@@ -205,17 +236,19 @@ export function createMetadata({
   const fullTitle = buildPageTitle(title, path);
   const metaDescription =
     DESCRIPTION_OVERRIDES[normalizePath(path)] ??
+    DESCRIPTION_OVERRIDES_2026[normalizePath(path)] ??
     normalizeDescription(description);
   const canonicalUrl = absoluteUrl(path);
   const resolvedImage = resolveSiteImage(image);
   const imageUrl = absoluteUrl(resolvedImage.path);
-  const index = !noIndex && !isListingFilterPath(path);
+  const index =
+    !noIndex && (!isListingFilterPath(path) || isIndexableListingPath(path));
   const follow = !noIndex;
 
   return {
     title: fullTitle,
     description: metaDescription,
-    keywords,
+    keywords: buildKeywords({ title, path, keywords }),
     alternates: {
       canonical: canonicalUrl,
     },

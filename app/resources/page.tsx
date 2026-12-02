@@ -3,6 +3,7 @@ import { redirect } from "next/navigation";
 
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
+import SectionIndex from "@/components/SectionIndex";
 import BackToTop from "@/components/ui/BackToTop";
 import ResourceLibrary from "@/components/resources/ResourceLibrary";
 import ResourceCTA from "@/components/resources/ResourceCTA";
@@ -91,6 +92,7 @@ export default async function ResourcesPage({
         <ResourceCTA />
       </main>
 
+      <SectionIndex type="resources" noun="resources" />
       <Footer />
       <BackToTop />
     </div>

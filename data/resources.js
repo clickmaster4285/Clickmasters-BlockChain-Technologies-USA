@@ -475,124 +475,6 @@ const resources = [
     },
   },
   {
-    id: 4,
-    slug: "smart-contract-rfp-template",
-    title:
-      "Smart Contract RFP Template — Request for Proposal for Blockchain Development",
-    excerpt:
-      "A strong RFP for blockchain development prevents choosing the wrong vendor and establishes accountability.",
-    category: "Tools",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "10 min read",
-    image: "/assets/rfp-template.webp",
-    hero: {
-      badge: "TEMPLATE",
-      title:
-        "Smart Contract RFP Template — Request for Proposal for Blockchain Development",
-      description:
-        "A strong RFP for blockchain development prevents choosing the wrong vendor and establishes accountability. Here is the complete template used by enterprise procurement teams.",
-    },
-    credibility: [
-      "Enterprise RFP structure",
-      "Vendor qualification requirements",
-      "Evaluation criteria",
-      "Disqualifying factors",
-    ],
-    content: [
-      {
-        type: "heading",
-        text: "REQUEST FOR PROPOSAL",
-      },
-      {
-        type: "paragraph",
-        text: "Blockchain Development Services",
-      },
-      {
-        type: "paragraph",
-        text: "Issuing Organization: [Your Company Name]",
-      },
-      {
-        type: "paragraph",
-        text: "RFP Reference Number: [YYYY-BLOCKCHAIN-001]",
-      },
-      {
-        type: "paragraph",
-        text: "Issue Date: [Date]",
-      },
-      {
-        type: "paragraph",
-        text: "Submission Deadline: [Date, Time, Timezone]",
-      },
-      {
-        type: "paragraph",
-        text: "Point of Contact: [Name, email, phone]",
-      },
-      {
-        type: "heading",
-        text: "SECTION 1: OVERVIEW AND OBJECTIVES",
-      },
-      {
-        type: "paragraph",
-        text: "1.1 Background: [Two to three paragraphs describing your organization, the current business process, and the problem you are trying to solve with blockchain technology.]",
-      },
-      {
-        type: "paragraph",
-        text: "1.2 Project Objectives: The primary objectives of this project are: [Objective 1: e.g., 'Reduce cross-border payment settlement time from 5 days to under 1 hour']",
-      },
-      {
-        type: "heading",
-        text: "SECTION 2: SCOPE OF WORK",
-      },
-      {
-        type: "paragraph",
-        text: "2.1 In Scope: The following deliverables are required: Technical Specification Document, Smart contract development, Front-end application, ERP integration, Security audit by independent firm, Deployment to [mainnet/testnet/private network], Documentation (technical and user), Training for [X] personnel",
-      },
-      {
-        type: "heading",
-        text: "SECTION 3: VENDOR QUALIFICATION REQUIREMENTS",
-      },
-      {
-        type: "paragraph",
-        text: "All respondents must demonstrate:",
-      },
-      {
-        type: "heading",
-        text: "3.1 Experience Requirements (All required — no exceptions)",
-      },
-      {
-        type: "list",
-        items: [
-          "Minimum 3 years of blockchain development experience",
-          "Minimum 5 completed blockchain projects in the past 36 months",
-          "At least 2 projects in [relevant industry: financial services / healthcare / supply chain]",
-          "At least 2 projects where independent security audit was performed",
-          "At least 1 project with deployed smart contracts verifiable on-chain",
-        ],
-      },
-      {
-        type: "heading",
-        text: "3.3 Disqualifying Factors",
-      },
-      {
-        type: "list",
-        items: [
-          "Inability to provide verifiable on-chain deployment addresses",
-          "Inability to provide 3 direct client references who can be contacted",
-          "Audit reports from firms not independently verifiable",
-          "Subcontracting core development to offshore teams without disclosure",
-        ],
-      },
-    ],
-    faqs: [],
-    cta: {
-      title: "Ready to Issue Your RFP?",
-      description: "Let's ensure your RFP attracts the right vendors.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the RFP Template",
-    },
-  },
-  {
     id: 5,
     slug: "blockchain-roi-calculator-tool",
     title:
@@ -784,122 +666,9 @@ const resources = [
     },
   },
   {
-    id: 7,
-    slug: "blockchain-project-brief-template",
-    title:
-      "Blockchain Project Brief Template — Describe Your Project Clearly Before the First Call",
-    excerpt:
-      "A one-page project brief helps development vendors understand your project before initial calls — saving time and getting to accurate estimates faster.",
-    category: "Tools",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "5 min read",
-    image: "/assets/project-brief.webp",
-    hero: {
-      badge: "TEMPLATE",
-      title:
-        "Blockchain Project Brief Template — Describe Your Project Clearly Before the First Call",
-      description:
-        "A one-page project brief helps development vendors understand your project before initial calls — saving time and getting to accurate estimates faster. Here is the template.",
-    },
-    credibility: [
-      "One-page format",
-      "Problem-focused",
-      "Budget and timeline",
-      "Success criteria",
-    ],
-    content: [
-      {
-        type: "heading",
-        text: "BLOCKCHAIN PROJECT BRIEF",
-      },
-      {
-        type: "paragraph",
-        text: "Date: _______________",
-      },
-      {
-        type: "paragraph",
-        text: "Company: _______________",
-      },
-      {
-        type: "paragraph",
-        text: "Contact: _______________ | Email: _______________ | Phone: _______________",
-      },
-      {
-        type: "paragraph",
-        text: "NDA required before discussion? [ ] Yes [ ] No",
-      },
-      {
-        type: "heading",
-        text: "THE PROBLEM WE ARE SOLVING",
-      },
-      {
-        type: "paragraph",
-        text: "In 2–3 sentences: what current business process has a problem, and what specifically is wrong with it?",
-      },
-      {
-        type: "paragraph",
-        text: "Example: 'We process 800 cross-border vendor payments monthly. Wire fees cost $37,000/month, settlement takes 5–7 days, and 12 payments per month require manual dispute resolution costing $8,400/month in staff time.'",
-      },
-      {
-        type: "heading",
-        text: "THE SOLUTION WE ARE CONSIDERING",
-      },
-      {
-        type: "paragraph",
-        text: "In 2–3 sentences: what blockchain solution are you considering, and why do you think it addresses the problem?",
-      },
-      {
-        type: "heading",
-        text: "WHAT WE WANT TO BUILD",
-      },
-      {
-        type: "list",
-        items: [
-          "[ ] Smart contract(s) — describe: _______________",
-          "[ ] Web application (user interface)",
-          "[ ] Mobile app (iOS / Android / both)",
-          "[ ] Enterprise integration (SAP / Oracle / Dynamics / other: _______)",
-          "[ ] Token issuance",
-          "[ ] NFT system",
-          "[ ] DeFi protocol",
-          "[ ] Blockchain network (Hyperledger Fabric or private Ethereum)",
-        ],
-      },
-      {
-        type: "heading",
-        text: "BUDGET AND TIMELINE",
-      },
-      {
-        type: "paragraph",
-        text: "Budget range: [ ] Under $50,000 [ ] $50,000–$150,000 [ ] $150,000–$500,000 [ ] Over $500,000 [ ] Not yet determined",
-      },
-      {
-        type: "paragraph",
-        text: "Target launch date: _______________",
-      },
-      {
-        type: "heading",
-        text: "WHAT SUCCESS LOOKS LIKE IN 12 MONTHS",
-      },
-      {
-        type: "paragraph",
-        text: "Complete this sentence: 'We will know this project succeeded when _______________.'",
-      },
-    ],
-    faqs: [],
-    cta: {
-      title: "Ready to Start Your Project?",
-      description:
-        "Complete this brief and send it to us — we'll come prepared.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the Project Brief",
-    },
-  },
-  {
     id: 8,
     slug: "top-blockchain-conferences-2025",
-    title: "Top 15 Blockchain Conferences for Business Leaders in 2025",
+    title: "5 Blockchain Conferences for Business Leaders — 2025 Edition",
     excerpt:
       "Blockchain conferences range from technical developer gatherings to enterprise business strategy summits. Here are the 15 most valuable for business leaders.",
     category: "Resources",
@@ -909,7 +678,7 @@ const resources = [
     image: "/assets/blockchain-conferences.webp",
     hero: {
       badge: "RESOURCE",
-      title: "Top 15 Blockchain Conferences for Business Leaders in 2025",
+      title: "5 Blockchain Conferences for Business Leaders — 2025 Edition",
       description:
         "Blockchain conferences range from technical developer gatherings to enterprise business strategy summits. Here are the 15 most valuable for business leaders — with guidance on who each is right for.",
     },
@@ -922,11 +691,45 @@ const resources = [
     content: [
       {
         type: "featuredAnswer",
-        text: "The top blockchain conferences for business leaders include Consensus (NYC, May) for mainstream crypto and institutional players, ETHDenver for technical scouting and DeFi ecosystem pulse, Token2049 (Singapore/Dubai) for Asian markets and capital raising, and Paris Blockchain Week for European regulation. For enterprise blockchain, Hyperledger Global Forum and Bloomberg DAS are essential.",
+        text: "The top blockchain conferences for business leaders include Consensus (Toronto, May 2025) for mainstream crypto and institutional players, ETHDenver for technical scouting and DeFi ecosystem pulse, Token2049 (Singapore/Dubai) for Asian markets and capital raising, and Paris Blockchain Week for European regulation. For enterprise blockchain, Hyperledger Global Forum and Blockworks Digital Asset Summit (DAS) are essential.",
       },
       {
         type: "heading",
-        text: "#1 — Consensus (CoinDesk) — New York, May",
+        text: "Next editions (announced as of December 2026)",
+      },
+      {
+        type: "paragraph",
+        text: "This is the 2025 edition of this list; those events have taken place. Dates below are the next editions organizers had announced by 1 December 2026 — confirm on each official site before booking.",
+      },
+      {
+        type: "list",
+        items: [
+          "Consensus: Hong Kong, 1–3 February 2027; Miami Beach, 4–6 May 2027",
+          "TOKEN2049: Dubai, 21–22 April 2027; Singapore, 6–7 October 2027",
+          "Signal Week (formerly Paris Blockchain Week): Paris, 6–7 July 2027",
+          "Blockworks Digital Asset Summit: New York, 30 March – 1 April 2027",
+          "ETHDenver: 2027 dates not yet confirmed on the official site",
+          "Hyperledger Global Forum: no current edition; LF Decentralized Trust runs a member summit instead",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Sources:",
+      },
+      {
+        type: "list",
+        items: [
+          "Consensus FAQ — https://consensus.coindesk.com/faq/",
+          "TOKEN2049 Dubai — https://token2049.com/dubai",
+          "TOKEN2049 Singapore FAQ — https://www.token2049.com/singapore/faqs",
+          "Paris Blockchain Week / Signal Week — https://www.parisblockchainweek.com/tickets",
+          "Blockworks DAS NYC 2027 — https://blockworks.com/event/digital-asset-summit-nyc-2027",
+          "LF Decentralized Trust Member Summit — https://lfdecentralizedtrust.org/member-summit-10th-anniversary",
+        ],
+      },
+      {
+        type: "heading",
+        text: "#1 — Consensus (CoinDesk) — Toronto, May 2025",
       },
       {
         type: "paragraph",
@@ -950,7 +753,7 @@ const resources = [
       },
       {
         type: "heading",
-        text: "#4 — Paris Blockchain Week — Paris, April",
+        text: "#4 — Paris Blockchain Week (now Signal Week) — Paris",
       },
       {
         type: "paragraph",
@@ -958,7 +761,7 @@ const resources = [
       },
       {
         type: "heading",
-        text: "#5 — Hyperledger Global Forum — Rotating cities, annual",
+        text: "#5 — Hyperledger Global Forum (discontinued; see LF Decentralized Trust events)",
       },
       {
         type: "paragraph",
@@ -970,7 +773,7 @@ const resources = [
         question:
           "Which conference is best for meeting blockchain development partners?",
         answer:
-          "ETHDenver for technical evaluation — you can assess developers in workshops and hackathons. Consensus for introductions and business discussions. Hyperledger Global Forum for enterprise blockchain partners specifically. None are substitutes for the evaluation process in our How to Choose a Blockchain Development Company guide.",
+          "ETHDenver for technical evaluation — you can assess developers in workshops and hackathons. Consensus for introductions and business discussions. LF Decentralized Trust events for enterprise blockchain partners specifically. None are substitutes for the evaluation process in our How to Choose a Blockchain Development Company guide.",
       },
     ],
     cta: {
@@ -979,111 +782,7 @@ const resources = [
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Conference Guide",
     },
-  },
-  {
-    id: 9,
-    slug: "blockchain-case-study-template",
-    title:
-      "Blockchain Case Study Template — Document Your Implementation Results",
-    excerpt:
-      "This template helps organizations document blockchain implementation results for internal reporting, vendor evaluation, and industry publication.",
-    category: "Tools",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "6 min read",
-    image: "/assets/case-study-template.webp",
-    hero: {
-      badge: "TEMPLATE",
-      title:
-        "Blockchain Case Study Template — Document Your Implementation Results",
-      description:
-        "This template helps organizations document blockchain implementation results for internal reporting, vendor evaluation, and industry publication.",
-    },
-    credibility: [
-      "Quantified results",
-      "ROI summary",
-      "Lessons learned",
-      "Technology stack",
-    ],
-    content: [
-      {
-        type: "heading",
-        text: "BLOCKCHAIN IMPLEMENTATION CASE STUDY",
-      },
-      {
-        type: "paragraph",
-        text: "Organization: [Company Name] | Industry: [Industry]",
-      },
-      {
-        type: "paragraph",
-        text: "Implementation Date: [Month Year] | Platform: [Hyperledger Fabric / Ethereum / Polygon / etc.]",
-      },
-      {
-        type: "paragraph",
-        text: "Author: [Name, Title] | Review Date: [Date for annual update]",
-      },
-      {
-        type: "heading",
-        text: "EXECUTIVE SUMMARY (1 paragraph)",
-      },
-      {
-        type: "paragraph",
-        text: "[Organization] deployed a [blockchain solution type] in [year] to address [specific problem]. After [X months] in production with [Y participants] and [Z transactions], we achieved: [primary metric]. Total implementation cost was $[X]; projected annual savings are $[Y], yielding a payback period of [Z months].",
-      },
-      {
-        type: "heading",
-        text: "PROBLEM STATEMENT",
-      },
-      {
-        type: "heading",
-        text: "Before blockchain:",
-      },
-      {
-        type: "list",
-        items: [
-          "[Process] took [X days] and required [Y FTEs]",
-          "[Reconciliation activity] cost $[Z] annually",
-          "[Compliance process] required [A weeks] of preparation",
-          "[Error rate] was [B%], costing $[C] per incident",
-        ],
-      },
-      {
-        type: "heading",
-        text: "RESULTS (QUANTIFIED)",
-      },
-      {
-        type: "table",
-        headers: ["Metric", "Baseline", "6 Months Post", "12 Months Post"],
-        rows: [
-          ["[Primary metric]", "[Value]", "[Value]", "[Value]"],
-          ["[Secondary metric]", "[Value]", "[Value]", "[Value]"],
-          ["[Cost metric]", "$[Value]", "$[Value]", "$[Value]"],
-          ["[Time metric]", "[X days]", "[X hours]", "[X minutes]"],
-        ],
-      },
-      {
-        type: "heading",
-        text: "ROI Summary:",
-      },
-      {
-        type: "list",
-        items: [
-          "Total implementation cost: $[X]",
-          "Annual ongoing cost: $[Y]",
-          "Annual savings: $[Z]",
-          "Net annual benefit: $[Z - Y]",
-          "Payback period: [months]",
-          "3-year NPV: $[calculated]",
-        ],
-      },
-    ],
-    faqs: [],
-    cta: {
-      title: "Ready to Document Your Blockchain Success?",
-      description: "Let's capture your implementation results.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the Case Study Template",
-    },
+    dateModified: "2026-12-01",
   },
   {
     id: 10,
@@ -1509,48 +1208,6 @@ const resources = [
     },
   },
   {
-    id: 14,
-    slug: "blockchain-news-ethereum-sequencer-decentralization-2025",
-    title:
-      "Blockchain News: Ethereum's Road to Decentralizing the Sequencer — 2025 Update",
-    excerpt:
-      "Most major L2s currently operate with a single sequencer — one entity controlling transaction ordering. Progress on decentralization is ongoing.",
-    category: "Blockchain News",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "3 min read",
-    image: "/assets/ethereum-sequencer.webp",
-    hero: {
-      badge: "NEWS",
-      title: "Ethereum's Road to Decentralizing the Sequencer — 2025 Update",
-      description:
-        "Most major L2s currently operate with a single sequencer — one entity controlling transaction ordering. Risks include potential censorship, sequencer MEV extraction, and single point of failure for liveness.",
-    },
-    credibility: [
-      "L2 progress",
-      "Sequencer risks",
-      "Decentralization efforts",
-      "Builder relevance",
-    ],
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Most major L2s (Arbitrum, Optimism, Base) currently operate with a single sequencer — one entity controlling transaction ordering. Risks include potential censorship, sequencer MEV extraction, and single point of failure for liveness. Progress: Arbitrum's BOLD fraud proof enables permissionless validation; Optimism Superchain envisions shared sequencing; Espresso Systems and other third-party infrastructure offers decentralized sequencing as a service.",
-      },
-      {
-        type: "paragraph",
-        text: "Most major L2s (Arbitrum, Optimism, Base) currently operate with a single sequencer — one entity controlling transaction ordering. Risks include potential censorship, sequencer MEV extraction, and single point of failure for liveness. Progress: Arbitrum's BOLD fraud proof enables permissionless validation; Optimism Superchain envisions shared sequencing; Espresso Systems and other third-party infrastructure offers decentralized sequencing as a service. Sequencer decentralization matters most for applications requiring strong censorship resistance — DeFi protocols, applications serving users in restrictive jurisdictions.",
-      },
-    ],
-    faqs: [],
-    cta: {
-      title: "Ready to Build on L2?",
-      description: "Let's help you navigate the L2 landscape.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Explore Our L2 Services",
-    },
-  },
-  {
     id: 15,
     slug: "blockchain-developer-communities",
     title:
@@ -1625,48 +1282,6 @@ const resources = [
       description: "Get expert guidance on your development journey.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Explore Our Development Services",
-    },
-  },
-  {
-    id: 16,
-    slug: "blockchain-news-mica-eu-regulation-implementation",
-    title:
-      "Blockchain News: MiCA Implementation — EU Crypto Regulation in Practice",
-    excerpt:
-      "MiCA came into full effect through 2024-2025, making the EU the first major jurisdiction with comprehensive crypto regulation.",
-    category: "Blockchain News",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "4 min read",
-    image: "/assets/mica-regulation.webp",
-    hero: {
-      badge: "NEWS",
-      title: "MiCA Implementation — EU Crypto Regulation in Practice",
-      description:
-        "MiCA (Markets in Crypto-Assets) came into full effect through 2024-2025, making the EU the first major jurisdiction with comprehensive crypto regulation.",
-    },
-    credibility: [
-      "MiCA overview",
-      "CASP requirements",
-      "Stablecoin rules",
-      "US builder implications",
-    ],
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "MiCA (Markets in Crypto-Assets) came into full effect through 2024-2025, making the EU the first major jurisdiction with comprehensive crypto regulation. Key requirements: CASPs (Crypto-Asset Service Providers) must register with national competent authorities for a single EU passport; stablecoins face strict reserve requirements and volume limits for significant non-EUR tokens; most crypto projects targeting EU users face white paper disclosure requirements.",
-      },
-      {
-        type: "paragraph",
-        text: "MiCA (Markets in Crypto-Assets) came into full effect through 2024-2025, making the EU the first major jurisdiction with comprehensive crypto regulation. Key requirements: CASPs (Crypto-Asset Service Providers) must register with national competent authorities for a single EU passport; stablecoins face strict reserve requirements and volume limits for significant non-EUR tokens; most crypto projects targeting EU users face white paper disclosure requirements. US-based projects with EU users face a choice: CASP authorization via EU subsidiary, geo-blocking, or legal uncertainty. Institutional participants generally welcome MiCA's regulatory clarity despite compliance costs.",
-      },
-    ],
-    faqs: [],
-    cta: {
-      title: "Need Help Navigating MiCA Compliance?",
-      description: "We understand the EU regulatory landscape.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Explore Our Regulatory Services",
     },
   },
   {

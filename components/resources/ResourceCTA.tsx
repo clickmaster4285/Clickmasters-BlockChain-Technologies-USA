@@ -2,6 +2,7 @@
 
 import { FormEvent, useState } from "react";
 import Link from "next/link";
+import { sendContactMail } from "@/app/actions/sendMail";
 import {
   ArrowRight,
   Check,
@@ -37,10 +38,17 @@ export default function ResourceCTA({
   newsletterEnabled = true,
 }: ResourceCTAProps) {
   const [email, setEmail] = useState("");
-  const [status, setStatus] = useState<"idle" | "success" | "error">("idle");
+  const [status, setStatus] = useState<
+    "idle" | "sending" | "success" | "error"
+  >("idle");
+  const [errorText, setErrorText] = useState(
+    "Please enter a valid email address.",
+  );
 
-  function handleSubmit(event: FormEvent<HTMLFormElement>) {
+  // Sends the signup to the sales inbox (and CRM) via the shared contact action.
+  async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    if (status === "sending") return;
 
     const normalizedEmail = email.trim();
 
@@ -49,12 +57,33 @@ export default function ResourceCTA({
       !normalizedEmail.includes("@") ||
       !normalizedEmail.includes(".")
     ) {
+      setErrorText("Please enter a valid email address.");
       setStatus("error");
       return;
     }
 
-    setStatus("success");
-    setEmail("");
+    setStatus("sending");
+    try {
+      const result = await sendContactMail({
+        name: "Resource updates subscriber",
+        email: normalizedEmail,
+        message: "Asked to receive blockchain resource updates.",
+        enquiryType: "Resource updates signup",
+        sourcePage: title,
+        landingPage: window.location.href,
+        referrer: document.referrer,
+      });
+      if (result.ok) {
+        setStatus("success");
+        setEmail("");
+      } else {
+        setErrorText(result.error || "Unable to sign up. Please try again.");
+        setStatus("error");
+      }
+    } catch {
+      setErrorText("Unable to sign up. Please try again.");
+      setStatus("error");
+    }
   }
 
   return (
@@ -155,9 +184,12 @@ export default function ResourceCTA({
 
                 <button
                   type="submit"
+                  disabled={status === "sending"}
                   className="group mt-3 inline-flex h-13 w-full items-center justify-center gap-3 rounded-[1.1rem] bg-amber-base px-6 text-sm font-black text-bg-base transition-all duration-300 hover:-translate-y-0.5 hover:bg-amber-light"
                 >
-                  Join Resource Updates
+                  {status === "sending"
+                    ? "Joining..."
+                    : "Join Resource Updates"}
                   <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
                 </button>
 
@@ -170,7 +202,7 @@ export default function ResourceCTA({
 
                 {status === "error" && (
                   <p className="mt-3 text-xs font-bold text-red-600">
-                    Please enter a valid email address.
+                    {errorText}
                   </p>
                 )}
               </form>

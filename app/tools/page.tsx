@@ -17,6 +17,7 @@ import {
 
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
+import SectionIndex from "@/components/SectionIndex";
 import BackToTop from "@/components/ui/BackToTop";
 import ToolCard from "@/components/tools/ToolCard";
 import { createMetadata } from "@/config/metadata";
@@ -553,6 +554,7 @@ export default async function ToolsPage({ searchParams }: ToolsPageProps) {
         </section>
       </main>
 
+      <SectionIndex type="tools" noun="tools" />
       <Footer />
       <BackToTop />
     </div>

@@ -20,6 +20,8 @@ import {
 import RelatedLinks from "@/components/RelatedLinks";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { articleSchema, faqPageSchema } from "@/lib/structured-data";
+import ContentPage from "@/components/content-page/ContentPage";
+import { getContentPage } from "@/data/content-pages";
 
 export async function generateStaticParams() {
   return getAllHowTos().map((item) => ({
@@ -33,6 +35,16 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
+  const contentPage = getContentPage(`/howto/${slug}`);
+  if (contentPage) {
+    return createPageMetadata({
+      title: contentPage.meta.title,
+      description: contentPage.meta.description,
+      path: contentPage.path,
+      image: contentPage.ogImage?.src ?? contentPage.hero.image.src,
+      type: "article",
+    });
+  }
   const item = getHowToBySlug(slug);
 
   if (!item) return {};
@@ -51,6 +63,13 @@ export default async function SingleHowToPage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
+
+  const contentPage = getContentPage(`/howto/${slug}`);
+  if (contentPage) {
+    return (
+      <ContentPage page={contentPage} relatedType="howto" relatedSlug={slug} />
+    );
+  }
 
   const item = getHowToBySlug(slug);
 
@@ -71,7 +90,7 @@ export default async function SingleHowToPage({
             path: `/howto/${item.slug || slug}`,
             image: item.image,
             datePublished: item.date,
-            dateModified: item.date,
+            dateModified: item.dateModified || item.date,
             author: item.author,
           }),
           faqPageSchema(item.faqs),

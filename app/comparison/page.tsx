@@ -13,6 +13,7 @@ import {
 } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
+import SectionIndex from "@/components/SectionIndex";
 import BackToTop from "@/components/ui/BackToTop";
 import { createMetadata } from "@/config/metadata";
 import { getAllComparisonArticles } from "@/lib/comparison";
@@ -128,8 +129,11 @@ export default async function ComparisonPage({
 
                 <div className="mt-10 grid gap-4 sm:grid-cols-3">
                   {[
-                    { value: "50+", label: "Decision Guides" },
-                    { value: "2025", label: "Updated Insights" },
+                    {
+                      value: `${comparisonCards.length}`,
+                      label: "Decision Guides",
+                    },
+                    { value: "Tradeoffs", label: "Cost, Risk & Scale" },
                     { value: "Expert", label: "Technical Review" },
                   ].map((item) => (
                     <div
@@ -348,6 +352,7 @@ export default async function ComparisonPage({
         </section>
       </main>
 
+      <SectionIndex type="comparison" noun="comparisons" />
       <Footer />
       <BackToTop />
     </div>

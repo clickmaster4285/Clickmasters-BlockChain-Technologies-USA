@@ -6,12 +6,13 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "postbuild": "node scripts/generate-sitemaps.cjs",
     "start": "next start",
     "lint": "eslint .",
     "lint:code": "eslint . --rule \"prettier/prettier: off\"",
     "check:titles": "node scripts/check-titles.cjs",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "test:seo": "node scripts/seo-validate.cjs --static",
+    "test:seo:http": "node scripts/seo-validate.cjs --base http://localhost:3000"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",

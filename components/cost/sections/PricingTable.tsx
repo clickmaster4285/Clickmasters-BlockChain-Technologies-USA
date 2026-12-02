@@ -159,7 +159,7 @@ export default function PricingTableSection({
             <div className="flex items-center gap-2 rounded-full border border-amber-200 bg-amber-50/80 px-4 py-2">
               <span className="h-1.5 w-1.5 rounded-full bg-amber-500 animate-pulse" />
               <span className="text-xs font-medium text-amber-600">
-                2025 Pricing
+                Indicative Pricing
               </span>
             </div>
           </RevealOnScroll>
@@ -286,7 +286,7 @@ export default function PricingTableSection({
                     </span>
                   </div>
                   <div className="text-xs text-text-muted">
-                    * All prices in USD • Updated for 2025
+                    * Indicative USD estimates, not a quote • Reviewed Dec 2026
                   </div>
                 </div>
               </div>

@@ -1,4 +1,5 @@
-// Structured page data for the "What We Do → Blockchain Engineering" pages.
+// Structured page data for the "What We Do → Blockchain Engineering" and
+// "Web3 & Digital Assets" pages.
 // Generated from /content by `node scripts/content-pages/build.mjs`. Do not edit
 // the JSON files by hand; edit the source markdown and rebuild.
 import blockchainDevelopmentServices from "./blockchain-development-services.json";
@@ -7,6 +8,13 @@ import web3MobileAppDevelopment from "./web3-mobile-app-development.json";
 import smartContractDevelopment from "./smart-contract-development.json";
 import enterpriseBlockchainSolutions from "./enterprise-blockchain-solutions.json";
 import blockchainOracleIntegration from "./blockchain-oracle-integration.json";
+import web3DevelopmentCompany from "./web3-development-company.json";
+import dappDevelopment from "./dapp-development.json";
+import nftDevelopmentCompany from "./nft-development-company.json";
+import cryptoWalletDevelopment from "./crypto-wallet-development.json";
+import howToLaunchAToken from "./how-to-launch-a-token.json";
+import cryptoExchangeDevelopment from "./crypto-exchange-development.json";
+import assetTokenizationPlatform from "./asset-tokenization-platform.json";
 
 export type Inline =
   | { t: "text"; v: string }
@@ -56,6 +64,13 @@ const pages = [
   smartContractDevelopment,
   enterpriseBlockchainSolutions,
   blockchainOracleIntegration,
+  web3DevelopmentCompany,
+  dappDevelopment,
+  nftDevelopmentCompany,
+  cryptoWalletDevelopment,
+  howToLaunchAToken,
+  cryptoExchangeDevelopment,
+  assetTokenizationPlatform,
 ] as unknown as ContentPageData[];
 
 const byPath = new Map(pages.map((p) => [p.path, p]));

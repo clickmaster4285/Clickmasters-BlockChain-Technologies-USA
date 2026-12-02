@@ -10,7 +10,7 @@ export const generateMetadata = () =>
   createPageMetadata({
     title: "Blockchain Development Cost Guides | Clickmasters",
     description:
-      "Real 2025 pricing for smart contracts, DeFi, NFTs, crypto exchanges, wallets, tokenization, and enterprise blockchain projects — broken down by scope, phase, and audit cost.",
+      "Indicative pricing for smart contracts, DeFi, NFTs, crypto exchanges, wallets, tokenization, and enterprise blockchain projects — broken down by scope, phase, and audit cost.",
     path: "/cost",
   });
 

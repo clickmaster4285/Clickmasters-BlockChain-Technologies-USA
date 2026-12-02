@@ -27,6 +27,7 @@ import {
 
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
+import SectionIndex from "@/components/SectionIndex";
 import BackToTop from "@/components/ui/BackToTop";
 
 import LocationPagination from "@/components/locations/LocationPagination";
@@ -53,7 +54,9 @@ export async function generateMetadata({ searchParams }: LocationsPageProps) {
     totalPages,
   );
   const metadata = withPageContext(
-    "Blockchain Development Locations",
+    currentPage > 1
+      ? "Blockchain Locations"
+      : "Blockchain Development Locations",
     "Explore blockchain development topics for cities and regional markets, including local industries, regulations, integrations, and project requirements.",
     currentPage,
     totalPages,
@@ -822,6 +825,7 @@ export default async function LocationsPage({
         </div>
       </main>
 
+      <SectionIndex type="locations" noun="location pages" />
       <Footer />
 
       <BackToTop />

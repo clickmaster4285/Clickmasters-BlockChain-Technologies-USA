@@ -31,6 +31,7 @@ import {
 
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
+import SectionIndex from "@/components/SectionIndex";
 import BackToTop from "@/components/ui/BackToTop";
 
 import { createMetadata } from "@/config/metadata";
@@ -55,7 +56,9 @@ export async function generateMetadata({ searchParams }: IndustriesPageProps) {
     totalPages,
   );
   const metadata = withPageContext(
-    "Blockchain Solutions by Industry",
+    currentPage > 1
+      ? "Blockchain by Industry"
+      : "Blockchain Solutions by Industry",
     "Explore blockchain applications across finance, healthcare, supply chain, real estate, insurance, energy, gaming, government, and enterprise operations.",
     currentPage,
     totalPages,
@@ -952,6 +955,7 @@ export default async function IndustriesPage({
         </div>
       </main>
 
+      <SectionIndex type="industries" noun="industry pages" />
       <Footer />
 
       <BackToTop />

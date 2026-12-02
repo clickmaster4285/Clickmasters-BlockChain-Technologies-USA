@@ -80,14 +80,8 @@ export default async function FAQDetailPage({ params }: FAQDetailPageProps) {
   if (faq.slug === CONSULTING_GUIDE_SLUG) {
     return <ConsultingGuidePage />;
   }
-  const addFaqContext = [
-    "blockchain-content-library",
-    "blockchain-development-company-augusta",
-    "blockchain-development-company-fort-collins",
-    "blockchain-development-company-huntsville",
-  ].includes(faq.slug);
   const faqTitle = faq.hero?.title || faq.title;
-  const faqHeading = splitHeading(faqTitle, addFaqContext ? 66 : 70);
+  const faqHeading = splitHeading(faqTitle, 70);
 
   const relatedFAQs = getRelatedFAQs(faq.slug, faq.category, 3);
 
@@ -171,7 +165,6 @@ export default async function FAQDetailPage({ params }: FAQDetailPageProps) {
 
               <h1 className="mt-7 max-w-5xl text-4xl font-black leading-[1.05] tracking-tight text-text-primary sm:text-5xl lg:text-6xl">
                 {faqHeading.heading}
-                {addFaqContext && " FAQ"}
               </h1>
 
               <p className="mt-6 max-w-3xl text-base font-medium leading-8 text-text-secondary sm:text-lg">

@@ -1,4 +1,5 @@
 import { tools } from "@/data/tools";
+import { MIN_CATEGORY_ITEMS } from "@/config/listing-categories";
 import type { ContentBlock, ContentTag, FAQItem } from "@/lib/content-types";
 
 /* =========================================================
@@ -355,12 +356,20 @@ export function getToolCards(): ToolCardData[] {
   });
 }
 
+/**
+ * Categories offered as filters: only those with enough tools to be a useful
+ * landing page (see config/listing-categories.ts).
+ */
 export function getToolCategories(): string[] {
-  return Array.from(
-    new Set(
-      normalizedTools.map((tool) => getToolCategory(tool)).filter(Boolean),
-    ),
-  ).sort((first, second) => first.localeCompare(second));
+  const counts = new Map<string, number>();
+  for (const tool of normalizedTools) {
+    const category = getToolCategory(tool);
+    if (category) counts.set(category, (counts.get(category) ?? 0) + 1);
+  }
+  return [...counts]
+    .filter(([, count]) => count >= MIN_CATEGORY_ITEMS)
+    .map(([category]) => category)
+    .sort((first, second) => first.localeCompare(second));
 }
 
 export function getToolsByCategory(category: string): ToolData[] {

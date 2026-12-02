@@ -1,0 +1,247 @@
+issue,url,before,status_after,redirect_to,robots_after,click_depth_after,inlinks_after,words_after,result
+noindex,/tools/category/checklist,,200,,"index, follow",2,2,386,"Fixed: indexable, self-canonical"
+noindex,/tools/page/2,,200,,"index, follow",2,1,126,"Fixed: indexable, self-canonical"
+noindex,/tools/category/analytics,,301,/tools,,,,,Fixed: 301 to /tools
+noindex,/hire/page/2,,200,,"index, follow",2,1,1110,"Fixed: indexable, self-canonical"
+noindex,/tools/category/comparison,,301,/tools,,,,,Fixed: 301 to /tools
+noindex,/tools/category/cost-guide,,301,/tools,,,,,Fixed: 301 to /tools
+noindex,/tools/category/template,,301,/tools,,,,,Fixed: 301 to /tools
+noindex,/tools/category/index,,301,/tools,,,,,Fixed: 301 to /tools
+noindex,/tools/category/contact,,301,/tools,,,,,Fixed: 301 to /tools
+noindex,/industries/page/2,,200,,"index, follow",2,1,1096,"Fixed: indexable, self-canonical"
+noindex,/news/page/2,,200,,"index, follow",2,1,885,"Fixed: indexable, self-canonical"
+noindex,/listicles/page/2,,200,,"index, follow",2,1,333,"Fixed: indexable, self-canonical"
+noindex,/locations/page/3,,200,,"index, follow",2,2,454,"Fixed: indexable, self-canonical"
+noindex,/locations/page/2,,200,,"index, follow",2,2,790,"Fixed: indexable, self-canonical"
+noindex,/comparison/page/3,,200,,"index, follow",2,2,772,"Fixed: indexable, self-canonical"
+noindex,/comparison/page/2,,200,,"index, follow",2,2,1147,"Fixed: indexable, self-canonical"
+noindex,/service/page/6,,200,,"index, follow",2,5,1600,"Fixed: indexable, self-canonical"
+noindex,/service/page/4,,200,,"index, follow",2,5,3451,"Fixed: indexable, self-canonical"
+noindex,/service/page/5,,200,,"index, follow",2,5,3312,"Fixed: indexable, self-canonical"
+noindex,/service/page/2,,200,,"index, follow",2,5,2599,"Fixed: indexable, self-canonical"
+noindex,/service/page/3,,200,,"index, follow",2,5,2873,"Fixed: indexable, self-canonical"
+noindex,/faqs/page/2,,200,,"index, follow",2,1,174,"Fixed: indexable, self-canonical"
+noindex,/glossary/page/2,,200,,"index, follow",2,1,373,"Fixed: indexable, self-canonical"
+noindex,/templates/category/partner-program,,301,/templates,,,,,Fixed: 301 to /templates
+noindex,/templates/category/legal,,301,/templates,,,,,Fixed: 301 to /templates
+noindex,/templates/page/2,,200,,"index, follow",2,1,519,"Fixed: indexable, self-canonical"
+noindex,/templates/category/development,,200,,"index, follow",2,4,491,"Fixed: indexable, self-canonical"
+noindex,/templates/category/consulting,,200,,"index, follow",2,4,706,"Fixed: indexable, self-canonical"
+noindex,/templates/category/tokenomics,,200,,"index, follow",2,4,346,"Fixed: indexable, self-canonical"
+noindex,/templates/category/audit,,301,/templates,,,,,Fixed: 301 to /templates
+noindex,/templates/category/about,,301,/templates,,,,,Fixed: 301 to /templates
+noindex,/templates/category/blockchain-news,,301,/templates,,,,,Fixed: 301 to /templates
+noindex,/templates/category/blockchain-101,,301,/templates,,,,,Fixed: 301 to /templates
+noindex,/templates/category/faq,,301,/templates,,,,,Fixed: 301 to /templates
+noindex,/process/page/2,,200,,"index, follow",2,1,347,"Fixed: indexable, self-canonical"
+noindex,/howto/page/2,,200,,"index, follow",2,1,809,"Fixed: indexable, self-canonical"
+noindex,/case-studies/page/2,,200,,"index, follow",2,2,498,"Fixed: indexable, self-canonical"
+depth3,/comparison/upgradeable-vs-immutable-smart-contracts,"depth 3, inlinks 4",200,,"index, follow",2,10,812,Fixed
+depth3,/faqs/blockchain-api-comparison,"depth 3, inlinks 6",200,,"index, follow",2,10,358,Fixed
+depth3,/comparison/hedera-vs-solana-vs-avalanche,"depth 3, inlinks 4",200,,"index, follow",2,11,704,Fixed
+depth3,/howto/how-to-write-blockchain-technical-specification,"depth 3, inlinks 6",200,,"index, follow",2,11,611,Fixed
+depth3,/howto/how-to-set-up-blockchain-monitoring,"depth 3, inlinks 5",200,,"index, follow",2,7,639,Fixed
+depth3,/comparison/layer1-vs-layer2-blockchain,"depth 3, inlinks 7",200,,"index, follow",2,12,666,Fixed
+depth3,/process/nft-royalty-mechanics,"depth 3, inlinks 8",200,,"index, follow",2,10,881,Fixed
+depth3,/case-studies/case-study-luxury-goods-authentication-blockchain,"depth 3, inlinks 6",200,,"index, follow",2,10,437,Fixed
+depth3,/faqs/blockchain-deployment-automation,"depth 3, inlinks 5",200,,"index, follow",2,12,397,Fixed
+depth3,/comparison/public-vs-private-vs-consortium-blockchain,"depth 3, inlinks 4",200,,"index, follow",2,10,579,Fixed
+depth3,/comparison/gamefi-vs-traditional-gaming,"depth 3, inlinks 11",200,,"index, follow",2,12,634,Fixed
+depth3,/comparison/cbdc-vs-stablecoin-vs-cryptocurrency,"depth 3, inlinks 5",200,,"index, follow",2,11,933,Fixed
+depth3,/comparison/blockchain-customer-identity-management,"depth 3, inlinks 4",200,,"index, follow",2,11,483,Fixed
+depth3,/comparison/blockchain-telecom-5g-networks,"depth 3, inlinks 3",200,,"index, follow",2,10,463,Fixed
+depth3,/comparison/nft-vs-traditional-ownership,"depth 3, inlinks 4",200,,"index, follow",2,11,1022,Fixed
+depth3,/comparison/proof-of-work-vs-proof-of-stake-business,"depth 3, inlinks 5",200,,"index, follow",2,11,867,Fixed
+depth3,/comparison/on-chain-vs-off-chain,"depth 3, inlinks 6",200,,"index, follow",2,11,936,Fixed
+depth3,/comparison/proof-of-work-vs-proof-of-stake-enterprise,"depth 3, inlinks 5",200,,"index, follow",2,11,647,Fixed
+depth3,/comparison/public-vs-private-blockchain-enterprise,"depth 3, inlinks 4",200,,"index, follow",2,11,693,Fixed
+depth3,/comparison/hyperledger-vs-corda,"depth 3, inlinks 4",200,,"index, follow",2,10,676,Fixed
+depth3,/comparison/optimistic-rollup-vs-zk-rollup,"depth 3, inlinks 4",200,,"index, follow",2,11,615,Fixed
+depth3,/comparison/on-chain-vs-off-chain-storage,"depth 3, inlinks 4",200,,"index, follow",2,11,756,Fixed
+depth3,/comparison/proof-of-work-vs-proof-of-stake-detailed,"depth 3, inlinks 4",200,,"index, follow",2,11,686,Fixed
+depth3,/case-studies/case-study-supply-chain-transparency-coffee,"depth 3, inlinks 11",200,,"index, follow",2,11,444,Fixed
+depth3,/templates/token-economics-whitepaper-template,"depth 3, inlinks 8",200,,"index, follow",2,13,717,Fixed
+depth3,/case-studies/case-study-clinical-trial-blockchain,"depth 3, inlinks 10",200,,"index, follow",2,11,527,Fixed
+depth3,/faqs/blockchain-development-company-huntsville,"depth 3, inlinks 7",301,/service/blockchain-development-company-huntsville,,,,,Fixed: 301 to /service/blockchain-development-company-huntsville
+depth3,/resources/blockchain-grant-funding,"depth 3, inlinks 5",200,,"index, follow",2,9,599,Fixed
+depth3,/templates/blockchain-whitepaper-template,"depth 3, inlinks 11",200,,"index, follow",2,16,623,Fixed
+depth3,/comparison/chainlink-vs-band-vs-pyth,"depth 3, inlinks 3",200,,"index, follow",2,10,639,Fixed
+depth3,/comparison/blockchain-oracle-comparison,"depth 3, inlinks 4",200,,"index, follow",2,11,682,Fixed
+depth3,/locations/blockchain-development-charlotte,"depth 3, inlinks 3",200,,"index, follow",2,10,858,Fixed
+depth3,/locations/blockchain-development-indianapolis,"depth 3, inlinks 3",200,,"index, follow",2,10,820,Fixed
+depth3,/locations/blockchain-development-las-vegas,"depth 3, inlinks 4",200,,"index, follow",2,10,856,Fixed
+depth3,/locations/blockchain-development-detroit,"depth 3, inlinks 4",200,,"index, follow",2,10,888,Fixed
+depth3,/locations/blockchain-development-houston,"depth 3, inlinks 8",200,,"index, follow",2,10,847,Fixed
+depth3,/locations/blockchain-development-nashville,"depth 3, inlinks 3",200,,"index, follow",2,10,866,Fixed
+depth3,/comparison/defi-vs-traditional-finance-institutional,"depth 3, inlinks 5",200,,"index, follow",2,11,1830,Fixed
+depth3,/locations/blockchain-development-san-diego,"depth 3, inlinks 3",200,,"index, follow",2,10,824,Fixed
+depth3,/locations/blockchain-development-portland,"depth 3, inlinks 3",200,,"index, follow",2,9,837,Fixed
+depth3,/comparison/multisig-vs-hardware-vs-mpc-wallet,"depth 3, inlinks 5",200,,"index, follow",2,14,767,Fixed
+depth3,/templates/blockchain-development-contract-template,"depth 3, inlinks 11",200,,"index, follow",2,12,652,Fixed
+depth3,/process/blockchain-consensus-mechanisms,"depth 3, inlinks 5",200,,"index, follow",2,10,865,Fixed
+depth3,/templates/web3-pitch-deck-template,"depth 3, inlinks 9",200,,"index, follow",2,14,668,Fixed
+depth3,/templates/defi-protocol-one-pager,"depth 3, inlinks 12",200,,"index, follow",2,20,549,Fixed
+depth3,/templates/blockchain-glossary,"depth 3, inlinks 8",200,,"index, follow",2,13,680,Fixed
+depth3,/faqs/blockchain-content-library,"depth 3, inlinks 5",301,/service/resources/blockchain-content-library,,,,,Fixed: 301 to /service/resources/blockchain-content-library
+depth3,/process/dao-governance-design,"depth 3, inlinks 13",200,,"index, follow",2,13,927,Fixed
+depth3,/faqs/blockchain-glossary-defi-protocol-architecture,"depth 3, inlinks 15",200,,"index, follow",2,15,400,Fixed
+depth3,/resources/blockchain-technical-specifications,"depth 3, inlinks 4",200,,"index, follow",2,9,356,Fixed
+depth3,/comparison/nft-vs-traditional-digital-asset,"depth 3, inlinks 9",200,,"index, follow",2,12,668,Fixed
+depth3,/templates/defi-protocol-launch-announcement,"depth 3, inlinks 13",200,,"index, follow",2,16,677,Fixed
+depth3,/howto/how-to-build-defi-protocol-step-by-step,"depth 3, inlinks 5",200,,"index, follow",2,10,937,Fixed
+depth3,/resources/blockchain-developer-communities,"depth 3, inlinks 8",200,,"index, follow",2,9,374,Fixed
+depth3,/comparison/ipfs-vs-arweave-vs-on-chain-nft,"depth 3, inlinks 7",200,,"index, follow",2,11,620,Fixed
+depth3,/comparison/cbdc-vs-stablecoin,"depth 3, inlinks 7",200,,"index, follow",2,11,678,Fixed
+depth3,/howto/how-to-conduct-smart-contract-audit-process,"depth 3, inlinks 16",200,,"index, follow",2,16,784,Fixed
+depth3,/glossary/security-incident-response-glossary,"depth 3, inlinks 10",200,,"index, follow",2,15,873,Fixed
+depth3,/locations/blockchain-development-phoenix,"depth 3, inlinks 3",200,,"index, follow",2,10,804,Fixed
+depth3,/listicles/how-daos-work,"depth 3, inlinks 13",200,,"index, follow",2,12,679,Fixed
+depth3,/listicles/how-to-calculate-blockchain-gas-costs,"depth 3, inlinks 5",200,,"index, follow",2,10,549,Fixed
+depth3,/listicles/blockchain-smart-contract-audit,"depth 3, inlinks 14",200,,"index, follow",2,14,751,Fixed
+depth3,/templates/blockchain-news-institutional-defi-protocols-2025,"depth 3, inlinks 8",301,/news/institutional-defi-2025,,,,,Fixed: 301 to /news/institutional-defi-2025
+depth3,/comparison/defi-vs-cefi,"depth 3, inlinks 12",200,,"index, follow",2,16,667,Fixed
+depth3,/resources/blockchain-news-ethereum-sequencer-decentralization-2025,"depth 3, inlinks 6",301,/news/ethereum-l2-defi-volume,,,,,Fixed: 301 to /news/ethereum-l2-defi-volume
+depth3,/resources/blockchain-project-failure-analysis,"depth 3, inlinks 4",200,,"index, follow",2,9,702,Fixed
+depth3,/comparison/defi-vs-traditional-finance,"depth 3, inlinks 10",200,,"index, follow",2,13,990,Fixed
+depth3,/templates/blockchain-news-ai-blockchain-convergence-2025,"depth 3, inlinks 6",301,/news/ai-blockchain-convergence-2025,,,,,Fixed: 301 to /news/ai-blockchain-convergence-2025
+depth3,/resources/blockchain-news-mica-eu-regulation-implementation,"depth 3, inlinks 14",301,/news/mica-eu-regulation-2025,,,,,Fixed: 301 to /news/mica-eu-regulation-2025
+depth3,/glossary/defi-protocol-terms-glossary,"depth 3, inlinks 9",200,,"index, follow",2,10,934,Fixed
+depth3,/comparison/regulation-d-vs-regulation-a-plus-vs-cf,"depth 3, inlinks 15",200,,"index, follow",2,15,690,Fixed
+depth3,/news/bitcoin-layer2-2025,"depth 3, inlinks 10",200,,"index, follow",2,22,625,Fixed
+depth3,/news/crypto-mergers-acquisitions-2025,"depth 3, inlinks 5",200,,"index, follow",2,11,647,Fixed
+depth3,/news/schema-organization,"depth 3, inlinks 5",404,,,,,,Fixed: build-note page removed (404)
+depth3,/news/ethereum-staking-yields-2025,"depth 3, inlinks 8",200,,"index, follow",2,14,598,Fixed
+depth3,/news/us-stablecoin-legislation,"depth 3, inlinks 9",200,,"index, follow",2,10,633,Fixed
+depth3,/news/layer3-networks-2025,"depth 3, inlinks 10",200,,"index, follow",2,13,546,Fixed
+depth3,/news/mica-eu-regulation-2025,"depth 3, inlinks 7",200,,"index, follow",2,11,740,Fixed
+depth3,/news/nft-enterprise-applications-faq,"depth 3, inlinks 9",200,,"index, follow",2,12,1015,Fixed
+depth3,/news/ethereum-pectra-upgrade,"depth 3, inlinks 22",200,,"index, follow",2,20,503,Fixed
+depth3,/news/blockchain-glossary-protocol-level,"depth 3, inlinks 5",200,,"index, follow",2,10,824,Fixed
+depth3,/news/cftc-digital-asset-rules-2025,"depth 3, inlinks 5",200,,"index, follow",2,14,710,Fixed
+depth3,/news/sec-enforcement-2025,"depth 3, inlinks 5",200,,"index, follow",2,11,756,Fixed
+depth3,/case-studies/case-study-carbon-credit-tokenization,"depth 3, inlinks 17",200,,"index, follow",2,18,421,Fixed
+depth3,/news/institutional-tokenization-2025,"depth 3, inlinks 11",301,/news/rwa-tokenization-market-2025,,,,,Fixed: 301 to /news/rwa-tokenization-market-2025
+depth3,/howto/how-to-build-web3-app,"depth 3, inlinks 12",200,,"index, follow",2,12,743,Fixed
+depth3,/glossary/web3-user-experience-glossary,"depth 3, inlinks 17",200,,"index, follow",2,19,683,Fixed
+depth3,/comparison/crypto-exchange-white-label-vs-custom,"depth 3, inlinks 13",200,,"index, follow",2,15,628,Fixed
+depth3,/listicles/best-blockchain-development-tools-2025,"depth 3, inlinks 9",301,/listicles/best-blockchain-development-tools,,,,,Fixed: 301 to /listicles/best-blockchain-development-tools
+depth3,/industries/blockchain-development-government,"depth 3, inlinks 14",200,,"index, follow",2,15,673,Fixed
+depth3,/industries/blockchain-development-legal,"depth 3, inlinks 18",200,,"index, follow",2,16,601,Fixed
+depth3,/industries/blockchain-development-logistics,"depth 3, inlinks 10",200,,"index, follow",2,11,595,Fixed
+depth3,/industries/blockchain-development-media,"depth 3, inlinks 5",200,,"index, follow",2,9,668,Fixed
+depth3,/news/solana-mobile-chapter2-2025,"depth 3, inlinks 14",200,,"index, follow",2,14,555,Fixed
+depth3,/comparison/ethereum-vs-solana-dapp,"depth 3, inlinks 12",200,,"index, follow",2,16,738,Fixed
+depth3,/comparison/erc20-vs-erc721-vs-erc1155,"depth 3, inlinks 10",200,,"index, follow",2,12,673,Fixed
+depth3,/tools/blockchain-scope-document-template,"depth 3, inlinks 9",301,/templates/blockchain-scope-document-template,,,,,Fixed: 301 to /templates/blockchain-scope-document-template
+depth3,/news/blockchain-development-pricing-faq,"depth 3, inlinks 15",200,,"index, follow",2,16,1194,Fixed
+depth3,/case-studies/case-study-blockchain-government-procurement,"depth 3, inlinks 59",200,,"index, follow",2,64,503,Fixed
+depth3,/industries/blockchain-for-small-business,"depth 3, inlinks 30",200,,"index, follow",2,32,720,Fixed
+depth3,/tools/blockchain-vendor-comparison,"depth 3, inlinks 11",200,,"index, follow",2,12,1019,Fixed
+depth3,/case-studies/case-study-cross-border-payment-blockchain,"depth 3, inlinks 28",200,,"index, follow",2,23,466,Fixed
+depth3,/tools/blockchain-analytics-templates,"depth 3, inlinks 6",301,/templates/blockchain-analytics-templates,,,,,Fixed: 301 to /templates/blockchain-analytics-templates
+depth3,/howto/how-to-launch-token-checklist,"depth 3, inlinks 9",200,,"index, follow",2,10,709,Fixed
+depth3,/tools/token-launch-checklist-40-steps,"depth 3, inlinks 10",200,,"index, follow",2,13,913,Fixed
+depth3,/comparison/blockchain-development-manufacturing,"depth 3, inlinks 73",200,,"index, follow",2,73,421,Fixed
+depth3,/faqs/blockchain-development-company-fort-collins,"depth 3, inlinks 37",301,/service/blockchain-development-company-fort-collins,,,,,Fixed: 301 to /service/blockchain-development-company-fort-collins
+depth3,/industries/blockchain-development-education,"depth 3, inlinks 10",200,,"index, follow",2,11,668,Fixed
+depth3,/faqs/blockchain-development-company-augusta,"depth 3, inlinks 43",301,/service/blockchain-development-company-augusta,,,,,Fixed: 301 to /service/blockchain-development-company-augusta
+depth3,/comparison/layer3-blockchain-development,"depth 3, inlinks 16",200,,"index, follow",2,16,657,Fixed
+depth3,/comparison/solidity-vs-rust-smart-contracts,"depth 3, inlinks 20",200,,"index, follow",2,21,628,Fixed
+depth3,/comparison/solidity-vs-vyper,"depth 3, inlinks 8",200,,"index, follow",2,10,559,Fixed
+depth3,/locations/blockchain-development-dallas,"depth 3, inlinks 14",200,,"index, follow",2,15,857,Fixed
+depth3,/news/hyperledger-fabric-3-2025,"depth 3, inlinks 12",200,,"index, follow",2,14,535,Fixed
+depth3,/listicles/best-blockchain-use-cases-enterprise,"depth 3, inlinks 12",200,,"index, follow",2,12,650,Fixed
+depth3,/resources/blockchain-developer-learning-path,"depth 3, inlinks 18",200,,"index, follow",2,18,590,Fixed
+depth3,/howto/how-to-implement-cross-chain-bridge,"depth 3, inlinks 10",200,,"index, follow",2,9,672,Fixed
+depth3,/listicles/how-to-evaluate-blockchain-roi,"depth 3, inlinks 15",200,,"index, follow",2,15,706,Fixed
+depth3,/comparison/hire-tokenomics-designer,"depth 3, inlinks 18",200,,"index, follow",2,21,453,Fixed
+depth3,/hire/hire-smart-contract-auditor,"depth 3, inlinks 21",200,,"index, follow",2,20,613,Fixed
+under300words,/service/resources/blockchain-content-library,189,200,,"index, follow",1,526,413,Fixed
+under300words,/service/blockchain-development-company-greensboro,221,200,,"index, follow",2,13,774,Fixed
+under300words,/service/blockchain-development-company-west-palm-beach,227,200,,"index, follow",2,13,856,Fixed
+under300words,/service/blockchain-development-company-corpus-christi,224,200,,"index, follow",2,13,821,Fixed
+under300words,/service/blockchain-development-company-fort-collins,229,200,,"index, follow",2,13,861,Fixed
+under300words,/service/blockchain-development-company-ontario-ca,227,200,,"index, follow",2,13,755,Fixed
+under300words,/service/blockchain-data-marketplace-platform,272,200,,"index, follow",2,13,893,Fixed
+under300words,/service/blockchain-development-company-chattanooga,229,200,,"index, follow",2,13,811,Fixed
+under300words,/service/blockchain-development-company-tallahassee,205,200,,"index, follow",2,13,788,Fixed
+under300words,/service/blockchain-development-company-columbia-sc,230,200,,"index, follow",2,15,740,Fixed
+under300words,/service/blockchain-development-company-laredo,218,200,,"index, follow",2,13,823,Fixed
+under300words,/service/blockchain-regenerative-agriculture,271,200,,"index, follow",2,13,878,Fixed
+under300words,/service/blockchain-development-company-brownsville,227,200,,"index, follow",2,14,750,Fixed
+under300words,/service/blockchain-development-company-huntington-beach,221,200,,"index, follow",2,13,745,Fixed
+under300words,/service/blockchain-development-company-shreveport,227,200,,"index, follow",2,13,810,Fixed
+under300words,/service/blockchain-development-company-huntsville,224,200,,"index, follow",2,13,834,Fixed
+under300words,/service/nft-marketplace-smart-contract,243,200,,"index, follow",2,36,969,Fixed
+under300words,/service/blockchain-development-company-fort-lauderdale,234,200,,"index, follow",2,13,819,Fixed
+under300words,/service/blockchain-development-company-knoxville,230,200,,"index, follow",2,13,808,Fixed
+under300words,/service/blockchain-development-company-winston-salem,226,200,,"index, follow",2,13,791,Fixed
+under300words,/service/complete-blockchain-services-overview,224,200,,"index, follow",2,18,869,Fixed
+under300words,/service/blockchain-nonprofit-donor-engagement,287,200,,"index, follow",2,13,854,Fixed
+under300words,/service/blockchain-development-company-augusta,227,200,,"index, follow",2,13,823,Fixed
+under300words,/service/blockchain-development-company-savannah,222,200,,"index, follow",2,13,756,Fixed
+under300words,/service/blockchain-development-company-fremont,222,200,,"index, follow",2,13,744,Fixed
+under300words,/faqs/blockchain-development-company-huntsville,250,301,/service/blockchain-development-company-huntsville,,,,,Fixed: 301 to /service/blockchain-development-company-huntsville
+under300words,/faqs/blockchain-development-company-fort-collins,248,301,/service/blockchain-development-company-fort-collins,,,,,Fixed: 301 to /service/blockchain-development-company-fort-collins
+under300words,/faqs/blockchain-development-company-augusta,245,301,/service/blockchain-development-company-augusta,,,,,Fixed: 301 to /service/blockchain-development-company-augusta
+inlinks_le5,/news/tokenized-funds-2025,inlinks 5,301,/news/tokenized-treasuries-2025,,,,,Fixed: 301 to /news/tokenized-treasuries-2025
+inlinks_le5,/news/tokenized-treasuries-2025,inlinks 5,200,,"index, follow",2,11,926,Fixed
+inlinks_le5,/news/ethereum-roadmap-2025,inlinks 5,200,,"index, follow",2,11,953,Fixed
+inlinks_le5,/news/location-pages-schema,inlinks 5,404,,,,,,Fixed: build-note page removed (404)
+inlinks_le5,/listicles/best-blockchain-for-nfts,inlinks 5,200,,"index, follow",2,13,777,Fixed
+inlinks_le5,/listicles/best-blockchain-development-companies,inlinks 5,200,,"index, follow",2,12,1146,Fixed
+inlinks_le5,/resources/top-blockchain-conferences-2025,inlinks 5,200,,"index, follow",2,9,679,Fixed
+inlinks_le5,/locations/blockchain-development-seattle,inlinks 3,200,,"index, follow",2,10,818,Fixed
+inlinks_le5,/partners/blockchain-partner-openzeppelin,inlinks 5,200,,"index, follow",2,8,1005,Fixed
+inlinks_le5,/partners/partners-aws-blockchain,inlinks 5,200,,"index, follow",2,9,881,Fixed
+inlinks_le5,/comparison/blockchain-vs-traditional-database-comprehensive,inlinks 4,200,,"index, follow",2,11,807,Fixed
+inlinks_le5,/comparison/public-vs-private-blockchain,inlinks 4,200,,"index, follow",2,11,2160,Fixed
+inlinks_le5,/comparison/zksync-vs-polygon-zkevm-vs-scroll,inlinks 4,200,,"index, follow",2,11,798,Fixed
+inlinks_le5,/comparison/best-blockchain-certifications,inlinks 4,200,,"index, follow",2,11,585,Fixed
+inlinks_le5,/faqs/blockchain-faq-general,inlinks 5,200,,"index, follow",2,10,487,Fixed
+inlinks_le5,/glossary/cryptography-fundamentals-glossary,inlinks 5,200,,"index, follow",2,10,945,Fixed
+inlinks_le5,/howto/how-to-create-smart-contract,inlinks 5,200,,"index, follow",2,10,979,Fixed
+inlinks_le5,/howto/how-to-build-token-launchpad,inlinks 5,200,,"index, follow",2,10,736,Fixed
+inlinks_le5,/howto/how-to-implement-chainlink-automation,inlinks 5,200,,"index, follow",2,9,611,Fixed
+inlinks_le5,/comparison/ethereum-vs-bitcoin,inlinks 5,200,,"index, follow",2,11,683,Fixed
+inlinks_le5,/comparison/upgradeable-vs-immutable-smart-contracts,inlinks 4,200,,"index, follow",2,10,812,Fixed
+inlinks_le5,/comparison/hedera-vs-solana-vs-avalanche,inlinks 4,200,,"index, follow",2,11,704,Fixed
+inlinks_le5,/howto/how-to-set-up-blockchain-monitoring,inlinks 5,200,,"index, follow",2,7,639,Fixed
+inlinks_le5,/faqs/blockchain-deployment-automation,inlinks 5,200,,"index, follow",2,12,397,Fixed
+inlinks_le5,/comparison/public-vs-private-vs-consortium-blockchain,inlinks 4,200,,"index, follow",2,10,579,Fixed
+inlinks_le5,/comparison/cbdc-vs-stablecoin-vs-cryptocurrency,inlinks 5,200,,"index, follow",2,11,933,Fixed
+inlinks_le5,/comparison/blockchain-customer-identity-management,inlinks 4,200,,"index, follow",2,11,483,Fixed
+inlinks_le5,/comparison/blockchain-telecom-5g-networks,inlinks 3,200,,"index, follow",2,10,463,Fixed
+inlinks_le5,/comparison/nft-vs-traditional-ownership,inlinks 4,200,,"index, follow",2,11,1022,Fixed
+inlinks_le5,/comparison/proof-of-work-vs-proof-of-stake-business,inlinks 5,200,,"index, follow",2,11,867,Fixed
+inlinks_le5,/comparison/proof-of-work-vs-proof-of-stake-enterprise,inlinks 5,200,,"index, follow",2,11,647,Fixed
+inlinks_le5,/comparison/public-vs-private-blockchain-enterprise,inlinks 4,200,,"index, follow",2,11,693,Fixed
+inlinks_le5,/comparison/hyperledger-vs-corda,inlinks 4,200,,"index, follow",2,10,676,Fixed
+inlinks_le5,/comparison/optimistic-rollup-vs-zk-rollup,inlinks 4,200,,"index, follow",2,11,615,Fixed
+inlinks_le5,/comparison/on-chain-vs-off-chain-storage,inlinks 4,200,,"index, follow",2,11,756,Fixed
+inlinks_le5,/comparison/proof-of-work-vs-proof-of-stake-detailed,inlinks 4,200,,"index, follow",2,11,686,Fixed
+inlinks_le5,/resources/blockchain-grant-funding,inlinks 5,200,,"index, follow",2,9,599,Fixed
+inlinks_le5,/comparison/chainlink-vs-band-vs-pyth,inlinks 3,200,,"index, follow",2,10,639,Fixed
+inlinks_le5,/comparison/blockchain-oracle-comparison,inlinks 4,200,,"index, follow",2,11,682,Fixed
+inlinks_le5,/locations/blockchain-development-charlotte,inlinks 3,200,,"index, follow",2,10,858,Fixed
+inlinks_le5,/locations/blockchain-development-indianapolis,inlinks 3,200,,"index, follow",2,10,820,Fixed
+inlinks_le5,/locations/blockchain-development-las-vegas,inlinks 4,200,,"index, follow",2,10,856,Fixed
+inlinks_le5,/locations/blockchain-development-detroit,inlinks 4,200,,"index, follow",2,10,888,Fixed
+inlinks_le5,/locations/blockchain-development-nashville,inlinks 3,200,,"index, follow",2,10,866,Fixed
+inlinks_le5,/comparison/defi-vs-traditional-finance-institutional,inlinks 5,200,,"index, follow",2,11,1830,Fixed
+inlinks_le5,/locations/blockchain-development-san-diego,inlinks 3,200,,"index, follow",2,10,824,Fixed
+inlinks_le5,/locations/blockchain-development-portland,inlinks 3,200,,"index, follow",2,9,837,Fixed
+inlinks_le5,/comparison/multisig-vs-hardware-vs-mpc-wallet,inlinks 5,200,,"index, follow",2,14,767,Fixed
+inlinks_le5,/process/blockchain-consensus-mechanisms,inlinks 5,200,,"index, follow",2,10,865,Fixed
+inlinks_le5,/faqs/blockchain-content-library,inlinks 5,301,/service/resources/blockchain-content-library,,,,,Fixed: 301 to /service/resources/blockchain-content-library
+inlinks_le5,/resources/blockchain-technical-specifications,inlinks 4,200,,"index, follow",2,9,356,Fixed
+inlinks_le5,/howto/how-to-build-defi-protocol-step-by-step,inlinks 5,200,,"index, follow",2,10,937,Fixed
+inlinks_le5,/locations/blockchain-development-phoenix,inlinks 3,200,,"index, follow",2,10,804,Fixed
+inlinks_le5,/listicles/how-to-calculate-blockchain-gas-costs,inlinks 5,200,,"index, follow",2,10,549,Fixed
+inlinks_le5,/resources/blockchain-project-failure-analysis,inlinks 4,200,,"index, follow",2,9,702,Fixed
+inlinks_le5,/news/crypto-mergers-acquisitions-2025,inlinks 5,200,,"index, follow",2,11,647,Fixed
+inlinks_le5,/news/schema-organization,inlinks 5,404,,,,,,Fixed: build-note page removed (404)
+inlinks_le5,/news/blockchain-glossary-protocol-level,inlinks 5,200,,"index, follow",2,10,824,Fixed
+inlinks_le5,/news/cftc-digital-asset-rules-2025,inlinks 5,200,,"index, follow",2,14,710,Fixed
+inlinks_le5,/news/sec-enforcement-2025,inlinks 5,200,,"index, follow",2,11,756,Fixed
+inlinks_le5,/industries/blockchain-development-media,inlinks 5,200,,"index, follow",2,9,668,Fixed

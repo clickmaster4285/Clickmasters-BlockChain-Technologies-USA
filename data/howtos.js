@@ -1700,7 +1700,7 @@ myth analyze src/MyToken.sol`,
       },
       {
         type: "paragraph",
-        text: "Deploy to the appropriate testnet (Sepolia for Ethereum, Mumbai for Polygon) using the verified final code. Run integration tests against the testnet deployment.",
+        text: "Deploy to the appropriate testnet (Sepolia for Ethereum, Amoy for Polygon PoS) using the verified final code. Run integration tests against the testnet deployment.",
       },
       {
         type: "codeBlock",
@@ -6055,7 +6055,7 @@ mythril analyze src/LendingPool.sol --execution-timeout 900
       },
       {
         type: "paragraph",
-        text: "Deploy to public testnet (Sepolia, Arbitrum Goerli, or Polygon Mumbai):",
+        text: "Deploy to public testnet (Sepolia, Arbitrum Sepolia, or Polygon Amoy):",
       },
       {
         type: "list",
@@ -6143,21 +6143,18 @@ mythril analyze src/LendingPool.sol --execution-timeout 900
     date: "2025-06-23",
     readTime: "14 min read",
     image: "/assets/how-to-launch-token.webp",
-
     hero: {
       badge: "HOW-TO",
       title: "How to Launch a Token — The Complete Step-by-Step Guide",
       description:
         "A successful token launch requires legal analysis, tokenomics design, smart contract development, security audit, liquidity provision, and community building — in that order. Here is the complete process.",
     },
-
     credibility: [
       "7-step launch process",
       "Legal-first approach",
       "Cost breakdown included",
       "Community building guidance",
     ],
-
     content: [
       {
         type: "featuredAnswer",
@@ -6268,7 +6265,6 @@ mythril analyze src/LendingPool.sol --execution-timeout 900
         ],
       },
     ],
-
     faqs: [
       {
         question: "In what order should we do legal and technical work?",
@@ -6276,7 +6272,6 @@ mythril analyze src/LendingPool.sol --execution-timeout 900
           "Legal first, always. Legal analysis determines the structure (Regulation D vs. utility token); the smart contract implements that structure. Building a token without legal analysis is like building a house without permits — you might finish the house, but you may be required to demolish it.",
       },
     ],
-
     cta: {
       title: "Ready to Launch Your Token?",
       description:
@@ -6284,6 +6279,7 @@ mythril analyze src/LendingPool.sol --execution-timeout 900
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Token Launch Checklist",
     },
+    dateModified: "2026-12-01",
   },
   {
     id: 39,

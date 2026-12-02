@@ -3,6 +3,7 @@
 import type { CostCTAItem } from "@/lib/cost-type";
 import RevealOnScroll from "@/components/cost/RevealOnScroll";
 import { useState } from "react";
+import { sendContactMail } from "@/app/actions/sendMail";
 
 export default function CTABand({
   ctas,
@@ -19,12 +20,42 @@ export default function CTABand({
     email: "",
     message: "",
   });
-  const [isSubmitted, setIsSubmitted] = useState(false);
+  const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">(
+    "idle",
+  );
+  const [error, setError] = useState("");
+  const isSubmitted = status === "sending";
 
-  const handleSubmit = (e: React.FormEvent) => {
+  // Sends the estimate request to the sales inbox (and CRM) via the shared
+  // contact server action.
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setIsSubmitted(true);
-    setTimeout(() => setIsSubmitted(false), 3000);
+    if (status === "sending") return;
+    setStatus("sending");
+    setError("");
+    try {
+      const result = await sendContactMail({
+        name: formData.name,
+        email: formData.email,
+        message:
+          formData.message.trim() ||
+          "Requested a cost estimate (no project details given).",
+        enquiryType: "Cost estimate",
+        sourcePage: title,
+        landingPage: window.location.href,
+        referrer: document.referrer,
+      });
+      if (result.ok) {
+        setStatus("sent");
+        setFormData({ name: "", email: "", message: "" });
+      } else {
+        setStatus("error");
+        setError(result.error || "Unable to send. Please try again.");
+      }
+    } catch {
+      setStatus("error");
+      setError("Unable to send. Please try again.");
+    }
   };
 
   const handleChange = (
@@ -158,6 +189,7 @@ export default function CTABand({
 
                     <button
                       type="submit"
+                      disabled={isSubmitted}
                       className="group relative w-full overflow-hidden rounded-lg bg-gradient-to-r from-amber-base to-amber-light px-6 py-3.5 text-sm font-semibold text-white transition-all hover:scale-[1.02] hover:shadow-glow"
                     >
                       <span className="relative z-10 flex items-center justify-center gap-2">
@@ -196,8 +228,22 @@ export default function CTABand({
                       <div className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/20 to-transparent transition-transform group-hover:translate-x-full" />
                     </button>
 
-                    <p className="text-center text-xs text-text-muted">
-                      No spam. Unsubscribe anytime.
+                    <p
+                      role="status"
+                      aria-live="polite"
+                      className={`text-center text-xs ${
+                        status === "sent"
+                          ? "font-semibold text-emerald-600"
+                          : status === "error"
+                            ? "font-semibold text-red-600"
+                            : "text-text-muted"
+                      }`}
+                    >
+                      {status === "sent"
+                        ? "Thanks! Your request was sent. We'll reply by email."
+                        : status === "error"
+                          ? error
+                          : "No spam. We only use your details to reply."}
                     </p>
                   </form>
                 </div>

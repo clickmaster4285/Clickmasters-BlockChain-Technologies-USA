@@ -168,7 +168,10 @@ export function Figure({
         alt={block.alt}
         width={block.w}
         height={block.h}
-        unoptimized
+        // Sources are 4K masters; next/image serves a resized AVIF/WebP copy
+        // matched to the displayed width (figures are at most ~1024px wide).
+        sizes="(min-width: 1024px) 1024px, 100vw"
+        quality={85}
         priority={priority}
         loading={priority ? undefined : "lazy"}
         className="h-auto w-full transition-transform duration-500 ease-out group-hover:scale-[1.015] motion-reduce:transition-none"

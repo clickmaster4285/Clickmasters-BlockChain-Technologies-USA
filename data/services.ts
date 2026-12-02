@@ -5829,6 +5829,8 @@ const rawServices: RawService[] = [
     title:
       "Blockchain for Nonprofits — Donor Engagement and Impact Transparency",
     slug: "blockchain-nonprofit-donor-engagement",
+    description: "Blockchain tools for nonprofits: transparent donation tracking, verifiable impact records and crypto giving that respects donor privacy.",
+    excerpt: "Donation tracking, evidence-backed impact records and crypto donation workflows for nonprofits, with clear guidance on IRS substantiation rules and donor privacy.",
     url: "/blockchain-nonprofit-donor-engagement/",
     schema: ["Service", "FAQPage", "BreadcrumbList"],
     internalLinks: [
@@ -5836,20 +5838,79 @@ const rawServices: RawService[] = [
       "/carbon-credit-tokenization/",
       "/how-to-build-blockchain-loyalty-program/",
     ],
-    sections: [
-      {
-        type: "code",
-        heading: "Donor Impact NFT System",
-        language: "solidity",
-        content:
-          'contract NonprofitImpactNFT is ERC1155 {\n  \n    // Different token IDs represent different impact achievements\n    uint256 public constant TREE_PLANTED = 1;\n    uint256 public constant MEAL_PROVIDED = 2;\n    uint256 public constant STUDENT_SPONSORED = 3;\n  \n    mapping(address => mapping(uint256 => uint256)) public donorImpactCount;\n  \n    function recordImpactAndMintNFT(\n        address donor,\n        uint256 impactType,\n        uint256 units,\n        bytes32 evidenceHash\n    ) external onlyNonprofitAdmin {\n      \n        donorImpactCount[donor][impactType] += units;\n        _mint(donor, impactType, units, "");\n      \n        emit ImpactRecorded(donor, impactType, units, evidenceHash);\n    }\n  \n    event ImpactRecorded(address donor, uint256 impactType, uint256 units, bytes32 evidence);\n}',
-      },
-    ],
     faqs: [
       {
         question: "Do impact NFTs increase donor retention?",
-        answer:
-          "Early adopters of NFT-based impact reporting (Givewell partners, some environmental nonprofits) report that donors who receive verifiable digital impact records show higher retention than those receiving only PDF reports. The collectibility and social sharing potential of NFT impact records appeals particularly to younger donors accustomed to digital-native experiences, though rigorous A/B testing data is still limited given the relative newness of these programs.",
+        answer: "There is not yet robust, independent evidence that impact NFTs improve retention compared with good conventional reporting. They can make updates more specific and shareable, and some digitally engaged donors value a verifiable record. Treat them as an experiment: run a pilot with a defined donor segment, compare retention against a control group, and keep the experience free of crypto jargon and speculation.",
+      },
+      {
+        question: "Does a crypto donation over $5,000 need a qualified appraisal?",
+        answer: "For US donors claiming a deduction above $5,000, yes. IRS Chief Counsel Advice 202302012 concluded that cryptocurrency is not readily valued property, so an exchange price alone does not replace a qualified appraisal. The donor arranges the appraisal and files Form 8283, and the charity signs the donee section. Charities should explain this to donors early and suggest they consult a tax adviser.",
+      },
+      {
+        question: "Can donors give anonymously on a blockchain?",
+        answer: "Partly. A donor can send crypto from a wallet that is not publicly tied to their identity, but transactions are visible and can sometimes be linked through analysis. The nonprofit should avoid publishing donor identities on-chain, use separate deposit addresses, and keep any identifying records in its CRM. Donors who want a tax deduction will still need to share details for substantiation.",
+      },
+      {
+        question: "Can a nonprofit accept crypto without holding it?",
+        answer: "Yes. Crypto donation processors can accept a gift, issue the receipt data the nonprofit needs, and convert the crypto to dollars automatically, so the organisation never manages private keys or price volatility. This is often the safest starting point. On-chain impact tracking and programme ledgers can be added later if donors and partners show real demand for them.",
+      },
+    ],
+    sections: [
+      {
+        type: "text",
+        heading: "Transparent Donation and Grant Tracking",
+        content: "Gifts, grant allocations and disbursements can be recorded as on-chain events tied to a programme, so donors can follow funds from receipt to spend. Crypto gifts are traceable natively; fiat gifts can be mirrored with hashed receipts from the accounting system.",
+        bullets: [
+          "Programme-level ledgers showing allocations and disbursements",
+          "Hashed receipts link on-chain entries to audited accounting records",
+          "Multi-signature wallets require several approvers for each payout",
+          "Public dashboards show totals without naming individual donors",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Impact Records and Donor Engagement",
+        content: "An ERC-1155 impact contract can issue a token type per impact outcome, such as a meal provided or a tree planted, with a hash of the field evidence. Donors receive a verifiable record instead of a static PDF, ideally as non-transferable tokens so they are not traded.",
+        bullets: [
+          "Evidence hashes link each record to photos, reports or partner sign-off",
+          "Non-transferable tokens keep impact records from becoming speculation",
+          "Wallet-free claiming by email so donors need no crypto experience",
+          "Never present impact tokens as investments or tax receipts",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Accepting Crypto Donations: US Tax Rules",
+        content: "The IRS treats cryptocurrency as property, so crypto gifts are non-cash contributions. Donors deducting over $500 file Form 8283; above $5,000 they need a qualified appraisal and the charity signs the form. Selling within three years generally triggers Form 8282.",
+        bullets: [
+          "Send written acknowledgments for gifts of $250 or more, without valuing them",
+          "Record date, asset, quantity and transaction hash for every gift",
+          "Set a policy on converting crypto to fiat immediately through a processor",
+          "Confirm current thresholds and forms with a qualified tax adviser",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Protecting Donor Privacy",
+        content: "Public blockchains expose wallet addresses and amounts to anyone. Donor names, emails and giving histories belong in the CRM, not on-chain. Use aggregate or pseudonymous records, make public recognition opt-in, and treat wallet addresses as personal data where privacy laws apply.",
+        bullets: [
+          "Keep names, contact details and gift histories off-chain",
+          "Use fresh deposit addresses so gifts cannot be linked to one another",
+          "Opt-in recognition for donors who want their impact shown publicly",
+          "Retention and deletion policies for any data linking people to wallets",
+        ],
+      },
+      {
+        type: "text",
+        heading: "When Blockchain Is Not the Right Tool",
+        content: "Most donors want clear reporting, not wallets. A nonprofit without staff to manage keys or reconcile on-chain records may achieve more with a crypto payment processor and published audited accounts. Blockchain fits best for cross-border aid, multi-partner grants and milestone funding.",
+        bullets: [
+          "Small local charities: a processor plus clear annual reports is usually enough",
+          "No key management capacity: avoid holding crypto in self-custody",
+          "Multi-partner or cross-border programmes: shared ledgers add real value",
+          "Milestone-based grants: release funds when verified evidence is recorded",
+        ],
       },
     ],
     cta: {
@@ -5860,6 +5921,8 @@ const rawServices: RawService[] = [
   {
     title: "Blockchain Development for Organic and Regenerative Agriculture",
     slug: "blockchain-regenerative-agriculture",
+    description: "Blockchain for organic and regenerative farms: verifiable certification records, soil-carbon MRV evidence trails and farm-to-shelf traceability.",
+    excerpt: "Certifier-issued on-chain credentials, tamper-evident soil-carbon evidence for registries such as Verra and Gold Standard, and lot-level traceability for premium produce.",
     url: "/blockchain-regenerative-agriculture/",
     schema: ["Service", "FAQPage", "BreadcrumbList"],
     internalLinks: [
@@ -5867,21 +5930,79 @@ const rawServices: RawService[] = [
       "/carbon-credit-tokenization/",
       "/enterprise-blockchain-solutions/",
     ],
-    sections: [
-      {
-        type: "code",
-        heading: "Organic Certification Verification",
-        language: "solidity",
-        content:
-          'contract OrganicFarmCertification is SoulboundToken {\n  \n    struct CertificationRecord {\n        string  farmId;\n        string  certificationBody;  // "USDA Organic", "Demeter Biodynamic"\n        string  certifiedProducts;\n        uint256 certificationDate;\n        uint256 expirationDate;\n        bytes32 auditReportHash;\n        bool    currentlyValid;\n    }\n  \n    mapping(uint256 => CertificationRecord) public certifications;\n  \n    function issueCertification(\n        address farmOperator,\n        CertificationRecord calldata record\n    ) external onlyAccreditedCertifier returns (uint256 tokenId) {\n      \n        bytes32 hash = keccak256(abi.encode(record));\n        tokenId = issueCredential(farmOperator, "ORGANIC_CERT", record.certificationBody, \n                                   record.expirationDate, hash, "");\n        certifications[tokenId] = record;\n      \n        emit CertificationIssued(tokenId, farmOperator, record.certificationBody);\n    }\n  \n    event CertificationIssued(uint256 tokenId, address farm, string certBody);\n}',
-      },
-    ],
     faqs: [
       {
-        question:
-          "Does USDA Organic certification require blockchain integration?",
-        answer:
-          "No — blockchain is supplementary to, not a replacement for, USDA Organic certification which requires accredited certifier inspection. Blockchain adds verifiability and tamper-resistance to the certification record, enabling instant consumer verification via QR code rather than trusting printed labels. This is valuable for premium markets where consumers pay significant price premiums for certified organic products and have motivation to verify authenticity.",
+        question: "Does USDA Organic certification require blockchain integration?",
+        answer: "No. USDA Organic certification requires inspection by an accredited certifying agent, and blockchain is not part of that process. A blockchain record is supplementary: it makes the certificate status tamper-evident and lets buyers verify it instantly by QR code instead of trusting a printed label. That is most useful in premium or export markets where fraudulent organic claims are a real commercial risk.",
+      },
+      {
+        question: "Can blockchain create carbon credits from regenerative farming?",
+        answer: "No. Credits are issued by carbon registries after a project follows an approved methodology and passes independent verification. Blockchain can make the evidence behind a claim, such as soil samples, practice records and verifier sign-offs, easier to audit and harder to alter. A token is only meaningful if it represents a registry-issued credit under terms the registry permits.",
+      },
+      {
+        question: "How is double counting prevented when carbon credits are tokenized?",
+        answer: "Each token must correspond to exactly one registry serial number, and that credit must be locked, held in trust or retired on the registry so it cannot also be sold off-chain. When a buyer retires the token, the matching registry credit must be retired too. Registries such as Verra have restricted tokenization done without their authorisation, so confirm current registry rules before designing a token.",
+      },
+      {
+        question: "Do farmers need crypto wallets to take part?",
+        answer: "Not necessarily. Most farm-facing tools hide the blockchain entirely: farmers enter records in a familiar app, and the platform signs transactions using custodial or embedded wallets. Farmers who want to hold credentials or credits directly can be given a self-custody wallet later. Keeping the interface simple matters more than the chain choice for adoption in agriculture.",
+      },
+    ],
+    sections: [
+      {
+        type: "text",
+        heading: "Verifiable Organic and Regenerative Certification",
+        content: "An accredited certifier issues a non-transferable on-chain credential to the farm, holding certificate scope, expiry date and a hash of the audit report. Buyers and consumers check validity by QR code, while the certifier remains the authority that grants or revokes it.",
+        bullets: [
+          "Only allow-listed certifiers can issue, suspend or revoke credentials",
+          "Expiry and suspension status are checked live at the time of a scan",
+          "Audit reports stay off-chain; the stored hash shows they were not altered",
+          "Works for USDA Organic, regenerative and biodynamic schemes alike",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Soil-Carbon MRV Evidence Trails",
+        content: "Soil-carbon credits depend on measurement, reporting and verification. Methodologies such as Verra VM0042 and the Climate Action Reserve Soil Enrichment Protocol combine soil sampling, practice records and modelling. Blockchain can timestamp that evidence; it cannot measure carbon.",
+        bullets: [
+          "Hash soil lab results, sampling points and practice logs at submission",
+          "Link satellite and farm-management data to each field boundary",
+          "Give verifiers read access to an evidence history that cannot be edited",
+          "Modelling, uncertainty deductions and issuance stay with the registry",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Registries, Tokenized Credits and Double Counting",
+        content: "Credits are issued by registries such as Verra, Gold Standard and Climate Action Reserve, not by a token contract. Tokenizing credits without registry consent risks the same tonne being sold twice, so any token must map one-to-one to a registry serial that is locked or retired.",
+        bullets: [
+          "Check each registry's current terms on tokenization before building",
+          "Map every token to a registry serial number and its live status",
+          "Retire on the registry and burn on-chain in a single workflow",
+          "Do not claim the same tonne as a supply-chain inset and as a sold credit",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Farm-to-Shelf Traceability for Premium Produce",
+        content: "Lot-level traceability links harvest, processing and shipping events to the farm credential, so retailers can show provenance at the point of sale. The record is only as good as its inputs, so pair it with certifier audits, mass-balance checks and sensor data where useful.",
+        bullets: [
+          "Lot IDs and QR codes generated at harvest or packing",
+          "Mass-balance checks flag more certified output than a farm can produce",
+          "Permissioned chains keep commercial volumes private between partners",
+          "Consumer pages show certificate status without exposing farm records",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Honest Limits and When Not to Use Blockchain",
+        content: "Blockchain does not prove a field was farmed regeneratively; it proves who recorded what, and when. Soil carbon can be lost again through tillage or drought, and measurement uncertainty is high. A cooperative selling to one buyer may need only a shared database.",
+        bullets: [
+          "Weak field data stays weak once it is written on-chain",
+          "Reversal risk is why registries use buffer pools and long monitoring",
+          "Sampling and verification costs can outweigh credit revenue on small farms",
+          "Best fit: many buyers, certifiers and registries sharing the same records",
+        ],
       },
     ],
     cta: {
@@ -6365,18 +6486,87 @@ const rawServices: RawService[] = [
     title:
       "Blockchain Development Company in Fort Collins, Colorado — CleanTech and AgTech",
     slug: "blockchain-development-company-fort-collins",
+    description: "Blockchain development for Fort Collins agtech, clean energy and research teams: food traceability, carbon and REC records, and audited smart contracts.",
+    excerpt: "Permissioned ledgers for Fort Collins agriculture, clean energy and research groups that need shared, verifiable records across organisations.",
     url: "/blockchain-development-company-fort-collins/",
     schema: ["LocalBusiness", "FAQPage", "BreadcrumbList"],
     internalLinks: [
       "/blockchain-energy-solutions/",
       "/blockchain-development-agriculture/",
     ],
+    faqs: [
+      {
+        question: "Do you have an office in Fort Collins?",
+        answer: "No. We are a remote-first team and do not have staff or an office in Fort Collins. We run discovery workshops and sprint reviews over video during Mountain Time business hours, and we can arrange on-site visits for workshops, facility walkthroughs or stakeholder sessions when the project justifies the travel. Any travel is scoped and agreed in advance.",
+      },
+      {
+        question: "Can blockchain help with FSMA 204 food traceability compliance?",
+        answer: "It can help, but the rule does not require it. FSMA 204 asks for specific key data elements and fast record retrieval, which a conventional system can provide. Blockchain adds value when growers, packers and distributors in different companies need one shared, tamper-evident record. We usually recommend starting with one product line and a few trading partners before expanding.",
+      },
+      {
+        question: "What does a traceability or carbon-tracking pilot cost?",
+        answer: "As an indicative guide from our published pricing, a standalone use-case assessment typically runs $15,000-$30,000 over two to four weeks. A focused supply chain traceability pilot covering one process and a limited set of participants typically falls between $120,000 and $200,000, including a security audit. These are not quotes; integrations, the number of partners and data volume drive the final figure.",
+      },
+      {
+        question: "Can you work with university research groups?",
+        answer: "Yes, as long as contracting goes through the institution's normal procurement and research agreement process. Typical work includes data provenance for multi-partner studies, tamper-evident sensor logs and prototypes for grant-funded projects. We do not claim any existing relationship with Colorado State University; any collaboration would be set up project by project with the relevant office.",
+      },
+    ],
     sections: [
       {
         type: "text",
-        heading: "Blockchain Development Company in Fort Collins, Colorado",
-        content:
-          "Fort Collins hosts Colorado State University's agricultural research programs and a growing cleantech sector. Blockchain applications for precision agriculture data, carbon sequestration verification, and renewable energy certificate (REC) tracking align with the region's dual focus on food systems innovation and clean energy.",
+        heading: "Blockchain Development for Fort Collins Agtech, Energy and Research Teams",
+        content: "Fort Collins pairs Colorado State University's agricultural and energy research with manufacturers such as Woodward and a mix of clean-energy, water and geospatial firms. We build blockchain systems for cases where several of these parties must rely on one shared record.",
+        bullets: [
+          "Research data provenance for multi-partner agricultural and environmental studies",
+          "Shared records between growers, processors, labs and buyers",
+          "Energy attribute and carbon credit tracking with auditable issuance",
+          "Integration with existing ERP, LIMS and IoT sensor platforms",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Food Traceability and FSMA 204 Readiness in Northern Colorado",
+        content: "The FDA Food Traceability Rule (FSMA 204) requires key data elements at critical tracking events for foods on its Food Traceability List. A permissioned ledger lets growers, packers and distributors share those records without one company owning everyone's data.",
+        bullets: [
+          "Critical tracking event capture at harvest, cooling, packing, shipping and receiving",
+          "Traceability lot codes linked across trading partners",
+          "Sortable record exports for FDA requests within the rule's 24-hour window",
+          "Role-based access so partners see only the records they are entitled to",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Carbon, Water and Renewable Energy Records",
+        content: "Soil carbon claims, renewable energy certificates and water-use data all suffer from double counting and weak audit trails. Anchoring measurement data and certificate events to a ledger gives verifiers and buyers a tamper-evident history of each claim.",
+        bullets: [
+          "Measurement, reporting and verification (MRV) data anchoring for soil carbon",
+          "REC issuance and retirement events reconciled with registry data",
+          "Tokenized credits only where a registry or buyer actually accepts them",
+          "Sensor files kept off-chain, with hashes on-chain so they stay verifiable",
+        ],
+      },
+      {
+        type: "text",
+        heading: "How Fort Collins Engagements Run",
+        content: "We are a remote-first team with no Fort Collins office. Projects start with a discovery workshop over video in Mountain Time business hours, followed by a written architecture and scope. On-site visits to labs or facilities can be arranged when a project needs them.",
+        bullets: [
+          "Discovery workshop mapping participants, data flows and trust gaps",
+          "Fixed-scope pilot proposal with success criteria agreed up front",
+          "Weekly demos scheduled in Mountain Time",
+          "Handover documentation for your internal or university IT team",
+        ],
+      },
+      {
+        type: "text",
+        heading: "When a Shared Database Is the Better Choice",
+        content: "If one organisation controls all the data and every participant already trusts it, a well-governed cloud database with audit logging is cheaper and simpler than a blockchain. We say so during discovery rather than building a ledger you do not need.",
+        bullets: [
+          "Single data owner: a conventional database with access controls",
+          "Internal research data only: versioned storage and signed exports may suffice",
+          "Blockchain fits when independent parties must share and verify records",
+          "We document the reasoning either way so you can defend the decision",
+        ],
       },
     ],
     cta: {
@@ -6388,18 +6578,87 @@ const rawServices: RawService[] = [
     title:
       "Blockchain Development Company in Huntsville, Alabama — Defense and Aerospace",
     slug: "blockchain-development-company-huntsville",
+    description: "Blockchain development for Huntsville aerospace and defense suppliers: parts provenance, ITAR and CMMC-aware design, and audited permissioned ledgers.",
+    excerpt: "Permissioned ledgers for Huntsville defense and aerospace supply chains, designed to keep CUI and export-controlled data off-chain.",
     url: "/blockchain-development-company-huntsville/",
     schema: ["LocalBusiness", "FAQPage", "BreadcrumbList"],
     internalLinks: [
       "/blockchain-aerospace-defense-manufacturing/",
       "/enterprise-blockchain-solutions/",
     ],
+    faqs: [
+      {
+        question: "Do you have an office or cleared staff in Huntsville?",
+        answer: "We do not have a Huntsville office, and we do not claim facility clearances. Our team works remotely during US business hours and can travel for workshops by arrangement. For work involving CUI or export-controlled data, we design the system so controlled data stays in your accredited environment, and we follow your program's personnel and access requirements.",
+      },
+      {
+        question: "Can a blockchain system be CMMC compliant?",
+        answer: "CMMC certifies an organisation's environment, not an individual technology. A permissioned ledger can sit inside a compliant environment if it is hosted, accessed and logged in line with NIST SP 800-171 controls. We keep CUI off-chain, document every data flow and produce evidence your assessor can review alongside the rest of your system security plan.",
+      },
+      {
+        question: "What does a parts provenance pilot cost?",
+        answer: "As an indicative guide from our published pricing, a standalone use-case assessment typically runs $15,000-$30,000 over two to four weeks. A focused supply chain traceability pilot covering one process and a limited set of participants typically falls between $120,000 and $200,000, including a security audit. Hosting in a government cloud region, PLM integration and the number of supplier tiers are the main cost drivers. These figures are indicative, not a quote.",
+      },
+      {
+        question: "Which blockchain platforms suit defense supply chains?",
+        answer: "Usually a permissioned platform such as Hyperledger Fabric or a private EVM network, hosted in a US cloud region your program already approves. Public chains are rarely appropriate because participant identities and transaction patterns can reveal sensitive program information. The right choice depends on who operates nodes, what your suppliers can support and your hosting constraints.",
+      },
+    ],
     sections: [
       {
         type: "text",
-        heading: "Blockchain Development Company in Huntsville, Alabama",
-        content:
-          "Huntsville is home to Redstone Arsenal, NASA Marshall Space Flight Center, and the highest concentration of defense contractors outside of Northern Virginia. ITAR-compliant supply chain traceability and CMMC-aligned cybersecurity blockchain applications are directly relevant to Huntsville's aerospace and defense manufacturing ecosystem.",
+        heading: "Blockchain Development for Huntsville's Aerospace and Defense Ecosystem",
+        content: "Huntsville is built around Redstone Arsenal, NASA's Marshall Space Flight Center and Cummings Research Park, one of the largest research parks in the US. With US Space Command headquarters relocating to Redstone, supplier networks here handle highly regulated data.",
+        bullets: [
+          "Parts provenance across prime contractors and lower-tier suppliers",
+          "Tamper-evident configuration and maintenance records",
+          "Permissioned networks hosted in government-approved cloud regions",
+          "Integration with PLM, ERP and quality management systems",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Supply Chain Provenance and Counterfeit Part Avoidance",
+        content: "Counterfeit and unverified electronic parts are a persistent defense supply chain risk, and DFARS requires covered contractors to detect and avoid them. A shared ledger can record each part's origin, test results and custody transfers so primes can verify lower tiers.",
+        bullets: [
+          "Serialized part histories from manufacturer to installation",
+          "Test and inspection certificates hashed and linked to each lot",
+          "Supplier attestation workflows with digital signatures",
+          "Exception alerts when custody records are missing or inconsistent",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Designing Around ITAR and CMMC Requirements",
+        content: "Controlled technical data and CUI should never sit on a public chain. We design permissioned networks that keep only hashes and references on-ledger, leave controlled data in your accredited environment and map access controls to NIST SP 800-171, the basis of CMMC Level 2.",
+        bullets: [
+          "Off-chain storage for ITAR technical data and CUI",
+          "US-person-only administration where export control rules require it",
+          "Access logging that supports CMMC assessment evidence",
+          "No public-chain exposure of program or supplier identities",
+        ],
+      },
+      {
+        type: "text",
+        heading: "How Huntsville Engagements Work",
+        content: "We are a remote team with no Huntsville office. Work is delivered in Central Time-friendly hours, starting with a discovery workshop and a written architecture. Where programs require it, we can arrange on-site sessions or work inside your environment under your security rules.",
+        bullets: [
+          "Discovery scoped to one part family or program, not the whole enterprise",
+          "Architecture review with your security and export control officers",
+          "Sprint demos scheduled in Central Time",
+          "Deliverables structured for your own ATO or assessment process",
+        ],
+      },
+      {
+        type: "text",
+        heading: "When Not to Use Blockchain in a Defense Program",
+        content: "If a single prime controls the data and suppliers already submit records through its portal, a hardened database with strong audit logging may meet the need at lower cost. Blockchain earns its place when several independent firms must share one verifiable record.",
+        bullets: [
+          "Single-owner data: hardened database plus immutable audit logs",
+          "Classified data: out of scope for any shared ledger",
+          "Multi-tier supplier networks: the strongest blockchain case",
+          "Trade-offs stated in writing before any build starts",
+        ],
       },
     ],
     cta: {
@@ -6411,18 +6670,87 @@ const rawServices: RawService[] = [
     title:
       "Blockchain Development Company in Augusta, Georgia — Cybersecurity and Military",
     slug: "blockchain-development-company-augusta",
+    description: "Blockchain development for Augusta cyber, energy and defense teams: tamper-evident logs, threat intelligence sharing and supplier quality records.",
+    excerpt: "Ledger-backed integrity for Augusta's cyber, nuclear-energy and defense supply chains, with controlled data kept off-chain.",
     url: "/blockchain-development-company-augusta/",
     schema: ["LocalBusiness", "FAQPage", "BreadcrumbList"],
     internalLinks: [
       "/blockchain-cybersecurity-threat-intelligence/",
       "/enterprise-blockchain-solutions/",
     ],
+    faqs: [
+      {
+        question: "Do you have an office in Augusta?",
+        answer: "No. We are a remote-first team with no office or staff in Augusta, and we do not claim past local projects. We work in Eastern Time, run discovery and sprint reviews over video, and can arrange on-site visits for workshops or security reviews when a project needs them. Travel is agreed and scoped in advance.",
+      },
+      {
+        question: "Is a blockchain secure enough to hold cybersecurity data?",
+        answer: "Sensitive security data generally should not be stored on a ledger at all. The usual pattern is to keep logs and indicators in your existing systems and record only cryptographic hashes, timestamps and signatures on-chain. That proves records have not been altered without exposing their contents, and it keeps the ledger useful even if a partner leaves the network.",
+      },
+      {
+        question: "Can you support CMMC requirements for Augusta defense contractors?",
+        answer: "We design ledger components so they fit inside an environment aligned with NIST SP 800-171, which underpins CMMC Level 2: CUI stays off-chain, access is role-based and logged, and data flows are documented. CMMC certification applies to your organisation's environment as a whole, so we work alongside your compliance lead rather than claiming to certify anything.",
+      },
+      {
+        question: "What does a log-integrity or supplier-records pilot cost?",
+        answer: "As an indicative guide from our published pricing, a standalone use-case assessment typically runs $15,000-$30,000 over two to four weeks. A focused supply chain traceability pilot covering one process and a limited set of participants typically falls between $120,000 and $200,000, including a security audit. Log anchoring on its own is often smaller in scope than a multi-party supplier network. Treat all figures as indicative until scoped.",
+      },
+    ],
     sections: [
       {
         type: "text",
-        heading: "Blockchain Development Company in Augusta, Georgia",
-        content:
-          "Augusta hosts Fort Eisenhower (formerly Fort Gordon) — the US Army's Cyber Center of Excellence — and Georgia Cyber Center. This concentration of cybersecurity expertise and military technology creates demand for threat intelligence sharing, supply chain security, and classified information management blockchain applications.",
+        heading: "Blockchain Development for Augusta's Cyber and Energy Corridor",
+        content: "Augusta is home to Fort Gordon, which hosts the Army Cyber Center of Excellence and Army Cyber Command, and to the Georgia Cyber Innovation and Training Center. The Savannah River Site and Plant Vogtle anchor a large nuclear and energy workforce nearby.",
+        bullets: [
+          "Tamper-evident security logs for SOC and incident response teams",
+          "Threat intelligence sharing between organisations with limited mutual trust",
+          "Chain-of-custody records for regulated energy and defense work",
+          "Data integrity tooling for Augusta's medical and research institutions",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Tamper-Evident Logs and Threat Intelligence Sharing",
+        content: "Attackers who gain admin access often edit logs to hide their tracks. Anchoring hashes of log batches to a ledger makes later tampering detectable, and a permissioned network lets partner organisations share indicators with provenance attached.",
+        bullets: [
+          "Periodic hash anchoring of SIEM log batches",
+          "Signed indicator submissions with contributor reputation scores",
+          "Selective disclosure so sensitive context stays with the source",
+          "Works alongside STIX/TAXII feeds rather than replacing them",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Quality Records for Nuclear, Energy and Defense Suppliers",
+        content: "Contractors serving the Savannah River Site, Plant Vogtle and Fort Gordon work under strict quality assurance and documentation regimes. A shared ledger can link inspection records, material certifications and custody transfers across firms while controlled data stays in-house.",
+        bullets: [
+          "Material certification and inspection records linked across suppliers",
+          "Calibration and maintenance histories with timestamped sign-offs",
+          "Off-chain storage for controlled, CUI or export-sensitive information",
+          "Audit-ready exports for quality assurance and CMMC reviews",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Working With Augusta Teams Remotely",
+        content: "We have no Augusta office and do not claim local clients or projects. Engagements run remotely in Eastern Time, beginning with a discovery workshop and written architecture. On-site visits are arranged when security reviews or stakeholder sessions need a room.",
+        bullets: [
+          "Discovery workshop with your security, QA and IT leads",
+          "Threat model written before any code",
+          "Sprint reviews scheduled in Eastern Time",
+          "Runbooks so your own team can operate the network",
+        ],
+      },
+      {
+        type: "text",
+        heading: "When Blockchain Is the Wrong Tool for Security Data",
+        content: "A write-once log store or a managed immutable logging service may meet your integrity needs without a ledger. Blockchain is justified when several independent organisations must verify the same records and no single party should be able to rewrite them.",
+        bullets: [
+          "Single-organisation logs: WORM storage is often enough",
+          "Classified environments: out of scope for shared ledgers",
+          "Cross-organisation evidence: where a ledger adds real value",
+          "We compare options on cost, operations and audit fit",
+        ],
       },
     ],
     cta: {
@@ -6434,18 +6762,87 @@ const rawServices: RawService[] = [
     title:
       "Blockchain Development Company in Shreveport, Louisiana — Energy and Healthcare",
     slug: "blockchain-development-company-shreveport",
+    description: "Blockchain development for Shreveport-Bossier healthcare, energy and defense teams: credential verification, gas royalty records and audited ledgers.",
+    excerpt: "Shared-ledger systems for Shreveport healthcare networks, Haynesville natural gas operators and defense suppliers around Barksdale.",
     url: "/blockchain-development-company-shreveport/",
     schema: ["LocalBusiness", "FAQPage", "BreadcrumbList"],
     internalLinks: [
       "/blockchain-energy-solutions/",
       "/blockchain-development-healthcare/",
     ],
+    faqs: [
+      {
+        question: "Do you have an office in Shreveport or Bossier City?",
+        answer: "No. We are a remote-first team and do not have an office or staff in the Shreveport-Bossier area. We work in Central Time, run workshops and demos over video, and can arrange on-site visits for discovery sessions or field walkthroughs when the project needs them. We do not claim any existing local clients.",
+      },
+      {
+        question: "Can blockchain store patient records?",
+        answer: "It should not. Protected health information belongs in HIPAA-covered clinical systems, and putting it on a ledger creates privacy and deletion problems. What a ledger can do is record that an event happened, such as a consent given or a credential verified, using hashes and identifiers that reveal nothing about the patient. That provides an audit trail without exposing PHI.",
+      },
+      {
+        question: "How would a royalty transparency system work for Haynesville operators?",
+        answer: "Measured volumes, allocations and price inputs are written to a permissioned ledger shared by the operator, purchasers and authorised royalty owner representatives. Smart contracts calculate payments from those inputs, and each party can see how its figure was produced. Field systems and accounting software remain the source of truth; the ledger is the shared, tamper-evident record between them.",
+      },
+      {
+        question: "What does a pilot cost?",
+        answer: "As an indicative guide from our published pricing, a standalone use-case assessment typically runs $15,000-$30,000 over two to four weeks. A focused supply chain traceability pilot covering one process and a limited set of participants typically falls between $120,000 and $200,000, including a security audit. Healthcare pilots with HIPAA review, or gas pilots with SCADA integration, sit toward the upper end. All figures are indicative, not a quote.",
+      },
+    ],
     sections: [
       {
         type: "text",
-        heading: "Blockchain Development Company in Shreveport, Louisiana",
-        content:
-          "Shreveport serves as the hub for northwest Louisiana's oil and gas industry (Haynesville Shale natural gas play) and is anchored by Willis-Knighton Health System — one of Louisiana's largest healthcare providers. Both sectors present blockchain opportunities in energy commodity trading and healthcare interoperability.",
+        heading: "Blockchain Development for Shreveport-Bossier Organisations",
+        content: "Shreveport's economy leans on large health systems such as Willis-Knighton and Ochsner LSU Health Shreveport, Barksdale Air Force Base, home of Air Force Global Strike Command headquarters, and natural gas production from the Haynesville Shale.",
+        bullets: [
+          "Credential and consent records shared across healthcare providers",
+          "Production, measurement and royalty records for gas operators",
+          "Supplier and maintenance traceability for defense contractors",
+          "Integration with EHR, accounting and field data systems",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Natural Gas Measurement and Royalty Transparency",
+        content: "Royalty owners, operators and purchasers often argue over volumes, deductions and payment timing. A permissioned ledger can give each party the same view of measured volumes, allocations and payment events, cutting reconciliation work and disputes.",
+        bullets: [
+          "Meter and allocation data anchored with timestamps and signatures",
+          "Royalty statements generated from the same shared records",
+          "Emissions and certification data attached to specific gas volumes",
+          "Role-based views for operators, owners, purchasers and auditors",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Healthcare Credentialing and HIPAA-Aware Design",
+        content: "Physician and nurse credentials are verified repeatedly by every hospital, clinic and payer they work with. Verifiable credentials anchored to a ledger can cut that duplication, while protected health information stays in HIPAA-covered systems and never touches the chain.",
+        bullets: [
+          "Licence, board certification and privileges as verifiable credentials",
+          "Patient consent events logged without storing PHI on-chain",
+          "Business associate agreement and HIPAA safeguards in scope from day one",
+          "Revocation checks so expired credentials are flagged immediately",
+        ],
+      },
+      {
+        type: "text",
+        heading: "How We Work With Shreveport Teams",
+        content: "We are a remote team with no Shreveport office and no local client claims. Projects start with a discovery workshop held over video in Central Time, then a written architecture, risk review and pilot scope. On-site visits are arranged when the project calls for them.",
+        bullets: [
+          "Discovery focused on one high-friction process",
+          "Compliance review with your privacy, legal or land teams",
+          "Sprint reviews scheduled in Central Time",
+          "Clear exit plan if the pilot does not meet agreed criteria",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Simpler Alternatives Worth Considering First",
+        content: "Many royalty and credentialing problems are really data quality or integration problems. A shared portal, better APIs or an existing credential verification service may solve them at lower cost. We recommend a ledger only when several independent parties need one record.",
+        bullets: [
+          "Royalty disputes caused by bad data: fix the data pipeline first",
+          "Single health system: an internal credential database may suffice",
+          "Multi-party verification: where a ledger is worth its overhead",
+          "We put the comparison in writing during discovery",
+        ],
       },
     ],
     cta: {
@@ -6457,18 +6854,87 @@ const rawServices: RawService[] = [
     title:
       "Blockchain Development Company in Laredo, Texas — Cross-Border Trade",
     slug: "blockchain-development-company-laredo",
+    description: "Blockchain development for Laredo importers, carriers and brokers: shared cross-border trade documents, USMCA origin records and payment tracking.",
+    excerpt: "Shared-ledger trade documentation for Laredo's US-Mexico freight community, from origin certificates to proof of delivery.",
     url: "/blockchain-development-company-laredo/",
     schema: ["LocalBusiness", "FAQPage", "BreadcrumbList"],
     internalLinks: [
       "/blockchain-development-supply-chain/",
       "/blockchain-cross-border-payments/",
     ],
+    faqs: [
+      {
+        question: "Do you have an office in Laredo?",
+        answer: "No. We work remotely and have no office or staff in Laredo, and we do not claim local clients. Workshops and sprint reviews run over video in Central Time, and we can arrange on-site visits to warehouses, broker offices or distribution centres when a project needs them. Travel is agreed in advance.",
+      },
+      {
+        question: "Can blockchain replace customs filings or my customs broker?",
+        answer: "No. Entries and other filings with US Customs and Border Protection still go through licensed brokers and existing government systems, and Mexican filings follow their own process. A ledger sits alongside those systems as a shared record of documents and events between trading partners, which reduces re-keying, version conflicts and disputes. It supports your broker rather than replacing them.",
+      },
+      {
+        question: "How do Mexican partners join a shared ledger?",
+        answer: "Mexican exporters, carriers and brokers can join as permissioned participants through a web portal or an API connection to their own systems. Each organisation gets its own identity and signing keys and sees only the records it is entitled to. We plan onboarding, data residency questions and language needs during discovery so partners are not left with an unfamiliar tool.",
+      },
+      {
+        question: "What does a cross-border documentation pilot cost?",
+        answer: "As an indicative guide from our published pricing, a standalone use-case assessment typically runs $15,000-$30,000 over two to four weeks. A focused supply chain traceability pilot covering one process and a limited set of participants typically falls between $120,000 and $200,000, including a security audit. The number of trading partners and system integrations is the biggest variable. Figures are indicative, not a quote.",
+      },
+    ],
     sections: [
       {
         type: "text",
-        heading: "Blockchain Development Company in Laredo, Texas",
-        content:
-          "Laredo is the busiest US-Mexico land border crossing by trade volume — handling over $300B in annual trade. Supply chain documentation, customs compliance, and cross-border payment rail blockchain applications have enormous potential in this trade-intensive environment.",
+        heading: "Blockchain Development for Laredo's Cross-Border Trade Community",
+        content: "Port Laredo is the top US port of entry by total trade value in Texas Comptroller data. The World Trade Bridge handles commercial trucks only, and the Laredo rail bridge is one of the busiest rail crossings on the US-Mexico border.",
+        bullets: [
+          "Shared document records for importers, exporters, carriers and brokers",
+          "USMCA origin evidence linked to specific shipments",
+          "Proof of delivery and custody across the border handoff",
+          "Integration with TMS, ERP and broker filing software",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Shared Trade Documentation Across the Border",
+        content: "A single truckload can involve a US importer, a Mexican exporter, two customs brokers, a drayage carrier and a long-haul carrier, each keeping its own copy of invoices and permits. A permissioned ledger gives all of them one version of each document and its status.",
+        bullets: [
+          "Commercial invoice, packing list and bill of lading version control",
+          "Mexican transport documentation tracked alongside US records",
+          "Document change alerts sent to every authorised party",
+          "Bilingual field labels configured for both sides of the border",
+        ],
+      },
+      {
+        type: "text",
+        heading: "USMCA Origin Records and Audit Readiness",
+        content: "Claiming USMCA preferential treatment requires origin certifications and supporting records that must be kept and produced on request. Linking supplier declarations, bills of materials and certifications on a ledger makes those claims easier to defend in an audit.",
+        bullets: [
+          "Supplier origin declarations hashed and linked to finished goods",
+          "Certification records retained for the required period",
+          "Audit packs generated per shipment or per product",
+          "Supports, but does not replace, your licensed customs broker",
+        ],
+      },
+      {
+        type: "text",
+        heading: "How Laredo Engagements Work",
+        content: "We are a remote team and have no Laredo office. Discovery runs over video in Central Time and maps every party touching one trade lane. We then propose a pilot with a small group of partners. On-site visits to warehouses or brokers can be arranged when useful.",
+        bullets: [
+          "Lane-by-lane discovery starting with your highest-volume flow",
+          "Partner onboarding plan for Mexican counterparties",
+          "Sprint demos in Central Time",
+          "Documentation suitable for your compliance and audit teams",
+        ],
+      },
+      {
+        type: "text",
+        heading: "When a Ledger Is Not the Answer",
+        content: "If your broker's platform already gives every party the documents they need, or one company dictates the process, an integration or shared portal may be enough. Blockchain helps when many independent firms on both sides need one trusted record.",
+        bullets: [
+          "One dominant party: a shared portal is usually cheaper",
+          "Filing with CBP still happens through existing broker systems",
+          "Multi-party disputes over documents: a good ledger use case",
+          "We test the business case before recommending a build",
+        ],
       },
     ],
     cta: {
@@ -6480,18 +6946,87 @@ const rawServices: RawService[] = [
     title:
       "Blockchain Development Company in Corpus Christi, Texas — Petrochemical Port",
     slug: "blockchain-development-company-corpus-christi",
+    description: "Blockchain development for Corpus Christi energy exporters, terminals and aviation suppliers: cargo documents, emissions data and parts records.",
+    excerpt: "Shared-ledger systems for Corpus Christi energy export documentation, emissions reporting and aviation maintenance traceability.",
     url: "/blockchain-development-company-corpus-christi/",
     schema: ["LocalBusiness", "FAQPage", "BreadcrumbList"],
     internalLinks: [
       "/blockchain-energy-solutions/",
       "/blockchain-development-supply-chain/",
     ],
+    faqs: [
+      {
+        question: "Do you have an office in Corpus Christi?",
+        answer: "No. We are a remote-first team without an office or staff in Corpus Christi. We work in Central Time, run discovery and demos over video, and can arrange site visits to terminals, plants or maintenance facilities when a project requires it. We do not claim existing clients at the port or in the local energy sector.",
+      },
+      {
+        question: "Are electronic bills of lading on blockchain legally valid?",
+        answer: "Electronic records and signatures are broadly recognised under US law, and several established electronic bill of lading platforms already operate. Legal validity for a particular trade still depends on the contract terms, the governing law and whether counterparties, banks and insurers accept the platform. We build the technology and work with your legal team, who should confirm enforceability for each trade lane.",
+      },
+      {
+        question: "Can a ledger prove emissions data for a specific cargo?",
+        answer: "A ledger can prove that specific measurement data and verifier attestations existed at a certain time and have not been altered since. It cannot prove the measurements themselves were accurate; that still depends on metering, sampling and independent verification. Combining good measurement practice with tamper-evident records is what gives buyers confidence.",
+      },
+      {
+        question: "What does a pilot cost?",
+        answer: "As an indicative guide from our published pricing, a standalone use-case assessment typically runs $15,000-$30,000 over two to four weeks. A focused supply chain traceability pilot covering one process and a limited set of participants typically falls between $120,000 and $200,000, including a security audit. Integration with terminal and laboratory systems is usually the largest variable. All figures are indicative, not a quote.",
+      },
+    ],
     sections: [
       {
         type: "text",
-        heading: "Blockchain Development Company in Corpus Christi, Texas",
-        content:
-          "Corpus Christi hosts one of the US's largest petrochemical port complexes and is a major LNG (liquefied natural gas) export hub. Energy commodity trading, pipeline management, and hazardous materials transport compliance blockchain applications align with this energy-intensive economy.",
+        heading: "Blockchain Development for Corpus Christi's Energy Export Economy",
+        content: "The Port of Corpus Christi is the leading US crude oil export port, with LNG export capacity on the same waterway. Corpus Christi Army Depot, the Army's helicopter overhaul facility at Naval Air Station Corpus Christi, anchors a large aviation maintenance workforce.",
+        bullets: [
+          "Cargo documentation shared by terminals, traders, inspectors and shippers",
+          "Emissions and quality data linked to individual cargoes",
+          "Component and maintenance traceability for aviation suppliers",
+          "Integration with terminal, ERP and laboratory systems",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Cargo Documentation for Crude and LNG Exports",
+        content: "Each export cargo generates bills of lading, quantity and quality certificates and inspection reports that pass between terminals, traders, inspectors and banks. A permissioned ledger gives every party the same signed version and a clear record of who changed what.",
+        bullets: [
+          "Quantity and quality certificates signed by independent inspectors",
+          "Bill of lading status tracking across buyers and financiers",
+          "Discrepancy alerts when figures differ between parties",
+          "Exportable audit trail for disputes and trade finance reviews",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Emissions Data That Buyers Can Verify",
+        content: "Buyers increasingly ask for methane and carbon intensity data with each cargo, and the EU's methane regulation places reporting duties on oil and gas importers. Anchoring measurement data and third-party attestations to a ledger makes those claims traceable to the source.",
+        bullets: [
+          "Measurement data hashed at source, raw files kept off-chain",
+          "Third-party verifier attestations linked to specific cargoes",
+          "Chain of custody from production through terminal loading",
+          "Reports formatted for buyer and regulatory requests",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Working With Corpus Christi Teams",
+        content: "We are a remote team with no Corpus Christi office and no local client claims. Discovery runs over video in Central Time, then we deliver a written architecture and a pilot plan with agreed success criteria. Site visits to terminals or facilities can be arranged.",
+        bullets: [
+          "Discovery scoped to one cargo type or one maintenance flow",
+          "Security and data-sharing review with each participant",
+          "Sprint reviews in Central Time",
+          "Operating handbook for your internal IT or OT team",
+        ],
+      },
+      {
+        type: "text",
+        heading: "When Existing Systems Are Enough",
+        content: "Many terminals and traders already use established electronic documentation platforms. If those platforms connect everyone who needs the data, integrating them may be cheaper than a new ledger. Blockchain fits when no single platform is trusted by every party.",
+        bullets: [
+          "Use an existing eBL or document platform where partners already share it",
+          "Internal emissions reporting: a data warehouse may be sufficient",
+          "Multi-party disputes and third-party proofs favour a ledger",
+          "We recommend the smallest viable option first",
+        ],
       },
     ],
     cta: {
@@ -6503,18 +7038,87 @@ const rawServices: RawService[] = [
     title:
       "Blockchain Development Company in Knoxville, Tennessee — Nuclear Energy and University Research",
     slug: "blockchain-development-company-knoxville",
+    description: "Blockchain development for Knoxville energy, nuclear and research teams: supplier quality records, research data provenance and smart contracts.",
+    excerpt: "Permissioned ledgers for Knoxville's nuclear supply chain, energy and research organisations, built around Tennessee's smart contract law.",
     url: "/blockchain-development-company-knoxville/",
     schema: ["LocalBusiness", "FAQPage", "BreadcrumbList"],
     internalLinks: [
       "/blockchain-energy-solutions/",
       "/blockchain-development-education-institutions/",
     ],
+    faqs: [
+      {
+        question: "Do you have an office in Knoxville?",
+        answer: "No. We are a remote-first team without an office or staff in Knoxville, and we do not claim any local clients or past projects there. We work in Eastern Time, run discovery and sprint reviews over video, and can arrange on-site visits to facilities or labs when a project needs them, with travel agreed in advance.",
+      },
+      {
+        question: "Are smart contracts legally recognised in Tennessee?",
+        answer: "Yes. Tennessee's commercial code includes provisions on distributed ledger technology stating that a contract relating to a transaction may not be denied legal effect, validity or enforceability solely because it is executed through a smart contract. Normal contract law still applies, so terms, capacity and consent matter. We recommend legal review of any agreement before it is automated.",
+      },
+      {
+        question: "Can blockchain help nuclear suppliers with NQA-1 documentation?",
+        answer: "It can make provenance easier to verify across companies, but it does not replace an NQA-1 quality program. The ledger records that a certificate, inspection or dedication record existed, who signed it and when, while the documents stay in your controlled systems. Buyers and auditors can then confirm records have not changed since approval.",
+      },
+      {
+        question: "What does a supplier provenance pilot cost?",
+        answer: "As an indicative guide from our published pricing, a standalone use-case assessment typically runs $15,000-$30,000 over two to four weeks. A focused supply chain traceability pilot covering one process and a limited set of participants typically falls between $120,000 and $200,000, including a security audit. Document control integration and the number of participating vendors drive the final figure. Figures are indicative, not a quote.",
+      },
+    ],
     sections: [
       {
         type: "text",
-        heading: "Blockchain Development Company in Knoxville, Tennessee",
-        content:
-          "Oak Ridge National Laboratory (near Knoxville) is one of the Department of Energy's largest research facilities, with active blockchain research programs for energy grid management and scientific data integrity. University of Tennessee's research programs create academic credential and research data provenance blockchain opportunities.",
+        heading: "Blockchain Development for Knoxville's Energy and Research Economy",
+        content: "Knoxville is home to the University of Tennessee's flagship campus and the Tennessee Valley Authority's headquarters, with Oak Ridge National Laboratory about 25 miles west. The region has a fast-growing cluster of nuclear and advanced energy companies.",
+        bullets: [
+          "Quality and provenance records for nuclear and energy suppliers",
+          "Research data provenance for multi-institution projects",
+          "Energy attribute tracking for utilities and large buyers",
+          "Integration with QA, ERP and document control systems",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Nuclear Supply Chain Quality Records",
+        content: "Suppliers of safety-related nuclear components must keep rigorous quality assurance records, often under NQA-1 programs. A shared ledger can link material certifications, inspections and dedication records across vendors so buyers can verify provenance quickly.",
+        bullets: [
+          "Certified material test reports linked to heat and lot numbers",
+          "Commercial-grade dedication records with signed approvals",
+          "Supplier audit findings tracked across the vendor base",
+          "Export-controlled technical data kept off-chain",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Smart Contracts Under Tennessee Law",
+        content: "Tennessee was an early state to recognise blockchain records and smart contracts in statute: a contract cannot be denied legal effect solely because it runs as a smart contract. That gives Knoxville firms a clearer basis for automating agreements, though contract law still applies.",
+        bullets: [
+          "Automated milestone payments tied to verified deliveries",
+          "Signed records that qualify as electronic records under state law",
+          "Legal review of contract terms before any code is written",
+          "Upgrade and dispute-resolution paths built into the design",
+        ],
+      },
+      {
+        type: "text",
+        heading: "How Knoxville Engagements Are Run",
+        content: "We are remote-first and do not have a Knoxville office or local staff. Projects begin with a discovery workshop over video in Eastern Time, followed by a written architecture and pilot plan. On-site visits to plants, labs or offices can be arranged when needed.",
+        bullets: [
+          "Discovery centred on one supplier flow or one research dataset",
+          "Security review covering export control and data residency",
+          "Sprint demos in Eastern Time",
+          "Handover documentation for your QA and IT owners",
+        ],
+      },
+      {
+        type: "text",
+        heading: "When a Conventional System Is the Better Fit",
+        content: "If your QA records live in one company's document control system and suppliers upload into it, improving that system may be enough. A ledger makes sense when many suppliers and buyers need to verify the same records without trusting one central owner.",
+        bullets: [
+          "Single-company QA: improve existing document control first",
+          "Internal research data: versioned repositories with signatures",
+          "Multi-vendor provenance: a strong case for a shared ledger",
+          "Recommendation and cost comparison delivered in writing",
+        ],
       },
     ],
     cta: {
@@ -6526,18 +7130,87 @@ const rawServices: RawService[] = [
     title:
       "Blockchain Development Company in Chattanooga, Tennessee — Smart Grid Pioneer",
     slug: "blockchain-development-company-chattanooga",
+    description: "Blockchain development for Chattanooga logistics, automotive and insurance teams: freight records, supplier traceability and audited smart contracts.",
+    excerpt: "Shared-ledger systems for Chattanooga's freight carriers, automotive suppliers and insurers, with honest guidance on when a database is enough.",
     url: "/blockchain-development-company-chattanooga/",
     schema: ["LocalBusiness", "FAQPage", "BreadcrumbList"],
     internalLinks: [
       "/blockchain-development-utilities/",
       "/enterprise-blockchain-solutions/",
     ],
+    faqs: [
+      {
+        question: "Do you have an office in Chattanooga?",
+        answer: "No. We are a remote-first team without an office or staff in Chattanooga, and we do not claim any local clients. We work in Eastern Time, run discovery and sprint reviews over video, and can arrange on-site visits to terminals, plants or offices when a project needs them. Travel is agreed and scoped in advance.",
+      },
+      {
+        question: "Can blockchain stop double brokering?",
+        answer: "Not on its own. A ledger helps by tying carrier identities to cryptographic keys and recording each tender and handoff in order, so an unauthorised re-broker is easier to spot and prove. It only works if shippers, brokers and carriers actually use it, so pilots usually start with a small group of trusted partners on a few high-value lanes.",
+      },
+      {
+        question: "Does the EU battery passport apply to Chattanooga suppliers?",
+        answer: "It applies to batteries placed on the EU market, not to products sold only in the US. Suppliers whose batteries or battery-containing products are exported to Europe, directly or through an OEM, may need to provide passport data. We can build the data structures and supplier records, while your compliance team confirms which products are in scope.",
+      },
+      {
+        question: "What does a freight or supplier traceability pilot cost?",
+        answer: "As an indicative guide from our published pricing, a standalone use-case assessment typically runs $15,000-$30,000 over two to four weeks. A focused supply chain traceability pilot covering one process and a limited set of participants typically falls between $120,000 and $200,000, including a security audit. Integration with TMS, ELD or ERP systems is usually the largest variable. All figures are indicative, not a quote.",
+      },
+    ],
     sections: [
       {
         type: "text",
-        heading: "Blockchain Development Company in Chattanooga, Tennessee",
-        content:
-          "Chattanooga's EPB (Electric Power Board) operates one of the most advanced municipal electric grids in the US — with city-wide fiber optics and smart grid technology. This positions Chattanooga as a natural testbed for blockchain-enabled peer-to-peer energy trading, demand response smart contracts, and grid management automation.",
+        heading: "Blockchain Development for Chattanooga's Freight, Auto and Insurance Firms",
+        content: "Chattanooga is a trucking and logistics hub, home to carriers such as Covenant Logistics, and to Volkswagen's only US assembly plant. Insurers Unum and BlueCross BlueShield of Tennessee are headquartered here, and EPB runs a city-wide fiber network and a commercial quantum network.",
+        bullets: [
+          "Freight documentation and proof of delivery shared across parties",
+          "Automotive supplier part and material traceability",
+          "Claims and policy event audit trails for insurers",
+          "Integration with TMS, ELD, ERP and claims platforms",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Freight Records and Double-Brokering Fraud",
+        content: "Freight fraud, including double brokering and identity theft of carrier authority, costs shippers and brokers heavily. A shared ledger of verified carrier identities, tenders and handoffs makes it harder to re-broker loads unseen and speeds up payment disputes.",
+        bullets: [
+          "Verified carrier identities tied to signing keys",
+          "Load tender, acceptance and handoff events recorded in order",
+          "Proof of delivery linked to the original tender",
+          "Faster detention and accessorial dispute resolution",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Automotive Supplier Traceability",
+        content: "Automotive supply chains need part and material provenance for recalls, quality claims and, for parts sold into Europe, the EU Battery Regulation's battery passport. A permissioned ledger links supplier certificates and lot data so OEMs and tier suppliers can trace a part quickly.",
+        bullets: [
+          "Lot and serial traceability from tier-two suppliers upward",
+          "Material and origin certificates linked to each shipment",
+          "Recall scoping queries across supplier records",
+          "Battery passport data structures for EU-bound products",
+        ],
+      },
+      {
+        type: "text",
+        heading: "How Chattanooga Projects Are Delivered",
+        content: "We work remotely and do not have a Chattanooga office, local staff or local client claims. Discovery runs over video in Eastern Time, followed by a written architecture and pilot plan. On-site visits to terminals, plants or offices are arranged when they add value.",
+        bullets: [
+          "Discovery focused on one lane, one part family or one claim type",
+          "Cryptography choices reviewed for long-term record integrity",
+          "Sprint demos in Eastern Time",
+          "Runbooks for your operations and IT teams",
+        ],
+      },
+      {
+        type: "text",
+        heading: "When Blockchain Is Not Worth It",
+        content: "If your freight partners already exchange data through EDI or a load board that everyone trusts, better integration may solve the problem for less. A ledger is worth considering when many independent parties dispute the same records and no platform is trusted by all.",
+        bullets: [
+          "Shared platform already in place: integrate rather than replace",
+          "Insurer-internal audit trails: immutable logging may suffice",
+          "Multi-party disputes and fraud: where ledgers add value",
+          "Written cost comparison before any build commitment",
+        ],
       },
     ],
     cta: {
@@ -6549,18 +7222,87 @@ const rawServices: RawService[] = [
     title:
       "Blockchain Development Company in Tallahassee, Florida — Government and University",
     slug: "blockchain-development-company-tallahassee",
+    description: "Blockchain development for Tallahassee agencies, universities and research groups: verifiable credentials, records integrity and audited ledgers.",
+    excerpt: "Verifiable credentials and tamper-evident records for Tallahassee's state agencies, universities and research organisations.",
     url: "/blockchain-development-company-tallahassee/",
     schema: ["LocalBusiness", "FAQPage", "BreadcrumbList"],
     internalLinks: [
       "/blockchain-government-solutions/",
       "/blockchain-development-education-institutions/",
     ],
+    faqs: [
+      {
+        question: "Do you have an office in Tallahassee?",
+        answer: "No. We are a remote-first team without an office or staff in Tallahassee, and we do not claim any existing state agency or university clients. We work in Eastern Time, run workshops and demos over video, and can arrange on-site sessions for discovery or stakeholder reviews. For public bodies, any engagement follows your normal procurement rules.",
+      },
+      {
+        question: "Are blockchain records subject to Florida public records law?",
+        answer: "Generally yes. Florida's public records law covers records made or received in connection with official business regardless of format, so ledger entries created by an agency are likely public records. That is why we keep exempt or confidential information off-chain, map retention schedules up front and build export tools for records requests. Agency counsel should confirm the approach for each system.",
+      },
+      {
+        question: "Can universities issue blockchain-verifiable diplomas?",
+        answer: "Yes. The usual approach is to issue diplomas as W3C Verifiable Credentials signed by the institution, with only the issuer's public key and revocation status anchored on a ledger. Graduates hold the credential in a wallet, and employers verify it instantly. Student records stay in the registrar's system, which keeps the design compatible with FERPA obligations.",
+      },
+      {
+        question: "What does a credentials or records pilot cost?",
+        answer: "As an indicative guide from our published pricing, a standalone use-case assessment typically runs $15,000-$30,000 over two to four weeks, and a focused pilot covering one process with limited participants typically runs $100,000-$200,000 including a security audit. Procurement, accessibility and integration requirements drive the final figure. These are not quotes.",
+      },
+    ],
     sections: [
       {
         type: "text",
-        heading: "Blockchain Development Company in Tallahassee, Florida",
-        content:
-          "Florida's state capital hosts state government agencies creating public records, licensing, and procurement blockchain opportunities, alongside Florida State University's research programs.",
+        heading: "Blockchain Development for Tallahassee Agencies and Universities",
+        content: "As Florida's capital, Tallahassee concentrates state agencies, alongside Florida State University, Florida A&M University and Tallahassee Community College. The National High Magnetic Field Laboratory, headquartered at FSU, anchors a strong research base.",
+        bullets: [
+          "Verifiable credentials for licences, permits and diplomas",
+          "Tamper-evident integrity checks for official records",
+          "Research data provenance for shared instruments and datasets",
+          "Integration with existing case management and student systems",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Verifiable Credentials for Licences and Diplomas",
+        content: "Agencies and universities spend real effort confirming that a licence or degree is genuine. Verifiable credentials let the issuer sign a record once, the holder keep it in a digital wallet, and an employer or other agency check it instantly without calling the issuer.",
+        bullets: [
+          "Professional licence and permit credentials with revocation",
+          "Digital diplomas and transcripts verifiable by employers",
+          "Open standards (W3C Verifiable Credentials) to avoid lock-in",
+          "Personal data kept off-chain; only issuer keys and status anchored",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Florida Public Records Considerations",
+        content: "Under Florida's public records law (Chapter 119), records made or received in official business are public regardless of format, subject to exemptions. Ledger designs for agencies must handle retention schedules, exempt data and records requests from the start.",
+        bullets: [
+          "Exempt or confidential data stored off-chain, never on a ledger",
+          "Retention schedules mapped to on-chain and off-chain records",
+          "Export tools that support public records requests",
+          "Design review with agency counsel and records custodians",
+        ],
+      },
+      {
+        type: "text",
+        heading: "How We Work With Tallahassee Teams",
+        content: "We are remote-first and do not have a Tallahassee office or local staff. Discovery runs over video in Eastern Time, followed by a written architecture and pilot plan. For public bodies we follow your procurement process, and on-site sessions can be arranged.",
+        bullets: [
+          "Discovery workshop with program, IT and records staff",
+          "Documentation suited to state procurement and security review",
+          "Sprint demos in Eastern Time",
+          "Accessibility and security testing included in acceptance",
+        ],
+      },
+      {
+        type: "text",
+        heading: "When an Agency Does Not Need Blockchain",
+        content: "Most agency records problems are solved with a well-run database, digital signatures and good audit logs. Blockchain is worth it when several agencies, institutions or the public must verify records independently, without relying on one system staying online.",
+        bullets: [
+          "Single-agency workflow: modernise the existing system first",
+          "Signed PDFs or APIs may cover simple verification needs",
+          "Cross-agency or public verification: a strong ledger case",
+          "We document the alternatives considered for your review",
+        ],
       },
     ],
     cta: {
@@ -6572,18 +7314,87 @@ const rawServices: RawService[] = [
     title:
       "Blockchain Development Company in Fort Lauderdale, Florida — Marine Industry and Finance",
     slug: "blockchain-development-company-fort-lauderdale",
+    description: "Blockchain development for Fort Lauderdale marine, port and fintech teams: yacht ownership and service records, cargo documents and payments.",
+    excerpt: "Shared-ledger systems for Fort Lauderdale's yachting industry, Port Everglades logistics and Florida fintech teams.",
     url: "/blockchain-development-company-fort-lauderdale/",
     schema: ["LocalBusiness", "FAQPage", "BreadcrumbList"],
     internalLinks: [
       "/blockchain-development-finance/",
       "/enterprise-blockchain-solutions/",
     ],
+    faqs: [
+      {
+        question: "Do you have an office in Fort Lauderdale?",
+        answer: "No. We are a remote-first team without an office or staff in Fort Lauderdale, and we do not claim any existing local clients. We work in Eastern Time, run workshops and sprint reviews over video, and can arrange on-site visits to marinas, yards or port facilities when a project needs them. Travel is agreed in advance.",
+      },
+      {
+        question: "Can a yacht be tokenized?",
+        answer: "Technically yes, but fractional ownership tokens are often securities, which brings registration or exemption requirements, investor eligibility checks and ongoing reporting. Vessel title and documentation rules still apply, and the token does not replace them. For many owners a ledger of verifiable service and ownership history delivers more value with far less legal overhead than tokenizing the asset.",
+      },
+      {
+        question: "Does Florida regulate cryptocurrency payments?",
+        answer: "Florida's money services law covers certain activities involving virtual currency, and federal anti-money-laundering rules also apply to many digital asset payment flows. Whether a licence is needed depends on who holds funds and how value moves. We design payment features with your legal counsel and avoid custody arrangements that trigger licensing unless you are prepared to hold the licence.",
+      },
+      {
+        question: "What does a pilot cost?",
+        answer: "As an indicative guide from our published pricing, a standalone use-case assessment typically runs $15,000-$30,000 over two to four weeks. A focused supply chain traceability pilot covering one process and a limited set of participants typically falls between $120,000 and $200,000, including a security audit. Payment features or tokenization add legal and audit costs on top. All figures are indicative, not a quote.",
+      },
+    ],
     sections: [
       {
         type: "text",
-        heading: "Blockchain Development Company in Fort Lauderdale, Florida",
-        content:
-          "Fort Lauderdale hosts the largest concentration of private yacht-related businesses in the world (the 'Yachting Capital of the World') and Port Everglades — a major container port. Marine vessel registration, boat title management, and port logistics blockchain applications are directly relevant to this economy.",
+        heading: "Blockchain Development for Fort Lauderdale's Marine and Port Economy",
+        content: "Fort Lauderdale's economy is tied to the water. Port Everglades is one of the world's busiest cruise homeports, a major container port and South Florida's main fuel receiving port, and the city hosts the Fort Lauderdale International Boat Show.",
+        bullets: [
+          "Vessel ownership, refit and service history records",
+          "Shared cargo and fuel documentation for port users",
+          "Payment and escrow workflows for high-value transactions",
+          "Integration with brokerage, yard management and ERP systems",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Yacht Provenance, Refit and Service Records",
+        content: "A yacht's value depends on its ownership history, refits and maintenance, yet those records are scattered across yards, captains, brokers and surveyors. A shared ledger lets each party add signed entries so buyers and surveyors see one verifiable history.",
+        bullets: [
+          "Signed refit and maintenance entries from yards and technicians",
+          "Survey reports hashed and linked to the vessel's record",
+          "Ownership and lien status references for brokers and lenders",
+          "Owner-controlled sharing during a sale or charter",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Port Logistics and Florida Compliance",
+        content: "Shippers, terminals, fuel distributors and agents at Port Everglades exchange large volumes of documents. A permissioned ledger can share their status in one place. Payment features must respect Florida money services law and federal rules when digital assets move.",
+        bullets: [
+          "Cargo and fuel delivery documents shared with version history",
+          "Florida money services licensing reviewed before any payment design",
+          "Personal data protection aligned with Florida breach-notice law",
+          "Securities counsel involved before any yacht or asset tokenization",
+        ],
+      },
+      {
+        type: "text",
+        heading: "How Fort Lauderdale Engagements Work",
+        content: "We are a remote team with no Fort Lauderdale office and no local client claims. Discovery runs over video in Eastern Time, followed by a written architecture and pilot plan. On-site visits to yards, marinas or port facilities can be arranged when useful.",
+        bullets: [
+          "Discovery focused on one vessel class, one lane or one payment flow",
+          "Regulatory checklist prepared with your legal advisers",
+          "Sprint demos in Eastern Time",
+          "Operating documentation for your in-house or outsourced IT",
+        ],
+      },
+      {
+        type: "text",
+        heading: "When You Do Not Need a Blockchain",
+        content: "If a single broker, yard or terminal operator owns the records and others already trust its system, a good database and a client portal are usually cheaper. Tokenizing a yacht or other asset also brings securities obligations that often outweigh the benefits.",
+        bullets: [
+          "Single record owner: a portal with audit logs is usually enough",
+          "Fractional ownership: compare LLC structures before tokenizing",
+          "Multi-party histories and handoffs: a sensible ledger use case",
+          "Written recommendation before any build commitment",
+        ],
       },
     ],
     cta: {
@@ -6595,18 +7406,86 @@ const rawServices: RawService[] = [
     title:
       "Blockchain Development Company in West Palm Beach, Florida — Finance and Healthcare",
     slug: "blockchain-development-company-west-palm-beach",
+    description: "Blockchain development for West Palm Beach investment firms and family offices: tokenized fund interests, custody workflows and compliance tooling.",
+    excerpt: "Remote blockchain engineering for Palm Beach County asset managers and family offices, focused on tokenized fund interests, custody workflows and regulator-ready records.",
     url: "/blockchain-development-company-west-palm-beach/",
     schema: ["LocalBusiness", "FAQPage", "BreadcrumbList"],
     internalLinks: [
       "/blockchain-development-finance/",
       "/blockchain-development-healthcare/",
     ],
+    faqs: [
+      {
+        question: "Do you have an office in West Palm Beach?",
+        answer: "No. We work remotely with Palm Beach County clients on US Eastern hours, using video workshops, shared specifications and staged demos throughout the project. When a milestone benefits from being in the same room, such as a specification sign-off with your investment or compliance committee, an on-site visit can be arranged in advance and scoped into the engagement.",
+      },
+      {
+        question: "What does a tokenized fund pilot cost?",
+        answer: "As an indicative range only, a standalone use case assessment typically runs $15,000 to $30,000 over two to four weeks. A focused production pilot for financial settlement, covering one process and a limited set of participants, typically falls between $100,000 and $160,000. Securities counsel and fund administration fees are separate, and the final figure depends on chains, integrations and audit scope.",
+      },
+      {
+        question: "Can tokenized LP interests trade freely once issued?",
+        answer: "Generally not. Most tokenized fund interests are securities sold under an exemption such as Reg D, so transfers are limited to eligible investors and subject to holding periods and the fund's own consent rights. The token contract can enforce those rules automatically, but any secondary trading still needs a compliant venue such as a registered alternative trading system.",
+      },
+      {
+        question: "Will our platform need a Florida money transmitter license?",
+        answer: "It depends on what the platform does. If your business receives virtual currency from clients and transmits it onward, Florida's Chapter 560 can apply. Tokenizing your own fund interests, or holding assets through a licensed custodian, may not trigger it. This is a question for your counsel; we document the money and asset flows clearly in discovery so they can answer it quickly.",
+      },
+    ],
     sections: [
       {
         type: "text",
-        heading: "Blockchain Development Company in West Palm Beach, Florida",
-        content:
-          "Palm Beach County hosts significant private wealth management activity and a growing healthcare sector. DeFi-adjacent financial services for high-net-worth individuals and tokenized asset management for family offices represent emerging blockchain opportunities in this affluent market.",
+        heading: "Blockchain Development for West Palm Beach Financial Firms",
+        content: "Downtown West Palm Beach has drawn hedge funds, private equity managers and family offices since Elliott Management moved its headquarters here, a shift the county now markets as Wall Street South. We build blockchain systems that fit the controls these firms already run.",
+        bullets: [
+          "Tokenized LP interests and feeder-fund share classes",
+          "Investor onboarding with KYC, accreditation checks and wallet allowlists",
+          "On-chain cap tables reconciled to the fund administrator's ledger",
+          "Reporting feeds for auditors, administrators and compliance teams",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Tokenized Funds and Private Credit in Palm Beach County",
+        content: "Tokenization helps most where a fund serves many smaller investors, runs frequent capital calls or handles secondary transfers by email. Smart contracts can enforce transfer restrictions and automate distributions, while legal ownership stays defined by the fund documents.",
+        bullets: [
+          "Reg D 506(c) offerings with on-chain accreditation status",
+          "Distribution waterfall logic audited before deployment",
+          "Transfer restrictions enforced at the token contract level",
+          "Integration with existing transfer agent or administrator records",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Florida and Federal Rules That Shape a Palm Beach Build",
+        content: "Since January 1, 2023, Florida's money transmitter law (Chapter 560) expressly covers virtual currency, so a platform that receives and moves client crypto needs licensing analysis. Securities, custody and stablecoin rules apply on top. We design around counsel's conclusions, not instead of them.",
+        bullets: [
+          "Licensing triggers mapped in discovery alongside your counsel",
+          "Qualified custodian and MPC wallet options compared side by side",
+          "Stablecoin settlement designed around issuer and redemption risk",
+          "Immutable audit trails for SEC exams and investor requests",
+        ],
+      },
+      {
+        type: "text",
+        heading: "How Engagements Work for West Palm Beach Teams",
+        content: "Delivery is remote-first on US Eastern working hours. Engagements start with a discovery workshop over video, followed by a written technical specification you approve before coding. On-site sessions in West Palm Beach can be arranged for key milestones; we do not maintain a local office.",
+        bullets: [
+          "Mutual NDA in place before any fund documents are shared",
+          "Discovery workshop with investment, operations and compliance leads",
+          "Written specification approved before development starts",
+          "Optional in-person reviews scheduled around milestones",
+        ],
+      },
+      {
+        type: "text",
+        heading: "When a Fund Does Not Need a Blockchain",
+        content: "If every participant trusts one administrator and no interests will move between investors, a well-controlled database with signed audit logs is cheaper and simpler. We say so in discovery. Blockchain earns its cost when several firms need one record that none of them controls alone.",
+        bullets: [
+          "One administrator and no transfers: keep a conventional ledger",
+          "Need for 24/7 transfers or collateral use: consider tokenization",
+          "Several counterparties reconciling the same data: consider a shared ledger",
+        ],
       },
     ],
     cta: {
@@ -6655,6 +7534,8 @@ const rawServices: RawService[] = [
   {
     title: "Blockchain Development for Data Marketplace Platforms",
     slug: "blockchain-data-marketplace-platform",
+    description: "Build a blockchain data marketplace with on-chain licences, payments and access control, while personal and raw data stay safely off-chain.",
+    excerpt: "Data marketplace development with on-chain licences and payments, encrypted off-chain storage, compute-to-data and a privacy design that respects GDPR and CCPA.",
     url: "/blockchain-data-marketplace-platform/",
     schema: ["Service", "FAQPage", "BreadcrumbList"],
     internalLinks: [
@@ -6662,21 +7543,79 @@ const rawServices: RawService[] = [
       "/enterprise-blockchain-solutions/",
       "/smart-contract-development/",
     ],
-    sections: [
-      {
-        type: "code",
-        heading: "DataMarketplace Contract",
-        language: "solidity",
-        content:
-          'contract DataMarketplace {\n  \n    struct DataListing {\n        address dataOwner;\n        bytes32 dataHash;       // Hash of the encrypted data (off-chain)\n        uint256 price;\n        string  dataType;       // "CONSUMER_SURVEY", "IOT_SENSOR", "LOCATION_HISTORY"\n        uint256 accessCount;\n        bool    active;\n    }\n  \n    mapping(bytes32 => DataListing) public listings;\n    mapping(bytes32 => mapping(address => bool)) public hasAccess;\n    IERC20 public usdc;\n  \n    function listData(bytes32 dataHash, uint256 price, string calldata dataType) external {\n        listings[dataHash] = DataListing({\n            dataOwner: msg.sender,\n            dataHash: dataHash,\n            price: price,\n            dataType: dataType,\n            accessCount: 0,\n            active: true\n        });\n        emit DataListed(dataHash, msg.sender, price);\n    }\n  \n    function purchaseAccess(bytes32 dataHash) external {\n        DataListing storage listing = listings[dataHash];\n        require(listing.active, "Not available");\n        require(!hasAccess[dataHash][msg.sender], "Already purchased");\n      \n        usdc.transferFrom(msg.sender, listing.dataOwner, listing.price);\n        hasAccess[dataHash][msg.sender] = true;\n        listing.accessCount++;\n      \n        emit AccessPurchased(dataHash, msg.sender);\n    }\n  \n    event DataListed(bytes32 hash, address owner, uint256 price);\n    event AccessPurchased(bytes32 hash, address buyer);\n}',
-      },
-    ],
     faqs: [
       {
-        question:
-          "How does data decryption work if the data is stored off-chain?",
-        answer:
-          "The data listing stores a hash of the encrypted dataset (proving what will be delivered). After purchase, the data owner (or a key escrow system) provides the decryption key to the verified purchaser. Production implementations use Lit Protocol (decentralized threshold encryption) so neither the seller's server nor any single party needs to manually release keys.",
+        question: "How does data decryption work if the data is stored off-chain?",
+        answer: "The listing stores a hash of the encrypted dataset, which proves what will be delivered. After purchase, a key service or a threshold encryption network such as Lit Protocol checks the contract to confirm the buyer holds a valid licence, then releases the decryption key. No single party has to release keys by hand, and the buyer can re-hash the file to confirm it matches the listing.",
+      },
+      {
+        question: "Can personal data be sold through a blockchain marketplace?",
+        answer: "Only with a lawful basis such as informed consent, and never by writing the personal data itself on-chain. Under GDPR and CCPA, people can ask for deletion, which an immutable ledger cannot honour. The practical design keeps personal data in an off-chain store that can be erased, records consent and licence events on-chain, and prefers aggregated or compute-to-data access over selling raw records. Legal review of the specific dataset is essential.",
+      },
+      {
+        question: "What stops a buyer from reselling a dataset after purchase?",
+        answer: "Technically, very little once raw files are downloaded, which is why licence terms, watermarking and compute-to-data matter. Watermarks can trace a leaked copy to the buyer who received it, licence terms recorded on-chain support legal enforcement, and compute-to-data avoids handing over the raw file at all. Blockchain makes the licence and payment record tamper-evident; it does not make copying impossible.",
+      },
+      {
+        question: "Which blockchain should a data marketplace use?",
+        answer: "Public EVM networks or their Layer 2s suit open marketplaces that need stablecoin payments and wallet access at low fees. Permissioned networks such as Hyperledger Fabric suit consortia where participants are known and commercial terms must stay private. The choice depends on who must be able to verify the records, how private the pricing is, and whether buyers already use crypto wallets.",
+      },
+    ],
+    sections: [
+      {
+        type: "text",
+        heading: "How a Blockchain Data Marketplace Works",
+        content: "The chain is a shared ledger for listings, licences, payments and access grants. Datasets stay encrypted in off-chain storage; the contract records a content hash so buyers can verify they received exactly what was listed, and access is granted only after payment settles.",
+        bullets: [
+          "Listings hold a dataset hash, price, licence terms and seller address",
+          "Encrypted files live in cloud storage, IPFS or a data room, never on-chain",
+          "Stablecoin payments such as USDC settle to the seller at purchase",
+          "Every access grant is logged for audit and revenue reporting",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Access Control and Key Management",
+        content: "Taking payment on-chain is easy; releasing decryption keys safely is the hard part. Production designs use threshold encryption networks such as Lit Protocol, token-gated licences, or a key service that checks the contract before issuing short-lived keys or signed URLs.",
+        bullets: [
+          "Token-gated access licences with expiry dates and usage terms",
+          "Threshold key release so no single server holds every key",
+          "Revocation stops future access; data already downloaded cannot be recalled",
+          "Watermarking and rate limits discourage resale of raw files",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Compute-to-Data for Sensitive Datasets",
+        content: "When raw data should never leave the owner's environment, buyers run approved algorithms against it and receive only the results. Ocean Protocol popularised this compute-to-data pattern, which suits health, financial and location data where copying the raw file is unacceptable.",
+        bullets: [
+          "Algorithms are allow-listed and reviewed by the data owner",
+          "Only aggregate outputs leave the secure compute environment",
+          "Minimum cohort sizes or differential privacy reduce re-identification risk",
+          "On-chain records show which job ran on which dataset version",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Consent, GDPR and CCPA Constraints",
+        content: "Personal data should not be written to a public chain. Blockchains are append-only, while GDPR grants rights to erasure and rectification and CCPA lets consumers request deletion. Hashes of personal data can still be personal data, so keep data and linking keys off-chain.",
+        bullets: [
+          "Anchor consent receipts on-chain; keep identities and raw records off-chain",
+          "Use salted, deletable off-chain keys so on-chain hashes cannot be linked back",
+          "Define controller and processor roles before choosing a public or private chain",
+          "Record consent scope and withdrawal so access grants can be revoked",
+        ],
+      },
+      {
+        type: "text",
+        heading: "When Not to Use Blockchain for a Data Marketplace",
+        content: "If one company runs the marketplace, sets prices and resolves disputes, a conventional database with signed audit logs is cheaper and easier to keep compliant. Blockchain earns its place when several independent parties need a shared, tamper-evident record of licences and payouts.",
+        bullets: [
+          "Single operator with trusted buyers: a standard database and API is enough",
+          "High-frequency data streams: deliver off-chain and settle payments in batches",
+          "Buyers without wallets: use embedded wallets or accept card payments",
+          "Multi-party consortia with revenue sharing: a strong fit for smart contracts",
+        ],
       },
     ],
     cta: {
@@ -6755,18 +7694,82 @@ const rawServices: RawService[] = [
     title:
       "Blockchain Development Company in Greensboro, North Carolina — Textiles and Manufacturing",
     slug: "blockchain-development-company-greensboro",
+    description: "Blockchain development for Greensboro manufacturers and aviation suppliers: cotton traceability, aircraft part records and battery supply chain data.",
+    excerpt: "Remote blockchain engineering for Greensboro and Piedmont Triad companies, focused on apparel sourcing evidence, aviation part records and battery supply chain traceability.",
     url: "/blockchain-development-company-greensboro/",
     schema: ["LocalBusiness", "FAQPage", "BreadcrumbList"],
     internalLinks: [
       "/blockchain-development-supply-chain/",
       "/enterprise-blockchain-solutions/",
     ],
+    faqs: [
+      {
+        question: "Do you have an office in Greensboro?",
+        answer: "No. We serve Greensboro and wider Piedmont Triad clients remotely during US Eastern business hours, using video workshops, shared specifications and regular demos. Where it helps to see a production line, warehouse or hangar in person, an on-site visit can be planned in advance and included in the project scope. We do not have local staff or local reference projects to point to.",
+      },
+      {
+        question: "Can blockchain prove our cotton apparel is UFLPA compliant?",
+        answer: "Not on its own. A ledger records who said what and when, and makes later tampering evident, but it cannot verify that a supplier's statement is true. Pair it with supplier audits, origin testing where appropriate and clear contractual obligations. What blockchain adds is a consistent, shareable evidence trail across tiers that is ready when CBP asks for it.",
+      },
+      {
+        question: "What does a supply chain traceability pilot cost?",
+        answer: "Indicatively, a use case assessment runs $15,000 to $30,000 over two to four weeks. A production pilot for supply chain traceability, covering one process and a limited group of suppliers, typically falls between $120,000 and $200,000 over 12 to 18 weeks. ERP integration is scoped separately, and these ranges are not a quote.",
+      },
+    ],
     sections: [
       {
         type: "text",
-        heading: "Blockchain Development Company in Greensboro, North Carolina",
-        content:
-          "Greensboro's manufacturing heritage (Cone Denim, various textile and apparel companies) creates sustainable sourcing verification and supply chain traceability opportunities. Guilford County's logistics infrastructure serving the Piedmont Triad creates additional supply chain tracking demand.",
+        heading: "Blockchain Development for Greensboro and the Piedmont Triad",
+        content: "Greensboro's economy spans apparel (Kontoor Brands, owner of Wrangler and Lee), truck makers Volvo and Mack, an aviation cluster at Piedmont Triad International Airport and Toyota's battery plant at the nearby Greensboro-Randolph Megasite. Each relies on multi-tier supplier data.",
+        bullets: [
+          "Supplier provenance records shared across tiers",
+          "Certificates and test reports anchored with tamper-evident hashes",
+          "Permissioned networks where partners share only what they must",
+          "ERP integration so data is entered once, not twice",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Apparel Sourcing and Forced-Labor Import Rules",
+        content: "Under the Uyghur Forced Labor Prevention Act, US Customs presumes goods with Xinjiang inputs are barred unless the importer proves otherwise, and cotton is a priority sector. A shared ledger can link bale, yarn, fabric and garment records so that proof is ready before a detention.",
+        bullets: [
+          "Lot-level chain of custody from gin to finished garment",
+          "Supplier attestations signed by each tier",
+          "Exportable evidence packs for CBP detention responses",
+          "Origin test results linked to the lots they cover",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Aircraft Part Histories and Battery Passport Data Around PTI",
+        content: "Maintenance and aircraft programs at PTI rely on back-to-birth part histories and FAA Form 8130-3 release records. Battery suppliers with products bound for Europe face the EU battery passport from 18 February 2027. Both need records that several companies write to and trust.",
+        bullets: [
+          "Serialized part histories across operators and repair stations",
+          "Digital records of 8130-3 and EASA Form 1 release documents",
+          "Battery passport data gathered from cell and material suppliers",
+          "Role-based access so commercial terms stay private",
+        ],
+      },
+      {
+        type: "text",
+        heading: "How We Work With Greensboro Teams",
+        content: "We deliver remotely on US Eastern hours. Projects begin with a discovery workshop that maps one process, its participants and its data sources, then a written specification. Visits to plants or hangars in the Triad can be arranged when a walk-through helps; we have no Greensboro office.",
+        bullets: [
+          "Process mapping with quality, sourcing and IT leads",
+          "Supplier onboarding plan agreed before the build starts",
+          "Pilot limited to one product line or part family",
+          "Milestone demos over video, on-site sessions by arrangement",
+        ],
+      },
+      {
+        type: "text",
+        heading: "When Greensboro Traceability Does Not Need a Ledger",
+        content: "If one company owns the data and suppliers simply upload documents to its portal, a conventional traceability or PLM system is cheaper. A shared ledger pays off when independent firms must write to the same record and none wants another to control it.",
+        bullets: [
+          "Single-owner data: use a supplier portal or PLM system",
+          "Many writers and limited trust: consider a permissioned ledger",
+          "Weak source data: fix data capture before adding any ledger",
+        ],
       },
     ],
     cta: {
@@ -6778,19 +7781,86 @@ const rawServices: RawService[] = [
     title:
       "Blockchain Development Company in Winston-Salem, North Carolina — Healthcare and Finance",
     slug: "blockchain-development-company-winston-salem",
+    description: "Blockchain development for Winston-Salem health systems, life sciences and regulated manufacturers: research data integrity, consent records and tracing.",
+    excerpt: "Remote blockchain engineering for Winston-Salem health systems, Innovation Quarter life sciences firms and regulated manufacturers, with an honest view of where it fits.",
     url: "/blockchain-development-company-winston-salem/",
     schema: ["LocalBusiness", "FAQPage", "BreadcrumbList"],
     internalLinks: [
       "/blockchain-development-healthcare/",
       "/enterprise-blockchain-solutions/",
     ],
+    faqs: [
+      {
+        question: "Do you have an office in Winston-Salem?",
+        answer: "No. We work with Winston-Salem organizations remotely on US Eastern hours, through video workshops, shared documents and scheduled demos. For healthcare and research projects, on-site meetings with clinical or compliance teams can be arranged in advance where they genuinely help. We do not claim local staff, and we will not suggest past projects with local institutions that did not happen.",
+      },
+      {
+        question: "Can patient records be stored on a blockchain?",
+        answer: "They should not be. Protected health information belongs in the EHR or another HIPAA-compliant system, because blockchain data is difficult to delete and is replicated across nodes. The ledger should hold only hashes, pointers, and access or consent events. That design gives an independent audit trail while keeping the ability to amend records and meet privacy obligations.",
+      },
+      {
+        question: "What does a healthcare blockchain pilot cost?",
+        answer: "Indicatively, a use case assessment runs $15,000 to $30,000 over two to four weeks. A focused healthcare records pilot covering one process and a limited set of participants typically falls between $110,000 and $180,000 over 12 to 18 weeks. EHR integration, security testing and legal review can move that figure, and these ranges are not a quote.",
+      },
+      {
+        question: "Is Truist still headquartered in Winston-Salem?",
+        answer: "No. Truist was formed in 2019 from the merger of Winston-Salem's BB&T and Atlanta's SunTrust, and its headquarters is in Charlotte. The bank still has a significant workforce in Winston-Salem. For financial services teams here, we focus on practical uses such as shared reconciliation records and tokenized deposits research rather than speculative crypto products.",
+      },
+    ],
     sections: [
       {
         type: "text",
-        heading:
-          "Blockchain Development Company in Winston-Salem, North Carolina",
-        content:
-          "Atrium Health Wake Forest Baptist Medical Center anchors Winston-Salem's significant healthcare sector. BB&T (now Truist)'s historical roots in Winston-Salem created a financial services tradition that continues with Truist's operations. Both healthcare interoperability and financial services blockchain applications are relevant to this market.",
+        heading: "Blockchain Development for Winston-Salem Organizations",
+        content: "Winston-Salem is anchored by Atrium Health Wake Forest Baptist, Novant Health, Wake Forest University School of Medicine and its Innovation Quarter research district, along with long-standing companies such as Reynolds American and Hanesbrands, now part of Gildan.",
+        bullets: [
+          "Audit trails for research and clinical data",
+          "Patient consent records with full revocation history",
+          "Provenance records for regulated consumer products",
+          "Credential checks for clinicians and researchers",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Research Data Integrity at the Innovation Quarter",
+        content: "Labs and startups in the Innovation Quarter produce data that sponsors and the FDA expect to be attributable and unaltered. Anchoring hashes of datasets, protocols and signatures on a ledger gives an independent timestamp without putting any study data on-chain.",
+        bullets: [
+          "Dataset and protocol versions fingerprinted at every change",
+          "Supports 21 CFR Part 11 audit trail expectations, not a substitute",
+          "Independent timestamps for invention records and licensing",
+          "No patient data stored on-chain, only hashes and references",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Consent, Access Logs and Drug Tracing in Forsyth County",
+        content: "Health systems share data with research partners and payers under HIPAA. A ledger can record which consents exist and who accessed what, while records stay in the EHR. Pharmacies and distributors can also use shared ledgers to exchange DSCSA tracing data.",
+        bullets: [
+          "Consent grants and revocations logged immutably",
+          "Access events recorded for privacy officer review",
+          "DSCSA transaction data exchanged between trading partners",
+          "PHI kept off-chain in systems already covered by BAAs",
+        ],
+      },
+      {
+        type: "text",
+        heading: "How Engagements Run for Winston-Salem Teams",
+        content: "We work remotely on US Eastern hours. A discovery workshop with clinical, research, privacy and IT stakeholders defines one bounded process, followed by a written specification and security review. Site visits can be arranged; we have no Winston-Salem office.",
+        bullets: [
+          "Privacy and security review built into discovery",
+          "BAA and data handling terms settled before any data access",
+          "Pilot scoped to one department, study or product line",
+          "Demos over video, on-site sessions by arrangement",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Where Simpler Tools Win in Healthcare",
+        content: "Most hospital data-sharing problems are solved with FHIR APIs, health information exchanges and good identity management. Blockchain is worth considering only when several independent organizations need a shared, tamper-evident log and no single party is trusted to host it.",
+        bullets: [
+          "Exchanging records: start with FHIR APIs and an HIE",
+          "Internal audit logging: a write-once database may suffice",
+          "Multi-party consent or provenance: a ledger may help",
+        ],
       },
     ],
     cta: {
@@ -6802,18 +7872,82 @@ const rawServices: RawService[] = [
     title:
       "Blockchain Development Company in Columbia, South Carolina — Government and University",
     slug: "blockchain-development-company-columbia-sc",
+    description: "Blockchain development for Columbia, SC agencies, universities and insurers: verifiable credentials, public records integrity and shared claims data.",
+    excerpt: "Remote blockchain engineering for Columbia's state agencies, University of South Carolina teams and Midlands insurers, focused on credentials, records and claims data.",
     url: "/blockchain-development-company-columbia-sc/",
     schema: ["LocalBusiness", "FAQPage", "BreadcrumbList"],
     internalLinks: [
       "/blockchain-government-solutions/",
       "/blockchain-development-education-institutions/",
     ],
+    faqs: [
+      {
+        question: "Do you have an office in Columbia, SC?",
+        answer: "No. We work with Columbia organizations remotely during US Eastern business hours, through video workshops, written specifications and scheduled demos. For agency or university projects where stakeholder sessions work better in person, an on-site visit can be arranged in advance and built into the project plan. We do not have local staff or prior South Carolina public sector projects to reference.",
+      },
+      {
+        question: "Do blockchain diplomas comply with FERPA?",
+        answer: "They can, if the design is right. Student records should not be written to a ledger. The graduate holds the signed credential in a wallet and decides whom to share it with, while the chain holds only issuer keys and revocation status. Your registrar and counsel should confirm the consent and disclosure model before launch.",
+      },
+      {
+        question: "What does a credential or records pilot cost?",
+        answer: "Indicatively, a use case assessment runs $15,000 to $30,000 over two to four weeks. A focused production pilot covering one process, such as a single credential type, typically falls between $100,000 and $200,000 over 12 to 18 weeks including audit. Procurement steps, integrations and accessibility testing affect the final figure, and these ranges are not a quote.",
+      },
+    ],
     sections: [
       {
         type: "text",
-        heading: "Blockchain Development Company in Columbia, South Carolina",
-        content:
-          "South Carolina's state capital hosts state government agencies, the University of South Carolina (research programs in cybersecurity and business), and Fort Jackson — the US Army's largest basic training base. Government records management and university credential blockchain applications align with these institutional anchors.",
+        heading: "Blockchain Development for Columbia and the Midlands",
+        content: "As South Carolina's capital, Columbia hosts state agencies, the University of South Carolina, Prisma Health and BlueCross BlueShield of South Carolina, part of a strong insurance cluster. Fort Jackson, the Army's largest initial entry training center, is also here.",
+        bullets: [
+          "Verifiable credentials for degrees, licenses and training",
+          "Tamper-evident integrity checks for public records",
+          "Shared claims and subrogation events between insurers",
+          "Identity wallets designed around existing state systems",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Verifiable Credentials for Graduates and Service Members",
+        content: "Degree and certificate checks still rely on phone calls, emails and paid verification services. With W3C Verifiable Credentials, an issuer such as a university signs a credential once and employers check it instantly. A ledger can publish issuer keys and revocation lists.",
+        bullets: [
+          "Digital diplomas and transcripts held by graduates themselves",
+          "Employer verification without contacting the registrar",
+          "Revocation lists so withdrawn credentials fail checks",
+          "Training records for people moving from military to civilian work",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Public Records and Insurance Data Integrity in South Carolina",
+        content: "Agencies can publish hashes of records, minutes or procurement files so anyone can confirm a document has not changed, while originals stay in existing systems under public records law. Insurers can share claim and subrogation events without exposing full files.",
+        bullets: [
+          "Document fingerprints published for public verification",
+          "Retention schedules unaffected because originals stay off-chain",
+          "Permissioned claim events shared between carriers",
+          "Grant and procurement milestones logged for auditors",
+        ],
+      },
+      {
+        type: "text",
+        heading: "How We Work With Columbia Organizations",
+        content: "Delivery is remote on US Eastern hours. Public sector work starts with a discovery workshop and a written specification that fits your procurement route, security review and accessibility requirements. On-site meetings in Columbia are possible by arrangement; we have no local office.",
+        bullets: [
+          "Discovery aligned to state procurement and security review",
+          "Accessibility and records retention needs captured early",
+          "Pilot limited to one credential type or record series",
+          "Remote demos, with on-site sessions scheduled in advance",
+        ],
+      },
+      {
+        type: "text",
+        heading: "When a Signed Database Is Enough for Government Records",
+        content: "If one agency issues, stores and verifies its own records, a secured database with digital signatures usually does the job. A ledger adds value when many independent verifiers must check records without calling the issuer, or several bodies share one process.",
+        bullets: [
+          "One agency, internal use: signed records in existing systems",
+          "Public or cross-agency verification: consider a ledger",
+          "Personal data is never written to a public chain",
+        ],
       },
     ],
     cta: {
@@ -6825,18 +7959,82 @@ const rawServices: RawService[] = [
     title:
       "Blockchain Development Company in Savannah, Georgia — Port and Logistics",
     slug: "blockchain-development-company-savannah",
+    description: "Blockchain development for Savannah logistics, manufacturing and aerospace firms: shared cargo events, electronic trade documents and parts traceability.",
+    excerpt: "Remote blockchain engineering for Savannah port, logistics and manufacturing teams, focused on shared cargo events, electronic trade documents and supplier traceability.",
     url: "/blockchain-development-company-savannah/",
     schema: ["LocalBusiness", "FAQPage", "BreadcrumbList"],
     internalLinks: [
       "/blockchain-development-supply-chain/",
       "/blockchain-development-logistics/",
     ],
+    faqs: [
+      {
+        question: "Do you have an office in Savannah?",
+        answer: "No. We work with Savannah and coastal Georgia companies remotely on US Eastern hours, using video workshops, shared specifications and regular demos. If a terminal, warehouse or plant walk-through would sharpen the design, a visit can be arranged in advance and scoped into the engagement. We do not claim local staff or past projects with Savannah port users.",
+      },
+      {
+        question: "Can blockchain speed up customs clearance at the Port of Savannah?",
+        answer: "Not directly. Clearance runs through CBP's Automated Commercial Environment, and filings still go through your customs broker. A ledger can help by giving the broker complete, consistent shipment data earlier, with a record of who supplied each field, which reduces holds caused by missing or mismatched information. It complements ACE filings rather than replacing them.",
+      },
+      {
+        question: "What does a cargo traceability pilot cost?",
+        answer: "Indicatively, a use case assessment runs $15,000 to $30,000 over two to four weeks. A production pilot for supply chain traceability, covering one lane and a limited group of partners, typically falls between $120,000 and $200,000 over 12 to 18 weeks. Integration with TMS, WMS or ERP systems is scoped separately, and these ranges are not a quote.",
+      },
+    ],
     sections: [
       {
         type: "text",
-        heading: "Blockchain Development Company in Savannah, Georgia",
-        content:
-          "The Port of Savannah is the third-busiest US container port, handling import/export for much of the southeastern US supply chain. Port documentation, customs compliance, and multi-party cargo tracking blockchain applications are directly relevant to Savannah's container logistics economy.",
+        heading: "Blockchain Development for Savannah's Port and Industry",
+        content: "The Georgia Ports Authority describes Savannah's Garden City Terminal as the largest single-terminal container facility in North America. Gulfstream Aerospace is headquartered in Savannah, and Hyundai's Metaplant sits nearby in Bryan County, importing parts through the port.",
+        bullets: [
+          "Shared container milestones for shippers, forwarders and truckers",
+          "Electronic trade documents with controlled transfer",
+          "Inbound parts traceability for automotive suppliers",
+          "Aerospace part histories across repair and supply partners",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Cargo Visibility Across Savannah's Supply Chain Partners",
+        content: "A container moving through Savannah passes between carrier, terminal, drayage, customs broker and warehouse, each with its own system. A permissioned ledger can share milestone events and control who holds an electronic bill of lading or warehouse receipt at any moment.",
+        bullets: [
+          "Event data mapped to DCSA standards where carriers support them",
+          "A single holder of record for each transferable document",
+          "Broker access to the shipment data behind ISF and entry filings",
+          "Detention and demurrage disputes settled from one timeline",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Legal Footing for Electronic Documents of Title",
+        content: "Revised UCC Article 7, adopted in most US states, recognizes electronic documents of title when one party has control of the record. A blockchain is one way to demonstrate control. Adoption still depends on carriers, banks and insurers agreeing to use the same platform.",
+        bullets: [
+          "Control model documented for counsel and lenders",
+          "Interoperability with existing eBL platforms assessed first",
+          "Bank and insurer participation planned from discovery",
+          "Paper fallback kept for counterparties not yet onboard",
+        ],
+      },
+      {
+        type: "text",
+        heading: "How We Work With Savannah Teams",
+        content: "We work remotely on US Eastern hours. A discovery workshop maps one lane, its participants and the systems that already hold the data, followed by a written specification. Visits to terminals, warehouses or plants around Savannah can be arranged; we have no local office.",
+        bullets: [
+          "Lane-by-lane scoping, starting with one trade route",
+          "Onboarding plan for carriers, brokers and truckers",
+          "Integration plan for TMS, WMS and customs software",
+          "On-site process walk-throughs by arrangement",
+        ],
+      },
+      {
+        type: "text",
+        heading: "When EDI and Carrier APIs Are the Better Choice",
+        content: "Many visibility problems are solved by better EDI, carrier APIs or a visibility platform the whole lane already uses. A ledger is worth the cost when parties dispute whose record is right, or when a document must have exactly one holder at a time.",
+        bullets: [
+          "Tracking only: use carrier APIs or a visibility provider",
+          "Disputed records among many parties: consider a ledger",
+          "Transferable title documents: a ledger or an established eBL platform",
+        ],
       },
     ],
     cta: {
@@ -6848,18 +8046,82 @@ const rawServices: RawService[] = [
     title:
       "Blockchain Development Company in Brownsville, Texas — Border Trade and Agriculture",
     slug: "blockchain-development-company-brownsville",
+    description: "Blockchain development for Brownsville cross-border trade, produce and port industries: FSMA 204 traceability, USMCA origin records and shipment data.",
+    excerpt: "Remote blockchain engineering for Brownsville and Rio Grande Valley companies working in US-Mexico trade, produce traceability and port-based industry.",
     url: "/blockchain-development-company-brownsville/",
     schema: ["LocalBusiness", "FAQPage", "BreadcrumbList"],
     internalLinks: [
       "/blockchain-development-supply-chain/",
       "/blockchain-development-agriculture/",
     ],
+    faqs: [
+      {
+        question: "Do you have an office in Brownsville?",
+        answer: "No. We work with Brownsville and Rio Grande Valley companies remotely on US Central hours, using video workshops, shared specifications and scheduled demos. When it helps to see a packhouse, cold storage site or border crossing workflow in person, a visit can be arranged in advance and included in the project scope. We do not claim local staff or local reference clients.",
+      },
+      {
+        question: "Does FSMA 204 require a blockchain?",
+        answer: "No. The rule is technology-neutral. It requires specific key data elements for each critical tracking event and the ability to give FDA an electronic sortable spreadsheet within 24 hours when asked. Paper records, spreadsheets, traceability software or a blockchain can all work. A ledger helps most when many independent companies along a cross-border chain must share the same lot data.",
+      },
+      {
+        question: "What does a produce or trade traceability pilot cost?",
+        answer: "Indicatively, a use case assessment runs $15,000 to $30,000 over two to four weeks. A production pilot for supply chain traceability, covering one commodity or lane and a limited group of partners, typically falls between $120,000 and $200,000 over 12 to 18 weeks. Integrations and field hardware are scoped separately, and these ranges are not a quote.",
+      },
+    ],
     sections: [
       {
         type: "text",
-        heading: "Blockchain Development Company in Brownsville, Texas",
-        content:
-          "Brownsville sits at the southern tip of Texas on the Mexico border, serving as a major gateway for US-Mexico agricultural trade. Produce supply chain traceability (FSMA 204 compliance) and cross-border trade documentation blockchain applications are directly applicable to this trade-intensive economy.",
+        heading: "Blockchain Development for Brownsville Cross-Border Trade",
+        content: "Brownsville links Texas to Matamoros through commercial crossings such as the Veterans International Bridge, and the Port of Brownsville ships large steel volumes into Mexico. Rio Grande LNG is under construction at the port, and SpaceX's Starbase is nearby.",
+        bullets: [
+          "Shared shipment records for brokers on both sides of the border",
+          "Produce lot traceability for FSMA 204",
+          "USMCA certification of origin evidence",
+          "Mill certificates and material records for steel cargo",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Produce Traceability and FSMA 204 in the Rio Grande Valley",
+        content: "FDA's Food Traceability Rule requires key data elements at each critical tracking event for listed foods, including tomatoes, peppers, cucumbers and leafy greens. FDA plans to enforce from July 20, 2028. A shared ledger can collect those events from growers, packers and importers.",
+        bullets: [
+          "Traceability lot codes captured at packing and at import",
+          "Critical tracking events written once and shared",
+          "Sortable spreadsheet export for FDA requests within 24 hours",
+          "Spanish-language screens for packhouse and dock staff",
+        ],
+      },
+      {
+        type: "text",
+        heading: "USMCA Origin Records and Border Documentation",
+        content: "Claims for USMCA preferential treatment need a certification of origin and supporting records that hold up in a verification. A ledger can link bills of materials, supplier declarations and shipment data so maquiladora and importer teams work from the same evidence.",
+        bullets: [
+          "Supplier origin declarations collected and versioned",
+          "Bill of materials linked to each certified shipment",
+          "At least five years of record retention planned into the design",
+          "Access controls for US and Mexican customs brokers",
+        ],
+      },
+      {
+        type: "text",
+        heading: "How We Work With Brownsville Teams",
+        content: "We deliver remotely on US Central hours, with Spanish-language interfaces specified where users need them. Discovery maps one product flow and the partners on each side of the border. Visits to packhouses, bridges or plants can be arranged; we have no Brownsville office.",
+        bullets: [
+          "Discovery covering partners in Texas and Tamaulipas",
+          "Data capture designed for packhouse and dock conditions",
+          "Pilot scoped to one commodity or one trade lane",
+          "Remote demos, with site visits scheduled in advance",
+        ],
+      },
+      {
+        type: "text",
+        heading: "When a Traceability Platform Beats a Custom Ledger",
+        content: "Many produce firms can meet FSMA 204 with an established traceability platform or a disciplined spreadsheet process. Custom blockchain work makes sense when several independent companies need one shared record and existing tools cannot connect them.",
+        bullets: [
+          "Small, single-site operation: try off-the-shelf tools first",
+          "Many partners across the border: consider a shared ledger",
+          "Inconsistent lot coding: fix labeling before any software",
+        ],
       },
     ],
     cta: {
@@ -6871,19 +8133,82 @@ const rawServices: RawService[] = [
     title:
       "Blockchain Development Company in Huntington Beach, California — Aerospace Manufacturing",
     slug: "blockchain-development-company-huntington-beach",
+    description: "Blockchain development for Huntington Beach aerospace and defense suppliers: AS9100 part traceability, counterfeit risk controls and controlled records.",
+    excerpt: "Remote blockchain engineering for Huntington Beach aerospace manufacturers and suppliers, focused on part genealogy, counterfeit risk and controlled technical data.",
     url: "/blockchain-development-company-huntington-beach/",
     schema: ["LocalBusiness", "FAQPage", "BreadcrumbList"],
     internalLinks: [
       "/blockchain-aerospace-defense-manufacturing/",
       "/enterprise-blockchain-solutions/",
     ],
+    faqs: [
+      {
+        question: "Do you have an office in Huntington Beach?",
+        answer: "No. We work with Huntington Beach and Orange County manufacturers remotely on US Pacific hours, through video workshops, written specifications and scheduled demos. Where a shop-floor walk-through or a session with your quality team would help, an on-site visit can be arranged in advance, subject to your facility's visitor and export control rules. We do not claim local staff or local clients.",
+      },
+      {
+        question: "Can a blockchain be used with ITAR-controlled data?",
+        answer: "Only with care. Controlled technical data should never be written to a ledger, and certainly not to a public chain, because it is replicated and hard to remove. A private network hosted in US-only, access-controlled infrastructure can store hashes and access events that prove a document existed and was not altered, while the data itself stays in your compliant systems.",
+      },
+      {
+        question: "What does a parts traceability pilot cost?",
+        answer: "Indicatively, a use case assessment runs $15,000 to $30,000 over two to four weeks. A production pilot for supply chain traceability, covering one part family and a limited set of suppliers, typically falls between $120,000 and $200,000 over 12 to 18 weeks. ERP and QMS integration and security requirements are scoped separately, and these ranges are not a quote.",
+      },
+    ],
     sections: [
       {
         type: "text",
-        heading:
-          "Blockchain Development Company in Huntington Beach, California",
-        content:
-          "Huntington Beach hosts Boeing's Space Launch Systems operations and aerospace component manufacturers serving Southern California's aerospace corridor. AS9100 quality system blockchain applications and ITAR-compliant supply chain traceability are directly relevant to this aerospace manufacturing concentration.",
+        heading: "Blockchain Development for Huntington Beach Aerospace Suppliers",
+        content: "Huntington Beach has hosted space and defense work since the campus now run by Boeing was dedicated in 1963, and a base of AS9100-certified machining, hardware and composites suppliers operates in the city. Their customers expect complete, auditable part histories.",
+        bullets: [
+          "Serialized part genealogy from raw material to delivery",
+          "Material certs and inspection records linked to each lot",
+          "Sub-tier data shared without exposing pricing",
+          "Records structured for customer and registrar audits",
+        ],
+      },
+      {
+        type: "text",
+        heading: "AS9100 Traceability and Counterfeit Parts Risk",
+        content: "AS9100 requires traceability where customers or regulators specify it, and defense contracts add counterfeit electronic part rules. A permissioned ledger can tie certificates of conformance, heat lots and inspection results to serial numbers so histories cannot be quietly rewritten.",
+        bullets: [
+          "Certificates of conformance hashed at receiving inspection",
+          "Heat lot and mill cert links for metallic material",
+          "Nonconformance and rework events kept in sequence",
+          "Faster recall scoping when a lot is found suspect",
+        ],
+      },
+      {
+        type: "text",
+        heading: "ITAR, CUI and Controlled Technical Data",
+        content: "Export-controlled drawings and CUI must stay in systems that meet ITAR and DFARS cybersecurity requirements, with CMMC now appearing in DoD contracts. The ledger should hold only hashes and access events, on infrastructure you control, never on a public chain.",
+        bullets: [
+          "No technical data written on-chain, only fingerprints",
+          "Nodes hosted in US-only, access-controlled environments",
+          "Access logs that support NIST SP 800-171 controls",
+          "Delivery team access defined to match your export control plan",
+        ],
+      },
+      {
+        type: "text",
+        heading: "How We Work With Huntington Beach Teams",
+        content: "We work remotely on US Pacific hours. Discovery maps one part family, its suppliers and the quality systems holding the data, then a written specification goes to your quality and export compliance leads. Plant visits can be arranged; we have no local office.",
+        bullets: [
+          "Export compliance review before any data is shared",
+          "Pilot limited to one part family or customer program",
+          "Integration with ERP and quality management systems",
+          "On-site sessions scheduled around audits and milestones",
+        ],
+      },
+      {
+        type: "text",
+        heading: "When Your Quality System Already Does the Job",
+        content: "If parts stay within one company and your QMS already links certificates to serial numbers, a ledger adds little. It helps when several tiers must contribute records a prime contractor will trust, or when counterfeit risk justifies independent tamper evidence.",
+        bullets: [
+          "Single-site, in-house production: strengthen the QMS first",
+          "Multi-tier supply with weak sub-tier data: consider a ledger",
+          "High counterfeit exposure: tamper evidence is worth pricing",
+        ],
       },
     ],
     cta: {
@@ -6895,18 +8220,82 @@ const rawServices: RawService[] = [
     title:
       "Blockchain Development Company in Ontario, California — Logistics and E-Commerce",
     slug: "blockchain-development-company-ontario-ca",
+    description: "Blockchain development for Ontario, California warehouses, 3PLs and air cargo operators: shared inventory records, proof of delivery and claims data.",
+    excerpt: "Remote blockchain engineering for Ontario and Inland Empire logistics teams, focused on shared inventory records, chain of custody and faster dispute resolution.",
     url: "/blockchain-development-company-ontario-ca/",
     schema: ["LocalBusiness", "FAQPage", "BreadcrumbList"],
     internalLinks: [
       "/blockchain-development-logistics/",
       "/blockchain-development-supply-chain/",
     ],
+    faqs: [
+      {
+        question: "Do you have an office in Ontario, California?",
+        answer: "No. We serve Ontario and Inland Empire companies remotely on US Pacific hours, using video workshops, shared specifications and sprint demos. When it helps to watch receiving, picking or cargo handoffs in person, a site visit can be arranged in advance and included in the project scope. We do not claim local staff or past projects with Inland Empire logistics operators.",
+      },
+      {
+        question: "Does blockchain replace our warehouse management system?",
+        answer: "No. The WMS keeps running the floor: receiving, putaway, picking and shipping. The ledger sits alongside it and records selected events, such as receipts, adjustments and shipment confirmations, in a form that brands, carriers and retailers can all verify. Integration is usually through the WMS's existing APIs or event exports, so warehouse staff do not change how they work.",
+      },
+      {
+        question: "What does a multi-party inventory pilot cost?",
+        answer: "Indicatively, a use case assessment runs $15,000 to $30,000 over two to four weeks. A production pilot for supply chain traceability, covering one building or lane and a limited set of partners, typically falls between $120,000 and $200,000 over 12 to 18 weeks. WMS and ERP integration is scoped separately, and these ranges are not a quote.",
+      },
+    ],
     sections: [
       {
         type: "text",
-        heading: "Blockchain Development Company in Ontario, California",
-        content:
-          "Ontario (Inland Empire) has become one of the most significant US e-commerce logistics hubs, with Amazon, UPS, and major 3PLs operating massive fulfillment and distribution facilities. Supply chain blockchain for last-mile delivery verification and multi-party warehouse inventory tracking are immediately relevant to this logistics-heavy economy.",
+        heading: "Blockchain Development for Ontario's Logistics Network",
+        content: "Ontario sits at the center of the Inland Empire's warehouse market, which handles imports arriving through the Ports of Los Angeles and Long Beach. Ontario International Airport hosts UPS's western region hub plus FedEx and Amazon Air flights. Goods change hands many times here.",
+        bullets: [
+          "Shared inventory positions between brands and 3PLs",
+          "Chain of custody across drayage, warehouse and air legs",
+          "Proof of delivery records for retailer chargeback disputes",
+          "Handoff logs for high-value and bonded cargo",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Multi-Party Inventory and Chargeback Disputes",
+        content: "A brand, its 3PL and its retail customers often keep three different counts of the same pallets. When counts disagree, the result is write-offs and retailer chargebacks. A shared ledger records receipts, moves and shipments once so every party reconciles against one history.",
+        bullets: [
+          "Receiving and cycle count events signed by the 3PL",
+          "Shipment confirmations matched to retailer ASNs",
+          "Chargeback evidence assembled from one shared timeline",
+          "WMS integration instead of manual double entry",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Air Cargo and High-Value Chain of Custody at ONT",
+        content: "Air cargo moving through ONT passes through screening, consolidation and handoffs where liability shifts. Electronics and pharmaceuticals add theft and temperature risk. Signed custody events, sensor readings and seal checks on a ledger give shippers and insurers one record.",
+        bullets: [
+          "Seal number and condition recorded at each handoff",
+          "Temperature logger data anchored for cold chain lanes",
+          "Claims files built from one record instead of email threads",
+          "Role-based access so rates and customer names stay private",
+        ],
+      },
+      {
+        type: "text",
+        heading: "How We Work With Ontario and Inland Empire Teams",
+        content: "Delivery is remote on US Pacific hours. Discovery maps one flow, such as one brand's inventory in one building, and the systems holding the data, followed by a written specification. Warehouse walk-throughs can be arranged; we have no Ontario office.",
+        bullets: [
+          "Pilot scoped to one building, client or lane",
+          "Partner onboarding plan agreed before development",
+          "Integration with WMS, TMS and carrier systems",
+          "Video demos each sprint, site visits by arrangement",
+        ],
+      },
+      {
+        type: "text",
+        heading: "When a Shared WMS Portal Is Enough",
+        content: "If your 3PL's client portal already gives brands real-time inventory and nobody disputes the numbers, a ledger adds cost without benefit. It is worth considering when several companies keep separate records of the same goods and disputes are frequent and expensive.",
+        bullets: [
+          "Trusted single WMS: improve portal access and APIs first",
+          "Frequent multi-party disputes: consider a shared ledger",
+          "Poor scan compliance: fix floor processes before software",
+        ],
       },
     ],
     cta: {
@@ -6918,18 +8307,82 @@ const rawServices: RawService[] = [
     title:
       "Blockchain Development Company in Fremont, California — EV Manufacturing and Semiconductor",
     slug: "blockchain-development-company-fremont",
+    description: "Blockchain development for Fremont manufacturers and battery companies: EU battery passport data, supplier material provenance and production traceability.",
+    excerpt: "Remote blockchain engineering for Fremont advanced manufacturers, from battery makers to semiconductor equipment suppliers, focused on provenance and passport data.",
     url: "/blockchain-development-company-fremont/",
     schema: ["LocalBusiness", "FAQPage", "BreadcrumbList"],
     internalLinks: [
       "/blockchain-development-automotive/",
       "/blockchain-development-supply-chain/",
     ],
+    faqs: [
+      {
+        question: "Do you have an office in Fremont?",
+        answer: "No. We work with Fremont and wider Bay Area manufacturers remotely on US Pacific hours, through video workshops, written specifications and regular demos. Where seeing a production line or supplier handoff would improve the design, an on-site visit can be arranged in advance and scoped into the project. We do not claim local staff or past projects with Fremont manufacturers.",
+      },
+      {
+        question: "Does the EU battery passport require blockchain?",
+        answer: "No. The regulation sets out what data must be available, who can access which parts, and that it must be reachable through a data carrier such as a QR code. It does not prescribe a technology. A blockchain is one option for proving supplier submissions were not altered, but a well-designed database or a commercial passport platform can also meet the requirements.",
+      },
+      {
+        question: "What does a battery passport or provenance pilot cost?",
+        answer: "Indicatively, a use case assessment runs $15,000 to $30,000 over two to four weeks. A production pilot for supply chain traceability, covering one battery model and a limited group of suppliers, typically falls between $120,000 and $200,000 over 12 to 18 weeks. PLM and ERP integration is scoped separately, and these ranges are not a quote.",
+      },
+    ],
     sections: [
       {
         type: "text",
-        heading: "Blockchain Development Company in Fremont, California",
-        content:
-          "Tesla's primary US manufacturing plant in Fremont makes it a hub for EV supply chain management. EU Battery Passport compliance and sustainable battery material sourcing verification blockchain applications are directly relevant to this EV manufacturing center.",
+        heading: "Blockchain Development for Fremont Manufacturers",
+        content: "Fremont is one of the Bay Area's main manufacturing centers. Tesla builds Model 3 and Model Y at its Fremont Factory, Lam Research is headquartered here, Enovix makes batteries in the city, and Fremont reports more than 900 manufacturing and hardware firms.",
+        bullets: [
+          "Battery passport data collection across suppliers",
+          "Provenance records for lithium, nickel, cobalt and graphite",
+          "Component genealogy for precision equipment",
+          "Carbon footprint data shared with customers under NDA",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Preparing Fremont Battery Suppliers for the EU Battery Passport",
+        content: "From 18 February 2027, EV, light means of transport and industrial batteries over 2 kWh placed on the EU market need a digital battery passport. Its data comes from cell, material and pack suppliers, so the record must be shared yet tightly access-controlled.",
+        bullets: [
+          "Data model mapped to the regulation's passport requirements",
+          "Public, restricted and authority access levels behind a QR code",
+          "Supplier submissions signed and versioned",
+          "Confidential bill of materials data kept off any public chain",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Critical Minerals and Equipment Supply Chains",
+        content: "Battery makers face customer audits and EU due diligence rules on mineral origin, plus US forced-labor import rules. Semiconductor equipment makers trace high-value components through repair and refurbishment. A shared ledger links mine, refiner and component records.",
+        bullets: [
+          "Chain of custody from refiner to cell and module",
+          "Third-party audit reports linked to supplier records",
+          "Serialized subassembly histories through repair cycles",
+          "Selective disclosure so suppliers protect pricing and process data",
+        ],
+      },
+      {
+        type: "text",
+        heading: "How We Work With Fremont Teams",
+        content: "We deliver remotely on US Pacific hours. Discovery maps one product line, its suppliers and the PLM and ERP systems holding the data, followed by a written specification. Factory visits can be arranged around your access rules; we have no Fremont office.",
+        bullets: [
+          "Supplier data request templates agreed in discovery",
+          "Pilot limited to one battery model or equipment family",
+          "PLM, ERP and MES integration planned up front",
+          "Remote demos, on-site sessions by arrangement",
+        ],
+      },
+      {
+        type: "text",
+        heading: "When a Passport Platform Is the Faster Path",
+        content: "The EU rules do not require blockchain. Several commercial battery passport platforms already exist, and for a single manufacturer with cooperative suppliers one of them may be quicker. Custom ledger work fits when supplier networks are complex or data ownership is contested.",
+        bullets: [
+          "Simple supplier base: evaluate existing passport platforms",
+          "Contested data ownership across tiers: consider a shared ledger",
+          "Missing supplier data: start with collection, not technology",
+        ],
       },
     ],
     cta: {
@@ -6940,6 +8393,8 @@ const rawServices: RawService[] = [
   {
     title: "Blockchain Consulting and Development — Complete Service Overview",
     slug: "complete-blockchain-services-overview",
+    description: "An overview of our blockchain services: development, smart contracts, DeFi, NFTs, wallets, exchanges, tokenization, enterprise and consulting.",
+    excerpt: "One page covering every core service, from smart contracts and DeFi to wallets, exchanges, tokenization and enterprise networks, plus how engagements are scoped and run.",
     url: "/complete-blockchain-services-overview/",
     schema: ["Service", "BreadcrumbList"],
     internalLinks: [
@@ -6947,12 +8402,90 @@ const rawServices: RawService[] = [
       "/enterprise-blockchain-solutions/",
       "/hire-blockchain-developers/",
     ],
+    faqs: [
+      {
+        question: "Which service should I start with if I am not sure blockchain fits?",
+        answer: "Start with blockchain consulting. A short discovery engagement reviews the business problem, who needs to trust whom, regulatory constraints and the realistic cost of a build. The outcome is either a technical specification and platform recommendation, or a clear explanation of why a conventional system would serve you better. Either answer is cheaper than building the wrong thing.",
+      },
+      {
+        question: "How much does a blockchain project cost?",
+        answer: "Indicatively, a single audited smart contract starts around $8,000, a crypto payment gateway around $15,000, a white-label NFT marketplace around $40,000, and a full DeFi protocol from about $150,000. Final cost depends on business logic complexity, chain choice, audit scope, integrations and user interface work. Legal and regulatory costs are separate and vary by use case.",
+      },
+      {
+        question: "Which blockchains do you build on?",
+        answer: "Public work typically targets Ethereum and EVM-compatible Layer 2 networks, Solana, and Cosmos-based chains. Enterprise and consortium projects use permissioned platforms such as Hyperledger Fabric and Corda. Chain selection is made during architecture, based on fees, security, ecosystem, regulatory needs and where your users already are, and is locked before development to avoid costly rewrites.",
+      },
+      {
+        question: "Are smart contracts audited before launch?",
+        answer: "Contracts that will hold user funds or valuable assets should be audited by an independent firm before mainnet deployment. Internal testing, fuzzing and code review happen first so the audit focuses on deeper issues, and findings are remediated and re-checked before launch. Audit scope and cost scale with the number of contracts, lines of code and how they interact.",
+      },
+    ],
     sections: [
       {
         type: "text",
-        heading: "Complete Service Overview",
-        content:
-          "Clickmasters Blockchain Technologies has delivered 1,000+ blockchain projects since 2014. Our full service portfolio spans smart contract development, DeFi protocol engineering, NFT platforms, crypto exchanges, enterprise consortium networks, crypto wallets, and tokenization platforms — across Ethereum, Solana, Cosmos, Hyperledger Fabric, and all major public blockchains.\n\n**Development Services:** Smart contracts, DeFi protocols, NFT collections and marketplaces, crypto exchanges (CEX and DEX), crypto wallets (non-custodial and MPC), enterprise blockchain (Fabric, Corda), blockchain integrations (oracles, bridges, Layer 2).\n\n**Consulting Services:** Use case evaluation, platform selection, tokenomics design, technical due diligence, regulatory strategy, vendor evaluation.\n\n**Security Services:** Pre-audit code review, audit firm coordination, post-audit remediation, bug bounty program setup, Tenderly monitoring configuration.\n\n**Engagement Models:** Fixed-price project engagements, dedicated team retainers, technical advisory retainers, white-label partnerships with revenue sharing.\n\nEvery engagement begins with a mutual NDA. Technical Specification Documents are approved before any code is written. 90-day post-launch support is included in all development engagements.",
+        heading: "Blockchain, Smart Contract and Web3 Engineering",
+        content: "The foundation of most projects is custom engineering: protocol and application architecture, smart contracts that encode business rules, and the web front ends and back-end services that let ordinary users interact with them safely.",
+        bullets: [
+          "Blockchain development: architecture, nodes, indexers and integrations",
+          "Smart contracts: Solidity and Rust contracts, tested and prepared for audit",
+          "Web3 development: dApps with wallet login, signing flows and APIs",
+          "Oracles, bridges and Layer 2 deployment where the design needs them",
+        ],
+      },
+      {
+        type: "text",
+        heading: "DeFi, Exchanges and Crypto Payments",
+        content: "Financial products carry the highest security stakes. These services cover lending, staking and liquidity protocols, centralised and decentralised exchanges, and payment gateways that let merchants accept crypto and settle in stablecoins or fiat.",
+        bullets: [
+          "DeFi development: lending, staking, AMMs and tokenomics modelling",
+          "Crypto exchange development: CEX, DEX and hybrid trading platforms",
+          "Crypto payment gateways: checkout, invoicing and settlement for merchants",
+          "Economic attack review for any protocol that will hold pooled funds",
+        ],
+      },
+      {
+        type: "text",
+        heading: "NFTs, GameFi and Crypto Wallets",
+        content: "Consumer-facing products succeed or fail on user experience. These services cover NFT collections and marketplaces, blockchain game economies, and wallets that balance self-custody with recovery options ordinary users can manage.",
+        bullets: [
+          "NFT development: collections, minting, marketplaces and royalty logic",
+          "GameFi development: in-game assets, reward economies and marketplaces",
+          "Crypto wallet development: non-custodial, MPC and embedded wallets",
+          "Account abstraction and gas sponsorship to simplify onboarding",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Enterprise, Tokenization and Consulting",
+        content: "Regulated businesses and consortia need different trade-offs: permissioned networks, compliance-aware token design and independent advice on whether blockchain is justified at all before any build begins.",
+        bullets: [
+          "Enterprise blockchain: Hyperledger Fabric, Corda and private EVM networks",
+          "Asset tokenization: security tokens with transfer restrictions and KYC",
+          "Blockchain consulting: use-case review, platform choice and due diligence",
+          "Regulatory strategy coordinated with your own legal counsel",
+        ],
+      },
+      {
+        type: "text",
+        heading: "How Engagements Are Scoped and Run",
+        content: "Work starts under a mutual NDA, and a technical specification is agreed before code is written. Contracts are tested and reviewed internally, then audited by an independent firm. Projects run as fixed-price builds, dedicated teams or advisory retainers.",
+        bullets: [
+          "Discovery and specification sign-off before development begins",
+          "Independent third-party audit for contracts that hold user funds",
+          "Monitoring, incident response and support after launch",
+          "White-label partnerships for agencies serving their own clients",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Choosing a Service, or Choosing Not to Use Blockchain",
+        content: "Blockchain helps when several parties who do not fully trust each other need shared records, programmable assets or open settlement. If one organisation controls the data and the process, a conventional database is usually cheaper, faster and easier to run.",
+        bullets: [
+          "Unsure where to start: begin with a consulting and discovery engagement",
+          "Proving an idea: ship the smallest contract that tests the core assumption",
+          "Regulated assets: budget legal and audit costs alongside development",
+          "Single owner, no shared trust problem: blockchain is likely unnecessary",
+        ],
       },
     ],
     cta: {
@@ -8674,6 +10207,8 @@ const rawServices: RawService[] = [
     title:
       "NFT Marketplace Smart Contract — Complete Solidity Implementation With Auction and Fixed Price",
     slug: "nft-marketplace-smart-contract",
+    description: "A Solidity NFT marketplace contract with fixed-price listings, English auctions, EIP-2981 royalty support, platform fees and reentrancy protection.",
+    excerpt: "Annotated NFT marketplace contract: approval versus escrow listings, Seaport-style signed orders, what EIP-2981 royalties can and cannot enforce, and auction security.",
     url: "/nft-marketplace-smart-contract/",
     schema: ["Article", "FAQPage", "BreadcrumbList"],
     internalLinks: [
@@ -8681,21 +10216,90 @@ const rawServices: RawService[] = [
       "/nft-development-company/",
       "/nft-smart-contract-development/",
     ],
-    sections: [
-      {
-        type: "code",
-        heading: "Core Marketplace Contract",
-        language: "solidity",
-        content:
-          '// SPDX-License-Identifier: MIT\npragma solidity ^0.8.20;\n\nimport "@openzeppelin/contracts/token/ERC721/IERC721.sol";\nimport "@openzeppelin/contracts/token/ERC20/IERC20.sol";\nimport "@openzeppelin/contracts/token/common/ERC2981.sol";\nimport "@openzeppelin/contracts/security/ReentrancyGuard.sol";\nimport "@openzeppelin/contracts/access/Ownable.sol";\n\ncontract NFTMarketplace is ReentrancyGuard, Ownable {\n  \n    uint256 public platformFeePercent; // e.g., 250 = 2.5% (basis points)\n    address public platformFeeRecipient;\n  \n    struct Listing {\n        address seller;\n        address nftContract;\n        uint256 tokenId;\n        uint256 price;          // In ETH or ERC-20\n        address paymentToken;   // address(0) = ETH\n        uint256 listedAt;\n        bool active;\n    }\n  \n    struct Auction {\n        address seller;\n        address nftContract;\n        uint256 tokenId;\n        uint256 startingPrice;\n        uint256 reservePrice;   // Minimum price to trigger sale\n        uint256 currentBid;\n        address currentBidder;\n        uint256 endTime;\n        bool settled;\n    }\n  \n    // Mapping: listingId → Listing\n    mapping(bytes32 => Listing) public listings;\n    // Mapping: auctionId → Auction\n    mapping(bytes32 => Auction) public auctions;\n  \n    event Listed(bytes32 indexed listingId, address seller, address nftContract, uint256 tokenId, uint256 price);\n    event Sold(bytes32 indexed listingId, address buyer, uint256 price, uint256 royalty, uint256 platformFee);\n    event AuctionCreated(bytes32 indexed auctionId, address seller, uint256 endTime);\n    event BidPlaced(bytes32 indexed auctionId, address bidder, uint256 bid);\n    event AuctionSettled(bytes32 indexed auctionId, address winner, uint256 finalPrice);\n  \n    constructor(uint256 _platformFeePercent, address _platformFeeRecipient, address initialOwner)\n        Ownable(initialOwner)\n    {\n        platformFeePercent = _platformFeePercent;\n        platformFeeRecipient = _platformFeeRecipient;\n    }\n  \n    // ============================\n    // FIXED-PRICE LISTING\n    // ============================\n  \n    function createListing(\n        address nftContract,\n        uint256 tokenId,\n        uint256 price,\n        address paymentToken\n    ) external returns (bytes32 listingId) {\n        require(price > 0, "Price must be positive");\n        require(\n            IERC721(nftContract).ownerOf(tokenId) == msg.sender,\n            "Not token owner"\n        );\n        require(\n            IERC721(nftContract).isApprovedForAll(msg.sender, address(this)) ||\n            IERC721(nftContract).getApproved(tokenId) == address(this),\n            "Marketplace not approved"\n        );\n      \n        listingId = keccak256(abi.encodePacked(nftContract, tokenId, msg.sender, block.timestamp));\n      \n        listings[listingId] = Listing({\n            seller: msg.sender,\n            nftContract: nftContract,\n            tokenId: tokenId,\n            price: price,\n            paymentToken: paymentToken,\n            listedAt: block.timestamp,\n            active: true\n        });\n      \n        emit Listed(listingId, msg.sender, nftContract, tokenId, price);\n    }\n  \n    function buyListing(bytes32 listingId) external payable nonReentrant {\n        Listing storage listing = listings[listingId];\n        require(listing.active, "Listing not active");\n        require(listing.seller != msg.sender, "Cannot buy own listing");\n      \n        listing.active = false;\n      \n        uint256 price = listing.price;\n      \n        // Calculate fees\n        (address royaltyRecipient, uint256 royaltyAmount) = _getRoyalty(\n            listing.nftContract,\n            listing.tokenId,\n            price\n        );\n      \n        uint256 platformFee = (price * platformFeePercent) / 10000;\n        uint256 sellerProceeds = price - royaltyAmount - platformFee;\n      \n        // Handle payment\n        if (listing.paymentToken == address(0)) {\n            // ETH payment\n            require(msg.value >= price, "Insufficient ETH");\n          \n            _safeTransferETH(royaltyRecipient, royaltyAmount);\n            _safeTransferETH(platformFeeRecipient, platformFee);\n            _safeTransferETH(listing.seller, sellerProceeds);\n          \n            // Refund excess\n            if (msg.value > price) {\n                _safeTransferETH(msg.sender, msg.value - price);\n            }\n        } else {\n            // ERC-20 payment\n            IERC20 token = IERC20(listing.paymentToken);\n            token.transferFrom(msg.sender, royaltyRecipient, royaltyAmount);\n            token.transferFrom(msg.sender, platformFeeRecipient, platformFee);\n            token.transferFrom(msg.sender, listing.seller, sellerProceeds);\n        }\n      \n        // Transfer NFT to buyer\n        IERC721(listing.nftContract).safeTransferFrom(\n            listing.seller,\n            msg.sender,\n            listing.tokenId\n        );\n      \n        emit Sold(listingId, msg.sender, price, royaltyAmount, platformFee);\n    }\n  \n    // ============================\n    // ENGLISH AUCTION\n    // ============================\n  \n    function createAuction(\n        address nftContract,\n        uint256 tokenId,\n        uint256 startingPrice,\n        uint256 reservePrice,\n        uint256 durationDays\n    ) external returns (bytes32 auctionId) {\n        require(durationDays >= 1 && durationDays <= 30, "Invalid duration");\n        require(\n            IERC721(nftContract).ownerOf(tokenId) == msg.sender, "Not owner"\n        );\n      \n        // Transfer NFT to marketplace (escrow)\n        IERC721(nftContract).safeTransferFrom(msg.sender, address(this), tokenId);\n      \n        auctionId = keccak256(abi.encodePacked(nftContract, tokenId, msg.sender, block.timestamp));\n      \n        auctions[auctionId] = Auction({\n            seller: msg.sender,\n            nftContract: nftContract,\n            tokenId: tokenId,\n            startingPrice: startingPrice,\n            reservePrice: reservePrice,\n            currentBid: 0,\n            currentBidder: address(0),\n            endTime: block.timestamp + (durationDays * 1 days),\n            settled: false\n        });\n      \n        emit AuctionCreated(auctionId, msg.sender, auctions[auctionId].endTime);\n    }\n  \n    function placeBid(bytes32 auctionId) external payable nonReentrant {\n        Auction storage auction = auctions[auctionId];\n        require(!auction.settled, "Auction settled");\n        require(block.timestamp < auction.endTime, "Auction ended");\n        require(msg.value > auction.currentBid, "Bid too low");\n        require(msg.value >= auction.startingPrice, "Below starting price");\n      \n        // Anti-snipe: extend auction by 10 minutes if bid in last 10 minutes\n        if (auction.endTime - block.timestamp < 10 minutes) {\n            auction.endTime = block.timestamp + 10 minutes;\n        }\n      \n        // Refund previous bidder\n        if (auction.currentBidder != address(0)) {\n            _safeTransferETH(auction.currentBidder, auction.currentBid);\n        }\n      \n        auction.currentBid = msg.value;\n        auction.currentBidder = msg.sender;\n      \n        emit BidPlaced(auctionId, msg.sender, msg.value);\n    }\n  \n    function settleAuction(bytes32 auctionId) external nonReentrant {\n        Auction storage auction = auctions[auctionId];\n        require(!auction.settled, "Already settled");\n        require(block.timestamp >= auction.endTime, "Auction still active");\n      \n        auction.settled = true;\n      \n        if (auction.currentBid >= auction.reservePrice && auction.currentBidder != address(0)) {\n            // Successful auction\n            uint256 price = auction.currentBid;\n          \n            (address royaltyRecipient, uint256 royaltyAmount) = _getRoyalty(\n                auction.nftContract, auction.tokenId, price\n            );\n            uint256 platformFee = (price * platformFeePercent) / 10000;\n            uint256 sellerProceeds = price - royaltyAmount - platformFee;\n          \n            _safeTransferETH(royaltyRecipient, royaltyAmount);\n            _safeTransferETH(platformFeeRecipient, platformFee);\n            _safeTransferETH(auction.seller, sellerProceeds);\n          \n            IERC721(auction.nftContract).safeTransferFrom(\n                address(this), auction.currentBidder, auction.tokenId\n            );\n          \n            emit AuctionSettled(auctionId, auction.currentBidder, price);\n        } else {\n            // Reserve not met — return NFT to seller\n            // Return bid to bidder (if any)\n            if (auction.currentBidder != address(0)) {\n                _safeTransferETH(auction.currentBidder, auction.currentBid);\n            }\n            IERC721(auction.nftContract).safeTransferFrom(\n                address(this), auction.seller, auction.tokenId\n            );\n        }\n    }\n  \n    // ============================\n    // INTERNAL HELPERS\n    // ============================\n  \n    function _getRoyalty(\n        address nftContract,\n        uint256 tokenId,\n        uint256 salePrice\n    ) internal view returns (address recipient, uint256 amount) {\n        try IERC2981(nftContract).royaltyInfo(tokenId, salePrice) returns (\n            address r, uint256 a\n        ) {\n            // Cap royalty at 10% to prevent malicious NFT contracts\n            if (a > salePrice / 10) {\n                a = salePrice / 10;\n            }\n            return (r, a);\n        } catch {\n            return (address(0), 0);\n        }\n    }\n  \n    function _safeTransferETH(address to, uint256 amount) internal {\n        if (amount == 0) return;\n        (bool success, ) = payable(to).call{value: amount}("");\n        require(success, "ETH transfer failed");\n    }\n  \n    // Required for receiving NFTs\n    function onERC721Received(\n        address, address, uint256, bytes calldata\n    ) external pure returns (bytes4) {\n        return this.onERC721Received.selector;\n    }\n}',
-      },
-    ],
     faqs: [
       {
-        question:
-          "Why is the royalty capped at 10% in the marketplace contract?",
-        answer:
-          "Without a cap, a malicious NFT contract could return a 100% royalty, draining the buyer's payment. The 10% cap protects buyers from malicious NFT contracts while still enforcing legitimate creator royalties.",
+        question: "Why should a marketplace contract cap royalties?",
+        answer: "The marketplace calls royaltyInfo on whatever NFT contract is being sold, and that contract could be malicious. Without a cap, it could report a royalty equal to the whole sale price and divert the seller's proceeds. A cap such as 10 percent limits that damage while still paying typical creator royalties. Projects with higher agreed royalties can raise the cap or use an allow-list of trusted collections.",
+      },
+      {
+        question: "Are NFT royalties enforced on-chain by EIP-2981?",
+        answer: "No. EIP-2981 only standardises how an NFT contract reports royalty information. Paying it is up to the marketplace, and transfers outside marketplaces pay nothing. Creators who need enforcement can use transfer restrictions that only allow approved operators, but that limits where the NFT can trade. A marketplace can choose to honour EIP-2981 voluntarily, with a safety cap.",
+      },
+      {
+        question: "Should a marketplace use escrow or approval-based listings?",
+        answer: "Approval-based listings are the common default because the NFT stays in the seller's wallet and listing costs little gas. The trade-off is that listings can go stale if the NFT is moved, so purchases must re-check ownership and approval. Escrow suits auctions, where the NFT must be guaranteed for the winner, which is why auctions usually hold the NFT in escrow.",
+      },
+      {
+        question: "Can one marketplace contract support ERC-1155 tokens?",
+        answer: "Only if it is built for both. An ERC-721-only contract cannot trade them. Supporting ERC-1155 means storing a quantity per listing, checking balanceOf and isApprovedForAll, calling safeTransferFrom with an amount, and implementing onERC1155Received for escrowed auctions. Many teams keep separate listing paths for the two standards to keep each one simple and easier to audit.",
+      },
+    ],
+    sections: [
+      {
+        type: "text",
+        heading: "Fixed-Price Listings: Approval Versus Escrow",
+        content: "Most marketplace contracts use an approval model: the seller keeps the NFT and approves the marketplace, so the token moves only at purchase. Escrow models move the NFT into the contract at listing. Approval is cheaper and keeps the NFT in the wallet; escrow guarantees it is available.",
+        bullets: [
+          "Approval listings must re-check ownership at purchase, since the NFT may move",
+          "setApprovalForAll is broad; users should revoke it for unused marketplaces",
+          "Escrowed tokens need onERC721Received and a safe withdrawal path",
+          "ERC-1155 listings also need an amount and balanceOf checks",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Off-Chain Signed Orders, Seaport-Style",
+        content: "Large marketplaces avoid an on-chain transaction per listing. With OpenSea's Seaport protocol, sellers sign an EIP-712 order off-chain and the buyer submits it for settlement. Listing becomes gasless, but nonces, expiry, cancellation and replay protection must be handled carefully.",
+        bullets: [
+          "EIP-712 typed data shows readable order details in the wallet",
+          "Counters let a seller cancel every open order in one transaction",
+          "Expiry times and salts stop old signatures being replayed",
+          "Seaport is open source and audited; reuse it before writing a custom engine",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Royalties: What EIP-2981 Does and Does Not Do",
+        content: "EIP-2981 lets an NFT contract report a royalty recipient and amount for a given sale price. It does not force payment: any marketplace or direct transfer can ignore it. A safe marketplace pays the reported royalty but caps it, for example at 10 percent, so a malicious NFT cannot take the sale.",
+        bullets: [
+          "royaltyInfo is a signal; payment depends on each marketplace honouring it",
+          "Creator-token transfer validators can enforce royalties at a liquidity cost",
+          "Wrapping and OTC transfers can bypass marketplace-level royalties",
+          "Cap royalty amounts and skip payment when the recipient is the zero address",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Auction Logic and Reentrancy Protection",
+        content: "Functions that send ETH or transfer NFTs use a reentrancy guard and update state before external calls. Auctions add risk: pushing refunds to the outbid bidder lets a contract that rejects ETH block all new bids, so production code should use pull-based withdrawals.",
+        bullets: [
+          "Checks-effects-interactions plus OpenZeppelin ReentrancyGuard",
+          "Pull payments: outbid users withdraw refunds rather than receive pushes",
+          "Anti-sniping extensions add time when bids arrive near the close",
+          "Reserve-not-met paths must return both the NFT and the top bid",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Fees, Payment Tokens and Audit Scope",
+        content: "Platform fees in basis points, ERC-20 payments and royalty splits all need thorough tests. Use SafeERC20, allow-list payment tokens and commission an independent audit before mainnet. A single-contract audit is indicatively $5,000 to $20,000, depending on scope and complexity.",
+        bullets: [
+          "SafeERC20 handles tokens that do not return a boolean on transfer",
+          "Allow-list tokens to avoid fee-on-transfer and rebasing surprises",
+          "Fuzz fee maths, rounding and royalty edge cases before audit",
+          "Full custom marketplaces cost far more than the contract alone",
+        ],
+      },
+      {
+        type: "text",
+        heading: "When Not to Write Your Own Marketplace Contract",
+        content: "If you only need to sell a collection, list it on established marketplaces or build on an audited protocol such as Seaport. A custom contract makes sense for in-game economies, regulated assets, custom auction formats or fee splits that existing protocols cannot express.",
+        bullets: [
+          "Single collection drop: use existing marketplaces and a mint contract",
+          "Branded storefront: a white-label marketplace is faster and cheaper",
+          "Custom mechanics or compliance rules: a bespoke contract is justified",
+          "Any custom contract holding user funds must be audited before launch",
+        ],
       },
     ],
     cta: {
@@ -9043,6 +10647,8 @@ const rawServices: RawService[] = [
     title:
       "Commodity Tokenization — Gold, Carbon Credits, and Renewable Energy Certificates on Blockchain",
     slug: "commodity-tokenization",
+    description:
+      "Commodity tokenization services for gold, silver, carbon credits and RECs: custodian-backed tokens, 1:1 reserves, redemption and audited attestations.",
     url: "/commodity-tokenization/",
     schema: ["Article", "FAQPage", "BreadcrumbList"],
     internalLinks: [
@@ -9056,7 +10662,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "What Makes a Commodity Token Real",
         content:
-          "Physical commodities (gold, silver, oil) and environmental credits (carbon, RECs) are being tokenized at scale. Here is the technical architecture that distinguishes real commodity tokens from marketing claims.\n\nA genuine commodity token must satisfy: (1) the underlying commodity actually exists and is held by a trusted custodian, (2) each token maps 1:1 to a specific quantity of the commodity, (3) the token holder can redeem for the physical commodity (or its cash equivalent), and (4) the custodian's holdings are independently audited.\n\n**PAXG (Pax Gold) — the model:** Each PAXG token represents one fine troy ounce of gold held in LBMA vaults. Monthly attestation by Withum (accounting firm). Token holders can redeem for gold bars or cash. $1.2B in gold backed as of 2024.",
+          "Physical commodities (gold, silver, oil) and environmental credits (carbon, RECs) are being tokenized at scale. Here is the technical architecture that distinguishes real commodity tokens from marketing claims, and the standard our commodity tokenization services are built to.\n\nA genuine commodity token must satisfy: (1) the underlying commodity actually exists and is held by a trusted custodian, (2) each token maps 1:1 to a specific quantity of the commodity, (3) the token holder can redeem for the physical commodity (or its cash equivalent), and (4) the custodian's holdings are independently audited.\n\n**PAXG (Pax Gold) — the model:** Each PAXG token represents one fine troy ounce of gold held in LBMA vaults. Monthly attestation by Withum (accounting firm). Token holders can redeem for gold bars or cash. $1.2B in gold backed as of 2024.",
       },
       {
         type: "code",
@@ -9072,8 +10678,19 @@ const rawServices: RawService[] = [
         content:
           'contract RECToken is ERC721 {\n    // Each REC = 1 MWh of verified renewable generation\n  \n    struct REC {\n        string generatorId;     // EIA facility ID\n        string fuelType;        // Solar, Wind, Hydro, etc.\n        string state;           // US state of generation\n        uint256 generationYear; // Vintage year\n        uint256 generationMonth;\n        bool retired;           // True = credit used/claimed, cannot be sold\n    }\n  \n    mapping(uint256 => REC) public recs;\n  \n    // Mint when MWh generation verified by NERC-certified issuer\n    function mintREC(\n        address recipient,\n        string calldata generatorId,\n        string calldata fuelType,\n        string calldata state,\n        uint256 year,\n        uint256 month\n    ) external onlyIssuer returns (uint256 tokenId) {\n        tokenId = ++_tokenIdCounter;\n      \n        recs[tokenId] = REC({\n            generatorId: generatorId,\n            fuelType: fuelType,\n            state: state,\n            generationYear: year,\n            generationMonth: month,\n            retired: false\n        });\n      \n        _mint(recipient, tokenId);\n        emit RECMinted(tokenId, generatorId, year, month);\n    }\n  \n    // Corporate claims renewable energy: retires REC permanently\n    function retireREC(uint256 tokenId, string calldata retiredBy) external {\n        require(ownerOf(tokenId) == msg.sender, "Not owner");\n        require(!recs[tokenId].retired, "Already retired");\n      \n        recs[tokenId].retired = true;\n      \n        // Burn — prevents any future sale or double-claiming\n        _burn(tokenId);\n      \n        emit RECRetired(tokenId, retiredBy, block.timestamp);\n    }\n}',
       },
+      {
+        type: "text",
+        heading: "Our Commodity Tokenization Services",
+        content:
+          "Our commodity tokenization services cover the full system around the token, not just the contract:\n\n- **Token design:** fungible tokens for metals and other bulk commodities, and non-fungible tokens for unique credits such as RECs and carbon credits.\n- **Custodian integration:** mint and burn controlled by the vault operator or registry, so supply always matches holdings.\n- **Proof of reserves:** published attestations and on-chain reserve data that holders can check.\n- **Redemption:** flows for physical delivery or cash settlement, with minimums and fees enforced in the contract.\n- **Compliance hooks:** KYC and transfer rules where your offering or jurisdiction requires them.\n\nCommodity tokenization services only work when the custodian, auditor and legal structure are in place. We build the software and integrations; licensed custodians and your counsel handle their own roles.",
+      },
     ],
     faqs: [
+      {
+        question: "What do your commodity tokenization services include?",
+        answer:
+          "Our commodity tokenization services include token contract design, custodian and registry integration, proof-of-reserve reporting, redemption flows, compliance controls and the issuer and holder dashboards around them.",
+      },
       {
         question: "What is the difference between a carbon credit and a REC?",
         answer:
@@ -10352,6 +11969,25 @@ const rawServices: RawService[] = [
       text: "Book a Free Strategy Call →",
       type: "primary",
     },
+  },
+  {
+    // Rendered from content/dapp-development-seo via data/content-pages;
+    // this entry registers the route and feeds listings and related links.
+    title: "DApp Development Services",
+    slug: "dapp-development",
+    category: "Web3",
+    description:
+      "DApp development from smart contracts to wallet onboarding: decentralized apps with clear transactions, fast data and production-grade UX.",
+    excerpt:
+      "Full-stack decentralized app development: smart contracts, Web3 frontends, indexing, wallet onboarding and the UX that makes DApps usable.",
+    sections: [
+      {
+        type: "text",
+        heading: "Overview",
+        content:
+          "We build decentralized applications end to end: smart contracts, frontends, indexing and wallet flows, designed so users understand every transaction.",
+      },
+    ],
   },
 ];
 

@@ -14,6 +14,7 @@ import {
 
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
+import SectionIndex from "@/components/SectionIndex";
 import BackToTop from "@/components/ui/BackToTop";
 import TemplateCard from "@/components/templates/TemplateCard";
 import { createMetadata } from "@/config/metadata";
@@ -667,6 +668,7 @@ export default async function TemplatesPage({
         </section>
       </main>
 
+      <SectionIndex type="templates" noun="templates" />
       <Footer />
       <BackToTop />
     </div>

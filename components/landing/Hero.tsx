@@ -1,242 +1,223 @@
 "use client";
 
-import Image from "next/image";
+import { useState } from "react";
 import Link from "next/link";
-import { ArrowRight, TrendingUp } from "lucide-react";
-import { BlockchainNetwork } from "./BlockchainNetwork";
-import { HeroBlockchainVisual } from "./HeroBlockchainVisual";
+import { ArrowRight, ArrowUpRight, CheckCircle2 } from "lucide-react";
 
-const heroBgPng = "/media/hero-bg.webp";
-const walletMock = "/media/wallet-mock.webp";
+import { primaryNav, type MenuLink } from "./nav-config";
+
+/**
+ * Homepage hero: dark, full-screen, matching the service-page heroes.
+ * The right side is a "What are you building?" picker instead of an image:
+ * the visitor picks a product type and gets a matching CTA + service link.
+ *
+ * Note: white-alpha colours use bracket values (bg-white/[0.06], not
+ * bg-white/5) on purpose. app/styles.css force-overrides the short forms to
+ * light-theme colours, which breaks this dark section. Don't "canonicalise" them.
+ */
+
+// Picker options: short label → the full menu label in nav-config (so each
+// option always links to the same page as the "What We Do" menu).
+const PICKS: { short: string; menu: string }[] = [
+  { short: "Smart contracts", menu: "Smart Contract Development" },
+  { short: "DApp", menu: "DApp Development" },
+  { short: "Crypto wallet", menu: "Crypto Wallet Development" },
+  { short: "Token launch", menu: "Token Development" },
+  { short: "NFT platform", menu: "NFT Marketplace Development" },
+  { short: "Exchange", menu: "Crypto Exchange Development" },
+  { short: "Tokenization", menu: "Asset Tokenization" },
+  { short: "Enterprise", menu: "Enterprise Blockchain Development" },
+];
+
+const menuLinks = new Map<string, MenuLink>(
+  primaryNav
+    .flatMap((s) => s.groups ?? [])
+    .flatMap((g) => g.links)
+    .map((l) => [l.label, l]),
+);
+
+const OPTIONS = PICKS.map((p) => ({
+  ...p,
+  link: menuLinks.get(p.menu),
+})).filter((o): o is typeof o & { link: MenuLink } => !!o.link);
+
+const TRUST = [
+  "NDA before the first meeting",
+  "Fixed-price scope after discovery",
+  "One accountable project lead",
+  "Support after launch",
+];
+
+function ProjectPicker() {
+  const [active, setActive] = useState(0);
+  const current = OPTIONS[active];
+  if (!current) return null;
+
+  return (
+    <div className="relative">
+      {/* Glow behind the card */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -inset-6 rounded-[2.5rem] bg-amber-500/10 blur-3xl"
+      />
+      <div className="relative rounded-3xl border border-white/[0.1] bg-white/[0.04] p-5 shadow-[0_30px_80px_-20px_rgba(0,0,0,0.6)] backdrop-blur-xl sm:p-7">
+        <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.2em] text-amber-light">
+          Start a project
+        </p>
+        <h2
+          id="hero-picker-title"
+          className="mt-2 text-2xl font-bold tracking-tight text-white"
+        >
+          What are you building?
+        </h2>
+
+        <div
+          role="radiogroup"
+          aria-labelledby="hero-picker-title"
+          className="mt-5 grid grid-cols-2 gap-2"
+        >
+          {OPTIONS.map((o, i) => {
+            const Icon = o.link.icon;
+            const selected = i === active;
+            return (
+              <button
+                key={o.menu}
+                type="button"
+                role="radio"
+                aria-checked={selected}
+                onClick={() => setActive(i)}
+                className={`group flex items-center gap-2.5 rounded-xl border px-3 py-2.5 text-left text-sm font-medium outline-none transition-all duration-200 focus-visible:ring-2 focus-visible:ring-amber-light/70 ${
+                  selected
+                    ? "border-amber-light/60 bg-amber-light/10 text-white shadow-[0_0_0_1px_rgba(251,191,36,0.15)]"
+                    : "border-white/[0.1] bg-white/[0.02] text-slate-300 hover:border-white/[0.25] hover:bg-white/[0.05] hover:text-white"
+                }`}
+              >
+                {Icon && (
+                  <span
+                    className={`grid h-8 w-8 shrink-0 place-items-center rounded-lg transition-colors ${
+                      selected
+                        ? "bg-amber-light/20 text-amber-light"
+                        : "bg-white/[0.06] text-slate-400 group-hover:text-slate-200"
+                    }`}
+                  >
+                    <Icon className="h-4 w-4" aria-hidden="true" />
+                  </span>
+                )}
+                {o.short}
+              </button>
+            );
+          })}
+        </div>
+
+        {/* Selected option: what it covers + next steps */}
+        <div
+          aria-live="polite"
+          className="mt-5 rounded-2xl border border-white/[0.1] bg-[#0a1020]/70 p-4"
+        >
+          <p className="text-sm font-semibold text-white">
+            {current.link.label}
+          </p>
+          <p className="mt-1 text-sm leading-6 text-slate-400">
+            {current.link.desc}
+          </p>
+          <div className="mt-4 flex flex-col gap-2 sm:flex-row">
+            <Link
+              href="/contact"
+              className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-amber-base px-4 py-2.5 text-sm font-semibold text-white shadow-[0_8px_24px_-8px_rgba(217,119,6,0.7)] outline-none transition-all hover:-translate-y-0.5 hover:bg-amber-dim focus-visible:ring-2 focus-visible:ring-amber-light"
+            >
+              Scope this project
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
+            <Link
+              href={current.link.href}
+              className="inline-flex items-center justify-center gap-1.5 rounded-full border border-white/[0.15] px-4 py-2.5 text-sm font-semibold text-slate-200 outline-none transition-colors hover:border-white/[0.3] hover:text-white focus-visible:ring-2 focus-visible:ring-amber-light"
+            >
+              How we build it
+              <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
 
 export function Hero() {
   return (
-    <section className="relative min-h-[100dvh] overflow-hidden bg-bg-base pt-28 pb-16 md:pt-36 md:pb-24">
-      {/* ── Layer 1: Background textures ── */}
-      <div className="bg-grid pointer-events-none absolute inset-0 opacity-30 mask-[radial-gradient(ellipse_at_top,black,transparent_70%)]" />
-      <div className="bg-dots pointer-events-none absolute inset-0 opacity-40" />
-
-      {/* ── Layer 2: Atmospheric orbs ── */}
-      <div className="pointer-events-none absolute -top-48 left-1/4 h-[40rem] w-[40rem] animate-orb rounded-full bg-amber-glow blur-[120px]" />
+    <section className="relative flex min-h-svh items-center overflow-hidden bg-[#0a1020] pb-14 pt-28 text-white">
+      {/* Background: fine grid fading out, plus warm glows (same family as service heroes) */}
       <div
-        className="pointer-events-none absolute -bottom-48 right-1/4 h-[35rem] w-[35rem] animate-orb rounded-full bg-emerald-glow blur-[100px]"
-        style={{ animationDelay: "-7s", animationDirection: "reverse" }}
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.035)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.035)_1px,transparent_1px)] bg-size-[48px_48px] mask-[radial-gradient(ellipse_80%_70%_at_50%_40%,black,transparent)]"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -right-40 -top-40 h-140 w-140 rounded-full bg-amber-500/20 blur-[120px]"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -bottom-56 -left-40 h-120 w-120 rounded-full bg-indigo-500/10 blur-[120px]"
       />
 
-      {/* ── Layer 3: Hero beam (diagonal accent light) ── */}
-      <div className="pointer-events-none absolute -top-32 right-0 h-[500px] w-[500px] origin-top-right rotate-12 bg-linear-to-l from-primary/[0.04] to-transparent blur-3xl" />
+      <div className="site-container relative grid w-full items-center gap-12 px-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-16">
+        <div>
+          <p className="inline-flex items-center gap-2 rounded-full border border-amber-light/30 bg-amber-light/10 px-3.5 py-1.5 text-xs font-bold uppercase tracking-[0.16em] text-amber-light">
+            <span className="relative flex h-1.5 w-1.5">
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-amber-light opacity-60 motion-reduce:hidden" />
+              <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-amber-light" />
+            </span>
+            Blockchain Development
+          </p>
 
-      <div className="site-container relative px-6">
-        <div className="grid items-center gap-14 md:grid-cols-[1.3fr_1fr] lg:gap-20">
-          {/* ══════════════ LEFT: Content ══════════════ */}
-          <div>
-            {/* Premium badge */}
-            <div className="inline-flex items-center gap-2.5 rounded-full border border-emerald-border/60 bg-emerald-glow/50 px-4 py-1.5 font-mono text-[11px] font-medium uppercase tracking-[0.12em] text-emerald-base">
-              <span className="relative inline-flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-base opacity-40" />
-                <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-base" />
+          <h1 className="mt-6 text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-5xl lg:text-[clamp(2.75rem,6.4vh,4.25rem)]">
+            Blockchain Development Company{" "}
+            <span className="block bg-linear-to-r from-amber-200 via-amber-400 to-orange-500 bg-clip-text text-transparent">
+              Building Secure, Scalable Web3 Products
+            </span>
+          </h1>
+
+          <p className="mt-6 max-w-xl text-lg leading-8 text-slate-300">
+            We design, build and secure smart contracts, decentralized apps,
+            wallets and enterprise blockchain systems, from the first
+            architecture call to production launch and beyond.
+          </p>
+
+          <div className="mt-8 flex flex-wrap items-center gap-3">
+            <Link
+              href="/contact"
+              className="group inline-flex h-12 items-center gap-3 rounded-full bg-amber-base pl-6 pr-1.5 text-sm font-semibold text-white shadow-[0_10px_30px_-8px_rgba(217,119,6,0.7)] outline-none transition-all duration-300 hover:-translate-y-0.5 hover:bg-amber-dim focus-visible:ring-2 focus-visible:ring-amber-light focus-visible:ring-offset-2 focus-visible:ring-offset-[#0a1020]"
+            >
+              Book a Free Strategy Call
+              <span className="grid h-9 w-9 place-items-center rounded-full bg-white/[0.15] transition-transform duration-300 group-hover:translate-x-0.5">
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </span>
-              Blockchain Development
-            </div>
-
-            {/* Headline */}
-            <h1 className="mt-7 text-5xl font-bold leading-[1.06] tracking-tight text-text-primary md:text-6xl lg:text-7xl">
-              <span className="block">Blockchain Development Company</span>
-              <span className="block text-gradient">
-                Building Secure, Scalable Web3 Products
-              </span>
-            </h1>
-
-            {/* Subtext with rotating badge */}
-            <p className="mt-6 max-w-xl text-base leading-relaxed text-text-secondary md:text-lg">
-              Explore blockchain development services for startups, protocols,
-              and enterprises planning a product or improving an existing
-              platform. Work can span architecture, smart contracts,
-              decentralized applications, and the supporting infrastructure
-              needed for a production deployment.
-            </p>
-            <p className="mt-4 max-w-xl text-base leading-relaxed text-text-secondary md:text-lg">
-              From an early product concept to an established application, the
-              service pages describe common implementation options, security
-              considerations, and delivery choices. Share your requirements to
-              discuss an appropriate project scope.
-            </p>
-
-            {/* CTA — Button-in-button architecture */}
-            <div className="mt-10 flex flex-wrap items-center gap-4">
-              <Link
-                href="/contact"
-                className="group relative inline-flex h-12 items-center gap-3 rounded-full bg-primary pl-6 pr-1.5 text-sm font-semibold text-primary-foreground shadow-glow transition-all duration-400 ease-[cubic-bezier(0.32,0.72,0,1)] hover:-translate-y-0.5 hover:shadow-[0_12px_40px_rgba(217,119,6,0.35)] active:scale-[0.98]"
-              >
-                <span>Book a Free Strategy Call</span>
-                <span className="flex h-9 w-9 items-center justify-center rounded-full bg-amber-light/20 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:scale-105">
-                  <ArrowRight className="h-4 w-4" />
-                </span>
-              </Link>
-              <Link
-                href="/service"
-                className="group inline-flex h-12 items-center gap-2 rounded-full border border-border bg-surface px-6 text-sm font-medium text-text-secondary transition-all duration-300 hover:border-amber-border/50 hover:text-text-primary active:scale-[0.98]"
-              >
-                View Our Services
-                <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
-              </Link>
-            </div>
-
-            {/* Service capabilities */}
-            <div className="mt-12 grid grid-cols-2 gap-px overflow-hidden rounded-xl border border-border bg-border md:grid-cols-4">
-              {[
-                { value: "Security", label: "Considerations" },
-                { value: "Smart contracts", label: "Development" },
-                { value: "Web3 products", label: "Architecture and delivery" },
-                { value: "Blockchain", label: "Infrastructure" },
-              ].map((item) => (
-                <div
-                  key={item.label}
-                  className="flex items-center gap-3 bg-bg-base p-4 transition-colors hover:bg-surface"
-                >
-                  <span className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-amber-glow">
-                    <span className="h-1.5 w-1.5 rounded-full bg-amber-base" />
-                  </span>
-                  <div className="min-w-0">
-                    <p className="text-sm font-bold leading-tight tracking-tight text-text-primary">
-                      {item.value}
-                    </p>
-                    <p className="mt-0.5 hyphens-auto text-[11px] font-medium uppercase tracking-wider text-text-muted [overflow-wrap:anywhere]">
-                      {item.label}
-                    </p>
-                  </div>
-                </div>
-              ))}
-            </div>
+            </Link>
+            <Link
+              href="/service"
+              className="group inline-flex h-12 items-center gap-2 rounded-full border border-white/[0.15] px-6 text-sm font-semibold text-slate-200 outline-none transition-colors hover:border-white/[0.3] hover:text-white focus-visible:ring-2 focus-visible:ring-amber-light"
+            >
+              View Our Services
+              <ArrowRight
+                className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
+                aria-hidden="true"
+              />
+            </Link>
           </div>
 
-          {/* ══════════════ RIGHT: Web3 Command Center ══════════════ */}
-          <div className="relative md:translate-y-[12%]">
-            {/* Outer shell (double-bezel) */}
-            <div className="rounded-2xl bg-bg-elevated p-1.5 shadow-soft ring-1 ring-black/[0.03]">
-              {/* Inner core */}
-              <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[calc(1rem-0.375rem)] bg-linear-to-br from-amber-glow via-bg-surface to-bg-elevated md:aspect-[4/5]">
-                {/* Background photo */}
-                <Image
-                  src={heroBgPng}
-                  alt="Abstract blockchain network illustration"
-                  fill
-                  className="object-cover opacity-80"
-                  sizes="(max-width: 768px) 97vw, 40vw"
-                  priority
+          <ul className="mt-8 grid max-w-xl gap-x-6 gap-y-2.5 text-sm text-slate-300 sm:grid-cols-2">
+            {TRUST.map((t) => (
+              <li key={t} className="flex items-center gap-2">
+                <CheckCircle2
+                  className="h-4 w-4 shrink-0 text-amber-light"
+                  aria-hidden="true"
                 />
-
-                {/* Floating wallet mockup */}
-                <div className="pointer-events-none absolute right-5 top-22 z-20 h-28 w-22 md:h-32 md:w-26">
-                  <Image
-                    src={walletMock}
-                    alt="Illustrative cryptocurrency wallet interface"
-                    fill
-                    className="rounded-lg object-cover shadow-soft ring-1 ring-black/[0.06]"
-                    sizes="120px"
-                  />
-                </div>
-
-                {/* Dashboard content */}
-                <div className="pointer-events-none absolute inset-0 z-20 flex flex-col p-5">
-                  {/* Top bar */}
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-2">
-                      <span className="relative flex h-2 w-2">
-                        <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-base opacity-60" />
-                        <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-base" />
-                      </span>
-                      <span className="font-mono text-[10px] font-medium uppercase tracking-[0.15em] text-emerald-base">
-                        Illustrative interface
-                      </span>
-                    </div>
-                    <div className="rounded-md border border-amber-border/40 bg-amber-glow/40 px-2.5 py-1 font-mono text-[9px] uppercase tracking-[0.18em] text-amber-base">
-                      Example
-                    </div>
-                  </div>
-
-                  {/* Center: Hero metric */}
-                  <div className="mt-auto mb-4">
-                    <p className="font-mono text-[10px] uppercase tracking-[0.15em] text-primary-foreground">
-                      Portfolio overview
-                    </p>
-                    <p className="mt-1 text-3xl font-bold tracking-tight text-gradient md:text-4xl">
-                      Example data
-                    </p>
-                    <div className="mt-2 flex items-center gap-3">
-                      <span className="inline-flex items-center gap-1 rounded-full bg-emerald-light px-2 py-1 font-mono text-xs font-medium text-primary-foreground">
-                        <TrendingUp className="h-3 w-3" />
-                        Illustrative
-                      </span>
-                      <span className="font-mono text-[10px] text-primary-foreground">
-                        Sample display
-                      </span>
-                    </div>
-                  </div>
-
-                  {/* Bottom: Mini metrics grid */}
-                  <div className="grid grid-cols-3 gap-2">
-                    {[
-                      {
-                        label: "Gas usage",
-                        value: "Example",
-                        change: "Sample data",
-                        up: false,
-                      },
-                      {
-                        label: "Block height",
-                        value: "Example",
-                        change: "Sample data",
-                        up: true,
-                      },
-                      {
-                        label: "Wallet activity",
-                        value: "Example",
-                        change: "Sample data",
-                        up: true,
-                      },
-                    ].map((m) => (
-                      <div
-                        key={m.label}
-                        className="rounded-lg border border-border bg-bg-surface/70 p-2.5 backdrop-blur"
-                      >
-                        <p className="font-mono text-sm uppercase tracking-[0.15em] text-text-primary">
-                          {m.label}
-                        </p>
-                        <p className="mt-0.5 text-sm font-bold tracking-tight text-text-primary">
-                          {m.value}
-                        </p>
-                        <span
-                          className={`font-mono text-[9px] font-medium ${
-                            m.up ? "text-emerald-base" : "text-amber-base"
-                          }`}
-                        >
-                          {m.change}
-                        </span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-
-                {/* Subtle edge highlight */}
-                <div className="pointer-events-none absolute inset-0 rounded-[calc(1rem-0.375rem)] ring-1 ring-white/[0.04] ring-inset" />
-              </div>
-            </div>
-
-            {/* Decorative terminal tag */}
-            <div className="mt-3 flex items-center justify-between px-1 font-mono text-[9px] uppercase tracking-[0.18em] text-text-muted">
-              <span>Illustrative dashboard</span>
-              <span>Sample data</span>
-            </div>
-          </div>
+                {t}
+              </li>
+            ))}
+          </ul>
         </div>
 
-        {/* Decorative divider */}
-        <div className="pointer-events-none mx-auto mt-16 flex w-20 items-center gap-2 md:mt-20">
-          <span className="h-px flex-1 bg-linear-to-r from-transparent to-border" />
-          <span className="h-1.5 w-1.5 rotate-45 border border-border" />
-          <span className="h-px flex-1 bg-linear-to-l from-transparent to-border" />
-        </div>
+        <ProjectPicker />
       </div>
     </section>
   );

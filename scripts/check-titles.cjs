@@ -4,6 +4,9 @@
  *   - duplicate titles (two URLs sharing one title)  → exit code 1
  *   - missing or empty titles                        → exit code 1
  *   - titles longer than 60 characters               → exit code 1
+ *   - titles wider than 561px (Arial 20px estimate)  → exit code 1
+ *     (what SEO crawlers report as "title too long")
+ *   - titles without the " | Clickmasters" brand     → exit code 1
  *   - titles cut with an ellipsis                    → warning
  *
  * Usage: npm run build && npm run check:titles
@@ -16,6 +19,60 @@ const path = require("path");
 const APP_DIR = path.join(__dirname, "..", ".next", "server", "app");
 /** Must match TITLE_MAX in config/metadata.ts. */
 const MAX_LENGTH = 60;
+/** Search results truncate titles wider than ~561px (Arial 20px). */
+const MAX_PIXELS = 561;
+const BRAND = /\| Clickmasters$/;
+
+// Arial glyph widths (1/1000 em) used to estimate rendered title width.
+const GLYPH = {
+  " ": 278,
+  "!": 278,
+  '"': 355,
+  "#": 556,
+  $: 556,
+  "%": 889,
+  "&": 667,
+  "'": 191,
+  "(": 333,
+  ")": 333,
+  "*": 389,
+  "+": 584,
+  ",": 278,
+  "-": 333,
+  ".": 278,
+  "/": 278,
+  ":": 278,
+  ";": 278,
+  "?": 556,
+  "@": 1015,
+  "|": 260,
+  "—": 1000,
+  "–": 556,
+  "’": 222,
+  "“": 333,
+  "”": 333,
+};
+const UPPER = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+const UPPER_W = [
+  667, 667, 722, 722, 667, 611, 778, 722, 278, 500, 667, 556, 833, 722, 778,
+  667, 778, 722, 667, 611, 722, 667, 944, 667, 667, 611,
+];
+const LOWER = "abcdefghijklmnopqrstuvwxyz";
+const LOWER_W = [
+  556, 556, 500, 556, 556, 278, 556, 556, 222, 222, 500, 222, 833, 556, 556,
+  556, 556, 333, 500, 278, 556, 500, 722, 500, 500, 500,
+];
+[...UPPER].forEach((c, i) => (GLYPH[c] = UPPER_W[i]));
+[...LOWER].forEach((c, i) => (GLYPH[c] = LOWER_W[i]));
+const titlePixels = (text) =>
+  Math.round(
+    ([...text].reduce(
+      (sum, c) => sum + (GLYPH[c] ?? (/[0-9]/.test(c) ? 556 : 600)),
+      0,
+    ) *
+      20) /
+      1000,
+  );
 
 if (!fs.existsSync(APP_DIR)) {
   console.error("No build output found. Run `npm run build` first.");
@@ -41,6 +98,8 @@ const decode = (text) =>
 const byTitle = new Map();
 const tooLong = [];
 const ellipsis = [];
+const tooWide = [];
+const noBrand = [];
 const missing = [];
 
 for (const file of htmlFiles(APP_DIR)) {
@@ -65,6 +124,9 @@ for (const file of htmlFiles(APP_DIR)) {
   if (title.length > MAX_LENGTH)
     tooLong.push(`${title.length}  ${title}  (${url})`);
   if (title.includes("…")) ellipsis.push(`${title}  (${url})`);
+  const pixels = titlePixels(title);
+  if (pixels > MAX_PIXELS) tooWide.push(`${pixels}px  ${title}  (${url})`);
+  if (!BRAND.test(title)) noBrand.push(`${title}  (${url})`);
 }
 
 const duplicates = [...byTitle].filter(([, urls]) => urls.length > 1);
@@ -80,9 +142,18 @@ for (const [title, urls] of duplicates)
 for (const url of missing) console.log(`MISSING    ${url}`);
 for (const line of tooLong) console.log(`LONG       ${line}`);
 for (const line of ellipsis) console.log(`ELLIPSIS   ${line}`);
+for (const line of tooWide) console.log(`WIDE       ${line}`);
+for (const line of noBrand) console.log(`NO BRAND   ${line}`);
 console.log(
   `${duplicates.length} duplicate title(s), ${missing.length} missing, ` +
-    `${tooLong.length} over ${MAX_LENGTH} chars, ${ellipsis.length} with an ellipsis.`,
+    `${tooLong.length} over ${MAX_LENGTH} chars, ${tooWide.length} over ${MAX_PIXELS}px, ` +
+    `${noBrand.length} without the brand, ${ellipsis.length} with an ellipsis.`,
 );
 
-process.exit(duplicates.length + missing.length + tooLong.length > 0 ? 1 : 0);
+const failures =
+  duplicates.length +
+  missing.length +
+  tooLong.length +
+  tooWide.length +
+  noBrand.length;
+process.exit(failures > 0 ? 1 : 0);

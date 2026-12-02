@@ -3,11 +3,16 @@
 import { createRequire } from "node:module";
 
 type NodemailerModule = {
-  createTransport: (options: {
-    direct: boolean;
-    host: string;
-    port: number;
-  }) => {
+  createTransport: (
+    options:
+      | { direct: boolean; host: string; port: number }
+      | {
+          host: string;
+          port: number;
+          secure: boolean;
+          auth: { user: string; pass: string };
+        },
+  ) => {
     sendMail: (message: {
       from: string;
       to: string;
@@ -58,6 +63,53 @@ function isValidEmail(value: string) {
 
 function textLine(label: string, value: string) {
   return value ? `${label}: ${value}` : null;
+}
+
+/**
+ * Every enquiry form on the site is emailed here. CONTACT_RECEIVER_EMAIL can
+ * override it (e.g. for testing), but the default is the sales inbox.
+ */
+const DEFAULT_RECEIVER = "sales@clickmastersblockchaintechnologies.com";
+
+/**
+ * Mail is sent through the domain's own authenticated SMTP server (the
+ * mailbox is hosted on Hostinger, see the domain's MX records). Authenticated
+ * sending is what makes mail actually arrive: direct port-25 delivery is
+ * blocked by most hosts and fails SPF/DKIM checks.
+ *
+ * Required env: SMTP_PASS (the mailbox password).
+ * Optional env: SMTP_HOST, SMTP_PORT, SMTP_SECURE, SMTP_USER, SMTP_FROM.
+ */
+function createMailTransport(receiverEmail: string) {
+  const pass = process.env.SMTP_PASS;
+  if (!pass) {
+    console.error(
+      "SMTP_PASS is not set: falling back to direct MX delivery, which is often blocked or marked as spam. Set SMTP_PASS (and SMTP_USER if it isn't the receiver mailbox).",
+    );
+    return {
+      transporter: nodemailer.createTransport({
+        direct: true,
+        host: "localhost",
+        port: 25,
+      }),
+      from: receiverEmail,
+    };
+  }
+  const port = Number(process.env.SMTP_PORT || 465);
+  const user = process.env.SMTP_USER || receiverEmail;
+  return {
+    transporter: nodemailer.createTransport({
+      host: process.env.SMTP_HOST || "smtp.hostinger.com",
+      port,
+      // 465 = implicit TLS; 587 = STARTTLS (secure: false)
+      secure: process.env.SMTP_SECURE
+        ? process.env.SMTP_SECURE === "true"
+        : port === 465,
+      auth: { user, pass },
+    }),
+    // The From address must be the authenticated mailbox or the server rejects it.
+    from: process.env.SMTP_FROM || `ClickMasters Website <${user}>`,
+  };
 }
 
 const CRM_LEAD_ENDPOINT =
@@ -114,14 +166,7 @@ async function submitLeadToCrm(lead: CrmLead): Promise<boolean> {
 export async function sendContactMail(
   payload: ContactPayload,
 ): Promise<SendMailResult> {
-  const receiverEmail = process.env.CONTACT_RECEIVER_EMAIL;
-
-  if (!receiverEmail) {
-    return {
-      ok: false,
-      error: "Contact receiver email is not configured.",
-    };
-  }
+  const receiverEmail = process.env.CONTACT_RECEIVER_EMAIL || DEFAULT_RECEIVER;
 
   // Spam control: automated submissions that fill the hidden field are
   // rejected without creating a lead. It never reports success.
@@ -191,12 +236,9 @@ export async function sendContactMail(
       utm_content: utmContent,
     });
 
+    let emailSent = false;
     try {
-      const transporter = nodemailer.createTransport({
-        direct: true,
-        host: "localhost",
-        port: 25,
-      });
+      const { transporter, from } = createMailTransport(receiverEmail);
 
       const text = [
         "New contact form submission",
@@ -223,24 +265,21 @@ export async function sendContactMail(
         .join("\n");
 
       await transporter.sendMail({
-        from: receiverEmail,
+        from,
         to: receiverEmail,
         replyTo: email,
-        subject: `New contact form submission from ${name}`,
+        subject: `New ${enquiryType ? `${enquiryType} ` : ""}enquiry from ${name}${
+          sourcePage ? ` (${sourcePage})` : ""
+        }`,
         text,
       });
+      emailSent = true;
     } catch (error) {
-      console.error(
-        "Direct MX email failed. Port 25 may be blocked by the server environment.",
-        error,
-      );
-
-      if (crmSubmitted) {
-        return { ok: true };
-      }
+      console.error("Contact email failed to send:", error);
     }
 
-    if (!crmSubmitted) {
+    // The visitor sees success if the lead reached the inbox or the CRM.
+    if (!emailSent && !crmSubmitted) {
       return {
         ok: false,
         error: "Unable to submit your message.",

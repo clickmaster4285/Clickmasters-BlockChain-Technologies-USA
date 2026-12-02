@@ -14,6 +14,7 @@ import {
 } from "lucide-react";
 
 import { Footer } from "@/components/landing/Footer";
+import SectionIndex from "@/components/SectionIndex";
 import { Navbar } from "@/components/landing/Navbar";
 import BackToTop from "@/components/ui/BackToTop";
 import { createMetadata } from "@/config/metadata";
@@ -474,6 +475,7 @@ export default async function CaseStudiesPage({
         </div>
       </main>
 
+      <SectionIndex type="case-studies" noun="case studies" />
       <Footer />
       <BackToTop />
     </div>

@@ -9,7 +9,7 @@ export const tools = [
     id: 1,
     slug: "token-launch-checklist",
     title:
-      "Blockchain Token Launch Checklist — 50-Point Verification Before Any Public Token Release",
+      "Token Launch Readiness Checklist — 49 Checks Before Any Public Token Release",
     excerpt:
       "Token launches that fail — exploited contracts, death spirals, regulatory issues — share common characteristics. This checklist addresses every documented failure mode.",
     category: "Checklist",
@@ -17,26 +17,23 @@ export const tools = [
     date: "2025-06-23",
     readTime: "10 min read",
     image: "/assets/token-launch-checklist.webp",
-
     hero: {
       badge: "TOOL",
       title:
-        "Token Launch Checklist — 50-Point Verification Before Any Public Token Release",
+        "Token Launch Readiness Checklist — 49 Checks Before Any Public Token Release",
       description:
         "Token launches that fail — exploited contracts, death spirals, regulatory issues — share common characteristics. This checklist addresses every documented failure mode.",
     },
-
     credibility: [
-      "50-point checklist",
+      "49-point checklist",
       "Legal and regulatory coverage",
       "Tokenomics validation",
       "Smart contract verification",
     ],
-
     content: [
       {
         type: "featuredAnswer",
-        text: "A 50-point token launch checklist covering Legal and Regulatory (securities counsel, Form D, FinCEN MSB, OFAC screening), Tokenomics (total supply, vesting, emission schedule, bear market stress test), Smart Contract (specification, test coverage 95%+, audit, re-audit), Deployment (audited commit, contract verification, multi-sig), Launch Operations (monitoring, bug bounty, incident response), and Post-Launch (bug bounty live, monitoring firing, governance forum). The most commonly skipped item: vesting contract testing — specifically cliff enforcement and linear release calculations.",
+        text: "A 49-point token launch readiness checklist covering Legal and Regulatory (securities counsel, Form D, FinCEN MSB, OFAC screening), Tokenomics (total supply, vesting, emission schedule, bear market stress test), Smart Contract (specification, test coverage 95%+, audit, re-audit), Deployment (audited commit, contract verification, multi-sig), Launch Operations (monitoring, bug bounty, incident response), and Post-Launch (bug bounty live, monitoring firing, governance forum). The most commonly skipped item: vesting contract testing — specifically cliff enforcement and linear release calculations.",
       },
       {
         type: "heading",
@@ -142,7 +139,6 @@ export const tools = [
         ],
       },
     ],
-
     faqs: [
       {
         question: "What is the most commonly skipped item on this checklist?",
@@ -150,7 +146,6 @@ export const tools = [
           "Vesting contract testing — specifically, testing that the cliff enforcement correctly prevents ANY release before the cliff date, and that the linear release correctly calculates partial-period amounts. These are critical: a vesting bug can allow insiders to dump tokens before the intended lock-up period, which is both legally problematic and market-destructive.",
       },
     ],
-
     cta: {
       title: "Ready to Launch Your Token?",
       description:
@@ -158,6 +153,7 @@ export const tools = [
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Token Launch Checklist",
     },
+    dateModified: "2026-12-01",
   },
   {
     id: 2,
@@ -723,7 +719,6 @@ export const tools = [
     date: "2025-06-23",
     readTime: "10 min read",
     image: "/assets/ethereum-vs-hyperledger.webp",
-
     hero: {
       badge: "COMPARISON",
       title:
@@ -731,14 +726,12 @@ export const tools = [
       description:
         "Ethereum and Hyperledger Fabric solve different problems. Choosing between them is not a matter of preference — it is a matter of matching architecture to requirements. Here is the definitive comparison.",
     },
-
     credibility: [
       "Head-to-head comparison",
       "Use case guidance",
       "Misunderstood points clarified",
       "Enterprise focus",
     ],
-
     content: [
       {
         type: "featuredAnswer",
@@ -774,7 +767,7 @@ export const tools = [
           ],
           [
             "Finality",
-            "~12 seconds probabilistic",
+            "~12.8 minutes to finality (12-second slots)",
             "Immediate (deterministic)",
           ],
           [
@@ -855,7 +848,6 @@ export const tools = [
         text: "\"Ethereum is more secure than Fabric\" — In different ways. Ethereum's security comes from billions in validator stake. Fabric's security comes from known, formally-identified participants — a different trust model, not a weaker one.",
       },
     ],
-
     faqs: [
       {
         question:
@@ -864,7 +856,6 @@ export const tools = [
           "Architecturally complex but possible. The data model and business logic would need to be reimplemented in Solidity. The migration is not automatic. Design for the right platform from the start rather than planning for migration.",
       },
     ],
-
     cta: {
       title: "Need Help Choosing the Right Platform?",
       description:
@@ -872,241 +863,7 @@ export const tools = [
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Comparison PDF",
     },
-  },
-  {
-    id: 6,
-    slug: "smart-contract-development-cost",
-    title: "Smart Contract Development Cost in 2025 — Complete Pricing Guide",
-    excerpt:
-      "Smart contract development cost ranges from $8,000 for a simple ERC-20 token to $380,000+ for a full DeFi protocol suite. Here is the complete breakdown by project type.",
-    category: "Cost Guide",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "10 min read",
-    image: "/assets/smart-contract-cost.webp",
-
-    hero: {
-      badge: "COST GUIDE",
-      title: "Smart Contract Development Cost in 2025 — Complete Pricing Guide",
-      description:
-        "Smart contract development cost ranges from $8,000 for a simple ERC-20 token to $380,000+ for a full DeFi protocol suite. Here is the complete breakdown by project type, scope, and audit tier.",
-    },
-
-    credibility: [
-      "Project type breakdown",
-      "Audit cost included",
-      "Cost drivers identified",
-      "Enterprise and DeFi coverage",
-    ],
-
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Smart contract development costs: Simple ERC-20 token ($10,000–$22,000 total), ERC-721 NFT ($12,000–$26,000), ERC-20 staking/yield ($40,000–$80,000), AMM DEX ($100,000–$180,000), Lending protocol ($130,000–$240,000), Full DeFi protocol ($280,000–$480,000). Enterprise chaincode: Supply chain traceability ($70,000–$140,000), DSCSA compliance ($110,000–$200,000). Security token: ERC-3643 T-REX ($65,000–$130,000). Cost drivers: novel architecture (+30-50%), multiple chain deployment (+$5K-$15K per chain), formal verification (+$30K-$100K).",
-      },
-      {
-        type: "heading",
-        text: "Cost by Contract Type",
-      },
-      {
-        type: "heading",
-        text: "Simple Contracts (No DeFi Logic)",
-      },
-      {
-        type: "table",
-        columns: ["Contract Type", "Development", "Audit", "Total"],
-        rows: [
-          [
-            "Standard ERC-20 token",
-            "$5,000–$10,000",
-            "$5,000–$12,000",
-            "$10,000–$22,000",
-          ],
-          [
-            "ERC-20 with vesting",
-            "$8,000–$15,000",
-            "$7,000–$15,000",
-            "$15,000–$30,000",
-          ],
-          [
-            "Standard ERC-721 NFT",
-            "$6,000–$12,000",
-            "$6,000–$14,000",
-            "$12,000–$26,000",
-          ],
-          [
-            "ERC-721A (advanced NFT)",
-            "$10,000–$18,000",
-            "$8,000–$18,000",
-            "$18,000–$36,000",
-          ],
-          [
-            "Simple escrow",
-            "$8,000–$15,000",
-            "$7,000–$15,000",
-            "$15,000–$30,000",
-          ],
-          [
-            "Multi-sig wallet",
-            "$12,000–$20,000",
-            "$10,000–$20,000",
-            "$22,000–$40,000",
-          ],
-        ],
-      },
-      {
-        type: "heading",
-        text: "DeFi Contracts (Protocol Logic)",
-      },
-      {
-        type: "table",
-        columns: ["Protocol Type", "Development", "Audit + Economics", "Total"],
-        rows: [
-          [
-            "ERC-20 staking/yield",
-            "$20,000–$40,000",
-            "$20,000–$40,000",
-            "$40,000–$80,000",
-          ],
-          [
-            "AMM DEX (basic)",
-            "$60,000–$100,000",
-            "$40,000–$80,000",
-            "$100,000–$180,000",
-          ],
-          [
-            "Lending protocol",
-            "$80,000–$140,000",
-            "$50,000–$100,000",
-            "$130,000–$240,000",
-          ],
-          [
-            "Yield aggregator",
-            "$70,000–$120,000",
-            "$45,000–$90,000",
-            "$115,000–$210,000",
-          ],
-          [
-            "DEX + lending suite",
-            "$140,000–$240,000",
-            "$80,000–$140,000",
-            "$220,000–$380,000",
-          ],
-          [
-            "Full DeFi protocol",
-            "$180,000–$300,000",
-            "$100,000–$180,000",
-            "$280,000–$480,000",
-          ],
-        ],
-      },
-      {
-        type: "heading",
-        text: "Enterprise Contracts (Hyperledger Fabric Chaincode)",
-      },
-      {
-        type: "table",
-        columns: ["Chaincode Type", "Development", "Audit", "Total"],
-        rows: [
-          [
-            "Simple asset tracker",
-            "$30,000–$60,000",
-            "$15,000–$30,000",
-            "$45,000–$90,000",
-          ],
-          [
-            "Supply chain traceability",
-            "$50,000–$100,000",
-            "$20,000–$40,000",
-            "$70,000–$140,000",
-          ],
-          [
-            "Multi-party settlement",
-            "$60,000–$120,000",
-            "$25,000–$50,000",
-            "$85,000–$170,000",
-          ],
-          [
-            "DSCSA compliance chaincode",
-            "$80,000–$140,000",
-            "$30,000–$60,000",
-            "$110,000–$200,000",
-          ],
-        ],
-      },
-      {
-        type: "heading",
-        text: "Tokenization and Security Token Contracts",
-      },
-      {
-        type: "table",
-        columns: ["Contract Type", "Development", "Audit", "Total"],
-        rows: [
-          [
-            "ERC-20 with transfer restrictions",
-            "$20,000–$40,000",
-            "$15,000–$30,000",
-            "$35,000–$70,000",
-          ],
-          [
-            "ERC-3643 (T-REX) security token",
-            "$40,000–$80,000",
-            "$25,000–$50,000",
-            "$65,000–$130,000",
-          ],
-          [
-            "Distribution contract (USDC)",
-            "$15,000–$25,000",
-            "$10,000–$20,000",
-            "$25,000–$45,000",
-          ],
-          [
-            "Full tokenization platform contracts",
-            "$60,000–$120,000",
-            "$35,000–$70,000",
-            "$95,000–$190,000",
-          ],
-        ],
-      },
-      {
-        type: "heading",
-        text: "What Drives Cost Up",
-      },
-      {
-        type: "list",
-        items: [
-          "Novel architecture: +30–50% over similar established patterns",
-          "Multiple chain deployment: +$5,000–$15,000 per additional chain",
-          "Complex tokenomics modeling: $15,000–$40,000 additional",
-          "Tight timeline: +20–40% for 30%+ timeline compression",
-          "High-assurance audit (formal verification): +$30,000–$100,000",
-        ],
-      },
-      {
-        type: "heading",
-        text: "What Is Always Included",
-      },
-      {
-        type: "paragraph",
-        text: "Every engagement includes: Technical Specification Document, test suite targeting 95% coverage, Slither and Mythril automated analysis, audit management coordination, Etherscan verification, deployment documentation.",
-      },
-    ],
-
-    faqs: [
-      {
-        question: "Why does the audit cost so much relative to development?",
-        answer:
-          "An audit by a specialized firm with named engineers costs $300–$500/hour for experienced security researchers. A 1,000-line smart contract requires 40–80 hours of audit time — plus the re-audit of fixed findings. The audit price reflects the expertise required. Cutting audit cost in favor of lower development spend creates catastrophic expected value risk.",
-      },
-    ],
-
-    cta: {
-      title: "Ready to Get a Quote?",
-      description:
-        "Get expert guidance on smart contract development costs and timelines.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the Cost Guide",
-    },
+    dateModified: "2026-12-01",
   },
   {
     id: 7,
@@ -1391,430 +1148,10 @@ export const tools = [
     },
   },
   {
-    id: 9,
-    slug: "erc20-token-template",
-    title: "ERC-20 Token Contract Template — Production-Ready Implementation",
-    excerpt:
-      "A production-ready ERC-20 token contract including: fixed supply, permit (EIP-2612), capped minting, vesting integration hooks, and OpenZeppelin best practices.",
-    category: "Template",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "10 min read",
-    image: "/assets/erc20-template.webp",
-
-    hero: {
-      badge: "TEMPLATE",
-      title: "ERC-20 Token Contract Template — Production-Ready Implementation",
-      description:
-        "A production-ready ERC-20 token contract including: fixed supply, permit (EIP-2612), capped minting, vesting integration hooks, and OpenZeppelin best practices.",
-    },
-
-    credibility: [
-      "Production-ready code",
-      "OpenZeppelin best practices",
-      "Vesting integration",
-      "Audit-ready structure",
-    ],
-
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "A production-ready ERC-20 token contract using OpenZeppelin 0.8.24 with fixed max supply, EIP-2612 permit, EIP-5805 votes, owner-controlled minting, pausable transfers, and vesting support. Includes: minting with MAX_SUPPLY cap, permanent mint disable, minter role management, emergency pause/unpause, and vesting vault contract with cliff and linear release. Always use OpenZeppelin for ERC-20 — their contracts are audited by leading firms and used in $100B+ of DeFi.",
-      },
-      {
-        type: "codeBlock",
-        language: "solidity",
-        code: `// SPDX-License-Identifier: MIT
-pragma solidity 0.8.24;
-
-import "@openzeppelin/contracts/token/ERC20/ERC20.sol";
-import "@openzeppelin/contracts/token/ERC20/extensions/ERC20Permit.sol";
-import "@openzeppelin/contracts/token/ERC20/extensions/ERC20Votes.sol";
-import "@openzeppelin/contracts/access/Ownable.sol";
-import "@openzeppelin/contracts/utils/Pausable.sol";
-
-/**
- * @title ProtocolToken
- * @notice Production-ready ERC-20 governance token
- * @dev Includes: fixed max supply, EIP-2612 permit, EIP-5805 votes, 
- *      owner-controlled minting, pausable transfers, vesting support
- */
-contract ProtocolToken is ERC20, ERC20Permit, ERC20Votes, Ownable, Pausable {
-    
-    /// @notice Maximum total supply that can ever be minted
-    uint256 public immutable MAX_SUPPLY;
-    
-    /// @notice Whether minting has been permanently disabled
-    bool public mintingDisabled;
-    
-    /// @notice Addresses authorized to mint new tokens
-    mapping(address => bool) public minters;
-    
-    // ============ ERRORS ============
-    error MaxSupplyExceeded(uint256 requested, uint256 available);
-    error MintingDisabled();
-    error NotMinter(address caller);
-    error ZeroAddress();
-    error ZeroAmount();
-    
-    // ============ EVENTS ============
-    event MinterAdded(address indexed minter);
-    event MinterRemoved(address indexed minter);
-    event MintingPermanentlyDisabled();
-    
-    /**
-     * @param name_ Token name
-     * @param symbol_ Token symbol  
-     * @param maxSupply_ Maximum total supply (in wei, with 18 decimals)
-     * @param initialHolder_ Address receiving initial supply allocation
-     * @param initialAmount_ Initial mint amount
-     */
-    constructor(
-        string memory name_,
-        string memory symbol_,
-        uint256 maxSupply_,
-        address initialHolder_,
-        uint256 initialAmount_
-    ) ERC20(name_, symbol_) ERC20Permit(name_) Ownable(msg.sender) {
-        if (initialHolder_ == address(0)) revert ZeroAddress();
-        if (initialAmount_ > maxSupply_) revert MaxSupplyExceeded(initialAmount_, maxSupply_);
-        
-        MAX_SUPPLY = maxSupply_;
-        
-        if (initialAmount_ > 0) {
-            _mint(initialHolder_, initialAmount_);
-        }
-    }
-    
-    // ============ MINTING ============
-    
-    /**
-     * @notice Mint new tokens (up to MAX_SUPPLY)
-     * @dev Only callable by addresses with minter role
-     */
-    function mint(address to, uint256 amount) external {
-        if (mintingDisabled) revert MintingDisabled();
-        if (!minters[msg.sender] && msg.sender != owner()) revert NotMinter(msg.sender);
-        if (to == address(0)) revert ZeroAddress();
-        if (amount == 0) revert ZeroAmount();
-        
-        uint256 available = MAX_SUPPLY - totalSupply();
-        if (amount > available) revert MaxSupplyExceeded(amount, available);
-        
-        _mint(to, amount);
-    }
-    
-    /**
-     * @notice Permanently disable minting (irreversible)
-     * @dev Once called, no more tokens can ever be minted
-     */
-    function disableMintingPermanently() external onlyOwner {
-        mintingDisabled = true;
-        emit MintingPermanentlyDisabled();
-    }
-    
-    // ============ MINTER MANAGEMENT ============
-    
-    function addMinter(address minter) external onlyOwner {
-        if (minter == address(0)) revert ZeroAddress();
-        minters[minter] = true;
-        emit MinterAdded(minter);
-    }
-    
-    function removeMinter(address minter) external onlyOwner {
-        minters[minter] = false;
-        emit MinterRemoved(minter);
-    }
-    
-    // ============ EMERGENCY PAUSE ============
-    
-    function pause() external onlyOwner {
-        _pause();
-    }
-    
-    function unpause() external onlyOwner {
-        _unpause();
-    }
-    
-    // ============ OVERRIDES ============
-    
-    function _update(
-        address from,
-        address to,
-        uint256 amount
-    ) internal override(ERC20, ERC20Votes) whenNotPaused {
-        super._update(from, to, amount);
-    }
-    
-    function nonces(address owner_) 
-        public view override(ERC20Permit, Nonces) 
-        returns (uint256) 
-    {
-        return super.nonces(owner_);
-    }
-}`,
-      },
-      {
-        type: "heading",
-        text: "Vesting Contract Integration",
-      },
-      {
-        type: "codeBlock",
-        language: "solidity",
-        code: `// VestingVault.sol — holds tokens and releases per schedule
-contract VestingVault is Ownable {
-    
-    IERC20 public immutable token;
-    
-    struct VestingSchedule {
-        address beneficiary;
-        uint256 totalAmount;
-        uint256 startTime;
-        uint256 cliffDuration;  // seconds
-        uint256 vestingDuration; // total vesting seconds
-        uint256 released;
-        bool revocable;
-        bool revoked;
-    }
-    
-    mapping(bytes32 => VestingSchedule) public schedules;
-    bytes32[] public scheduleIds;
-    
-    constructor(address _token) Ownable(msg.sender) {
-        token = IERC20(_token);
-    }
-    
-    function createSchedule(
-        address beneficiary,
-        uint256 amount,
-        uint256 cliffSeconds,
-        uint256 vestingSeconds,
-        bool revocable
-    ) external onlyOwner returns (bytes32 scheduleId) {
-        token.transferFrom(msg.sender, address(this), amount);
-        
-        scheduleId = keccak256(abi.encodePacked(beneficiary, block.timestamp, amount));
-        
-        schedules[scheduleId] = VestingSchedule({
-            beneficiary: beneficiary,
-            totalAmount: amount,
-            startTime: block.timestamp,
-            cliffDuration: cliffSeconds,
-            vestingDuration: vestingSeconds,
-            released: 0,
-            revocable: revocable,
-            revoked: false
-        });
-        
-        scheduleIds.push(scheduleId);
-        emit ScheduleCreated(scheduleId, beneficiary, amount);
-    }
-    
-    function release(bytes32 scheduleId) external {
-        VestingSchedule storage s = schedules[scheduleId];
-        require(msg.sender == s.beneficiary || msg.sender == owner(), "Unauthorized");
-        require(!s.revoked, "Revoked");
-        
-        uint256 releasable = _computeReleasable(s);
-        require(releasable > 0, "Nothing to release");
-        
-        s.released += releasable;
-        token.transfer(s.beneficiary, releasable);
-        
-        emit TokensReleased(scheduleId, releasable);
-    }
-    
-    function _computeReleasable(VestingSchedule storage s) internal view returns (uint256) {
-        if (block.timestamp < s.startTime + s.cliffDuration) return 0;
-        
-        uint256 elapsed = block.timestamp - s.startTime;
-        uint256 vested;
-        
-        if (elapsed >= s.vestingDuration) {
-            vested = s.totalAmount;
-        } else {
-            vested = s.totalAmount * elapsed / s.vestingDuration;
-        }
-        
-        return vested - s.released;
-    }
-    
-    event ScheduleCreated(bytes32 scheduleId, address beneficiary, uint256 amount);
-    event TokensReleased(bytes32 scheduleId, uint256 amount);
-}`,
-      },
-    ],
-
-    faqs: [
-      {
-        question:
-          "Should we use OpenZeppelin Contracts or write our own ERC-20?",
-        answer:
-          "Always use OpenZeppelin. Their contracts are audited by the leading security firms, used in $100B+ of DeFi, and maintain backwards-compatible updates. Writing your own ERC-20 from scratch introduces risk without benefit. Customize via inheritance (add features on top of OZ base), not by rewriting the core standard.",
-      },
-    ],
-
-    cta: {
-      title: "Ready to Deploy Your Token?",
-      description:
-        "Get expert guidance on ERC-20 token development and deployment.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the Token Template",
-    },
-  },
-  {
-    id: 10,
-    slug: "blockchain-analytics-templates",
-    title:
-      "Blockchain Data Analytics Templates — Dune Dashboards and On-Chain KPIs",
-    excerpt:
-      "Every production blockchain protocol needs on-chain analytics for transparency and decision-making. Here are the SQL query templates for Dune Analytics.",
-    category: "Analytics",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "8 min read",
-    image: "/assets/blockchain-analytics.webp",
-
-    hero: {
-      badge: "TEMPLATE",
-      title:
-        "Blockchain Data Analytics Templates — Dune Dashboards and On-Chain KPIs",
-      description:
-        "Every production blockchain protocol needs on-chain analytics for transparency and decision-making. Here are the SQL query templates for Dune Analytics.",
-    },
-
-    credibility: [
-      "SQL query templates",
-      "Dune Analytics compatibility",
-      "KPI tracking coverage",
-      "Dashboard template included",
-    ],
-
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Dune Analytics SQL query templates for blockchain protocols: Protocol TVL Dashboard (daily TVL tracking with USDC pricing), Unique Users Query (weekly depositor count and cumulative users), Protocol Revenue Query (daily fee revenue, annualized run rate). Shareable Dune Dashboard template with 6 panels: TVL (line chart), Daily Volume (bar chart), Unique Depositors (counter + line), Protocol Revenue (bar + cumulative), Top Depositors Table (whale concentration), Oracle Health (price feed staleness and divergence).",
-      },
-      {
-        type: "heading",
-        text: "Protocol TVL Dashboard Query (Dune Analytics)",
-      },
-      {
-        type: "codeBlock",
-        language: "sql",
-        code: `-- Dune SQL: Track protocol TVL over time
--- Replace contract_address with your vault/pool address
-
-WITH daily_balances AS (
-    SELECT 
-        DATE_TRUNC('day', block_time) AS day,
-        SUM(CASE WHEN to = 0xYOUR_CONTRACT_ADDRESS 
-            THEN value ELSE -value END) 
-            / 1e6 AS usdc_delta  -- USDC has 6 decimals
-    FROM erc20_ethereum.evt_Transfer
-    WHERE (to = 0xYOUR_CONTRACT_ADDRESS 
-           OR "from" = 0xYOUR_CONTRACT_ADDRESS)
-      AND contract_address = 0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48  -- USDC
-      AND block_time >= DATE '2024-01-01'
-    GROUP BY 1
-),
-cumulative AS (
-    SELECT 
-        day,
-        SUM(usdc_delta) OVER (ORDER BY day) AS tvl_usdc
-    FROM daily_balances
-)
-SELECT 
-    day,
-    tvl_usdc,
-    tvl_usdc * eth_price.price AS tvl_usd
-FROM cumulative
-LEFT JOIN prices.usd eth_price 
-    ON eth_price.symbol = 'USDC'
-    AND eth_price.minute = DATE_TRUNC('minute', cumulative.day)
-ORDER BY day DESC`,
-      },
-      {
-        type: "heading",
-        text: "Unique Users Query",
-      },
-      {
-        type: "codeBlock",
-        language: "sql",
-        code: `-- Count unique depositors per week
-SELECT 
-    DATE_TRUNC('week', block_time) AS week,
-    COUNT(DISTINCT "from") AS new_depositors,
-    COUNT(DISTINCT "from") OVER (ORDER BY DATE_TRUNC('week', block_time)) AS cumulative_users
-FROM erc20_ethereum.evt_Transfer
-WHERE to = 0xYOUR_CONTRACT_ADDRESS
-  AND contract_address = 0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48
-  AND block_time >= DATE '2024-01-01'
-GROUP BY 1
-ORDER BY 1 DESC`,
-      },
-      {
-        type: "heading",
-        text: "Protocol Revenue Query",
-      },
-      {
-        type: "codeBlock",
-        language: "sql",
-        code: `-- Track fee revenue collected by protocol treasury
-WITH fee_events AS (
-    SELECT 
-        DATE_TRUNC('day', block_time) AS day,
-        SUM(CAST(data AS DOUBLE) / 1e6) AS daily_fees_usdc
-    FROM ethereum.logs
-    WHERE contract_address = 0xYOUR_CONTRACT
-      AND topic0 = 0xFEE_COLLECTED_EVENT_SIGNATURE
-      AND block_time >= DATE '2024-01-01'
-    GROUP BY 1
-)
-SELECT 
-    day,
-    daily_fees_usdc,
-    SUM(daily_fees_usdc) OVER (ORDER BY day) AS cumulative_fees_usdc,
-    daily_fees_usdc * 365 AS annualized_revenue_rate
-FROM fee_events
-ORDER BY day DESC`,
-      },
-      {
-        type: "heading",
-        text: "Shareable Dune Dashboard Template",
-      },
-      {
-        type: "paragraph",
-        text: "PROTOCOL NAME — Analytics Dashboard",
-      },
-      {
-        type: "list",
-        items: [
-          "PANEL 1: TVL (Line Chart) — X-axis: Date | Y-axis: TVL in USD",
-          "PANEL 2: Daily Volume (Bar Chart) — X-axis: Date | Y-axis: Volume USD",
-          "PANEL 3: Unique Depositors (Counter + Line) — Total unique depositors + New depositors per week",
-          "PANEL 4: Protocol Revenue (Bar + Cumulative Line) — Daily fee revenue + Cumulative + Annualized run rate",
-          "PANEL 5: Top Depositors Table — Address | Balance | % of TVL | First Deposit Date",
-          "PANEL 6: Oracle Health — Price feed last updated (must be < 1 hour ago), Divergence between Chainlink and TWAP (must be < 1%)",
-        ],
-      },
-    ],
-
-    faqs: [],
-
-    cta: {
-      title: "Ready to Build Your Analytics Dashboard?",
-      description:
-        "Get expert guidance on on-chain analytics and Dune dashboard setup.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the Analytics Templates",
-    },
-  },
-  {
     id: 11,
     slug: "smart-contract-security-checklist",
     title:
-      "Smart Contract Pre-Launch Security Checklist — 50-Point Audit Readiness Tool",
+      "Smart Contract Pre-Audit Security Checklist — 60 Checks for Audit Readiness",
     excerpt:
       "Run this checklist before submitting your contracts to a security audit. Resolving these issues before the audit saves audit time and avoids findings that would otherwise delay your launch.",
     category: "Checklist",
@@ -1822,26 +1159,23 @@ ORDER BY day DESC`,
     date: "2025-06-23",
     readTime: "12 min read",
     image: "/assets/security-checklist.webp",
-
     hero: {
       badge: "CHECKLIST",
       title:
-        "Smart Contract Pre-Launch Security Checklist — 50-Point Audit Readiness Tool",
+        "Smart Contract Pre-Audit Security Checklist — 60 Checks for Audit Readiness",
       description:
         "Run this checklist before submitting your contracts to a security audit. Resolving these issues before the audit saves audit time (cost) and avoids findings that would otherwise delay your launch.",
     },
-
     credibility: [
-      "50-point checklist",
+      "60-point checklist",
       "10 security sections",
       "Scoring system included",
       "Audit readiness focus",
     ],
-
     content: [
       {
         type: "featuredAnswer",
-        text: "A 50-point smart contract security checklist organized into 10 sections: Code Quality (10 checks — pinned Solidity, NatSpec, no unused imports), Access Control (8 checks — multisig admin, timelocks, emergency pause), Reentrancy (6 checks — nonReentrant, CEI pattern, SafeERC20), Arithmetic (5 checks — Solidity 0.8+, division safety), Oracle Security (5 checks — TWAP, staleness, divergence threshold), Flash Loan Protection (4 checks — internal accounting, same-block restrictions), Upgradeability (5 checks — proxy pattern, storage layout, initializer), Testing (7 checks — 95% coverage, fuzz tests, invariants), Deployment Readiness (5 checks), Documentation (5 checks). Score 45-50: audit-ready.",
+        text: "A 60-point smart contract security checklist organized into 10 sections: Code Quality (10 checks — pinned Solidity, NatSpec, no unused imports), Access Control (8 checks — multisig admin, timelocks, emergency pause), Reentrancy (6 checks — nonReentrant, CEI pattern, SafeERC20), Arithmetic (5 checks — Solidity 0.8+, division safety), Oracle Security (5 checks — TWAP, staleness, divergence threshold), Flash Loan Protection (4 checks — internal accounting, same-block restrictions), Upgradeability (5 checks — proxy pattern, storage layout, initializer), Testing (7 checks — 95% coverage, fuzz tests, invariants), Deployment Readiness (5 checks), Documentation (5 checks). Score 45-50: audit-ready.",
       },
       {
         type: "heading",
@@ -1870,7 +1204,7 @@ ORDER BY day DESC`,
         type: "list",
         items: [
           "All admin functions require appropriate role or ownership check",
-          "Admin key is a multisig (Gnosis Safe), not a single EOA",
+          "Admin key is a multisig (Safe), not a single EOA",
           "Ownership cannot be transferred to address(0) accidentally",
           "Role assignments emit events",
           "`DEFAULT_ADMIN_ROLE` is not assigned to deployer in production (use specific roles)",
@@ -2000,16 +1334,14 @@ ORDER BY day DESC`,
       {
         type: "list",
         items: [
-          "45–50: Audit-ready. Submit to auditor.",
-          "40–44: Minor issues. Fix before submitting.",
-          "35–39: Moderate issues. Address section failures before auditing.",
-          "Below 35: Significant gaps. Audit will find many issues — resolve first to reduce cost.",
+          "54–60: Audit-ready. Submit to auditor.",
+          "48–53: Minor issues. Fix before submitting.",
+          "42–47: Moderate issues. Address section failures before auditing.",
+          "Below 42: Significant gaps. Audit will find many issues — resolve first to reduce cost.",
         ],
       },
     ],
-
     faqs: [],
-
     cta: {
       title: "Need Help Preparing for Your Security Audit?",
       description:
@@ -2017,37 +1349,56 @@ ORDER BY day DESC`,
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Security Checklist",
     },
+    dateModified: "2026-12-01",
   },
   {
     id: 12,
     slug: "token-launch-checklist-40-steps",
-    title: "Token Launch Checklist — 40 Steps From Contract to Listing",
+    title:
+      "Token Launch Timeline — 47 Steps From Contract to Listing, Week by Week",
     excerpt:
-      "This checklist covers every technical, legal, and marketing step for a successful token launch. Used by Clickmasters Blockchain Technologies across 1,000+ delivered projects.",
+      "A week-by-week token launch timeline: what to do from twelve weeks before launch through the first 30 days, so each technical, legal and marketing step happens on time.",
     category: "Checklist",
     author: "ClickMasters Team",
     date: "2025-06-23",
     readTime: "10 min read",
     image: "/assets/token-launch-checklist.webp",
-
     hero: {
       badge: "CHECKLIST",
-      title: "Token Launch Checklist — 40 Steps From Contract to Listing",
+      title:
+        "Token Launch Timeline — 47 Steps From Contract to Listing, Week by Week",
       description:
-        "This checklist covers every technical, legal, and marketing step for a successful token launch. Used by Clickmasters Blockchain Technologies across 1,000+ delivered projects.",
+        "A week-by-week token launch timeline: what to do from twelve weeks before launch through the first 30 days, so each technical, legal and marketing step happens on time.",
     },
-
     credibility: [
-      "40-step checklist",
+      "47-step timeline",
       "4-phase process",
       "T-12 to T+30 timeline",
       "Technical and legal coverage",
     ],
-
     content: [
       {
         type: "featuredAnswer",
-        text: "A 40-step token launch checklist organized into 4 phases: Phase 1 — Preparation (T-12 to T-8 weeks: token contract finalized, vesting contracts deployed, audit initiated, legal counsel engaged, KYC/AML integrated), Phase 2 — Pre-Launch (T-8 to T-2 weeks: audit completed, contracts deployed to testnet, liquidity strategy confirmed, multisig tested), Phase 3 — Launch Week (T-7 to T-0 days: launch date announced, DEX listing details published, emergency pause tested, bug bounty activated), Phase 4 — Post-Launch (T+1 to T+30 days: monitoring, governance vote, transparency report).",
+        text: "A 47-step token launch timeline organized into 4 phases: Phase 1 — Preparation (T-12 to T-8 weeks: token contract finalized, vesting contracts deployed, audit initiated, legal counsel engaged, KYC/AML integrated), Phase 2 — Pre-Launch (T-8 to T-2 weeks: audit completed, contracts deployed to testnet, liquidity strategy confirmed, multisig tested), Phase 3 — Launch Week (T-7 to T-0 days: launch date announced, DEX listing details published, emergency pause tested, bug bounty activated), Phase 4 — Post-Launch (T+1 to T+30 days: monitoring, governance vote, transparency report).",
+      },
+      {
+        type: "heading",
+        text: "Reviewed December 2026",
+      },
+      {
+        type: "paragraph",
+        text: "Testnet guidance was updated: Goerli was shut down in April 2024 and Holešky reached end of life in 2025. Use Sepolia for application and contract testing (Hoodi is for validator and staking infrastructure).",
+      },
+      {
+        type: "paragraph",
+        text: "Sources:",
+      },
+      {
+        type: "list",
+        items: [
+          "Ethereum Foundation: Goerli LTS update — https://blog.ethereum.org/2023/11/30/goerli-lts-update",
+          "Ethereum Foundation: Holešky shutdown announcement — https://blog.ethereum.org/2025/09/01/holesky-shutdown-announcement",
+        ],
       },
       {
         type: "heading",
@@ -2064,7 +1415,7 @@ ORDER BY day DESC`,
           "Vesting contracts deployed and funded on testnet",
           "Tokenomics model stress-tested at -70% price scenario",
           "External security audit initiated",
-          "Multi-sig wallet (Gnosis Safe) configured with final keyholders",
+          "Multi-sig wallet (Safe) configured with final keyholders",
         ],
       },
       {
@@ -2106,9 +1457,9 @@ ORDER BY day DESC`,
         items: [
           "Security audit completed — all Critical/High findings resolved",
           "Audit report published publicly",
-          "Contracts deployed to mainnet testnet (Sepolia/Goerli)",
+          "Contracts deployed to a public testnet (Sepolia) and verified",
           "Initial DEX liquidity strategy confirmed (which DEX, which fee tier, how much)",
-          "LP lock strategy confirmed (Unicrypt or equivalent, minimum 6 months)",
+          "LP lock strategy confirmed (Unicrypt or equivalent; 12–24 months is common)",
           "Multisig tested with all keyholders (test transaction approved and executed)",
         ],
       },
@@ -2120,7 +1471,7 @@ ORDER BY day DESC`,
         type: "list",
         items: [
           "Website with tokenomics page live",
-          "Block explorer links to deployed contracts (mainnet deploy)",
+          "Block explorer links prepared (testnet now; mainnet links added at launch)",
           "Status page for protocol monitoring",
           "Discord bot for price/TVL display",
         ],
@@ -2161,7 +1512,7 @@ ORDER BY day DESC`,
       {
         type: "list",
         items: [
-          "Test all public-facing functions one final time on mainnet (with tiny amounts)",
+          "Rehearse the full launch sequence on a mainnet fork and the Sepolia testnet",
           "All team members on standby",
           "Emergency pause test (confirm pause works)",
           "Bug bounty program activated (Immunefi)",
@@ -2190,7 +1541,7 @@ ORDER BY day DESC`,
         type: "list",
         items: [
           "Monitor: unusual transaction patterns, large sells, suspicious addresses",
-          "Run Slither and Aderyn against deployed bytecode to verify deployment",
+          "Verify the deployed bytecode matches the audited source on the block explorer",
           "Publish post-launch transparency report (actual distribution vs planned)",
           "First community governance vote (if governance is live)",
           "First vesting unlock communication (30 days before if applicable)",
@@ -2199,9 +1550,7 @@ ORDER BY day DESC`,
         ],
       },
     ],
-
     faqs: [],
-
     cta: {
       title: "Ready to Launch Your Token?",
       description:
@@ -2209,6 +1558,7 @@ ORDER BY day DESC`,
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Token Launch Checklist",
     },
+    dateModified: "2026-12-01",
   },
   {
     id: 13,
@@ -2331,228 +1681,6 @@ ORDER BY day DESC`,
         "Get expert guidance on selecting the right development partner.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Vendor Evaluation Checklist",
-    },
-  },
-  {
-    id: 14,
-    slug: "blockchain-scope-document-template",
-    title:
-      "Blockchain Project Scope Document Template — Define Before You Build",
-    excerpt:
-      "A scope document defines exactly what will be built, preventing scope creep and misaligned expectations. This template is used in every Clickmasters Blockchain Technologies engagement.",
-    category: "Template",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "8 min read",
-    image: "/assets/scope-document.webp",
-
-    hero: {
-      badge: "TEMPLATE",
-      title:
-        "Blockchain Project Scope Document Template — Define Before You Build",
-      description:
-        "A scope document defines exactly what will be built, preventing scope creep and misaligned expectations. This template is used in every Clickmasters Blockchain Technologies engagement.",
-    },
-
-    credibility: [
-      "Scope document template",
-      "In-scope/out-of-scope clarity",
-      "Deliverables and acceptance criteria",
-      "Change order process defined",
-    ],
-
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "A blockchain project scope document template with 6 sections: Project Overview (problem statement, solution summary, success metric, stakeholders), In Scope (smart contracts, frontend/portal, integrations, blockchain network), Out of Scope (explicit exclusions), Deliverables and Acceptance Criteria (TSD approval, testnet deployment, audit, production deployment), Change Order Process (any feature not in scope requires signed change order), Payment Schedule (25% at signing, 25% at TSD approval, 25% at testnet deployment, 25% at production deployment).",
-      },
-      {
-        type: "heading",
-        text: "BLOCKCHAIN PROJECT SCOPE DOCUMENT",
-      },
-      {
-        type: "paragraph",
-        text: "Project: [Project Name]",
-      },
-      {
-        type: "paragraph",
-        text: "Client: [Company Name]",
-      },
-      {
-        type: "paragraph",
-        text: "Date: [Date]",
-      },
-      {
-        type: "paragraph",
-        text: "Version: 1.0 (requires mutual sign-off before development begins)",
-      },
-      {
-        type: "heading",
-        text: "SECTION 1: PROJECT OVERVIEW",
-      },
-      {
-        type: "paragraph",
-        text: "Problem statement: [1–2 sentences on the specific business problem being solved]",
-      },
-      {
-        type: "paragraph",
-        text: "Solution summary: [2–3 sentences on the blockchain-based solution]",
-      },
-      {
-        type: "paragraph",
-        text: 'Primary success metric: [Specific, measurable — e.g., "Supply chain query response time reduced from 5 days to under 1 minute"]',
-      },
-      {
-        type: "paragraph",
-        text: "Stakeholders:",
-      },
-      {
-        type: "list",
-        items: [
-          "Client technical lead: [Name, email]",
-          "Client business owner: [Name, email]",
-          "Clickmasters technical lead: [Name, email]",
-          "Clickmasters project manager: [Name, email]",
-        ],
-      },
-      {
-        type: "heading",
-        text: "SECTION 2: IN SCOPE",
-      },
-      {
-        type: "paragraph",
-        text: "Smart Contracts:",
-      },
-      {
-        type: "list",
-        items: [
-          "1. [Contract name] — [specific functions and their descriptions]",
-          "2. [Contract name] — [specific functions and their descriptions]",
-        ],
-      },
-      {
-        type: "paragraph",
-        text: "Frontend/Portal:",
-      },
-      {
-        type: "list",
-        items: [
-          "1. [Page/feature] — [specific functionality]",
-          "2. [Page/feature] — [specific functionality]",
-        ],
-      },
-      {
-        type: "paragraph",
-        text: "Integrations:",
-      },
-      {
-        type: "list",
-        items: [
-          '1. [System] — [specific integration type, e.g., "Read-only SAP event listener via REST API"]',
-          "2. [System] — [specific integration type]",
-        ],
-      },
-      {
-        type: "paragraph",
-        text: "Blockchain Network:",
-      },
-      {
-        type: "list",
-        items: [
-          "Network: [Ethereum / Arbitrum / Hyperledger Fabric / etc.]",
-          "Environment: Sepolia testnet for development; [Mainnet/Production] for deployment",
-        ],
-      },
-      {
-        type: "heading",
-        text: "SECTION 3: OUT OF SCOPE",
-      },
-      {
-        type: "paragraph",
-        text: "The following are explicitly NOT included in this engagement:",
-      },
-      {
-        type: "list",
-        items: [
-          "Mobile application development",
-          "Ongoing infrastructure operations (client responsibility post-delivery)",
-          "Legal counsel for regulatory compliance",
-          "Third-party service costs (audit firm, oracle provider, RPC provider)",
-          "[Other explicit exclusions]",
-        ],
-      },
-      {
-        type: "heading",
-        text: "SECTION 4: DELIVERABLES AND ACCEPTANCE CRITERIA",
-      },
-      {
-        type: "table",
-        columns: ["Deliverable", "Acceptance Criteria", "Due Date"],
-        rows: [
-          [
-            "Technical Specification Document",
-            "Client approval, all function signatures defined",
-            "Week 6",
-          ],
-          [
-            "Smart contracts (testnet)",
-            "All unit tests passing, 95%+ coverage",
-            "Week 16",
-          ],
-          ["Frontend (staging)", "Client UAT sign-off", "Week 20"],
-          [
-            "Security audit report",
-            "All Critical/High findings resolved",
-            "Week 24",
-          ],
-          [
-            "Production deployment",
-            "Contract verified on explorer, client access confirmed",
-            "Week 28",
-          ],
-        ],
-      },
-      {
-        type: "heading",
-        text: "SECTION 5: CHANGE ORDER PROCESS",
-      },
-      {
-        type: "paragraph",
-        text: "Any feature or functionality not listed in Section 2 requires a Change Order:",
-      },
-      {
-        type: "list",
-        items: [
-          "1. Client identifies requested change",
-          "2. Clickmasters estimates impact (timeline, cost)",
-          "3. Both parties sign Change Order before implementation begins",
-          "4. Change Orders added to this document as appendices",
-        ],
-      },
-      {
-        type: "heading",
-        text: "SECTION 6: PAYMENT SCHEDULE",
-      },
-      {
-        type: "table",
-        columns: ["Milestone", "Amount", "Due"],
-        rows: [
-          ["Contract signing", "25%", "At signing"],
-          ["TSD approval", "25%", "Week 6"],
-          ["Testnet deployment", "25%", "Week 16"],
-          ["Production deployment", "25%", "Week 28"],
-        ],
-      },
-    ],
-
-    faqs: [],
-
-    cta: {
-      title: "Ready to Define Your Blockchain Project Scope?",
-      description:
-        "Get expert guidance on scoping and planning your blockchain project.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the Scope Document Template",
     },
   },
 ];

@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
+import SectionIndex from "@/components/SectionIndex";
 import BackToTop from "@/components/ui/BackToTop";
 import GlossaryCard from "@/components/glossary/GlossaryCard";
 import { createMetadata } from "@/config/metadata";
@@ -417,6 +418,7 @@ export default async function GlossaryPage({
         </section>
       </main>
 
+      <SectionIndex type="glossary" noun="glossaries" />
       <Footer />
       <BackToTop />
     </div>

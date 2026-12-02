@@ -2396,6 +2396,273 @@ export const comparisons = [
       secondaryText: "Explore Our Healthcare Services",
     },
   },
+  {
+    id: 26,
+    slug: "case-study-manufacturing-supply-chain-blockchain",
+    title:
+      "Case Study — Automotive Parts Supply Chain: 22 Suppliers, 90% Audit Cost Reduction",
+    excerpt:
+      "A US automotive parts manufacturer deployed Hyperledger Fabric with 22 suppliers. Traceability: 3-5 days → 5 seconds. Audit cost: $84,000 → $12,000. Payback: 11.3 months.",
+    category: "Case Studies",
+    author: "ClickMasters Team",
+    date: "2025-06-23",
+    readTime: "8 min read",
+    image: "/assets/manufacturing-case.webp",
+    hero: {
+      badge: "CASE STUDY",
+      title:
+        "Case Study — Automotive Parts Supply Chain: 22 Suppliers, 90% Audit Cost Reduction",
+      description:
+        "A US automotive parts manufacturer deployed Hyperledger Fabric with 22 suppliers. Traceability: 3-5 days → 5 seconds. Audit cost: $84,000 → $12,000. Payback: 11.3 months.",
+    },
+    credibility: [
+      "Hyperledger Fabric",
+      "22 supplier network",
+      "5-second traceability",
+      "11.3 month payback",
+    ],
+    content: [
+      {
+        type: "featuredAnswer",
+        text: "A US automotive parts manufacturer with 22 tier-1 suppliers deployed Hyperledger Fabric for component traceability. Component traceability: 3-5 days → 5 seconds. Audit preparation: 3 weeks per cycle → 4 hours. Annual audit cost: $84,000 → $12,000. Automaker SLA compliance improved from 1 violation/year to 0. Supplier compliance: 79% → 98.4%. Project cost: $238,000. Payback: 11.3 months.",
+      },
+      {
+        type: "heading",
+        text: "The Problem",
+      },
+      {
+        type: "paragraph",
+        text: "A US automotive parts manufacturer was a Tier 1 supplier to three major automakers. Their production line used 340+ component types from 22 tier-1 suppliers. Quality traceability was manual — paper lot records, PDF certificates, and supplier email chains.",
+      },
+      {
+        type: "paragraph",
+        text: "When one automaker recalled a vehicle model citing a defective component from the manufacturer's supplier network: the manufacturer had to manually trace every affected vehicle's component batch back through 22 supplier records. The 2022 recall event took 4.5 days to trace the affected component batches and notify the automaker. The automaker's standard SLA: 24 hours. The manufacturer received a formal SLA violation notice and paid a penalty.",
+      },
+      {
+        type: "heading",
+        text: "Technical Architecture",
+      },
+      {
+        type: "paragraph",
+        text: "Hyperledger Fabric network: 1 manufacturer node, 22 supplier nodes, 3 automaker read-only nodes (auditor access). Raft ordering service (3 ordering nodes). Single channel (all participants share a common view of component data — no sensitive price/volume data included in the shared channel).",
+      },
+      {
+        type: "heading",
+        text: "Data recorded on-chain:",
+      },
+      {
+        type: "list",
+        items: [
+          "Component lot batch creation (supplier, lot number, quantity, production date, quality test hash)",
+          "Custody transfer (lot number, origin, destination, transport carrier, timestamp)",
+          "Component installation (lot number, vehicle VIN, installation date, technician ID)",
+          "Quality incident (lot number, incident type, investigation status, resolution)",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Results at 12 Months",
+      },
+      {
+        type: "table",
+        headers: ["Metric", "Before", "After"],
+        rows: [
+          ["Component traceability time", "3–5 business days", "5 seconds"],
+          ["Audit preparation time", "3 weeks per cycle", "4 hours per cycle"],
+          ["Annual audit cost", "$84,000", "$12,000"],
+          ["Supplier compliance (records current)", "79%", "98.4%"],
+          ["Automaker SLA compliance", "1 violation/year", "0 violations"],
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Annual saving: $252,000. Project cost: $238,000. Payback: 11.3 months.",
+      },
+    ],
+    faqs: [],
+    cta: {
+      title: "Ready to Optimize Your Supply Chain?",
+      description: "Let's build your enterprise blockchain solution.",
+      primaryText: "Book a Free Strategy Call",
+      secondaryText: "Explore Our Supply Chain Services",
+    },
+  },
+  {
+    id: 27,
+    slug: "case-study-defi-yield-aggregator",
+    title:
+      "Case Study — DeFi Yield Aggregator: $28M TVL in 6 Months, Zero Security Incidents",
+    excerpt:
+      "A DeFi protocol team built a yield aggregator on Arbitrum. Critical audit finding (race condition in harvest function) fixed pre-launch. $28M TVL in 6 months.",
+    category: "Case Studies",
+    author: "ClickMasters Team",
+    date: "2025-06-23",
+    readTime: "6 min read",
+    image: "/assets/yield-aggregator-case.webp",
+    hero: {
+      badge: "CASE STUDY",
+      title:
+        "Case Study — DeFi Yield Aggregator: $28M TVL in 6 Months, Zero Security Incidents",
+      description:
+        "A DeFi protocol team built a yield aggregator on Arbitrum. Critical audit finding (race condition in harvest function) fixed pre-launch. $28M TVL in 6 months.",
+    },
+    credibility: [
+      "Arbitrum deployment",
+      "Critical audit finding",
+      "$28M TVL",
+      "Zero incidents",
+    ],
+    content: [
+      {
+        type: "featuredAnswer",
+        text: "A DeFi protocol team built a yield aggregator targeting institutional stablecoin yields. Audit identified 1 critical finding: race condition in harvest function that would have caused double-counting rewards. Fixed before launch. At 6 months: $28M TVL, 18% APY, zero incidents. Project cost: $148,000. Timeline: 18 weeks.",
+      },
+      {
+        type: "heading",
+        text: "The Technical Challenge",
+      },
+      {
+        type: "paragraph",
+        text: "Yield aggregators are deceptively complex — they compose with multiple external DeFi protocols (Aave, Compound, Curve, Convex), creating an aggregated attack surface. A vulnerability in any integrated protocol can drain the aggregator's vault.",
+      },
+      {
+        type: "paragraph",
+        text: "The architecture: USDC vault contract (receives deposits, issues vault shares) → strategy contracts (each deploying to a different yield source) → keeper network (harvests rewards and compounds). Vault and strategy contracts were Arbitrum-native.",
+      },
+      {
+        type: "heading",
+        text: "The Critical Audit Finding",
+      },
+      {
+        type: "paragraph",
+        text: "The harvest function processed rewards in a non-atomic sequence: (1) claim rewards from Curve/Convex, (2) sell rewards for USDC, (3) record reinvestment amount in vault.",
+      },
+      {
+        type: "paragraph",
+        text: "The critical finding: a malicious actor could call harvest() multiple times in the same block (before the state update from step 3 was recorded) — causing the vault to add the reward amount to the share price multiple times for a single reward event. Attackers with timed transactions could extract significantly more than their fair share.",
+      },
+      {
+        type: "paragraph",
+        text: "The fix: add a mutex (re-entrancy guard) and a minimum harvest interval of 1 block to the harvest function. The fix took 4 hours to implement and was re-audited and confirmed clean.",
+      },
+      {
+        type: "heading",
+        text: "Results at 6 Months",
+      },
+      {
+        type: "table",
+        headers: ["Metric", "Value"],
+        rows: [
+          ["TVL", "$28.4M"],
+          ["Average net APY to depositors", "18.2%"],
+          ["Security incidents", "0"],
+          ["Harvest frequency", "Every 4 hours (automated)"],
+          [
+            "Strategies active",
+            "4 (Aave USDC, Convex FRAX, Curve 3pool, Compound USDC)",
+          ],
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Project cost: $148,000. Timeline: 18 weeks.",
+      },
+    ],
+    faqs: [],
+    cta: {
+      title: "Ready to Build Your Yield Protocol?",
+      description: "Let's build a secure, high-yield DeFi protocol.",
+      primaryText: "Book a Free Strategy Call",
+      secondaryText: "Explore Our DeFi Services",
+    },
+  },
+  {
+    id: 28,
+    slug: "case-study-token-launch-dao-governance",
+    title:
+      "Case Study — Protocol Token Launch: $12M Raised, 3,400 Holders, Governance Live in 6 Months",
+    excerpt:
+      "A DeFi infrastructure protocol launched a governance token with 18-month team vesting, 4-year emission schedule, and community airdrop to 12,000 users.",
+    category: "Case Studies",
+    author: "ClickMasters Team",
+    date: "2025-06-23",
+    readTime: "6 min read",
+    image: "/assets/token-launch-case.webp",
+    hero: {
+      badge: "CASE STUDY",
+      title:
+        "Case Study — Protocol Token Launch: $12M Raised, 3,400 Holders, Governance Live in 6 Months",
+      description:
+        "A DeFi infrastructure protocol launched a governance token with 18-month team vesting, 4-year emission schedule, and community airdrop to 12,000 users.",
+    },
+    credibility: [
+      "$12M raise",
+      "3,400 holders",
+      "DAO governance live",
+      "Fixed supply model",
+    ],
+    content: [
+      {
+        type: "featuredAnswer",
+        text: "A DeFi infrastructure protocol launched with 100M fixed supply. Allocation: Community 40%, Treasury 25%, Team 15% (4-year vest/12-month cliff), Investors 15% (3-year vest/6-month cliff). Airdrop to 12,000 historical users. DAO governance live 90 days post-launch. Token price at 6 months: +18%. Project cost: $78,000. Timeline: 14 weeks.",
+      },
+      {
+        type: "heading",
+        text: "Tokenomics Design",
+      },
+      {
+        type: "paragraph",
+        text: "Total supply: 100,000,000 tokens. Allocation: Community (40%), Treasury (25%), Team (15%, 4-year vest / 12-month cliff), Investors (15%, 3-year vest / 6-month cliff), Ecosystem incentives (5%).",
+      },
+      {
+        type: "paragraph",
+        text: "Emission: No inflationary emission. Fixed supply. Community allocation distributed through: retroactive airdrop (60% of community allocation to historical protocol users based on usage points), liquidity mining (20% over 24 months to LP token stakers), future grants (20% in treasury for grants program).",
+      },
+      {
+        type: "heading",
+        text: "Governance:",
+      },
+      {
+        type: "paragraph",
+        text: "ERC-20 with ERC20Votes. OpenZeppelin Governor (3-day voting period, 4% quorum, 0.1% proposal threshold). 48-hour TimelockController.",
+      },
+      {
+        type: "heading",
+        text: "Stress Test Finding:",
+      },
+      {
+        type: "paragraph",
+        text: "At 60% token price decline from launch, early investor selling pressure would exceed daily buy demand by ~3× in month 2. Mitigation: implemented a 6-month post-cliff lock-up on 50% of investor allocation (beyond the standard cliff) and added a buy-back fund (2% of treasury USDC) that activates automatically when token price falls below the 30-day VWAP × 0.6.",
+      },
+      {
+        type: "heading",
+        text: "Results",
+      },
+      {
+        type: "table",
+        headers: ["Metric", "Result"],
+        rows: [
+          ["Raise amount (private round pre-token)", "$12M"],
+          ["Airdrop recipients", "12,000 addresses"],
+          ["Unique holders at 90 days", "3,400"],
+          ["Governance proposals in first 6 months", "8"],
+          ["Quorum achieved", "7 of 8 proposals"],
+          ["Token price at 6 months vs launch", "+18%"],
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Project cost: $78,000 (tokenomics + contracts + audit + DAO interface + airdrop tooling). Timeline: 14 weeks.",
+      },
+    ],
+    faqs: [],
+    cta: {
+      title: "Ready to Launch Your Token?",
+      description: "Let's design sustainable tokenomics and governance.",
+      primaryText: "Book a Free Strategy Call",
+      secondaryText: "Explore Our Token Launch Services",
+    },
+  },
 ];
 
 const caseStudyImages = [

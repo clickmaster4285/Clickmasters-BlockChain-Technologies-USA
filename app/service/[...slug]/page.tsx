@@ -24,31 +24,62 @@ import { getContentPage } from "@/data/content-pages";
 
 const CONSULTING_SERVICE_SLUG = "blockchain-consulting";
 
-const contentLibraryTopics = [
+const contentLibraryTopics: Array<{
+  title: string;
+  description: string;
+  links: Array<[string, string]>;
+}> = [
   {
     title: "Blockchain services",
     description:
       "Explore smart contract development, DeFi protocols, NFT systems, crypto wallets, exchanges, enterprise blockchain, and consulting.",
+    links: [
+      ["All blockchain services", "/service"],
+      ["Hire blockchain developers", "/hire"],
+      ["Case studies", "/case-studies"],
+    ],
   },
   {
     title: "Industry applications",
     description:
       "See practical blockchain use cases and implementation patterns across healthcare, finance, supply chain, real estate, energy, manufacturing, and more.",
+    links: [
+      ["Industry pages", "/industries"],
+      ["Location pages", "/locations"],
+      ["Use-case comparisons", "/comparison"],
+    ],
   },
   {
     title: "Technical deep dives",
     description:
       "Learn about Solidity patterns, DeFi design, tokenomics, zero-knowledge proofs, cross-chain interoperability, and Layer 2 development.",
+    links: [
+      ["How-to guides", "/howto"],
+      ["Development process guides", "/process"],
+      ["Glossaries", "/glossary"],
+    ],
   },
   {
     title: "Regulation and compliance",
     description:
       "Review considerations spanning US regulators, EU MiCA, healthcare privacy, and defense-sector requirements.",
+    links: [
+      ["Blockchain news and regulatory updates", "/news"],
+      ["FAQ guides", "/faqs"],
+      ["Lists and explainers", "/listicles"],
+    ],
   },
   {
     title: "Tools and practical resources",
     description:
       "Use planning guides, ROI calculators, deployment checklists, audit preparation material, developer resources, and glossaries.",
+    links: [
+      ["Cost guides", "/cost"],
+      ["Calculators", "/calculators"],
+      ["Templates", "/templates"],
+      ["Tools", "/tools"],
+      ["Resources", "/resources"],
+    ],
   },
 ];
 
@@ -144,9 +175,98 @@ function ContentLibraryPage({ title }: { title: string }) {
                   <p className="mt-2 leading-7 text-slate-700">
                     {topic.description}
                   </p>
+                  <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
+                    {topic.links.map(([label, href]) => (
+                      <li key={href}>
+                        <Link
+                          href={href}
+                          className="text-amber-800 underline-offset-4 hover:underline"
+                        >
+                          {label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
                 </article>
               ))}
             </div>
+          </section>
+
+          <section className="mt-14" aria-labelledby="library-path-heading">
+            <div className="max-w-3xl">
+              <h2
+                id="library-path-heading"
+                className="text-3xl font-bold tracking-tight text-slate-950 md:text-4xl"
+              >
+                How to use this library
+              </h2>
+              <p className="mt-4 leading-7 text-slate-700">
+                Most teams arrive with an idea and a deadline, not a technical
+                specification. Working through the library in this order keeps
+                early decisions cheap and reversible.
+              </p>
+            </div>
+            <ol className="mt-8 grid gap-5 md:grid-cols-3">
+              {[
+                [
+                  "1. Test the use case",
+                  "Start with the industry pages and comparisons. Check whether several independent parties really need a shared record, or whether a conventional database would do the job for less.",
+                ],
+                [
+                  "2. Choose the architecture",
+                  "Use the how-to guides, process guides and glossaries to compare public, private and Layer 2 options, and to understand custody, upgradeability and security trade-offs.",
+                ],
+                [
+                  "3. Plan budget and scope",
+                  "Use the cost guides and calculators for indicative budgets, then the scope, statement-of-work and RFP templates to brief vendors consistently.",
+                ],
+              ].map(([heading, body]) => (
+                <li
+                  key={heading}
+                  className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
+                >
+                  <h3 className="text-lg font-bold text-slate-950">
+                    {heading}
+                  </h3>
+                  <p className="mt-2 leading-7 text-slate-700">{body}</p>
+                </li>
+              ))}
+            </ol>
+          </section>
+
+          <section className="mt-14" aria-labelledby="library-faq-heading">
+            <h2
+              id="library-faq-heading"
+              className="text-3xl font-bold tracking-tight text-slate-950 md:text-4xl"
+            >
+              Common questions about the library
+            </h2>
+            <dl className="mt-8 grid gap-5 md:grid-cols-3">
+              {[
+                [
+                  "Who is the library written for?",
+                  "Founders, product owners and enterprise teams who need to make blockchain decisions without a full in-house engineering team, plus developers who want a quick reference for patterns, terms and costs.",
+                ],
+                [
+                  "How current are the figures?",
+                  "Cost ranges are indicative estimates, not quotes, and protocol details change. Dated news and yearly editions are labelled as such, so check the publication date before relying on a figure.",
+                ],
+                [
+                  "Can I reuse the templates?",
+                  "Yes. The scope, statement-of-work, RFP and specification templates are starting points to adapt with your own legal and technical advisers before you send them to a vendor.",
+                ],
+              ].map(([question, answer]) => (
+                <div
+                  key={question}
+                  className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
+                >
+                  <dt className="text-lg font-bold text-slate-950">
+                    {question}
+                  </dt>
+                  <dd className="mt-2 leading-7 text-slate-700">{answer}</dd>
+                </div>
+              ))}
+            </dl>
           </section>
 
           <section className="mt-14 rounded-3xl bg-slate-900 px-8 py-10 text-white md:px-12 md:py-14">

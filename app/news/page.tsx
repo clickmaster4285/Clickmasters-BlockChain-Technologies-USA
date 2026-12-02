@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
+import SectionIndex from "@/components/SectionIndex";
 import BackToTop from "@/components/ui/BackToTop";
 import NewsCard from "@/components/news/NewsCard";
 import { createMetadata } from "@/config/metadata";
@@ -280,6 +281,7 @@ export default async function NewsPage({ searchParams }: NewsPageProps) {
         </section>
       </main>
 
+      <SectionIndex type="news" noun="news articles" />
       <Footer />
       <BackToTop />
     </div>
