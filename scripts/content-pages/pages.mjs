@@ -1129,4 +1129,114 @@ export const PAGES = [
       }
     ]
   },
+  {
+    key: "blockchain-development-finance",
+    source: "blockchain-development-finance-seo/11-page-content.md",
+    h1: "Blockchain Development for Financial Services",
+    path: "/industries/blockchain-development-finance",
+    navLabel: "Financial Services",
+    kicker: "Financial Services Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for Financial Services",
+      description:
+        "Blockchain development for banks, asset managers and capital markets: tokenized funds, deposit tokens, repo and settlement systems built to US compliance rules.",
+    },
+    imageDir: "blockchain-development-finance",
+    og: "og-blockchain-development-financial-services.webp",
+    hero: {
+      file: "blockchain-development-financial-services-architecture.webp",
+      alt: "Financial services blockchain stack: core banking and treasury, integration layer, ledger and smart contracts, compliance controls, counterparties",
+    },
+    images: [
+      {
+        heading: "Where Banks and Asset Managers Use Blockchain in Production",
+        file: "financial-blockchain-deployments-production-pilot-closed.webp",
+        alt: "Financial blockchain deployments grouped as production, pilot and closed, from Kinexys and repo ledgers to shut-down trade finance networks",
+      },
+      {
+        heading: "Three Failure Modes That Sink Financial Blockchain Projects",
+        file: "financial-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of financial blockchain projects: unfunded consortia, copying legacy systems onto a ledger, and late compliance",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "financial-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "Reference architecture for financial blockchain: what goes on-chain and what stays off-chain for assets, identity, rules, keys, integration and monitoring",
+      },
+      {
+        heading: "Choosing a Platform",
+        file: "permissioned-vs-public-blockchain-for-banks.webp",
+        alt: "Permissioned, hybrid and public blockchain options for banks compared by examples, good fit and watch-outs",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "us-financial-blockchain-compliance-controls.webp",
+        alt: "US obligations mapped to blockchain build controls: securities transfer restrictions, freeze roles, Travel Rule, sanctions, records and custody",
+      },
+      {
+        heading: "The LEDGER Delivery Method",
+        file: "financial-blockchain-six-stage-delivery-method.webp",
+        alt: "Six-stage financial blockchain delivery: regulatory map, economics and fit, design, governance, engineering and integration, audit and run",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-supply-chain",
+    source: "blockchain-development-supply-chain-seo/11-page-content.md",
+    h1: "Blockchain Development for Supply Chain Traceability and Provenance",
+    path: "/industries/blockchain-development-supply-chain",
+    navLabel: "Supply Chain",
+    kicker: "Supply Chain Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for Supply Chain",
+      description:
+        "Blockchain development for supply chain traceability and provenance: shared FSMA 204, DSCSA and UFLPA records across suppliers, plants and brand owners.",
+    },
+    imageDir: "blockchain-development-supply-chain",
+    og: "og-blockchain-development-supply-chain.webp",
+    hero: {
+      file: "blockchain-development-supply-chain-traceability-architecture.webp",
+      alt: "Supply chain traceability stack: partner systems, EPCIS integration layer, shared ledger of event fingerprints, brand owner, regulators and customers",
+    },
+    images: [
+      {
+        heading: "Where Supply Chain Blockchain Runs Today",
+        file: "supply-chain-blockchain-networks-running-and-shut-down.webp",
+        alt: "Supply chain blockchain networks by status: Walmart food traceability and Tracr running, MediLedger verification moved to NABP, TradeLens shut down",
+      },
+      {
+        heading: "Three Failure Modes in Supply Chain Blockchain Projects",
+        file: "supply-chain-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of supply chain blockchain projects: a network owned by one competitor, bad data recorded permanently, and building to a moved deadline",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "supply-chain-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "Supply chain blockchain reference architecture: what goes on-chain and what stays off-chain for products, events, documents, partners, sensors and integration",
+      },
+      {
+        heading: "Choosing a Platform",
+        file: "supply-chain-blockchain-platform-choice.webp",
+        alt: "Supply chain platform options compared: permissioned ledgers, public anchoring and a shared database with no blockchain, with good fit and watch-outs",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "supply-chain-traceability-regulation-dates-us-eu.webp",
+        alt: "Supply chain traceability rule dates: UFLPA 2022, DSCSA 2023 and 2025, EUDR December 2026, EU battery passport 2027, DSCSA small dispensers 2027, FSMA 204 2028",
+      },
+      {
+        heading: "The TRACE Delivery Method",
+        file: "supply-chain-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage supply chain blockchain delivery: trading partners and rules, records design and fit, architecture and governance, connect and build, evaluate and expand",
+      },
+    ],
+  },
 ];

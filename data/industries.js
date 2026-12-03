@@ -2,174 +2,639 @@ const industries = [
   {
     id: 1,
     slug: "blockchain-development-finance",
-    title:
-      "Blockchain Development for Financial Services — Settlement, Compliance, and Capital Markets Infrastructure",
-    excerpt:
-      "Since 2014, we have delivered 1,000+ blockchain projects for financial services businesses. We build permissioned ledgers, smart contract settlement systems, and DeFi infrastructure that operate inside your compliance framework.",
+    title: "Blockchain Development for Financial Services — Tokenization, Settlement and Compliance for Banks and Asset Managers",
+    excerpt: "Blockchain development for banks, asset managers and capital markets: tokenized funds, deposit tokens, repo and settlement systems built to US compliance rules.",
     category: "Industry",
     author: "ClickMasters Team",
     date: "2025-06-23",
-    readTime: "10 min read",
+    readTime: "19 min read",
     image: "/assets/finance-industry.svg",
     hero: {
       badge: "FINANCIAL SERVICES",
-      title:
-        "Blockchain Development for Financial Services — Settlement, Compliance, and Capital Markets Infrastructure",
-      description:
-        "Since 2014, we have delivered 1,000+ blockchain projects for financial services businesses. We build permissioned ledgers, smart contract settlement systems, and DeFi infrastructure that operate inside your compliance framework — not around it.",
+      title: "Blockchain Development for Financial Services and Capital Markets",
+      description: "We design and build tokenization, settlement and shared-ledger systems for banks, asset managers and market infrastructure firms. Regulatory mapping, audited contracts and core-system integration are planned together from the first week.",
     },
     credibility: [
-      "Financial services since 2014",
-      "1,000+ projects",
-      "FinCEN-aligned AML architecture",
-      "Hyperledger Fabric, private Ethereum, Quorum",
+      "Building blockchain systems since 2014",
+      "Permissioned and public-chain delivery",
+      "US regulatory mapping in discovery",
+      "Independent audit before go-live",
     ],
     content: [
       {
         type: "featuredAnswer",
-        text: "The financial services sector is where blockchain creates the most documentable, auditable business value: real-time settlement eliminates counterparty risk, smart contracts automate agreement enforcement, and immutable audit trails reduce regulatory preparation costs by 60–80%. According to Deloitte's 2024 Global Blockchain Survey, 76% of financial services executives expect blockchain to serve as a strong alternative to existing financial systems within five years.",
+        text: "Blockchain development for financial services is the design and engineering of shared-ledger systems for regulated institutions: tokenized funds and deposits, on-chain settlement, collateral movement and audit-ready records. For banks, asset managers and market infrastructure firms, it means the ledger, the smart contracts and the compliance controls are built together and connected to existing core systems.",
       },
       {
         type: "heading",
-        text: "The Financial Services Blockchain Use Cases That Deliver Measurable ROI",
+        text: "What Blockchain Development for Financial Services Covers",
+      },
+      {
+        type: "paragraph",
+        text: "This page is for regulated institutions: commercial and custody banks, asset and fund managers, broker-dealers, transfer agents, and the firms that run payment and settlement infrastructure. The work is wholesale. It moves cash, securities and collateral between institutions, and every design decision has to survive a supervisory exam, an external audit and an operational risk review. If you are building a consumer app, wallet or neobank feature, our page on [blockchain development for fintech companies](/industries/blockchain-development-fintech) covers that work.",
+      },
+      {
+        type: "paragraph",
+        text: "Clickmasters has built blockchain systems since 2014 and has delivered 1,000+ projects across finance, real estate and enterprise. For a financial client the deliverable is rarely a single smart contract. It is a ledger design, the controls around it, and the integrations that let treasury, operations and compliance teams use it without changing how they report.",
+      },
+      {
+        type: "paragraph",
+        text: "The market has moved past proofs of concept. J.P. Morgan reports more than $4 trillion in transaction volume across its [Kinexys platform](https://www.jpmorgan.com/kinexys/index) since inception and more than $7 billion in average daily volume. Broadridge's Distributed Ledger Repo platform settled about [$7.6 trillion of repo in October 2026](https://fxnewsgroup.com/forex-news/platforms/broadridges-dlr-platform-processes-345bn-in-daily-repo-transactions-in-october-2026/). For most institutions the open question is no longer whether the technology works. It is which workflow justifies the integration, audit and compliance cost.",
       },
       {
         type: "heading",
-        text: "Payment and Settlement Automation",
+        text: "Where Banks and Asset Managers Use Blockchain in Production",
       },
       {
         type: "paragraph",
-        text: "Cross-border payment settlement through correspondent banking takes 3–5 business days and costs 2–5% in fees. Blockchain settlement is 24/7, real-time, and costs a fraction of SWIFT processing. For financial services businesses with international transaction volume, this is not a theoretical efficiency — it is a calculable annual saving. Smart contract-based settlement eliminates the need for a clearinghouse to stand between counterparties.",
-      },
-      {
-        type: "heading",
-        text: "Securities and Asset Tokenization",
-      },
-      {
-        type: "paragraph",
-        text: "Tokenizing equity, debt, and fund shares opens illiquid assets to secondary market trading and reduces issuance cost versus traditional securities placement. Under SEC Regulation D and Regulation A+, US financial businesses can issue tokenized securities to accredited investors and the general public respectively. We build SEC-compliant tokenization platforms with transfer restriction enforcement, KYC/AML investor onboarding, and automated distribution.",
-      },
-      {
-        type: "heading",
-        text: "Trade Finance Automation",
-      },
-      {
-        type: "paragraph",
-        text: "Letters of credit that take 7–14 days through traditional documentary processes take hours with smart contract automation. We build trade finance platforms that issue digital letters of credit, track document submission against contract conditions, and release payment automatically on documentary compliance — eliminating the correspondent bank layer.",
-      },
-      {
-        type: "heading",
-        text: "Interbank Reconciliation",
-      },
-      {
-        type: "paragraph",
-        text: "Financial institutions processing trades between each other maintain separate ledgers that must be reconciled daily. A permissioned blockchain shared between counterparties provides a single source of truth — eliminating the reconciliation cycle entirely. We have delivered interbank settlement networks on Hyperledger Fabric that reduced settlement from T+3 to same-session.",
-      },
-      {
-        type: "heading",
-        text: "DeFi Protocol Development for Institutional Markets",
-      },
-      {
-        type: "paragraph",
-        text: "Permissioned DeFi lending, yield optimization, and liquidity pools for institutional investors require KYC-verified counterparties, audited risk parameters, and compliance architecture compatible with institutional investment mandates. We build institutional DeFi infrastructure that delivers on-chain yield inside a compliance framework.",
-      },
-      {
-        type: "heading",
-        text: "Crypto Payment Gateway",
-      },
-      {
-        type: "paragraph",
-        text: "Accept cryptocurrency payments from customers with instant settlement, FinCEN-aligned transaction monitoring, and fiat conversion at your preferred settlement currency.",
-      },
-      {
-        type: "heading",
-        text: "Why Financial Services Clients Choose Clickmasters",
-      },
-      {
-        type: "paragraph",
-        text: "We understand what 'compliance-first' actually means for a US financial services business: FinCEN MSB registration implications, Bank Secrecy Act AML program requirements, SEC Regulation D structuring for tokenized securities, and the OCC's interpretive letters on digital asset custody. These are not abstract compliance concepts — they are design constraints that determine the architecture of every system we build for regulated financial clients.",
-      },
-      {
-        type: "paragraph",
-        text: "The compliance architecture is designed before the smart contracts are written. Every financial services blockchain engagement begins with a regulatory assessment: What FinCEN classification applies to this system? What SEC exemption covers this offering? What AML program does the Bank Secrecy Act require? The answers to these questions determine the technical design. We do not retrofit compliance onto completed systems.",
+        text: "The table lists named, public deployments. Together they show which patterns have reached production scale and which are still pilots. Figures come from the operators or regulators and were checked on 3 December 2026.",
       },
       {
         type: "table",
         headers: [
-          "Financial Services Requirement",
-          "Clickmasters Approach",
-          "Generic Blockchain Agency",
+          "Deployment",
+          "What it does",
+          "Status (December 2026)",
         ],
         rows: [
           [
-            "FinCEN/BSA compliance architecture",
-            "Built in — regulatory assessment phase 1",
-            "Usually not addressed",
+            "J.P. Morgan Kinexys",
+            "Deposit-token payments, programmable payments, on-chain FX and intraday liquidity for institutional clients",
+            "Production. More than $7 billion average daily volume, per J.P. Morgan",
           ],
           [
-            "SEC-compliant security token structure",
-            "Yes — Reg D/A+ experience",
-            "Rarely",
+            "Broadridge Distributed Ledger Repo",
+            "Records and settles repo transactions on a shared ledger, so collateral can move within the day",
+            "Production. About $345 billion a day and $7.6 trillion in October 2026",
           ],
           [
-            "Permissioned network (not public chain)",
-            "Yes — Hyperledger/private ETH",
-            "Often public chain default",
+            "Tokenized US Treasury funds (BlackRock BUIDL, Franklin Templeton BENJI, Ondo USDY, Circle USYC and others)",
+            "Fund shares issued and transferred as tokens to verified holders",
+            "Production. About $14.3 billion distributed value across 123 products, per [rwa.xyz](https://app.rwa.xyz/treasuries)",
           ],
           [
-            "Interbank integration capability",
-            "Yes — API-first enterprise design",
-            "Rarely",
+            "DTC tokenized entitlements pilot",
+            "DTC participants can hold entitlements to highly liquid securities on a ledger while Cede & Co. stays the registered owner",
+            "Three-year pilot under SEC staff [no-action relief](https://www.sec.gov/files/tm/no-action/dtc-nal-121125.pdf) granted in December 2025",
           ],
           [
-            "NDA before discovery",
-            "Yes — mutual NDA pre-call",
-            "Usually on request",
+            "BIS Project Agorá",
+            "Tokenized central bank reserves and commercial bank deposits on one programmable platform for cross-border payments",
+            "Real-value test in July 2026: about CHF 800,000 across 30 transactions, about 80 seconds on average to settle, per the [BIS](https://www.bis.org/project/agora)",
           ],
-          ["Independent audit", "Yes — mandatory", "Optional"],
+          [
+            "Swift shared ledger",
+            "Blockchain-based ledger for 24/7 cross-border payments between banks",
+            "Announced in September 2025 with more than 30 institutions. First use case: real-time cross-border payments",
+          ],
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The pattern is consistent. Production volume sits in wholesale cash, repo and fund shares, where a small group of large participants agrees to share one ledger. Multi-bank trade networks have a much weaker record, as the next section shows.",
+      },
+      {
+        type: "heading",
+        text: "Three Failure Modes That Sink Financial Blockchain Projects",
+      },
+      {
+        type: "subheading",
+        text: "1. A consortium where no one pays for the network",
+      },
+      {
+        type: "paragraph",
+        text: "Trade finance was the first large test of bank consortia, and it went badly. we.trade, owned by 12 European banks, closed in 2022. Marco Polo, built on Corda with more than 30 bank backers, entered insolvency in 2023. Contour told members in October 2023 that it would stop operating on 30 November 2023 after its bank shareholders declined to fund it further ([Global Trade Review](https://www.gtreview.com/news/fintech/exclusive-contour-to-shut-down-as-bank-shareholders-pull-funding/)). The software worked. The networks failed because no member had a business case strong enough to fund shared infrastructure, and corporate users never joined at scale. The cost was the full build plus years of integration work at each member bank.",
+      },
+      {
+        type: "subheading",
+        text: "2. Copying a legacy system onto a ledger",
+      },
+      {
+        type: "paragraph",
+        text: "The Australian Securities Exchange spent about seven years on a distributed-ledger replacement for its CHESS clearing and settlement system. It cancelled the project in November 2022 and booked a pre-tax write-off of A$245–255 million ([iTnews](https://www.itnews.com.au/news/asx-axes-blockchain-based-core-replacement-587904)). ASX said the design would not meet its or the market's standards, and the external review found significant gaps in delivery capability. Rebuilding every feature of a central system on a distributed one adds coordination cost without removing work. A ledger earns its place when it removes a reconciliation step, an intermediary or a settlement delay that the old design could not.",
+      },
+      {
+        type: "subheading",
+        text: "3. Compliance added after the contracts are written",
+      },
+      {
+        type: "paragraph",
+        text: "A token that any wallet can receive can also reach a sanctioned address. Transfer restrictions for private securities, Travel Rule records for transmittals of $3,000 or more, sanctions screening, and the freeze capability that payment stablecoin issuers must have all change the contract design. Added late, they force a redeploy and a second audit, and they often require holders to migrate to a new contract. We map these obligations before any contract code is written.",
+      },
+      {
+        type: "heading",
+        text: "Use Cases for Banks, Asset Managers and Capital Markets",
+      },
+      {
+        type: "paragraph",
+        text: "Each use case lists the mechanism, what changes for operations, and where to read more. Results depend on transaction volume and on how many counterparties join, so we model them in the business case instead of promising them here.",
+      },
+      {
+        type: "subheading",
+        text: "Tokenized funds and money market fund shares",
+      },
+      {
+        type: "paragraph",
+        text: "Mechanism: fund shares are issued as tokens, the transfer agent's register stays in sync with the ledger, and transfers are limited to verified holders on an allow-list. Outcome: shares can move or serve as collateral outside dealing cut-off times, and distributions can be calculated and paid by contract. See [asset tokenization platform development](/service/asset-tokenization-platform) for the platform build.",
+      },
+      {
+        type: "subheading",
+        text: "Wholesale settlement with tokenized deposits or stablecoins",
+      },
+      {
+        type: "paragraph",
+        text: "Mechanism: a bank-issued deposit token or a regulated payment stablecoin settles the cash leg, and a contract releases payment only when agreed conditions are met, such as invoice approval or delivery of the asset. Outcome: settlement runs 24/7 between participants, with fewer correspondent hops and a shared status record that removes most payment queries. A tokenized deposit remains a liability of the issuing bank. A payment stablecoin falls under the GENIUS Act from January 2027. The choice changes the legal, capital and accounting treatment, so we settle it in discovery. For merchant and B2B acceptance flows, see [crypto payment gateway development](/service/crypto-payment-gateway-development).",
+      },
+      {
+        type: "subheading",
+        text: "Intraday repo and collateral mobility",
+      },
+      {
+        type: "paragraph",
+        text: "Mechanism: collateral stays with the custodian while ownership or pledge status changes on a shared ledger, so a repo can open and close within the same day. Outcome: treasury desks can source liquidity for hours instead of overnight, and collateral moves without a custodian-to-custodian transfer. Measured by volume, this is the most mature institutional pattern.",
+      },
+      {
+        type: "subheading",
+        text: "Delivery versus payment for tokenized securities",
+      },
+      {
+        type: "paragraph",
+        text: "Mechanism: the asset leg and the cash leg settle in one atomic transaction, or neither settles. Outcome: principal risk between trade and settlement disappears for trades on the ledger. Most US securities trades have settled on T+1 since 28 May 2024 ([SEC](https://www.sec.gov/news/press-release/2024-62)), so the gain is less about speed than about fewer failed trades, less pre-funding and less manual matching. Settling every trade gross can need more liquidity than netting, and the design has to plan for that.",
+      },
+      {
+        type: "subheading",
+        text: "Private credit and structured product tokenization",
+      },
+      {
+        type: "paragraph",
+        text: "Mechanism: loan participations, notes or fund interests are issued with transfer restrictions and payment waterfall logic in the contracts, and servicing data arrives through an oracle. Outcome: the cap table and the waterfall run from one record, and investors see their positions without a spreadsheet hand-off. See [private credit tokenization](/service/private-credit-tokenization).",
+      },
+      {
+        type: "subheading",
+        text: "Shared-ledger reconciliation between counterparties",
+      },
+      {
+        type: "paragraph",
+        text: "Mechanism: counterparties that each keep their own records of the same trades write to one permissioned ledger, with channels or private data collections keeping commercial terms private. Outcome: breaks are caught when the trade is entered instead of in the end-of-day reconciliation. A permissioned network built with [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) often fits, provided the participants agree who runs and pays for the nodes.",
+      },
+      {
+        type: "subheading",
+        text: "Trade finance documents",
+      },
+      {
+        type: "paragraph",
+        text: "Mechanism: letters of credit, bills of lading and invoices become shared digital records, and payment is released when the documents match the contract terms. Outcome: fewer couriered documents and manual checks. Given the consortium failures above, we recommend this only where one bank, one corporate group or an existing platform will carry the network costs.",
+      },
+      {
+        type: "subheading",
+        text: "Permissioned access to on-chain lending and liquidity",
+      },
+      {
+        type: "paragraph",
+        text: "Mechanism: lending or liquidity pools open only to verified institutions, with risk parameters set through governance and audited. Outcome: institutional desks can reach on-chain liquidity inside their investment mandate. This is a specialist protocol build. See [DeFi development](/service/defi-development-company).",
+      },
+      {
+        type: "paragraph",
+        text: "For a worked example of the settlement pattern, read our [illustrative cross-border settlement scenario](/case-studies/case-study-blockchain-settlement-financial-services). Its figures are examples, not verified client results.",
+      },
+      {
+        type: "heading",
+        text: "Reference Architecture: What Goes On-Chain and What Stays Off-Chain",
+      },
+      {
+        type: "paragraph",
+        text: "Most financial data should never touch a ledger. Personal data, core banking balances, pricing models and documents stay off-chain. The ledger holds only the facts that several parties must agree on.",
+      },
+      {
+        type: "table",
+        headers: [
+          "Layer",
+          "On-chain",
+          "Off-chain",
+          "Typical components",
+        ],
+        rows: [
+          [
+            "Asset and cash",
+            "Token balances, ownership and pledge status, settlement events",
+            "Fund accounting, general ledger, core banking balances",
+            "Permissioned token contracts (such as ERC-3643), Fabric chaincode or Daml contracts",
+          ],
+          [
+            "Identity and eligibility",
+            "Allow-list status or a credential reference, never personal data",
+            "KYC files, accredited-investor evidence, sanctions results",
+            "KYC provider, identity registry contract",
+          ],
+          [
+            "Business rules",
+            "Transfer restrictions, settlement conditions, distribution logic",
+            "Pricing, NAV calculation, credit decisions",
+            "Audited smart contracts, with price and NAV data delivered by oracle",
+          ],
+          [
+            "Keys and custody",
+            "Signatures and multi-party approval policies",
+            "Key material, approval workflows",
+            "HSM or MPC custody, policy engine",
+          ],
+          [
+            "Integration",
+            "Events emitted for each state change",
+            "Core banking, order management, treasury, ERP, reporting",
+            "Event indexers, APIs, ISO 20022 message mapping",
+          ],
+          [
+            "Monitoring and reporting",
+            "Complete event history",
+            "Transaction monitoring, SAR workflow, regulatory reports",
+            "Blockchain analytics, SIEM, reporting data warehouse",
+          ],
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Two rules shape every design. No personal data goes on an immutable ledger. And every on-chain state change must map to an entry that your books and records can explain to an auditor.",
+      },
+      {
+        type: "heading",
+        text: "Choosing a Platform: Permissioned, Public or Hybrid",
+      },
+      {
+        type: "paragraph",
+        text: "There is no default chain for finance. The choice follows from who the participants are, what must stay private, and whether the asset has to reach investors and custodians outside a closed group.",
+      },
+      {
+        type: "table",
+        headers: [
+          "Platform",
+          "Model",
+          "Good fit",
+          "Watch-outs",
+        ],
+        rows: [
+          [
+            "Hyperledger Fabric",
+            "Permissioned, with channels and private data collections",
+            "Bilateral or consortium reconciliation, internal ledgers",
+            "No native token standard. v2.5 is the long-term support line and 3.x adds BFT ordering. Consortium governance is needed",
+          ],
+          [
+            "Hyperledger Besu (permissioned)",
+            "Permissioned Ethereum client",
+            "Bank-run networks that want Ethereum tooling and later public-chain interoperability",
+            "Built-in Tessera privacy and contract-based permissioning are being removed, so privacy is designed at the application layer",
+          ],
+          [
+            "Canton Network (Daml)",
+            "Permissioned, interoperable network with sub-transaction privacy",
+            "Multi-party workflows that need strong privacy, such as collateral and repo",
+            "Smaller developer pool. Daml skills required",
+          ],
+          [
+            "Ethereum mainnet",
+            "Public, permissionless base layer",
+            "Tokenized funds and assets that need broad distribution and custody support",
+            "Fees vary with demand and transfers are publicly visible. Permissioned token logic is required",
+          ],
+          [
+            "Ethereum layer 2 networks (such as Arbitrum or Base)",
+            "Public rollups that settle to Ethereum",
+            "Lower-cost transfers for tokenized assets and payments",
+            "Sequencer and bridge risk. Check each network's upgrade controls",
+          ],
+          [
+            "GoQuorum and other legacy private EVM networks",
+            "Permissioned EVM",
+            "Existing deployments only",
+            "GoQuorum is no longer actively developed by Consensys. Plan a migration path, usually to Besu",
+          ],
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Many institutions end up with a hybrid: private workflow on a permissioned ledger, with distribution or settlement on a public chain. Our [public vs private blockchain comparison for enterprises](/comparison/public-vs-private-blockchain-enterprise) sets out the trade-offs in more detail.",
+      },
+      {
+        type: "heading",
+        text: "US Regulatory and Compliance Requirements",
+      },
+      {
+        type: "paragraph",
+        text: "US rules for banks and digital assets changed more in 2025 and 2026 than in the previous five years. This summary is current to 3 December 2026. It is not legal advice, and every engagement includes review by your own counsel and compliance team.",
+      },
+      {
+        type: "subheading",
+        text: "Bank permissions and custody",
+      },
+      {
+        type: "paragraph",
+        text: "The OCC's [Interpretive Letter 1183](https://www.occ.gov/news-issuances/news-releases/2025/nr-occ-2025-16.html) (March 2025) confirmed that national banks and federal savings associations may provide crypto-asset custody, hold stablecoin reserves and take part in node networks without prior supervisory non-objection. Interpretive Letter 1184 (May 2025) added that banks may buy and sell custodied assets at a customer's direction and may outsource these activities, subject to third-party risk management. The FDIC (FIL-7-2025, March 2025) and the Federal Reserve (April 2025) withdrew their prior-notice requirements, and the SEC's SAB 122 rescinded SAB 121 in January 2025. Examiners still expect safe and sound operation, so the same risk management evidence is needed as for any new activity.",
+      },
+      {
+        type: "subheading",
+        text: "Payment stablecoins under the GENIUS Act",
+      },
+      {
+        type: "paragraph",
+        text: "The GENIUS Act became law on 18 July 2025. The OCC issued its [final implementing rule](https://occ.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html) on 21 October 2026, and the Act and the rule take effect on 18 January 2027. Issuers need full reserve backing with liquid assets, redemption policies and monthly reserve disclosure, and they may not pay holders interest or yield simply for holding the stablecoin. FinCEN and OFAC proposed AML and sanctions program rules for issuers in April 2026, including the technical ability to block, freeze and reject transactions. That freeze capability is a contract design requirement, not just a policy.",
+      },
+      {
+        type: "subheading",
+        text: "Securities law and tokenized assets",
+      },
+      {
+        type: "paragraph",
+        text: "A tokenized security is still a security. Private offerings use Regulation D. Regulation A Tier 2 allows up to $75 million in 12 months, with investment limits for non-accredited investors, and Regulation Crowdfunding allows up to $5 million. In September 2026 the SEC issued a five-year exemptive order for trading tokenized NMS stocks on qualifying venues. The CLARITY Act market structure bill passed the House in July 2025 but failed a Senate cloture vote on 15 September 2026, so the split between SEC and CFTC jurisdiction over many digital assets remains unsettled.",
+      },
+      {
+        type: "subheading",
+        text: "BSA/AML, sanctions and commercial law",
+      },
+      {
+        type: "paragraph",
+        text: "A blockchain rail does not change Bank Secrecy Act duties: customer due diligence, transaction monitoring, suspicious activity reports, currency transaction reports for cash over $10,000, Travel Rule records for transmittals of $3,000 or more, and OFAC screening. FinCEN's 2019 guidance (FIN-2019-G001) explains when convertible virtual currency activity counts as money transmission. When tokens serve as collateral, the 2022 UCC amendments (Article 12, controllable electronic records) set rules on control and good-faith purchase in the states that have enacted them.",
+      },
+      {
+        type: "table",
+        headers: [
+          "Obligation",
+          "Source",
+          "What it changes in the build",
+        ],
+        rows: [
+          [
+            "Transfer restrictions for private securities",
+            "SEC Regulation D and Rule 144",
+            "Allow-listed transfers, lock-up timers, and forced transfer by an authorized agent",
+          ],
+          [
+            "Freeze, block and reject",
+            "GENIUS Act and the proposed FinCEN/OFAC rule",
+            "Contract-level freeze and burn roles under multi-party approval",
+          ],
+          [
+            "Travel Rule records",
+            "31 CFR 1010.410(f) and FinCEN's 2019 guidance",
+            "Off-chain exchange of originator and beneficiary data linked to each transfer",
+          ],
+          [
+            "Sanctions screening",
+            "OFAC regulations",
+            "Address screening before each transaction and monitoring after it",
+          ],
+          [
+            "Books and records",
+            "Bank and broker-dealer recordkeeping rules",
+            "Event indexing mapped to the general ledger, with retention rules",
+          ],
+          [
+            "Custody controls",
+            "OCC Interpretive Letters 1183 and 1184, SOC 1 and SOC 2 expectations",
+            "HSM or MPC key custody, dual control and documented key ceremonies",
+          ],
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "We build these controls with your compliance team. The identity, screening and monitoring components share architecture with our [KYC and AML compliance builds](/service/crypto-exchange-kyc-aml).",
+      },
+      {
+        type: "heading",
+        text: "The LEDGER Delivery Method",
+      },
+      {
+        type: "paragraph",
+        text: "LEDGER is the six-stage method we use with regulated financial clients. Each stage ends with a named document, so your risk, compliance and procurement teams can review the work before the next stage starts.",
+      },
+      {
+        type: "list",
+        items: [
+          "L: Legal and regulatory map (weeks 1–3). With your counsel, we list the charters, licenses, exemptions and rules that apply to the workflow. Output: Regulatory Requirements Register.",
+          "E: Economics and fit (weeks 2–4). We model the cost of the current process, the volume needed to break even, and which counterparties must join. Output: Business Case and Fit Assessment, including a written no-go recommendation if the numbers do not hold.",
+          "D: Design of ledger, contracts and controls (weeks 4–8). Platform choice, the on-chain and off-chain data split, key custody and integration points. Output: Solution Architecture and Control Design.",
+          "G: Governance and operating model (weeks 6–9, overlapping design). Who runs nodes, who can upgrade or pause contracts, and how incidents and disputes are handled. Output: Network Governance Rulebook.",
+          "E: Engineering and integration (weeks 8–20 for a typical pilot). Contracts, APIs, core and reporting integration, monitoring and test environments. Output: tested release with an Integration Test Report.",
+          "R: Review, audit and run (final 4–6 weeks, then ongoing). Independent smart contract audit, penetration test, operational risk review, go-live and hypercare. Output: Audit Report with Remediation Log, and a Production Runbook.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The audit stage follows our documented [smart contract audit process](/process/smart-contract-audit-process). No audit can prove code is free of vulnerabilities, so production systems also get monitoring, pause controls and an incident runbook.",
+      },
+      {
+        type: "heading",
+        text: "Cost and Timeline Ranges",
+      },
+      {
+        type: "paragraph",
+        text: "The figures below are starting points, not quotes. Scope, the number of integrations and the regulatory work set the final price, and we give a fixed-scope proposal after discovery.",
+      },
+      {
+        type: "table",
+        headers: [
+          "Engagement",
+          "Starting from",
+          "Typical timeline",
+        ],
+        rows: [
+          [
+            "Use-case assessment and regulatory mapping (standalone)",
+            "$15,000–$30,000, depending on scope",
+            "2–4 weeks",
+          ],
+          [
+            "Production pilot (one workflow, limited participants)",
+            "$80,000, depending on scope",
+            "16–20 weeks (12 minimum, 24 for complex pilots)",
+          ],
+          [
+            "Asset or fund tokenization platform",
+            "$60,000, depending on scope",
+            "16–24 weeks for one asset; 36–52 weeks for an institutional platform with secondary transfers",
+          ],
+          [
+            "Settlement or payment gateway",
+            "$15,000, depending on scope",
+            "10–14 weeks (6 minimum, 20 for complex builds)",
+          ],
+          [
+            "Permissioned DeFi or liquidity protocol",
+            "$150,000, depending on scope",
+            "24–28 weeks (16 minimum, 36 for complex builds)",
+          ],
+          [
+            "Core banking integration (such as FIS, Temenos or Finastra)",
+            "$50,000–$120,000 as an add-on",
+            "Adds 10–18 weeks",
+          ],
+        ],
+      },
+      {
+        type: "list",
+        items: [
+          "Number of counterparties, and who operates and pays for nodes",
+          "Integrations: core banking, order management, custody, fund accounting and reporting",
+          "Regulatory scope: securities exemptions, stablecoin rules and state licensing",
+          "Key custody model: HSM, MPC or a qualified custodian",
+          "Audit depth: number of contracts, formal verification and penetration testing",
+          "Data residency and privacy requirements",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Timelines assume a completed discovery and specification phase. Skipping specification typically adds about twice the specification time in development delays. Line-item ranges are in our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) and [asset tokenization cost guide](/cost/asset-tokenization-cost).",
+      },
+      {
+        type: "heading",
+        text: "When Blockchain Is Not the Right Fit",
+      },
+      {
+        type: "paragraph",
+        text: "We recommend against a ledger in these situations, and we say so in the Fit Assessment:",
+      },
+      {
+        type: "list",
+        items: [
+          "One institution controls all the data. A well-designed database with audit logging is cheaper and faster.",
+          "The only goal is faster domestic payments. FedNow and RTP already settle instantly in the US.",
+          "Counterparties will not join or share costs. A shared ledger with one participant is an expensive database.",
+          "The process depends on reversing entries, such as chargebacks or corrections made without a counter-entry.",
+          "Personal data must be erasable on request and cannot be kept off-chain.",
+          "The business case rests on a token's price rising rather than on lower operating cost or new revenue.",
+          "Volume is too low to cover integration, audit and node operating costs.",
         ],
       },
       {
         type: "heading",
-        text: "Case Study: Cross-Border Payment Settlement — 10 Business Days to 4 Minutes",
+        text: "Clickmasters Compared With a Typical Blockchain Vendor",
       },
       {
-        type: "paragraph",
-        text: "The challenge: A US financial services business was processing cross-border B2B payments through correspondent banking — 8–12 business day settlement, $35–$85 per transaction in correspondent fees, and a 60% operations team time allocation to payment reconciliation.",
+        type: "table",
+        headers: [
+          "Area",
+          "Clickmasters",
+          "Typical blockchain vendor",
+        ],
+        rows: [
+          [
+            "Regulatory mapping",
+            "Mandatory first stage. Output is a requirements register reviewed with your counsel",
+            "Sometimes. Often left to the client",
+          ],
+          [
+            "Business case",
+            "Fit assessment with a written no-go option",
+            "Rarely. Scope usually starts at the build",
+          ],
+          [
+            "Platform choice",
+            "Permissioned, public or hybrid, chosen against written criteria",
+            "Often defaults to the chain the team already knows",
+          ],
+          [
+            "Compliance controls in contracts",
+            "Freeze, transfer restriction and Travel Rule hooks designed before coding",
+            "Sometimes. Often added after an audit finding",
+          ],
+          [
+            "Core system integration",
+            "Scoped and priced as its own workstream",
+            "Sometimes underestimated in the first quote",
+          ],
+          [
+            "Independent audit",
+            "Independent audit where assets are at risk, completed before production go-live",
+            "Usually recommended, sometimes optional",
+          ],
+          [
+            "Key custody",
+            "HSM or MPC design with documented key ceremonies",
+            "Varies. Hot wallets are common in pilots",
+          ],
+          [
+            "Pricing",
+            "Published starting ranges and a fixed-scope proposal after discovery",
+            "Often hourly, with open-ended scope",
+          ],
+          [
+            "Confidentiality",
+            "Mutual NDA before the first call",
+            "Usually available on request",
+          ],
+          [
+            "Where we are not the right choice",
+            "We do not run our own chain or custody product, so node hosting and custody are contracted separately",
+            "Platform vendors bundle hosting and custody, with less choice",
+          ],
+        ],
       },
       {
-        type: "paragraph",
-        text: "What we built: A stablecoin settlement layer (USDC on Polygon) integrated with the client's existing treasury management system via API. Counterparties in 6 jurisdictions connected to the network. Smart contracts governed payment release on invoice approval confirmation. Automated USDC-to-fiat conversion at settlement for counterparties preferring fiat receipt.",
+        type: "heading",
+        text: "Related Services for Financial Institutions",
       },
       {
-        type: "paragraph",
-        text: "Results: Settlement time: 8–12 business days → 4 minutes. Per-transaction cost: $35–$85 → $0.08 (gas) + 0.2% conversion spread. Operations headcount for payment reconciliation: 4 FTE → 1 FTE. Annual cost saving: $1.2M at current payment volume.",
+        type: "list",
+        items: [
+          "[Blockchain consulting for banks](/service/blockchain-consulting-banks): digital asset strategy, use-case selection and board-level business cases.",
+          "[Enterprise blockchain for banking](/service/enterprise-blockchain-banking): permissioned network builds for interbank and internal workflows.",
+          "[Asset tokenization cost guide](/cost/asset-tokenization-cost): budget ranges for fund and security token platforms, including legal and audit lines.",
+        ],
       },
     ],
     faqs: [
       {
-        question:
-          "Does blockchain settlement require our counterparties to hold cryptocurrency?",
-        answer:
-          "Not for stablecoin-settled systems. Counterparties receive USDC (a dollar-pegged stablecoin) which auto-converts to their local currency at settlement. From the counterparty's perspective, it is a wire transfer that arrives in 4 minutes instead of 10 days. No cryptocurrency knowledge required.",
+        question: "How much does blockchain development for financial services cost?",
+        answer: "A production pilot for one workflow starts from $80,000, depending on scope. Asset or fund tokenization platforms start from $60,000, settlement and payment gateways from $15,000, and permissioned DeFi protocols from $150,000. Core banking integration is usually priced separately at $50,000–$120,000. The final figure depends on counterparties, integrations, regulatory scope and audit depth, and we issue a fixed-scope proposal after discovery. See the [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) for line items.",
       },
       {
-        question:
-          "How does our AML program apply to a blockchain payment system?",
-        answer:
-          "A US financial institution operating a blockchain-based payment system has the same Bank Secrecy Act obligations as its conventional payment infrastructure: transaction monitoring, SAR filing for suspicious activity, OFAC sanctions screening, and CTR reporting for transactions above $10,000. We integrate FinCEN-compliant transaction monitoring (Chainalysis or equivalent) into every US financial services build.",
+        question: "How long does a financial services blockchain project take?",
+        answer: "A production pilot typically takes 16–20 weeks after discovery, with 12 weeks as a realistic minimum and 24 weeks for complex integrations. An institutional tokenization platform with investor onboarding and secondary transfers takes 36–52 weeks. Discovery and regulatory mapping add 2–4 weeks up front. Internal approval cycles at the institution are a frequent source of delay, so we schedule review points into the plan.",
       },
       {
-        question:
-          "Can tokenized securities be offered to retail investors in the US?",
-        answer:
-          "Yes, under SEC Regulation A+ (up to $75M per year) or Regulation CF (up to $5M). Regulation D limits participation to accredited investors but has no dollar cap. The correct structure depends on the capital amount, the investor target, and the timeline. Securities counsel review is mandatory before any US tokenized securities offering.",
+        question: "Should a bank use a permissioned or a public blockchain?",
+        answer: "Use a permissioned network when all participants are known institutions, data must stay private between them, and no outside investor needs access, as in interbank reconciliation, repo and internal ledgers. Use a public chain with permissioned token logic when the asset needs broad distribution, third-party custody support or interoperability, as tokenized Treasury funds do. Many institutions run a hybrid. We make the choice against written criteria in the design stage.",
+      },
+      {
+        question: "Do our counterparties need to hold cryptocurrency to settle on a blockchain?",
+        answer: "No. Settlement can use a bank-issued tokenized deposit or a regulated dollar stablecoin, and counterparties that prefer fiat can receive a bank transfer through a conversion step at settlement. They need an account or wallet arrangement with the network operator or their bank, but no exposure to volatile crypto assets. Each conversion point is a regulated activity, so the operating model must show who performs it and under which license.",
+      },
+      {
+        question: "How does our AML program apply to a blockchain payment system?",
+        answer: "The same Bank Secrecy Act obligations apply as on conventional rails: customer due diligence, transaction monitoring, suspicious activity reports, currency transaction reports for cash over $10,000, Travel Rule records for transmittals of $3,000 or more, and OFAC sanctions screening. On a blockchain you add wallet screening and on-chain analytics. We connect a blockchain analytics provider, such as Chainalysis or an equivalent, to your existing case management so alerts reach the same investigators.",
+      },
+      {
+        question: "Can tokenized securities be offered to retail investors in the US?",
+        answer: "Yes, under exemptions that allow non-accredited investors. Regulation A Tier 2 permits up to $75 million in 12 months with investment limits, and Regulation Crowdfunding permits up to $5 million through a registered funding portal. Regulation D offerings have no dollar cap but are limited mainly to accredited investors. Secondary trading must run through a registered broker-dealer or alternative trading system. Securities counsel must approve the structure before any offering.",
+      },
+      {
+        question: "Can a US bank custody digital assets or issue a stablecoin?",
+        answer: "National banks and federal savings associations may provide crypto-asset custody without prior non-objection under OCC Interpretive Letters 1183 and 1184, issued in 2025, provided the activity is run safely and soundly. Payment stablecoin issuance falls under the GENIUS Act: bank subsidiaries and approved nonbank issuers apply under the OCC's final rule, which takes effect on 18 January 2027. State-chartered banks also follow their state regulator and the FDIC or Federal Reserve. Confirm your charter's position with counsel before design.",
+      },
+      {
+        question: "What is the difference between a tokenized deposit and a stablecoin?",
+        answer: "A tokenized deposit is a bank deposit recorded on a ledger. It stays a liability of the issuing bank, sits within existing bank regulation, can pay interest like any deposit, and usually circulates among the bank's clients or partner banks. A payment stablecoin is issued by a permitted issuer under the GENIUS Act, backed one-for-one by reserves, and can circulate more widely, but the issuer may not pay holders interest for simply holding it.",
+      },
+      {
+        question: "Does tokenized settlement still matter now that US securities settle on T+1?",
+        answer: "Yes, but for reasons other than speed. Most US broker-dealer trades have settled on T+1 since 28 May 2024. Atomic settlement on a ledger removes principal risk between trade and settlement, reduces failed trades and manual matching, and allows collateral to move 24/7. It can also raise liquidity needs, because settling each trade gross gives up the netting that central clearing provides. We model both effects in the business case.",
+      },
+      {
+        question: "How does a blockchain system connect to core banking and existing systems?",
+        answer: "Through an integration layer, not by replacing the core. Ledger events are indexed and posted to the general ledger, payment instructions arrive from treasury or ERP systems by API, and messages are mapped to ISO 20022 where the bank uses it. Our cost guide prices integration with core platforms such as FIS, Temenos and Finastra as a separate workstream, typically adding 10–18 weeks.",
+      },
+      {
+        question: "How do you secure smart contracts and keys for a regulated institution?",
+        answer: "Every contract goes through internal review, automated analysis and an independent third-party audit before production, and fixes are reviewed again. Keys sit in hardware security modules or MPC custody, with multi-party approval for upgrades, freezes and minting. No audit guarantees that code is free of vulnerabilities, so we also set up monitoring, pause controls and an incident runbook. Details are in our [smart contract audit process](/process/smart-contract-audit-process).",
+      },
+      {
+        question: "Do you also build for fintech startups and consumer apps?",
+        answer: "Yes, on a separate track. This page covers banks, asset managers, broker-dealers and market infrastructure firms. Consumer wallets, neobank features and payment apps are covered on our [fintech blockchain development](/industries/blockchain-development-fintech) page, and strategy work for banks is described under [blockchain consulting for banks](/service/blockchain-consulting-banks). If you are unsure which applies, [contact our team](/contact) and we will route the request.",
       },
     ],
     cta: {
-      title: "Ready to Discuss Your Financial Services Blockchain Project?",
-      description:
-        "Step 1: 30-minute call — NDA signed beforehand. Step 2: Regulatory and technical assessment. Step 3: Fixed-scope proposal.",
+      title: "Discuss Your Financial Services Blockchain Project",
+      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we review the workflow and its regulatory context, 2) we run discovery and a fit assessment, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request a Financial Services Blockchain Proposal",
     },
@@ -177,117 +642,630 @@ const industries = [
   {
     id: 2,
     slug: "blockchain-development-supply-chain",
-    title:
-      "Blockchain Development for Supply Chain — Traceability, Provenance, and Multi-Party Coordination",
-    excerpt:
-      "We have built supply chain traceability systems on blockchain since 2014. We build permissioned networks that give every participant a single, tamper-evident record of every custody transfer.",
+    title: "Blockchain Development for Supply Chain — Traceability, Provenance and Multi-Party Coordination for Manufacturers, Pharma and Food",
+    excerpt: "Blockchain development for supply chain traceability and provenance: shared FSMA 204, DSCSA and UFLPA records across suppliers, plants and brand owners.",
     category: "Industry",
     author: "ClickMasters Team",
     date: "2025-06-23",
-    readTime: "8 min read",
+    readTime: "21 min read",
     image: "/assets/supply-chain-industry.svg",
     hero: {
       badge: "SUPPLY CHAIN",
-      title:
-        "Blockchain Development for Supply Chain — Traceability, Provenance, and Multi-Party Coordination",
-      description:
-        "We have built supply chain traceability systems on blockchain since 2014. 1,000+ blockchain projects. We build permissioned networks that give every supply chain participant — supplier, manufacturer, logistics provider, retailer — a single, tamper-evident record of every custody transfer, quality certification, and compliance event.",
+      title: "Blockchain Development for Supply Chain Traceability and Provenance",
+      description: "We design and build shared traceability ledgers for manufacturers, pharmaceutical companies, food brands and consumer goods makers. Partner data agreements, regulatory records and ERP integration are planned together, and we tell you when a shared database will do the job instead.",
     },
     credibility: [
-      "Supply chain since 2014",
-      "1,000+ projects",
-      "FDA traceability-ready",
-      "CBP import/export integration",
+      "Building blockchain systems since 2014",
+      "GS1 EPCIS-based event design",
+      "FSMA 204, DSCSA and UFLPA mapping",
+      "Independent review before go-live",
     ],
     content: [
       {
         type: "featuredAnswer",
-        text: "Supply chain fraud costs US businesses $950 billion annually. Counterfeit goods alone account for 3.3% of global trade — $509 billion — according to the OECD. The fundamental problem is that each supply chain participant maintains a separate system of record, creating a fragmented, unverifiable picture that fraudsters exploit. Blockchain creates a shared, immutable record that every participant can trust without trusting each other.",
+        text: "Blockchain development for supply chain is the design and engineering of a shared, tamper-evident ledger that suppliers, manufacturers, distributors and brand owners all write to, so each product's origin, custody changes and compliance records can be checked by every party. It runs beside existing ERP and warehouse systems and stores proofs and events, not full commercial data.",
       },
       {
         type: "heading",
-        text: "Supply Chain Blockchain Use Cases",
-      },
-      {
-        type: "heading",
-        text: "Product Provenance and Traceability",
+        text: "What Blockchain Development for Supply Chain Covers",
       },
       {
         type: "paragraph",
-        text: "Record every custody transfer, location event, and quality certification on a shared blockchain. Any participant — or any consumer with a QR code — can verify the complete provenance of a product from raw material to retail shelf. For food safety (FDA Food Safety Modernization Act compliance), pharmaceutical traceability (DSCSA compliance), and luxury goods anti-counterfeiting, this is the highest-value blockchain use case in manufacturing.",
-      },
-      {
-        type: "heading",
-        text: "Supplier Compliance Documentation",
+        text: "This page is for companies that need several independent organizations to agree on the history of a product: manufacturers with multi-tier suppliers, pharmaceutical manufacturers, distributors and dispensers, food processors and brands, and consumer goods companies that sell into regulated or export markets. Tracking inside one company is rarely the hard part. The hard part is proving to a regulator, a customer or a customs officer what happened at facilities you do not own. That is a multi-party coordination problem before it is a technology one.",
       },
       {
         type: "paragraph",
-        text: "Certifications, audit reports, and compliance documents stored on-chain with immutable timestamp and hash verification. If a certification is altered after submission, the hash mismatch is immediately detectable. For businesses with complex supplier compliance requirements — conflict minerals, fair trade, environmental certifications — this eliminates the document verification burden from every procurement cycle.",
-      },
-      {
-        type: "heading",
-        text: "Purchase Order and Invoice Automation",
+        text: "Shipment tracking, freight documents and carrier compliance are covered on our page on [blockchain development for logistics](/industries/blockchain-development-logistics). Farm records and crop programs sit under [blockchain development for agriculture](/industries/blockchain-development-agriculture), and consumer loyalty and payments under [blockchain development for retail](/industries/blockchain-development-retail). This page covers the multi-party traceability and provenance layer that runs across all three.",
       },
       {
         type: "paragraph",
-        text: "Smart contracts that automate payment release on delivery confirmation — eliminating the 30–60 day payment cycle that stresses supplier liquidity. Buyer commits funds to escrow; smart contract releases on GPS confirmation of delivery, quality inspection sign-off, and quantity verification.",
-      },
-      {
-        type: "heading",
-        text: "Cold Chain Monitoring",
+        text: "Clickmasters has built blockchain systems since 2014. On a supply chain project the main deliverable is less a smart contract than a data agreement: which events each partner records, in which standard format, who can see them, and how the shared record answers a regulator's request on time.",
       },
       {
         type: "paragraph",
-        text: "IoT sensor data integrated with blockchain via oracle. Temperature excursions recorded immutably. For pharmaceutical cold chain, food cold chain, and medical device transport, an immutable temperature record is both a compliance requirement and a liability management tool.",
+        text: "The pressure to prove provenance is commercial as well as regulatory. The OECD and EUIPO estimate that counterfeit and pirated goods made up as much as 2.3% of world trade in 2021, about $467 billion ([OECD, May 2025](https://www.oecd.org/en/about/news/press-releases/2025/05/global-trade-in-fake-goods-reached-USD-467-billion-posing-risks-to-consumer-safety-and-compromising-intellectual-property.html)). US rules now ask for records that cross company boundaries: lot-level food traceability, package-level drug tracing, and evidence that inputs were not made with forced labor. A shared ledger is one way to hold those records. It is not the only way, and the fit section below says when another approach is better.",
       },
       {
         type: "heading",
-        text: "US Regulatory Alignment",
+        text: "Where Supply Chain Blockchain Runs Today, and What Shut Down",
+      },
+      {
+        type: "paragraph",
+        text: "The table lists named, public examples. Together they show which network models lasted and which did not. Status was checked on 3 December 2026.",
+      },
+      {
+        type: "table",
+        headers: ["Network", "What it does", "Status (December 2026)"],
+        rows: [
+          [
+            "Walmart food traceability on IBM Food Trust",
+            "Traces fresh produce from store back to farm on a Hyperledger Fabric network. In 2018 Walmart asked leafy green suppliers to trace to the farm by September 2019",
+            "Walmart reported that a pilot cut the time to trace mangoes from about seven days to 2.2 seconds ([Walmart, 2018](https://corporate.walmart.com/news/2018/09/24/in-wake-of-romaine-e-coli-scare-walmart-deploys-blockchain-to-track-leafy-greens)). IBM still offers Food Trust; the current scope of Walmart's use is not public",
+          ],
+          [
+            "MediLedger product verification (pharma)",
+            "Routes product identifier checks between manufacturers and wholesalers, first built for DSCSA saleable returns",
+            "NABP acquired the verification system from Chronicled in June 2023 and runs it within its Pulse DSCSA platform ([NABP](https://nabp.pharmacy/news/news-releases/nabp-acquires-patient-safety-tool-from-chronicled-inc/))",
+          ],
+          [
+            "Tracr (diamonds)",
+            "Registers rough diamonds at the mine and follows them through cutting and polishing",
+            "More than five million rough diamonds registered at source. GIA agreed in May 2026 to take a 30% stake so Tracr can run as an industry platform ([GIA](https://www.gia.edu/gia-news-press/gia-and-tracr))",
+          ],
+          [
+            "TradeLens (Maersk and IBM)",
+            "Shared shipping events and trade documents among carriers, ports, forwarders and customs authorities",
+            "Closure announced on 29 November 2022, with the platform planned to go offline by the end of March 2023, after it failed to reach commercial viability ([Maersk](https://www.maersk.com/news/articles/2022/11/29/maersk-and-ibm-to-discontinue-tradelens))",
+          ],
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Two patterns stand out. Networks last when one party with a clear reason to pay, such as a large retailer, a trade association or the brand owner, carries the cost and sets the data rules. They struggle when competitors are asked to share data on a platform that one of them controls. For a wider ranked list, see our guide to the [best blockchain use cases for supply chain](/listicles/best-blockchain-use-cases-supply-chain).",
+      },
+      {
+        type: "heading",
+        text: "Three Failure Modes in Supply Chain Blockchain Projects",
+      },
+      {
+        type: "subheading",
+        text: "1. A network that one competitor owns",
+      },
+      {
+        type: "paragraph",
+        text: "TradeLens had more than 300 member organizations, including carriers, terminals and customs authorities, yet Maersk said the full global industry collaboration the platform needed was never achieved. Other carriers had little reason to put their operating data on a platform run by a rival. The software worked; the ownership model did not. New networks need neutral governance from the start, written rules on who pays and who can leave, and data in open standards so the records outlive any single platform.",
+      },
+      {
+        type: "subheading",
+        text: "2. Bad data, recorded permanently",
+      },
+      {
+        type: "paragraph",
+        text: "A ledger proves that a record has not changed since it was written. It does not prove the record was true. A mislabelled lot, a skipped scan or a sensor placed in the wrong part of a trailer is preserved just as faithfully as good data. The controls belong at the point of capture: signed device readings, validation rules before an event is accepted, periodic physical checks, and correction events that add to the history instead of overwriting it. Our [blockchain oracle integration process](/process/blockchain-oracle-integration) covers how external data is brought on-chain.",
+      },
+      {
+        type: "subheading",
+        text: "3. Building to a deadline that moved, for a rule that does not require blockchain",
+      },
+      {
+        type: "paragraph",
+        text: "The FDA Food Traceability Rule was due on 20 January 2026. Congress then barred enforcement before 20 July 2028, and DSCSA exemptions have been extended in stages. Teams that rushed a ledger to meet the original dates often found their trading partners were not ready to send data. Neither FSMA 204 nor DSCSA names blockchain as a requirement. Both specify the records. The design should start from the record the regulator will ask for, then decide whether a shared ledger adds anything over the exchange the industry already uses.",
+      },
+      {
+        type: "heading",
+        text: "Use Cases for Manufacturers, Pharma, Food and Consumer Goods",
+      },
+      {
+        type: "paragraph",
+        text: "Each use case lists the mechanism and what changes for operations. Results depend on how many partners record events and how well they capture data, so we model them in the business case instead of promising them here.",
+      },
+      {
+        type: "subheading",
+        text: "Food traceability records for FSMA 204",
+      },
+      {
+        type: "paragraph",
+        text: "Mechanism: each partner records the Key Data Elements for its Critical Tracking Events (harvesting, cooling, initial packing, first land-based receiving, shipping, receiving and transformation) against a traceability lot code. The ledger holds event fingerprints and lot links, and full records stay in each partner's system. Outcome: the electronic sortable spreadsheet the FDA can request within 24 hours is built from one shared event history instead of emails to suppliers. See [blockchain for food and beverage companies](/service/blockchain-development-food-safety).",
+      },
+      {
+        type: "subheading",
+        text: "Drug serialization and verification under DSCSA",
+      },
+      {
+        type: "paragraph",
+        text: "Mechanism: verification requests for a product identifier (GTIN, serial number, lot and expiry) are routed to the manufacturer, and the ledger records the response and each change of ownership. Transaction information moves between partners as GS1 EPCIS events. Outcome: faster saleable-return checks and suspect-product investigations with one audit trail across partners. Many trading partners meet DSCSA through EPCIS exchange without a ledger, so we test that option first. See [blockchain for pharmaceutical manufacturers](/service/blockchain-development-pharmaceutical).",
+      },
+      {
+        type: "subheading",
+        text: "Forced-labor and origin evidence for UFLPA",
+      },
+      {
+        type: "paragraph",
+        text: "Mechanism: suppliers at each tier attach signed documents, such as purchase orders, production records, invoices and transport papers, to the input lots they ship. The ledger links those lots to finished goods and screens every supplier record against the UFLPA Entity List. Outcome: when CBP detains a shipment, the importer can assemble its tracing package from linked records instead of rebuilding it under deadline. A ledger cannot prove that an upstream statement is true, so supplier audits are still needed.",
+      },
+      {
+        type: "subheading",
+        text: "Supplier certifications and compliance documents",
+      },
+      {
+        type: "paragraph",
+        text: "Mechanism: certifying bodies or suppliers issue certificates, such as organic, food safety or conflict-minerals declarations, as signed verifiable credentials. The ledger stores a fingerprint and a status (valid, expired or revoked). Outcome: procurement checks whether a certificate is genuine and current in one query, and any change to a file after submission is detectable.",
+      },
+      {
+        type: "subheading",
+        text: "Purchase order and invoice automation",
+      },
+      {
+        type: "paragraph",
+        text: "Mechanism: a smart contract holds the agreed conditions for a purchase order, such as delivery confirmation, quality inspection sign-off and quantity match, and marks the invoice approved for payment when every party has recorded its event. Payment can then be released by the buyer's bank or, where both sides agree, from escrow through a regulated payment partner. Outcome: fewer invoice disputes and faster approvals, because buyer and supplier read the same delivery and inspection record. Payment terms stay a commercial decision; the contract enforces them but does not shorten them by itself.",
+      },
+      {
+        type: "subheading",
+        text: "Cold chain condition records",
+      },
+      {
+        type: "paragraph",
+        text: "Mechanism: data loggers sign their readings, a gateway records any temperature excursions and a summary per shipment, and raw readings stay off-chain. Outcome: the shipper, carrier and receiver share one condition record for temperature-sensitive drugs and food, which shortens disputes over spoiled goods. Route planning and shipment tracking are logistics work and sit on the logistics page.",
+      },
+      {
+        type: "subheading",
+        text: "Product authentication and anti-counterfeiting",
+      },
+      {
+        type: "paragraph",
+        text: "Mechanism: each unit gets a serialized identifier on a secure tag or label, and the ledger records manufacture, first sale and custody changes. A scan by a distributor, retailer or consumer checks the serial's status. Outcome: a serial scanned in two places, or sold twice, is flagged. Cheap printed codes can be copied, so the tag technology matters as much as the ledger.",
+      },
+      {
+        type: "subheading",
+        text: "Digital product passports for EU exports",
+      },
+      {
+        type: "paragraph",
+        text: "Mechanism: material, origin, carbon and repair data for each product model or unit is collected from suppliers and published through a passport identifier, with access levels for the public, repairers and authorities. Outcome: US exporters of EV and industrial batteries can prepare for the EU battery passport, and other product groups for the passports that later ESPR rules will require. A ledger is optional here; the requirement is the data.",
+      },
+      {
+        type: "subheading",
+        text: "Recall scoping",
+      },
+      {
+        type: "paragraph",
+        text: "Mechanism: transformation events link every input lot to the output lots it went into, so a query can trace forward from a contaminated ingredient or back from a complaint. Outcome: the recall can be limited to the lots actually affected, and the evidence for that scope is shared with partners and regulators.",
+      },
+      {
+        type: "paragraph",
+        text: "For a worked example of the pharmaceutical pattern, read our [illustrative DSCSA traceability scenario](/case-studies/case-study-supply-chain-blockchain-pharma). Its figures are examples, not verified client results.",
+      },
+      {
+        type: "heading",
+        text: "Reference Architecture: What Goes On-Chain and What Stays Off-Chain",
+      },
+      {
+        type: "paragraph",
+        text: "A supply chain ledger should be small. Partners will not put prices, volumes or supplier lists where competitors can read them, and regulators do not need that data on a ledger. The ledger holds only the facts several parties must agree on.",
+      },
+      {
+        type: "table",
+        headers: ["Layer", "On-chain", "Off-chain", "Typical components"],
+        rows: [
+          [
+            "Product identity",
+            "Lot or serial identifiers, hashed where needed",
+            "Master data, bills of materials, formulations",
+            "GS1 GTIN and serialized GTIN, product registry",
+          ],
+          [
+            "Events",
+            "Event fingerprint, time, recording party, custody change",
+            "Full event payloads, quantities, prices",
+            "GS1 EPCIS 2.0 repository, event indexer",
+          ],
+          [
+            "Documents and certificates",
+            "Document hash, issuer signature, status",
+            "PDFs, audit reports, lab results",
+            "Document store, verifiable credentials, status list",
+          ],
+          [
+            "Partner identity and access",
+            "Organization identity, role and permissions",
+            "Contracts, contacts, onboarding files",
+            "Fabric certificate authority or allow-list contract, partner portal",
+          ],
+          [
+            "Sensor data",
+            "Signed summaries and excursion alerts",
+            "Raw readings",
+            "Data loggers, IoT gateway, device keys, oracle",
+          ],
+          [
+            "Integration and reporting",
+            "Events emitted for each state change",
+            "ERP, WMS and MES records, regulatory reports",
+            "APIs, ERP connectors, FDA spreadsheet export",
+          ],
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Three rules shape every design. No personal data goes on an immutable ledger. Commercially sensitive data stays in private channels or off-chain stores, with only a fingerprint shared. And every on-chain record must point to a business document an auditor can open.",
+      },
+      {
+        type: "heading",
+        text: "Data Standards and System Integration",
+      },
+      {
+        type: "paragraph",
+        text: "Supply chain partners already exchange data, so a ledger has to fit the standards they use. GS1 EPCIS 2.0 is the event standard for what, where, when and why a product moved, with a REST interface and JSON format. GS1 US guidance for DSCSA is built on EPCIS, and GS1 US has published guidance that maps FSMA 204 tracking events to the same model. Building on EPCIS means partners can send the same events they already produce, and the data stays portable if the network changes.",
+      },
+      {
+        type: "paragraph",
+        text: "For certificates and supplier attestations, the W3C Verifiable Credentials 2.0 specifications became W3C Recommendations in 2025. They let a certifier sign a credential once and any partner check it without calling the issuer.",
       },
       {
         type: "list",
         items: [
-          "FDA DSCSA compliance (pharmaceutical track-and-trace)",
-          "FDA FSMA Section 204 traceability records",
-          "CBP 10+2 Importer Security Filing data",
-          "USDA National Bioengineered Food Disclosure Standard",
+          "SAP integration: $40,000–$100,000, adding 8–16 weeks.",
+          "Oracle Fusion integration: $35,000–$90,000, adding 6–14 weeks.",
+          "Microsoft Dynamics integration: $30,000–$75,000, adding 6–12 weeks.",
+          "Custom ERP or legacy system: $25,000–$80,000, adding 4–12 weeks.",
+          "Small suppliers: a web portal or file upload, with no node or wallet to run.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "The integration ranges come from our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost). Integration is usually the largest budget risk in a traceability project, so we scope it as its own workstream.",
+      },
+      {
+        type: "heading",
+        text: "Choosing a Platform: Permissioned, Public Anchoring or No Ledger",
+      },
+      {
+        type: "paragraph",
+        text: "There is no default chain for supply chain work. The choice follows from who the partners are, what must stay private, and whether outsiders such as consumers or customs need to verify records.",
+      },
+      {
+        type: "table",
+        headers: ["Option", "Model", "Good fit", "Watch-outs"],
+        rows: [
+          [
+            "Hyperledger Fabric",
+            "Permissioned, with channels and private data collections",
+            "Consortia of known partners sharing confidential commercial data",
+            "Partners must agree who runs nodes. v2.5 is the long-term support line and 3.x adds BFT ordering",
+          ],
+          [
+            "Hyperledger Besu (permissioned)",
+            "Permissioned Ethereum client",
+            "Networks that want Ethereum tooling, tokens for product units, or later public anchoring",
+            "Built-in Tessera privacy is being removed, so privacy is designed at the application layer",
+          ],
+          [
+            "Hedera Consensus Service",
+            "Public network with council governance, used for ordered, timestamped messages",
+            "Low-cost timestamping of hashed events that outsiders can verify",
+            "Message contents are public unless encrypted. Governance sits with the Hedera council",
+          ],
+          [
+            "Ethereum layer 2 anchoring",
+            "Public rollup that settles to Ethereum",
+            "Periodic anchoring of fingerprints from a private system; consumer-facing verification",
+            "Never post raw data. Check each network's sequencer and upgrade controls",
+          ],
+          [
+            "Shared database with signed audit log",
+            "Central operator, no blockchain",
+            "One trusted party runs the system, or an existing industry network already meets the rule",
+            "Partners must trust the operator. Usually cheaper and faster to build",
+          ],
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Many networks combine options: confidential events on a permissioned ledger, with fingerprints anchored to a public chain so third parties can check them. Our [public vs private blockchain comparison for enterprises](/comparison/public-vs-private-blockchain-enterprise) sets out the trade-offs, and [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) covers the permissioned build.",
+      },
+      {
+        type: "heading",
+        text: "US Regulatory and Compliance Requirements",
+      },
+      {
+        type: "paragraph",
+        text: "This summary is current to 3 December 2026. It is not legal advice. Every engagement includes review by your own regulatory counsel and compliance team.",
+      },
+      {
+        type: "subheading",
+        text: "FSMA 204: the FDA Food Traceability Rule",
+      },
+      {
+        type: "paragraph",
+        text: "The [Food Traceability Rule](https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods) applies to foods on the FDA's Food Traceability List, such as leafy greens, fresh-cut fruit, shell eggs, finfish and soft cheeses. Covered firms must keep Key Data Elements for each Critical Tracking Event, maintain a written traceability plan, and give the FDA records within 24 hours of a request, including an electronic sortable spreadsheet when needed during an outbreak or recall. The compliance date was 20 January 2026. The FDA proposed a 30-month extension in August 2025, and the funding law enacted on 12 November 2025 ([Public Law 119-37](https://www.congress.gov/119/plaws/publ37/PLAW-119publ37.htm)) bars the FDA from enforcing the rule before 20 July 2028. The rule specifies the records, not the technology used to keep them.",
+      },
+      {
+        type: "subheading",
+        text: "DSCSA: drug supply chain security",
+      },
+      {
+        type: "paragraph",
+        text: "The Drug Supply Chain Security Act requires interoperable, electronic, package-level tracing of prescription drugs, product verification, and notice to the FDA within 24 hours after a firm determines a product is illegitimate. The enhanced requirements took effect on 27 November 2023 with a one-year stabilization period. FDA exemptions then ended in stages: 27 May 2025 for manufacturers and repackagers, 27 August 2025 for wholesale distributors, and 27 November 2025 for dispensers with 26 or more full-time pharmacists and technicians. Small dispensers are exempt from certain requirements until [27 November 2027](https://www.fda.gov/drugs/drug-supply-chain-security-act-dscsa/exemptions-under-drug-supply-chain-security-act).",
+      },
+      {
+        type: "subheading",
+        text: "UFLPA and CBP forced-labor enforcement",
+      },
+      {
+        type: "paragraph",
+        text: "Since 21 June 2022, the [Uyghur Forced Labor Prevention Act](https://www.cbp.gov/trade/forced-labor/UFLPA) has presumed that goods made wholly or in part in Xinjiang, or by entities on the UFLPA Entity List, are made with forced labor and barred from entry. An importer seeking an exception must show by clear and convincing evidence that no forced labor was involved, and must trace the supply chain and answer CBP requests in full. The Entity List grew sharply in 2026, including 43 additions announced at the end of July, and DHS updated it again on 28 October 2026. Screening has to run against the current list, not a copy taken at onboarding.",
+      },
+      {
+        type: "subheading",
+        text: "EU rules that reach US exporters",
+      },
+      {
+        type: "paragraph",
+        text: "The EU Deforestation Regulation applies to large and medium operators from [30 December 2026](https://green-forum.ec.europa.eu/deforestation-regulation-implementation_en) and to micro and small operators from 30 June 2027. It covers cattle, cocoa, coffee, oil palm, rubber, soya and wood, and requires geolocation of the plots where they were produced. Under the EU Batteries Regulation, a [battery passport](https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/batteries_en) is required from 18 February 2027 for EV, light-transport and industrial batteries above 2 kWh. Passports for other product groups will follow through delegated acts under the Ecodesign for Sustainable Products Regulation.",
+      },
+      {
+        type: "table",
+        headers: ["Obligation", "Source", "What it changes in the build"],
+        rows: [
+          [
+            "Key Data Elements per Critical Tracking Event; 24-hour records and sortable spreadsheet",
+            "FSMA 204 (21 CFR Part 1, Subpart S)",
+            "Event schema per tracking event, lot code links, spreadsheet export",
+          ],
+          [
+            "Package-level transaction data, verification, 24-hour illegitimate product notice",
+            "DSCSA (FD&C Act section 582)",
+            "EPCIS exchange, product identifier verification, investigation workflow",
+          ],
+          [
+            "Tracing to raw materials, entity screening",
+            "UFLPA and CBP importer guidance",
+            "Multi-tier supplier map, linked documents, Entity List screening on each supplier",
+          ],
+          [
+            "Plot geolocation and due diligence statements",
+            "EU Deforestation Regulation",
+            "Geolocation fields per lot, link to the due diligence statement reference",
+          ],
+          [
+            "Battery passport data",
+            "EU Batteries Regulation (2023/1542)",
+            "Passport data model, product identifier, access levels by audience",
+          ],
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "A system that records these data points does not make a company compliant on its own. Compliance depends on the data partners supply and on the company's own procedures, which is why mapping obligations is the first stage of our method.",
+      },
+      {
+        type: "heading",
+        text: "The TRACE Delivery Method",
+      },
+      {
+        type: "paragraph",
+        text: "TRACE is the five-stage method we use for multi-party supply chain projects. Each stage ends with a named document, so operations, quality, compliance and procurement teams can review the work before the next stage starts.",
+      },
+      {
+        type: "list",
+        items: [
+          "T: Trading partners and rules (weeks 1–3). We map the partners, the products in scope and the rules that apply, with your counsel. Output: Partner and Obligation Register.",
+          "R: Records design and fit (weeks 2–5). We define each event and data element, compare a shared ledger with your existing exchange, and model the cost of the current process. Output: Data Agreement and Fit Assessment, including a written no-go recommendation if a ledger does not pay off.",
+          "A: Architecture and governance (weeks 4–8). Platform choice, the on-chain and off-chain split, node ownership, cost sharing and partner exit rules. Output: Solution Architecture and Network Governance Rulebook.",
+          "C: Connect and build (weeks 8–20 for a typical pilot). Contracts, ERP and warehouse connectors, the supplier portal and device integration. Output: tested release with an Integration Test Report and a Supplier Onboarding Kit.",
+          "E: Evaluate, audit and expand (final 4–6 weeks, then ongoing). Independent contract review where contracts control value or regulated records, penetration testing, and a mock 24-hour regulator request before go-live. Output: Audit Report, Mock Recall Report and Production Runbook.",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Governance work follows our [enterprise blockchain governance process](/process/enterprise-blockchain-governance), and contract review follows our [smart contract audit process](/process/smart-contract-audit-process). No review proves code is free of defects, so production networks also get monitoring and an incident runbook.",
+      },
+      {
+        type: "heading",
+        text: "Cost and Timeline Ranges",
+      },
+      {
+        type: "paragraph",
+        text: "The figures below are starting points, not quotes. Scope, the number of partners and integrations, and the regulatory work set the final price. We give a fixed-scope proposal after discovery.",
+      },
+      {
+        type: "table",
+        headers: ["Engagement", "Starting from", "Typical timeline"],
+        rows: [
+          [
+            "Traceability assessment and regulatory mapping",
+            "$15,000–$30,000, depending on scope",
+            "2–4 weeks",
+          ],
+          [
+            "Focused pilot (one product line, a few partners)",
+            "$80,000, depending on scope",
+            "12–18 weeks",
+          ],
+          [
+            "Supply chain traceability pilot with supplier portal and one ERP",
+            "$120,000–$200,000, depending on scope",
+            "12–18 weeks after discovery",
+          ],
+          [
+            "Full traceability deployment",
+            "$350,000, depending on scope",
+            "18–40 weeks, depending on processes and partners",
+          ],
+          [
+            "Consortium network with multi-company governance",
+            "$430,000, depending on scope",
+            "36–52 weeks",
+          ],
+          [
+            "Running costs after launch",
+            "$2,000–$5,000 a month for monitoring, plus $3,000–$10,000 a month for node hosting",
+            "Ongoing",
+          ],
+        ],
+      },
+      {
+        type: "list",
+        items: [
+          "Number of partners that record events, and who operates and pays for nodes",
+          "Integrations: ERP, warehouse, manufacturing execution and labelling systems",
+          "Regulatory scope: FSMA 204, DSCSA, UFLPA, EUDR or battery passport data",
+          "Data capture: scanning, serialization and IoT device work",
+          "Supplier onboarding: number of suppliers, languages and training",
+          "Review depth: contract audit, penetration testing and mock regulator requests",
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Line-item ranges are in our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost). Timelines assume completed discovery; skipping specification usually costs more time in development than it saves.",
+      },
+      {
+        type: "heading",
+        text: "When Blockchain Is Not the Right Fit",
+      },
+      {
+        type: "paragraph",
+        text: "We recommend against a ledger in these situations, and we say so in the Fit Assessment:",
+      },
+      {
+        type: "list",
+        items: [
+          "One company controls all the records and its partners accept its reports. A database with an audit log is cheaper and faster.",
+          "Your trading partners already exchange the required data through a network that meets the rule, such as EPCIS exchange for DSCSA. A ledger would duplicate it.",
+          "Partners will not record events or share running costs. A shared ledger with one writer is an expensive database.",
+          "Data capture is unreliable. Fix scanning, labelling and master data first, or the ledger will preserve the errors.",
+          "The goal is consumer marketing only. A signed product page behind a QR code can do that without a network.",
+          "Records must be erasable on request and cannot be kept off-chain.",
+          "Volume and risk are too low to cover integration, onboarding and node costs.",
         ],
       },
       {
         type: "heading",
-        text: "Case Study: Pharmaceutical Supply Chain — 100% DSCSA Compliance, 40% Audit Cost Reduction",
+        text: "Clickmasters Compared With a Typical Blockchain Vendor",
       },
       {
-        type: "paragraph",
-        text: "The challenge: A US pharmaceutical distributor needed to achieve Drug Supply Chain Security Act (DSCSA) compliance: serialization, verification, and tracing of every prescription drug package through the supply chain. Their existing system relied on paper-based lot records and email chains that could not be verified for authenticity.",
+        type: "table",
+        headers: ["Area", "Clickmasters", "Typical blockchain vendor"],
+        rows: [
+          [
+            "Regulatory mapping",
+            "First stage. Output is a Partner and Obligation Register reviewed with your counsel",
+            "Sometimes. Often left to the client",
+          ],
+          [
+            "Fit assessment",
+            "Written no-go option, including keeping your existing EPCIS exchange",
+            "Rarely. Scope usually starts at the build",
+          ],
+          [
+            "Data standards",
+            "GS1 EPCIS 2.0 event model agreed before contracts are written",
+            "Custom schemas are common",
+          ],
+          [
+            "Supplier onboarding",
+            "Portal, file upload or API; small suppliers do not run nodes",
+            "Sometimes assumes every partner runs a node",
+          ],
+          [
+            "Network governance",
+            "Rulebook on node ownership, cost sharing, exit and data portability",
+            "Often deferred until after the pilot",
+          ],
+          [
+            "Platform choice",
+            "Permissioned, public anchoring or no ledger, chosen against written criteria",
+            "Often defaults to the chain the team already knows",
+          ],
+          [
+            "ERP integration",
+            "Scoped and priced as its own workstream",
+            "Sometimes underestimated in the first quote",
+          ],
+          [
+            "Independent review",
+            "Independent audit where contracts control value or regulated records, before go-live",
+            "Varies",
+          ],
+          [
+            "Pricing",
+            "Published starting ranges and a fixed-scope proposal after discovery",
+            "Often hourly, with open-ended scope",
+          ],
+          [
+            "Where we are not the right choice",
+            "We do not sell a ready-made traceability SaaS. If a packaged network already covers your products and partners, it is usually faster to join it",
+            "Packaged platforms start faster but give less control over data and governance",
+          ],
+        ],
       },
       {
-        type: "paragraph",
-        text: "What we built: A permissioned blockchain network (Hyperledger Fabric) connecting the distributor, 12 suppliers, and 3 logistics providers. Each drug package serialized and recorded at origin. Every custody transfer recorded on-chain with timestamp and participant identity. DSCSA-required verification queries resolved in under 200ms.",
+        type: "heading",
+        text: "Related Services for Supply Chain Teams",
       },
       {
-        type: "paragraph",
-        text: "Results: 100% DSCSA compliance achieved. Audit preparation time reduced by 40%. Suspect product verification time reduced from 3 business days to 4 minutes.",
+        type: "list",
+        items: [
+          "[Blockchain consulting](/service/blockchain-consulting): use-case selection, business cases and partner workshops before any build.",
+          "[Enterprise blockchain vendor evaluation](/resources/enterprise-blockchain-vendor-evaluation): questions to ask any traceability vendor, including us.",
+        ],
       },
     ],
     faqs: [
       {
-        question:
-          "Does blockchain supply chain require all our suppliers to adopt the same system?",
-        answer:
-          "No. Suppliers interact with the blockchain via an API or a simple web portal — they do not need to run blockchain nodes or understand the underlying technology. From a supplier's perspective, it is a digital form submission. The blockchain layer is invisible.",
+        question: "How much does blockchain development for supply chain cost?",
+        answer: "A traceability assessment with regulatory mapping costs $15,000–$30,000. A focused pilot starts from $80,000, depending on scope, and a supply chain traceability pilot with a supplier portal and one ERP integration typically runs $120,000–$200,000. Full deployments start from $350,000 and multi-company consortium networks from $430,000. ERP integration adds $25,000–$100,000 depending on the system. See the [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) for line items.",
       },
       {
-        question: "How does blockchain integrate with our existing ERP?",
-        answer:
-          "Via API. We build an integration layer between the blockchain network and your ERP (SAP, Oracle, Dynamics) that synchronizes supply chain events bidirectionally. The blockchain adds an immutable audit layer; your ERP continues to run your operations.",
+        question: "How long does a supply chain blockchain project take?",
+        answer: "A focused pilot typically takes 12–18 weeks after a 2–4 week assessment. A full deployment takes 18–40 weeks depending on the number of processes and partners, and a consortium network with shared governance takes 36–52 weeks. The usual source of delay is partner readiness: suppliers need time to map their data and connect, so onboarding is planned in waves.",
+      },
+      {
+        question: "Should we use a permissioned or a public blockchain for traceability?",
+        answer: "Use a permissioned ledger such as Hyperledger Fabric when the partners are known companies and the data is commercially sensitive. Use public anchoring, which posts only fingerprints to a public chain, when consumers, customs or other outsiders must verify records without joining the network. Many networks combine the two. If one party is trusted to run the system, a shared database with a signed audit log may be enough.",
+      },
+      {
+        question: "Does FSMA 204 require blockchain?",
+        answer: "No. The FDA Food Traceability Rule specifies the records: Key Data Elements for each Critical Tracking Event, a traceability plan, and records to the FDA within 24 hours of a request, including a sortable spreadsheet when needed. It does not require any particular technology. The compliance date was 20 January 2026, but a November 2025 funding law bars the FDA from enforcing the rule before 20 July 2028. A ledger is useful when several partners must contribute to the same lot history.",
+      },
+      {
+        question: "Can blockchain help with DSCSA compliance?",
+        answer: "It can, but DSCSA does not require it. The law requires interoperable, electronic, package-level tracing, product verification and 24-hour notice of illegitimate products. Most trading partners exchange this data as GS1 EPCIS events. A ledger adds value for shared verification and investigation records across partners, which is how MediLedger began. FDA exemptions for manufacturers, wholesalers and larger dispensers ended in 2025, and small dispensers are exempt from certain requirements until 27 November 2027.",
+      },
+      {
+        question: "Do all our suppliers need to run blockchain nodes?",
+        answer: "No. Most suppliers send data through a web portal, a file upload or an API, and never handle a node, wallet or token. Nodes are usually run by the brand owner and a few large partners, or hosted by the network operator. The governance rulebook sets who runs nodes, who pays, and what happens to a supplier's data if it leaves the network.",
+      },
+      {
+        question: "How does a supply chain blockchain connect to our ERP?",
+        answer: "Through an integration layer, not by replacing the ERP. Events from SAP, Oracle, Microsoft Dynamics or warehouse systems are mapped to GS1 EPCIS events and written to the ledger, and ledger events are indexed back into your reporting. Our cost guide prices SAP integration at $40,000–$100,000, adding 8–16 weeks, and Oracle Fusion at $35,000–$90,000, adding 6–14 weeks. The ERP stays your system of record for operations.",
+      },
+      {
+        question: "Can blockchain stop counterfeit products?",
+        answer: "It makes counterfeits easier to detect, not impossible to make. Each unit gets a serialized identifier, and the ledger records manufacture, first sale and custody changes, so a serial scanned in two places or sold twice is flagged. Printed codes can be copied, so high-value goods need secure tags such as NFC chips with cryptographic keys. The OECD and EUIPO put counterfeit and pirated goods at up to 2.3% of world trade in 2021.",
+      },
+      {
+        question: "How do you make sure data entered on the blockchain is accurate?",
+        answer: "A ledger only proves a record has not changed since it was written, so accuracy is controlled at capture. We use signed readings from data loggers, validation rules before an event is accepted, scanner and label checks, and periodic physical audits. Errors are fixed with correction events that keep the original visible. Our [blockchain oracle integration process](/process/blockchain-oracle-integration) describes how external data is checked before it reaches the ledger.",
+      },
+      {
+        question: "What happened to TradeLens, and what does it mean for new projects?",
+        answer: "Maersk and IBM announced on 29 November 2022 that they would close TradeLens, with the platform planned to go offline by the end of March 2023. Maersk said it had not reached commercial viability or the full industry collaboration it needed. The lesson for new networks is to agree neutral governance, cost sharing and exit rules before building, and to keep data in open standards such as EPCIS so it outlives the platform.",
+      },
+      {
+        question: "Can blockchain help with UFLPA forced-labor compliance?",
+        answer: "It can help organize the evidence. Under the UFLPA, goods linked to Xinjiang or to listed entities are presumed barred, and importers must show by clear and convincing evidence that no forced labor was involved. A traceability ledger links supplier documents at each tier to finished goods and screens suppliers against the current Entity List. It cannot prove that a supplier's statement is true, so audits and counsel review remain essential.",
+      },
+      {
+        question: "Do you also handle logistics, agriculture and retail projects?",
+        answer: "Yes, on separate pages. Shipment tracking, freight documents and carrier compliance are covered under [blockchain development for logistics](/industries/blockchain-development-logistics). Farm records and crop programs are under agriculture, and loyalty and payments under retail. This page covers multi-party traceability and provenance for manufacturers, pharma, food and consumer goods. If you are unsure which applies, [contact our team](/contact) and we will route the request.",
       },
     ],
     cta: {
-      title: "Ready to Build Your Supply Chain Blockchain?",
-      description: "Let's create a transparent, verifiable supply chain.",
+      title: "Discuss Your Supply Chain Traceability Project",
+      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your partners, products and the rules that apply, 2) we run a fit assessment against your existing data exchange, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
-      secondaryText: "Explore Our Supply Chain Services",
+      secondaryText: "Request a Traceability Assessment",
     },
   },
   {

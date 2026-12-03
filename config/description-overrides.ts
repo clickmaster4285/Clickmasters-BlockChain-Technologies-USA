@@ -81,7 +81,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/industries/blockchain-development-fintech":
     "Blockchain development for fintech companies: stablecoin payments, tokenization and on-chain settlement that build on existing licenses and user bases.",
   "/industries/blockchain-development-finance":
-    "Blockchain development for financial services: tokenization, settlement, payments and compliance infrastructure for banks, asset managers and fintechs.",
+    "Blockchain development for banks, asset managers and capital markets: tokenized funds, deposit tokens, repo and settlement systems built to US compliance rules.",
   "/industries/blockchain-development-hr":
     "Blockchain for HR and workforce: verifiable credentials to reduce hiring fraud and stablecoin contractor payments that settle across borders in minutes.",
   "/industries/blockchain-development-healthcare":
@@ -89,7 +89,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/industries/blockchain-development-insurance":
     "Blockchain for insurance: parametric policies that pay on verified trigger events, and fraud detection backed by tamper-evident claim records.",
   "/industries/blockchain-development-supply-chain":
-    "Blockchain development for supply chains: end-to-end traceability, supplier data sharing and compliance records on permissioned or public networks.",
+    "Blockchain development for supply chain traceability and provenance: shared FSMA 204, DSCSA and UFLPA records across suppliers, plants and brand owners.",
   "/industries/blockchain-development-government":
     "Blockchain for government and the public sector: records integrity, procurement audit trails, credentials and benefits distribution on permissioned networks.",
   "/industries/blockchain-development-media":
@@ -111,7 +111,8 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/locations/blockchain-development-portland":
     "Blockchain development for Portland businesses in technology, apparel and sustainable goods: product authentication, supply chain provenance and tokenization.",
   "/locations/blockchain-development-phoenix":
-    "Blockchain development for Phoenix and Arizona businesses — payments, tokenization and records — with Arizona's fintech sandbox and blockchain laws in mind.",
+    "Blockchain development for Phoenix and Arizona businesses — payments, tokenization and records — with Arizona's fintech sandbox and blockchain laws in mind.",
+
 
   /* Partners ----------------------------------------------------------- */
   "/partners/blockchain-partner-fireblocks":
