@@ -14,6 +14,12 @@ export interface IndustryHeadingBlock {
   text: string;
 }
 
+/** H3 inside the preceding H2 section. Not listed in the table of contents. */
+export interface IndustrySubheadingBlock {
+  type: "subheading";
+  text: string;
+}
+
 export interface IndustryParagraphBlock {
   type: "paragraph";
   text: string;
@@ -33,6 +39,7 @@ export interface IndustryTableBlock {
 export type IndustryContentBlock =
   | IndustryFeaturedAnswerBlock
   | IndustryHeadingBlock
+  | IndustrySubheadingBlock
   | IndustryParagraphBlock
   | IndustryListBlock
   | IndustryTableBlock;
@@ -166,6 +173,7 @@ function isIndustryContentBlock(value: unknown): value is IndustryContentBlock {
   switch (value.type) {
     case "featuredAnswer":
     case "heading":
+    case "subheading":
     case "paragraph":
       return typeof value.text === "string";
 
@@ -264,6 +272,17 @@ function normalizeContentBlock(
       return text
         ? {
             type: "heading",
+            text,
+          }
+        : null;
+    }
+
+    case "subheading": {
+      const text = normalizeString(block.text);
+
+      return text
+        ? {
+            type: "subheading",
             text,
           }
         : null;
@@ -547,6 +566,7 @@ export function searchIndustryPages(query: string): IndustryCardData[] {
           switch (block.type) {
             case "featuredAnswer":
             case "heading":
+            case "subheading":
             case "paragraph":
               return block.text;
 

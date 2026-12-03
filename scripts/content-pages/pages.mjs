@@ -1129,4 +1129,664 @@ export const PAGES = [
       }
     ]
   },
+  {
+    key: "blockchain-development-finance",
+    source: "blockchain-development-finance-seo/11-page-content.md",
+    h1: "Blockchain Development for Financial Services",
+    path: "/industries/blockchain-development-finance",
+    navLabel: "Financial Services",
+    kicker: "Financial Services Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for Financial Services",
+      description:
+        "Blockchain development for banks, asset managers and capital markets: tokenized funds, deposit tokens, repo and settlement systems built to US compliance rules.",
+    },
+    imageDir: "blockchain-development-finance",
+    og: "og-blockchain-development-financial-services.webp",
+    hero: {
+      file: "blockchain-development-financial-services-architecture.webp",
+      alt: "Financial services blockchain stack: core banking and treasury, integration layer, ledger and smart contracts, compliance controls, counterparties",
+    },
+    images: [
+      {
+        heading: "Where Banks and Asset Managers Use Blockchain in Production",
+        file: "financial-blockchain-deployments-production-pilot-closed.webp",
+        alt: "Financial blockchain deployments grouped as production, pilot and closed, from Kinexys and repo ledgers to shut-down trade finance networks",
+      },
+      {
+        heading: "Three Failure Modes That Sink Financial Blockchain Projects",
+        file: "financial-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of financial blockchain projects: unfunded consortia, copying legacy systems onto a ledger, and late compliance",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "financial-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "Reference architecture for financial blockchain: what goes on-chain and what stays off-chain for assets, identity, rules, keys, integration and monitoring",
+      },
+      {
+        heading: "Choosing a Platform",
+        file: "permissioned-vs-public-blockchain-for-banks.webp",
+        alt: "Permissioned, hybrid and public blockchain options for banks compared by examples, good fit and watch-outs",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "us-financial-blockchain-compliance-controls.webp",
+        alt: "US obligations mapped to blockchain build controls: securities transfer restrictions, freeze roles, Travel Rule, sanctions, records and custody",
+      },
+      {
+        heading: "The LEDGER Delivery Method",
+        file: "financial-blockchain-six-stage-delivery-method.webp",
+        alt: "Six-stage financial blockchain delivery: regulatory map, economics and fit, design, governance, engineering and integration, audit and run",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-supply-chain",
+    source: "blockchain-development-supply-chain-seo/11-page-content.md",
+    h1: "Blockchain Development for Supply Chain Traceability and Provenance",
+    path: "/industries/blockchain-development-supply-chain",
+    navLabel: "Supply Chain",
+    kicker: "Supply Chain Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for Supply Chain",
+      description:
+        "Blockchain development for supply chain traceability and provenance: shared FSMA 204, DSCSA and UFLPA records across suppliers, plants and brand owners.",
+    },
+    imageDir: "blockchain-development-supply-chain",
+    og: "og-blockchain-development-supply-chain.webp",
+    hero: {
+      file: "blockchain-development-supply-chain-traceability-architecture.webp",
+      alt: "Supply chain traceability stack: partner systems, EPCIS integration layer, shared ledger of event fingerprints, brand owner, regulators and customers",
+    },
+    images: [
+      {
+        heading: "Where Supply Chain Blockchain Runs Today",
+        file: "supply-chain-blockchain-networks-running-and-shut-down.webp",
+        alt: "Supply chain blockchain networks by status: Walmart food traceability and Tracr running, MediLedger verification moved to NABP, TradeLens shut down",
+      },
+      {
+        heading: "Three Failure Modes in Supply Chain Blockchain Projects",
+        file: "supply-chain-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of supply chain blockchain projects: a network owned by one competitor, bad data recorded permanently, and building to a moved deadline",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "supply-chain-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "Supply chain blockchain reference architecture: what goes on-chain and what stays off-chain for products, events, documents, partners, sensors and integration",
+      },
+      {
+        heading: "Choosing a Platform",
+        file: "supply-chain-blockchain-platform-choice.webp",
+        alt: "Supply chain platform options compared: permissioned ledgers, public anchoring and a shared database with no blockchain, with good fit and watch-outs",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "supply-chain-traceability-regulation-dates-us-eu.webp",
+        alt: "Supply chain traceability rule dates: UFLPA 2022, DSCSA 2023 and 2025, EUDR December 2026, EU battery passport 2027, DSCSA small dispensers 2027, FSMA 204 2028",
+      },
+      {
+        heading: "The TRACE Delivery Method",
+        file: "supply-chain-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage supply chain blockchain delivery: trading partners and rules, records design and fit, architecture and governance, connect and build, evaluate and expand",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-healthcare",
+    source: "blockchain-development-healthcare-seo/11-page-content.md",
+    h1: "Blockchain Development for Healthcare: Consent, Records and Trials",
+    path: "/industries/blockchain-development-healthcare",
+    navLabel: "Healthcare",
+    kicker: "Healthcare Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for Healthcare",
+      description:
+        "Blockchain development for healthcare: consent registries, access audit trails and clinical trial records, with PHI kept off-chain and HIPAA and Part 11 mapped.",
+    },
+    imageDir: "blockchain-development-healthcare",
+    og: "og-blockchain-development-healthcare.webp",
+    hero: {
+      file: "blockchain-development-healthcare-consent-audit-architecture.webp",
+      alt: "Healthcare blockchain stack: EHR, trial and claims systems hold PHI, an integration layer sends events, and a permissioned ledger shares consent, access and integrity records",
+    },
+    images: [
+      {
+        heading: "Where Healthcare Blockchain Runs Today",
+        file: "healthcare-blockchain-networks-running-pivoted-closed.webp",
+        alt: "Healthcare blockchain networks by status: MediLedger and Avaneer Health running, Synaptic quiet, ProCredEx and Hashed Health pivoted, Akiri closed",
+      },
+      {
+        heading: "Three Failure Modes in Healthcare Blockchain Projects",
+        file: "healthcare-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of healthcare blockchain projects: PHI or guessable hashes on the ledger, a network no one pays to run, and treating a ledger as interoperability or compliance",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "healthcare-blockchain-on-chain-vs-off-chain-phi.webp",
+        alt: "Healthcare blockchain reference architecture: what goes on-chain and what stays off-chain for identity, consent, clinical records, access events, trial records and integration",
+      },
+      {
+        heading: "Choosing a Platform",
+        file: "healthcare-blockchain-platform-choice.webp",
+        alt: "Healthcare platform options compared: a permissioned ledger, public anchoring of fingerprints and no ledger, with good fit and watch-outs for each",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "healthcare-data-regulation-dates-hipaa-tefca-cms.webp",
+        alt: "US health data rule dates: information blocking penalties 2023, TEFCA live 2023, Washington health data law 2024, Part 2 compliance 2026, CMS prior authorization APIs 2027, HIPAA access rule 2027",
+      },
+      {
+        heading: "The PULSE Delivery Method",
+        file: "healthcare-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage healthcare blockchain delivery: PHI boundary and obligations, use-case fit, ledger architecture and governance, systems integration and build, evaluate and go live",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-insurance",
+    source: "blockchain-development-insurance-seo/11-page-content.md",
+    h1: "Blockchain Development for Insurance: Parametric, Claims and Fraud",
+    path: "/industries/blockchain-development-insurance",
+    navLabel: "Insurance",
+    kicker: "Insurance Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for Insurance",
+      description:
+        "Blockchain development for insurance: parametric products, claims data exchange, subrogation and reinsurance records, mapped to state law, NAIC and OFAC rules.",
+    },
+    imageDir: "blockchain-development-insurance",
+    og: "og-blockchain-development-insurance.webp",
+    hero: {
+      file: "blockchain-development-insurance-shared-ledger-architecture.webp",
+      alt: "Insurance blockchain stack: policy, claims and billing systems hold policyholder data, an integration layer adds oracles and sanctions screening, and a shared ledger records triggers, claim status and ceded entries",
+    },
+    images: [
+      {
+        heading: "Where Insurance Blockchain Runs Today",
+        file: "insurance-blockchain-networks-running-pivoted-closed.webp",
+        alt: "Insurance blockchain networks by status: RiskStream RAPID X, State Farm and USAA subrogation, and tokenized reinsurance running; Insurwave pivoted; B3i and AXA fizzy closed",
+      },
+      {
+        heading: "Three Failure Modes in Insurance Blockchain Projects",
+        file: "insurance-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of insurance blockchain projects: a network without enough participants, a parametric product that does not sell or pays the wrong amount, and treating the smart contract as the policy",
+      },
+      {
+        heading: "How a Parametric Payout Works",
+        file: "parametric-insurance-payout-flow-oracle-screening.webp",
+        alt: "Seven steps of a parametric insurance payout: filed policy, policy record on the ledger, oracle reading, trigger calculation, policy and sanctions checks, payment, and a shared view for reinsurers",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "insurance-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "Insurance blockchain reference architecture: what goes on-chain and what stays off-chain for parties, policies, trigger data, claims, payments and reinsurance",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "insurance-blockchain-regulation-dates-naic-sec-genius.webp",
+        alt: "US rules for insurance blockchain projects by date: McCarran-Ferguson 1945, NAIC data security model 2017, NAIC AI bulletin 2023, New York parametric law 2024, NYDFS Part 500 phase-in 2025, SEC tokenized securities statement 2026, GENIUS Act in effect by January 2027",
+      },
+      {
+        heading: "The COVER Delivery Method",
+        file: "insurance-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage insurance blockchain delivery: coverage and obligations map, operating-model fit, verified data and ledger architecture, engineering and integration, review and parallel run before go-live",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-gaming",
+    source: "blockchain-development-gaming-seo/11-page-content.md",
+    h1: "Blockchain Development for Gaming: NFT Assets and Player Economies",
+    path: "/industries/blockchain-development-gaming",
+    navLabel: "Gaming",
+    kicker: "Gaming Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for Gaming",
+      description:
+        "Blockchain development for gaming: NFT in-game assets, player-owned economies and reward systems, built around app store rules and SEC, FTC and COPPA law.",
+    },
+    imageDir: "blockchain-development-gaming",
+    og: "og-blockchain-development-gaming.webp",
+    hero: {
+      file: "blockchain-development-gaming-player-owned-item-architecture.webp",
+      alt: "Blockchain game stack: players and marketplaces on top, a chain recording item ownership and trades, a game backend with wallets and payment partners, and game servers keeping gameplay and player data",
+    },
+    images: [
+      {
+        heading: "Where Blockchain Games Run Today",
+        file: "blockchain-games-running-scaled-back-shut-down.webp",
+        alt: "Blockchain games by status in December 2026: Gods Unchained, MapleStory N and Axie Infinity running; Guild of Guardians in maintenance and Ubisoft Quartz ended; Champions Tactics, Pirate Nation and other 2025 web3 games shut down",
+      },
+      {
+        heading: "Three Failure Modes in Blockchain Game Projects",
+        file: "blockchain-game-project-failure-modes.webp",
+        alt: "Three failure modes of blockchain game projects: rewards that pay out more than the game earns, bridges and keys as the weak point, and a game that players, stores or regulators reject",
+      },
+      {
+        heading: "How an Owned Item Moves",
+        file: "blockchain-game-item-earn-trade-cash-out-flow.webp",
+        alt: "Seven steps of a player-owned game item: earned in game and validated by the server, minted to the player's wallet, metadata stored off-chain, listed on the studio marketplace, paid for through a licensed partner, cashed out through that partner, and read by the game at sign-in",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "blockchain-game-on-chain-vs-off-chain-data.webp",
+        alt: "Blockchain game reference architecture: what goes on-chain and what stays off-chain for items, progress, economy, trading, players and compliance",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "blockchain-game-store-and-us-regulation-dates.webp",
+        alt: "Store and US rules for blockchain games by date: Steam blockchain ban 2021, FTC Epic Games settlement 2022, Google Play blockchain policy 2023, FTC Genshin Impact order 2025, amended COPPA Rule in effect 2025, SEC and CFTC digital collectibles interpretation 2026, COPPA compliance deadline 2026",
+      },
+      {
+        heading: "The LEVEL Delivery Method",
+        file: "blockchain-game-five-stage-delivery-method.webp",
+        alt: "Five-stage blockchain game delivery: loop, legal and platform map; economy model and fit decision; wallet and chain architecture; engineering and engine integration; launch review and live operations",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-energy",
+    source: "blockchain-development-energy-seo/11-page-content.md",
+    h1: "Blockchain Development for Energy: RECs, Carbon Credits, P2P Trading",
+    path: "/industries/blockchain-development-energy",
+    navLabel: "Energy",
+    kicker: "Energy Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for Energy",
+      description:
+        "Blockchain development for energy: REC and carbon credit platforms, hourly certificates and peer-to-peer trading, built around registry, FERC and state rules.",
+    },
+    imageDir: "blockchain-development-energy",
+    og: "og-blockchain-development-energy.webp",
+    hero: {
+      file: "blockchain-development-energy-registry-ledger-architecture.webp",
+      alt: "Energy attribute stack: buyers, traders and auditors on top, a shared ledger recording ownership, transfers and retirements, an integration layer locking certificates and signing meter data, and the issuing registries and meters as the authoritative record",
+    },
+    images: [
+      {
+        heading: "Where Energy Blockchain Projects Stand",
+        file: "energy-blockchain-projects-running-pilots-scaled-back.webp",
+        alt: "Energy blockchain projects by status in December 2026: Powerledger TraceX and Energy Web running; Kinexys carbon tests, Brooklyn Microgrid and Vermont Green as pilots; Toucan and KlimaDAO scaled back after Verra stopped tokens based on retired credits",
+      },
+      {
+        heading: "Three Failure Modes in Energy Blockchain Projects",
+        file: "energy-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of energy blockchain projects: a second registry that nobody recognizes, data the ledger cannot verify, and a market the law does not allow",
+      },
+      {
+        heading: "How a Tokenized Certificate Moves",
+        file: "rec-token-lock-trade-retire-flow.webp",
+        alt: "Seven steps of a tokenized renewable energy certificate: issued by the tracking system, locked in a marketplace account, mirrored by a token, bought through a payment provider, ownership written back to the registry, retired in the buyer's name, and checked by the buyer and auditor",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "energy-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "Energy blockchain reference architecture: what goes on-chain and what stays off-chain for certificates and credits, generation data, trading, participants, claims and DER aggregation",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "energy-blockchain-us-rules-and-registry-dates.webp",
+        alt: "US rules and registry changes for energy attribute projects by date: FERC Order 2222 in 2020, Verra stops tokens based on retired credits in 2022, PJM-GATS hourly certificates in 2023, Section 45V final rules in 2025, Texas RPS mandate retired and CFTC carbon guidance withdrawn in 2025, first Article 6.4 credits in 2026, PJM full DER aggregation model in 2028",
+      },
+      {
+        heading: "The METER Delivery Method",
+        file: "energy-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage energy blockchain delivery: market and obligations map; evidence and fit assessment; trust architecture; engineering and integration; review, parallel run and release",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-real-estate",
+    source: "blockchain-development-real-estate-seo/11-page-content.md",
+    h1: "Blockchain Development for Real Estate: Title, Tokenization, Closings",
+    path: "/industries/blockchain-development-real-estate",
+    navLabel: "Real Estate",
+    kicker: "Real Estate Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for Real Estate",
+      description:
+        "Blockchain development for real estate: tokenized property offerings, deed and title records and closing settlement, built around SEC, county and title rules.",
+    },
+    imageDir: "blockchain-development-real-estate",
+    og: "og-blockchain-development-real-estate.webp",
+    hero: {
+      file: "blockchain-development-real-estate-county-record-ledger-architecture.webp",
+      alt: "Real estate blockchain stack: investors, lenders and title parties on top, a shared ledger recording token interests, closing conditions and payouts, an integration layer for KYC, transfer agent, escrow and e-recording, and the recorded deed and title policy as the legal record",
+    },
+    images: [
+      {
+        heading: "What Happened to Real Estate Blockchain Pilots",
+        file: "real-estate-blockchain-pilots-and-tokenized-deals-status.webp",
+        alt: "Real estate blockchain projects by status in December 2026: Propy title and escrow, Figure on Provenance and Dubai's Prypco Mint operating; Bergen County, Teton County and Aspen Digital as rollouts or limited; Cook County and Sweden not adopted and RealT in liquidation",
+      },
+      {
+        heading: "Three Failure Modes in Real Estate Blockchain Projects",
+        file: "real-estate-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of real estate blockchain projects: a token that is not the title, liquidity the market and the law cannot deliver, and property operations the chain cannot run",
+      },
+      {
+        heading: "How a Tokenized Property Offering Works",
+        file: "tokenized-property-offering-step-by-step.webp",
+        alt: "Eight steps of a tokenized property offering: the LLC buys and records the property, counsel picks the exemption, investors are verified, subscriptions are paid, tokens are issued with transfer rules, the transfer agent keeps the holder record, net income is distributed and resales run through an ATS",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "real-estate-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "Real estate blockchain reference architecture: what goes on-chain and what stays off-chain for ownership interests, deeds and title, closing, distributions, loans and liens, and property operations",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "real-estate-blockchain-us-rules-by-date.webp",
+        alt: "US rules affecting real estate blockchain projects by date: Wyoming DAO LLC law in 2021, SEC 506(c) verification relief and the GENIUS Act in 2025, the DTC tokenization no-action letter in December 2025, the SEC staff statement on tokenized securities in January 2026, the FinCEN residential real estate rule vacated in March 2026, and ALTA Best Practices 5.0 in October 2026",
+      },
+      {
+        heading: "The DEED Delivery Method",
+        file: "real-estate-blockchain-four-stage-delivery-method.webp",
+        alt: "Four-stage real estate blockchain delivery: define the transaction; evaluate fit and structure; engineer; deliver and verify",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-retail",
+    source: "blockchain-development-retail-seo/11-page-content.md",
+    h1: "Blockchain Development for Retail: Authentication, Loyalty, Payments",
+    path: "/industries/blockchain-development-retail",
+    navLabel: "Retail",
+    kicker: "Retail Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for Retail",
+      description:
+        "Blockchain development for retail: product authentication and passports, tokenized loyalty and stablecoin checkout, built around FTC, FinCEN and EU rules.",
+    },
+    imageDir: "blockchain-development-retail",
+    og: "og-blockchain-development-retail.webp",
+    hero: {
+      file: "blockchain-development-retail-tag-ledger-checkout-architecture.webp",
+      alt: "Retail blockchain stack: customers, resellers and partner brands on top, a shared ledger of product identities, loyalty tokens and payment references, a verification and integration layer for tags, POS, ecommerce and payment processors, and the brand's own systems holding customer and product data",
+    },
+    images: [
+      {
+        heading: "What Happened to Retail Blockchain Programs",
+        file: "retail-blockchain-programs-status-board.webp",
+        alt: "Retail blockchain programs by status in December 2026: Aura Blockchain Consortium, De Beers Tracr and Walmart Canada freight invoices operating; Shopify USDC checkout and PayPal Pay with Crypto as newer payment options and Walmart's food traceability program with current scope unconfirmed; Starbucks Odyssey closed and Nike RTFKT wound down",
+      },
+      {
+        heading: "Three Failure Modes in Retail Blockchain Projects",
+        file: "retail-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of retail blockchain projects: a tag that can be copied so the record proves nothing, tokens customers do not want or want for resale value, and checkout the back office cannot refund, tax or reconcile",
+      },
+      {
+        heading: "How a Product Passport Scan Works",
+        file: "digital-product-passport-scan-flow.webp",
+        alt: "Seven steps of a digital product passport scan: the item is tagged at the factory, the brand signs the identity and records it, distribution and sale events are added, the customer taps the tag, the verification service checks the one-time message, the result and history are shown, and resale transfers or duplicate-scan alerts follow",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "retail-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "Retail blockchain reference architecture: what goes on-chain and what stays off-chain for product identity, ownership and resale, loyalty, payments, supplier records and tag keys",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "retail-blockchain-us-and-eu-rules-by-date.webp",
+        alt: "Rules affecting retail blockchain projects by date: FinCEN virtual currency guidance in 2019, the INFORM Consumers Act in 2023, IRS Form 8300 digital asset deferral in 2024, the GENIUS Act in 2025, the OCC stablecoin rule effective January 2027, EU battery passports from February 2027, GS1 Sunrise 2027 and FSMA 204 compliance from July 2028",
+      },
+      {
+        heading: "The CART Delivery Method",
+        file: "retail-blockchain-four-stage-delivery-method.webp",
+        alt: "Four-stage retail blockchain delivery: chart the program; assess fit and rails; build and integrate; test, pilot and launch",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-agriculture",
+    source: "blockchain-development-agriculture-seo/11-page-content.md",
+    h1: "Blockchain Development for Agriculture: Traceability, Trade, Insurance",
+    path: "/industries/blockchain-development-agriculture",
+    navLabel: "Agriculture",
+    kicker: "Agriculture Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for Agriculture",
+      description:
+        "Blockchain development for agriculture: farm lot traceability, organic and EUDR origin records, grain trade documents and index-based crop insurance.",
+    },
+    imageDir: "blockchain-development-agriculture",
+    og: "og-blockchain-development-agriculture.webp",
+    hero: {
+      file: "blockchain-development-agriculture-farm-to-buyer-ledger-architecture.webp",
+      alt: "Agriculture blockchain stack: buyers, certifiers, lenders and insurers on top, a shared ledger of lot events, certificates, receipts and payout records, a capture and integration layer for farm apps, scales, packing lines and data feeds, and each party's own systems holding farm detail",
+    },
+    images: [
+      {
+        heading: "What Happened to Agriculture Blockchain Programs",
+        file: "agriculture-blockchain-programs-status-board.webp",
+        alt: "Agriculture blockchain and digital trade programs by status in December 2026: Covantis grain trade platform, USDA electronic warehouse receipts and the USDA rainfall index insurance operating; Etherisc and ACRE Africa crop insurance and AgriDigital's blockchain role unconfirmed",
+      },
+      {
+        heading: "Three Failure Modes in Agriculture Blockchain Projects",
+        file: "agriculture-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of agriculture blockchain projects: false field entries recorded permanently, growers asked to enter data with no reason to, and smart contracts that promise payouts or payment terms the rules do not allow",
+      },
+      {
+        heading: "How a Farm Lot Record Moves from Field to Buyer",
+        file: "farm-lot-record-field-to-buyer-flow.webp",
+        alt: "Seven steps of a farm lot record: register farm, plots and certificates; create the harvest lot; sign and record the event; cool and pack with linked lots; check against certification and expected volume; sell and settle; trace or prove for a recall, FDA request, EUDR statement or audit",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "agriculture-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "Agriculture blockchain reference architecture: what goes on-chain and what stays off-chain for farm and plot identity, lot events, certifications, trade and storage, insurance and payments",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "agriculture-blockchain-us-and-eu-rules-by-date.webp",
+        alt: "Rules affecting agriculture blockchain projects by date: CFTC forward contract exclusion in 2012, USDA organic enforcement rule compliance in March 2024, APHIS electronic eartag rule in November 2024, the GENIUS Act in July 2025, the EU Deforestation Regulation from December 2026 and June 2027, and FSMA 204 compliance from July 2028",
+      },
+      {
+        heading: "The FIELD Delivery Method",
+        file: "agriculture-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage agriculture blockchain delivery: frame the program; inspect fit and capture; engineer the build; launch a pilot; deliver and maintain",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-education",
+    source: "blockchain-development-education-seo/11-page-content.md",
+    h1: "Blockchain Development for Education: Credentials, Records, Research",
+    path: "/industries/blockchain-development-education",
+    navLabel: "Education",
+    kicker: "Education Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for Education",
+      description:
+        "Blockchain development for education: verifiable diplomas, transcripts and badges on W3C and Open Badges 3.0 standards, with FERPA-aware design.",
+    },
+    imageDir: "blockchain-development-education",
+    og: "og-blockchain-development-education.webp",
+    hero: {
+      file: "blockchain-development-education-credential-issuance-architecture.webp",
+      alt: "Education credential stack: employers, schools and licensing boards verify on top; signed credentials held by learners; an optional ledger holding issuer registry entries, status lists and batch fingerprints; and the institution's student information, learning and registrar systems holding the records",
+    },
+    images: [
+      {
+        heading: "What Happened to Education Blockchain Programs",
+        file: "education-blockchain-programs-status-board.webp",
+        alt: "Education credential programs by status in December 2026: MIT digital diplomas, Blockcerts and Hyland Credentials, Malta certificates and Singapore OpenCerts operating with public-chain anchoring; the Learner Credential Wallet transferred and frozen; European Digital Credentials for Learning operating with no blockchain",
+      },
+      {
+        heading: "Three Failure Modes in Education Blockchain Projects",
+        file: "education-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of education blockchain projects: a valid signature on a false credential, student data written where it cannot be deleted, and credentials that stop verifying when a vendor or network goes away",
+      },
+      {
+        heading: "How a Digital Diploma Is Issued and Verified",
+        file: "digital-diploma-issue-and-verify-flow.webp",
+        alt: "Seven steps of a digital diploma: register the issuer and its keys; confirm conferral in the student information system; build and sign the credential; deliver it to the graduate; the graduate shares it; the verifier checks signature, issuer and status; the registrar corrects or revokes",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "education-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "Education blockchain reference architecture: what goes on-chain and what stays off-chain for issuer identity, credentials, revocation, learner records, continuing education and research",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "education-blockchain-us-rules-by-date.webp",
+        alt: "Rules and standards affecting education credential projects by date: the America Invents Act first-to-file rule in March 2013, Open Badges 3.0 in May 2024, W3C Verifiable Credentials 2.0 in May 2025, the COPPA amended rule compliance date in April 2026, the EU Digital Identity Wallet deadline in December 2026, and ADA Title II web accessibility dates in April 2027 and April 2028",
+      },
+      {
+        heading: "The ISSUE Delivery Method",
+        file: "education-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage education blockchain delivery: inventory credentials and obligations; select standards and architecture; sign and build; use in a pilot; expand and maintain",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-media",
+    source: "blockchain-development-media-seo/11-page-content.md",
+    h1: "Blockchain Development for Media & Entertainment: Royalties and Rights",
+    path: "/industries/blockchain-development-media",
+    navLabel: "Media & Entertainment",
+    kicker: "Media and Entertainment Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Media & Entertainment Blockchain Development",
+      description:
+        "Blockchain development for media and entertainment: royalty splits on DDEX and ISRC data, rights records, C2PA provenance, fan access and ticketing.",
+    },
+    imageDir: "blockchain-development-media",
+    og: "og-blockchain-development-media.webp",
+    hero: {
+      file: "blockchain-development-media-rights-royalty-architecture.webp",
+      alt: "Media and entertainment blockchain stack: artists, writers, labels, publishers and fans on top; a shared ledger of signed splits, statement fingerprints, payouts, tickets and provenance records; a matching and integration layer for DDEX statements, collecting societies and ticketing; and each company's royalty, rights and ticketing systems holding the detail",
+    },
+    images: [
+      {
+        heading: "What Happened to Media Blockchain Programs",
+        file: "media-blockchain-programs-status-board.webp",
+        alt: "Media blockchain and rights programs by status in December 2026: The MLC, OPEN Ticketing, Audius as the Open Audio Protocol and C2PA Content Credentials operating; Royal, Sound.xyz and Recur wound down or shut; what lasted worked with rights bodies, used familiar products and sold access rather than speculation",
+      },
+      {
+        heading: "Three Failure Modes in Media Blockchain Projects",
+        file: "media-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of media blockchain projects: paying out fast on wrong rights data, selling a security by accident with fan or royalty tokens, and building collectibles or passes on a platform that later shuts down",
+      },
+      {
+        heading: "How a Royalty Payment Moves from Stream to Split",
+        file: "music-royalty-stream-to-split-flow.webp",
+        alt: "Seven steps of a royalty payment: register recordings, works and signed splits; receive revenue and statements from distributors, The MLC or PROs; match statement lines; record the statement fingerprint; split by contract; pay by bank or stablecoin; report and audit",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "media-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "Media blockchain reference architecture: what goes on-chain and what stays off-chain for works and recordings, splits and agreements, usage and revenue, payouts, fan passes and tickets, and provenance",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "media-blockchain-us-rules-by-date.webp",
+        alt: "Rules affecting media blockchain projects by date: The MLC blanket licence from January 2021, SEC NFT settlements in August and September 2023, the FTC live-event ticket fee rule in May 2025, the GENIUS Act in July 2025, the SEC crypto asset release in March 2026, AI labelling rules from August 2026 and the 15.35% mechanical rate in 2027",
+      },
+      {
+        heading: "The SCORE Delivery Method",
+        file: "media-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage media blockchain delivery: scope rights and revenue; choose standards and architecture; onboard rights holders and build; run a pilot; expand and maintain",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-logistics",
+    source: "blockchain-development-logistics-seo/11-page-content.md",
+    h1: "Blockchain Development for Logistics: Freight Documents and Payments",
+    path: "/industries/blockchain-development-logistics",
+    navLabel: "Logistics",
+    kicker: "Logistics Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for Logistics",
+      description:
+        "Blockchain development for logistics: electronic bills of lading on DCSA standards, carrier vetting records, freight audit and payment, shipment events.",
+    },
+    imageDir: "blockchain-development-logistics",
+    og: "og-blockchain-development-logistics.webp",
+    hero: {
+      file: "blockchain-development-logistics-freight-document-architecture.webp",
+      alt: "Logistics blockchain stack: shippers, brokers, carriers, banks and payers on top; a shared ledger of document fingerprints, eBL control records, carrier checks, shipment events and invoice status; an integration layer for TMS, EDI, ELD, eBL platforms and freight audit; and each company's own systems holding rates, contracts and driver data",
+    },
+    images: [
+      {
+        heading: "What Happened to Logistics Blockchain Programs",
+        file: "logistics-blockchain-programs-status-board.webp",
+        alt: "Logistics blockchain programs by status in December 2026: the DCSA eBL interoperability annex and CargoX with Egypt's cargo filing operating; TradeLens, ShipChain, Contour and Marco Polo closed; what lasted had a party that could require participation and used shared standards",
+      },
+      {
+        heading: "Three Failure Modes in Logistics Blockchain Projects",
+        file: "logistics-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of logistics blockchain projects: a token that is not a legal document of title, carrier data copied on-chain that goes stale, and a network that trading partners never join",
+      },
+      {
+        heading: "How a Truckload Moves from Tender to Payment",
+        file: "truckload-tender-to-payment-flow.webp",
+        alt: "Seven steps of a brokered truckload: vet the carrier against FMCSA data; tender and sign the rate confirmation; sign the electronic bill of lading at pickup; track milestones and condition; sign proof of delivery; audit the invoice against the rate and events; pay on terms, quick pay or factoring",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "logistics-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "Logistics blockchain reference architecture: what goes on-chain and what stays off-chain for parties and carriers, documents, shipment events, condition, charges and invoices, and payments",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "logistics-blockchain-us-rules-by-date.webp",
+        alt: "Rules affecting logistics blockchain projects by date: UK Electronic Trade Documents Act in September 2023, FMC detention and demurrage billing rule in May 2024, de minimis suspension in August 2025, FMCSA broker financial security in January 2026, the Motus registration system in May 2026, the GENIUS Act effective by January 2027 and de minimis repeal in July 2027",
+      },
+      {
+        heading: "The LANES Delivery Method",
+        file: "logistics-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage logistics blockchain delivery: lay out lanes and documents; assess fit and architecture; network build; exercise a pilot; scale and support",
+      },
+    ],
+  },
 ];

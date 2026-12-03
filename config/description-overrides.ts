@@ -76,26 +76,38 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Immutable development for blockchain games: NFT minting and trading on Immutable X and Immutable zkEVM, Passport wallets and in-game asset economies.",
 
   /* Industries -------------------------------------------------------- */
+  "/industries/blockchain-development-logistics":
+    "Blockchain development for logistics: electronic bills of lading on DCSA standards, carrier vetting records, freight audit and payment, shipment events.",
   "/industries/blockchain-development-proptech":
     "Blockchain development for proptech: smart building data platforms, tenant credential verification and property transaction records for real estate teams.",
   "/industries/blockchain-development-fintech":
     "Blockchain development for fintech companies: stablecoin payments, tokenization and on-chain settlement that build on existing licenses and user bases.",
   "/industries/blockchain-development-finance":
-    "Blockchain development for financial services: tokenization, settlement, payments and compliance infrastructure for banks, asset managers and fintechs.",
+    "Blockchain development for banks, asset managers and capital markets: tokenized funds, deposit tokens, repo and settlement systems built to US compliance rules.",
   "/industries/blockchain-development-hr":
     "Blockchain for HR and workforce: verifiable credentials to reduce hiring fraud and stablecoin contractor payments that settle across borders in minutes.",
   "/industries/blockchain-development-healthcare":
-    "Blockchain development for healthcare: HIPAA-aware permissioned networks, consent management and verified data sharing between authorized providers.",
+    "Blockchain development for healthcare: consent registries, access audit trails and clinical trial records, with PHI kept off-chain and HIPAA and Part 11 mapped.",
   "/industries/blockchain-development-insurance":
-    "Blockchain for insurance: parametric policies that pay on verified trigger events, and fraud detection backed by tamper-evident claim records.",
+    "Blockchain development for insurance: parametric products, claims data exchange, subrogation and reinsurance records, mapped to state law, NAIC and OFAC rules.",
+  "/industries/blockchain-development-gaming":
+    "Blockchain development for gaming: NFT in-game assets, player-owned economies and reward systems, built around app store rules and SEC, FTC and COPPA law.",
+  "/industries/blockchain-development-energy":
+    "Blockchain development for energy: REC and carbon credit platforms, hourly certificates and peer-to-peer trading, built around registry, FERC and state rules.",
+  "/industries/blockchain-development-real-estate":
+    "Blockchain development for real estate: tokenized property offerings, deed and title records and closing settlement, built around SEC, county and title rules.",
+  "/industries/blockchain-development-retail":
+    "Blockchain development for retail: product authentication and passports, tokenized loyalty and stablecoin checkout, built around FTC, FinCEN and EU rules.",
+  "/industries/blockchain-development-agriculture":
+    "Blockchain development for agriculture: farm lot traceability, organic and EUDR origin records, grain trade documents and index-based crop insurance.",
   "/industries/blockchain-development-supply-chain":
-    "Blockchain development for supply chains: end-to-end traceability, supplier data sharing and compliance records on permissioned or public networks.",
+    "Blockchain development for supply chain traceability and provenance: shared FSMA 204, DSCSA and UFLPA records across suppliers, plants and brand owners.",
   "/industries/blockchain-development-government":
     "Blockchain for government and the public sector: records integrity, procurement audit trails, credentials and benefits distribution on permissioned networks.",
   "/industries/blockchain-development-media":
-    "Blockchain for media and entertainment: rights and royalty tracking, content provenance, NFT ticketing and fan engagement for studios, labels and publishers.",
+    "Blockchain development for media and entertainment: royalty splits on DDEX and ISRC data, rights records, C2PA provenance, fan access and ticketing.",
   "/industries/blockchain-development-education":
-    "Blockchain for education: verifiable diplomas and credentials, transcript sharing and fraud-resistant records for universities, schools and training providers.",
+    "Blockchain development for education: verifiable diplomas, transcripts and badges on W3C and Open Badges 3.0 standards, with FERPA-aware design.",
 
   /* Locations (service relevance only — no office claims) ------------- */
   "/locations/blockchain-development-chicago":
@@ -111,7 +123,8 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/locations/blockchain-development-portland":
     "Blockchain development for Portland businesses in technology, apparel and sustainable goods: product authentication, supply chain provenance and tokenization.",
   "/locations/blockchain-development-phoenix":
-    "Blockchain development for Phoenix and Arizona businesses — payments, tokenization and records — with Arizona's fintech sandbox and blockchain laws in mind.",
+    "Blockchain development for Phoenix and Arizona businesses — payments, tokenization and records — with Arizona's fintech sandbox and blockchain laws in mind.",
+
 
   /* Partners ----------------------------------------------------------- */
   "/partners/blockchain-partner-fireblocks":

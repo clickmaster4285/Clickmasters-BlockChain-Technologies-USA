@@ -20,6 +20,18 @@ import blockchainConsulting from "./blockchain-consulting.json";
 import blockchainSolutions from "./blockchain-solutions.json";
 import blockchainTechnologies from "./blockchain-technologies.json";
 import hireBlockchainDevelopers from "./hire-blockchain-developers.json";
+import blockchainDevelopmentFinance from "./blockchain-development-finance.json";
+import blockchainDevelopmentSupplyChain from "./blockchain-development-supply-chain.json";
+import blockchainDevelopmentHealthcare from "./blockchain-development-healthcare.json";
+import blockchainDevelopmentInsurance from "./blockchain-development-insurance.json";
+import blockchainDevelopmentGaming from "./blockchain-development-gaming.json";
+import blockchainDevelopmentEnergy from "./blockchain-development-energy.json";
+import blockchainDevelopmentRealEstate from "./blockchain-development-real-estate.json";
+import blockchainDevelopmentRetail from "./blockchain-development-retail.json";
+import blockchainDevelopmentAgriculture from "./blockchain-development-agriculture.json";
+import blockchainDevelopmentEducation from "./blockchain-development-education.json";
+import blockchainDevelopmentMedia from "./blockchain-development-media.json";
+import blockchainDevelopmentLogistics from "./blockchain-development-logistics.json";
 
 export type Inline =
   | { t: "text"; v: string }
@@ -83,6 +95,18 @@ const pages = [
   blockchainSolutions,
   blockchainTechnologies,
   hireBlockchainDevelopers,
+  blockchainDevelopmentFinance,
+  blockchainDevelopmentSupplyChain,
+  blockchainDevelopmentHealthcare,
+  blockchainDevelopmentInsurance,
+  blockchainDevelopmentGaming,
+  blockchainDevelopmentEnergy,
+  blockchainDevelopmentRealEstate,
+  blockchainDevelopmentRetail,
+  blockchainDevelopmentAgriculture,
+  blockchainDevelopmentEducation,
+  blockchainDevelopmentMedia,
+  blockchainDevelopmentLogistics,
 ] as unknown as ContentPageData[];
 
 const byPath = new Map(pages.map((p) => [p.path, p]));

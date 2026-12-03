@@ -10,6 +10,8 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { faqPageSchema } from "@/lib/structured-data";
 import RelatedLinks from "@/components/RelatedLinks";
 import { createMetadata } from "@/config/metadata";
+import ContentPage from "@/components/content-page/ContentPage";
+import { getContentPage } from "@/data/content-pages";
 
 type ContentBlock =
   | {
@@ -18,6 +20,10 @@ type ContentBlock =
     }
   | {
       type: "heading";
+      text: string;
+    }
+  | {
+      type: "subheading";
       text: string;
     }
   | {
@@ -69,6 +75,11 @@ export type IndustryData = {
 
 const industries = industriesData as IndustryData[];
 
+/** "[anchor](/path)" -> "anchor", for plain-text contexts such as JSON-LD. */
+function stripInlineLinks(text: string) {
+  return text.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, "$1");
+}
+
 type PageProps = {
   params: Promise<{
     slug: string;
@@ -91,6 +102,18 @@ export async function generateMetadata({
 }: PageProps): Promise<Metadata> {
   const { slug } = await params;
 
+  // Industries rebuilt from /content use the shared content-page layout.
+  const contentPage = getContentPage(`/industries/${slug}`);
+  if (contentPage) {
+    return createPageMetadata({
+      title: contentPage.meta.title,
+      description: contentPage.meta.description,
+      path: contentPage.path,
+      image: contentPage.ogImage?.src ?? contentPage.hero.image.src,
+      type: "website",
+    });
+  }
+
   const industry = industries.find((item) => item.slug === slug);
 
   if (!industry) {
@@ -111,6 +134,17 @@ export async function generateMetadata({
 export default async function IndustrySlugPage({ params }: PageProps) {
   const { slug } = await params;
 
+  const contentPage = getContentPage(`/industries/${slug}`);
+  if (contentPage) {
+    return (
+      <ContentPage
+        page={contentPage}
+        relatedType="industries"
+        relatedSlug={slug}
+      />
+    );
+  }
+
   const industry = industries.find((item) => item.slug === slug);
 
   if (!industry) {
@@ -130,7 +164,14 @@ export default async function IndustrySlugPage({ params }: PageProps) {
 
   return (
     <>
-      <JsonLd data={faqPageSchema(industry.faqs)} />
+      <JsonLd
+        data={faqPageSchema(
+          industry.faqs.map((faq) => ({
+            question: faq.question,
+            answer: stripInlineLinks(faq.answer),
+          })),
+        )}
+      />
       <IndustryDetailPage
         industry={industry}
         relatedIndustries={

@@ -86,6 +86,64 @@ function createSectionId(text: string, index: number) {
   return slug || `section-${index + 1}`;
 }
 
+/**
+ * Renders "[anchor](/path)" inside content text as links. Internal paths use
+ * next/link; absolute http(s) URLs open in a new tab. Everything else is
+ * plain text, so content stays safe to author as data.
+ */
+const INLINE_LINK_PATTERN = /\[([^\]]+)\]\(([^)\s]+)\)/g;
+
+function renderInline(text: string): ReactNode {
+  if (!text.includes("](")) {
+    return text;
+  }
+
+  const parts: ReactNode[] = [];
+  let lastIndex = 0;
+
+  for (const match of text.matchAll(INLINE_LINK_PATTERN)) {
+    const [full, label, href] = match;
+    const start = match.index ?? 0;
+
+    if (start > lastIndex) {
+      parts.push(text.slice(lastIndex, start));
+    }
+
+    const className =
+      "font-semibold text-amber-base underline decoration-amber-base/30 underline-offset-4 transition-colors hover:decoration-amber-base";
+
+    if (href.startsWith("/")) {
+      parts.push(
+        <Link key={`${href}-${start}`} href={href} className={className}>
+          {label}
+        </Link>,
+      );
+    } else if (/^https?:\/\//.test(href)) {
+      parts.push(
+        <a
+          key={`${href}-${start}`}
+          href={href}
+          target="_blank"
+          rel="noopener noreferrer"
+          className={className}
+        >
+          {label}
+        </a>,
+      );
+    } else {
+      parts.push(full);
+    }
+
+    lastIndex = start + full.length;
+  }
+
+  if (lastIndex < text.length) {
+    parts.push(text.slice(lastIndex));
+  }
+
+  return parts;
+}
+
 function formatDate(date: string) {
   const parsedDate = new Date(date);
 
@@ -780,7 +838,7 @@ function FeaturedAnswer({ text }: { text: string }) {
           </div>
 
           <p className="mt-6 text-base font-medium leading-8 text-text-primary md:text-lg md:leading-9">
-            {text}
+            {renderInline(text)}
           </p>
         </div>
       </div>
@@ -809,11 +867,21 @@ function ContentHeading({ text, id }: { text: string; id: string }) {
   );
 }
 
+function ContentSubheading({ text }: { text: string }) {
+  return (
+    <Reveal>
+      <h3 className="pt-2 text-xl font-black leading-snug tracking-[-0.02em] text-text-primary md:text-2xl">
+        {text}
+      </h3>
+    </Reveal>
+  );
+}
+
 function ContentParagraph({ text }: { text: string }) {
   return (
     <Reveal>
       <p className="text-base leading-8 text-silver md:text-[1.04rem] md:leading-9">
-        {text}
+        {renderInline(text)}
       </p>
     </Reveal>
   );
@@ -833,7 +901,7 @@ function ContentList({ items }: { items: string[] }) {
             </span>
 
             <span className="text-sm leading-7 text-silver transition-colors group-hover:text-text-primary">
-              {item}
+              {renderInline(item)}
             </span>
           </div>
         ))}
@@ -899,7 +967,7 @@ function ContentTable({
                           : "text-silver",
                       ].join(" ")}
                     >
-                      {cell}
+                      {renderInline(cell)}
                     </td>
                   ))}
                 </tr>
@@ -976,6 +1044,9 @@ function IndustryArticle({
                 id={headingMap.get(index) || `section-${index + 1}`}
               />
             );
+
+          case "subheading":
+            return <ContentSubheading key={key} text={block.text} />;
 
           case "paragraph":
             return <ContentParagraph key={key} text={block.text} />;
@@ -1249,7 +1320,7 @@ function IndustryFAQs({ faqs }: { faqs: IndustryData["faqs"] }) {
                   >
                     <div className="overflow-hidden">
                       <p className="border-t border-white/[0.07] px-5 py-5 text-sm leading-7 text-silver md:px-6 md:pl-[5.25rem]">
-                        {faq.answer}
+                        {renderInline(faq.answer)}
                       </p>
                     </div>
                   </div>
