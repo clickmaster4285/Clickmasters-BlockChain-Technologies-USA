@@ -1789,4 +1789,59 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "blockchain-development-government",
+    source: "blockchain-development-government-seo/11-page-content.md",
+    h1: "Blockchain Development for Government: Records, Credentials, Audits",
+    path: "/industries/blockchain-development-government",
+    navLabel: "Government",
+    kicker: "Government Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for Government",
+      description:
+        "Blockchain development for government: tamper-evident public records, procurement and benefits audit trails, mobile ID trust lists, election custody logs.",
+    },
+    imageDir: "blockchain-development-government",
+    og: "og-blockchain-development-government.webp",
+    hero: {
+      file: "blockchain-development-government-records-audit-architecture.webp",
+      alt: "Government blockchain stack: auditors, inspectors general, courts and the public on top; a permissioned ledger of record fingerprints, signed decisions and credential trust lists; an integration layer for procurement, case management, recorder, motor vehicle and election systems; and agency systems holding the records under their retention schedules",
+    },
+    images: [
+      {
+        heading: "What Happened to Government Blockchain Programs",
+        file: "government-blockchain-programs-status-board.webp",
+        alt: "Government blockchain programs by status in December 2026: Wyoming's stable token operating and Bergen County deed records under way; California DMV titles and DHS credential pilots without a confirmed rollout; Cook County, GSA FASt Lane and West Virginia's Voatz voting app not adopted or dropped",
+      },
+      {
+        heading: "Three Failure Modes in Government Blockchain Projects",
+        file: "government-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of government blockchain projects: publishing information the law keeps confidential, writing records the law later requires the agency to change or destroy, and pilots that never reach production",
+      },
+      {
+        heading: "How a Procurement Audit Trail Works",
+        file: "procurement-audit-trail-flow.webp",
+        alt: "Seven steps of a procurement audit trail: publish the solicitation; receive bids with signed receipts; record opening and evaluation steps; sign the award; publish what the law allows after award; record contract changes and payments; audit or protest review",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "government-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "Government blockchain reference architecture: what goes on-chain and what stays off-chain for records, procurement, benefits, credentials, land records and elections",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "government-blockchain-us-rules-by-date.webp",
+        alt: "Rules and standards affecting government blockchain projects by date: EAC voting guidelines 2.0 in February 2021, the TSA mobile driver's licence rule in October 2024, REAL ID enforcement in May 2025, NIST SP 800-63-4 in July 2025, CJIS Security Policy 6.1 in June 2026, FedRAMP consolidated rules mandatory in January 2027 and ADA Title II web accessibility from April 2027",
+      },
+      {
+        heading: "The CIVIC Delivery Method",
+        file: "government-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage government blockchain delivery: catalogue records and obligations; inspect fit and architecture; validate controls and build; introduce a pilot; carry on and maintain",
+      },
+    ],
+  },
 ];

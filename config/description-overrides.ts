@@ -103,7 +103,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/industries/blockchain-development-supply-chain":
     "Blockchain development for supply chain traceability and provenance: shared FSMA 204, DSCSA and UFLPA records across suppliers, plants and brand owners.",
   "/industries/blockchain-development-government":
-    "Blockchain for government and the public sector: records integrity, procurement audit trails, credentials and benefits distribution on permissioned networks.",
+    "Blockchain development for government: tamper-evident public records, procurement and benefits audit trails, mobile ID trust lists, election custody logs.",
   "/industries/blockchain-development-media":
     "Blockchain development for media and entertainment: royalty splits on DDEX and ISRC data, rights records, C2PA provenance, fan access and ticketing.",
   "/industries/blockchain-development-education":
