@@ -1679,4 +1679,114 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "blockchain-development-media",
+    source: "blockchain-development-media-seo/11-page-content.md",
+    h1: "Blockchain Development for Media & Entertainment: Royalties and Rights",
+    path: "/industries/blockchain-development-media",
+    navLabel: "Media & Entertainment",
+    kicker: "Media and Entertainment Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Media & Entertainment Blockchain Development",
+      description:
+        "Blockchain development for media and entertainment: royalty splits on DDEX and ISRC data, rights records, C2PA provenance, fan access and ticketing.",
+    },
+    imageDir: "blockchain-development-media",
+    og: "og-blockchain-development-media.webp",
+    hero: {
+      file: "blockchain-development-media-rights-royalty-architecture.webp",
+      alt: "Media and entertainment blockchain stack: artists, writers, labels, publishers and fans on top; a shared ledger of signed splits, statement fingerprints, payouts, tickets and provenance records; a matching and integration layer for DDEX statements, collecting societies and ticketing; and each company's royalty, rights and ticketing systems holding the detail",
+    },
+    images: [
+      {
+        heading: "What Happened to Media Blockchain Programs",
+        file: "media-blockchain-programs-status-board.webp",
+        alt: "Media blockchain and rights programs by status in December 2026: The MLC, OPEN Ticketing, Audius as the Open Audio Protocol and C2PA Content Credentials operating; Royal, Sound.xyz and Recur wound down or shut; what lasted worked with rights bodies, used familiar products and sold access rather than speculation",
+      },
+      {
+        heading: "Three Failure Modes in Media Blockchain Projects",
+        file: "media-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of media blockchain projects: paying out fast on wrong rights data, selling a security by accident with fan or royalty tokens, and building collectibles or passes on a platform that later shuts down",
+      },
+      {
+        heading: "How a Royalty Payment Moves from Stream to Split",
+        file: "music-royalty-stream-to-split-flow.webp",
+        alt: "Seven steps of a royalty payment: register recordings, works and signed splits; receive revenue and statements from distributors, The MLC or PROs; match statement lines; record the statement fingerprint; split by contract; pay by bank or stablecoin; report and audit",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "media-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "Media blockchain reference architecture: what goes on-chain and what stays off-chain for works and recordings, splits and agreements, usage and revenue, payouts, fan passes and tickets, and provenance",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "media-blockchain-us-rules-by-date.webp",
+        alt: "Rules affecting media blockchain projects by date: The MLC blanket licence from January 2021, SEC NFT settlements in August and September 2023, the FTC live-event ticket fee rule in May 2025, the GENIUS Act in July 2025, the SEC crypto asset release in March 2026, AI labelling rules from August 2026 and the 15.35% mechanical rate in 2027",
+      },
+      {
+        heading: "The SCORE Delivery Method",
+        file: "media-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage media blockchain delivery: scope rights and revenue; choose standards and architecture; onboard rights holders and build; run a pilot; expand and maintain",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-logistics",
+    source: "blockchain-development-logistics-seo/11-page-content.md",
+    h1: "Blockchain Development for Logistics: Freight Documents and Payments",
+    path: "/industries/blockchain-development-logistics",
+    navLabel: "Logistics",
+    kicker: "Logistics Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for Logistics",
+      description:
+        "Blockchain development for logistics: electronic bills of lading on DCSA standards, carrier vetting records, freight audit and payment, shipment events.",
+    },
+    imageDir: "blockchain-development-logistics",
+    og: "og-blockchain-development-logistics.webp",
+    hero: {
+      file: "blockchain-development-logistics-freight-document-architecture.webp",
+      alt: "Logistics blockchain stack: shippers, brokers, carriers, banks and payers on top; a shared ledger of document fingerprints, eBL control records, carrier checks, shipment events and invoice status; an integration layer for TMS, EDI, ELD, eBL platforms and freight audit; and each company's own systems holding rates, contracts and driver data",
+    },
+    images: [
+      {
+        heading: "What Happened to Logistics Blockchain Programs",
+        file: "logistics-blockchain-programs-status-board.webp",
+        alt: "Logistics blockchain programs by status in December 2026: the DCSA eBL interoperability annex and CargoX with Egypt's cargo filing operating; TradeLens, ShipChain, Contour and Marco Polo closed; what lasted had a party that could require participation and used shared standards",
+      },
+      {
+        heading: "Three Failure Modes in Logistics Blockchain Projects",
+        file: "logistics-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of logistics blockchain projects: a token that is not a legal document of title, carrier data copied on-chain that goes stale, and a network that trading partners never join",
+      },
+      {
+        heading: "How a Truckload Moves from Tender to Payment",
+        file: "truckload-tender-to-payment-flow.webp",
+        alt: "Seven steps of a brokered truckload: vet the carrier against FMCSA data; tender and sign the rate confirmation; sign the electronic bill of lading at pickup; track milestones and condition; sign proof of delivery; audit the invoice against the rate and events; pay on terms, quick pay or factoring",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "logistics-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "Logistics blockchain reference architecture: what goes on-chain and what stays off-chain for parties and carriers, documents, shipment events, condition, charges and invoices, and payments",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "logistics-blockchain-us-rules-by-date.webp",
+        alt: "Rules affecting logistics blockchain projects by date: UK Electronic Trade Documents Act in September 2023, FMC detention and demurrage billing rule in May 2024, de minimis suspension in August 2025, FMCSA broker financial security in January 2026, the Motus registration system in May 2026, the GENIUS Act effective by January 2027 and de minimis repeal in July 2027",
+      },
+      {
+        heading: "The LANES Delivery Method",
+        file: "logistics-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage logistics blockchain delivery: lay out lanes and documents; assess fit and architecture; network build; exercise a pilot; scale and support",
+      },
+    ],
+  },
 ];

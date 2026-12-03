@@ -76,6 +76,8 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Immutable development for blockchain games: NFT minting and trading on Immutable X and Immutable zkEVM, Passport wallets and in-game asset economies.",
 
   /* Industries -------------------------------------------------------- */
+  "/industries/blockchain-development-logistics":
+    "Blockchain development for logistics: electronic bills of lading on DCSA standards, carrier vetting records, freight audit and payment, shipment events.",
   "/industries/blockchain-development-proptech":
     "Blockchain development for proptech: smart building data platforms, tenant credential verification and property transaction records for real estate teams.",
   "/industries/blockchain-development-fintech":
@@ -103,7 +105,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/industries/blockchain-development-government":
     "Blockchain for government and the public sector: records integrity, procurement audit trails, credentials and benefits distribution on permissioned networks.",
   "/industries/blockchain-development-media":
-    "Blockchain for media and entertainment: rights and royalty tracking, content provenance, NFT ticketing and fan engagement for studios, labels and publishers.",
+    "Blockchain development for media and entertainment: royalty splits on DDEX and ISRC data, rights records, C2PA provenance, fan access and ticketing.",
   "/industries/blockchain-development-education":
     "Blockchain development for education: verifiable diplomas, transcripts and badges on W3C and Open Badges 3.0 standards, with FERPA-aware design.",
 

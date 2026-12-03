@@ -6662,160 +6662,971 @@ const industries = [
   {
     id: 11,
     slug: "blockchain-development-media",
-    title:
-      "Blockchain Development for Media and Entertainment — Royalty Distribution, IP Rights, and Direct Creator Monetization",
-    excerpt:
-      "We have built media and entertainment blockchain infrastructure since 2014. We build royalty distribution systems that pay creators in minutes instead of quarters, and direct fan monetization platforms.",
+    title: "Blockchain Development for Media and Entertainment — Royalty Splits, Rights Records, Content Provenance, Fan Access and Ticketing",
+    excerpt: "Blockchain development for media and entertainment: royalty splits on DDEX and ISRC data, rights records, C2PA provenance, fan access and ticketing.",
     category: "Industry",
     author: "ClickMasters Team",
     date: "2025-06-23",
-    readTime: "6 min read",
+    readTime: "23 min read",
     image: "/assets/media-industry.svg",
     hero: {
       badge: "MEDIA & ENTERTAINMENT",
-      title:
-        "Blockchain Development for Media and Entertainment — Royalty Distribution, IP Rights, and Direct Creator Monetization",
-      description:
-        "We have built media and entertainment blockchain infrastructure since 2014. 1,000+ blockchain projects. We build royalty distribution systems that pay creators in minutes instead of quarters, IP rights registries that prove ownership without legal disputes, and direct fan monetization platforms that eliminate the label or publisher intermediary.",
+      title: "Blockchain Development for Media & Entertainment: Royalties and Rights",
+      description: "We design and build royalty, rights and fan systems for labels, publishers, distributors, studios, streaming and live event companies: royalty splits and payouts, rights and licence records, content provenance, fan access passes and ticketing. Rates, usage and fan data stay in each company's systems, and copyright, securities, ticketing, payment and tax rules are mapped before any code is written."
     },
     credibility: [
-      "Media since 2014",
-      "1,000+ projects",
-      "Royalty automation",
-      "Creator monetization",
+      "Building blockchain systems since 2014",
+      "DDEX, ISRC and ISWC data first",
+      "Securities and ticketing rules mapped",
+      "Independent review before go-live"
     ],
     content: [
       {
         type: "featuredAnswer",
-        text: "US music industry royalty payments take 6–18 months to reach creators after the revenue is earned. Publishing rights disputes cost the industry $1.2 billion annually in litigation. Streaming platforms pay $0.003–$0.005 per stream, retaining 65–70% of streaming revenue. Blockchain addresses all three: automated royalty distribution, immutable IP ownership records, and direct creator-to-fan monetization.",
+        text: "Blockchain development for media and entertainment is the design and engineering of shared ledgers, smart contracts and integrations that record who owns and shares in a song, film or show, which licences apply, how revenue is split and paid, and whether a file, ticket or fan pass is authentic, so that labels, publishers, studios, artists and platforms can each check the same record."
       },
       {
         type: "heading",
-        text: "Media Blockchain Use Cases",
-      },
-      {
-        type: "heading",
-        text: "Automated Royalty Distribution",
+        text: "What Blockchain Development for Media and Entertainment Covers"
       },
       {
         type: "paragraph",
-        text: "Smart contracts that receive streaming or licensing revenue and distribute it proportionally to rights holders automatically — within hours of collection, not months. For music (publishers, labels, performers, songwriters), film (producers, distributors, talent), and literary rights (authors, agents, publishers).",
-      },
-      {
-        type: "heading",
-        text: "IP Rights Registry",
+        text: "This page is for organizations that create, own, license, distribute or sell access to music, film, television, games, news and live events. The common problem is money and rights that pass through many hands: a stream earns revenue that is split between a label, artists, a publisher, songwriters and producers, each with their own systems and statements."
       },
       {
         type: "paragraph",
-        text: "On-chain registration of copyright, trademark, and patent claims with immutable creation timestamps. Licensing agreements encoded as smart contracts that auto-distribute royalties and auto-terminate on license expiry.",
-      },
-      {
-        type: "heading",
-        text: "Direct Fan Monetization (NFT)",
+        text: "The live version of this page described three uses: automated royalty distribution, an IP rights registry and direct fan monetization through NFTs. All three stay and are expanded below, with corrections. Royalty splits are shown where they fit alongside The MLC, performing rights organizations and SoundExchange, which a smart contract cannot replace. The rights registry is described as evidence that supports a Copyright Office registration, not a substitute for one. And fan tokens are described with the securities and ticketing rules that now apply to them."
       },
       {
         type: "paragraph",
-        text: "Artists selling directly to fans: limited edition digital collectibles, access passes to exclusive content, and on-chain royalty-sharing with early supporters. Eliminates the label/publisher margin on direct-to-fan sales.",
+        text: "Generic NFT development is covered on our [NFT development company](/service/nft-development-company) page, and resale royalties on NFT marketplaces in our guide to [NFT royalty mechanics](/process/nft-royalty-mechanics). Game assets are covered on [blockchain development for gaming](/industries/blockchain-development-gaming). This page covers the media business: rights, royalties, provenance, fans and events."
       },
+      {
+        type: "paragraph",
+        text: "Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a media project the first deliverable is not a smart contract. It is a rights and revenue map: which works, recordings and titles are in scope, which identifiers and agreements define who owns what, where revenue arrives and on what schedule, who must be paid and reported to, and which copyright, securities, ticketing, payment and tax rules apply."
+      },
+      {
+        type: "heading",
+        text: "The Media Problems a Shared Ledger Can Help With"
+      },
+      {
+        type: "paragraph",
+        text: "Most rights and royalty data already lives in royalty accounting systems, distributor portals and collecting society databases. A ledger is worth adding only where several organizations must rely on the same split, licence or provenance record and none of them should control it alone. Four problems pass that test."
+      },
+      {
+        type: "table",
+        headers: ["Problem","What the evidence shows","Where a ledger can help"],
+        rows: [
+          ["Royalties that cannot be matched to owners","In February 2021 streaming services transferred $424 million of historical unmatched mechanical royalties to The MLC, since adjusted to about $397 million; about 59% had been distributed by May 2026 ([The MLC](https://www.themlc.com/historical-royalties); [May 2026 update](https://pages.themlc.com/may-2026-historical-royalties-update))","A shared, signed record of who owns which share of a work or recording, linked to its ISRC and ISWC, that publishers, labels and administrators all check"],
+          ["Slow, layered payments","The MLC pays mechanical royalties monthly, about 75 days after the end of each usage month ([The MLC](https://www.themlc.com/blanket-payments)). ASCAP pays US performance royalties to writers about three quarters after the performance quarter ([ASCAP](https://www.ascap.com/help/royalties-and-payment/payment/payment)). Label and distributor payouts follow each contract","Splits that pay out within minutes of revenue reaching the contract, with a statement every party can check"],
+          ["Content whose origin cannot be shown","EU AI Act transparency duties for AI-generated content have applied since 2 August 2026, and California's AI Transparency Act became operative the same day ([Morgan Lewis](https://www.morganlewis.com/pubs/2026/08/new-california-ai-disclosure-rules-become-operative))","Signed provenance records for original footage, photos and audio, alongside C2PA Content Credentials"],
+          ["Ticket fees, bots and resale","The FTC's rule requiring all-in prices for live-event tickets took effect on 12 May 2025 ([Federal Register](https://www.govinfo.gov/content/pkg/FR-2025-01-10/html/2024-30293.htm)). In April 2026 a jury found that Live Nation and Ticketmaster had illegally monopolized ticketing markets ([Axios](https://www.axios.com/2026/04/15/live-nation-ticketmaster-lose-antitrust-case))","Tickets with transfer and resale rules written into the ticket, and a shared record of who holds each one"]
+        ]
+      },
+      {
+        type: "paragraph",
+        text: "The money involved is large. US recorded music earned a record $11.5 billion at wholesale in 2025, 82% of it from streaming ([RIAA](https://www.riaa.com/reports/2025-year-end-music-industry-revenue-report/)). None of these figures shows that a blockchain fixes rights data or ticketing. Unmatched royalties are mainly a data problem, and a ledger only helps if the people who own the data sign it."
+      },
+      {
+        type: "heading",
+        text: "What Happened to Media Blockchain Programs"
+      },
+      {
+        type: "paragraph",
+        text: "The table lists named, public programs and their status as of December 2026. It shows which patterns lasted. It is not an endorsement of any company, network or product."
+      },
+      {
+        type: "table",
+        headers: ["Program","What it did","Status (December 2026)"],
+        rows: [
+          ["The MLC","The mechanical licensing collective created by the Music Modernization Act, issuing a blanket licence to streaming services since 1 January 2021 ([US Copyright Office](https://www.copyright.gov/music-modernization/))","Operating, with no blockchain. The Copyright Office continued its designation in June 2026 ([Copyright Office](https://copyright.gov/newsnet/2026/1087.html)). Any royalty system for US streaming must work with it"],
+          ["Audius","Decentralized music streaming service launched on its own token","Relaunched as the Open Audio Protocol in October 2025 and still operating ([Audius](https://blog.audius.co/posts/openaudioprotocol))"],
+          ["Royal and Sound.xyz","Royal sold tokens carrying a share of song royalties; Sound.xyz sold music NFTs to fans","Royal reportedly wound down its marketplace in 2024. Sound.xyz moved to maintenance mode, with new uploads stopped ([Sound](https://sound.mirror.xyz/oSH1U7V5AEdS7wyIdR6wTRUhX-kgCFVbxDEcIc6-CQY))"],
+          ["Paramount and Recur","Star Trek digital collectibles sold through the Recur platform in April 2022","Recur shut down in August 2023 ([Fortune](https://fortune.com/2023/08/24/recur-nft-startup-closing/)), leaving brands to support collectibles on a platform that no longer existed"],
+          ["Ticketmaster token-gated sales","Presale access for holders of a band's NFT collection, launched in March 2023; about 1,000 tickets were bought this way at launch ([Decrypt](https://decrypt.co/124607/ticketmaster-debuts-nft-gated-ticket-sales-starting-avenged-sevenfold))","Offered as a feature for artists; the ticket itself stayed in Ticketmaster's system"],
+          ["GET Protocol, now OPEN Ticketing","Tickets issued on a public blockchain through partner ticketing companies, with the fan seeing a normal app","Rebranded in 2024; about 5 million tickets reported issued since 2016 ([The Cryptonomist](https://en.cryptonomist.ch/2024/03/27/228019/))"],
+          ["C2PA Content Credentials","Open standard for signed provenance data attached to images, video and audio, backed by Adobe, Google, the BBC and others","Operating, with no blockchain required. Version 2.3 was released in early 2026, and Google's Pixel 10 adds credentials in its camera ([C2PA](https://c2pa.org/the-c2pa-launches-content-credentials-2-3-and-celebrates-5-years-of-impact-across-the-digital-ecosystem/); [Google](https://security.googleblog.com/2025/09/pixel-android-trusted-images-c2pa-content-credentials.html))"]
+        ]
+      },
+      {
+        type: "paragraph",
+        text: "The pattern: what lasted used the ledger as plumbing behind a familiar product, such as a ticket app or a presale code, and worked with the existing rights bodies. Speculative fan tokens and royalty marketplaces mostly closed. The largest provenance standard in use needs no blockchain at all."
+      },
+      {
+        type: "heading",
+        text: "Three Failure Modes in Media Blockchain Projects"
+      },
+      {
+        type: "subheading",
+        text: "1. Paying out fast on wrong rights data"
+      },
+      {
+        type: "paragraph",
+        text: "A smart contract pays exactly the split it is given. If a songwriter is missing from the split sheet, two publishers claim the same share, or a recording is linked to the wrong work, the contract pays the wrong people quickly and permanently. Most royalty disputes start with metadata, not payment speed. The fix is outside the code: build the split from registered identifiers (ISRC, ISWC, IPI), have each rights holder sign their share, hold payment where claims conflict, and keep a governed way to correct a split."
+      },
+      {
+        type: "subheading",
+        text: "2. Selling a security by accident"
+      },
+      {
+        type: "paragraph",
+        text: "The SEC settled with Impact Theory in August 2023 and Stoner Cats 2 in September 2023 over NFTs it treated as investment contracts, in the second case citing a 2.5% royalty on resales ([SEC](https://www.sec.gov/news/press-release/2023-163); [SEC](https://www.sec.gov/news/press-release/2023-178)). The SEC's March 2026 interpretive release places digital collectibles, including NFTs, outside the definition of securities in themselves, but a collectible can still be sold as part of an investment contract ([SEC](https://www.sec.gov/newsroom/press-releases/2026-30-sec-clarifies-application-federal-securities-laws-crypto-assets)). A token that gives fans a share of royalties is a security and needs a registration or exemption, such as Regulation Crowdfunding or Regulation A. Marketing that promises fans a return can turn a collectible into one too."
+      },
+      {
+        type: "subheading",
+        text: "3. Building on a platform that disappears"
+      },
+      {
+        type: "paragraph",
+        text: "Recur's shutdown left Star Trek collectibles without their platform, music NFT marketplaces wound down, and NFT resale royalties became optional on most marketplaces, which is covered in our guide to [NFT royalty mechanics](/process/nft-royalty-mechanics). A fan pass or collectible is a promise to fans that has to outlive the vendor. We design for portability: open token standards, media stored where it will stay available (see [IPFS vs Arweave vs on-chain storage](/comparison/ipfs-vs-arweave-vs-on-chain-nft)), contracts the rights owner controls, and a written plan for honoring passes if a platform closes."
+      },
+      {
+        type: "heading",
+        text: "Use Cases for Labels, Publishers, Studios and Event Companies"
+      },
+      {
+        type: "subheading",
+        text: "Royalty splits and payouts for music"
+      },
+      {
+        type: "paragraph",
+        text: "When revenue arrives from a distributor, The MLC, a performing rights organization or a direct licence, a smart contract splits it according to a signed split sheet and pays each party, in dollars through a bank or in a regulated stablecoin, with a statement that shows the source, the period and each share. It speeds up the last step, from the label or publisher to artists, writers and producers. It does not speed up the services' own reporting cycles, and statutory mechanicals for US streaming still flow through The MLC."
+      },
+      {
+        type: "subheading",
+        text: "Rights and ownership records"
+      },
+      {
+        type: "paragraph",
+        text: "A shared record of who owns or administers each work and recording, signed by the owners and linked to their identifiers, reduces conflicting claims between publishers, labels and administrators and can be checked before a catalogue sale or licence. It supports a Copyright Office registration; it does not replace one. In their March 2024 joint report on NFTs, the Copyright Office and USPTO concluded that adding blockchain to their registration systems was not necessary or advisable at that time ([US Copyright Office](https://copyright.gov/newsnet/2024/1040.html))."
+      },
+      {
+        type: "subheading",
+        text: "Content provenance and authenticity"
+      },
+      {
+        type: "paragraph",
+        text: "Newsrooms, photo agencies, studios and labels can sign original content at capture or export with C2PA Content Credentials, and anchor a fingerprint of the credential or of a master file on a ledger where an independent record helps. This lets platforms and audiences check that a clip came from the claimed source and was not altered, and helps meet AI labelling rules for synthetic content. A ledger adds an independent timestamp; it does not detect deepfakes on its own."
+      },
+      {
+        type: "subheading",
+        text: "Film, TV and publishing participations"
+      },
+      {
+        type: "paragraph",
+        text: "Producers, talent and investors in a film or series are paid from revenue waterfalls defined in contracts. A shared ledger can record each distribution statement and the resulting participation payments so that every party sees the same numbers, which reduces audit disputes. Participation rights offered to the public are securities and need a registration or exemption."
+      },
+      {
+        type: "subheading",
+        text: "Fan access passes and digital collectibles"
+      },
+      {
+        type: "paragraph",
+        text: "Artists, studios and sports and media brands issue passes that unlock presales, members-only content or experiences, and collectibles tied to a release or event. Fans should not need to understand crypto: wallets can be created behind a normal login. Passes should promise access, not returns. For build detail, see our [NFT development company](/service/nft-development-company) page."
+      },
+      {
+        type: "subheading",
+        text: "Event ticketing"
+      },
+      {
+        type: "paragraph",
+        text: "Tickets issued as tokens can carry transfer rules, resale price caps where state law requires them, and royalties to the organizer on resale, with a record of who holds each ticket. They must still show all-in prices under the FTC fee rule and follow state resale laws. Our [illustrative NFT ticketing case study](/case-studies/case-study-nft-ticketing-music-festival) shows an example scenario, not a verified client result."
+      },
+      {
+        type: "subheading",
+        text: "Licensing, including sync and sampling"
+      },
+      {
+        type: "paragraph",
+        text: "Pre-agreed licence terms, such as a library's standard sync rates, can be encoded so that a licensee pays and receives a signed licence record at once. Sampling is different: a sample can need licences from both the owner of the recording and the owner of the song, and there is no compulsory licence for it ([US Copyright Office](https://copyright.gov/music-modernization/educational-materials/Sampling-Interpolations-Beat-Stores-and-More-An-Introduction-for-Musicians-Using-Preexisting.pdf)). A smart contract can pay a sample royalty only after both owners have agreed the terms."
+      },
+      {
+        type: "heading",
+        text: "How a Royalty Payment Moves from Stream to Split"
+      },
+      {
+        type: "paragraph",
+        text: "This is the flow we design for a label or publisher paying artists, writers and producers."
+      },
+      {
+        type: "list",
+        items: [
+          "Step 1: Register: each recording and work is registered with its ISRC or ISWC, and every rights holder signs their share of the split sheet. Conflicting claims are flagged before any money moves.",
+          "Step 2: Receive: a distributor, The MLC, a performing rights organization or a licensee pays the label or publisher on its own schedule, with a usage and revenue statement, often in DDEX format.",
+          "Step 3: Match: the platform matches each statement line to registered recordings and works, and holds unmatched or disputed lines.",
+          "Step 4: Record: the matched revenue, its source and period, and a fingerprint of the statement are recorded on the ledger.",
+          "Step 5: Split: the smart contract calculates each party's share, applying any recoupment or advance rules agreed in the contracts.",
+          "Step 6: Pay: each party is paid by bank transfer or regulated stablecoin, and tax reporting data is produced for the year-end forms.",
+          "Step 7: Report and audit: every party sees a statement linked to the same ledger entries, and auditors can trace any payment back to its source."
+        ]
+      },
+      {
+        type: "paragraph",
+        text: "The weak points are steps 1 and 3: getting complete, signed split data and matching usage to it. If either is wrong, the contract pays the wrong people quickly."
+      },
+      {
+        type: "heading",
+        text: "Reference Architecture: What Goes On-Chain and What Stays Off-Chain"
+      },
+      {
+        type: "table",
+        headers: ["Layer","On-chain","Off-chain"],
+        rows: [
+          ["Works and recordings","Identifiers (ISRC, ISWC), hash of registration data, rights holder keys","Audio, artwork, full metadata, lyrics, registration certificates"],
+          ["Splits and agreements","Signed split percentages, version history, hash of the agreement","Full contracts, advances and recoupment terms, personal details"],
+          ["Usage and revenue","Statement fingerprints, period, source and total per work","Line-level usage data from services, which is licensed and confidential"],
+          ["Payouts","Calculated shares, payment references; stablecoin transfers if used","Bank details, tax IDs, 1099 data"],
+          ["Fan passes and tickets","Token ownership, transfer rules, event and access status","Fan identity, contact details, payment card data, seat maps"],
+          ["Provenance","Fingerprints of masters or Content Credentials, signer and time","The content itself, edit history, source files"]
+        ]
+      },
+      {
+        type: "subheading",
+        text: "Why commercial and personal data stays off-chain"
+      },
+      {
+        type: "paragraph",
+        text: "Royalty rates, advances, usage data and fan details are confidential, and some are licensed under terms that forbid publication. Ledger entries are hard to delete, so we write only identifiers, signed splits, fingerprints and totals, and keep the detail with the party that owns it."
+      },
+      {
+        type: "subheading",
+        text: "Why each party keeps its own royalty system"
+      },
+      {
+        type: "paragraph",
+        text: "Labels, publishers and administrators keep their royalty accounting systems as the master record. The ledger is a shared, checkable layer on top: corrections are made in the source system and signed to the ledger as new entries. This keeps the project from depending on every partner changing systems at once."
+      },
+      {
+        type: "heading",
+        text: "Standards and Systems Integration"
+      },
+      {
+        type: "paragraph",
+        text: "A royalty record that no one else can read does not help a songwriter or an auditor. We use the identifiers and message standards the industry already exchanges: ISRC for recordings, ISWC for musical works, ISNI and IPI for creators and rights holders, and DDEX messages for release delivery (ERN), sales and usage reporting (DSR) and musical work right shares (MWN). For provenance we use C2PA Content Credentials. On the business side we connect to royalty accounting and rights management systems, distributor and collecting society statements, ticketing and CRM systems, and payment providers, so finance teams keep working where they already do. Data feeds from outside the ledger, such as usage statements, come in through [blockchain oracle integration](/process/blockchain-oracle-integration)."
+      },
+      {
+        type: "heading",
+        text: "Choosing a Platform for a Media Project"
+      },
+      {
+        type: "table",
+        headers: ["Option","Suits","Watch for"],
+        rows: [
+          ["No blockchain: a shared royalty or rights database with signed statements","A label or publisher paying its own artists and writers","Usually the cheapest and quickest. We cost it beside every ledger option"],
+          ["Permissioned ledger shared by rights holders (for example Hyperledger Fabric)","Splits and rights records shared by competing publishers, labels and administrators","Needs a governance agreement between members and someone to run nodes"],
+          ["Public chain with stablecoin payouts","Payments to many artists, writers or creators in different countries","Wallet set-up for payees, regulated stablecoin choice, tax reporting"],
+          ["Public chain or layer 2 for fan passes and tickets","Fan access, collectibles and tickets that fans hold and transfer","Fees, wallet experience, storage of media, securities and ticketing rules"],
+          ["C2PA Content Credentials, with optional anchoring","Newsrooms, photo agencies and studios proving origin","Signing keys and certificates matter more than any chain"]
+        ]
+      },
+      {
+        type: "paragraph",
+        text: "For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain-enterprise). The rights data and the legal structure matter more than the chain. Whatever platform you choose, plan how records and tokens move if you change it later."
+      },
+      {
+        type: "heading",
+        text: "US Regulatory and Compliance Requirements"
+      },
+      {
+        type: "paragraph",
+        text: "This section is general information current to 3 December 2026. It is not legal advice. Your counsel should confirm how each rule applies to your business."
+      },
+      {
+        type: "subheading",
+        text: "Copyright registration and music licensing"
+      },
+      {
+        type: "paragraph",
+        text: "For a US work, registration with the Copyright Office is generally required before suing for infringement ([17 U.S.C. 411](https://www.law.cornell.edu/uscode/text/17/411)), and statutory damages and attorney's fees are usually unavailable for infringement that began before registration ([17 U.S.C. 412](https://www.law.cornell.edu/uscode/text/17/412)). A ledger record is evidence, not registration. Interactive streaming services get mechanical licences through The MLC's blanket licence or direct deals; the current statutory headline rate rises to 15.35% of service revenue in 2027, and the Copyright Royalty Board opened the proceeding for 2028–2032 rates in December 2025 ([Federal Register](https://www.govinfo.gov/content/pkg/FR-2025-12-31/html/2025-24044.htm)). Performance royalties flow through ASCAP, BMI, SESAC and GMR, and digital radio royalties through SoundExchange."
+      },
+      {
+        type: "subheading",
+        text: "Securities law for fan tokens and royalty shares"
+      },
+      {
+        type: "paragraph",
+        text: "NFTs sold as collectibles are not securities in themselves under the SEC's March 2026 release, but royalty shares and tokens marketed with a promise of profit are. Offerings of royalty interests use exemptions such as Regulation Crowdfunding (up to $5 million in 12 months) or Regulation A Tier 2 (up to $75 million in 12 months) ([SEC](https://www.sec.gov/resources-small-businesses/small-business-compliance-guides/regulation-guidance-issuers)). Have securities counsel review any token that carries revenue, resale royalties shared with holders, or investment-style marketing."
+      },
+      {
+        type: "subheading",
+        text: "Ticketing rules"
+      },
+      {
+        type: "paragraph",
+        text: "The FTC's Rule on Unfair or Deceptive Fees requires the total price of live-event tickets, including mandatory fees, to be shown up front from 12 May 2025. The BOTS Act bars circumventing ticket purchase limits, and an Executive Order of March 2025 directed the FTC to enforce it. States add their own rules: Vermont capped resale at 110% of face value in May 2026, and several states require that tickets be transferable. Token tickets must follow the rules of every state where the event takes place."
+      },
+      {
+        type: "subheading",
+        text: "Payments, stablecoins and tax reporting"
+      },
+      {
+        type: "paragraph",
+        text: "Payment stablecoins have a federal framework under the GENIUS Act of July 2025, which takes effect by 18 January 2027 at the latest; see our [summary of US stablecoin legislation](/news/us-stablecoin-legislation). Royalty payments are reported to the IRS on Form 1099-MISC, and brokers report digital asset sales on Form 1099-DA from 2025 ([IRS](https://www.irs.gov/instructions/i1099da)). A payout system has to collect tax forms and produce year-end reporting whichever way it pays."
+      },
+      {
+        type: "subheading",
+        text: "AI labelling and content provenance"
+      },
+      {
+        type: "paragraph",
+        text: "EU AI Act transparency duties for AI-generated and manipulated content have applied since 2 August 2026, with extra time to 2 December 2026 for machine-readable marking by some systems already on the market. California's AI Transparency Act requires large generative AI providers to embed disclosures and offer a free detection tool from 2 August 2026, with duties for large online platforms from 2027. Media companies that publish or distribute such content should plan for provenance data now."
+      },
+      {
+        type: "subheading",
+        text: "Children and fans under 13"
+      },
+      {
+        type: "paragraph",
+        text: "Fan apps directed to children under 13, or that knowingly collect their data, must follow the FTC's amended COPPA rule, with compliance required from 22 April 2026 ([Federal Register](https://www.federalregister.gov/documents/2025/04/22/2025-05904/childrens-online-privacy-protection-rule)). Most token and wallet features should be restricted to adults."
+      },
+      {
+        type: "heading",
+        text: "The SCORE Delivery Method"
+      },
+      {
+        type: "paragraph",
+        text: "We deliver media blockchain projects in five stages. Each ends with a document your team can review, and each can end with a written recommendation not to continue."
+      },
+      {
+        type: "table",
+        headers: ["Stage","What happens","Output","Typical length"],
+        rows: [
+          ["1. Scope rights and revenue","Map works, recordings and titles, identifiers, agreements, revenue sources and payees; list copyright, securities, ticketing, payment and tax rules","Rights and Revenue Map","1–3 weeks"],
+          ["2. Choose standards and architecture","Compare a ledger with a shared database; choose identifiers, DDEX messages, chain or no chain and payout method; cost each option","Fit and Architecture Assessment, with a no-build option","2–4 weeks"],
+          ["3. Onboard rights holders and build","Smart contracts, split and rights registries, statement matching, royalty system and payment integration, fan wallets or ticketing, key management","Tested release and integration test report","8–24 weeks"],
+          ["4. Run a pilot","Independent smart contract review; one catalogue, release, tour or event; parallel run against the existing royalty statements","Review report and pilot results","8–16 weeks, aligned to a release or event"],
+          ["5. Expand and maintain","More catalogues, partners and payees; monitoring; updates for rate decisions and rule changes","Operations Runbook and quarterly reconciliation reports","Ongoing"]
+        ]
+      },
+      {
+        type: "paragraph",
+        text: "Timelines assume the first two stages are complete. Skipping them usually costs about twice their length in rework during the build. For royalty systems we run the new statements in parallel with the old ones for at least one cycle before switching."
+      },
+      {
+        type: "heading",
+        text: "Cost and Timeline Ranges"
+      },
+      {
+        type: "paragraph",
+        text: "All figures are starting points in USD, depending on scope. They are not quotes."
+      },
+      {
+        type: "table",
+        headers: ["Project type","Starting from","Typical timeline"],
+        rows: [
+          ["Fit and architecture assessment","$15,000–$30,000","2–4 weeks"],
+          ["Single smart contract (for example a royalty split or ticket contract), including review","$8,000; $25,000–$60,000 for mid-range builds","4–10 weeks"],
+          ["Fan passes or ticketing added to an existing app","$15,000; $30,000–$60,000 for mid-range builds","6–12 weeks"],
+          ["Royalty split and payout platform pilot (one catalogue or label)","$80,000; $150,000–$200,000 for mid-range builds","12–20 weeks"],
+          ["Custom NFT marketplace for a media brand","$90,000; $150,000–$200,000 for mid-range builds","16–24 weeks"],
+          ["Multi-company rights network with governance","$350,000","36–52 weeks"]
+        ]
+      },
+      {
+        type: "paragraph",
+        text: "Running costs are separate: hosting and monitoring, network fees, media storage, payment and stablecoin fees, tax form handling and annual reviews. See the [NFT development cost guide](/cost/nft-development-cost) and the [smart contract development cost guide](/cost/smart-contract-development-cost) for the line items behind these ranges."
+      },
+      {
+        type: "list",
+        items: [
+          "Number of works, recordings and titles, rights holders and payees",
+          "Data clean-up: missing identifiers, conflicting claims and split sheets",
+          "Integrations: royalty accounting, distributor and society statements, ticketing, CRM and payments",
+          "Regulatory scope: securities review, ticketing laws by state, stablecoin and tax reporting",
+          "Review depth: smart contract audit, parallel statement runs and load testing for on-sales"
+        ]
+      },
+      {
+        type: "heading",
+        text: "When Blockchain Is Not the Right Fit"
+      },
+      {
+        type: "list",
+        items: [
+          "A label or publisher paying its own artists and writers from one royalty system: better statements and faster payment runs are simpler.",
+          "Royalties that must flow through The MLC, a performing rights organization or SoundExchange: work with them; a contract cannot collect in their place.",
+          "Proving ownership in a dispute: register the work with the Copyright Office; a ledger entry is supporting evidence at most.",
+          "Fan tokens whose main appeal is that they may rise in value: that is a securities offering, not a fan product.",
+          "Provenance where C2PA Content Credentials already meet your needs: add a ledger only if an independent public record adds something.",
+          "Ticketing where your primary seller controls the inventory and will not integrate: a token ticket nobody can scan at the door does not help."
+        ]
+      },
+      {
+        type: "heading",
+        text: "Clickmasters Compared With a Typical Media Blockchain Vendor"
+      },
+      {
+        type: "table",
+        headers: ["Question","Typical vendor","Clickmasters"],
+        rows: [
+          ["Where the project starts","An NFT drop or token","A rights and revenue map, with a no-build option"],
+          ["Rights data","Assumed correct","Built from ISRC, ISWC and IPI, signed by each rights holder, with dispute holds"],
+          ["Collecting societies","\"Cut out the middlemen\"","Integrate with The MLC, PROs and SoundExchange, which law and contracts require"],
+          ["Ownership claims","\"Prove ownership on-chain\"","Ledger as evidence; Copyright Office registration for legal rights"],
+          ["Fan tokens","Promised as investments","Access and collectibles; securities counsel for anything with revenue"],
+          ["Ticketing","Resale royalties first","All-in pricing, state resale rules and door scanning first"],
+          ["Evidence","Unsourced market sizes","Sourced, dated figures; illustrative case studies labelled as such"],
+          ["Where we are not the right choice","Rarely stated","We do not register copyrights, act as a collecting society, give legal or tax advice or run ticket sales; we work with those who do"]
+        ]
+      },
+      {
+        type: "heading",
+        text: "Related Services for Media Teams"
+      },
+      {
+        type: "list",
+        items: [
+          "[NFT development company](/service/nft-development-company) for fan passes, collectibles and ticket contracts.",
+          "[NFT royalty enforcement architecture](/service/nft-royalty-enforcement-architecture) for resale royalty options on marketplaces.",
+          "[Asset tokenization platform](/service/asset-tokenization-platform) for royalty interests offered under a securities exemption.",
+          "[Smart contract development](/service/smart-contract-development) for split and payout logic.",
+          "[Crypto wallet development](/service/crypto-wallet-development) for fan and payee wallets.",
+          "[Blockchain development for gaming](/industries/blockchain-development-gaming) for in-game assets.",
+          "[Blockchain for media rights and royalties](/comparison/blockchain-media-entertainment) for a short comparison of music and film use cases.",
+          "[Media blockchain services overview](/service/blockchain-development-media) for a short summary of the same services.",
+          "[All industries we serve](/industries)."
+        ]
+      }
     ],
     faqs: [
       {
-        question:
-          "How does blockchain royalty distribution work for music with multiple rights holders?",
-        answer:
-          "A smart contract receives incoming royalty payments and splits them automatically according to the registered rights splits — e.g., 50% to publisher, 30% to performer, 20% to songwriter. Each party receives their share in USDC within hours of the payment arriving. The rights split table is set at contract deployment and can only be modified with multi-signature consent from all parties.",
+        question: "How much does media blockchain development cost?",
+        answer: "It depends on scope. A fit and architecture assessment starts from $15,000–$30,000. A single smart contract, such as a royalty split or ticket contract, starts from $8,000. A royalty split and payout pilot for one catalogue starts from about $80,000, with mid-range pilots at $150,000–$200,000. A custom NFT marketplace for a media brand starts from about $90,000. Hosting, network fees and payment costs are running costs on top."
       },
       {
-        question: "Can blockchain solve music sampling disputes?",
-        answer:
-          "Blockchain creates immutable timestamps for original recordings and samples, providing evidence of creation date for priority disputes. Smart contract licensing can encode sampling permissions and royalty rates directly — allowing a sampler to pay a micro-royalty automatically whenever the track streams, eliminating the need for a separate licensing negotiation.",
+        question: "How long does a media blockchain project take?",
+        answer: "An assessment takes 2–4 weeks. A royalty pilot typically takes 12–20 weeks of build, followed by at least one statement cycle run in parallel with the existing system. A custom marketplace takes 16–24 weeks, and a multi-company rights network 36–52 weeks. These times assume the rights and revenue map is agreed first."
       },
+      {
+        question: "Should we use a public or a permissioned blockchain for royalties and rights?",
+        answer: "Rights records and splits shared by competing publishers, labels and administrators usually suit a permissioned ledger they govern together, because rates and usage data are confidential. Public networks suit fan passes, tickets and stablecoin payouts to many payees. In both cases commercial and personal data stays off-chain, and we also cost a shared database with no chain."
+      },
+      {
+        question: "How does blockchain royalty distribution work with multiple rights holders?",
+        answer: "Each rights holder signs their share of a split sheet linked to the recording's ISRC or the work's ISWC. When revenue reaches the contract, it calculates each share and pays it by bank transfer or regulated stablecoin, with a statement every party can check. The split can be set up so that changes need the agreed signers, with a governed path for corrections and court orders."
+      },
+      {
+        question: "Can blockchain pay artists in minutes instead of months?",
+        answer: "Only for the last step. A contract can pay within minutes once revenue reaches it, but streaming services, The MLC, performing rights organizations and distributors still pay on their own schedules, from monthly to quarterly or longer. Blockchain shortens the time from the label or publisher to artists, writers and producers, and makes each payment traceable."
+      },
+      {
+        question: "Can blockchain replace The MLC, ASCAP, BMI or SoundExchange?",
+        answer: "No. US interactive streaming services get statutory mechanical licences through The MLC's blanket licence or direct deals, and performance and digital radio royalties are collected by performing rights organizations and SoundExchange. A ledger can sit on the receiving side, splitting and tracing what those bodies pay, and can help keep the rights data sent to them consistent."
+      },
+      {
+        question: "Does recording a work on a blockchain register its copyright?",
+        answer: "No. A ledger entry can show that a file existed at a given time and who signed it, which is useful evidence. In the US, registration with the Copyright Office is generally needed before suing for infringement, and early registration is needed for statutory damages. Trademarks and patents come only from the USPTO."
+      },
+      {
+        question: "Can a smart contract handle music sampling licences automatically?",
+        answer: "Only once both owners agree. A sample can need licences from the owner of the recording and the owner of the song, and there is no compulsory licence for sampling. Where both have agreed standard terms in advance, a contract can collect payment and issue the licence record at once; otherwise the licence still has to be negotiated."
+      },
+      {
+        question: "Are music NFTs or fan tokens securities?",
+        answer: "It depends on what is sold and how. Under the SEC's March 2026 release, NFTs sold as collectibles are not securities in themselves. A token that gives holders a share of royalties or revenue is a security, and marketing that promises a return can make any token part of an investment contract. Royalty shares are offered under exemptions such as Regulation Crowdfunding or Regulation A."
+      },
+      {
+        question: "Do NFT tickets stop scalpers?",
+        answer: "They can limit resale through transfer rules, price caps and organizer royalties written into the ticket, and they show who holds each ticket. They do not stop bots at the point of sale on their own, and they must still follow the FTC's all-in pricing rule and state resale laws. Most fans should never see the blockchain: tickets live in the event app."
+      },
+      {
+        question: "Does C2PA content provenance use blockchain?",
+        answer: "No. C2PA Content Credentials use cryptographic hashes, certificates and signed manifests attached to the file, with no blockchain required. Some services anchor a fingerprint of the credential on a ledger as an independent timestamp. For most newsrooms and studios, signing at capture or export with C2PA is the first step, and a ledger is optional."
+      },
+      {
+        question: "What happens to fan passes and collectibles if the platform shuts down?",
+        answer: "If they use open token standards, the media is stored somewhere that stays available, and the rights owner controls the contract, they keep working: fans hold them in any compatible wallet. We document how passes will be honored and supported if a vendor or marketplace closes, which was a gap when platforms such as Recur shut down."
+      }
     ],
     cta: {
-      title: "Ready to Build Your Media Blockchain?",
-      description: "Let's create fair, transparent creator monetization.",
+      title: "Discuss Your Media Blockchain Project",
+      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your works, rights holders, revenue sources and payees and the rules that apply, 2) we compare a ledger with your current royalty and ticketing systems and a no-chain option, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
-      secondaryText: "Explore Our Media Services",
-    },
+      secondaryText: "Request a Media Project Assessment"
+    }
   },
   {
     id: 12,
     slug: "blockchain-development-logistics",
-    title:
-      "Blockchain Development for Logistics — Shipment Tracking, Freight Automation, and Carrier Compliance",
-    excerpt:
-      "We have built logistics technology on blockchain since 2014. We build freight tracking platforms, carrier compliance record systems, and bill of lading automation tools.",
+    title: "Blockchain Development for Logistics — Electronic Bills of Lading, Carrier Vetting, Freight Audit and Payment, Shipment Events",
+    excerpt: "Blockchain development for logistics: electronic bills of lading on DCSA standards, carrier vetting records, freight audit and payment, shipment events.",
     category: "Industry",
     author: "ClickMasters Team",
     date: "2025-06-23",
-    readTime: "6 min read",
+    readTime: "23 min read",
     image: "/assets/logistics-industry.svg",
     hero: {
       badge: "LOGISTICS",
-      title:
-        "Blockchain Development for Logistics — Shipment Tracking, Freight Automation, and Carrier Compliance",
-      description:
-        "We have built logistics technology on blockchain since 2014. 1,000+ blockchain projects. We build freight tracking platforms, carrier compliance record systems, and bill of lading automation tools that give every party in a logistics chain the same, verifiable version of the truth.",
+      title: "Blockchain Development for Logistics: Freight Documents and Payments",
+      description: "We design and build shared records for shippers, brokers, carriers, forwarders, ocean carriers, terminals and freight payers: electronic bills of lading and proof of delivery, carrier vetting records, freight invoice audit and payment, accessorial charges and shipment condition events. Rates and driver data stay in each company's systems, and document-of-title, FMCSA, ocean shipping, customs and payment rules are mapped before any code is written."
     },
     credibility: [
-      "Logistics since 2014",
-      "1,000+ projects",
-      "Freight automation",
-      "Carrier compliance",
+      "Building blockchain systems since 2014",
+      "DCSA, UCC Article 7 and FMCSA rules mapped",
+      "TMS and freight audit integration",
+      "Independent review before go-live"
     ],
     content: [
       {
         type: "featuredAnswer",
-        text: "US freight logistics generates $1.3 trillion annually and loses an estimated $140 billion to administrative friction — duplicate data entry, document discrepancies, and reconciliation disputes between shippers, carriers, brokers, and consignees. Each party maintains a separate system of record. When those records conflict, someone pays the dispute cost.",
+        text: "Blockchain development for logistics is the design and engineering of shared ledgers, smart contracts and integrations that record who holds a shipment's documents, which carrier was checked and hired, what happened to the freight at each handover and what is owed for it, so that shippers, carriers, brokers, forwarders, banks and payers can each check the same record."
       },
       {
         type: "heading",
-        text: "Logistics Blockchain Use Cases",
-      },
-      {
-        type: "heading",
-        text: "Bill of Lading Automation",
+        text: "What Blockchain Development for Logistics Covers"
       },
       {
         type: "paragraph",
-        text: "Electronic bills of lading issued as blockchain tokens: transferable between parties, automatically updated on delivery milestone confirmation, and presenting a single source of truth to all parties simultaneously.",
-      },
-      {
-        type: "heading",
-        text: "Carrier Compliance Records",
+        text: "This page is for organizations that move freight or pay for it: shippers, freight brokers and third-party logistics providers, motor carriers, ocean carriers, freight forwarders and NVOCCs, terminals, freight audit and payment providers, factoring companies and the banks that finance trade. The common problem is a shipment that passes through several companies, each holding its own copy of the documents, the events and the bill."
       },
       {
         type: "paragraph",
-        text: "Driver certifications, vehicle inspections, insurance certificates, and FMCSA compliance records stored on-chain with immutable timestamps. Shippers can verify carrier compliance instantly before tender.",
-      },
-      {
-        type: "heading",
-        text: "Freight Payment Automation",
+        text: "The live version of this page described three uses: bill of lading automation, carrier compliance records and freight payment automation. All three stay and are expanded below, with corrections. Electronic bills of lading are described with the laws and platform rulebooks that make them valid documents of title. Carrier compliance is described as recorded checks against FMCSA's own data, which stays the authoritative source. And freight payment is described alongside the quick pay and factoring options carriers already use."
       },
       {
         type: "paragraph",
-        text: "Smart contract payment release on POD confirmation — eliminating the 30–45 day broker payment cycle that strains carrier cash flow. Carrier receives payment within hours of delivery confirmation.",
+        text: "Product traceability across suppliers and plants, including FSMA 204, DSCSA and pharmaceutical cold chain, is covered on our page on [blockchain development for supply chain](/industries/blockchain-development-supply-chain), along with the history of TradeLens. Payments and lending products are covered on [blockchain development for fintech](/industries/blockchain-development-fintech). This page covers the movement of freight: documents, carriers, events, charges and payment."
       },
+      {
+        type: "paragraph",
+        text: "Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a logistics project the first deliverable is not a smart contract. It is a lane and document map: which lanes, modes and partners are in scope, which documents and data each handover produces, who must trust them, where money changes hands, and which transport, customs, ocean shipping and payment rules apply."
+      },
+      {
+        type: "heading",
+        text: "The Logistics Problems a Shared Ledger Can Help With"
+      },
+      {
+        type: "paragraph",
+        text: "Most freight data already lives in transportation management systems, carrier portals, EDI messages and freight audit platforms. A ledger is worth adding only where several companies must rely on the same document or event and none of them should control it alone. Four problems pass that test."
+      },
+      {
+        type: "table",
+        headers: ["Problem","What the evidence shows","Where a ledger can help"],
+        rows: [
+          ["Paper ocean documents","Nearly 5% of ocean bills of lading were electronic in the first half of 2024, according to DCSA data ([GTR](https://www.gtreview.com/news/digital-trade/ebl-adoption-doubles-to-5-but-barriers-to-digitisation-remain-dcsa-finds/)), against a carrier target of 100% by 2030 ([DCSA](https://dcsa.org/100-percent-ebl/)). In an October 2026 survey only 22.2% of banks reported even partial eBL use ([ICC](https://iccwbo.org/news-publications/news/electronic-bill-of-lading-adoption-grows-as-focus-shifts-to-interoperability/))","A single record of who controls each electronic bill, shared by carrier, shipper, banks and consignee across platforms"],
+          ["Fraud and theft","Verisk CargoNet estimated US and Canadian cargo theft losses at about $725 million in 2025, up 60% on 2024 ([Verisk](https://www.verisk.com/company/newsroom/cargo-theft-losses-surge-to-estimated-$725-million-in-2025-verisk-cargonet-analysis-reveals/))","Signed records of each carrier check, tender and handover, so impersonation and double brokering are harder to hide"],
+          ["Invoice disputes","When Walmart Canada moved carrier invoicing onto a shared Hyperledger Fabric network with DLT Labs, the companies reported invoice disputes falling from more than 70% to under 2% ([LF Decentralized Trust](https://www.lfdecentralizedtrust.org/blog/2020/10/20/dlt-labs-turns-to-hyperledger-fabric-to-resolve-freight-transportation-invoice-and-payment-challenges-for-walmart-canada))","Rates, events and charges agreed in one record before the invoice is raised"],
+          ["Disputed accessorial charges","Since May 2024 the Federal Maritime Commission has required detention and demurrage invoices to go to the right party and carry set information ([Federal Register](https://www.govinfo.gov/content/pkg/FR-2024-02-26/pdf/2024-02926.pdf))","Time-stamped gate, availability and appointment events that each party can check against the invoice"]
+        ]
+      },
+      {
+        type: "paragraph",
+        text: "The scale is large: US business logistics costs were about $2.4 trillion in 2025 ([SCDigest summary of the CSCMP State of Logistics report](https://www.scdigest.com/firstthoughts/26-06-26.php)). The Walmart Canada figures are reported by the companies involved, and the dispute reduction came from one large shipper requiring its carriers to use the network. None of these figures shows that a blockchain stops fraud or disputes on its own; that has to be tested on real lanes."
+      },
+      {
+        type: "heading",
+        text: "What Happened to Logistics Blockchain Programs"
+      },
+      {
+        type: "paragraph",
+        text: "The table lists named, public programs and their status as of December 2026. It shows which patterns lasted. It is not an endorsement of any company, network or product."
+      },
+      {
+        type: "table",
+        headers: ["Program","What it did","Status (December 2026)"],
+        rows: [
+          ["TradeLens (Maersk and IBM)","Shared shipping events and documents among carriers, ports and customs authorities","Closed in early 2023 after failing to win full industry collaboration ([Maersk](https://www.maersk.com/news/articles/2022/11/29/maersk-and-ibm-to-discontinue-tradelens)). Covered in detail on our supply chain page"],
+          ["DCSA eBL standard and interoperability","Ocean carriers' standard for electronic bills of lading. In June 2026 five eBL platforms, including the blockchain-based CargoX, adopted a common interoperability annex approved by the P&I clubs ([DCSA](https://dcsa.org/newsroom/five-ebl-platforms-adopt-dcsa-interoperability-annex))","Operating. Electronic bills can now move between approved platforms, whatever technology each uses"],
+          ["CargoX and Egypt's Advance Cargo Information system","Blockchain document platform used as the gateway for Egypt's mandatory pre-arrival cargo filing for sea freight from October 2021 ([Nafeza](https://nafeza.gov.eg/en/pages/15))","Operating. A government mandate drove adoption"],
+          ["Walmart Canada and DLT Labs freight invoicing","Shared invoice and payment network for Walmart Canada's carriers on Hyperledger Fabric","Reported live from about 2019–2020 with large drops in disputes; current status not confirmed"],
+          ["ShipChain","Shipment tracking platform funded by a token sale","Settled with the SEC in December 2020 over an unregistered token offering and ceased operations ([SEC](https://www.sec.gov/enforcement-litigation/distributions-harmed-investors/matter-shipchain-inc-admin-proc-file-no-3-20185))"],
+          ["Contour and Marco Polo","Bank-backed blockchain networks for letters of credit and trade finance","Marco Polo entered insolvency in early 2023; Contour shut down in late 2023 after its bank shareholders withdrew funding ([GTR](https://www.gtreview.com/news/fintech/exclusive-contour-to-shut-down-as-bank-shareholders-pull-funding/))"],
+          ["US Customs and Border Protection pilots","Proofs of concept for certificates of origin (2018) and intellectual property licences","Tests only; no production use in CBP's ACE system found ([CBP](https://www.cbp.gov/newsroom/national-media-release/cbp-leverages-blockchain-innovation-protect-american-business))"]
+        ]
+      },
+      {
+        type: "paragraph",
+        text: "The pattern: what lasted had a party with the power to require participation, such as a large shipper or a customs authority, or it plugged into an industry standard instead of asking competitors to join one company's network. Networks that needed rivals to share their data, or that were funded by selling tokens, closed."
+      },
+      {
+        type: "heading",
+        text: "Three Failure Modes in Logistics Blockchain Projects"
+      },
+      {
+        type: "subheading",
+        text: "1. A token that is not a legal document"
+      },
+      {
+        type: "paragraph",
+        text: "A bill of lading for ocean freight is a document of title: whoever controls it can claim the goods, and banks lend against it. A token is only an electronic bill of lading where the law recognizes electronic transferable records, as the UK's Electronic Trade Documents Act 2023 does, or where every party has signed a platform rulebook, and P&I insurance cover applies only to platforms the International Group of P&I Clubs has approved. A token issued outside that framework can leave the cargo owner, the bank and the carrier unsure who is entitled to the goods. The fix is legal before it is technical: use an approved platform or rulebook, follow the DCSA standard and connect to the other platforms through the interoperability annex."
+      },
+      {
+        type: "subheading",
+        text: "2. Copying carrier data instead of checking it"
+      },
+      {
+        type: "paragraph",
+        text: "The live version of this page proposed storing FMCSA compliance records on-chain. FMCSA's own systems, including the Motus registration system launched in May 2026, are the authoritative source, and a copy goes stale the day a carrier's authority or insurance lapses. Driver records are also protected: drug and alcohol Clearinghouse queries need the driver's consent, and motor vehicle and background reports fall under the Driver's Privacy Protection Act and the Fair Credit Reporting Act. We record the result of each check, when it was made and against which source, never the driver's personal data, and we re-check at tender."
+      },
+      {
+        type: "subheading",
+        text: "3. A network nobody else joins"
+      },
+      {
+        type: "paragraph",
+        text: "TradeLens had more than 300 member organizations and still closed, because other carriers had little reason to put their data on a platform run by a competitor. Trucking has the same problem at smaller scale: a shipper cannot make thousands of small carriers download another app. We design for the partners you have: a mandate from the party that pays, standards such as DCSA and EDI that partners already use, and carrier participation through tools they already have, such as their load board, ELD provider or factoring company."
+      },
+      {
+        type: "heading",
+        text: "Use Cases for Shippers, Brokers, Carriers and Forwarders"
+      },
+      {
+        type: "subheading",
+        text: "Electronic bills of lading for ocean and multimodal freight"
+      },
+      {
+        type: "paragraph",
+        text: "For negotiable ocean bills, we connect your systems to P&I-approved eBL platforms through the DCSA standard and its interoperability annex, so the bill can pass from carrier to shipper to bank to consignee. Where a shared ledger helps, it records who controls each bill and each transfer, so every party sees the same chain of control. The legal effect comes from the platform rulebook or the governing law, not from the chain."
+      },
+      {
+        type: "subheading",
+        text: "Electronic BOL and proof of delivery for trucking"
+      },
+      {
+        type: "paragraph",
+        text: "Domestic truck bills of lading are usually non-negotiable, so the value is in the data, not in transferring title. Pickup and delivery records signed by shipper, driver and receiver, with times, seal numbers, piece counts and exceptions, give broker, carrier and shipper one proof of delivery to bill and settle against."
+      },
+      {
+        type: "subheading",
+        text: "Carrier vetting and broker records"
+      },
+      {
+        type: "paragraph",
+        text: "Before tender, a broker or shipper checks a carrier's operating authority, insurance and safety record against FMCSA data and its own rules, and records the result with the time and source. The record shows that a check was made, which helps in disputes and audits, and flags when a carrier's details change between tender and pickup, a common sign of fraud. Brokers also keep the transaction records that carriers may review under FMCSA's broker regulations."
+      },
+      {
+        type: "subheading",
+        text: "Freight invoice audit and payment"
+      },
+      {
+        type: "paragraph",
+        text: "When rate confirmations, accessorial approvals and delivery events are recorded as they happen, the invoice can be checked against them automatically and approved without a back-and-forth. A smart contract can then release payment on the agreed terms, or pass the approved invoice to a quick pay or factoring provider. It does not remove a payer's credit risk, and carriers already have same-day options through factoring."
+      },
+      {
+        type: "subheading",
+        text: "Detention, demurrage and accessorial charges"
+      },
+      {
+        type: "paragraph",
+        text: "Gate moves, container availability, appointment times and free-time clocks recorded by the terminal, carrier and trucker give one timeline to check detention and demurrage invoices against. Since May 2024 ocean carriers and terminals must include set information on these invoices and bill the right party, so a shared timeline makes the check faster."
+      },
+      {
+        type: "subheading",
+        text: "Shipment condition and cold chain"
+      },
+      {
+        type: "paragraph",
+        text: "Temperature and shock loggers can sign their readings, with excursions and a summary per shipment recorded for the shipper, carrier and receiver. Under FDA's Sanitary Transportation rule, shippers of food that needs temperature control must specify it in writing, and carriers must show they maintained it when asked. The rule does not require a recording device or a ledger. Pharmaceutical cold chain is covered on our supply chain page."
+      },
+      {
+        type: "subheading",
+        text: "Customs and trade documents"
+      },
+      {
+        type: "paragraph",
+        text: "Certificates of origin, commercial invoices and packing lists can be shared as signed records with brokers and forwarders. CBP's blockchain pilots did not reach production, so filings still go through ACE. The suspension of the de minimis exemption in August 2025 means far more low-value e-commerce shipments now need formal entry data, which raises the value of clean, shared shipment data."
+      },
+      {
+        type: "heading",
+        text: "How a Truckload Moves from Tender to Payment"
+      },
+      {
+        type: "paragraph",
+        text: "This is the flow we design for a brokered full-truckload shipment."
+      },
+      {
+        type: "list",
+        items: [
+          "Step 1: Vet the carrier: the broker checks the carrier's authority, insurance and safety record against FMCSA data and its own rules, and records the result with time and source.",
+          "Step 2: Tender and confirm: the rate confirmation, with rate, accessorials and payment terms, is signed by broker and carrier and its fingerprint recorded.",
+          "Step 3: Pick up: the driver and shipper sign the electronic bill of lading in the carrier's app or ELD workflow, with seal number and piece count.",
+          "Step 4: Track: milestone and condition events arrive from the ELD provider, visibility platform or loggers, and exceptions are flagged against the plan.",
+          "Step 5: Deliver: the receiver signs the proof of delivery, noting any shortage or damage.",
+          "Step 6: Audit: the carrier's invoice is checked against the rate confirmation, approved accessorials and recorded events, and approved or held with a reason.",
+          "Step 7: Pay: payment is released on the agreed terms, or the approved invoice goes to quick pay or a factoring company, and every party sees the same status."
+        ]
+      },
+      {
+        type: "paragraph",
+        text: "The weak points are steps 1 and 3: confirming the carrier is really the one hired, and capturing the pickup record at the dock rather than typing it in later. If either fails, the ledger records the fraud or the error faithfully."
+      },
+      {
+        type: "heading",
+        text: "Reference Architecture: What Goes On-Chain and What Stays Off-Chain"
+      },
+      {
+        type: "table",
+        headers: ["Layer","On-chain","Off-chain"],
+        rows: [
+          ["Parties and carriers","Company identifiers (USDOT, SCAC, LEI), check results with time and source","Driver personal data, Clearinghouse results, motor vehicle records, contracts"],
+          ["Documents","Fingerprints of bills of lading, rate confirmations and PODs; control and transfer records for eBLs where the platform allows","The full documents, held by each party or the eBL platform"],
+          ["Shipment events","Milestones, times, locations at handover, exceptions","Continuous GPS traces, telematics, routes"],
+          ["Condition","Excursions, summaries per shipment, logger signatures","Raw sensor readings"],
+          ["Charges and invoices","Agreed rates as fingerprints, accessorial approvals, invoice status","Rates and pricing in clear, bank details"],
+          ["Payments","Payment instruction references; stablecoin transfers if used","Bank details, factoring agreements, tax data"]
+        ]
+      },
+      {
+        type: "subheading",
+        text: "Why rates and personal data stay off-chain"
+      },
+      {
+        type: "paragraph",
+        text: "Freight rates are commercially sensitive, and driver records are protected by law. Ledger entries are hard to delete, so we write only identifiers, fingerprints, statuses and events, and keep the detail with the party that owns it."
+      },
+      {
+        type: "subheading",
+        text: "Why each party keeps its own system"
+      },
+      {
+        type: "paragraph",
+        text: "Shippers, brokers and carriers keep their transportation management, dispatch and accounting systems as the master record. The ledger is a shared, checkable layer between them, fed through integrations, so the project does not depend on every partner changing systems."
+      },
+      {
+        type: "heading",
+        text: "Standards and Systems Integration"
+      },
+      {
+        type: "paragraph",
+        text: "A freight record that a partner's system cannot read does not help anyone. We use the standards the industry already exchanges: DCSA standards for ocean bills of lading, booking and track-and-trace events; the ICC Digital Standards Initiative's key trade documents and data elements, published in full in April 2024 ([ICC](https://iccwbo.org/news-publications/news/icc-digital-standards-initiative-launches-complete-framework-for-supply-chain-digitalisation)); X12 EDI messages such as the 204 load tender, 214 status and 210 freight invoice; and identifiers such as USDOT numbers, SCAC codes and container numbers. On the business side we connect to transportation management systems, visibility platforms, ELD providers, freight audit and payment platforms, factoring companies and ERP systems. Data from outside the ledger, such as FMCSA lookups and sensor feeds, comes in through [blockchain oracle integration](/process/blockchain-oracle-integration)."
+      },
+      {
+        type: "heading",
+        text: "Choosing a Platform for a Logistics Project"
+      },
+      {
+        type: "table",
+        headers: ["Option","Suits","Watch for"],
+        rows: [
+          ["No blockchain: a shared portal or EDI hub with signed documents","One shipper or broker working with its own carriers","Usually the cheapest and quickest. We cost it beside every ledger option"],
+          ["Join an approved eBL platform through the DCSA standard","Ocean shippers, forwarders, carriers and banks issuing or receiving negotiable bills","Integrate rather than build; P&I approval and rulebooks decide legal effect"],
+          ["Permissioned ledger shared by trading partners (for example Hyperledger Fabric)","A large shipper or broker network that requires its carriers to share invoices and events","Needs a governance agreement and someone to run nodes; see our [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup)"],
+          ["Public chain anchoring or stablecoin payments","Proof that documents existed unchanged; cross-border carrier payments","Only fingerprints go public; stablecoin choice, payee onboarding and tax reporting"]
+        ]
+      },
+      {
+        type: "paragraph",
+        text: "For a broader comparison, read our guide to [public versus private blockchains for enterprise](/comparison/public-vs-private-blockchain-enterprise). The legal framework and partner participation matter more than the chain. Whatever platform you choose, plan how records move if you change it later."
+      },
+      {
+        type: "heading",
+        text: "US Regulatory and Compliance Requirements"
+      },
+      {
+        type: "paragraph",
+        text: "This section is general information current to 3 December 2026. It is not legal advice. Your counsel should confirm how each rule applies to your business."
+      },
+      {
+        type: "subheading",
+        text: "Documents of title and electronic bills of lading"
+      },
+      {
+        type: "paragraph",
+        text: "US states have adopted Article 7 of the Uniform Commercial Code, which recognizes electronic documents of title and replaces possession with \"control\" ([UCC Article 7](https://www.law.cornell.edu/ucc/7)). The federal Bills of Lading Act, which governs bills issued by common carriers for interstate and export shipments, does not expressly provide for electronic bills, and we found no federal bill to adopt the UNCITRAL Model Law on Electronic Transferable Records. The UK's Electronic Trade Documents Act 2023 has been in force since 20 September 2023 ([legislation.gov.uk](https://www.legislation.gov.uk/ukpga/2023/38/notes/division/7/index.htm)), and other countries, including Singapore and Bahrain, have adopted the Model Law. In practice most international eBLs rely on platform rulebooks approved by the P&I clubs. Your counsel should confirm which law governs each bill."
+      },
+      {
+        type: "subheading",
+        text: "FMCSA rules for brokers and carriers"
+      },
+      {
+        type: "paragraph",
+        text: "Since 16 January 2026 brokers and freight forwarders must keep $75,000 of financial security available, and authority is suspended if it is not restored quickly after falling short ([FMCSA](https://www.fmcsa.dot.gov/registration/broker-and-freight-forwarder-financial-responsibility-rule-overview-and-compliance)). FMCSA's Motus registration system, launched in May 2026, adds identity verification for registrants; MC numbers have not been eliminated, and that change is still only under consideration. FMCSA proposed updates to its broker transparency rule in November 2024, and a supplemental proposal was under White House review from August 2026; it is not final. Driver data is covered by the Clearinghouse consent rules in 49 CFR Part 382, the Driver's Privacy Protection Act and the Fair Credit Reporting Act."
+      },
+      {
+        type: "subheading",
+        text: "Ocean shipping"
+      },
+      {
+        type: "paragraph",
+        text: "The Ocean Shipping Reform Act of 2022 gave the Federal Maritime Commission new powers over carrier practices. Its detention and demurrage billing rule, effective 28 May 2024, sets who may be billed, what each invoice must contain and how disputes are handled. A shared event timeline helps carriers and terminals show their charges are correct and helps shippers check them."
+      },
+      {
+        type: "subheading",
+        text: "Customs and e-commerce shipments"
+      },
+      {
+        type: "paragraph",
+        text: "Duty-free de minimis treatment for low-value shipments was suspended for all countries from 29 August 2025, CBP made the suspension indefinite in June 2026 ([Federal Register](https://www.federalregister.gov/documents/2026/06/24/2026-12670/indefinite-suspension-of-the-de-minimis-exemption-for-merchandise-arriving-through-all-modes-other)), and the exemption is repealed by statute from 1 July 2027. Filings go through CBP's ACE system; a ledger can supply cleaner shipment data to brokers, not replace the filing."
+      },
+      {
+        type: "subheading",
+        text: "Food transport"
+      },
+      {
+        type: "paragraph",
+        text: "FDA's Sanitary Transportation rule for human and animal food has applied since 2017–2018 ([FDA](https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-sanitary-transportation-human-and-animal-food)). Shippers must specify temperature requirements in writing, and carriers must be able to show they met them when asked. Signed condition records are one way to do that; the rule does not require any particular technology."
+      },
+      {
+        type: "subheading",
+        text: "Freight payments and stablecoins"
+      },
+      {
+        type: "paragraph",
+        text: "Freight payment terms are set by contract; quick pay and factoring already give carriers same-day or next-day options for a fee. Payment stablecoins have a federal framework under the GENIUS Act of July 2025, which takes effect by 18 January 2027 at the latest; see our [summary of US stablecoin legislation](/news/us-stablecoin-legislation). Any stablecoin payout needs payee onboarding and tax reporting like any other payment."
+      },
+      {
+        type: "heading",
+        text: "The LANES Delivery Method"
+      },
+      {
+        type: "paragraph",
+        text: "We deliver logistics blockchain projects in five stages. Each ends with a document your team can review, and each can end with a written recommendation not to continue."
+      },
+      {
+        type: "table",
+        headers: ["Stage","What happens","Output","Typical length"],
+        rows: [
+          ["1. Lay out lanes and documents","Map lanes, modes, partners, documents, events, charges and payment flows; list document-of-title, FMCSA, FMC, customs, food transport and payment rules","Lane and Document Map","1–3 weeks"],
+          ["2. Assess fit and architecture","Compare a ledger with a portal or EDI hub and with joining an eBL platform; test partner participation; cost each option","Fit and Architecture Assessment, with a no-build option","2–4 weeks"],
+          ["3. Network build","Smart contracts, document and event registries, TMS, EDI, ELD, visibility and freight audit integration, carrier checks, key management","Tested release and integration test report","8–24 weeks"],
+          ["4. Exercise a pilot","Independent smart contract review; one lane, customer or trade route with a small group of partners; parallel run against current invoices","Review report and pilot results","8–16 weeks"],
+          ["5. Scale and support","More lanes and partners, carrier onboarding through existing tools, monitoring, updates for rule changes","Operations Runbook and monthly dispute reports","Ongoing"]
+        ]
+      },
+      {
+        type: "paragraph",
+        text: "Timelines assume the first two stages are complete. Skipping them usually costs about twice their length in rework during the build. We measure the pilot on disputes, days to payment and document turnaround, not on the number of transactions recorded."
+      },
+      {
+        type: "heading",
+        text: "Cost and Timeline Ranges"
+      },
+      {
+        type: "paragraph",
+        text: "All figures are starting points in USD, depending on scope. They are not quotes."
+      },
+      {
+        type: "table",
+        headers: ["Project type","Starting from","Typical timeline"],
+        rows: [
+          ["Fit and architecture assessment","$15,000–$30,000","2–4 weeks"],
+          ["Single smart contract (for example payment release on approved POD), including review","$8,000; $25,000–$60,000 for mid-range builds","4–10 weeks"],
+          ["eBL platform integration or ledger features added to an existing TMS","$15,000; $30,000–$60,000 for mid-range builds","6–12 weeks"],
+          ["Freight document and invoice network pilot (one lane or customer, a few partners)","$80,000; $150,000–$200,000 for mid-range builds","12–20 weeks"],
+          ["Multi-company logistics network with governance","$350,000","36–52 weeks"]
+        ]
+      },
+      {
+        type: "paragraph",
+        text: "Running costs are separate: hosting and monitoring, node operation, eBL platform fees, any network fees for public anchoring, logger hardware, partner onboarding and annual reviews. See the [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) and the [smart contract development cost guide](/cost/smart-contract-development-cost) for the line items behind these ranges, or estimate returns with our [supply chain blockchain ROI calculator](/calculators/supply-chain-blockchain-roi-calculator)."
+      },
+      {
+        type: "list",
+        items: [
+          "Number of lanes, partners and shipments, and who pays for partner onboarding",
+          "Integrations: TMS, EDI, ELD and visibility providers, freight audit, factoring, ERP and eBL platforms",
+          "Legal scope: document-of-title law, platform rulebooks and P&I approval",
+          "Regulatory scope: FMCSA, FMC, CBP, FDA transport and payment rules",
+          "Review depth: smart contract audit, parallel invoice runs and security testing"
+        ]
+      },
+      {
+        type: "heading",
+        text: "When Blockchain Is Not the Right Fit"
+      },
+      {
+        type: "list",
+        items: [
+          "A shipper or broker working with its own carriers through one TMS or portal: better integration is simpler.",
+          "Ocean bills of lading where an approved eBL platform already serves your carriers and banks: integrate with it.",
+          "Carrier vetting where you only need to check FMCSA data at tender: use the data directly and log the check in your TMS.",
+          "Fast carrier payment alone: quick pay and factoring already exist.",
+          "Networks that need competitors to share operating data with no one to require it: that is how TradeLens ended.",
+          "Cold chain programs that only need to show temperature records on request: a logger platform may be enough."
+        ]
+      },
+      {
+        type: "heading",
+        text: "Clickmasters Compared With a Typical Logistics Blockchain Vendor"
+      },
+      {
+        type: "table",
+        headers: ["Question","Typical vendor","Clickmasters"],
+        rows: [
+          ["Where the project starts","A tracking platform or token","A lane and document map, with a no-build option"],
+          ["Electronic bills of lading","\"Bills of lading as tokens\"","Approved platforms, DCSA standard and rulebooks; ledger for control records only where it helps"],
+          ["Carrier compliance","FMCSA data copied on-chain","Checks against FMCSA at tender, recorded with time and source; no driver data on-chain"],
+          ["Partner adoption","Assumed","Mandate, existing standards and carriers' existing tools"],
+          ["Payments","\"No more 30-day terms\"","Audit-ready invoices; payment on agreed terms, quick pay or factoring"],
+          ["Evidence","Unsourced industry losses","Sourced, dated figures; illustrative case studies labelled as such"],
+          ["Pilot measures","Transactions recorded","Disputes, days to payment, document turnaround"],
+          ["Where we are not the right choice","Rarely stated","We do not act as a carrier, broker, customs broker or eBL platform, or give legal advice; we work with those who do"]
+        ]
+      },
+      {
+        type: "heading",
+        text: "Related Services for Logistics Teams"
+      },
+      {
+        type: "list",
+        items: [
+          "[Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for product traceability, DSCSA, FSMA 204 and the TradeLens story.",
+          "[Supply chain blockchain services](/service/blockchain-development-supply-chain) for a short summary of traceability services.",
+          "[Blockchain development for fintech](/industries/blockchain-development-fintech) for payments and lending products.",
+          "[Smart contract development](/service/smart-contract-development) for payment release and document logic.",
+          "[Blockchain architecture design](/process/blockchain-architecture-design) for platform and governance choices.",
+          "[Enterprise blockchain solutions](/service/enterprise-blockchain-solutions) for permissioned networks across companies.",
+          "[Illustrative cross-border payment case study](/case-studies/case-study-cross-border-payment-blockchain): an example scenario, not a verified client result.",
+          "[All industries we serve](/industries)."
+        ]
+      }
     ],
     faqs: [
       {
-        question:
-          "Does blockchain freight tracking require all my carriers to use the same platform?",
-        answer:
-          "No. Carriers interact via API or a mobile app — from their perspective it is a digital form submission. The blockchain layer is invisible. We have built carrier onboarding flows that achieve 85%+ adoption within the first 60 days.",
+        question: "How much does logistics blockchain development cost?",
+        answer: "It depends on scope. A fit and architecture assessment starts from $15,000–$30,000. Integrating an eBL platform or adding ledger features to an existing TMS starts from $15,000. A freight document and invoice pilot for one lane or customer starts from about $80,000, with mid-range pilots at $150,000–$200,000. A multi-company network starts from about $350,000. Hosting, platform fees and partner onboarding are running costs on top."
+      },
+      {
+        question: "How long does a logistics blockchain project take?",
+        answer: "An assessment takes 2–4 weeks. A pilot typically takes 12–20 weeks of build, followed by a parallel run against current invoices on one lane or customer. A multi-company network takes 36–52 weeks. These times assume the lane and document map and the architecture are agreed first."
+      },
+      {
+        question: "Should we use a permissioned or a public blockchain for freight records?",
+        answer: "Freight documents, rates and events shared by known trading partners usually suit a permissioned ledger they govern together, or an existing eBL platform, because the data is commercially sensitive. Public networks suit fingerprint anchoring and stablecoin payments. In both cases rates and personal data stay off-chain, and we also cost a portal or EDI hub with no chain."
+      },
+      {
+        question: "Is an electronic bill of lading on a blockchain legally valid?",
+        answer: "It can be, but the blockchain is not what makes it valid. An electronic bill works as a document of title where the governing law recognizes electronic transferable records, such as the UK's 2023 Act or UCC Article 7 in US states, or where all parties have signed a platform rulebook. P&I insurance cover applies only to platforms approved by the International Group of P&I Clubs."
+      },
+      {
+        question: "Do all my carriers need to use the same platform?",
+        answer: "No. Most carriers should take part through tools they already use: their TMS, ELD provider, load board, factoring company or EDI. The ledger sits behind those connections. Adoption is highest when the party that pays the freight requires it and when carriers get something back, such as faster approval of their invoices."
       },
       {
         question: "How does this integrate with our TMS?",
-        answer:
-          "Via REST API integration. We connect to McLeod, TMW, Oracle TMS, and custom TMS platforms via event-driven API that synchronizes freight events bidirectionally.",
+        answer: "Through APIs and EDI. We connect to transportation management systems such as McLeod, Trimble TMW and Oracle Transportation Management, and to custom systems, so tenders, status events, PODs and invoices flow both ways. The TMS stays the system of record; the ledger holds fingerprints, statuses and shared events."
       },
+      {
+        question: "Can blockchain stop double brokering and freight fraud?",
+        answer: "It can make fraud harder to hide. Recording each carrier check, tender and handover with its source shows when a carrier's details change between tender and pickup, or when a load is re-brokered without approval. It does not verify identity by itself; that depends on FMCSA's registration checks, your vetting rules and confirming who actually arrives at the dock."
+      },
+      {
+        question: "Can smart contracts pay carriers on delivery?",
+        answer: "They can release payment once the agreed proof of delivery and invoice checks are recorded, which removes most invoice back-and-forth. Payment still depends on the payer having funds and on the terms agreed; quick pay and factoring already offer same-day payment for a fee. A smart contract makes payment faster to approve, not risk-free."
+      },
+      {
+        question: "Should we store FMCSA carrier data on a blockchain?",
+        answer: "No. FMCSA's systems are the authoritative source, and a copy goes out of date as soon as a carrier's authority or insurance changes. We record the result of each check, when it was made and against which source, and re-check at tender. Driver personal data, Clearinghouse results and motor vehicle records never go on a ledger."
+      },
+      {
+        question: "Can blockchain resolve detention and demurrage disputes?",
+        answer: "It can give carrier, terminal, trucker and shipper one time-stamped record of container availability, appointments, gate moves and free time to check invoices against. Under the FMC's 2024 billing rule, invoices must go to the right party and include set information, so a shared timeline makes it quicker to confirm or challenge a charge."
+      },
+      {
+        question: "Can blockchain help with cold chain compliance in trucking?",
+        answer: "It can hold signed temperature excursions and shipment summaries from loggers, shared by shipper, carrier and receiver. Under FDA's Sanitary Transportation rule, carriers must be able to show they maintained the temperature the shipper specified when asked; the rule does not require a recording device or a ledger. Pharmaceutical cold chain is covered on our supply chain page."
+      },
+      {
+        question: "What happened to TradeLens, and what does it mean for new projects?",
+        answer: "Maersk and IBM closed TradeLens in early 2023 after it failed to win the full industry collaboration it needed. The lesson is to plug into shared standards, such as DCSA's eBL interoperability annex, and to start where one party can require participation, rather than asking competitors to join a network one of them controls."
+      }
     ],
     cta: {
-      title: "Ready to Build Your Logistics Blockchain?",
-      description: "Let's create efficient, transparent freight systems.",
+      title: "Discuss Your Logistics Blockchain Project",
+      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your lanes, partners, documents, charges and payment flows and the rules that apply, 2) we compare a ledger with your current TMS, EDI and eBL options and a no-chain option, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
-      secondaryText: "Explore Our Logistics Services",
-    },
+      secondaryText: "Request a Logistics Project Assessment"
+    }
   },
   {
     id: 13,
