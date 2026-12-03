@@ -1294,4 +1294,59 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "blockchain-development-insurance",
+    source: "blockchain-development-insurance-seo/11-page-content.md",
+    h1: "Blockchain Development for Insurance: Parametric, Claims and Fraud",
+    path: "/industries/blockchain-development-insurance",
+    navLabel: "Insurance",
+    kicker: "Insurance Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for Insurance",
+      description:
+        "Blockchain development for insurance: parametric products, claims data exchange, subrogation and reinsurance records, mapped to state law, NAIC and OFAC rules.",
+    },
+    imageDir: "blockchain-development-insurance",
+    og: "og-blockchain-development-insurance.webp",
+    hero: {
+      file: "blockchain-development-insurance-shared-ledger-architecture.webp",
+      alt: "Insurance blockchain stack: policy, claims and billing systems hold policyholder data, an integration layer adds oracles and sanctions screening, and a shared ledger records triggers, claim status and ceded entries",
+    },
+    images: [
+      {
+        heading: "Where Insurance Blockchain Runs Today",
+        file: "insurance-blockchain-networks-running-pivoted-closed.webp",
+        alt: "Insurance blockchain networks by status: RiskStream RAPID X, State Farm and USAA subrogation, and tokenized reinsurance running; Insurwave pivoted; B3i and AXA fizzy closed",
+      },
+      {
+        heading: "Three Failure Modes in Insurance Blockchain Projects",
+        file: "insurance-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of insurance blockchain projects: a network without enough participants, a parametric product that does not sell or pays the wrong amount, and treating the smart contract as the policy",
+      },
+      {
+        heading: "How a Parametric Payout Works",
+        file: "parametric-insurance-payout-flow-oracle-screening.webp",
+        alt: "Seven steps of a parametric insurance payout: filed policy, policy record on the ledger, oracle reading, trigger calculation, policy and sanctions checks, payment, and a shared view for reinsurers",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "insurance-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "Insurance blockchain reference architecture: what goes on-chain and what stays off-chain for parties, policies, trigger data, claims, payments and reinsurance",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "insurance-blockchain-regulation-dates-naic-sec-genius.webp",
+        alt: "US rules for insurance blockchain projects by date: McCarran-Ferguson 1945, NAIC data security model 2017, NAIC AI bulletin 2023, New York parametric law 2024, NYDFS Part 500 phase-in 2025, SEC tokenized securities statement 2026, GENIUS Act in effect by January 2027",
+      },
+      {
+        heading: "The COVER Delivery Method",
+        file: "insurance-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage insurance blockchain delivery: coverage and obligations map, operating-model fit, verified data and ledger architecture, engineering and integration, review and parallel run before go-live",
+      },
+    ],
+  },
 ];

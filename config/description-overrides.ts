@@ -87,7 +87,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/industries/blockchain-development-healthcare":
     "Blockchain development for healthcare: consent registries, access audit trails and clinical trial records, with PHI kept off-chain and HIPAA and Part 11 mapped.",
   "/industries/blockchain-development-insurance":
-    "Blockchain for insurance: parametric policies that pay on verified trigger events, and fraud detection backed by tamper-evident claim records.",
+    "Blockchain development for insurance: parametric products, claims data exchange, subrogation and reinsurance records, mapped to state law, NAIC and OFAC rules.",
   "/industries/blockchain-development-supply-chain":
     "Blockchain development for supply chain traceability and provenance: shared FSMA 204, DSCSA and UFLPA records across suppliers, plants and brand owners.",
   "/industries/blockchain-development-government":

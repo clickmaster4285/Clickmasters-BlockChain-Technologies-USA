@@ -23,6 +23,7 @@ import hireBlockchainDevelopers from "./hire-blockchain-developers.json";
 import blockchainDevelopmentFinance from "./blockchain-development-finance.json";
 import blockchainDevelopmentSupplyChain from "./blockchain-development-supply-chain.json";
 import blockchainDevelopmentHealthcare from "./blockchain-development-healthcare.json";
+import blockchainDevelopmentInsurance from "./blockchain-development-insurance.json";
 
 export type Inline =
   | { t: "text"; v: string }
@@ -89,6 +90,7 @@ const pages = [
   blockchainDevelopmentFinance,
   blockchainDevelopmentSupplyChain,
   blockchainDevelopmentHealthcare,
+  blockchainDevelopmentInsurance,
 ] as unknown as ContentPageData[];
 
 const byPath = new Map(pages.map((p) => [p.path, p]));
