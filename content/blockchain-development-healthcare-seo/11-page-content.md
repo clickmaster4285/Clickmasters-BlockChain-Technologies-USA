@@ -13,14 +13,16 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **We design and build permissioned ledgers for health systems, payers, research sponsors and pharmaceutical companies.** Protected health information stays in your own systems; the ledger records consent, access and record-integrity events that several organizations need to agree on, and we tell you when a database or your existing exchange will do the job instead.
 
-Blockchain development for healthcare is the design and engineering of a shared, permissioned ledger that lets hospitals, payers, research sponsors and pharmaceutical companies agree on consent, access and record-integrity events without pooling patient data in one database. Protected health information stays in each organization's own systems. The ledger holds identifiers, permissions and tamper-evident fingerprints.
-
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-pulse-delivery-method)
 
 - Building blockchain systems since 2014 [CONFIRM]
 - PHI kept off-chain by design
-- HIPAA, Part 11 and TEFCA mapping in discovery
+- HIPAA, Part 11 and TEFCA mapped
 - Mutual NDA before the first call [CONFIRM]
+
+> - **What it is:** Blockchain development for healthcare is the design and engineering of a shared, permissioned ledger that lets hospitals, payers, research sponsors and pharmaceutical companies agree on consent, access and record-integrity events without pooling patient data in one database. Protected health information stays in each organization's own systems. The ledger holds identifiers, permissions and tamper-evident fingerprints.
+> - **Who it is for:** health systems, payers, research sponsors and pharmaceutical companies that need several organizations to agree on consent, access or record integrity.
+> - **Key trade-off:** a ledger cannot be edited, so patient data never goes on it. It holds consent, access and fingerprint records, while corrections and amendments are made in your own systems, as HIPAA requires.
 
 ---
 

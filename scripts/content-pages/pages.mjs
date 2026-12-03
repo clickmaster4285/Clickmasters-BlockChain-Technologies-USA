@@ -1349,4 +1349,59 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "blockchain-development-gaming",
+    source: "blockchain-development-gaming-seo/11-page-content.md",
+    h1: "Blockchain Development for Gaming: NFT Assets and Player Economies",
+    path: "/industries/blockchain-development-gaming",
+    navLabel: "Gaming",
+    kicker: "Gaming Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for Gaming",
+      description:
+        "Blockchain development for gaming: NFT in-game assets, player-owned economies and reward systems, built around app store rules and SEC, FTC and COPPA law.",
+    },
+    imageDir: "blockchain-development-gaming",
+    og: "og-blockchain-development-gaming.webp",
+    hero: {
+      file: "blockchain-development-gaming-player-owned-item-architecture.webp",
+      alt: "Blockchain game stack: players and marketplaces on top, a chain recording item ownership and trades, a game backend with wallets and payment partners, and game servers keeping gameplay and player data",
+    },
+    images: [
+      {
+        heading: "Where Blockchain Games Run Today",
+        file: "blockchain-games-running-scaled-back-shut-down.webp",
+        alt: "Blockchain games by status in December 2026: Gods Unchained, MapleStory N and Axie Infinity running; Guild of Guardians in maintenance and Ubisoft Quartz ended; Champions Tactics, Pirate Nation and other 2025 web3 games shut down",
+      },
+      {
+        heading: "Three Failure Modes in Blockchain Game Projects",
+        file: "blockchain-game-project-failure-modes.webp",
+        alt: "Three failure modes of blockchain game projects: rewards that pay out more than the game earns, bridges and keys as the weak point, and a game that players, stores or regulators reject",
+      },
+      {
+        heading: "How an Owned Item Moves",
+        file: "blockchain-game-item-earn-trade-cash-out-flow.webp",
+        alt: "Seven steps of a player-owned game item: earned in game and validated by the server, minted to the player's wallet, metadata stored off-chain, listed on the studio marketplace, paid for through a licensed partner, cashed out through that partner, and read by the game at sign-in",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "blockchain-game-on-chain-vs-off-chain-data.webp",
+        alt: "Blockchain game reference architecture: what goes on-chain and what stays off-chain for items, progress, economy, trading, players and compliance",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "blockchain-game-store-and-us-regulation-dates.webp",
+        alt: "Store and US rules for blockchain games by date: Steam blockchain ban 2021, FTC Epic Games settlement 2022, Google Play blockchain policy 2023, FTC Genshin Impact order 2025, amended COPPA Rule in effect 2025, SEC and CFTC digital collectibles interpretation 2026, COPPA compliance deadline 2026",
+      },
+      {
+        heading: "The LEVEL Delivery Method",
+        file: "blockchain-game-five-stage-delivery-method.webp",
+        alt: "Five-stage blockchain game delivery: loop, legal and platform map; economy model and fit decision; wallet and chain architecture; engineering and engine integration; launch review and live operations",
+      },
+    ],
+  },
 ];

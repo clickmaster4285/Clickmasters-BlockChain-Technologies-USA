@@ -13,14 +13,16 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **We design and build parametric products, claims data exchanges and reinsurance records on blockchain for carriers, MGAs, reinsurers and brokers.** Policyholder data stays in your policy, claims and billing systems, the filed policy form stays the contract, and we tell you when a database, an existing industry network or a standard data feed will do the job instead.
 
-Blockchain development for insurance is the design and engineering of shared ledgers and smart contracts that let carriers, MGAs, reinsurers, brokers and capital providers agree on policy, trigger, claim and payment records without one company running everyone's database. Policyholder data stays in each company's own systems. The ledger holds identifiers, event records, trigger results and fingerprints.
-
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-cover-delivery-method)
 
 - Building blockchain systems since 2014 [CONFIRM]
-- Policyholder data kept off-chain by design
-- State insurance law, NAIC and OFAC rules mapped in discovery
+- Policyholder data kept off-chain
+- State law, NAIC and OFAC rules mapped
 - Mutual NDA before the first call [CONFIRM]
+
+> - **What it is:** Blockchain development for insurance is the design and engineering of shared ledgers and smart contracts that let carriers, MGAs, reinsurers, brokers and capital providers agree on policy, trigger, claim and payment records without one company running everyone's database. Policyholder data stays in each company's own systems. The ledger holds identifiers, event records, trigger results and fingerprints.
+> - **Who it is for:** carriers, MGAs, reinsurers, brokers and capital providers that exchange policy, claim, trigger or payment records with other companies.
+> - **Key trade-off:** parametric payouts are fast because they follow an index rather than an adjuster, but the index can pay without a loss or miss a real one. That basis risk has to be priced and disclosed in the filed policy.
 
 ---
 

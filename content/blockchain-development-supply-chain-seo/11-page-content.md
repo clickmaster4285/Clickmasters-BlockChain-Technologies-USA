@@ -13,14 +13,16 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **We design and build shared traceability ledgers for manufacturers, pharmaceutical companies, food brands and consumer goods makers.** Partner data agreements, regulatory records and ERP integration are planned together, and we tell you when a shared database will do the job instead.
 
-Blockchain development for supply chain is the design and engineering of a shared, tamper-evident ledger that suppliers, manufacturers, distributors and brand owners all write to, so each product's origin, custody changes and compliance records can be checked by every party. It runs beside existing ERP and warehouse systems and stores proofs and events, not full commercial data.
-
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-trace-delivery-method)
 
 - Building blockchain systems since 2014 [CONFIRM]
 - GS1 EPCIS-based event design [CONFIRM]
-- FSMA 204, DSCSA and UFLPA mapping in discovery
+- FSMA 204, DSCSA and UFLPA mapped
 - Mutual NDA before the first call [CONFIRM]
+
+> - **What it is:** Blockchain development for supply chain is the design and engineering of a shared, tamper-evident ledger that suppliers, manufacturers, distributors and brand owners all write to, so each product's origin, custody changes and compliance records can be checked by every party. It runs beside existing ERP and warehouse systems and stores proofs and events, not full commercial data.
+> - **Who it is for:** manufacturers, pharmaceutical companies, food brands and consumer goods makers that must prove origin, custody and compliance across many suppliers.
+> - **Key trade-off:** a shared ledger pays off only when suppliers agree to write to it. Where one company controls the data, a well-designed database with partner APIs is cheaper, and we say so in the fit assessment.
 
 ---
 

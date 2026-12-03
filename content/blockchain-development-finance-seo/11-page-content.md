@@ -13,14 +13,16 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **We design and build tokenization, settlement and shared-ledger systems for banks, asset managers and market infrastructure firms.** Regulatory mapping, audited contracts and core-system integration are planned together from the first week.
 
-Blockchain development for financial services is the design and engineering of shared-ledger systems for regulated institutions: tokenized funds and deposits, on-chain settlement, collateral movement and audit-ready records. For banks, asset managers and market infrastructure firms, it means the ledger, the smart contracts and the compliance controls are built together and connected to existing core systems.
-
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-ledger-delivery-method)
 
 - Building blockchain systems since 2014 [CONFIRM]
 - Permissioned and public-chain delivery
 - US regulatory mapping in discovery
 - Mutual NDA before the first call
+
+> - **What it is:** Blockchain development for financial services is the design and engineering of shared-ledger systems for regulated institutions: tokenized funds and deposits, on-chain settlement, collateral movement and audit-ready records. For banks, asset managers and market infrastructure firms, it means the ledger, the smart contracts and the compliance controls are built together and connected to existing core systems.
+> - **Who it is for:** banks, asset managers, broker-dealers, transfer agents and the firms that run payment and settlement infrastructure. Consumer fintech products are covered on our [fintech page](/industries/blockchain-development-fintech).
+> - **Key trade-off:** a permissioned ledger keeps terms private between known institutions, while a public chain gives tokenized assets wider distribution and custody support. Many institutions end up with a hybrid, chosen against written criteria in the design stage.
 
 ---
 
