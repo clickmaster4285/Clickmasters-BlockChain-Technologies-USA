@@ -94,6 +94,8 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Blockchain development for energy: REC and carbon credit platforms, hourly certificates and peer-to-peer trading, built around registry, FERC and state rules.",
   "/industries/blockchain-development-real-estate":
     "Blockchain development for real estate: tokenized property offerings, deed and title records and closing settlement, built around SEC, county and title rules.",
+  "/industries/blockchain-development-retail":
+    "Blockchain development for retail: product authentication and passports, tokenized loyalty and stablecoin checkout, built around FTC, FinCEN and EU rules.",
   "/industries/blockchain-development-supply-chain":
     "Blockchain development for supply chain traceability and provenance: shared FSMA 204, DSCSA and UFLPA records across suppliers, plants and brand owners.",
   "/industries/blockchain-development-government":

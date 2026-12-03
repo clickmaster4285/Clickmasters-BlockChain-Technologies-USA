@@ -1514,4 +1514,59 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "blockchain-development-retail",
+    source: "blockchain-development-retail-seo/11-page-content.md",
+    h1: "Blockchain Development for Retail: Authentication, Loyalty, Payments",
+    path: "/industries/blockchain-development-retail",
+    navLabel: "Retail",
+    kicker: "Retail Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for Retail",
+      description:
+        "Blockchain development for retail: product authentication and passports, tokenized loyalty and stablecoin checkout, built around FTC, FinCEN and EU rules.",
+    },
+    imageDir: "blockchain-development-retail",
+    og: "og-blockchain-development-retail.webp",
+    hero: {
+      file: "blockchain-development-retail-tag-ledger-checkout-architecture.webp",
+      alt: "Retail blockchain stack: customers, resellers and partner brands on top, a shared ledger of product identities, loyalty tokens and payment references, a verification and integration layer for tags, POS, ecommerce and payment processors, and the brand's own systems holding customer and product data",
+    },
+    images: [
+      {
+        heading: "What Happened to Retail Blockchain Programs",
+        file: "retail-blockchain-programs-status-board.webp",
+        alt: "Retail blockchain programs by status in December 2026: Aura Blockchain Consortium, De Beers Tracr and Walmart Canada freight invoices operating; Shopify USDC checkout and PayPal Pay with Crypto as newer payment options and Walmart's food traceability program with current scope unconfirmed; Starbucks Odyssey closed and Nike RTFKT wound down",
+      },
+      {
+        heading: "Three Failure Modes in Retail Blockchain Projects",
+        file: "retail-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of retail blockchain projects: a tag that can be copied so the record proves nothing, tokens customers do not want or want for resale value, and checkout the back office cannot refund, tax or reconcile",
+      },
+      {
+        heading: "How a Product Passport Scan Works",
+        file: "digital-product-passport-scan-flow.webp",
+        alt: "Seven steps of a digital product passport scan: the item is tagged at the factory, the brand signs the identity and records it, distribution and sale events are added, the customer taps the tag, the verification service checks the one-time message, the result and history are shown, and resale transfers or duplicate-scan alerts follow",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "retail-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "Retail blockchain reference architecture: what goes on-chain and what stays off-chain for product identity, ownership and resale, loyalty, payments, supplier records and tag keys",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "retail-blockchain-us-and-eu-rules-by-date.webp",
+        alt: "Rules affecting retail blockchain projects by date: FinCEN virtual currency guidance in 2019, the INFORM Consumers Act in 2023, IRS Form 8300 digital asset deferral in 2024, the GENIUS Act in 2025, the OCC stablecoin rule effective January 2027, EU battery passports from February 2027, GS1 Sunrise 2027 and FSMA 204 compliance from July 2028",
+      },
+      {
+        heading: "The CART Delivery Method",
+        file: "retail-blockchain-four-stage-delivery-method.webp",
+        alt: "Four-stage retail blockchain delivery: chart the program; assess fit and rails; build and integrate; test, pilot and launch",
+      },
+    ],
+  },
 ];
