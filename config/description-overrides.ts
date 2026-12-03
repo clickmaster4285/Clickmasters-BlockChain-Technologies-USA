@@ -85,7 +85,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/industries/blockchain-development-hr":
     "Blockchain for HR and workforce: verifiable credentials to reduce hiring fraud and stablecoin contractor payments that settle across borders in minutes.",
   "/industries/blockchain-development-healthcare":
-    "Blockchain development for healthcare: HIPAA-aware permissioned networks, consent management and verified data sharing between authorized providers.",
+    "Blockchain development for healthcare: consent registries, access audit trails and clinical trial records, with PHI kept off-chain and HIPAA and Part 11 mapped.",
   "/industries/blockchain-development-insurance":
     "Blockchain for insurance: parametric policies that pay on verified trigger events, and fraud detection backed by tamper-evident claim records.",
   "/industries/blockchain-development-supply-chain":

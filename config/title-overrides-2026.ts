@@ -184,6 +184,8 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Blockchain Development for Financial Services | Clickmasters",
   "/industries/blockchain-development-fintech":
     "Blockchain Development for FinTech | Clickmasters",
+  "/industries/blockchain-development-healthcare":
+    "Blockchain Development for Healthcare | Clickmasters",
   "/industries/blockchain-development-media":
     "Blockchain for Media & Entertainment | Clickmasters",
   "/industries/blockchain-development-supply-chain":

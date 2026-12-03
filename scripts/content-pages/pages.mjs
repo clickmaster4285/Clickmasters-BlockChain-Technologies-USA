@@ -1239,4 +1239,59 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "blockchain-development-healthcare",
+    source: "blockchain-development-healthcare-seo/11-page-content.md",
+    h1: "Blockchain Development for Healthcare: Consent, Records and Trials",
+    path: "/industries/blockchain-development-healthcare",
+    navLabel: "Healthcare",
+    kicker: "Healthcare Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for Healthcare",
+      description:
+        "Blockchain development for healthcare: consent registries, access audit trails and clinical trial records, with PHI kept off-chain and HIPAA and Part 11 mapped.",
+    },
+    imageDir: "blockchain-development-healthcare",
+    og: "og-blockchain-development-healthcare.webp",
+    hero: {
+      file: "blockchain-development-healthcare-consent-audit-architecture.webp",
+      alt: "Healthcare blockchain stack: EHR, trial and claims systems hold PHI, an integration layer sends events, and a permissioned ledger shares consent, access and integrity records",
+    },
+    images: [
+      {
+        heading: "Where Healthcare Blockchain Runs Today",
+        file: "healthcare-blockchain-networks-running-pivoted-closed.webp",
+        alt: "Healthcare blockchain networks by status: MediLedger and Avaneer Health running, Synaptic quiet, ProCredEx and Hashed Health pivoted, Akiri closed",
+      },
+      {
+        heading: "Three Failure Modes in Healthcare Blockchain Projects",
+        file: "healthcare-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of healthcare blockchain projects: PHI or guessable hashes on the ledger, a network no one pays to run, and treating a ledger as interoperability or compliance",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "healthcare-blockchain-on-chain-vs-off-chain-phi.webp",
+        alt: "Healthcare blockchain reference architecture: what goes on-chain and what stays off-chain for identity, consent, clinical records, access events, trial records and integration",
+      },
+      {
+        heading: "Choosing a Platform",
+        file: "healthcare-blockchain-platform-choice.webp",
+        alt: "Healthcare platform options compared: a permissioned ledger, public anchoring of fingerprints and no ledger, with good fit and watch-outs for each",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "healthcare-data-regulation-dates-hipaa-tefca-cms.webp",
+        alt: "US health data rule dates: information blocking penalties 2023, TEFCA live 2023, Washington health data law 2024, Part 2 compliance 2026, CMS prior authorization APIs 2027, HIPAA access rule 2027",
+      },
+      {
+        heading: "The PULSE Delivery Method",
+        file: "healthcare-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage healthcare blockchain delivery: PHI boundary and obligations, use-case fit, ledger architecture and governance, systems integration and build, evaluate and go live",
+      },
+    ],
+  },
 ];
