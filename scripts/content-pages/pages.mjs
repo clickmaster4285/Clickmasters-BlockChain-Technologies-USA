@@ -1569,4 +1569,114 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "blockchain-development-agriculture",
+    source: "blockchain-development-agriculture-seo/11-page-content.md",
+    h1: "Blockchain Development for Agriculture: Traceability, Trade, Insurance",
+    path: "/industries/blockchain-development-agriculture",
+    navLabel: "Agriculture",
+    kicker: "Agriculture Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for Agriculture",
+      description:
+        "Blockchain development for agriculture: farm lot traceability, organic and EUDR origin records, grain trade documents and index-based crop insurance.",
+    },
+    imageDir: "blockchain-development-agriculture",
+    og: "og-blockchain-development-agriculture.webp",
+    hero: {
+      file: "blockchain-development-agriculture-farm-to-buyer-ledger-architecture.webp",
+      alt: "Agriculture blockchain stack: buyers, certifiers, lenders and insurers on top, a shared ledger of lot events, certificates, receipts and payout records, a capture and integration layer for farm apps, scales, packing lines and data feeds, and each party's own systems holding farm detail",
+    },
+    images: [
+      {
+        heading: "What Happened to Agriculture Blockchain Programs",
+        file: "agriculture-blockchain-programs-status-board.webp",
+        alt: "Agriculture blockchain and digital trade programs by status in December 2026: Covantis grain trade platform, USDA electronic warehouse receipts and the USDA rainfall index insurance operating; Etherisc and ACRE Africa crop insurance and AgriDigital's blockchain role unconfirmed",
+      },
+      {
+        heading: "Three Failure Modes in Agriculture Blockchain Projects",
+        file: "agriculture-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of agriculture blockchain projects: false field entries recorded permanently, growers asked to enter data with no reason to, and smart contracts that promise payouts or payment terms the rules do not allow",
+      },
+      {
+        heading: "How a Farm Lot Record Moves from Field to Buyer",
+        file: "farm-lot-record-field-to-buyer-flow.webp",
+        alt: "Seven steps of a farm lot record: register farm, plots and certificates; create the harvest lot; sign and record the event; cool and pack with linked lots; check against certification and expected volume; sell and settle; trace or prove for a recall, FDA request, EUDR statement or audit",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "agriculture-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "Agriculture blockchain reference architecture: what goes on-chain and what stays off-chain for farm and plot identity, lot events, certifications, trade and storage, insurance and payments",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "agriculture-blockchain-us-and-eu-rules-by-date.webp",
+        alt: "Rules affecting agriculture blockchain projects by date: CFTC forward contract exclusion in 2012, USDA organic enforcement rule compliance in March 2024, APHIS electronic eartag rule in November 2024, the GENIUS Act in July 2025, the EU Deforestation Regulation from December 2026 and June 2027, and FSMA 204 compliance from July 2028",
+      },
+      {
+        heading: "The FIELD Delivery Method",
+        file: "agriculture-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage agriculture blockchain delivery: frame the program; inspect fit and capture; engineer the build; launch a pilot; deliver and maintain",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-education",
+    source: "blockchain-development-education-seo/11-page-content.md",
+    h1: "Blockchain Development for Education: Credentials, Records, Research",
+    path: "/industries/blockchain-development-education",
+    navLabel: "Education",
+    kicker: "Education Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for Education",
+      description:
+        "Blockchain development for education: verifiable diplomas, transcripts and badges on W3C and Open Badges 3.0 standards, with FERPA-aware design.",
+    },
+    imageDir: "blockchain-development-education",
+    og: "og-blockchain-development-education.webp",
+    hero: {
+      file: "blockchain-development-education-credential-issuance-architecture.webp",
+      alt: "Education credential stack: employers, schools and licensing boards verify on top; signed credentials held by learners; an optional ledger holding issuer registry entries, status lists and batch fingerprints; and the institution's student information, learning and registrar systems holding the records",
+    },
+    images: [
+      {
+        heading: "What Happened to Education Blockchain Programs",
+        file: "education-blockchain-programs-status-board.webp",
+        alt: "Education credential programs by status in December 2026: MIT digital diplomas, Blockcerts and Hyland Credentials, Malta certificates and Singapore OpenCerts operating with public-chain anchoring; the Learner Credential Wallet transferred and frozen; European Digital Credentials for Learning operating with no blockchain",
+      },
+      {
+        heading: "Three Failure Modes in Education Blockchain Projects",
+        file: "education-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of education blockchain projects: a valid signature on a false credential, student data written where it cannot be deleted, and credentials that stop verifying when a vendor or network goes away",
+      },
+      {
+        heading: "How a Digital Diploma Is Issued and Verified",
+        file: "digital-diploma-issue-and-verify-flow.webp",
+        alt: "Seven steps of a digital diploma: register the issuer and its keys; confirm conferral in the student information system; build and sign the credential; deliver it to the graduate; the graduate shares it; the verifier checks signature, issuer and status; the registrar corrects or revokes",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "education-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "Education blockchain reference architecture: what goes on-chain and what stays off-chain for issuer identity, credentials, revocation, learner records, continuing education and research",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "education-blockchain-us-rules-by-date.webp",
+        alt: "Rules and standards affecting education credential projects by date: the America Invents Act first-to-file rule in March 2013, Open Badges 3.0 in May 2024, W3C Verifiable Credentials 2.0 in May 2025, the COPPA amended rule compliance date in April 2026, the EU Digital Identity Wallet deadline in December 2026, and ADA Title II web accessibility dates in April 2027 and April 2028",
+      },
+      {
+        heading: "The ISSUE Delivery Method",
+        file: "education-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage education blockchain delivery: inventory credentials and obligations; select standards and architecture; sign and build; use in a pilot; expand and maintain",
+      },
+    ],
+  },
 ];

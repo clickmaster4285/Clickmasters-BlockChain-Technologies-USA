@@ -96,6 +96,8 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Blockchain development for real estate: tokenized property offerings, deed and title records and closing settlement, built around SEC, county and title rules.",
   "/industries/blockchain-development-retail":
     "Blockchain development for retail: product authentication and passports, tokenized loyalty and stablecoin checkout, built around FTC, FinCEN and EU rules.",
+  "/industries/blockchain-development-agriculture":
+    "Blockchain development for agriculture: farm lot traceability, organic and EUDR origin records, grain trade documents and index-based crop insurance.",
   "/industries/blockchain-development-supply-chain":
     "Blockchain development for supply chain traceability and provenance: shared FSMA 204, DSCSA and UFLPA records across suppliers, plants and brand owners.",
   "/industries/blockchain-development-government":
@@ -103,7 +105,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/industries/blockchain-development-media":
     "Blockchain for media and entertainment: rights and royalty tracking, content provenance, NFT ticketing and fan engagement for studios, labels and publishers.",
   "/industries/blockchain-development-education":
-    "Blockchain for education: verifiable diplomas and credentials, transcript sharing and fraud-resistant records for universities, schools and training providers.",
+    "Blockchain development for education: verifiable diplomas, transcripts and badges on W3C and Open Badges 3.0 standards, with FERPA-aware design.",
 
   /* Locations (service relevance only — no office claims) ------------- */
   "/locations/blockchain-development-chicago":
