@@ -180,6 +180,8 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "How to Tokenize Real Estate | Clickmasters",
   "/howto/how-to-write-blockchain-technical-specification":
     "Writing a Blockchain Technical Spec | Clickmasters",
+  "/industries/blockchain-development-energy":
+    "Blockchain Development for Energy | Clickmasters",
   "/industries/blockchain-development-finance":
     "Blockchain Development for Financial Services | Clickmasters",
   "/industries/blockchain-development-fintech":

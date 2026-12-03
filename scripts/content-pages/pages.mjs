@@ -1404,4 +1404,59 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "blockchain-development-energy",
+    source: "blockchain-development-energy-seo/11-page-content.md",
+    h1: "Blockchain Development for Energy: RECs, Carbon Credits, P2P Trading",
+    path: "/industries/blockchain-development-energy",
+    navLabel: "Energy",
+    kicker: "Energy Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for Energy",
+      description:
+        "Blockchain development for energy: REC and carbon credit platforms, hourly certificates and peer-to-peer trading, built around registry, FERC and state rules.",
+    },
+    imageDir: "blockchain-development-energy",
+    og: "og-blockchain-development-energy.webp",
+    hero: {
+      file: "blockchain-development-energy-registry-ledger-architecture.webp",
+      alt: "Energy attribute stack: buyers, traders and auditors on top, a shared ledger recording ownership, transfers and retirements, an integration layer locking certificates and signing meter data, and the issuing registries and meters as the authoritative record",
+    },
+    images: [
+      {
+        heading: "Where Energy Blockchain Projects Stand",
+        file: "energy-blockchain-projects-running-pilots-scaled-back.webp",
+        alt: "Energy blockchain projects by status in December 2026: Powerledger TraceX and Energy Web running; Kinexys carbon tests, Brooklyn Microgrid and Vermont Green as pilots; Toucan and KlimaDAO scaled back after Verra stopped tokens based on retired credits",
+      },
+      {
+        heading: "Three Failure Modes in Energy Blockchain Projects",
+        file: "energy-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of energy blockchain projects: a second registry that nobody recognizes, data the ledger cannot verify, and a market the law does not allow",
+      },
+      {
+        heading: "How a Tokenized Certificate Moves",
+        file: "rec-token-lock-trade-retire-flow.webp",
+        alt: "Seven steps of a tokenized renewable energy certificate: issued by the tracking system, locked in a marketplace account, mirrored by a token, bought through a payment provider, ownership written back to the registry, retired in the buyer's name, and checked by the buyer and auditor",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "energy-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "Energy blockchain reference architecture: what goes on-chain and what stays off-chain for certificates and credits, generation data, trading, participants, claims and DER aggregation",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "energy-blockchain-us-rules-and-registry-dates.webp",
+        alt: "US rules and registry changes for energy attribute projects by date: FERC Order 2222 in 2020, Verra stops tokens based on retired credits in 2022, PJM-GATS hourly certificates in 2023, Section 45V final rules in 2025, Texas RPS mandate retired and CFTC carbon guidance withdrawn in 2025, first Article 6.4 credits in 2026, PJM full DER aggregation model in 2028",
+      },
+      {
+        heading: "The METER Delivery Method",
+        file: "energy-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage energy blockchain delivery: market and obligations map; evidence and fit assessment; trust architecture; engineering and integration; review, parallel run and release",
+      },
+    ],
+  },
 ];
