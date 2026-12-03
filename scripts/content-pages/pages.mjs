@@ -1459,4 +1459,59 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "blockchain-development-real-estate",
+    source: "blockchain-development-real-estate-seo/11-page-content.md",
+    h1: "Blockchain Development for Real Estate: Title, Tokenization, Closings",
+    path: "/industries/blockchain-development-real-estate",
+    navLabel: "Real Estate",
+    kicker: "Real Estate Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for Real Estate",
+      description:
+        "Blockchain development for real estate: tokenized property offerings, deed and title records and closing settlement, built around SEC, county and title rules.",
+    },
+    imageDir: "blockchain-development-real-estate",
+    og: "og-blockchain-development-real-estate.webp",
+    hero: {
+      file: "blockchain-development-real-estate-county-record-ledger-architecture.webp",
+      alt: "Real estate blockchain stack: investors, lenders and title parties on top, a shared ledger recording token interests, closing conditions and payouts, an integration layer for KYC, transfer agent, escrow and e-recording, and the recorded deed and title policy as the legal record",
+    },
+    images: [
+      {
+        heading: "What Happened to Real Estate Blockchain Pilots",
+        file: "real-estate-blockchain-pilots-and-tokenized-deals-status.webp",
+        alt: "Real estate blockchain projects by status in December 2026: Propy title and escrow, Figure on Provenance and Dubai's Prypco Mint operating; Bergen County, Teton County and Aspen Digital as rollouts or limited; Cook County and Sweden not adopted and RealT in liquidation",
+      },
+      {
+        heading: "Three Failure Modes in Real Estate Blockchain Projects",
+        file: "real-estate-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of real estate blockchain projects: a token that is not the title, liquidity the market and the law cannot deliver, and property operations the chain cannot run",
+      },
+      {
+        heading: "How a Tokenized Property Offering Works",
+        file: "tokenized-property-offering-step-by-step.webp",
+        alt: "Eight steps of a tokenized property offering: the LLC buys and records the property, counsel picks the exemption, investors are verified, subscriptions are paid, tokens are issued with transfer rules, the transfer agent keeps the holder record, net income is distributed and resales run through an ATS",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "real-estate-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "Real estate blockchain reference architecture: what goes on-chain and what stays off-chain for ownership interests, deeds and title, closing, distributions, loans and liens, and property operations",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "real-estate-blockchain-us-rules-by-date.webp",
+        alt: "US rules affecting real estate blockchain projects by date: Wyoming DAO LLC law in 2021, SEC 506(c) verification relief and the GENIUS Act in 2025, the DTC tokenization no-action letter in December 2025, the SEC staff statement on tokenized securities in January 2026, the FinCEN residential real estate rule vacated in March 2026, and ALTA Best Practices 5.0 in October 2026",
+      },
+      {
+        heading: "The DEED Delivery Method",
+        file: "real-estate-blockchain-four-stage-delivery-method.webp",
+        alt: "Four-stage real estate blockchain delivery: define the transaction; evaluate fit and structure; engineer; deliver and verify",
+      },
+    ],
+  },
 ];
