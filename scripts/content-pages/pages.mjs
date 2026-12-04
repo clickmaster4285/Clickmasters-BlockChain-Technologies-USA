@@ -1844,4 +1844,169 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "blockchain-development-hr",
+    source: "blockchain-development-hr-seo/11-page-content.md",
+    h1: "Blockchain Development for HR: Verification, Payroll, Work Records",
+    path: "/industries/blockchain-development-hr",
+    navLabel: "HR and Workforce",
+    kicker: "HR and Workforce Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for HR and Workforce",
+      description:
+        "Blockchain development for HR: verifiable work history and credentials, candidate identity checks, stablecoin contractor payouts and portable records.",
+    },
+    imageDir: "blockchain-development-hr",
+    og: "og-blockchain-development-hr.webp",
+    hero: {
+      file: "blockchain-development-hr-verification-payout-architecture.webp",
+      alt: "HR blockchain stack: employers, staffing firms and screening providers on top; signed work, education and licence credentials held by workers; an optional ledger holding issuer registries, consent fingerprints and stablecoin payouts; and HR, payroll and screening systems holding worker data",
+    },
+    images: [
+      {
+        heading: "What Happened to Workforce Credential",
+        file: "hr-blockchain-programs-status-board.webp",
+        alt: "Workforce credential and payroll programs by status in December 2026: The Work Number and LinkedIn verification operating without blockchain; Velocity Network and the HR Open LER-RS standard for portable records; Deel stablecoin payouts and Visa USDC settlement operating; what lasted sits inside existing tools and regulated platforms",
+      },
+      {
+        heading: "Three Failure Modes in HR Blockchain Projects",
+        file: "hr-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of HR blockchain projects: verifying the document but not the person, paying wages in a form the law does not allow, and running background checks outside the Fair Credit Reporting Act",
+      },
+      {
+        heading: "How a Verified Hire Moves",
+        file: "verified-hire-to-first-payout-flow.webp",
+        alt: "Seven steps of a verified hire: record FCRA consent; candidate shares credentials; verify signatures, issuers and status; confirm identity; screen through a consumer reporting agency; classify and onboard; pay employees in dollars and contractors by bank or screened stablecoin payout",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "hr-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "HR blockchain reference architecture: what goes on-chain and what stays off-chain for issuers, credentials, checks and consents, identity, payouts and work records",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "hr-blockchain-us-rules-by-date.webp",
+        alt: "Rules affecting HR blockchain projects by date: OFAC virtual currency guidance in October 2021, remote I-9 document examination from August 2023, the GENIUS Act in July 2025, the $2,000 Form 1099-NEC threshold from 2026, EEOC rescission of its conviction-records guidance in October 2026, and the Department of Labor contractor rule and GENIUS Act effective in January 2027",
+      },
+      {
+        heading: "The HIRED Delivery Method",
+        file: "hr-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage HR blockchain delivery: hiring and payment map; inspect fit and architecture; realize the build; evaluate in a pilot; deploy and maintain",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-proptech",
+    source: "blockchain-development-proptech-seo/11-page-content.md",
+    h1: "Blockchain Development for PropTech: Leases, Tenants, Building Data",
+    path: "/industries/blockchain-development-proptech",
+    navLabel: "PropTech",
+    kicker: "PropTech Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for PropTech",
+      description:
+        "Blockchain development for proptech: lease and rent records within state law, tenant-consented rental history, property and building energy data.",
+    },
+    imageDir: "blockchain-development-proptech",
+    og: "og-blockchain-development-proptech.webp",
+    hero: {
+      file: "blockchain-development-proptech-lease-building-data-architecture.webp",
+      alt: "PropTech blockchain stack: landlords, tenants, lenders, appraisers, insurers and regulators on top; a shared ledger of lease, payment, deposit, inspection and building performance fingerprints; an integration layer for property management, payments, screening, benchmarking and building systems; and each party's systems holding tenant and property data",
+    },
+    images: [
+      {
+        heading: "What Happened to PropTech Blockchain Programs",
+        file: "proptech-blockchain-programs-status-board.webp",
+        alt: "PropTech programs by status in December 2026: Rentberry, ShelterZoom and Roofstock onChain stalled or unconfirmed and RealT in liquidation; Fannie Mae and Freddie Mac rent reporting and ENERGY STAR Portfolio Manager operating without blockchain",
+      },
+      {
+        heading: "Three Failure Modes in PropTech Blockchain Projects",
+        file: "proptech-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of proptech blockchain projects: code that breaks landlord-tenant law, tenant records outside the Fair Credit Reporting Act and fair housing law, and building data from devices nobody can trust",
+      },
+      {
+        heading: "How a Lease Moves",
+        file: "lease-application-to-deposit-return-flow.webp",
+        alt: "Seven steps of a lease: apply with consent; sign the lease electronically; move in with the deposit and condition report; pay rent with fees only within legal limits; record maintenance; move out with itemized deductions and the deposit returned on time; carry a signed rental history",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "proptech-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "PropTech blockchain reference architecture: what goes on-chain and what stays off-chain for leases, payments, deposits, tenant history, property data and building performance",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "proptech-blockchain-us-rules-by-date.webp",
+        alt: "Rules affecting proptech projects by date: California deposit cap in July 2024, NYC Local Law 97 first reports in 2025, the FCC Cyber Trust Mark in January 2025, CFPB screening guidance withdrawn in May 2025, Washington building performance deadline in June 2026, UAD 3.6 mandatory in November 2026 and the GENIUS Act in January 2027",
+      },
+      {
+        heading: "The LEASE Delivery Method",
+        file: "proptech-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage proptech blockchain delivery: lay out properties and rules; evaluate fit and architecture; assemble the build; start a pilot; extend and maintain",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-fintech",
+    source: "blockchain-development-fintech-seo/11-page-content.md",
+    h1: "Blockchain Development for FinTech: Stablecoin Payments and Compliance",
+    path: "/industries/blockchain-development-fintech",
+    navLabel: "FinTech",
+    kicker: "FinTech Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for FinTech",
+      description:
+        "Blockchain development for fintech: stablecoin payments and payouts, crypto features through licensed partners, crypto-backed lending and compliance.",
+    },
+    imageDir: "blockchain-development-fintech",
+    og: "og-blockchain-development-fintech.webp",
+    hero: {
+      file: "blockchain-development-fintech-stablecoin-payments-architecture.webp",
+      alt: "FinTech blockchain stack: customers and businesses on top; the fintech's product ledger reconciled to partner bank accounts and stablecoin wallets; licensed partners for issuance, ramps, custody and crypto trading; and compliance tooling for screening, Travel Rule and monitoring",
+    },
+    images: [
+      {
+        heading: "What Happened to FinTech Blockchain Programs",
+        file: "fintech-blockchain-programs-status-board.webp",
+        alt: "FinTech blockchain programs by status in December 2026: Stripe and Bridge, Western Union USDPT and Coinbase crypto-backed loans operating; Aave Arc, Compound Treasury, Celsius, Voyager, BlockFi and Synapse empty, closed or bankrupt",
+      },
+      {
+        heading: "Three Failure Modes in FinTech Blockchain Projects",
+        file: "fintech-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of fintech blockchain projects: putting customer money where it does not belong, writing compliance into code instead of a program, and a ledger that does not match the partner bank",
+      },
+      {
+        heading: "How a Cross-Border Stablecoin Payout Works",
+        file: "cross-border-stablecoin-payout-flow.webp",
+        alt: "Seven steps of a cross-border stablecoin payout: onboard and screen sender and recipient; fund in dollars at the partner bank; convert to a regulated stablecoin; screen and send with Travel Rule data; off-ramp in the destination country; pay out locally; reconcile and report",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "fintech-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "FinTech blockchain reference architecture: what goes on-chain and what stays off-chain for customers, payments, balances, lending, compliance and reporting",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "fintech-blockchain-us-rules-by-date.webp",
+        alt: "Rules affecting fintech blockchain projects by date: FinCEN virtual currency guidance in May 2019, the CFPB open banking rule in October 2024, regulators' crypto letters in March and April 2025, the GENIUS Act in July 2025, California DFAL licensing in July 2026, the OCC final stablecoin rule in October 2026 and the GENIUS Act effective in January 2027",
+      },
+      {
+        heading: "The RAILS Delivery Method",
+        file: "fintech-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage fintech blockchain delivery: review money flows and licences; assess fit and partners; integrate and build; launch a limited pilot; scale and supervise",
+      },
+    ],
+  },
 ];

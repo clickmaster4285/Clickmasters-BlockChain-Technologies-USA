@@ -79,13 +79,13 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/industries/blockchain-development-logistics":
     "Blockchain development for logistics: electronic bills of lading on DCSA standards, carrier vetting records, freight audit and payment, shipment events.",
   "/industries/blockchain-development-proptech":
-    "Blockchain development for proptech: smart building data platforms, tenant credential verification and property transaction records for real estate teams.",
+    "Blockchain development for proptech: lease and rent records within state law, tenant-consented rental history, property and building energy data.",
   "/industries/blockchain-development-fintech":
-    "Blockchain development for fintech companies: stablecoin payments, tokenization and on-chain settlement that build on existing licenses and user bases.",
+    "Blockchain development for fintech: stablecoin payments and payouts, crypto features through licensed partners, crypto-backed lending and compliance.",
   "/industries/blockchain-development-finance":
     "Blockchain development for banks, asset managers and capital markets: tokenized funds, deposit tokens, repo and settlement systems built to US compliance rules.",
   "/industries/blockchain-development-hr":
-    "Blockchain for HR and workforce: verifiable credentials to reduce hiring fraud and stablecoin contractor payments that settle across borders in minutes.",
+    "Blockchain development for HR: verifiable work history and credentials, candidate identity checks, stablecoin contractor payouts and portable records.",
   "/industries/blockchain-development-healthcare":
     "Blockchain development for healthcare: consent registries, access audit trails and clinical trial records, with PHI kept off-chain and HIPAA and Part 11 mapped.",
   "/industries/blockchain-development-insurance":
