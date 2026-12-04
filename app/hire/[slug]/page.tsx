@@ -32,6 +32,8 @@ import {
 } from "@/lib/hire";
 import RelatedLinks from "@/components/RelatedLinks";
 import { splitHeading } from "@/lib/seo";
+import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
+import { withSupplementFaqs } from "@/lib/keyword-supplement";
 
 type HireDetailPageProps = {
   params: Promise<{
@@ -239,11 +241,16 @@ export default async function HireDetailPage({ params }: HireDetailPageProps) {
   const heroSkills = hirePage.credibility.slice(0, 3);
 
   const faqSchema =
-    hirePage.faqs?.length > 0
+    withSupplementFaqs(hirePage.faqs, `/hire/${slug}`).length > 0
       ? {
           "@context": "https://schema.org",
           "@type": "FAQPage",
-          mainEntity: hirePage.faqs.map((faq) => ({
+          mainEntity: (
+            withSupplementFaqs(hirePage.faqs, `/hire/${slug}`) as {
+              question: string;
+              answer: string;
+            }[]
+          ).map((faq) => ({
             "@type": "Question",
             name: faq.question,
             acceptedAnswer: {
@@ -605,6 +612,8 @@ export default async function HireDetailPage({ params }: HireDetailPageProps) {
               </aside>
             </div>
           </section>
+
+          <KeywordSupplement path={`/hire/${slug}`} className="mx-auto mt-24 max-w-5xl" />
 
           {/* FAQs */}
 

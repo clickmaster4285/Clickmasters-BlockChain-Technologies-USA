@@ -103,7 +103,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/comparison/gamefi-vs-traditional-gaming":
     "GameFi vs Traditional Gaming Economics | Clickmasters",
   "/comparison/hardhat-vs-foundry":
-    "Hardhat vs Foundry for Solidity | Clickmasters",
+    "Hardhat vs Foundry: Which Solidity Framework to Use | Clickmasters",
   "/comparison/hire-tokenomics-designer":
     "Hire a Tokenomics Designer | Clickmasters",
   "/comparison/how-to-launch-a-token":

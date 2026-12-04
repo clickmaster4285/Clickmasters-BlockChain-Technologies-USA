@@ -11,6 +11,8 @@
  * Checked by scripts/seo-validate.cjs.
  */
 export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
+  "/comparison/hardhat-vs-foundry":
+    "Hardhat vs Foundry compared on test speed, fuzzing, deployment scripts and team fit. When to pick Foundry vs Hardhat, and how to run both in one repo.",
   "/case-studies/case-study-gamefi-tokenomics-bear-market":
     "How a dual-token model with compulsory sinks and activity-gated emission kept a mobile RPG's game token 34% above launch at six months, with no death spiral.",
   "/case-studies/case-study-token-launch-dao-governance":

@@ -15,6 +15,7 @@ import {
   getResourceCards,
   getResourceCategories,
 } from "@/lib/resources";
+import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
 
 type ResourcesPageProps = {
   searchParams: Promise<{
@@ -90,6 +91,9 @@ export default async function ResourcesPage({
         />
 
         <ResourceCTA />
+        <div className="site-container px-4 sm:px-6">
+          <KeywordSupplement path="/resources" schema className="mx-auto mt-16 max-w-5xl" />
+        </div>
       </main>
 
       <SectionIndex type="resources" noun="resources" />

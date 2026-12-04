@@ -30,6 +30,7 @@ import {
   getTemplateCards,
   getTemplateCategories,
 } from "@/lib/templates";
+import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
 
 const PER_PAGE = 18;
 
@@ -666,6 +667,9 @@ export default async function TemplatesPage({
             )}
           </section>
         </section>
+        <div className="site-container px-4 sm:px-6">
+          <KeywordSupplement path="/templates" schema className="mx-auto mt-16 max-w-5xl" />
+        </div>
       </main>
 
       <SectionIndex type="templates" noun="templates" />

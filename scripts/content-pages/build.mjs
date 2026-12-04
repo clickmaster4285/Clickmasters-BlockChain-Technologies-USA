@@ -519,8 +519,12 @@ function build(page) {
   };
 }
 
+export { parseBlocks, inline, plain, slugify };
+
+// Only build pages when run directly (other scripts import the parsers).
+const isMain = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
 let ok = true;
-for (const page of PAGES) {
+for (const page of isMain ? PAGES : []) {
   try {
     const data = build(page);
     fs.writeFileSync(
@@ -538,4 +542,4 @@ for (const page of PAGES) {
     console.error(e.message);
   }
 }
-if (!ok) process.exit(1);
+if (isMain && !ok) process.exit(1);

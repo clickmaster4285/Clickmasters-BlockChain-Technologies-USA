@@ -20,6 +20,8 @@ import {
 import RelatedLinks from "@/components/RelatedLinks";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { faqPageSchema } from "@/lib/structured-data";
+import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
+import { withSupplementFaqs } from "@/lib/keyword-supplement";
 
 export async function generateStaticParams() {
   return getAllGlossaryTerms()
@@ -78,7 +80,7 @@ export default async function SingleGlossaryPage({
   return (
     <div className="min-h-screen bg-background text-foreground">
       <Navbar />
-      <JsonLd data={faqPageSchema(item.faqs || item.faq)} />
+      <JsonLd data={faqPageSchema(withSupplementFaqs(item.faqs || item.faq, `/glossary/${slug}`))} />
 
       <main className="relative overflow-hidden bg-gradient-to-b from-bg-base via-surface/40 to-bg-base pb-24 pt-32">
         <div className="pointer-events-none absolute left-[-14rem] top-[-10rem] h-[32rem] w-[32rem] rounded-full bg-amber-base/10 blur-3xl" />
@@ -112,7 +114,10 @@ export default async function SingleGlossaryPage({
           <GlossaryHero item={item} readTime={readTime} />
 
           <section className="mt-10 grid gap-8 lg:grid-cols-[minmax(0,1fr)_340px]">
-            <GlossaryContent item={item} cta={cta} />
+            <div className="min-w-0 space-y-8">
+              <GlossaryContent item={item} cta={cta} />
+              <KeywordSupplement path={`/glossary/${slug}`} />
+            </div>
 
             <GlossarySidebar
               item={item}
