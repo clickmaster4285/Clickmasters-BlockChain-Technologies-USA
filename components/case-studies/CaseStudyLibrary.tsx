@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { caseStudyImageProps } from "@/lib/case-study-image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
@@ -84,7 +85,7 @@ export default function CaseStudyLibrary() {
                   {item.image && (
                     <div className="relative aspect-[16/8] overflow-hidden bg-slate-100">
                       <Image
-                        src={item.image}
+                        {...caseStudyImageProps(item.image, "card")}
                         alt=""
                         fill
                         sizes="(max-width: 640px) 100vw, 40vw"

@@ -2665,21 +2665,6 @@ export const comparisons = [
   },
 ];
 
-const caseStudyImages = [
-  "/media/portfolio-bg.webp",
-  "/media/services-bg.webp",
-  "/media/blockchain.webp",
-  "/media/wallet-mock.webp",
-  "/media/cta-bg.webp",
-  "/media/hero-bg.webp",
-  "/media/glossary-hero.webp",
-  "/media/tools-hero.webp",
-  "/media/listicles-hero.webp",
-  "/media/news-hero.webp",
-  "/media/howto-hero.webp",
-  "/media/testimonials-bg.webp",
-];
-
 function cleanTitle(title) {
   return title
     .replace(/^Case Study\s*[—:-]\s*/i, "")
@@ -2829,7 +2814,8 @@ export const caseStudies = comparisons
       ...item,
       title: cleanTitle(item.title),
       excerpt: item.hero?.description || item.excerpt,
-      image: caseStudyImages[index % caseStudyImages.length],
+      // 4K cover generated per study by scripts/content-images/case-studies.mjs.
+      image: `/images/case-studies/${item.slug}.webp`,
       client:
         paragraphAfterHeading(item.content, "Client:") ||
         paragraphAfterHeading(item.content, "Client") ||

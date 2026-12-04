@@ -1,0 +1,90 @@
+// Generates one 4K cover image per case study (public/images/case-studies/<slug>.webp
+// plus a -1920 copy). Usage: node scripts/content-images/case-studies.mjs
+// Layout keeps text inside a safe area so the 16:8 hero and 16:10 card crops
+// (object-cover) never cut it.
+import sharp from "sharp";
+import fs from "node:fs/promises";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+import { C, frame, box, text, pill, arrow } from "./lib.mjs";
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
+const outDir = path.join(root, "public", "images", "case-studies");
+
+// [slug, tag, headline (\n for 2 lines), flow steps, metrics [value, label]]
+const studies = [
+  ["case-study-defi-protocol-launch-arbitrum", "DeFi · Arbitrum", "Yield vault launch\non Arbitrum",
+    ["Vault contracts", "External audit", "3-of-5 Safe", "Mainnet"], [["$15M", "TVL in 90 days"], ["3-of-5", "Safe governance"], ["90 days", "to $15M"]]],
+  ["case-study-tokenized-real-estate-fund", "Real estate · Tokenization", "Tokenized multifamily\nfund under Reg D",
+    ["KYC onboarding", "Security token", "Cap table", "Rent payouts"], [["$1,000", "minimum (was $250,000)"], ["180", "investors"], ["$2.4M", "property"]]],
+  ["case-study-nft-loyalty-program-retail", "Retail · NFT loyalty", "NFT loyalty for a\n14-location restaurant group",
+    ["Customer wallet", "Loyalty NFT", "Visit check-in", "Rewards"], [["+340%", "repeat visits in 90 days"], ["$28,000", "development cost"], ["14", "locations"]]],
+  ["case-study-blockchain-settlement-financial-services", "Financial services · Settlement", "Cross-border settlement\nfor 2,200 payments a month",
+    ["Payment order", "Fabric network", "USDC on Polygon", "Receiving bank"], [["4 minutes", "was 10 business days"], ["$0.08", "gas, was $45 wire fee"], ["1.8 months", "payback"]]],
+  ["case-study-real-estate-tokenization", "Real estate · Tokenization", "$5M mixed-use property\ntokenized under Reg D",
+    ["Investor KYC", "Security token", "Subscription", "USDC payouts"], [["340", "investors"], ["22 days", "to fully subscribed"], ["$1,000", "minimum investment"]]],
+  ["case-study-supply-chain-blockchain-pharma", "Supply chain · Pharma", "DSCSA lot-level\ntraceability",
+    ["Manufacturer", "Distributor", "Pharmacy", "FDA query"], [["4,200", "pharmacy accounts"], ["3–5 days", "FDA query before"], ["DSCSA", "lot-level records"]]],
+  ["case-study-smart-contract-escrow-real-estate", "Real estate · Smart contracts", "Smart contract escrow\nfor commercial real estate",
+    ["Buyer deposit", "Escrow contract", "Conditions met", "Release funds"], [["14", "closings in 6 months"], ["0", "disputes"], ["CRE", "transactions"]]],
+  ["case-study-gamefi-tokenomics-bear-market", "GameFi · Tokenomics", "Dual-token economy\nfor a mobile RPG",
+    ["Play rewards", "Utility token", "Compulsory sinks", "Governance token"], [["50,000", "monthly players"], ["+34%", "token price at 6 months"], ["Dual-token", "with sinks"]]],
+  ["case-study-stablecoin-payroll-protocol", "Financial services · Payroll", "USDC payroll for\n340 contractors",
+    ["Payroll file", "Batch contract", "USDC on chain", "Contractor wallet"], [["340", "contractors"], ["47", "countries"], ["$0.10", "gas per pay run"]]],
+  ["case-study-defi-lending-protocol", "DeFi · Lending", "Lending protocol\non Arbitrum",
+    ["Economic model", "Stress tests", "Audit", "Staged launch"], [["$48M", "TVL"], ["$3.2M", "bad-debt scenario fixed pre-launch"], ["0", "bad debt"]]],
+  ["case-study-blockchain-government-procurement", "Government · Procurement", "Procurement audit trail\non Hyperledger Fabric",
+    ["Bid submitted", "Sealed on ledger", "Evaluation", "Auditor view"], [["−78%", "bid manipulation complaints"], ["100%", "audit compliance"], ["Fabric", "permissioned"]]],
+  ["case-study-supply-chain-transparency-coffee", "Supply chain · Coffee", "Single-origin coffee\ntraceability",
+    ["Farm lot", "Roaster", "Origin registry", "QR on the bag"], [["$3–5/lb", "wholesale premium"], ["QR", "consumer check"], ["Origin", "per lot"]]],
+  ["case-study-nft-ticketing-music-festival", "Entertainment · NFT ticketing", "NFT tickets for a\nmusic festival",
+    ["Primary sale", "ERC-1155 ticket", "Resale market", "Gate scan"], [["$47,200", "secondary revenue"], ["20%", "resale royalty"], ["ERC-1155", "tickets"]]],
+  ["case-study-cross-border-payment-blockchain", "Financial services · Payments", "US–Philippines\npayment rail",
+    ["US payer", "USDC on Polygon", "Local off-ramp", "Contractor"], [["$1,400", "a month, was $24,000"], ["200", "contractors"], ["−94%", "cost"]]],
+  ["case-study-luxury-goods-authentication-blockchain", "Luxury goods · Authentication", "Digital passport for\nleather goods",
+    ["NFC chip", "Passport NFT", "Owner transfer", "Resale check"], [["+8%", "price premium"], ["~35%", "less counterfeit market"], ["NFC + NFT", "per item"]]],
+  ["case-study-carbon-credit-tokenization", "Climate · Tokenization", "Carbon credit registry\nwith on-chain retirement",
+    ["Verification", "ERC-1155 credit", "Trading", "Retirement"], [["+8%", "price premium"], ["On-chain", "retirement"], ["ERC-1155", "credits"]]],
+  ["case-study-clinical-trial-blockchain", "Healthcare · Clinical trials", "21 CFR Part 11\naudit trails",
+    ["Trial site", "Data capture", "Fabric ledger", "FDA request"], [["Part 11", "compliant audit trail"], ["Fabric", "permissioned"], ["CRO", "client"]]],
+  ["case-study-manufacturing-supply-chain-blockchain", "Supply chain · Automotive", "Parts traceability\nacross 22 suppliers",
+    ["Supplier", "Fabric network", "Manufacturer", "Auditor"], [["5 seconds", "trace, was 3–5 days"], ["22", "suppliers"], ["11.3 months", "payback"]]],
+  ["case-study-defi-yield-aggregator", "DeFi · Yield", "Yield aggregator\non Arbitrum",
+    ["Deposits", "Strategies", "Harvest", "Compounding"], [["$28M", "TVL in 6 months"], ["0", "security incidents"], ["1", "critical finding fixed pre-launch"]]],
+  ["case-study-token-launch-dao-governance", "DeFi · Token launch", "Governance token\nlaunch and DAO",
+    ["Tokenomics", "Vesting", "Airdrop", "Governance"], [["$12M", "raised"], ["3,400", "holders"], ["6 months", "to governance live"]]],
+];
+
+function svgFor([, tag, headline, flow, metrics], i) {
+  const X0 = 150, X1 = 1450; // safe area
+  let body = pill(X0, 120, tag.toUpperCase(), { size: 15, w: 520, ls: 2 });
+  headline.split("\n").forEach((l, k) => {
+    body += text(X0, 236 + k * 62, l, { size: 52, weight: 700, fill: k ? C.amber : C.text });
+  });
+  // Flow
+  const n = flow.length, gap = 56, w = (X1 - X0 - gap * (n - 1)) / n, y = 380, h = 108;
+  flow.forEach((s, k) => {
+    const x = X0 + k * (w + gap);
+    body += box(x, y, w, h, { title: s, titleSize: 22, accent: k === 0 });
+    if (k < n - 1) body += arrow(x + w + 6, y + h / 2, x + w + gap - 6, y + h / 2);
+  });
+  // Metrics
+  const mw = (X1 - X0 - 40) / 3;
+  metrics.forEach(([v, l], k) => {
+    body += box(X0 + k * (mw + 20), 560, mw, 170, { title: v, sub: l, titleSize: 44, subSize: 19, stroke: k === 0 ? C.amber : undefined });
+  });
+  return frame({ body, brandInset: 70 });
+}
+
+await fs.mkdir(outDir, { recursive: true });
+for (const [i, s] of studies.entries()) {
+  const svg = svgFor(s, i);
+  for (const [width, suffix] of [[3840, ""], [1920, "-1920"]]) {
+    await sharp(Buffer.from(svg), { density: 96 * (width / 1600) })
+      .resize(width, Math.round((width * 900) / 1600))
+      .webp({ lossless: true, effort: 6 })
+      .toFile(path.join(outDir, `${s[0]}${suffix}.webp`));
+  }
+  const kb = ((await fs.stat(path.join(outDir, `${s[0]}.webp`))).size / 1024).toFixed(0);
+  console.log(`${s[0]}.webp 3840x2160 ${kb} KB`);
+}

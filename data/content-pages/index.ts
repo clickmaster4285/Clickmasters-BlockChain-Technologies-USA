@@ -44,6 +44,8 @@ import blockchainArchitectureDesign from "./blockchain-architecture-design.json"
 import blockchainQaTestingStrategy from "./blockchain-qa-testing-strategy.json";
 import blockchainDevelopmentProcessHub from "./blockchain-development-process-hub.json";
 import blockchainCaseStudiesHub from "./blockchain-case-studies-hub.json";
+import blockchainPortfolio from "./blockchain-portfolio.json";
+import blockchainExampleEngagements from "./blockchain-example-engagements.json";
 
 export type Inline =
   | { t: "text"; v: string }
@@ -131,6 +133,8 @@ const pages = [
   blockchainQaTestingStrategy,
   blockchainDevelopmentProcessHub,
   blockchainCaseStudiesHub,
+  blockchainPortfolio,
+  blockchainExampleEngagements,
 ] as unknown as ContentPageData[];
 
 const byPath = new Map(pages.map((p) => [p.path, p]));

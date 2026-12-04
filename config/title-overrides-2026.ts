@@ -369,6 +369,9 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Blockchain Testing Services and QA | Clickmasters",
   "/process": "Blockchain Development Process: 6 Phases | Clickmasters",
   "/case-studies": "Blockchain Case Studies and Real Examples | Clickmasters",
+  "/portfolio": "Blockchain Development Portfolio | Clickmasters",
+  "/example-engagements":
+    "Example Blockchain Engagements: Scope and Cost | Clickmasters",
   "/service/defi-impermanent-loss-deep-dive":
     "Impermanent Loss: Math and Mitigation | Clickmasters",
   "/service/employee-stock-option-tokenization-esop":

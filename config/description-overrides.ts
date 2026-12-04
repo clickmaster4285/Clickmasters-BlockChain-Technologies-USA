@@ -44,6 +44,10 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Blockchain testing services for smart contracts and dApps: invariant and fuzz testing, mutation scores, fork and testnet rehearsals, and wallet E2E tests.",
   "/process": "The blockchain development process in six phases, from discovery to mainnet: deliverables, exit gates, timelines and cost for each phase, plus 12 guides.",
   "/case-studies": "Blockchain case studies from 20 client projects in 11 industries, plus sourced public deployments, failed projects, and how to check any vendor's results.",
+  "/portfolio":
+    "Our blockchain development portfolio: DeFi protocols, NFT marketplaces, wallets, DAO tooling, tokenization platforms and enterprise ledgers, with client case studies.",
+  "/example-engagements":
+    "Six example blockchain engagements with scope, team, timeline, deliverables and budget ranges: DeFi, tokenization, supply chain, NFT gaming, logistics and wallets.",
   "/hire/hire-security-token-developer":
     "Hire security token developers for transfer-restricted ERC-20 and ERC-3643 tokens, KYC/AML integration, investor registries and compliant issuance platforms.",
   "/hire/hire-solidity-developer":

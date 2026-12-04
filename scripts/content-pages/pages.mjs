@@ -2509,4 +2509,78 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "blockchain-portfolio",
+    source: "blockchain-portfolio-seo/11-page-content.md",
+    h1: "Blockchain Development Portfolio: Products We Design and Build",
+    path: "/portfolio",
+    navLabel: "Portfolio",
+    kicker: "Blockchain Development Portfolio",
+    breadcrumb: [{ name: "Home", path: "/" }],
+    meta: {
+      title: "Blockchain Development Portfolio",
+      description:
+        "Our blockchain development portfolio: DeFi protocols, NFT marketplaces, wallets, DAO tooling, tokenization platforms and enterprise ledgers, with client case studies.",
+    },
+    imageDir: "blockchain-portfolio",
+    og: "og-blockchain-portfolio.webp",
+    hero: {
+      file: "blockchain-development-portfolio-product-types.webp",
+      alt: "Eight blockchain product types in the Clickmasters portfolio: DeFi protocols, NFT platforms, wallets, DAO and governance tooling, tokenization platforms, payment rails, enterprise ledgers and game economies",
+    },
+    images: [
+      {
+        heading: "Concept Builds",
+        file: "blockchain-portfolio-concept-builds-architecture.webp",
+        alt: "Architecture of four concept builds: lending protocol (markets, interest rate model, liquidation, oracle circuit breaker), NFT marketplace (ERC-721 and ERC-1155 with ERC-2981 royalties, IPFS metadata, gasless relayer), non-custodial wallet (on-device keys, transaction simulation, hardware wallet bridge, EVM and Solana adapters) and DAO governance suite (Governor, timelock, Safe multisig treasury)",
+      },
+      {
+        heading: "Chains and Networks",
+        file: "blockchain-portfolio-chains-and-networks.webp",
+        alt: "Networks used across the portfolio: Arbitrum for DeFi protocols, Polygon for payments, ticketing, loyalty and tokenized assets, Ethereum mainnet for high-value assets and authentication, Hyperledger Fabric for permissioned networks between companies, and Solana for wallet support",
+      },
+      {
+        heading: "How to Evaluate a Blockchain Portfolio",
+        file: "how-to-evaluate-blockchain-portfolio-checklist.webp",
+        alt: "Five checks for any blockchain development portfolio: contract addresses with verified source code, the audit report on the audit firm's site, a reference call with a similar client, which parts the vendor built, and a demo on testnet or production",
+      },
+    ],
+  },
+  {
+    key: "blockchain-example-engagements",
+    source: "blockchain-example-engagements-seo/11-page-content.md",
+    h1: "Example Blockchain Engagements: Scope, Team, Timeline and Cost",
+    path: "/example-engagements",
+    navLabel: "Example Engagements",
+    kicker: "Example Engagements",
+    breadcrumb: [{ name: "Home", path: "/" }],
+    meta: {
+      title: "Example Blockchain Engagements: Scope and Cost",
+      description:
+        "Six example blockchain engagements with scope, team, timeline, deliverables and budget ranges: DeFi, tokenization, supply chain, NFT gaming, logistics and wallets.",
+    },
+    imageDir: "blockchain-example-engagements",
+    og: "og-blockchain-example-engagements.webp",
+    hero: {
+      file: "example-blockchain-engagements-timeline-and-budget.webp",
+      alt: "Six example blockchain engagements with timeline and typical budget: DeFi lending protocol 4–6 months, $150,000–$300,000; real estate tokenization 3–5 months, $90,000–$180,000; supply chain traceability 4–6 months, $120,000–$250,000; NFT gaming marketplace 3–4 months, $80,000–$160,000; logistics ledger integration 2–3 months, $50,000–$100,000; Web3 wallet 4–6 months, $120,000–$250,000",
+    },
+    images: [
+      {
+        heading: "What Every Engagement Includes",
+        file: "blockchain-engagement-phases-scoping-to-launch.webp",
+        alt: "How a blockchain engagement runs: a 2–3 week scoping sprint ends in a fixed quote, the build runs in sprints with weekly testnet demos, contracts that hold value go to an independent audit, then a staged mainnet launch and ongoing support",
+      },
+      {
+        heading: "How Engagements Are Structured",
+        file: "blockchain-engagement-models-fixed-team-retainer.webp",
+        alt: "Three blockchain engagement models: fixed-scope phases with a fixed quote per phase when the scope can be written down; a dedicated team on a monthly fee for products that keep changing; a retainer for operations, upgrades and monitoring after launch",
+      },
+      {
+        heading: "What Changes the Budget",
+        file: "what-changes-blockchain-project-budget.webp",
+        alt: "Six factors that change a blockchain project budget: amount of custom contract logic, value at risk, chains and languages, user-facing apps, integrations, and compliance requirements",
+      },
+    ],
+  },
 ];

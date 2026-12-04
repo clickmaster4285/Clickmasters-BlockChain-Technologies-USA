@@ -441,7 +441,7 @@ export const primaryNav: MenuSection[] = [
         links: [
           {
             label: "Portfolio",
-            href: "/#work",
+            href: "/portfolio",
             desc: "Example lending, NFT, wallet and governance builds.",
             icon: Star,
             badge: ILLUSTRATIVE,
@@ -455,7 +455,7 @@ export const primaryNav: MenuSection[] = [
           },
           {
             label: "Example Engagements",
-            href: "/#example-engagements",
+            href: "/example-engagements",
             desc: "How we run typical blockchain projects.",
             icon: BadgeCheck,
             badge: ILLUSTRATIVE,

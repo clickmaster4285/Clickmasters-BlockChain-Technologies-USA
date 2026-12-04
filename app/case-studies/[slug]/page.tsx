@@ -1,5 +1,6 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
 import Image from "next/image";
+import { caseStudyImageProps } from "@/lib/case-study-image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
@@ -279,10 +280,10 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
   ];
 
   return (
-    <div className="min-h-screen overflow-x-hidden bg-background text-foreground">
+    <div className="min-h-screen overflow-x-clip bg-background text-foreground">
       <Navbar />
 
-      <main className="relative overflow-hidden bg-gradient-to-b from-bg-base via-amber-base/5 to-bg-base pb-24 pt-28 sm:pt-32">
+      <main className="relative overflow-clip bg-gradient-to-b from-bg-base via-amber-base/5 to-bg-base pb-24 pt-28 sm:pt-32">
         <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(rgba(100,116,139,0.055)_1px,transparent_1px),linear-gradient(90deg,rgba(100,116,139,0.055)_1px,transparent_1px)] bg-[size:68px_68px] opacity-70" />
         <div className="pointer-events-none absolute -left-72 -top-56 h-[46rem] w-[46rem] rounded-full bg-amber-base/[0.09] blur-[140px]" />
         <div className="pointer-events-none absolute -right-72 top-[32rem] h-[42rem] w-[42rem] rounded-full bg-emerald-base/[0.06] blur-[140px]" />
@@ -396,7 +397,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
           <section className="mt-12 overflow-hidden rounded-[2rem] border border-border-default bg-white shadow-[0_30px_90px_rgba(15,23,42,0.10)]">
             <div className="relative aspect-[16/10] sm:aspect-[16/8]">
               <Image
-                src={caseStudy.image}
+                {...caseStudyImageProps(caseStudy.image, "full")}
                 alt={caseStudy.title}
                 fill
                 priority
@@ -452,7 +453,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
             </article>
 
             <aside className="min-w-0">
-              <div className="space-y-5 xl:sticky xl:top-24">
+              <div className="space-y-5 xl:[@media(min-height:820px)]:sticky xl:top-28">
                 <div className="rounded-[1.5rem] border border-border-default bg-white p-5 shadow-[0_18px_50px_rgba(15,23,42,0.06)]">
                   <p className="text-xs font-black uppercase tracking-[0.2em] text-amber-base">
                     Project Details
@@ -561,7 +562,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
                   >
                     <div className="relative aspect-[16/10]">
                       <Image
-                        src={item.image}
+                        {...caseStudyImageProps(item.image, "card")}
                         alt={item.title}
                         fill
                         className="object-cover transition-transform duration-700 group-hover:scale-105"
