@@ -2009,4 +2009,189 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "blockchain-development-legal",
+    source: "blockchain-development-legal-seo/11-page-content.md",
+    h1: "Blockchain Development for Legal Services: Escrow, Evidence and DAOs",
+    path: "/industries/blockchain-development-legal",
+    navLabel: "Legal",
+    kicker: "Legal Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for Legal Services",
+      description:
+        "Blockchain development for legal services: document attestation, evidence records, escrow logic with licensed holders and DAO legal wrappers.",
+    },
+    imageDir: "blockchain-development-legal",
+    og: "og-blockchain-development-legal.webp",
+    hero: {
+      file: "blockchain-development-legal-records-architecture.webp",
+      alt: "Legal blockchain stack: law firms, legal tech vendors and legal departments on top; their document management and e-signature systems keeping documents off-chain; a ledger holding only salted hashes, escrow conditions and DAO governance records; and counsel, licensed escrow holders and courts who rely on the records",
+    },
+    images: [
+      {
+        heading: "What Happened to Legal Blockchain Programs",
+        file: "legal-blockchain-programs-status-board.webp",
+        alt: "Legal blockchain programs by status in December 2026: Kleros, Propy with title companies and Uniswap's DUNA operating; Clause absorbed by DocuSign, OpenLaw rebranded, the Global Legal Blockchain Consortium inactive and Ooki DAO shut down by court order",
+      },
+      {
+        heading: "Three Failure Modes in Legal Blockchain Projects",
+        file: "legal-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of legal blockchain projects: treating the smart contract as the escrow agent, putting client confidences on a public chain, and a DAO without a legal wrapper or with contracts that do not match it",
+      },
+      {
+        heading: "How Blockchain Document Attestation Works",
+        file: "legal-document-attestation-flow.webp",
+        alt: "Seven steps of blockchain document attestation: finalise the document; hash it locally with a salt; batch hashes into a Merkle tree; anchor the root on a ledger; store the proof with the matter; verify with open tools; certify under FRE 902(13) or 902(14)",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "legal-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "Legal blockchain reference architecture: what goes on-chain and what stays off-chain for documents, signatures, evidence, escrow, DAO governance and reporting",
+      },
+      {
+        heading: "US Regulatory and Legal Requirements",
+        file: "legal-blockchain-us-rules-by-date.webp",
+        alt: "Rules affecting legal blockchain projects by date: the ESIGN Act in June 2000, FRE 902(13) and 902(14) in December 2017, Wyoming DAO LLCs in July 2021, the Ooki DAO judgment in June 2023, the Wyoming DUNA Act in July 2024, the Lido DAO ruling in November 2024 and the DUNA amendment in July 2026",
+      },
+      {
+        heading: "The BRIEF Delivery Method",
+        file: "legal-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage legal blockchain delivery: brief the matter and rules; review fit and architecture; implement; evaluate in a pilot; follow through",
+      },
+    ],
+  },
+  {
+    key: "blockchain-for-small-business",
+    source: "blockchain-for-small-business-seo/11-page-content.md",
+    h1: "Blockchain for Small Business: Payments, Loyalty and Invoices",
+    path: "/industries/blockchain-for-small-business",
+    navLabel: "Small Business",
+    kicker: "Blockchain for Small Business",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain for Small Business",
+      description:
+        "Blockchain for small business: when to accept crypto or stablecoins through a processor, loyalty rewards, milestone escrow, and what is worth building.",
+    },
+    imageDir: "blockchain-for-small-business",
+    og: "og-blockchain-for-small-business.webp",
+    hero: {
+      file: "blockchain-for-small-business-buy-configure-build.webp",
+      alt: "Small business blockchain decisions in four steps: buy a processor setting first, configure it for dollars, refunds and records, test who actually uses it, and build a small contract only where no processor fills the gap",
+    },
+    images: [
+      {
+        heading: "Buy, Configure or Build",
+        file: "small-business-blockchain-decision-table.webp",
+        alt: "Buy or build for small businesses: payments, payouts abroad, loyalty, milestone invoices, product records and farm traceability, with the off-the-shelf option to start with and the case where a small build is justified",
+      },
+      {
+        heading: "What Happened to Small Business Blockchain Programs",
+        file: "small-business-blockchain-programs-status-board.webp",
+        alt: "Small business blockchain programs by status in December 2026: Stripe stablecoin payments, PayPal Pay with Crypto and Shopify USDC operating; Coinbase Commerce folded into Coinbase Business; Starbucks Odyssey and Nike RTFKT closed",
+      },
+      {
+        heading: "Three Failure Modes in Small Business Blockchain Projects",
+        file: "small-business-blockchain-failure-modes.webp",
+        alt: "Three failure modes of small business blockchain projects: building what a processor already sells, rewards marketed as assets, and treating no chargebacks as a benefit",
+      },
+      {
+        heading: "How Accepting Stablecoin Payments Works",
+        file: "small-business-stablecoin-payment-flow.webp",
+        alt: "Seven steps of accepting stablecoin payments through a processor: decide whether customers want it; switch it on with conversion to dollars; customer checks out from a wallet; processor confirms and screens; dollars settle to the bank; refunds issued by the business; each payment recorded at its dollar value",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "small-business-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "Small business blockchain reference architecture: what goes on-chain and what stays off-chain for payments, payouts, loyalty, milestone escrow, product records and accounting",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "small-business-blockchain-us-rules-by-date.webp",
+        alt: "Rules affecting small businesses using crypto and stablecoins by date: FinCEN guidance in May 2019, Form 1099-DA broker reporting from January 2025, the GENIUS Act and the restored 1099-K threshold in July 2025, the FedNow limit raised in November 2025, the GENIUS Act effective in January 2027 and FSMA 204 enforcement from July 2028",
+      },
+      {
+        heading: "The START Delivery Method",
+        file: "small-business-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage small business blockchain delivery: size up; test off the shelf; architect; release; track",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-startups",
+    source: "blockchain-development-startups-seo/11-page-content.md",
+    h1: "Blockchain Development for Startups: From MVP to Mainnet",
+    path: "/service/blockchain-development-startups",
+    navLabel: "Startups",
+    kicker: "Blockchain Development for Startups",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Blockchain Development for Startups",
+      description:
+        "Blockchain development for startups: test if you need a chain, scope an MVP, budget for audits, add a token only after traction, and launch safely.",
+    },
+    imageDir: "blockchain-development-startups",
+    og: "og-blockchain-development-startups.webp",
+    hero: {
+      file: "blockchain-development-startups-stage-roadmap.webp",
+      alt: "Blockchain development for startups in three stages: at pre-seed prove demand with a testnet MVP and no real funds; at seed launch on mainnet with an independent audit, caps, multisig and timelock; at Series A scale what works with re-audits and a bug bounty",
+    },
+    images: [
+      {
+        heading: "Should Your Startup Build On-Chain",
+        file: "startup-blockchain-on-chain-decision-table.webp",
+        alt: "Should a startup build on-chain: user-held assets yes; stablecoin payments often, through a provider first; shared records sometimes; loyalty points rarely at MVP; a token not at MVP; cheaper storage no",
+      },
+      {
+        heading: "The Startup Funding Picture",
+        file: "startup-crypto-venture-funding-2025-2026.webp",
+        alt: "Crypto venture funding: about $20 billion across 1,660 deals in 2025 with 57% to later-stage companies; in Q1 2026 pre-seed fell to 19% of deals, median deal size passed $4.5 million and only eight new funds closed; in Q3 2026 pre-seed and seed were 44.9% of deals but about 6% of capital",
+      },
+      {
+        heading: "Three Failure Modes in Startup Blockchain Projects",
+        file: "startup-blockchain-failure-modes.webp",
+        alt: "Three failure modes in startup blockchain projects: launching the token before the product, securing the code but not the keys, and building the Series A product at pre-seed",
+      },
+      {
+        heading: "A Stage-by-Stage Plan",
+        file: "startup-blockchain-stage-plan.webp",
+        alt: "Stage-by-stage startup blockchain plan: pre-seed testnet proof of concept with tests and internal review; seed mainnet v1 on one chain with an independent audit, multisig and timelock; Series A new features with re-audits, bug bounty and an in-house team",
+      },
+      {
+        heading: "How a Startup Goes From Idea to Mainnet",
+        file: "startup-idea-to-mainnet-launch-flow.webp",
+        alt: "Eight steps from idea to mainnet: write the thesis; choose architecture and chain; build contracts with tests; deploy to Sepolia testnet with real users; freeze code for an independent audit; launch on mainnet with caps, multisig and timelock; monitor with a bug bounty; raise limits as evidence grows",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "startup-blockchain-on-chain-vs-off-chain-architecture.webp",
+        alt: "Startup blockchain reference architecture: what goes on-chain and what stays off-chain for balances, business rules, identity, admin control, analytics and documents",
+      },
+      {
+        heading: "Security and Audits on a Startup Budget",
+        file: "startup-blockchain-security-losses-and-audit-costs.webp",
+        alt: "Crypto losses in the first half of 2026 by cause: wallet compromise $444.5 million, phishing $366.3 million and code vulnerabilities $151.6 million across 204 incidents; 2026 audit ranges of $5,000–$20,000 for a simple token, $25,000–$100,000 for most DeFi, and $5,000–$20,000 per re-audit",
+      },
+      {
+        heading: "US Regulatory and Legal Requirements",
+        file: "startup-blockchain-us-rules-by-date.webp",
+        alt: "US rules affecting blockchain startups by date: the CLARITY Act passed the House and the GENIUS Act was signed in July 2025; the SEC and CFTC token taxonomy in March 2026; California's DFAL licence deadline in July 2026; the SEC's proposed Regulation Crypto Assets in August 2026; the CLARITY Act stalled in the Senate in September 2026; the GENIUS Act takes effect in January 2027",
+      },
+      {
+        heading: "The PROVE Delivery Method",
+        file: "startup-blockchain-prove-delivery-method.webp",
+        alt: "Five-stage startup blockchain delivery: problem fit; rules and risks; on-chain MVP; verify with an independent audit; expand with a guarded mainnet launch",
+      },
+    ],
+  },
 ];

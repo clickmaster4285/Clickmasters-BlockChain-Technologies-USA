@@ -200,6 +200,8 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Blockchain Development for HR and Workforce | Clickmasters",
   "/industries/blockchain-development-insurance":
     "Blockchain Development for Insurance | Clickmasters",
+  "/industries/blockchain-development-legal":
+    "Blockchain Development for Legal Services | Clickmasters",
   "/industries/blockchain-development-logistics":
     "Blockchain Development for Logistics | Clickmasters",
   "/industries/blockchain-development-media":
@@ -293,6 +295,8 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Multi-Tranche Tokenization Contracts | Clickmasters",
   "/service/blockchain-consulting":
     "Blockchain Consulting Services | Clickmasters",
+  "/service/blockchain-development-startups":
+    "Blockchain Development for Startups | Clickmasters",
   "/service/blockchain-data-marketplace-platform":
     "Blockchain Data Marketplace Development | Clickmasters",
   "/service/blockchain-development-company-augusta":

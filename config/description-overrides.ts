@@ -108,6 +108,12 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Blockchain development for media and entertainment: royalty splits on DDEX and ISRC data, rights records, C2PA provenance, fan access and ticketing.",
   "/industries/blockchain-development-education":
     "Blockchain development for education: verifiable diplomas, transcripts and badges on W3C and Open Badges 3.0 standards, with FERPA-aware design.",
+  "/industries/blockchain-development-legal":
+    "Blockchain development for legal services: document attestation, evidence records, escrow logic with licensed holders and DAO legal wrappers.",
+  "/industries/blockchain-for-small-business":
+    "Blockchain for small business: when to accept crypto or stablecoins through a processor, loyalty rewards, milestone escrow, and what is worth building.",
+  "/service/blockchain-development-startups":
+    "Blockchain development for startups: test if you need a chain, scope an MVP, budget for audits, add a token only after traction, and launch safely.",
 
   /* Locations (service relevance only — no office claims) ------------- */
   "/locations/blockchain-development-chicago":
