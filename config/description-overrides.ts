@@ -37,7 +37,9 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
 
   /* Services, hire, technologies ------------------------------------- */
   "/service/defi-development-company":
-    "DeFi protocol development: AMM DEXs, lending, yield aggregators and staking, with economic modeling, security audits and post-launch monitoring.",
+    "DeFi development company building DEXs, lending markets, ERC-4626 vaults and perps, with risk modeling, independent audits, launch caps and monitoring.",
+  "/process/blockchain-architecture-design":
+    "Blockchain architecture design for production: chain choice, data placement, keys, upgrades, indexing and RPC, with decision records and a threat model.",
   "/hire/hire-security-token-developer":
     "Hire security token developers for transfer-restricted ERC-20 and ERC-3643 tokens, KYC/AML integration, investor registries and compliant issuance platforms.",
   "/hire/hire-solidity-developer":

@@ -57,7 +57,7 @@ The entry's own H2s ("DeFi Protocol Types We Build", AMM, lending, yield, perpet
 
 ## 5. Strengths
 
-- Clear protocol taxonomy and correct emphasis on economic attack modelling, oracles and admin controls.
+- Clear protocol taxonomy and correct emphasis on economic attack modeling, oracles and admin controls.
 - Prices exist (most competitors give none).
 - Strong nav placement and an existing title/description override.
 
@@ -66,7 +66,7 @@ The entry's own H2s ("DeFi Protocol Types We Build", AMM, lending, yield, perpet
 - Body lists never render; visitors see one truncated paragraph, template blocks and two FAQs.
 - Three conflicting price sets across the page and the site.
 - No sources; no 2025–2026 exploit data; no US regulatory position (broker rule repeal, Tornado Cash, SEC staking statements).
-- Dated protocol references (GLP, dYdX order book, Uniswap V3 only; no v4 hooks), licence questions for forks not addressed.
+- Dated protocol references (GLP, dYdX order book, Uniswap V3 only; no v4 hooks), license questions for forks not addressed.
 - No launch guardrails, no post-launch operations, no chain choice, no images.
 
 ## 7. Keep / fix / remove
@@ -74,7 +74,7 @@ The entry's own H2s ("DeFi Protocol Types We Build", AMM, lending, yield, perpet
 | Item | Action |
 |---|---|
 | Protocol types (AMM, lending, yield, staking, perps, stablecoins) | **Keep**, rewrite with current designs and risks |
-| Economic modelling and attack simulation | **Keep** as the core differentiator, with evidence |
+| Economic modeling and attack simulation | **Keep** as the core differentiator, with evidence |
 | Prices | **Fix:** one table aligned with `/cost/defi-development-cost` |
 | "Chainlink TWAP" | **Fix** terminology |
 | GLP / dYdX references | **Update** |
@@ -88,7 +88,7 @@ The entry's own H2s ("DeFi Protocol Types We Build", AMM, lending, yield, perpet
 |---|---|
 | Featured answer | At-a-glance definition + "What we build" |
 | AMM / lending / yield / staking / perps lists | "What we build" H3s |
-| Tokenomics modelling | "Mechanism design and simulation" |
+| Tokenomics modeling | "Mechanism design and simulation" |
 | Security architecture | Reference architecture + "Security: audits, contests and bounties" |
 | Budget FAQ | Cost table + FAQ 1 |
 | Testing FAQ | Launch flow + FAQ 5 |

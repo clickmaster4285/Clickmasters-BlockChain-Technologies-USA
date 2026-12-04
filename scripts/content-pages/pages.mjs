@@ -2185,12 +2185,147 @@ export const PAGES = [
       {
         heading: "US Regulatory and Legal Requirements",
         file: "startup-blockchain-us-rules-by-date.webp",
-        alt: "US rules affecting blockchain startups by date: the CLARITY Act passed the House and the GENIUS Act was signed in July 2025; the SEC and CFTC token taxonomy in March 2026; California's DFAL licence deadline in July 2026; the SEC's proposed Regulation Crypto Assets in August 2026; the CLARITY Act stalled in the Senate in September 2026; the GENIUS Act takes effect in January 2027",
+        alt: "US rules affecting blockchain startups by date: the CLARITY Act passed the House and the GENIUS Act was signed in July 2025; the SEC and CFTC token taxonomy in March 2026; California's DFAL license deadline in July 2026; the SEC's proposed Regulation Crypto Assets in August 2026; the CLARITY Act stalled in the Senate in September 2026; the GENIUS Act takes effect in January 2027",
       },
       {
         heading: "The PROVE Delivery Method",
         file: "startup-blockchain-prove-delivery-method.webp",
         alt: "Five-stage startup blockchain delivery: problem fit; rules and risks; on-chain MVP; verify with an independent audit; expand with a guarded mainnet launch",
+      },
+    ],
+  },
+  {
+    key: "defi-development-company",
+    source: "defi-development-company-seo/11-page-content.md",
+    h1: "DeFi Development Company: DEXs, Lending, Vaults and Perps",
+    path: "/service/defi-development-company",
+    navLabel: "DeFi Development",
+    kicker: "DeFi Development Company",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "DeFi Development Company",
+      description:
+        "DeFi development company building DEXs, lending markets, ERC-4626 vaults and perps, with risk modeling, independent audits, launch caps and monitoring.",
+    },
+    imageDir: "defi-development-company",
+    og: "og-defi-development-company.webp",
+    hero: {
+      file: "defi-development-company-protocol-stack.webp",
+      alt: "DeFi development company: DEXs and Uniswap v4 hooks, lending markets, ERC-4626 vaults, staking, perpetuals and stablecoins, built through mechanism specification and simulation, independent audit, and a guarded launch with caps and monitoring",
+    },
+    images: [
+      {
+        heading: "The DeFi Market in December 2026",
+        file: "defi-defillama-market-snapshot-2026.webp",
+        alt: "DeFi market in December 2026: about $63 billion locked, down from about $117 billion a year earlier; Ethereum about 55% of TVL; lending about $41 billion and liquid staking about $37 billion; DEXs traded about $249 billion in 30 days with Uniswap v4 at $25.9 billion; perpetual DEXs traded about $7.9 trillion in 2025",
+      },
+      {
+        heading: "Build, Fork or Integrate",
+        file: "defi-fork-license-table.webp",
+        alt: "Licenses of common DeFi code in December 2026: Uniswap v3 GPL, Uniswap v4 core Business Source License until 15 June 2027 then MIT, Aave V3 restricted until 6 March 2027, Curve stableswap-ng all rights reserved, Balancer v3 GPL-3.0, ERC-4626 a final standard",
+      },
+      {
+        heading: "How DeFi Protocols Failed in 2025 and 2026",
+        file: "defi-exploits-2025-2026-timeline.webp",
+        alt: "DeFi incidents 2025–2026: Cetus about $223 million in May 2025 from an overflow check; Resupply $9.6 million in June 2025 from an empty-vault donation attack; GMX v1 about $42 million in July 2025 from re-entrancy; Balancer v2 about $95–128 million in November 2025 from rounding; Drift about $280 million in April 2026 from an admin takeover; Kelp DAO about $292 million in April 2026 from a single bridge verifier; Tectonic about $120 million borrowed in August 2026 against pumped collateral",
+      },
+      {
+        heading: "Three Failure Modes in DeFi Projects",
+        file: "defi-losses-by-cause-2026.webp",
+        alt: "DeFi losses in 2026 to date by cause, excluding centralized exchanges: bridges about $703 million, access control about $371 million, key compromise about $325 million, accounting errors about $264 million, oracle and flash-loan manipulation about $80 million; in 2025 accounting and rounding errors caused about $401 million of roughly $826 million",
+      },
+      {
+        heading: "From Specification to Mainnet, Step by Step",
+        file: "defi-spec-to-mainnet-flow.webp",
+        alt: "Nine steps from specification to mainnet: write the mechanism specification; decide build, fork or integrate; simulate the economics; build with invariant and fuzz tests; internal review; independent audit of a frozen commit; rehearse on testnet and a mainnet fork; launch with caps, guardian and timelock; monitor, reward reports and raise limits",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "defi-on-chain-vs-off-chain-architecture.webp",
+        alt: "DeFi reference architecture: pools and vaults, prices, liquidations and harvests, parameters, admin and upgrades, and the user interface, showing what runs on-chain and what runs off-chain",
+      },
+      {
+        heading: "US Regulatory and Legal Requirements",
+        file: "defi-us-rules-by-date.webp",
+        alt: "US rules affecting DeFi by date: the Ooki DAO judgment in June 2023; the IRS DeFi broker rule repealed in April 2025; Roman Storm's conviction on the money-transmitting count in August 2025; SEC staff guidance on non-custodial front ends in April 2026; CFTC perpetuals actions in May 2026; the CLARITY Act stalled in September 2026; the GENIUS Act effective in January 2027; the Storm retrial set for April 2027",
+      },
+      {
+        heading: "The CAPITAL Delivery Method",
+        file: "defi-capital-delivery-method.webp",
+        alt: "Seven-stage DeFi delivery: concept validation; architecture; protocol economics; implementation; testing and audit; assurance and launch; long-term operation",
+      },
+    ],
+  },
+  {
+    key: "blockchain-architecture-design",
+    source: "blockchain-architecture-design-seo/11-page-content.md",
+    h1: "Blockchain Architecture Design: Systems Built for Production",
+    path: "/process/blockchain-architecture-design",
+    navLabel: "Architecture Design",
+    kicker: "Blockchain Architecture Design",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Development Process", path: "/process" },
+    ],
+    meta: {
+      title: "Blockchain Architecture Design Services",
+      description:
+        "Blockchain architecture design for production: chain choice, data placement, keys, upgrades, indexing and RPC, with decision records and a threat model.",
+    },
+    imageDir: "blockchain-architecture-design",
+    og: "og-blockchain-architecture-design.webp",
+    hero: {
+      file: "blockchain-architecture-design-system-layers.webp",
+      alt: "Blockchain architecture design: five layers of a blockchain application (contracts, data and indexing, off-chain services, client and wallets, keys and operations), designed through decision records, a threat model and a build plan",
+    },
+    images: [
+      {
+        heading: "Why Most Blockchain Losses Are Architecture Failures",
+        file: "blockchain-losses-by-cause-h1-2026.webp",
+        alt: "Crypto losses in the first half of 2026 by cause, according to CertiK: wallet compromise $444.5 million, phishing $366.3 million and code vulnerabilities $151.6 million; TRM Labs found infrastructure and operational compromises were about 15% of incidents but about 76% of the $972 million stolen",
+      },
+      {
+        heading: "Three Failure Modes in Blockchain Architecture",
+        file: "blockchain-architecture-failures-2024-2026-timeline.webp",
+        alt: "Architecture failures 2024–2026: WazirX about $230 million in July 2024 through a shared multisig; Radiant Capital about $50 million in October 2024 through malware on signers' devices; Bybit about $1.5 billion in February 2025 through an altered wallet interface; an AWS outage in October 2025 degrading RPC providers; Drift about $280 million in April 2026 through an admin takeover; Kelp DAO about $292 million in April 2026 through a single bridge verifier",
+      },
+      {
+        heading: "The Layers of a Blockchain Application",
+        file: "blockchain-application-layers.webp",
+        alt: "Layers of a blockchain application and the decisions for each: contracts (contract map, roles, invariants, upgrade policy); data and indexing (indexer choice, reorg handling, freshness); off-chain services (what may never block users' funds); client and wallets (wallet types, account abstraction, signing checks); keys and operations (multisig thresholds, timelocks, monitoring, runbooks)",
+      },
+      {
+        heading: "Choosing the Network",
+        file: "blockchain-network-choice-table.webp",
+        alt: "Choosing a network: Ethereum mainnet for high-value assets and deep liquidity; Ethereum layer 2s for consumer apps and payments with a median fee of about 0.16 cents in November 2026; Solana for high-throughput trading and payments; app-specific chains for custom fees, throughput or governance; permissioned networks for regulated firms sharing records",
+      },
+      {
+        heading: "Data Placement and Privacy",
+        file: "blockchain-data-placement-on-chain-off-chain.webp",
+        alt: "Data placement: balances, ownership and positions on-chain with an indexed copy off-chain; business rules in contracts; personal data never on-chain, at most a salted hash, kept in an encrypted database that can be deleted; documents stored off-chain with a hash on-chain; analytics in a warehouse fed by the indexer",
+      },
+      {
+        heading: "Wallets, Accounts and Keys",
+        file: "blockchain-admin-signing-flow.webp",
+        alt: "Admin signing flow: a change is proposed, each signer decodes and simulates it on an independent tool, hardware signers in a multisig approve it, it waits in a timelock while monitoring alerts on the queued change, and only then executes; a guardian can only pause",
+      },
+      {
+        heading: "Indexing, RPC and Infrastructure",
+        file: "blockchain-infrastructure-defaults.webp",
+        alt: "Infrastructure defaults: at least two independent RPC providers with health-checked failover; dedicated or archive nodes only for throughput, trace calls, latency or compliance; a subgraph or a self-hosted indexer such as Ponder, Envio or SQD; content-addressed storage with hashes on-chain; monitoring with OpenZeppelin Monitor, Tenderly or Hypernative after Defender's shutdown in July 2026",
+      },
+      {
+        heading: "What You Receive",
+        file: "blockchain-architecture-deliverables.webp",
+        alt: "Architecture deliverables: architecture decision records, C4 system diagrams, a STRIDE threat model, a data map, a key and role matrix, an infrastructure plan with costs, a test and audit plan, and a build plan with an estimate",
+      },
+      {
+        heading: "The FRAME Delivery Method",
+        file: "blockchain-architecture-frame-method.webp",
+        alt: "Five-stage architecture delivery: frame requirements; risks and threat model; architecture options with decision records; model and prove the riskiest parts; execution plan with test, audit and build estimate",
       },
     ],
   },

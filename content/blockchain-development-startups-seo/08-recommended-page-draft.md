@@ -200,9 +200,9 @@ The CLARITY Act passed the House on 17 July 2025, but a Senate motion to proceed
 
 Most crypto startups raise equity through SAFEs or priced rounds under Regulation D, often with a token side letter or warrant giving investors rights to future tokens. Alliance, for example, invests $250,000 on a SAFE at a $3.125 million post-money valuation with a 1:1 token side letter ([Alliance](https://alliance.xyz/)). Regulation Crowdfunding allows up to $5 million in 12 months ([SEC](https://www.sec.gov/resources-small-businesses/exempt-offerings/regulation-crowdfunding)).
 
-### Custody, payments and licences
+### Custody, payments and licenses
 
-FinCEN treats providers of hosted wallets, where the company controls users' funds, as money transmitters; providers of software for unhosted wallets, where users hold their own keys, generally are not ([FinCEN](https://www.fincen.gov/resources/statutes-regulations/guidance/application-fincens-regulations-certain-business-models)). States add their own licences: New York's BitLicense does not cover software development by itself ([NYDFS](https://www.dfs.ny.gov/apps_and_licensing/virtual_currency_businesses)), and California's Digital Financial Assets Law required a licence, or an application filed by 1 July 2026, to serve California residents ([Goodwin](https://www.goodwinlaw.com/en/insights/publications/2026/04/alerts-finance-dcb-california-dfal-license-application-open)). Self-custody designs avoid many of these triggers.
+FinCEN treats providers of hosted wallets, where the company controls users' funds, as money transmitters; providers of software for unhosted wallets, where users hold their own keys, generally are not ([FinCEN](https://www.fincen.gov/resources/statutes-regulations/guidance/application-fincens-regulations-certain-business-models)). States add their own licenses: New York's BitLicense does not cover software development by itself ([NYDFS](https://www.dfs.ny.gov/apps_and_licensing/virtual_currency_businesses)), and California's Digital Financial Assets Law required a license, or an application filed by 1 July 2026, to serve California residents ([Goodwin](https://www.goodwinlaw.com/en/insights/publications/2026/04/alerts-finance-dcb-california-dfal-license-application-open)). Self-custody designs avoid many of these triggers.
 
 ### Stablecoins
 
@@ -261,7 +261,7 @@ Running costs are separate: node and indexing providers, gas sponsorship for use
 
 - You need a token sale or exchange listing in weeks: we do not build to a token deadline.
 - The product works with a database and no party needs to verify it independently.
-- You want custody of user funds without the licences or partners to support it.
+- You want custody of user funds without the licenses or partners to support it.
 - You need an independent audit of code someone else wrote: use an audit firm.
 - You want a long-term in-house team from day one: see [hiring blockchain developers](/hire).
 

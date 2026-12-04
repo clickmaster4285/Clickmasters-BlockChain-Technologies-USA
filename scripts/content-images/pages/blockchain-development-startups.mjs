@@ -336,7 +336,7 @@ export default {
     {
       file: "startup-blockchain-us-rules-by-date.webp",
       placement: 'H2 "US Regulatory and Legal Requirements"',
-      alt: "US rules affecting blockchain startups by date: the CLARITY Act passed the House and the GENIUS Act was signed in July 2025; the SEC and CFTC token taxonomy in March 2026; California's DFAL licence deadline in July 2026; the SEC's proposed Regulation Crypto Assets in August 2026; the CLARITY Act stalled in the Senate in September 2026; the GENIUS Act takes effect in January 2027",
+      alt: "US rules affecting blockchain startups by date: the CLARITY Act passed the House and the GENIUS Act was signed in July 2025; the SEC and CFTC token taxonomy in March 2026; California's DFAL license deadline in July 2026; the SEC's proposed Regulation Crypto Assets in August 2026; the CLARITY Act stalled in the Senate in September 2026; the GENIUS Act takes effect in January 2027",
       svg: () =>
         frame({
           kicker: K,
@@ -348,14 +348,14 @@ export default {
                 { kicker: "JUL 2025", title: "CLARITY Act", sub: "Passes the House" },
                 { kicker: "JUL 2025", title: "GENIUS Act", sub: "Signed into law" },
                 { kicker: "MAR 2026", title: "SEC + CFTC", sub: "Five-category taxonomy", accent: true },
-                { kicker: "JUL 2026", title: "California DFAL", sub: "Licence or application" },
+                { kicker: "JUL 2026", title: "California DFAL", sub: "License or application" },
                 { kicker: "AUG 2026", title: "Reg Crypto Assets", sub: "Proposed, not adopted" },
                 { kicker: "SEP 2026", title: "CLARITY Act", sub: "Senate vote fails 49–50" },
                 { kicker: "JAN 2027", title: "GENIUS Act", sub: "Takes effect" },
               ],
               { y: 420, cardH: 160 },
             ) +
-            text(80, 720, "Custody of user funds can trigger FinCEN and state licences. Tokens or equity given for work are taxable when they vest.", {
+            text(80, 720, "Custody of user funds can trigger FinCEN and state licenses. Tokens or equity given for work are taxable when they vest.", {
               size: 18,
               fill: C.muted,
               maxWidth: 1440,
