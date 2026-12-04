@@ -1789,4 +1789,1563 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "blockchain-development-government",
+    source: "blockchain-development-government-seo/11-page-content.md",
+    h1: "Blockchain Development for Government: Records, Credentials, Audits",
+    path: "/industries/blockchain-development-government",
+    navLabel: "Government",
+    kicker: "Government Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for Government",
+      description:
+        "Blockchain development for government: tamper-evident public records, procurement and benefits audit trails, mobile ID trust lists, election custody logs.",
+    },
+    imageDir: "blockchain-development-government",
+    og: "og-blockchain-development-government.webp",
+    hero: {
+      file: "blockchain-development-government-records-audit-architecture.webp",
+      alt: "Government blockchain stack: auditors, inspectors general, courts and the public on top; a permissioned ledger of record fingerprints, signed decisions and credential trust lists; an integration layer for procurement, case management, recorder, motor vehicle and election systems; and agency systems holding the records under their retention schedules",
+    },
+    images: [
+      {
+        heading: "What Happened to Government Blockchain Programs",
+        file: "government-blockchain-programs-status-board.webp",
+        alt: "Government blockchain programs by status in December 2026: Wyoming's stable token operating and Bergen County deed records under way; California DMV titles and DHS credential pilots without a confirmed rollout; Cook County, GSA FASt Lane and West Virginia's Voatz voting app not adopted or dropped",
+      },
+      {
+        heading: "Three Failure Modes in Government Blockchain Projects",
+        file: "government-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of government blockchain projects: publishing information the law keeps confidential, writing records the law later requires the agency to change or destroy, and pilots that never reach production",
+      },
+      {
+        heading: "How a Procurement Audit Trail Works",
+        file: "procurement-audit-trail-flow.webp",
+        alt: "Seven steps of a procurement audit trail: publish the solicitation; receive bids with signed receipts; record opening and evaluation steps; sign the award; publish what the law allows after award; record contract changes and payments; audit or protest review",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "government-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "Government blockchain reference architecture: what goes on-chain and what stays off-chain for records, procurement, benefits, credentials, land records and elections",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "government-blockchain-us-rules-by-date.webp",
+        alt: "Rules and standards affecting government blockchain projects by date: EAC voting guidelines 2.0 in February 2021, the TSA mobile driver's licence rule in October 2024, REAL ID enforcement in May 2025, NIST SP 800-63-4 in July 2025, CJIS Security Policy 6.1 in June 2026, FedRAMP consolidated rules mandatory in January 2027 and ADA Title II web accessibility from April 2027",
+      },
+      {
+        heading: "The CIVIC Delivery Method",
+        file: "government-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage government blockchain delivery: catalogue records and obligations; inspect fit and architecture; validate controls and build; introduce a pilot; carry on and maintain",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-hr",
+    source: "blockchain-development-hr-seo/11-page-content.md",
+    h1: "Blockchain Development for HR: Verification, Payroll, Work Records",
+    path: "/industries/blockchain-development-hr",
+    navLabel: "HR and Workforce",
+    kicker: "HR and Workforce Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for HR and Workforce",
+      description:
+        "Blockchain development for HR: verifiable work history and credentials, candidate identity checks, stablecoin contractor payouts and portable records.",
+    },
+    imageDir: "blockchain-development-hr",
+    og: "og-blockchain-development-hr.webp",
+    hero: {
+      file: "blockchain-development-hr-verification-payout-architecture.webp",
+      alt: "HR blockchain stack: employers, staffing firms and screening providers on top; signed work, education and licence credentials held by workers; an optional ledger holding issuer registries, consent fingerprints and stablecoin payouts; and HR, payroll and screening systems holding worker data",
+    },
+    images: [
+      {
+        heading: "What Happened to Workforce Credential",
+        file: "hr-blockchain-programs-status-board.webp",
+        alt: "Workforce credential and payroll programs by status in December 2026: The Work Number and LinkedIn verification operating without blockchain; Velocity Network and the HR Open LER-RS standard for portable records; Deel stablecoin payouts and Visa USDC settlement operating; what lasted sits inside existing tools and regulated platforms",
+      },
+      {
+        heading: "Three Failure Modes in HR Blockchain Projects",
+        file: "hr-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of HR blockchain projects: verifying the document but not the person, paying wages in a form the law does not allow, and running background checks outside the Fair Credit Reporting Act",
+      },
+      {
+        heading: "How a Verified Hire Moves",
+        file: "verified-hire-to-first-payout-flow.webp",
+        alt: "Seven steps of a verified hire: record FCRA consent; candidate shares credentials; verify signatures, issuers and status; confirm identity; screen through a consumer reporting agency; classify and onboard; pay employees in dollars and contractors by bank or screened stablecoin payout",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "hr-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "HR blockchain reference architecture: what goes on-chain and what stays off-chain for issuers, credentials, checks and consents, identity, payouts and work records",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "hr-blockchain-us-rules-by-date.webp",
+        alt: "Rules affecting HR blockchain projects by date: OFAC virtual currency guidance in October 2021, remote I-9 document examination from August 2023, the GENIUS Act in July 2025, the $2,000 Form 1099-NEC threshold from 2026, EEOC rescission of its conviction-records guidance in October 2026, and the Department of Labor contractor rule and GENIUS Act effective in January 2027",
+      },
+      {
+        heading: "The HIRED Delivery Method",
+        file: "hr-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage HR blockchain delivery: hiring and payment map; inspect fit and architecture; realize the build; evaluate in a pilot; deploy and maintain",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-proptech",
+    source: "blockchain-development-proptech-seo/11-page-content.md",
+    h1: "Blockchain Development for PropTech: Leases, Tenants, Building Data",
+    path: "/industries/blockchain-development-proptech",
+    navLabel: "PropTech",
+    kicker: "PropTech Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for PropTech",
+      description:
+        "Blockchain development for proptech: lease and rent records within state law, tenant-consented rental history, property and building energy data.",
+    },
+    imageDir: "blockchain-development-proptech",
+    og: "og-blockchain-development-proptech.webp",
+    hero: {
+      file: "blockchain-development-proptech-lease-building-data-architecture.webp",
+      alt: "PropTech blockchain stack: landlords, tenants, lenders, appraisers, insurers and regulators on top; a shared ledger of lease, payment, deposit, inspection and building performance fingerprints; an integration layer for property management, payments, screening, benchmarking and building systems; and each party's systems holding tenant and property data",
+    },
+    images: [
+      {
+        heading: "What Happened to PropTech Blockchain Programs",
+        file: "proptech-blockchain-programs-status-board.webp",
+        alt: "PropTech programs by status in December 2026: Rentberry, ShelterZoom and Roofstock onChain stalled or unconfirmed and RealT in liquidation; Fannie Mae and Freddie Mac rent reporting and ENERGY STAR Portfolio Manager operating without blockchain",
+      },
+      {
+        heading: "Three Failure Modes in PropTech Blockchain Projects",
+        file: "proptech-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of proptech blockchain projects: code that breaks landlord-tenant law, tenant records outside the Fair Credit Reporting Act and fair housing law, and building data from devices nobody can trust",
+      },
+      {
+        heading: "How a Lease Moves",
+        file: "lease-application-to-deposit-return-flow.webp",
+        alt: "Seven steps of a lease: apply with consent; sign the lease electronically; move in with the deposit and condition report; pay rent with fees only within legal limits; record maintenance; move out with itemized deductions and the deposit returned on time; carry a signed rental history",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "proptech-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "PropTech blockchain reference architecture: what goes on-chain and what stays off-chain for leases, payments, deposits, tenant history, property data and building performance",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "proptech-blockchain-us-rules-by-date.webp",
+        alt: "Rules affecting proptech projects by date: California deposit cap in July 2024, NYC Local Law 97 first reports in 2025, the FCC Cyber Trust Mark in January 2025, CFPB screening guidance withdrawn in May 2025, Washington building performance deadline in June 2026, UAD 3.6 mandatory in November 2026 and the GENIUS Act in January 2027",
+      },
+      {
+        heading: "The LEASE Delivery Method",
+        file: "proptech-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage proptech blockchain delivery: lay out properties and rules; evaluate fit and architecture; assemble the build; start a pilot; extend and maintain",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-fintech",
+    source: "blockchain-development-fintech-seo/11-page-content.md",
+    h1: "Blockchain Development for FinTech: Stablecoin Payments and Compliance",
+    path: "/industries/blockchain-development-fintech",
+    navLabel: "FinTech",
+    kicker: "FinTech Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for FinTech",
+      description:
+        "Blockchain development for fintech: stablecoin payments and payouts, crypto features through licensed partners, crypto-backed lending and compliance.",
+    },
+    imageDir: "blockchain-development-fintech",
+    og: "og-blockchain-development-fintech.webp",
+    hero: {
+      file: "blockchain-development-fintech-stablecoin-payments-architecture.webp",
+      alt: "FinTech blockchain stack: customers and businesses on top; the fintech's product ledger reconciled to partner bank accounts and stablecoin wallets; licensed partners for issuance, ramps, custody and crypto trading; and compliance tooling for screening, Travel Rule and monitoring",
+    },
+    images: [
+      {
+        heading: "What Happened to FinTech Blockchain Programs",
+        file: "fintech-blockchain-programs-status-board.webp",
+        alt: "FinTech blockchain programs by status in December 2026: Stripe and Bridge, Western Union USDPT and Coinbase crypto-backed loans operating; Aave Arc, Compound Treasury, Celsius, Voyager, BlockFi and Synapse empty, closed or bankrupt",
+      },
+      {
+        heading: "Three Failure Modes in FinTech Blockchain Projects",
+        file: "fintech-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of fintech blockchain projects: putting customer money where it does not belong, writing compliance into code instead of a program, and a ledger that does not match the partner bank",
+      },
+      {
+        heading: "How a Cross-Border Stablecoin Payout Works",
+        file: "cross-border-stablecoin-payout-flow.webp",
+        alt: "Seven steps of a cross-border stablecoin payout: onboard and screen sender and recipient; fund in dollars at the partner bank; convert to a regulated stablecoin; screen and send with Travel Rule data; off-ramp in the destination country; pay out locally; reconcile and report",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "fintech-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "FinTech blockchain reference architecture: what goes on-chain and what stays off-chain for customers, payments, balances, lending, compliance and reporting",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "fintech-blockchain-us-rules-by-date.webp",
+        alt: "Rules affecting fintech blockchain projects by date: FinCEN virtual currency guidance in May 2019, the CFPB open banking rule in October 2024, regulators' crypto letters in March and April 2025, the GENIUS Act in July 2025, California DFAL licensing in July 2026, the OCC final stablecoin rule in October 2026 and the GENIUS Act effective in January 2027",
+      },
+      {
+        heading: "The RAILS Delivery Method",
+        file: "fintech-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage fintech blockchain delivery: review money flows and licences; assess fit and partners; integrate and build; launch a limited pilot; scale and supervise",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-legal",
+    source: "blockchain-development-legal-seo/11-page-content.md",
+    h1: "Blockchain Development for Legal Services: Escrow, Evidence and DAOs",
+    path: "/industries/blockchain-development-legal",
+    navLabel: "Legal",
+    kicker: "Legal Blockchain Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain Development for Legal Services",
+      description:
+        "Blockchain development for legal services: document attestation, evidence records, escrow logic with licensed holders and DAO legal wrappers.",
+    },
+    imageDir: "blockchain-development-legal",
+    og: "og-blockchain-development-legal.webp",
+    hero: {
+      file: "blockchain-development-legal-records-architecture.webp",
+      alt: "Legal blockchain stack: law firms, legal tech vendors and legal departments on top; their document management and e-signature systems keeping documents off-chain; a ledger holding only salted hashes, escrow conditions and DAO governance records; and counsel, licensed escrow holders and courts who rely on the records",
+    },
+    images: [
+      {
+        heading: "What Happened to Legal Blockchain Programs",
+        file: "legal-blockchain-programs-status-board.webp",
+        alt: "Legal blockchain programs by status in December 2026: Kleros, Propy with title companies and Uniswap's DUNA operating; Clause absorbed by DocuSign, OpenLaw rebranded, the Global Legal Blockchain Consortium inactive and Ooki DAO shut down by court order",
+      },
+      {
+        heading: "Three Failure Modes in Legal Blockchain Projects",
+        file: "legal-blockchain-project-failure-modes.webp",
+        alt: "Three failure modes of legal blockchain projects: treating the smart contract as the escrow agent, putting client confidences on a public chain, and a DAO without a legal wrapper or with contracts that do not match it",
+      },
+      {
+        heading: "How Blockchain Document Attestation Works",
+        file: "legal-document-attestation-flow.webp",
+        alt: "Seven steps of blockchain document attestation: finalise the document; hash it locally with a salt; batch hashes into a Merkle tree; anchor the root on a ledger; store the proof with the matter; verify with open tools; certify under FRE 902(13) or 902(14)",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "legal-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "Legal blockchain reference architecture: what goes on-chain and what stays off-chain for documents, signatures, evidence, escrow, DAO governance and reporting",
+      },
+      {
+        heading: "US Regulatory and Legal Requirements",
+        file: "legal-blockchain-us-rules-by-date.webp",
+        alt: "Rules affecting legal blockchain projects by date: the ESIGN Act in June 2000, FRE 902(13) and 902(14) in December 2017, Wyoming DAO LLCs in July 2021, the Ooki DAO judgment in June 2023, the Wyoming DUNA Act in July 2024, the Lido DAO ruling in November 2024 and the DUNA amendment in July 2026",
+      },
+      {
+        heading: "The BRIEF Delivery Method",
+        file: "legal-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage legal blockchain delivery: brief the matter and rules; review fit and architecture; implement; evaluate in a pilot; follow through",
+      },
+    ],
+  },
+  {
+    key: "blockchain-for-small-business",
+    source: "blockchain-for-small-business-seo/11-page-content.md",
+    h1: "Blockchain for Small Business: Payments, Loyalty and Invoices",
+    path: "/industries/blockchain-for-small-business",
+    navLabel: "Small Business",
+    kicker: "Blockchain for Small Business",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Industries", path: "/industries" },
+    ],
+    meta: {
+      title: "Blockchain for Small Business",
+      description:
+        "Blockchain for small business: when to accept crypto or stablecoins through a processor, loyalty rewards, milestone escrow, and what is worth building.",
+    },
+    imageDir: "blockchain-for-small-business",
+    og: "og-blockchain-for-small-business.webp",
+    hero: {
+      file: "blockchain-for-small-business-buy-configure-build.webp",
+      alt: "Small business blockchain decisions in four steps: buy a processor setting first, configure it for dollars, refunds and records, test who actually uses it, and build a small contract only where no processor fills the gap",
+    },
+    images: [
+      {
+        heading: "Buy, Configure or Build",
+        file: "small-business-blockchain-decision-table.webp",
+        alt: "Buy or build for small businesses: payments, payouts abroad, loyalty, milestone invoices, product records and farm traceability, with the off-the-shelf option to start with and the case where a small build is justified",
+      },
+      {
+        heading: "What Happened to Small Business Blockchain Programs",
+        file: "small-business-blockchain-programs-status-board.webp",
+        alt: "Small business blockchain programs by status in December 2026: Stripe stablecoin payments, PayPal Pay with Crypto and Shopify USDC operating; Coinbase Commerce folded into Coinbase Business; Starbucks Odyssey and Nike RTFKT closed",
+      },
+      {
+        heading: "Three Failure Modes in Small Business Blockchain Projects",
+        file: "small-business-blockchain-failure-modes.webp",
+        alt: "Three failure modes of small business blockchain projects: building what a processor already sells, rewards marketed as assets, and treating no chargebacks as a benefit",
+      },
+      {
+        heading: "How Accepting Stablecoin Payments Works",
+        file: "small-business-stablecoin-payment-flow.webp",
+        alt: "Seven steps of accepting stablecoin payments through a processor: decide whether customers want it; switch it on with conversion to dollars; customer checks out from a wallet; processor confirms and screens; dollars settle to the bank; refunds issued by the business; each payment recorded at its dollar value",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "small-business-blockchain-on-chain-vs-off-chain-data.webp",
+        alt: "Small business blockchain reference architecture: what goes on-chain and what stays off-chain for payments, payouts, loyalty, milestone escrow, product records and accounting",
+      },
+      {
+        heading: "US Regulatory and Compliance Requirements",
+        file: "small-business-blockchain-us-rules-by-date.webp",
+        alt: "Rules affecting small businesses using crypto and stablecoins by date: FinCEN guidance in May 2019, Form 1099-DA broker reporting from January 2025, the GENIUS Act and the restored 1099-K threshold in July 2025, the FedNow limit raised in November 2025, the GENIUS Act effective in January 2027 and FSMA 204 enforcement from July 2028",
+      },
+      {
+        heading: "The START Delivery Method",
+        file: "small-business-blockchain-five-stage-delivery-method.webp",
+        alt: "Five-stage small business blockchain delivery: size up; test off the shelf; architect; release; track",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-startups",
+    source: "blockchain-development-startups-seo/11-page-content.md",
+    h1: "Blockchain Development for Startups: From MVP to Mainnet",
+    path: "/service/blockchain-development-startups",
+    navLabel: "Startups",
+    kicker: "Blockchain Development for Startups",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Blockchain Development for Startups",
+      description:
+        "Blockchain development for startups: test if you need a chain, scope an MVP, budget for audits, add a token only after traction, and launch safely.",
+    },
+    imageDir: "blockchain-development-startups",
+    og: "og-blockchain-development-startups.webp",
+    hero: {
+      file: "blockchain-development-startups-stage-roadmap.webp",
+      alt: "Blockchain development for startups in three stages: at pre-seed prove demand with a testnet MVP and no real funds; at seed launch on mainnet with an independent audit, caps, multisig and timelock; at Series A scale what works with re-audits and a bug bounty",
+    },
+    images: [
+      {
+        heading: "Should Your Startup Build On-Chain",
+        file: "startup-blockchain-on-chain-decision-table.webp",
+        alt: "Should a startup build on-chain: user-held assets yes; stablecoin payments often, through a provider first; shared records sometimes; loyalty points rarely at MVP; a token not at MVP; cheaper storage no",
+      },
+      {
+        heading: "The Startup Funding Picture",
+        file: "startup-crypto-venture-funding-2025-2026.webp",
+        alt: "Crypto venture funding: about $20 billion across 1,660 deals in 2025 with 57% to later-stage companies; in Q1 2026 pre-seed fell to 19% of deals, median deal size passed $4.5 million and only eight new funds closed; in Q3 2026 pre-seed and seed were 44.9% of deals but about 6% of capital",
+      },
+      {
+        heading: "Three Failure Modes in Startup Blockchain Projects",
+        file: "startup-blockchain-failure-modes.webp",
+        alt: "Three failure modes in startup blockchain projects: launching the token before the product, securing the code but not the keys, and building the Series A product at pre-seed",
+      },
+      {
+        heading: "A Stage-by-Stage Plan",
+        file: "startup-blockchain-stage-plan.webp",
+        alt: "Stage-by-stage startup blockchain plan: pre-seed testnet proof of concept with tests and internal review; seed mainnet v1 on one chain with an independent audit, multisig and timelock; Series A new features with re-audits, bug bounty and an in-house team",
+      },
+      {
+        heading: "How a Startup Goes From Idea to Mainnet",
+        file: "startup-idea-to-mainnet-launch-flow.webp",
+        alt: "Eight steps from idea to mainnet: write the thesis; choose architecture and chain; build contracts with tests; deploy to Sepolia testnet with real users; freeze code for an independent audit; launch on mainnet with caps, multisig and timelock; monitor with a bug bounty; raise limits as evidence grows",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "startup-blockchain-on-chain-vs-off-chain-architecture.webp",
+        alt: "Startup blockchain reference architecture: what goes on-chain and what stays off-chain for balances, business rules, identity, admin control, analytics and documents",
+      },
+      {
+        heading: "Security and Audits on a Startup Budget",
+        file: "startup-blockchain-security-losses-and-audit-costs.webp",
+        alt: "Crypto losses in the first half of 2026 by cause: wallet compromise $444.5 million, phishing $366.3 million and code vulnerabilities $151.6 million across 204 incidents; 2026 audit ranges of $5,000–$20,000 for a simple token, $25,000–$100,000 for most DeFi, and $5,000–$20,000 per re-audit",
+      },
+      {
+        heading: "US Regulatory and Legal Requirements",
+        file: "startup-blockchain-us-rules-by-date.webp",
+        alt: "US rules affecting blockchain startups by date: the CLARITY Act passed the House and the GENIUS Act was signed in July 2025; the SEC and CFTC token taxonomy in March 2026; California's DFAL license deadline in July 2026; the SEC's proposed Regulation Crypto Assets in August 2026; the CLARITY Act stalled in the Senate in September 2026; the GENIUS Act takes effect in January 2027",
+      },
+      {
+        heading: "The PROVE Delivery Method",
+        file: "startup-blockchain-prove-delivery-method.webp",
+        alt: "Five-stage startup blockchain delivery: problem fit; rules and risks; on-chain MVP; verify with an independent audit; expand with a guarded mainnet launch",
+      },
+    ],
+  },
+  {
+    key: "defi-development-company",
+    source: "defi-development-company-seo/11-page-content.md",
+    h1: "DeFi Development Company: DEXs, Lending, Vaults and Perps",
+    path: "/service/defi-development-company",
+    navLabel: "DeFi Development",
+    kicker: "DeFi Development Company",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "DeFi Development Company",
+      description:
+        "DeFi development company building DEXs, lending markets, ERC-4626 vaults and perps, with risk modeling, independent audits, launch caps and monitoring.",
+    },
+    imageDir: "defi-development-company",
+    og: "og-defi-development-company.webp",
+    hero: {
+      file: "defi-development-company-protocol-stack.webp",
+      alt: "DeFi development company: DEXs and Uniswap v4 hooks, lending markets, ERC-4626 vaults, staking, perpetuals and stablecoins, built through mechanism specification and simulation, independent audit, and a guarded launch with caps and monitoring",
+    },
+    images: [
+      {
+        heading: "The DeFi Market in December 2026",
+        file: "defi-defillama-market-snapshot-2026.webp",
+        alt: "DeFi market in December 2026: about $63 billion locked, down from about $117 billion a year earlier; Ethereum about 55% of TVL; lending about $41 billion and liquid staking about $37 billion; DEXs traded about $249 billion in 30 days with Uniswap v4 at $25.9 billion; perpetual DEXs traded about $7.9 trillion in 2025",
+      },
+      {
+        heading: "Build, Fork or Integrate",
+        file: "defi-fork-license-table.webp",
+        alt: "Licenses of common DeFi code in December 2026: Uniswap v3 GPL, Uniswap v4 core Business Source License until 15 June 2027 then MIT, Aave V3 restricted until 6 March 2027, Curve stableswap-ng all rights reserved, Balancer v3 GPL-3.0, ERC-4626 a final standard",
+      },
+      {
+        heading: "How DeFi Protocols Failed in 2025 and 2026",
+        file: "defi-exploits-2025-2026-timeline.webp",
+        alt: "DeFi incidents 2025–2026: Cetus about $223 million in May 2025 from an overflow check; Resupply $9.6 million in June 2025 from an empty-vault donation attack; GMX v1 about $42 million in July 2025 from re-entrancy; Balancer v2 about $95–128 million in November 2025 from rounding; Drift about $280 million in April 2026 from an admin takeover; Kelp DAO about $292 million in April 2026 from a single bridge verifier; Tectonic about $120 million borrowed in August 2026 against pumped collateral",
+      },
+      {
+        heading: "Three Failure Modes in DeFi Projects",
+        file: "defi-losses-by-cause-2026.webp",
+        alt: "DeFi losses in 2026 to date by cause, excluding centralized exchanges: bridges about $703 million, access control about $371 million, key compromise about $325 million, accounting errors about $264 million, oracle and flash-loan manipulation about $80 million; in 2025 accounting and rounding errors caused about $401 million of roughly $826 million",
+      },
+      {
+        heading: "From Specification to Mainnet, Step by Step",
+        file: "defi-spec-to-mainnet-flow.webp",
+        alt: "Nine steps from specification to mainnet: write the mechanism specification; decide build, fork or integrate; simulate the economics; build with invariant and fuzz tests; internal review; independent audit of a frozen commit; rehearse on testnet and a mainnet fork; launch with caps, guardian and timelock; monitor, reward reports and raise limits",
+      },
+      {
+        heading: "Reference Architecture: What Goes On-Chain",
+        file: "defi-on-chain-vs-off-chain-architecture.webp",
+        alt: "DeFi reference architecture: pools and vaults, prices, liquidations and harvests, parameters, admin and upgrades, and the user interface, showing what runs on-chain and what runs off-chain",
+      },
+      {
+        heading: "US Regulatory and Legal Requirements",
+        file: "defi-us-rules-by-date.webp",
+        alt: "US rules affecting DeFi by date: the Ooki DAO judgment in June 2023; the IRS DeFi broker rule repealed in April 2025; Roman Storm's conviction on the money-transmitting count in August 2025; SEC staff guidance on non-custodial front ends in April 2026; CFTC perpetuals actions in May 2026; the CLARITY Act stalled in September 2026; the GENIUS Act effective in January 2027; the Storm retrial set for April 2027",
+      },
+      {
+        heading: "The CAPITAL Delivery Method",
+        file: "defi-capital-delivery-method.webp",
+        alt: "Seven-stage DeFi delivery: concept validation; architecture; protocol economics; implementation; testing and audit; assurance and launch; long-term operation",
+      },
+    ],
+  },
+  {
+    key: "blockchain-architecture-design",
+    source: "blockchain-architecture-design-seo/11-page-content.md",
+    h1: "Blockchain Architecture Design: Systems Built for Production",
+    path: "/process/blockchain-architecture-design",
+    navLabel: "Architecture Design",
+    kicker: "Blockchain Architecture Design",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Development Process", path: "/process" },
+    ],
+    meta: {
+      title: "Blockchain Architecture Design Services",
+      description:
+        "Blockchain architecture design for production: chain choice, data placement, keys, upgrades, indexing and RPC, with decision records and a threat model.",
+    },
+    imageDir: "blockchain-architecture-design",
+    og: "og-blockchain-architecture-design.webp",
+    hero: {
+      file: "blockchain-architecture-design-system-layers.webp",
+      alt: "Blockchain architecture design: five layers of a blockchain application (contracts, data and indexing, off-chain services, client and wallets, keys and operations), designed through decision records, a threat model and a build plan",
+    },
+    images: [
+      {
+        heading: "Why Most Blockchain Losses Are Architecture Failures",
+        file: "blockchain-losses-by-cause-h1-2026.webp",
+        alt: "Crypto losses in the first half of 2026 by cause, according to CertiK: wallet compromise $444.5 million, phishing $366.3 million and code vulnerabilities $151.6 million; TRM Labs found infrastructure and operational compromises were about 15% of incidents but about 76% of the $972 million stolen",
+      },
+      {
+        heading: "Three Failure Modes in Blockchain Architecture",
+        file: "blockchain-architecture-failures-2024-2026-timeline.webp",
+        alt: "Architecture failures 2024–2026: WazirX about $230 million in July 2024 through a shared multisig; Radiant Capital about $50 million in October 2024 through malware on signers' devices; Bybit about $1.5 billion in February 2025 through an altered wallet interface; an AWS outage in October 2025 degrading RPC providers; Drift about $280 million in April 2026 through an admin takeover; Kelp DAO about $292 million in April 2026 through a single bridge verifier",
+      },
+      {
+        heading: "The Layers of a Blockchain Application",
+        file: "blockchain-application-layers.webp",
+        alt: "Layers of a blockchain application and the decisions for each: contracts (contract map, roles, invariants, upgrade policy); data and indexing (indexer choice, reorg handling, freshness); off-chain services (what may never block users' funds); client and wallets (wallet types, account abstraction, signing checks); keys and operations (multisig thresholds, timelocks, monitoring, runbooks)",
+      },
+      {
+        heading: "Choosing the Network",
+        file: "blockchain-network-choice-table.webp",
+        alt: "Choosing a network: Ethereum mainnet for high-value assets and deep liquidity; Ethereum layer 2s for consumer apps and payments with a median fee of about 0.16 cents in November 2026; Solana for high-throughput trading and payments; app-specific chains for custom fees, throughput or governance; permissioned networks for regulated firms sharing records",
+      },
+      {
+        heading: "Data Placement and Privacy",
+        file: "blockchain-data-placement-on-chain-off-chain.webp",
+        alt: "Data placement: balances, ownership and positions on-chain with an indexed copy off-chain; business rules in contracts; personal data never on-chain, at most a salted hash, kept in an encrypted database that can be deleted; documents stored off-chain with a hash on-chain; analytics in a warehouse fed by the indexer",
+      },
+      {
+        heading: "Wallets, Accounts and Keys",
+        file: "blockchain-admin-signing-flow.webp",
+        alt: "Admin signing flow: a change is proposed, each signer decodes and simulates it on an independent tool, hardware signers in a multisig approve it, it waits in a timelock while monitoring alerts on the queued change, and only then executes; a guardian can only pause",
+      },
+      {
+        heading: "Indexing, RPC and Infrastructure",
+        file: "blockchain-infrastructure-defaults.webp",
+        alt: "Infrastructure defaults: at least two independent RPC providers with health-checked failover; dedicated or archive nodes only for throughput, trace calls, latency or compliance; a subgraph or a self-hosted indexer such as Ponder, Envio or SQD; content-addressed storage with hashes on-chain; monitoring with OpenZeppelin Monitor, Tenderly or Hypernative after Defender's shutdown in July 2026",
+      },
+      {
+        heading: "What You Receive",
+        file: "blockchain-architecture-deliverables.webp",
+        alt: "Architecture deliverables: architecture decision records, C4 system diagrams, a STRIDE threat model, a data map, a key and role matrix, an infrastructure plan with costs, a test and audit plan, and a build plan with an estimate",
+      },
+      {
+        heading: "The FRAME Delivery Method",
+        file: "blockchain-architecture-frame-method.webp",
+        alt: "Five-stage architecture delivery: frame requirements; risks and threat model; architecture options with decision records; model and prove the riskiest parts; execution plan with test, audit and build estimate",
+      },
+    ],
+  },
+  {
+    key: "blockchain-qa-testing-strategy",
+    source: "blockchain-qa-testing-strategy-seo/11-page-content.md",
+    h1: "Blockchain QA and Testing Services for Smart Contracts and dApps",
+    path: "/service/blockchain-qa-testing-strategy",
+    navLabel: "QA and Testing",
+    kicker: "Blockchain QA and Testing",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Blockchain Testing Services and QA",
+      description:
+        "Blockchain testing services for smart contracts and dApps: invariant and fuzz testing, mutation scores, fork and testnet rehearsals, and wallet E2E tests.",
+    },
+    imageDir: "blockchain-qa-testing-strategy",
+    og: "og-blockchain-qa-testing-strategy.webp",
+    hero: {
+      file: "blockchain-qa-testing-strategy-test-layers.webp",
+      alt: "Blockchain QA and testing services: static analysis and unit tests, fuzz and invariant testing, mutation testing, mainnet fork and testnet rehearsals, wallet end-to-end tests and production monitoring, delivered as a CI suite and an audit evidence pack",
+    },
+    images: [
+      {
+        heading: "Why Testing Still Matters When Most Losses Are Not Code Bugs",
+        file: "blockchain-code-bug-exploits-2023-2026-timeline.webp",
+        alt: "Code-bug exploits 2023–2026 and the tests that target them: Euler about $197 million in March 2023 (solvency invariant); Cetus about $223 million in May 2025 (overflow-check fuzzing); Resupply about $9.8 million in June 2025 (empty-vault scenario); Balancer v2 more than $100 million in November 2025 (rounding invariants); Truebit about $26 million in January 2026 (legacy contract); Secret Network and Axelar about $4.7 million in June 2026 (checks commented out)",
+      },
+      {
+        heading: "Coverage Is Not the Measure",
+        file: "smart-contract-coverage-vs-mutation-testing.webp",
+        alt: "Coverage is not the measure: branch coverage shows which paths tests reach; mutation score shows the share of injected bugs the suite catches; invariant campaigns show how many call sequences ran without breaking a property; Trail of Bits found unit-test coverage had no effect on the number or severity of security flaws",
+      },
+      {
+        heading: "Which Technique Catches Which Bug",
+        file: "blockchain-testing-techniques-catches-misses.webp",
+        alt: "Which testing technique catches which bug: static analysis finds known patterns but misses logic errors; unit tests check expected cases; fuzz tests find edge inputs; invariant tests find call sequences that break system rules; symbolic execution and formal verification prove properties within bounds; fork tests check assumptions about real tokens, oracles and pools",
+      },
+      {
+        heading: "Invariant and Fuzz Testing",
+        file: "smart-contract-invariant-testing-workflow.webp",
+        alt: "Invariant testing workflow: write invariants from the specification and threat model; build handlers for deposits, withdrawals, donations and flash loans; run fuzz campaigns with set budgets; shrink a failure to the shortest call sequence; fix it and keep the sequence as a regression test; turn the invariant into a production monitor",
+      },
+      {
+        heading: "Forks, Testnets and Release Rehearsals",
+        file: "blockchain-test-environments-local-fork-testnet.webp",
+        alt: "Test environments: a local chain for unit, fuzz and invariant tests on every commit; a mainnet fork pinned to a block for real tokens, oracles, pools and upgrade rehearsals; public testnets (Sepolia for applications, Hoodi for validators) for deployment scripts, keepers and timing over days",
+      },
+      {
+        heading: "Frontend and Wallet End-to-End Testing",
+        file: "dapp-wallet-end-to-end-testing-tiers.webp",
+        alt: "dApp and wallet end-to-end testing in two tiers: every commit runs against a local chain with the wagmi mock connector forcing rejected connections, failed signatures and wrong networks; every release candidate runs Playwright with Synpress and real browser wallets; every flow checks that the screen, the signed transaction and the chain agree",
+      },
+      {
+        heading: "Testing, Audits and Bug Bounties",
+        file: "blockchain-testing-vs-audit-vs-bug-bounty.webp",
+        alt: "Testing, audits and bug bounties compared: testing runs on every change by the build team and finds regressions and broken invariants; an independent audit reviews one frozen commit, with most DeFi audits costing $25,000–$100,000; a bug bounty runs from launch, with a median critical payout of $20,000 on Immunefi",
+      },
+      {
+        heading: "What You Receive",
+        file: "blockchain-qa-deliverables-evidence-pack.webp",
+        alt: "Testing deliverables: a property list, a test suite in your repository, CI gates with gas snapshots, storage-layout checks and a mutation threshold, a fuzz campaign report, a mutation report, an audit evidence pack, release reports and monitoring rules",
+      },
+      {
+        heading: "The PROVE Testing Method",
+        file: "blockchain-qa-prove-testing-method.webp",
+        alt: "Five-stage testing method: profile the code and existing tests; rank risks and write properties; operate fuzz, invariant and symbolic campaigns; verify on forks, testnets and real wallets; hand over evidence, CI gates and monitoring rules",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-process-hub",
+    source: "blockchain-development-process-hub-seo/11-page-content.md",
+    h1: "Blockchain Development Process: Six Phases From Idea to Mainnet",
+    path: "/process",
+    navLabel: "Development Process",
+    kicker: "Blockchain Development Process",
+    breadcrumb: [{ name: "Home", path: "/" }],
+    meta: {
+      title: "Blockchain Development Process: 6 Phases",
+      description:
+        "The blockchain development process in six phases, from discovery to mainnet: deliverables, exit gates, timelines and cost for each phase, plus 12 guides.",
+    },
+    imageDir: "blockchain-development-process",
+    og: "og-blockchain-development-process.webp",
+    hero: {
+      file: "blockchain-development-process-six-phases.webp",
+      alt: "The blockchain development process in six phases: discovery and feasibility, architecture and threat model, an optional proof of concept, build and test, audit and launch, then operate and evolve, with a written exit gate after each phase",
+    },
+    slots: {
+      library: "Process guide library grid",
+    },
+    images: [
+      {
+        heading: "The Six Phases at a Glance",
+        file: "blockchain-development-phase-exit-gates.webp",
+        alt: "Exit gates between blockchain development phases: business case accepted before architecture; design questions closed and a fixed quote before build; code frozen with passing invariant and fuzz suites before audit; no open critical or high findings, keys in a multisig and monitoring live before mainnet",
+      },
+      {
+        heading: "2. Architecture and Threat Model",
+        file: "blockchain-architecture-phase-deliverables.webp",
+        alt: "Architecture phase deliverables: architecture decision records for network, data placement and contracts; a threat model with trust boundaries; a key and admin-role matrix; contract interface specifications; a phased estimate and fixed quote",
+      },
+      {
+        heading: "4. Build and Test",
+        file: "blockchain-build-and-test-sprint-loop.webp",
+        alt: "Build and test sprint loop: write the rules the contracts must keep, build contracts and apps, peer review, a CI pipeline running tests, static analysis and gas reports, fuzz and invariant campaigns, then a testnet release and demo at the end of each sprint",
+      },
+      {
+        heading: "5. Audit and Launch",
+        file: "smart-contract-audit-to-mainnet-launch-steps.webp",
+        alt: "From audit to mainnet: book the audit during architecture, freeze code, independent audit, fixes and fix review, launch rehearsal on a testnet with multisig and timelock, then a staged mainnet launch with low limits raised over time",
+      },
+      {
+        heading: "Security Runs Through Every Phase",
+        file: "blockchain-losses-code-bugs-vs-key-compromise-2026.webp",
+        alt: "CertiK H1 2026: code vulnerabilities caused 204 of 344 incidents but about $152 million of $1.32 billion lost, while 33 wallet compromises caused about $445 million and 63 phishing incidents about $366 million; TRM Labs attributed about 76% of H1 2026 losses to infrastructure compromise",
+      },
+      {
+        heading: "How Long Blockchain Development Takes",
+        file: "blockchain-development-timeline-by-project-type.webp",
+        alt: "Typical blockchain development timelines: feasibility and architecture 2–8 weeks; proof of concept 4–10 weeks; MVP 2–4 months; production platform with an independent audit 4–9 months; enterprise or consortium network 6–12 months or more",
+      },
+      {
+        heading: "How the Process Changes by Project Type",
+        file: "blockchain-process-guide-by-project-type.webp",
+        alt: "Which process guide to read by project type: DeFi protocol (DeFi security, oracle integration); crypto exchange (matching engine, key management); asset tokenization (legal structure); enterprise network (governance, consensus); DAO (governance design); bridge (cross-chain architecture); NFT platform (royalty mechanics)",
+      },
+    ],
+  },
+  {
+    key: "blockchain-case-studies-hub",
+    source: "blockchain-case-studies-hub-seo/11-page-content.md",
+    h1: "Blockchain Case Studies: Client Projects and Real-World Deployments",
+    path: "/case-studies",
+    navLabel: "Case Studies",
+    kicker: "Blockchain Case Studies",
+    breadcrumb: [{ name: "Home", path: "/" }],
+    meta: {
+      title: "Blockchain Case Studies and Real Examples",
+      description:
+        "Blockchain case studies from 20 client projects in 11 industries, plus sourced public deployments, failed projects, and how to check any vendor's results.",
+    },
+    imageDir: "blockchain-case-studies",
+    og: "og-blockchain-case-studies.webp",
+    hero: {
+      file: "blockchain-case-studies-by-industry.webp",
+      alt: "Twenty blockchain case studies from client projects in eleven industries: DeFi (4), financial services (3), real estate (3), supply chain (3), retail, luxury goods, entertainment, gaming, climate, healthcare and government",
+    },
+    slots: {
+      library: "Case study library grid",
+    },
+    images: [
+      {
+        heading: "Client Case Studies by Industry",
+        file: "blockchain-case-studies-public-vs-permissioned-networks.webp",
+        alt: "Network choice across the client case studies: public networks (Arbitrum, Polygon, Ethereum) for DeFi, payments, payroll, tokenized real estate, ticketing, loyalty, authentication and carbon credits; permissioned Hyperledger Fabric for procurement, clinical trials, pharmaceutical and automotive traceability and interbank settlement",
+      },
+      {
+        heading: "Selected Results From Client Projects",
+        file: "blockchain-case-study-results-before-after.webp",
+        alt: "Reported before and after figures from five client case studies: payment rail costs $24,000 to $1,400 a month; procurement complaints 34 to 7.5 a year; audit preparation 60 days to about 4 hours; FDA data requests 2–5 days to about 15 minutes; lending protocol $3.2 million undercollateralized scenario found before launch, zero bad debt at 12 months",
+      },
+      {
+        heading: "What Public Blockchain Deployments Show",
+        file: "blockchain-public-deployments-at-scale.webp",
+        alt: "Public blockchain deployments: JPMorgan Kinexys over $7 billion average daily transactions (June 2026); Broadridge Distributed Ledger Repo $345 billion average daily volume (October 2026); Visa stablecoin settlement $7 billion annualized run rate (April 2026); Franklin Templeton BENJI $1.98 billion (April 2026); Siemens €300 million digital bond settled within minutes (2024)",
+      },
+      {
+        heading: "Blockchain Projects That Failed, and Why",
+        file: "blockchain-project-failures-tradelens-asx-marco-polo.webp",
+        alt: "Three blockchain project failures: we.trade shut down in June 2022; ASX halted its distributed-ledger CHESS replacement in November 2022 with a A$245–255 million pre-tax write-off; Maersk and IBM closed TradeLens after full industry collaboration was not achieved; Marco Polo entered liquidation in February 2023 with about €5.2 million of debt",
+      },
+      {
+        heading: "How to Check Any Vendor's Case Studies",
+        file: "how-to-verify-blockchain-case-study-checklist.webp",
+        alt: "Checklist for verifying a blockchain vendor's case study: contract addresses with verified source code, the audit report on the auditor's own site, a reference call with the client, baselines and dates for every result, who built which part, and a working demo",
+      },
+    ],
+  },
+  {
+    key: "blockchain-portfolio",
+    source: "blockchain-portfolio-seo/11-page-content.md",
+    h1: "Blockchain Development Portfolio: Products We Design and Build",
+    path: "/portfolio",
+    navLabel: "Portfolio",
+    kicker: "Blockchain Development Portfolio",
+    breadcrumb: [{ name: "Home", path: "/" }],
+    meta: {
+      title: "Blockchain Development Portfolio",
+      description:
+        "Our blockchain development portfolio: DeFi protocols, NFT marketplaces, wallets, DAO tooling, tokenization platforms and enterprise ledgers, with client case studies.",
+    },
+    imageDir: "blockchain-portfolio",
+    og: "og-blockchain-portfolio.webp",
+    hero: {
+      file: "blockchain-development-portfolio-product-types.webp",
+      alt: "Eight blockchain product types in the Clickmasters portfolio: DeFi protocols, NFT platforms, wallets, DAO and governance tooling, tokenization platforms, payment rails, enterprise ledgers and game economies",
+    },
+    images: [
+      {
+        heading: "Concept Builds",
+        file: "blockchain-portfolio-concept-builds-architecture.webp",
+        alt: "Architecture of four concept builds: lending protocol (markets, interest rate model, liquidation, oracle circuit breaker), NFT marketplace (ERC-721 and ERC-1155 with ERC-2981 royalties, IPFS metadata, gasless relayer), non-custodial wallet (on-device keys, transaction simulation, hardware wallet bridge, EVM and Solana adapters) and DAO governance suite (Governor, timelock, Safe multisig treasury)",
+      },
+      {
+        heading: "Chains and Networks",
+        file: "blockchain-portfolio-chains-and-networks.webp",
+        alt: "Networks used across the portfolio: Arbitrum for DeFi protocols, Polygon for payments, ticketing, loyalty and tokenized assets, Ethereum mainnet for high-value assets and authentication, Hyperledger Fabric for permissioned networks between companies, and Solana for wallet support",
+      },
+      {
+        heading: "How to Evaluate a Blockchain Portfolio",
+        file: "how-to-evaluate-blockchain-portfolio-checklist.webp",
+        alt: "Five checks for any blockchain development portfolio: contract addresses with verified source code, the audit report on the audit firm's site, a reference call with a similar client, which parts the vendor built, and a demo on testnet or production",
+      },
+    ],
+  },
+  {
+    key: "blockchain-example-engagements",
+    source: "blockchain-example-engagements-seo/11-page-content.md",
+    h1: "Example Blockchain Engagements: Scope, Team, Timeline and Cost",
+    path: "/example-engagements",
+    navLabel: "Example Engagements",
+    kicker: "Example Engagements",
+    breadcrumb: [{ name: "Home", path: "/" }],
+    meta: {
+      title: "Example Blockchain Engagements: Scope and Cost",
+      description:
+        "Six example blockchain engagements with scope, team, timeline, deliverables and budget ranges: DeFi, tokenization, supply chain, NFT gaming, logistics and wallets.",
+    },
+    imageDir: "blockchain-example-engagements",
+    og: "og-blockchain-example-engagements.webp",
+    hero: {
+      file: "example-blockchain-engagements-timeline-and-budget.webp",
+      alt: "Six example blockchain engagements with timeline and typical budget: DeFi lending protocol 4–6 months, $150,000–$300,000; real estate tokenization 3–5 months, $90,000–$180,000; supply chain traceability 4–6 months, $120,000–$250,000; NFT gaming marketplace 3–4 months, $80,000–$160,000; logistics ledger integration 2–3 months, $50,000–$100,000; Web3 wallet 4–6 months, $120,000–$250,000",
+    },
+    images: [
+      {
+        heading: "What Every Engagement Includes",
+        file: "blockchain-engagement-phases-scoping-to-launch.webp",
+        alt: "How a blockchain engagement runs: a 2–3 week scoping sprint ends in a fixed quote, the build runs in sprints with weekly testnet demos, contracts that hold value go to an independent audit, then a staged mainnet launch and ongoing support",
+      },
+      {
+        heading: "How Engagements Are Structured",
+        file: "blockchain-engagement-models-fixed-team-retainer.webp",
+        alt: "Three blockchain engagement models: fixed-scope phases with a fixed quote per phase when the scope can be written down; a dedicated team on a monthly fee for products that keep changing; a retainer for operations, upgrades and monitoring after launch",
+      },
+      {
+        heading: "What Changes the Budget",
+        file: "what-changes-blockchain-project-budget.webp",
+        alt: "Six factors that change a blockchain project budget: amount of custom contract logic, value at risk, chains and languages, user-facing apps, integrations, and compliance requirements",
+      },
+    ],
+  },
+  {
+    key: "case-study-defi-lending-protocol",
+    source: "case-study-defi-lending-protocol-seo/11-page-content.md",
+    h1: "DeFi Lending Protocol: $48M TVL, Zero Bad Debt, Critical Flaw Caught Before Launch",
+    path: "/case-studies/case-study-defi-lending-protocol",
+    navLabel: "DeFi Lending Protocol",
+    kicker: "Case Study",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Case Studies", path: "/case-studies" },
+    ],
+    meta: {
+      title: "DeFi Lending Case Study: $48M TVL, Zero Bad Debt",
+      description:
+        "How pre-launch stress testing found a $3.2M bad-debt scenario in a DeFi lending protocol on Arbitrum, and the fix that led to $48M TVL and zero bad debt.",
+    },
+    imageDir: "case-studies",
+    og: "og-case-study-defi-lending-protocol.webp",
+    hero: {
+      file: "case-study-defi-lending-protocol.webp",
+      alt: "DeFi lending protocol on Arbitrum: economic model, stress tests, audit and staged launch; $48M TVL, $3.2M bad-debt scenario fixed before launch, zero bad debt",
+    },
+    images: [
+      {
+        heading: "The Pre-Launch Finding That Changed the Design",
+        file: "defi-lending-stress-test-before-after-fix.webp",
+        alt: "Stress test of a DeFi lending protocol under a 40% ETH drop in four hours: the proposed design (140% collateral ratio, flat 5% liquidation bonus) left $3.2 million of bad debt by week 3; the revised design (150% ETH and 160% WBTC ratios, tiered 5/8/12% bonus, 50% close factor) liquidated every position in time with zero bad debt",
+      },
+      {
+        heading: "The Fix: Tiered Liquidation Bonuses",
+        file: "defi-lending-tiered-liquidation-bonus.webp",
+        alt: "Tiered liquidation bonus by health factor: 5% between 0.9 and 1.0, 8% between 0.8 and 0.9, and 12% below 0.8, so liquidators clear the riskiest positions first",
+      },
+      {
+        heading: "Oracle and circuit breaker",
+        file: "defi-lending-oracle-circuit-breaker.webp",
+        alt: "Oracle and circuit breaker flow: Chainlink price feed, a staleness check that rejects prices older than one hour, and a 15% hourly deviation check that pauses new borrowing while liquidations continue",
+      },
+    ],
+  },
+  {
+    key: "case-study-supply-chain-blockchain-pharma",
+    source: "case-study-supply-chain-blockchain-pharma-seo/11-page-content.md",
+    h1: "Pharmaceutical Supply Chain: DSCSA Traceability on Hyperledger Fabric and 90% Lower Audit Cost",
+    path: "/case-studies/case-study-supply-chain-blockchain-pharma",
+    navLabel: "Pharma DSCSA Traceability",
+    kicker: "Case Study",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Case Studies", path: "/case-studies" },
+    ],
+    meta: {
+      title: "DSCSA Blockchain Case Study: 90% Lower Audit Cost",
+      description:
+        "How a US drug distributor serving 4,200 pharmacies cut FDA query time from 3–5 days to 200ms and audit cost by 90% with a DSCSA ledger on Hyperledger Fabric.",
+    },
+    imageDir: "case-studies",
+    og: "og-case-study-supply-chain-blockchain-pharma.webp",
+    hero: {
+      file: "case-study-supply-chain-blockchain-pharma.webp",
+      alt: "Pharmaceutical supply chain on Hyperledger Fabric: distributor, suppliers and pharmacy chains share lot records; FDA queries in 200ms, audit cost $84,000 to $8,400, recall scope in 45 minutes",
+    },
+    images: [
+      {
+        heading: "The Regulatory Driver",
+        file: "pharma-dscsa-deadline-timeline.webp",
+        alt: "DSCSA timeline: law passed November 2013; enhanced drug distribution security requirements effective 27 November 2023; FDA stabilization period to 27 November 2024; exemptions ended 27 May 2025 for manufacturers and repackagers, 27 August 2025 for wholesale distributors and 27 November 2025 for larger dispensers; small dispensers exempt to 27 November 2027",
+      },
+      {
+        heading: "What We Built",
+        file: "pharma-dscsa-fabric-network.webp",
+        alt: "Hyperledger Fabric network for DSCSA lot tracing: 8 nodes (one distributor, four suppliers and three pharmacy chains) on one shared channel with a Raft ordering service; each member keeps a full copy of lot creation, receipt and dispense events",
+      },
+      {
+        heading: "The Recall Test",
+        file: "pharma-dscsa-recall-lot-query.webp",
+        alt: "Recall lot query: lot creation, receipt and dispense events are linked by lot number, so one query returned every affected pharmacy out of 4,200 accounts in 2.3 seconds, against 3 business days before the ledger; recall notices went out within 4 hours of the FDA alert",
+      },
+    ],
+  },
+  {
+    key: "case-study-manufacturing-supply-chain-blockchain",
+    source: "case-study-manufacturing-supply-chain-blockchain-seo/11-page-content.md",
+    h1: "Automotive Parts Supply Chain: 22 Suppliers on Hyperledger Fabric and 5-Second Component Traceability",
+    path: "/case-studies/case-study-manufacturing-supply-chain-blockchain",
+    navLabel: "Auto Parts Supply Chain",
+    kicker: "Case Study",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Case Studies", path: "/case-studies" },
+    ],
+    meta: {
+      title: "Auto Parts Blockchain Case Study: 5-Second Trace",
+      description:
+        "How a Tier 1 auto parts maker put 22 suppliers on Hyperledger Fabric: component tracing from 3–5 days to 5 seconds, audit cost down 86%, payback 11.3 months.",
+    },
+    imageDir: "case-studies",
+    og: "og-case-study-manufacturing-supply-chain-blockchain.webp",
+    hero: {
+      file: "case-study-manufacturing-supply-chain-blockchain.webp",
+      alt: "Automotive parts supply chain on Hyperledger Fabric: 22 suppliers, a Tier 1 manufacturer and 3 automakers share component records; tracing in 5 seconds, audit cost $86,000 to $12,000, payback 11.3 months",
+    },
+    images: [
+      {
+        heading: "Technical Architecture",
+        file: "auto-parts-fabric-network-26-nodes.webp",
+        alt: "Hyperledger Fabric network for auto parts traceability: 22 supplier nodes write component lots, the Tier 1 manufacturer node records custody and installation, 3 automaker nodes have read-only auditor access, and a Raft ordering service with 3 ordering nodes serves one shared channel without prices or commercial terms",
+      },
+      {
+        heading: "Data recorded on-chain",
+        file: "auto-parts-recall-trace-before-after.webp",
+        alt: "Recall trace before and after: in 2022 a manual trace through 22 suppliers' paper and PDF records took 4.5 days against a 24-hour automaker SLA; on the ledger a query from vehicle VIN to installation, component lot, custody transfers and supplier batch with its quality test hash takes 5 seconds",
+      },
+    ],
+  },
+  {
+    key: "case-study-supply-chain-transparency-coffee",
+    source: "case-study-supply-chain-transparency-coffee-seo/11-page-content.md",
+    h1: "Specialty Coffee Supply Chain Transparency: Single-Origin Traceability on Polygon and a $3–5/lb Wholesale Premium",
+    path: "/case-studies/case-study-supply-chain-transparency-coffee",
+    navLabel: "Specialty Coffee Traceability",
+    kicker: "Case Study",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Case Studies", path: "/case-studies" },
+    ],
+    meta: {
+      title: "Coffee Blockchain Traceability: $3–5/lb Premium",
+      description:
+        "How a specialty coffee roaster put farm-to-roast origin records on Polygon with QR codes: a 52% scan rate, 7 new wholesale accounts and a $3–5/lb premium.",
+    },
+    imageDir: "case-studies",
+    og: "og-case-study-supply-chain-transparency-coffee.webp",
+    hero: {
+      file: "case-study-supply-chain-transparency-coffee.webp",
+      alt: "Specialty coffee origin traceability: farm GPS, elevation, process and harvest date recorded per lot on Polygon PoS and opened by a QR code on each bag; 52% scan rate and a $3–5/lb wholesale premium reported by the roaster",
+    },
+    images: [
+      {
+        heading: "What We Built",
+        file: "coffee-origin-farm-to-bag-flow.webp",
+        alt: "Coffee origin registry flow: origin data from the farm (GPS coordinates, farm name, elevation, process method, harvest date) is registered as one batch token per lot on Polygon PoS, the roaster links the lot to retail bags, and a QR code on each bag opens a web page that reads the on-chain record, with no wallet or app needed",
+      },
+      {
+        heading: "The premium",
+        file: "coffee-origin-premium-economics.webp",
+        alt: "Coffee origin premium economics reported by the client: an average wholesale premium of $3.50 per pound across 50,000 pounds a year gives about $175,000 of additional annual revenue, 3.9 times the $45,000 build cost in the first year",
+      },
+    ],
+  },
+  {
+    key: "case-study-tokenized-real-estate-fund",
+    source: "case-study-tokenized-real-estate-fund-seo/11-page-content.md",
+    h1: "Tokenized Real Estate Fund: $2M Raised From 182 Investors at a $1,000 Minimum",
+    path: "/case-studies/case-study-tokenized-real-estate-fund",
+    navLabel: "Tokenized Real Estate Fund",
+    kicker: "Case Study",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Case Studies", path: "/case-studies" },
+    ],
+    meta: {
+      title: "Tokenized Real Estate Fund: $2M From 182 Investors",
+      description:
+        "How a Texas fund manager tokenized a $2.4M Austin multifamily property under SEC Rule 506(c): $2M raised from 182 accredited investors at a $1,000 minimum.",
+    },
+    imageDir: "case-studies",
+    og: "og-case-study-tokenized-real-estate-fund.webp",
+    hero: {
+      file: "case-study-tokenized-real-estate-fund.webp",
+      alt: "Tokenized real estate fund for a 12-unit Austin multifamily property: Delaware LLC, 2,000 ERC-1400 tokens at $1,000 on Polygon PoS, $2M raised from 182 accredited investors, monthly USDC rent in 4 minutes",
+    },
+    images: [
+      {
+        heading: "The Structure: One Property, One LLC, 2,000 Tokens",
+        file: "re-fund-token-structure.webp",
+        alt: "Structure of a tokenized real estate fund: a 12-unit Austin multifamily property appraised at $2.4 million is owned by a Delaware LLC, whose membership interests are split into 2,000 ERC-1400 tokens at $1,000 on Polygon PoS and sold to 182 verified accredited investors for $2 million; Rule 506(c), Parallel Markets KYC and accreditation, and Securitize as transfer agent form the compliance layer",
+      },
+      {
+        heading: "Monthly rent distributions",
+        file: "re-fund-rent-distribution-flow.webp",
+        alt: "Monthly rent distribution in a tokenized real estate fund: the property manager deposits net rent, the distribution contract splits it by token balance and pays USDC to all 182 holders within 4 minutes, compared with about 5 business days for a wire transfer run",
+      },
+    ],
+  },
+  {
+    key: "case-study-real-estate-tokenization",
+    source: "case-study-real-estate-tokenization-seo/11-page-content.md",
+    h1: "Real Estate Tokenization: $5M Property, 340 Investors, Fully Subscribed in 22 Days",
+    path: "/case-studies/case-study-real-estate-tokenization",
+    navLabel: "Real Estate Tokenization",
+    kicker: "Case Study",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Case Studies", path: "/case-studies" },
+    ],
+    meta: {
+      title: "Real Estate Tokenization Case Study: 340 Investors",
+      description:
+        "How a developer tokenized a $5M mixed-use property under SEC Rule 506(c): 340 investors at a $1,000 minimum, fully subscribed in 22 days, USDC payouts.",
+    },
+    imageDir: "case-studies",
+    og: "og-case-study-real-estate-tokenization.webp",
+    hero: {
+      file: "case-study-real-estate-tokenization.webp",
+      alt: "Real estate tokenization of a $5M mixed-use property: Delaware LLC with 5,000 units at $1,000 under Rule 506(c), 340 investors, fully subscribed in 22 days, quarterly USDC distributions in 4 minutes",
+    },
+    images: [
+      {
+        heading: "Legal Structure: Delaware LLC and Rule 506(c)",
+        file: "re-token-spv-structure.webp",
+        alt: "Legal structure of a $5 million real estate tokenization: a mixed-use property with $310,000 net operating income is owned by a Delaware LLC SPV, whose equity is split into 5,000 membership units at $1,000 each, held as tokens by 340 investors; Rule 506(c) allows public advertising, requires every buyer to be accredited and verified, and requires a Form D within 15 days of the first sale",
+      },
+      {
+        heading: "Results: Traditional Raise vs Tokenized Offering",
+        file: "re-token-traditional-vs-tokenized.webp",
+        alt: "Traditional raise compared with the tokenized offering for a $5 million property: minimum investment $250,000 vs $1,000; 8 to 15 investors vs 340; 60 to 90 days to close vs 22 days to full subscription; quarterly distributions in 3 business days at an estimated $8,500 vs 4 minutes at about $12 in network fees",
+      },
+    ],
+  },
+  {
+    key: "case-study-smart-contract-escrow-real-estate",
+    source: "case-study-smart-contract-escrow-real-estate-seo/11-page-content.md",
+    h1: "Smart Contract Escrow for Commercial Real Estate: Closings Cut From 23 Days to 47 Hours",
+    path: "/case-studies/case-study-smart-contract-escrow-real-estate",
+    navLabel: "Smart Contract Escrow",
+    kicker: "Case Study",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Case Studies", path: "/case-studies" },
+    ],
+    meta: {
+      title: "Smart Contract Escrow Case Study: 47-Hour Closings",
+      description:
+        "How a PropTech company used smart contract escrow for commercial real estate: 5 wallet-confirmed conditions, closings cut from 23 days to 47 hours, 0 disputes.",
+    },
+    imageDir: "case-studies",
+    og: "og-case-study-smart-contract-escrow-real-estate.webp",
+    hero: {
+      file: "case-study-smart-contract-escrow-real-estate.webp",
+      alt: "Smart contract escrow for commercial real estate: buyer USDC held until title, financing, inspection and appraisal are confirmed by authorized wallets and a 24-hour dispute window passes; 14 closings in 6 months, 0 disputes",
+    },
+    images: [
+      {
+        heading: "The Problem: Sequential, Manually Coordinated Closings",
+        file: "cre-escrow-sequential-vs-parallel.webp",
+        alt: "Commercial real estate closing steps run one after another in a traditional closing: title search 7 to 14 days, financing 5 to 10 days, inspection 3 to 7 days, appraisal 5 to 10 days and documentary review 3 to 5 days, 21 to 45 days in total; with smart contract escrow the title company, lender, inspector and appraiser confirm in parallel and funds release after a 24-hour dispute window",
+      },
+      {
+        heading: "The Solution: Five Conditions, Five Authorized Wallets",
+        file: "cre-escrow-five-conditions.webp",
+        alt: "Smart contract escrow with five release conditions: the buyer deposits USDC at signing; the title company, lender, inspector and appraiser each confirm one condition from their own authorized wallet; after a 24-hour dispute window with no dispute, the contract releases the funds to the seller",
+      },
+      {
+        heading: "The 24-hour dispute window and arbitration",
+        file: "cre-escrow-dispute-window.webp",
+        alt: "Dispute window in smart contract escrow: after the last condition is confirmed a 24-hour window opens; with no dispute the funds release to the seller; if either party raises a dispute the funds stay locked until the neutral arbitrator named in the purchase contract submits a decision from an authorized wallet, and the contract carries it out",
+      },
+    ],
+  },
+  {
+    key: "case-study-nft-loyalty-program-retail",
+    source: "case-study-nft-loyalty-program-retail-seo/11-page-content.md",
+    h1: "NFT Loyalty Program for a 14-Location Restaurant Group: 340% More Repeat Visits in 90 Days",
+    path: "/case-studies/case-study-nft-loyalty-program-retail",
+    navLabel: "NFT Loyalty Program",
+    kicker: "Case Study",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Case Studies", path: "/case-studies" },
+    ],
+    meta: {
+      title: "NFT Loyalty Case Study: 340% More Repeat Visits",
+      description:
+        "How a 14-location restaurant group replaced a $4,800/month points platform with NFT loyalty tokens on Polygon: 340% more repeat visits, 6.4-month payback.",
+    },
+    imageDir: "case-studies",
+    og: "og-case-study-nft-loyalty-program-retail.webp",
+    hero: {
+      file: "case-study-nft-loyalty-program-retail.webp",
+      alt: "NFT loyalty program for a 14-location restaurant group: Bronze, Silver and Gold ERC-1155 tokens on Polygon claimed with a Google or Apple login; repeat visits up 340% and platform cost down from $4,800 to $420 a month",
+    },
+    images: [
+      {
+        heading: "The token tiers",
+        file: "nft-loyalty-tier-ladder.webp",
+        alt: "Three ERC-1155 loyalty tiers on Polygon: Bronze Guest after the first visit, Silver Regular after 10 visits with a 10% discount, and Gold VIP after 50 visits with a 20% discount and monthly event access, capped at 500 tokens; Silver and Gold can be given to friends",
+      },
+      {
+        heading: "Onboarding without a seed phrase",
+        file: "nft-loyalty-social-login-flow.webp",
+        alt: "Customer onboarding flow: sign in with Google or Apple, Magic creates a non-custodial wallet in the background, the customer sees Your loyalty token, the POS counts visits and the till applies the tier discount; 78% of new loyalty signups finished setup on the first visit",
+      },
+      {
+        heading: "Results at 90 Days",
+        file: "nft-loyalty-cost-payback.webp",
+        alt: "Loyalty program cost before and after: the points platform cost $4,800 a month, the NFT program costs $420 a month in infrastructure, a 91% cut; the $28,000 build paid back in 6.4 months while monthly repeat visits rose from 1,840 to 8,096",
+      },
+    ],
+  },
+  {
+    key: "case-study-nft-ticketing-music-festival",
+    source: "case-study-nft-ticketing-music-festival-seo/11-page-content.md",
+    h1: "NFT Ticketing for a Music Festival: $47,200 in Resale Royalties and Zero Fake Tickets",
+    path: "/case-studies/case-study-nft-ticketing-music-festival",
+    navLabel: "NFT Ticketing for a Music Festival",
+    kicker: "Case Study",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Case Studies", path: "/case-studies" },
+    ],
+    meta: {
+      title: "NFT Ticketing Case Study: $47,200 Resale Revenue",
+      description:
+        "How a mid-size festival moved to ERC-1155 NFT tickets with a 2.5× resale cap and 20% royalty: $47,200 in resale revenue and zero fake tickets at the gate.",
+    },
+    imageDir: "case-studies",
+    og: "og-case-study-nft-ticketing-music-festival.webp",
+    hero: {
+      file: "case-study-nft-ticketing-music-festival.webp",
+      alt: "NFT ticketing for a mid-size music festival: ERC-1155 tickets on Polygon with a 2.5× resale cap and a 20% royalty to the festival; $47,200 in resale revenue and zero counterfeit disputes at the gate",
+    },
+    images: [
+      {
+        heading: "How the resale cap and royalty work",
+        file: "festival-tickets-resale-cap-royalty.webp",
+        alt: "Resale flow for NFT festival tickets: a fan lists a ticket, the festival's resale contract rejects any price above 2.5 times face value, and on a valid sale sends 20% to the festival and 80% to the seller before moving the ticket to the buyer; 312 listings above the cap were blocked",
+      },
+      {
+        heading: "Results After the First Festival",
+        file: "festival-tickets-before-after.webp",
+        alt: "Festival ticketing before and after NFT tickets: counterfeit gate disputes fell from 18 to 0, festival resale revenue rose from $0 to $47,200, the average GA resale price fell from 4.2 to 2.3 times face value, and VIP sell-through went from 5 weeks to 11 hours",
+      },
+    ],
+  },
+  {
+    key: "case-study-luxury-goods-authentication-blockchain",
+    source: "case-study-luxury-goods-authentication-blockchain-seo/11-page-content.md",
+    h1: "Luxury Goods Authentication: NFC Chips and NFT Passports for 14,200 Leather Products",
+    path: "/case-studies/case-study-luxury-goods-authentication-blockchain",
+    navLabel: "Luxury Goods Authentication",
+    kicker: "Case Study",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Case Studies", path: "/case-studies" },
+    ],
+    meta: {
+      title: "Luxury Goods Authentication Case Study: NFC + NFT",
+      description:
+        "How a US leather brand added NFC chips and Ethereum NFT passports to 14,200 products: 763 counterfeits found, 31% scan rate, warranty signups 12% to 67%.",
+    },
+    imageDir: "case-studies",
+    og: "og-case-study-luxury-goods-authentication-blockchain.webp",
+    hero: {
+      file: "case-study-luxury-goods-authentication-blockchain.webp",
+      alt: "Luxury goods authentication for a US leather goods brand: NFC chips linked to ERC-721 passports on Ethereum; 14,200 products registered, 763 counterfeits confirmed and warranty registration up from 12% to 67%",
+    },
+    images: [
+      {
+        heading: "The customer scan",
+        file: "luxury-passport-scan-flow.webp",
+        alt: "Luxury goods authentication scan: the buyer taps the product's NFC chip with a phone, a verification page looks up the matching ERC-721 passport on Ethereum, a genuine product shows its passport and offers warranty registration, and an unrecognized product is reported to the brand's team, which confirmed 763 counterfeits in 12 months",
+      },
+      {
+        heading: "Results at 12 Months",
+        file: "luxury-passport-results.webp",
+        alt: "Twelve-month results of NFC and NFT authentication for a leather goods brand: 14,200 products authenticated, 763 counterfeits confirmed, 31% customer verification rate, warranty registration up from 12% to 67%, 12 new wholesale accounts and an 8% average price premium",
+      },
+    ],
+  },
+  {
+    key: "case-study-blockchain-government-procurement",
+    source: "case-study-blockchain-government-procurement-seo/11-page-content.md",
+    h1: "Government Procurement on Blockchain: 78% Fewer Bid Manipulation Complaints, Audit Prep in 4 Hours",
+    path: "/case-studies/case-study-blockchain-government-procurement",
+    navLabel: "Government Procurement",
+    kicker: "Case Study",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Case Studies", path: "/case-studies" },
+    ],
+    meta: {
+      title: "Procurement Blockchain: 78% Fewer Bid Complaints",
+      description:
+        "How a US state procurement office used Hyperledger Fabric to make bids tamper-evident: 78% fewer bid complaints and audit prep cut from 60 days to 4 hours.",
+    },
+    imageDir: "case-studies",
+    og: "og-case-study-blockchain-government-procurement.webp",
+    hero: {
+      file: "case-study-blockchain-government-procurement.webp",
+      alt: "State procurement blockchain on Hyperledger Fabric: bid hashes and timestamps shared with auditors, inspector general and a watchdog; complaints down 78%, audit preparation from 60 days to 4 hours",
+    },
+    images: [
+      {
+        heading: "The Network We Built",
+        file: "procurement-fabric-oversight-network.webp",
+        alt: "Hyperledger Fabric procurement network with five nodes: the state procurement office submits bid records, while the state auditor, federal auditor and inspector general hold read-only copies and an independent anti-corruption watchdog holds an oversight copy of the same ledger",
+      },
+      {
+        heading: "How a Sealed Bid Is Recorded",
+        file: "procurement-sealed-bid-hash-lifecycle.webp",
+        alt: "Sealed bid lifecycle: the vendor submits a bid through the portal, the portal computes a SHA-256 hash, the hash and submission time are written to the ledger, the documents stay encrypted off-chain, and at opening the bid is hashed again and matched against the ledger",
+      },
+      {
+        heading: "Why complaints fell rather than disappeared",
+        file: "procurement-investigation-cost-before-after.webp",
+        alt: "Bid manipulation complaints fell from 34 to an average of 7.5 a year, a 78% reduction, cutting annual investigation cost at $85,000 per case from $2.89 million to $637,500, a saving of about $2.25 million a year against a $318,000 build cost",
+      },
+    ],
+  },
+  {
+    key: "case-study-clinical-trial-blockchain",
+    source: "case-study-clinical-trial-blockchain-seo/11-page-content.md",
+    h1: "Clinical Trial Data on Blockchain: A Part 11 Audit Trail Finding Resolved, FDA Data Requests in 15 Minutes",
+    path: "/case-studies/case-study-clinical-trial-blockchain",
+    navLabel: "Clinical Trial Data Integrity",
+    kicker: "Case Study",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Case Studies", path: "/case-studies" },
+    ],
+    meta: {
+      title: "Clinical Trial Blockchain: Part 11 Audit Trail Fix",
+      description:
+        "How a CRO replaced an audit log its admin could edit with a Fabric ledger shared with the sponsor and an auditor. FDA data requests now take 15 minutes.",
+    },
+    imageDir: "case-studies",
+    og: "og-case-study-clinical-trial-blockchain.webp",
+    hero: {
+      file: "case-study-clinical-trial-blockchain.webp",
+      alt: "Clinical trial audit trail on Hyperledger Fabric shared by a CRO, the sponsor and an independent auditor: FDA audit-trail finding resolved, data requests answered in 15 minutes instead of 2 to 5 days",
+    },
+    images: [
+      {
+        heading: "What 21 CFR Part 11 Requires of an Audit Trail",
+        file: "clinical-part11-requirements-map.webp",
+        alt: "21 CFR Part 11 controls mapped to the system: section 11.10(e) secure time-stamped audit trail written by the system to a shared ledger, changes that do not obscure earlier entries, 11.10(a) validation, 11.10(d) and (g) access and authority checks, 11.50 signature name, time and meaning, and 11.70 signatures linked to the record version",
+      },
+      {
+        heading: "Why the Database Audit Log Failed",
+        file: "clinical-part11-admin-vs-ledger.webp",
+        alt: "Before and after: in the old database the administrator account could edit or delete audit log rows, which FDA cited; in the new design the CRO, the sponsor and an independent auditor each hold a hash-chained copy of the audit history, so an edit at one node no longer matches the other two",
+      },
+      {
+        heading: "The Solution: A Three-Party Audit Ledger",
+        file: "clinical-part11-audit-event-flow.webp",
+        alt: "Audit event flow: a user enters, changes or queries data in the clinical database; the system creates an audit event with record ID, user, action, timestamp, reason and a SHA-256 hash of the record version; the CRO, sponsor and independent auditor all endorse it; it is added to each ledger copy, while patient data stays off the ledger",
+      },
+    ],
+  },
+  {
+    key: "case-study-carbon-credit-tokenization",
+    source: "case-study-carbon-credit-tokenization-seo/11-page-content.md",
+    h1: "Carbon Credit Tokenization: A Registry on Polygon With 30-Second Transfers and No Double Counting Since Launch",
+    path: "/case-studies/case-study-carbon-credit-tokenization",
+    navLabel: "Carbon Credit Tokenization",
+    kicker: "Case Study",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Case Studies", path: "/case-studies" },
+    ],
+    meta: {
+      title: "Carbon Credit Tokenization: 30-Second Transfers",
+      description:
+        "How a carbon registry issued ERC-1155 credit tokens on Polygon with on-chain retirement: transfers cut from 5–15 days to 30 seconds, zero double counting.",
+    },
+    imageDir: "case-studies",
+    og: "og-case-study-carbon-credit-tokenization.webp",
+    hero: {
+      file: "case-study-carbon-credit-tokenization.webp",
+      alt: "Carbon credit registry on Polygon issuing ERC-1155 tokens with on-chain retirement: transfers in 30 seconds instead of 5 to 15 business days and no double-counting incidents since launch",
+    },
+    images: [
+      {
+        heading: "Where Tokenization Stands With the Major Standards",
+        file: "carbon-registry-standards-timeline.webp",
+        alt: "Timeline of standards positions on carbon credit tokens: November 2021 Verra says unauthorized tokens are not recognized as its credits; May 2022 Verra bans tokens created from retired credits; August to November 2022 Verra consults on immobilizing live credits to back tokens; September 2022 Gold Standard consults on conditions for written consent; 2023 to 2024 ICVCM Core Carbon Principles require registry tracking and no double counting",
+      },
+      {
+        heading: "The Design: ERC-1155 Credits With On-Chain Retirement",
+        file: "carbon-registry-token-lifecycle.webp",
+        alt: "Carbon credit token lifecycle on Polygon: the registry verifies a project and mints ERC-1155 tokens, one token ID per project vintage and one token per tonne of CO2e with the verification report hash in metadata; verified holders transfer them in about 30 seconds; retirement burns the tokens and records beneficiary, purpose and date",
+      },
+      {
+        heading: "How on-chain retirement stops double counting",
+        file: "carbon-registry-double-count-before-after.webp",
+        alt: "Before and after: in the database registry credit status was updated by hand and the same credits were sold twice in three incidents in the prior year; on the token registry a credit sits in one account at a time and retirement burns it, with zero double-counting incidents since launch",
+      },
+    ],
+  },
+  {
+    key: "case-study-blockchain-settlement-financial-services",
+    source: "case-study-blockchain-settlement-financial-services-seo/11-page-content.md",
+    h1: "Blockchain Settlement Case Study: $1.86M Saved a Year, 10 Business Days to 4 Minutes",
+    path: "/case-studies/case-study-blockchain-settlement-financial-services",
+    navLabel: "Blockchain Settlement (Financial Services)",
+    kicker: "Case Study",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Case Studies", path: "/case-studies" },
+    ],
+    meta: {
+      title: "Blockchain Settlement Case Study: $1.86M Saved",
+      description:
+        "How a US financial services firm moved 2,200 monthly vendor payments to USDC settlement on Hyperledger Fabric: 10 days to 4 minutes and $1.86M saved a year.",
+    },
+    imageDir: "case-studies",
+    og: "og-case-study-blockchain-settlement-financial-services.webp",
+    hero: {
+      file: "case-study-blockchain-settlement-financial-services.webp",
+      alt: "Blockchain settlement network for a US financial services company: Hyperledger Fabric for payment records and USDC on Polygon for settlement; 2,200 vendor payments a month, 10 business days to 4 minutes, annual cost $2,058,000 to $194,112",
+    },
+    images: [
+      {
+        heading: "The Client and the Problem",
+        file: "settlement-annual-cost-before-after.webp",
+        alt: "Annual cost of 2,200 monthly cross-border vendor payments before and after blockchain settlement: wire fees fell from $1,188,000 to $2,112, reconciliation staff from $476,000 to $60,000 and working capital float from $394,000 to zero, while compliance tooling ($48,000) and network infrastructure ($84,000) were added; total $2,058,000 to $194,112",
+      },
+      {
+        heading: "Network design",
+        file: "settlement-fabric-network-usdc.webp",
+        alt: "Settlement network design: the client submits payment instructions to a private Hyperledger Fabric network shared with 6 anchor receiving banks, 3 correspondent banks and a read-only auditor node; a trusted oracle links Fabric to USDC transfers on Polygon, which pay the receiving banks",
+      },
+      {
+        heading: "Payment flow",
+        file: "settlement-payment-flow-4-minutes.webp",
+        alt: "Payment flow in about 4 minutes: the accounts payable system creates an instruction, an integration layer submits it to Fabric, chaincode validates vendor, limits and screening, USDC moves on Polygon, the oracle confirms and Fabric records settlement, and a webhook lets the ERP reconcile automatically",
+      },
+    ],
+  },
+  {
+    key: "case-study-stablecoin-payroll-protocol",
+    source: "case-study-stablecoin-payroll-protocol-seo/11-page-content.md",
+    h1: "USDC Contractor Payroll: 340 Contractors Paid in One Transaction, $417,840 Saved a Year",
+    path: "/case-studies/case-study-stablecoin-payroll-protocol",
+    navLabel: "Stablecoin Payroll (USDC)",
+    kicker: "Case Study",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Case Studies", path: "/case-studies" },
+    ],
+    meta: {
+      title: "Stablecoin Payroll Case Study: $418K Saved a Year",
+      description:
+        "How a US SaaS company moved 340 contractors in 47 countries from wires to USDC payroll on Polygon: one batch transaction a run and $417,840 saved a year.",
+    },
+    imageDir: "case-studies",
+    og: "og-case-study-stablecoin-payroll-protocol.webp",
+    hero: {
+      file: "case-study-stablecoin-payroll-protocol.webp",
+      alt: "USDC contractor payroll on Polygon PoS for a US SaaS company: Magic Link wallet onboarding and one batch payment transaction for 340 contractors in 47 countries; payment cost $35,000 to $180 a month",
+    },
+    images: [
+      {
+        heading: "Contractor onboarding with Magic Link",
+        file: "payroll-magic-link-onboarding.webp",
+        alt: "Contractor onboarding with Magic Link: an email invitation, email login that creates a USDC wallet without a seed phrase, confirmation of payment details, then the first USDC pay run; average 8 minutes, 94% of 340 contractors onboarded within 7 days",
+      },
+      {
+        heading: "The payroll contract: one transaction for 340 payments",
+        file: "payroll-batchpay-one-transaction.webp",
+        alt: "Batch payroll on Polygon PoS: finance approves 340 invoices, the treasury wallet funds the payroll contract, and a single batchPay() call sends each contractor the exact USDC invoice amount in one transaction for $0.08 to $0.12 in gas",
+      },
+      {
+        heading: "What Changed for Contractors",
+        file: "payroll-wire-vs-usdc-contractor-view.webp",
+        alt: "Wire transfers compared with USDC payroll after 12 months: arrival time 3 to 7 business days versus under 4 minutes, failed or returned payments 8.4 a month versus 0, contractor satisfaction 54% versus 91%, and monthly processing cost $35,000 versus $180",
+      },
+    ],
+  },
+  {
+    key: "case-study-cross-border-payment-blockchain",
+    source: "case-study-cross-border-payment-blockchain-seo/11-page-content.md",
+    h1: "US–Philippines Payment Rail: 200 Contractors Paid in USDC, Friction Cost Down 94%",
+    path: "/case-studies/case-study-cross-border-payment-blockchain",
+    navLabel: "US–Philippines Payment Rail",
+    kicker: "Case Study",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Case Studies", path: "/case-studies" },
+    ],
+    meta: {
+      title: "US–Philippines USDC Payment Rail: 94% Lower Cost",
+      description:
+        "How a US staffing company paid 200 contractors in the Philippines in USDC on Polygon with local peso cash-out: 15-minute settlement, $271,200 saved a year.",
+    },
+    imageDir: "case-studies",
+    og: "og-case-study-cross-border-payment-blockchain.webp",
+    hero: {
+      file: "case-study-cross-border-payment-blockchain.webp",
+      alt: "US–Philippines payment rail for a US staffing company: USDC on Polygon to 200 contractors with peso cash-out at a local exchange; monthly friction cost $24,000 to $1,400, settlement 3–5 business days to 15 minutes",
+    },
+    images: [
+      {
+        heading: "The Client and the Problem",
+        file: "ph-rail-monthly-friction-cost.webp",
+        alt: "Monthly friction cost of paying 200 contractors in the Philippines about $600,000: by wire, $6,000 in wire fees plus about $18,000 in exchange-rate spread, $24,000 in total; by USDC on Polygon with Coins.ph cash-out, $1,400, a 94% reduction",
+      },
+      {
+        heading: "How the Rail Works",
+        file: "ph-rail-payment-route-before-after.webp",
+        alt: "Payment route before and after: by wire, the US company's bank sends through a correspondent bank to the contractor's Philippine bank in 3 to 5 business days for $30 plus a 3% spread; by USDC, the company sends USDC on Polygon to the contractor's Coins.ph account, which converts it to pesos at about 0.2%, in about 15 minutes",
+      },
+    ],
+  },
+  {
+    key: "case-study-defi-protocol-launch-arbitrum",
+    source: "case-study-defi-protocol-launch-arbitrum-seo/11-page-content.md",
+    h1: "DeFi Protocol Launch on Arbitrum: Yield Vault at $15.2M TVL in 90 Days",
+    path: "/case-studies/case-study-defi-protocol-launch-arbitrum",
+    navLabel: "DeFi Protocol Launch on Arbitrum",
+    kicker: "Case Study",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Case Studies", path: "/case-studies" },
+    ],
+    meta: {
+      title: "DeFi Vault Launch on Arbitrum: $15M TVL in 90 Days",
+      description:
+        "How we built and launched an audited ERC-4626 yield vault on Arbitrum with Aave, Compound and Morpho strategies, and how it reached $15.2M TVL in 90 days.",
+    },
+    imageDir: "case-studies",
+    og: "og-case-study-defi-protocol-launch-arbitrum.webp",
+    hero: {
+      file: "case-study-defi-protocol-launch-arbitrum.webp",
+      alt: "ERC-4626 yield vault on Arbitrum with Aave, Compound and Morpho strategies, timelocked upgrades and a 3-of-5 multisig; $15.2M TVL and 862 depositors 90 days after launch",
+    },
+    images: [
+      {
+        heading: "The Architecture",
+        file: "arb-vault-erc4626-architecture.webp",
+        alt: "Architecture of an ERC-4626 yield vault on Arbitrum: depositors and yield aggregators use the standard vault interface, which allocates to pluggable Aave, Compound and Morpho strategies; Chainlink Automation keepers trigger harvests, and upgrades pass through a 3-of-5 Safe multisig and a 48-hour timelock",
+      },
+      {
+        heading: "Morpho strategy circuit breaker",
+        file: "arb-vault-morpho-circuit-breaker.webp",
+        alt: "Morpho strategy circuit breaker: Aave and Compound markets can pause themselves, Morpho Blue markets cannot, so the strategy checks the Morpho market oracle on its own and, if the check fails, stops new allocation to Morpho while Aave and Compound keep earning",
+      },
+      {
+        heading: "What Drove TVL Growth",
+        file: "arb-vault-tvl-growth-90-days.webp",
+        alt: "Vault TVL in the first 90 days: $2.1 million at day 30, $7.4 million at day 60 including $3.2 million from a yield aggregator listing in week 6, and $15.2 million at day 90, with depositors growing from 189 to 412 to 862",
+      },
+    ],
+  },
+  {
+    key: "case-study-defi-yield-aggregator",
+    source: "case-study-defi-yield-aggregator-seo/11-page-content.md",
+    h1: "DeFi Yield Aggregator: $28.4M TVL, Zero Incidents, Critical Harvest Bug Fixed Before Launch",
+    path: "/case-studies/case-study-defi-yield-aggregator",
+    navLabel: "DeFi Yield Aggregator",
+    kicker: "Case Study",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Case Studies", path: "/case-studies" },
+    ],
+    meta: {
+      title: "DeFi Yield Aggregator Case Study: $28M TVL",
+      description:
+        "How an audit caught a critical harvest race condition in a USDC yield aggregator on Arbitrum before launch, and how it reached $28.4M TVL with zero incidents.",
+    },
+    imageDir: "case-studies",
+    og: "og-case-study-defi-yield-aggregator.webp",
+    hero: {
+      file: "case-study-defi-yield-aggregator.webp",
+      alt: "USDC yield aggregator on Arbitrum with Aave, Compound, Curve and Convex strategies; critical harvest race condition fixed before launch; $28.4M TVL and zero security incidents at six months",
+    },
+    images: [
+      {
+        heading: "How the Aggregator Works",
+        file: "yield-agg-vault-strategies-keepers.webp",
+        alt: "Yield aggregator architecture on Arbitrum: a USDC vault issues shares to depositors and allocates to four strategy contracts (Aave USDC, Compound USDC, Curve 2pool (USDC/USDT), Convex FRAX); a keeper network harvests every four hours, sells rewards for USDC and reinvests",
+      },
+      {
+        heading: "The Critical Audit Finding",
+        file: "yield-agg-harvest-double-count.webp",
+        alt: "The critical audit finding: the harvest function claimed rewards from Curve and Convex, sold them for USDC and only then recorded the reinvestment; because harvest could be re-entered during the swap before step 3, one reward event was added to the share price several times and a well-timed attacker could withdraw more than their share",
+      },
+      {
+        heading: "The Fix",
+        file: "yield-agg-harvest-fix.webp",
+        alt: "The fix for the harvest race condition: a re-entrancy guard so harvest cannot be re-entered before it records its result, and a minimum interval of one block between harvests, so each reward event is counted once; implemented in four hours and re-audited before launch",
+      },
+    ],
+  },
+  {
+    key: "case-study-token-launch-dao-governance",
+    source: "case-study-token-launch-dao-governance-seo/11-page-content.md",
+    h1: "Protocol Token Launch: 12,000-Address Airdrop, 3,400 Holders, DAO Governance Live in 90 Days",
+    path: "/case-studies/case-study-token-launch-dao-governance",
+    navLabel: "Token Launch and DAO Governance",
+    kicker: "Case Study",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Case Studies", path: "/case-studies" },
+    ],
+    meta: {
+      title: "Token Launch and DAO Case Study: 3,400 Holders",
+      description:
+        "How we designed a fixed-supply governance token, vesting, a 12,000-address airdrop and an on-chain DAO for a DeFi protocol, with governance live in 90 days.",
+    },
+    imageDir: "case-studies",
+    og: "og-case-study-token-launch-dao-governance.webp",
+    hero: {
+      file: "case-study-token-launch-dao-governance.webp",
+      alt: "Governance token launch for a DeFi protocol: 100 million fixed supply, vesting, a usage-weighted airdrop to 12,000 addresses and OpenZeppelin Governor DAO; 3,400 holders at 90 days and 8 proposals in six months",
+    },
+    images: [
+      {
+        heading: "The Tokenomics Design",
+        file: "token-dao-supply-allocation.webp",
+        alt: "Fixed supply of 100 million governance tokens: community 40% (airdrop 24 million, liquidity mining 8 million over 24 months, grants 8 million), treasury 25%, team 15% with 4-year vesting and a 12-month cliff, investors 15% with 3-year vesting and a 6-month cliff, ecosystem incentives 5%",
+      },
+      {
+        heading: "The Sell-Pressure Stress Test",
+        file: "token-dao-unlock-stress-test.webp",
+        alt: "Sell-pressure stress test: at a 60% token price decline, early investor selling would exceed daily buy demand by about three times once investor tokens unlocked; mitigations were an extra 6-month lock-up on 50% of the investor allocation and a buy-back fund of 2% of treasury USDC that activates below 0.6 times the 30-day VWAP",
+      },
+      {
+        heading: "Governance Contracts",
+        file: "token-dao-governance-flow.webp",
+        alt: "On-chain governance flow: a holder with 0.1% of supply (100,000 tokens) makes a proposal, voting runs for three days with a 4% quorum (4 million tokens), and a passed proposal waits 48 hours in a TimelockController before execution; built on OpenZeppelin Governor and ERC20Votes",
+      },
+    ],
+  },
+  {
+    key: "case-study-gamefi-tokenomics-bear-market",
+    source: "case-study-gamefi-tokenomics-bear-market-seo/11-page-content.md",
+    h1: "GameFi Tokenomics: Game Token Up 34% at Six Months, With No Death Spiral",
+    path: "/case-studies/case-study-gamefi-tokenomics-bear-market",
+    navLabel: "GameFi Tokenomics",
+    kicker: "Case Study",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Case Studies", path: "/case-studies" },
+    ],
+    meta: {
+      title: "GameFi Tokenomics Case Study: +34% in a Bear Market",
+      description:
+        "How a dual-token model with compulsory sinks and activity-gated emission kept a mobile RPG's game token 34% above launch at six months, with no death spiral.",
+    },
+    imageDir: "case-studies",
+    og: "og-case-study-gamefi-tokenomics-bear-market.webp",
+    hero: {
+      file: "case-study-gamefi-tokenomics-bear-market.webp",
+      alt: "GameFi tokenomics for a mobile RPG: GUILD governance token and LOOT utility token with compulsory sinks and activity-gated emission; LOOT up 34% at six months and monthly players up from 50,000 to 61,200",
+    },
+    images: [
+      {
+        heading: "What a death spiral looks like",
+        file: "gamefi-loot-death-spiral-vs-sinks.webp",
+        alt: "Death spiral compared with this design: in a typical play-to-earn economy, a falling price cuts earnings, players leave, token demand falls and the price falls further; with activity-gated emission and compulsory sinks, players who leave stop earning and stop paying sinks, so selling and buying fall together",
+      },
+      {
+        heading: "The Tokenomics Design",
+        file: "gamefi-loot-dual-token-sinks.webp",
+        alt: "Dual-token GameFi model: GUILD is the governance token with a 100 million hard cap, earned through tournament achievements with no inflationary emission; LOOT is the utility token earned through daily play with activity-gated emission and spent on compulsory sinks of 30 LOOT for tournament entry, 15 LOOT for equipment repair and 25 LOOT for crafting",
+      },
+      {
+        heading: "The Bear-Market Stress Test",
+        file: "gamefi-loot-stress-test-70-percent.webp",
+        alt: "Bear-market stress test: LOOT price falls 70% from $0.05 to $0.015, weekly player earnings fall from $11.85 to $3.55, the model assumes 35% of players exit, activity-gated emission falls 35%, compulsory sinks remain, and the modeled price stabilizes at $0.018",
+      },
+    ],
+  },
 ];

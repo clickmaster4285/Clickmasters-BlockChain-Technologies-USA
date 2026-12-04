@@ -22,6 +22,8 @@ import RelatedLinks from "@/components/RelatedLinks";
 import { splitHeading } from "@/lib/seo";
 import ConsultingGuidePage from "@/components/consulting/ConsultingGuidePage";
 import { consultingGuide } from "@/data/consulting";
+import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
+import { withSupplementFaqs } from "@/lib/keyword-supplement";
 
 const CONSULTING_GUIDE_SLUG = "blockchain-development-consulting-enterprise";
 
@@ -90,7 +92,12 @@ export default async function FAQDetailPage({ params }: FAQDetailPageProps) {
     "@type": "FAQPage",
     mainEntity:
       faq.faqs.length > 0
-        ? faq.faqs.map((item) => ({
+        ? (
+            withSupplementFaqs(faq.faqs, `/faqs/${slug}`) as {
+              question: string;
+              answer: string;
+            }[]
+          ).map((item) => ({
             "@type": "Question",
             name: item.question,
             acceptedAnswer: {
@@ -262,6 +269,9 @@ export default async function FAQDetailPage({ params }: FAQDetailPageProps) {
           </div>
         </section>
 
+        <div className="site-container px-4 pb-16 sm:px-6">
+          <KeywordSupplement path={`/faqs/${slug}`} className="mx-auto max-w-5xl" />
+        </div>
         <FAQDetailCTA faq={faq} />
         <RelatedLinks type="faqs" slug={slug} />
       </main>

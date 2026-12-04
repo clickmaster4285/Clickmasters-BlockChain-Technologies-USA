@@ -16,6 +16,7 @@ import { createMetadata } from "@/config/metadata";
 import { getListicleCards } from "@/lib/listicles";
 import { getPageHref, withPageContext } from "@/lib/pagination";
 import Image from "next/image";
+import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
 
 const PER_PAGE = 18;
 
@@ -259,6 +260,9 @@ export default async function ListiclesPage({
             )}
           </section>
         </section>
+        <div className="site-container px-4 sm:px-6">
+          <KeywordSupplement path="/listicles" schema className="mx-auto mt-16 max-w-5xl" />
+        </div>
       </main>
 
       <SectionIndex type="listicles" noun="lists and explainers" />

@@ -4634,7 +4634,7 @@ export const comparisons = [
       {
         question: "Can I write Solana programs in TypeScript instead of Rust?",
         answer:
-          "Yes — Solana natively supports JavaScript/TypeScript programs via the Solana JS SDK. However, complex Solana programs (DeFi, NFT infrastructure) are almost universally written in Rust with the Anchor framework — TypeScript programs are for simple use cases and scripting.",
+          "Not for on-chain programs. Solana programs are written in Rust (usually with the Anchor framework) and compiled to SBF bytecode. JavaScript and TypeScript are used for the client side: wallets, front ends, scripts and tests, through @solana/web3.js, @solana/kit and the Anchor TypeScript client.",
       },
     ],
 
@@ -8056,7 +8056,7 @@ contract EquipmentMaintenanceLedger {
     content: [
       {
         type: "featuredAnswer",
-        text: "IPFS with NFT.Storage is free, decentralized, and good for standard PFP collections — but depends on pinning services. Arweave costs ~$0.002/MB one-time with a 200-year guarantee — good for high-value art and institutional NFTs. On-chain storage costs $5,600/MB (L1) or $56/MB (L2) — good for fully on-chain generative art (Nouns DAO model).",
+        text: "IPFS is decentralized and cheap, and good for standard PFP collections — but your files stay available only while someone pins them (a paid pinning service such as Pinata, or your own node). Arweave costs ~$0.002/MB one-time with a 200-year guarantee — good for high-value art and institutional NFTs. On-chain storage costs $5,600/MB (L1) or $56/MB (L2) — good for fully on-chain generative art (Nouns DAO model).",
       },
       {
         type: "heading",
@@ -8073,7 +8073,7 @@ contract EquipmentMaintenanceLedger {
         rows: [
           [
             "Cost",
-            "Free (NFT.Storage) or $0.15/GB/month (Pinata)",
+            "Low monthly pinning fee (e.g. Pinata, Filebase) or self-hosted node",
             "~$0.002/MB (one-time, permanent)",
             "$5,600/MB (L1) or $56/MB (L2)",
           ],
@@ -8113,7 +8113,7 @@ contract EquipmentMaintenanceLedger {
       {
         type: "list",
         items: [
-          "Standard PFP collection (5,000–10,000 items): IPFS with NFT.Storage (free, backed by Filecoin). Upload images and JSON metadata, receive CIDs, set baseURI in contract. Total storage cost: $0.",
+          "Standard PFP collection (5,000–10,000 items): IPFS with a paid pinning service, ideally pinned by at least two providers. Upload images and JSON metadata, receive CIDs, set baseURI in contract. Storage cost is usually a small monthly fee. (NFT.Storage's original free upload service stopped accepting new uploads in 2024.)",
           'High-value art or institutional NFT: Arweave (Bundlr / Irys network for efficient upload). Pay once, stored for 200+ years. 10GB of art: ~$20–$50 one-time. Appropriate for collections where "permanence guarantee" is part of the value proposition.',
           "Fully on-chain generative art: SVG-based art that is 100% on-chain. The contract generates the SVG dynamically. No IPFS or Arweave needed. Nouns DAO model. Higher development complexity; art is permanently accessible as long as Ethereum exists.",
         ],
@@ -8122,9 +8122,9 @@ contract EquipmentMaintenanceLedger {
 
     faqs: [
       {
-        question: "What happens if NFT.Storage shuts down?",
+        question: "What happens if my IPFS pinning service shuts down?",
         answer:
-          "NFT.Storage pins to Filecoin — an incentivized distributed storage network where storage providers are paid to maintain data. Even if the NFT.Storage company shut down, Filecoin miners holding your data continue to do so as long as the storage deal is active. For long-term assurance: Arweave's one-time payment model is more robust than subscription-based pinning services.",
+          "Your NFT media disappears from IPFS once no node pins it, even though the CID in your contract stays the same. Pin with at least two independent providers (or run your own node), keep the original files, and consider Filecoin deals for redundancy. For long-term assurance, Arweave's one-time payment model does not depend on a subscription staying active.",
       },
     ],
 

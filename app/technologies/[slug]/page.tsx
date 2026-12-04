@@ -21,6 +21,8 @@ import RelatedLinks from "@/components/RelatedLinks";
 import { splitHeading } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { faqPageSchema } from "@/lib/structured-data";
+import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
+import { withSupplementFaqs } from "@/lib/keyword-supplement";
 
 type TechnologyPageProps = {
   params: Promise<{
@@ -82,7 +84,7 @@ export default async function TechnologyDetailPage({
   return (
     <div className="min-h-screen bg-bg-base text-text-primary">
       <Navbar />
-      <JsonLd data={faqPageSchema(technology.faqs)} />
+      <JsonLd data={faqPageSchema(withSupplementFaqs(technology.faqs, `/technologies/${slug}`))} />
 
       <main className="overflow-hidden bg-bg-base">
         <section className="relative isolate overflow-hidden border-b border-white/[0.07] pb-16 pt-32 lg:pb-24 lg:pt-40">
@@ -367,6 +369,7 @@ export default async function TechnologyDetailPage({
 
         <section className="pb-12 lg:pb-16">
           <div className="site-container relative space-y-8 px-6">
+            <KeywordSupplement path={`/technologies/${slug}`} />
             {technology.faqs.length > 0 && (
               <div className="rounded-[2rem] border border-white/[0.08] bg-surface/70 p-6 sm:p-8 lg:p-10">
                 <SectionHeader

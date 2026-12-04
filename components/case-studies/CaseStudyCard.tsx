@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { caseStudyImageProps, isCaseStudyCover } from "@/lib/case-study-image";
 import Link from "next/link";
 import { ArrowUpRight, BarChart3, Clock3, TrendingUp } from "lucide-react";
 
@@ -40,11 +41,11 @@ export default function CaseStudyCard({
         <div className="grid min-h-[500px] lg:grid-cols-[1.08fr_0.92fr]">
           <div className="relative min-h-[320px] overflow-hidden lg:min-h-full">
             <Image
-              src={item.image}
+              {...caseStudyImageProps(item.image, "card")}
               alt={item.title}
               fill
               priority={item.featured}
-              className="object-cover transition-transform duration-1000 ease-out group-hover:scale-105"
+              className={`${isCaseStudyCover(item.image) ? "object-contain" : "object-cover"} transition-transform duration-1000 ease-out group-hover:scale-105`}
               sizes="(max-width: 1024px) 100vw, 55vw"
             />
 
@@ -150,7 +151,7 @@ export default function CaseStudyCard({
       >
         <div className="relative h-24 w-24 shrink-0 overflow-hidden rounded-[1rem]">
           <Image
-            src={item.image}
+            {...caseStudyImageProps(item.image, "card")}
             alt={item.title}
             fill
             className="object-cover transition-transform duration-700 group-hover:scale-110"
@@ -193,11 +194,11 @@ export default function CaseStudyCard({
     >
       <div className="relative aspect-[1.25/1] overflow-hidden">
         <Image
-          src={item.image}
+          {...caseStudyImageProps(item.image, "card")}
           alt={item.title}
           fill
           priority={item.featured}
-          className="object-cover transition-transform duration-1000 ease-out group-hover:scale-110"
+          className={`${isCaseStudyCover(item.image) ? "object-contain bg-[#0b1524]" : "object-cover"} transition-transform duration-1000 ease-out group-hover:scale-110`}
           sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
         />
 

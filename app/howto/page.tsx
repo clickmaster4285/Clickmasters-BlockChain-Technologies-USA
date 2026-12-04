@@ -9,6 +9,7 @@ import { createMetadata } from "@/config/metadata";
 import { getHowToCards } from "@/lib/howto";
 import { getPageHref, withPageContext } from "@/lib/pagination";
 import Link from "next/link";
+import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
 
 const PER_PAGE = 24;
 
@@ -218,6 +219,9 @@ export default async function HowToPage({ searchParams }: HowToPageProps) {
             </div>
           )}
         </section>
+        <div className="site-container px-4 sm:px-6">
+          <KeywordSupplement path="/howto" schema className="mx-auto mt-16 max-w-5xl" />
+        </div>
       </main>
 
       <SectionIndex type="howto" noun="how-to guides" />

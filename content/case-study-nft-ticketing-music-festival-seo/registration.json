@@ -1,0 +1,11 @@
+{
+  "h1": "NFT Ticketing for a Music Festival: $47,200 in Resale Royalties and Zero Fake Tickets",
+  "navLabel": "NFT Ticketing for a Music Festival",
+  "title": "NFT Ticketing Case Study: $47,200 Resale Revenue",
+  "description": "How a mid-size festival moved to ERC-1155 NFT tickets with a 2.5× resale cap and 20% royalty: $47,200 in resale revenue and zero fake tickets at the gate.",
+  "heroAlt": "NFT ticketing for a mid-size music festival: ERC-1155 tickets on Polygon with a 2.5× resale cap and a 20% royalty to the festival; $47,200 in resale revenue and zero counterfeit disputes at the gate",
+  "images": [
+    { "heading": "How the resale cap and royalty work", "file": "festival-tickets-resale-cap-royalty.webp", "alt": "Resale flow for NFT festival tickets: a fan lists a ticket, the festival's resale contract rejects any price above 2.5 times face value, and on a valid sale sends 20% to the festival and 80% to the seller before moving the ticket to the buyer; 312 listings above the cap were blocked" },
+    { "heading": "Results After the First Festival", "file": "festival-tickets-before-after.webp", "alt": "Festival ticketing before and after NFT tickets: counterfeit gate disputes fell from 18 to 0, festival resale revenue rose from $0 to $47,200, the average GA resale price fell from 4.2 to 2.3 times face value, and VIP sell-through went from 5 weeks to 11 hours" }
+  ]
+}

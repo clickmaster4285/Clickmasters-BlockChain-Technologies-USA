@@ -1,0 +1,19 @@
+{
+  "h1": "Specialty Coffee Supply Chain Transparency: Single-Origin Traceability on Polygon and a $3–5/lb Wholesale Premium",
+  "navLabel": "Specialty Coffee Traceability",
+  "title": "Coffee Blockchain Traceability: $3–5/lb Premium",
+  "description": "How a specialty coffee roaster put farm-to-roast origin records on Polygon with QR codes: a 52% scan rate, 7 new wholesale accounts and a $3–5/lb premium.",
+  "heroAlt": "Specialty coffee origin traceability: farm GPS, elevation, process and harvest date recorded per lot on Polygon PoS and opened by a QR code on each bag; 52% scan rate and a $3–5/lb wholesale premium reported by the roaster",
+  "images": [
+    {
+      "heading": "What We Built",
+      "file": "coffee-origin-farm-to-bag-flow.webp",
+      "alt": "Coffee origin registry flow: origin data from the farm (GPS coordinates, farm name, elevation, process method, harvest date) is registered as one batch token per lot on Polygon PoS, the roaster links the lot to retail bags, and a QR code on each bag opens a web page that reads the on-chain record, with no wallet or app needed"
+    },
+    {
+      "heading": "The premium",
+      "file": "coffee-origin-premium-economics.webp",
+      "alt": "Coffee origin premium economics reported by the client: an average wholesale premium of $3.50 per pound across 50,000 pounds a year gives about $175,000 of additional annual revenue, 3.9 times the $45,000 build cost in the first year"
+    }
+  ]
+}

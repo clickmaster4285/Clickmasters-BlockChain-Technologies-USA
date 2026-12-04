@@ -19,8 +19,13 @@ const only = process.argv.slice(2);
 const UHD_WIDTH = 3840;
 
 for (const pf of pageFiles) {
+  // Args match a page slug or a script file name (without .mjs), so one
+  // script can be run on its own, e.g. case-study-defi-lending-protocol.
+  const byFile = only.includes(pf.replace(/\.mjs$/, ""));
+  if (only.length && !byFile && only.every((a) => a.startsWith("case-study-")))
+    continue;
   const page = (await import(`./pages/${pf}`)).default;
-  if (only.length && !only.includes(page.slug)) continue;
+  if (only.length && !byFile && !only.includes(page.slug)) continue;
   const outDir = path.join(root, "public", "images", page.slug);
   await fs.mkdir(outDir, { recursive: true });
   const rows = [];

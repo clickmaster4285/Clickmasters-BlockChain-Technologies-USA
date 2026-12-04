@@ -1,0 +1,12 @@
+{
+  "h1": "Protocol Token Launch: 12,000-Address Airdrop, 3,400 Holders, DAO Governance Live in 90 Days",
+  "navLabel": "Token Launch and DAO Governance",
+  "title": "Token Launch and DAO Case Study: 3,400 Holders",
+  "description": "How we designed a fixed-supply governance token, vesting, a 12,000-address airdrop and an on-chain DAO for a DeFi protocol, with governance live in 90 days.",
+  "heroAlt": "Governance token launch for a DeFi protocol: 100 million fixed supply, vesting, a usage-weighted airdrop to 12,000 addresses and OpenZeppelin Governor DAO; 3,400 holders at 90 days and 8 proposals in six months",
+  "images": [
+    { "heading": "The Tokenomics Design", "file": "token-dao-supply-allocation.webp", "alt": "Fixed supply of 100 million governance tokens: community 40% (airdrop 24 million, liquidity mining 8 million over 24 months, grants 8 million), treasury 25%, team 15% with 4-year vesting and a 12-month cliff, investors 15% with 3-year vesting and a 6-month cliff, ecosystem incentives 5%" },
+    { "heading": "The Sell-Pressure Stress Test", "file": "token-dao-unlock-stress-test.webp", "alt": "Sell-pressure stress test: at a 60% token price decline, early investor selling would exceed daily buy demand by about three times once investor tokens unlocked; mitigations were an extra 6-month lock-up on 50% of the investor allocation and a buy-back fund of 2% of treasury USDC that activates below 0.6 times the 30-day VWAP" },
+    { "heading": "Governance Contracts", "file": "token-dao-governance-flow.webp", "alt": "On-chain governance flow: a holder with 0.1% of supply (100,000 tokens) makes a proposal, voting runs for three days with a 4% quorum (4 million tokens), and a passed proposal waits 48 hours in a TimelockController before execution; built on OpenZeppelin Governor and ERC20Votes" }
+  ]
+}

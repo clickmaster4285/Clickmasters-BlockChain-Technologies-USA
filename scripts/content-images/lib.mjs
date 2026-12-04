@@ -238,6 +238,7 @@ export function frame({
   subtitle,
   body,
   titleSize,
+  brandInset = 0,
 }) {
   const ts = titleSize ?? (w < 1400 ? 40 : 44);
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">
@@ -251,9 +252,9 @@ ${title ? text(80, 122, title, { size: ts, weight: 700 }) : ""}
 ${subtitle ? text(80, 160, subtitle, { size: 19, fill: C.muted }) : ""}
 ${body}
 <g opacity="0.75">
-  <rect x="${w - 232}" y="${h - 50}" width="10" height="10" rx="2" fill="${C.amber}"/>
-  ${text(w - 214, h - 40, "ClickMasters", { size: 15, weight: 700, fill: C.text })}
-  ${text(w - 115, h - 40, "Blockchain", { size: 15, fill: C.muted })}
+  <rect x="${w - 232 - brandInset}" y="${h - 50 - brandInset}" width="10" height="10" rx="2" fill="${C.amber}"/>
+  ${text(w - 214 - brandInset, h - 40 - brandInset, "ClickMasters", { size: 15, weight: 700, fill: C.text })}
+  ${text(w - 115 - brandInset, h - 40 - brandInset, "Blockchain", { size: 15, fill: C.muted })}
 </g>
 </svg>`;
 }

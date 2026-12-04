@@ -1,0 +1,12 @@
+{
+  "h1": "DeFi Protocol Launch on Arbitrum: Yield Vault at $15.2M TVL in 90 Days",
+  "navLabel": "DeFi Protocol Launch on Arbitrum",
+  "title": "DeFi Vault Launch on Arbitrum: $15M TVL in 90 Days",
+  "description": "How we built and launched an audited ERC-4626 yield vault on Arbitrum with Aave, Compound and Morpho strategies, and how it reached $15.2M TVL in 90 days.",
+  "heroAlt": "ERC-4626 yield vault on Arbitrum with Aave, Compound and Morpho strategies, timelocked upgrades and a 3-of-5 multisig; $15.2M TVL and 862 depositors 90 days after launch",
+  "images": [
+    { "heading": "The Architecture", "file": "arb-vault-erc4626-architecture.webp", "alt": "Architecture of an ERC-4626 yield vault on Arbitrum: depositors and yield aggregators use the standard vault interface, which allocates to pluggable Aave, Compound and Morpho strategies; Chainlink Automation keepers trigger harvests, and upgrades pass through a 3-of-5 Safe multisig and a 48-hour timelock" },
+    { "heading": "Morpho strategy circuit breaker", "file": "arb-vault-morpho-circuit-breaker.webp", "alt": "Morpho strategy circuit breaker: Aave and Compound markets can pause themselves, Morpho Blue markets cannot, so the strategy checks the Morpho market oracle on its own and, if the check fails, stops new allocation to Morpho while Aave and Compound keep earning" },
+    { "heading": "What Drove TVL Growth", "file": "arb-vault-tvl-growth-90-days.webp", "alt": "Vault TVL in the first 90 days: $2.1 million at day 30, $7.4 million at day 60 including $3.2 million from a yield aggregator listing in week 6, and $15.2 million at day 90, with depositors growing from 189 to 412 to 862" }
+  ]
+}

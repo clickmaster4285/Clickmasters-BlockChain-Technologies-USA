@@ -1,0 +1,11 @@
+{
+  "h1": "US–Philippines Payment Rail: 200 Contractors Paid in USDC, Friction Cost Down 94%",
+  "navLabel": "US–Philippines Payment Rail",
+  "title": "US–Philippines USDC Payment Rail: 94% Lower Cost",
+  "description": "How a US staffing company paid 200 contractors in the Philippines in USDC on Polygon with local peso cash-out: 15-minute settlement, $271,200 saved a year.",
+  "heroAlt": "US–Philippines payment rail for a US staffing company: USDC on Polygon to 200 contractors with peso cash-out at a local exchange; monthly friction cost $24,000 to $1,400, settlement 3–5 business days to 15 minutes",
+  "images": [
+    { "heading": "The Client and the Problem", "file": "ph-rail-monthly-friction-cost.webp", "alt": "Monthly friction cost of paying 200 contractors in the Philippines about $600,000: by wire, $6,000 in wire fees plus about $18,000 in exchange-rate spread, $24,000 in total; by USDC on Polygon with Coins.ph cash-out, $1,400, a 94% reduction" },
+    { "heading": "How the Rail Works", "file": "ph-rail-payment-route-before-after.webp", "alt": "Payment route before and after: by wire, the US company's bank sends through a correspondent bank to the contractor's Philippine bank in 3 to 5 business days for $30 plus a 3% spread; by USDC, the company sends USDC on Polygon to the contractor's Coins.ph account, which converts it to pesos at about 0.2%, in about 15 minutes" }
+  ]
+}

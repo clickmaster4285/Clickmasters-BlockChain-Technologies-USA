@@ -19,6 +19,8 @@ import {
 import RelatedLinks from "@/components/RelatedLinks";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { faqPageSchema } from "@/lib/structured-data";
+import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
+import { withSupplementFaqs } from "@/lib/keyword-supplement";
 
 export const dynamicParams = true;
 
@@ -66,7 +68,11 @@ export default async function SingleComparisonPage({
   return (
     <div className="min-h-screen bg-background text-foreground">
       <Navbar />
-      <JsonLd data={faqPageSchema(article.faqs)} />
+      <JsonLd
+        data={faqPageSchema(
+          withSupplementFaqs(article.faqs, `/comparison/${slug}`),
+        )}
+      />
 
       <main className="relative overflow-hidden bg-gradient-to-b from-bg-base via-surface/40 to-bg-base pt-32 pb-24">
         <div className="pointer-events-none absolute left-[-14rem] top-[-10rem] h-[32rem] w-[32rem] rounded-full bg-amber-base/10 blur-3xl" />
@@ -88,11 +94,14 @@ export default async function SingleComparisonPage({
           <ComparisonHero article={article} readTime={readTime} />
 
           <section className="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-[minmax(0,1fr)_340px]">
-            <ComparisonArticle
-              article={article}
-              showFaq={false}
-              showBottomCta={false}
-            />
+            <div className="min-w-0 space-y-8">
+              <ComparisonArticle
+                article={article}
+                showFaq={false}
+                showBottomCta={false}
+              />
+              <KeywordSupplement path={`/comparison/${slug}`} />
+            </div>
 
             <ComparisonSidebar
               article={article}
@@ -100,8 +109,6 @@ export default async function SingleComparisonPage({
               readTime={readTime}
             />
           </section>
-          <ComparisonFAQ article={article} />
-
           <ComparisonFAQ article={article} />
 
           <div className="mt-8">

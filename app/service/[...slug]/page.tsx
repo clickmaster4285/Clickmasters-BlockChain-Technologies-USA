@@ -22,6 +22,8 @@ import ConsultingEnquiryForm from "@/components/consulting/ConsultingEnquiryForm
 import { consultingService } from "@/data/consulting";
 import ContentPage from "@/components/content-page/ContentPage";
 import { getContentPage } from "@/data/content-pages";
+import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
+import { withSupplementFaqs } from "@/lib/keyword-supplement";
 
 const CONSULTING_SERVICE_SLUG = "blockchain-consulting";
 
@@ -401,7 +403,7 @@ export default async function ServicePage({
             serviceType: service.category,
             image: service.image,
           }),
-          faqPageSchema(service.faq),
+          faqPageSchema(withSupplementFaqs(service.faq, `/service/${slug}`)),
         ]}
       />
       <main className="pt-32 pb-24 bg-gradient-to-b from-surface/30 to-bg-base relative overflow-hidden">
@@ -525,6 +527,8 @@ export default async function ServicePage({
               {service.testimonials && service.testimonials.length > 0 && (
                 <ServiceTestimonials testimonials={service.testimonials} />
               )}
+
+              <KeywordSupplement path={`/service/${slug}`} />
 
               {/* FAQ */}
               <ServiceFAQ items={service.faq} />

@@ -1,0 +1,12 @@
+{
+  "h1": "DeFi Lending Protocol: $48M TVL, Zero Bad Debt, Critical Flaw Caught Before Launch",
+  "navLabel": "DeFi Lending Protocol",
+  "title": "DeFi Lending Case Study: $48M TVL, Zero Bad Debt",
+  "description": "How pre-launch stress testing found a $3.2M bad-debt scenario in a DeFi lending protocol on Arbitrum, and the fix that led to $48M TVL and zero bad debt.",
+  "heroAlt": "DeFi lending protocol on Arbitrum: economic model, stress tests, audit and staged launch; $48M TVL, $3.2M bad-debt scenario fixed before launch, zero bad debt",
+  "images": [
+    { "heading": "The Pre-Launch Finding That Changed the Design", "file": "defi-lending-stress-test-before-after-fix.webp", "alt": "Stress test of a DeFi lending protocol under a 40% ETH drop in four hours: the proposed design (140% collateral ratio, flat 5% liquidation bonus) left $3.2 million of bad debt by week 3; the revised design (150% ETH and 160% WBTC ratios, tiered 5/8/12% bonus, 50% close factor) liquidated every position in time with zero bad debt" },
+    { "heading": "The Fix: Tiered Liquidation Bonuses", "file": "defi-lending-tiered-liquidation-bonus.webp", "alt": "Tiered liquidation bonus by health factor: 5% between 0.9 and 1.0, 8% between 0.8 and 0.9, and 12% below 0.8, so liquidators clear the riskiest positions first" },
+    { "heading": "Oracle and circuit breaker", "file": "defi-lending-oracle-circuit-breaker.webp", "alt": "Oracle and circuit breaker flow: Chainlink price feed, a staleness check that rejects prices older than one hour, and a 15% hourly deviation check that pauses new borrowing while liquidations continue" }
+  ]
+}

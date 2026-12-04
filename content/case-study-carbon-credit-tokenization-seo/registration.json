@@ -1,0 +1,12 @@
+{
+  "h1": "Carbon Credit Tokenization: A Registry on Polygon With 30-Second Transfers and No Double Counting Since Launch",
+  "navLabel": "Carbon Credit Tokenization",
+  "title": "Carbon Credit Tokenization: 30-Second Transfers",
+  "description": "How a carbon registry issued ERC-1155 credit tokens on Polygon with on-chain retirement: transfers cut from 5–15 days to 30 seconds, zero double counting.",
+  "heroAlt": "Carbon credit registry on Polygon issuing ERC-1155 tokens with on-chain retirement: transfers in 30 seconds instead of 5 to 15 business days and no double-counting incidents since launch",
+  "images": [
+    { "heading": "Where Tokenization Stands With the Major Standards", "file": "carbon-registry-standards-timeline.webp", "alt": "Timeline of standards positions on carbon credit tokens: November 2021 Verra says unauthorized tokens are not recognized as its credits; May 2022 Verra bans tokens created from retired credits; August to November 2022 Verra consults on immobilizing live credits to back tokens; September 2022 Gold Standard consults on conditions for written consent; 2023 to 2024 ICVCM Core Carbon Principles require registry tracking and no double counting" },
+    { "heading": "The Design: ERC-1155 Credits With On-Chain Retirement", "file": "carbon-registry-token-lifecycle.webp", "alt": "Carbon credit token lifecycle on Polygon: the registry verifies a project and mints ERC-1155 tokens, one token ID per project vintage and one token per tonne of CO2e with the verification report hash in metadata; verified holders transfer them in about 30 seconds; retirement burns the tokens and records beneficiary, purpose and date" },
+    { "heading": "How on-chain retirement stops double counting", "file": "carbon-registry-double-count-before-after.webp", "alt": "Before and after: in the database registry credit status was updated by hand and the same credits were sold twice in three incidents in the prior year; on the token registry a credit sits in one account at a time and retirement burns it, with zero double-counting incidents since launch" }
+  ]
+}

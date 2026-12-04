@@ -31,9 +31,19 @@ export function cleanComparisonContent(content: string) {
   );
 }
 
+/** The data file repeats some slugs; only the first entry is reachable, so
+ * drop later duplicates (otherwise hubs, static params and the sitemap list
+ * the same URL twice). */
+function firstPerSlug<T extends { slug: string }>(items: T[]): T[] {
+  const seen = new Set<string>();
+  return items.filter((i) => !seen.has(i.slug) && !!seen.add(i.slug));
+}
+
 export function getAllComparisonArticles() {
-  return ((comparisons || []) as ComparisonItem[]).filter(
-    (item) => item.slug !== "cex-vs-dex-exchange",
+  return firstPerSlug(
+    ((comparisons || []) as ComparisonItem[]).filter(
+      (item) => item.slug !== "cex-vs-dex-exchange",
+    ),
   );
 }
 

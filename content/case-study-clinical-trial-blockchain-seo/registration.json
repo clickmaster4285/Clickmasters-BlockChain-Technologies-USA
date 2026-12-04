@@ -1,0 +1,12 @@
+{
+  "h1": "Clinical Trial Data on Blockchain: A Part 11 Audit Trail Finding Resolved, FDA Data Requests in 15 Minutes",
+  "navLabel": "Clinical Trial Data Integrity",
+  "title": "Clinical Trial Blockchain: Part 11 Audit Trail Fix",
+  "description": "How a CRO replaced an audit log its admin could edit with a Fabric ledger shared with the sponsor and an auditor. FDA data requests now take 15 minutes.",
+  "heroAlt": "Clinical trial audit trail on Hyperledger Fabric shared by a CRO, the sponsor and an independent auditor: FDA audit-trail finding resolved, data requests answered in 15 minutes instead of 2 to 5 days",
+  "images": [
+    { "heading": "What 21 CFR Part 11 Requires of an Audit Trail", "file": "clinical-part11-requirements-map.webp", "alt": "21 CFR Part 11 controls mapped to the system: section 11.10(e) secure time-stamped audit trail written by the system to a shared ledger, changes that do not obscure earlier entries, 11.10(a) validation, 11.10(d) and (g) access and authority checks, 11.50 signature name, time and meaning, and 11.70 signatures linked to the record version" },
+    { "heading": "Why the Database Audit Log Failed", "file": "clinical-part11-admin-vs-ledger.webp", "alt": "Before and after: in the old database the administrator account could edit or delete audit log rows, which FDA cited; in the new design the CRO, the sponsor and an independent auditor each hold a hash-chained copy of the audit history, so an edit at one node no longer matches the other two" },
+    { "heading": "The Solution: A Three-Party Audit Ledger", "file": "clinical-part11-audit-event-flow.webp", "alt": "Audit event flow: a user enters, changes or queries data in the clinical database; the system creates an audit event with record ID, user, action, timestamp, reason and a SHA-256 hash of the record version; the CRO, sponsor and independent auditor all endorse it; it is added to each ledger copy, while patient data stays off the ledger" }
+  ]
+}

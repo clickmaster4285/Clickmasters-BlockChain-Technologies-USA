@@ -16,6 +16,7 @@ import GlossaryCard from "@/components/glossary/GlossaryCard";
 import { createMetadata } from "@/config/metadata";
 import { getPageHref, withPageContext } from "@/lib/pagination";
 import { getAvailableGlossaryLetters, getGlossaryCards } from "@/lib/glossary";
+import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
 
 const PER_PAGE = 9;
 
@@ -416,6 +417,9 @@ export default async function GlossaryPage({
             </div>
           </section>
         </section>
+        <div className="site-container px-4 sm:px-6">
+          <KeywordSupplement path="/glossary" schema className="mx-auto mt-16 max-w-5xl" />
+        </div>
       </main>
 
       <SectionIndex type="glossary" noun="glossaries" />

@@ -18,6 +18,7 @@ import BackToTop from "@/components/ui/BackToTop";
 import { createMetadata } from "@/config/metadata";
 import { getAllComparisonArticles } from "@/lib/comparison";
 import { getPageHref, withPageContext } from "@/lib/pagination";
+import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
 
 const ITEMS_PER_PAGE = 24;
 
@@ -350,6 +351,9 @@ export default async function ComparisonPage({
             </div>
           </section>
         </section>
+        <div className="site-container px-4 sm:px-6">
+          <KeywordSupplement path="/comparison" schema className="mx-auto mt-16 max-w-5xl" />
+        </div>
       </main>
 
       <SectionIndex type="comparison" noun="comparisons" />

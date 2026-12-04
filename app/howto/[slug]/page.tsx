@@ -22,6 +22,8 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { articleSchema, faqPageSchema } from "@/lib/structured-data";
 import ContentPage from "@/components/content-page/ContentPage";
 import { getContentPage } from "@/data/content-pages";
+import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
+import { withSupplementFaqs } from "@/lib/keyword-supplement";
 
 export async function generateStaticParams() {
   return getAllHowTos().map((item) => ({
@@ -93,7 +95,7 @@ export default async function SingleHowToPage({
             dateModified: item.dateModified || item.date,
             author: item.author,
           }),
-          faqPageSchema(item.faqs),
+          faqPageSchema(withSupplementFaqs(item.faqs, `/howto/${slug}`)),
         ]}
       />
 
@@ -117,7 +119,10 @@ export default async function SingleHowToPage({
           <HowToHero item={item} readTime={readTime} />
 
           <section className="mt-8 grid gap-8 lg:mt-12 lg:grid-cols-[minmax(0,1fr)_320px] xl:grid-cols-[minmax(0,1fr)_340px]">
-            <HowToContent item={item} cta={cta} />
+            <div className="min-w-0 space-y-8">
+              <HowToContent item={item} cta={cta} />
+              <KeywordSupplement path={`/howto/${slug}`} />
+            </div>
 
             <HowToSidebar item={item} related={related} readTime={readTime} />
           </section>

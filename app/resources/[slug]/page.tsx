@@ -41,6 +41,8 @@ import type {
   ResourceBlock,
   ResourceItem,
 } from "@/lib/content-types";
+import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
+import { withSupplementFaqs } from "@/lib/keyword-supplement";
 
 type ResourcePageProps = {
   params: Promise<{
@@ -336,7 +338,7 @@ export default async function SingleResourcePage({
   return (
     <div className="min-h-screen bg-background text-foreground">
       <Navbar />
-      <JsonLd data={faqPageSchema(resource.faqs)} />
+      <JsonLd data={faqPageSchema(withSupplementFaqs(resource.faqs, `/resources/${slug}`))} />
 
       <main className="relative overflow-hidden bg-gradient-to-b from-bg-base via-surface/40 to-bg-base pb-24 pt-32">
         <div className="pointer-events-none absolute left-[-14rem] top-[-10rem] h-[32rem] w-[32rem] rounded-full bg-amber-base/10 blur-3xl" />
@@ -513,6 +515,9 @@ export default async function SingleResourcePage({
             </section>
           )}
         </section>
+        <div className="site-container px-4 sm:px-6">
+          <KeywordSupplement path={`/resources/${slug}`} className="mx-auto mt-16 max-w-5xl" />
+        </div>
         <RelatedLinks type="resources" slug={slug} />
       </main>
 
