@@ -43,6 +43,7 @@ import defiDevelopmentCompany from "./defi-development-company.json";
 import blockchainArchitectureDesign from "./blockchain-architecture-design.json";
 import blockchainQaTestingStrategy from "./blockchain-qa-testing-strategy.json";
 import blockchainDevelopmentProcessHub from "./blockchain-development-process-hub.json";
+import blockchainCaseStudiesHub from "./blockchain-case-studies-hub.json";
 
 export type Inline =
   | { t: "text"; v: string }
@@ -129,6 +130,7 @@ const pages = [
   blockchainArchitectureDesign,
   blockchainQaTestingStrategy,
   blockchainDevelopmentProcessHub,
+  blockchainCaseStudiesHub,
 ] as unknown as ContentPageData[];
 
 const byPath = new Map(pages.map((p) => [p.path, p]));

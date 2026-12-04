@@ -43,6 +43,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/service/blockchain-qa-testing-strategy":
     "Blockchain testing services for smart contracts and dApps: invariant and fuzz testing, mutation scores, fork and testnet rehearsals, and wallet E2E tests.",
   "/process": "The blockchain development process in six phases, from discovery to mainnet: deliverables, exit gates, timelines and cost for each phase, plus 12 guides.",
+  "/case-studies": "Blockchain case studies from 20 client projects in 11 industries, plus sourced public deployments, failed projects, and how to check any vendor's results.",
   "/hire/hire-security-token-developer":
     "Hire security token developers for transfer-restricted ERC-20 and ERC-3643 tokens, KYC/AML integration, investor registries and compliant issuance platforms.",
   "/hire/hire-solidity-developer":

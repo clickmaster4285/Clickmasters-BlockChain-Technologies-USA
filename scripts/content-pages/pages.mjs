@@ -2459,4 +2459,54 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "blockchain-case-studies-hub",
+    source: "blockchain-case-studies-hub-seo/11-page-content.md",
+    h1: "Blockchain Case Studies: Client Projects and Real-World Deployments",
+    path: "/case-studies",
+    navLabel: "Case Studies",
+    kicker: "Blockchain Case Studies",
+    breadcrumb: [{ name: "Home", path: "/" }],
+    meta: {
+      title: "Blockchain Case Studies and Real Examples",
+      description:
+        "Blockchain case studies from 20 client projects in 11 industries, plus sourced public deployments, failed projects, and how to check any vendor's results.",
+    },
+    imageDir: "blockchain-case-studies",
+    og: "og-blockchain-case-studies.webp",
+    hero: {
+      file: "blockchain-case-studies-by-industry.webp",
+      alt: "Twenty blockchain case studies from client projects in eleven industries: DeFi (4), financial services (3), real estate (3), supply chain (3), retail, luxury goods, entertainment, gaming, climate, healthcare and government",
+    },
+    slots: {
+      library: "Case study library grid",
+    },
+    images: [
+      {
+        heading: "Client Case Studies by Industry",
+        file: "blockchain-case-studies-public-vs-permissioned-networks.webp",
+        alt: "Network choice across the client case studies: public networks (Arbitrum, Polygon, Ethereum) for DeFi, payments, payroll, tokenized real estate, ticketing, loyalty, authentication and carbon credits; permissioned Hyperledger Fabric for procurement, clinical trials, pharmaceutical and automotive traceability and interbank settlement",
+      },
+      {
+        heading: "Selected Results From Client Projects",
+        file: "blockchain-case-study-results-before-after.webp",
+        alt: "Reported before and after figures from five client case studies: payment rail costs $24,000 to $1,400 a month; procurement complaints 34 to 7.5 a year; audit preparation 60 days to about 4 hours; FDA data requests 2–5 days to about 15 minutes; lending protocol $3.2 million undercollateralized scenario found before launch, zero bad debt at 12 months",
+      },
+      {
+        heading: "What Public Blockchain Deployments Show",
+        file: "blockchain-public-deployments-at-scale.webp",
+        alt: "Public blockchain deployments: JPMorgan Kinexys over $7 billion average daily transactions (June 2026); Broadridge Distributed Ledger Repo $345 billion average daily volume (October 2026); Visa stablecoin settlement $7 billion annualized run rate (April 2026); Franklin Templeton BENJI $1.98 billion (April 2026); Siemens €300 million digital bond settled within minutes (2024)",
+      },
+      {
+        heading: "Blockchain Projects That Failed, and Why",
+        file: "blockchain-project-failures-tradelens-asx-marco-polo.webp",
+        alt: "Three blockchain project failures: we.trade shut down in June 2022; ASX halted its distributed-ledger CHESS replacement in November 2022 with a A$245–255 million pre-tax write-off; Maersk and IBM closed TradeLens after full industry collaboration was not achieved; Marco Polo entered liquidation in February 2023 with about €5.2 million of debt",
+      },
+      {
+        heading: "How to Check Any Vendor's Case Studies",
+        file: "how-to-verify-blockchain-case-study-checklist.webp",
+        alt: "Checklist for verifying a blockchain vendor's case study: contract addresses with verified source code, the audit report on the auditor's own site, a reference call with the client, baselines and dates for every result, who built which part, and a working demo",
+      },
+    ],
+  },
 ];

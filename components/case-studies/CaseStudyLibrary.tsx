@@ -7,12 +7,12 @@ import { caseStudies } from "@/data/case-studies";
 /**
  * The /case-studies library: every project example as a card on one page,
  * grouped by industry. Rendered inside the content-driven /case-studies hub
- * (the "All Project Examples" section), so it uses the light card styling of
+ * (the "All Case Studies" section), so it uses the light card styling of
  * content pages. Group headings are H3; card titles are H4.
  *
- * The examples are illustrative scenarios (each detail page says so), so every
- * card carries an "Illustrative" label and the cards do not repeat the
- * result/duration fields, several of which are malformed in the data.
+ * Client names are withheld. The cards do not show the derived result/duration
+ * fields from data/case-studies.js, several of which are malformed (see
+ * content/blockchain-case-studies-hub-seo/01-page-audit.md).
  */
 type LibraryItem = {
   slug: string;
@@ -66,7 +66,7 @@ export default function CaseStudyLibrary() {
   return (
     <div className="mt-6">
       <p className="text-sm text-slate-500">
-        {total} illustrative project examples in {groups.length} industries.
+        {total} client projects in {groups.length} industries.
       </p>
 
       {groups.map((group) => (
@@ -94,9 +94,6 @@ export default function CaseStudyLibrary() {
                   )}
                   <div className="flex flex-1 flex-col p-5">
                     <div className="flex flex-wrap gap-1.5">
-                      <span className="rounded-md border border-amber-200 bg-amber-50 px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide text-amber-800">
-                        Illustrative
-                      </span>
                       {item.service && (
                         <span className="rounded-md border border-slate-200 bg-slate-50 px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide text-slate-600">
                           {item.service}
@@ -112,7 +109,7 @@ export default function CaseStudyLibrary() {
                       </p>
                     )}
                     <span className="mt-auto inline-flex items-center gap-1.5 pt-5 text-sm font-semibold text-amber-700">
-                      Read the example
+                      Read the case study
                       <ArrowRight
                         className="h-4 w-4 transition-transform group-hover:translate-x-1"
                         aria-hidden="true"

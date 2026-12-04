@@ -87,8 +87,8 @@ export default async function CaseStudiesPage({
   const resolvedSearchParams = await searchParams;
   const requestedPage = getCurrentPage(resolvedSearchParams?.page);
 
-  // Content-driven /case-studies: the hub copy, with every example in the
-  // "All Project Examples" section. Old /case-studies/page/N URLs redirect here.
+  // Content-driven /case-studies: the hub copy, with every case study in the
+  // "All Case Studies" section. Old /case-studies/page/N URLs redirect here.
   const contentPage = getContentPage("/case-studies");
   if (contentPage) {
     if (requestedPage > 1) {
