@@ -2329,4 +2329,74 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "blockchain-qa-testing-strategy",
+    source: "blockchain-qa-testing-strategy-seo/11-page-content.md",
+    h1: "Blockchain QA and Testing Services for Smart Contracts and dApps",
+    path: "/service/blockchain-qa-testing-strategy",
+    navLabel: "QA and Testing",
+    kicker: "Blockchain QA and Testing",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Blockchain Testing Services and QA",
+      description:
+        "Blockchain testing services for smart contracts and dApps: invariant and fuzz testing, mutation scores, fork and testnet rehearsals, and wallet E2E tests.",
+    },
+    imageDir: "blockchain-qa-testing-strategy",
+    og: "og-blockchain-qa-testing-strategy.webp",
+    hero: {
+      file: "blockchain-qa-testing-strategy-test-layers.webp",
+      alt: "Blockchain QA and testing services: static analysis and unit tests, fuzz and invariant testing, mutation testing, mainnet fork and testnet rehearsals, wallet end-to-end tests and production monitoring, delivered as a CI suite and an audit evidence pack",
+    },
+    images: [
+      {
+        heading: "Why Testing Still Matters When Most Losses Are Not Code Bugs",
+        file: "blockchain-code-bug-exploits-2023-2026-timeline.webp",
+        alt: "Code-bug exploits 2023–2026 and the tests that target them: Euler about $197 million in March 2023 (solvency invariant); Cetus about $223 million in May 2025 (overflow-check fuzzing); Resupply about $9.8 million in June 2025 (empty-vault scenario); Balancer v2 more than $100 million in November 2025 (rounding invariants); Truebit about $26 million in January 2026 (legacy contract); Secret Network and Axelar about $4.7 million in June 2026 (checks commented out)",
+      },
+      {
+        heading: "Coverage Is Not the Measure",
+        file: "smart-contract-coverage-vs-mutation-testing.webp",
+        alt: "Coverage is not the measure: branch coverage shows which paths tests reach; mutation score shows the share of injected bugs the suite catches; invariant campaigns show how many call sequences ran without breaking a property; Trail of Bits found unit-test coverage had no effect on the number or severity of security flaws",
+      },
+      {
+        heading: "Which Technique Catches Which Bug",
+        file: "blockchain-testing-techniques-catches-misses.webp",
+        alt: "Which testing technique catches which bug: static analysis finds known patterns but misses logic errors; unit tests check expected cases; fuzz tests find edge inputs; invariant tests find call sequences that break system rules; symbolic execution and formal verification prove properties within bounds; fork tests check assumptions about real tokens, oracles and pools",
+      },
+      {
+        heading: "Invariant and Fuzz Testing",
+        file: "smart-contract-invariant-testing-workflow.webp",
+        alt: "Invariant testing workflow: write invariants from the specification and threat model; build handlers for deposits, withdrawals, donations and flash loans; run fuzz campaigns with set budgets; shrink a failure to the shortest call sequence; fix it and keep the sequence as a regression test; turn the invariant into a production monitor",
+      },
+      {
+        heading: "Forks, Testnets and Release Rehearsals",
+        file: "blockchain-test-environments-local-fork-testnet.webp",
+        alt: "Test environments: a local chain for unit, fuzz and invariant tests on every commit; a mainnet fork pinned to a block for real tokens, oracles, pools and upgrade rehearsals; public testnets (Sepolia for applications, Hoodi for validators) for deployment scripts, keepers and timing over days",
+      },
+      {
+        heading: "Frontend and Wallet End-to-End Testing",
+        file: "dapp-wallet-end-to-end-testing-tiers.webp",
+        alt: "dApp and wallet end-to-end testing in two tiers: every commit runs against a local chain with the wagmi mock connector forcing rejected connections, failed signatures and wrong networks; every release candidate runs Playwright with Synpress and real browser wallets; every flow checks that the screen, the signed transaction and the chain agree",
+      },
+      {
+        heading: "Testing, Audits and Bug Bounties",
+        file: "blockchain-testing-vs-audit-vs-bug-bounty.webp",
+        alt: "Testing, audits and bug bounties compared: testing runs on every change by the build team and finds regressions and broken invariants; an independent audit reviews one frozen commit, with most DeFi audits costing $25,000–$100,000; a bug bounty runs from launch, with a median critical payout of $20,000 on Immunefi",
+      },
+      {
+        heading: "What You Receive",
+        file: "blockchain-qa-deliverables-evidence-pack.webp",
+        alt: "Testing deliverables: a property list, a test suite in your repository, CI gates with gas snapshots, storage-layout checks and a mutation threshold, a fuzz campaign report, a mutation report, an audit evidence pack, release reports and monitoring rules",
+      },
+      {
+        heading: "The PROVE Testing Method",
+        file: "blockchain-qa-prove-testing-method.webp",
+        alt: "Five-stage testing method: profile the code and existing tests; rank risks and write properties; operate fuzz, invariant and symbolic campaigns; verify on forks, testnets and real wallets; hand over evidence, CI gates and monitoring rules",
+      },
+    ],
+  },
 ];

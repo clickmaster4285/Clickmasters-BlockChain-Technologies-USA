@@ -40,6 +40,8 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "DeFi development company building DEXs, lending markets, ERC-4626 vaults and perps, with risk modeling, independent audits, launch caps and monitoring.",
   "/process/blockchain-architecture-design":
     "Blockchain architecture design for production: chain choice, data placement, keys, upgrades, indexing and RPC, with decision records and a threat model.",
+  "/service/blockchain-qa-testing-strategy":
+    "Blockchain testing services for smart contracts and dApps: invariant and fuzz testing, mutation scores, fork and testnet rehearsals, and wallet E2E tests.",
   "/hire/hire-security-token-developer":
     "Hire security token developers for transfer-restricted ERC-20 and ERC-3643 tokens, KYC/AML integration, investor registries and compliant issuance platforms.",
   "/hire/hire-solidity-developer":

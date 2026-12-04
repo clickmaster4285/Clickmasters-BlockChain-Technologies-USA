@@ -365,6 +365,8 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "DeFi Development Company | Clickmasters",
   "/process/blockchain-architecture-design":
     "Blockchain Architecture Design Services | Clickmasters",
+  "/service/blockchain-qa-testing-strategy":
+    "Blockchain Testing Services and QA | Clickmasters",
   "/service/defi-impermanent-loss-deep-dive":
     "Impermanent Loss: Math and Mitigation | Clickmasters",
   "/service/employee-stock-option-tokenization-esop":
