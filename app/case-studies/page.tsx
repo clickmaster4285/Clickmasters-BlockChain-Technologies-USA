@@ -1,4 +1,8 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
+import { permanentRedirect } from "next/navigation";
+import ContentPage from "@/components/content-page/ContentPage";
+import CaseStudyLibrary from "@/components/case-studies/CaseStudyLibrary";
+import { getContentPage } from "@/data/content-pages";
 import Image from "next/image";
 import Link from "next/link";
 import {
@@ -38,6 +42,17 @@ function getCurrentPage(page?: string | string[]) {
 
 export async function generateMetadata({ searchParams }: CaseStudiesPageProps) {
   const resolvedSearchParams = await searchParams;
+  // Content-driven /case-studies (from /content) supplies the title,
+  // description and OG image; all examples then fit on one page.
+  const contentPage = getContentPage("/case-studies");
+  if (contentPage) {
+    return createPageMetadata({
+      title: contentPage.meta.title,
+      description: contentPage.meta.description,
+      path: "/case-studies",
+      image: contentPage.ogImage?.src ?? contentPage.hero.image.src,
+    });
+  }
   const featuredCaseStudy =
     caseStudies.find((caseStudy) => caseStudy.featured) ?? caseStudies[0];
   const remainingCaseStudies = featuredCaseStudy
@@ -71,6 +86,23 @@ export default async function CaseStudiesPage({
 }: CaseStudiesPageProps) {
   const resolvedSearchParams = await searchParams;
   const requestedPage = getCurrentPage(resolvedSearchParams?.page);
+
+  // Content-driven /case-studies: the hub copy, with every example in the
+  // "All Project Examples" section. Old /case-studies/page/N URLs redirect here.
+  const contentPage = getContentPage("/case-studies");
+  if (contentPage) {
+    if (requestedPage > 1) {
+      permanentRedirect("/case-studies");
+    }
+    return (
+      <ContentPage
+        page={contentPage}
+        relatedType="case-studies"
+        relatedSlug=""
+        slots={{ library: <CaseStudyLibrary /> }}
+      />
+    );
+  }
 
   const featuredCaseStudy =
     caseStudies.find((caseStudy) => caseStudy.featured) ?? caseStudies[0];

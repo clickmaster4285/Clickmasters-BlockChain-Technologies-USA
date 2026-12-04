@@ -2,6 +2,11 @@
 
 import { createPageMetadata } from "@/lib/cms/page-metadata";
 import Link from "next/link";
+import { permanentRedirect } from "next/navigation";
+
+import ContentPage from "@/components/content-page/ContentPage";
+import ProcessLibrary from "@/components/process/ProcessLibrary";
+import { getContentPage } from "@/data/content-pages";
 
 import {
   ArrowRight,
@@ -44,6 +49,18 @@ export async function generateMetadata({ searchParams }: ProcessPageProps) {
     parsePageNumber(resolvedSearchParams?.page),
     totalPages,
   );
+  // Content-driven /process (from /content) supplies the title, description
+  // and OG image; all guides then fit on one page.
+  const contentPage = getContentPage("/process");
+  if (contentPage) {
+    return createPageMetadata({
+      title: contentPage.meta.title,
+      description: contentPage.meta.description,
+      path: "/process",
+      image: contentPage.ogImage?.src ?? contentPage.hero.image.src,
+    });
+  }
+
   const metadata = withPageContext(
     "Blockchain Development Process",
     "Explore blockchain architecture, smart contract security, DeFi, wallet infrastructure, exchanges, tokenization, governance, and deployment guides.",
@@ -116,6 +133,23 @@ function parsePageNumber(value: string | string[] | undefined): number {
 
 export default async function ProcessPage({ searchParams }: ProcessPageProps) {
   const resolvedSearchParams = await searchParams;
+
+  // Content-driven /process: the hub copy, with every guide in the
+  // "All Process Guides" section. Old /process/page/N URLs redirect here.
+  const contentPage = getContentPage("/process");
+  if (contentPage) {
+    if (parsePageNumber(resolvedSearchParams?.page) > 1) {
+      permanentRedirect("/process");
+    }
+    return (
+      <ContentPage
+        page={contentPage}
+        relatedType="process"
+        relatedSlug=""
+        slots={{ library: <ProcessLibrary /> }}
+      />
+    );
+  }
 
   const allProcesses = getProcessCards();
   const processCount = getProcessCount();

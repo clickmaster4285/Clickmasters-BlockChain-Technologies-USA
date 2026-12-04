@@ -2399,4 +2399,64 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "blockchain-development-process-hub",
+    source: "blockchain-development-process-hub-seo/11-page-content.md",
+    h1: "Blockchain Development Process: Six Phases From Idea to Mainnet",
+    path: "/process",
+    navLabel: "Development Process",
+    kicker: "Blockchain Development Process",
+    breadcrumb: [{ name: "Home", path: "/" }],
+    meta: {
+      title: "Blockchain Development Process: 6 Phases",
+      description:
+        "The blockchain development process in six phases, from discovery to mainnet: deliverables, exit gates, timelines and cost for each phase, plus 12 guides.",
+    },
+    imageDir: "blockchain-development-process",
+    og: "og-blockchain-development-process.webp",
+    hero: {
+      file: "blockchain-development-process-six-phases.webp",
+      alt: "The blockchain development process in six phases: discovery and feasibility, architecture and threat model, an optional proof of concept, build and test, audit and launch, then operate and evolve, with a written exit gate after each phase",
+    },
+    slots: {
+      library: "Process guide library grid",
+    },
+    images: [
+      {
+        heading: "The Six Phases at a Glance",
+        file: "blockchain-development-phase-exit-gates.webp",
+        alt: "Exit gates between blockchain development phases: business case accepted before architecture; design questions closed and a fixed quote before build; code frozen with passing invariant and fuzz suites before audit; no open critical or high findings, keys in a multisig and monitoring live before mainnet",
+      },
+      {
+        heading: "2. Architecture and Threat Model",
+        file: "blockchain-architecture-phase-deliverables.webp",
+        alt: "Architecture phase deliverables: architecture decision records for network, data placement and contracts; a threat model with trust boundaries; a key and admin-role matrix; contract interface specifications; a phased estimate and fixed quote",
+      },
+      {
+        heading: "4. Build and Test",
+        file: "blockchain-build-and-test-sprint-loop.webp",
+        alt: "Build and test sprint loop: write the rules the contracts must keep, build contracts and apps, peer review, a CI pipeline running tests, static analysis and gas reports, fuzz and invariant campaigns, then a testnet release and demo at the end of each sprint",
+      },
+      {
+        heading: "5. Audit and Launch",
+        file: "smart-contract-audit-to-mainnet-launch-steps.webp",
+        alt: "From audit to mainnet: book the audit during architecture, freeze code, independent audit, fixes and fix review, launch rehearsal on a testnet with multisig and timelock, then a staged mainnet launch with low limits raised over time",
+      },
+      {
+        heading: "Security Runs Through Every Phase",
+        file: "blockchain-losses-code-bugs-vs-key-compromise-2026.webp",
+        alt: "CertiK H1 2026: code vulnerabilities caused 204 of 344 incidents but about $152 million of $1.32 billion lost, while 33 wallet compromises caused about $445 million and 63 phishing incidents about $366 million; TRM Labs attributed about 76% of H1 2026 losses to infrastructure compromise",
+      },
+      {
+        heading: "How Long Blockchain Development Takes",
+        file: "blockchain-development-timeline-by-project-type.webp",
+        alt: "Typical blockchain development timelines: feasibility and architecture 2–8 weeks; proof of concept 4–10 weeks; MVP 2–4 months; production platform with an independent audit 4–9 months; enterprise or consortium network 6–12 months or more",
+      },
+      {
+        heading: "How the Process Changes by Project Type",
+        file: "blockchain-process-guide-by-project-type.webp",
+        alt: "Which process guide to read by project type: DeFi protocol (DeFi security, oracle integration); crypto exchange (matching engine, key management); asset tokenization (legal structure); enterprise network (governance, consensus); DAO (governance design); bridge (cross-chain architecture); NFT platform (royalty mechanics)",
+      },
+    ],
+  },
 ];
