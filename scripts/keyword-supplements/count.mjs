@@ -11,6 +11,7 @@ const only = process.argv.slice(2);
 const norm = (s) =>
   ` ${s
     .toLowerCase()
+    .replace(/&quot;|&#34;/g, " ")
     .replace(/&amp;/g, "&")
     .replace(/&#x27;|&#39;|’/g, "'")
     .replace(/[^a-z0-9&'-]+/g, " ")
@@ -35,7 +36,11 @@ for (const [path, data] of Object.entries(map)) {
   const words = text.trim().split(" ").length;
   console.log(`\n${path}  (~${words} words)  title: ${head}`);
   for (const k of data.keywords) {
-    const n = text.split(norm(k)).length - 1;
+    // Step past each match by the keyword only (not its trailing space), so a
+    // heading immediately followed by the same phrase counts twice.
+    const needle = norm(k);
+    let n = 0;
+    for (let i = text.indexOf(needle); i !== -1; i = text.indexOf(needle, i + needle.length - 1)) n++;
     console.log(`  ${String(n).padStart(3)}  ${k}`);
   }
 }

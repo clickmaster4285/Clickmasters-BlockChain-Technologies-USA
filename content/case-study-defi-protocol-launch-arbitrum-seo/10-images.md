@@ -7,7 +7,7 @@ Diagrams are lossless WebP rendered from vector source: a 4K UHD master (3840px 
 |---|---|---|---|---|
 | 1 | H2 "The Architecture" | `/images/case-studies/arb-vault-erc4626-architecture.webp` | 3840×2160, 262 KB | Architecture of an ERC-4626 yield vault on Arbitrum: depositors and yield aggregators use the standard vault interface, which allocates to pluggable Aave, Compound and Morpho strategies; Chainlink Automation keepers trigger harvests, and upgrades pass through a 3-of-5 Safe multisig and a 48-hour timelock |
 | 2 | H3 "Morpho strategy circuit breaker" | `/images/case-studies/arb-vault-morpho-circuit-breaker.webp` | 3840×2160, 257 KB | Morpho strategy circuit breaker: Aave and Compound markets can pause themselves, Morpho Blue markets cannot, so the strategy checks the Morpho market oracle on its own and, if the check fails, stops new allocation to Morpho while Aave and Compound keep earning |
-| 3 | H2 "What Drove TVL Growth" | `/images/case-studies/arb-vault-tvl-growth-90-days.webp` | 3840×2160, 209 KB | Vault TVL in the first 90 days: $2.1 million at day 30, $7.4 million at day 60 including $3.2 million from a yield aggregator listing in week 6, and $15.2 million at day 90, with depositors growing from 189 to 412 to 847 |
+| 3 | H2 "What Drove TVL Growth" | `/images/case-studies/arb-vault-tvl-growth-90-days.webp` | 3840×2160, 210 KB | Vault TVL in the first 90 days: $2.1 million at day 30, $7.4 million at day 60 including $3.2 million from a yield aggregator listing in week 6, and $15.2 million at day 90, with depositors growing from 189 to 412 to 862 |
 
 ## Ready-to-paste markup
 
@@ -26,5 +26,5 @@ Diagrams are lossless WebP rendered from vector source: a 4K UHD master (3840px 
 **3. H2 "What Drove TVL Growth"**
 
 ```html
-<img src="/images/case-studies/arb-vault-tvl-growth-90-days.webp" alt="Vault TVL in the first 90 days: $2.1 million at day 30, $7.4 million at day 60 including $3.2 million from a yield aggregator listing in week 6, and $15.2 million at day 90, with depositors growing from 189 to 412 to 847" width="3840" height="2160" loading="lazy" decoding="async" />
+<img src="/images/case-studies/arb-vault-tvl-growth-90-days.webp" alt="Vault TVL in the first 90 days: $2.1 million at day 30, $7.4 million at day 60 including $3.2 million from a yield aggregator listing in week 6, and $15.2 million at day 90, with depositors growing from 189 to 412 to 862" width="3840" height="2160" loading="lazy" decoding="async" />
 ```

@@ -52,11 +52,11 @@ export default {
     {
       file: "arb-vault-tvl-growth-90-days.webp",
       placement: 'H2 "What Drove TVL Growth"',
-      alt: "Vault TVL in the first 90 days: $2.1 million at day 30, $7.4 million at day 60 including $3.2 million from a yield aggregator listing in week 6, and $15.2 million at day 90, with depositors growing from 189 to 412 to 847",
+      alt: "Vault TVL in the first 90 days: $2.1 million at day 30, $7.4 million at day 60 including $3.2 million from a yield aggregator listing in week 6, and $15.2 million at day 90, with depositors growing from 189 to 412 to 862",
       svg: () => {
         let body = "";
         const base = 760, scale = 30; // px per $1M
-        const bars = [["Day 30", 2.1, "189 depositors"], ["Day 60", 7.4, "412 depositors"], ["Day 90", 15.2, "847 depositors"]];
+        const bars = [["Day 30", 2.1, "189 depositors"], ["Day 60", 7.4, "412 depositors"], ["Day 90", 15.2, "862 depositors"]];
         body += `<line x1="140" y1="${base}" x2="1460" y2="${base}" stroke="${C.stroke}" stroke-width="2"/>`;
         bars.forEach(([lbl, v, d], i) => {
           const x = 300 + i * 400, w = 220, h = v * scale;

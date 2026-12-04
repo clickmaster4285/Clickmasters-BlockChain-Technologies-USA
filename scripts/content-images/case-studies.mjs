@@ -16,7 +16,7 @@ const studies = [
   ["case-study-defi-protocol-launch-arbitrum", "DeFi · Arbitrum", "Yield vault launch\non Arbitrum",
     ["Vault contracts", "External audit", "3-of-5 Safe", "Mainnet"], [["$15M", "TVL in 90 days"], ["3-of-5", "Safe governance"], ["90 days", "to $15M"]]],
   ["case-study-tokenized-real-estate-fund", "Real estate · Tokenization", "Tokenized multifamily\nfund under Reg D",
-    ["KYC onboarding", "Security token", "Cap table", "Rent payouts"], [["$1,000", "minimum (was $250,000)"], ["180", "investors"], ["$2.4M", "property"]]],
+    ["KYC onboarding", "Security token", "Cap table", "Rent payouts"], [["$1,000", "minimum (typical: $25,000)"], ["182", "investors"], ["$2.4M", "property"]]],
   ["case-study-nft-loyalty-program-retail", "Retail · NFT loyalty", "NFT loyalty for a\n14-location restaurant group",
     ["Customer wallet", "Loyalty NFT", "Visit check-in", "Rewards"], [["+340%", "repeat visits in 90 days"], ["$28,000", "development cost"], ["14", "locations"]]],
   ["case-study-blockchain-settlement-financial-services", "Financial services · Settlement", "Cross-border settlement\nfor 2,200 payments a month",
@@ -44,7 +44,7 @@ const studies = [
   ["case-study-luxury-goods-authentication-blockchain", "Luxury goods · Authentication", "Digital passport for\nleather goods",
     ["NFC chip", "Passport NFT", "Owner transfer", "Resale check"], [["+8%", "price premium"], ["~35%", "less counterfeit market"], ["NFC + NFT", "per item"]]],
   ["case-study-carbon-credit-tokenization", "Climate · Tokenization", "Carbon credit registry\nwith on-chain retirement",
-    ["Verification", "ERC-1155 credit", "Trading", "Retirement"], [["+8%", "price premium"], ["On-chain", "retirement"], ["ERC-1155", "credits"]]],
+    ["Verification", "ERC-1155 credit", "Trading", "Retirement"], [["+6%", "price premium"], ["On-chain", "retirement"], ["ERC-1155", "credits"]]],
   ["case-study-clinical-trial-blockchain", "Healthcare · Clinical trials", "21 CFR Part 11\naudit trails",
     ["Trial site", "Data capture", "Fabric ledger", "FDA request"], [["Part 11", "compliant audit trail"], ["Fabric", "permissioned"], ["CRO", "client"]]],
   ["case-study-manufacturing-supply-chain-blockchain", "Supply chain · Automotive", "Parts traceability\nacross 22 suppliers",
@@ -52,7 +52,7 @@ const studies = [
   ["case-study-defi-yield-aggregator", "DeFi · Yield", "Yield aggregator\non Arbitrum",
     ["Deposits", "Strategies", "Harvest", "Compounding"], [["$28M", "TVL in 6 months"], ["0", "security incidents"], ["1", "critical finding fixed pre-launch"]]],
   ["case-study-token-launch-dao-governance", "DeFi · Token launch", "Governance token\nlaunch and DAO",
-    ["Tokenomics", "Vesting", "Airdrop", "Governance"], [["$12M", "raised"], ["3,400", "holders"], ["6 months", "to governance live"]]],
+    ["Tokenomics", "Vesting", "Airdrop", "Governance"], [["12,000", "airdrop addresses"], ["3,400", "holders at 90 days"], ["90 days", "to governance live"]]],
 ];
 
 function svgFor([, tag, headline, flow, metrics], i) {

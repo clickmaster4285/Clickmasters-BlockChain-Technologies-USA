@@ -7,7 +7,7 @@ Diagrams are lossless WebP rendered from vector source: a 4K UHD master (3840px 
 |---|---|---|---|---|
 | 1 | H3 "The token tiers" | `/images/case-studies/nft-loyalty-tier-ladder.webp` | 3840×2160, 204 KB | Three ERC-1155 loyalty tiers on Polygon: Bronze Guest after the first visit, Silver Regular after 10 visits with a 10% discount, and Gold VIP after 50 visits with a 20% discount and monthly event access, capped at 500 tokens; Silver and Gold can be given to friends |
 | 2 | H3 "Onboarding without a seed phrase" | `/images/case-studies/nft-loyalty-social-login-flow.webp` | 3840×2160, 223 KB | Customer onboarding flow: sign in with Google or Apple, Magic creates a non-custodial wallet in the background, the customer sees Your loyalty token, the POS counts visits and the till applies the tier discount; 78% of new loyalty signups finished setup on the first visit |
-| 3 | H2 "Results at 90 Days" | `/images/case-studies/nft-loyalty-cost-payback.webp` | 3840×2160, 214 KB | Loyalty program cost before and after: the points platform cost $4,800 a month, the NFT program costs $420 a month in infrastructure, a 91% cut; the $28,000 build paid back in 6.3 months while monthly repeat visits rose from 1,840 to 8,096 |
+| 3 | H2 "Results at 90 Days" | `/images/case-studies/nft-loyalty-cost-payback.webp` | 3840×2160, 214 KB | Loyalty program cost before and after: the points platform cost $4,800 a month, the NFT program costs $420 a month in infrastructure, a 91% cut; the $28,000 build paid back in 6.4 months while monthly repeat visits rose from 1,840 to 8,096 |
 
 ## Ready-to-paste markup
 
@@ -26,5 +26,5 @@ Diagrams are lossless WebP rendered from vector source: a 4K UHD master (3840px 
 **3. H2 "Results at 90 Days"**
 
 ```html
-<img src="/images/case-studies/nft-loyalty-cost-payback.webp" alt="Loyalty program cost before and after: the points platform cost $4,800 a month, the NFT program costs $420 a month in infrastructure, a 91% cut; the $28,000 build paid back in 6.3 months while monthly repeat visits rose from 1,840 to 8,096" width="3840" height="2160" loading="lazy" decoding="async" />
+<img src="/images/case-studies/nft-loyalty-cost-payback.webp" alt="Loyalty program cost before and after: the points platform cost $4,800 a month, the NFT program costs $420 a month in infrastructure, a 91% cut; the $28,000 build paid back in 6.4 months while monthly repeat visits rose from 1,840 to 8,096" width="3840" height="2160" loading="lazy" decoding="async" />
 ```

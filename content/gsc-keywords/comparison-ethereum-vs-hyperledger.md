@@ -2,7 +2,7 @@
 path: /comparison/ethereum-vs-hyperledger
 keywords: ethereum vs hyperledger | hyperledger fabric vs ethereum | hyperledger vs ethereum
 title: Ethereum vs Hyperledger: Platforms, Names and Fit
-description: Ethereum vs Hyperledger explained: public Ethereum, L2s and Besu versus the LF Decentralized Trust family (Fabric, Indy, AnonCreds), and which fits your project.
+description: Ethereum vs Hyperledger explained: public Ethereum, L2s and Besu vs the LF Decentralized Trust family (Fabric, Indy, AnonCreds), and which fits your project.
 label: Ethereum vs Hyperledger in depth
 ---
 

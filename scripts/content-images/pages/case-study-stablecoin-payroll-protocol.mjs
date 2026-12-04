@@ -48,7 +48,7 @@ export default {
     {
       file: "payroll-wire-vs-usdc-contractor-view.webp",
       placement: 'H2 "What Changed for Contractors"',
-      alt: "Wire transfers compared with USDC payroll after 12 months: arrival time 3 to 7 business days versus under 4 minutes, failed or returned payments 8.4 a month versus 0, contractor satisfaction 54% versus 91%, and monthly processing cost $52,500 versus $180",
+      alt: "Wire transfers compared with USDC payroll after 12 months: arrival time 3 to 7 business days versus under 4 minutes, failed or returned payments 8.4 a month versus 0, contractor satisfaction 54% versus 91%, and monthly processing cost $35,000 versus $180",
       svg: () => {
         let body = pill(560, 190, "INTERNATIONAL WIRE", { size: 15, w: 420, ls: 2, color: C.red, fill: "rgba(248,113,113,0.08)" });
         body += pill(1100, 190, "USDC PAYROLL", { size: 15, w: 420, ls: 2, color: C.green, fill: "rgba(52,211,153,0.08)" });
@@ -56,7 +56,7 @@ export default {
           ["Time to arrive", "3–7 business days", "Under 4 minutes"],
           ["Failed or returned", "8.4 a month", "0"],
           ["Contractor satisfaction", "54%", "91%"],
-          ["Monthly processing cost", "$52,500", "$180"],
+          ["Monthly processing cost", "$35,000", "$180"],
         ];
         rows.forEach(([m, a, b], i) => {
           const y = 250 + i * 135;

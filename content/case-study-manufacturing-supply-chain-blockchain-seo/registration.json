@@ -3,7 +3,7 @@
   "navLabel": "Auto Parts Supply Chain",
   "title": "Auto Parts Blockchain Case Study: 5-Second Trace",
   "description": "How a Tier 1 auto parts maker put 22 suppliers on Hyperledger Fabric: component tracing from 3–5 days to 5 seconds, audit cost down 86%, payback 11.3 months.",
-  "heroAlt": "Automotive parts supply chain on Hyperledger Fabric: 22 suppliers, a Tier 1 manufacturer and 3 automakers share component records; tracing in 5 seconds, audit cost $84,000 to $12,000, payback 11.3 months",
+  "heroAlt": "Automotive parts supply chain on Hyperledger Fabric: 22 suppliers, a Tier 1 manufacturer and 3 automakers share component records; tracing in 5 seconds, audit cost $86,000 to $12,000, payback 11.3 months",
   "images": [
     {
       "heading": "Technical Architecture",

@@ -1,22 +1,22 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
-SEO title: Stablecoin Payroll Case Study: $627K Saved a Year | Clickmasters
-Meta description: How a US SaaS company moved 340 contractors in 47 countries from wires to USDC payroll on Polygon: one batch transaction a run and $627,840 saved a year.
+SEO title: Stablecoin Payroll Case Study: $418K Saved a Year | Clickmasters
+Meta description: How a US SaaS company moved 340 contractors in 47 countries from wires to USDC payroll on Polygon: one batch transaction a run and $417,840 saved a year.
 URL: /case-studies/case-study-stablecoin-payroll-protocol
 Breadcrumb: Home › Case Studies › Stablecoin Payroll (USDC)
 Primary keyword: stablecoin payroll case study
 Items marked [CONFIRM] are stripped from the published page by scripts/content-pages/build.mjs; resolve them before relying on the claim.
 -->
 
-# USDC Contractor Payroll: 340 Contractors Paid in One Transaction, $627,840 Saved a Year
+# USDC Contractor Payroll: 340 Contractors Paid in One Transaction, $417,840 Saved a Year
 
-**A US SaaS company paid 340 contractors in 47 countries by international wire. Payments took 3–7 business days, about 8 a month failed or came back, and the payment process cost an average of $52,500 a month.** We built a USDC payroll system on Polygon PoS in 8 weeks: contractors claim a wallet through Magic Link, and one smart contract call pays all of them in a single transaction. Twelve months later, payroll cost $180 a month to run, payments arrived in under 4 minutes, and contractor satisfaction had risen from 54% to 91%.
+**A US SaaS company paid 340 contractors in 47 countries by international wire. Payments took 3–7 business days, about 8 a month failed or came back, and wire fees, exchange-rate margins and returned payments cost an average of $35,000 a month.** We built a USDC payroll system on Polygon PoS in 8 weeks: contractors claim a wallet through Magic Link, and one smart contract call pays all of them in a single transaction. Twelve months later, payroll cost $180 a month to run, payments arrived in under 4 minutes, and contractor satisfaction had risen from 54% to 91%.
 
 **[Book a Free Strategy Call](/contact)** · [See the results](#results-at-12-months)
 
 - 340 contractors in 47 countries, paid by one `batchPay()` call
-- $38,000 build cost, 8 weeks to the first pay run, 22-day payback
+- $38,000 build cost, 8 weeks to the first pay run, 33-day payback
 - 94% of contractors onboarded within 7 days
 
 > - **What it is:** a case study of a stablecoin payroll system for international contractors, from wallet onboarding and the batch payment contract to tax checks and 12 months of results.
@@ -33,12 +33,13 @@ The client is a US SaaS company with 340 independent contractors in 47 countries
 |---|---|
 | Contractors paid | 340 in 47 countries |
 | Time to arrive | 3–7 business days |
-| Wire fee per transfer | $35–$45 |
+| Wire fee per transfer | $25–$50, including intermediary and receiving-bank charges |
+| Exchange-rate margin | About 1.5% on pay sent in local currency |
 | Failed or returned payments | 8.4 a month on average |
-| Payment processing cost | $52,500 a month on average ($630,000 a year) |
+| Payment processing cost | $35,000 a month on average ($420,000 a year) |
 | Contractor satisfaction with payments | 54% |
 
-The fee per wire was only part of the cost. The client's figure for total monthly payment processing cost ranged from $42,000 to $63,000. Every failed payment meant a support ticket, a bank inquiry and a contractor waiting longer for money they had already earned.
+The fee per wire was only part of the cost. Monthly pay came to about $1.36 million (an average invoice near $4,000). Wire fees took about $13,600 of that, the bank's exchange-rate margin about $20,400, and handling returned payments about $1,000. The monthly total ranged from about $31,000 to $39,000 with pay volume and exchange rates. Every failed payment meant a support ticket, a bank inquiry and a contractor waiting longer for money they had already earned.
 
 The client had seen other companies offer stablecoin payouts and asked two questions: could it pay everyone at once for a few cents, and would contractors actually use it? Payroll providers report real demand. Rise, a payroll platform, reports that more than 53% of its users opt for stablecoin withdrawals ([Circle case study](https://www.circle.com/case-studies/rise)).
 
@@ -71,21 +72,21 @@ Paying contractors in a stablecoin changes the payment method, not the tax treat
 
 | Metric | Wire transfer | USDC payroll | Saving |
 |---|---|---|---|
-| Annual cost | $630,000 | $2,160 | $627,840 |
+| Annual cost | $420,000 | $2,160 | $417,840 |
 | Payment settlement time | 3–7 business days | Under 4 minutes | — |
 | Failed or returned payments (monthly) | 8.4 average | 0 | — |
 | Contractor satisfaction | 54% satisfied | 91% satisfied | +37 points |
-| Monthly payment processing cost | $52,500 average | $180 (gas + infrastructure) | $52,320 |
+| Monthly payment processing cost | $35,000 average | $180 (gas + infrastructure) | $34,820 |
 
 Figures as reported by the client 12 months after the first USDC pay run.
 
-**Development cost:** $38,000 for the payroll contract, Magic Link onboarding and the pay-run workflow. **Timeline:** 8 weeks. **Payback:** 22 days.
+**Development cost:** $38,000 for the payroll contract, Magic Link onboarding and the pay-run workflow. **Timeline:** 8 weeks. **Payback:** 33 days.
 
 ## What Changed for Contractors
 
 For contractors, the biggest change was speed and certainty. Pay arrived minutes after the run instead of up to a week later, and no payment failed in the year. Satisfaction with payments rose from 54% to 91%.
 
-The saving in the table is the company's saving. A contractor who converts USDC to local currency still pays their exchange's spread and any withdrawal fee, which varies by country and provider. Payroll platforms report the same pattern: Remote says contractors who choose stablecoin payouts save over 1% of the payout value ([Stripe case study](https://stripe.com/customers/remote)), while Circle puts the hidden exchange-rate cost of traditional international payments at 2–4% on top of $15–50 fees ([Circle](https://www.circle.com/case-studies/rise)).
+The saving in the table is the company's saving. About $20,400 a month of it was the bank's exchange-rate margin, which the company no longer pays because it now sends dollars in USDC. A contractor who converts USDC to local currency still pays their exchange's spread and any withdrawal fee, which varies by country and provider. Payroll platforms report the same pattern: Remote says contractors who choose stablecoin payouts save over 1% of the payout value ([Stripe case study](https://stripe.com/customers/remote)), while Circle puts the hidden exchange-rate cost of traditional international payments at 2–4% on top of $15–50 fees ([Circle](https://www.circle.com/case-studies/rise)).
 
 ## What Other Teams Paying Contractors Abroad Can Take From This
 
@@ -128,7 +129,7 @@ The payroll contract's `batchPay()` function takes the approved list of contract
 
 ### What did the system cost and how fast did it pay back?
 
-$38,000 over 8 weeks. Monthly payment processing cost fell from an average of $52,500 to $180, so the build paid for itself in 22 days.
+$38,000 over 8 weeks. Monthly payment processing cost fell from an average of $35,000 to $180, so the build paid for itself in about 33 days.
 
 ## Discuss Your Project
 

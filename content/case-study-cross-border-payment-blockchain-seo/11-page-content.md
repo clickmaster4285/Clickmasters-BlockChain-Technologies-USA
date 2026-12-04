@@ -46,7 +46,7 @@ The rail replaces the wire with three steps:
 
 1. **Pay in USDC.** On payday the company sends each contractor their pay in USDC on Polygon. The network fee is about $0.0001 per payment.
 2. **Receive in a local account.** USDC lands in the contractor's Coins.ph account within minutes.
-3. **Convert to pesos.** The contractor converts USDC to Philippine pesos in Coins.ph at a spread of about 0.3%, then spends or withdraws the pesos locally.
+3. **Convert to pesos.** The contractor converts USDC to Philippine pesos in Coins.ph at a spread of about 0.2%, then spends or withdraws the pesos locally.
 
 From payment to pesos available, the whole route takes about 15 minutes.
 
@@ -56,7 +56,7 @@ USDC is a dollar stablecoin, so the company still pays in dollars and the contra
 
 ### Peso cash-out through Coins.ph
 
-The local partner decides the real cost of a rail like this. Coins.ph is regulated by the Bangko Sentral ng Pilipinas and was the first virtual asset service provider (VASP) granted a Type A electronic payment and financial services license ([Coins.ph](https://coins.ph/blog/coins-ph-granted-advanced-electronic-payment-and-financial-services-epfs-license-by-the-central-bank-of-the-philippines)). Its spread of about 0.3% replaced the bank's 3%. Coins.ph is the off-ramp the contractors used; it was not our client.
+The local partner decides the real cost of a rail like this. Coins.ph is regulated by the Bangko Sentral ng Pilipinas and was the first virtual asset service provider (VASP) granted a Type A electronic payment and financial services license ([Coins.ph](https://coins.ph/blog/coins-ph-granted-advanced-electronic-payment-and-financial-services-epfs-license-by-the-central-bank-of-the-philippines)). Its spread of about 0.2% replaced the bank's 3%. Coins.ph is the off-ramp the contractors used; it was not our client.
 
 ## Compliance on Both Sides of the Corridor
 
@@ -78,13 +78,13 @@ The build was small on purpose: one corridor, one stablecoin, one chain and one 
 | Monthly friction cost | $24,000 | $1,400 |
 | Settlement time | 3–5 business days | 15 minutes |
 | Per-payment fee | $30 wire fee | $0.0001 network fee |
-| Exchange-rate spread | 3.0% | 0.3% (Coins.ph) |
+| Exchange-rate spread | 3.0% | 0.2% (Coins.ph) |
 | Annual savings | — | $271,200 |
 | Return on the build | — | 15× in year one |
 
 Figures as reported by the client.
 
-The saving of $22,600 a month repaid the $18,000 build within the first month. When asked, 89% of contractors said they preferred the new system. Their main reason was faster access to their money.
+The $1,400 is about $1,200 of conversion spread (0.2% of $600,000) plus about $200 of peso withdrawal fees. The saving of $22,600 a month repaid the $18,000 build within the first month. When asked, 89% of contractors said they preferred the new system. Their main reason was faster access to their money.
 
 ## What Other Teams Paying Philippine Contractors Can Take From This
 
@@ -111,7 +111,7 @@ The company sends USDC on Polygon to each contractor's account at a local exchan
 
 ### How much did the payment rail save?
 
-Monthly friction cost fell from $24,000 to $1,400: wire fees of $30 per payment became about $0.0001, and the exchange-rate spread fell from about 3% to about 0.3%. That is $271,200 a year.
+Monthly friction cost fell from $24,000 to $1,400: wire fees of $30 per payment became about $0.0001, and the exchange-rate spread fell from about 3% to about 0.2%. That is $271,200 a year.
 
 ### Is it legal to pay Philippine contractors in stablecoins?
 
@@ -119,7 +119,7 @@ Paying independent contractors for services in USDC is generally possible, but e
 
 ### Why is the exchange-rate spread so important?
 
-Because it applies to every dollar converted. On $600,000 a month, a 3% spread cost about $18,000, three times the $6,000 in wire fees. Cutting the spread to about 0.3% produced most of the saving.
+Because it applies to every dollar converted. On $600,000 a month, a 3% spread cost about $18,000, three times the $6,000 in wire fees. Cutting the spread to about 0.2% produced most of the saving.
 
 ### What did the rail cost and how long did it take?
 

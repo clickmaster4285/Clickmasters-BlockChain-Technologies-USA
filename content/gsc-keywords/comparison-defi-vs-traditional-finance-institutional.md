@@ -2,7 +2,7 @@
 path: /comparison/defi-vs-traditional-finance-institutional
 keywords: institutional defi | fintech vs defi | defi vs traditional finance | defi institutional | differences between defi and traditional finance | what is institutional defi
 title: DeFi vs Traditional Finance for Institutions
-description: DeFi vs traditional finance for banks, asset managers and fintechs: key differences, what DeFi institutional products are live in 2026, and the controls each needs.
+description: DeFi vs traditional finance for banks, asset managers and fintechs: key differences, which DeFi institutional products are live, and the controls each needs.
 label: DeFi vs traditional finance in depth
 ---
 

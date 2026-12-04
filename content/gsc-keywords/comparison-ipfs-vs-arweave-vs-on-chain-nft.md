@@ -2,7 +2,7 @@
 path: /comparison/ipfs-vs-arweave-vs-on-chain-nft
 keywords: ipfs nft | nft metadata storage
 title: NFT Metadata Storage: IPFS vs Arweave vs On-Chain
-description: NFT metadata storage compared: how an IPFS NFT works, pinning and gateways, Arweave permanence, on-chain SVG, mutability, Solana metadata and a launch checklist.
+description: NFT metadata storage compared: how an IPFS NFT works, pinning and gateways, Arweave permanence, on-chain SVG, mutability and Solana metadata.
 label: NFT metadata storage in depth
 ---
 

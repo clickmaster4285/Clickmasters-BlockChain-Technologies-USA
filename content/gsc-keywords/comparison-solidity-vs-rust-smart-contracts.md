@@ -36,7 +36,7 @@ A Solidity contract owns its storage. You declare state variables and mappings, 
 | Testing | Foundry, Hardhat | Anchor tests, LiteSVM, Mollusk, Trident for fuzzing |
 | Static analysis | Slither, Aderyn, Mythril | Fewer mature tools; more reliance on manual review |
 
-On Arbitrum Stylus the comparison is different. Stylus contracts use an EVM-style storage model and the same ABI, so a Rust contract can sit beside Solidity contracts in one system. Teams usually reach for Stylus for compute-heavy logic, such as cryptography or complex math, where WebAssembly execution is cheaper than EVM opcodes. OpenZeppelin has published Rust contract libraries for Stylus, but the ecosystem is far younger than Solidity's.
+On Arbitrum Stylus the comparison is different. Stylus contracts use an EVM-style storage model and the same ABI, so a Rust contract can sit beside Solidity contracts in one system. Teams usually reach for Stylus for compute-heavy logic, such as cryptography or complex math, where WebAssembly execution is cheaper than EVM opcodes. OpenZeppelin has published Rust contract libraries for Stylus, but the ecosystem is far younger than Solidity's. Check Stylus's current status, tooling maturity and audit coverage before you plan a production Rust contract on Arbitrum.
 
 ## Security: the bugs differ in Rust vs Solidity
 

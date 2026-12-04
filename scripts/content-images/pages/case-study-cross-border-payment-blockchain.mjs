@@ -35,7 +35,7 @@ export default {
     {
       file: "ph-rail-payment-route-before-after.webp",
       placement: 'H2 "How the Rail Works"',
-      alt: "Payment route before and after: by wire, the US company's bank sends through a correspondent bank to the contractor's Philippine bank in 3 to 5 business days for $30 plus a 3% spread; by USDC, the company sends USDC on Polygon to the contractor's Coins.ph account, which converts it to pesos at about 0.3%, in about 15 minutes",
+      alt: "Payment route before and after: by wire, the US company's bank sends through a correspondent bank to the contractor's Philippine bank in 3 to 5 business days for $30 plus a 3% spread; by USDC, the company sends USDC on Polygon to the contractor's Coins.ph account, which converts it to pesos at about 0.2%, in about 15 minutes",
       svg: () => {
         let body = pill(80, 190, "BEFORE: INTERNATIONAL WIRE", { size: 15, w: 340, ls: 1.5, color: C.red, fill: "rgba(248,113,113,0.08)" });
         const before = [["US company bank", "Sends the wire"], ["Correspondent bank", "Routes and converts"], ["Philippine bank", "Credits pesos"]];
@@ -46,13 +46,13 @@ export default {
         });
         body += box(1250, 240, 270, 120, { title: "3–5 days", sub: "$30 + ~3% spread", titleSize: 30, subSize: 18, stroke: C.red });
         body += pill(80, 450, "AFTER: USDC RAIL", { size: 15, w: 230, ls: 1.5, color: C.green, fill: "rgba(52,211,153,0.08)" });
-        const after = [["US company", "Sends USDC on Polygon"], ["Contractor's Coins.ph", "USDC credited in minutes"], ["Pesos", "Converted at ~0.3%"]];
+        const after = [["US company", "Sends USDC on Polygon"], ["Contractor's Coins.ph", "USDC credited in minutes"], ["Pesos", "Converted at ~0.2%"]];
         after.forEach(([t, s], i) => {
           const x = 80 + i * 390;
           body += box(x, 500, 330, 120, { title: t, sub: s, titleSize: 22, subSize: 17, accent: i === 1 });
           if (i < 2) body += arrow(x + 336, 560, x + 384, 560, { color: C.green });
         });
-        body += box(1250, 500, 270, 120, { title: "~15 minutes", sub: "$0.0001 + ~0.3%", titleSize: 30, subSize: 18, stroke: C.green });
+        body += box(1250, 500, 270, 120, { title: "~15 minutes", sub: "$0.0001 + ~0.2%", titleSize: 30, subSize: 18, stroke: C.green });
         body += text(80, 700, "Coins.ph is the BSP-licensed exchange the contractors used to cash out; it was not the client.", { size: 19, fill: C.muted });
         return frame({ kicker: K, title: "Wire route compared with the USDC rail", body });
       },

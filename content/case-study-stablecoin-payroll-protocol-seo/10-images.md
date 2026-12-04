@@ -7,7 +7,7 @@ Diagrams are lossless WebP rendered from vector source: a 4K UHD master (3840px 
 |---|---|---|---|---|
 | 1 | H3 "Contractor onboarding with Magic Link" | `/images/case-studies/payroll-magic-link-onboarding.webp` | 3840×2160, 267 KB | Contractor onboarding with Magic Link: an email invitation, email login that creates a USDC wallet without a seed phrase, confirmation of payment details, then the first USDC pay run; average 8 minutes, 94% of 340 contractors onboarded within 7 days |
 | 2 | H3 "The payroll contract: one transaction for 340 payments" | `/images/case-studies/payroll-batchpay-one-transaction.webp` | 3840×2160, 281 KB | Batch payroll on Polygon PoS: finance approves 340 invoices, the treasury wallet funds the payroll contract, and a single batchPay() call sends each contractor the exact USDC invoice amount in one transaction for $0.08 to $0.12 in gas |
-| 3 | H2 "What Changed for Contractors" | `/images/case-studies/payroll-wire-vs-usdc-contractor-view.webp` | 3840×2160, 209 KB | Wire transfers compared with USDC payroll after 12 months: arrival time 3 to 7 business days versus under 4 minutes, failed or returned payments 8.4 a month versus 0, contractor satisfaction 54% versus 91%, and monthly processing cost $52,500 versus $180 |
+| 3 | H2 "What Changed for Contractors" | `/images/case-studies/payroll-wire-vs-usdc-contractor-view.webp` | 3840×2160, 210 KB | Wire transfers compared with USDC payroll after 12 months: arrival time 3 to 7 business days versus under 4 minutes, failed or returned payments 8.4 a month versus 0, contractor satisfaction 54% versus 91%, and monthly processing cost $35,000 versus $180 |
 
 ## Ready-to-paste markup
 
@@ -26,5 +26,5 @@ Diagrams are lossless WebP rendered from vector source: a 4K UHD master (3840px 
 **3. H2 "What Changed for Contractors"**
 
 ```html
-<img src="/images/case-studies/payroll-wire-vs-usdc-contractor-view.webp" alt="Wire transfers compared with USDC payroll after 12 months: arrival time 3 to 7 business days versus under 4 minutes, failed or returned payments 8.4 a month versus 0, contractor satisfaction 54% versus 91%, and monthly processing cost $52,500 versus $180" width="3840" height="2160" loading="lazy" decoding="async" />
+<img src="/images/case-studies/payroll-wire-vs-usdc-contractor-view.webp" alt="Wire transfers compared with USDC payroll after 12 months: arrival time 3 to 7 business days versus under 4 minutes, failed or returned payments 8.4 a month versus 0, contractor satisfaction 54% versus 91%, and monthly processing cost $35,000 versus $180" width="3840" height="2160" loading="lazy" decoding="async" />
 ```

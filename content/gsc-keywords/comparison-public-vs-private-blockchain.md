@@ -87,7 +87,7 @@ We use the same process each time a client is weighing public vs private blockch
 4. **Check the regulatory path.** Securities, payments and data-residency rules can rule one option out before engineering starts.
 5. **Prototype the riskiest flow on both.** A two-to-four-week proof of concept on each option usually settles the debate faster than a long paper study.
 
-If you want help running that process, our [enterprise blockchain solutions](/service/enterprise-blockchain-solutions) team scopes private and public blockchain options side by side, and our [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) service covers the permissioned side in detail. For a platform-level view, see [Ethereum vs Hyperledger Fabric](/comparison/ethereum-vs-hyperledger-fabric), or [contact us](/contact) to talk through your use case.
+If you want help running that process, our [enterprise blockchain solutions](/service/enterprise-blockchain-solutions) team scopes private and public blockchain options side by side, and our [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) service covers the permissioned side in detail. For a platform-level view, see [Ethereum vs Hyperledger Fabric for enterprise](/comparison/ethereum-vs-hyperledger-fabric-enterprise), or [contact us](/contact) to talk through your use case.
 
 ## FAQ
 

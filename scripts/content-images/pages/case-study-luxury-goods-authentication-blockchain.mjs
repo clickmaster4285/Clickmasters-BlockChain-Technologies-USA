@@ -9,7 +9,7 @@ export default {
     {
       file: "luxury-passport-scan-flow.webp",
       placement: 'H3 "The customer scan"',
-      alt: "Luxury goods authentication scan: the buyer taps the product's NFC chip with a phone, a verification page looks up the matching ERC-721 passport on Ethereum, a genuine product shows its passport and offers warranty registration, and an unrecognized product is reported to the brand's team, which confirmed 847 counterfeits in 12 months",
+      alt: "Luxury goods authentication scan: the buyer taps the product's NFC chip with a phone, a verification page looks up the matching ERC-721 passport on Ethereum, a genuine product shows its passport and offers warranty registration, and an unrecognized product is reported to the brand's team, which confirmed 763 counterfeits in 12 months",
       svg: () => {
         const steps = [["Tap the product", "Phone reads the NFC chip, no app or wallet"], ["Look up the passport", "Chip matched to its ERC-721 token on Ethereum"]];
         let body = "";
@@ -21,7 +21,7 @@ export default {
         body += box(1080, 470, 440, 210, { title: "Not recognized", sub: "Warning to the buyer; report goes to the brand's team for review", titleSize: 30, subSize: 19, stroke: C.red });
         body += arrow(1026, 420, 1074, 330, { color: C.green });
         body += arrow(1026, 470, 1074, 570, { color: C.red });
-        body += text(1300, 740, "847 counterfeits confirmed in 12 months", { size: 22, weight: 700, fill: C.red, anchor: "middle" });
+        body += text(1300, 740, "763 counterfeits confirmed in 12 months", { size: 22, weight: 700, fill: C.red, anchor: "middle" });
         body += text(80, 250, "31% of customers verified their product", { size: 22, weight: 700, fill: C.amber });
         body += text(80, 285, "14,200 products registered in the first year", { size: 19, fill: C.muted });
         return frame({ kicker: K, title: "What happens when a buyer taps the product", body });
@@ -30,11 +30,11 @@ export default {
     {
       file: "luxury-passport-results.webp",
       placement: 'H2 "Results at 12 Months"',
-      alt: "Twelve-month results of NFC and NFT authentication for a leather goods brand: 14,200 products authenticated, 847 counterfeits confirmed, 31% customer verification rate, warranty registration up from 12% to 67%, 12 new wholesale accounts and an 8% average price premium",
+      alt: "Twelve-month results of NFC and NFT authentication for a leather goods brand: 14,200 products authenticated, 763 counterfeits confirmed, 31% customer verification rate, warranty registration up from 12% to 67%, 12 new wholesale accounts and an 8% average price premium",
       svg: () => {
         const tiles = [
           ["14,200", "products authenticated"],
-          ["847", "counterfeits confirmed"],
+          ["763", "counterfeits confirmed"],
           ["31%", "customer verification rate"],
           ["12% → 67%", "warranty registration"],
           ["12", "new wholesale accounts requiring authentication"],

@@ -96,7 +96,7 @@ New courses and tutorials appear every week, and many are out of date on release
 
 - **Toolchain:** does it use Foundry or Hardhat 3? Truffle and Ganache were sunset, so material built on them is out of date.
 - **Compiler version:** Solidity 0.8.x or later. Anything older teaches overflow patterns you no longer need and misses current features.
-- **Security content:** good blockchain resources cover reentrancy, access control and oracle risk early, not as an appendix.
+- **Security content:** good material covers reentrancy, access control and oracle risk early, not as an appendix.
 - **Maintenance:** look at the last update date or the repository's commit history.
 - **Hands-on work:** exercises with tests beat lectures.
 

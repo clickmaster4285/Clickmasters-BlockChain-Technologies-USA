@@ -14,7 +14,7 @@ All figures below are typical ranges we see on client projects, not quotes. Vend
 
 ## Node access: RPC providers vs self-hosted nodes
 
-Node access is the first line in most blockchain infrastructure costs, and the biggest decision is whether to rent it or run it.
+Node access is the first line in most monthly budgets, and the biggest decision is whether to rent it or run it.
 
 | Option | Typical monthly cost | When it fits |
 |---|---|---|
@@ -32,14 +32,14 @@ Self-hosting looks cheaper on paper, but the server is the smaller part of the b
 
 **Storage.** On-chain storage is the expensive kind, so files and metadata go off-chain. IPFS pinning services and Arweave are typical for NFT and document data; most projects spend tens of dollars a month here, more for media-heavy apps. Back-end databases and backups are ordinary cloud costs.
 
-**Monitoring.** Transaction monitoring and alerting (Tenderly or similar) ranges from a free tier to several hundred dollars a month, plus standard logging and metrics. This is the line teams cut first and regret first: blockchain infrastructure costs for monitoring are small next to the cost of finding an exploit from a user's tweet.
+**Monitoring.** Transaction monitoring and alerting (Tenderly or similar) ranges from a free tier to several hundred dollars a month, plus standard logging and metrics. This is the line teams cut first and regret first: monitoring costs are small next to the cost of finding an exploit from a user's tweet.
 
 ## Key management: HSM, MPC and multisig
 
-Key management is where blockchain infrastructure costs vary most between project types.
+Key management is where monthly costs vary most between project types.
 
 - **Multisig (Safe) for admin keys:** no license cost; you pay gas to deploy and use it, plus hardware wallets for each signer.
-- **Cloud HSM:** AWS CloudHSM is priced per HSM per hour, which works out to roughly $1,000 to $1,200 a month per HSM depending on region. Production needs at least two for redundancy.
+- **Cloud HSM:** AWS CloudHSM is priced per HSM per hour, which works out to roughly $1,000 or more a month per HSM, depending on region. Production needs at least two for redundancy.
 - **MPC wallet providers:** typically priced on annual contracts that depend on volume and features; get quotes from more than one provider.
 
 A DeFi protocol with Safe-controlled admin roles can run with almost no key-management cost. An exchange, custodian or payment processor holding customer funds cannot, and HSM or MPC is often its single largest monthly line. Our [multisig vs hardware vs MPC wallet comparison](/comparison/multisig-vs-hardware-vs-mpc-wallet) explains which model fits which risk.
@@ -48,7 +48,7 @@ A DeFi protocol with Safe-controlled admin roles can run with almost no key-mana
 
 **L2 gas.** Since the Dencun upgrade (EIP-4844) cut data costs for rollups, a typical L2 transaction costs well under a cent to a few cents. Gas becomes a real budget line only if your app sponsors transactions for users or runs high-frequency operations such as keepers and oracle updates. Model it as transactions per month times average cost, with a buffer for spikes; our guide on [how to calculate blockchain gas costs](/listicles/how-to-calculate-blockchain-gas-costs) walks through the math.
 
-**Audits.** Audits are a one-time cost per release rather than monthly, but treat them as part of blockchain infrastructure costs when you plan the year. A simple token audit typically costs low five figures; a complex DeFi protocol often costs six figures. Each major upgrade needs a new review, and many teams add a bug bounty on top.
+**Audits.** Audits are a one-time cost per release rather than monthly, but treat them as part of the yearly infrastructure budget. A simple token audit typically costs low five figures; a complex DeFi protocol often costs six figures. Each major upgrade needs a new review, and many teams add a bug bounty on top.
 
 **Environments.** Production is not your only environment. Development, staging and a public testnet deployment each need RPC, indexing and monitoring. Staging typically adds 20% to 50% on top of production infrastructure, less if it runs on free tiers.
 
@@ -64,7 +64,7 @@ The table below gives typical monthly blockchain infrastructure costs by project
 | Scaling product | Higher RPC tiers or own nodes, multiple environments, on-call tooling | $3,000 to $15,000 |
 | Exchange, custody or payments | HSM or MPC, compliance APIs, high-availability cluster | $10,000 and up |
 
-Most teams overspend at the prototype stage, buying paid plans before there is traffic, and underspend at launch, skipping the fallback RPC and monitoring. Matching blockchain infrastructure costs to the stage you are actually in avoids both mistakes.
+Most teams overspend at the prototype stage, buying paid plans before there is traffic, and underspend at launch, skipping the fallback RPC and monitoring. Matching spend to the stage you are actually in avoids both mistakes.
 
 ## How to cut blockchain infrastructure costs without adding risk
 

@@ -55,7 +55,7 @@ export default {
     {
       file: "nft-loyalty-cost-payback.webp",
       placement: 'H2 "Results at 90 Days"',
-      alt: "Loyalty program cost before and after: the points platform cost $4,800 a month, the NFT program costs $420 a month in infrastructure, a 91% cut; the $28,000 build paid back in 6.3 months while monthly repeat visits rose from 1,840 to 8,096",
+      alt: "Loyalty program cost before and after: the points platform cost $4,800 a month, the NFT program costs $420 a month in infrastructure, a 91% cut; the $28,000 build paid back in 6.4 months while monthly repeat visits rose from 1,840 to 8,096",
       svg: () => {
         let body = pill(80, 190, "OLD POINTS PLATFORM", { size: 15, w: 680, ls: 2, color: C.red, fill: "rgba(248,113,113,0.08)" });
         body += pill(840, 190, "NFT LOYALTY PROGRAM", { size: 15, w: 680, ls: 2, color: C.green, fill: "rgba(52,211,153,0.08)" });
@@ -64,7 +64,7 @@ export default {
         left.forEach(([t, s], i) => (body += box(80, 250 + i * 140, 680, 120, { title: t, sub: s, align: "left", titleSize: 19, subSize: 24, pad: 28 })));
         right.forEach(([t, s], i) => (body += box(840, 250 + i * 140, 680, 120, { title: t, sub: s, align: "left", titleSize: 19, subSize: 24, pad: 28, stroke: C.green, accent: i === 0 })));
         body += arrow(770, 450, 830, 450);
-        body += box(80, 690, 1440, 110, { title: "$28,000 build cost  ·  payback in 6.3 months  ·  figures reported by the client at 90 days", titleSize: 24 });
+        body += box(80, 690, 1440, 110, { title: "$28,000 build cost  ·  payback in 6.4 months  ·  figures reported by the client at 90 days", titleSize: 24 });
         return frame({ kicker: K, title: "What the switch changed", body });
       },
     },

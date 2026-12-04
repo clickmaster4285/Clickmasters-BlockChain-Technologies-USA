@@ -2683,7 +2683,7 @@ export const PAGES = [
     og: "og-case-study-manufacturing-supply-chain-blockchain.webp",
     hero: {
       file: "case-study-manufacturing-supply-chain-blockchain.webp",
-      alt: "Automotive parts supply chain on Hyperledger Fabric: 22 suppliers, a Tier 1 manufacturer and 3 automakers share component records; tracing in 5 seconds, audit cost $84,000 to $12,000, payback 11.3 months",
+      alt: "Automotive parts supply chain on Hyperledger Fabric: 22 suppliers, a Tier 1 manufacturer and 3 automakers share component records; tracing in 5 seconds, audit cost $86,000 to $12,000, payback 11.3 months",
     },
     images: [
       {
@@ -2799,7 +2799,7 @@ export const PAGES = [
       {
         heading: "Results: Traditional Raise vs Tokenized Offering",
         file: "re-token-traditional-vs-tokenized.webp",
-        alt: "Traditional raise compared with the tokenized offering for a $5 million property: minimum investment $250,000 vs $1,000; 8 to 15 investors vs 340; 60 to 90 days to close vs 22 days to full subscription; quarterly distributions in 3 business days at an estimated $12,600 vs 4 minutes at about $12 in network fees",
+        alt: "Traditional raise compared with the tokenized offering for a $5 million property: minimum investment $250,000 vs $1,000; 8 to 15 investors vs 340; 60 to 90 days to close vs 22 days to full subscription; quarterly distributions in 3 business days at an estimated $8,500 vs 4 minutes at about $12 in network fees",
       },
     ],
   },
@@ -2857,7 +2857,7 @@ export const PAGES = [
     meta: {
       title: "NFT Loyalty Case Study: 340% More Repeat Visits",
       description:
-        "How a 14-location restaurant group replaced a $4,800/month points platform with NFT loyalty tokens on Polygon: 340% more repeat visits, 6.3-month payback.",
+        "How a 14-location restaurant group replaced a $4,800/month points platform with NFT loyalty tokens on Polygon: 340% more repeat visits, 6.4-month payback.",
     },
     imageDir: "case-studies",
     og: "og-case-study-nft-loyalty-program-retail.webp",
@@ -2879,7 +2879,7 @@ export const PAGES = [
       {
         heading: "Results at 90 Days",
         file: "nft-loyalty-cost-payback.webp",
-        alt: "Loyalty program cost before and after: the points platform cost $4,800 a month, the NFT program costs $420 a month in infrastructure, a 91% cut; the $28,000 build paid back in 6.3 months while monthly repeat visits rose from 1,840 to 8,096",
+        alt: "Loyalty program cost before and after: the points platform cost $4,800 a month, the NFT program costs $420 a month in infrastructure, a 91% cut; the $28,000 build paid back in 6.4 months while monthly repeat visits rose from 1,840 to 8,096",
       },
     ],
   },
@@ -2932,24 +2932,24 @@ export const PAGES = [
     meta: {
       title: "Luxury Goods Authentication Case Study: NFC + NFT",
       description:
-        "How a US leather brand added NFC chips and Ethereum NFT passports to 14,200 products: 847 counterfeits found, 31% scan rate, warranty signups 12% to 67%.",
+        "How a US leather brand added NFC chips and Ethereum NFT passports to 14,200 products: 763 counterfeits found, 31% scan rate, warranty signups 12% to 67%.",
     },
     imageDir: "case-studies",
     og: "og-case-study-luxury-goods-authentication-blockchain.webp",
     hero: {
       file: "case-study-luxury-goods-authentication-blockchain.webp",
-      alt: "Luxury goods authentication for a US leather goods brand: NFC chips linked to ERC-721 passports on Ethereum; 14,200 products registered, 847 counterfeits confirmed and warranty registration up from 12% to 67%",
+      alt: "Luxury goods authentication for a US leather goods brand: NFC chips linked to ERC-721 passports on Ethereum; 14,200 products registered, 763 counterfeits confirmed and warranty registration up from 12% to 67%",
     },
     images: [
       {
         heading: "The customer scan",
         file: "luxury-passport-scan-flow.webp",
-        alt: "Luxury goods authentication scan: the buyer taps the product's NFC chip with a phone, a verification page looks up the matching ERC-721 passport on Ethereum, a genuine product shows its passport and offers warranty registration, and an unrecognized product is reported to the brand's team, which confirmed 847 counterfeits in 12 months",
+        alt: "Luxury goods authentication scan: the buyer taps the product's NFC chip with a phone, a verification page looks up the matching ERC-721 passport on Ethereum, a genuine product shows its passport and offers warranty registration, and an unrecognized product is reported to the brand's team, which confirmed 763 counterfeits in 12 months",
       },
       {
         heading: "Results at 12 Months",
         file: "luxury-passport-results.webp",
-        alt: "Twelve-month results of NFC and NFT authentication for a leather goods brand: 14,200 products authenticated, 847 counterfeits confirmed, 31% customer verification rate, warranty registration up from 12% to 67%, 12 new wholesale accounts and an 8% average price premium",
+        alt: "Twelve-month results of NFC and NFT authentication for a leather goods brand: 14,200 products authenticated, 763 counterfeits confirmed, 31% customer verification rate, warranty registration up from 12% to 67%, 12 new wholesale accounts and an 8% average price premium",
       },
     ],
   },
@@ -3116,7 +3116,7 @@ export const PAGES = [
   {
     key: "case-study-stablecoin-payroll-protocol",
     source: "case-study-stablecoin-payroll-protocol-seo/11-page-content.md",
-    h1: "USDC Contractor Payroll: 340 Contractors Paid in One Transaction, $627,840 Saved a Year",
+    h1: "USDC Contractor Payroll: 340 Contractors Paid in One Transaction, $417,840 Saved a Year",
     path: "/case-studies/case-study-stablecoin-payroll-protocol",
     navLabel: "Stablecoin Payroll (USDC)",
     kicker: "Case Study",
@@ -3125,15 +3125,15 @@ export const PAGES = [
       { name: "Case Studies", path: "/case-studies" },
     ],
     meta: {
-      title: "Stablecoin Payroll Case Study: $627K Saved a Year",
+      title: "Stablecoin Payroll Case Study: $418K Saved a Year",
       description:
-        "How a US SaaS company moved 340 contractors in 47 countries from wires to USDC payroll on Polygon: one batch transaction a run and $627,840 saved a year.",
+        "How a US SaaS company moved 340 contractors in 47 countries from wires to USDC payroll on Polygon: one batch transaction a run and $417,840 saved a year.",
     },
     imageDir: "case-studies",
     og: "og-case-study-stablecoin-payroll-protocol.webp",
     hero: {
       file: "case-study-stablecoin-payroll-protocol.webp",
-      alt: "USDC contractor payroll on Polygon PoS for a US SaaS company: Magic Link wallet onboarding and one batch payment transaction for 340 contractors in 47 countries; payment cost $52,500 to $180 a month",
+      alt: "USDC contractor payroll on Polygon PoS for a US SaaS company: Magic Link wallet onboarding and one batch payment transaction for 340 contractors in 47 countries; payment cost $35,000 to $180 a month",
     },
     images: [
       {
@@ -3149,7 +3149,7 @@ export const PAGES = [
       {
         heading: "What Changed for Contractors",
         file: "payroll-wire-vs-usdc-contractor-view.webp",
-        alt: "Wire transfers compared with USDC payroll after 12 months: arrival time 3 to 7 business days versus under 4 minutes, failed or returned payments 8.4 a month versus 0, contractor satisfaction 54% versus 91%, and monthly processing cost $52,500 versus $180",
+        alt: "Wire transfers compared with USDC payroll after 12 months: arrival time 3 to 7 business days versus under 4 minutes, failed or returned payments 8.4 a month versus 0, contractor satisfaction 54% versus 91%, and monthly processing cost $35,000 versus $180",
       },
     ],
   },
@@ -3184,7 +3184,7 @@ export const PAGES = [
       {
         heading: "How the Rail Works",
         file: "ph-rail-payment-route-before-after.webp",
-        alt: "Payment route before and after: by wire, the US company's bank sends through a correspondent bank to the contractor's Philippine bank in 3 to 5 business days for $30 plus a 3% spread; by USDC, the company sends USDC on Polygon to the contractor's Coins.ph account, which converts it to pesos at about 0.3%, in about 15 minutes",
+        alt: "Payment route before and after: by wire, the US company's bank sends through a correspondent bank to the contractor's Philippine bank in 3 to 5 business days for $30 plus a 3% spread; by USDC, the company sends USDC on Polygon to the contractor's Coins.ph account, which converts it to pesos at about 0.2%, in about 15 minutes",
       },
     ],
   },
@@ -3208,7 +3208,7 @@ export const PAGES = [
     og: "og-case-study-defi-protocol-launch-arbitrum.webp",
     hero: {
       file: "case-study-defi-protocol-launch-arbitrum.webp",
-      alt: "ERC-4626 yield vault on Arbitrum with Aave, Compound and Morpho strategies, timelocked upgrades and a 3-of-5 multisig; $15.2M TVL and 847 depositors 90 days after launch",
+      alt: "ERC-4626 yield vault on Arbitrum with Aave, Compound and Morpho strategies, timelocked upgrades and a 3-of-5 multisig; $15.2M TVL and 862 depositors 90 days after launch",
     },
     images: [
       {
@@ -3224,7 +3224,7 @@ export const PAGES = [
       {
         heading: "What Drove TVL Growth",
         file: "arb-vault-tvl-growth-90-days.webp",
-        alt: "Vault TVL in the first 90 days: $2.1 million at day 30, $7.4 million at day 60 including $3.2 million from a yield aggregator listing in week 6, and $15.2 million at day 90, with depositors growing from 189 to 412 to 847",
+        alt: "Vault TVL in the first 90 days: $2.1 million at day 30, $7.4 million at day 60 including $3.2 million from a yield aggregator listing in week 6, and $15.2 million at day 90, with depositors growing from 189 to 412 to 862",
       },
     ],
   },
@@ -3254,12 +3254,12 @@ export const PAGES = [
       {
         heading: "How the Aggregator Works",
         file: "yield-agg-vault-strategies-keepers.webp",
-        alt: "Yield aggregator architecture on Arbitrum: a USDC vault issues shares to depositors and allocates to four strategy contracts (Aave USDC, Compound USDC, Curve 3pool, Convex FRAX); a keeper network harvests every four hours, sells rewards for USDC and reinvests",
+        alt: "Yield aggregator architecture on Arbitrum: a USDC vault issues shares to depositors and allocates to four strategy contracts (Aave USDC, Compound USDC, Curve 2pool (USDC/USDT), Convex FRAX); a keeper network harvests every four hours, sells rewards for USDC and reinvests",
       },
       {
         heading: "The Critical Audit Finding",
         file: "yield-agg-harvest-double-count.webp",
-        alt: "The critical audit finding: the harvest function claimed rewards from Curve and Convex, sold them for USDC and only then recorded the reinvestment; because harvest could run again before step 3 within the same block, one reward event was added to the share price several times and a well-timed attacker could withdraw more than their share",
+        alt: "The critical audit finding: the harvest function claimed rewards from Curve and Convex, sold them for USDC and only then recorded the reinvestment; because harvest could be re-entered during the swap before step 3, one reward event was added to the share price several times and a well-timed attacker could withdraw more than their share",
       },
       {
         heading: "The Fix",

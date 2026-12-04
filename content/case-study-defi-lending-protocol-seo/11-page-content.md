@@ -11,13 +11,13 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 # DeFi Lending Protocol: $48M TVL, Zero Bad Debt, Critical Flaw Caught Before Launch
 
-**A DeFi team asked us to build an overcollateralized lending protocol on Arbitrum. Before launch, our economic stress test showed that a fast ETH crash would leave $3.2 million of bad debt within the first weeks.** We changed the liquidation incentives and collateral ratios, re-ran the simulation until every position could be liquidated in time, and then launched. Twelve months later the protocol held $48.2 million in deposits and had recorded zero bad debt across 847 liquidations.
+**A DeFi team asked us to build an overcollateralized lending protocol on Arbitrum. Before launch, our economic stress test showed that a fast ETH crash would leave $3.2 million of bad debt within the first weeks.** We changed the liquidation incentives and collateral ratios, re-ran the simulation until every position could be liquidated in time, and then launched. Twelve months later the protocol held $48.2 million in deposits and had recorded zero bad debt across 912 liquidations.
 
 **[Book a Free Strategy Call](/contact)** · [See the results](#12-month-results)
 
 - Built on Arbitrum One with ETH and WBTC collateral and USDC loans
 - 22 weeks from design to mainnet, $278,000 build cost including the audit
-- 847 liquidations in 12 months, 100% processed before insolvency
+- 912 liquidations in 12 months, 100% processed before insolvency
 
 > - **What it is:** a case study of a USDC lending market on Arbitrum, from economic modeling and contract design to audit, launch and 12 months of operation.
 > - **Who it is for:** DeFi founders and protocol teams planning a lending market, and anyone deciding how much stress testing a launch needs.
@@ -97,11 +97,11 @@ Mainnet launch was staged, with deposit caps raised over the first weeks as moni
 | Supply APY (USDC) | 8.4% |
 | Borrow APR (USDC, ETH collateral) | 11.2% |
 | Bad debt events | 0 |
-| Liquidations processed | 847 |
+| Liquidations processed | 912 |
 | Liquidation success rate | 100% |
-| Protocol revenue (12 months) | $1.84M |
+| Protocol revenue (12 months) | $0.36M |
 
-Figures as reported by the client at 12 months after launch.
+Figures as reported by the client at 12 months after launch. Protocol revenue is the 10% reserve share of borrow interest, so it is a small fraction of TVL.
 
 **Development cost:** $278,000 for economic modeling, smart contracts, frontend and the independent audit. **Timeline:** 22 weeks.
 

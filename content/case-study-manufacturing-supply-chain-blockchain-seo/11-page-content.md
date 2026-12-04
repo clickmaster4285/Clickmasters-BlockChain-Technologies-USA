@@ -31,7 +31,7 @@ The client is a US Tier 1 supplier to three major automakers. Its production lin
 
 In 2022, one of its automaker customers recalled a vehicle model, citing a defective component that came through the manufacturer's supplier network. To find which vehicles carried the affected batches, staff traced every batch back through 22 sets of supplier records by hand. It took 4.5 days to trace the batches and notify the automaker. The automaker's SLA allowed 24 hours. The manufacturer received a formal SLA violation notice and paid a penalty.
 
-Audits had the same root cause. Each audit cycle took 3 weeks of preparation, and only 79% of supplier records were current at any time. Annual audit cost was $84,000.
+Audits had the same root cause. Each audit cycle took 3 weeks of preparation, and only 79% of supplier records were current at any time. Annual audit cost was $86,000.
 
 ## Technical Architecture
 
@@ -75,7 +75,7 @@ Each supplier needed a node, a set of credentials and a way to create records wi
 |---|---|---|---|
 | Component traceability time | 3–5 business days | 5 seconds | Days to seconds |
 | Audit preparation time | 3 weeks per cycle | 4 hours per cycle | −98% |
-| Annual audit cost | $84,000 | $12,000 | −86% |
+| Annual audit cost | $86,000 | $12,000 | −86% |
 | Supplier compliance (records current) | 79% | 98.4% | +19.4 points |
 | Automaker SLA compliance | 1 violation/year | 0 violations | Eliminated |
 
@@ -83,7 +83,7 @@ Figures as reported by the client 12 months after go-live.
 
 **Development cost:** $238,000 for the Fabric network, data model, supplier onboarding and automaker access. **Payback:** 11.3 months.
 
-The client puts the annual saving at $252,000. Lower audit cost accounts for $72,000 of that figure.
+The client puts the annual saving at $252,000. Lower audit cost accounts for $74,000 of that figure.
 
 ## What Other Manufacturers Can Take From This
 

@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
 SEO title: NFT Loyalty Case Study: 340% More Repeat Visits | Clickmasters
-Meta description: How a 14-location restaurant group replaced a $4,800/month points platform with NFT loyalty tokens on Polygon: 340% more repeat visits, 6.3-month payback.
+Meta description: How a 14-location restaurant group replaced a $4,800/month points platform with NFT loyalty tokens on Polygon: 340% more repeat visits, 6.4-month payback.
 URL: /case-studies/case-study-nft-loyalty-program-retail
 Breadcrumb: Home › Case Studies › NFT Loyalty Program
 Primary keyword: NFT loyalty program case study
@@ -11,7 +11,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 # NFT Loyalty Program for a 14-Location Restaurant Group: 340% More Repeat Visits in 90 Days
 
-**A regional restaurant group with 14 locations was paying $4,800 a month for a points platform that only 12% of members ever redeemed. We replaced it with three loyalty tokens on Polygon that customers claim with a Google or Apple login and can give to friends.** Within 90 days, monthly repeat visits rose from 1,840 to 8,096, the redemption rate reached 89%, and the monthly platform bill fell to $420. The $28,000 build paid for itself in 6.3 months.
+**A regional restaurant group with 14 locations was paying $4,800 a month for a points platform that only 12% of members ever redeemed. We replaced it with three loyalty tokens on Polygon that customers claim with a Google or Apple login and can give to friends.** Within 90 days, monthly repeat visits rose from 1,840 to 8,096, the redemption rate reached 89%, and the monthly platform bill fell to $420. The $28,000 build paid for itself in 6.4 months.
 
 **[Book a Free Strategy Call](/contact)** · [See the results](#results-at-90-days)
 
@@ -86,7 +86,7 @@ Large brands have tried NFT loyalty with mixed results. Starbucks closed its Ody
 
 Figures as reported by the client 90 days after launch, compared with the last period on the old points platform.
 
-**Development cost:** $28,000 for the smart contract, Magic login integration, POS API and admin dashboard. Monthly infrastructure is $420 for a Polygon node and API hosting. **Payback:** 6.3 months.
+**Development cost:** $28,000 for the smart contract, Magic login integration, POS API and admin dashboard. Monthly infrastructure is $420 for a Polygon node and API hosting. **Payback:** 6.4 months.
 
 ## What Other Operators Can Take From This
 
@@ -122,7 +122,7 @@ ERC-1155 holds all three tiers in one contract, which keeps minting and manageme
 
 ### What did it cost and how fast did it pay back?
 
-$28,000 to build, covering the contract, login integration, POS API and admin dashboard. Running costs fell from $4,800 to $420 a month, and the client reports payback in 6.3 months.
+$28,000 to build, covering the contract, login integration, POS API and admin dashboard. Running costs fell from $4,800 to $420 a month, and the client reports payback in 6.4 months.
 
 ### What happens when a customer gives a token away?
 

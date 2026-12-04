@@ -81,7 +81,7 @@ A buyer's due diligence used to mean emails and document requests. Now the buyer
 | Double-counting incidents | 3 in the prior year | 0 since launch | −3 |
 | Buyer audit preparation per project | 2–4 hours | 30 seconds | −99% |
 | New corporate buyers preferring the blockchain registry | — | 67% | Two in three |
-| Average credit price premium | — | +$0.80 per tonne | +8% |
+| Average credit price premium | — | +$0.60 per tonne | +6% |
 
 Figures as reported by the client. The premium is the client's comparison of average prices for credits sold through the blockchain registry against its traditional channel; it has not been separated from other factors such as project type or buyer mix.
 

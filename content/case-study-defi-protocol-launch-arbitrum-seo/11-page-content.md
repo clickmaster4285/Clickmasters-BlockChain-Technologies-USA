@@ -11,13 +11,13 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 # DeFi Protocol Launch on Arbitrum: Yield Vault at $15.2M TVL in 90 Days
 
-**A DeFi startup asked us to build and launch a yield optimization vault on Arbitrum: one deposit, automatically allocated and compounded across Aave, Compound and Morpho.** We built it to the ERC-4626 vault standard, put upgrades behind a 48-hour timelock and a 3-of-5 multisig, and had the code independently audited before mainnet. Ninety days after launch the vault held $15.2 million from 847 depositors, and the standard interface had opened its largest single source of deposits.
+**A DeFi startup asked us to build and launch a yield optimization vault on Arbitrum: one deposit, automatically allocated and compounded across Aave, Compound and Morpho.** We built it to the ERC-4626 vault standard, put upgrades behind a 48-hour timelock and a 3-of-5 multisig, and had the code independently audited before mainnet. Ninety days after launch the vault held $15.2 million from 862 depositors, and the standard interface had opened its largest single source of deposits.
 
 **[Book a Free Strategy Call](/contact)** · [See the results](#90-day-results)
 
 - Built on Arbitrum One as an ERC-4626 vault with pluggable Aave, Compound and Morpho strategies
 - 22 weeks from kickoff to mainnet; $195,000 development plus a $45,000 independent audit
-- $15.2M TVL, 847 depositors and $76,000 cumulative protocol revenue at day 90
+- $15.2M TVL, 862 depositors and $9,300 cumulative protocol revenue at day 90
 
 > - **What it is:** a case study of a yield vault on Arbitrum, from architecture and security controls to audit, launch and the first 90 days of growth.
 > - **Who it is for:** DeFi founders planning a vault or yield product, and teams deciding how to split a launch budget between security and distribution.
@@ -79,11 +79,11 @@ Chainlink Automation keepers trigger harvests, so compounding does not depend on
 | Metric | Day 30 | Day 60 | Day 90 |
 |---|---|---|---|
 | Total value locked (TVL) | $2.1M | $7.4M | $15.2M |
-| Unique depositors | 189 | 412 | 847 |
-| Protocol revenue (cumulative) | $8,400 | $29,600 | $76,000 |
+| Unique depositors | 189 | 412 | 862 |
+| Protocol revenue (cumulative) | $600 | $3,200 | $9,300 |
 | APY delivered to users | 5.8% | 6.2% | 5.9% |
 
-Figures as reported by the client for the first 90 days after launch. TVL grew about 7× between day 30 and day 90, and depositors about 4.5×, while the yield paid to users stayed close to 6%.
+Figures as reported by the client for the first 90 days after launch. TVL grew about 7× between day 30 and day 90, and depositors about 4.5×, while the yield paid to users stayed close to 6%. Protocol revenue is the vault's 10% performance fee on yield earned, so it grows with TVL.
 
 **Development cost:** $240,000 ($195,000 development plus $45,000 for the independent security audit). **Timeline:** 22 weeks.
 

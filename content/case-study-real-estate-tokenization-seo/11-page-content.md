@@ -88,9 +88,9 @@ We tested the contracts against the rules the offering depends on: unverified wa
 | Investor count | 8–15 | 340 | 23–43× more |
 | Time to fully subscribed | 60–90 days | 22 days | 63–76% faster |
 | Quarterly distribution time | 3 business days | 4 minutes | 1,080× faster |
-| Distribution cost (340 holders) | $12,600 | $12 | 99.9% lower |
+| Distribution cost (340 holders) | $8,500 | $12 | 99.9% lower |
 
-"Traditional" is the developer's estimate for a conventional raise; "Tokenized" is the result of this offering. The $12,600 is the developer's estimate of paying 340 holders by bank transfer each quarter; the $12 is the network fee actually paid.
+"Traditional" is the developer's estimate for a conventional raise; "Tokenized" is the result of this offering. The $8,500 is the developer's estimate of paying 340 holders by bank transfer each quarter (about $25 a payment); the $12 is the network fee actually paid.
 
 **Development cost:** $148,000.
 
@@ -136,7 +136,7 @@ Membership units in the Delaware LLC that owns the property. Each token is one u
 
 ### How much do quarterly distributions cost on-chain?
 
-About $12 in network fees to pay all 340 holders, compared with the developer's estimate of $12,600 to pay them by bank transfer. The payout completes in about 4 minutes.
+About $12 in network fees to pay all 340 holders, compared with the developer's estimate of $8,500 to pay them by bank transfer. The payout completes in about 4 minutes.
 
 ### Can investors resell their units?
 

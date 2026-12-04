@@ -6,7 +6,7 @@ Diagrams are lossless WebP rendered from vector source: a 4K UHD master (3840px 
 | # | Placement | File | Size | Alt text |
 |---|---|---|---|---|
 | 1 | H2 "Legal Structure: Delaware LLC and Rule 506(c)" | `/images/case-studies/re-token-spv-structure.webp` | 3840×2160, 240 KB | Legal structure of a $5 million real estate tokenization: a mixed-use property with $310,000 net operating income is owned by a Delaware LLC SPV, whose equity is split into 5,000 membership units at $1,000 each, held as tokens by 340 investors; Rule 506(c) allows public advertising, requires every buyer to be accredited and verified, and requires a Form D within 15 days of the first sale |
-| 2 | H2 "Results: Traditional Raise vs Tokenized Offering" | `/images/case-studies/re-token-traditional-vs-tokenized.webp` | 3840×2160, 224 KB | Traditional raise compared with the tokenized offering for a $5 million property: minimum investment $250,000 vs $1,000; 8 to 15 investors vs 340; 60 to 90 days to close vs 22 days to full subscription; quarterly distributions in 3 business days at an estimated $12,600 vs 4 minutes at about $12 in network fees |
+| 2 | H2 "Results: Traditional Raise vs Tokenized Offering" | `/images/case-studies/re-token-traditional-vs-tokenized.webp` | 3840×2160, 224 KB | Traditional raise compared with the tokenized offering for a $5 million property: minimum investment $250,000 vs $1,000; 8 to 15 investors vs 340; 60 to 90 days to close vs 22 days to full subscription; quarterly distributions in 3 business days at an estimated $8,500 vs 4 minutes at about $12 in network fees |
 
 ## Ready-to-paste markup
 
@@ -19,5 +19,5 @@ Diagrams are lossless WebP rendered from vector source: a 4K UHD master (3840px 
 **2. H2 "Results: Traditional Raise vs Tokenized Offering"**
 
 ```html
-<img src="/images/case-studies/re-token-traditional-vs-tokenized.webp" alt="Traditional raise compared with the tokenized offering for a $5 million property: minimum investment $250,000 vs $1,000; 8 to 15 investors vs 340; 60 to 90 days to close vs 22 days to full subscription; quarterly distributions in 3 business days at an estimated $12,600 vs 4 minutes at about $12 in network fees" width="3840" height="2160" loading="lazy" decoding="async" />
+<img src="/images/case-studies/re-token-traditional-vs-tokenized.webp" alt="Traditional raise compared with the tokenized offering for a $5 million property: minimum investment $250,000 vs $1,000; 8 to 15 investors vs 340; 60 to 90 days to close vs 22 days to full subscription; quarterly distributions in 3 business days at an estimated $8,500 vs 4 minutes at about $12 in network fees" width="3840" height="2160" loading="lazy" decoding="async" />
 ```

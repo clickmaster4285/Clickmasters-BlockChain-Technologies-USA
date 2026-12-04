@@ -6,7 +6,7 @@ Diagrams are lossless WebP rendered from vector source: a 4K UHD master (3840px 
 | # | Placement | File | Size | Alt text |
 |---|---|---|---|---|
 | 1 | H2 "The Client and the Problem" | `/images/case-studies/ph-rail-monthly-friction-cost.webp` | 3840×2160, 227 KB | Monthly friction cost of paying 200 contractors in the Philippines about $600,000: by wire, $6,000 in wire fees plus about $18,000 in exchange-rate spread, $24,000 in total; by USDC on Polygon with Coins.ph cash-out, $1,400, a 94% reduction |
-| 2 | H2 "How the Rail Works" | `/images/case-studies/ph-rail-payment-route-before-after.webp` | 3840×2160, 254 KB | Payment route before and after: by wire, the US company's bank sends through a correspondent bank to the contractor's Philippine bank in 3 to 5 business days for $30 plus a 3% spread; by USDC, the company sends USDC on Polygon to the contractor's Coins.ph account, which converts it to pesos at about 0.3%, in about 15 minutes |
+| 2 | H2 "How the Rail Works" | `/images/case-studies/ph-rail-payment-route-before-after.webp` | 3840×2160, 254 KB | Payment route before and after: by wire, the US company's bank sends through a correspondent bank to the contractor's Philippine bank in 3 to 5 business days for $30 plus a 3% spread; by USDC, the company sends USDC on Polygon to the contractor's Coins.ph account, which converts it to pesos at about 0.2%, in about 15 minutes |
 
 ## Ready-to-paste markup
 
@@ -19,5 +19,5 @@ Diagrams are lossless WebP rendered from vector source: a 4K UHD master (3840px 
 **2. H2 "How the Rail Works"**
 
 ```html
-<img src="/images/case-studies/ph-rail-payment-route-before-after.webp" alt="Payment route before and after: by wire, the US company's bank sends through a correspondent bank to the contractor's Philippine bank in 3 to 5 business days for $30 plus a 3% spread; by USDC, the company sends USDC on Polygon to the contractor's Coins.ph account, which converts it to pesos at about 0.3%, in about 15 minutes" width="3840" height="2160" loading="lazy" decoding="async" />
+<img src="/images/case-studies/ph-rail-payment-route-before-after.webp" alt="Payment route before and after: by wire, the US company's bank sends through a correspondent bank to the contractor's Philippine bank in 3 to 5 business days for $30 plus a 3% spread; by USDC, the company sends USDC on Polygon to the contractor's Coins.ph account, which converts it to pesos at about 0.2%, in about 15 minutes" width="3840" height="2160" loading="lazy" decoding="async" />
 ```

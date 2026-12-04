@@ -57,7 +57,7 @@ The harvest function did its work in three steps that were not atomic:
 2. Sell the rewards for USDC.
 3. Record the reinvested amount in the vault, which raises the share price.
 
-The audit showed that harvest() could be entered again before step 3 had been recorded, and called repeatedly within the same block. Each call added the same reward amount to the share price again, so a single reward event could be counted several times. An attacker who timed a deposit before the repeated harvests and a withdrawal after them would take far more than their share, paid for by every other depositor.
+The audit showed that harvest() could be re-entered through an external call during the reward swap, before step 3 had been recorded. Each nested call added the same reward amount to the share price again, so a single reward event could be counted several times within one transaction. An attacker who wrapped a deposit, the nested harvests and a withdrawal into that transaction would take far more than their share, paid for by every other depositor.
 
 Harvest timing is a known weak point in yield vaults. Public audit-contest reports describe the related attack of [depositing just before a compound call and withdrawing just after](https://reports.immunefi.com/yeet/41638-sc-medium-sandwich-attack-on-compound-function-allows-value-extraction-from-honest-depositors) to capture rewards meant for existing depositors. Here, the double counting made the same idea much more profitable.
 
@@ -66,15 +66,15 @@ Harvest timing is a known weak point in yield vaults. Public audit-contest repor
 | Change | What it prevents |
 |---|---|
 | Re-entrancy guard (mutex) on harvest() | The function cannot be entered again until the current harvest has finished and recorded its result |
-| Minimum harvest interval of 1 block | Harvest cannot run more than once in the same block, so one reward event is counted once |
+| Minimum harvest interval of 1 block | A second line of defense: even through another path, harvest cannot run twice in one block, so one reward event is counted once |
 
-The fix took four hours to implement. The auditors then re-reviewed the harvest path and confirmed it clean before launch. We also added a regression test that tries to call harvest twice in one block and fails if the share price moves more than once.
+The fix took four hours to implement. The auditors then re-reviewed the harvest path and confirmed it clean before launch. We also added a regression test that tries to re-enter harvest through a mock swap router and fails if the share price moves more than once per harvest.
 
 ## Technical Implementation
 
 ### Strategies
 
-At launch the vault allocated to four strategies: Aave USDC, Compound USDC, Curve 3pool and Convex FRAX. Each strategy is a separate contract with the same interface, so the vault never holds protocol-specific logic and a strategy can be removed without touching the others. See our [DeFi protocol security](/process/defi-protocol-security) guide for the integration risks we review for each yield source.
+At launch the vault allocated to four strategies: Aave USDC, Compound USDC, Curve 2pool (USDC/USDT) and Convex FRAX. Each strategy is a separate contract with the same interface, so the vault never holds protocol-specific logic and a strategy can be removed without touching the others. See our [DeFi protocol security](/process/defi-protocol-security) guide for the integration risks we review for each yield source.
 
 ### Harvesting and keepers
 
@@ -89,10 +89,10 @@ Contracts were tested before audit with unit tests and tests run against forked 
 | Metric | Value |
 |---|---|
 | Total value locked (TVL) | $28.4M |
-| Average net APY to depositors | 18.2% |
+| Average net APY to depositors | 8.7% |
 | Security incidents | 0 |
 | Harvest frequency | Every 4 hours (automated) |
-| Strategies active | 4 (Aave USDC, Convex FRAX, Curve 3pool, Compound USDC) |
+| Strategies active | 4 (Aave USDC, Convex FRAX, Curve 2pool (USDC/USDT), Compound USDC) |
 
 Figures as reported by the client six months after launch. APY is the average net yield paid to depositors over the period.
 
@@ -123,7 +123,7 @@ A yield aggregator takes deposits into one vault and spreads them across several
 
 ### What was the critical audit finding?
 
-A race condition in the harvest function. Rewards were claimed and sold before the reinvestment was recorded, and harvest could run again in that gap within the same block. The same reward could be added to the share price several times, letting a well-timed attacker withdraw more than their share.
+A race condition in the harvest function. Rewards were claimed and sold before the reinvestment was recorded, and harvest could be re-entered in that gap through an external call during the swap. The same reward could be added to the share price several times, letting a well-timed attacker withdraw more than their share.
 
 ### How was the harvest bug fixed?
 

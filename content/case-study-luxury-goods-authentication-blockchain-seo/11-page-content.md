@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
 SEO title: Luxury Goods Authentication Case Study: NFC + NFT | Clickmasters
-Meta description: How a US leather brand added NFC chips and Ethereum NFT passports to 14,200 products: 847 counterfeits found, 31% scan rate, warranty signups 12% to 67%.
+Meta description: How a US leather brand added NFC chips and Ethereum NFT passports to 14,200 products: 763 counterfeits found, 31% scan rate, warranty signups 12% to 67%.
 URL: /case-studies/case-study-luxury-goods-authentication-blockchain
 Breadcrumb: Home › Case Studies › Luxury Goods Authentication
 Primary keyword: luxury goods authentication case study
@@ -11,7 +11,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 # Luxury Goods Authentication: NFC Chips and NFT Passports for 14,200 Leather Products
 
-**A US premium leather goods brand estimated that counterfeits on Amazon and eBay equaled about 15% of its own sales volume, and its wholesale accounts were asking for proof of authenticity. We gave each product an NFC chip linked to an ERC-721 digital passport on Ethereum, so a buyer can tap the product with a phone and see whether it is genuine.** In the first 12 months, 14,200 products were registered, 847 counterfeits were confirmed, and 12 new wholesale accounts signed on that required authentication. Warranty registration rose from 12% to 67% because the authenticity scan doubles as registration.
+**A US premium leather goods brand estimated that counterfeits on Amazon and eBay equaled about 15% of its own sales volume, and its wholesale accounts were asking for proof of authenticity. We gave each product an NFC chip linked to an ERC-721 digital passport on Ethereum, so a buyer can tap the product with a phone and see whether it is genuine.** In the first 12 months, 14,200 products were registered, 763 counterfeits were confirmed, and 12 new wholesale accounts signed on that required authentication. Warranty registration rose from 12% to 67% because the authenticity scan doubles as registration.
 
 **[Book a Free Strategy Call](/contact)** · [See the results](#results-at-12-months)
 
@@ -56,7 +56,7 @@ No app or crypto wallet is needed to check a product.
 
 ### Counterfeit reporting
 
-Failed scans and customer reports go to the brand's team, which reviews them and confirms counterfeits. Over 12 months, 847 counterfeits were confirmed this way. Each confirmed case tells the brand which seller and channel the fake came from.
+Failed scans and customer reports go to the brand's team, which reviews them and confirms counterfeits. Over 12 months, 763 counterfeits were confirmed this way. Each confirmed case tells the brand which seller and channel the fake came from.
 
 ## Industry Context: Digital Product Passports
 
@@ -69,7 +69,7 @@ Regulation is following. The EU's Ecodesign for Sustainable Products Regulation 
 | Metric | Value |
 |---|---|
 | Products authenticated | 14,200 |
-| Confirmed counterfeits detected | 847 |
+| Confirmed counterfeits detected | 763 |
 | Customer verification rate | 31% |
 | Warranty registration | 12% → 67% |
 | New wholesale accounts requiring authentication | 12 |
@@ -114,9 +114,9 @@ No. The tap opens a web page that shows the result. A wallet is not needed to ve
 
 The brand chose Ethereum for recognition. For a premium product, a passport on the network that buyers and resellers know best supports the brand's message. Cheaper networks work technically, and the choice depends on volume and budget.
 
-### How were 847 counterfeits detected?
+### How were 763 counterfeits detected?
 
-Failed scans and customer reports were sent to the brand's team, which reviewed each case and confirmed 847 counterfeits in the first 12 months, along with the seller and channel each came from.
+Failed scans and customer reports were sent to the brand's team, which reviewed each case and confirmed 763 counterfeits in the first 12 months, along with the seller and channel each came from.
 
 ### Why did warranty registration rise from 12% to 67%?
 

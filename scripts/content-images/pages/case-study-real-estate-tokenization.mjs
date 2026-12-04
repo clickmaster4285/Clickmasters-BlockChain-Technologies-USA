@@ -36,7 +36,7 @@ export default {
     {
       file: "re-token-traditional-vs-tokenized.webp",
       placement: 'H2 "Results: Traditional Raise vs Tokenized Offering"',
-      alt: "Traditional raise compared with the tokenized offering for a $5 million property: minimum investment $250,000 vs $1,000; 8 to 15 investors vs 340; 60 to 90 days to close vs 22 days to full subscription; quarterly distributions in 3 business days at an estimated $12,600 vs 4 minutes at about $12 in network fees",
+      alt: "Traditional raise compared with the tokenized offering for a $5 million property: minimum investment $250,000 vs $1,000; 8 to 15 investors vs 340; 60 to 90 days to close vs 22 days to full subscription; quarterly distributions in 3 business days at an estimated $8,500 vs 4 minutes at about $12 in network fees",
       svg: () => {
         let body = pill(80, 190, "TRADITIONAL RAISE (ESTIMATE)", { size: 15, w: 680, ls: 2, color: C.red, fill: "rgba(248,113,113,0.08)" });
         body += pill(840, 190, "TOKENIZED OFFERING (RESULT)", { size: 15, w: 680, ls: 2, color: C.green, fill: "rgba(52,211,153,0.08)" });
@@ -44,7 +44,7 @@ export default {
           ["Minimum investment", "$250,000", "$1,000"],
           ["Investors", "8–15 institutions", "340 investors"],
           ["Time to close", "60–90 days", "22 days to fully subscribed"],
-          ["Quarterly distribution", "3 business days · $12,600", "4 minutes · about $12 in fees"],
+          ["Quarterly distribution", "3 business days · $8,500", "4 minutes · about $12 in fees"],
         ];
         rows.forEach(([t, a, b], i) => {
           const y = 250 + i * 150;

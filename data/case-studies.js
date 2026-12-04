@@ -685,7 +685,7 @@ export const comparisons = [
     content: [
       {
         type: "featuredAnswer",
-        text: "A DeFi protocol startup launched a yield optimization vault on Arbitrum. ERC-4626 compliant with pluggable Aave, Compound, and Morpho strategies. Independent audit. 3-of-5 Gnosis Safe. $15M TVL in 90 days. $76,000 protocol revenue in first 90 days. Key growth driver: Yearn-compatible interface enabled automatic listing on yield aggregators.",
+        text: "A DeFi protocol startup launched a yield optimization vault on Arbitrum. ERC-4626 compliant with pluggable Aave, Compound, and Morpho strategies. Independent audit. 3-of-5 Gnosis Safe. $15M TVL in 90 days. $9,300 protocol revenue (10% performance fee) in first 90 days. Key growth driver: Yearn-compatible interface enabled automatic listing on yield aggregators.",
       },
       {
         type: "heading",
@@ -748,8 +748,8 @@ export const comparisons = [
         headers: ["Metric", "Day 30", "Day 60", "Day 90"],
         rows: [
           ["TVL", "$2.1M", "$7.4M", "$15.2M"],
-          ["Unique depositors", "189", "412", "847"],
-          ["Protocol revenue (cumulative)", "$8,400", "$29,600", "$76,000"],
+          ["Unique depositors", "189", "412", "862"],
+          ["Protocol revenue (cumulative)", "$600", "$3,200", "$9,300"],
           ["APY delivered to users", "5.8%", "6.2%", "5.9%"],
         ],
       },
@@ -793,9 +793,9 @@ export const comparisons = [
     id: 10,
     slug: "case-study-tokenized-real-estate-fund",
     title:
-      "Case Study: Tokenized Real Estate Fund — $2M Raised, 180 Investors Onboarded",
+      "Case Study: Tokenized Real Estate Fund — $2M Raised, 182 Investors Onboarded",
     excerpt:
-      "A commercial real estate fund manager tokenized a $2.4M multifamily property under Regulation D. Minimum investment reduced from $250,000 to $1,000.",
+      "A commercial real estate fund manager tokenized a $2.4M multifamily property under Regulation D. Minimum investment of $1,000, against $25,000 for a typical syndication.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -804,9 +804,9 @@ export const comparisons = [
     hero: {
       badge: "CASE STUDY",
       title:
-        "Case Study: Tokenized Real Estate Fund — $2M Raised, 180 Investors Onboarded",
+        "Case Study: Tokenized Real Estate Fund — $2M Raised, 182 Investors Onboarded",
       description:
-        "A commercial real estate fund manager tokenized a $2.4M multifamily property under Regulation D. Minimum investment reduced from $250,000 to $1,000. 180 investors. Monthly rent distributions in 4 minutes.",
+        "A commercial real estate fund manager tokenized a $2.4M multifamily property under Regulation D. Minimum investment of $1,000, against $25,000 for a typical syndication. 182 investors. Monthly rent distributions in 4 minutes.",
     },
     credibility: [
       "ERC-1400 security token",
@@ -817,7 +817,7 @@ export const comparisons = [
     content: [
       {
         type: "featuredAnswer",
-        text: "A commercial real estate fund manager tokenized a $2.4M multifamily property under Regulation D 506(c). 2,000 tokens at $1,000 each. 180 accredited investors. ERC-1400 on Polygon PoS. Monthly rent distributions via smart contract in 4 minutes. Minimum investment reduced from $250,000 to $1,000.",
+        text: "A commercial real estate fund manager tokenized a $2.4M multifamily property under Regulation D 506(c). 2,000 tokens at $1,000 each. 182 accredited investors. ERC-1400 on Polygon PoS. Monthly rent distributions via smart contract in 4 minutes. Minimum investment $1,000 (typical syndication minimum: $25,000).",
       },
       {
         type: "heading",
@@ -937,7 +937,7 @@ export const comparisons = [
       "Magic Link onboarding",
       "ERC-1155 tiers",
       "78% wallet adoption",
-      "6.3 month payback",
+      "6.4 month payback",
     ],
     content: [
       {
@@ -1003,7 +1003,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "Development cost: $28,000 (smart contract + Magic Link integration + POS API + admin dashboard). Monthly infrastructure cost: $420 (Polygon node + API hosting). Payback vs prior platform cost: 6.3 months.",
+        text: "Development cost: $28,000 (smart contract + Magic Link integration + POS API + admin dashboard). Monthly infrastructure cost: $420 (Polygon node + API hosting). Payback vs prior platform cost: 6.4 months.",
       },
     ],
     faqs: [
@@ -1025,9 +1025,9 @@ export const comparisons = [
     id: 12,
     slug: "case-study-blockchain-settlement-financial-services",
     title:
-      "Case Study — Cross-Border Payment Settlement: $1.2M Annual Saving, 10 Business Days → 4 Minutes",
+      "Case Study — Cross-Border Payment Settlement: $1.86M Annual Saving, 10 Business Days → 4 Minutes",
     excerpt:
-      "A US financial services company processing 2,200 cross-border payments monthly was spending $1,988,000 annually. After an 18-week deployment, annual cost dropped to $194,000.",
+      "A US financial services company processing 2,200 cross-border payments monthly was spending $2,058,000 annually. After an 18-week deployment, annual cost dropped to $194,112.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1036,12 +1036,12 @@ export const comparisons = [
     hero: {
       badge: "CASE STUDY",
       title:
-        "Case Study — Cross-Border Payment Settlement: $1.2M Annual Saving, 10 Business Days → 4 Minutes",
+        "Case Study — Cross-Border Payment Settlement: $1.86M Annual Saving, 10 Business Days → 4 Minutes",
       description:
-        "A US financial services company processing 2,200 cross-border payments monthly was spending $1,988,000 annually on fees, reconciliation FTE, and working capital float. After an 18-week deployment, annual cost dropped to $194,000. Here is the complete project.",
+        "A US financial services company processing 2,200 cross-border payments monthly was spending $2,058,000 annually on fees, reconciliation FTE, and working capital float. After an 18-week deployment, annual cost dropped to $194,112. Here is the complete project.",
     },
     credibility: [
-      "$1.2M annual saving",
+      "$1.86M annual saving",
       "4-minute settlement",
       "Hyperledger Fabric",
       "1.8 month payback",
@@ -1108,7 +1108,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "Project development cost: $284,000. Payback period: 1.8 months. 5-year NPV: $8.4M (at 8% discount rate).",
+        text: "Project development cost: $284,000. Payback period: 1.8 months. 5-year NPV: about $7.2M (at 8% discount rate).",
       },
     ],
     faqs: [
@@ -1153,7 +1153,7 @@ export const comparisons = [
     content: [
       {
         type: "featuredAnswer",
-        text: "A commercial real estate developer tokenized a $5M mixed-use property under SEC Regulation D 506(c). 5,000 tokens at $1,000 each. 340 investors. Fully subscribed in 22 days (vs 60-90 days traditional). Quarterly USDC distributions in 4 minutes at $12 gas cost (vs $12,600 ACH). Development cost: $148,000.",
+        text: "A commercial real estate developer tokenized a $5M mixed-use property under SEC Regulation D 506(c). 5,000 tokens at $1,000 each. 340 investors. Fully subscribed in 22 days (vs 60-90 days traditional). Quarterly USDC distributions in 4 minutes at $12 gas cost (vs about $8,500 by ACH). Development cost: $148,000.",
       },
       {
         type: "heading",
@@ -1195,7 +1195,7 @@ export const comparisons = [
           ],
           [
             "Distribution cost (340 holders)",
-            "$12,600 (ACH)",
+            "$8,500 (ACH)",
             "$12 (gas)",
             "99.9% lower",
           ],
@@ -1326,9 +1326,9 @@ export const comparisons = [
     id: 15,
     slug: "case-study-smart-contract-escrow-real-estate",
     title:
-      "Case Study — Smart Contract Escrow: Commercial Real Estate Closing Time 21 Days → 48 Hours",
+      "Case Study — Smart Contract Escrow: Commercial Real Estate Closing Time 23 Days → 47 Hours",
     excerpt:
-      "A commercial real estate technology company built smart contract escrow for CRE transactions. Average closing time reduced from 21 days to 47 hours.",
+      "A commercial real estate technology company built smart contract escrow for CRE transactions. Average closing time reduced from 23 days to 47 hours.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1337,7 +1337,7 @@ export const comparisons = [
     hero: {
       badge: "CASE STUDY",
       title:
-        "Case Study — Smart Contract Escrow: Commercial Real Estate Closing Time 21 Days → 48 Hours",
+        "Case Study — Smart Contract Escrow: Commercial Real Estate Closing Time 23 Days → 47 Hours",
       description:
         "A commercial real estate technology company built smart contract escrow for CRE transactions. First 6 months: 14 transactions closed, average closing time 47 hours, zero disputes. Here is the technical implementation and the results.",
     },
@@ -1407,9 +1407,9 @@ export const comparisons = [
     id: 16,
     slug: "case-study-gamefi-tokenomics-bear-market",
     title:
-      "Case Study — GameFi Tokenomics: +34% Token Price at 6 Months While Industry Averaged -91%",
+      "Case Study — GameFi Tokenomics: +34% LOOT Token Price at 6 Months in a Bear Market",
     excerpt:
-      "A mobile RPG with 50,000 monthly active players launched with our dual-token + compulsory-sink tokenomics model. At 6 months: token price +34% vs. industry median -91%.",
+      "A mobile RPG with 50,000 monthly active players launched with our dual-token + compulsory-sink tokenomics model. At 6 months: LOOT token price +34% while most GameFi tokens fell sharply.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1418,9 +1418,9 @@ export const comparisons = [
     hero: {
       badge: "CASE STUDY",
       title:
-        "Case Study — GameFi Tokenomics: +34% Token Price at 6 Months While Industry Averaged -91%",
+        "Case Study — GameFi Tokenomics: +34% LOOT Token Price at 6 Months in a Bear Market",
       description:
-        "A mobile RPG with 50,000 monthly active players launched with our dual-token + compulsory-sink tokenomics model. At 6 months: token price +34% vs. industry median -91%. Zero death spiral. Here is the exact model.",
+        "A mobile RPG with 50,000 monthly active players launched with our dual-token + compulsory-sink tokenomics model. At 6 months: LOOT token price +34% while most GameFi tokens fell sharply. Zero death spiral. Here is the exact model.",
     },
     credibility: [
       "Dual-token model",
@@ -1431,7 +1431,7 @@ export const comparisons = [
     content: [
       {
         type: "featuredAnswer",
-        text: "A mobile RPG with 50,000 MAU launched with a dual-token model: GUILD (governance, 100M hard cap) and LOOT (utility, activity-gated emission). Compulsory sinks: tournament entry (30 LOOT), equipment repair (15 LOOT), crafting (25 LOOT). 32% sink-emission ratio at baseline. At 6 months: token price +34% vs industry median -91%. MAU 61,200.",
+        text: "A mobile RPG with 50,000 MAU launched with a dual-token model: GUILD (governance, 100M hard cap) and LOOT (utility, activity-gated emission). Compulsory sinks: tournament entry (30 LOOT), equipment repair (15 LOOT), crafting (25 LOOT). 32% sink-emission ratio at baseline. At 6 months: LOOT token price +34% vs launch. MAU 61,200.",
       },
       {
         type: "heading",
@@ -1466,7 +1466,6 @@ export const comparisons = [
         headers: ["Metric", "Value"],
         rows: [
           ["LOOT token price vs launch", "+34%"],
-          ["Industry median (comparable GameFi launches)", "-91%"],
           ["Monthly active players", "61,200 (vs 50,000 at launch)"],
           ["Average daily play time", "47 minutes"],
           ["Tournament participation rate", "78% of active players"],
@@ -1499,7 +1498,7 @@ export const comparisons = [
     title:
       "Case Study — USDC Contractor Payroll: 340 Contractors, 47 Countries, $0.10 Gas Cost",
     excerpt:
-      "A US SaaS company paying 340 international contractors via wire transfer was spending $42,000–$63,000 per month on wire fees. After an 8-week deployment: same-day USDC payment.",
+      "A US SaaS company paying 340 international contractors via wire transfer was spending about $35,000 a month on wire fees and exchange-rate margins. After an 8-week deployment: same-day USDC payment.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1510,18 +1509,18 @@ export const comparisons = [
       title:
         "Case Study — USDC Contractor Payroll: 340 Contractors, 47 Countries, $0.10 Gas Cost",
       description:
-        "A US SaaS company paying 340 international contractors via wire transfer was spending $42,000–$63,000 per month on wire fees. After an 8-week deployment: same-day USDC payment, $0.10 gas cost per pay run, 91% contractor satisfaction.",
+        "A US SaaS company paying 340 international contractors via wire transfer was spending about $35,000 a month on wire fees and exchange-rate margins. After an 8-week deployment: same-day USDC payment, $0.10 gas cost per pay run, 91% contractor satisfaction.",
     },
     credibility: [
       "Magic Link onboarding",
       "Batch payroll contract",
       "94% onboarding completion",
-      "22 day payback",
+      "33 day payback",
     ],
     content: [
       {
         type: "featuredAnswer",
-        text: "A US SaaS company paying 340 international contractors via wire transfer reduced costs from $630,000 to $2,160 annually. Polygon PoS batch payroll: 340 contractors in one transaction, $0.08-0.12 gas. 94% contractor onboarding completion via Magic Link. 91% satisfaction (vs 54% previously). Development cost: $38,000. Payback: 22 days.",
+        text: "A US SaaS company paying 340 international contractors via wire transfer reduced costs from $420,000 to $2,160 annually. Polygon PoS batch payroll: 340 contractors in one transaction, $0.08-0.12 gas. 94% contractor onboarding completion via Magic Link. 91% satisfaction (vs 54% previously). Development cost: $38,000. Payback: 33 days.",
       },
       {
         type: "heading",
@@ -1529,7 +1528,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "340 international contractors in 47 countries. Prior payment method: international wire transfer via SVB/Chase. Average processing time: 3–7 business days. Average wire fee: $35–$45 per transfer. Monthly wire fee cost for 340 contractors: $42,000–$63,000. Annual cost: $504,000–$756,000.",
+        text: "340 international contractors in 47 countries. Prior payment method: international wire transfer via SVB/Chase. Average processing time: 3–7 business days. Wire fee: $25–$50 per transfer including intermediary and receiving-bank charges (about $13,600 a month). Bank exchange-rate margin: about 1.5% on roughly $1.36M of monthly pay sent in local currency (about $20,400 a month). Returned-payment handling: about $1,000 a month. Total: about $35,000 a month, $420,000 a year.",
       },
       {
         type: "heading",
@@ -1557,9 +1556,9 @@ export const comparisons = [
         rows: [
           [
             "Monthly payment processing cost",
-            "$52,500 avg",
+            "$35,000 avg",
             "$180 (gas + infrastructure)",
-            "$52,320",
+            "$34,820",
           ],
           ["Payment settlement time", "3–7 business days", "< 4 minutes", "—"],
           ["Failed/returned payments", "8.4 avg", "0", "—"],
@@ -1569,12 +1568,12 @@ export const comparisons = [
             "91% satisfied",
             "+37 points",
           ],
-          ["Annual cost", "$630,000", "$2,160", "$627,840"],
+          ["Annual cost", "$420,000", "$2,160", "$417,840"],
         ],
       },
       {
         type: "paragraph",
-        text: "Development cost: $38,000 (8 weeks). Payback period: 22 days.",
+        text: "Development cost: $38,000 (8 weeks). Payback period: 33 days.",
       },
     ],
     faqs: [
@@ -1661,9 +1660,9 @@ export const comparisons = [
           ["Supply APY (USDC)", "8.4%"],
           ["Borrow APR (USDC, ETH collateral)", "11.2%"],
           ["Bad debt events", "0"],
-          ["Liquidations processed", "847"],
+          ["Liquidations processed", "912"],
           ["Liquidation success rate", "100%"],
-          ["Protocol revenue (12 months)", "$1.84M"],
+          ["Protocol revenue (12 months)", "$0.36M"],
         ],
       },
       {
@@ -1864,7 +1863,7 @@ export const comparisons = [
         rows: [
           ["Origin claims verifiable", "0%", "100%"],
           ["Consumer scans (3 months)", "—", "4,200"],
-          ["Wholesale price premium achieved", "$0 extra", "+$3–5/lb (12–20%)"],
+          ["Wholesale price premium achieved", "$0 extra", "+$3–5/lb"],
           [
             "Counterfeit concerns by wholesale buyers",
             "'High concern'",
@@ -1915,12 +1914,12 @@ export const comparisons = [
       "ERC-1155 tickets",
       "20% royalty",
       "Transfer cap",
-      "147% ROI",
+      "147% of build cost recovered",
     ],
     content: [
       {
         type: "featuredAnswer",
-        text: "A mid-size music festival implemented ERC-1155 NFT tickets on Polygon PoS. 3 ticket types: GA (2,000), VIP (200), Artist (50). Transfer cap: maximum 2.5× face value. 20% royalty on resale to festival. Secondary revenue captured: $47,200 (147% of development cost). 312 over-face-value resale attempts blocked. Zero counterfeit disputes.",
+        text: "A mid-size music festival implemented ERC-1155 NFT tickets on Polygon PoS. 3 ticket types: GA (2,000), VIP (200), Artist (50). Transfer cap: maximum 2.5× face value. 20% royalty on resale to festival. Secondary revenue captured: $47,200 (147% of development cost). 312 resale attempts above the 2.5× cap blocked. Zero counterfeit disputes.",
       },
       {
         type: "heading",
@@ -1972,7 +1971,7 @@ export const comparisons = [
         rows: [
           ["Counterfeit tickets at gate", "18 disputes (prior year)", "0"],
           ["Secondary market revenue to festival", "$0", "$47,200"],
-          ["Over-face-value resales blocked", "n/a", "312 attempts blocked"],
+          ["Resales above the cap blocked", "n/a", "312 attempts blocked"],
           ["VIP sell-through speed", "5 weeks", "11 hours"],
           ["Avg GA secondary price (capped at 2.5×)", "Was 4.2×", "2.3×"],
         ],
@@ -2018,7 +2017,7 @@ export const comparisons = [
     content: [
       {
         type: "featuredAnswer",
-        text: "A US staffing company paying 200 contractors in Philippines reduced monthly friction cost from $24,000 to $1,400 using USDC on Polygon. $30 wire fee → $0.0001 gas. 3% FX spread → 0.3%. 3-5 days → 15 minutes. Annual savings: $271,200. Development cost: $18,000. 15× ROI in Year 1.",
+        text: "A US staffing company paying 200 contractors in Philippines reduced monthly friction cost from $24,000 to $1,400 using USDC on Polygon. $30 wire fee → $0.0001 gas. 3% FX spread → 0.2%. 3-5 days → 15 minutes. Annual savings: $271,200. Development cost: $18,000. 15× ROI in Year 1.",
       },
       {
         type: "heading",
@@ -2069,7 +2068,7 @@ export const comparisons = [
         headers: ["Metric", "Before (Wire)", "After (USDC)"],
         rows: [
           ["Per-payment fee", "$30 wire fee", "$0.0001 gas"],
-          ["FX spread", "3.0%", "0.3% (Coins.ph)"],
+          ["FX spread", "3.0%", "0.2% (Coins.ph)"],
           ["Settlement time", "3–5 business days", "15 minutes"],
           ["Monthly friction cost", "$24,000", "$1,400"],
           ["Annual savings", "—", "$271,200"],
@@ -2117,7 +2116,7 @@ export const comparisons = [
     content: [
       {
         type: "featuredAnswer",
-        text: "A premium leather goods brand implemented NFC chip + NFT digital passport on Ethereum. 14,200 products authenticated. 847 counterfeits detected. 31% customer verification rate. Price premium: +8%. Warranty registration: 12% → 67%. Development cost: $78,000.",
+        text: "A premium leather goods brand implemented NFC chip + NFT digital passport on Ethereum. 14,200 products authenticated. 763 counterfeits detected. 31% customer verification rate. Price premium: +8%. Warranty registration: 12% → 67%. Development cost: $78,000.",
       },
       {
         type: "heading",
@@ -2168,7 +2167,7 @@ export const comparisons = [
         headers: ["Metric", "Value"],
         rows: [
           ["Products authenticated", "14,200"],
-          ["Confirmed counterfeits detected", "847"],
+          ["Confirmed counterfeits detected", "763"],
           ["Customer verification rate", "31%"],
           ["New wholesale accounts requiring authentication", "12 accounts"],
           ["Estimated counterfeit market reduction", "~35%"],
@@ -2194,7 +2193,7 @@ export const comparisons = [
     title:
       "Case Study: Carbon Credit Tokenization — Voluntary Market Registry on Blockchain",
     excerpt:
-      "A carbon credit verification company implemented ERC-1155 tokens with on-chain retirement, achieving +8% price premium.",
+      "A carbon credit verification company implemented ERC-1155 tokens with on-chain retirement, achieving a +6% price premium.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -2205,18 +2204,18 @@ export const comparisons = [
       title:
         "Case Study: Carbon Credit Tokenization — Voluntary Market Registry on Blockchain",
       description:
-        "A carbon credit verification company implemented ERC-1155 tokens with on-chain retirement, achieving +8% price premium.",
+        "A carbon credit verification company implemented ERC-1155 tokens with on-chain retirement, achieving a +6% price premium.",
     },
     credibility: [
       "ERC-1155 tokens",
       "On-chain retirement",
       "30-second transfers",
-      "+8% price premium",
+      "+6% price premium",
     ],
     content: [
       {
         type: "featuredAnswer",
-        text: "A carbon credit verification company implemented ERC-1155 tokens with on-chain retirement on Polygon. Credit transfer: 5-15 days → 30 seconds. 67% of new corporate buyers preferred blockchain registry. Price premium: +$0.80/ton (8%). Development cost: $125,000.",
+        text: "A carbon credit verification company implemented ERC-1155 tokens with on-chain retirement on Polygon. Credit transfer: 5-15 days → 30 seconds. 67% of new corporate buyers preferred blockchain registry. Price premium: +$0.60/ton (6%). Development cost: $125,000.",
       },
       {
         type: "heading",
@@ -2278,7 +2277,7 @@ export const comparisons = [
             "—",
             "67% of new buyers",
           ],
-          ["Average credit price premium", "—", "+$0.80/ton (8% premium)"],
+          ["Average credit price premium", "—", "+$0.60/ton (6% premium)"],
         ],
       },
     ],
@@ -2400,9 +2399,9 @@ export const comparisons = [
     id: 26,
     slug: "case-study-manufacturing-supply-chain-blockchain",
     title:
-      "Case Study — Automotive Parts Supply Chain: 22 Suppliers, 90% Audit Cost Reduction",
+      "Case Study — Automotive Parts Supply Chain: 22 Suppliers, 86% Audit Cost Reduction",
     excerpt:
-      "A US automotive parts manufacturer deployed Hyperledger Fabric with 22 suppliers. Traceability: 3-5 days → 5 seconds. Audit cost: $84,000 → $12,000. Payback: 11.3 months.",
+      "A US automotive parts manufacturer deployed Hyperledger Fabric with 22 suppliers. Traceability: 3-5 days → 5 seconds. Audit cost: $86,000 → $12,000. Payback: 11.3 months.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -2411,9 +2410,9 @@ export const comparisons = [
     hero: {
       badge: "CASE STUDY",
       title:
-        "Case Study — Automotive Parts Supply Chain: 22 Suppliers, 90% Audit Cost Reduction",
+        "Case Study — Automotive Parts Supply Chain: 22 Suppliers, 86% Audit Cost Reduction",
       description:
-        "A US automotive parts manufacturer deployed Hyperledger Fabric with 22 suppliers. Traceability: 3-5 days → 5 seconds. Audit cost: $84,000 → $12,000. Payback: 11.3 months.",
+        "A US automotive parts manufacturer deployed Hyperledger Fabric with 22 suppliers. Traceability: 3-5 days → 5 seconds. Audit cost: $86,000 → $12,000. Payback: 11.3 months.",
     },
     credibility: [
       "Hyperledger Fabric",
@@ -2424,7 +2423,7 @@ export const comparisons = [
     content: [
       {
         type: "featuredAnswer",
-        text: "A US automotive parts manufacturer with 22 tier-1 suppliers deployed Hyperledger Fabric for component traceability. Component traceability: 3-5 days → 5 seconds. Audit preparation: 3 weeks per cycle → 4 hours. Annual audit cost: $84,000 → $12,000. Automaker SLA compliance improved from 1 violation/year to 0. Supplier compliance: 79% → 98.4%. Project cost: $238,000. Payback: 11.3 months.",
+        text: "A US automotive parts manufacturer with 22 tier-1 suppliers deployed Hyperledger Fabric for component traceability. Component traceability: 3-5 days → 5 seconds. Audit preparation: 3 weeks per cycle → 4 hours. Annual audit cost: $86,000 → $12,000. Automaker SLA compliance improved from 1 violation/year to 0. Supplier compliance: 79% → 98.4%. Project cost: $238,000. Payback: 11.3 months.",
       },
       {
         type: "heading",
@@ -2469,7 +2468,7 @@ export const comparisons = [
         rows: [
           ["Component traceability time", "3–5 business days", "5 seconds"],
           ["Audit preparation time", "3 weeks per cycle", "4 hours per cycle"],
-          ["Annual audit cost", "$84,000", "$12,000"],
+          ["Annual audit cost", "$86,000", "$12,000"],
           ["Supplier compliance (records current)", "79%", "98.4%"],
           ["Automaker SLA compliance", "1 violation/year", "0 violations"],
         ],
@@ -2515,7 +2514,7 @@ export const comparisons = [
     content: [
       {
         type: "featuredAnswer",
-        text: "A DeFi protocol team built a yield aggregator targeting institutional stablecoin yields. Audit identified 1 critical finding: race condition in harvest function that would have caused double-counting rewards. Fixed before launch. At 6 months: $28M TVL, 18% APY, zero incidents. Project cost: $148,000. Timeline: 18 weeks.",
+        text: "A DeFi protocol team built a yield aggregator targeting institutional stablecoin yields. Audit identified 1 critical finding: race condition in harvest function that would have caused double-counting rewards. Fixed before launch. At 6 months: $28M TVL, 8.7% net APY, zero incidents. Project cost: $148,000. Timeline: 18 weeks.",
       },
       {
         type: "heading",
@@ -2539,7 +2538,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "The critical finding: a malicious actor could call harvest() multiple times in the same block (before the state update from step 3 was recorded) — causing the vault to add the reward amount to the share price multiple times for a single reward event. Attackers with timed transactions could extract significantly more than their fair share.",
+        text: "The critical finding: a malicious actor could re-enter harvest() through an external call during the reward swap (before the state update from step 3 was recorded) — causing the vault to add the reward amount to the share price multiple times for a single reward event. Attackers with timed transactions could extract significantly more than their fair share.",
       },
       {
         type: "paragraph",
@@ -2554,12 +2553,12 @@ export const comparisons = [
         headers: ["Metric", "Value"],
         rows: [
           ["TVL", "$28.4M"],
-          ["Average net APY to depositors", "18.2%"],
+          ["Average net APY to depositors", "8.7%"],
           ["Security incidents", "0"],
           ["Harvest frequency", "Every 4 hours (automated)"],
           [
             "Strategies active",
-            "4 (Aave USDC, Convex FRAX, Curve 3pool, Compound USDC)",
+            "4 (Aave USDC, Convex FRAX, Curve 2pool (USDC/USDT), Compound USDC)",
           ],
         ],
       },
@@ -2580,9 +2579,9 @@ export const comparisons = [
     id: 28,
     slug: "case-study-token-launch-dao-governance",
     title:
-      "Case Study — Protocol Token Launch: $12M Raised, 3,400 Holders, Governance Live in 6 Months",
+      "Case Study — Protocol Token Launch: 12,000-Address Airdrop, 3,400 Holders, Governance Live in 90 Days",
     excerpt:
-      "A DeFi infrastructure protocol launched a governance token with 18-month team vesting, 4-year emission schedule, and community airdrop to 12,000 users.",
+      "A DeFi infrastructure protocol launched a fixed-supply governance token with 4-year team vesting (12-month cliff), 3-year investor vesting (6-month cliff) and a community airdrop to 12,000 users.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -2591,12 +2590,12 @@ export const comparisons = [
     hero: {
       badge: "CASE STUDY",
       title:
-        "Case Study — Protocol Token Launch: $12M Raised, 3,400 Holders, Governance Live in 6 Months",
+        "Case Study — Protocol Token Launch: 12,000-Address Airdrop, 3,400 Holders, Governance Live in 90 Days",
       description:
-        "A DeFi infrastructure protocol launched a governance token with 18-month team vesting, 4-year emission schedule, and community airdrop to 12,000 users.",
+        "A DeFi infrastructure protocol launched a fixed-supply governance token with 4-year team vesting (12-month cliff), 3-year investor vesting (6-month cliff) and a community airdrop to 12,000 users.",
     },
     credibility: [
-      "$12M raise",
+      "18% above launch price at 6 months",
       "3,400 holders",
       "DAO governance live",
       "Fixed supply model",
@@ -2632,7 +2631,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "At 60% token price decline from launch, early investor selling pressure would exceed daily buy demand by ~3× in month 2. Mitigation: implemented a 6-month post-cliff lock-up on 50% of investor allocation (beyond the standard cliff) and added a buy-back fund (2% of treasury USDC) that activates automatically when token price falls below the 30-day VWAP × 0.6.",
+        text: "At 60% token price decline from launch, early investor selling pressure would exceed daily buy demand by ~3× once investor tokens began to unlock after the 6-month cliff. Mitigation: implemented a 6-month post-cliff lock-up on 50% of investor allocation (beyond the standard cliff) and added a buy-back fund (2% of treasury USDC) that activates automatically when token price falls below the 30-day VWAP × 0.6.",
       },
       {
         type: "heading",

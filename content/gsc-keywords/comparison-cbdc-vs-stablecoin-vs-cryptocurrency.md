@@ -74,7 +74,7 @@ If you are building a payment, treasury or settlement product:
 
 1. **Build on regulated stablecoins now.** In the US, choose issuers that are licensed or on track to comply with the GENIUS Act. Check redemption terms, reserve reports and which chains the token is issued on natively.
 2. **Abstract the currency layer.** Write your payment logic against a token interface so you can add a different stablecoin, a tokenized deposit, or a CBDC later without rewriting the product.
-3. **Plan for freezes and screening.** Stablecoin issuers can freeze addresses, and CBDCs will have stronger controls. Build sanctions screening and a process for frozen funds.
+3. **Plan for freezes and screening.** Stablecoin issuers can freeze addresses, and CBDC designs generally include even stronger controls. Build sanctions screening and a process for frozen funds.
 4. **Keep crypto exposure separate.** If you accept Bitcoin or Ether, convert or hedge promptly unless holding them is a treasury decision.
 
 In a CBDC vs crypto vs stablecoin roadmap, the near-term work is nearly all stablecoin work. For implementation, our [crypto payment gateway development](/service/crypto-payment-gateway-development) team builds stablecoin acceptance and payouts, and the narrower [CBDC vs stablecoin](/comparison/cbdc-vs-stablecoin) comparison covers the two-way choice in more detail.
