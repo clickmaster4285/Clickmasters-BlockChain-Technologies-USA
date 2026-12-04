@@ -42,7 +42,7 @@ const studies = [
   ["case-study-cross-border-payment-blockchain", "Financial services · Payments", "US–Philippines\npayment rail",
     ["US payer", "USDC on Polygon", "Local off-ramp", "Contractor"], [["$1,400", "a month, was $24,000"], ["200", "contractors"], ["−94%", "cost"]]],
   ["case-study-luxury-goods-authentication-blockchain", "Luxury goods · Authentication", "Digital passport for\nleather goods",
-    ["NFC chip", "Passport NFT", "Owner transfer", "Resale check"], [["+8%", "price premium"], ["~35%", "less counterfeit market"], ["NFC + NFT", "per item"]]],
+    ["NFC chip", "Passport NFT", "Owner transfer", "Resale check"], [["+8%", "price premium"], ["763", "counterfeits confirmed"], ["NFC + NFT", "per item"]]],
   ["case-study-carbon-credit-tokenization", "Climate · Tokenization", "Carbon credit registry\nwith on-chain retirement",
     ["Verification", "ERC-1155 credit", "Trading", "Retirement"], [["+6%", "price premium"], ["On-chain", "retirement"], ["ERC-1155", "credits"]]],
   ["case-study-clinical-trial-blockchain", "Healthcare · Clinical trials", "21 CFR Part 11\naudit trails",

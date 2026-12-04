@@ -66,7 +66,7 @@ A Solana validator or RPC node is not practical on home hardware or a home conne
 
 ### Do I need my own node to build a dApp?
 
-No. Most teams launch on managed RPC providers and add dedicated nodes later. Running your own node becomes worthwhile when rate limits, latency, privacy or data access start to limit the product.
+No. Most teams launch on managed RPC providers and add dedicated nodes later. Running your own node becomes worthwhile when rate limits, latency, privacy or data access start to limit the product. At that point the Ethereum vs Solana node question matters: a Solana RPC node needs far more memory and bandwidth than an Ethereum full node.
 
 ### How much storage does an Ethereum archive node need?
 

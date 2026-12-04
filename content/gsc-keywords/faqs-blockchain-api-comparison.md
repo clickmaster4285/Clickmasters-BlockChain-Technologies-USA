@@ -93,4 +93,4 @@ Most managed providers, including Alchemy and QuickNode, offer free tiers suitab
 
 ### Should I use more than one RPC provider?
 
-Yes for production. Two providers with automatic failover protect you from outages and rate-limit spikes at little extra cost. If Infura is your primary, adding an Infura alternative as the fallback also makes a later switch much easier.
+Yes for production. Two providers with automatic failover protect you from outages and rate-limit spikes at little extra cost. If Infura is your primary, adding an Infura alternative as the fallback also makes a later switch much easier. Test the Infura alternative under real load before you rely on it for failover.

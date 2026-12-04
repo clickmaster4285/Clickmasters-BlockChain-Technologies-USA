@@ -6,7 +6,13 @@ import fs from "node:fs";
 
 const BASE = process.env.BASE || "http://localhost:3000";
 const map = JSON.parse(fs.readFileSync("data/keyword-supplements.json", "utf8"));
-const only = process.argv.slice(2);
+// Git Bash rewrites "/templates" to "C:/Program Files/Git/templates"; undo that.
+const only = process.argv
+  .slice(2)
+  .map((a) => a.replace(/\\/g, "/").replace(/^[A-Za-z]:\/.*?\/Git(?=\/)/i, ""));
+// Keep the event loop alive while a slow dev-server request is pending
+// (otherwise Node can exit silently mid-fetch).
+const keepAlive = setInterval(() => {}, 1000);
 
 const norm = (s) =>
   ` ${s
@@ -25,7 +31,9 @@ for (const [path, data] of Object.entries(map)) {
     try {
       const r = await fetch(BASE + path, { signal: AbortSignal.timeout(240000) });
       html = await r.text();
-    } catch {}
+    } catch (e) {
+      console.error(`  fetch failed (${attempt + 1}/3): ${e.message}`);
+    }
   }
   const head = (html.match(/<title>([^<]*)/) || [])[1] || "";
   const body = html
@@ -44,3 +52,4 @@ for (const [path, data] of Object.entries(map)) {
     console.log(`  ${String(n).padStart(3)}  ${k}`);
   }
 }
+clearInterval(keepAlive);

@@ -86,7 +86,7 @@ Both. Each can be very secure when configured well. The practical MPC vs multisi
 
 ### Can I combine MPC and multisig?
 
-Yes. A common pattern is a Safe multisig where one or more owners are MPC wallets controlled by a custody provider, and the others are hardware wallets held by executives.
+Yes. A common pattern is a Safe multisig where one or more owners are MPC wallets controlled by a custody provider, and the others are hardware wallets held by executives. That multisig hardware wallet arrangement keeps a human approval on every large transfer even when the MPC side is automated.
 
 ### How many vendors should an MPC wallet vendor comparison include?
 

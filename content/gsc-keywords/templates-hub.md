@@ -102,4 +102,4 @@ Avoid sharing confidential technical details before an NDA, vague deadlines, and
 
 ### How long should a blockchain RFP be?
 
-Typically 8 to 20 pages once the blockchain RFP template sections are filled in: long enough to state requirements, constraints and evaluation criteria clearly; short enough that serious vendors respond in two to three weeks.
+Typically 8 to 20 pages once the blockchain RFP template sections are filled in: long enough to state requirements, constraints and evaluation criteria clearly; short enough that serious vendors respond in two to three weeks. Trim any blockchain RFP template section that does not change how you will score the answers.

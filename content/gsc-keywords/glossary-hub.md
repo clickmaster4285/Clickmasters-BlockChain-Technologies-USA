@@ -68,7 +68,7 @@ Start with blockchain, block, transaction, wallet, private key, smart contract, 
 
 ### Why does blockchain terminology vary between sources?
 
-The field is young, many terms started as community slang, and different chains use the same word for different mechanisms. Always read a definition in the context of the network and standard it refers to.
+The field is young, many terms started as community slang, and different chains use the same word for different mechanisms. Always read a definition in the context of the network and standard it refers to. That is also why the same blockchain keywords can mean slightly different things on Ethereum, Solana and Hyperledger Fabric.
 
 ### How should I use blockchain keywords in a job posting or RFP?
 

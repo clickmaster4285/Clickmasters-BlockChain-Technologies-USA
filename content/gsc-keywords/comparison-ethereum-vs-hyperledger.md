@@ -94,4 +94,4 @@ Fabric has no native coin and charges no gas. Tokens can be modeled in chaincode
 
 ### Which should a startup choose, Ethereum or Hyperledger Fabric?
 
-Almost always Ethereum or an Ethereum L2. Fabric assumes several organizations willing to run infrastructure and agree on governance, which a single startup rarely has. The Hyperledger Fabric vs Ethereum decision becomes relevant when a consortium is already forming.
+Almost always Ethereum or an Ethereum L2. Fabric assumes several organizations willing to run infrastructure and agree on governance, which a single startup rarely has. The Hyperledger Fabric vs Ethereum decision becomes relevant when a consortium is already forming. Until then, the Hyperledger vs Ethereum question is mostly about which Ethereum network to use.

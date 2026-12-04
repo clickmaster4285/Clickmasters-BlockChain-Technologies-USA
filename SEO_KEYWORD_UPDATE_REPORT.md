@@ -156,3 +156,13 @@ These are repository-level SEO content audits, not third-party crawler or Google
 - `data/comparisons.js`
 - `data/glossary.js`
 - `app/glossary/page.tsx`
+
+
+
+
+
+
+
+
+
+To add future Search Console keywords, write a markdown file in content/gsc-keywords/ and run the three scripts in scripts/keyword-supplements/. This is saved in memory.

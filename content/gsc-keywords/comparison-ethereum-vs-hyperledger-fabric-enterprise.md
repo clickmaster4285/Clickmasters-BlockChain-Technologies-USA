@@ -91,7 +91,7 @@ It depends on the number of members and peers, but annual running cost (cloud, m
 
 ### Is Ethereum cheaper than Hyperledger Fabric for enterprise?
 
-For low and medium volumes, usually yes, because an L2 removes the need to operate consensus infrastructure. At very high internal volumes with no public users, Fabric can become cheaper per transaction. Model both before deciding the Hyperledger Fabric vs Ethereum question on cost alone.
+For low and medium volumes, usually yes, because an L2 removes the need to operate consensus infrastructure. At very high internal volumes with no public users, Fabric can become cheaper per transaction. Model both before deciding the Hyperledger Fabric vs Ethereum question on cost alone. In most Hyperledger vs Ethereum cost models we build, staff time to run the network outweighs transaction fees.
 
 ### How long does it take to launch an enterprise blockchain?
 

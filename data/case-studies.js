@@ -2094,7 +2094,7 @@ export const comparisons = [
     title:
       "Case Study: Luxury Goods Authentication — Digital Passport for Mid-Market Brand",
     excerpt:
-      "A premium leather goods brand implemented NFC chip + NFT authentication, achieving +8% price premium and reducing counterfeit market ~35%.",
+      "A premium leather goods brand implemented NFC chip + NFT authentication, achieving a +8% price premium and confirming 763 counterfeits in 12 months.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -2105,7 +2105,7 @@ export const comparisons = [
       title:
         "Case Study: Luxury Goods Authentication — Digital Passport for Mid-Market Brand",
       description:
-        "A premium leather goods brand implemented NFC chip + NFT authentication, achieving +8% price premium and reducing counterfeit market ~35%.",
+        "A premium leather goods brand implemented NFC chip + NFT authentication, achieving a +8% price premium and confirming 763 counterfeits in 12 months.",
     },
     credibility: [
       "NFC chip + NFT",
@@ -2170,7 +2170,7 @@ export const comparisons = [
           ["Confirmed counterfeits detected", "763"],
           ["Customer verification rate", "31%"],
           ["New wholesale accounts requiring authentication", "12 accounts"],
-          ["Estimated counterfeit market reduction", "~35%"],
+          ["Estimated counterfeit market reduction (brand estimate, method not recorded)", "~35%"],
           ["Premium pricing achieved", "+8% average"],
         ],
       },
