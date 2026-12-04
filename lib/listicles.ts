@@ -1,8 +1,16 @@
 import { listicles } from "@/data/listicles";
 import type { ListicleItem } from "@/lib/content-types";
 
+/** The data file repeats some slugs; only the first entry is reachable, so
+ * drop later duplicates (otherwise hubs, static params and the sitemap list
+ * the same URL twice). */
+function firstPerSlug<T extends { slug: string }>(items: T[]): T[] {
+  const seen = new Set<string>();
+  return items.filter((i) => !seen.has(i.slug) && !!seen.add(i.slug));
+}
+
 export function getAllListicles(): ListicleItem[] {
-  return (listicles || []) as ListicleItem[];
+  return firstPerSlug((listicles || []) as ListicleItem[]);
 }
 
 export function getListicleBySlug(slug: string) {

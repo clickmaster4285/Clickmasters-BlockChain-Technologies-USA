@@ -1,8 +1,16 @@
 import { howTos } from "@/data/howtos";
 import type { HowToItem } from "@/lib/content-types";
 
+/** The data file repeats some slugs; only the first entry is reachable, so
+ * drop later duplicates (otherwise hubs, static params and the sitemap list
+ * the same URL twice). */
+function firstPerSlug<T extends { slug: string }>(items: T[]): T[] {
+  const seen = new Set<string>();
+  return items.filter((i) => !seen.has(i.slug) && !!seen.add(i.slug));
+}
+
 export function getAllHowTos(): HowToItem[] {
-  return (howTos || []) as HowToItem[];
+  return firstPerSlug((howTos || []) as HowToItem[]);
 }
 
 export function getHowToBySlug(slug: string) {
