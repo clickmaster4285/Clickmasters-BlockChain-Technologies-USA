@@ -46,6 +46,26 @@ import blockchainDevelopmentProcessHub from "./blockchain-development-process-hu
 import blockchainCaseStudiesHub from "./blockchain-case-studies-hub.json";
 import blockchainPortfolio from "./blockchain-portfolio.json";
 import blockchainExampleEngagements from "./blockchain-example-engagements.json";
+import caseStudyDefiLendingProtocol from "./case-study-defi-lending-protocol.json";
+import caseStudySupplyChainBlockchainPharma from "./case-study-supply-chain-blockchain-pharma.json";
+import caseStudyManufacturingSupplyChainBlockchain from "./case-study-manufacturing-supply-chain-blockchain.json";
+import caseStudySupplyChainTransparencyCoffee from "./case-study-supply-chain-transparency-coffee.json";
+import caseStudyTokenizedRealEstateFund from "./case-study-tokenized-real-estate-fund.json";
+import caseStudyRealEstateTokenization from "./case-study-real-estate-tokenization.json";
+import caseStudySmartContractEscrowRealEstate from "./case-study-smart-contract-escrow-real-estate.json";
+import caseStudyNftLoyaltyProgramRetail from "./case-study-nft-loyalty-program-retail.json";
+import caseStudyNftTicketingMusicFestival from "./case-study-nft-ticketing-music-festival.json";
+import caseStudyLuxuryGoodsAuthenticationBlockchain from "./case-study-luxury-goods-authentication-blockchain.json";
+import caseStudyBlockchainGovernmentProcurement from "./case-study-blockchain-government-procurement.json";
+import caseStudyClinicalTrialBlockchain from "./case-study-clinical-trial-blockchain.json";
+import caseStudyCarbonCreditTokenization from "./case-study-carbon-credit-tokenization.json";
+import caseStudyBlockchainSettlementFinancialServices from "./case-study-blockchain-settlement-financial-services.json";
+import caseStudyStablecoinPayrollProtocol from "./case-study-stablecoin-payroll-protocol.json";
+import caseStudyCrossBorderPaymentBlockchain from "./case-study-cross-border-payment-blockchain.json";
+import caseStudyDefiProtocolLaunchArbitrum from "./case-study-defi-protocol-launch-arbitrum.json";
+import caseStudyDefiYieldAggregator from "./case-study-defi-yield-aggregator.json";
+import caseStudyTokenLaunchDaoGovernance from "./case-study-token-launch-dao-governance.json";
+import caseStudyGamefiTokenomicsBearMarket from "./case-study-gamefi-tokenomics-bear-market.json";
 
 export type Inline =
   | { t: "text"; v: string }
@@ -135,6 +155,26 @@ const pages = [
   blockchainCaseStudiesHub,
   blockchainPortfolio,
   blockchainExampleEngagements,
+  caseStudyDefiLendingProtocol,
+  caseStudySupplyChainBlockchainPharma,
+  caseStudyManufacturingSupplyChainBlockchain,
+  caseStudySupplyChainTransparencyCoffee,
+  caseStudyTokenizedRealEstateFund,
+  caseStudyRealEstateTokenization,
+  caseStudySmartContractEscrowRealEstate,
+  caseStudyNftLoyaltyProgramRetail,
+  caseStudyNftTicketingMusicFestival,
+  caseStudyLuxuryGoodsAuthenticationBlockchain,
+  caseStudyBlockchainGovernmentProcurement,
+  caseStudyClinicalTrialBlockchain,
+  caseStudyCarbonCreditTokenization,
+  caseStudyBlockchainSettlementFinancialServices,
+  caseStudyStablecoinPayrollProtocol,
+  caseStudyCrossBorderPaymentBlockchain,
+  caseStudyDefiProtocolLaunchArbitrum,
+  caseStudyDefiYieldAggregator,
+  caseStudyTokenLaunchDaoGovernance,
+  caseStudyGamefiTokenomicsBearMarket,
 ] as unknown as ContentPageData[];
 
 const byPath = new Map(pages.map((p) => [p.path, p]));

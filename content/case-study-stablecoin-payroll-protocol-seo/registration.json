@@ -1,0 +1,12 @@
+{
+  "h1": "USDC Contractor Payroll: 340 Contractors Paid in One Transaction, $627,840 Saved a Year",
+  "navLabel": "Stablecoin Payroll (USDC)",
+  "title": "Stablecoin Payroll Case Study: $627K Saved a Year",
+  "description": "How a US SaaS company moved 340 contractors in 47 countries from wires to USDC payroll on Polygon: one batch transaction a run and $627,840 saved a year.",
+  "heroAlt": "USDC contractor payroll on Polygon PoS for a US SaaS company: Magic Link wallet onboarding and one batch payment transaction for 340 contractors in 47 countries; payment cost $52,500 to $180 a month",
+  "images": [
+    { "heading": "Contractor onboarding with Magic Link", "file": "payroll-magic-link-onboarding.webp", "alt": "Contractor onboarding with Magic Link: an email invitation, email login that creates a USDC wallet without a seed phrase, confirmation of payment details, then the first USDC pay run; average 8 minutes, 94% of 340 contractors onboarded within 7 days" },
+    { "heading": "The payroll contract: one transaction for 340 payments", "file": "payroll-batchpay-one-transaction.webp", "alt": "Batch payroll on Polygon PoS: finance approves 340 invoices, the treasury wallet funds the payroll contract, and a single batchPay() call sends each contractor the exact USDC invoice amount in one transaction for $0.08 to $0.12 in gas" },
+    { "heading": "What Changed for Contractors", "file": "payroll-wire-vs-usdc-contractor-view.webp", "alt": "Wire transfers compared with USDC payroll after 12 months: arrival time 3 to 7 business days versus under 4 minutes, failed or returned payments 8.4 a month versus 0, contractor satisfaction 54% versus 91%, and monthly processing cost $52,500 versus $180" }
+  ]
+}

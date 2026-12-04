@@ -1,0 +1,12 @@
+{
+  "h1": "Blockchain Settlement Case Study: $1.86M Saved a Year, 10 Business Days to 4 Minutes",
+  "navLabel": "Blockchain Settlement (Financial Services)",
+  "title": "Blockchain Settlement Case Study: $1.86M Saved",
+  "description": "How a US financial services firm moved 2,200 monthly vendor payments to USDC settlement on Hyperledger Fabric: 10 days to 4 minutes and $1.86M saved a year.",
+  "heroAlt": "Blockchain settlement network for a US financial services company: Hyperledger Fabric for payment records and USDC on Polygon for settlement; 2,200 vendor payments a month, 10 business days to 4 minutes, annual cost $2,058,000 to $194,112",
+  "images": [
+    { "heading": "The Client and the Problem", "file": "settlement-annual-cost-before-after.webp", "alt": "Annual cost of 2,200 monthly cross-border vendor payments before and after blockchain settlement: wire fees fell from $1,188,000 to $2,112, reconciliation staff from $476,000 to $60,000 and working capital float from $394,000 to zero, while compliance tooling ($48,000) and network infrastructure ($84,000) were added; total $2,058,000 to $194,112" },
+    { "heading": "Network design", "file": "settlement-fabric-network-usdc.webp", "alt": "Settlement network design: the client submits payment instructions to a private Hyperledger Fabric network shared with 6 anchor receiving banks, 3 correspondent banks and a read-only auditor node; a trusted oracle links Fabric to USDC transfers on Polygon, which pay the receiving banks" },
+    { "heading": "Payment flow", "file": "settlement-payment-flow-4-minutes.webp", "alt": "Payment flow in about 4 minutes: the accounts payable system creates an instruction, an integration layer submits it to Fabric, chaincode validates vendor, limits and screening, USDC moves on Polygon, the oracle confirms and Fabric records settlement, and a webhook lets the ERP reconcile automatically" }
+  ]
+}

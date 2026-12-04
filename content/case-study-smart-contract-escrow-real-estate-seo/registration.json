@@ -1,0 +1,12 @@
+{
+  "h1": "Smart Contract Escrow for Commercial Real Estate: Closings Cut From 23 Days to 47 Hours",
+  "navLabel": "Smart Contract Escrow",
+  "title": "Smart Contract Escrow Case Study: 47-Hour Closings",
+  "description": "How a PropTech company used smart contract escrow for commercial real estate: 5 wallet-confirmed conditions, closings cut from 23 days to 47 hours, 0 disputes.",
+  "heroAlt": "Smart contract escrow for commercial real estate: buyer USDC held until title, financing, inspection and appraisal are confirmed by authorized wallets and a 24-hour dispute window passes; 14 closings in 6 months, 0 disputes",
+  "images": [
+    { "heading": "The Problem: Sequential, Manually Coordinated Closings", "file": "cre-escrow-sequential-vs-parallel.webp", "alt": "Commercial real estate closing steps run one after another in a traditional closing: title search 7 to 14 days, financing 5 to 10 days, inspection 3 to 7 days, appraisal 5 to 10 days and documentary review 3 to 5 days, 21 to 45 days in total; with smart contract escrow the title company, lender, inspector and appraiser confirm in parallel and funds release after a 24-hour dispute window" },
+    { "heading": "The Solution: Five Conditions, Five Authorized Wallets", "file": "cre-escrow-five-conditions.webp", "alt": "Smart contract escrow with five release conditions: the buyer deposits USDC at signing; the title company, lender, inspector and appraiser each confirm one condition from their own authorized wallet; after a 24-hour dispute window with no dispute, the contract releases the funds to the seller" },
+    { "heading": "The 24-hour dispute window and arbitration", "file": "cre-escrow-dispute-window.webp", "alt": "Dispute window in smart contract escrow: after the last condition is confirmed a 24-hour window opens; with no dispute the funds release to the seller; if either party raises a dispute the funds stay locked until the neutral arbitrator named in the purchase contract submits a decision from an authorized wallet, and the contract carries it out" }
+  ]
+}

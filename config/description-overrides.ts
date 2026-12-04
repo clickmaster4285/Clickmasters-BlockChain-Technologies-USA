@@ -11,6 +11,42 @@
  * Checked by scripts/seo-validate.cjs.
  */
 export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
+  "/case-studies/case-study-gamefi-tokenomics-bear-market":
+    "How a dual-token model with compulsory sinks and activity-gated emission kept a mobile RPG's game token 34% above launch at six months, with no death spiral.",
+  "/case-studies/case-study-token-launch-dao-governance":
+    "How we designed a fixed-supply governance token, vesting, a 12,000-address airdrop and an on-chain DAO for a DeFi protocol, with governance live in 90 days.",
+  "/case-studies/case-study-defi-yield-aggregator":
+    "How an audit caught a critical harvest race condition in a USDC yield aggregator on Arbitrum before launch, and how it reached $28.4M TVL with zero incidents.",
+  "/case-studies/case-study-defi-protocol-launch-arbitrum":
+    "How we built and launched an audited ERC-4626 yield vault on Arbitrum with Aave, Compound and Morpho strategies, and how it reached $15.2M TVL in 90 days.",
+  "/case-studies/case-study-cross-border-payment-blockchain":
+    "How a US staffing company paid 200 contractors in the Philippines in USDC on Polygon with local peso cash-out: 15-minute settlement, $271,200 saved a year.",
+  "/case-studies/case-study-stablecoin-payroll-protocol":
+    "How a US SaaS company moved 340 contractors in 47 countries from wires to USDC payroll on Polygon: one batch transaction a run and $627,840 saved a year.",
+  "/case-studies/case-study-blockchain-settlement-financial-services":
+    "How a US financial services firm moved 2,200 monthly vendor payments to USDC settlement on Hyperledger Fabric: 10 days to 4 minutes and $1.86M saved a year.",
+  "/case-studies/case-study-carbon-credit-tokenization":
+    "How a carbon registry issued ERC-1155 credit tokens on Polygon with on-chain retirement: transfers cut from 5–15 days to 30 seconds, zero double counting.",
+  "/case-studies/case-study-clinical-trial-blockchain":
+    "How a CRO replaced an audit log its admin could edit with a Fabric ledger shared with the sponsor and an auditor. FDA data requests now take 15 minutes.",
+  "/case-studies/case-study-blockchain-government-procurement":
+    "How a US state procurement office used Hyperledger Fabric to make bids tamper-evident: 78% fewer bid complaints and audit prep cut from 60 days to 4 hours.",
+  "/case-studies/case-study-luxury-goods-authentication-blockchain":
+    "How a US leather brand added NFC chips and Ethereum NFT passports to 14,200 products: 847 counterfeits found, 31% scan rate, warranty signups 12% to 67%.",
+  "/case-studies/case-study-nft-ticketing-music-festival":
+    "How a mid-size festival moved to ERC-1155 NFT tickets with a 2.5× resale cap and 20% royalty: $47,200 in resale revenue and zero fake tickets at the gate.",
+  "/case-studies/case-study-nft-loyalty-program-retail":
+    "How a 14-location restaurant group replaced a $4,800/month points platform with NFT loyalty tokens on Polygon: 340% more repeat visits, 6.3-month payback.",
+  "/case-studies/case-study-real-estate-tokenization":
+    "How a developer tokenized a $5M mixed-use property under SEC Rule 506(c): 340 investors at a $1,000 minimum, fully subscribed in 22 days, USDC payouts.",
+  "/case-studies/case-study-tokenized-real-estate-fund":
+    "How a Texas fund manager tokenized a $2.4M Austin multifamily property under SEC Rule 506(c): $2M raised from 182 accredited investors at a $1,000 minimum.",
+  "/case-studies/case-study-supply-chain-transparency-coffee":
+    "How a specialty coffee roaster put farm-to-roast origin records on Polygon with QR codes: a 52% scan rate, 7 new wholesale accounts and a $3–5/lb premium.",
+  "/case-studies/case-study-manufacturing-supply-chain-blockchain":
+    "How a Tier 1 auto parts maker put 22 suppliers on Hyperledger Fabric: component tracing from 3–5 days to 5 seconds, audit cost down 86%, payback 11.3 months.",
+  "/case-studies/case-study-supply-chain-blockchain-pharma":
+    "How a US drug distributor serving 4,200 pharmacies cut FDA query time from 3–5 days to 200ms and audit cost by 90% with a DSCSA ledger on Hyperledger Fabric.",
   /* Cost guides ------------------------------------------------------ */
   "/cost":
     "Indicative pricing guides for blockchain projects — smart contracts, DeFi, NFTs, exchanges, wallets, tokenization and enterprise builds — with key cost drivers.",
@@ -293,7 +329,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/news/ethereum-staking-yields-2025":
     "Ethereum staking yields after the Merge: what drives validator returns, solo vs liquid staking trade-offs, and how 2025 upgrades changed staking.",
   "/case-studies/case-study-defi-lending-protocol":
-    "Case study: pre-launch economic modeling for an Arbitrum lending protocol found a liquidation cascade scenario before launch. What was tested and changed.",
+    "How pre-launch stress testing found a $3.2M bad-debt scenario in a DeFi lending protocol on Arbitrum, and the fix that led to $48M TVL and zero bad debt.",
   "/case-studies/case-study-smart-contract-escrow-real-estate":
-    "Case study: smart contract escrow for commercial real estate transactions — how deposits, conditions and releases were automated, and the results reported.",
+    "How a PropTech company used smart contract escrow for commercial real estate: 5 wallet-confirmed conditions, closings cut from 23 days to 47 hours, 0 disputes.",
 };

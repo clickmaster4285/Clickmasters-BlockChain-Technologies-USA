@@ -85,6 +85,19 @@ for (const [i, s] of studies.entries()) {
       .webp({ lossless: true, effort: 6 })
       .toFile(path.join(outDir, `${s[0]}${suffix}.webp`));
   }
+  // Social share image (1200x630): headline and the first two figures.
+  const [, tag, headline, , metrics] = s;
+  let og = pill(80, 150, tag.toUpperCase(), { size: 14, w: 460, ls: 2 });
+  headline.split("\n").forEach((l, k) => {
+    og += text(80, 250 + k * 56, l, { size: 46, weight: 700, fill: k ? C.amber : C.text });
+  });
+  metrics.slice(0, 2).forEach(([v, l], k) => {
+    og += box(80 + k * 360, 400, 340, 130, { title: v, sub: l, titleSize: 34, subSize: 16, accent: k === 0 });
+  });
+  await sharp(Buffer.from(frame({ w: 1200, h: 630, kicker: "ClickMasters case study", body: og })))
+    .resize(1200, 630)
+    .webp({ quality: 82, effort: 6, smartSubsample: true })
+    .toFile(path.join(outDir, `og-${s[0]}.webp`));
   const kb = ((await fs.stat(path.join(outDir, `${s[0]}.webp`))).size / 1024).toFixed(0);
   console.log(`${s[0]}.webp 3840x2160 ${kb} KB`);
 }

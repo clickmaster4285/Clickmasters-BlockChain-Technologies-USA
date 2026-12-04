@@ -1,0 +1,19 @@
+{
+  "h1": "Automotive Parts Supply Chain: 22 Suppliers on Hyperledger Fabric and 5-Second Component Traceability",
+  "navLabel": "Auto Parts Supply Chain",
+  "title": "Auto Parts Blockchain Case Study: 5-Second Trace",
+  "description": "How a Tier 1 auto parts maker put 22 suppliers on Hyperledger Fabric: component tracing from 3–5 days to 5 seconds, audit cost down 86%, payback 11.3 months.",
+  "heroAlt": "Automotive parts supply chain on Hyperledger Fabric: 22 suppliers, a Tier 1 manufacturer and 3 automakers share component records; tracing in 5 seconds, audit cost $84,000 to $12,000, payback 11.3 months",
+  "images": [
+    {
+      "heading": "Technical Architecture",
+      "file": "auto-parts-fabric-network-26-nodes.webp",
+      "alt": "Hyperledger Fabric network for auto parts traceability: 22 supplier nodes write component lots, the Tier 1 manufacturer node records custody and installation, 3 automaker nodes have read-only auditor access, and a Raft ordering service with 3 ordering nodes serves one shared channel without prices or commercial terms"
+    },
+    {
+      "heading": "Data recorded on-chain",
+      "file": "auto-parts-recall-trace-before-after.webp",
+      "alt": "Recall trace before and after: in 2022 a manual trace through 22 suppliers' paper and PDF records took 4.5 days against a 24-hour automaker SLA; on the ledger a query from vehicle VIN to installation, component lot, custody transfers and supplier batch with its quality test hash takes 5 seconds"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "h1": "Tokenized Real Estate Fund: $2M Raised From 182 Investors at a $1,000 Minimum",
+  "navLabel": "Tokenized Real Estate Fund",
+  "title": "Tokenized Real Estate Fund: $2M From 182 Investors",
+  "description": "How a Texas fund manager tokenized a $2.4M Austin multifamily property under SEC Rule 506(c): $2M raised from 182 accredited investors at a $1,000 minimum.",
+  "heroAlt": "Tokenized real estate fund for a 12-unit Austin multifamily property: Delaware LLC, 2,000 ERC-1400 tokens at $1,000 on Polygon PoS, $2M raised from 182 accredited investors, monthly USDC rent in 4 minutes",
+  "images": [
+    { "heading": "The Structure: One Property, One LLC, 2,000 Tokens", "file": "re-fund-token-structure.webp", "alt": "Structure of a tokenized real estate fund: a 12-unit Austin multifamily property appraised at $2.4 million is owned by a Delaware LLC, whose membership interests are split into 2,000 ERC-1400 tokens at $1,000 on Polygon PoS and sold to 182 verified accredited investors for $2 million; Rule 506(c), Parallel Markets KYC and accreditation, and Securitize as transfer agent form the compliance layer" },
+    { "heading": "Monthly rent distributions", "file": "re-fund-rent-distribution-flow.webp", "alt": "Monthly rent distribution in a tokenized real estate fund: the property manager deposits net rent, the distribution contract splits it by token balance and pays USDC to all 182 holders within 4 minutes, compared with about 5 business days for a wire transfer run" }
+  ]
+}

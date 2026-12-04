@@ -8,6 +8,34 @@
  * scripts/check-titles.cjs. Takes precedence over config/title-overrides.ts.
  */
 export const TITLE_OVERRIDES_2026: Record<string, string> = {
+  "/case-studies/case-study-token-launch-dao-governance":
+    "Token Launch and DAO Case Study: 3,400 Holders | Clickmasters",
+  "/case-studies/case-study-defi-yield-aggregator":
+    "DeFi Yield Aggregator Case Study: $28M TVL | Clickmasters",
+  "/case-studies/case-study-cross-border-payment-blockchain":
+    "US–Philippines USDC Payment Rail: 94% Lower Cost | Clickmasters",
+  "/case-studies/case-study-stablecoin-payroll-protocol":
+    "Stablecoin Payroll Case Study: $627K Saved a Year | Clickmasters",
+  "/case-studies/case-study-blockchain-settlement-financial-services":
+    "Blockchain Settlement Case Study: $1.86M Saved | Clickmasters",
+  "/case-studies/case-study-carbon-credit-tokenization":
+    "Carbon Credit Tokenization: 30-Second Transfers | Clickmasters",
+  "/case-studies/case-study-blockchain-government-procurement":
+    "Procurement Blockchain: 78% Fewer Bid Complaints | Clickmasters",
+  "/case-studies/case-study-luxury-goods-authentication-blockchain":
+    "Luxury Goods Authentication Case Study: NFC + NFT | Clickmasters",
+  "/case-studies/case-study-nft-loyalty-program-retail":
+    "NFT Loyalty Case Study: 340% More Repeat Visits | Clickmasters",
+  "/case-studies/case-study-smart-contract-escrow-real-estate":
+    "Smart Contract Escrow Case Study: 47-Hour Closings | Clickmasters",
+  "/case-studies/case-study-real-estate-tokenization":
+    "Real Estate Tokenization Case Study: 340 Investors | Clickmasters",
+  "/case-studies/case-study-supply-chain-transparency-coffee":
+    "Coffee Blockchain Traceability: $3–5/lb Premium | Clickmasters",
+  "/case-studies/case-study-supply-chain-blockchain-pharma":
+    "DSCSA Blockchain Case Study: 90% Lower Audit Cost | Clickmasters",
+  "/case-studies/case-study-defi-lending-protocol":
+    "DeFi Lending Case Study: $48M TVL, Zero Bad Debt | Clickmasters",
   "/calculators": "Blockchain Calculators & Planning Tools | Clickmasters",
   "/templates/technical-scope-document-template":
     "Technical Scope Document Template | Clickmasters",
@@ -20,17 +48,17 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/calculators/smart-contract-upgrade-patterns":
     "Smart Contract Upgrade Patterns Guide | Clickmasters",
   "/case-studies/case-study-clinical-trial-blockchain":
-    "Clinical Trial Data on Blockchain: Case Study | Clickmasters",
+    "Clinical Trial Blockchain: Part 11 Audit Trail Fix | Clickmasters",
   "/case-studies/case-study-defi-protocol-launch-arbitrum":
-    "DeFi Launch on Arbitrum: $15M TVL | Clickmasters",
+    "DeFi Vault Launch on Arbitrum: $15M TVL in 90 Days | Clickmasters",
   "/case-studies/case-study-gamefi-tokenomics-bear-market":
-    "GameFi Tokenomics in a Bear Market | Clickmasters",
+    "GameFi Tokenomics Case Study: +34% in a Bear Market | Clickmasters",
   "/case-studies/case-study-manufacturing-supply-chain-blockchain":
-    "Auto Parts Supply Chain Case Study | Clickmasters",
+    "Auto Parts Blockchain Case Study: 5-Second Trace | Clickmasters",
   "/case-studies/case-study-nft-ticketing-music-festival":
-    "NFT Ticketing for a Music Festival | Clickmasters",
+    "NFT Ticketing Case Study: $47,200 Resale Revenue | Clickmasters",
   "/case-studies/case-study-tokenized-real-estate-fund":
-    "Tokenized Real Estate Fund Case Study | Clickmasters",
+    "Tokenized Real Estate Fund: $2M From 182 Investors | Clickmasters",
   "/comparison/arbitrum-vs-optimism-vs-base":
     "Arbitrum vs Optimism vs Base Compared | Clickmasters",
   "/comparison/blockchain-government-solutions":

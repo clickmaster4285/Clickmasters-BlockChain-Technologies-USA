@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { getContentPage } from "@/data/content-pages";
 import { caseStudyImageProps } from "@/lib/case-study-image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
@@ -41,8 +42,10 @@ const INDUSTRY_ORDER = [
 export function getCaseStudyLibraryGroups() {
   const items: LibraryItem[] = (caseStudies as LibraryItem[]).map((c) => ({
     slug: c.slug,
-    title: c.title,
-    excerpt: c.excerpt,
+    // Registered SEO pages supply the current title and description.
+    title: getContentPage(`/case-studies/${c.slug}`)?.titleText ?? c.title,
+    excerpt:
+      getContentPage(`/case-studies/${c.slug}`)?.meta.description ?? c.excerpt,
     image: c.image,
     industry: c.industry || "Other",
     service: c.service,

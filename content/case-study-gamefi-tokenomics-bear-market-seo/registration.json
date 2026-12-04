@@ -1,0 +1,12 @@
+{
+  "h1": "GameFi Tokenomics: Game Token Up 34% at Six Months, With No Death Spiral",
+  "navLabel": "GameFi Tokenomics",
+  "title": "GameFi Tokenomics Case Study: +34% in a Bear Market",
+  "description": "How a dual-token model with compulsory sinks and activity-gated emission kept a mobile RPG's game token 34% above launch at six months, with no death spiral.",
+  "heroAlt": "GameFi tokenomics for a mobile RPG: GUILD governance token and LOOT utility token with compulsory sinks and activity-gated emission; LOOT up 34% at six months and monthly players up from 50,000 to 61,200",
+  "images": [
+    { "heading": "What a death spiral looks like", "file": "gamefi-loot-death-spiral-vs-sinks.webp", "alt": "Death spiral compared with this design: in a typical play-to-earn economy, a falling price cuts earnings, players leave, token demand falls and the price falls further; with activity-gated emission and compulsory sinks, players who leave stop earning and stop paying sinks, so selling and buying fall together" },
+    { "heading": "The Tokenomics Design", "file": "gamefi-loot-dual-token-sinks.webp", "alt": "Dual-token GameFi model: GUILD is the governance token with a 100 million hard cap, earned through tournament achievements with no inflationary emission; LOOT is the utility token earned through daily play with activity-gated emission and spent on compulsory sinks of 30 LOOT for tournament entry, 15 LOOT for equipment repair and 25 LOOT for crafting" },
+    { "heading": "The Bear-Market Stress Test", "file": "gamefi-loot-stress-test-70-percent.webp", "alt": "Bear-market stress test: LOOT price falls 70% from $0.05 to $0.015, weekly player earnings fall from $11.85 to $3.55, the model assumes 35% of players exit, activity-gated emission falls 35%, compulsory sinks remain, and the modeled price stabilizes at $0.018" }
+  ]
+}

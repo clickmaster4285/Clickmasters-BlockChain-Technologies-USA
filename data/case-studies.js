@@ -663,7 +663,7 @@ export const comparisons = [
     slug: "case-study-defi-protocol-launch-arbitrum",
     title: "Case Study: DeFi Protocol Launch — $15M TVL in 90 Days on Arbitrum",
     excerpt:
-      "Yield optimization vault launched on Arbitrum. $15M TVL in 90 days. Trail of Bits audit. 3-of-5 Gnosis Safe governance. Here is exactly how it was built.",
+      "Yield optimization vault launched on Arbitrum. $15M TVL in 90 days. Independent audit. 3-of-5 Gnosis Safe governance. Here is exactly how it was built.",
     category: "Case Studies",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -674,18 +674,18 @@ export const comparisons = [
       title:
         "Case Study: DeFi Protocol Launch — $15M TVL in 90 Days on Arbitrum",
       description:
-        "Yield optimization vault launched on Arbitrum. $15M TVL in 90 days. Trail of Bits audit. 3-of-5 Gnosis Safe governance. Here is exactly how it was built.",
+        "Yield optimization vault launched on Arbitrum. $15M TVL in 90 days. Independent audit. 3-of-5 Gnosis Safe governance. Here is exactly how it was built.",
     },
     credibility: [
       "ERC-4626 compliant vault",
       "Pluggable strategy system",
-      "Trail of Bits audit",
+      "Independent audit",
       "$15M TVL in 90 days",
     ],
     content: [
       {
         type: "featuredAnswer",
-        text: "A DeFi protocol startup launched a yield optimization vault on Arbitrum. ERC-4626 compliant with pluggable Aave, Compound, and Morpho strategies. Trail of Bits audit. 3-of-5 Gnosis Safe. $15M TVL in 90 days. $76,000 protocol revenue in first 90 days. Key growth driver: Yearn-compatible interface enabled automatic listing on yield aggregators.",
+        text: "A DeFi protocol startup launched a yield optimization vault on Arbitrum. ERC-4626 compliant with pluggable Aave, Compound, and Morpho strategies. Independent audit. 3-of-5 Gnosis Safe. $15M TVL in 90 days. $76,000 protocol revenue in first 90 days. Key growth driver: Yearn-compatible interface enabled automatic listing on yield aggregators.",
       },
       {
         type: "heading",
@@ -737,7 +737,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "Security: Trail of Bits audit. 3-of-5 Gnosis Safe for protocol admin. Emergency pause with 1-hour timelock.",
+        text: "Security: Independent audit. 3-of-5 Gnosis Safe for protocol admin. Emergency pause with 1-hour timelock.",
       },
       {
         type: "heading",
