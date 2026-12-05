@@ -285,6 +285,7 @@ What moves the price most:
 
 - [Blockchain advisory and security](/service/blockchain-advisory-security) for feasibility, architecture review, audit readiness, key management and incident response.
 - [Blockchain engineering](/service/blockchain-engineering) for the networks, contracts, integrations and operations underneath any product.
+- [Blockchain development for businesses](/service/blockchain-development-for-businesses) for the right starting point by business type, from startups and small businesses to banks and enterprises.
 - [Smart contract development](/service/smart-contract-development) for contract scope, testing and upgrade design.
 - [Web3 mobile app development](/service/web3-mobile-app-development) for native iOS and Android apps with wallets.
 - [Blockchain development for startups](/service/blockchain-development-startups) for stage-by-stage budgets and funding.
