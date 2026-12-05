@@ -69,6 +69,7 @@ import caseStudyGamefiTokenomicsBearMarket from "./case-study-gamefi-tokenomics-
 import blockchainEngineering from "./blockchain-engineering.json";
 import web3DigitalAssets from "./web3-digital-assets.json";
 import blockchainAdvisorySecurity from "./blockchain-advisory-security.json";
+import blogWhatIsBlockchainDevelopment from "./blog-what-is-blockchain-development.json";
 
 export type Inline =
   | { t: "text"; v: string }
@@ -181,6 +182,7 @@ const pages = [
   blockchainEngineering,
   web3DigitalAssets,
   blockchainAdvisorySecurity,
+  blogWhatIsBlockchainDevelopment,
 ] as unknown as ContentPageData[];
 
 const byPath = new Map(pages.map((p) => [p.path, p]));

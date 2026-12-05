@@ -216,6 +216,8 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Web3 and digital asset development: tokens, stablecoin payments, NFTs, wallets, exchanges and tokenized assets, with costs, custody and US rules.",
   "/service/blockchain-advisory-security":
     "Blockchain advisory and security services: feasibility, architecture review, audit readiness, key management and incident response, with costs.",
+  "/blogs/what-is-blockchain-development":
+    "Blockchain development explained: how it works, the main types, the tech stack, the six-phase process, team roles, costs and how to pick a partner.",
   "/service/blockchain-development-startups":
     "Blockchain development for startups: test if you need a chain, scope an MVP, budget for audits, add a token only after traction, and launch safely.",
 

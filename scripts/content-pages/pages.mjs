@@ -3533,4 +3533,59 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "blog-what-is-blockchain-development",
+    source: "blog-what-is-blockchain-development-seo/11-page-content.md",
+    h1: "What Is Blockchain Development? A Complete Guide to Building Blockchain Solutions",
+    path: "/blogs/what-is-blockchain-development",
+    navLabel: "What Is Blockchain Development",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "What Is Blockchain Development? Complete Guide",
+      description:
+        "Blockchain development explained: how it works, the main types, the tech stack, the six-phase process, team roles, costs and how to pick a partner.",
+    },
+    imageDir: "blogs/what-is-blockchain-development",
+    og: "og-what-is-blockchain-development.webp",
+    hero: {
+      file: "what-is-blockchain-development-hero.webp",
+      alt: "What is blockchain development: designing, building, testing, launching and running software on a blockchain, shown as an app and wallet sending a signed transaction to a network where a smart contract runs, with an oracle bringing outside data in and an indexer feeding results back to the app",
+    },
+    images: [
+      {
+        heading: "How Blockchain Development Works",
+        file: "how-blockchain-development-works.webp",
+        alt: "How a blockchain application works, step by step, using an escrow payment: 1 the user acts in an app, 2 a wallet signs the transaction, 3 network nodes order it into a block, 4 the smart contract checks the rules and updates records, 5 an oracle supplies outside facts such as a delivery scan, 6 an indexer stores events so the app can show the result",
+      },
+      {
+        heading: "Types of Blockchain Development",
+        file: "types-of-blockchain-development.webp",
+        alt: "Six types of blockchain development: smart contract development for on-chain rules, application development for web and mobile apps and wallets, custom chain development for appchains with their own validators, enterprise development for permissioned ledgers linked to ERP, integration development for oracles and system connectors, and digital asset development for tokens, NFTs, stablecoin payments and tokenization",
+      },
+      {
+        heading: "The Blockchain Development Stack",
+        file: "blockchain-development-stack.webp",
+        alt: "The blockchain development stack in eight layers: applications, oracles and integrations, data and indexing, keys and wallets, build and test tools, smart contracts, network and nodes, and operations running alongside all of them, with common tools for each layer",
+      },
+      {
+        heading: "The Blockchain Development Process",
+        file: "blockchain-development-process-six-phases.webp",
+        alt: "The blockchain development process in six phases: discovery and feasibility in 1 to 3 weeks, architecture and threat model in 2 to 8 weeks, an optional proof of concept in 3 to 6 weeks, build and test in 2 to 6 months, audit and launch in 3 to 10 weeks, then ongoing operation and upgrades, with a written gate at the end of each phase",
+      },
+      {
+        heading: "How Much Blockchain Development Costs",
+        file: "blockchain-development-cost-and-timeline-2026.webp",
+        alt: "Typical blockchain development costs and timelines in December 2026: architecture and scoping sprint $8,000 to $20,000 in 2 to 3 weeks; single smart contract including review $10,000 to $40,000 in 3 to 8 weeks; wallet connection for an existing mobile app $17,000 to $40,000 in 3 to 6 weeks; testnet MVP $40,000 to $90,000 in 8 to 14 weeks; iOS and Android app $60,000 to $140,000 in 10 to 16 weeks; enterprise pilot $100,000 to $200,000 in 12 to 18 weeks; mainnet launch with audit $120,000 to $220,000 in 5 to 7 months",
+      },
+      {
+        heading: "Security Is Part of Development",
+        file: "blockchain-losses-by-cause-h1-2026.webp",
+        alt: "Where blockchain losses came from in the first half of 2026 according to CertiK: $1.316 billion lost across 344 incidents, with wallet compromise $444.5 million, phishing $366.3 million and code vulnerabilities $151.6 million, although code flaws were the most frequent cause with 204 incidents; OWASP Smart Contract Top 10 2026 ranks access control first and business logic second",
+      },
+    ],
+  },
 ];

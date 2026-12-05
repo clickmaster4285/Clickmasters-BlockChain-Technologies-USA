@@ -1,37 +1,36 @@
-// Editorial "magazine" layout for /blogs/<slug>, deliberately distinct from the
-// card-based ContentPage used by service, industry and pillar pages: warm paper
-// background, serif headlines, a narrow reading column, a hairline table of
-// contents on the left and a sticky "Services in this guide" rail on the right
-// that links the post to the service pages it supports.
+// Blog post layout for /blogs/<slug>, built on the site's own design system so
+// it matches the service, industry and pillar pages: dark navy hero with the
+// grid texture and amber glow, Space Grotesk headings, white cards on #fafafa,
+// sticky "On this page" contents. Blog-specific parts (byline, read time,
+// "Services in this guide") use the same card and pill styles.
 import Link from "next/link";
-import { Newsreader } from "next/font/google";
-import { ArrowRight, ArrowUpRight, Plus } from "lucide-react";
+import {
+  ArrowRight,
+  ArrowUpRight,
+  CalendarDays,
+  ChevronDown,
+  ChevronRight,
+  Clock3,
+} from "lucide-react";
 
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import BackToTop from "@/components/ui/BackToTop";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { articleSchema, breadcrumbSchema, faqPageSchema } from "@/lib/structured-data";
+import { articleSchema, faqPageSchema } from "@/lib/structured-data";
 import type { Block, ContentPageData, Inline } from "@/data/content-pages";
 import type { BlogMeta } from "@/data/blogs";
 import { Blocks, CtaButtons, Figure, Inlines } from "@/components/content-page/Blocks";
-
-import BlogToc from "./BlogToc";
-
-const serif = Newsreader({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  style: ["normal", "italic"],
-  variable: "--font-blog-serif",
-  display: "swap",
-});
+import ScrollReveal from "@/components/content-page/ScrollReveal";
+import TableOfContents from "@/components/content-page/TableOfContents";
 
 const plain = (nodes: Inline[]): string =>
   nodes.map((n) => ("v" in n ? n.v : plain(n.c))).join("");
 
+/** Shortens long H2s for the table of contents ("A: B" → "A"). */
 const tocLabel = (title: string) => {
-  const short = title.split(/:\s|\s—\s|\?\s/)[0];
-  return short.length > 12 ? short.replace(/\?$/, "") : title;
+  const short = title.split(/:\s|\s—\s/)[0];
+  return short.length > 12 ? short : title;
 };
 
 export function formatBlogDate(iso: string) {
@@ -43,75 +42,128 @@ export function formatBlogDate(iso: string) {
   });
 }
 
-/** Prose styling for the reading column (applies to the shared Blocks output). */
-const prose =
-  "[&_p]:text-[1.1rem] [&_p]:leading-[1.85] [&_p]:text-stone-700 " +
-  "[&_li]:text-[1.05rem] [&_li]:leading-8 [&_li]:text-stone-700 " +
-  "[&_h3]:font-(family-name:--font-blog-serif) [&_h3]:font-semibold [&_h3]:text-[1.45rem] [&_h3]:tracking-normal [&_h3]:text-stone-900 " +
-  "[&_h4]:text-stone-900 " +
-  "[&_p_a]:text-amber-800 [&_p_a]:underline [&_p_a]:decoration-amber-600/40 [&_p_a]:underline-offset-4 hover:[&_p_a]:decoration-amber-600 " +
-  "[&_li_a]:text-amber-800 [&_li_a]:underline [&_li_a]:decoration-amber-600/40 [&_li_a]:underline-offset-4 " +
-  "[&_td_a]:text-amber-800 [&_td_a]:underline [&_td_a]:underline-offset-4 " +
-  "[&_figure]:my-10";
-
-const dropCap =
-  "[&>p:first-of-type]:first-letter:float-left [&>p:first-of-type]:first-letter:mr-3 [&>p:first-of-type]:first-letter:mt-1 " +
-  "[&>p:first-of-type]:first-letter:font-(family-name:--font-blog-serif) [&>p:first-of-type]:first-letter:text-[4.4rem] " +
-  "[&>p:first-of-type]:first-letter:font-semibold [&>p:first-of-type]:first-letter:leading-[0.8] [&>p:first-of-type]:first-letter:text-amber-700";
-
-function ServicesRail({ meta }: { meta: BlogMeta }) {
+function Hero({
+  page,
+  meta,
+  standfirst,
+}: {
+  page: ContentPageData;
+  meta: BlogMeta;
+  standfirst?: Extract<Block, { t: "p" }>;
+}) {
+  const crumbs = [...page.breadcrumb, { name: page.navLabel, path: page.path }];
   return (
-    <div className="rounded-2xl border border-stone-200 bg-white/80 p-5 shadow-[0_1px_0_rgba(0,0,0,0.03)]">
-      <p className="font-mono text-[11px] font-medium uppercase tracking-[0.2em] text-stone-500">
-        Services in this guide
-      </p>
-      <ol className="mt-4 divide-y divide-stone-200">
-        {meta.services.map((s, i) => (
-          <li key={s.href}>
-            <Link
-              href={s.href}
-              className="group flex gap-3 py-3 outline-none focus-visible:ring-2 focus-visible:ring-amber-500/60"
-            >
-              <span className="font-(family-name:--font-blog-serif) text-lg italic leading-6 text-amber-700">
-                {String(i + 1).padStart(2, "0")}
+    <section className="relative overflow-hidden bg-[#0a1020] pb-16 pt-32 text-white md:pb-20 md:pt-36">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.035)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.035)_1px,transparent_1px)] bg-[size:48px_48px]"
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute -right-40 -top-40 h-[560px] w-[560px] rounded-full bg-amber-500/20 blur-[120px]"
+      />
+      <div className="site-container relative grid items-center gap-12 px-6 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,1fr)]">
+        <div>
+          <nav aria-label="Breadcrumb" className="mb-6">
+            <ol className="flex flex-wrap items-center gap-1.5 text-sm text-slate-400">
+              {crumbs.map((c, i) => (
+                <li key={c.path} className="flex items-center gap-1.5">
+                  {i > 0 && <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />}
+                  {i < crumbs.length - 1 ? (
+                    <Link href={c.path} className="transition-colors hover:text-amber-light">
+                      {c.name}
+                    </Link>
+                  ) : (
+                    <span aria-current="page" className="text-slate-200">
+                      {c.name}
+                    </span>
+                  )}
+                </li>
+              ))}
+            </ol>
+          </nav>
+
+          <p className="inline-flex items-center gap-2 rounded-full border border-amber-light/30 bg-amber-light/10 px-3.5 py-1.5 text-xs font-bold uppercase tracking-[0.16em] text-amber-light">
+            <span className="h-1.5 w-1.5 rounded-full bg-amber-light" aria-hidden="true" />
+            {meta.category}
+          </p>
+
+          <h1 className="mt-5 text-4xl font-extrabold leading-[1.08] tracking-tight md:text-5xl">
+            <Inlines nodes={page.title} />
+          </h1>
+
+          {standfirst && (
+            <p className="mt-6 text-lg leading-8 text-slate-200 [&_a]:text-amber-light [&_strong]:font-semibold [&_strong]:text-white">
+              <Inlines nodes={standfirst.c} />
+            </p>
+          )}
+
+          <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-slate-300">
+            <span className="flex items-center gap-2.5">
+              <span
+                aria-hidden="true"
+                className="grid h-9 w-9 place-items-center rounded-full border border-amber-light/40 bg-amber-light/10 font-mono text-xs font-bold text-amber-light"
+              >
+                CM
               </span>
-              <span className="min-w-0">
-                <span className="flex items-center gap-1 text-sm font-semibold text-stone-900 group-hover:text-amber-800">
-                  {s.label}
-                  <ArrowUpRight
-                    aria-hidden="true"
-                    className="h-3.5 w-3.5 opacity-0 transition-opacity group-hover:opacity-100"
-                  />
-                </span>
-                <span className="mt-0.5 block text-xs leading-5 text-stone-500">
-                  {s.desc}
-                </span>
-              </span>
-            </Link>
-          </li>
-        ))}
-      </ol>
-      <Link
-        href="/contact"
-        className="mt-4 flex items-center justify-between rounded-xl bg-stone-900 px-4 py-3 text-sm font-semibold text-white transition-colors hover:bg-stone-800"
-      >
-        Talk to an engineer
-        <ArrowRight aria-hidden="true" className="h-4 w-4 text-amber-400" />
-      </Link>
-    </div>
+              <span className="font-semibold text-white">{meta.author}</span>
+            </span>
+            <span className="flex items-center gap-1.5">
+              <CalendarDays className="h-4 w-4 text-amber-light" aria-hidden="true" />
+              <time dateTime={meta.datePublished}>{formatBlogDate(meta.datePublished)}</time>
+            </span>
+            <span className="flex items-center gap-1.5">
+              <Clock3 className="h-4 w-4 text-amber-light" aria-hidden="true" />
+              {meta.readMinutes} min read
+            </span>
+          </div>
+        </div>
+
+        <div className="[&_figure]:my-0 [&_figure]:border-white/10">
+          <Figure block={page.hero.image} priority />
+        </div>
+      </div>
+    </section>
   );
 }
 
-function KeyTakeaways({ blocks }: { blocks: Block[] }) {
+function ServicesCard({ meta }: { meta: BlogMeta }) {
   return (
-    <aside className="my-12 rounded-r-2xl border-l-4 border-amber-600 bg-amber-50/70 px-6 py-6 md:px-8">
-      <p className="font-mono text-[11px] font-medium uppercase tracking-[0.2em] text-amber-800">
-        Key takeaways
+    <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+      <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-amber-700">
+        Services in this guide
       </p>
-      <div className={`[&>*:first-child]:mt-3 ${prose}`}>
-        <Blocks blocks={blocks} />
-      </div>
-    </aside>
+      <ul className="mt-4 space-y-1">
+        {meta.services.map((s) => (
+          <li key={s.href}>
+            <Link
+              href={s.href}
+              className="group flex items-start justify-between gap-3 rounded-xl px-3 py-2.5 transition-colors hover:bg-amber-50"
+            >
+              <span className="min-w-0">
+                <span className="block text-sm font-semibold text-text-primary group-hover:text-amber-800">
+                  {s.label}
+                </span>
+                <span className="mt-0.5 block text-xs leading-5 text-text-secondary">
+                  {s.desc}
+                </span>
+              </span>
+              <ArrowUpRight
+                className="mt-0.5 h-4 w-4 shrink-0 text-silver-base group-hover:text-amber-600"
+                aria-hidden="true"
+              />
+            </Link>
+          </li>
+        ))}
+      </ul>
+      <Link
+        href="/contact"
+        className="mt-4 flex items-center justify-center gap-2 rounded-full bg-amber-base px-4 py-3 text-sm font-bold text-white shadow-[0_10px_30px_-10px_rgba(217,119,6,0.7)] transition-transform hover:-translate-y-0.5"
+      >
+        Book a Free Strategy Call
+        <ArrowRight className="h-4 w-4" aria-hidden="true" />
+      </Link>
+    </div>
   );
 }
 
@@ -123,18 +175,20 @@ export default function BlogPost({
   page: ContentPageData;
   meta: BlogMeta;
   /** Other posts for "Keep reading". */
-  more: { meta: BlogMeta; title: string }[];
+  more: { meta: BlogMeta; title: string; image: string }[];
 }) {
   const main = page.sections.filter((s) => !s.kind);
   const faq = page.sections.find((s) => s.kind === "faq");
   const cta = page.sections.find((s) => s.kind === "cta");
   const related = page.sections.filter((s) => s.kind === "related");
 
-  // Hero: the first paragraph is the standfirst; the "at a glance" quote
-  // becomes Key takeaways; CTA buttons and short trust chips are left to the
-  // closing call to action; anything else opens the article.
+  // Hero keeps the first paragraph; the "at a glance" quote becomes Key
+  // takeaways; hero CTA buttons and short trust chips are left to the closing
+  // call to action; anything else opens the article.
   const glance = page.hero.blocks.find((b) => b.t === "quote");
-  const standfirst = page.hero.blocks.find((b) => b.t === "p");
+  const standfirst = page.hero.blocks.find(
+    (b): b is Extract<Block, { t: "p" }> => b.t === "p",
+  );
   const intro = page.hero.blocks.filter(
     (b) =>
       b !== standfirst &&
@@ -147,7 +201,6 @@ export default function BlogPost({
     ...main.map((s) => ({ id: s.id, label: tocLabel(plain(s.title)) })),
     ...(faq ? [{ id: faq.id, label: "FAQ" }] : []),
   ];
-  const crumbs = [...page.breadcrumb, { name: page.navLabel, path: page.path }];
 
   const relatedLinks = related.flatMap((r) =>
     r.blocks.flatMap((b) =>
@@ -161,7 +214,7 @@ export default function BlogPost({
   );
 
   return (
-    <div className={`${serif.variable} min-h-screen bg-[#faf7f2] text-stone-900`}>
+    <div className="min-h-screen bg-[#fafafa] text-text-primary">
       <Navbar />
       <JsonLd
         data={[
@@ -175,193 +228,161 @@ export default function BlogPost({
             dateModified: meta.dateModified,
             author: meta.author,
           }),
-          breadcrumbSchema(crumbs),
           faqPageSchema(page.faq.map((f) => ({ question: f.q, answer: f.text }))),
         ]}
       />
 
-      <main className="pt-28 md:pt-32">
-        {/* Masthead */}
-        <header className="site-container px-6">
-          <nav aria-label="Breadcrumb" className="mx-auto max-w-4xl">
-            <ol className="flex flex-wrap items-center justify-center gap-2 text-xs text-stone-500">
-              {crumbs.map((c, i) => (
-                <li key={c.path} className="flex items-center gap-2">
-                  {i > 0 && <span aria-hidden="true">/</span>}
-                  {i < crumbs.length - 1 ? (
-                    <Link href={c.path} className="hover:text-amber-800">
-                      {c.name}
-                    </Link>
-                  ) : (
-                    <span aria-current="page" className="text-stone-700">
-                      {c.name}
-                    </span>
+      <main>
+        <Hero page={page} meta={meta} standfirst={standfirst} />
+
+        <div className="site-container px-6 py-14 lg:py-20">
+          <div className="grid items-start gap-8 lg:grid-cols-[minmax(0,1fr)_280px] xl:grid-cols-[minmax(0,1fr)_320px]">
+            <div className="min-w-0 w-full">
+              {(intro.length > 0 || glance) && (
+                <div className="mb-6 grid gap-6">
+                  {intro.length > 0 && (
+                    <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm md:p-8 [&>*:first-child]:mt-0">
+                      <Blocks blocks={intro} />
+                    </div>
                   )}
-                </li>
-              ))}
-            </ol>
-          </nav>
-
-          <div className="mx-auto mt-8 max-w-4xl text-center">
-            <p className="font-mono text-[11px] font-medium uppercase tracking-[0.22em] text-amber-700">
-              {meta.category}
-              <span className="mx-2 text-stone-400">·</span>
-              <span className="text-stone-500">{meta.readMinutes} min read</span>
-            </p>
-            <h1 className="mt-5 font-(family-name:--font-blog-serif) text-[2.4rem] font-medium leading-[1.08] tracking-[-0.01em] text-stone-950 md:text-6xl">
-              <Inlines nodes={page.title} />
-            </h1>
-            {standfirst && standfirst.t === "p" && (
-              <p className="mx-auto mt-6 max-w-3xl font-(family-name:--font-blog-serif) text-xl leading-relaxed text-stone-600 md:text-[1.4rem] [&_a]:text-amber-800 [&_a]:underline [&_a]:underline-offset-4">
-                <Inlines nodes={standfirst.c} />
-              </p>
-            )}
-            <div className="mt-8 flex items-center justify-center gap-3 text-sm text-stone-600">
-              <span
-                aria-hidden="true"
-                className="grid h-10 w-10 place-items-center rounded-full bg-stone-900 font-mono text-xs font-semibold text-amber-400"
-              >
-                CM
-              </span>
-              <span className="text-left leading-5">
-                <span className="block font-semibold text-stone-900">
-                  {meta.author}
-                </span>
-                <span>
-                  <time dateTime={meta.datePublished}>
-                    {formatBlogDate(meta.datePublished)}
-                  </time>
-                  {meta.dateModified && meta.dateModified !== meta.datePublished && (
-                    <>
-                      {" · Updated "}
-                      <time dateTime={meta.dateModified}>
-                        {formatBlogDate(meta.dateModified)}
-                      </time>
-                    </>
-                  )}
-                </span>
-              </span>
-            </div>
-          </div>
-
-          <div className="mx-auto mt-12 max-w-6xl [&_figure]:my-0 [&_figure]:rounded-[1.75rem]">
-            <Figure block={page.hero.image} priority />
-          </div>
-        </header>
-
-        {/* Body */}
-        <div className="site-container grid items-start gap-12 px-6 py-16 lg:grid-cols-[200px_minmax(0,1fr)] lg:py-20 xl:grid-cols-[200px_minmax(0,1fr)_270px]">
-          <aside className="hidden self-stretch lg:block">
-            <div className="sticky top-28">
-              <BlogToc items={toc} />
-            </div>
-          </aside>
-
-          <article className="mx-auto w-full min-w-0 max-w-[46rem]">
-            {intro.length > 0 && (
-              <div className={`[&>*:first-child]:mt-0 ${prose} ${dropCap}`}>
-                <Blocks blocks={intro} />
-              </div>
-            )}
-
-            {glance && glance.t === "quote" && <KeyTakeaways blocks={glance.blocks} />}
-
-            {/* On smaller screens the services rail sits in the flow. */}
-            <div className="my-10 xl:hidden">
-              <ServicesRail meta={meta} />
-            </div>
-
-            {main.map((s, i) => (
-              <section
-                key={s.id}
-                id={s.id}
-                className={`scroll-mt-28 ${i === 0 && intro.length === 0 ? "" : "mt-16"}`}
-              >
-                <h2 className="border-t border-stone-300 pt-10 font-(family-name:--font-blog-serif) text-[2rem] font-medium leading-tight tracking-[-0.01em] text-stone-950 md:text-[2.4rem]">
-                  <Inlines nodes={s.title} />
-                </h2>
-                <div
-                  className={`[&>*:first-child]:mt-5 ${prose} ${
-                    i === 0 && intro.length === 0 ? dropCap : ""
-                  }`}
-                >
-                  <Blocks blocks={s.blocks} />
-                </div>
-              </section>
-            ))}
-
-            {faq && (
-              <section id={faq.id} className="mt-20 scroll-mt-28">
-                <h2 className="border-t border-stone-300 pt-10 font-(family-name:--font-blog-serif) text-[2rem] font-medium leading-tight text-stone-950 md:text-[2.4rem]">
-                  <Inlines nodes={faq.title} />
-                </h2>
-                <div className="mt-6 divide-y divide-stone-300 border-y border-stone-300">
-                  {page.faq.map((f) => (
-                    <details key={f.q} className="group py-1">
-                      <summary className="flex cursor-pointer list-none items-start justify-between gap-6 py-4 [&::-webkit-details-marker]:hidden">
-                        <h3 className="font-(family-name:--font-blog-serif) text-xl leading-snug text-stone-900">
-                          {f.q}
-                        </h3>
-                        <Plus
-                          aria-hidden="true"
-                          className="mt-1 h-5 w-5 shrink-0 text-amber-700 transition-transform group-open:rotate-45"
-                        />
-                      </summary>
-                      <div className={`pb-4 [&>*:first-child]:mt-0 ${prose}`}>
-                        <Blocks blocks={f.a} />
+                  {glance && glance.t === "quote" && (
+                    <aside className="rounded-2xl border border-amber-base/25 bg-gradient-to-br from-amber-50 via-white to-white p-5 shadow-sm md:p-8">
+                      <h2 className="text-xl font-extrabold tracking-tight text-text-primary md:text-2xl">
+                        Key takeaways
+                      </h2>
+                      <div className="[&>*:first-child]:mt-4">
+                        <Blocks blocks={glance.blocks} />
                       </div>
-                    </details>
-                  ))}
+                    </aside>
+                  )}
                 </div>
-              </section>
-            )}
+              )}
 
-            {/* Byline card */}
-            <div className="mt-16 flex items-start gap-4 rounded-2xl border border-stone-200 bg-white/70 p-6">
-              <span
-                aria-hidden="true"
-                className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-stone-900 font-mono text-sm font-semibold text-amber-400"
-              >
-                CM
-              </span>
-              <div>
-                <p className="font-semibold text-stone-900">{meta.author}</p>
-                <p className="mt-1 text-sm leading-6 text-stone-600">
-                  Engineers and architects at Clickmasters, building blockchain
-                  systems since 2014. Read more about{" "}
-                  <Link
-                    href="/service/blockchain-engineering"
-                    className="text-amber-800 underline underline-offset-4"
+              <details className="mb-6 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm lg:hidden">
+                <summary className="cursor-pointer text-sm font-bold uppercase tracking-[0.14em] text-amber-700">
+                  On this page
+                </summary>
+                <ol className="mt-3 space-y-1.5 text-sm">
+                  {toc.map((t, i) => (
+                    <li key={t.id}>
+                      <a href={`#${t.id}`} className="text-text-secondary hover:text-amber-700">
+                        {String(i + 1).padStart(2, "0")} · {t.label}
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+              </details>
+
+              <article className="space-y-6">
+                {main.map((s, i) => (
+                  <ScrollReveal
+                    key={s.id}
+                    id={s.id}
+                    className="relative scroll-mt-28 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-[border-color,box-shadow] duration-300 hover:border-amber-base/35 hover:shadow-md md:p-8"
                   >
-                    how we engineer blockchain products
-                  </Link>
-                  .
-                </p>
+                    <p className="inline-flex h-8 min-w-8 items-center justify-center rounded-full bg-amber-50 px-2 font-mono text-xs font-bold text-amber-700 ring-1 ring-amber-base/15">
+                      {String(i + 1).padStart(2, "0")}
+                    </p>
+                    <h2 className="mt-4 text-2xl font-extrabold leading-tight tracking-tight text-text-primary md:text-3xl">
+                      <Inlines nodes={s.title} />
+                    </h2>
+                    <div className="[&>*:first-child]:mt-4">
+                      <Blocks blocks={s.blocks} />
+                    </div>
+                  </ScrollReveal>
+                ))}
+
+                {/* Services card in the flow on screens without the sidebar. */}
+                <div className="lg:hidden">
+                  <ServicesCard meta={meta} />
+                </div>
+
+                {faq && (
+                  <section id={faq.id} className="scroll-mt-28 border-t border-slate-200 pt-12">
+                    <p className="text-xs font-bold uppercase tracking-[0.18em] text-amber-700">
+                      FAQ
+                    </p>
+                    <h2 className="mt-3 text-3xl font-extrabold tracking-tight text-text-primary md:text-4xl">
+                      <Inlines nodes={faq.title} />
+                    </h2>
+                    <div className="mt-8 space-y-3">
+                      {page.faq.map((f, i) => (
+                        <details
+                          key={f.q}
+                          className="group rounded-2xl border border-slate-200 bg-white shadow-sm transition-colors open:border-amber-base/40"
+                          {...(i === 0 ? { open: true } : {})}
+                        >
+                          <summary className="flex cursor-pointer list-none items-center justify-between gap-4 p-5 [&::-webkit-details-marker]:hidden">
+                            <h3 className="text-base font-semibold leading-6 text-text-primary md:text-lg">
+                              {f.q}
+                            </h3>
+                            <ChevronDown
+                              className="h-5 w-5 shrink-0 text-amber-600 transition-transform group-open:rotate-180"
+                              aria-hidden="true"
+                            />
+                          </summary>
+                          <div className="border-t border-slate-100 px-5 pb-2 [&>*:first-child]:mt-4">
+                            <Blocks blocks={f.a} />
+                          </div>
+                        </details>
+                      ))}
+                    </div>
+                  </section>
+                )}
+
+                {/* Byline */}
+                <div className="flex items-start gap-4 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
+                  <span
+                    aria-hidden="true"
+                    className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-[#0a1020] font-mono text-sm font-bold text-amber-light"
+                  >
+                    CM
+                  </span>
+                  <div>
+                    <p className="font-bold text-text-primary">{meta.author}</p>
+                    <p className="mt-1 text-sm leading-6 text-text-secondary">
+                      Engineers and architects at Clickmasters, building blockchain
+                      systems since 2014. See{" "}
+                      <Link
+                        href="/service/blockchain-engineering"
+                        className="font-semibold text-amber-700 hover:text-amber-800"
+                      >
+                        how we engineer blockchain products
+                      </Link>
+                      .
+                    </p>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <aside className="hidden self-stretch lg:block">
+              <div className="sticky top-24 z-20 space-y-5">
+                <TableOfContents items={toc} />
+                <ServicesCard meta={meta} />
               </div>
-            </div>
-          </article>
+            </aside>
+          </div>
 
-          <aside className="hidden self-stretch xl:block">
-            <div className="sticky top-28">
-              <ServicesRail meta={meta} />
-            </div>
-          </aside>
-        </div>
-
-        {/* Closing call to action */}
-        {cta && (
-          <section id={cta.id} className="bg-stone-950 text-white">
-            <div className="site-container px-6 py-16 md:py-20">
-              <div className="mx-auto max-w-3xl text-center [&_p]:text-stone-300 [&_li]:text-stone-300 [&_a]:text-amber-400 [&_strong]:text-white">
-                <p className="font-mono text-[11px] font-medium uppercase tracking-[0.22em] text-amber-400">
+          {cta && (
+            <section
+              id={cta.id}
+              className="relative mt-20 scroll-mt-28 overflow-hidden rounded-[2rem] bg-[#0a1020] px-6 py-12 text-white md:px-14 md:py-16"
+            >
+              <div
+                aria-hidden="true"
+                className="pointer-events-none absolute -bottom-32 -left-24 h-96 w-96 rounded-full bg-amber-500/20 blur-[110px]"
+              />
+              <div className="relative max-w-3xl [&_li_a]:text-amber-light [&_p_a]:text-amber-light [&_strong]:text-white [&_li]:text-slate-300 [&_p]:text-slate-300">
+                <p className="text-xs font-bold uppercase tracking-[0.18em] text-amber-light">
                   Next step
                 </p>
-                <h2 className="mt-4 font-(family-name:--font-blog-serif) text-3xl font-medium leading-tight md:text-5xl">
+                <h2 className="mt-3 text-3xl font-extrabold tracking-tight md:text-4xl">
                   <Inlines nodes={cta.title} />
                 </h2>
                 {cta.blocks.map((b, i) =>
                   b.t === "cta" ? (
-                    <div key={i} className="mt-8 flex flex-col items-center gap-4">
+                    <div key={i} className="mt-8 flex flex-wrap items-center gap-4">
                       <CtaButtons links={b.links} dark />
                       {b.rest.length > 0 && (
                         <p className="text-sm">
@@ -370,70 +391,110 @@ export default function BlogPost({
                       )}
                     </div>
                   ) : (
-                    <div key={i} className="text-left md:text-center">
-                      <Blocks blocks={[b]} />
-                    </div>
+                    <Blocks key={i} blocks={[b]} />
                   ),
                 )}
               </div>
-            </div>
-          </section>
-        )}
+            </section>
+          )}
 
-        {/* Keep reading */}
-        {(relatedLinks.length > 0 || more.length > 0) && (
-          <section className="site-container px-6 py-16 md:py-20">
-            <div className="mx-auto max-w-6xl">
-              <h2 className="font-(family-name:--font-blog-serif) text-3xl font-medium text-stone-950 md:text-4xl">
+          {more.length > 0 && (
+            <section className="mt-14 border-t border-slate-200 pt-12">
+              <h2 className="text-2xl font-extrabold tracking-tight text-text-primary">
                 Keep reading
               </h2>
-              {more.length > 0 && (
-                <ul className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-                  {more.map((m) => (
-                    <li key={m.meta.slug}>
-                      <Link
-                        href={`/blogs/${m.meta.slug}`}
-                        className="group block h-full rounded-2xl border border-stone-200 bg-white p-6 transition-shadow hover:shadow-md"
-                      >
-                        <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-amber-700">
-                          {m.meta.category} · {m.meta.readMinutes} min
-                        </p>
-                        <p className="mt-3 font-(family-name:--font-blog-serif) text-xl leading-snug text-stone-900 group-hover:text-amber-800">
-                          {m.title}
-                        </p>
-                        <p className="mt-2 text-sm leading-6 text-stone-600">
-                          {m.meta.excerpt}
-                        </p>
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              )}
-              {relatedLinks.length > 0 && (
-                <ul className="mt-8 grid gap-x-10 border-t border-stone-300 sm:grid-cols-2 lg:grid-cols-3">
-                  {relatedLinks.map((l) => (
-                    <li key={l.href} className="border-b border-stone-300">
-                      <Link
-                        href={l.href}
-                        className="group flex items-center justify-between gap-3 py-4 text-[15px] font-medium text-stone-800 hover:text-amber-800"
-                      >
-                        {l.label}
-                        <ArrowUpRight
-                          aria-hidden="true"
-                          className="h-4 w-4 shrink-0 text-stone-400 group-hover:text-amber-700"
-                        />
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              )}
-            </div>
-          </section>
-        )}
+              <ul className="mt-5 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+                {more.map((m) => (
+                  <li key={m.meta.slug}>
+                    <BlogCard meta={m.meta} title={m.title} image={m.image} />
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+
+          {relatedLinks.length > 0 && (
+            <section className="mt-14 border-t border-slate-200 pt-12">
+              <h2 className="text-2xl font-extrabold tracking-tight text-text-primary">
+                Related services and guides
+              </h2>
+              <ul className="mt-5 grid gap-3 sm:grid-cols-2">
+                {relatedLinks.map((l) => (
+                  <li key={l.href}>
+                    <Link
+                      href={l.href}
+                      className="group flex h-full items-center justify-between gap-3 rounded-xl border border-slate-200 bg-white p-4 text-sm font-semibold text-text-primary shadow-sm transition-colors hover:border-amber-base/50 hover:text-amber-800"
+                    >
+                      {l.label}
+                      <ArrowUpRight
+                        className="h-4 w-4 shrink-0 text-silver-base group-hover:text-amber-600"
+                        aria-hidden="true"
+                      />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+        </div>
       </main>
 
       <BackToTop />
       <Footer />
     </div>
+  );
+}
+
+/** Post card used on /blogs and in "Keep reading". */
+export function BlogCard({
+  meta,
+  title,
+  image,
+  featured = false,
+}: {
+  meta: BlogMeta;
+  title: string;
+  image: string;
+  featured?: boolean;
+}) {
+  return (
+    <Link
+      href={`/blogs/${meta.slug}`}
+      className={`group flex h-full overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-[border-color,box-shadow,transform] duration-300 hover:-translate-y-0.5 hover:border-amber-base/40 hover:shadow-md ${
+        featured ? "flex-col lg:flex-row" : "flex-col"
+      }`}
+    >
+      <div className={`bg-[#0a1020] ${featured ? "lg:w-[55%]" : ""}`}>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={image.replace(/\.webp$/, "-1920.webp")}
+          alt=""
+          loading={featured ? "eager" : "lazy"}
+          className="aspect-[16/9] h-full w-full object-cover"
+        />
+      </div>
+      <div className={`flex flex-1 flex-col p-6 ${featured ? "lg:justify-center lg:p-10" : ""}`}>
+        <p className="flex items-center gap-2 text-[11px] font-bold uppercase tracking-[0.16em] text-amber-700">
+          {meta.category}
+          <span className="h-1 w-1 rounded-full bg-amber-500" aria-hidden="true" />
+          <span className="text-text-secondary">{meta.readMinutes} min read</span>
+        </p>
+        <h3
+          className={`mt-3 font-extrabold leading-tight tracking-tight text-text-primary group-hover:text-amber-800 ${
+            featured ? "text-2xl md:text-3xl" : "text-xl"
+          }`}
+        >
+          {title}
+        </h3>
+        <p className="mt-3 text-sm leading-6 text-text-secondary">{meta.excerpt}</p>
+        <p className="mt-auto flex items-center gap-2 pt-5 text-sm font-semibold text-text-primary">
+          Read the guide
+          <ArrowRight
+            className="h-4 w-4 text-amber-600 transition-transform group-hover:translate-x-1"
+            aria-hidden="true"
+          />
+        </p>
+      </div>
+    </Link>
   );
 }

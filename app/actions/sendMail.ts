@@ -120,6 +120,7 @@ type CrmLead = {
   name: string;
   email: string;
   phone: string;
+  company: string;
   message: string;
   website: string;
   service: string;
@@ -132,13 +133,42 @@ type CrmLead = {
   utm_content: string;
 };
 
+/** Site domain sent with every lead (the ERP's web-lead website config). */
+const LEAD_WEBSITE = "clickmastersblockchaintechnologies.com";
+
+/**
+ * Web-lead key for this website in the ERP ("Website configurations").
+ * Server-only: read from `Email_Configuration` in the environment and never
+ * sent to the browser.
+ */
+function websiteKey() {
+  return (process.env.Email_Configuration || "").trim();
+}
+
+/** Fills a missing UTM value from the landing page's query string. */
+function utmFrom(landingPage: string, key: string, value: string) {
+  if (value) return value;
+  try {
+    return new URL(landingPage).searchParams.get(key)?.trim() ?? "";
+  } catch {
+    return "";
+  }
+}
+
 async function submitLeadToCrm(lead: CrmLead): Promise<boolean> {
+  const key = websiteKey();
+  if (!key) {
+    console.error(
+      "Email_Configuration (web-lead key) is not set: lead not sent to the ERP.",
+    );
+    return false;
+  }
   try {
     const response = await fetch(CRM_LEAD_ENDPOINT, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
-        "X-Website-Key": "wl_45bdfa9c0016ea666a27b597aef89f7482d7c51506cdbe51",
+        "X-Website-Key": key,
       },
       body: JSON.stringify(lead),
       cache: "no-store",
@@ -224,16 +254,19 @@ export async function sendContactMail(
       name,
       email,
       phone,
+      company,
       message,
-      website,
-      service,
+      website: website || LEAD_WEBSITE,
+      // Forms without a service (cost estimate, resource signup) fall back to
+      // their enquiry type, so the ERP still knows what the lead asked for.
+      service: service || enquiryType || "Blockchain Development",
       landingPage,
       referrer,
-      utm_source: utmSource,
-      utm_medium: utmMedium,
-      utm_campaign: utmCampaign,
-      utm_term: utmTerm,
-      utm_content: utmContent,
+      utm_source: utmFrom(landingPage, "utm_source", utmSource),
+      utm_medium: utmFrom(landingPage, "utm_medium", utmMedium),
+      utm_campaign: utmFrom(landingPage, "utm_campaign", utmCampaign),
+      utm_term: utmFrom(landingPage, "utm_term", utmTerm),
+      utm_content: utmFrom(landingPage, "utm_content", utmContent),
     });
 
     let emailSent = false;

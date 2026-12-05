@@ -363,6 +363,8 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Web3 & Digital Asset Development Services | Clickmasters",
   "/service/blockchain-advisory-security":
     "Blockchain Advisory and Security Services | Clickmasters",
+  "/blogs/what-is-blockchain-development":
+    "What Is Blockchain Development? Complete Guide | Clickmasters",
   "/service/blockchain-development-startups":
     "Blockchain Development for Startups | Clickmasters",
   "/service/blockchain-data-marketplace-platform":

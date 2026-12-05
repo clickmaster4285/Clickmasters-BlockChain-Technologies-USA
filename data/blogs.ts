@@ -32,9 +32,9 @@ export const blogs: BlogMeta[] = [
     category: "Guides",
     author: "Clickmasters Blockchain Team",
     datePublished: "2026-12-05",
-    readMinutes: 16,
+    readMinutes: 19,
     excerpt:
-      "What blockchain development is, how it works, the main types, the stack, the build process and what it costs, in plain language.",
+      "What blockchain development is, how it works, the main types, the stack, the six-phase process, team roles and typical costs, in one plain-language guide.",
     services: [
       {
         label: "Blockchain Development",

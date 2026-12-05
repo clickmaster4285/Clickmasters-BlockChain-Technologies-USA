@@ -43,7 +43,9 @@ export default async function BlogPostPage({ params }: Props) {
     .filter((b) => b.slug !== slug)
     .flatMap((b) => {
       const p = getContentPage(`/blogs/${b.slug}`);
-      return p ? [{ meta: b, title: p.titleText }] : [];
+      return p
+        ? [{ meta: b, title: p.titleText, image: p.hero.image.src }]
+        : [];
     })
     .slice(0, 3);
 

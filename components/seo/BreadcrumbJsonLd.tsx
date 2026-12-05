@@ -14,6 +14,7 @@ import { breadcrumbSchema, type BreadcrumbItem } from "@/lib/schema-primitives";
 
 const SECTION_LABELS: Record<string, string> = {
   about: "About",
+  blogs: "Blog",
   calculators: "Calculators",
   "case-studies": "Case Studies",
   comparison: "Comparisons",

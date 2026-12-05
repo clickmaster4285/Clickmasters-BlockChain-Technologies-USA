@@ -45,6 +45,7 @@ import {
   MessageCircleQuestion,
   Network,
   Newspaper,
+  PenLine,
   PiggyBank,
   PlugZap,
   Rocket,
@@ -561,7 +562,13 @@ export const primaryNav: MenuSection[] = [
         heading: "Read",
         links: [
           {
-            label: "Blog & Articles",
+            label: "Blog",
+            href: "/blogs",
+            desc: "In-depth guides from our blockchain engineers.",
+            icon: PenLine,
+          },
+          {
+            label: "Lists & Rankings",
             href: "/listicles",
             desc: "Curated lists, rankings and expert picks.",
             icon: Newspaper,
