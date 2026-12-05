@@ -369,6 +369,8 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "How to Choose the Right Blockchain in 2026 | Clickmasters",
   "/blogs/how-blockchain-is-transforming-industries":
     "How Blockchain Is Transforming Industries | Clickmasters",
+  "/blogs/blockchain-development-cost-factors":
+    "Blockchain Cost Factors & Pricing Models | Clickmasters",
   "/service/blockchain-development-startups":
     "Blockchain Development for Startups | Clickmasters",
   "/service/blockchain-data-marketplace-platform":

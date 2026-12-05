@@ -28,6 +28,47 @@ export type BlogMeta = {
 
 export const blogs: BlogMeta[] = [
   {
+    slug: "blockchain-development-cost-factors",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-05",
+    readMinutes: 17,
+    excerpt:
+      "What drives blockchain development cost, how to pay for it and what it costs to run: pricing models, three line-by-line budgets and a 3-year view.",
+    services: [
+      {
+        label: "Blockchain Development",
+        href: "/service/blockchain-development-services",
+        desc: "Scoped, audited builds from discovery to launch.",
+      },
+      {
+        label: "Custom Blockchain Development",
+        href: "/service/cosmos-sdk-appchain-development",
+        desc: "Your own chain when a public one is not enough.",
+      },
+      {
+        label: "Blockchain App Development",
+        href: "/service/web3-mobile-app-development",
+        desc: "Web and mobile apps for blockchain products.",
+      },
+      {
+        label: "Smart Contract Development",
+        href: "/service/smart-contract-development",
+        desc: "Contracts built to pass an independent audit.",
+      },
+      {
+        label: "Enterprise Blockchain Development",
+        href: "/service/enterprise-blockchain-solutions",
+        desc: "Permissioned networks scoped around integration.",
+      },
+      {
+        label: "Blockchain Integration",
+        href: "/process/blockchain-oracle-integration",
+        desc: "Connect the ledger to ERP, oracles and data.",
+      },
+    ],
+  },
+  {
     slug: "how-blockchain-is-transforming-industries",
     category: "Guides",
     author: "Clickmasters Blockchain Team",

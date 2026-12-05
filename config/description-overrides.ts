@@ -222,6 +222,8 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "A 2026 guide to choosing a blockchain for your business: a need-it test, public vs permissioned, nine criteria, a scoring worksheet and platform profiles.",
   "/blogs/how-blockchain-is-transforming-industries":
     "How blockchain is transforming 17 industries: what works in 2026, what is still a pilot and what failed, with dated examples, a comparison table and costs.",
+  "/blogs/blockchain-development-cost-factors":
+    "What drives blockchain development cost, how fixed price, time and materials and milestone pricing compare, three sample budgets and 3-year running costs.",
   "/service/blockchain-development-startups":
     "Blockchain development for startups: test if you need a chain, scope an MVP, budget for audits, add a token only after traction, and launch safely.",
 

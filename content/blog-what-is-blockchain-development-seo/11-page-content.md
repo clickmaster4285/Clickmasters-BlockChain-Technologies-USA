@@ -297,6 +297,7 @@ Design it securely, then keep checking. Write a threat model before coding, keep
 - [Blockchain QA and testing](/service/blockchain-qa-testing-strategy): how blockchain products are tested
 - [Blockchain development for startups](/service/blockchain-development-startups): from MVP to mainnet on a startup budget
 - [Blockchain development by industry](/industries): use cases for finance, supply chain, healthcare and more
+- [Blockchain development cost factors](/blogs/blockchain-development-cost-factors): pricing models, sample budgets and running costs
 
 ## Plan Your Blockchain Project
 

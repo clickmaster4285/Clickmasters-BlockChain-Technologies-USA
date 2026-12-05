@@ -273,6 +273,7 @@ Check that several parties need one shared record, that no trusted party already
 - [Web3 and digital assets](/service/web3-digital-assets): tokens, wallets and tokenization
 - [Enterprise blockchain cost guide](/cost/enterprise-blockchain-cost): pilots, platforms and integration pricing
 - [Blockchain consulting](/service/blockchain-consulting): independent feasibility and platform advice
+- [Blockchain development cost factors](/blogs/blockchain-development-cost-factors): pricing models, sample budgets and running costs
 
 ## Talk to Us About Your Industry
 
