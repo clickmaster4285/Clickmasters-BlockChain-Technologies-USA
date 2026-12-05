@@ -1,0 +1,66 @@
+{
+  "key": "web3-digital-assets",
+  "source": "web3-digital-assets-seo/11-page-content.md",
+  "h1": "Web3 and Digital Asset Development: Tokens, Wallets, NFTs and Tokenization",
+  "path": "/service/web3-digital-assets",
+  "navLabel": "Web3 & Digital Assets",
+  "kicker": "Web3 & Digital Assets",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Web3 & Digital Asset Development Services",
+    "description": "Web3 and digital asset development: tokens, stablecoin payments, NFTs, wallets, exchanges and tokenized assets, with costs, custody and US rules."
+  },
+  "seoTitleWithSuffix": "Web3 & Digital Asset Development Services | Clickmasters",
+  "imageDir": "web3-digital-assets",
+  "og": "og-web3-digital-assets.webp",
+  "hero": {
+    "file": "web3-digital-assets-hub-map.webp",
+    "alt": "Web3 and digital asset development hub: tokens, stablecoin payments, NFTs, tokenized real-world assets, wallets and custody, exchanges, dApps and DeFi all connect to one digital asset product built around keys, compliance and security"
+  },
+  "images": [
+    {
+      "heading": "Find the Right Web3 or Digital Asset Service",
+      "file": "web3-digital-assets-which-service.webp",
+      "alt": "Which Web3 and digital asset service you need: launch a token, issue NFTs, let users hold assets, build a dApp, build a full Web3 product, run an exchange, tokenize real-world assets, or build a DeFi protocol, each with the page to read next and a typical starting range"
+    },
+    {
+      "heading": "The Digital Asset Market in December 2026",
+      "file": "digital-asset-market-december-2026.webp",
+      "alt": "Digital asset market in December 2026: about $279.5 billion of dollar stablecoins on 4 December 2026, led by USDT at about $172 billion and USDC at about $69 billion; tokenized real-world assets of $41.4 billion distributed and $467.2 billion represented on 5 December 2026, with tokenized Treasury funds about $14.3 billion; NFT market value about $2.5 billion in December 2025, 72% below its January 2025 peak of $9.2 billion, and below $1.5 billion by February 2026"
+    },
+    {
+      "heading": "Six Layers of Every Digital Asset Product",
+      "file": "digital-asset-reference-architecture.webp",
+      "alt": "Six layers of a digital asset product: asset contracts, keys and custody, compliance, application, data and reporting, and markets and liquidity, with typical choices for each"
+    },
+    {
+      "heading": "Custody Decides Most of the Risk and Regulation",
+      "file": "digital-asset-custody-models.webp",
+      "alt": "Four custody models for digital assets: non-custodial wallet, smart account, custodial with MPC or HSM, and qualified third-party custodian, with who holds the keys, the main risk and the US licensing signal for each"
+    },
+    {
+      "heading": "Security: Where Digital Asset Losses Come From",
+      "file": "digital-asset-losses-by-cause-2026.webp",
+      "alt": "Digital asset losses in the first half of 2026 by cause: wallet compromise $444.5 million, phishing $366.3 million and code vulnerabilities $151.6 million; exchanges as targets: Bybit about 44% of $3.4 billion stolen in 2025 and Bitget about $387.5 million in the third quarter of 2026, which Bitget said began with a flaw in a third-party security product"
+    },
+    {
+      "heading": "US and EU Rules for Digital Assets",
+      "file": "digital-asset-rules-us-eu-timeline.webp",
+      "alt": "US and EU digital asset rules by date: MiCA stablecoin rules from June 2024 and in full from December 2024; GENIUS Act signed July 2025; SEC and CFTC five-category taxonomy March 2026; MiCA transitional period ended July 2026; SEC Regulation Crypto Assets proposed August 2026; CLARITY Act failed a Senate vote September 2026; GENIUS Act effective January 2027"
+    },
+    {
+      "heading": "How a Digital Asset Project Runs",
+      "file": "web3-digital-asset-project-phases.webp",
+      "alt": "Six phases of a digital asset project: discovery and feasibility in 1 to 3 weeks; architecture and threat modeling in 2 to 8 weeks; an optional proof of concept in 3 to 6 weeks; build and test in 2 to 6 months; independent audit and guarded launch in 3 to 10 weeks; then ongoing operations"
+    }
+  ]
+}

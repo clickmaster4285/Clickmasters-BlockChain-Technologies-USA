@@ -42,6 +42,7 @@ import * as servicePage from "@/app/service/[...slug]/page";
 import * as technologyPage from "@/app/technologies/[slug]/page";
 import * as templatePage from "@/app/templates/[slug]/page";
 import * as toolPage from "@/app/tools/[slug]/page";
+import * as blogPage from "@/app/blogs/[slug]/page";
 
 import { getComparisonArticleBySlug } from "@/lib/comparison";
 import { getHowToBySlug } from "@/lib/howto";
@@ -51,6 +52,7 @@ import { getPartnerBySlug } from "@/lib/partner";
 import { getResourceBySlug } from "@/lib/resources";
 import { getToolBySlug } from "@/lib/tools";
 import { getServiceBySlug } from "@/data/services";
+import { getBlogBySlug } from "@/data/blogs";
 
 export const SITE_URL = siteConfig.url.replace(/\/$/, "");
 
@@ -130,6 +132,12 @@ const ROUTES: RouteDef[] = [
     pattern: "/tools/[slug]",
     page: toolPage,
     lookup: getToolBySlug,
+  },
+  {
+    name: "blogs",
+    pattern: "/blogs/[slug]",
+    page: blogPage,
+    lookup: getBlogBySlug,
   },
   { name: "calculators", pattern: "/calculators/[slug]", page: calculatorPage },
   { name: "technology", pattern: "/technologies/[slug]", page: technologyPage },

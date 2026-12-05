@@ -357,6 +357,12 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Multi-Tranche Tokenization Contracts | Clickmasters",
   "/service/blockchain-consulting":
     "Blockchain Consulting Services | Clickmasters",
+  "/service/blockchain-engineering":
+    "Blockchain Engineering Services, End to End | Clickmasters",
+  "/service/web3-digital-assets":
+    "Web3 & Digital Asset Development Services | Clickmasters",
+  "/service/blockchain-advisory-security":
+    "Blockchain Advisory and Security Services | Clickmasters",
   "/service/blockchain-development-startups":
     "Blockchain Development for Startups | Clickmasters",
   "/service/blockchain-data-marketplace-platform":

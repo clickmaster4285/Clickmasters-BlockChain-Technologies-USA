@@ -72,6 +72,8 @@ export type MenuLink = {
 
 export type MenuGroup = {
   heading: string;
+  /** Pillar page for the group; when set, the heading itself is a link. */
+  href?: string;
   links: MenuLink[];
   /** Render links as compact chips (no descriptions). */
   compact?: boolean;
@@ -101,6 +103,7 @@ export const primaryNav: MenuSection[] = [
     groups: [
       {
         heading: "Blockchain Engineering",
+        href: "/service/blockchain-engineering",
         links: [
           {
             label: "Blockchain Development",
@@ -142,6 +145,7 @@ export const primaryNav: MenuSection[] = [
       },
       {
         heading: "Web3 & Digital Assets",
+        href: "/service/web3-digital-assets",
         links: [
           {
             label: "Web3 Development",
@@ -189,6 +193,7 @@ export const primaryNav: MenuSection[] = [
       },
       {
         heading: "Advisory & Security",
+        href: "/service/blockchain-advisory-security",
         links: [
           {
             label: "Blockchain Security Audits",

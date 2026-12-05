@@ -1,0 +1,78 @@
+// Blog posts at /blogs/<slug>.
+//
+// The article body is a content page built from /content by
+// `node scripts/content-pages/build.mjs` (registered in pages.mjs with path
+// /blogs/<slug>). This file only holds the editorial metadata the blog layout
+// needs on top of that: byline, dates, category, excerpt, and the service
+// pages the post exists to support (shown in the "Services in this guide"
+// rail, in this order).
+
+export type BlogServiceLink = {
+  label: string;
+  href: string;
+  desc: string;
+};
+
+export type BlogMeta = {
+  slug: string;
+  category: string;
+  author: string;
+  /** ISO date, e.g. "2026-12-05". */
+  datePublished: string;
+  dateModified?: string;
+  readMinutes: number;
+  /** Card / listing summary, ≤ 160 characters. */
+  excerpt: string;
+  services: BlogServiceLink[];
+};
+
+export const blogs: BlogMeta[] = [
+  {
+    slug: "what-is-blockchain-development",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-05",
+    readMinutes: 16,
+    excerpt:
+      "What blockchain development is, how it works, the main types, the stack, the build process and what it costs, in plain language.",
+    services: [
+      {
+        label: "Blockchain Development",
+        href: "/service/blockchain-development-services",
+        desc: "End-to-end builds: contracts, apps and launch.",
+      },
+      {
+        label: "Custom Blockchain Development",
+        href: "/service/cosmos-sdk-appchain-development",
+        desc: "Your own application-specific chain.",
+      },
+      {
+        label: "Blockchain App Development",
+        href: "/service/web3-mobile-app-development",
+        desc: "Mobile apps with wallets and on-chain assets.",
+      },
+      {
+        label: "Smart Contract Development",
+        href: "/service/smart-contract-development",
+        desc: "Production Solidity, Rust and Go contracts.",
+      },
+      {
+        label: "Enterprise Blockchain Solutions",
+        href: "/service/enterprise-blockchain-solutions",
+        desc: "Permissioned networks for known organizations.",
+      },
+      {
+        label: "Blockchain Integration",
+        href: "/process/blockchain-oracle-integration",
+        desc: "Oracles, APIs and existing business systems.",
+      },
+    ],
+  },
+];
+
+export const getBlogBySlug = (slug: string) =>
+  blogs.find((b) => b.slug === slug);
+
+/** Newest first. */
+export const getAllBlogs = () =>
+  [...blogs].sort((a, b) => b.datePublished.localeCompare(a.datePublished));

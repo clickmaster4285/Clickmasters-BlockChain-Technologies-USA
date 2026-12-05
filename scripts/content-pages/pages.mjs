@@ -3348,4 +3348,189 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "blockchain-engineering",
+    source: "blockchain-engineering-seo/11-page-content.md",
+    h1: "Blockchain Engineering Services: From Architecture to Production",
+    path: "/service/blockchain-engineering",
+    navLabel: "Blockchain Engineering",
+    kicker: "Blockchain Engineering",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Blockchain Engineering Services, End to End",
+      description:
+        "Blockchain engineering services from architecture to operations: smart contracts, custom chains, apps, enterprise networks and integrations.",
+    },
+    imageDir: "blockchain-engineering",
+    og: "og-blockchain-engineering.webp",
+    hero: {
+      file: "blockchain-engineering-six-tracks-hub.webp",
+      alt: "Blockchain engineering as one accountable discipline with six tracks: blockchain development, custom blockchain appchains, blockchain mobile apps, smart contracts, enterprise blockchain networks and blockchain integration, all sharing one architecture, security and operations layer",
+    },
+    images: [
+      {
+        heading: "Engineering, development and core protocol work",
+        file: "blockchain-engineering-vs-development-vs-core.webp",
+        alt: "Blockchain engineering, blockchain development and core protocol engineering compared: engineering covers the whole system and its lifecycle, development builds the product of contracts plus app, and core protocol work builds node clients and consensus",
+      },
+      {
+        heading: "Find the Right Service",
+        file: "blockchain-engineering-service-routing-map.webp",
+        alt: "Which blockchain engineering service to choose: build a product end to end, blockchain development; run your own chain, custom Cosmos SDK appchain; mobile wallets and assets, blockchain app development; on-chain logic, smart contract development; shared records across companies, enterprise blockchain; outside data and systems, blockchain integration",
+      },
+      {
+        heading: "The Layers of a Blockchain System",
+        file: "blockchain-system-layers-stack.webp",
+        alt: "The six layers of a blockchain system, from top to bottom: apps and wallets; integrations and oracles; off-chain services and indexing; smart contracts; network and consensus; with keys, security and operations running across every layer",
+      },
+      {
+        heading: "Choosing Where to Build",
+        file: "blockchain-platform-types-comparison.webp",
+        alt: "Four places to build a blockchain product: an Ethereum layer 2 for most consumer, payments and DeFi products; a public layer 1 such as Ethereum or Solana for high-value settlement or high-frequency apps; your own Cosmos SDK appchain when you need your own fees and validators; a permissioned ledger such as Hyperledger Fabric or Besu for known organizations sharing a record",
+      },
+      {
+        heading: "The Blockchain Engineering Lifecycle",
+        file: "blockchain-engineering-strata-lifecycle.webp",
+        alt: "The six-phase blockchain engineering lifecycle: scope in 1–3 weeks; threat model and architecture in 2–8 weeks; optional risk proof in 3–6 weeks; assemble and test in 2–6 months; third-party audit and launch in 3–10 weeks; always-on operations, ongoing",
+      },
+      {
+        heading: "Security Engineering Across the Stack",
+        file: "blockchain-engineering-security-losses-by-layer.webp",
+        alt: "Crypto losses in the first half of 2026 by cause according to CertiK: wallet compromise $444.5 million, phishing $366.3 million and code vulnerabilities $151.6 million across 204 incidents; controls by layer cover contracts, keys, integrations, apps and people, and operations",
+      },
+      {
+        heading: "Operating a Blockchain System After Launch",
+        file: "blockchain-network-and-tooling-changes-2025-2026.webp",
+        alt: "Changes a live blockchain system had to absorb in 2025 and 2026: Ethereum Pectra upgrade in May 2025, OpenZeppelin Defender sign-ups closed in June 2025, Holesky testnet shutdown announced in September 2025, Fusaka upgrade in December 2025, Defender shutdown planned for July 2026, and Glamsterdam on Sepolia from October 2026 with no mainnet date set",
+      },
+      {
+        heading: "Three Blockchain Engineering Failure Modes",
+        file: "blockchain-engineering-failure-modes.webp",
+        alt: "Three blockchain engineering failure modes: engineering the contract but not the system, choosing the network before the problem, and treating launch as the finish line, each with what happens and how to prevent it",
+      },
+    ],
+  },
+  {
+    key: "web3-digital-assets",
+    source: "web3-digital-assets-seo/11-page-content.md",
+    h1: "Web3 and Digital Asset Development: Tokens, Wallets, NFTs and Tokenization",
+    path: "/service/web3-digital-assets",
+    navLabel: "Web3 & Digital Assets",
+    kicker: "Web3 & Digital Assets",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Web3 & Digital Asset Development Services",
+      description:
+        "Web3 and digital asset development: tokens, stablecoin payments, NFTs, wallets, exchanges and tokenized assets, with costs, custody and US rules.",
+    },
+    imageDir: "web3-digital-assets",
+    og: "og-web3-digital-assets.webp",
+    hero: {
+      file: "web3-digital-assets-hub-map.webp",
+      alt: "Web3 and digital asset development hub: tokens, stablecoin payments, NFTs, tokenized real-world assets, wallets and custody, exchanges, dApps and DeFi all connect to one digital asset product built around keys, compliance and security",
+    },
+    images: [
+      {
+        heading: "Find the Right Web3 or Digital Asset Service",
+        file: "web3-digital-assets-which-service.webp",
+        alt: "Which Web3 and digital asset service you need: launch a token, issue NFTs, let users hold assets, build a dApp, build a full Web3 product, run an exchange, tokenize real-world assets, or build a DeFi protocol, each with the page to read next and a typical starting range",
+      },
+      {
+        heading: "The Digital Asset Market in December 2026",
+        file: "digital-asset-market-december-2026.webp",
+        alt: "Digital asset market in December 2026: about $279.5 billion of dollar stablecoins on 4 December 2026, led by USDT at about $172 billion and USDC at about $69 billion; tokenized real-world assets of $41.4 billion distributed and $467.2 billion represented on 5 December 2026, with tokenized Treasury funds about $14.3 billion; NFT market value about $2.5 billion in December 2025, 72% below its January 2025 peak of $9.2 billion, and below $1.5 billion by February 2026",
+      },
+      {
+        heading: "Six Layers of Every Digital Asset Product",
+        file: "digital-asset-reference-architecture.webp",
+        alt: "Six layers of a digital asset product: asset contracts, keys and custody, compliance, application, data and reporting, and markets and liquidity, with typical choices for each",
+      },
+      {
+        heading: "Custody Decides Most of the Risk and Regulation",
+        file: "digital-asset-custody-models.webp",
+        alt: "Four custody models for digital assets: non-custodial wallet, smart account, custodial with MPC or HSM, and qualified third-party custodian, with who holds the keys, the main risk and the US licensing signal for each",
+      },
+      {
+        heading: "Security: Where Digital Asset Losses Come From",
+        file: "digital-asset-losses-by-cause-2026.webp",
+        alt: "Digital asset losses in the first half of 2026 by cause: wallet compromise $444.5 million, phishing $366.3 million and code vulnerabilities $151.6 million; exchanges as targets: Bybit about 44% of $3.4 billion stolen in 2025 and Bitget about $387.5 million in the third quarter of 2026, which Bitget said began with a flaw in a third-party security product",
+      },
+      {
+        heading: "US and EU Rules for Digital Assets",
+        file: "digital-asset-rules-us-eu-timeline.webp",
+        alt: "US and EU digital asset rules by date: MiCA stablecoin rules from June 2024 and in full from December 2024; GENIUS Act signed July 2025; SEC and CFTC five-category taxonomy March 2026; MiCA transitional period ended July 2026; SEC Regulation Crypto Assets proposed August 2026; CLARITY Act failed a Senate vote September 2026; GENIUS Act effective January 2027",
+      },
+      {
+        heading: "How a Digital Asset Project Runs",
+        file: "web3-digital-asset-project-phases.webp",
+        alt: "Six phases of a digital asset project: discovery and feasibility in 1 to 3 weeks; architecture and threat modeling in 2 to 8 weeks; an optional proof of concept in 3 to 6 weeks; build and test in 2 to 6 months; independent audit and guarded launch in 3 to 10 weeks; then ongoing operations",
+      },
+    ],
+  },
+  {
+    key: "blockchain-advisory-security",
+    source: "blockchain-advisory-security-seo/11-page-content.md",
+    h1: "Blockchain Advisory and Security Services: Strategy, Audits, Keys and Response",
+    path: "/service/blockchain-advisory-security",
+    navLabel: "Advisory & Security",
+    kicker: "Advisory & Security",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Blockchain Advisory and Security Services",
+      description:
+        "Blockchain advisory and security services: feasibility, architecture review, audit readiness, key management and incident response, with costs.",
+    },
+    imageDir: "blockchain-advisory-security",
+    og: "og-blockchain-advisory-security.webp",
+    hero: {
+      file: "blockchain-advisory-security-service-map.webp",
+      alt: "Blockchain advisory and security services in six areas: strategy and feasibility, architecture and threat model review, testing and audit readiness, key management and operational security, monitoring and incident response, and compliance readiness, each with the page that covers it",
+    },
+    images: [
+      {
+        heading: "Find the Right Service in This Group",
+        file: "blockchain-advisory-security-by-stage.webp",
+        alt: "Advisory and security services by stage: deciding with blockchain consulting, solutions and platform comparisons; designing with an architecture review; building with invariant and fuzz testing; preparing to launch with the audit process; running live with monitoring and incident response; and growing the team by hiring blockchain developers",
+      },
+      {
+        heading: "Where Blockchain Projects Lose Money in 2026",
+        file: "blockchain-losses-2026-keys-vs-code.webp",
+        alt: "Crypto losses in 2026: in the first half wallet compromise cost $444.5 million in 33 incidents and phishing $366.3 million in 63, against $151.6 million from code vulnerabilities across 204 incidents; $1.28 billion was lost across 255 incidents in the third quarter, led by about $387.5 million from Bitget; about $6.3 billion left Binance hot wallets on 29 October; October losses were $3.72 billion after frozen and returned funds",
+      },
+      {
+        heading: "Smart Contract Security and Audit Readiness",
+        file: "audit-readiness-build-team-vs-independent-auditor.webp",
+        alt: "Who does what around a smart contract audit: the build team tests, documents, freezes the code, fixes findings and verifies the deployment; the independent auditor scopes, models threats, reviews the code and verifies fixes; a bug bounty covers live code after launch",
+      },
+      {
+        heading: "Key Management, Custody and Operational Security",
+        file: "blockchain-key-management-control-layers.webp",
+        alt: "Layers of key control for a blockchain system: multisig with hardware signers, a timelock on upgrades and sensitive changes, emergency roles limited to pausing, independent transaction checks before signing, and reviews of device, vendor and engineer access",
+      },
+      {
+        heading: "Monitoring, Incident Response and Recovery",
+        file: "blockchain-incident-response-runbook.webp",
+        alt: "Blockchain incident response in six steps: detect with on-chain alerts, verify the alert, contain by pausing and moving unaffected funds, communicate with SEAL 911, exchanges, issuers and users, recover contracts and keys, and review what failed",
+      },
+      {
+        heading: "Compliance Readiness",
+        file: "blockchain-security-compliance-dates.webp",
+        alt: "Security-related rules by date: NYDFS Part 500 amendments effective November 2023, EU DORA applying from January 2025, the MiCA transitional period ending July 2026, and the GENIUS Act taking effect in January 2027, alongside FinCEN custody rules and SOC 2 and CCSS evidence",
+      },
+      {
+        heading: "Ten Security Checks From First Idea to Live System",
+        file: "blockchain-security-ten-checks.webp",
+        alt: "Ten blockchain security checks in order: decide what must be on-chain, write the threat model and design admin control while designing; test against invariants, freeze and document, and get an independent audit while building; verify the deployment at launch; then secure the signers, monitor and rehearse, and reward reports and review every change while live",
+      },
+    ],
+  },
 ];
