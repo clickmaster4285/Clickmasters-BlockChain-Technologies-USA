@@ -218,6 +218,10 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Blockchain advisory and security services: feasibility, architecture review, audit readiness, key management and incident response, with costs.",
   "/blogs/what-is-blockchain-development":
     "Blockchain development explained: how it works, the main types, the tech stack, the six-phase process, team roles, costs and how to pick a partner.",
+  "/blogs/how-to-choose-the-right-blockchain":
+    "A 2026 guide to choosing a blockchain for your business: a need-it test, public vs permissioned, nine criteria, a scoring worksheet and platform profiles.",
+  "/blogs/how-blockchain-is-transforming-industries":
+    "How blockchain is transforming 17 industries: what works in 2026, what is still a pilot and what failed, with dated examples, a comparison table and costs.",
   "/service/blockchain-development-startups":
     "Blockchain development for startups: test if you need a chain, scope an MVP, budget for audits, add a token only after traction, and launch safely.",
 

@@ -28,6 +28,88 @@ export type BlogMeta = {
 
 export const blogs: BlogMeta[] = [
   {
+    slug: "how-blockchain-is-transforming-industries",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-05",
+    readMinutes: 18,
+    excerpt:
+      "Blockchain across 17 industries in December 2026: what works, what is still a pilot, what failed, with dated examples, a comparison table and build costs.",
+    services: [
+      {
+        label: "Blockchain Development",
+        href: "/service/blockchain-development-services",
+        desc: "Blockchain development solutions for any industry.",
+      },
+      {
+        label: "Custom Blockchain Development",
+        href: "/service/cosmos-sdk-appchain-development",
+        desc: "Custom chains for sector-specific rules.",
+      },
+      {
+        label: "Blockchain App Development",
+        href: "/service/web3-mobile-app-development",
+        desc: "Customer-facing apps with wallets.",
+      },
+      {
+        label: "Smart Contract Development",
+        href: "/service/smart-contract-development",
+        desc: "Automate claims, payments and settlement.",
+      },
+      {
+        label: "Enterprise Blockchain Development",
+        href: "/service/enterprise-blockchain-solutions",
+        desc: "Shared ledgers for industry networks.",
+      },
+      {
+        label: "Blockchain Integration",
+        href: "/process/blockchain-oracle-integration",
+        desc: "Connect chains to ERPs, IoT and APIs.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-choose-the-right-blockchain",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-05",
+    readMinutes: 21,
+    excerpt:
+      "Pick a blockchain for your business with a need-it test, nine criteria, a scoring worksheet and dated 2026 profiles of Ethereum, Solana, Fabric and more.",
+    services: [
+      {
+        label: "Blockchain Development",
+        href: "/service/blockchain-development-services",
+        desc: "Blockchain development solutions from scoping to launch.",
+      },
+      {
+        label: "Custom Blockchain Development",
+        href: "/service/cosmos-sdk-appchain-development",
+        desc: "Custom blockchain networks with your own rules.",
+      },
+      {
+        label: "Blockchain App Development",
+        href: "/service/web3-mobile-app-development",
+        desc: "Wallet-based mobile and web apps.",
+      },
+      {
+        label: "Smart Contract Development",
+        href: "/service/smart-contract-development",
+        desc: "Audit-ready contracts on the chain you pick.",
+      },
+      {
+        label: "Enterprise Blockchain Development",
+        href: "/service/enterprise-blockchain-solutions",
+        desc: "Permissioned ledgers for business networks.",
+      },
+      {
+        label: "Blockchain Integration",
+        href: "/process/blockchain-oracle-integration",
+        desc: "Connect chains to oracles, APIs and ERPs.",
+      },
+    ],
+  },
+  {
     slug: "what-is-blockchain-development",
     category: "Guides",
     author: "Clickmasters Blockchain Team",
