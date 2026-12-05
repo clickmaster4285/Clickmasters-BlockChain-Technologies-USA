@@ -278,6 +278,7 @@ A one-page problem statement, the parties who share the process, the systems to 
 - [Smart contract development cost](/cost/smart-contract-development-cost): contract and audit pricing
 - [Enterprise blockchain cost](/cost/enterprise-blockchain-cost): pilots, platforms and integration pricing
 - [Blockchain vs traditional software development](/blogs/blockchain-vs-traditional-software-development): key differences across the lifecycle
+- [How to build a blockchain application](/blogs/how-to-build-a-blockchain-application): ten steps, one escrow app, tested code
 
 ## Get a Budget You Can Defend
 

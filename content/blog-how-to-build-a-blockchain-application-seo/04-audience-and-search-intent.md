@@ -31,4 +31,4 @@
 
 ## Reader constraints
 
-Plain English; define dApp, testnet, ABI, indexer, wallet, gas at first use; no code blocks; name tool versions and dates where they matter (outdated tutorials are a real hazard).
+Plain English; define dApp, testnet, ABI, indexer, wallet, gas at first use; short, tested code only where it shows a step (contract and two tests), each followed by plain-English notes for non-developers; name tool versions and dates where they matter (outdated tutorials are a real hazard).

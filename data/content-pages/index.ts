@@ -74,6 +74,7 @@ import blogHowToChooseTheRightBlockchain from "./blog-how-to-choose-the-right-bl
 import blogHowBlockchainIsTransformingIndustries from "./blog-how-blockchain-is-transforming-industries.json";
 import blogBlockchainDevelopmentCostFactors from "./blog-blockchain-development-cost-factors.json";
 import blogBlockchainVsTraditionalSoftwareDevelopment from "./blog-blockchain-vs-traditional-software-development.json";
+import blogHowToBuildABlockchainApplication from "./blog-how-to-build-a-blockchain-application.json";
 
 export type Inline =
   | { t: "text"; v: string }
@@ -191,6 +192,7 @@ const pages = [
   blogHowBlockchainIsTransformingIndustries,
   blogBlockchainDevelopmentCostFactors,
   blogBlockchainVsTraditionalSoftwareDevelopment,
+  blogHowToBuildABlockchainApplication,
 ] as unknown as ContentPageData[];
 
 const byPath = new Map(pages.map((p) => [p.path, p]));

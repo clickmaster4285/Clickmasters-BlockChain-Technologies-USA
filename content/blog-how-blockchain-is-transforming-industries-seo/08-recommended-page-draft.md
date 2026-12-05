@@ -275,6 +275,7 @@ Check that several parties need one shared record, that no trusted party already
 - [Blockchain consulting](/service/blockchain-consulting): independent feasibility and platform advice
 - [Blockchain development cost factors](/blogs/blockchain-development-cost-factors): pricing models, sample budgets and running costs
 - [Blockchain vs traditional software development](/blogs/blockchain-vs-traditional-software-development): key differences across the lifecycle
+- [How to build a blockchain application](/blogs/how-to-build-a-blockchain-application): ten steps, one escrow app, tested code
 
 ## Talk to Us About Your Industry
 

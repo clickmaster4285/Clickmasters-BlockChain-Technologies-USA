@@ -299,6 +299,7 @@ Design it securely, then keep checking. Write a threat model before coding, keep
 - [Blockchain development by industry](/industries): use cases for finance, supply chain, healthcare and more
 - [Blockchain development cost factors](/blogs/blockchain-development-cost-factors): pricing models, sample budgets and running costs
 - [Blockchain vs traditional software development](/blogs/blockchain-vs-traditional-software-development): key differences across the lifecycle
+- [How to build a blockchain application](/blogs/how-to-build-a-blockchain-application): ten steps, one escrow app, tested code
 
 ## Plan Your Blockchain Project
 

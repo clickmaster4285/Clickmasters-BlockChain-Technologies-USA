@@ -3808,4 +3808,59 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "blog-how-to-build-a-blockchain-application",
+    source: "blog-how-to-build-a-blockchain-application-seo/11-page-content.md",
+    h1: "How to Build a Blockchain Application from Scratch",
+    path: "/blogs/how-to-build-a-blockchain-application",
+    navLabel: "Build a Blockchain Application",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "How to Build a Blockchain Application",
+      description:
+        "How to build a blockchain application from scratch in 10 steps: one escrow dApp from idea to launch, with 2026 tools, tested code, timelines and costs.",
+    },
+    imageDir: "blogs/how-to-build-a-blockchain-application",
+    og: "og-how-to-build-a-blockchain-application.webp",
+    hero: {
+      file: "how-to-build-a-blockchain-application-hero.webp",
+      alt: "How to build a blockchain application from scratch in ten steps, following one stablecoin escrow app: validate, choose a chain, design, write contracts, build the indexer, build the front end and wallet flow, test, audit, deploy and operate",
+    },
+    images: [
+      {
+        heading: "The Worked Example: A Stablecoin Escrow App",
+        file: "stablecoin-escrow-app-flow.webp",
+        alt: "How the worked example escrow app works: the buyer creates the escrow and deposits a stablecoin, the contract holds it in the Funded state, then either the buyer or the arbiter releases it to the seller, or the arbiter or the passing of the deadline refunds the buyer; nobody can change the rules once it is funded",
+      },
+      {
+        heading: "Step 3: Design the Architecture",
+        file: "blockchain-application-architecture-on-chain-off-chain.webp",
+        alt: "Architecture of the escrow application: on-chain, the escrow smart contract holds the rules and funds and emits events; off-chain, an indexer reads those events into a database, a back end stores deal descriptions, messages and personal data, and a web app connects users through wallets and RPC providers; an optional oracle brings outside facts such as delivery confirmations on-chain",
+      },
+      {
+        heading: "Step 6: Build the Front End and Wallet Flow",
+        file: "blockchain-app-wallet-deposit-flow.webp",
+        alt: "Escrow deposit flow with a standard wallet compared with a smart account: a standard wallet needs two signatures, first approving the escrow to spend the stablecoin, then depositing, with the user paying gas each time; a smart account using ERC-4337 or EIP-7702 can batch both actions into one confirmation and let the app sponsor the gas",
+      },
+      {
+        heading: "Step 7: Test Thoroughly on Your Machine and a Testnet",
+        file: "blockchain-app-testing-path.webp",
+        alt: "Testing path for a blockchain application: unit tests, fuzz tests with hundreds of random inputs, invariant tests, static analysis in continuous integration, deployment to a testnet such as Sepolia, Base Sepolia or Arbitrum Sepolia, and user testing; Goerli and Holesky are deprecated and Hoodi is for validator testing",
+      },
+      {
+        heading: "The Ten Steps at a Glance",
+        file: "ten-steps-to-build-a-blockchain-application.webp",
+        alt: "Ten steps to build a blockchain application with the output of each: validate the idea for a one-page brief, choose the chain for a decision record, design the architecture and threat model, write the contracts, build the indexer and API, build the web app and wallet flow, test on a testnet, get an independent audit, deploy verified contracts, and operate with monitoring and a runbook; discovery takes 2 to 4 weeks and a focused dApp 10 to 16 weeks",
+      },
+      {
+        heading: "Recommended Tool Stack in 2026",
+        file: "blockchain-application-tool-stack-2026.webp",
+        alt: "Recommended blockchain application tool stack in December 2026: Foundry or Hardhat 3 for contracts, OpenZeppelin Contracts 5.x, React or Next.js with viem and wagmi, ERC-4337 and embedded wallets, The Graph, Ponder or Goldsky for indexing, two RPC providers, Sepolia testnets, Etherscan API V2 and Sourcify for verification, Safe for keys and Chainlink for oracles; retired: Truffle, Ganache, Goerli, Holesky, The Graph hosted service and OpenZeppelin escrow utilities",
+      },
+    ],
+  },
 ];

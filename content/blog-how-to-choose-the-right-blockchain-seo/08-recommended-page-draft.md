@@ -298,6 +298,7 @@ Yes, but it costs a migration and usually a new audit. Moving between EVM-compat
 - [How to write a blockchain business case](/howto/how-to-write-blockchain-business-case): turning the decision into an approved budget
 - [Blockchain development cost factors](/blogs/blockchain-development-cost-factors): pricing models, sample budgets and running costs
 - [Blockchain vs traditional software development](/blogs/blockchain-vs-traditional-software-development): key differences across the lifecycle
+- [How to build a blockchain application](/blogs/how-to-build-a-blockchain-application): ten steps, one escrow app, tested code
 
 ## Get a Platform Recommendation
 

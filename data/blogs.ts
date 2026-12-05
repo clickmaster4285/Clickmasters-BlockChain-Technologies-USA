@@ -28,6 +28,47 @@ export type BlogMeta = {
 
 export const blogs: BlogMeta[] = [
   {
+    slug: "how-to-build-a-blockchain-application",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-05",
+    readMinutes: 18,
+    excerpt:
+      "Build a blockchain application step by step: one stablecoin escrow app taken from idea to launch, with tested code, 2026 tools, timelines and costs.",
+    services: [
+      {
+        label: "Blockchain Application Development",
+        href: "/service/blockchain-development-services",
+        desc: "Full blockchain apps, from contracts to front end.",
+      },
+      {
+        label: "Custom Blockchain Development",
+        href: "/service/cosmos-sdk-appchain-development",
+        desc: "Application-specific chains when a shared one won't do.",
+      },
+      {
+        label: "Web3 Mobile App Development",
+        href: "/service/web3-mobile-app-development",
+        desc: "iOS and Android apps with wallet sign-in.",
+      },
+      {
+        label: "Smart Contract Development",
+        href: "/service/smart-contract-development",
+        desc: "Contracts designed, tested and audit-ready.",
+      },
+      {
+        label: "Enterprise Blockchain Solutions",
+        href: "/service/enterprise-blockchain-solutions",
+        desc: "Permissioned networks for companies and partners.",
+      },
+      {
+        label: "Blockchain Oracle Integration",
+        href: "/process/blockchain-oracle-integration",
+        desc: "Price feeds and real-world data on-chain.",
+      },
+    ],
+  },
+  {
     slug: "blockchain-vs-traditional-software-development",
     category: "Guides",
     author: "Clickmasters Blockchain Team",

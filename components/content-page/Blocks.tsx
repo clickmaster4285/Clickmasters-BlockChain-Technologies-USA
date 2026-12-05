@@ -286,7 +286,7 @@ export function Blocks({
                     {b.lang}
                   </div>
                 )}
-                <pre className="overflow-x-auto p-5 text-[13px] leading-6 text-slate-200">
+                <pre className="overflow-x-auto p-5 text-[13px] leading-6 text-slate-200 [font-variant-ligatures:none]">
                   <code>{b.v}</code>
                 </pre>
               </div>

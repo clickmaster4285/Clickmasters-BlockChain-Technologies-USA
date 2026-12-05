@@ -3,7 +3,7 @@ PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: blog post (step-by-step guide with a worked example), category Guides
 SEO title: How to Build a Blockchain Application | Clickmasters
-Meta description: How to build a blockchain application from scratch in 10 steps, following one escrow dApp from idea to launch, with 2026 tools, tested code, timelines and costs.
+Meta description: How to build a blockchain application from scratch in 10 steps: one escrow dApp from idea to launch, with 2026 tools, tested code, timelines and costs.
 URL: /blogs/how-to-build-a-blockchain-application
 Breadcrumb: Home › Blog › Build a Blockchain Application
 Primary keyword: how to build a blockchain application

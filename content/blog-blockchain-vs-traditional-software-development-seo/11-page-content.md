@@ -228,6 +228,7 @@ When one organisation controls the data and users trust it, when records must be
 - [Blockchain vs traditional database](/comparison/blockchain-vs-traditional-database): when a ledger beats a database
 - [Upgradeable vs immutable smart contracts](/comparison/upgradeable-vs-immutable-smart-contracts): choosing an upgrade strategy
 - [Smart contract audit process](/process/smart-contract-audit-process): how audits work, step by step
+- [How to build a blockchain application](/blogs/how-to-build-a-blockchain-application): ten steps, one escrow app, tested code
 
 ## Talk to an Engineer
 
