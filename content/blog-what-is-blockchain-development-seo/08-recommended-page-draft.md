@@ -314,6 +314,7 @@ Design it securely, then keep checking. Write a threat model before coding, keep
 - [Blockchain development for startups](/service/blockchain-development-startups): from MVP to mainnet on a startup budget
 - [Blockchain development by industry](/industries): use cases for finance, supply chain, healthcare and more
 - [Blockchain development cost factors](/blogs/blockchain-development-cost-factors): pricing models, sample budgets and running costs
+- [Blockchain vs traditional software development](/blogs/blockchain-vs-traditional-software-development): key differences across the lifecycle
 
 ## Plan Your Blockchain Project
 

@@ -267,6 +267,7 @@ A one-page problem statement, the parties who share the process, the systems to 
 - [How blockchain is transforming industries](/blogs/how-blockchain-is-transforming-industries): what works in 17 sectors
 - [Smart contract development cost](/cost/smart-contract-development-cost): contract and audit pricing
 - [Enterprise blockchain cost](/cost/enterprise-blockchain-cost): pilots, platforms and integration pricing
+- [Blockchain vs traditional software development](/blogs/blockchain-vs-traditional-software-development): key differences across the lifecycle
 
 ## Get a Budget You Can Defend
 
