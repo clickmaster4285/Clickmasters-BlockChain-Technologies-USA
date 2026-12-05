@@ -307,6 +307,7 @@ export const primaryNav: MenuSection[] = [
       },
       {
         heading: "By Industry",
+        href: "/industries",
         links: [
           {
             label: "Real Estate",

@@ -50,7 +50,9 @@ H1 → Find Your Business Type · Blockchain by Business Type (H3 × 6) · What 
 
 **Added:** a Related line in files 08 and 11 of the three sibling pillars (blockchain-engineering, web3-digital-assets, blockchain-advisory-security), plus the nav heading on every page.
 
-**Recommended (not done):** an "up" link from each of the six children's Related sections ("all business types: blockchain development for businesses"); a link from `/solution`'s "by project stage" section and from `/industries`.
+**Child up-links (done, site-wide):** `components/content-page/PillarLinks.tsx`, rendered by `ContentPage` before the closing CTA, adds a "Who We Serve · By Business Type" card on every child: a link to this pillar ("Blockchain for Businesses: the full overview") plus chips to the other children. It reads `nav-config.ts`, so it covers all four pillars' 24 children and any future group that gets an `href`. Pages in two groups (enterprise) show both cards.
+
+**Still recommended:** a link from `/solution`'s "by project stage" section and from `/industries`.
 
 ## 7. Schema (rendered)
 

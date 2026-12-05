@@ -37,7 +37,7 @@ Others: PixelPlex blog 68; Toptal 66; Innowise 66; PixelPlex enterprise 62; IBM 
 
 ## 3. Open issues
 
-1. **Child "up" links** to the pillar (file 09 §6).
+1. ~~Child "up" links~~ done via `PillarLinks` (file 09 §6).
 2. **Duplicate small-business page** `/service/blockchain-for-small-business` with different prices (file 05 §3).
 3. **Finance pilot price wording** vs enterprise cost guide (file 05 §3).
 4. **Enterprise page has no prices**; the pillar uses the enterprise cost guide.

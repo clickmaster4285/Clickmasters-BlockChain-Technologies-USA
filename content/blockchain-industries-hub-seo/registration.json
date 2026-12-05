@@ -1,0 +1,55 @@
+{
+  "key": "blockchain-industries-hub",
+  "source": "blockchain-industries-hub-seo/11-page-content.md",
+  "h1": "Blockchain Solutions by Industry",
+  "path": "/industries",
+  "navLabel": "Industries",
+  "kicker": "Who We Serve",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    }
+  ],
+  "meta": {
+    "title": "Blockchain Solutions by Industry",
+    "description": "Blockchain solutions by industry: compare 18 sectors by what is live, the rules that apply and first-project costs, then open the guide for your industry."
+  },
+  "seoTitleWithSuffix": "Blockchain Solutions by Industry | Clickmasters",
+  "imageDir": "blockchain-industries-hub",
+  "og": "og-blockchain-solutions-by-industry.webp",
+  "hero": {
+    "file": "blockchain-solutions-by-industry-hub.webp",
+    "alt": "Blockchain solutions by industry: 18 industries grouped by how far blockchain has reached production in December 2026; live at scale in financial services, fintech, retail and small-business payments; live in niches in supply chain, insurance, energy, government, logistics, education and agriculture; early or mixed in real estate, healthcare, gaming, media, legal, HR and proptech"
+  },
+  "slots": {
+    "library": "Industry guide library grid"
+  },
+  "images": [
+    {
+      "heading": "Find Your Industry",
+      "file": "blockchain-maturity-by-industry-2026.webp",
+      "alt": "Blockchain maturity by industry in December 2026: live at scale in financial services, fintech, retail and e-commerce, and small business; live in niches in supply chain, insurance, energy, government, logistics, education and agriculture; early or mixed in real estate, healthcare, gaming, media, legal, HR and proptech"
+    },
+    {
+      "heading": "What Separates Live Systems From Failed Pilots",
+      "file": "blockchain-industry-projects-that-last-vs-close.webp",
+      "alt": "What separates industry blockchain projects that last from those that close: projects that last attach to an existing cost, answer a rule or buyer requirement, keep personal data off-chain, start with a few committed participants and integrate with existing systems; projects that close promise unbudgeted value, depend on voluntary participation by competitors, put sensitive data on-chain, launch as large consortia first and run as separate silos; examples State Farm and USAA subrogation since 2021 versus TradeLens closed 2022 and B3i insolvent 2022"
+    },
+    {
+      "heading": "Rules and Deadlines That Shape Industry Projects",
+      "file": "industry-blockchain-rules-timeline-2025-2027.webp",
+      "alt": "Rules and deadlines that shape industry blockchain projects: US GENIUS Act signed 18 July 2025; EU MiCA transition for crypto-asset service providers ended 1 July 2026; EU Digital Product Passport registry live 20 July 2026; EU battery passport mandatory 18 February 2027"
+    },
+    {
+      "heading": "Public, Private or Hybrid: Which Fits Your Industry",
+      "file": "public-private-hybrid-blockchain-by-industry.webp",
+      "alt": "Which blockchain network type fits each industry: public chains or layer 2 for open participation, payments and tradable assets such as fintech payouts, retail checkout, gaming assets and tokenized funds; permissioned networks for known companies sharing sensitive records such as supply chain, insurance claims, healthcare consent and logistics documents; hybrid for private data with public proof, such as real estate tokens and product passports"
+    },
+    {
+      "heading": "What Industry Projects Cost",
+      "file": "industry-blockchain-project-cost-ladder.webp",
+      "alt": "Industry blockchain project costs: use-case assessment $15,000 to $30,000 in 2 to 4 weeks; focused pilot development from $80,000 in 12 to 20 weeks; focused pilot including audit $100,000 to $200,000 in 12 to 18 weeks; full process implementation including audit $185,000 to $345,000 in 18 to 28 weeks; consortium network $430,000 to $840,000 or more in 36 to 52 weeks"
+    }
+  ]
+}
