@@ -365,6 +365,20 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Blockchain Advisory and Security Services | Clickmasters",
   "/blogs/what-is-blockchain-development":
     "What Is Blockchain Development? Complete Guide | Clickmasters",
+  "/blogs/how-to-choose-the-right-blockchain":
+    "How to Choose the Right Blockchain in 2026 | Clickmasters",
+  "/blogs/how-blockchain-is-transforming-industries":
+    "How Blockchain Is Transforming Industries | Clickmasters",
+  "/blogs/blockchain-development-cost-factors":
+    "Blockchain Cost Factors & Pricing Models | Clickmasters",
+  "/blogs/blockchain-vs-traditional-software-development":
+    "Blockchain vs Traditional Software Development | Clickmasters",
+  "/blogs/how-to-build-a-blockchain-application":
+    "How to Build a Blockchain Application | Clickmasters",
+  "/service/blockchain-development-for-businesses":
+    "Blockchain Development for Businesses | Clickmasters",
+  "/service/blockchain-project-planning":
+    "Blockchain Project Planning | Clickmasters",
   "/service/blockchain-development-startups":
     "Blockchain Development for Startups | Clickmasters",
   "/service/blockchain-data-marketplace-platform":

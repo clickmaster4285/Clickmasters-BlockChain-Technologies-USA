@@ -3588,4 +3588,436 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "blog-how-to-choose-the-right-blockchain",
+    source: "blog-how-to-choose-the-right-blockchain-seo/11-page-content.md",
+    h1: "How to Choose the Right Blockchain for Your Business in 2026",
+    path: "/blogs/how-to-choose-the-right-blockchain",
+    navLabel: "How to Choose a Blockchain",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "How to Choose the Right Blockchain in 2026",
+      description:
+        "A 2026 guide to choosing a blockchain for your business: a need-it test, public vs permissioned, nine criteria, a scoring worksheet and platform profiles.",
+    },
+    imageDir: "blogs/how-to-choose-the-right-blockchain",
+    og: "og-how-to-choose-the-right-blockchain.webp",
+    hero: {
+      file: "how-to-choose-the-right-blockchain-hero.webp",
+      alt: "How to choose the right blockchain for your business in 2026: confirm you need a shared record, pick a network model from public layer 1, Ethereum layer 2, appchain or permissioned ledger, score two or three platforms on nine criteria, then test the riskiest assumption",
+    },
+    images: [
+      {
+        heading: "Step Zero: Do You Need a Blockchain at All?",
+        file: "do-you-need-a-blockchain-decision-tree.webp",
+        alt: "Decision tree for whether a business needs a blockchain: several writers to one record, no party all trust to run it, outsiders must verify history, assets or rights move between parties, sensitive data can stay off-chain; a no at the early checks points to a conventional database or an existing trusted register",
+      },
+      {
+        heading: "Public, Layer 2, Appchain or Permissioned",
+        file: "blockchain-network-models-compared.webp",
+        alt: "Four blockchain network models compared: public layer 1 such as Ethereum or Solana, Ethereum layer 2 such as Base or Arbitrum, appchain built with the Cosmos SDK or as an Avalanche L1, and permissioned ledger such as Hyperledger Fabric, Besu or Corda, showing who validates, who can read, who controls fees and rules, and the main risk of each",
+      },
+      {
+        heading: "A Blockchain Selection Scoring Matrix",
+        file: "blockchain-selection-scoring-matrix.webp",
+        alt: "Blockchain selection scoring worksheet: apply pass-or-fail gates first, weight the nine criteria from 1 to 5, score each shortlisted platform from 1 to 5 with a dated source, multiply and total, then test whether changing the heaviest weights changes the winner; example weights for a supplier consortium and a consumer payments app",
+      },
+      {
+        heading: "Blockchain Platform Profiles for 2026",
+        file: "blockchain-platform-profiles-2026.webp",
+        alt: "Blockchain platform profiles as of December 2026: Ethereum 12-second slots and about 13 to 15 minutes to economic finality; Arbitrum One sub-second sequencer confirmation and about 6.4-day withdrawals; Base 200 ms blocks; Solana Alpenglow designed for about 150 ms finality; Polygon PoS 2 to 5 second finality; BNB Chain about 0.65 second finality; Avalanche sub-second finality; Cosmos SDK one-block finality; Hyperledger Fabric, Besu with QBFT and Corda as permissioned options; sources ETHBEAT, DefiLlama and official documentation",
+      },
+      {
+        heading: "Matching Business Use Cases to Platform Types",
+        file: "blockchain-use-cases-to-platform-types.webp",
+        alt: "Business use cases matched to blockchain platform types: supply-chain traceability and credentials to permissioned ledgers, interbank settlement to permissioned ledgers or permissioned tokens, stablecoin payments, loyalty and DeFi to public layer 1s and Ethereum layer 2s, tokenized funds to public chains with transfer rules, order books and games to appchains or high-throughput chains",
+      },
+      {
+        heading: "A Step-by-Step Blockchain Selection Process",
+        file: "blockchain-selection-process-steps.webp",
+        alt: "Seven-step blockchain selection process across three phases: discovery and feasibility in 1 to 3 weeks to map parties, run the need-it test and set gates; architecture and threat model in 2 to 8 weeks to choose the network model, score a shortlist and decide data, keys and exit; an optional 3 to 6 week proof of concept to test the riskiest assumption",
+      },
+    ],
+  },
+  {
+    key: "blog-how-blockchain-is-transforming-industries",
+    source: "blog-how-blockchain-is-transforming-industries-seo/11-page-content.md",
+    h1: "How Blockchain Development Is Transforming Different Industries",
+    path: "/blogs/how-blockchain-is-transforming-industries",
+    navLabel: "Blockchain Across Industries",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "How Blockchain Is Transforming Industries",
+      description:
+        "How blockchain is transforming 17 industries: what works in 2026, what is still a pilot and what failed, with dated examples, a comparison table and costs.",
+    },
+    imageDir: "blogs/how-blockchain-is-transforming-industries",
+    og: "og-how-blockchain-is-transforming-industries.webp",
+    hero: {
+      file: "how-blockchain-is-transforming-industries-hero.webp",
+      alt: "How blockchain is transforming industries in 2026: in production for stablecoin settlement, tokenized Treasury funds, bank payment networks and diamond provenance; still pilots for patient records, land titles and energy trading; shut down for TradeLens, B3i and Contour",
+    },
+    images: [
+      {
+        heading: "What Actually Changes When an Industry Adopts Blockchain",
+        file: "what-changes-when-an-industry-adopts-blockchain.webp",
+        alt: "Four things that change when an industry adopts blockchain: one shared record replaces reconciled private databases, programmable money and assets settle at any hour with rules attached, provenance gives products and documents a tamper-evident history, and smart contracts automate agreements between companies; integration with existing ERP, payment and registry systems decides whether any of it is used",
+      },
+      {
+        heading: "Where Blockchain Is Working, Where It Is Still a Pilot",
+        file: "blockchain-industry-maturity-map-2026.webp",
+        alt: "Blockchain maturity map as of December 2026: in production for stablecoin settlement, tokenized Treasury funds, bank payment networks, diamond provenance, electronic bills of lading, drug verification, commodity post-trade and energy certificates; pilots or early for land titles, patient records, peer-to-peer energy, central bank cross-border payments, government services and lease records; shut down or faded for TradeLens, B3i, Contour, Marco Polo, we.trade, Starbucks Odyssey and most web3 games",
+      },
+      {
+        heading: "Blockchain in Different Industries, Sector by Sector",
+        file: "blockchain-deployment-figures-2026.webp",
+        alt: "Verified blockchain deployment figures with dates: Kinexys more than 4 trillion dollars processed since inception (J.P. Morgan, 2025 data); 14.31 billion dollars in tokenized Treasury products (RWA.xyz, 5 December 2026); 73.9 billion dollars of USDC in circulation (Circle, 30 September 2026); Visa USDC settlement 3.5 billion dollar annualized run rate (Visa, 30 November 2025); more than 5 million diamonds on Tracr (GIA, 29 May 2026); 51.1 percent of eBL survey respondents use electronic bills of lading (ICC, 21 October 2026); Project Agorá test settled in about 80 seconds (BIS, July 2026); 75.5 percent of web3 games failed (CoinGecko, November 2023)",
+      },
+      {
+        heading: "Blockchain Use Cases Across Industries: Comparison Table",
+        file: "blockchain-use-cases-across-industries-matrix.webp",
+        alt: "Matrix of blockchain use cases across 17 industries: financial services and fintech centre on payments and tokenized assets; supply chain, logistics, healthcare, agriculture, retail and education on provenance and shared records; insurance and media on automation; real estate on tokenized assets and shared records; maturity from production in finance, fintech, logistics and retail to pilots in real estate, government and proptech",
+      },
+      {
+        heading: "What It Takes to Build Blockchain for Your Industry",
+        file: "industry-blockchain-integration-architecture.webp",
+        alt: "How an industry blockchain build connects to existing systems: ERP such as SAP or Oracle, banking cores, registries, clinical or certificate systems and payment processors exchange data through an integration layer of APIs, middleware, event listeners and oracles with a permissioned or public ledger running smart contracts; integration add-ons from the enterprise cost guide include SAP 40,000 to 100,000 dollars over 8 to 16 extra weeks and banking core 50,000 to 120,000 dollars over 10 to 18 extra weeks",
+      },
+      {
+        heading: "Common Mistakes When Bringing Blockchain Into an Industry",
+        file: "industry-blockchain-mistakes.webp",
+        alt: "Seven mistakes when bringing blockchain into an industry: starting with technology instead of the trust problem, a network owned by one competitor as with TradeLens, no integration budget, personal data on-chain, treating tokens as the product as with Starbucks Odyssey and RealT, assuming a pilot proves demand as with B3i, and ignoring regulation in each market",
+      },
+    ],
+  },
+  {
+    key: "blog-blockchain-development-cost-factors",
+    source: "blog-blockchain-development-cost-factors-seo/11-page-content.md",
+    h1: "Blockchain Development Cost: Factors, Pricing, and Project Considerations",
+    path: "/blogs/blockchain-development-cost-factors",
+    navLabel: "Blockchain Cost Factors",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain Cost Factors & Pricing Models",
+      description:
+        "What drives blockchain development cost, how fixed price, time and materials and milestone pricing compare, three sample budgets and 3-year running costs.",
+    },
+    imageDir: "blogs/blockchain-development-cost-factors",
+    og: "og-blockchain-development-cost-factors.webp",
+    hero: {
+      file: "blockchain-development-cost-factors-hero.webp",
+      alt: "Blockchain development cost factors: on-chain logic, chain choice, audit scope, integrations and compliance drive the build; illustrative budgets from about $28,000 for an audited contract, $60,000 for a focused dApp and $155,000 for an enterprise pilot with SAP; running costs of 15 to 25 percent of the build each year",
+    },
+    images: [
+      {
+        heading: "Where a Blockchain Budget Goes",
+        file: "where-a-blockchain-budget-goes.webp",
+        alt: "The seven layers of a blockchain budget: discovery and architecture, smart contracts, applications such as web, mobile and indexing, integration with ERP, payment and data systems, security testing and independent audit, compliance such as KYC and AML, and launch and operations including monitoring, nodes and upgrades; a quote that skips a layer moves its cost later",
+      },
+      {
+        heading: "The Factors That Move the Price",
+        file: "blockchain-development-cost-factors.webp",
+        alt: "Blockchain development cost factors with example add-ons from Clickmasters cost guides: on-chain logic from an ERC-20 with vesting at $20,000 to $40,000 to a lending protocol at $120,000 to $260,000; each extra chain $10,000 to $25,000; audit from $5,000 to $12,000 for a simple contract to $80,000 to $150,000 or more for a large protocol; SAP integration $40,000 to $100,000; mobile apps $60,000 to $140,000; social login $8,000 to $20,000; KYC compliance $20,000 to $50,000",
+      },
+      {
+        heading: "Pricing Models: Fixed Price, Time and Materials, Milestones or a Dedicated Team",
+        file: "blockchain-development-pricing-models.webp",
+        alt: "Four blockchain development pricing models compared: fixed price, where the vendor carries scope risk and which suits a written specification; time and materials, where the client carries the risk and which suits discovery and research; milestone-based, where risk is shared phase by phase and which suits most production builds; and dedicated team, where the client carries the risk and which suits long programmes; recommended pattern is discovery first, then fixed milestones with the audit as its own milestone",
+      },
+      {
+        heading: "Three Sample Budgets, Line by Line",
+        file: "blockchain-sample-budgets.webp",
+        alt: "Three illustrative blockchain budgets built from published ranges: an audited escrow contract at $28,000 to $68,000 made of an architecture sprint, contract development and audit; a focused consumer dApp at $60,000 to $135,000 made of the dApp build, audit and social login, or $120,000 to $275,000 with mobile apps; and an enterprise pilot at $155,000 to $330,000 made of a use-case assessment, a focused pilot including audit and SAP integration",
+      },
+      {
+        heading: "Running Costs After Launch: The Three-Year View",
+        file: "blockchain-three-year-cost-of-ownership.webp",
+        alt: "Three-year cost of ownership for the sample budgets using maintenance of 15 to 25 percent of the build per year: audited escrow contract build $28,000 to $68,000 plus $12,600 to $51,000 maintenance, about $41,000 to $119,000 in total; focused dApp build $60,000 to $135,000 plus $27,000 to $101,000, about $87,000 to $236,000; enterprise pilot with SAP build $155,000 to $330,000 plus $70,000 to $248,000, about $225,000 to $578,000; gas, data feeds and new features are extra",
+      },
+      {
+        heading: "How to Lower Cost Without Cutting Security",
+        file: "lower-blockchain-cost-without-cutting-security.webp",
+        alt: "Safe ways to lower blockchain development cost: pay for discovery first, build on an established chain or L2, use audited libraries, launch on one chain, start with a web app, arrive at the audit prepared and choose white-label where the product is not the differentiator; false economies: skipping the audit, no monitoring, admin keys on a laptop, changing chain mid-build and adding compliance after launch; more than $3.4 billion was stolen in 2025 according to Chainalysis",
+      },
+    ],
+  },
+  {
+    key: "blog-blockchain-vs-traditional-software-development",
+    source: "blog-blockchain-vs-traditional-software-development-seo/11-page-content.md",
+    h1: "Blockchain vs. Traditional Software Development: Key Differences",
+    path: "/blogs/blockchain-vs-traditional-software-development",
+    navLabel: "Blockchain vs Traditional Development",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain vs Traditional Software Development",
+      description:
+        "Blockchain vs traditional software development: how upgrades, security, testing, deployment, privacy, skills and cost differ, with real incidents.",
+    },
+    imageDir: "blogs/blockchain-vs-traditional-software-development",
+    og: "og-blockchain-vs-traditional-software-development.webp",
+    hero: {
+      file: "blockchain-vs-traditional-software-development-hero.webp",
+      alt: "Blockchain vs traditional software development: traditional software runs on servers one company owns and can patch any time; blockchain software runs on a shared network, its code is public and hard to change once deployed, so security, testing and release are more demanding",
+    },
+    images: [
+      {
+        heading: "Blockchain vs Traditional Software Development at a Glance",
+        file: "blockchain-vs-traditional-software-comparison.webp",
+        alt: "Side-by-side comparison of traditional and blockchain software development: who runs it, fixing bugs, release, code visibility, security model, testing, cost of running code, data and privacy, and languages; traditional software is owned, patchable, private and server-billed, blockchain software is shared, immutable by default, public, fee-per-transaction and needs audits",
+      },
+      {
+        heading: "Code You Cannot Simply Patch",
+        file: "smart-contract-proxy-upgrade-pattern.webp",
+        alt: "How a smart contract proxy upgrade works: users call a proxy contract that holds the data and forwards calls to logic contract version 1; an upgrade, approved by a multi-signature admin behind a time delay, points the proxy to version 2 while the data stays in place; Transparent proxies keep upgrade logic in the proxy, UUPS proxies keep it in the implementation, diamonds split the system into modules",
+      },
+      {
+        heading: "Security: Public Code, Real Money",
+        file: "web3-losses-by-attack-vector-h1-2026.webp",
+        alt: "Web3 losses by attack vector in the first half of 2026 according to CertiK: wallet compromise 444.5 million dollars in 33 incidents, phishing 366.3 million dollars in 63 incidents, code vulnerabilities 151.6 million dollars in 204 incidents; code bugs were the most frequent incident type but keys and people caused the largest losses; total 1.32 billion dollars across 344 incidents",
+      },
+      {
+        heading: "Testing Goes Further",
+        file: "smart-contract-testing-ladder.webp",
+        alt: "Smart contract testing ladder compared with traditional testing: unit and integration tests are shared with traditional software; blockchain projects add fuzzing with tools such as Echidna or Foundry, invariant testing, fork testing against a copy of the live chain, formal verification for high-value logic with tools such as Certora, and an independent audit followed by fixes and a re-audit",
+      },
+      {
+        heading: "Data, Privacy and Performance",
+        file: "blockchain-data-privacy-performance-limits.webp",
+        alt: "Data, privacy and performance constraints of blockchain software: keep personal data in ordinary off-chain storage and put only non-identifying proofs or references on-chain, as the EDPB guidelines adopted on 7 July 2026 advise; Ethereum produces a block every 12 seconds with finality in about 15 minutes, caps contract code at 24,576 bytes and had a block gas limit of about 60 million on 5 December 2026",
+      },
+      {
+        heading: "When Traditional Software Is the Better Choice",
+        file: "when-traditional-software-is-better.webp",
+        alt: "When to choose traditional software or blockchain: traditional software when one organisation controls the data, records must be edited or deleted, very low latency or high throughput is needed, logic changes often, or no one else needs to verify records; blockchain when several organisations that do not fully trust each other share records or assets, no neutral party can run the system, or public verifiability is part of the value",
+      },
+    ],
+  },
+  {
+    key: "blog-how-to-build-a-blockchain-application",
+    source: "blog-how-to-build-a-blockchain-application-seo/11-page-content.md",
+    h1: "How to Build a Blockchain Application from Scratch",
+    path: "/blogs/how-to-build-a-blockchain-application",
+    navLabel: "Build a Blockchain Application",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "How to Build a Blockchain Application",
+      description:
+        "How to build a blockchain application from scratch in 10 steps: one escrow dApp from idea to launch, with 2026 tools, tested code, timelines and costs.",
+    },
+    imageDir: "blogs/how-to-build-a-blockchain-application",
+    og: "og-how-to-build-a-blockchain-application.webp",
+    hero: {
+      file: "how-to-build-a-blockchain-application-hero.webp",
+      alt: "How to build a blockchain application from scratch in ten steps, following one stablecoin escrow app: validate, choose a chain, design, write contracts, build the indexer, build the front end and wallet flow, test, audit, deploy and operate",
+    },
+    images: [
+      {
+        heading: "The Worked Example: A Stablecoin Escrow App",
+        file: "stablecoin-escrow-app-flow.webp",
+        alt: "How the worked example escrow app works: the buyer creates the escrow and deposits a stablecoin, the contract holds it in the Funded state, then either the buyer or the arbiter releases it to the seller, or the arbiter or the passing of the deadline refunds the buyer; nobody can change the rules once it is funded",
+      },
+      {
+        heading: "Step 3: Design the Architecture",
+        file: "blockchain-application-architecture-on-chain-off-chain.webp",
+        alt: "Architecture of the escrow application: on-chain, the escrow smart contract holds the rules and funds and emits events; off-chain, an indexer reads those events into a database, a back end stores deal descriptions, messages and personal data, and a web app connects users through wallets and RPC providers; an optional oracle brings outside facts such as delivery confirmations on-chain",
+      },
+      {
+        heading: "Step 6: Build the Front End and Wallet Flow",
+        file: "blockchain-app-wallet-deposit-flow.webp",
+        alt: "Escrow deposit flow with a standard wallet compared with a smart account: a standard wallet needs two signatures, first approving the escrow to spend the stablecoin, then depositing, with the user paying gas each time; a smart account using ERC-4337 or EIP-7702 can batch both actions into one confirmation and let the app sponsor the gas",
+      },
+      {
+        heading: "Step 7: Test Thoroughly on Your Machine and a Testnet",
+        file: "blockchain-app-testing-path.webp",
+        alt: "Testing path for a blockchain application: unit tests, fuzz tests with hundreds of random inputs, invariant tests, static analysis in continuous integration, deployment to a testnet such as Sepolia, Base Sepolia or Arbitrum Sepolia, and user testing; Goerli and Holesky are deprecated and Hoodi is for validator testing",
+      },
+      {
+        heading: "The Ten Steps at a Glance",
+        file: "ten-steps-to-build-a-blockchain-application.webp",
+        alt: "Ten steps to build a blockchain application with the output of each: validate the idea for a one-page brief, choose the chain for a decision record, design the architecture and threat model, write the contracts, build the indexer and API, build the web app and wallet flow, test on a testnet, get an independent audit, deploy verified contracts, and operate with monitoring and a runbook; discovery takes 2 to 4 weeks and a focused dApp 10 to 16 weeks",
+      },
+      {
+        heading: "Recommended Tool Stack in 2026",
+        file: "blockchain-application-tool-stack-2026.webp",
+        alt: "Recommended blockchain application tool stack in December 2026: Foundry or Hardhat 3 for contracts, OpenZeppelin Contracts 5.x, React or Next.js with viem and wagmi, ERC-4337 and embedded wallets, The Graph, Ponder or Goldsky for indexing, two RPC providers, Sepolia testnets, Etherscan API V2 and Sourcify for verification, Safe for keys and Chainlink for oracles; retired: Truffle, Ganache, Goerli, Holesky, The Graph hosted service and OpenZeppelin escrow utilities",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-for-businesses",
+    source: "blockchain-development-for-businesses-seo/11-page-content.md",
+    h1: "Blockchain Development for Businesses: From Startups to Enterprises",
+    path: "/service/blockchain-development-for-businesses",
+    navLabel: "Blockchain for Businesses",
+    kicker: "By Business Type",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Blockchain Development for Businesses",
+      description:
+        "Blockchain development for businesses of every type: startups, enterprises, banks, fintechs, DeFi teams and small firms, with first projects and costs.",
+    },
+    imageDir: "blockchain-development-for-businesses",
+    og: "og-blockchain-development-for-businesses.webp",
+    hero: {
+      file: "blockchain-development-for-businesses-hub.webp",
+      alt: "Blockchain development for businesses by type: startups, enterprises, financial institutions, fintech companies, DeFi and Web3 startups and small businesses, each with a different starting point, from a free processor checkout to an audited protocol",
+    },
+    images: [
+      {
+        heading: "Find Your Business Type",
+        file: "blockchain-by-business-type-starting-points.webp",
+        alt: "Typical first blockchain project and starting budget by business type: startups build a testnet MVP for $40,000 to $90,000 in 8 to 14 weeks; enterprises start with an assessment and a pilot of $100,000 to $200,000 in 12 to 18 weeks; financial institutions start with a $15,000 to $30,000 regulatory assessment; fintechs add a payment gateway from $15,000; DeFi teams build one audited protocol for $90,000 to $290,000; small businesses accept stablecoins through a processor with no build cost",
+      },
+      {
+        heading: "What Changes With the Type of Business",
+        file: "blockchain-decisions-by-business-type.webp",
+        alt: "How blockchain decisions change by business type: startups and DeFi teams use public chains with multisig keys and light integration; enterprises and financial institutions use permissioned networks with HSM or MPC keys and heavy ERP or core-banking integration; fintechs use public chains through licensed partners with medium integration; small businesses rely on their payment processor with minimal integration",
+      },
+      {
+        heading: "Does Your Business Need a Blockchain?",
+        file: "does-your-business-need-a-blockchain.webp",
+        alt: "Three checks for whether a business needs a blockchain: several parties that do not fully trust each other share a record or move value; no neutral party can run the system cheaply; shared or public verifiability adds value; if any answer is no, use a database or an existing processor instead",
+      },
+      {
+        heading: "The Regulatory Picture in 2026",
+        file: "business-blockchain-regulation-timeline-2025-2026.webp",
+        alt: "Business blockchain milestones 2025 to 2026: June 2025 Shopify merchants in 34 countries can accept USDC through Stripe; 18 July 2025 the US GENIUS Act is signed, requiring 100 percent liquid reserves for payment stablecoins; 1 July 2026 the EU MiCA transition period for crypto service providers ends; October 2026 EY finds corporate stablecoin use doubled to 18 percent",
+      },
+      {
+        heading: "Adoption Is Moving From Pilots to Production",
+        file: "business-blockchain-adoption-ey-2026.webp",
+        alt: "EY-Parthenon survey of 521 executives, July to August 2026: corporate stablecoin use in production rose from 9 percent in 2025 to 18 percent; 76 percent of corporates rate ERP, treasury and banking connectivity as very important or critical; 63 percent are likely to adopt blockchain payments from their current bank or payments provider; only 9 percent of financial institutions plan to build stablecoin services entirely in-house",
+      },
+    ],
+  },
+  {
+    key: "blockchain-industries-hub",
+    source: "blockchain-industries-hub-seo/11-page-content.md",
+    h1: "Blockchain Solutions by Industry",
+    path: "/industries",
+    navLabel: "Industries",
+    kicker: "Who We Serve",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+    ],
+    meta: {
+      title: "Blockchain Solutions by Industry",
+      description:
+        "Blockchain solutions by industry: compare 18 sectors by what is live, the rules that apply and first-project costs, then open the guide for your industry.",
+    },
+    imageDir: "blockchain-industries-hub",
+    og: "og-blockchain-solutions-by-industry.webp",
+    hero: {
+      file: "blockchain-solutions-by-industry-hub.webp",
+      alt: "Blockchain solutions by industry: 18 industries grouped by how far blockchain has reached production in December 2026; live at scale in financial services, fintech, retail and small-business payments; live in niches in supply chain, insurance, energy, government, logistics, education and agriculture; early or mixed in real estate, healthcare, gaming, media, legal, HR and proptech",
+    },
+    slots: {
+      library: "Industry guide library grid",
+    },
+    images: [
+      {
+        heading: "Find Your Industry",
+        file: "blockchain-maturity-by-industry-2026.webp",
+        alt: "Blockchain maturity by industry in December 2026: live at scale in financial services, fintech, retail and e-commerce, and small business; live in niches in supply chain, insurance, energy, government, logistics, education and agriculture; early or mixed in real estate, healthcare, gaming, media, legal, HR and proptech",
+      },
+      {
+        heading: "What Separates Live Systems From Failed Pilots",
+        file: "blockchain-industry-projects-that-last-vs-close.webp",
+        alt: "What separates industry blockchain projects that last from those that close: projects that last attach to an existing cost, answer a rule or buyer requirement, keep personal data off-chain, start with a few committed participants and integrate with existing systems; projects that close promise unbudgeted value, depend on voluntary participation by competitors, put sensitive data on-chain, launch as large consortia first and run as separate silos; examples State Farm and USAA subrogation since 2021 versus TradeLens closed 2022 and B3i insolvent 2022",
+      },
+      {
+        heading: "Rules and Deadlines That Shape Industry Projects",
+        file: "industry-blockchain-rules-timeline-2025-2027.webp",
+        alt: "Rules and deadlines that shape industry blockchain projects: US GENIUS Act signed 18 July 2025; EU MiCA transition for crypto-asset service providers ended 1 July 2026; EU Digital Product Passport registry live 20 July 2026; EU battery passport mandatory 18 February 2027",
+      },
+      {
+        heading: "Public, Private or Hybrid: Which Fits Your Industry",
+        file: "public-private-hybrid-blockchain-by-industry.webp",
+        alt: "Which blockchain network type fits each industry: public chains or layer 2 for open participation, payments and tradable assets such as fintech payouts, retail checkout, gaming assets and tokenized funds; permissioned networks for known companies sharing sensitive records such as supply chain, insurance claims, healthcare consent and logistics documents; hybrid for private data with public proof, such as real estate tokens and product passports",
+      },
+      {
+        heading: "What Industry Projects Cost",
+        file: "industry-blockchain-project-cost-ladder.webp",
+        alt: "Industry blockchain project costs: use-case assessment $15,000 to $30,000 in 2 to 4 weeks; focused pilot development from $80,000 in 12 to 20 weeks; focused pilot including audit $100,000 to $200,000 in 12 to 18 weeks; full process implementation including audit $185,000 to $345,000 in 18 to 28 weeks; consortium network $430,000 to $840,000 or more in 36 to 52 weeks",
+      },
+    ],
+  },
+  {
+    key: "blockchain-project-planning",
+    source: "blockchain-project-planning-seo/11-page-content.md",
+    h1: "Blockchain Project Planning: From Idea to a Build-Ready Plan",
+    path: "/service/blockchain-project-planning",
+    navLabel: "Blockchain Project Planning",
+    kicker: "How We Work",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Blockchain Project Planning",
+      description:
+        "Blockchain project planning: decide if you need a blockchain, then plan network, data, keys, audit and launch, with timelines, costs and templates.",
+    },
+    imageDir: "blockchain-project-planning",
+    og: "og-blockchain-project-planning.webp",
+    hero: {
+      file: "blockchain-project-planning-hub.webp",
+      alt: "Blockchain project planning in two steps: discovery and consultation decides whether and what to build; architecture and planning decides how it will work and how it could fail; the result is a scope, architecture documents and an estimate a builder can price",
+    },
+    images: [
+      {
+        heading: "The Two Planning Steps",
+        file: "blockchain-planning-two-steps-discovery-architecture.webp",
+        alt: "The two blockchain planning steps: step 1, discovery and consultation, produces a feasibility finding, platform and vendor options, a risk list and scope, then a decision to continue, change or stop; step 2, architecture and planning, produces architecture decision records, a threat model, a key plan and a build estimate before development starts",
+      },
+      {
+        heading: "Does Your Project Need a Blockchain?",
+        file: "does-your-project-need-a-blockchain.webp",
+        alt: "Three planning checks for whether a project needs a blockchain: several parties share a record or move value without fully trusting each other; no neutral party can run the system for everyone; shared or public verification adds value; if any answer is no, use a database, an existing processor or a signed audit log",
+      },
+      {
+        heading: "The Decisions a Blockchain Plan Must Make",
+        file: "blockchain-plan-nine-decisions.webp",
+        alt: "Nine decisions every blockchain plan must make: in discovery, network type, chain or platform and compliance; in architecture, on-chain versus off-chain data, keys and custody, upgrades and admin control, integration, testing and audit, and launch",
+      },
+      {
+        heading: "What a Good Plan Produces",
+        file: "blockchain-project-plan-deliverables.webp",
+        alt: "Eight documents a complete blockchain project plan produces: problem and scope statement, feasibility finding, architecture decision records, threat model and key plan, integration map, test and audit plan, launch and operations plan, and estimate with milestones",
+      },
+      {
+        heading: "How Long Planning Takes and What It Costs",
+        file: "blockchain-planning-cost-and-timeline.webp",
+        alt: "Blockchain planning cost and time, December 2026: idea validation package $6,000 in 1 week, MVP discovery with architecture document $15,000 in 2 weeks and go-to-market product discovery $20,000 in 4 weeks on one Clutch listing; Clickmasters enterprise use-case assessment $15,000 to $30,000 in 2 to 4 weeks",
+      },
+      {
+        heading: "Where Blockchain Plans Go Wrong",
+        file: "where-blockchain-plans-go-wrong.webp",
+        alt: "Where blockchain plans go wrong and what to plan instead: no answer to who else will join, so name the parties first; keys treated as an operations detail, so design signing and recovery; integration left for later, so map systems in discovery; audit booked after the build, so schedule it during architecture; no launch limits, so plan caps and monitoring. In H1 2026 CertiK counted about $152 million lost to code bugs and about $445 million to wallet compromises",
+      },
+    ],
+  },
 ];

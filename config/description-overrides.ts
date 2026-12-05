@@ -218,6 +218,20 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Blockchain advisory and security services: feasibility, architecture review, audit readiness, key management and incident response, with costs.",
   "/blogs/what-is-blockchain-development":
     "Blockchain development explained: how it works, the main types, the tech stack, the six-phase process, team roles, costs and how to pick a partner.",
+  "/blogs/how-to-choose-the-right-blockchain":
+    "A 2026 guide to choosing a blockchain for your business: a need-it test, public vs permissioned, nine criteria, a scoring worksheet and platform profiles.",
+  "/blogs/how-blockchain-is-transforming-industries":
+    "How blockchain is transforming 17 industries: what works in 2026, what is still a pilot and what failed, with dated examples, a comparison table and costs.",
+  "/blogs/blockchain-development-cost-factors":
+    "What drives blockchain development cost, how fixed price, time and materials and milestone pricing compare, three sample budgets and 3-year running costs.",
+  "/blogs/blockchain-vs-traditional-software-development":
+    "Blockchain vs traditional software development: how upgrades, security, testing, deployment, privacy, skills and cost differ, with real incidents.",
+  "/blogs/how-to-build-a-blockchain-application":
+    "How to build a blockchain application from scratch in 10 steps: one escrow dApp from idea to launch, with 2026 tools, tested code, timelines and costs.",
+  "/service/blockchain-development-for-businesses":
+    "Blockchain development for businesses of every type: startups, enterprises, banks, fintechs, DeFi teams and small firms, with first projects and costs.",
+  "/service/blockchain-project-planning":
+    "Blockchain project planning: decide if you need a blockchain, then plan network, data, keys, audit and launch, with timelines, costs and templates.",
   "/service/blockchain-development-startups":
     "Blockchain development for startups: test if you need a chain, scope an MVP, budget for audits, add a token only after traction, and launch safely.",
 

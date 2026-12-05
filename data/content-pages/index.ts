@@ -69,7 +69,15 @@ import caseStudyGamefiTokenomicsBearMarket from "./case-study-gamefi-tokenomics-
 import blockchainEngineering from "./blockchain-engineering.json";
 import web3DigitalAssets from "./web3-digital-assets.json";
 import blockchainAdvisorySecurity from "./blockchain-advisory-security.json";
+import blockchainDevelopmentForBusinesses from "./blockchain-development-for-businesses.json";
+import blockchainIndustriesHub from "./blockchain-industries-hub.json";
+import blockchainProjectPlanning from "./blockchain-project-planning.json";
 import blogWhatIsBlockchainDevelopment from "./blog-what-is-blockchain-development.json";
+import blogHowToChooseTheRightBlockchain from "./blog-how-to-choose-the-right-blockchain.json";
+import blogHowBlockchainIsTransformingIndustries from "./blog-how-blockchain-is-transforming-industries.json";
+import blogBlockchainDevelopmentCostFactors from "./blog-blockchain-development-cost-factors.json";
+import blogBlockchainVsTraditionalSoftwareDevelopment from "./blog-blockchain-vs-traditional-software-development.json";
+import blogHowToBuildABlockchainApplication from "./blog-how-to-build-a-blockchain-application.json";
 
 export type Inline =
   | { t: "text"; v: string }
@@ -182,7 +190,15 @@ const pages = [
   blockchainEngineering,
   web3DigitalAssets,
   blockchainAdvisorySecurity,
+  blockchainDevelopmentForBusinesses,
+  blockchainIndustriesHub,
+  blockchainProjectPlanning,
   blogWhatIsBlockchainDevelopment,
+  blogHowToChooseTheRightBlockchain,
+  blogHowBlockchainIsTransformingIndustries,
+  blogBlockchainDevelopmentCostFactors,
+  blogBlockchainVsTraditionalSoftwareDevelopment,
+  blogHowToBuildABlockchainApplication,
 ] as unknown as ContentPageData[];
 
 const byPath = new Map(pages.map((p) => [p.path, p]));

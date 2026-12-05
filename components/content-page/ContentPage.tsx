@@ -24,6 +24,7 @@ import { Blocks, CtaButtons, Figure, Inlines } from "./Blocks";
 import ServiceEnquiryForm from "./ServiceEnquiryForm";
 import ScrollReveal from "./ScrollReveal";
 import TableOfContents from "./TableOfContents";
+import PillarLinks from "./PillarLinks";
 
 const plain = (nodes: Inline[]): string =>
   nodes.map((n) => ("v" in n ? n.v : plain(n.c))).join("");
@@ -457,6 +458,10 @@ export default function ContentPage({
                 <TableOfContents items={toc} />
               </div>
             </aside>
+          </div>
+
+          <div className="mt-14 empty:hidden">
+            <PillarLinks path={page.path} />
           </div>
 
           {cta && (

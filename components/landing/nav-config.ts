@@ -265,6 +265,7 @@ export const primaryNav: MenuSection[] = [
     groups: [
       {
         heading: "By Business Type",
+        href: "/service/blockchain-development-for-businesses",
         links: [
           {
             label: "Startups & Entrepreneurs",
@@ -306,6 +307,7 @@ export const primaryNav: MenuSection[] = [
       },
       {
         heading: "By Industry",
+        href: "/industries",
         links: [
           {
             label: "Real Estate",
@@ -383,6 +385,7 @@ export const primaryNav: MenuSection[] = [
     groups: [
       {
         heading: "Plan",
+        href: "/service/blockchain-project-planning",
         links: [
           {
             label: "Discovery & Consultation",

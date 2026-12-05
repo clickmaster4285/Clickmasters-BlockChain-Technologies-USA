@@ -130,7 +130,7 @@ The network decides your fees, how fast transactions become final, who can see t
 | Appchain | Products that need their own ordering, fees or validators | You own validator recruitment, security budget and upgrades; see [custom blockchain](/service/cosmos-sdk-appchain-development) options |
 | Permissioned ledger | Known organizations sharing private records | Governance between members; little or no public liquidity |
 
-A simple rule holds up well: build where your users, partners and liquidity already are, then check fees, finality, privacy and tooling against your requirements. Our [blockchain platforms comparison](/technologies) and [public vs private blockchain](/comparison/public-vs-private-blockchain) guide go deeper.
+A simple rule holds up well: build where your users, partners and liquidity already are, then check fees, finality, privacy and tooling against your requirements. Our [blockchain platforms comparison](/technologies) and [public vs private blockchain](/comparison/public-vs-private-blockchain) guide go deeper. For a full decision framework with a scoring worksheet, read our guide on [how to choose the right blockchain for your business](/blogs/how-to-choose-the-right-blockchain).
 
 ## The Blockchain Development Stack
 
@@ -303,6 +303,7 @@ Design it securely, then keep checking. Write a threat model before coding, keep
 
 ## Related Guides and Services
 
+- [How blockchain is transforming industries](/blogs/how-blockchain-is-transforming-industries) for what works in production, what is still a pilot and what failed, sector by sector.
 - [What is blockchain?](/technologies/what-is-blockchain): the technology explained for business readers
 - [Blockchain engineering](/service/blockchain-engineering): every track of blockchain work in one overview
 - [Blockchain development process](/process): six phases, deliverables and exit gates
@@ -312,6 +313,9 @@ Design it securely, then keep checking. Write a threat model before coding, keep
 - [Blockchain QA and testing](/service/blockchain-qa-testing-strategy): how blockchain products are tested
 - [Blockchain development for startups](/service/blockchain-development-startups): from MVP to mainnet on a startup budget
 - [Blockchain development by industry](/industries): use cases for finance, supply chain, healthcare and more
+- [Blockchain development cost factors](/blogs/blockchain-development-cost-factors): pricing models, sample budgets and running costs
+- [Blockchain vs traditional software development](/blogs/blockchain-vs-traditional-software-development): key differences across the lifecycle
+- [How to build a blockchain application](/blogs/how-to-build-a-blockchain-application): ten steps, one escrow app, tested code
 
 ## Plan Your Blockchain Project
 

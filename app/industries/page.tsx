@@ -3,6 +3,9 @@ import { createPageMetadata } from "@/lib/cms/page-metadata";
 import { redirect } from "next/navigation";
 
 import IndustryPagination from "@/components/industries/IndustryPagination";
+import IndustryLibrary, { INDUSTRY_ITEMS_PER_PAGE } from "@/components/industries/IndustryLibrary";
+import ContentPage from "@/components/content-page/ContentPage";
+import { getContentPage } from "@/data/content-pages";
 
 import Image from "next/image";
 import Link from "next/link";
@@ -45,7 +48,7 @@ import { getIndustryCards } from "@/lib/industry";
 export async function generateMetadata({ searchParams }: IndustriesPageProps) {
   const resolvedSearchParams = await searchParams;
   const requestedPage = Number(resolvedSearchParams?.page || "1");
-  const cardsPerPage = 9;
+  const cardsPerPage = INDUSTRY_ITEMS_PER_PAGE;
   const industryCards = getIndustryCards();
   const totalPages = Math.max(
     Math.ceil(industryCards.length / cardsPerPage),
@@ -55,11 +58,16 @@ export async function generateMetadata({ searchParams }: IndustriesPageProps) {
     Number.isInteger(requestedPage) && requestedPage > 0 ? requestedPage : 1,
     totalPages,
   );
+  // Content-driven /industries (from /content) supplies the title and
+  // description; paginated library pages keep their "Page N of M" context.
+  const contentPage = getContentPage("/industries");
   const metadata = withPageContext(
-    currentPage > 1
-      ? "Blockchain by Industry"
-      : "Blockchain Solutions by Industry",
-    "Explore blockchain applications across finance, healthcare, supply chain, real estate, insurance, energy, gaming, government, and enterprise operations.",
+    contentPage?.meta.title ??
+      (currentPage > 1
+        ? "Blockchain by Industry"
+        : "Blockchain Solutions by Industry"),
+    contentPage?.meta.description ??
+      "Explore blockchain applications across finance, healthcare, supply chain, real estate, insurance, energy, gaming, government, and enterprise operations.",
     currentPage,
     totalPages,
   );
@@ -67,6 +75,9 @@ export async function generateMetadata({ searchParams }: IndustriesPageProps) {
   return createPageMetadata({
     ...metadata,
     path: getPageHref("/industries", currentPage),
+    ...(contentPage
+      ? { image: contentPage.ogImage?.src ?? contentPage.hero.image.src }
+      : {}),
   });
 }
 
@@ -246,7 +257,7 @@ export default async function IndustriesPage({
 }: IndustriesPageProps) {
   const resolvedSearchParams = await searchParams;
 
-  const cardsPerPage = 9;
+  const cardsPerPage = INDUSTRY_ITEMS_PER_PAGE;
 
   const requestedPage = Number(resolvedSearchParams.page || "1");
 
@@ -263,6 +274,20 @@ export default async function IndustriesPage({
   if (currentPage > totalPages) {
     redirect(
       totalPages === 1 ? "/industries" : getPageHref("/industries", totalPages),
+    );
+  }
+
+  // Content-driven /industries: the pillar copy, with the industry guide
+  // library and its pagination filling the "Browse All Industry Guides" section.
+  const contentPage = getContentPage("/industries");
+  if (contentPage) {
+    return (
+      <ContentPage
+        page={contentPage}
+        relatedType="industries"
+        relatedSlug=""
+        slots={{ library: <IndustryLibrary page={currentPage} /> }}
+      />
     );
   }
 
