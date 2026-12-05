@@ -21,7 +21,7 @@ import ConsultingServicePage from "@/components/consulting/ConsultingServicePage
 import ConsultingEnquiryForm from "@/components/consulting/ConsultingEnquiryForm";
 import { consultingService } from "@/data/consulting";
 import ContentPage from "@/components/content-page/ContentPage";
-import { getContentPage } from "@/data/content-pages";
+import { getAllContentPagePaths, getContentPage } from "@/data/content-pages";
 import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
 import { withSupplementFaqs } from "@/lib/keyword-supplement";
 
@@ -302,7 +302,13 @@ function ContentLibraryPage({ title }: { title: string }) {
 }
 
 export async function generateStaticParams() {
-  return getAllServiceSlugs().map((slug) => ({ slug: slug.split("/") }));
+  // Legacy service slugs plus content-only pages (e.g. the What We Do pillar
+  // hubs), which have no entry in data/services.ts.
+  const slugs = new Set(getAllServiceSlugs());
+  for (const path of getAllContentPagePaths()) {
+    if (path.startsWith("/service/")) slugs.add(path.slice("/service/".length));
+  }
+  return [...slugs].map((slug) => ({ slug: slug.split("/") }));
 }
 
 // Every service page is generated above. Unknown slugs must return a real 404:
@@ -316,10 +322,10 @@ export async function generateMetadata({
   params: Promise<{ slug: string[] }>;
 }) {
   const slug = (await params).slug.join("/");
-  const svc = getServiceBySlug(slug);
-  if (!svc) return {};
-
   const contentPage = getContentPage(`/service/${slug}`);
+  const svc = getServiceBySlug(slug);
+  if (!svc && !contentPage) return {};
+
   if (contentPage) {
     return createPageMetadata({
       title: contentPage.meta.title,
@@ -329,6 +335,7 @@ export async function generateMetadata({
       type: "website",
     });
   }
+  if (!svc) return {};
 
   if (slug === CONSULTING_SERVICE_SLUG) {
     return createPageMetadata({
@@ -357,13 +364,13 @@ export default async function ServicePage({
 }) {
   const slug = (await params).slug.join("/");
   const service = getServiceBySlug(slug);
-  if (!service) return notFound();
-  if (slug === "resources/blockchain-content-library") {
+  const contentPage = getContentPage(`/service/${slug}`);
+  if (!service && !contentPage) return notFound();
+  if (service && slug === "resources/blockchain-content-library") {
     return <ContentLibraryPage title={service.title} />;
   }
   // Content-driven pages (from /content) take precedence over the legacy
   // hand-built pages, including the old consulting page.
-  const contentPage = getContentPage(`/service/${slug}`);
   if (contentPage) {
     return (
       <ContentPage
@@ -387,6 +394,7 @@ export default async function ServicePage({
       />
     );
   }
+  if (!service) return notFound();
   if (slug === CONSULTING_SERVICE_SLUG) {
     return <ConsultingServicePage image={service.image} />;
   }

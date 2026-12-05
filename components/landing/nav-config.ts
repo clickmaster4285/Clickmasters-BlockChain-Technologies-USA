@@ -45,6 +45,7 @@ import {
   MessageCircleQuestion,
   Network,
   Newspaper,
+  PenLine,
   PiggyBank,
   PlugZap,
   Rocket,
@@ -72,6 +73,8 @@ export type MenuLink = {
 
 export type MenuGroup = {
   heading: string;
+  /** Pillar page for the group; when set, the heading itself is a link. */
+  href?: string;
   links: MenuLink[];
   /** Render links as compact chips (no descriptions). */
   compact?: boolean;
@@ -101,6 +104,7 @@ export const primaryNav: MenuSection[] = [
     groups: [
       {
         heading: "Blockchain Engineering",
+        href: "/service/blockchain-engineering",
         links: [
           {
             label: "Blockchain Development",
@@ -142,6 +146,7 @@ export const primaryNav: MenuSection[] = [
       },
       {
         heading: "Web3 & Digital Assets",
+        href: "/service/web3-digital-assets",
         links: [
           {
             label: "Web3 Development",
@@ -189,6 +194,7 @@ export const primaryNav: MenuSection[] = [
       },
       {
         heading: "Advisory & Security",
+        href: "/service/blockchain-advisory-security",
         links: [
           {
             label: "Blockchain Security Audits",
@@ -556,7 +562,13 @@ export const primaryNav: MenuSection[] = [
         heading: "Read",
         links: [
           {
-            label: "Blog & Articles",
+            label: "Blog",
+            href: "/blogs",
+            desc: "In-depth guides from our blockchain engineers.",
+            icon: PenLine,
+          },
+          {
+            label: "Lists & Rankings",
             href: "/listicles",
             desc: "Curated lists, rankings and expert picks.",
             icon: Newspaper,

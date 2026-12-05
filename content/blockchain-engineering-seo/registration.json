@@ -1,0 +1,65 @@
+{
+  "key": "blockchain-engineering",
+  "source": "blockchain-engineering-seo/11-page-content.md",
+  "h1": "Blockchain Engineering Services: From Architecture to Production",
+  "path": "/service/blockchain-engineering",
+  "navLabel": "Blockchain Engineering",
+  "kicker": "Blockchain Engineering",
+  "breadcrumb": [
+    { "name": "Home", "path": "/" },
+    { "name": "Services", "path": "/service" }
+  ],
+  "meta": {
+    "title": "Blockchain Engineering Services, End to End",
+    "description": "Blockchain engineering services from architecture to operations: smart contracts, custom chains, apps, enterprise networks and integrations."
+  },
+  "seoTitleWithSuffix": "Blockchain Engineering Services, End to End | Clickmasters",
+  "imageDir": "blockchain-engineering",
+  "og": "og-blockchain-engineering.webp",
+  "hero": {
+    "file": "blockchain-engineering-six-tracks-hub.webp",
+    "alt": "Blockchain engineering as one accountable discipline with six tracks: blockchain development, custom blockchain appchains, blockchain mobile apps, smart contracts, enterprise blockchain networks and blockchain integration, all sharing one architecture, security and operations layer"
+  },
+  "images": [
+    {
+      "heading": "Engineering, development and core protocol work",
+      "file": "blockchain-engineering-vs-development-vs-core.webp",
+      "alt": "Blockchain engineering, blockchain development and core protocol engineering compared: engineering covers the whole system and its lifecycle, development builds the product of contracts plus app, and core protocol work builds node clients and consensus"
+    },
+    {
+      "heading": "Find the Right Service",
+      "file": "blockchain-engineering-service-routing-map.webp",
+      "alt": "Which blockchain engineering service to choose: build a product end to end, blockchain development; run your own chain, custom Cosmos SDK appchain; mobile wallets and assets, blockchain app development; on-chain logic, smart contract development; shared records across companies, enterprise blockchain; outside data and systems, blockchain integration"
+    },
+    {
+      "heading": "The Layers of a Blockchain System",
+      "file": "blockchain-system-layers-stack.webp",
+      "alt": "The six layers of a blockchain system, from top to bottom: apps and wallets; integrations and oracles; off-chain services and indexing; smart contracts; network and consensus; with keys, security and operations running across every layer"
+    },
+    {
+      "heading": "Choosing Where to Build",
+      "file": "blockchain-platform-types-comparison.webp",
+      "alt": "Four places to build a blockchain product: an Ethereum layer 2 for most consumer, payments and DeFi products; a public layer 1 such as Ethereum or Solana for high-value settlement or high-frequency apps; your own Cosmos SDK appchain when you need your own fees and validators; a permissioned ledger such as Hyperledger Fabric or Besu for known organizations sharing a record"
+    },
+    {
+      "heading": "The Blockchain Engineering Lifecycle",
+      "file": "blockchain-engineering-strata-lifecycle.webp",
+      "alt": "The six-phase blockchain engineering lifecycle: scope in 1–3 weeks; threat model and architecture in 2–8 weeks; optional risk proof in 3–6 weeks; assemble and test in 2–6 months; third-party audit and launch in 3–10 weeks; always-on operations, ongoing"
+    },
+    {
+      "heading": "Security Engineering Across the Stack",
+      "file": "blockchain-engineering-security-losses-by-layer.webp",
+      "alt": "Crypto losses in the first half of 2026 by cause according to CertiK: wallet compromise $444.5 million, phishing $366.3 million and code vulnerabilities $151.6 million across 204 incidents; controls by layer cover contracts, keys, integrations, apps and people, and operations"
+    },
+    {
+      "heading": "Operating a Blockchain System After Launch",
+      "file": "blockchain-network-and-tooling-changes-2025-2026.webp",
+      "alt": "Changes a live blockchain system had to absorb in 2025 and 2026: Ethereum Pectra upgrade in May 2025, OpenZeppelin Defender sign-ups closed in June 2025, Holesky testnet shutdown announced in September 2025, Fusaka upgrade in December 2025, Defender shutdown planned for July 2026, and Glamsterdam on Sepolia from October 2026 with no mainnet date set"
+    },
+    {
+      "heading": "Three Blockchain Engineering Failure Modes",
+      "file": "blockchain-engineering-failure-modes.webp",
+      "alt": "Three blockchain engineering failure modes: engineering the contract but not the system, choosing the network before the problem, and treating launch as the finish line, each with what happens and how to prevent it"
+    }
+  ]
+}

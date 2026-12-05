@@ -210,6 +210,14 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Blockchain development for legal services: document attestation, evidence records, escrow logic with licensed holders and DAO legal wrappers.",
   "/industries/blockchain-for-small-business":
     "Blockchain for small business: when to accept crypto or stablecoins through a processor, loyalty rewards, milestone escrow, and what is worth building.",
+  "/service/blockchain-engineering":
+    "Blockchain engineering services from architecture to operations: smart contracts, custom chains, apps, enterprise networks and integrations.",
+  "/service/web3-digital-assets":
+    "Web3 and digital asset development: tokens, stablecoin payments, NFTs, wallets, exchanges and tokenized assets, with costs, custody and US rules.",
+  "/service/blockchain-advisory-security":
+    "Blockchain advisory and security services: feasibility, architecture review, audit readiness, key management and incident response, with costs.",
+  "/blogs/what-is-blockchain-development":
+    "Blockchain development explained: how it works, the main types, the tech stack, the six-phase process, team roles, costs and how to pick a partner.",
   "/service/blockchain-development-startups":
     "Blockchain development for startups: test if you need a chain, scope an MVP, budget for audits, add a token only after traction, and launch safely.",
 

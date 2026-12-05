@@ -189,12 +189,31 @@ function MegaPanel({
                 .replace(/[^a-z0-9]+/g, "-")}`;
               return (
                 <div key={group.heading}>
-                  <p
-                    id={headingId}
-                    className="px-2.5 pb-2 font-mono text-[11px] font-medium uppercase tracking-[0.2em] text-text-secondary"
-                  >
-                    {group.heading}
-                  </p>
+                  {group.href ? (
+                    <p id={headingId} className="px-1 pb-1.5">
+                      <Link
+                        href={group.href}
+                        data-nav-link
+                        aria-current={
+                          isCurrent(pathname, group.href) ? "page" : undefined
+                        }
+                        className="group/heading inline-flex items-center gap-1.5 rounded-md px-1.5 py-0.5 font-mono text-[11px] font-medium uppercase tracking-[0.2em] text-text-secondary outline-none transition-colors hover:text-amber-dim focus-visible:ring-2 focus-visible:ring-amber-base/60 aria-[current=page]:text-amber-dim"
+                      >
+                        {group.heading}
+                        <ArrowRight
+                          aria-hidden="true"
+                          className="h-3 w-3 transition-transform group-hover/heading:translate-x-0.5"
+                        />
+                      </Link>
+                    </p>
+                  ) : (
+                    <p
+                      id={headingId}
+                      className="px-2.5 pb-2 font-mono text-[11px] font-medium uppercase tracking-[0.2em] text-text-secondary"
+                    >
+                      {group.heading}
+                    </p>
+                  )}
                   <ul aria-labelledby={headingId} className="space-y-0.5">
                     {group.links.map((link) => (
                       <li key={`${link.label}-${link.href}`}>
@@ -523,9 +542,25 @@ function MobileMenu({
                 )}
                 {section.groups.map((group) => (
                   <div key={group.heading} className="px-1 pt-2">
-                    <p className="px-2 pb-1.5 font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-text-secondary">
-                      {group.heading}
-                    </p>
+                    {group.href ? (
+                      <p className="pb-1">
+                        <Link
+                          href={group.href}
+                          onClick={onClose}
+                          aria-current={
+                            isCurrent(pathname, group.href) ? "page" : undefined
+                          }
+                          className="inline-flex min-h-9 items-center gap-1.5 rounded-lg px-2 font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-amber-dim underline-offset-4 outline-none hover:underline focus-visible:ring-2 focus-visible:ring-amber-base/60"
+                        >
+                          {group.heading}
+                          <ArrowRight aria-hidden="true" className="h-3 w-3" />
+                        </Link>
+                      </p>
+                    ) : (
+                      <p className="px-2 pb-1.5 font-mono text-[11px] font-medium uppercase tracking-[0.18em] text-text-secondary">
+                        {group.heading}
+                      </p>
+                    )}
                     <ul
                       className={
                         group.compact

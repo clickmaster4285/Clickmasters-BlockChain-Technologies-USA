@@ -66,6 +66,10 @@ import caseStudyDefiProtocolLaunchArbitrum from "./case-study-defi-protocol-laun
 import caseStudyDefiYieldAggregator from "./case-study-defi-yield-aggregator.json";
 import caseStudyTokenLaunchDaoGovernance from "./case-study-token-launch-dao-governance.json";
 import caseStudyGamefiTokenomicsBearMarket from "./case-study-gamefi-tokenomics-bear-market.json";
+import blockchainEngineering from "./blockchain-engineering.json";
+import web3DigitalAssets from "./web3-digital-assets.json";
+import blockchainAdvisorySecurity from "./blockchain-advisory-security.json";
+import blogWhatIsBlockchainDevelopment from "./blog-what-is-blockchain-development.json";
 
 export type Inline =
   | { t: "text"; v: string }
@@ -175,6 +179,10 @@ const pages = [
   caseStudyDefiYieldAggregator,
   caseStudyTokenLaunchDaoGovernance,
   caseStudyGamefiTokenomicsBearMarket,
+  blockchainEngineering,
+  web3DigitalAssets,
+  blockchainAdvisorySecurity,
+  blogWhatIsBlockchainDevelopment,
 ] as unknown as ContentPageData[];
 
 const byPath = new Map(pages.map((p) => [p.path, p]));
@@ -182,4 +190,9 @@ const byPath = new Map(pages.map((p) => [p.path, p]));
 /** Returns the content-driven page for a site path, e.g. "/service/smart-contract-development". */
 export function getContentPage(path: string): ContentPageData | undefined {
   return byPath.get(path);
+}
+
+/** Paths of every content-driven page, e.g. for generateStaticParams. */
+export function getAllContentPagePaths(): string[] {
+  return pages.map((p) => p.path);
 }
