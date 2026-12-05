@@ -71,6 +71,7 @@ import web3DigitalAssets from "./web3-digital-assets.json";
 import blockchainAdvisorySecurity from "./blockchain-advisory-security.json";
 import blockchainDevelopmentForBusinesses from "./blockchain-development-for-businesses.json";
 import blockchainIndustriesHub from "./blockchain-industries-hub.json";
+import blockchainProjectPlanning from "./blockchain-project-planning.json";
 import blogWhatIsBlockchainDevelopment from "./blog-what-is-blockchain-development.json";
 import blogHowToChooseTheRightBlockchain from "./blog-how-to-choose-the-right-blockchain.json";
 import blogHowBlockchainIsTransformingIndustries from "./blog-how-blockchain-is-transforming-industries.json";
@@ -191,6 +192,7 @@ const pages = [
   blockchainAdvisorySecurity,
   blockchainDevelopmentForBusinesses,
   blockchainIndustriesHub,
+  blockchainProjectPlanning,
   blogWhatIsBlockchainDevelopment,
   blogHowToChooseTheRightBlockchain,
   blogHowBlockchainIsTransformingIndustries,

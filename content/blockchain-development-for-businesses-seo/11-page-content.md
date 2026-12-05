@@ -146,6 +146,7 @@ Clickmasters has built blockchain systems since 2014 and delivered more than 1,0
 - [Blockchain advisory and security](/service/blockchain-advisory-security): consulting, audits and launch readiness
 - [What is blockchain development?](/blogs/what-is-blockchain-development): how blockchain software is built
 - [How to choose the right blockchain](/blogs/how-to-choose-the-right-blockchain): a scoring method for picking a platform
+- [Blockchain project planning](/service/blockchain-project-planning): deciding whether you need a blockchain and turning the idea into a build-ready plan
 
 ## Frequently Asked Questions
 

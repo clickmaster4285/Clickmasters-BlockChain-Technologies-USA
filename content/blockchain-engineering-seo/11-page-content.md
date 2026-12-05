@@ -235,6 +235,7 @@ If you would rather hire your own engineers, see [hire blockchain developers](/h
 - [Blockchain advisory and security](/service/blockchain-advisory-security) for feasibility, architecture review, audit readiness, key management and incident response.
 - [Web3 and digital asset development](/service/web3-digital-assets) for tokens, stablecoin payments, NFTs, wallets, exchanges and tokenized assets.
 - [Blockchain development for businesses](/service/blockchain-development-for-businesses) for the right starting point by business type, from startups and small businesses to banks and enterprises.
+- [Blockchain project planning](/service/blockchain-project-planning) for deciding whether you need a blockchain and turning the idea into a build-ready plan before development starts.
 - [Blockchain development process](/process) for the six phases in detail.
 - [Blockchain architecture design](/process/blockchain-architecture-design) for phase 2 deliverables and pricing.
 - [Blockchain QA and testing services](/service/blockchain-qa-testing-strategy) for audit-readiness testing.

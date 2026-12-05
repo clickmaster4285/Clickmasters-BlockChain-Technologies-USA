@@ -230,6 +230,8 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "How to build a blockchain application from scratch in 10 steps: one escrow dApp from idea to launch, with 2026 tools, tested code, timelines and costs.",
   "/service/blockchain-development-for-businesses":
     "Blockchain development for businesses of every type: startups, enterprises, banks, fintechs, DeFi teams and small firms, with first projects and costs.",
+  "/service/blockchain-project-planning":
+    "Blockchain project planning: decide if you need a blockchain, then plan network, data, keys, audit and launch, with timelines, costs and templates.",
   "/service/blockchain-development-startups":
     "Blockchain development for startups: test if you need a chain, scope an MVP, budget for audits, add a token only after traction, and launch safely.",
 

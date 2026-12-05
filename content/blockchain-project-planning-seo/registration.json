@@ -1,0 +1,61 @@
+{
+  "key": "blockchain-project-planning",
+  "source": "blockchain-project-planning-seo/11-page-content.md",
+  "h1": "Blockchain Project Planning: From Idea to a Build-Ready Plan",
+  "path": "/service/blockchain-project-planning",
+  "navLabel": "Blockchain Project Planning",
+  "kicker": "How We Work",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Blockchain Project Planning",
+    "description": "Blockchain project planning: decide if you need a blockchain, then plan network, data, keys, audit and launch, with timelines, costs and templates."
+  },
+  "seoTitleWithSuffix": "Blockchain Project Planning | Clickmasters",
+  "imageDir": "blockchain-project-planning",
+  "og": "og-blockchain-project-planning.webp",
+  "hero": {
+    "file": "blockchain-project-planning-hub.webp",
+    "alt": "Blockchain project planning in two steps: discovery and consultation decides whether and what to build; architecture and planning decides how it will work and how it could fail; the result is a scope, architecture documents and an estimate a builder can price"
+  },
+  "images": [
+    {
+      "heading": "The Two Planning Steps",
+      "file": "blockchain-planning-two-steps-discovery-architecture.webp",
+      "alt": "The two blockchain planning steps: step 1, discovery and consultation, produces a feasibility finding, platform and vendor options, a risk list and scope, then a decision to continue, change or stop; step 2, architecture and planning, produces architecture decision records, a threat model, a key plan and a build estimate before development starts"
+    },
+    {
+      "heading": "Does Your Project Need a Blockchain?",
+      "file": "does-your-project-need-a-blockchain.webp",
+      "alt": "Three planning checks for whether a project needs a blockchain: several parties share a record or move value without fully trusting each other; no neutral party can run the system for everyone; shared or public verification adds value; if any answer is no, use a database, an existing processor or a signed audit log"
+    },
+    {
+      "heading": "The Decisions a Blockchain Plan Must Make",
+      "file": "blockchain-plan-nine-decisions.webp",
+      "alt": "Nine decisions every blockchain plan must make: in discovery, network type, chain or platform and compliance; in architecture, on-chain versus off-chain data, keys and custody, upgrades and admin control, integration, testing and audit, and launch"
+    },
+    {
+      "heading": "What a Good Plan Produces",
+      "file": "blockchain-project-plan-deliverables.webp",
+      "alt": "Eight documents a complete blockchain project plan produces: problem and scope statement, feasibility finding, architecture decision records, threat model and key plan, integration map, test and audit plan, launch and operations plan, and estimate with milestones"
+    },
+    {
+      "heading": "How Long Planning Takes and What It Costs",
+      "file": "blockchain-planning-cost-and-timeline.webp",
+      "alt": "Blockchain planning cost and time, December 2026: idea validation package $6,000 in 1 week, MVP discovery with architecture document $15,000 in 2 weeks and go-to-market product discovery $20,000 in 4 weeks on one Clutch listing; Clickmasters enterprise use-case assessment $15,000 to $30,000 in 2 to 4 weeks"
+    },
+    {
+      "heading": "Where Blockchain Plans Go Wrong",
+      "file": "where-blockchain-plans-go-wrong.webp",
+      "alt": "Where blockchain plans go wrong and what to plan instead: no answer to who else will join, so name the parties first; keys treated as an operations detail, so design signing and recovery; integration left for later, so map systems in discovery; audit booked after the build, so schedule it during architecture; no launch limits, so plan caps and monitoring. In H1 2026 CertiK counted about $152 million lost to code bugs and about $445 million to wallet compromises"
+    }
+  ]
+}

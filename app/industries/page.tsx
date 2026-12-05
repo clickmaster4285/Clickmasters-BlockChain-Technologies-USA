@@ -3,7 +3,7 @@ import { createPageMetadata } from "@/lib/cms/page-metadata";
 import { redirect } from "next/navigation";
 
 import IndustryPagination from "@/components/industries/IndustryPagination";
-import IndustryLibrary from "@/components/industries/IndustryLibrary";
+import IndustryLibrary, { INDUSTRY_ITEMS_PER_PAGE } from "@/components/industries/IndustryLibrary";
 import ContentPage from "@/components/content-page/ContentPage";
 import { getContentPage } from "@/data/content-pages";
 
@@ -48,7 +48,7 @@ import { getIndustryCards } from "@/lib/industry";
 export async function generateMetadata({ searchParams }: IndustriesPageProps) {
   const resolvedSearchParams = await searchParams;
   const requestedPage = Number(resolvedSearchParams?.page || "1");
-  const cardsPerPage = 9;
+  const cardsPerPage = INDUSTRY_ITEMS_PER_PAGE;
   const industryCards = getIndustryCards();
   const totalPages = Math.max(
     Math.ceil(industryCards.length / cardsPerPage),
@@ -257,7 +257,7 @@ export default async function IndustriesPage({
 }: IndustriesPageProps) {
   const resolvedSearchParams = await searchParams;
 
-  const cardsPerPage = 9;
+  const cardsPerPage = INDUSTRY_ITEMS_PER_PAGE;
 
   const requestedPage = Number(resolvedSearchParams.page || "1");
 

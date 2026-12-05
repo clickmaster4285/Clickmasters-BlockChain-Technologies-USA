@@ -377,6 +377,8 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "How to Build a Blockchain Application | Clickmasters",
   "/service/blockchain-development-for-businesses":
     "Blockchain Development for Businesses | Clickmasters",
+  "/service/blockchain-project-planning":
+    "Blockchain Project Planning | Clickmasters",
   "/service/blockchain-development-startups":
     "Blockchain Development for Startups | Clickmasters",
   "/service/blockchain-data-marketplace-platform":

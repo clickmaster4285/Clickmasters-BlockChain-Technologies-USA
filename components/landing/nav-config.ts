@@ -385,6 +385,7 @@ export const primaryNav: MenuSection[] = [
     groups: [
       {
         heading: "Plan",
+        href: "/service/blockchain-project-planning",
         links: [
           {
             label: "Discovery & Consultation",
