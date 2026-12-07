@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Info } from "lucide-react";
 
@@ -109,16 +108,28 @@ export function Portfolio() {
             >
               {/* Preview image */}
               <div className="relative aspect-[16/10] overflow-hidden bg-[#070b16]">
-                {/* Lossless UI mockups served as-is: the optimizer's AVIF
-                    re-encode blurs their small text. No hover zoom (resampling
-                    softens text). */}
-                <Image
-                  src={p.image}
-                  alt={p.alt}
-                  fill
-                  unoptimized
-                  className="object-cover"
-                />
+                {/* UI mockups with small text, served directly rather than
+                    through the optimizer (its 4:2:0 re-encode blurs the text):
+                    4:4:4 AVIF copies at 800/1200px (12-28 KB) with the
+                    lossless 2400px WebP (130-190 KB) as the fallback. Written
+                    by scripts/home-images/portfolio.mjs. No hover zoom
+                    (resampling softens text). */}
+                <picture>
+                  <source
+                    type="image/avif"
+                    srcSet={`${p.image.replace(/\.webp$/, "-800.avif")} 800w, ${p.image.replace(/\.webp$/, "-1200.avif")} 1200w`}
+                    sizes="(min-width: 768px) 50vw, 100vw"
+                  />
+                  <img
+                    src={p.image}
+                    alt={p.alt}
+                    width={2400}
+                    height={1500}
+                    loading="lazy"
+                    decoding="async"
+                    className="absolute inset-0 h-full w-full object-cover"
+                  />
+                </picture>
                 <span className="absolute right-4 top-4 rounded-full border border-white/[0.15] bg-[#0a1020]/80 px-2.5 py-1 font-mono text-[10px] font-semibold uppercase tracking-wider text-slate-200 backdrop-blur">
                   Illustrative concept
                 </span>

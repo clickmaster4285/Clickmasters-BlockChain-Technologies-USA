@@ -9,6 +9,7 @@
 // homepage also labels the cards "Illustrative concept". Never put real client
 // names or real results here.
 import sharp from "sharp";
+import { writeAvifVariants } from "../content-images/avif.mjs";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -285,4 +286,6 @@ for (const [name, svg] of Object.entries({
     .webp({ lossless: true, effort: 6 })
     .toFile(out);
   console.log(`${name}.webp ${((await fs.stat(out)).size / 1024).toFixed(0)} KB`);
+  // AVIF 4:4:4 copies for the homepage cards (components/landing/Portfolio.tsx).
+  await writeAvifVariants(out, { force: true, widths: [800, 1200] });
 }
