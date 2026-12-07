@@ -502,7 +502,6 @@ const HISTORICAL_YEAR_OK = new Set([
   "/news/cftc-digital-asset-rules-2025",
   "/news/sec-enforcement-2025",
   "/listicles/blockchain-news-government-2025",
-  "/resources/top-blockchain-conferences-2025",
 ]);
 
 function readAuditEntries() {

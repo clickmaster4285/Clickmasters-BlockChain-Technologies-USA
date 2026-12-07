@@ -89,7 +89,9 @@ export default async function FAQDetailPage({ params }: FAQDetailPageProps) {
   const relatedFAQs = getRelatedFAQs(faq.slug, faq.category, 3);
 
   // FAQPage only when there are at least 3 Q&A pairs (see faqPageSchema).
-  const faqSchema = faqPageSchema(withSupplementFaqs(faq.faqs, `/faqs/${slug}`));
+  const faqSchema = faqPageSchema(
+    withSupplementFaqs(faq.faqs, `/faqs/${slug}`),
+  );
 
   return (
     <>

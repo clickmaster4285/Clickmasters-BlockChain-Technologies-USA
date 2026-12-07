@@ -24,7 +24,7 @@ The table below summarizes the top enterprise blockchain platforms we evaluate o
 | Canton Network | Digital Asset and network participants | Daml | Sub-transaction privacy between parties | Tokenized securities and settlement between institutions |
 | Ethereum L2s (Base, Arbitrum, Optimism and others) | Each L2's own governance, settling to Ethereum | Solidity (EVM) | Public by default; permissioning in contracts | Customer-facing tokens, payments, assets that need public liquidity |
 
-Two status notes matter here. In 2024 the Hyperledger Foundation became part of LF Decentralized Trust, a broader Linux Foundation umbrella, so Fabric and Besu are still maintained open-source projects under a new name for the parent organization. And GoQuorum, the private Ethereum client many teams know as "Quorum", is no longer the default recommendation: ConsenSys has steered enterprise users toward Besu, so we treat GoQuorum as a legacy client to migrate from rather than one to start on.
+Two status notes matter here. In 2024 the Hyperledger Foundation became part of LF Decentralized Trust, a broader Linux Foundation umbrella, so Fabric and Besu are still maintained open-source projects under a new name for the parent organization. And GoQuorum, the private Ethereum client many teams know as "Quorum", is no longer the default recommendation: ConsenSys has steered enterprise users toward Besu, so we treat GoQuorum as a legacy client to migrate from rather than one to start on. If you choose Fabric, our guide on how to [hire Hyperledger developers](/hire/hire-hyperledger-developer) covers the roles you need and how to screen them.
 
 ## Best blockchain platforms for enterprise use, by scenario
 
@@ -75,7 +75,7 @@ Before you shortlist enterprise blockchain companies, send every candidate the s
 - Which parts of your proposal are licensed products, and which are open-source enterprise blockchain software we can run without you?
 - What will the network cost to operate each year after launch, and who carries the on-call duty?
 
-A vendor that cannot answer the last two questions plainly is selling a pilot, not a system. Our [enterprise blockchain governance](/service/enterprise-blockchain-governance) work covers the participant and upgrade rules that these answers depend on.
+A vendor that cannot answer the last two questions plainly is selling a pilot, not a system. Many platform stewards and vendors exhibit at the events in our [blockchain conferences 2026](/resources/top-blockchain-conferences) guide, which is a practical place to ask them. Our [enterprise blockchain governance](/service/enterprise-blockchain-governance) work covers the participant and upgrade rules that these answers depend on.
 
 ## How the top enterprise blockchain platforms compare on cost to run
 

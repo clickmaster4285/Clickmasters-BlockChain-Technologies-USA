@@ -15,8 +15,8 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Blockchain RFP template guidance, vendor email templates and project documents: what an RFP must include, how to score responses, which template to use.",
   "/service/defi-liquidation-bot-architecture":
     "The best infrastructure for DeFi liquidation bots: dedicated nodes vs RPC, private bundles, flash loans, simulation, latency, monitoring and keys.",
-  "/resources/top-blockchain-conferences-2025":
-    "Which crypto conferences are worth attending for institutional and TradFi teams: Sibos, Money20/20, DAS, Point Zero Forum, Consensus and more, by goal.",
+  "/resources/top-blockchain-conferences":
+    "Blockchain conferences 2026 recap and 2027 dates: Consensus, ETHDenver, TOKEN2049, Digital Asset Summit and Signal Week, and which event suits your team.",
   "/resources":
     "Blockchain infrastructure implementation resources by phase: specifications, vendor selection, RPC and deployment, audit prep, monitoring and launch.",
   "/listicles":
@@ -48,7 +48,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/comparison/public-vs-private-blockchain":
     "Public vs private blockchain compared for enterprises: access, privacy, consensus, cost, federated and consortium models, and hybrid designs that use both.",
   "/comparison/multisig-vs-hardware-vs-mpc-wallet":
-    "MPC vs multisig vs hardware wallets compared for business custody: multisig hardware wallet setups, signing policies and an MPC wallet vendor comparison.",
+    "Multisig vs MPC vs hardware wallets for business custody: where the signing threshold lives, multisig hardware wallet setups and MPC vendor criteria.",
   "/comparison/ipfs-vs-arweave-vs-on-chain-nft":
     "NFT metadata storage compared: how an IPFS NFT works, pinning and gateways, Arweave permanence, on-chain SVG, mutability and Solana metadata.",
   "/comparison/hyperledger-vs-corda":
@@ -143,7 +143,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/hire/hire-solidity-developer":
     "Hire Solidity developers for Ethereum and EVM smart contracts: the skills to test, the security experience to look for, and how to evaluate candidates.",
   "/hire/hire-hyperledger-developer":
-    "Hire Hyperledger Fabric developers for permissioned networks: Go chaincode, channel design, CA and MSP setup, and ERP integration for enterprise consortia.",
+    "Hire Hyperledger developers for Fabric networks: Go chaincode, channel and private data design, CA and MSP setup, and ERP integration for consortia.",
   "/hire/hire-defi-developer":
     "Hire DeFi developers with protocol economics and security expertise: what to test for, the attack vectors they must know and how to set up the engagement.",
   "/hire/hire-crypto-exchange-engineering-team":
@@ -393,7 +393,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/listicles/how-to-evaluate-blockchain-roi":
     "A step-by-step framework for evaluating enterprise blockchain ROI: baseline costs, benefit sizing, risk adjustment and the metrics to track after launch.",
   "/listicles/best-blockchain-for-nfts":
-    "Choosing a blockchain for NFTs by use case — collectibles, gaming, loyalty and art — compared on fees, marketplaces, wallet support and ecosystem.",
+    "NFT networks compared by use case: Ethereum, Polygon, Solana, Base and Immutable for collectibles, gaming, loyalty and art, on fees and marketplaces.",
   "/listicles/best-blockchains-for-nft-projects":
     "Blockchains for NFT projects ranked by use case, audience, transaction volume, budget and secondary-market needs, with the trade-offs of each network.",
   "/listicles/blockchain-news-government-2025":

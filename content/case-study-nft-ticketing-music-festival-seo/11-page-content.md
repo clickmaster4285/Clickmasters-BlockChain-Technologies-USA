@@ -94,6 +94,7 @@ The $47,200 in resale royalties alone covered 147% of the build cost. Fans could
 ## Related Pages
 
 - [NFT development company](/service/nft-development-company): how we build NFT systems.
+- [NFT networks compared](/listicles/best-blockchain-for-nfts): which blockchain suits which NFT use case.
 - [NFT royalty mechanics](/process/nft-royalty-mechanics): how royalties work and where they fail.
 - [NFT royalty enforcement architecture](/service/nft-royalty-enforcement-architecture): designs that get royalties paid.
 - [Blockchain development for media](/industries/blockchain-development-media): rights, royalties, fan access and ticketing.

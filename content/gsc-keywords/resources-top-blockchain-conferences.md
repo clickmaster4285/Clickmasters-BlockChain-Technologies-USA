@@ -1,5 +1,5 @@
 ---
-path: /resources/top-blockchain-conferences-2025
+path: /resources/top-blockchain-conferences
 keywords: which crypto conferences are worth attending for institutional and tradfi teams
 description: Which crypto conferences are worth attending for institutional and TradFi teams: Sibos, Money20/20, DAS, Point Zero Forum, Consensus and more, by goal.
 label: Conferences for institutional teams

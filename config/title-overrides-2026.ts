@@ -141,8 +141,12 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "NFT Storage: IPFS vs Arweave vs On-Chain | Clickmasters",
   "/comparison/layer1-vs-layer2-blockchain":
     "Layer 1 vs Layer 2 Blockchain Architecture | Clickmasters",
+  "/hire/hire-hyperledger-developer":
+    "Hire Hyperledger Developers | Clickmasters",
+  "/listicles/best-blockchain-for-nfts":
+    "Best NFT Networks by Use Case | Clickmasters",
   "/comparison/multisig-vs-hardware-vs-mpc-wallet":
-    "MPC vs Multisig vs Hardware Wallet Guide | Clickmasters",
+    "Multisig vs MPC vs Hardware Wallet | Clickmasters",
   "/comparison/nft-vs-traditional-digital-asset":
     "NFTs vs Traditional Digital Assets | Clickmasters",
   "/comparison/optimistic-rollup-vs-zk-rollup":
@@ -346,8 +350,8 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Blockchain Vendor Evaluation: 8-Point Guide | Clickmasters",
   "/resources/smart-contract-audit-preparation":
     "Smart Contract Audit Preparation Guide | Clickmasters",
-  "/resources/top-blockchain-conferences-2025":
-    "Blockchain Business Conferences: 2025 | Clickmasters",
+  "/resources/top-blockchain-conferences":
+    "Blockchain Conferences 2026 and 2027 | Clickmasters",
   "/service/asset-tokenization-multi-tranche-architecture":
     "Multi-Tranche Tokenization Contracts | Clickmasters",
   "/service/blockchain-consulting":

@@ -369,7 +369,7 @@ A focused proof of concept costs a fraction of a production consortium network. 
 - **Integration-first approach.** We plan ERP and legacy integration from the architecture stage, because that's where enterprise projects succeed or stall.
 - **Portable, open-source foundations.** We avoid locking your network into a hosting service that could disappear, and we deploy so you can move it.
 - **Confidentiality from the first conversation.** [CONFIRM: the homepage states "NDA signed before the first meeting". Keep this bullet only if that is standard practice for enterprise enquiries.]
-- **Flexible engagement.** Engage us for a full project, a specific stage such as architecture review or integration, or [hire an enterprise blockchain developer](/hire/hire-enterprise-blockchain-developer) to extend your own team.
+- **Flexible engagement.** Engage us for a full project, a specific stage such as architecture review or integration, or [hire an enterprise blockchain developer](/hire/hire-enterprise-blockchain-developer) to extend your own team. For Fabric networks you can also [hire Hyperledger developers](/hire/hire-hyperledger-developer) for chaincode and network operations.
 
 [CONFIRM: Add verified proof here. This section is the page's biggest E-E-A-T gap. In priority order:
 1. Named or anonymized enterprise case studies with real outcomes (client permission required). The homepage examples are labelled "illustrative", so they can't be used.

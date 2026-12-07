@@ -1,11 +1,13 @@
 import Link from "next/link";
+import { siteConfig } from "@/config/site";
 import { createPageMetadata } from "@/lib/cms/page-metadata";
 import { LegalPage, type LegalSection } from "@/components/legal/LegalPage";
 
 // Describes what this site actually does (checked against the code, Dec 2026):
 // enquiry forms -> app/actions/sendMail.ts (email via the domain's SMTP
-// mailbox), Google Tag Manager / Google Analytics in app/layout.tsx, Google
-// Fonts stylesheet. Update this page whenever those change.
+// mailbox + the ClickMasters CRM lead endpoint), Google Tag Manager / Google
+// Analytics in app/layout.tsx with conversion events from lib/analytics.ts,
+// Google Fonts stylesheet, WhatsApp button (localStorage flag). Update this page whenever those change.
 export const generateMetadata = () =>
   createPageMetadata({
     title: "Privacy Policy and Cookies",
@@ -14,7 +16,7 @@ export const generateMetadata = () =>
     path: "/privacy-policy",
   });
 
-const EMAIL = "sales@clickmastersblockchaintechnologies.com";
+const EMAIL = siteConfig.email;
 const mail = <a href={`mailto:${EMAIL}`}>{EMAIL}</a>;
 
 const sections: LegalSection[] = [
@@ -26,7 +28,8 @@ const sections: LegalSection[] = [
         This website, clickmastersblockchaintechnologies.com, is operated by
         ClickMasters (“ClickMasters”, “we”, “us”). This policy explains what
         personal data we collect through the website, why, and what you can do
-        about it. Contact us about privacy at {mail}.
+        about it. Contact us about privacy at {mail} or on{" "}
+        <a href={`tel:${siteConfig.phone.e164}`}>{siteConfig.phone.display}</a>.
       </p>
     ),
   },
@@ -42,7 +45,15 @@ const sections: LegalSection[] = [
           the service you are interested in. With the form we also receive the
           page you sent it from, the page you first landed on, the referring
           site and any campaign (UTM) tags in the link you followed, so we know
-          which page your question is about.
+          which page your question is about. Each enquiry is emailed to our
+          sales mailbox and recorded in our customer relationship management
+          (CRM) system so the right person can follow it up.
+        </p>
+        <p>
+          <strong>When you call or message us.</strong> If you phone us on{" "}
+          {siteConfig.phone.display} or start a WhatsApp chat from the button on
+          the site, we receive your phone number and what you tell us. WhatsApp
+          is run by WhatsApp LLC (Meta) under its own privacy policy.
         </p>
         <p>
           <strong>When you email us or become a client.</strong> We keep the
@@ -58,7 +69,10 @@ const sections: LegalSection[] = [
         <p>
           <strong>Analytics.</strong> We use Google Tag Manager to load Google
           Analytics, which uses cookies to count visits and see which pages are
-          read and which forms are sent. See section 5.
+          read and which forms are sent. When you send a form or click the
+          phone, email or WhatsApp links, the page records that event (for
+          example <code>generate_lead</code> or <code>click_to_call</code>) with
+          the page address only, never what you typed. See section 5.
         </p>
         <p>We do not buy personal data or sell the data we collect.</p>
       </>
@@ -88,6 +102,11 @@ const sections: LegalSection[] = [
             our email and website hosting providers, who store and deliver
             enquiry emails and run this site on our behalf;
           </li>
+          <li>
+            our CRM system, run by ClickMasters, where enquiries are recorded
+            for follow-up;
+          </li>
+          <li>WhatsApp (Meta), if you choose to contact us through it;</li>
           <li>Google, which provides Tag Manager, Analytics and web fonts;</li>
           <li>professional advisers, such as accountants and lawyers;</li>
           <li>authorities, where the law requires it.</li>
@@ -109,7 +128,9 @@ const sections: LegalSection[] = [
           loaded through Google Tag Manager, sets cookies (such as{" "}
           <code>_ga</code>) to tell visits apart and measure how the site is
           used. Your browser also requests our fonts from Google Fonts, which
-          means Google receives your IP address.
+          means Google receives your IP address. The WhatsApp button stores a
+          small counter in your browser’s local storage so it stops showing its
+          notification dot after a couple of visits; it holds no personal data.
         </p>
         <p>
           You can block or delete cookies in your browser settings, or install

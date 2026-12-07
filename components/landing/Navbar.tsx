@@ -746,7 +746,9 @@ export function Navbar() {
             className="inline-flex h-10 items-center gap-2 whitespace-nowrap rounded-full px-3 text-sm font-semibold text-text-primary outline-none transition-colors hover:bg-amber-glow focus-visible:ring-2 focus-visible:ring-amber-base/60"
           >
             <Phone aria-hidden="true" className="h-4 w-4" />
-            <span className="hidden 2xl:inline">{siteConfig.phone.display}</span>
+            <span className="hidden 2xl:inline">
+              {siteConfig.phone.display}
+            </span>
           </a>
           <Link
             href={contactCta.href}

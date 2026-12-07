@@ -118,7 +118,7 @@ export const TOPIC_CLUSTERS: TopicCluster[] = [
     pages: [
       {
         href: "/listicles/best-blockchain-for-nfts",
-        label: "Best blockchain for NFTs",
+        label: "Best NFT networks",
         role: "Technical and cost comparison by chain",
       },
       {

@@ -132,7 +132,7 @@ Who controls the keys is the biggest design decision in a digital asset product.
 
 FinCEN's 2019 guidance treats hosted wallet providers as money transmitters, while providers that only supply unhosted wallet software, and never accept or transmit users' value, generally are not ([FinCEN](https://www.fincen.gov/resources/statutes-regulations/guidance/application-fincens-regulations-certain-business-models)). States add their own licenses. Smart accounts have been practical on Ethereum since ERC-4337 went live in March 2023, and since the Pectra upgrade on 7 May 2025 ordinary wallets can use smart account features through EIP-7702 ([Ethereum Foundation](https://blog.ethereum.org/2025/04/23/pectra-mainnet)).
 
-For deeper comparisons, read [custodial vs non-custodial wallets](/comparison/custodial-vs-non-custodial-wallet) and [multisig vs hardware vs MPC wallets](/comparison/multisig-vs-hardware-vs-mpc-wallet), or go straight to [crypto wallet development](/service/crypto-wallet-development).
+For deeper comparisons, read [custodial vs non-custodial wallets](/comparison/custodial-vs-non-custodial-wallet) and [multisig vs MPC wallets](/comparison/multisig-vs-hardware-vs-mpc-wallet), or go straight to [crypto wallet development](/service/crypto-wallet-development).
 
 ## Build, White-Label or Use a Platform
 

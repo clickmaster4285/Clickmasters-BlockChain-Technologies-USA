@@ -164,7 +164,7 @@ The largest losses of 2025 and 2026 happened around keys. An admin key on one pe
 
 ### Admin keys and multisig
 
-Any role that can upgrade a contract, pause it, mint tokens or move a treasury belongs in a multisig wallet, where several people on separate hardware devices must approve each action. Sensitive changes should also wait behind a timelock. OpenZeppelin's TimelockController documentation says the delay "gives time for users of the controlled contract to exit before a potentially dangerous maintenance operation is applied" ([OpenZeppelin](https://docs.openzeppelin.com/contracts/5.x/api/governance)). Give emergency roles the power to pause, never the power to move funds. Our comparison of [multisig, hardware and MPC wallets](/comparison/multisig-vs-hardware-vs-mpc-wallet) explains which control suits which job.
+Any role that can upgrade a contract, pause it, mint tokens or move a treasury belongs in a multisig wallet, where several people on separate hardware devices must approve each action. Sensitive changes should also wait behind a timelock. OpenZeppelin's TimelockController documentation says the delay "gives time for users of the controlled contract to exit before a potentially dangerous maintenance operation is applied" ([OpenZeppelin](https://docs.openzeppelin.com/contracts/5.x/api/governance)). Give emergency roles the power to pause, never the power to move funds. Our [multisig vs MPC wallet comparison](/comparison/multisig-vs-hardware-vs-mpc-wallet) explains which control suits which job, and where hardware wallets fit.
 
 ### Custody models
 

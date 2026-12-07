@@ -206,7 +206,7 @@ We design how funds move between tiers, how much each tier holds, and what trigg
 These options are often combined. None of them makes an exchange secure on its own. Some of the largest exchange losses of recent years came from attackers manipulating *what signers saw*, not from breaking any cryptography. That's why we add **independent transaction verification**: high-value and cold-wallet transactions are decoded and simulated outside the signing interface before anyone approves them.
 
 We can build in-house signing infrastructure or integrate institutional custody and wallet providers such as Fireblocks or BitGo. These are named as examples, not partners.
-[CONFIRM: custody providers integrated to date.] For a deeper comparison, see [multisig vs hardware vs MPC wallets](/comparison/multisig-vs-hardware-vs-mpc-wallet).
+[CONFIRM: custody providers integrated to date.] For a deeper comparison, see [multisig vs MPC for exchange custody](/comparison/multisig-vs-hardware-vs-mpc-wallet).
 
 ### Deposits and Confirmations
 

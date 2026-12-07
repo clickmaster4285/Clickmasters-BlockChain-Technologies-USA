@@ -66,7 +66,7 @@ Custodial operations need around-the-clock staffing from day one. Non-custodial 
 
 If questions 1 to 3 are mostly "yes", custodial fits. If 4 is "no" and 5 is "yes", non-custodial fits. Mixed answers usually point to an embedded MPC wallet whose custody classification you confirm with counsel.
 
-For exchange builds, see our [crypto exchange cold storage](/service/crypto-exchange-cold-storage) service and [crypto exchange development](/service/crypto-exchange-development). For signing models, read [multisig vs hardware vs MPC wallet](/comparison/multisig-vs-hardware-vs-mpc-wallet). Our [crypto wallet development](/service/crypto-wallet-development) team builds both custodial and self-custody products.
+For exchange builds, see our [crypto exchange cold storage](/service/crypto-exchange-cold-storage) service and [crypto exchange development](/service/crypto-exchange-development). For signing models, read [multisig vs MPC wallets](/comparison/multisig-vs-hardware-vs-mpc-wallet). Our [crypto wallet development](/service/crypto-wallet-development) team builds both custodial and self-custody products.
 
 ## FAQ
 

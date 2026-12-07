@@ -14,6 +14,8 @@ An IPFS NFT does not store the image in the token. The smart contract stores a p
 2. That JSON file holds the name, description, attributes and an `image` field such as `ipfs://<image-CID>/42.png`.
 3. A wallet or marketplace fetches both files through an IPFS gateway and renders the token.
 
+This works the same way on every major NFT network, so the storage decision is separate from the chain decision. If you have not chosen a chain yet, compare [NFT networks](/listicles/best-blockchain-for-nfts) first.
+
 The important property is that an IPFS address is a content identifier (CID): a hash of the file itself. If anyone changes a single byte of the image or the JSON, the CID changes. So an IPFS NFT is tamper-evident. What IPFS does not guarantee is that anyone keeps serving the file. That is the job of pinning.
 
 ## Pinning: the part that keeps IPFS NFT metadata online

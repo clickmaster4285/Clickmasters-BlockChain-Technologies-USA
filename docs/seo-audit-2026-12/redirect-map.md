@@ -40,6 +40,13 @@ Moved articles keep their year (`-2025`) because they describe 2025. The `blockc
 | `/news/blackrock-buidl-fund-analysis` | A single-product case study. The Treasuries and RWA articles link to it. |
 | `/news/sec-enforcement-2025` | SEC-specific token-issuance guidance, distinct from the cross-agency DeFi regulation article. Updated with the 2025–2026 policy shift. |
 
+## December 2026 additions (BCT-05 / BCT-10 / BCT-09)
+
+| From | To | Why |
+|---|---|---|
+| `/resources/top-blockchain-conferences-2025` | `/resources/top-blockchain-conferences` | Republished at an evergreen URL; the list is kept current with announced next editions, so the year no longer belongs in the URL or title. |
+| `/privacy` | `/privacy-policy` | Common guess for the privacy page; the policy already lives at `/privacy-policy`, which forms and the footer link to. |
+
 ## Operational notes
 
 - **ERP/CMS overlay.** SEO overrides stored in the ERP for any of the 14 old paths no longer apply, because the pages now redirect. If editors had customised titles for those paths, re-enter them for the destination paths.

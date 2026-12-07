@@ -19,6 +19,8 @@ The best blockchain resources depend on what you are trying to do next: learn So
 | Learn smart contract security | Ethernaut | Damn Vulnerable DeFi, Solodit, Secureum material | Free |
 | Ship a front end | viem and wagmi docs | Reown AppKit docs | Free |
 
+For in-person learning and hiring, developer events such as ETHDenver are covered in our guide to [blockchain conferences 2026 and 2027](/resources/top-blockchain-conferences).
+
 Almost all of the best blockchain resources for developers are free. Paid material exists, but in our experience the free courses and official docs are as current as anything you can buy, and often more so, because they are maintained by the teams that build the tools.
 
 ## Best Solidity courses compared
