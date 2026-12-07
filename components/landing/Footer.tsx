@@ -183,7 +183,17 @@ export function Footer() {
 
         {/* Bottom bar */}
         <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-white/[0.08] pt-7 text-xs text-slate-500 md:flex-row md:items-center">
-          <p>© {new Date().getFullYear()} ClickMasters. All rights reserved.</p>
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+            <p>
+              © {new Date().getFullYear()} ClickMasters. All rights reserved.
+            </p>
+            <Link href="/privacy-policy" className="hover:text-white">
+              Privacy Policy
+            </Link>
+            <Link href="/terms" className="hover:text-white">
+              Terms of Use
+            </Link>
+          </div>
           <p className="font-mono uppercase tracking-[0.18em]">
             Beyond the code — beyond the chain
           </p>

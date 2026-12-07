@@ -15,6 +15,22 @@ const LISTING_REWRITE_HEADER = "x-listing-path-rewrite";
 export function middleware(request: NextRequest) {
   const { pathname, searchParams } = request.nextUrl;
 
+  // www -> apex in one hop (Dec 2026 audit T15). The server must also present
+  // a certificate that covers www, otherwise the TLS handshake fails before
+  // the request reaches this code.
+  const host = (
+    request.headers.get("x-forwarded-host") ??
+    request.headers.get("host") ??
+    ""
+  ).toLowerCase();
+  if (host.startsWith("www.")) {
+    const url = new URL(
+      `${pathname}${request.nextUrl.search}`,
+      `https://${host.slice(4).replace(/:\d+$/, "")}`,
+    );
+    return NextResponse.redirect(url, 301);
+  }
+
   // Resolve case and moved-content redirects in a single hop, so an
   // upper-case variant of a moved URL never chains through two redirects.
   const lowerPath = pathname.toLowerCase();
