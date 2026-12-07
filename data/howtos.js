@@ -1452,7 +1452,7 @@ async function bridgeNFT(tokenId, destinationChainId) {
   {
     id: 9,
     slug: "how-to-create-smart-contract",
-    title: "How to Create a Smart Contract — Step-by-Step Guide | Clickmasters",
+    title: "How to Create a Smart Contract — Step-by-Step Guide",
     excerpt:
       "A complete step-by-step guide to creating a smart contract — from specification through development, testing, audit, and mainnet deployment.",
     category: "How-To Guide",
@@ -1755,7 +1755,7 @@ myth analyze src/MyToken.sol`,
   {
     id: 10,
     slug: "how-to-launch-nft-collection",
-    title: "How to Launch an NFT Collection — Complete Guide | Clickmasters",
+    title: "How to Launch an NFT Collection — Complete Guide",
     excerpt:
       "A complete guide to launching an NFT collection — from concept through art generation, smart contract development, community building, and mint day operations.",
     category: "How-To Guide",
@@ -1953,7 +1953,7 @@ myth analyze src/MyToken.sol`,
   {
     id: 11,
     slug: "how-to-build-defi-protocol",
-    title: "How to Build a DeFi Protocol — Architecture Guide | Clickmasters",
+    title: "How to Build a DeFi Protocol — Architecture Guide",
     excerpt:
       "A complete guide to building a DeFi protocol — from economics design and architecture through development, audit, and mainnet launch.",
     category: "How-To Guide",
@@ -2189,7 +2189,7 @@ myth analyze src/MyToken.sol`,
   {
     id: 12,
     slug: "how-to-tokenize-real-estate",
-    title: "How to Tokenize Real Estate — Step-by-Step Guide | Clickmasters",
+    title: "How to Tokenize Real Estate — Step-by-Step Guide",
     excerpt:
       "A complete guide to tokenizing real estate — legal structuring (SEC compliance), financial engineering (token economics), and technical infrastructure (smart contracts and investor platform).",
     category: "How-To Guide",
@@ -2391,7 +2391,7 @@ myth analyze src/MyToken.sol`,
     id: 13,
     slug: "how-to-start-crypto-exchange",
     title:
-      "How to Start a Crypto Exchange in the US — Legal and Technical Guide | Clickmasters",
+      "How to Start a Crypto Exchange in the US — Legal and Technical Guide",
     excerpt:
       "A complete guide to starting a US crypto exchange — regulatory compliance (FinCEN MSB, state MTLs), technical architecture, and timeline.",
     category: "How-To Guide",
@@ -2422,7 +2422,7 @@ myth analyze src/MyToken.sol`,
       },
       {
         type: "heading",
-        text: "Phase 1: Legal and Regulatory Foundation (Months 1–6, Parallel With Technical)",
+        text: "Phase 1: Legal and Regulatory Groundwork (Months 1–6, in Parallel)",
       },
       {
         type: "paragraph",
@@ -2545,7 +2545,7 @@ myth analyze src/MyToken.sol`,
   {
     id: 14,
     slug: "how-to-accept-crypto-payments",
-    title: "How to Accept Crypto Payments for Your Business | Clickmasters",
+    title: "How to Accept Crypto Payments for Your Business",
     excerpt:
       "A complete guide to accepting cryptocurrency payments — four approaches compared, with cost and timeline analysis for each.",
     category: "How-To Guide",
@@ -2684,7 +2684,7 @@ myth analyze src/MyToken.sol`,
     id: 15,
     slug: "how-to-create-dao",
     title:
-      "How to Create a DAO — Structure, Legal, and Governance | Clickmasters",
+      "How to Create a DAO — Structure, Legal, and Governance",
     excerpt:
       "A complete guide to creating a DAO — legal structure, governance token, on-chain governance contracts, and treasury setup.",
     category: "How-To Guide",
@@ -2871,7 +2871,7 @@ myth analyze src/MyToken.sol`,
     id: 16,
     slug: "how-to-build-crypto-wallet",
     title:
-      "How to Build a Crypto Wallet — Technical Architecture Guide | Clickmasters",
+      "How to Build a Crypto Wallet — Technical Architecture Guide",
     excerpt:
       "A complete technical guide to building a crypto wallet — non-custodial vs custodial architecture, key generation, storage, and transaction signing.",
     category: "How-To Guide",
@@ -3031,7 +3031,7 @@ myth analyze src/MyToken.sol`,
     id: 17,
     slug: "how-to-integrate-blockchain-existing-business",
     title:
-      "How to Integrate Blockchain Into an Existing Business | Clickmasters",
+      "How to Integrate Blockchain Into an Existing Business",
     excerpt:
       "A complete guide to integrating blockchain into an existing business — assessment, planning, platform selection, and implementation.",
     category: "How-To Guide",
@@ -3169,7 +3169,7 @@ myth analyze src/MyToken.sol`,
     id: 18,
     slug: "how-to-launch-a-token",
     title:
-      "How to Launch a Token — Legal, Technical, and Go-to-Market | Clickmasters",
+      "How to Launch a Token — Legal, Technical, and Go-to-Market",
     excerpt:
       "A complete guide to launching a token — legal framework (SEC compliance), technical development, liquidity strategy, and go-to-market.",
     category: "How-To Guide",
@@ -3301,7 +3301,7 @@ myth analyze src/MyToken.sol`,
     id: 19,
     slug: "how-to-build-web3-application",
     title:
-      "How to Build a Web3 Application — From Idea to Production | Clickmasters",
+      "How to Build a Web3 Application — From Idea to Production",
     excerpt:
       "A complete guide to building a Web3 application — from smart contract to production dApp with The Graph, React, and wallet integration.",
     category: "How-To Guide",
@@ -3414,7 +3414,7 @@ myth analyze src/MyToken.sol`,
   {
     id: 20,
     slug: "how-to-choose-blockchain-development-company",
-    title: "How to Choose a Blockchain Development Company | Clickmasters",
+    title: "How to Choose a Blockchain Development Company",
     excerpt:
       "A complete guide to selecting a blockchain development company — 7 verification steps including mainnet deployments, audit reports, and reference checks.",
     category: "How-To Guide",
@@ -3537,7 +3537,7 @@ myth analyze src/MyToken.sol`,
   {
     id: 21,
     slug: "how-to-write-blockchain-business-case",
-    title: "How to Write a Blockchain Business Case | Clickmasters",
+    title: "How to Write a Blockchain Business Case",
     excerpt:
       "A complete guide to writing a blockchain business case that gets executive approval — problem definition, cost analysis, solution description, financials, risk assessment, and implementation plan.",
     category: "How-To Guide",
@@ -3721,7 +3721,7 @@ myth analyze src/MyToken.sol`,
     id: 22,
     slug: "how-to-conduct-smart-contract-audit",
     title:
-      "How to Conduct a Smart Contract Audit — Buyer's Guide | Clickmasters",
+      "How to Conduct a Smart Contract Audit — Buyer's Guide",
     excerpt:
       "A complete buyer's guide to managing a smart contract audit — from pre-audit preparation through findings report and re-audit.",
     category: "How-To Guide",
@@ -3848,7 +3848,7 @@ myth analyze src/MyToken.sol`,
   {
     id: 23,
     slug: "how-to-add-blockchain-to-existing-app",
-    title: "How to Add Blockchain to Your Existing App | Clickmasters",
+    title: "How to Add Blockchain to Your Existing App",
     excerpt:
       "A complete guide to adding blockchain to an existing application — four integration patterns with cost and timeline analysis.",
     category: "How-To Guide",
@@ -3992,7 +3992,7 @@ myth analyze src/MyToken.sol`,
   {
     id: 24,
     slug: "how-to-create-smart-contract",
-    title: "How to Create a Smart Contract — Step-by-Step Guide | Clickmasters",
+    title: "How to Create a Smart Contract — Step-by-Step Guide",
     excerpt:
       "A complete step-by-step guide to creating a smart contract — from specification and architecture through development, testing, audit, and deployment.",
     category: "How-To Guide",
@@ -4186,7 +4186,7 @@ myth analyze src/MyToken.sol`,
     id: 25,
     slug: "how-to-launch-nft-collection",
     title:
-      "How to Launch an NFT Collection — The Complete Professional Guide | Clickmasters",
+      "How to Launch an NFT Collection — The Complete Professional Guide",
     excerpt:
       "A complete professional guide to launching an NFT collection — from concept through artwork, smart contract, minting site, and community management.",
     category: "How-To Guide",
@@ -4327,7 +4327,7 @@ myth analyze src/MyToken.sol`,
     id: 26,
     slug: "how-to-build-defi-protocol",
     title:
-      "How to Build a DeFi Protocol — From Concept to Mainnet | Clickmasters",
+      "How to Build a DeFi Protocol — From Concept to Mainnet",
     excerpt:
       "A complete guide to building a DeFi protocol — from economic model design through architecture, development, audit, and staged launch.",
     category: "How-To Guide",
@@ -4472,7 +4472,7 @@ myth analyze src/MyToken.sol`,
     id: 27,
     slug: "how-to-tokenize-real-estate",
     title:
-      "How to Tokenize Real Estate — Complete US Compliance Guide | Clickmasters",
+      "How to Tokenize Real Estate — Complete US Compliance Guide",
     excerpt:
       "A complete guide to tokenizing real estate in the US — from SEC compliance and SPV formation to smart contract development and investor onboarding.",
     category: "How-To Guide",
@@ -4636,7 +4636,7 @@ myth analyze src/MyToken.sol`,
     id: 28,
     slug: "how-to-start-crypto-exchange",
     title:
-      "How to Start a Crypto Exchange — Complete US Legal and Technical Guide | Clickmasters",
+      "How to Start a Crypto Exchange — Complete US Legal and Technical Guide",
     excerpt:
       "A complete guide to starting a US crypto exchange — legal entity formation, FinCEN MSB registration, state money transmitter licenses, technology development, and launch strategy.",
     category: "How-To Guide",
@@ -4773,7 +4773,7 @@ myth analyze src/MyToken.sol`,
     id: 29,
     slug: "how-to-accept-crypto-payments",
     title:
-      "How to Accept Crypto Payments in 2025 — US Business Guide | Clickmasters",
+      "How to Accept Crypto Payments in 2025 — US Business Guide",
     excerpt:
       "A complete guide to accepting crypto payments for US businesses — setup, settlement, and compliance across three approaches.",
     category: "How-To Guide",
@@ -4920,7 +4920,7 @@ myth analyze src/MyToken.sol`,
     id: 30,
     slug: "how-to-create-dao",
     title:
-      "How to Create a DAO — Technical and Governance Guide | Clickmasters",
+      "How to Create a DAO — Technical and Governance Guide",
     excerpt:
       "A complete guide to creating a DAO — technical architecture, legal structure, governance token design, and smart contract implementation.",
     category: "How-To Guide",
@@ -5069,7 +5069,7 @@ myth analyze src/MyToken.sol`,
   {
     id: 31,
     slug: "how-to-build-crypto-wallet",
-    title: "How to Build a Crypto Wallet App | Clickmasters",
+    title: "How to Build a Crypto Wallet App",
     excerpt:
       "A complete guide to building a crypto wallet app — architecture decisions, key management, development stack, and security requirements.",
     category: "How-To Guide",
@@ -5196,7 +5196,7 @@ myth analyze src/MyToken.sol`,
     id: 32,
     slug: "how-to-integrate-blockchain-existing-business",
     title:
-      "How to Integrate Blockchain Into Your Existing Business | Clickmasters",
+      "How to Integrate Blockchain Into Your Existing Business",
     excerpt:
       "A complete guide to integrating blockchain into an existing business — identifying the right processes, mapping integration requirements, and implementing a pilot.",
     category: "How-To Guide",
@@ -5333,7 +5333,7 @@ myth analyze src/MyToken.sol`,
     id: 33,
     slug: "how-to-launch-a-token",
     title:
-      "How to Launch a Token — Complete US Legal and Technical Guide | Clickmasters",
+      "How to Launch a Token — Complete US Legal and Technical Guide",
     excerpt:
       "A complete guide to launching a token in the US — legal classification, tokenomics design, smart contract development, and distribution strategy.",
     category: "How-To Guide",
@@ -5467,7 +5467,7 @@ myth analyze src/MyToken.sol`,
     id: 34,
     slug: "how-to-build-web3-app",
     title:
-      "How to Build a Web3 App — From Concept to Production | Clickmasters",
+      "How to Build a Web3 App — From Concept to Production",
     excerpt:
       "A complete guide to building a Web3 app — from smart contracts and indexing layer to front-end development and wallet integration.",
     category: "How-To Guide",
@@ -5594,7 +5594,7 @@ myth analyze src/MyToken.sol`,
   {
     id: 35,
     slug: "how-to-choose-blockchain-development-company",
-    title: "How to Choose a Blockchain Development Company | Clickmasters",
+    title: "How to Choose a Blockchain Development Company",
     excerpt:
       "A complete guide to selecting a blockchain development company — 8 questions that separate credible vendors from expensive mistakes.",
     category: "How-To Guide",
@@ -5743,7 +5743,7 @@ myth analyze src/MyToken.sol`,
     id: 36,
     slug: "how-to-write-blockchain-business-case",
     title:
-      "How to Write a Blockchain Business Case for Your Board | Clickmasters",
+      "How to Write a Blockchain Business Case for Your Board",
     excerpt:
       "A complete guide to writing a blockchain business case that your CFO will approve — current-state cost documentation, blockchain-enabled future state, cost of implementation, ROI calculation, and risk assessment.",
     category: "How-To Guide",
@@ -5897,7 +5897,7 @@ myth analyze src/MyToken.sol`,
     id: 37,
     slug: "how-to-build-defi-protocol-step-by-step",
     title:
-      "How to Build a DeFi Protocol — Step-by-Step Development Guide | Clickmasters",
+      "How to Build a DeFi Protocol — Step-by-Step Development Guide",
     excerpt:
       "A complete 8-phase development guide for building a DeFi protocol — from economics modeling through development, audit, testnet, and mainnet launch.",
     category: "How-To Guide",
@@ -6135,7 +6135,7 @@ mythril analyze src/LendingPool.sol --execution-timeout 900
     id: 38,
     slug: "how-to-launch-token-checklist",
     title:
-      "How to Launch a Token — Legal, Technical, and Community Checklist | Clickmasters",
+      "How to Launch a Token — Legal, Technical, and Community Checklist",
     excerpt:
       "A complete step-by-step checklist for launching a token — legal analysis, tokenomics design, smart contract development, security audit, liquidity provision, and community building.",
     category: "How-To Guide",
@@ -6285,7 +6285,7 @@ mythril analyze src/LendingPool.sol --execution-timeout 900
     id: 39,
     slug: "how-to-integrate-crypto-payment-gateway",
     title:
-      "How to Integrate a Crypto Payment Gateway — Technical Guide | Clickmasters",
+      "How to Integrate a Crypto Payment Gateway — Technical Guide",
     excerpt:
       "A complete technical guide to integrating crypto payments — three options by complexity: third-party processor, API integration, and full custom gateway.",
     category: "How-To Guide",
@@ -6477,7 +6477,7 @@ class PaymentAddressManager {
   {
     id: 40,
     slug: "how-to-implement-cross-chain-bridge",
-    title: "How to Implement Cross-Chain Token Bridge | Clickmasters",
+    title: "How to Implement Cross-Chain Token Bridge",
     excerpt:
       "A complete guide to implementing cross-chain token transfer — LayerZero OFT vs custom lock-and-mint bridge.",
     category: "How-To Guide",
@@ -6655,7 +6655,7 @@ contract TokenLock is ReentrancyGuard, Ownable {
   {
     id: 41,
     slug: "how-to-set-up-blockchain-monitoring",
-    title: "How to Set Up Blockchain Monitoring and Alerting | Clickmasters",
+    title: "How to Set Up Blockchain Monitoring and Alerting",
     excerpt:
       "A complete guide to setting up blockchain monitoring — Tenderly alerts, The Graph query monitoring, and on-chain circuit breakers.",
     category: "How-To Guide",
@@ -6871,7 +6871,7 @@ contract CircuitBreaker is Ownable {
   {
     id: 42,
     slug: "how-to-conduct-smart-contract-audit-process",
-    title: "How to Conduct a Smart Contract Security Audit | Clickmasters",
+    title: "How to Conduct a Smart Contract Security Audit",
     excerpt:
       "A complete guide to the smart contract audit process from the auditor's perspective — specification review, architecture review, line-by-line code review, automated analysis, report writing, and remediation.",
     category: "How-To Guide",
@@ -7034,7 +7034,7 @@ echidna-test . --contract LendingPool --config echidna.config.yaml`,
   {
     id: 43,
     slug: "how-to-write-blockchain-technical-specification",
-    title: "How to Write a Blockchain Technical Specification | Clickmasters",
+    title: "How to Write a Blockchain Technical Specification",
     excerpt:
       "A complete guide to writing a blockchain technical specification — the document that prevents auditors from finding logic errors.",
     category: "How-To Guide",

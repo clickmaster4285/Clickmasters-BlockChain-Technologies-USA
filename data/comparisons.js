@@ -1671,7 +1671,7 @@ export const comparisons = [
     id: 13,
     slug: "blockchain-vs-traditional-database-comprehensive",
     title:
-      "Blockchain vs Traditional Database — When to Use Each | Clickmasters",
+      "Blockchain vs Traditional Database — When to Use Each",
     excerpt:
       "The most expensive blockchain mistake is using blockchain where a database would work better. Here is the definitive decision framework.",
     category: "Blockchain Comparison",
@@ -1803,7 +1803,7 @@ export const comparisons = [
     id: 20,
     slug: "blockchain-vs-traditional-database",
     title:
-      "Blockchain vs Traditional Database — When Each Is the Right Choice | Clickmasters",
+      "Blockchain vs Traditional Database — When Each Is the Right Choice",
     excerpt:
       "After 1,000+ blockchain projects since 2014, we have told as many clients that a database is the right choice as we have told them blockchain is. Here is the technical and business case for each.",
     category: "Blockchain Comparison",
@@ -2015,7 +2015,7 @@ export const comparisons = [
     id: 21,
     slug: "public-vs-private-blockchain",
     title:
-      "Public vs Private Blockchain — Which Is Right for Your Business? | Clickmasters",
+      "Public vs Private Blockchain — Which Is Right for Your Business?",
     excerpt:
       "Compare private vs public blockchain and public vs private blockchain options by access, privacy, governance, security, cost, performance, and use case.",
     category: "Blockchain Comparison",
@@ -2390,7 +2390,7 @@ export const comparisons = [
   {
     id: 23,
     slug: "ethereum-vs-solana",
-    title: "Ethereum vs Solana — Which Should You Build On? | Clickmasters",
+    title: "Ethereum vs Solana — Which Should You Build On?",
     excerpt:
       "We have built production applications on both Ethereum and Solana since their respective launches. Here is a direct technical comparison — no ecosystem tribalism.",
     category: "Blockchain Comparison",
@@ -2547,7 +2547,7 @@ export const comparisons = [
     id: 24,
     slug: "custodial-vs-non-custodial-wallet",
     title:
-      "Custodial vs Non-Custodial Wallet — What Every Business Needs to Know | Clickmasters",
+      "Custodial vs Non-Custodial Wallet — What Every Business Needs to Know",
     excerpt:
       "Who holds the private keys decides your wallet's security model, user experience, regulatory obligations and build cost. Here is how custodial and non-custodial wallets compare, and how to choose.",
     category: "Wallet Development",
@@ -2755,7 +2755,7 @@ export const comparisons = [
     id: 25,
     slug: "defi-vs-traditional-finance",
     title:
-      "DeFi vs Traditional Finance — What the Comparison Actually Means for Your Business | Clickmasters",
+      "DeFi vs Traditional Finance — What the Comparison Actually Means for Your Business",
     excerpt:
       "DeFi is not a replacement for traditional finance — it is a parallel infrastructure with specific properties that traditional finance cannot replicate, and specific limitations that traditional finance does not have.",
     category: "Blockchain Comparison",
@@ -2906,7 +2906,7 @@ export const comparisons = [
     id: 26,
     slug: "crypto-exchange-cex-vs-dex",
     title:
-      "CEX vs DEX — Centralized vs Decentralized Exchange Comparison | Clickmasters",
+      "CEX vs DEX — Centralized vs Decentralized Exchange Comparison",
     excerpt:
       "We have built both centralized exchanges and decentralized protocols since 2014. Here is the technical, regulatory, and economic comparison that determines which exchange model fits your business.",
     category: "Exchange Development",
@@ -3038,7 +3038,7 @@ export const comparisons = [
   {
     id: 27,
     slug: "nft-vs-traditional-ownership",
-    title: "NFT vs Traditional Digital Ownership | Clickmasters",
+    title: "NFT vs Traditional Digital Ownership",
     excerpt:
       "After delivering NFT infrastructure across 1,000+ blockchain projects since 2014, we can tell you precisely what NFTs change about digital ownership — and where the 'NFT means ownership' narrative overstates what blockchain actually delivers.",
     category: "NFT Development",
@@ -3164,7 +3164,7 @@ export const comparisons = [
     id: 20,
     slug: "blockchain-vs-traditional-database",
     title:
-      "Blockchain vs Traditional Database — When to Use Each | Clickmasters",
+      "Blockchain vs Traditional Database — When to Use Each",
     excerpt:
       "The most expensive blockchain mistake is using blockchain where a database would work better. Here is the definitive decision framework.",
     category: "Blockchain Comparison",
@@ -3300,7 +3300,7 @@ export const comparisons = [
     id: 21,
     slug: "public-vs-private-blockchain-enterprise",
     title:
-      "Public vs Private Blockchain — Enterprise Decision Guide | Clickmasters",
+      "Public vs Private Blockchain — Enterprise Decision Guide",
     excerpt:
       "Public blockchains are permissionless — anyone can read and write. Private blockchains are permissioned — only authorized participants can join. Here is how to choose for your enterprise use case.",
     category: "Blockchain Comparison",
@@ -3413,7 +3413,7 @@ export const comparisons = [
     id: 22,
     slug: "ethereum-vs-hyperledger-fabric-enterprise",
     title:
-      "Ethereum vs Hyperledger Fabric — Which for Enterprise? | Clickmasters",
+      "Ethereum vs Hyperledger Fabric — Which for Enterprise?",
     excerpt:
       "Hyperledger vs Ethereum for enterprise: both are production-grade blockchain platforms, but they solve different problems. Here is the full comparison.",
     category: "Blockchain Comparison",
@@ -3543,7 +3543,7 @@ export const comparisons = [
     id: 23,
     slug: "ethereum-vs-solana-dapp",
     title:
-      "Ethereum vs Solana — Which Blockchain for Your dApp? | Clickmasters",
+      "Ethereum vs Solana — Which Blockchain for Your dApp?",
     excerpt:
       "Ethereum is the most secure and composable smart contract platform. Solana is the fastest L1. After building on both since their respective launches, here is the honest comparison.",
     category: "Blockchain Comparison",
@@ -3687,7 +3687,7 @@ export const comparisons = [
     id: 25,
     slug: "defi-vs-traditional-finance-institutional",
     title:
-      "Fintech vs DeFi and Institutional Finance Comparison | Clickmasters",
+      "Fintech vs DeFi and Institutional Finance Comparison",
     excerpt:
       "Compare fintech vs DeFi and institutional DeFi with traditional finance across settlement speed, operating cost, compliance, custody, liquidity, privacy, credit, and reversibility.",
     category: "Blockchain Comparison",
@@ -3949,7 +3949,7 @@ export const comparisons = [
     id: 26,
     slug: "cex-vs-dex-exchange",
     title:
-      "CEX vs DEX — Centralized vs Decentralized Exchange Comparison | Clickmasters",
+      "CEX vs DEX — Centralized vs Decentralized Exchange Comparison",
     excerpt:
       "Centralized exchanges hold user funds and operate an internal order book. Decentralized exchanges use smart contracts and users retain custody throughout. Both models are valuable — here is how to choose.",
     category: "Exchange Development",
@@ -4067,7 +4067,7 @@ export const comparisons = [
     id: 27,
     slug: "nft-vs-traditional-digital-asset",
     title:
-      "NFT vs Traditional Digital Asset — What Ownership Actually Means | Clickmasters",
+      "NFT vs Traditional Digital Asset — What Ownership Actually Means",
     excerpt:
       "A JPEG and an NFT of the same image look identical on screen. The difference is what you legally and cryptographically own — and what you can do with it.",
     category: "NFT Development",
@@ -4150,7 +4150,7 @@ export const comparisons = [
     id: 28,
     slug: "gamefi-vs-traditional-gaming",
     title:
-      "GameFi vs Traditional Gaming — Economic Model Comparison | Clickmasters",
+      "GameFi vs Traditional Gaming — Economic Model Comparison",
     excerpt:
       "Traditional gaming monetizes through purchases, subscriptions, and in-app purchases that players cannot resell. GameFi monetizes through player-owned assets and token economies.",
     category: "Blockchain Comparison",
@@ -4240,7 +4240,7 @@ export const comparisons = [
     id: 29,
     slug: "layer1-vs-layer2-blockchain",
     title:
-      "Layer 1 vs Layer 2 Blockchain — Architecture Comparison | Clickmasters",
+      "Layer 1 vs Layer 2 Blockchain — Architecture Comparison",
     excerpt:
       "Layer 1 is the base blockchain (Ethereum, Bitcoin, Solana). Layer 2 processes transactions off Layer 1 and settles proofs on-chain, inheriting L1's security at a fraction of the cost.",
     category: "Blockchain Comparison",
@@ -4342,7 +4342,7 @@ export const comparisons = [
   {
     id: 30,
     slug: "cbdc-vs-stablecoin",
-    title: "CBDC vs Stablecoin — What Businesses Need to Know | Clickmasters",
+    title: "CBDC vs Stablecoin — What Businesses Need to Know",
     excerpt:
       "A CBDC is government-issued digital fiat. A stablecoin is privately issued digital currency pegged to fiat. Both are dollar-denominated digital assets — but they differ fundamentally.",
     category: "Blockchain Comparison",
@@ -4453,7 +4453,7 @@ export const comparisons = [
     id: 31,
     slug: "on-chain-vs-off-chain-storage",
     title:
-      "On-Chain vs Off-Chain Storage — When Data Belongs on the Blockchain | Clickmasters",
+      "On-Chain vs Off-Chain Storage — When Data Belongs on the Blockchain",
     excerpt:
       "Storing data on-chain costs $10,000–$100,000+ per megabyte in gas fees. Most data should not be stored on-chain. Here is the decision framework.",
     category: "Blockchain Comparison",
@@ -4557,7 +4557,7 @@ export const comparisons = [
   {
     id: 32,
     slug: "solidity-vs-rust-smart-contracts",
-    title: "Solidity vs Rust for Smart Contract Development | Clickmasters",
+    title: "Solidity vs Rust for Smart Contract Development",
     excerpt:
       "Solidity is the language of Ethereum smart contracts. Rust is the language of Solana programs. The language choice follows the chain choice — you cannot use Solidity on Solana or Rust on Ethereum.",
     category: "Blockchain Comparison",
@@ -4650,7 +4650,7 @@ export const comparisons = [
     id: 33,
     slug: "hyperledger-vs-corda",
     title:
-      "Hyperledger Fabric vs Corda — Enterprise Blockchain Comparison | Clickmasters",
+      "Hyperledger Fabric vs Corda — Enterprise Blockchain Comparison",
     excerpt:
       "Hyperledger Fabric and Corda are the two most widely deployed enterprise blockchain platforms for financial services and supply chain.",
     category: "Blockchain Comparison",
@@ -4745,7 +4745,7 @@ export const comparisons = [
     id: 34,
     slug: "proof-of-work-vs-proof-of-stake-detailed",
     title:
-      "Proof of Work vs Proof of Stake — Detailed Technical Comparison | Clickmasters",
+      "Proof of Work vs Proof of Stake — Detailed Technical Comparison",
     excerpt:
       "PoW and PoS are both battle-tested consensus mechanisms securing hundreds of billions in value. They make fundamentally different trade-offs between energy consumption, security model, and validator economics.",
     category: "Blockchain Comparison",
@@ -4832,7 +4832,7 @@ export const comparisons = [
     id: 35,
     slug: "upgradeable-vs-immutable-smart-contracts",
     title:
-      "Smart Contract Upgradeable vs Immutable — Which Architecture? | Clickmasters",
+      "Smart Contract Upgradeable vs Immutable — Which Architecture?",
     excerpt:
       "An immutable smart contract cannot be changed after deployment. An upgradeable proxy can be updated — but the upgrade mechanism introduces new attack surface.",
     category: "Blockchain Comparison",
@@ -4941,7 +4941,7 @@ export const comparisons = [
     id: 36,
     slug: "erc20-vs-erc721-vs-erc1155",
     title:
-      "ERC-20 vs ERC-721 vs ERC-1155 — Token Standard Comparison | Clickmasters",
+      "ERC-20 vs ERC-721 vs ERC-1155 — Token Standard Comparison",
     excerpt:
       "ERC-20 for fungible tokens, ERC-721 for unique NFTs, ERC-1155 for both — with batch efficiency. Here is the full comparison across every dimension that matters.",
     category: "Blockchain Comparison",
@@ -5198,7 +5198,7 @@ export const comparisons = [
     id: 38,
     slug: "optimistic-rollup-vs-zk-rollup",
     title:
-      "Optimistic Rollup vs ZK Rollup — L2 Architecture Comparison | Clickmasters",
+      "Optimistic Rollup vs ZK Rollup — L2 Architecture Comparison",
     excerpt:
       "Optimistic rollups assume transactions are valid and use fraud proofs. ZK rollups use cryptographic validity proofs. The security model, finality time, and EVM compatibility differ significantly.",
     category: "Blockchain Comparison",
@@ -5299,7 +5299,7 @@ export const comparisons = [
   {
     id: 39,
     slug: "multisig-vs-hardware-vs-mpc-wallet",
-    title: "Multisig Wallet vs Hardware Wallet vs MPC Wallet | Clickmasters",
+    title: "Multisig Wallet vs Hardware Wallet vs MPC Wallet",
     excerpt:
       "The three institutional-grade key management approaches have different threat models, operational requirements, and costs. Here is the complete comparison.",
     category: "Wallet Development",
@@ -6814,7 +6814,7 @@ contract EquipmentMaintenanceLedger {
     id: 51,
     slug: "gamefi-vs-traditional-gaming",
     title:
-      "GameFi vs Traditional Gaming — What Blockchain Adds to Games | Clickmasters",
+      "GameFi vs Traditional Gaming — What Blockchain Adds to Games",
     excerpt:
       "We have delivered GameFi infrastructure since 2014. Here is what blockchain genuinely changes about game economics, what it does not change, and why the tokenomics model — not the technology — is what determines whether a blockchain game succeeds.",
     category: "Blockchain Comparison",
@@ -6930,7 +6930,7 @@ contract EquipmentMaintenanceLedger {
     id: 52,
     slug: "proof-of-work-vs-proof-of-stake-business",
     title:
-      "Proof of Work vs Proof of Stake — What Businesses Need to Know | Clickmasters",
+      "Proof of Work vs Proof of Stake — What Businesses Need to Know",
     excerpt:
       "The consensus mechanism determines your blockchain's energy consumption, security model, and validator economics. For business blockchain decisions, here is what actually matters about PoW vs PoS.",
     category: "Blockchain Comparison",
@@ -7031,7 +7031,7 @@ contract EquipmentMaintenanceLedger {
     id: 53,
     slug: "layer1-vs-layer2-blockchain",
     title:
-      "Layer 1 vs Layer 2 Blockchain — What Every Developer and Business Needs to Know | Clickmasters",
+      "Layer 1 vs Layer 2 Blockchain — What Every Developer and Business Needs to Know",
     excerpt:
       "Layer 2 networks reduce Ethereum transaction costs by 90–99% while inheriting Ethereum's security. For most new applications building on Ethereum's ecosystem today, building on L2 rather than L1 is the correct default.",
     category: "Blockchain Comparison",
@@ -7190,7 +7190,7 @@ contract EquipmentMaintenanceLedger {
     id: 54,
     slug: "cbdc-vs-stablecoin-vs-cryptocurrency",
     title:
-      "CBDC vs Stablecoin vs Cryptocurrency — The Business Comparison | Clickmasters",
+      "CBDC vs Stablecoin vs Cryptocurrency — The Business Comparison",
     excerpt:
       "Three different digital currency models are competing for adoption in the US financial system. Here is what each actually is, what the regulatory status is in 2025, and which model is relevant for your business.",
     category: "Blockchain Comparison",
@@ -7300,7 +7300,7 @@ contract EquipmentMaintenanceLedger {
     id: 55,
     slug: "on-chain-vs-off-chain",
     title:
-      "On-Chain vs Off-Chain Data — When to Store on Blockchain vs Database | Clickmasters",
+      "On-Chain vs Off-Chain Data — When to Store on Blockchain vs Database",
     excerpt:
       "One of the most consequential blockchain architecture decisions is what data goes on-chain and what stays off-chain. Getting this wrong is expensive: on-chain storage is orders of magnitude more costly than database storage.",
     category: "Blockchain Comparison",
@@ -7450,7 +7450,7 @@ contract EquipmentMaintenanceLedger {
     id: 56,
     slug: "proof-of-work-vs-proof-of-stake-enterprise",
     title:
-      "Proof of Work vs Proof of Stake — Enterprise Decision Guide | Clickmasters",
+      "Proof of Work vs Proof of Stake — Enterprise Decision Guide",
     excerpt:
       "Proof of Work (Bitcoin) and Proof of Stake (Ethereum) are two ways blockchains reach agreement on which transactions are valid. The difference affects energy use, security economics, and transaction speed — here is what matters for builders.",
     category: "Blockchain Comparison",
@@ -7529,7 +7529,7 @@ contract EquipmentMaintenanceLedger {
     id: 58,
     slug: "centralized-exchange-vs-dex",
     title:
-      "Centralized Exchange vs DEX — What to Build for Your Business | Clickmasters",
+      "Centralized Exchange vs DEX — What to Build for Your Business",
     excerpt:
       "CEX and DEX are fundamentally different products serving different use cases. The choice is not 'which is better' — it is 'which fits your regulatory environment, user base, and business model.'",
     category: "Exchange Development",
@@ -7652,7 +7652,7 @@ contract EquipmentMaintenanceLedger {
     id: 59,
     slug: "chainlink-vs-band-vs-pyth",
     title:
-      "Chainlink vs Band Protocol vs Pyth — Oracle Comparison | Clickmasters",
+      "Chainlink vs Band Protocol vs Pyth — Oracle Comparison",
     excerpt:
       "Oracle security is the leading exploit vector in DeFi. Choosing the right oracle provider is a security decision, not a cost decision. Here is the comparison.",
     category: "Blockchain Comparison",
@@ -7773,7 +7773,7 @@ contract EquipmentMaintenanceLedger {
     id: 60,
     slug: "hardhat-vs-foundry",
     title:
-      "Hardhat vs Foundry — Solidity Development Framework Comparison | Clickmasters",
+      "Hardhat vs Foundry — Solidity Development Framework Comparison",
     excerpt:
       "Foundry has become the production standard for smart contract development. Hardhat remains relevant for specific use cases. Here is the complete comparison and our recommendation.",
     category: "Development",
@@ -7886,7 +7886,7 @@ contract EquipmentMaintenanceLedger {
     id: 61,
     slug: "regulation-d-vs-regulation-a-plus-vs-cf",
     title:
-      "Regulation D vs Regulation A+ vs Regulation CF — Token Offering Comparison | Clickmasters",
+      "Regulation D vs Regulation A+ vs Regulation CF — Token Offering Comparison",
     excerpt:
       "Issuing securities tokens in the US requires a valid SEC exemption. Three main options differ in who can invest, how much you can raise, and what you can say publicly.",
     category: "Token Launch",
@@ -8029,7 +8029,7 @@ contract EquipmentMaintenanceLedger {
     id: 62,
     slug: "ipfs-vs-arweave-vs-on-chain-nft",
     title:
-      "IPFS vs Arweave vs On-Chain Storage — NFT Metadata Comparison | Clickmasters",
+      "IPFS vs Arweave vs On-Chain Storage — NFT Metadata Comparison",
     excerpt:
       "NFT metadata and images must be stored somewhere permanent. Three options: IPFS (decentralized, free with pinning), Arweave (permanent guaranteed, small one-time cost), on-chain (most permanent, expensive).",
     category: "NFT Development",

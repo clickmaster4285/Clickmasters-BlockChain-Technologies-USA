@@ -8,38 +8,32 @@
  * scripts/check-titles.cjs. Takes precedence over config/title-overrides.ts.
  */
 export const TITLE_OVERRIDES_2026: Record<string, string> = {
-  "/templates":
-    "Blockchain RFP Template and Project Template Library | Clickmasters",
+  "/templates": "Blockchain RFP and Project Templates | Clickmasters",
   "/technologies/solana-development":
-    "Solana Blockchain Software Development Services | Clickmasters",
+    "Solana Blockchain Development Services | Clickmasters",
   "/service/defi-liquidation-bot-architecture":
     "Best Infrastructure for DeFi Liquidation Bots | Clickmasters",
-  "/resources":
-    "Blockchain Infrastructure Implementation Resources | Clickmasters",
-  "/listicles":
-    "Blockchain List Articles: Rankings, Tools and Picks | Clickmasters",
+  "/resources": "Blockchain Implementation Resources | Clickmasters",
+  "/listicles": "Blockchain Lists: Rankings, Tools and Picks | Clickmasters",
   "/listicles/blockchain-infrastructure-cost-calculator":
-    "Blockchain Infrastructure Costs: Monthly Calculator | Clickmasters",
+    "Blockchain Infrastructure Cost Calculator | Clickmasters",
   "/listicles/best-blockchain-use-cases-real-estate":
-    "Blockchain Real Estate Use Cases: What Works in 2026 | Clickmasters",
+    "Blockchain Real Estate Use Cases That Work | Clickmasters",
   "/listicles/best-blockchain-for-finance":
-    "Blockchain Solutions for Financial Services (2026) | Clickmasters",
+    "Blockchain Solutions for Financial Services | Clickmasters",
   "/listicles/best-blockchain-development-tools":
     "Best Blockchain Development Tools for 2026 | Clickmasters",
-  "/howto":
-    "How to Set Up Blockchain Infrastructure: How-To Guides | Clickmasters",
+  "/howto": "How to Set Up Blockchain Infrastructure | Clickmasters",
   "/hire/hire-hyperledger-fabric-developer":
-    "Hire Hyperledger Fabric Developers: Skills and Rates | Clickmasters",
-  "/glossary":
-    "Blockchain Terminology Explained: Web3 Terms A to Z | Clickmasters",
+    "Hire Hyperledger Fabric Developers | Clickmasters",
+  "/glossary": "Blockchain Terminology Explained, A to Z | Clickmasters",
   "/faqs/blockchain-api-comparison":
-    "Alchemy vs Infura vs QuickNode: RPC Provider Guide | Clickmasters",
+    "Alchemy vs Infura vs QuickNode RPC Guide | Clickmasters",
   "/comparison/hyperledger-fabric-vs-ethereum":
-    "Hyperledger Fabric vs Ethereum: Architecture Compared | Clickmasters",
-  "/comparison":
-    "Blockchain Platform Comparison: Public and Enterprise | Clickmasters",
+    "Hyperledger Fabric vs Ethereum Architecture | Clickmasters",
+  "/comparison": "Blockchain Platform Comparison Guides | Clickmasters",
   "/comparison/custodial-vs-non-custodial-wallet":
-    "Custodial vs Non-Custodial Wallet: Business Guide | Clickmasters",
+    "Custodial vs Non-Custodial Wallet Guide | Clickmasters",
   "/case-studies/case-study-token-launch-dao-governance":
     "Token Launch and DAO: Illustrative Case Study | Clickmasters",
   "/case-studies/case-study-defi-yield-aggregator":
@@ -108,17 +102,17 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/comparison/cbdc-vs-stablecoin":
     "CBDC vs Stablecoin for Businesses | Clickmasters",
   "/comparison/cbdc-vs-stablecoin-vs-cryptocurrency":
-    "CBDC vs Stablecoin vs Crypto: 2026 Business Guide | Clickmasters",
+    "CBDC vs Stablecoin vs Crypto for Business | Clickmasters",
   "/comparison/centralized-exchange-vs-dex":
     "Centralized Exchange vs DEX Compared | Clickmasters",
   "/comparison/chainlink-vs-band-vs-pyth":
-    "Chainlink vs Band Protocol vs Pyth: Oracle Guide | Clickmasters",
+    "Chainlink vs Band vs Pyth Oracle Comparison | Clickmasters",
   "/comparison/crypto-exchange-cex-vs-dex":
     "CEX vs DEX: Which Exchange to Build | Clickmasters",
   "/comparison/crypto-exchange-white-label-vs-custom":
     "White Label vs Custom Crypto Exchange | Clickmasters",
   "/comparison/defi-vs-cefi":
-    "DeFi vs CeFi: Differences, Risks and Hybrid Models | Clickmasters",
+    "DeFi vs CeFi: Risks and Hybrid Models | Clickmasters",
   "/comparison/defi-vs-traditional-finance-institutional":
     "DeFi vs Traditional Finance for Institutions | Clickmasters",
   "/comparison/erc20-vs-erc721-vs-erc1155":
@@ -126,29 +120,29 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/comparison/ethereum-vs-bitcoin":
     "Ethereum vs Bitcoin: Key Differences | Clickmasters",
   "/comparison/ethereum-vs-hyperledger":
-    "Ethereum vs Hyperledger: Platforms, Names and Fit | Clickmasters",
+    "Ethereum vs Hyperledger: Platforms and Fit | Clickmasters",
   "/comparison/ethereum-vs-hyperledger-fabric-enterprise":
-    "Ethereum vs Hyperledger Fabric: Enterprise Buyer Guide | Clickmasters",
+    "Ethereum vs Hyperledger Fabric for Enterprise | Clickmasters",
   "/comparison/ethereum-vs-solana":
-    "Solana vs Ethereum Blockchain Comparison (2026) | Clickmasters",
+    "Solana vs Ethereum Blockchain Comparison | Clickmasters",
   "/comparison/ethereum-vs-solana-dapp":
-    "Ethereum vs Solana Node and dApp Comparison | Clickmasters",
+    "Ethereum vs Solana for Nodes and dApps | Clickmasters",
   "/comparison/gamefi-vs-traditional-gaming":
     "GameFi vs Traditional Gaming Economics | Clickmasters",
   "/comparison/hardhat-vs-foundry":
-    "Hardhat vs Foundry: Which Solidity Framework to Use | Clickmasters",
+    "Hardhat vs Foundry: Which Solidity Tool? | Clickmasters",
   "/comparison/hire-tokenomics-designer":
     "Hire a Tokenomics Designer | Clickmasters",
   "/comparison/how-to-launch-a-token":
     "Token Launch: Design to Exchange Listing | Clickmasters",
   "/comparison/hyperledger-vs-corda":
-    "Corda vs Hyperledger Fabric: Enterprise DLT Compared | Clickmasters",
+    "Corda vs Hyperledger Fabric: Enterprise DLT | Clickmasters",
   "/comparison/ipfs-vs-arweave-vs-on-chain-nft":
-    "NFT Metadata Storage: IPFS vs Arweave vs On-Chain | Clickmasters",
+    "NFT Storage: IPFS vs Arweave vs On-Chain | Clickmasters",
   "/comparison/layer1-vs-layer2-blockchain":
     "Layer 1 vs Layer 2 Blockchain Architecture | Clickmasters",
   "/comparison/multisig-vs-hardware-vs-mpc-wallet":
-    "MPC vs Multisig vs Hardware Wallet: 2026 Guide | Clickmasters",
+    "MPC vs Multisig vs Hardware Wallet Guide | Clickmasters",
   "/comparison/nft-vs-traditional-digital-asset":
     "NFTs vs Traditional Digital Assets | Clickmasters",
   "/comparison/optimistic-rollup-vs-zk-rollup":
@@ -160,19 +154,19 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/comparison/proof-of-work-vs-proof-of-stake-enterprise":
     "Proof of Work vs Proof of Stake Explained | Clickmasters",
   "/comparison/public-vs-private-blockchain":
-    "Public vs Private Blockchain: Enterprise Guide 2026 | Clickmasters",
+    "Public vs Private Blockchain for Enterprise | Clickmasters",
   "/comparison/public-vs-private-blockchain-enterprise":
     "Public vs Private Blockchain: Enterprise | Clickmasters",
   "/comparison/regulation-d-vs-regulation-a-plus-vs-cf":
     "Regulation D vs A+ vs CF Compared | Clickmasters",
   "/comparison/solidity-vs-rust-smart-contracts":
-    "Solidity vs Rust for Smart Contracts: 2026 Guide | Clickmasters",
+    "Solidity vs Rust for Smart Contracts | Clickmasters",
   "/comparison/solidity-vs-vyper":
     "Solidity vs Vyper: Which to Use? | Clickmasters",
   "/comparison/upgradeable-vs-immutable-smart-contracts":
     "Upgradeable vs Immutable Smart Contracts | Clickmasters",
   "/comparison/zksync-vs-arbitrum-vs-optimism":
-    "zkSync vs Arbitrum vs Optimism: 2026 L2 Guide | Clickmasters",
+    "zkSync vs Arbitrum vs Optimism L2 Guide | Clickmasters",
   "/comparison/zksync-vs-polygon-zkevm-vs-scroll":
     "zkSync vs Polygon zkEVM vs Scroll | Clickmasters",
   "/cost/blockchain-development-cost":
@@ -202,7 +196,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/howto/how-to-accept-crypto-payments":
     "How to Accept Crypto Payments | Clickmasters",
   "/howto/how-to-build-crypto-wallet":
-    "Crypto Wallet Tutorial: Build a Wallet Step by Step | Clickmasters",
+    "Crypto Wallet Tutorial: Build Step by Step | Clickmasters",
   "/howto/how-to-build-defi-protocol":
     "DeFi Protocol Architecture Guide | Clickmasters",
   "/howto/how-to-build-defi-protocol-step-by-step":
@@ -219,7 +213,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/howto/how-to-conduct-smart-contract-audit-process":
     "How to Conduct a Smart Contract Audit | Clickmasters",
   "/howto/how-to-create-dao":
-    "How to Form a DAO: Legal Wrapper, Token, Governance | Clickmasters",
+    "How to Form a DAO: Legal Setup and Voting | Clickmasters",
   "/howto/how-to-create-smart-contract":
     "How to Create a Smart Contract | Clickmasters",
   "/howto/how-to-deploy-smart-contract-multi-chain":
@@ -233,7 +227,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/howto/how-to-launch-defi-protocol":
     "How to Launch a DeFi Protocol | Clickmasters",
   "/howto/how-to-launch-nft-collection":
-    "How to Launch an NFT Collection in 2026: Step by Step | Clickmasters",
+    "How to Launch an NFT Collection, Step by Step | Clickmasters",
   "/howto/how-to-launch-token-checklist":
     "How to Launch a Token Step by Step | Clickmasters",
   "/howto/how-to-set-up-blockchain-monitoring":
@@ -279,17 +273,17 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/industries/blockchain-for-small-business":
     "Blockchain for Small Business | Clickmasters",
   "/listicles/best-blockchain-developer-resources":
-    "Best Blockchain Resources and Solidity Courses 2026 | Clickmasters",
+    "Best Blockchain Resources & Solidity Courses | Clickmasters",
   "/listicles/best-blockchain-platforms-enterprise":
-    "Top Enterprise Blockchain Platforms Compared for 2026 | Clickmasters",
+    "Top Enterprise Blockchain Platforms 2026 | Clickmasters",
   "/listicles/best-crypto-payment-gateways":
-    "Best Crypto Payment Gateway for US Businesses 2026 | Clickmasters",
+    "Best Crypto Payment Gateway for US Business | Clickmasters",
   "/listicles/best-defi-protocols-study":
     "DeFi Protocols to Study Before Building | Clickmasters",
   "/listicles/biggest-smart-contract-exploits":
     "10 Biggest Smart Contract Exploits | Clickmasters",
   "/listicles/how-daos-work":
-    "How DAOs Work: Governance and Implementation | Clickmasters",
+    "How DAOs Work: Governance Explained | Clickmasters",
   "/listicles/questions-before-hiring-blockchain-firm":
     "Questions Before Hiring a Blockchain Firm | Clickmasters",
   "/listicles/us-blockchain-regulations-complete":
@@ -365,7 +359,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/service/blockchain-advisory-security":
     "Blockchain Advisory and Security Services | Clickmasters",
   "/blogs/what-is-blockchain-development":
-    "What Is Blockchain Development? Complete Guide | Clickmasters",
+    "What Is Blockchain Development? A Guide | Clickmasters",
   "/blogs/how-to-choose-the-right-blockchain":
     "How to Choose the Right Blockchain in 2026 | Clickmasters",
   "/blogs/how-blockchain-is-transforming-industries":
@@ -373,7 +367,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/blogs/blockchain-development-cost-factors":
     "Blockchain Cost Factors & Pricing Models | Clickmasters",
   "/blogs/blockchain-vs-traditional-software-development":
-    "Blockchain vs Traditional Software Development | Clickmasters",
+    "Blockchain vs Traditional Development | Clickmasters",
   "/blogs/how-to-build-a-blockchain-application":
     "How to Build a Blockchain Application | Clickmasters",
   "/service/blockchain-development-for-businesses":
@@ -381,7 +375,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/service/blockchain-project-planning":
     "Blockchain Project Planning | Clickmasters",
   "/service/clickmasters-difference":
-    "Blockchain Development Partner: How We Differ | Clickmasters",
+    "Choosing a Blockchain Development Partner | Clickmasters",
   "/service/blockchain-quality-outcomes":
     "Blockchain Development Quality and Outcomes | Clickmasters",
   "/service/why-choose-clickmasters":
@@ -470,7 +464,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/case-studies": "Blockchain Case Studies and Examples | Clickmasters",
   "/portfolio": "Blockchain Development Portfolio | Clickmasters",
   "/example-engagements":
-    "Example Blockchain Engagements: Scope and Cost | Clickmasters",
+    "Example Blockchain Engagements and Costs | Clickmasters",
   "/service/defi-impermanent-loss-deep-dive":
     "Impermanent Loss: Math and Mitigation | Clickmasters",
   "/service/employee-stock-option-tokenization-esop":
@@ -516,4 +510,16 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Ethereum or Hyperledger Fabric? Quick Guide | Clickmasters",
   "/tools/smart-contract-security-checklist":
     "Smart Contract Security Checklist: 60 Checks | Clickmasters",
+  "/technologies": "Blockchain Platforms: How to Choose | Clickmasters",
+  "/service/asset-tokenization-platform":
+    "Asset Tokenization Platform Development | Clickmasters",
+  "/faqs/blockchain-glossary-defi-protocol-architecture":
+    "DeFi Protocol Architecture Glossary | Clickmasters",
+  "/process/smart-contract-audit-process":
+    "Smart Contract Audit Process, Step by Step | Clickmasters",
+  "/service/crypto-exchange-development":
+    "Crypto Exchange Development Company | Clickmasters",
+  "/service/crypto-wallet-development":
+    "Secure Multi-Chain Crypto Wallet Development | Clickmasters",
+  "/service/dapp-development": "DApp Development Services | Clickmasters",
 };

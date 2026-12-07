@@ -9,7 +9,7 @@ export const glossary = [
     id: 1,
     slug: "advanced-blockchain-glossary",
     title:
-      "Blockchain Glossary — 50 Advanced Terms for Developers | Clickmasters",
+      "Blockchain Glossary — 50 Advanced Terms for Developers",
     excerpt:
       "Use this blockchain glossary to understand 50 advanced developer terms used in production DeFi, zero-knowledge systems, Ethereum, Cosmos, enterprise blockchain, and smart contract development.",
     category: "Glossary",
@@ -365,7 +365,7 @@ export const glossary = [
     id: 2,
     slug: "enterprise-regulatory-glossary",
     title:
-      "Blockchain Glossary — 50 Enterprise and Regulatory Terms | Clickmasters",
+      "Blockchain Glossary — 50 Enterprise and Regulatory Terms",
     excerpt:
       "A comprehensive glossary of enterprise and regulatory blockchain terms for business leaders and compliance professionals.",
     category: "Glossary",
@@ -609,7 +609,7 @@ export const glossary = [
     id: 3,
     slug: "defi-security-glossary",
     title:
-      "Blockchain DeFi Security Glossary — 40 Security Terms Every Developer Must Know | Clickmasters",
+      "Blockchain DeFi Security Glossary — 40 Security Terms Every Developer Must Know",
     excerpt:
       "A comprehensive glossary of DeFi security terms for developers — access control, attack vectors, exploit patterns, and prevention strategies.",
     category: "Glossary",
@@ -917,7 +917,7 @@ export const glossary = [
     id: 4,
     slug: "blockchain-glossary-essential",
     title:
-      "Blockchain Glossary — 100 Essential Terms Every Business Leader and Developer Must Know | Clickmasters",
+      "Blockchain Glossary — 100 Essential Terms Every Business Leader and Developer Must Know",
     excerpt:
       "A comprehensive blockchain glossary covering 100 essential terms for business leaders, developers, and compliance professionals.",
     category: "Glossary",
@@ -1386,7 +1386,7 @@ export const glossary = [
     id: 5,
     slug: "ecosystem-glossary",
     title:
-      "Blockchain Ecosystem Glossary — 40 Protocol and Network Terms | Clickmasters",
+      "Blockchain Ecosystem Glossary — 40 Protocol and Network Terms",
     excerpt:
       "A comprehensive glossary of blockchain ecosystem terms covering protocols, networks, and industry culture.",
     category: "Glossary",
@@ -1646,7 +1646,7 @@ export const glossary = [
     id: 6,
     slug: "regulatory-glossary",
     title:
-      "Blockchain Regulatory Glossary — 30 Legal and Compliance Terms | Clickmasters",
+      "Blockchain Regulatory Glossary — 30 Legal and Compliance Terms",
     excerpt:
       "A comprehensive glossary of blockchain regulatory and compliance terms for legal professionals and business leaders.",
     category: "Glossary",
@@ -1833,7 +1833,7 @@ export const glossary = [
     id: 7,
     slug: "layer2-scaling-glossary",
     title:
-      "Layer 2 and Scaling Glossary — 30 Technical Terms for Rollup Developers | Clickmasters",
+      "Layer 2 and Scaling Glossary — 30 Technical Terms for Rollup Developers",
     excerpt:
       "A comprehensive glossary of Layer 2 and scaling terminology for rollup developers and blockchain infrastructure engineers.",
     category: "Glossary",
@@ -2029,7 +2029,7 @@ export const glossary = [
     id: 8,
     slug: "cryptography-fundamentals-glossary",
     title:
-      "Cryptography and Security Fundamentals Glossary — 30 Core Terms | Clickmasters",
+      "Cryptography and Security Fundamentals Glossary — 30 Core Terms",
     excerpt:
       "A comprehensive glossary of cryptography and security fundamentals for blockchain developers and security professionals.",
     category: "Glossary",
@@ -2225,7 +2225,7 @@ export const glossary = [
     id: 9,
     slug: "solidity-language-glossary",
     title:
-      "Smart Contract Glossary — Solidity Language Reference Terms | Clickmasters",
+      "Smart Contract Glossary — Solidity Language Reference Terms",
     excerpt:
       "A comprehensive glossary of Solidity language terms for smart contract developers.",
     category: "Glossary",
@@ -2453,7 +2453,7 @@ export const glossary = [
     id: 10,
     slug: "security-incident-response-glossary",
     title:
-      "Security Glossary — Incident Response and Smart Contract Attack Terms | Clickmasters",
+      "Security Glossary — Incident Response and Smart Contract Attack Terms",
     excerpt:
       "A comprehensive glossary of security incident response and smart contract attack terms for security professionals.",
     category: "Glossary",
@@ -2642,7 +2642,7 @@ export const glossary = [
     id: 11,
     slug: "defi-protocol-terms-glossary",
     title:
-      "Blockchain Glossary — DeFi Protocol Terms for Builders and Investors | Clickmasters",
+      "Blockchain Glossary — DeFi Protocol Terms for Builders and Investors",
     excerpt:
       "A comprehensive glossary of DeFi protocol terms for builders, developers, and investors.",
     category: "Glossary",
@@ -2839,7 +2839,7 @@ export const glossary = [
     id: 12,
     slug: "web3-user-experience-glossary",
     title:
-      "Web3 User Experience Glossary — Terms Every dApp Builder Should Know | Clickmasters",
+      "Web3 User Experience Glossary — Terms Every dApp Builder Should Know",
     excerpt:
       "A comprehensive glossary of Web3 user experience terms for dApp builders and product designers.",
     category: "Glossary",

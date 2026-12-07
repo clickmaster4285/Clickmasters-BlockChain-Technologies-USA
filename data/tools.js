@@ -571,7 +571,7 @@ export const tools = [
     id: 4,
     slug: "blockchain-development-by-industry",
     title:
-      "Blockchain Development Services: Industry-Specific Pages Index | Clickmasters",
+      "Blockchain Development Services: Industry-Specific Pages Index",
     excerpt:
       "Blockchain applications differ significantly by industry — regulatory requirements, integration targets, and use case patterns vary. Here is our complete industry index.",
     category: "Index",

@@ -262,7 +262,7 @@ const faqHubs = [
       },
       {
         type: "heading",
-        text: "Q2: What is the difference between a spot exchange and derivatives exchange?",
+        text: "Q2: Spot vs derivatives exchange: what is the difference?",
       },
       {
         type: "paragraph",
@@ -349,7 +349,7 @@ const faqHubs = [
       },
       {
         type: "heading",
-        text: "Q2: Why do some contracts use address(0) for burns instead of token.burn()?",
+        text: "Q2: Why burn to address(0) instead of calling token.burn()?",
       },
       {
         type: "paragraph",

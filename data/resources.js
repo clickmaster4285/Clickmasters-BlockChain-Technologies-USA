@@ -1039,7 +1039,7 @@ const resources = [
       },
       {
         type: "heading",
-        text: "Failure Mode 1: Blockchain Without a Trust Problem (60% of failed projects)",
+        text: "Failure Mode 1: Blockchain Without a Trust Problem",
       },
       {
         type: "paragraph",

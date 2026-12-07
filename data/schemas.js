@@ -194,7 +194,7 @@ const schemas = [
     meta: {
       url: "",
       title:
-        "Schema Pages — JSON-LD Structured Data for All Major URLs | Clickmasters",
+        "Schema Pages — JSON-LD Structured Data for All Major URLs",
       secondaryKeywords: [],
       wordCount: 3081,
     },
@@ -398,7 +398,7 @@ const schemas = [
     meta: {
       url: "/blockchain-news/crypto-mining-us-2025/",
       title:
-        "Blockchain News: Crypto Mining Industry 2025 — US Market Update | Clickmasters",
+        "Blockchain News: Crypto Mining Industry 2025 — US Market Update",
       secondaryKeywords: [],
       schema: "Article, BreadcrumbList",
       wordCount: 2264,

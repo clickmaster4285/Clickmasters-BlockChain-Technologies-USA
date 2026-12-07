@@ -10,7 +10,7 @@ export const costs = [
     meta: {
       url: "/asset-tokenization-cost/",
       title:
-        "Asset Tokenization Cost — Real Estate, Securities, and RWA Platform Pricing | Clickmasters",
+        "Asset Tokenization Cost — Real Estate, Securities, and RWA Platform Pricing",
       primaryKeyword: "asset tokenization cost",
       secondaryKeywords: [
         "how much does asset tokenization cost",
@@ -184,8 +184,7 @@ export const costs = [
     slug: "blockchain-development-cost",
     meta: {
       url: "/blockchain-development-cost/",
-      title:
-        "How Much Does Blockchain Development Cost? Pricing Guide | Clickmasters",
+      title: "How Much Does Blockchain Development Cost? Pricing Guide",
       primaryKeyword: "blockchain development cost",
       secondaryKeywords: [
         "how much does blockchain development cost",
@@ -378,7 +377,7 @@ export const costs = [
     meta: {
       url: "/crypto-exchange-development-cost/",
       title:
-        "Crypto Exchange Development Cost — CEX, DEX, and White-Label Pricing | Clickmasters",
+        "Crypto Exchange Development Cost — CEX, DEX, and White-Label Pricing",
       primaryKeyword: "crypto exchange development cost",
       secondaryKeywords: [
         "how much does it cost to build a crypto exchange",
@@ -558,7 +557,7 @@ export const costs = [
     meta: {
       url: "/crypto-wallet-development-cost/",
       title:
-        "Crypto Wallet Development Cost — Custodial, Non-Custodial, and Multi-Sig Pricing | Clickmasters",
+        "Crypto Wallet Development Cost — Custodial, Non-Custodial, and Multi-Sig Pricing",
       primaryKeyword: "crypto wallet development cost",
       secondaryKeywords: [
         "how much does a crypto wallet cost to build",
@@ -728,8 +727,7 @@ export const costs = [
     slug: "defi-development-cost",
     meta: {
       url: "/defi-development-cost/",
-      title:
-        "DeFi Development Cost — Protocol, Audit, and Full-Stack Pricing | Clickmasters",
+      title: "DeFi Development Cost — Protocol, Audit, and Full-Stack Pricing",
       primaryKeyword: "defi development cost",
       secondaryKeywords: [
         "how much does defi protocol cost",
@@ -765,7 +763,7 @@ export const costs = [
         heading:
           "SECTION 2: WHY DEFI DEVELOPMENT COSTS MORE THAN OTHER BLOCKCHAIN DEVELOPMENT",
         content:
-          "### H2: The 4 Reasons DeFi Protocol Cost Is Higher Than Equivalent Complexity Software\n\n**1. Economic modeling is a pre-development requirement*\n**2. Economic attack modeling in the audit*\n**3. Oracle integration risk and testing*\n**4. Mainnet simulation before launch*\n---",
+          "### H2: 4 Reasons DeFi Protocols Cost More Than Similar Software\n\n**1. Economic modeling is a pre-development requirement*\n**2. Economic attack modeling in the audit*\n**3. Oracle integration risk and testing*\n**4. Mainnet simulation before launch*\n---",
         bullets: [
           "A DeFi protocol is an economic system, not just a software system. The tokenomics model — fee rates, reward emission schedules, collateralization ratios, liquidation thresholds, governance token distribution — must be designed and modeled quantitatively before smart contract architecture begins. This phase takes 3–6 weeks and costs $15,000–$40,000 for a meaningful protocol. Teams that skip it build contracts that work correctly but encode broken economics — and broken economics cannot be fixed by a code patch.",
           "A standard smart contract audit checks for code-level vulnerabilities. A DeFi audit also checks for economic attack vectors — specifically whether the protocol's incentive structure can be exploited by adversarial actors using flash loans, sandwich attacks, oracle manipulation, or governance attacks. This additional audit dimension adds 25–40% to audit cost but is non-negotiable for any protocol holding real user funds.",
@@ -903,7 +901,7 @@ export const costs = [
     meta: {
       url: "/enterprise-blockchain-cost/",
       title:
-        "Enterprise Blockchain Development Cost — Integration, Pilot, and Full Platform Pricing | Clickmasters",
+        "Enterprise Blockchain Development Cost — Integration, Pilot, and Full Platform Pricing",
       primaryKeyword: "enterprise blockchain cost",
       secondaryKeywords: [
         "enterprise blockchain development cost",
@@ -1077,7 +1075,7 @@ export const costs = [
     meta: {
       url: "/gamefi-development-cost/",
       title:
-        "GameFi Development Cost — Blockchain Game, P2E, and NFT Gaming Platform Pricing | Clickmasters",
+        "GameFi Development Cost — Blockchain Game, P2E, and NFT Gaming Platform Pricing",
       primaryKeyword: "gamefi development cost",
       secondaryKeywords: [
         "blockchain game development cost",
@@ -1247,7 +1245,7 @@ export const costs = [
     meta: {
       url: "/nft-development-cost/",
       title:
-        "NFT Development Cost — Marketplace, Contracts, and Platform Pricing | Clickmasters",
+        "NFT Development Cost — Marketplace, Contracts, and Platform Pricing",
       primaryKeyword: "nft development cost",
       secondaryKeywords: [
         "how much does nft marketplace cost",
@@ -1435,8 +1433,7 @@ export const costs = [
     slug: "smart-contract-development-cost",
     meta: {
       url: "/smart-contract-development-cost/",
-      title:
-        "Smart Contract Development Cost — Full Pricing Breakdown | Clickmasters",
+      title: "Smart Contract Development Cost — Full Pricing Breakdown",
       primaryKeyword: "smart contract development cost",
       secondaryKeywords: [
         "how much does smart contract development cost",
@@ -1634,8 +1631,7 @@ export const costs = [
     slug: "web3-development-cost",
     meta: {
       url: "/web3-development-cost/",
-      title:
-        "Web3 Development Cost — dApp, Platform, and Integration Pricing | Clickmasters",
+      title: "Web3 Development Cost — dApp, Platform, and Integration Pricing",
       primaryKeyword: "web3 development cost",
       secondaryKeywords: [
         "how much does web3 development cost",
