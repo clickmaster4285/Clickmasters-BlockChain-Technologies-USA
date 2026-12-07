@@ -55,6 +55,7 @@ import type {
   PartnerContentBlock,
 } from "@/lib/partner";
 import { splitHeading } from "@/lib/seo";
+import { titleAlt } from "@/lib/alt-text";
 
 /* =========================================================
    Types
@@ -668,7 +669,7 @@ export default function PartnerDetailPage({
           <section className="pt-24">
             <SectionHeading
               eyebrow="Why This Integration"
-              title={`Production-Ready Integration With ${partnerName}`}
+              title={`Production-Ready ${partnerName}`}
               description="We evaluate each partner technology according to security, technical fit, user experience, infrastructure requirements, cost, reliability, and long-term product scalability."
             />
 
@@ -1075,11 +1076,12 @@ function HeroVisual({
         <>
           <Image
             src={heroImage}
-            alt={heroTitle}
-            fill
+            alt={titleAlt(heroTitle)}
+            width={1600}
+            height={900}
             priority
             sizes="(max-width: 1024px) 100vw, 50vw"
-            className="object-cover transition-transform duration-[1600ms] hover:scale-105"
+            className="absolute inset-0 h-full w-full object-cover transition-transform duration-[1600ms] hover:scale-105"
           />
 
           <div className="absolute inset-0 bg-gradient-to-t from-bg-base via-bg-base/20 to-transparent" />
@@ -1513,10 +1515,11 @@ function RelatedPartnerCard({ partner }: { partner: NormalizedPartnerEntry }) {
           <>
             <Image
               src={partner.image}
-              alt={partner.title}
-              fill
+              alt={titleAlt(partner.title)}
+              width={1600}
+              height={900}
               sizes="(max-width: 768px) 100vw, 33vw"
-              className="object-cover transition-transform duration-700 group-hover:scale-110"
+              className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
             />
 
             <div className="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent" />

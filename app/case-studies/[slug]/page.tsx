@@ -24,6 +24,7 @@ import {
   type Inline,
 } from "@/data/content-pages";
 import type { CSSProperties, ReactNode } from "react";
+import { titleAlt } from "@/lib/alt-text";
 
 type CaseStudyPageProps = {
   params: Promise<{ slug: string }>;
@@ -653,10 +654,14 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
                   <div className="relative aspect-[16/9]">
                     <Image
                       {...caseStudyImageProps(caseStudy.image, "full")}
-                      alt={`${heading}: system flow and headline results`}
-                      fill
+                      alt={titleAlt(
+                        heading,
+                        "system flow and headline results",
+                      )}
+                      width={1600}
+                      height={900}
                       priority
-                      className="object-cover"
+                      className="absolute inset-0 h-full w-full object-cover"
                       sizes="(max-width: 1024px) 100vw, 46vw"
                     />
                   </div>
@@ -855,9 +860,10 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
                       <div className="relative aspect-[16/9] overflow-hidden rounded-xl bg-[var(--cs-hero)]">
                         <Image
                           {...caseStudyImageProps(item.image, "card")}
-                          alt={`${item.title} cover image`}
-                          fill
-                          className="object-cover transition-transform duration-500 group-hover:scale-105"
+                          alt={titleAlt(item.title, "cover image")}
+                          width={1600}
+                          height={900}
+                          className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                           sizes="200px"
                         />
                       </div>

@@ -4,6 +4,7 @@ import { existsSync } from "node:fs";
 import path from "node:path";
 import { Fragment, type ReactNode } from "react";
 import type { Block, Inline, ListBlock } from "@/data/content-pages";
+import { splitAlt } from "@/lib/alt-text";
 
 const isExternal = (href: string) => /^(https?:|mailto:)/.test(href);
 
@@ -186,6 +187,7 @@ export function Figure({
   priority?: boolean;
 }) {
   const base = block.src.replace(/\.webp$/, "");
+  const { alt, description } = splitAlt(block.alt);
   const sizes = "(min-width: 1024px) 1024px, 100vw";
   return (
     <figure className="group my-8 overflow-hidden rounded-2xl border border-slate-200 bg-[#0a1020] shadow-[0_20px_50px_-24px_rgba(15,23,42,0.45)]">
@@ -208,7 +210,7 @@ export function Figure({
           src={`${base}-1920.webp`}
           srcSet={`${base}-1920.webp 1920w, ${block.src} 3840w`}
           sizes={sizes}
-          alt={block.alt}
+          alt={alt}
           width={block.w}
           height={block.h}
           loading={priority ? "eager" : "lazy"}
@@ -217,6 +219,9 @@ export function Figure({
           className="h-auto w-full"
         />
       </picture>
+      {description && (
+        <figcaption className="sr-only">{description}</figcaption>
+      )}
     </figure>
   );
 }

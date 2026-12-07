@@ -5,6 +5,8 @@ import { caseStudyImageProps, isCaseStudyCover } from "@/lib/case-study-image";
 import Link from "next/link";
 import { ArrowUpRight, BarChart3, Clock3, TrendingUp } from "lucide-react";
 
+import { titleAlt } from "@/lib/alt-text";
+
 export type CaseStudyCardItem = {
   id?: string | number;
   slug: string;
@@ -42,10 +44,11 @@ export default function CaseStudyCard({
           <div className="relative min-h-[320px] overflow-hidden lg:min-h-full">
             <Image
               {...caseStudyImageProps(item.image, "card")}
-              alt={item.title}
-              fill
+              alt={titleAlt(item.title)}
+              width={1600}
+              height={900}
               priority={item.featured}
-              className={`${isCaseStudyCover(item.image) ? "object-contain" : "object-cover"} transition-transform duration-1000 ease-out group-hover:scale-105`}
+              className={`absolute inset-0 h-full w-full ${isCaseStudyCover(item.image) ? "object-contain" : "object-cover"} transition-transform duration-1000 ease-out group-hover:scale-105`}
               sizes="(max-width: 1024px) 100vw, 55vw"
             />
 
@@ -102,9 +105,9 @@ export default function CaseStudyCard({
                 </span>
               </div>
 
-              <h2 className="mt-6 text-3xl font-black leading-[1.08] tracking-[-0.04em] text-white sm:text-4xl">
+              <h3 className="mt-6 text-3xl font-black leading-[1.08] tracking-[-0.04em] text-white sm:text-4xl">
                 {item.title}
-              </h2>
+              </h3>
 
               <p className="mt-5 text-sm font-medium leading-7 text-[#8d9aae] sm:text-base">
                 {item.excerpt}
@@ -158,9 +161,10 @@ export default function CaseStudyCard({
         <div className="relative h-24 w-24 shrink-0 overflow-hidden rounded-[1rem]">
           <Image
             {...caseStudyImageProps(item.image, "card")}
-            alt={item.title}
-            fill
-            className="object-cover transition-transform duration-700 group-hover:scale-110"
+            alt={titleAlt(item.title)}
+            width={1600}
+            height={900}
+            className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
             sizes="96px"
           />
 
@@ -174,9 +178,9 @@ export default function CaseStudyCard({
               : "Illustrative case study"}
           </p>
 
-          <h2 className="mt-2 line-clamp-2 text-sm font-black leading-5 text-white">
+          <h3 className="mt-2 line-clamp-2 text-sm font-black leading-5 text-white">
             {item.title}
-          </h2>
+          </h3>
 
           {item.result && (
             <p className="mt-2 text-xs font-bold text-emerald-300">
@@ -203,10 +207,11 @@ export default function CaseStudyCard({
       <div className="relative aspect-[1.25/1] overflow-hidden">
         <Image
           {...caseStudyImageProps(item.image, "card")}
-          alt={item.title}
-          fill
+          alt={titleAlt(item.title)}
+          width={1600}
+          height={900}
           priority={item.featured}
-          className={`${isCaseStudyCover(item.image) ? "object-contain bg-[#0b1524]" : "object-cover"} transition-transform duration-1000 ease-out group-hover:scale-110`}
+          className={`absolute inset-0 h-full w-full ${isCaseStudyCover(item.image) ? "object-contain bg-[#0b1524]" : "object-cover"} transition-transform duration-1000 ease-out group-hover:scale-110`}
           sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
         />
 
@@ -272,9 +277,9 @@ export default function CaseStudyCard({
             )}
           </div>
 
-          <h2 className="mt-4 text-xl font-black leading-[1.2] tracking-[-0.025em] text-white transition-colors duration-300 group-hover:text-amber-300 sm:text-2xl">
+          <h3 className="mt-4 text-xl font-black leading-[1.2] tracking-[-0.025em] text-white transition-colors duration-300 group-hover:text-amber-300 sm:text-2xl">
             {item.title}
-          </h2>
+          </h3>
 
           <p className="mt-4 line-clamp-3 text-sm font-medium leading-6 text-[#8592a6]">
             {item.excerpt}

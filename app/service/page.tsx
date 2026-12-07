@@ -374,7 +374,7 @@ export default async function ServicesIndex({
                 key={item.title}
                 className="rounded-2xl border border-border bg-surface p-6 card"
               >
-                <h2 className="font-semibold text-lg">{item.title}</h2>
+                <h3 className="font-semibold text-lg">{item.title}</h3>
                 <p className="mt-3 text-sm text-silver-base leading-relaxed">
                   {item.desc}
                 </p>

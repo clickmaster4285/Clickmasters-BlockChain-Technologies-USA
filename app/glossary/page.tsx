@@ -205,10 +205,11 @@ export default async function GlossaryPage({
                     <Image
                       src="/media/glossary-hero.webp"
                       alt="Blockchain and Web3 glossary illustration"
-                      fill
+                      width={1600}
+                      height={900}
                       priority
                       sizes="(max-width: 1024px) 100vw, 45vw"
-                      className="animate-glossary-float object-contain object-center drop-shadow-[0_30px_70px_rgba(0,0,0,0.45)]"
+                      className="absolute inset-0 h-full w-full animate-glossary-float object-contain object-center drop-shadow-[0_30px_70px_rgba(0,0,0,0.45)]"
                     />
                   </div>
 

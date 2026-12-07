@@ -34,6 +34,7 @@ import RelatedLinks from "@/components/RelatedLinks";
 import { splitHeading } from "@/lib/seo";
 import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
 import { withSupplementFaqs } from "@/lib/keyword-supplement";
+import { titleAlt } from "@/lib/alt-text";
 
 type HireDetailPageProps = {
   params: Promise<{
@@ -412,11 +413,12 @@ export default async function HireDetailPage({ params }: HireDetailPageProps) {
                   <div className="relative aspect-[4/4.35] overflow-hidden rounded-[1.6rem]">
                     <Image
                       src={heroImage}
-                      alt={hirePage.title}
-                      fill
+                      alt={titleAlt(hirePage.title)}
+                      width={1600}
+                      height={900}
                       priority
                       sizes="(max-width: 1024px) 100vw, 45vw"
-                      className="object-cover object-center opacity-85 transition-transform duration-[3500ms] hover:scale-105"
+                      className="absolute inset-0 h-full w-full object-cover object-center opacity-85 transition-transform duration-[3500ms] hover:scale-105"
                     />
 
                     <div className="absolute inset-0 bg-gradient-to-t from-bg-base via-bg-base/20 to-transparent" />

@@ -48,6 +48,7 @@ import BackToTop from "@/components/ui/BackToTop";
 
 import type { IndustryData } from "@/app/industries/[slug]/page";
 import { splitHeading } from "@/lib/seo";
+import { titleAlt } from "@/lib/alt-text";
 
 /* =========================================================
    Types
@@ -590,11 +591,12 @@ function IndustryHero({ industry }: { industry: IndustryData }) {
               <div className="relative aspect-[4/4.5] overflow-hidden rounded-[1.9rem]">
                 <Image
                   src={industry.image}
-                  alt={industry.title}
-                  fill
+                  alt={titleAlt(industry.title)}
+                  width={1600}
+                  height={900}
                   priority
                   sizes="(max-width: 1024px) 100vw, 46vw"
-                  className="industry-hero-image object-cover object-center"
+                  className="absolute inset-0 h-full w-full industry-hero-image object-cover object-center"
                 />
 
                 <div className="absolute inset-0 bg-gradient-to-t from-bg-base via-bg-base/5 to-transparent" />
@@ -1377,10 +1379,11 @@ function RelatedIndustries({ industries }: { industries: IndustryData[] }) {
               <div className="relative aspect-[16/10] overflow-hidden">
                 <Image
                   src={industry.image}
-                  alt={industry.title}
-                  fill
+                  alt={titleAlt(industry.title)}
+                  width={1600}
+                  height={900}
                   sizes="(max-width: 768px) 100vw, 33vw"
-                  className="object-cover opacity-80 transition-all duration-700 group-hover:scale-105 group-hover:opacity-100"
+                  className="absolute inset-0 h-full w-full object-cover opacity-80 transition-all duration-700 group-hover:scale-105 group-hover:opacity-100"
                 />
 
                 <div className="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent" />

@@ -56,6 +56,8 @@ import BackToTop from "@/components/ui/BackToTop";
 import type { LocationContentBlock, LocationEntry } from "@/lib/location";
 import { splitHeading } from "@/lib/seo";
 
+import { titleAlt } from "@/lib/alt-text";
+
 /* =========================================================
    Types
 ========================================================= */
@@ -1053,11 +1055,12 @@ function HeroVisual({
         <>
           <Image
             src={heroImage}
-            alt={heroTitle}
-            fill
+            alt={titleAlt(heroTitle)}
+            width={1600}
+            height={900}
             priority
             sizes="(max-width: 1024px) 100vw, 50vw"
-            className="object-cover transition-transform duration-[1600ms] hover:scale-105"
+            className="absolute inset-0 h-full w-full object-cover transition-transform duration-[1600ms] hover:scale-105"
           />
 
           <div className="absolute inset-0 bg-gradient-to-t from-bg-base via-bg-base/20 to-transparent" />
@@ -1487,10 +1490,11 @@ function RelatedLocationCard({ location }: { location: LocationEntry }) {
           <>
             <Image
               src={location.image}
-              alt={location.title}
-              fill
+              alt={titleAlt(location.title)}
+              width={1600}
+              height={900}
               sizes="(max-width: 768px) 100vw, 33vw"
-              className="object-cover transition-transform duration-700 group-hover:scale-110"
+              className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
             />
 
             <div className="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent" />

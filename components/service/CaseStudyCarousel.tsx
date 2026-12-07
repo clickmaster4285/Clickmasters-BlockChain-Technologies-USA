@@ -6,6 +6,8 @@ import useEmblaCarousel from "embla-carousel-react";
 import Link from "next/link";
 import { useReducedMotion } from "framer-motion";
 
+import { titleAlt } from "@/lib/alt-text";
+
 type Slide = { title: string; blurb: string; image?: string };
 
 export default function CaseStudyCarousel({ slides }: { slides: Slide[] }) {
@@ -79,7 +81,7 @@ export default function CaseStudyCarousel({ slides }: { slides: Slide[] }) {
                   <div className="rounded-md overflow-hidden">
                     <Image
                       src={s.image}
-                      alt={s.title}
+                      alt={titleAlt(s.title)}
                       width={800}
                       height={420}
                       className="w-full h-auto object-cover"

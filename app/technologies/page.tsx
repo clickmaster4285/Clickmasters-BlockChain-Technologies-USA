@@ -201,9 +201,9 @@ export default function TechnologiesPage() {
                   <Icon className="h-5 w-5" />
                 </span>
 
-                <h2 className="mt-5 text-lg font-black text-text-primary">
+                <h3 className="mt-5 text-lg font-black text-text-primary">
                   {title}
-                </h2>
+                </h3>
 
                 <p className="mt-3 text-sm leading-7 text-silver">
                   {description}
@@ -257,9 +257,9 @@ export default function TechnologiesPage() {
                       Technology {String(index + 1).padStart(2, "0")}
                     </p>
 
-                    <h2 className="mt-3 text-2xl font-black leading-tight tracking-[-0.025em] text-text-primary transition-colors duration-300 group-hover:text-amber-base">
+                    <h3 className="mt-3 text-2xl font-black leading-tight tracking-[-0.025em] text-text-primary transition-colors duration-300 group-hover:text-amber-base">
                       {technology.name}
-                    </h2>
+                    </h3>
                   </div>
 
                   <div className="relative flex flex-1 flex-col p-7">

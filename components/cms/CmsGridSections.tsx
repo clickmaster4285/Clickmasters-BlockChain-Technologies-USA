@@ -15,6 +15,7 @@ import {
   type Settings,
 } from "./CmsSection";
 import { items, pick, safeHref, safeImage, type Content } from "./cmsContent";
+import { titleAlt } from "@/lib/alt-text";
 
 export type SectionProps = {
   c: Content;
@@ -598,7 +599,7 @@ export function CmsPostsSection({
             {p.image ? (
               <CmsImg
                 src={p.image}
-                alt={p.title}
+                alt={titleAlt(p.title)}
                 className="aspect-[16/10] w-full object-cover"
               />
             ) : (

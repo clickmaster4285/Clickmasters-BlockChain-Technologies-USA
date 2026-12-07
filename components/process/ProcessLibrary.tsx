@@ -4,6 +4,7 @@ import { ArrowRight } from "lucide-react";
 
 import { getContentPage } from "@/data/content-pages";
 import { getProcessCards } from "@/lib/process";
+import { titleAlt } from "@/lib/alt-text";
 
 /**
  * The /process guide library: every process guide as a card on one page.
@@ -48,10 +49,11 @@ export default function ProcessLibrary() {
                 <div className="relative aspect-[16/8] overflow-hidden bg-slate-100">
                   <Image
                     src={item.image}
-                    alt={`${item.title} cover image`}
-                    fill
+                    alt={titleAlt(item.title, "cover image")}
+                    width={1600}
+                    height={900}
                     sizes="(max-width: 640px) 100vw, 40vw"
-                    className="object-cover transition-transform duration-700 group-hover:scale-105"
+                    className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                 </div>
               )}

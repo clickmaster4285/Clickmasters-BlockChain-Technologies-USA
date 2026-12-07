@@ -15,6 +15,8 @@ import {
 import type { NormalizedProcessEntry } from "@/lib/process";
 import { splitHeading } from "@/lib/seo";
 
+import { titleAlt } from "@/lib/alt-text";
+
 /* =========================================================
    Types
 ========================================================= */
@@ -288,11 +290,12 @@ export default function ProcessHero({
                   <>
                     <Image
                       src={heroImage}
-                      alt={process.hero.title}
-                      fill
+                      alt={titleAlt(process.hero.title)}
+                      width={1600}
+                      height={900}
                       priority={priority}
                       sizes="(max-width: 1024px) 100vw, 48vw"
-                      className="object-cover"
+                      className="absolute inset-0 h-full w-full object-cover"
                     />
 
                     <div className="absolute inset-0 bg-gradient-to-t from-bg-base via-transparent to-transparent" />
