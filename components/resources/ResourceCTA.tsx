@@ -3,6 +3,8 @@
 import { FormEvent, useState } from "react";
 import Link from "next/link";
 import { sendContactMail } from "@/app/actions/sendMail";
+import { FormConsentNote } from "@/components/legal/FormConsentNote";
+import { currentSourcePage, trackEvent } from "@/lib/analytics";
 import {
   ArrowRight,
   Check,
@@ -74,6 +76,10 @@ export default function ResourceCTA({
         referrer: document.referrer,
       });
       if (result.ok) {
+        trackEvent("generate_lead", {
+          form_id: "resource_updates",
+          source_page: currentSourcePage(),
+        });
         setStatus("success");
         setEmail("");
       } else {
@@ -192,6 +198,7 @@ export default function ResourceCTA({
                     : "Join Resource Updates"}
                   <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
                 </button>
+                <FormConsentNote className="mt-3" />
 
                 {status === "success" && (
                   <p className="mt-3 flex items-center gap-2 text-xs font-bold text-emerald-base">

@@ -217,7 +217,7 @@ export const PAGES = [
         alt: "Diagram showing which product components belong in a smart contract and which stay off-chain",
       },
       {
-        heading: "Programming Languages and Blockchain Networks",
+        heading: "Solidity, Rust and Go: Smart Contract Languages and Networks",
         file: "smart-contract-languages-by-blockchain.webp",
         alt: "Smart contract programming languages mapped to the blockchain networks they run on",
       },

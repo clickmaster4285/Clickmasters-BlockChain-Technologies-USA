@@ -4,6 +4,12 @@ export const siteConfig = {
   description:
     "Blockchain and Web3 development services covering smart contracts, decentralized applications, crypto wallets, and enterprise systems.",
   logo: "/media/logo.webp",
+  /** Sales line shared with the ClickMasters sister sites (same WhatsApp number). */
+  phone: {
+    display: "+1 (325) 202-4074",
+    e164: "+13252024074",
+  },
+  email: "sales@clickmastersblockchaintechnologies.com",
   /**
    * Default social-share / structured-data image, used whenever a page has no
    * image of its own (or its configured image file does not exist). The logo

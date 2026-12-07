@@ -54,6 +54,7 @@ import { getToolBySlug } from "@/lib/tools";
 import { getServiceBySlug } from "@/data/services";
 import { getBlogBySlug } from "@/data/blogs";
 import { getListingPagePaths } from "@/lib/listing-pagination";
+import { INDEXABLE_LISTING_CATEGORIES } from "@/config/listing-categories";
 
 export const SITE_URL = siteConfig.url.replace(/\/$/, "");
 
@@ -292,6 +293,16 @@ export async function getSitemapUrls(
   for (const { section, path: p } of getListingPagePaths()) {
     if (sectionOf(`/${section}`) !== name || !listable(p)) continue;
     urls.push({ loc: toLoc(p), changefreq: "weekly", priority: 0.4 });
+  }
+  // Category landing pages (/templates/category/development, …) that are
+  // indexable and self-canonical; thinner categories 301 to the hub instead.
+  for (const [hub, slugs] of Object.entries(INDEXABLE_LISTING_CATEGORIES)) {
+    if (sectionOf(hub) !== name) continue;
+    for (const slug of slugs) {
+      const p = `${hub}/category/${slug}`;
+      if (!listable(p)) continue;
+      urls.push({ loc: toLoc(p), changefreq: "weekly", priority: 0.5 });
+    }
   }
   if (name === "main") {
     // Homepage first.

@@ -1,3 +1,4 @@
+import { faqPageSchema } from "@/lib/schema-primitives";
 import { createPageMetadata } from "@/lib/cms/page-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -87,47 +88,22 @@ export default async function FAQDetailPage({ params }: FAQDetailPageProps) {
 
   const relatedFAQs = getRelatedFAQs(faq.slug, faq.category, 3);
 
-  const faqSchema = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity:
-      faq.faqs.length > 0
-        ? (
-            withSupplementFaqs(faq.faqs, `/faqs/${slug}`) as {
-              question: string;
-              answer: string;
-            }[]
-          ).map((item) => ({
-            "@type": "Question",
-            name: item.question,
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: item.answer,
-            },
-          }))
-        : [
-            {
-              "@type": "Question",
-              name: faq.title,
-              acceptedAnswer: {
-                "@type": "Answer",
-                text: faq.excerpt,
-              },
-            },
-          ],
-  };
+  // FAQPage only when there are at least 3 Q&A pairs (see faqPageSchema).
+  const faqSchema = faqPageSchema(withSupplementFaqs(faq.faqs, `/faqs/${slug}`));
 
   return (
     <>
       <Navbar />
 
       <main className="min-h-screen overflow-hidden bg-bg-base text-text-primary">
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(faqSchema),
-          }}
-        />
+        {faqSchema && (
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify(faqSchema),
+            }}
+          />
+        )}
 
         <section className="relative bg-gradient-to-b from-bg-base via-amber-base/5 to-bg-base pb-14 pt-28 sm:pt-32">
           <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(rgba(100,116,139,0.055)_1px,transparent_1px),linear-gradient(90deg,rgba(100,116,139,0.055)_1px,transparent_1px)] bg-[size:70px_70px] opacity-60" />

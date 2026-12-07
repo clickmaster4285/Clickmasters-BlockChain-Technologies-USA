@@ -4,6 +4,8 @@ import { useState, type FormEvent } from "react";
 import { CircleAlert, CircleCheckBig, LoaderCircle, Send } from "lucide-react";
 
 import { sendContactMail } from "@/app/actions/sendMail";
+import { FormConsentNote } from "@/components/legal/FormConsentNote";
+import { currentSourcePage, trackEvent } from "@/lib/analytics";
 
 type Status = "idle" | "loading" | "success" | "error";
 
@@ -51,6 +53,10 @@ export default function ServiceEnquiryForm({
         throw new Error(result.error || "Unable to submit your enquiry.");
       }
 
+      trackEvent("generate_lead", {
+        form_id: "service_enquiry",
+        source_page: currentSourcePage(),
+      });
       setStatus("success");
       form.reset();
     } catch (error) {
@@ -191,6 +197,7 @@ export default function ServiceEnquiryForm({
             </>
           )}
         </button>
+        <FormConsentNote />
       </form>
     </div>
   );

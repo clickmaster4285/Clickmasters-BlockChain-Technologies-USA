@@ -19,9 +19,15 @@ import {
 } from "@/lib/listicles";
 import RelatedLinks from "@/components/RelatedLinks";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { faqPageSchema } from "@/lib/structured-data";
+import { articleSchema, faqPageSchema } from "@/lib/structured-data";
 import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
 import { withSupplementFaqs } from "@/lib/keyword-supplement";
+
+// Every slug comes from the data file and is pre-rendered at build time;
+// unknown slugs 404 without rendering. Pages refresh in the background every
+// 5 minutes (matches the ERP/CMS overlay cache), never per request.
+export const dynamicParams = false;
+export const revalidate = 300;
 
 export async function generateStaticParams() {
   return getAllListicles().map((item) => ({
@@ -65,7 +71,20 @@ export default async function SingleListiclePage({
   return (
     <div className="min-h-screen bg-background text-foreground">
       <Navbar />
-      <JsonLd data={faqPageSchema(withSupplementFaqs(item.faqs, `/listicles/${slug}`))} />
+      <JsonLd
+        data={[
+          articleSchema({
+            headline: item.title,
+            description: item.excerpt || item.hero?.description,
+            path: `/listicles/${item.slug || slug}`,
+            image: item.image,
+            datePublished: item.date,
+            dateModified: item.dateModified || item.date,
+            author: item.author,
+          }),
+          faqPageSchema(withSupplementFaqs(item.faqs, `/listicles/${slug}`)),
+        ]}
+      />
 
       <main className="relative overflow-hidden bg-gradient-to-b from-bg-base via-surface/40 to-bg-base pt-32 pb-24">
         <div className="pointer-events-none absolute left-[-14rem] top-[-10rem] h-[32rem] w-[32rem] rounded-full bg-amber-base/10 blur-3xl" />

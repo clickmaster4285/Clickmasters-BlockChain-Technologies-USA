@@ -3,6 +3,8 @@
 // project's own diagram, a results ledger built from the study's results
 // table, numbered chapters, and a sticky spec sheet.
 
+import { faqPageSchema } from "@/lib/schema-primitives";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { createPageMetadata } from "@/lib/cms/page-metadata";
 import Image from "next/image";
 import Link from "next/link";
@@ -917,22 +919,11 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
         <RelatedLinks type="case-studies" slug={slug} />
       </main>
 
-      {faqs.length > 0 && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "FAQPage",
-              mainEntity: faqs.map((f) => ({
-                "@type": "Question",
-                name: f.question,
-                acceptedAnswer: { "@type": "Answer", text: f.text },
-              })),
-            }),
-          }}
-        />
-      )}
+      <JsonLd
+        data={faqPageSchema(
+          faqs.map((f) => ({ question: f.question, answer: f.text })),
+        )}
+      />
 
       <Footer />
       <BackToTop />

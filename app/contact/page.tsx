@@ -13,6 +13,8 @@ import {
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { sendContactMail } from "@/app/actions/sendMail";
+import { FormConsentNote } from "@/components/legal/FormConsentNote";
+import { currentSourcePage, trackEvent } from "@/lib/analytics";
 
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -95,6 +97,10 @@ export default function ContactPage() {
         throw new Error(result.error || "Unable to submit your message.");
       }
 
+      trackEvent("generate_lead", {
+        form_id: "contact_page",
+        source_page: currentSourcePage(),
+      });
       setStatus("success");
       form.reset();
       setProjectType("");
@@ -304,6 +310,7 @@ export default function ContactPage() {
                     </>
                   )}
                 </button>
+                <FormConsentNote />
               </div>
             </form>
 

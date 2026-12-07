@@ -1,5 +1,6 @@
 // app/hire/[slug]/page.tsx
 
+import { faqPageSchema } from "@/lib/schema-primitives";
 import { createPageMetadata } from "@/lib/cms/page-metadata";
 import Image from "next/image";
 import Link from "next/link";
@@ -241,26 +242,9 @@ export default async function HireDetailPage({ params }: HireDetailPageProps) {
   const heroImage = hirePage.image;
   const heroSkills = hirePage.credibility.slice(0, 3);
 
-  const faqSchema =
-    withSupplementFaqs(hirePage.faqs, `/hire/${slug}`).length > 0
-      ? {
-          "@context": "https://schema.org",
-          "@type": "FAQPage",
-          mainEntity: (
-            withSupplementFaqs(hirePage.faqs, `/hire/${slug}`) as {
-              question: string;
-              answer: string;
-            }[]
-          ).map((faq) => ({
-            "@type": "Question",
-            name: faq.question,
-            acceptedAnswer: {
-              "@type": "Answer",
-              text: faq.answer,
-            },
-          })),
-        }
-      : null;
+  const faqSchema = faqPageSchema(
+    withSupplementFaqs(hirePage.faqs, `/hire/${slug}`),
+  );
 
   const serviceSchema = {
     "@context": "https://schema.org",

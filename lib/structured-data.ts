@@ -48,10 +48,9 @@ const organizationReference = {
 /**
  * Organization facts.
  *
- * TODO(BCT-03): add verified NAP (address, telephone) here and official profile
- * URLs to `siteConfig.sameAs` once the canonical business details are
- * confirmed. Do not add unverified values — inconsistent NAP data hurts more
- * than it helps.
+ * The telephone is the sales line shared with the ClickMasters sister sites.
+ * Address, founder and official profile URLs (`siteConfig.sameAs`) are not
+ * in the repo yet; add them only once the business confirms them.
  */
 export function organizationSchema(): JsonLdObject {
   return {
@@ -63,7 +62,19 @@ export function organizationSchema(): JsonLdObject {
     logo: organizationLogo,
     image: absoluteUrl(siteConfig.shareImage.path),
     description: siteConfig.description,
-    email: "sales@clickmastersblockchaintechnologies.com",
+    email: siteConfig.email,
+    telephone: siteConfig.phone.e164,
+    contactPoint: [
+      {
+        "@type": "ContactPoint",
+        contactType: "sales",
+        telephone: siteConfig.phone.e164,
+        email: siteConfig.email,
+        url: `${siteConfig.url}/contact`,
+        areaServed: "US",
+        availableLanguage: ["English"],
+      },
+    ],
     ...(sameAs.length > 0 ? { sameAs } : {}),
   };
 }

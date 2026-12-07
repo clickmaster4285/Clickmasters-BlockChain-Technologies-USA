@@ -27,7 +27,7 @@ We build on Ethereum and EVM-compatible networks in Solidity and Vyper, on Solan
 
 ---
 
-## Who Hires a Smart Contract Development Company and Why
+## Smart Contract Development Company for Tokens, DeFi and Enterprise
 
 Most projects that reach us fall into one of five situations. Each needs a different kind of engineering attention.
 
@@ -133,7 +133,7 @@ If your contracts were written by another team or a freelancer who is no longer 
 
 ---
 
-## Programming Languages and Blockchain Networks
+## Solidity, Rust and Go: Smart Contract Languages and Networks
 
 Smart contract languages are not interchangeable. Each one targets a specific execution environment, so the network you choose determines the language, the tooling and the security model.
 
@@ -143,7 +143,7 @@ Smart contract languages are not interchangeable. Each one targets a specific ex
 | **Solana (SVM)** | Solana | Rust with the Anchor framework | High-throughput, low-fee applications such as trading, payments and consumer apps |
 | **Permissioned** | Hyperledger Fabric | Go chaincode | Private business networks where participants are known and data visibility is controlled |
 
-### Solidity and Vyper Smart Contract Development on EVM Chains
+### Solidity Smart Contract Development on EVM Chains
 
 Solidity is the most widely used smart contract language and our primary language for EVM work. Since version 0.8, arithmetic overflow causes a revert by default. We use `unchecked` blocks only where a bound has been proven, for example a loop counter. Custom errors replace revert strings to keep deployment and failure costs down. One Solidity codebase can be deployed across Ethereum and its Layer 2 networks. Each network still needs to be checked for differences in opcode support, block timing and gas pricing before deployment.
 

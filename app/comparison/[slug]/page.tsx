@@ -23,7 +23,11 @@ import { faqPageSchema } from "@/lib/structured-data";
 import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
 import { withSupplementFaqs } from "@/lib/keyword-supplement";
 
-export const dynamicParams = true;
+// Every slug comes from the data file and is pre-rendered at build time;
+// unknown slugs 404 without rendering. Pages refresh in the background every
+// 5 minutes (matches the ERP/CMS overlay cache), never per request.
+export const dynamicParams = false;
+export const revalidate = 300;
 
 export async function generateStaticParams() {
   return getAllComparisonArticles().map((item) => ({
