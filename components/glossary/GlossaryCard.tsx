@@ -35,9 +35,9 @@ export default function GlossaryCard({
         </div>
 
         {/* Title */}
-        <h2 className="text-2xl font-black leading-tight text-text-primary transition-colors duration-300 group-hover:text-amber-base">
+        <h3 className="text-2xl font-black leading-tight text-text-primary transition-colors duration-300 group-hover:text-amber-base">
           {item.term || item.title}
-        </h2>
+        </h3>
 
         {/* Definition */}
         <p className="mt-5 flex-1 text-sm leading-7 text-silver">

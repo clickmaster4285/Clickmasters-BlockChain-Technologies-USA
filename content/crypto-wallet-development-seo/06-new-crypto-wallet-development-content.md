@@ -8,7 +8,7 @@ Primary keyword: crypto wallet development
 Items marked [CONFIRM] need ClickMasters approval before publishing. Remove the markers once resolved.
 -->
 
-# Crypto Wallet Development: Secure, Scalable and User-Friendly Digital Asset Wallets
+# Crypto Wallet Development: Secure, Scalable Digital Asset Wallets
 
 **ClickMasters designs and builds cryptocurrency wallets around the decision that matters most: who controls the keys.** We engineer:
 - self-custody mobile wallets and in-app embedded wallets

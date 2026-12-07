@@ -2947,3 +2947,28 @@ Clickmasters-BlockChain-Technologies-USA
 ├─ tsconfig.json
 └─ tsconfig.tsbuildinfo
 ```
+
+## Analytics (Google Tag Manager)
+
+`app/layout.tsx` installs one GTM container. Its ID comes from
+`NEXT_PUBLIC_GTM_ID` (build-time env var) and falls back to the live
+container `GTM-M72R29ZN`. Do not add a second GTM or gtag snippet anywhere
+else; GA4 and any ad tags belong inside the container.
+
+Events are pushed to `window.dataLayer` through `trackEvent()` in
+`lib/analytics.ts` (never with personal data). Each carries `source_page`
+(path only) and usually `cta_location` or `form_id`.
+
+| Event | Fired by |
+| --- | --- |
+| `generate_lead` | Successful submit of the contact page, service enquiry, consulting, cost-estimate and resource-updates forms (`form_id` says which) |
+| `click_to_call` | `tel:` links in the header, mobile menu and footer |
+| `click_to_email` | Footer `mailto:` link |
+| `whatsapp_click` | Floating WhatsApp button |
+| `chat_start` | Reserved. The site has no live-chat widget yet; fire it from the widget's start callback when one is added |
+| `calendar_booking` | Reserved. The site has no booking calendar yet; fire it from the booking-confirmed callback when one is added |
+| `consulting_cta_click`, `consulting_contact_click`, `consulting_form_start`, `consulting_form_error` | Consulting page funnel |
+
+In GTM, create a Custom Event trigger per event name and a GA4 Event tag that
+forwards it (mark `generate_lead`, `click_to_call` and `whatsapp_click` as key
+events in GA4).

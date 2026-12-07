@@ -3,6 +3,8 @@
 // project's own diagram, a results ledger built from the study's results
 // table, numbered chapters, and a sticky spec sheet.
 
+import { faqPageSchema } from "@/lib/schema-primitives";
+import { JsonLd } from "@/components/seo/JsonLd";
 import { createPageMetadata } from "@/lib/cms/page-metadata";
 import Image from "next/image";
 import Link from "next/link";
@@ -24,6 +26,7 @@ import {
   type Inline,
 } from "@/data/content-pages";
 import type { CSSProperties, ReactNode } from "react";
+import { titleAlt } from "@/lib/alt-text";
 
 type CaseStudyPageProps = {
   params: Promise<{ slug: string }>;
@@ -590,16 +593,23 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
                   <span className="rounded-full border border-white/15 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.16em] text-slate-300">
                     {caseStudy.service}
                   </span>
+                  {/* Stated up front, not only in the footer note: this is an
+                      illustrative scenario with modeled figures. */}
+                  <span className="rounded-full border border-[var(--cs-accent)]/60 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.16em] text-[var(--cs-accent)]">
+                    Illustrative case study
+                  </span>
                 </div>
 
                 <h1 className="mt-6 text-4xl font-black leading-[1.04] tracking-[-0.035em] sm:text-5xl lg:text-[3.6rem]">
                   {heading}
-                  {continuation && (
-                    <span className="mt-3 block text-2xl font-bold leading-snug tracking-[-0.01em] text-[var(--cs-accent)] sm:text-3xl">
-                      {continuation}
-                    </span>
-                  )}
                 </h1>
+                {/* The scenario line sits under the H1, not inside it, so the
+                    H1 stays a short topic (Dec 2026 audit S3). */}
+                {continuation && (
+                  <p className="mt-3 text-2xl font-bold leading-snug tracking-[-0.01em] text-[var(--cs-accent)] sm:text-3xl">
+                    {continuation}
+                  </p>
+                )}
 
                 <div
                   className={`cs-intro mt-6 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg [&_a]:text-[var(--cs-accent)] [&_a]:underline [&_b]:text-white [&_strong]:text-white ${DARK_VARS}`}
@@ -646,10 +656,14 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
                   <div className="relative aspect-[16/9]">
                     <Image
                       {...caseStudyImageProps(caseStudy.image, "full")}
-                      alt={`${heading}: system flow and headline results`}
-                      fill
+                      alt={titleAlt(
+                        heading,
+                        "system flow and headline results",
+                      )}
+                      width={1600}
+                      height={900}
                       priority
-                      className="object-cover"
+                      className="absolute inset-0 h-full w-full object-cover"
                       sizes="(max-width: 1024px) 100vw, 46vw"
                     />
                   </div>
@@ -826,7 +840,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
                     Next case files
                   </p>
                   <h2 className="mt-2 text-3xl font-black tracking-[-0.02em] text-text-primary">
-                    More client projects
+                    More illustrative case studies
                   </h2>
                 </div>
                 <Link
@@ -848,9 +862,10 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
                       <div className="relative aspect-[16/9] overflow-hidden rounded-xl bg-[var(--cs-hero)]">
                         <Image
                           {...caseStudyImageProps(item.image, "card")}
-                          alt=""
-                          fill
-                          className="object-cover transition-transform duration-500 group-hover:scale-105"
+                          alt={titleAlt(item.title, "cover image")}
+                          width={1600}
+                          height={900}
+                          className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                           sizes="200px"
                         />
                       </div>
@@ -904,22 +919,11 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
         <RelatedLinks type="case-studies" slug={slug} />
       </main>
 
-      {faqs.length > 0 && (
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "FAQPage",
-              mainEntity: faqs.map((f) => ({
-                "@type": "Question",
-                name: f.question,
-                acceptedAnswer: { "@type": "Answer", text: f.text },
-              })),
-            }),
-          }}
-        />
-      )}
+      <JsonLd
+        data={faqPageSchema(
+          faqs.map((f) => ({ question: f.question, answer: f.text })),
+        )}
+      />
 
       <Footer />
       <BackToTop />

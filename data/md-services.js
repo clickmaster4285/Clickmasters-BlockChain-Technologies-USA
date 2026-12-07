@@ -645,7 +645,7 @@ const mdServices = [
           "### H1: Blockchain Development Services That Deliver Business Outcomes — Not Just Code\n\n**H2: Since 2014, we have delivered 1,000+ blockchain projects across finance, real estate, and enterprise. We build systems that reduce cost, eliminate intermediaries, and create defensible competitive advantage.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n**[BUTTON] Download Our Capability Deck →*",
         bullets: [
           "✦ Founded 2014 — 11+ years of blockchain delivery",
-          "✦ 1,000+ projects completed across 4 continents",
+          "✦ 1,000+ projects completed since 2014",
           "✦ Clients in real estate, finance, supply chain, and enterprise",
           "✦ End-to-end delivery: strategy → architecture → development → launch → support",
         ],
@@ -658,7 +658,7 @@ const mdServices = [
       {
         heading: "SECTION 2: THE CLICKMASTERS METHODOLOGY",
         content:
-          "### H2: The ANCHOR Framework — Our 11-Year Blockchain Delivery Methodology\n\nAfter delivering over 1,000 blockchain projects, we formalized what works into a repeatable delivery system. We call it the ANCHOR Framework:\n\n**A — Audit:*\n**N — Navigate:*\n**C — Choose:*\n**H — Harden:*\n**O — Operate:*\n**R — Release:*\n---",
+          "### H2: The ANCHOR Framework — Our Blockchain Delivery Methodology\n\nAfter delivering over 1,000 blockchain projects, we formalized what works into a repeatable delivery system. We call it the ANCHOR Framework:\n\n**A — Audit:*\n**N — Navigate:*\n**C — Choose:*\n**H — Harden:*\n**O — Operate:*\n**R — Release:*\n---",
       },
       {
         heading: "SECTION 3: WHAT WE BUILD",
@@ -761,7 +761,7 @@ const mdServices = [
     category: "service",
     trustIndicators: [
       "Founded 2014 — 11+ years of blockchain delivery",
-      "1,000+ projects completed across 4 continents",
+      "1,000+ projects completed since 2014",
       "Clients in real estate, finance, supply chain, and enterprise",
       "End-to-end delivery: strategy → architecture → development → launch → support",
     ],
@@ -1981,7 +1981,7 @@ const mdServices = [
     meta: {
       url: "/crypto-derivatives-exchange/",
       title:
-        "Crypto Derivatives Exchange Architecture — Perpetuals and Options Infrastructure | Clickmasters",
+        "Crypto Derivatives Exchange Architecture — Perpetuals and Options Infrastructure",
       primaryKeyword: "crypto derivatives exchange development",
       secondaryKeywords: [
         "build crypto derivatives exchange",
@@ -2280,7 +2280,7 @@ const mdServices = [
     meta: {
       url: "/ens-integration-guide/",
       title:
-        "ENS Integration Guide — Ethereum Name Service for dApps | Clickmasters",
+        "ENS Integration Guide — Ethereum Name Service for dApps",
       primaryKeyword: "ENS integration guide",
       secondaryKeywords: [
         "Ethereum Name Service integration",
@@ -3882,7 +3882,7 @@ const mdServices = [
     meta: {
       url: "/blockchain-development-agriculture/",
       title:
-        "Blockchain Development for Agriculture — Supply Chain, Traceability, and Carbon Credits | Clickmasters",
+        "Blockchain Development for Agriculture — Supply Chain, Traceability, and Carbon Credits",
       primaryKeyword: "blockchain development agriculture",
       secondaryKeywords: [
         "agricultural blockchain solutions",
@@ -4192,7 +4192,7 @@ const mdServices = [
     meta: {
       url: "/gamefi-anti-cheat-architecture/",
       title:
-        "GameFi Anti-Cheat Architecture — Verifiable Game Outcomes on Blockchain | Clickmasters",
+        "GameFi Anti-Cheat Architecture — Verifiable Game Outcomes on Blockchain",
       primaryKeyword: "GameFi anti-cheat blockchain",
       secondaryKeywords: [
         "blockchain game cheating prevention",
@@ -4306,7 +4306,7 @@ const mdServices = [
     meta: {
       url: "/gamefi-play-to-earn-tax/",
       title:
-        "GameFi Play-to-Earn Tax Implications — US Reporting for Web3 Game Rewards | Clickmasters",
+        "GameFi Play-to-Earn Tax Implications — US Reporting for Web3 Game Rewards",
       primaryKeyword: "play to earn crypto tax US",
       secondaryKeywords: [
         "GameFi tax reporting",
@@ -4850,7 +4850,7 @@ const mdServices = [
     meta: {
       url: "/defi-governance-attacks/",
       title:
-        "DeFi Governance Attack Vectors and Defense Architecture | Clickmasters",
+        "DeFi Governance Attack Vectors and Defense Architecture",
       primaryKeyword: "DeFi governance attack defense",
       secondaryKeywords: [
         "governance attack vectors blockchain",
@@ -5072,7 +5072,7 @@ const mdServices = [
     meta: {
       url: "/the-graph-subgraph-development/",
       title:
-        "The Graph Protocol Advanced — Custom Subgraph Development | Clickmasters",
+        "The Graph Protocol Advanced — Custom Subgraph Development",
       primaryKeyword: "The Graph subgraph development",
       secondaryKeywords: [
         "build custom subgraph",
@@ -6894,7 +6894,7 @@ const mdServices = [
     meta: {
       url: "/nft-marketplace-aggregator/",
       title:
-        "NFT Marketplace Aggregator Architecture — Multi-Platform Routing | Clickmasters",
+        "NFT Marketplace Aggregator Architecture — Multi-Platform Routing",
       primaryKeyword: "NFT marketplace aggregator development",
       secondaryKeywords: [
         "build NFT aggregator",
@@ -7631,7 +7631,7 @@ const mdServices = [
       },
       {
         question:
-          "Q2: Why do some contracts use address(0) for burns instead of token.burn()?",
+          "Q2: Why burn to address(0) instead of calling token.burn()?",
         answer:
           "Sending to address(0) works for tokens that don't implement a burn function. Tokens with built-in burn functions are preferable as they reduce totalSupply, which affects share pricing calculations in vaults and governance power calculations.",
       },
@@ -8114,7 +8114,7 @@ const mdServices = [
     meta: {
       url: "/enterprise-blockchain-retail/",
       title:
-        "Enterprise Blockchain for Retail — Loyalty, Supply Chain, and Payments | Clickmasters",
+        "Enterprise Blockchain for Retail — Loyalty, Supply Chain, and Payments",
       primaryKeyword: "enterprise blockchain retail",
       secondaryKeywords: [
         "retail blockchain solutions",
@@ -8912,7 +8912,7 @@ const mdServices = [
       },
       {
         question:
-          "Q2: Why do some contracts use address(0) for burns instead of token.burn()?",
+          "Q2: Why burn to address(0) instead of calling token.burn()?",
         answer:
           "Sending to address(0) works for tokens that don't implement a burn function. Tokens with built-in burn functions are preferable as they reduce totalSupply, which affects share pricing calculations in vaults and governance power calculations.",
       },
@@ -9102,7 +9102,7 @@ const mdServices = [
     meta: {
       url: "/nft-metadata-architecture/",
       title:
-        "NFT Metadata Architecture — On-Chain, IPFS, and Arweave Compared | Clickmasters",
+        "NFT Metadata Architecture — On-Chain, IPFS, and Arweave Compared",
       primaryKeyword: "NFT metadata architecture",
       secondaryKeywords: [
         "NFT metadata storage",
@@ -9477,7 +9477,7 @@ const mdServices = [
     meta: {
       url: "/rwa-tokenization-infrastructure/",
       title:
-        "RWA (Real World Asset) Tokenization Infrastructure — Technical Architecture | Clickmasters",
+        "RWA (Real World Asset) Tokenization Infrastructure — Technical Architecture",
       primaryKeyword: "RWA tokenization infrastructure",
       secondaryKeywords: [
         "real world asset tokenization technical",
@@ -9642,7 +9642,7 @@ const mdServices = [
     meta: {
       url: "/crypto-wallet-transaction-signing/",
       title:
-        "Crypto Wallet Transaction Signing — Secure Architecture | Clickmasters",
+        "Crypto Wallet Transaction Signing — Secure Architecture",
       primaryKeyword: "crypto wallet transaction signing",
       secondaryKeywords: [
         "how wallet signs transactions",
@@ -9893,7 +9893,7 @@ const mdServices = [
     meta: {
       url: "/crypto-exchange-risk-management/",
       title:
-        "Crypto Exchange Risk Management System Architecture | Clickmasters",
+        "Crypto Exchange Risk Management System Architecture",
       primaryKeyword: "crypto exchange risk management",
       secondaryKeywords: [
         "exchange risk management system",
@@ -10357,7 +10357,7 @@ const mdServices = [
     meta: {
       url: "/gamefi-scholarship-system/",
       title:
-        "GameFi Scholarship System Architecture — Smart Contract Implementation | Clickmasters",
+        "GameFi Scholarship System Architecture — Smart Contract Implementation",
       primaryKeyword: "GameFi scholarship system",
       secondaryKeywords: [
         "NFT scholarship smart contract",
@@ -10660,7 +10660,7 @@ const mdServices = [
     meta: {
       url: "/nft-fractionalization/",
       title:
-        "NFT Fractionalization Architecture — ERC-20 Shares for High-Value NFTs | Clickmasters",
+        "NFT Fractionalization Architecture — ERC-20 Shares for High-Value NFTs",
       primaryKeyword: "NFT fractionalization",
       secondaryKeywords: [
         "fractional NFT smart contract",
@@ -10889,7 +10889,7 @@ const mdServices = [
     meta: {
       url: "/social-recovery-wallet/",
       title:
-        "Social Recovery Wallet Architecture — Losing Seed Phrases Without Losing Funds | Clickmasters",
+        "Social Recovery Wallet Architecture — Losing Seed Phrases Without Losing Funds",
       primaryKeyword: "social recovery wallet",
       secondaryKeywords: [
         "wallet social recovery blockchain",
@@ -11041,7 +11041,7 @@ const mdServices = [
     meta: {
       url: "/defi-liquidation-engine-architecture/",
       title:
-        "DeFi Liquidation Engine Architecture — Complete Technical Guide | Clickmasters",
+        "DeFi Liquidation Engine Architecture — Complete Technical Guide",
       primaryKeyword: "DeFi liquidation engine",
       secondaryKeywords: [
         "liquidation mechanism DeFi",
@@ -11651,7 +11651,7 @@ const mdServices = [
     meta: {
       url: "/enterprise-blockchain-architecture/",
       title:
-        "Enterprise Blockchain Architecture — Multi-Organization Networks | Clickmasters",
+        "Enterprise Blockchain Architecture — Multi-Organization Networks",
       primaryKeyword: "enterprise blockchain architecture",
       secondaryKeywords: [
         "enterprise blockchain design",
@@ -12217,7 +12217,7 @@ const mdServices = [
     meta: {
       url: "/web3-application-architecture/",
       title:
-        "Web3 Application Architecture — The Complete Technical Stack | Clickmasters",
+        "Web3 Application Architecture — The Complete Technical Stack",
       primaryKeyword: "Web3 application architecture",
       secondaryKeywords: [
         "dApp technical architecture",
@@ -12524,7 +12524,7 @@ const mdServices = [
     meta: {
       url: "/crypto-exchange-market-microstructure/",
       title:
-        "Crypto Exchange Market Microstructure — Bid-Ask Spread, Depth, and Execution Quality | Clickmasters",
+        "Crypto Exchange Market Microstructure — Bid-Ask Spread, Depth, and Execution Quality",
       primaryKeyword: "crypto exchange market microstructure",
       secondaryKeywords: [
         "exchange order book depth",
@@ -12804,7 +12804,7 @@ const mdServices = [
     meta: {
       url: "/defi-protocol-revenue-models/",
       title:
-        "DeFi Protocol Revenue Models — Fee Architecture and Sustainability | Clickmasters",
+        "DeFi Protocol Revenue Models — Fee Architecture and Sustainability",
       primaryKeyword: "DeFi protocol revenue models",
       secondaryKeywords: [
         "how DeFi protocols make money",
@@ -13135,7 +13135,7 @@ const mdServices = [
     meta: {
       url: "/enterprise-blockchain-governance/",
       title:
-        "Enterprise Blockchain Governance Design — Consortium Structure and Rules | Clickmasters",
+        "Enterprise Blockchain Governance Design — Consortium Structure and Rules",
       primaryKeyword: "enterprise blockchain governance",
       secondaryKeywords: [
         "blockchain consortium governance",
@@ -13294,7 +13294,7 @@ const mdServices = [
     meta: {
       url: "/hyperledger-fabric-network-setup/",
       title:
-        "Hyperledger Fabric Network Setup — Production Deployment Guide | Clickmasters",
+        "Hyperledger Fabric Network Setup — Production Deployment Guide",
       primaryKeyword: "Hyperledger Fabric network setup",
       secondaryKeywords: [
         "deploy Hyperledger Fabric production",
@@ -13497,7 +13497,7 @@ const mdServices = [
     meta: {
       url: "/erc-4337-account-abstraction-implementation/",
       title:
-        "Account Abstraction ERC-4337 — Production Implementation Guide | Clickmasters",
+        "Account Abstraction ERC-4337 — Production Implementation Guide",
       primaryKeyword: "ERC-4337 account abstraction implementation",
       secondaryKeywords: [
         "account abstraction production",
@@ -13628,7 +13628,7 @@ const mdServices = [
     meta: {
       url: "/defi-liquidation-bot-architecture/",
       title:
-        "DeFi Liquidation Bot Architecture — Building a Production Keeper | Clickmasters",
+        "DeFi Liquidation Bot Architecture — Building a Production Keeper",
       primaryKeyword: "DeFi liquidation bot architecture",
       secondaryKeywords: [
         "how to build liquidation bot",
@@ -13851,7 +13851,7 @@ const mdServices = [
     slug: "to_30_service_variants",
     meta: {
       url: "/smart-contract-audit/",
-      title: "Smart Contract Audit Services | Clickmasters",
+      title: "Smart Contract Audit Services",
       primaryKeyword: "smart contract audit services",
       secondaryKeywords: [
         "smart contract security audit",
@@ -14774,7 +14774,7 @@ const mdServices = [
     meta: {
       url: "/defi-mev-protection/",
       title:
-        "MEV Protection Architecture — Building MEV-Resistant DeFi Protocols | Clickmasters",
+        "MEV Protection Architecture — Building MEV-Resistant DeFi Protocols",
       primaryKeyword: "MEV protection DeFi",
       secondaryKeywords: [
         "MEV resistant protocol",
@@ -15004,7 +15004,7 @@ const mdServices = [
     meta: {
       url: "/hire-solidity-developer/",
       title:
-        "Hire a Solidity Developer — Vetting Guide and Interview Questions | Clickmasters",
+        "Hire a Solidity Developer — Vetting Guide and Interview Questions",
       primaryKeyword: "hire Solidity developer",
       secondaryKeywords: [
         "Solidity developer for hire",

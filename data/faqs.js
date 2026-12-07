@@ -262,7 +262,7 @@ const faqHubs = [
       },
       {
         type: "heading",
-        text: "Q2: What is the difference between a spot exchange and derivatives exchange?",
+        text: "Q2: Spot vs derivatives exchange: what is the difference?",
       },
       {
         type: "paragraph",
@@ -349,7 +349,7 @@ const faqHubs = [
       },
       {
         type: "heading",
-        text: "Q2: Why do some contracts use address(0) for burns instead of token.burn()?",
+        text: "Q2: Why burn to address(0) instead of calling token.burn()?",
       },
       {
         type: "paragraph",
@@ -962,7 +962,7 @@ const faqHubs = [
     id: 15,
     slug: "blockchain-glossary-defi-protocol-architecture",
     title:
-      "Blockchain Glossary — DeFi Protocol Architecture Terms for Senior Engineers",
+      "Blockchain Glossary: DeFi Protocol Architecture Terms",
     excerpt:
       "Abstract Account, Clone Factory, Dead Shares, Flash Accounting, Hook, Reentrancy Guard, and more — deep technical glossary for protocol engineers.",
     category: "Glossary",
@@ -973,7 +973,7 @@ const faqHubs = [
     hero: {
       badge: "GLOSSARY",
       title:
-        "Blockchain Glossary — DeFi Protocol Architecture Terms for Senior Engineers",
+        "Blockchain Glossary: DeFi Protocol Architecture Terms",
       description:
         "Abstract Account, Clone Factory, Dead Shares, Flash Accounting, Hook, Reentrancy Guard, and more — deep technical glossary for protocol engineers.",
     },

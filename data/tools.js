@@ -571,7 +571,7 @@ export const tools = [
     id: 4,
     slug: "blockchain-development-by-industry",
     title:
-      "Blockchain Development Services: Industry-Specific Pages Index | Clickmasters",
+      "Blockchain Development Services: Industry-Specific Pages Index",
     excerpt:
       "Blockchain applications differ significantly by industry — regulatory requirements, integration targets, and use case patterns vary. Here is our complete industry index.",
     category: "Index",
@@ -1151,9 +1151,9 @@ export const tools = [
     id: 11,
     slug: "smart-contract-security-checklist",
     title:
-      "Smart Contract Pre-Audit Security Checklist — 60 Checks for Audit Readiness",
+      "Smart Contract Security Checklist: 60 Checks Before Your Audit",
     excerpt:
-      "Run this checklist before submitting your contracts to a security audit. Resolving these issues before the audit saves audit time and avoids findings that would otherwise delay your launch.",
+      "60 checks in 10 sections, mapped to the OWASP Smart Contract Top 10: 2026. Run it before your independent audit so the auditor's time goes on the hard problems.",
     category: "Checklist",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1162,7 +1162,7 @@ export const tools = [
     hero: {
       badge: "CHECKLIST",
       title:
-        "Smart Contract Pre-Audit Security Checklist — 60 Checks for Audit Readiness",
+        "Smart Contract Security Checklist: 60 Checks Before Your Audit",
       description:
         "Run this checklist before submitting your contracts to a security audit. Resolving these issues before the audit saves audit time (cost) and avoids findings that would otherwise delay your launch.",
     },
@@ -1175,7 +1175,7 @@ export const tools = [
     content: [
       {
         type: "featuredAnswer",
-        text: "A 60-point smart contract security checklist organized into 10 sections: Code Quality (10 checks — pinned Solidity, NatSpec, no unused imports), Access Control (8 checks — multisig admin, timelocks, emergency pause), Reentrancy (6 checks — nonReentrant, CEI pattern, SafeERC20), Arithmetic (5 checks — Solidity 0.8+, division safety), Oracle Security (5 checks — TWAP, staleness, divergence threshold), Flash Loan Protection (4 checks — internal accounting, same-block restrictions), Upgradeability (5 checks — proxy pattern, storage layout, initializer), Testing (7 checks — 95% coverage, fuzz tests, invariants), Deployment Readiness (5 checks), Documentation (5 checks). Score 45-50: audit-ready.",
+        text: "A 60-point smart contract security checklist organized into 10 sections: Code Quality (10 checks — pinned Solidity, NatSpec, no unused imports), Access Control (8 checks — multisig admin, timelocks, emergency pause), Reentrancy (6 checks — nonReentrant, CEI pattern, SafeERC20), Arithmetic (5 checks — Solidity 0.8+, division safety), Oracle Security (5 checks — TWAP, staleness, divergence threshold), Flash Loan Protection (4 checks — internal accounting, same-block restrictions), Upgradeability (5 checks — proxy pattern, storage layout, initializer), Testing (7 checks — 95% coverage, fuzz tests, invariants), Deployment Readiness (5 checks), Documentation (5 checks). Score 54-60: audit-ready.",
       },
       {
         type: "heading",

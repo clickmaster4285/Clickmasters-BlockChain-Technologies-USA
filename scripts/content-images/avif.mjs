@@ -1,0 +1,47 @@
+// scripts/content-images/avif.mjs
+// AVIF copies of the lossless content diagrams.
+//
+// The lossless WebP diagrams (3840px master + -1920 copy) were 100-200 KB at
+// 1920px, and the 1920px copy was what almost every screen downloaded for a
+// slot at most 1024 CSS px wide (Dec 2026 audit BCT-08: 55 of the 64 images
+// over 100 KB). AVIF with 4:4:4 chroma keeps full color resolution, so thin
+// colored text stays as sharp as the lossless original (checked at 100%),
+// at roughly a third of the bytes. Blocks.tsx serves these through <picture>
+// with the lossless WebP as the fallback, and only when the files exist.
+import fs from "node:fs/promises";
+import sharp from "sharp";
+
+export const AVIF_WIDTHS = [1280, 1920];
+const AVIF_OPTIONS = { quality: 75, chromaSubsampling: "4:4:4", effort: 4 };
+
+const mtime = (p) =>
+  fs.stat(p).then(
+    (s) => s.mtimeMs,
+    () => 0,
+  );
+
+/**
+ * Write <base>-<w>.avif for each width (default 1280 and 1920) next to
+ * <base>.webp (the master),
+ * resized from the master. Skips files that are newer than the master unless
+ * `force`. Returns the number of files written.
+ */
+export async function writeAvifVariants(
+  masterWebpPath,
+  { force = false, widths = AVIF_WIDTHS } = {},
+) {
+  const base = masterWebpPath.replace(/\.webp$/, "");
+  const src = await mtime(masterWebpPath);
+  if (!src) return 0;
+  let written = 0;
+  for (const w of widths) {
+    const out = `${base}-${w}.avif`;
+    if (!force && (await mtime(out)) >= src) continue;
+    await sharp(masterWebpPath)
+      .resize({ width: w, withoutEnlargement: true })
+      .avif(AVIF_OPTIONS)
+      .toFile(out);
+    written++;
+  }
+  return written;
+}

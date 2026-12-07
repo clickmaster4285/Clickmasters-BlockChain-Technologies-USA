@@ -61,7 +61,7 @@ You get one team for the whole build: discovery, contracts, minting or marketpla
 
 ### NFT Smart Contract Development
 
-We build ERC-721, ERC-721A and ERC-1155 contracts using audited OpenZeppelin components. They include the minting rules, supply caps, allowlists, royalty information (ERC-2981), access control and upgrade decisions your product needs. All contracts are tested and verified on the block explorer. [More on our contract work below](#nft-smart-contract-development).
+We build ERC-721, ERC-721A and ERC-1155 contracts using audited OpenZeppelin components. They include the minting rules, supply caps, allowlists, royalty information (ERC-2981), access control and upgrade decisions your product needs. All contracts are tested and verified on the block explorer. [More on our contract work below](#nft-smart-contract-development). Teams that need only the contracts can work with us as an [NFT smart contract development company](/service/smart-contract-development#nft-smart-contract-development) on a contract-only engagement.
 
 ### NFT Minting Platform Development
 
@@ -275,7 +275,7 @@ There's no single best chain for NFTs. The right choice depends on your audience
 | **Solana** | **Non-EVM** | Very large distributions, such as loyalty or airdrops to many users, where *compressed NFTs* cut per-token cost dramatically | Different standards (Metaplex), languages and wallets. Ethereum contracts don't carry over |
 | **Immutable Chain** | EVM, gaming-focused | You're building game assets for a gaming audience | Confirm current fee and migration details with Immutable |
 
-ERC-721 and ERC-1155 contracts work the same way on every EVM network listed, so you can deploy to more than one. Moving the *same* tokens between chains needs a bridge or a burn-and-remint design, which adds risk. See [multi-chain NFT implementation](/howto/how-to-implement-multichain-nft) and our guide to the [best blockchains for NFTs](/listicles/best-blockchain-for-nfts).
+ERC-721 and ERC-1155 contracts work the same way on every EVM network listed, so you can deploy to more than one. Moving the *same* tokens between chains needs a bridge or a burn-and-remint design, which adds risk. See [multi-chain NFT implementation](/howto/how-to-implement-multichain-nft) and our comparison of [NFT networks by use case](/listicles/best-blockchain-for-nfts).
 
 [CONFIRM: The current page names Ethereum, Polygon, Solana and Immutable. Confirm delivery experience on Base, Arbitrum, BNB Chain and Avalanche for NFT projects. The site has technology pages for each, but none is NFT-specific.]
 

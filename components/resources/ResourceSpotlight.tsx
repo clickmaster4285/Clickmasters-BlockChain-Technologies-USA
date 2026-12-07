@@ -12,6 +12,8 @@ import {
   UserRound,
 } from "lucide-react";
 
+import { titleAlt } from "@/lib/alt-text";
+
 type ResourceSpotlightProps = {
   item?: {
     slug: string;
@@ -98,7 +100,7 @@ export default function ResourceSpotlight({ item }: ResourceSpotlightProps) {
               {item.image ? (
                 <img
                   src={item.image}
-                  alt={item.title}
+                  alt={titleAlt(item.title)}
                   className="absolute inset-0 h-full w-full object-cover transition-transform duration-[1400ms] ease-out group-hover:scale-[1.06]"
                 />
               ) : (

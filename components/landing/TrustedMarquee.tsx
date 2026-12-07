@@ -36,7 +36,7 @@ export function TrustedMarquee() {
       >
         <img
           src={`/media/logos/${logo.slug}.svg`}
-          alt=""
+          alt={`${logo.name} logo`}
           width={26}
           height={26}
           loading="lazy"

@@ -1,0 +1,48 @@
+# ClickMasters Blockchain Technologies
+
+> ClickMasters is a blockchain development company for businesses and startups. We design, build and secure smart contracts, decentralized apps (dApps), wallets, exchanges, tokenization platforms and enterprise blockchain systems, and support them after launch.
+
+The case studies on this site are illustrative scenarios with modeled figures, not verified client results. Cost figures are indicative ranges, not quotes. Contact: sales@clickmastersblockchaintechnologies.com, +1 (325) 202-4074 or https://clickmastersblockchaintechnologies.com/contact
+
+## Services
+
+- [Blockchain development services](https://clickmastersblockchaintechnologies.com/service/blockchain-development-services): end-to-end blockchain development, from planning to launch
+- [Smart contract development](https://clickmastersblockchaintechnologies.com/service/smart-contract-development): design, testing and audit preparation
+- [DApp development](https://clickmastersblockchaintechnologies.com/service/dapp-development): decentralized applications with wallet onboarding
+- [DeFi development](https://clickmastersblockchaintechnologies.com/service/defi-development-company): lending, AMM and yield protocols
+- [Crypto wallet development](https://clickmastersblockchaintechnologies.com/service/crypto-wallet-development): custodial, non-custodial, MPC and smart account wallets
+- [Crypto exchange development](https://clickmastersblockchaintechnologies.com/service/crypto-exchange-development): centralized and decentralized exchange platforms
+- [NFT development](https://clickmastersblockchaintechnologies.com/service/nft-development-company): NFT contracts, marketplaces and minting
+- [Asset tokenization platforms](https://clickmastersblockchaintechnologies.com/service/asset-tokenization-platform): permissioned security tokens (ERC-3643) and RWA platforms
+- [Enterprise blockchain solutions](https://clickmastersblockchaintechnologies.com/service/enterprise-blockchain-solutions): permissioned networks such as Hyperledger Fabric
+- [Web3 development](https://clickmastersblockchaintechnologies.com/service/web3-development-company): full-stack Web3 applications
+- [Blockchain consulting](https://clickmastersblockchaintechnologies.com/service/blockchain-consulting): feasibility, platform selection and vendor review
+- [Post-launch support](https://clickmastersblockchaintechnologies.com/service/blockchain-post-launch-support): monitoring, maintenance and upgrades
+- [All services](https://clickmastersblockchaintechnologies.com/service)
+
+## Industries and technologies
+
+- [Industries](https://clickmastersblockchaintechnologies.com/industries): blockchain development by industry (finance, healthcare, supply chain, real estate, government and more)
+- [Technologies](https://clickmastersblockchaintechnologies.com/technologies): Ethereum, Solana, Polygon, Arbitrum, Base, Avalanche, BNB Chain, Hyperledger Fabric
+
+## Guides and reference
+
+- [Cost guides](https://clickmastersblockchaintechnologies.com/cost): indicative costs by project type
+- [Comparisons](https://clickmastersblockchaintechnologies.com/comparison): platforms, standards and tools compared
+- [How-to guides](https://clickmastersblockchaintechnologies.com/howto)
+- [Development process](https://clickmastersblockchaintechnologies.com/process)
+- [Glossary](https://clickmastersblockchaintechnologies.com/glossary)
+- [FAQs](https://clickmastersblockchaintechnologies.com/faqs)
+- [Calculators](https://clickmastersblockchaintechnologies.com/calculators)
+- [Smart contract security checklist](https://clickmastersblockchaintechnologies.com/tools/smart-contract-security-checklist)
+
+## Company
+
+- [About](https://clickmastersblockchaintechnologies.com/about)
+- [Why choose ClickMasters](https://clickmastersblockchaintechnologies.com/service/why-choose-clickmasters)
+- [Case studies](https://clickmastersblockchaintechnologies.com/case-studies): illustrative scenarios, public deployments and failed projects
+- [Contact](https://clickmastersblockchaintechnologies.com/contact)
+
+## Optional
+
+- [Sitemap](https://clickmastersblockchaintechnologies.com/sitemap.xml)

@@ -40,6 +40,7 @@ import BackToTop from "@/components/ui/BackToTop";
 import { createMetadata } from "@/config/metadata";
 import { getPageHref, withPageContext } from "@/lib/pagination";
 import { getIndustryCards } from "@/lib/industry";
+import { titleAlt } from "@/lib/alt-text";
 
 /* =========================================================
    Metadata
@@ -287,6 +288,7 @@ export default async function IndustriesPage({
         relatedType="industries"
         relatedSlug=""
         slots={{ library: <IndustryLibrary page={currentPage} /> }}
+        listingPage={{ current: currentPage, total: totalPages }}
       />
     );
   }
@@ -425,10 +427,11 @@ export default async function IndustriesPage({
                       <Image
                         src="/media/blockchain.webp"
                         alt="Blockchain technology for global industries"
-                        fill
+                        width={1600}
+                        height={900}
                         priority
                         sizes="(max-width: 1024px) 100vw, 46vw"
-                        className="object-cover object-center transition-transform duration-[1800ms] ease-out hover:scale-105"
+                        className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-[1800ms] ease-out hover:scale-105"
                       />
 
                       <div className="absolute inset-0 bg-gradient-to-t from-bg-base via-transparent to-bg-base/10" />
@@ -637,7 +640,7 @@ export default async function IndustriesPage({
                           <div className="relative grid h-28 w-28 place-items-center rounded-[1.75rem] border border-white/[0.12] bg-bg-base/80 p-5 shadow-[0_22px_70px_rgba(0,0,0,0.20)] backdrop-blur-xl transition-all duration-500 group-hover:rotate-3 group-hover:scale-105 group-hover:border-amber-base/35 sm:h-32 sm:w-32">
                             <Image
                               src={industry.image}
-                              alt={industry.title}
+                              alt={titleAlt(industry.title)}
                               width={112}
                               height={112}
                               sizes="112px"

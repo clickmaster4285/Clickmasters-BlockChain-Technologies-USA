@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { KeyboardEvent as ReactKeyboardEvent } from "react";
-import { ArrowRight, ChevronDown, Menu, X } from "lucide-react";
+import { ArrowRight, ChevronDown, Menu, Phone, X } from "lucide-react";
 import { currentSourcePage, trackEvent } from "@/lib/analytics";
 import { CmsHeaderLinks, CmsMobileLinks } from "@/components/cms/CmsNavigation";
 import {
@@ -13,6 +13,7 @@ import {
   type MenuLink,
   type MenuSection,
 } from "@/components/landing/nav-config";
+import { siteConfig } from "@/config/site";
 
 /** Pages whose header CTA is reported as a consulting CTA click. */
 const CONSULTING_PAGES = new Set([
@@ -57,6 +58,13 @@ function useContactHref() {
 type ContactCta = ReturnType<typeof useContactHref>;
 
 const HOVER_CLOSE_DELAY = 140;
+
+const PHONE_HREF = `tel:${siteConfig.phone.e164}`;
+const trackCall = (location: string) =>
+  trackEvent("click_to_call", {
+    source_page: currentSourcePage(),
+    cta_location: location,
+  });
 
 const isCurrent = (pathname: string, href: string) =>
   !href.includes("#") && pathname === href;
@@ -626,7 +634,15 @@ function MobileMenu({
         <CmsMobileLinks onNavigate={onClose} />
       </ul>
 
-      <div className="sticky bottom-0 border-t border-border bg-bg-base/95 p-3 backdrop-blur">
+      <div className="sticky bottom-0 space-y-2 border-t border-border bg-bg-base/95 p-3 backdrop-blur">
+        <a
+          href={PHONE_HREF}
+          onClick={() => trackCall("mobile_menu")}
+          className="flex items-center justify-center gap-2 rounded-full border border-border px-4 py-3 text-sm font-semibold text-text-primary outline-none focus-visible:ring-2 focus-visible:ring-amber-base focus-visible:ring-offset-2"
+        >
+          <Phone aria-hidden="true" className="h-4 w-4" />
+          Call {siteConfig.phone.display}
+        </a>
         <Link
           href={cta.href}
           onClick={() => {
@@ -723,6 +739,17 @@ export function Navbar() {
         <DesktopMenu pathname={pathname} cta={contactCta} />
 
         <div className="flex items-center gap-2">
+          <a
+            href={PHONE_HREF}
+            onClick={() => trackCall("header")}
+            aria-label={`Call ClickMasters at ${siteConfig.phone.display}`}
+            className="inline-flex h-10 items-center gap-2 whitespace-nowrap rounded-full px-3 text-sm font-semibold text-text-primary outline-none transition-colors hover:bg-amber-glow focus-visible:ring-2 focus-visible:ring-amber-base/60"
+          >
+            <Phone aria-hidden="true" className="h-4 w-4" />
+            <span className="hidden 2xl:inline">
+              {siteConfig.phone.display}
+            </span>
+          </a>
           <Link
             href={contactCta.href}
             onClick={contactCta.onCtaClick}

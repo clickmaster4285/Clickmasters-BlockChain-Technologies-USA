@@ -24,6 +24,7 @@ import BackToTop from "@/components/ui/BackToTop";
 import { createMetadata } from "@/config/metadata";
 import { caseStudies } from "@/data/case-studies";
 import { getPageHref, withPageContext } from "@/lib/pagination";
+import { titleAlt } from "@/lib/alt-text";
 
 type CaseStudiesPageProps = {
   searchParams?: Promise<{
@@ -239,10 +240,11 @@ export default async function CaseStudiesPage({
                 <div className="relative min-h-[360px] overflow-hidden sm:min-h-[460px] lg:min-h-[560px]">
                   <Image
                     src={featuredCaseStudy.image}
-                    alt={featuredCaseStudy.title}
-                    fill
+                    alt={titleAlt(featuredCaseStudy.title)}
+                    width={1600}
+                    height={900}
                     priority
-                    className="object-cover"
+                    className="absolute inset-0 h-full w-full object-cover"
                     sizes="(max-width: 1024px) 100vw, 55vw"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-950/45 via-transparent to-transparent" />
@@ -343,9 +345,10 @@ export default async function CaseStudiesPage({
                   <div className="relative aspect-[16/10]">
                     <Image
                       src={caseStudy.image}
-                      alt={caseStudy.title}
-                      fill
-                      className="object-cover transition-transform duration-700 group-hover:scale-105"
+                      alt={titleAlt(caseStudy.title)}
+                      width={1600}
+                      height={900}
+                      className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                       sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
                     />
                     <div className="absolute inset-x-4 top-4 flex flex-wrap gap-2">

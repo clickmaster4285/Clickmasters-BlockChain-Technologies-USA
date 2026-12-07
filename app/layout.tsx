@@ -17,6 +17,9 @@ import { safeHref } from "@/components/cms/cmsContent";
 import { getCmsSite, type CmsNavItem } from "@/lib/cms/cms";
 import "./styles.css";
 
+/** GTM container. Set NEXT_PUBLIC_GTM_ID per environment; defaults to the live container. */
+const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID || "GTM-M72R29ZN";
+
 // Canonical and robots are per page. A root-level robots tag would also land
 // on the 404 page next to Next's own "noindex" and send conflicting signals.
 const {
@@ -73,17 +76,19 @@ export default async function RootLayout({
   return (
     <html lang="en">
       <head>
-        {/* Google Tag Manager */}
-        <script
-          async
-          src="https://www.googletagmanager.com/gtm.js?id=GTM-M72R29ZN"
-        />
+        {/* Google Tag Manager (one container; see README "Analytics").
+            The dataLayer and gtm.start event are set up before the loader. */}
         <script
           dangerouslySetInnerHTML={{
             __html: `window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());`,
+gtag('js', new Date());
+dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});`,
           }}
+        />
+        <script
+          async
+          src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`}
         />
         <link
           rel="stylesheet"
@@ -91,6 +96,15 @@ gtag('js', new Date());`,
         />
       </head>
       <body>
+        <noscript>
+          <iframe
+            src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
+            height="0"
+            width="0"
+            title="Google Tag Manager"
+            style={{ display: "none", visibility: "hidden" }}
+          />
+        </noscript>
         {/* Applies ERP page edits; must stay before the page tree (see the component). */}
         <ErpPageEdits />
         <JsonLd data={[organizationSchema(), websiteSchema()]} />

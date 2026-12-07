@@ -4,6 +4,8 @@ import { ArrowUpRight, Clock3 } from "lucide-react";
 
 import type { IndustryCardData } from "@/lib/industry";
 
+import { titleAlt } from "@/lib/alt-text";
+
 interface IndustryCardProps {
   industry: IndustryCardData;
   priority?: boolean;
@@ -41,7 +43,7 @@ export default function IndustryCard({
             <div className="relative grid h-28 w-28 place-items-center rounded-[1.75rem] border border-white/15 bg-[#071018]/80 p-5 shadow-[0_22px_70px_rgba(0,0,0,0.28)] backdrop-blur-xl transition-all duration-500 group-hover:rotate-3 group-hover:scale-105 group-hover:border-cyan-300/35 sm:h-32 sm:w-32">
               <Image
                 src={industry.image}
-                alt={industry.title}
+                alt={titleAlt(industry.title)}
                 width={112}
                 height={112}
                 priority={priority}
@@ -74,9 +76,9 @@ export default function IndustryCard({
             <span>{industry.readTime}</span>
           </div>
 
-          <h2 className="text-balance text-xl font-semibold leading-snug text-white transition-colors duration-300 group-hover:text-cyan-100 sm:text-2xl">
+          <h3 className="text-balance text-xl font-semibold leading-snug text-white transition-colors duration-300 group-hover:text-cyan-100 sm:text-2xl">
             {industry.title}
-          </h2>
+          </h3>
 
           <p className="mt-4 line-clamp-3 text-sm leading-7 text-slate-400 sm:text-[15px]">
             {industry.excerpt}

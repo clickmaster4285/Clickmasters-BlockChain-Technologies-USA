@@ -51,7 +51,7 @@ The Corda vs Hyperledger split is not strict. Fabric can serve financial network
 
 ## Team and cost considerations
 
-Corda development is JVM work: Kotlin or Java, flow frameworks, and a good grasp of states, contracts and notaries. Fabric chaincode is most often written in Go, with network operations (CAs, peers, orderers, channel configuration) as a separate skill. Both talent pools are small next to Ethereum's, and both platforms reward hiring people who have shipped to production before. For staffing a Fabric build, see our guide to [hiring Hyperledger Fabric developers](/hire/hire-hyperledger-fabric-developer); for the network itself, our [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) service covers design through go-live.
+Corda development is JVM work: Kotlin or Java, flow frameworks, and a good grasp of states, contracts and notaries. Fabric chaincode is most often written in Go, with network operations (CAs, peers, orderers, channel configuration) as a separate skill. Both talent pools are small next to Ethereum's, and both platforms reward hiring people who have shipped to production before. For staffing a Fabric build, see how to [hire Hyperledger developers](/hire/hire-hyperledger-developer) and our longer guide to [hiring Hyperledger Fabric developers](/hire/hire-hyperledger-fabric-developer); for the network itself, our [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) service covers design through go-live.
 
 ## FAQ
 

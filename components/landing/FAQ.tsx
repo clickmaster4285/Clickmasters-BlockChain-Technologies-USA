@@ -100,7 +100,13 @@ export function FAQ() {
                     </span>
                   </AccordionPrimitive.Trigger>
                 </AccordionPrimitive.Header>
-                <AccordionPrimitive.Content className="overflow-hidden data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down">
+                {/* forceMount keeps every answer in the server-rendered HTML
+                    (closed panels get the `hidden` attribute), so crawlers and
+                    no-JS readers see the same answers as the FAQPage schema. */}
+                <AccordionPrimitive.Content
+                  forceMount
+                  className="overflow-hidden data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down"
+                >
                   <p className="pb-7 pl-12 pr-2 text-[15px] leading-7 text-slate-600 md:pl-13 md:pr-14">
                     {f.a}
                   </p>

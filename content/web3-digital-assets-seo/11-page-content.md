@@ -9,7 +9,7 @@ Primary keyword: web3 and digital asset development (+ digital asset development
 No [CONFIRM] items are left in this file: company claims are limited to the approved "since 2014" and "1,000+ projects", and policies already published on live pages.
 -->
 
-# Web3 and Digital Asset Development: Tokens, Wallets, NFTs and Tokenization
+# Web3 Digital Asset Development: Tokens, Wallets, NFTs and Tokenization
 
 **Web3 and digital asset development is the work of building software that issues, holds, moves or trades assets recorded on a blockchain, such as tokens, stablecoins, NFTs and tokenized funds or property, together with the wallets, exchanges and apps people use to reach them.** This page shows how those products fit together, what each one typically costs, where the security and legal risk sits, and which of our specialist services matches your project.
 
@@ -132,7 +132,7 @@ Who controls the keys is the biggest design decision in a digital asset product.
 
 FinCEN's 2019 guidance treats hosted wallet providers as money transmitters, while providers that only supply unhosted wallet software, and never accept or transmit users' value, generally are not ([FinCEN](https://www.fincen.gov/resources/statutes-regulations/guidance/application-fincens-regulations-certain-business-models)). States add their own licenses. Smart accounts have been practical on Ethereum since ERC-4337 went live in March 2023, and since the Pectra upgrade on 7 May 2025 ordinary wallets can use smart account features through EIP-7702 ([Ethereum Foundation](https://blog.ethereum.org/2025/04/23/pectra-mainnet)).
 
-For deeper comparisons, read [custodial vs non-custodial wallets](/comparison/custodial-vs-non-custodial-wallet) and [multisig vs hardware vs MPC wallets](/comparison/multisig-vs-hardware-vs-mpc-wallet), or go straight to [crypto wallet development](/service/crypto-wallet-development).
+For deeper comparisons, read [custodial vs non-custodial wallets](/comparison/custodial-vs-non-custodial-wallet) and [multisig vs MPC wallets](/comparison/multisig-vs-hardware-vs-mpc-wallet), or go straight to [crypto wallet development](/service/crypto-wallet-development).
 
 ## Build, White-Label or Use a Platform
 
@@ -276,6 +276,8 @@ What moves the price most:
 - [Blockchain engineering](/service/blockchain-engineering) for the networks, contracts, integrations and operations underneath any product.
 - [Blockchain development for businesses](/service/blockchain-development-for-businesses) for the right starting point by business type, from startups and small businesses to banks and enterprises.
 - [Blockchain project planning](/service/blockchain-project-planning) for deciding whether you need a blockchain and turning the idea into a build-ready plan before development starts.
+- [The ClickMasters difference](/service/clickmasters-difference) for what to expect from a blockchain development partner and how to check any partner's claims.
+- [Blockchain quality and outcomes](/service/blockchain-quality-outcomes) for the quality gates, outcome measures and post-launch support we work to.
 - [Smart contract development](/service/smart-contract-development) for contract scope, testing and upgrade design.
 - [Web3 mobile app development](/service/web3-mobile-app-development) for native iOS and Android apps with wallets.
 - [Blockchain development for startups](/service/blockchain-development-startups) for stage-by-stage budgets and funding.

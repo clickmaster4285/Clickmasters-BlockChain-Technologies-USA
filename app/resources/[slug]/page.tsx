@@ -6,7 +6,6 @@ import {
   ArrowLeft,
   ArrowRight,
   BookOpen,
-  CalendarDays,
   CheckCircle2,
   Clock3,
   Code2,
@@ -34,7 +33,8 @@ import {
 } from "@/lib/resources";
 import RelatedLinks from "@/components/RelatedLinks";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { faqPageSchema } from "@/lib/structured-data";
+import { articleSchema, faqPageSchema } from "@/lib/structured-data";
+import { ArticleDates } from "@/components/seo/ArticleDates";
 import type {
   ContentListEntry,
   FAQItem,
@@ -49,22 +49,6 @@ type ResourcePageProps = {
     slug: string;
   }>;
 };
-
-function formatResourceDate(date?: string) {
-  if (!date) return "";
-
-  const parsedDate = new Date(date);
-
-  if (Number.isNaN(parsedDate.getTime())) {
-    return date;
-  }
-
-  return new Intl.DateTimeFormat("en-US", {
-    month: "long",
-    day: "numeric",
-    year: "numeric",
-  }).format(parsedDate);
-}
 
 function getListItemText(item: ContentListEntry) {
   if (typeof item === "string") return item;
@@ -330,7 +314,6 @@ export default async function SingleResourcePage({
 
   const resource = item;
   const readTime = estimateResourceReadTime(resource);
-  const formattedDate = formatResourceDate(resource.date);
   const cta = getResourceCTA(resource);
   const relatedCards = getResourceCards(getRelatedResources(slug, 3));
   const credibility = resource.credibility || resource.tags || [];
@@ -338,7 +321,22 @@ export default async function SingleResourcePage({
   return (
     <div className="min-h-screen bg-background text-foreground">
       <Navbar />
-      <JsonLd data={faqPageSchema(withSupplementFaqs(resource.faqs, `/resources/${slug}`))} />
+      <JsonLd
+        data={[
+          articleSchema({
+            headline: resource.title,
+            description: resource.seoDescription || resource.excerpt,
+            path: `/resources/${resource.slug || slug}`,
+            image: resource.image,
+            datePublished: resource.date,
+            dateModified: resource.dateModified || resource.date,
+            author: resource.author,
+          }),
+          faqPageSchema(
+            withSupplementFaqs(resource.faqs, `/resources/${slug}`),
+          ),
+        ]}
+      />
 
       <main className="relative overflow-hidden bg-gradient-to-b from-bg-base via-surface/40 to-bg-base pb-24 pt-32">
         <div className="pointer-events-none absolute left-[-14rem] top-[-10rem] h-[32rem] w-[32rem] rounded-full bg-amber-base/10 blur-3xl" />
@@ -381,11 +379,12 @@ export default async function SingleResourcePage({
                   {readTime}
                 </span>
 
-                {formattedDate && (
-                  <span className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-4 py-2 text-xs font-semibold text-silver">
-                    <CalendarDays className="h-4 w-4 text-amber-base" />
-                    {formattedDate}
-                  </span>
+                {resource.date && (
+                  <ArticleDates
+                    date={resource.date}
+                    dateModified={resource.dateModified}
+                    className="rounded-full border border-white/10 bg-white/[0.03] px-4 py-2 text-xs font-semibold text-silver"
+                  />
                 )}
               </div>
 

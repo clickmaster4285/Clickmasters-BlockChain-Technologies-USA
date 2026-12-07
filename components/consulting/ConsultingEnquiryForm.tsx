@@ -1,6 +1,7 @@
 "use client";
 
 import { useId, useRef, useState } from "react";
+import Link from "next/link";
 import {
   CircleAlert,
   CircleCheckBig,
@@ -370,7 +371,15 @@ export default function ConsultingEnquiryForm({
         className="text-xs leading-6 text-text-secondary"
       >
         We use these details only to respond to your enquiry. Submitting this
-        form does not sign you up for marketing.
+        form does not sign you up for marketing. See our{" "}
+        <Link href="/privacy-policy" className="underline">
+          Privacy Policy
+        </Link>{" "}
+        and{" "}
+        <Link href="/terms" className="underline">
+          Terms of Use
+        </Link>
+        .
       </p>
 
       <button

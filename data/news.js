@@ -2419,7 +2419,7 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       },
       {
         type: "heading",
-        text: "Q1: What is the business case for enterprise NFTs beyond art and collectibles?",
+        text: "Q1: What is the business case for enterprise NFTs beyond art?",
       },
       {
         type: "paragraph",
@@ -2584,7 +2584,7 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       },
       {
         type: "heading",
-        text: "Q1: Why does blockchain development cost so much more than traditional software?",
+        text: "Q1: Why does blockchain cost more than traditional software?",
       },
       {
         type: "paragraph",
@@ -3670,7 +3670,7 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       },
       {
         type: "heading",
-        text: "The GENIUS Act (Guiding and Establishing National Innovation for US Stablecoins)",
+        text: "The GENIUS Act: A US Framework for Payment Stablecoins",
       },
       {
         type: "paragraph",

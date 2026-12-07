@@ -94,9 +94,9 @@ export const resources = [
     id: 2,
     slug: "hire-hyperledger-developer",
     title:
-      "Hire Hyperledger Developer — Enterprise Blockchain Go and Node.js Specialists",
+      "Hire Hyperledger Developers — Enterprise Blockchain Go and Node.js Specialists",
     excerpt:
-      "Hyperledger Fabric development requires a completely different skill set from public blockchain: Go or Node.js chaincode, CA management, Docker orchestration, and enterprise integration patterns.",
+      "Hire Hyperledger developers who have shipped Fabric networks to production: Go or Node.js chaincode, CA and MSP management, Kubernetes operations and enterprise integration.",
     category: "Hire",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -105,9 +105,9 @@ export const resources = [
     hero: {
       badge: "HIRE",
       title:
-        "Hire Hyperledger Developer — Enterprise Blockchain Go and Node.js Specialists",
+        "Hire Hyperledger Developers — Enterprise Blockchain Go and Node.js Specialists",
       description:
-        "Hyperledger Fabric development requires a completely different skill set from public blockchain: Go or Node.js chaincode, CA management, Docker orchestration, and enterprise integration patterns.",
+        "Hire Hyperledger developers who have run Fabric in production. Hyperledger Fabric needs a different skill set from public blockchain: Go or Node.js chaincode, CA and MSP management, Docker and Kubernetes operations, and enterprise integration. Here is what each role does and how to screen for it.",
     },
     credibility: [
       "Go chaincode expertise",
@@ -118,7 +118,7 @@ export const resources = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Hyperledger Fabric development requires: Chaincode developers (Go or Node.js, Fabric shim API, CouchDB queries), Fabric network engineers (Docker/Kubernetes, MSP/CA, channel management), and integration developers (Fabric Gateway SDK, ERP integration). Salary range: mid-level $140,000–$200,000; senior with ERP integration $180,000–$280,000. Fabric candidates should explain channels vs networks, private data collections, and certificate expiry handling.",
+        text: "To hire Hyperledger developers for a Fabric project, look for three roles. Hyperledger Fabric development requires: Chaincode developers (Go or Node.js, Fabric shim API, CouchDB queries), Fabric network engineers (Docker/Kubernetes, MSP/CA, channel management), and integration developers (Fabric Gateway SDK, ERP integration). Salary range: mid-level $140,000–$200,000; senior with ERP integration $180,000–$280,000. Fabric candidates should explain channels vs networks, private data collections, and certificate expiry handling.",
       },
       {
         type: "heading",
@@ -190,8 +190,19 @@ export const resources = [
         type: "paragraph",
         text: "Salary range: Experienced Fabric developer: $140,000–$200,000. Network engineer with Fabric experience: $130,000–$180,000.",
       },
+      {"type": "heading", "text": "What Hyperledger Developers Build"},
+      {"type": "list", "items": ["Chaincode for shared business records: orders, shipments, certificates, claims or settlements, with validation rules each organization can verify", "Endorsement policies that decide which organizations must approve each kind of transaction", "Private data collections, so competitors on the same channel see only what they are entitled to", "Client applications on the Fabric Gateway API that submit transactions and listen for block events", "Integration services that move ledger events into ERP, identity and reporting systems", "Network automation: certificate authorities, peers, ordering nodes and channel configuration as code, usually on Kubernetes"]},
+      {"type": "heading", "text": "Fabric Versions and Skills to Check in 2026"},
+      {"type": "paragraph", "text": "Hyperledger Fabric changed enough between major versions that experience on an old release does not transfer cleanly. Candidates should know the Fabric 2.x chaincode lifecycle, where each organization approves a chaincode definition before it is committed, rather than the 1.x instantiate flow. Fabric 3.x adds a Byzantine fault tolerant (BFT) ordering service alongside Raft and drops the system channel, so network engineers should be comfortable creating channels with the channel participation API. New client code should use the Fabric Gateway API; the older Node.js and Java SDKs are deprecated."},
+      {"type": "paragraph", "text": "Confirm which release line your network runs or will run, and test candidates on that one. Check the Fabric release notes for the current long-term support release before you start a new network."},
+      {"type": "heading", "text": "Hyperledger Fabric vs Besu: Hire for the Right Stack"},
+      {"type": "paragraph", "text": "\"Hyperledger\" now covers several projects under LF Decentralized Trust, and they need different people. Fabric work is Go, Java or JavaScript chaincode on a permissioned network with channels. Hyperledger Besu is an Ethereum client, so a Besu project needs Solidity and EVM developers, not Fabric specialists. Settle the platform before you write the job brief; hiring a Fabric expert for a Besu network, or the other way round, costs months."},
+      {"type": "heading", "text": "A Practical Screening Exercise"},
+      {"type": "paragraph", "text": "A short take-home task shows more than a CV. A useful one for Hyperledger developers asks the candidate to:"},
+      {"type": "list", "items": ["write a small Go chaincode for an asset transfer, with ownership checks and input validation", "keep the asset's price in a private data collection shared by two of three organizations", "propose an endorsement policy and explain what happens if one organization is offline", "add unit tests with a mocked transaction context", "describe how the chaincode would be upgraded under the Fabric 2.x lifecycle"]},
+      {"type": "paragraph", "text": "Review the answer together. How a candidate explains trade-offs in the endorsement policy and private data design is usually the clearest signal of production experience."},
     ],
-    faqs: [],
+    faqs: [{"question": "What skills should I look for when I hire Hyperledger developers?", "answer": "For chaincode: Go (or Java or JavaScript), the Fabric contract API, CouchDB rich queries and unit testing with mocks. For network work: certificate authorities, MSP configuration, channel management and Kubernetes. For integration: the Fabric Gateway API and the ERP or identity systems the ledger must connect to. Most projects need two of these three profiles."}, {"question": "Is Hyperledger Fabric chaincode written in Go or Node.js?", "answer": "Both are supported, along with Java. Go is the most common choice for production chaincode; Node.js (JavaScript or TypeScript) suits teams whose application developers already work in it. Pick one language per network so the whole team can review all of the chaincode."}, {"question": "Do Hyperledger Fabric developers need to know Solidity?", "answer": "No. Fabric does not run the EVM, so Solidity is not part of the job. Solidity matters only if your project uses Hyperledger Besu or another Ethereum-based network."}, {"question": "Should I hire a Fabric network engineer separately from chaincode developers?", "answer": "For anything beyond a pilot, yes, or make sure one senior person clearly owns operations. Certificate expiry, peer upgrades and channel configuration changes are where production Fabric networks most often fail, and they are a different skill from writing chaincode."}, {"question": "Which Fabric version should a new project use?", "answer": "Use a currently supported release and check the Fabric release notes for the long-term support line. Choose Fabric 3.x if you need BFT ordering. Ask candidates which versions they have run in production, because the lifecycle and channel management differ between major versions."}],
     cta: {
       title: "Ready to Hire a Hyperledger Developer?",
       description: "Get expert enterprise blockchain development.",
@@ -871,7 +882,7 @@ export const resources = [
     hero: {
       badge: "HIRE",
       title:
-        "Hire Crypto Exchange Developer — Matching Engine, Wallet Infrastructure, and Compliance",
+        "Hire Crypto Exchange Developers for Matching Engines and Wallets",
       description:
         "Crypto exchange development requires specialized expertise in three areas: matching engine (Go, concurrent systems), wallet infrastructure (HSM/MPC, blockchain monitoring), and compliance integration (KYC, AML, SAR). Here is the skill breakdown.",
     },
@@ -2304,7 +2315,7 @@ export const resources = [
     hero: {
       badge: "HIRE",
       title:
-        "Hire Crypto Exchange Developer — Matching Engine, Wallet, and Compliance Engineering",
+        "Hire a Crypto Exchange Engineering Team",
       description:
         "A crypto exchange requires specialized skills across 3 distinct engineering domains. Here is the complete team structure, what each role costs, and why the matching engine is the component most developers underestimate.",
     },

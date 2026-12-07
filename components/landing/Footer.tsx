@@ -1,6 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Mail } from "lucide-react";
+import { ArrowRight, Mail, Phone } from "lucide-react";
+import { siteConfig } from "@/config/site";
+import { TrackedContactLink } from "@/components/landing/TrackedContactLink";
 import { CmsFooterLinks } from "@/components/cms/CmsNavigation";
 
 /**
@@ -89,7 +91,7 @@ const FOOTER_COLUMNS: {
   },
 ];
 
-const EMAIL = "sales@clickmastersblockchaintechnologies.com";
+const EMAIL = siteConfig.email;
 
 const linkCls =
   "text-[14px] text-slate-400 transition-colors hover:text-amber-300 focus-visible:text-amber-300 outline-none";
@@ -129,9 +131,22 @@ export function Footer() {
               decentralized infrastructure for founders, protocols and
               enterprises.
             </p>
-            <a
+            <TrackedContactLink
+              href={`tel:${siteConfig.phone.e164}`}
+              event="click_to_call"
+              location="footer"
+              className="group mt-5 flex w-fit items-center gap-2.5 text-sm font-medium text-slate-200 outline-none transition-colors hover:text-amber-300 focus-visible:text-amber-300"
+            >
+              <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-white/[0.06] text-amber-400 ring-1 ring-white/[0.1]">
+                <Phone className="h-4 w-4" aria-hidden="true" />
+              </span>
+              {siteConfig.phone.display}
+            </TrackedContactLink>
+            <TrackedContactLink
               href={`mailto:${EMAIL}`}
-              className="group mt-5 inline-flex items-center gap-2.5 text-sm font-medium text-slate-200 outline-none transition-colors hover:text-amber-300 focus-visible:text-amber-300"
+              event="click_to_email"
+              location="footer"
+              className="group mt-3 inline-flex items-center gap-2.5 text-sm font-medium text-slate-200 outline-none transition-colors hover:text-amber-300 focus-visible:text-amber-300"
             >
               <span className="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-white/[0.06] text-amber-400 ring-1 ring-white/[0.1]">
                 <Mail className="h-4 w-4" aria-hidden="true" />
@@ -141,7 +156,7 @@ export function Footer() {
                 <wbr />
                 clickmastersblockchaintechnologies.com
               </span>
-            </a>
+            </TrackedContactLink>
           </div>
 
           <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
@@ -183,7 +198,17 @@ export function Footer() {
 
         {/* Bottom bar */}
         <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-white/[0.08] pt-7 text-xs text-slate-500 md:flex-row md:items-center">
-          <p>© {new Date().getFullYear()} ClickMasters. All rights reserved.</p>
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+            <p>
+              © {new Date().getFullYear()} ClickMasters. All rights reserved.
+            </p>
+            <Link href="/privacy-policy" className="hover:text-white">
+              Privacy Policy
+            </Link>
+            <Link href="/terms" className="hover:text-white">
+              Terms of Use
+            </Link>
+          </div>
           <p className="font-mono uppercase tracking-[0.18em]">
             Beyond the code — beyond the chain
           </p>

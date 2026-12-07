@@ -21,7 +21,7 @@ If you are deciding how to launch NFT collection mints today, start from those t
 Teams that start NFT collection development before these five decisions are made usually rebuild something later. Write each answer into a one-page brief:
 
 1. **Purpose.** Art, membership, game items, brand loyalty or ticketing. The purpose decides the token standard and the utility you owe holders.
-2. **Chain.** Where your buyers already hold funds, and what gas they will tolerate. Our [best blockchains for NFT projects](/listicles/best-blockchains-for-nft-projects) list compares the main options.
+2. **Chain.** Where your buyers already hold funds, and what gas they will tolerate. Our [best blockchains for NFT projects](/listicles/best-blockchains-for-nft-projects) list compares the main options, and our guide to [NFT networks](/listicles/best-blockchain-for-nfts) compares fees and marketplaces by use case.
 3. **Token standard.** ERC-721A for numbered collections minted in batches, ERC-1155 for editions and game items. See [ERC-20 vs ERC-721 vs ERC-1155](/comparison/erc20-vs-erc721-vs-erc1155) for the trade-offs.
 4. **Mint model.** Allowlist plus public, Dutch auction, fixed-price open edition for a time window, or free claim. Each needs different contract logic and different anti-bot measures.
 5. **Storage.** IPFS with a pinning service, Arweave, or fully on-chain data for small generative works. Our [IPFS vs Arweave vs on-chain storage comparison](/comparison/ipfs-vs-arweave-vs-on-chain-nft) covers cost and permanence.

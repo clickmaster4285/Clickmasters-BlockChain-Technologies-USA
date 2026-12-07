@@ -402,7 +402,7 @@ export const primaryNav: MenuSection[] = [
         ],
       },
       {
-        heading: "Build & Verify",
+        heading: "Build, Verify & Support",
         links: [
           {
             label: "Development & Engineering",
@@ -415,6 +415,12 @@ export const primaryNav: MenuSection[] = [
             href: "/service/blockchain-qa-testing-strategy",
             desc: "Test strategy and staged security review.",
             icon: ClipboardCheck,
+          },
+          {
+            label: "Maintenance & Support",
+            href: "/service/blockchain-post-launch-support",
+            desc: "Monitoring, incident response and upgrades after launch.",
+            icon: LifeBuoy,
           },
         ],
       },
@@ -508,22 +514,23 @@ export const primaryNav: MenuSection[] = [
     groups: [
       {
         heading: "Our Difference",
+        href: "/service/clickmasters-difference",
         links: [
           {
             label: "Why Choose ClickMasters",
-            href: "/#why-choose-us",
+            href: "/service/why-choose-clickmasters",
             desc: "Engineering culture, fixed-price scoping, one team.",
             icon: Star,
           },
           {
             label: "Our Expertise",
-            href: "/#dominate",
+            href: "/service/blockchain-expertise",
             desc: "Capabilities across planning, contracts and Web3.",
             icon: BriefcaseBusiness,
           },
           {
             label: "Technology Advantage",
-            href: "/#tech-stack",
+            href: "/service/blockchain-technology-stack",
             desc: "The chains, languages and tools we build with.",
             icon: Cpu,
           },
@@ -531,22 +538,23 @@ export const primaryNav: MenuSection[] = [
       },
       {
         heading: "Quality & Outcomes",
+        href: "/service/blockchain-quality-outcomes",
         links: [
           {
             label: "Security & Quality Standards",
             href: "/tools/smart-contract-security-checklist",
-            desc: "Our 50-point pre-launch security checklist.",
+            desc: "Our 60-point pre-audit security checklist.",
             icon: ShieldCheck,
           },
           {
             label: "Client Benefits",
-            href: "/#benefits",
+            href: "/service/blockchain-development-benefits",
             desc: "Faster production, built-in security, lower long-term cost.",
             icon: Zap,
           },
           {
             label: "Post-Launch Support",
-            href: "/#process",
+            href: "/service/blockchain-post-launch-support",
             desc: "Monitoring, updates and scaling after launch.",
             icon: LifeBuoy,
           },
@@ -710,7 +718,6 @@ export const PLANNED_NAV_PAGES = [
   { section: "How We Work", label: "Business Analysis" },
   { section: "How We Work", label: "UI/UX Design" },
   { section: "How We Work", label: "Deployment" },
-  { section: "How We Work", label: "Maintenance & Support" },
   { section: "Our Work", label: "Crypto Wallet Projects" },
   { section: "Our Work", label: "Technical Demonstrations" },
   { section: "Why ClickMasters", label: "Development Philosophy" },

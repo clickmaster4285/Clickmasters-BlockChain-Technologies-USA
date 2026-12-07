@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { currentSourcePage, trackEvent } from "@/lib/analytics";
 
 const WA_HREF =
   "https://wa.me/13252024074?text=Hi%20ClickMasters!%20I%27m%20interested%20in%20building%20a%20blockchain%20app.";
@@ -132,6 +133,10 @@ export function WhatsAppFAB() {
         }
       }}
       onClick={() => {
+        trackEvent("whatsapp_click", {
+          source_page: currentSourcePage(),
+          cta_location: "floating_button",
+        });
         try {
           localStorage.setItem(SEEN_KEY, "99");
         } catch {

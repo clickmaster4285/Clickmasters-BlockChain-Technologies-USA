@@ -19,6 +19,8 @@ The articles above are easier to use when you know which one answers the questio
 | Secure | Is the code ready for an auditor? | [Smart contract audit preparation](/resources/smart-contract-audit-preparation) |
 | Operate | How do we know when something breaks? | [How to set up blockchain monitoring](/howto/how-to-set-up-blockchain-monitoring) |
 
+Meeting vendors in person? Our list of [blockchain conferences 2026 and 2027](/resources/top-blockchain-conferences) gives dates and which event suits which team.
+
 ## What a complete implementation pack contains
 
 Most blockchain infrastructure implementation resources online stop at "choose a chain and deploy". In practice, a system is ready to run when these documents exist and someone owns each one:

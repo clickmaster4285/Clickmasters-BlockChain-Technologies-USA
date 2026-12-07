@@ -10,6 +10,7 @@ import { Navbar } from "@/components/landing/Navbar";
 import { createMetadata } from "@/config/metadata";
 import { getAllFAQs } from "@/lib/faqs";
 import { getPageHref, withPageContext } from "@/lib/pagination";
+import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
 
 type FAQsPageProps = {
   searchParams?: Promise<{
@@ -17,7 +18,7 @@ type FAQsPageProps = {
   }>;
 };
 
-const CARDS_PER_PAGE = 12;
+const CARDS_PER_PAGE = LISTING_PAGE_SIZE.faqs;
 
 function getCurrentPage(page?: string | string[]) {
   const rawPage = Array.isArray(page) ? page[0] : page;

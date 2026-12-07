@@ -1,34 +1,33 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research, sources and fact-check in 01–07, 06)
-SEO title: Blockchain Case Studies and Real Examples | Clickmasters
-Meta description: Blockchain case studies from 20 client projects in 11 industries, plus sourced public deployments, failed projects, and how to check any vendor's results.
+SEO title: Blockchain Case Studies and Examples | Clickmasters
+Meta description: Blockchain case studies: 20 illustrative scenarios in 11 industries, sourced public deployments, failed projects, and how to check vendor results.
 URL: /case-studies (unchanged)
 Breadcrumb: Home › Case Studies
 Primary keyword: blockchain case studies
 Items marked [CONFIRM] are stripped from the published page by scripts/content-pages/build.mjs; resolve them before relying on the claim.
 -->
 
-# Blockchain Case Studies: Client Projects and Real-World Deployments
+# Blockchain Case Studies: Illustrative Scenarios and Real Deployments
 
-**This page collects 20 blockchain case studies from our client work, across DeFi, tokenization, payments, supply chain, healthcare and government, alongside sourced examples of public deployments that worked and some that failed.** Each client case study describes the starting point, what was built, the timeline and the outcome the client reported. Client names are withheld under our confidentiality agreements.
+**This page collects 20 illustrative blockchain case studies across DeFi, tokenization, payments, supply chain, healthcare and government, alongside sourced examples of public deployments that worked and some that failed.** The illustrative case studies are worked scenarios based on common project types: each describes an assumed starting point, what would be built, a timeline and modeled outcomes. They are not verified client results. The public deployments are real, and each is cited to its own announcement.
 
 **[Book a Free Strategy Call](/contact)** · [Browse all case studies](#all-case-studies)
 
-- 20 client case studies in 11 industries
+- 20 illustrative case studies in 11 industries
 - Public deployments cited to their own announcements
 - Failures included, with the reasons given at the time
-- Mutual NDA before the first call [CONFIRM]
 
-> - **What it is:** a library of blockchain case studies. Our own projects are described in detail without client names; public deployments by banks, asset managers and enterprises are summarized with links to their announcements.
+> - **What it is:** a library of blockchain case studies. The illustrative scenarios show architecture, trade-offs and the figures worth measuring in technical detail; public deployments by banks, asset managers and enterprises are summarized with links to their announcements.
 > - **Who it is for:** teams deciding whether a blockchain fits their problem, and buyers comparing development partners.
-> - **Key trade-off:** anonymized case studies protect clients but are harder to check. The section on checking a vendor's case studies explains what evidence to ask for, from us or anyone else.
+> - **Key point:** illustrative scenarios show method, not proof of results. The section on checking a vendor's case studies explains what evidence to ask for, from us or anyone else.
 
 ---
 
-## Client Case Studies by Industry
+## Illustrative Case Studies by Industry
 
-The table groups our case studies by industry and the problem each one addressed. Every study is listed with a summary in [All Case Studies](#all-case-studies) below.
+The table groups the illustrative case studies by industry and the problem each one addresses. Every study is listed with a summary in [All Case Studies](#all-case-studies) below.
 
 | Industry | Problem addressed | Case studies |
 |---|---|---|
@@ -42,11 +41,11 @@ The table groups our case studies by industry and the problem each one addressed
 | Healthcare | Tamper-evident trial records | [Clinical trial data integrity](/case-studies/case-study-clinical-trial-blockchain) |
 | Government | Procurement audit trails | [Government procurement](/case-studies/case-study-blockchain-government-procurement) |
 
-## Selected Results From Client Projects
+## Selected Figures From the Illustrative Case Studies
 
-These figures are as reported in each case study. Each page explains the starting point and how the system was built.
+These figures are modeled for each illustrative scenario. They are not results reported by a client. Each page explains the assumed starting point and how the system would be built.
 
-| Project | Starting point | Reported outcome |
+| Scenario | Assumed starting point | Modeled outcome |
 |---|---|---|
 | [DeFi lending protocol](/case-studies/case-study-defi-lending-protocol), Arbitrum | Proposed 140% minimum collateral ratio | Pre-launch modeling found a 40% ETH drop over 4 hours would leave $3.2M undercollateralized; parameters changed before launch. At 12 months: $48M TVL, zero bad debt |
 | [US–Philippines payment rail](/case-studies/case-study-cross-border-payment-blockchain), USDC on Polygon | 200 contractors paid by wire; $24,000 a month in fees and FX spread | $1,400 a month; settlement in about 15 minutes instead of 3–5 days |
@@ -54,22 +53,22 @@ These figures are as reported in each case study. Each page explains the startin
 | [Government procurement](/case-studies/case-study-blockchain-government-procurement), Hyperledger Fabric | 34 bid-manipulation complaints a year; 60 days of audit preparation | 7.5 complaints a year; audit preparation in about 4 hours |
 | [Clinical trial records](/case-studies/case-study-clinical-trial-blockchain), Hyperledger Fabric | FDA finding: audit trail could be altered | Finding resolved with a tamper-evident audit trail; FDA data requests answered in about 15 minutes instead of 2–5 days |
 
-Results depend on the starting point, the volume and the people involved. A different organization would see different numbers.
+Real results depend on the starting point, the volume and the people involved. Any real project would see different numbers.
 
 ## How We Write Case Studies
 
-Most of our clients ask us not to name them. DeFi teams do not want their contracts' history linked to an agency, and enterprises treat vendor relationships as confidential. So each case study follows the same rules:
+The case studies in this library are illustrative: worked scenarios based on the kinds of project we build, written to show the architecture, the trade-offs and the figures worth measuring. Each one follows the same rules:
 
-- **Client described, not named:** industry, size and region, enough to judge relevance.
-- **Baseline before outcome:** the numbers before the project, so the change can be judged.
+- **A scenario, not a client:** the organization described is hypothetical, with an industry and size chosen to make the example realistic.
+- **Baseline before outcome:** the assumed numbers before the project, so the modeled change can be judged.
 - **The build in detail:** architecture, contracts, network and timeline, which a technical reader can check for plausibility.
-- **Outcome as reported:** the figures the client reported after launch, with the period they cover.
+- **Outcome as modeled:** the figures are estimates for the scenario, not results reported after a real launch.
 
-If a case study is close to your project, ask us for more detail under NDA. Where the client agrees, we can arrange a reference call or share the audit report and contract addresses. [CONFIRM: reference calls and audit-report sharing]
+If a scenario is close to your project, a solution architect can walk through how it would apply to your own numbers.
 
 ## What Public Blockchain Deployments Show
 
-Our case studies are anonymized. The deployments below are public, so you can check every figure against the company's own announcement. Clickmasters was not involved in any of them.
+Our case studies are illustrative. The deployments below are public, so you can check every figure against the company's own announcement. Clickmasters was not involved in any of them.
 
 | Deployment | What it does | Figure (as of) | Source |
 |---|---|---|---|
@@ -95,12 +94,12 @@ Failures teach as much as successes, and few vendor pages mention them.
 
 TradeLens, Marco Polo and we.trade were consortium networks that needed competitors to join and pay. ASX's project was halted after a review found problems in delivery and technology design. In each case the decisive problems were commercial or organizational as much as technical.
 
-## Lessons Across Client and Public Projects
+## Lessons Across Illustrative and Public Projects
 
 1. **Start from one workflow with a measurable baseline.** Repo settlement, contractor payouts and audit preparation all had a cost and a time before the project started.
 2. **Decide who brings the network together.** Walmart required suppliers to join; TradeLens could not persuade competitors.
 3. **The money side is the hard part of settlement.** Siemens went from two days to minutes only once central bank money was on the same platform.
-4. **Test the economics, not only the code.** The lending protocol's most expensive bug was a parameter, found by modeling before launch.
+4. **Test the economics, not only the code.** In the illustrative lending scenario, the most expensive risk is a parameter, found by modeling before launch.
 5. **Date every figure.** Fund sizes and run rates change every quarter; a number without an "as of" date says little.
 
 ## How to Check Any Vendor's Case Studies
@@ -135,17 +134,17 @@ Case study library grid
 
 A blockchain case study describes one project: the problem, the starting numbers, the system that was built, the timeline and the outcome. A useful one gives enough technical and baseline detail for a reader to judge whether the result would carry over to their own situation.
 
-### Why are your client case studies anonymized?
+### Are these case studies real client projects?
 
-Most clients ask us not to name them. DeFi teams avoid linking their contracts to a vendor, and enterprises keep supplier relationships confidential. We describe the industry, size and region instead, and can share more detail under NDA.
+No. The 20 case studies in this library are illustrative scenarios based on common project types, and their figures are modeled, not reported by clients. The public deployments section covers real projects by other organizations, each linked to its source.
 
-### Can I speak to a client from one of these case studies?
+### What evidence should I ask for before hiring a blockchain developer?
 
-Where the client agrees, yes. Tell us which case study is closest to your project, and we will ask the client whether they will take a reference call. [CONFIRM]
+Contract addresses with verified source code, audit reports on the auditor's own site, references for comparable work, and dated baselines for any result. The checklist above applies to us as much as to any other vendor.
 
 ### Which industries have used blockchain successfully?
 
-Finance has the largest public deployments: deposit transfers, repo, card settlement, tokenized funds and digital bonds. Supply chain traceability has worked where one large buyer required suppliers to join, as at Walmart. Our own case studies also cover real estate, healthcare, government, retail and gaming.
+Finance has the largest public deployments: deposit transfers, repo, card settlement, tokenized funds and digital bonds. Supply chain traceability has worked where one large buyer required suppliers to join, as at Walmart. The illustrative case studies also cover real estate, healthcare, government, retail and gaming.
 
 ### Why do blockchain projects fail?
 
@@ -153,11 +152,11 @@ The best-known failures were consortium networks that could not get competitors 
 
 ### Does blockchain reduce costs?
 
-It can, when it replaces reconciliation, intermediaries or slow settlement in a workflow with a measurable cost. Our cross-border payroll case study reports monthly costs falling from $24,000 to $1,400. Projects without a clear baseline rarely show savings.
+It can, when it replaces reconciliation, intermediaries or slow settlement in a workflow with a measurable cost. In our illustrative cross-border payroll scenario, modeled monthly costs fall from $24,000 to $1,400. Projects without a clear baseline rarely show savings.
 
 ### How long do the projects in your case studies take?
 
-Most ran between 6 weeks and about 5 months from start to launch. Smaller payment and ticketing builds were at the shorter end; tokenization, DeFi protocols and multi-party enterprise networks took longer. See our blockchain development process for typical phase lengths.
+Most of the illustrative scenarios assume 6 weeks to about 5 months from start to launch. Smaller payment and ticketing builds are at the shorter end; tokenization, DeFi protocols and multi-party enterprise networks take longer. See our blockchain development process for typical phase lengths.
 
 ### Public or private blockchain: which do the case studies use?
 

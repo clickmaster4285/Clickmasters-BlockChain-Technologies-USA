@@ -69,7 +69,7 @@ export function ProductionIntro() {
             id="about-intro-title"
             className="mt-5 text-3xl font-extrabold leading-[1.1] tracking-tight text-slate-900 md:text-[2.75rem]"
           >
-            A Blockchain Development Company Built for{" "}
+            A Blockchain Development Company in the USA, Built for{" "}
             <span className="relative whitespace-nowrap text-amber-600">
               Production
               <svg

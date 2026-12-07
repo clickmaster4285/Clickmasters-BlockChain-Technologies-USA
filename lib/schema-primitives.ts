@@ -52,6 +52,8 @@ type FaqLike = {
 };
 
 /** Returns null when there are no usable FAQs, so callers can skip rendering. */
+export const MIN_FAQ_SCHEMA_ITEMS = 3;
+
 export function faqPageSchema(faqs: unknown): JsonLdObject | null {
   if (!Array.isArray(faqs)) return null;
 
@@ -70,7 +72,9 @@ export function faqPageSchema(faqs: unknown): JsonLdObject | null {
       },
     }));
 
-  if (mainEntity.length === 0) return null;
+  // FAQPage markup is only worth emitting for a real FAQ section: pages with
+  // one or two Q&A pairs keep the visible answers but get no FAQPage schema.
+  if (mainEntity.length < MIN_FAQ_SCHEMA_ITEMS) return null;
 
   return {
     "@context": "https://schema.org",

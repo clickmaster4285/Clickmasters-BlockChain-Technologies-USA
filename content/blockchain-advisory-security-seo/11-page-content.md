@@ -9,7 +9,7 @@ Primary keyword: blockchain advisory and security services
 This file contains no [CONFIRM] notes. Every company claim on the page is approved or already published on the site (file 06 §1).
 -->
 
-# Blockchain Advisory and Security Services: Strategy, Audits, Keys and Response
+# Blockchain Advisory and Security: Strategy, Audits, Keys and Response
 
 **Blockchain advisory and security services help you decide what to build, design it so that one stolen key or one bad upgrade cannot empty it, get the code ready for an independent audit, and run it safely once it holds real money.** This page brings that work together: strategy and feasibility, architecture review, smart contract testing and audit preparation, key management, monitoring and incident response, compliance readiness, and engineers for your team. Each part links to the page that covers it in depth.
 
@@ -36,7 +36,7 @@ Most teams come to this page with one of three questions. Should we build this o
 | Independent audit | Does this exact code, at this commit, contain flaws an expert can find? | A separate firm that did not write the code |
 | Incident response | What do we do in the first hour of an attack? | Your team, following a runbook written and rehearsed in advance |
 
-Clickmasters is a blockchain development company. We have built blockchain systems since 2014 across 1,000+ projects. We do the advisory and security engineering work, and we prepare code for its audit. We do not audit our own code for launch: when your contracts need an audit, an independent firm does it, and we get the code ready, answer the auditors' questions, fix what they find and check the deployment.
+Clickmasters is a [blockchain development company](https://clickmastersblockchaintechnologies.com/). We have built blockchain systems since 2014 across 1,000+ projects. We do the advisory and security engineering work, and we prepare code for its audit. We do not audit our own code for launch: when your contracts need an audit, an independent firm does it, and we get the code ready, answer the auditors' questions, fix what they find and check the deployment.
 
 This page is about deciding, reviewing and protecting. For the build itself, see our [blockchain engineering services](/service/blockchain-engineering); for tokens, wallets, exchanges and tokenized assets, see [Web3 and digital asset development](/service/web3-digital-assets).
 
@@ -164,7 +164,7 @@ The largest losses of 2025 and 2026 happened around keys. An admin key on one pe
 
 ### Admin keys and multisig
 
-Any role that can upgrade a contract, pause it, mint tokens or move a treasury belongs in a multisig wallet, where several people on separate hardware devices must approve each action. Sensitive changes should also wait behind a timelock. OpenZeppelin's TimelockController documentation says the delay "gives time for users of the controlled contract to exit before a potentially dangerous maintenance operation is applied" ([OpenZeppelin](https://docs.openzeppelin.com/contracts/5.x/api/governance)). Give emergency roles the power to pause, never the power to move funds. Our comparison of [multisig, hardware and MPC wallets](/comparison/multisig-vs-hardware-vs-mpc-wallet) explains which control suits which job.
+Any role that can upgrade a contract, pause it, mint tokens or move a treasury belongs in a multisig wallet, where several people on separate hardware devices must approve each action. Sensitive changes should also wait behind a timelock. OpenZeppelin's TimelockController documentation says the delay "gives time for users of the controlled contract to exit before a potentially dangerous maintenance operation is applied" ([OpenZeppelin](https://docs.openzeppelin.com/contracts/5.x/api/governance)). Give emergency roles the power to pause, never the power to move funds. Our [multisig vs MPC wallet comparison](/comparison/multisig-vs-hardware-vs-mpc-wallet) explains which control suits which job, and where hardware wallets fit.
 
 ### Custody models
 
@@ -284,6 +284,8 @@ Costs rise with the value at risk, the number of chains and integrations, custod
 - [Web3 and digital asset development](/service/web3-digital-assets) for tokens, wallets, exchanges and tokenized assets.
 - [Blockchain development for businesses](/service/blockchain-development-for-businesses) for the right starting point by business type, from startups and small businesses to banks and enterprises.
 - [Blockchain project planning](/service/blockchain-project-planning) for deciding whether you need a blockchain and turning the idea into a build-ready plan before development starts.
+- [The ClickMasters difference](/service/clickmasters-difference) for what to expect from a blockchain development partner and how to check any partner's claims.
+- [Blockchain quality and outcomes](/service/blockchain-quality-outcomes) for the quality gates, outcome measures and post-launch support we work to.
 - [Smart contract audit process](/process/smart-contract-audit-process) for each stage of an audit.
 - [Blockchain consulting](/service/blockchain-consulting) for feasibility, platform and vendor decisions.
 - [Blockchain solutions by use case](/solution) and [blockchain platforms compared](/technologies) to explore your options.

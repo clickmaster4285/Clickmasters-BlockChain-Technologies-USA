@@ -113,8 +113,9 @@ export default function HeroSection({
                   <Image
                     src="/media/hero.webp"
                     alt="Blockchain development illustration"
-                    fill
-                    className="object-cover scale-105"
+                    width={1600}
+                    height={900}
+                    className="absolute inset-0 h-full w-full object-cover scale-105"
                     priority
                     sizes="(max-width: 640px) 100vw, (max-width: 768px) 100vw, (max-width: 1024px) 50vw, 45vw"
                     quality={85}

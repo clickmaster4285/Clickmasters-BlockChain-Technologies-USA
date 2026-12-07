@@ -76,10 +76,12 @@ export function VideoWithFallback({
         src={fallbackImage}
         alt={ariaLabel ?? ""}
         aria-hidden={ariaLabel ? undefined : true}
-        fill
+        sizes="100vw"
+        width={1600}
+        height={900}
         loading="lazy"
         decoding="async"
-        className={`pointer-events-none object-cover ${opacityClassName} ${blendClassName}`}
+        className={`absolute inset-0 h-full w-full pointer-events-none object-cover ${opacityClassName} ${blendClassName}`}
       />
     );
   }

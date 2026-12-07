@@ -23,7 +23,7 @@ export default {
         ];
         let body = text(80, 250, "8 product types", { size: 44, weight: 700 });
         body += text(80, 304, "we design and build", { size: 44, weight: 700, fill: C.amber });
-        body += text(80, 358, "Each linked to the client case studies\nwhere we built it.", { size: 20, fill: C.muted, lh: 29 });
+        body += text(80, 358, "Each linked to illustrative case\nstudies for that product type.", { size: 20, fill: C.muted, lh: 29 });
         body += text(80, 480, "Public chains and permissioned networks.\nSecurity review before every mainnet release.", { size: 20, fill: C.text, lh: 29 });
         tiles.forEach(([t, s], i) => {
           const col = i % 2, row = Math.floor(i / 2);
@@ -51,7 +51,7 @@ export default {
             body += box(x, 258 + j * 160, 350, 142, { title: t, sub: s, align: "left", titleSize: 21, subSize: 17, pad: 22, stroke: c.col, accent: j === 0 && i === 0 });
           });
         });
-        body += text(80, 780, "Design references used in discovery, not client products. Client work is in the case studies.", { size: 18, fill: C.muted, maxWidth: 1440 });
+        body += text(80, 780, "Design references used in discovery, not client products.", { size: 18, fill: C.muted, maxWidth: 1440 });
         return frame({ kicker: K, title: "Four concept builds, by layer", body });
       },
     },
@@ -109,7 +109,7 @@ export default {
       svg: () => {
         let body = text(80, 220, "Blockchain", { size: 54, weight: 700 });
         body += text(80, 286, "Development Portfolio", { size: 54, weight: 700, fill: C.amber });
-        body += text(80, 342, "8 product types · 20 client case studies", { size: 22, fill: C.muted });
+        body += text(80, 342, "8 product types · 20 illustrative case studies", { size: 22, fill: C.muted });
         ["DeFi", "NFT", "Wallets", "DAO", "Tokenization", "Enterprise"].forEach((l, i) => {
           body += box(80 + (i % 3) * 230, 400 + Math.floor(i / 3) * 80, 210, 64, { title: l, titleSize: 18, accent: i === 0 });
         });

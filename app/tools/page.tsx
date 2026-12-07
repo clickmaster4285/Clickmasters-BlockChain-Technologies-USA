@@ -327,10 +327,11 @@ export default async function ToolsPage({ searchParams }: ToolsPageProps) {
                     <Image
                       src="/media/tools-hero.webp"
                       alt="Blockchain tools and analytics illustration"
-                      fill
+                      width={1600}
+                      height={900}
                       priority
                       sizes="(max-width: 1024px) 100vw, 42vw"
-                      className="animate-tools-main-float object-contain object-center drop-shadow-[0_35px_90px_rgba(0,0,0,0.55)]"
+                      className="absolute inset-0 h-full w-full animate-tools-main-float object-contain object-center drop-shadow-[0_35px_90px_rgba(0,0,0,0.55)]"
                     />
                   </div>
                 </div>

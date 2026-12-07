@@ -23,6 +23,7 @@ import type { BlogMeta } from "@/data/blogs";
 import { Blocks, CtaButtons, Figure, Inlines } from "@/components/content-page/Blocks";
 import ScrollReveal from "@/components/content-page/ScrollReveal";
 import TableOfContents from "@/components/content-page/TableOfContents";
+import { titleAlt } from "@/lib/alt-text";
 
 const plain = (nodes: Inline[]): string =>
   nodes.map((n) => ("v" in n ? n.v : plain(n.c))).join("");
@@ -468,7 +469,9 @@ export function BlogCard({
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={image.replace(/\.webp$/, "-1920.webp")}
-          alt=""
+          alt={titleAlt(title, "cover image")}
+          width={1920}
+          height={1080}
           loading={featured ? "eager" : "lazy"}
           className="aspect-[16/9] h-full w-full object-cover"
         />

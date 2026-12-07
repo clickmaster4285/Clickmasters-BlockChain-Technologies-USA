@@ -217,7 +217,7 @@ export const PAGES = [
         alt: "Diagram showing which product components belong in a smart contract and which stay off-chain",
       },
       {
-        heading: "Programming Languages and Blockchain Networks",
+        heading: "Solidity, Rust and Go: Smart Contract Languages and Networks",
         file: "smart-contract-languages-by-blockchain.webp",
         alt: "Smart contract programming languages mapped to the blockchain networks they run on",
       },
@@ -312,7 +312,7 @@ export const PAGES = [
     key: "blockchain-oracle-integration",
     source:
       "blockchain-oracle-integration-seo/05-new-blockchain-oracle-integration-content.md",
-    h1: "Blockchain Oracle Integration Services",
+    h1: "Blockchain Oracle Integration for Smart Contracts and Real-World Data",
     path: "/process/blockchain-oracle-integration",
     navLabel: "Blockchain Integration",
     kicker: "Blockchain Integration",
@@ -659,6 +659,8 @@ export const PAGES = [
     source: "how-to-launch-a-token-seo/07-new-how-to-launch-a-token-article.md",
     h1: "How to Launch a Token",
     path: "/howto/how-to-launch-a-token",
+    // Real history: first committed 2026-12-01, H1 revised 2026-12-07.
+    dates: { published: "2026-12-01", modified: "2026-12-07" },
     navLabel: "Token Development",
     kicker: "Token Development",
     breadcrumb: [
@@ -731,7 +733,7 @@ export const PAGES = [
     key: "crypto-exchange-development",
     source:
       "crypto-exchange-development-seo/07-new-crypto-exchange-development-content.md",
-    h1: "Crypto Exchange Development Company for Platforms",
+    h1: "Crypto Exchange Development Company for Real-Money Platforms",
     path: "/service/crypto-exchange-development",
     navLabel: "Crypto Exchange Development",
     kicker: "Crypto Exchange Development",
@@ -2462,35 +2464,35 @@ export const PAGES = [
   {
     key: "blockchain-case-studies-hub",
     source: "blockchain-case-studies-hub-seo/11-page-content.md",
-    h1: "Blockchain Case Studies: Client Projects and Real-World Deployments",
+    h1: "Blockchain Case Studies: Illustrative Scenarios and Real Deployments",
     path: "/case-studies",
     navLabel: "Case Studies",
     kicker: "Blockchain Case Studies",
     breadcrumb: [{ name: "Home", path: "/" }],
     meta: {
-      title: "Blockchain Case Studies and Real Examples",
+      title: "Blockchain Case Studies and Examples",
       description:
-        "Blockchain case studies from 20 client projects in 11 industries, plus sourced public deployments, failed projects, and how to check any vendor's results.",
+        "Blockchain case studies: 20 illustrative scenarios in 11 industries, plus sourced public deployments, failed projects, and how to check vendor results.",
     },
     imageDir: "blockchain-case-studies",
     og: "og-blockchain-case-studies.webp",
     hero: {
       file: "blockchain-case-studies-by-industry.webp",
-      alt: "Twenty blockchain case studies from client projects in eleven industries: DeFi (4), financial services (3), real estate (3), supply chain (3), retail, luxury goods, entertainment, gaming, climate, healthcare and government",
+      alt: "Twenty illustrative blockchain case studies in eleven industries: DeFi (4), financial services (3), real estate (3), supply chain (3), retail, luxury goods, entertainment, gaming, climate, healthcare and government",
     },
     slots: {
       library: "Case study library grid",
     },
     images: [
       {
-        heading: "Client Case Studies by Industry",
+        heading: "Illustrative Case Studies by Industry",
         file: "blockchain-case-studies-public-vs-permissioned-networks.webp",
-        alt: "Network choice across the client case studies: public networks (Arbitrum, Polygon, Ethereum) for DeFi, payments, payroll, tokenized real estate, ticketing, loyalty, authentication and carbon credits; permissioned Hyperledger Fabric for procurement, clinical trials, pharmaceutical and automotive traceability and interbank settlement",
+        alt: "Network choice across the illustrative case studies: public networks (Arbitrum, Polygon, Ethereum) for DeFi, payments, payroll, tokenized real estate, ticketing, loyalty, authentication and carbon credits; permissioned Hyperledger Fabric for procurement, clinical trials, pharmaceutical and automotive traceability and interbank settlement",
       },
       {
-        heading: "Selected Results From Client Projects",
+        heading: "Selected Figures From the Illustrative Case Studies",
         file: "blockchain-case-study-results-before-after.webp",
-        alt: "Reported before and after figures from five client case studies: payment rail costs $24,000 to $1,400 a month; procurement complaints 34 to 7.5 a year; audit preparation 60 days to about 4 hours; FDA data requests 2–5 days to about 15 minutes; lending protocol $3.2 million undercollateralized scenario found before launch, zero bad debt at 12 months",
+        alt: "Modeled before and after figures from five illustrative case studies: payment rail costs $24,000 to $1,400 a month; procurement complaints 34 to 7.5 a year; audit preparation 60 days to about 4 hours; FDA data requests 2–5 days to about 15 minutes; lending protocol $3.2 million undercollateralized scenario found before launch, zero bad debt at 12 months",
       },
       {
         heading: "What Public Blockchain Deployments Show",
@@ -2520,7 +2522,7 @@ export const PAGES = [
     meta: {
       title: "Blockchain Development Portfolio",
       description:
-        "Our blockchain development portfolio: DeFi protocols, NFT marketplaces, wallets, DAO tooling, tokenization platforms and enterprise ledgers, with client case studies.",
+        "Blockchain development portfolio: DeFi protocols, NFT marketplaces, wallets, DAO tooling, tokenization and enterprise ledgers, with illustrative case studies.",
     },
     imageDir: "blockchain-portfolio",
     og: "og-blockchain-portfolio.webp",
@@ -3416,7 +3418,7 @@ export const PAGES = [
   {
     key: "web3-digital-assets",
     source: "web3-digital-assets-seo/11-page-content.md",
-    h1: "Web3 and Digital Asset Development: Tokens, Wallets, NFTs and Tokenization",
+    h1: "Web3 Digital Asset Development: Tokens, Wallets, NFTs and Tokenization",
     path: "/service/web3-digital-assets",
     navLabel: "Web3 & Digital Assets",
     kicker: "Web3 & Digital Assets",
@@ -3476,7 +3478,7 @@ export const PAGES = [
   {
     key: "blockchain-advisory-security",
     source: "blockchain-advisory-security-seo/11-page-content.md",
-    h1: "Blockchain Advisory and Security Services: Strategy, Audits, Keys and Response",
+    h1: "Blockchain Advisory and Security: Strategy, Audits, Keys and Response",
     path: "/service/blockchain-advisory-security",
     navLabel: "Advisory & Security",
     kicker: "Advisory & Security",
@@ -3536,7 +3538,7 @@ export const PAGES = [
   {
     key: "blog-what-is-blockchain-development",
     source: "blog-what-is-blockchain-development-seo/11-page-content.md",
-    h1: "What Is Blockchain Development? A Complete Guide to Building Blockchain Solutions",
+    h1: "What Is Blockchain Development? A Complete Guide for Businesses",
     path: "/blogs/what-is-blockchain-development",
     navLabel: "What Is Blockchain Development",
     kicker: "Guide",
@@ -3701,7 +3703,7 @@ export const PAGES = [
   {
     key: "blog-blockchain-development-cost-factors",
     source: "blog-blockchain-development-cost-factors-seo/11-page-content.md",
-    h1: "Blockchain Development Cost: Factors, Pricing, and Project Considerations",
+    h1: "Blockchain Development Cost: Factors, Pricing and Project Planning",
     path: "/blogs/blockchain-development-cost-factors",
     navLabel: "Blockchain Cost Factors",
     kicker: "Guide",
@@ -4017,6 +4019,331 @@ export const PAGES = [
         heading: "Where Blockchain Plans Go Wrong",
         file: "where-blockchain-plans-go-wrong.webp",
         alt: "Where blockchain plans go wrong and what to plan instead: no answer to who else will join, so name the parties first; keys treated as an operations detail, so design signing and recovery; integration left for later, so map systems in discovery; audit booked after the build, so schedule it during architecture; no launch limits, so plan caps and monitoring. In H1 2026 CertiK counted about $152 million lost to code bugs and about $445 million to wallet compromises",
+      },
+    ],
+  },
+  {
+    key: "clickmasters-difference",
+    source: "clickmasters-difference-seo/11-page-content.md",
+    h1: "The ClickMasters Difference: What to Expect From a Blockchain Partner",
+    path: "/service/clickmasters-difference",
+    navLabel: "The ClickMasters Difference",
+    kicker: "Why ClickMasters",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Blockchain Development Partner: How We Differ",
+      description:
+        "What sets a blockchain development partner apart: engineers who write the code, security in every step, tools picked per project and one accountable team.",
+    },
+    imageDir: "clickmasters-difference",
+    og: "og-clickmasters-difference.webp",
+    hero: {
+      file: "clickmasters-difference-hub.webp",
+      alt: "What makes the difference in a blockchain development partner: how it delivers, with engineers and one accountable project lead; what it can build, from planning to Web3 apps; and what it builds with, established tools chosen per project; security runs through all three",
+    },
+    images: [
+      {
+        heading: "Our Difference at a Glance",
+        file: "clickmasters-difference-three-areas.webp",
+        alt: "Our difference at a glance in three areas: how we deliver, with engineers and architects owning the work and one project lead from discovery to support; what we can build, covering planning and architecture, smart contracts, security readiness and Web3 apps; what we build with, established chains, languages, audited libraries and test tools chosen per project",
+      },
+      {
+        heading: "What Separates Blockchain Development Partners",
+        file: "what-separates-blockchain-development-partners.webp",
+        alt: "Six things that separate blockchain development partners, with the warning sign for each: who writes the code, not sales only; when security starts, at design, not an audit at the end; keys and admin control, multisig and timelocks, not one wallet; decisions on paper, not only on calls; testing depth, fuzz and invariant tests delivered with the code; after launch, named support, not on request. In H1 2026 CertiK counted about $445 million lost to 33 wallet compromises and about $152 million to 204 code incidents",
+      },
+      {
+        heading: "Security Built Into Every Step",
+        file: "security-built-into-every-step.webp",
+        alt: "Security built into every step of a blockchain build: design, with a threat model and a plan for keys, admin roles and upgrades; build, with internal code review and fuzz and invariant testing; audit readiness, with documented code and tests for an independent auditor, then fixes; launch, with staged release, limits and monitoring",
+      },
+      {
+        heading: "How to Check Any Partner's Claims",
+        file: "how-to-check-a-blockchain-partners-claims.webp",
+        alt: "Six pieces of evidence to request from any blockchain development partner: code and tests, independent audit history, an example decision record, client references, the named people who will do the work, and written post-launch support terms",
+      },
+    ],
+  },
+  {
+    key: "blockchain-quality-outcomes",
+    source: "blockchain-quality-outcomes-seo/11-page-content.md",
+    h1: "Blockchain Development Quality and Outcomes: How to Measure Them",
+    path: "/service/blockchain-quality-outcomes",
+    navLabel: "Blockchain Quality and Outcomes",
+    kicker: "Why ClickMasters",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Blockchain Development Quality and Outcomes",
+      description:
+        "Blockchain development quality you can measure: quality gates from design to launch, the outcome metrics to track, and what support looks like after go-live.",
+    },
+    imageDir: "blockchain-quality-outcomes",
+    og: "og-blockchain-quality-outcomes.webp",
+    hero: {
+      file: "blockchain-quality-outcomes-hub.webp",
+      alt: "Blockchain development quality across three stages: standards before launch, checked at quality gates and an independent audit; results for your business, measured with numbers such as audit findings, gas cost and milestones; and support after go-live, with monitoring, incident response and upgrades",
+    },
+    images: [
+      {
+        heading: "Quality and Outcomes at a Glance",
+        file: "blockchain-quality-outcomes-three-stages.webp",
+        alt: "Quality and outcomes at a glance in three stages: standards before launch, covering vulnerability review, fuzz and invariant tests and a pre-audit checklist; results for your business, covering faster time to production, fewer audit findings and lower long-term cost; support after go-live, covering contract and node monitoring, incident response, upgrades and migrations and new features",
+      },
+      {
+        heading: "Quality Gates From Design to Launch",
+        file: "blockchain-quality-gates-design-to-launch.webp",
+        alt: "Five blockchain quality gates from design to launch: design review, with a threat model, permission and upgrade model and gas budget; build, with every change reviewed and unit, fuzz and invariant tests passing; audit readiness, with the pre-audit checklist complete and code frozen; independent audit, with findings fixed and re-checked; launch, with staged release limits, live monitoring and an agreed incident runbook",
+      },
+      {
+        heading: "Outcomes Worth Measuring",
+        file: "blockchain-outcomes-worth-measuring.webp",
+        alt: "Blockchain outcomes worth measuring: before launch, audit findings by severity, test coverage and invariants, and gas cost per key action against budget; during delivery, milestones against plan and logged scope changes; after launch, change fail rate, failed deployment recovery time, and incidents with time to detect and contain, using DORA definitions for the release measures",
+      },
+      {
+        heading: "Why Quality Doesn't Stop at Launch",
+        file: "why-blockchain-quality-doesnt-stop-at-launch.webp",
+        alt: "Four reasons blockchain quality work continues after launch: new bugs are found in live code, with 93.9% of bug bounty programmes running five years or more paying at least one critical bug according to Immunefi; most losses come from keys and operations, with about $445 million from 33 wallet compromises in H1 2026 according to CertiK; the network changes, such as Ethereum's Fusaka upgrade on 3 December 2025; and tools change, such as OpenZeppelin's planned Defender shutdown on 1 July 2026",
+      },
+    ],
+  },
+  {
+    key: "why-choose-clickmasters",
+    source: "why-choose-clickmasters-seo/11-page-content.md",
+    h1: "Why Choose ClickMasters for Blockchain Development",
+    path: "/service/why-choose-clickmasters",
+    navLabel: "Why Choose ClickMasters",
+    kicker: "Why ClickMasters",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Why Choose ClickMasters: Reasons to Verify",
+      description:
+        "Why choose ClickMasters for blockchain development: seven reasons you can check, how we compare with your other options, and when we're not the right fit.",
+    },
+    imageDir: "why-choose-clickmasters",
+    og: "og-why-choose-clickmasters.webp",
+    hero: {
+      file: "why-choose-clickmasters-hub.webp",
+      alt: "Why choose ClickMasters: engineers who plan before they code, security built into every build with an independent audit, full ownership of code and keys, and one project lead from discovery to post-launch support, each with a way to check it",
+    },
+    images: [
+      {
+        heading: "Seven Reasons Teams Choose ClickMasters",
+        file: "seven-reasons-teams-choose-clickmasters.webp",
+        alt: "Seven reasons teams choose ClickMasters, each with a check: engineers and architects do the work; security in every build plus an independent audit; you own repositories, deployer wallets and multisig; one project lead from discovery to support; published price ranges; honest advice including don't build; sourced, dated information with illustrative examples labelled",
+      },
+      {
+        heading: "How ClickMasters Compares With Your Other Options",
+        file: "clickmasters-vs-freelancers-outsourcers-auditors-in-house.webp",
+        alt: "How ClickMasters compares with the alternatives: a freelance developer suits small, well-defined changes; a large generalist outsourcer suits big conventional programmes; a security audit firm reviews finished code but does not build it; in-house hiring suits long-term ownership but takes time; ClickMasters fits when contracts, keys and audits are the core risk and you need the system built and audit-ready",
+      },
+      {
+        heading: "What Happens When You Get in Touch",
+        file: "what-happens-when-you-contact-clickmasters.webp",
+        alt: "What happens when you contact ClickMasters: a strategy call with a solution architect; discovery and planning with architecture, threat model and key plan; a written scope and estimate tied to the planning documents; then build, independent audit and staged launch, with the same team supporting it afterwards",
+      },
+    ],
+  },
+  {
+    key: "blockchain-expertise",
+    source: "blockchain-expertise-seo/11-page-content.md",
+    h1: "Our Blockchain Development Expertise: Hard Problems We Solve",
+    path: "/service/blockchain-expertise",
+    navLabel: "Blockchain Development Expertise",
+    kicker: "Why ClickMasters",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Blockchain Development Expertise",
+      description:
+        "Our blockchain development expertise in planning, smart contracts, security and Web3 apps: the hard problems we solve, the sectors we know and where we stop.",
+    },
+    imageDir: "blockchain-expertise",
+    og: "og-blockchain-expertise.webp",
+    hero: {
+      file: "blockchain-expertise-hub.webp",
+      alt: "Blockchain development expertise shown by hard problems solved: safe contract upgrades, signatures that can't be replayed, fees users will pay, bridges that don't trust a single verifier and tokens that obey transfer rules, across planning, smart contracts, security and Web3 apps",
+    },
+    images: [
+      {
+        heading: "Four Areas of Expertise",
+        file: "four-areas-of-blockchain-expertise.webp",
+        alt: "Four areas of blockchain development expertise: product planning and architecture, deciding what belongs on-chain and modelling running costs; smart contract engineering in Solidity, Vyper, Rust or Go with an explicit permission and upgrade model; security and audit readiness with threat modelling and internal review; Web3 applications and infrastructure with wallets, indexing and monitoring",
+      },
+      {
+        heading: "Hard Problems We Know How to Solve",
+        file: "hard-blockchain-problems-we-solve.webp",
+        alt: "Hard blockchain problems and how they are handled: upgrading live contracts with ERC-1967 storage slots and timelocks; admin access with multisig and a permission model; signature replay prevented with EIP-712, nonces and chain IDs; gas budgets per action; wallet onboarding with ERC-4337 smart accounts; regulated tokens with ERC-3643 identity-checked transfers; oracle bounds and circuit breakers; cross-chain messaging with multiple verifiers; indexing with reorg handling; keys with multisig or MPC and recovery plans",
+      },
+      {
+        heading: "Sector Expertise",
+        file: "blockchain-sector-expertise.webp",
+        alt: "Blockchain sector expertise and what makes each hard: finance and DeFi, security and liquidation logic; real estate, investor eligibility and transfer restrictions; supply chain and logistics, shared records and ERP integration; healthcare, patient data kept off-chain; gaming and NFTs, gas at scale and royalties; retail, users who have never held a wallet",
+      },
+    ],
+  },
+  {
+    key: "blockchain-technology-stack",
+    source: "blockchain-technology-stack-seo/11-page-content.md",
+    h1: "Our Blockchain Technology Stack: What We Build With and Why",
+    path: "/service/blockchain-technology-stack",
+    navLabel: "Blockchain Technology Stack",
+    kicker: "Why ClickMasters",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Our Blockchain Technology Stack",
+      description:
+        "Our blockchain technology stack: the networks, contract languages, standards and infrastructure we build with, why we choose each, and how we keep it current.",
+    },
+    imageDir: "blockchain-technology-stack",
+    og: "og-blockchain-technology-stack.webp",
+    hero: {
+      file: "blockchain-technology-stack-hub.webp",
+      alt: "The ClickMasters blockchain technology stack in four layers: networks such as Ethereum, layer-2s, Solana and permissioned ledgers; smart contracts in Solidity, Vyper and Rust with OpenZeppelin, Hardhat and Foundry; applications with React, Next.js, Ethers.js and Node.js; infrastructure on AWS with Docker, CI/CD, PostgreSQL and Redis",
+    },
+    images: [
+      {
+        heading: "Our Stack at a Glance",
+        file: "clickmasters-blockchain-stack-four-layers.webp",
+        alt: "Our blockchain stack at a glance in four layers with the reason for each: blockchain networks chosen by users, fees, partners and privacy rules; smart contract tools chosen for widely used languages, strong test tools and audited libraries; application tools familiar to most product teams; infrastructure for repeatable builds and standard operations",
+      },
+      {
+        heading: "How We Choose Technology for a Project",
+        file: "how-we-choose-blockchain-technology.webp",
+        alt: "Six questions that decide a blockchain project's technology: who the users are and which wallets they have; what each key action costs in fees; who else must join or integrate; what privacy and regulation require; how mature the tooling is; and who maintains the system after launch",
+      },
+      {
+        heading: "Keeping the Stack Current",
+        file: "keeping-the-blockchain-stack-current.webp",
+        alt: "A blockchain stack keeps changing after launch: Ethereum's Pectra upgrade on 7 May 2025 added smart-account features through EIP-7702; OpenZeppelin closed Defender sign-ups on 30 June 2025; Fusaka activated on 3 December 2025; Defender's planned shutdown was 1 July 2026; each change needs review, testing and sometimes migration",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-benefits",
+    source: "blockchain-development-benefits-seo/11-page-content.md",
+    h1: "Blockchain Development Benefits: What a Specialist Team Changes",
+    path: "/service/blockchain-development-benefits",
+    navLabel: "Blockchain Development Benefits",
+    kicker: "Why ClickMasters",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Blockchain Development Benefits",
+      description:
+        "Blockchain development benefits of a specialist team: built-in security, faster production, lower long-term cost, no lock-in, compliance and support.",
+    },
+    imageDir: "blockchain-development-benefits",
+    og: "og-blockchain-development-benefits.webp",
+    hero: {
+      file: "blockchain-development-benefits-hub.webp",
+      alt: "Six blockchain development benefits of a specialist team, each with a measurable business result: security built in, fewer audit findings; faster time to production, earlier launch; lower long-term cost, no rewrites; multi-chain flexibility, no lock-in; compliance-aware engineering, requirements met; support after launch, fewer incidents",
+    },
+    images: [
+      {
+        heading: "Six Benefits of Specialist Blockchain Development",
+        file: "six-benefits-of-specialist-blockchain-development.webp",
+        alt: "Six benefits of specialist blockchain development with how to measure each: security built in, measured by audit findings and re-audit passes; faster time to production, by milestones against plan; lower long-term cost, by gas per key action and design-caused change requests; multi-chain flexibility, by effort to add or move a network; compliance-aware engineering, by requirements traced to design; support after launch, by incidents, time to detect and recovery time",
+      },
+      {
+        heading: "What the Benefits Are Worth: the Cost of Getting It Wrong",
+        file: "cost-of-getting-blockchain-development-wrong.webp",
+        alt: "What blockchain development benefits avoid: $1.32 billion lost across 344 incidents in H1 2026 according to CertiK; $5,000 to $20,000 per extra re-audit pass according to Sherlock; 93.9% of long-running bug bounty programmes paid a critical bug according to Immunefi; 76% of corporates rate ERP, treasury and banking connectivity very important or critical according to EY-Parthenon",
+      },
+      {
+        heading: "Benefits by Business Type",
+        file: "blockchain-benefits-by-business-type.webp",
+        alt: "Which blockchain development benefits matter most by business type: startups, faster time to production and lower long-term cost; enterprises, compliance, integration and support; banks, fintechs and payments firms, compliance and security; DeFi and Web3 teams, security and support after launch",
+      },
+    ],
+  },
+  {
+    key: "blockchain-post-launch-support",
+    source: "blockchain-post-launch-support-seo/11-page-content.md",
+    h1: "Blockchain Maintenance and Support: What Happens After Launch",
+    path: "/service/blockchain-post-launch-support",
+    navLabel: "Blockchain Maintenance and Support",
+    kicker: "Why ClickMasters",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Blockchain Maintenance and Support",
+      description:
+        "Blockchain maintenance and support after launch: smart contract and node monitoring, incident response, upgrades and migrations, and new features.",
+    },
+    imageDir: "blockchain-post-launch-support",
+    og: "og-blockchain-post-launch-support.webp",
+    hero: {
+      file: "blockchain-post-launch-support-hub.webp",
+      alt: "Blockchain maintenance and support after launch in four parts: monitoring of contracts, keys and nodes; incident response with a runbook, containment and a report; upgrades and migrations for network, library and tool changes; and new features released through the same gates as launch",
+    },
+    images: [
+      {
+        heading: "Smart Contract Monitoring: What We Watch",
+        file: "smart-contract-monitoring-layers.webp",
+        alt: "Smart contract monitoring in five layers: contracts, for unusual transfers, failed transactions and invariant checks; admin and keys, for role changes, ownership transfers, proxy upgrades and multisig activity; dependencies, for oracle prices and bridge status; infrastructure, for node sync, RPC errors and indexer lag; network, for gas prices, hard forks and client releases; every alert goes to a named person",
+      },
+      {
+        heading: "Incident Response: The Plan Before You Need It",
+        file: "blockchain-incident-response-steps.webp",
+        alt: "Six-step blockchain incident response runbook: detect and confirm the alert; triage severity by whether funds are at risk; contain with pause or role controls approved by your signers; communicate to users and partners with drafted messages; fix with independent review of changed contract code; report with a written post-incident timeline and cause",
+      },
+      {
+        heading: "Upgrades and Migrations",
+        file: "blockchain-upgrades-and-migrations.webp",
+        alt: "How blockchain systems change after launch: Pectra on 7 May 2025, Fusaka on 3 December 2025, OpenZeppelin Defender's planned shutdown on 1 July 2026 and a tentative Glamsterdam target of 26 January 2027; upgradeable proxy contracts ship changes behind the same address with multisig approval, timelock and independent review, while immutable contracts need a new deployment and a user migration",
+      },
+    ],
+  },
+  {
+    key: "smart-contract-security-checklist",
+    source: "smart-contract-security-checklist-seo/11-page-content.md",
+    h1: "Smart Contract Security Checklist: 60 Checks Before Your Audit",
+    path: "/tools/smart-contract-security-checklist",
+    navLabel: "Smart Contract Security Checklist",
+    kicker: "Why ClickMasters",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Tools", path: "/tools" },
+    ],
+    meta: {
+      title: "Smart Contract Security Checklist: 60 Checks",
+      description:
+        "A 60-point smart contract security checklist for audit readiness: access control, logic, oracles, signatures, upgrades and testing, mapped to OWASP 2026.",
+    },
+    imageDir: "smart-contract-security-checklist",
+    og: "og-smart-contract-security-checklist.webp",
+    hero: {
+      file: "smart-contract-security-checklist-hub.webp",
+      alt: "Smart contract security checklist with 60 pre-audit checks in 10 sections: access control and keys, business logic, oracles and prices, flash loans and accounting, inputs and signatures, external calls, arithmetic and rounding, upgradeability, testing, and deployment and response; a score of 54 or more means audit-ready",
+    },
+    images: [
+      {
+        heading: "How the Checklist Maps to the OWASP Smart Contract Top 10: 2026",
+        file: "security-checklist-owasp-2026-mapping.webp",
+        alt: "The 60-point smart contract security checklist mapped to the OWASP Smart Contract Top 10 2026: SC01 access control, checks 1 to 8; SC02 business logic, 9 to 14; SC03 price oracle manipulation, 15 to 19; SC04 flash loan attacks, 20 to 23; SC05 input validation, 24 to 29; SC06 unchecked external calls, 30 to 35; SC07 arithmetic errors, 36 to 39; SC08 reentrancy, 30 to 31; SC09 integer overflow, 36 and 40; SC10 proxy and upgradeability, 41 to 45",
+      },
+      {
+        heading: "Scoring",
+        file: "security-checklist-scoring.webp",
+        alt: "Smart contract security checklist scoring: 54 to 60 is audit-ready, submit; 48 to 53 has minor gaps, fix then submit; 42 to 47 has moderate gaps, fix failed sections first; below 42 has significant gaps, fix before booking; any failed access control or upgradeability check must be fixed whatever the score",
       },
     ],
   },

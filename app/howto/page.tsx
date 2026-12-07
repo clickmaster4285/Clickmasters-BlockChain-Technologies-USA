@@ -10,8 +10,9 @@ import { getHowToCards } from "@/lib/howto";
 import { getPageHref, withPageContext } from "@/lib/pagination";
 import Link from "next/link";
 import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
+import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
 
-const PER_PAGE = 24;
+const PER_PAGE = LISTING_PAGE_SIZE.howto;
 
 type HowToPageProps = {
   searchParams: Promise<{ page?: string }>;

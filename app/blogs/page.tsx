@@ -72,6 +72,7 @@ export default function BlogIndexPage() {
         </section>
 
         <div className="site-container px-6 py-14 lg:py-20">
+          <h2 className="sr-only">All blockchain development articles</h2>
           {featured && (
             <BlogCard
               meta={featured.meta}

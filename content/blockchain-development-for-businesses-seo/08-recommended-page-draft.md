@@ -158,6 +158,8 @@ Clickmasters has built blockchain systems since 2014 and delivered more than 1,0
 - [What is blockchain development?](/blogs/what-is-blockchain-development): how blockchain software is built
 - [How to choose the right blockchain](/blogs/how-to-choose-the-right-blockchain): a scoring method for picking a platform
 - [Blockchain project planning](/service/blockchain-project-planning): deciding whether you need a blockchain and turning the idea into a build-ready plan
+- [The ClickMasters difference](/service/clickmasters-difference) for what to expect from a blockchain development partner and how to check any partner's claims.
+- [Blockchain quality and outcomes](/service/blockchain-quality-outcomes) for the quality gates, outcome measures and post-launch support we work to.
 
 ## Frequently Asked Questions
 

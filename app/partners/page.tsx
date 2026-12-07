@@ -36,6 +36,7 @@ import { createMetadata } from "@/config/metadata";
 import { getPageHref, withPageContext } from "@/lib/pagination";
 
 import { getPartnerCards, getPartnersCount } from "@/lib/partner";
+import { titleAlt } from "@/lib/alt-text";
 
 /* =========================================================
    Metadata
@@ -581,10 +582,11 @@ export default async function PartnersPage({
                             <>
                               <Image
                                 src={partner.image}
-                                alt={partner.title}
-                                fill
+                                alt={titleAlt(partner.title)}
+                                width={1600}
+                                height={900}
                                 sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
-                                className="object-cover transition-transform duration-700 group-hover:scale-110"
+                                className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
                               />
 
                               <div className="absolute inset-0 bg-gradient-to-t from-surface via-surface/25 to-transparent" />

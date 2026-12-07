@@ -72,6 +72,14 @@ import blockchainAdvisorySecurity from "./blockchain-advisory-security.json";
 import blockchainDevelopmentForBusinesses from "./blockchain-development-for-businesses.json";
 import blockchainIndustriesHub from "./blockchain-industries-hub.json";
 import blockchainProjectPlanning from "./blockchain-project-planning.json";
+import clickmastersDifference from "./clickmasters-difference.json";
+import blockchainQualityOutcomes from "./blockchain-quality-outcomes.json";
+import whyChooseClickmasters from "./why-choose-clickmasters.json";
+import blockchainExpertise from "./blockchain-expertise.json";
+import blockchainTechnologyStack from "./blockchain-technology-stack.json";
+import blockchainDevelopmentBenefits from "./blockchain-development-benefits.json";
+import blockchainPostLaunchSupport from "./blockchain-post-launch-support.json";
+import smartContractSecurityChecklist from "./smart-contract-security-checklist.json";
 import blogWhatIsBlockchainDevelopment from "./blog-what-is-blockchain-development.json";
 import blogHowToChooseTheRightBlockchain from "./blog-how-to-choose-the-right-blockchain.json";
 import blogHowBlockchainIsTransformingIndustries from "./blog-how-blockchain-is-transforming-industries.json";
@@ -118,6 +126,8 @@ export type ContentPageData = {
   titleText: string;
   hero: { blocks: Block[]; image: Extract<Block, { t: "img" }> };
   ogImage?: { src: string; w: number; h: number };
+  /** Article pages only: shown as Published/Updated and added as Article schema. */
+  dates?: { published: string; modified?: string };
   sections: ContentSection[];
   faq: { q: string; a: Block[]; text: string }[];
 };
@@ -193,6 +203,14 @@ const pages = [
   blockchainDevelopmentForBusinesses,
   blockchainIndustriesHub,
   blockchainProjectPlanning,
+  clickmastersDifference,
+  blockchainQualityOutcomes,
+  whyChooseClickmasters,
+  blockchainExpertise,
+  blockchainTechnologyStack,
+  blockchainDevelopmentBenefits,
+  blockchainPostLaunchSupport,
+  smartContractSecurityChecklist,
   blogWhatIsBlockchainDevelopment,
   blogHowToChooseTheRightBlockchain,
   blogHowBlockchainIsTransformingIndustries,

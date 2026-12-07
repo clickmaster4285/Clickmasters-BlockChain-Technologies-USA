@@ -1,7 +1,10 @@
 import Link from "next/link";
 import { ArrowRight, Info } from "lucide-react";
+import { existsSync } from "node:fs";
+import path from "node:path";
 import { Fragment, type ReactNode } from "react";
 import type { Block, Inline, ListBlock } from "@/data/content-pages";
+import { splitAlt } from "@/lib/alt-text";
 
 const isExternal = (href: string) => /^(https?:|mailto:)/.test(href);
 
@@ -154,6 +157,28 @@ export function CtaButtons({
   );
 }
 
+/**
+ * AVIF copies written by scripts/content-images/avif.mjs (<base>-1280.avif,
+ * <base>-1920.avif). Only offered when both files exist: a <source> whose file
+ * is missing shows a broken image instead of falling back to the <img>.
+ * Blocks only renders in server components, so the check runs at build/ISR
+ * time and is cached per image.
+ */
+const avifCache = new Map<string, boolean>();
+function hasAvif(src: string) {
+  let ok = avifCache.get(src);
+  if (ok === undefined) {
+    const base = path.join(process.cwd(), "public", src.replace(/\.webp$/, ""));
+    ok =
+      src.startsWith("/") &&
+      src.endsWith(".webp") &&
+      existsSync(`${base}-1280.avif`) &&
+      existsSync(`${base}-1920.avif`);
+    avifCache.set(src, ok);
+  }
+  return ok;
+}
+
 export function Figure({
   block,
   priority = false,
@@ -161,26 +186,42 @@ export function Figure({
   block: Extract<Block, { t: "img" }>;
   priority?: boolean;
 }) {
+  const base = block.src.replace(/\.webp$/, "");
+  const { alt, description } = splitAlt(block.alt);
+  const sizes = "(min-width: 1024px) 1024px, 100vw";
   return (
     <figure className="group my-8 overflow-hidden rounded-2xl border border-slate-200 bg-[#0a1020] shadow-[0_20px_50px_-24px_rgba(15,23,42,0.45)]">
-      {/* Diagrams are lossless WebP (see scripts/content-images/generate.mjs):
-          a 1920px copy for most screens and the 3840px master for large
-          high-DPI displays. Served directly, not through next/image, whose
-          AVIF/WebP re-encode blurs fine coloured text. No hover zoom either:
-          scaling resamples the image and softens text. */}
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src={block.src.replace(/\.webp$/, "-1920.webp")}
-        srcSet={`${block.src.replace(/\.webp$/, "-1920.webp")} 1920w, ${block.src} 3840w`}
-        sizes="(min-width: 1024px) 1024px, 100vw"
-        alt={block.alt}
-        width={block.w}
-        height={block.h}
-        loading={priority ? "eager" : "lazy"}
-        fetchPriority={priority ? "high" : undefined}
-        decoding="async"
-        className="h-auto w-full"
-      />
+      {/* Diagrams are served directly, not through next/image, whose lossy
+          4:2:0 re-encode blurs fine colored text. Browsers with AVIF support
+          get 4:4:4 AVIF copies at 1280/1920px (about a third of the bytes,
+          same sharpness); others get the lossless WebP: a 1920px copy for most
+          screens and the 3840px master for large high-DPI displays. No hover
+          zoom either: scaling resamples the image and softens text. */}
+      <picture>
+        {hasAvif(block.src) && (
+          <source
+            type="image/avif"
+            srcSet={`${base}-1280.avif 1280w, ${base}-1920.avif 1920w`}
+            sizes={sizes}
+          />
+        )}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src={`${base}-1920.webp`}
+          srcSet={`${base}-1920.webp 1920w, ${block.src} 3840w`}
+          sizes={sizes}
+          alt={alt}
+          width={block.w}
+          height={block.h}
+          loading={priority ? "eager" : "lazy"}
+          fetchPriority={priority ? "high" : undefined}
+          decoding="async"
+          className="h-auto w-full"
+        />
+      </picture>
+      {description && (
+        <figcaption className="sr-only">{description}</figcaption>
+      )}
     </figure>
   );
 }

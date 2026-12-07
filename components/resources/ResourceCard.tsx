@@ -9,6 +9,8 @@ import {
   FileText,
 } from "lucide-react";
 
+import { titleAlt } from "@/lib/alt-text";
+
 type ResourceCardProps = {
   item: {
     id?: number | string;
@@ -60,7 +62,7 @@ function ResourceVisual({
       {image ? (
         <img
           src={image}
-          alt={title}
+          alt={titleAlt(title)}
           className="h-full w-full object-cover opacity-90 transition-transform duration-700 ease-out group-hover:scale-110"
         />
       ) : (
@@ -128,9 +130,9 @@ export default function ResourceCard({
             {item.category || "Resource"}
           </p>
 
-          <h2 className="line-clamp-2 text-sm font-black leading-6 text-slate-100 transition-colors duration-300 group-hover:text-amber-100">
+          <h3 className="line-clamp-2 text-sm font-black leading-6 text-slate-100 transition-colors duration-300 group-hover:text-amber-100">
             {item.title}
-          </h2>
+          </h3>
         </div>
 
         <ArrowUpRight className="relative mt-1 h-4 w-4 shrink-0 text-slate-400 transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-amber-base" />
@@ -181,9 +183,9 @@ export default function ResourceCard({
               )}
             </div>
 
-            <h2 className="max-w-3xl text-3xl font-black leading-tight text-white sm:text-4xl">
+            <h3 className="max-w-3xl text-3xl font-black leading-tight text-white sm:text-4xl">
               {item.title}
-            </h2>
+            </h3>
 
             {item.excerpt && (
               <p className="mt-5 max-w-2xl line-clamp-3 text-sm font-medium leading-7 text-slate-300 sm:text-base">
@@ -238,9 +240,9 @@ export default function ResourceCard({
               )}
             </div>
 
-            <h2 className="line-clamp-3 text-xl font-black leading-7 text-white transition-colors duration-300 group-hover:text-amber-100">
+            <h3 className="line-clamp-3 text-xl font-black leading-7 text-white transition-colors duration-300 group-hover:text-amber-100">
               {item.title}
-            </h2>
+            </h3>
           </div>
 
           <ResourceVisual

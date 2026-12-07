@@ -361,7 +361,7 @@ Two separate key problems need separate answers: **the issuer's administrative k
 - Holding assets on behalf of investors is a regulated activity in most jurisdictions. We integrate with custodians; ClickMasters doesn't take custody. <!-- [LEGAL REVIEW] -->
 - If investors use smart accounts, the identity registry must register each smart-account address.
 
-Related reading: [crypto wallet key management](/process/crypto-wallet-key-management) · [multisig vs hardware vs MPC wallets](/comparison/multisig-vs-hardware-vs-mpc-wallet) · [crypto wallet development](/service/crypto-wallet-development).
+Related reading: [crypto wallet key management](/process/crypto-wallet-key-management) · [multisig vs MPC wallets](/comparison/multisig-vs-hardware-vs-mpc-wallet) · [crypto wallet development](/service/crypto-wallet-development).
 
 ---
 

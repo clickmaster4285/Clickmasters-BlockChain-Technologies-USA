@@ -419,6 +419,7 @@ export default function ResourceLibrary({
 
         {paginatedResources.length > 0 ? (
           <>
+            <h2 className="sr-only">Resource library</h2>
             <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
               {paginatedResources.map((resource, index) => (
                 <ResourceCard

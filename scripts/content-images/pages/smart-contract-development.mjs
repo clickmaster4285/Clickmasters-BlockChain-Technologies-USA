@@ -185,7 +185,7 @@ export default {
     },
     {
       file: "smart-contract-languages-by-blockchain.webp",
-      placement: "Programming Languages and Blockchain Networks",
+      placement: "Solidity, Rust and Go: Smart Contract Languages and Networks",
       alt: "Smart contract programming languages mapped to the blockchain networks they run on",
       svg: () => {
         const rows = [

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowRight, CheckCircle2, Mail } from "lucide-react";
+import ServiceEnquiryForm from "@/components/content-page/ServiceEnquiryForm";
 
 /**
  * Final call to action (full-width dark band, no card).
@@ -138,6 +139,12 @@ export function FinalCTA() {
                 ))}
               </ol>
             </div>
+          </div>
+
+          {/* An enquiry form on the homepage itself, not only behind /contact
+              (Dec 2026 audit C3). Same mail action as every other form. */}
+          <div className="relative mx-auto mt-16 max-w-2xl">
+            <ServiceEnquiryForm serviceType="Homepage enquiry" />
           </div>
         </div>
       </div>

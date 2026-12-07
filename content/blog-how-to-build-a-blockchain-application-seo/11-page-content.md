@@ -157,7 +157,7 @@ A few things to notice, even if you do not write Solidity:
 - **Events** (`Deposited`, `Released`, `Refunded`) are the log the indexer in Step 5 reads.
 - **No owner or admin.** Nobody can change the terms after deployment, which is the point of an escrow.
 
-A production version would add more: support for many deals in one contract or a factory, fee handling, partial releases, dispute evidence and a policy on which tokens are allowed. Each addition is more code to test and audit, which is where experienced [smart contract development services](/service/smart-contract-development) earn their cost.
+A production version would add more: support for many deals in one contract or a factory, fee handling, partial releases, dispute evidence and a policy on which tokens are allowed. Each addition is more code to test and audit, which is where an experienced [smart contract development agency](/service/smart-contract-development) earns its cost.
 
 **Output:** contracts in a repository, with comments and a specification of each function's behaviour.
 

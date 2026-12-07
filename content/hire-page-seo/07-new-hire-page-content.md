@@ -160,7 +160,7 @@ It depends on the roles and seniority you need, the platforms involved, the enga
 Contracts are tested and reviewed internally, then audited by an independent firm before launch. An audit lowers risk but doesn't guarantee security, so plan monitoring and key management for launch as well.
 
 **We're not sure what we need yet. Where should we start?**
-If you're still deciding whether, or how, to use blockchain, start with a [consulting discussion](https://clickmastersblockchaintechnologies.com/service/blockchain-consulting). If you already have a defined product to build, see our [blockchain development services](https://clickmastersblockchaintechnologies.com/service/blockchain-development-services).
+If you're still deciding whether, or how, to use blockchain, start with a [consulting discussion](https://clickmastersblockchaintechnologies.com/service/blockchain-consulting). If you already have a defined product to build, see our [blockchain development services](https://clickmastersblockchaintechnologies.com/service/blockchain-development-services). If you would rather [hire a blockchain development company](https://clickmastersblockchaintechnologies.com/) to own the whole build than add developers to your own team, start with an overview of what we deliver.
 
 ---
 

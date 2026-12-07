@@ -11,10 +11,11 @@ import { Process } from "@/components/landing/Process";
 import BackToTop from "@/components/ui/BackToTop";
 import { getPageHref, withPageContext } from "@/lib/pagination";
 import { getServiceHubGroups } from "@/lib/related-links";
+import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
 
 // Kept high so paginated listing pages stay shallow; the category hub below
 // links every service directly from page 1 as well.
-const ITEMS_PER_PAGE = 24;
+const ITEMS_PER_PAGE = LISTING_PAGE_SIZE.service;
 
 type ServicesIndexProps = {
   searchParams?: Promise<{ page?: string }>;
@@ -373,7 +374,7 @@ export default async function ServicesIndex({
                 key={item.title}
                 className="rounded-2xl border border-border bg-surface p-6 card"
               >
-                <h2 className="font-semibold text-lg">{item.title}</h2>
+                <h3 className="font-semibold text-lg">{item.title}</h3>
                 <p className="mt-3 text-sm text-silver-base leading-relaxed">
                   {item.desc}
                 </p>

@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
 import { caseStudies } from "@/data/case-studies";
+import { titleAlt } from "@/lib/alt-text";
 
 /**
  * The /case-studies library: every project example as a card on one page,
@@ -70,7 +71,8 @@ export default function CaseStudyLibrary() {
   return (
     <div className="mt-6">
       <p className="text-sm text-slate-500">
-        {total} client projects in {groups.length} industries.
+        {total} illustrative case studies in {groups.length} industries. Each is
+        a worked scenario with modeled figures, not a verified client result.
       </p>
 
       {groups.map((group) => (
@@ -89,15 +91,19 @@ export default function CaseStudyLibrary() {
                     <div className="relative aspect-[16/8] overflow-hidden bg-slate-100">
                       <Image
                         {...caseStudyImageProps(item.image, "card")}
-                        alt=""
-                        fill
+                        alt={titleAlt(item.title, "cover image")}
+                        width={1600}
+                        height={900}
                         sizes="(max-width: 640px) 100vw, 40vw"
-                        className="object-cover transition-transform duration-700 group-hover:scale-105"
+                        className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                       />
                     </div>
                   )}
                   <div className="flex flex-1 flex-col p-5">
                     <div className="flex flex-wrap gap-1.5">
+                      <span className="rounded-md border border-amber-200 bg-amber-50 px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide text-amber-800">
+                        Illustrative
+                      </span>
                       {item.service && (
                         <span className="rounded-md border border-slate-200 bg-slate-50 px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide text-slate-600">
                           {item.service}

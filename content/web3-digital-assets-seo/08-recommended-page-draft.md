@@ -287,6 +287,8 @@ What moves the price most:
 - [Blockchain engineering](/service/blockchain-engineering) for the networks, contracts, integrations and operations underneath any product.
 - [Blockchain development for businesses](/service/blockchain-development-for-businesses) for the right starting point by business type, from startups and small businesses to banks and enterprises.
 - [Blockchain project planning](/service/blockchain-project-planning) for deciding whether you need a blockchain and turning the idea into a build-ready plan before development starts.
+- [The ClickMasters difference](/service/clickmasters-difference) for what to expect from a blockchain development partner and how to check any partner's claims.
+- [Blockchain quality and outcomes](/service/blockchain-quality-outcomes) for the quality gates, outcome measures and post-launch support we work to.
 - [Smart contract development](/service/smart-contract-development) for contract scope, testing and upgrade design.
 - [Web3 mobile app development](/service/web3-mobile-app-development) for native iOS and Android apps with wallets.
 - [Blockchain development for startups](/service/blockchain-development-startups) for stage-by-stage budgets and funding.

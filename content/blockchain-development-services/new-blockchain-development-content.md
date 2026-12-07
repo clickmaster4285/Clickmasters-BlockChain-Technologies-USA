@@ -118,7 +118,7 @@ That includes wallet onboarding (including embedded and smart contract wallets f
 
 ### Web3 Product Development
 
-Web3 products put ownership and participation at the center: token-gated communities, DAO governance, creator platforms, on-chain loyalty and reputation systems. Success depends as much on incentive design and onboarding as on code, so we work through token flows, governance rules and abuse scenarios with you before building them.
+Web3 products put ownership and participation at the center: token-gated communities, DAO governance, creator platforms, on-chain loyalty and reputation systems. Success depends as much on incentive design and onboarding as on code, so we work through token flows, governance rules and abuse scenarios with you before building them. If you are looking for a DAO blockchain development company, ask how proposals, quorum and treasury permissions will be tested before launch.
 
 Explore our [Web3 development services](/service/web3-development-company) for the full scope.
 
@@ -126,7 +126,7 @@ Explore our [Web3 development services](/service/web3-development-company) for t
 
 Enterprise projects bring different priorities: known participants, data privacy, integration with identity providers, auditability for regulators, and governance across organizations that may also be competitors. We design permissioned networks where each participant sees only the data they're entitled to, and where joining, leaving and upgrading follow rules everyone has agreed in advance.
 
-Common enterprise patterns we build include multi-party document and workflow tracking, inter-company settlement, provenance records and tamper-evident audit trails. Our [enterprise blockchain solutions](/service/enterprise-blockchain-solutions) page covers this in detail.
+This is usually what teams mean when they look for a private blockchain development company: a network that only approved organizations can join and read. Common enterprise patterns we build include multi-party document and workflow tracking, inter-company settlement, provenance records and tamper-evident audit trails. Our [enterprise blockchain solutions](/service/enterprise-blockchain-solutions) page covers this in detail.
 
 ### Blockchain Consulting and Architecture
 
@@ -158,6 +158,8 @@ For focused product types, we have dedicated teams and service pages:
 | Tokenized real estate, funds or other real-world assets | [Asset tokenization platform development](/service/asset-tokenization-platform) |
 | Accepting crypto and stablecoin payments | [Crypto payment gateway development](/service/crypto-payment-gateway-development) |
 | Blockchain games and in-game economies | [GameFi development](/service/gamefi-development-company) |
+
+If you need your own application-specific chain rather than contracts on an existing one, and are comparing a Cosmos blockchain development company with rollup providers, start with [Cosmos SDK appchain development](/service/cosmos-sdk-appchain-development).
 
 **[Tell us what you're building, and we'll point you to the right team →](/contact)**
 

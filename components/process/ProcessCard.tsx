@@ -13,6 +13,8 @@ import {
 
 import type { ProcessCardData } from "@/lib/process";
 
+import { titleAlt } from "@/lib/alt-text";
+
 /* =========================================================
    Types
 ========================================================= */
@@ -119,11 +121,12 @@ export default function ProcessCard({
           <>
             <Image
               src={processImage}
-              alt={process.title}
-              fill
+              alt={titleAlt(process.title)}
+              width={1600}
+              height={900}
               priority={priority}
               sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
-              className="object-cover transition-transform duration-700 group-hover:scale-110"
+              className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
             />
 
             <div className="absolute inset-0 bg-gradient-to-t from-surface via-surface/10 to-transparent" />
@@ -218,11 +221,11 @@ export default function ProcessCard({
 
         {/* Title */}
 
-        <h2 className="mt-5 text-xl font-black leading-[1.35] tracking-[-0.025em] text-text-primary transition-colors duration-300 group-hover:text-amber-base md:text-2xl">
+        <h3 className="mt-5 text-xl font-black leading-[1.35] tracking-[-0.025em] text-text-primary transition-colors duration-300 group-hover:text-amber-base md:text-2xl">
           <Link href={`/process/${process.slug}`} className="outline-none">
             {process.title}
           </Link>
-        </h2>
+        </h3>
 
         {/* Excerpt */}
 

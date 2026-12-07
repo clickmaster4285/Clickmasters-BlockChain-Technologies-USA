@@ -17,8 +17,9 @@ import { getListicleCards } from "@/lib/listicles";
 import { getPageHref, withPageContext } from "@/lib/pagination";
 import Image from "next/image";
 import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
+import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
 
-const PER_PAGE = 18;
+const PER_PAGE = LISTING_PAGE_SIZE.listicles;
 
 type ListiclesPageProps = {
   searchParams?: Promise<{ page?: string }>;
@@ -142,10 +143,11 @@ export default async function ListiclesPage({
                     <Image
                       src="/media/listicles-hero.webp"
                       alt="Curated blockchain listicles"
-                      fill
+                      width={1600}
+                      height={900}
                       priority
                       sizes="(max-width: 1024px) 100vw, 45vw"
-                      className="animate-float object-contain object-center drop-shadow-[0_30px_80px_rgba(0,0,0,0.45)] transition-transform duration-[3500ms] ease-out hover:scale-105"
+                      className="absolute inset-0 h-full w-full animate-float object-contain object-center drop-shadow-[0_30px_80px_rgba(0,0,0,0.45)] transition-transform duration-[3500ms] ease-out hover:scale-105"
                     />
                   </div>
 

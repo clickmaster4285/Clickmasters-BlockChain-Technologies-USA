@@ -39,9 +39,9 @@ export default function CostCard({
             </span>
           </div>
 
-          <h2 className="relative mt-5 text-left font-display text-xl font-semibold leading-snug text-text-primary">
+          <h3 className="relative mt-5 text-left font-display text-xl font-semibold leading-snug text-text-primary">
             {cleanTitle}
-          </h2>
+          </h3>
 
           <p className="relative mt-3 line-clamp-3 flex-1 text-left text-sm leading-relaxed text-text-secondary">
             {cleanInlineMarks(card.description)}

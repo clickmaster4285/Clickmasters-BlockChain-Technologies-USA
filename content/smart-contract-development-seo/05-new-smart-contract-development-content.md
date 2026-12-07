@@ -27,7 +27,7 @@ We build on Ethereum and EVM-compatible networks in Solidity and Vyper, on Solan
 
 ---
 
-## Who Hires a Smart Contract Development Company and Why
+## Smart Contract Development Company for Tokens, DeFi and Enterprise
 
 Most projects that reach us fall into one of five situations. Each needs a different kind of engineering attention.
 
@@ -133,7 +133,7 @@ If your contracts were written by another team or a freelancer who is no longer 
 
 ---
 
-## Programming Languages and Blockchain Networks
+## Solidity, Rust and Go: Smart Contract Languages and Networks
 
 Smart contract languages are not interchangeable. Each one targets a specific execution environment, so the network you choose determines the language, the tooling and the security model.
 
@@ -143,11 +143,15 @@ Smart contract languages are not interchangeable. Each one targets a specific ex
 | **Solana (SVM)** | Solana | Rust with the Anchor framework | High-throughput, low-fee applications such as trading, payments and consumer apps |
 | **Permissioned** | Hyperledger Fabric | Go chaincode | Private business networks where participants are known and data visibility is controlled |
 
-### Solidity and Vyper Smart Contract Development on EVM Chains
+### Solidity Smart Contract Development on EVM Chains
 
 Solidity is the most widely used smart contract language and our primary language for EVM work. Since version 0.8, arithmetic overflow causes a revert by default. We use `unchecked` blocks only where a bound has been proven, for example a loop counter. Custom errors replace revert strings to keep deployment and failure costs down. One Solidity codebase can be deployed across Ethereum and its Layer 2 networks. Each network still needs to be checked for differences in opcode support, block timing and gas pricing before deployment.
 
 We use Vyper where a project's design or an existing codebase calls for it. Its deliberately limited feature set makes some classes of mistakes harder to write.
+
+BNB Smart Chain, still often called Binance Smart Chain, is EVM-compatible, so Binance smart contract development uses the same Solidity code, tooling and tests as our Ethereum work. Before deploying there we check the differences that matter: faster block times, a smaller validator set, BEP-20 token conventions and the bridges a project depends on. Our [BNB Chain development](/technologies/bnb-chain-development) page covers the network in more detail.
+
+TRON smart contract development is a separate case. TRON's virtual machine also runs Solidity, but it is not fully EVM-equivalent: execution is paid for in energy and bandwidth rather than gas, tokens follow the TRC-20 standard, and some opcodes and precompiles behave differently. Contracts and tooling written for Ethereum need to be reviewed and re-tested before they are deployed on TRON. TRON is not one of the networks listed above, so if your project needs it, raise it during scoping and we will confirm what we can support.
 
 > Editor: For readers comparing languages, link to `/comparison/solidity-vs-vyper`.
 
@@ -344,6 +348,19 @@ As a planning guide, discovery typically takes one to two weeks, development and
 For worked cost ranges by contract type, see our **[smart contract development cost guide]**.
 
 > Editor: Link to `/cost/smart-contract-development-cost`. That page's title still says "in 2025", so update it to avoid looking stale. Do not duplicate its price tables here, so the cost page keeps ranking for cost queries.
+
+---
+
+## How to Choose a Smart Contract Development Company
+
+Search for a top smart contract development company and you will find agencies, freelancers and audit firms that also write code. The label matters less than the evidence behind it. Whichever smart contract development agency or smart contract development service provider you speak to, including us, ask for:
+
+- **Contracts you can inspect.** Verified source code on a block explorer, not screenshots. A blockchain smart contract development company should be able to walk you through the design decisions in its deployed code.
+- **Testing beyond unit tests.** Fuzzing and invariant tests are what separate blockchain smart contract development that holds up in production from code that only passes the expected path.
+- **Domain knowledge.** A DeFi smart contract development company should raise oracle manipulation, liquidations and flash loans before you do. An NFT smart contract development company should cover mint mechanics, metadata storage and royalties.
+- **A line between building and auditing.** The team that writes the code should not be its only reviewer. Ask how the audit is scoped and who performs it.
+
+Our blockchain smart contract development services cover tokens, DeFi, NFTs, governance and enterprise workflows. Our DeFi smart contract development services add economic modeling and stress tests of liquidation and oracle behavior. Most of our EVM work is Solidity smart contract development, with Vyper where a client prefers it. Where an existing library already solves the problem, we use it rather than writing new code, so the smart contract development solutions we deliver stay small and reviewable.
 
 ---
 

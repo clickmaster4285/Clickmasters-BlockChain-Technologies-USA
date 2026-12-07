@@ -7,6 +7,7 @@ import { notFound } from "next/navigation";
 
 import LocationDetailPage from "@/components/locations/LocationDetailPage";
 import RelatedLinks from "@/components/RelatedLinks";
+import { getListingHref } from "@/lib/listing-pagination";
 import { createMetadata } from "@/config/metadata";
 
 import {
@@ -104,6 +105,7 @@ export default async function LocationSlugPage({
       location={location}
       relatedLocations={relatedLocations}
       relatedLinks={<RelatedLinks type="locations" slug={location.slug} />}
+      listingHref={getListingHref("locations", location.slug)}
     />
   );
 }

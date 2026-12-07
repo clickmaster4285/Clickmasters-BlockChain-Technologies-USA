@@ -51,6 +51,7 @@ export default function CostIndexPage() {
         </section>
 
         <section className="site-container relative mx-auto px-4 pb-24">
+          <h2 className="sr-only">All blockchain cost guides</h2>
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {cards.map((card, i) => (
               <CostCard key={card.slug} card={card} index={i} />

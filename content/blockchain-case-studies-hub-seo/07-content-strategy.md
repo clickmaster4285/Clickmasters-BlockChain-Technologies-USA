@@ -22,7 +22,7 @@ Turn `/case-studies` from a card grid with a stats row into a hub that (1) prese
 
 ## 4. Outline (as published)
 
-H1 → hero, CTA, bullets, At a glance → Client Case Studies by Industry → Selected Results From Client Projects → How We Write Case Studies → What Public Blockchain Deployments Show → Blockchain Projects That Failed, and Why → Lessons Across Client and Public Projects → How to Check Any Vendor's Case Studies → All Case Studies (library by industry) → Related → FAQs (10) → Discuss Your Project.
+H1 → hero, CTA, bullets, At a glance → Illustrative Case Studies by Industry → Selected Figures From the Illustrative Case Studies → How We Write Case Studies → What Public Blockchain Deployments Show → Blockchain Projects That Failed, and Why → Lessons Across Client and Public Projects → How to Check Any Vendor's Case Studies → All Case Studies (library by industry) → Related → FAQs (10) → Discuss Your Project.
 
 ## 5. Keep / change / remove
 

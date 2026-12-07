@@ -11,6 +11,8 @@ import {
   TrendingUp,
 } from "lucide-react";
 
+import { titleAlt } from "@/lib/alt-text";
+
 type FeaturedCaseStudyProps = {
   slug?: string;
   client?: string;
@@ -99,9 +101,10 @@ export default function FeaturedCaseStudy({
             <div className="relative min-h-[430px] overflow-hidden sm:min-h-[540px] lg:min-h-[720px]">
               <Image
                 src={image}
-                alt={title}
-                fill
-                className="object-cover transition-transform duration-[1400ms] ease-out group-hover:scale-[1.04]"
+                alt={titleAlt(title)}
+                width={1600}
+                height={900}
+                className="absolute inset-0 h-full w-full object-cover transition-transform duration-[1400ms] ease-out group-hover:scale-[1.04]"
                 sizes="(max-width: 1024px) 100vw, 58vw"
               />
 

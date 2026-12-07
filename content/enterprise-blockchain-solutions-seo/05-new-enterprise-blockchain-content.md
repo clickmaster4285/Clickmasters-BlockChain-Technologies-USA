@@ -13,7 +13,7 @@
 
 <!-- HERO -->
 
-# Enterprise Blockchain Solutions for Business Processes That Cross Company Lines
+# Enterprise Blockchain Solutions for Processes That Cross Company Lines
 
 When your organization, its suppliers, banks, insurers or regulators each keep their own version of the same transaction, someone pays for the gap. That cost shows up as reconciliation teams, disputed invoices, slow audits and paperwork that nobody fully trusts.
 
@@ -88,7 +88,7 @@ If your answers lean toward the second list, we'll tell you. You'll save money, 
 
 ## Our Enterprise Blockchain Development Services
 
-Most projects need several of these services. Some clients come to us for one, such as an architecture review, or help integrating an existing network with SAP. Enterprise work is one part of our wider [blockchain development services](/service/blockchain-development-services).
+Working with an enterprise blockchain development company usually means several of these services. Some clients come to us for one, such as an architecture review, or help integrating an existing network with SAP. Enterprise work is one part of what we do as a [private blockchain development company](/service/blockchain-development-services) that also builds on public chains.
 
 ### Enterprise Blockchain Consulting and Use-Case Validation
 
@@ -369,7 +369,7 @@ A focused proof of concept costs a fraction of a production consortium network. 
 - **Integration-first approach.** We plan ERP and legacy integration from the architecture stage, because that's where enterprise projects succeed or stall.
 - **Portable, open-source foundations.** We avoid locking your network into a hosting service that could disappear, and we deploy so you can move it.
 - **Confidentiality from the first conversation.** [CONFIRM: the homepage states "NDA signed before the first meeting". Keep this bullet only if that is standard practice for enterprise enquiries.]
-- **Flexible engagement.** Engage us for a full project, a specific stage such as architecture review or integration, or [hire an enterprise blockchain developer](/hire/hire-enterprise-blockchain-developer) to extend your own team.
+- **Flexible engagement.** Engage us for a full project, a specific stage such as architecture review or integration, or [hire an enterprise blockchain developer](/hire/hire-enterprise-blockchain-developer) to extend your own team. For Fabric networks you can also [hire Hyperledger developers](/hire/hire-hyperledger-developer) for chaincode and network operations.
 
 [CONFIRM: Add verified proof here. This section is the page's biggest E-E-A-T gap. In priority order:
 1. Named or anonymized enterprise case studies with real outcomes (client permission required). The homepage examples are labelled "illustrative", so they can't be used.

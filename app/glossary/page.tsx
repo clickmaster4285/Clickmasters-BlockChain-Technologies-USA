@@ -17,8 +17,9 @@ import { createMetadata } from "@/config/metadata";
 import { getPageHref, withPageContext } from "@/lib/pagination";
 import { getAvailableGlossaryLetters, getGlossaryCards } from "@/lib/glossary";
 import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
+import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
 
-const PER_PAGE = 9;
+const PER_PAGE = LISTING_PAGE_SIZE.glossary;
 
 type GlossaryPageProps = {
   searchParams?: Promise<{
@@ -204,10 +205,11 @@ export default async function GlossaryPage({
                     <Image
                       src="/media/glossary-hero.webp"
                       alt="Blockchain and Web3 glossary illustration"
-                      fill
+                      width={1600}
+                      height={900}
                       priority
                       sizes="(max-width: 1024px) 100vw, 45vw"
-                      className="animate-glossary-float object-contain object-center drop-shadow-[0_30px_70px_rgba(0,0,0,0.45)]"
+                      className="absolute inset-0 h-full w-full animate-glossary-float object-contain object-center drop-shadow-[0_30px_70px_rgba(0,0,0,0.45)]"
                     />
                   </div>
 
@@ -412,7 +414,15 @@ export default async function GlossaryPage({
                 Search results and letter filters can help locate related
                 vocabulary, but a term by itself rarely describes an entire
                 architecture. Consider how components interact and document
-                which interpretation applies to your project.
+                which interpretation applies to your project. For consensus,
+                finality and other protocol internals, see the{" "}
+                <Link
+                  href="/news/blockchain-glossary-protocol-level"
+                  className="text-amber-base underline-offset-4 hover:underline"
+                >
+                  technical glossary of 50 protocol-level terms
+                </Link>
+                .
               </p>
             </div>
           </section>

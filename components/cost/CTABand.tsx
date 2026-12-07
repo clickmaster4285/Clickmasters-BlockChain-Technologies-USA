@@ -4,6 +4,8 @@ import type { CostCTAItem } from "@/lib/cost-type";
 import RevealOnScroll from "@/components/cost/RevealOnScroll";
 import { useState } from "react";
 import { sendContactMail } from "@/app/actions/sendMail";
+import { FormConsentNote } from "@/components/legal/FormConsentNote";
+import { currentSourcePage, trackEvent } from "@/lib/analytics";
 
 export default function CTABand({
   ctas,
@@ -46,6 +48,10 @@ export default function CTABand({
         referrer: document.referrer,
       });
       if (result.ok) {
+        trackEvent("generate_lead", {
+          form_id: "cost_estimate",
+          source_page: currentSourcePage(),
+        });
         setStatus("sent");
         setFormData({ name: "", email: "", message: "" });
       } else {
@@ -227,6 +233,7 @@ export default function CTABand({
                       </span>
                       <div className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/20 to-transparent transition-transform group-hover:translate-x-full" />
                     </button>
+                    <FormConsentNote className="text-center" />
 
                     <p
                       role="status"

@@ -19,8 +19,9 @@ import { createMetadata } from "@/config/metadata";
 import { getAllComparisonArticles } from "@/lib/comparison";
 import { getPageHref, withPageContext } from "@/lib/pagination";
 import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
+import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
 
-const ITEMS_PER_PAGE = 24;
+const ITEMS_PER_PAGE = LISTING_PAGE_SIZE.comparison;
 
 const comparisonCards = getAllComparisonArticles().map((item) => ({
   title: item.title,
@@ -157,9 +158,11 @@ export default async function ComparisonPage({
                   <Image
                     src="/media/blockchain.webp"
                     alt="Blockchain comparison visual"
-                    fill
+                    sizes="100vw"
+                    width={1600}
+                    height={900}
                     priority
-                    className="object-cover object-center transition-transform duration-[3500ms] ease-out hover:scale-105"
+                    className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-[3500ms] ease-out hover:scale-105"
                   />
                 </div>
               </div>

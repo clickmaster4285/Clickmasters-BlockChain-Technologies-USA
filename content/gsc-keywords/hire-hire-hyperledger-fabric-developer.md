@@ -15,7 +15,7 @@ Teams that hire Hyperledger developers successfully start by splitting the work 
 - **Network operations.** Certificate authorities, membership service providers, peers, ordering nodes, channel configuration, upgrades and monitoring, usually on Kubernetes.
 - **Architecture.** Channel and private data collection design, organization onboarding, and the governance rules the consortium will live with.
 
-One senior person can cover two of these, so a brief to hire Hyperledger Fabric developer talent should name the two or three areas that matter most. Almost nobody is equally strong at all four, so when you hire Hyperledger Fabric developers, decide which gaps the rest of your team already fills. If your project is actually on Besu (another LF Decentralized Trust project, and an Ethereum client), you need Solidity and EVM skills instead; that is a different search.
+One senior person can cover two of these, so a brief to hire Hyperledger Fabric developer talent should name the two or three areas that matter most. Almost nobody is equally strong at all four, so when you hire Hyperledger Fabric developers, decide which gaps the rest of your team already fills. If your project is actually on Besu (another LF Decentralized Trust project, and an Ethereum client), you need Solidity and EVM skills instead; that is a different search. For a shorter brief on the three core Fabric roles and a take-home screening task, see how to [hire Hyperledger developers](/hire/hire-hyperledger-developer).
 
 ## Skills to screen for when you hire Hyperledger Fabric developers
 

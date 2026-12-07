@@ -5,6 +5,8 @@ import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import { getIndustryCards } from "@/lib/industry";
 import { getPageHref } from "@/lib/pagination";
 import { getContentPage } from "@/data/content-pages";
+import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
+import { splitAlt, titleAlt } from "@/lib/alt-text";
 
 /**
  * The /industries guide library: every industry page as a card, 6 per page (2 rows),
@@ -13,7 +15,7 @@ import { getContentPage } from "@/data/content-pages";
  * the light card styling of content pages. Card titles are H3 (the section
  * heading is the H2).
  */
-export const INDUSTRY_ITEMS_PER_PAGE = 6;
+export const INDUSTRY_ITEMS_PER_PAGE = LISTING_PAGE_SIZE.industries;
 
 export function getIndustryLibraryPage(requested: number) {
   const cards = getIndustryCards();
@@ -38,7 +40,8 @@ const SECTION_HASH = "#browse-all-industry-guides";
 /** Prefer the guide's own 16:9 hero illustration; fall back to the icon. */
 function cardImage(slug: string, icon?: string) {
   const hero = getContentPage(`/industries/${slug}`)?.hero.image;
-  if (hero?.src) return { src: hero.src, alt: hero.alt ?? "", photo: true };
+  if (hero?.src)
+    return { src: hero.src, alt: splitAlt(hero.alt ?? "").alt, photo: true };
   return icon ? { src: icon, alt: "", photo: false } : null;
 }
 
@@ -70,16 +73,17 @@ export default function IndustryLibrary({ page: requested }: { page: number }) {
                     <Image
                       src={img.src}
                       alt={img.alt}
-                      fill
+                      width={1600}
+                      height={900}
                       sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 400px"
-                      className="object-cover transition-transform duration-700 group-hover:scale-105"
+                      className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                     />
                   </div>
                 ) : (
                   <div className="relative grid aspect-[16/9] place-items-center border-b border-slate-100 bg-gradient-to-br from-slate-50 to-amber-50">
                     <Image
                       src={img.src}
-                      alt=""
+                      alt={titleAlt(item.title, "icon")}
                       width={88}
                       height={88}
                       className="h-20 w-20 object-contain"

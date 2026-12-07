@@ -12,7 +12,8 @@
     "check:titles": "node scripts/check-titles.cjs",
     "format": "prettier --write .",
     "test:seo": "node scripts/seo-validate.cjs --static",
-    "test:seo:http": "node scripts/seo-validate.cjs --base http://localhost:3000"
+    "test:seo:http": "node scripts/seo-validate.cjs --base http://localhost:3000",
+    "warm:cache": "node scripts/warm-cache.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",

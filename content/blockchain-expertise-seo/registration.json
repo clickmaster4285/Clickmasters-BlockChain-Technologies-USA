@@ -1,0 +1,46 @@
+{
+  "key": "blockchain-expertise",
+  "source": "blockchain-expertise-seo/11-page-content.md",
+  "h1": "Our Blockchain Development Expertise: Hard Problems We Know How to Solve",
+  "path": "/service/blockchain-expertise",
+  "navLabel": "Blockchain Development Expertise",
+  "kicker": "Why ClickMasters",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Blockchain Development Expertise",
+    "description": "Our blockchain development expertise in planning, smart contracts, security and Web3 apps: the hard problems we solve, the sectors we know and where we stop."
+  },
+  "seoTitleWithSuffix": "Blockchain Development Expertise | Clickmasters",
+  "imageDir": "blockchain-expertise",
+  "og": "og-blockchain-expertise.webp",
+  "hero": {
+    "file": "blockchain-expertise-hub.webp",
+    "alt": "Blockchain development expertise shown by hard problems solved: safe contract upgrades, signatures that can't be replayed, fees users will pay, bridges that don't trust a single verifier and tokens that obey transfer rules, across planning, smart contracts, security and Web3 apps"
+  },
+  "images": [
+    {
+      "heading": "Four Areas of Expertise",
+      "file": "four-areas-of-blockchain-expertise.webp",
+      "alt": "Four areas of blockchain development expertise: product planning and architecture, deciding what belongs on-chain and modelling running costs; smart contract engineering in Solidity, Vyper, Rust or Go with an explicit permission and upgrade model; security and audit readiness with threat modelling and internal review; Web3 applications and infrastructure with wallets, indexing and monitoring"
+    },
+    {
+      "heading": "Hard Problems We Know How to Solve",
+      "file": "hard-blockchain-problems-we-solve.webp",
+      "alt": "Hard blockchain problems and how they are handled: upgrading live contracts with ERC-1967 storage slots and timelocks; admin access with multisig and a permission model; signature replay prevented with EIP-712, nonces and chain IDs; gas budgets per action; wallet onboarding with ERC-4337 smart accounts; regulated tokens with ERC-3643 identity-checked transfers; oracle bounds and circuit breakers; cross-chain messaging with multiple verifiers; indexing with reorg handling; keys with multisig or MPC and recovery plans"
+    },
+    {
+      "heading": "Sector Expertise",
+      "file": "blockchain-sector-expertise.webp",
+      "alt": "Blockchain sector expertise and what makes each hard: finance and DeFi, security and liquidation logic; real estate, investor eligibility and transfer restrictions; supply chain and logistics, shared records and ERP integration; healthcare, patient data kept off-chain; gaming and NFTs, gas at scale and royalties; retail, users who have never held a wallet"
+    }
+  ]
+}

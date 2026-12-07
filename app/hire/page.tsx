@@ -35,8 +35,10 @@ import BackToTop from "@/components/ui/BackToTop";
 import { createMetadata } from "@/config/metadata";
 import { getFeaturedHirePages, getHireCards } from "@/lib/hire";
 import { getPageHref, withPageContext } from "@/lib/pagination";
+import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
+import { titleAlt } from "@/lib/alt-text";
 
-const ITEMS_PER_PAGE = 12;
+const ITEMS_PER_PAGE = LISTING_PAGE_SIZE.hire;
 
 type HirePageProps = {
   searchParams?: Promise<{
@@ -245,6 +247,7 @@ export default async function HirePage({ searchParams }: HirePageProps) {
         relatedType="hire"
         relatedSlug=""
         slots={{ library: <HireLibrary page={safeCurrentPage} /> }}
+        listingPage={{ current: safeCurrentPage, total: totalPages }}
       />
     );
   }
@@ -352,10 +355,11 @@ export default async function HirePage({ searchParams }: HirePageProps) {
                     <Image
                       src="/media/blockchain.webp"
                       alt="Hire experienced blockchain developers"
-                      fill
+                      width={1600}
+                      height={900}
                       priority
                       sizes="(max-width: 1024px) 100vw, 45vw"
-                      className="object-cover object-center transition-transform duration-[3500ms] ease-out hover:scale-105"
+                      className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-[3500ms] ease-out hover:scale-105"
                     />
 
                     <div className="absolute inset-0 bg-gradient-to-t from-bg-base via-bg-base/5 to-transparent" />
@@ -486,10 +490,11 @@ export default async function HirePage({ searchParams }: HirePageProps) {
                     <div className="relative aspect-[16/9] overflow-hidden border-b border-white/10">
                       <Image
                         src={item.image}
-                        alt={item.title}
-                        fill
+                        alt={titleAlt(item.title)}
+                        width={1600}
+                        height={900}
                         sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
-                        className="object-cover object-center opacity-80 transition-transform duration-700 group-hover:scale-105"
+                        className="absolute inset-0 h-full w-full object-cover object-center opacity-80 transition-transform duration-700 group-hover:scale-105"
                       />
 
                       <div className="absolute inset-0 bg-gradient-to-t from-bg-base via-bg-base/25 to-transparent" />
@@ -578,10 +583,11 @@ export default async function HirePage({ searchParams }: HirePageProps) {
                       <div className="relative aspect-[16/9] overflow-hidden border-b border-white/10">
                         <Image
                           src={item.image}
-                          alt={item.title}
-                          fill
+                          alt={titleAlt(item.title)}
+                          width={1600}
+                          height={900}
                           sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
-                          className="object-cover object-center opacity-75 transition-transform duration-700 group-hover:scale-105"
+                          className="absolute inset-0 h-full w-full object-cover object-center opacity-75 transition-transform duration-700 group-hover:scale-105"
                         />
 
                         <div className="absolute inset-0 bg-gradient-to-t from-bg-base via-bg-base/30 to-transparent" />

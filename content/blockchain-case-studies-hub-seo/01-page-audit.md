@@ -23,7 +23,7 @@
 
 ## 3. Status of the case studies, and data points to check
 
-**Company confirmation (4 December 2026):** all 20 case studies are real client projects; client names are withheld. The hub now presents them as client work.
+**Status update (7 December 2026, audit fix BCT-07):** on 4 December 2026 the company said all 20 case studies are real client projects, but no project records are in the repository, every detail page and the site navigation label them illustrative, and the December audit asked that unsupported results not be presented as client work. The hub, titles and descriptions now present them as illustrative scenarios with modeled figures. If the projects are confirmed with records (client permission, contract addresses, audit reports), revert the "illustrative" wording commit and update the detail-page notice at the same time.
 
 This conflicts with what the site says elsewhere, which needs updating once confirmed in writing:
 - Each detail page shows "Illustrative case study: this scenario and its reported metrics are examples only and are not verified client results" (`app/case-studies/[slug]/page.tsx`).

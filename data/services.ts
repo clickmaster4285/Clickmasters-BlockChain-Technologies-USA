@@ -6515,7 +6515,7 @@ const rawServices: RawService[] = [
     sections: [
       {
         type: "text",
-        heading: "Blockchain Development for Fort Collins Agtech, Energy and Research Teams",
+        heading: "Blockchain Development for Fort Collins Agtech, Energy, Research",
         content: "Fort Collins pairs Colorado State University's agricultural and energy research with manufacturers such as Woodward and a mix of clean-energy, water and geospatial firms. We build blockchain systems for cases where several of these parties must rely on one shared record.",
         bullets: [
           "Research data provenance for multi-partner agricultural and environmental studies",
@@ -6607,7 +6607,7 @@ const rawServices: RawService[] = [
     sections: [
       {
         type: "text",
-        heading: "Blockchain Development for Huntsville's Aerospace and Defense Ecosystem",
+        heading: "Blockchain Development for Huntsville Aerospace and Defense",
         content: "Huntsville is built around Redstone Arsenal, NASA's Marshall Space Flight Center and Cummings Research Park, one of the largest research parks in the US. With US Space Command headquarters relocating to Redstone, supplier networks here handle highly regulated data.",
         bullets: [
           "Parts provenance across prime contractors and lower-tier suppliers",
@@ -7159,7 +7159,7 @@ const rawServices: RawService[] = [
     sections: [
       {
         type: "text",
-        heading: "Blockchain Development for Chattanooga's Freight, Auto and Insurance Firms",
+        heading: "Blockchain Development for Chattanooga Freight, Auto, Insurance",
         content: "Chattanooga is a trucking and logistics hub, home to carriers such as Covenant Logistics, and to Volkswagen's only US assembly plant. Insurers Unum and BlueCross BlueShield of Tennessee are headquartered here, and EPB runs a city-wide fiber network and a commercial quantum network.",
         bullets: [
           "Freight documentation and proof of delivery shared across parties",

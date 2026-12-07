@@ -4,6 +4,7 @@ import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 
 import { getHireCards } from "@/lib/hire";
 import { getPageHref } from "@/lib/pagination";
+import { titleAlt } from "@/lib/alt-text";
 
 /**
  * The /hire role-guide library: every hiring guide as a card, 12 per page,
@@ -53,10 +54,11 @@ export default function HireLibrary({ page: requested }: { page: number }) {
                 <div className="relative aspect-[16/8] overflow-hidden bg-slate-100">
                   <Image
                     src={item.image}
-                    alt=""
-                    fill
+                    alt={titleAlt(item.title, "cover image")}
+                    width={1600}
+                    height={900}
                     sizes="(max-width: 640px) 100vw, 40vw"
-                    className="object-cover transition-transform duration-700 group-hover:scale-105"
+                    className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                 </div>
               )}
