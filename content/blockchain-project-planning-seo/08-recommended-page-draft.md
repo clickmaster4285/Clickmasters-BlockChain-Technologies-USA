@@ -161,6 +161,8 @@ After planning, the build follows the plan: see our [blockchain development serv
 - [Blockchain development process](/process) for all six phases from discovery to support.
 - [How to build a blockchain application](/blogs/how-to-build-a-blockchain-application) for a worked example from idea to launch.
 - [Blockchain engineering](/service/blockchain-engineering) for what we build once the plan is agreed.
+- [The ClickMasters difference](/service/clickmasters-difference) for what to expect from a blockchain development partner and how to check any partner's claims.
+- [Blockchain quality and outcomes](/service/blockchain-quality-outcomes) for the quality gates, outcome measures and post-launch support we work to.
 - [Example engagements](/example-engagements) for illustrative scopes and costs.
 
 ## FAQ

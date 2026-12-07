@@ -1,0 +1,46 @@
+{
+  "key": "blockchain-post-launch-support",
+  "source": "blockchain-post-launch-support-seo/11-page-content.md",
+  "h1": "Blockchain Maintenance and Support: What Happens After Launch",
+  "path": "/service/blockchain-post-launch-support",
+  "navLabel": "Blockchain Maintenance and Support",
+  "kicker": "Why ClickMasters",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Blockchain Maintenance and Support",
+    "description": "Blockchain maintenance and support after launch: smart contract and node monitoring, incident response, upgrades and migrations, and new features."
+  },
+  "seoTitleWithSuffix": "Blockchain Maintenance and Support | Clickmasters",
+  "imageDir": "blockchain-post-launch-support",
+  "og": "og-blockchain-post-launch-support.webp",
+  "hero": {
+    "file": "blockchain-post-launch-support-hub.webp",
+    "alt": "Blockchain maintenance and support after launch in four parts: monitoring of contracts, keys and nodes; incident response with a runbook, containment and a report; upgrades and migrations for network, library and tool changes; and new features released through the same gates as launch"
+  },
+  "images": [
+    {
+      "heading": "Smart Contract Monitoring: What We Watch",
+      "file": "smart-contract-monitoring-layers.webp",
+      "alt": "Smart contract monitoring in five layers: contracts, for unusual transfers, failed transactions and invariant checks; admin and keys, for role changes, ownership transfers, proxy upgrades and multisig activity; dependencies, for oracle prices and bridge status; infrastructure, for node sync, RPC errors and indexer lag; network, for gas prices, hard forks and client releases; every alert goes to a named person"
+    },
+    {
+      "heading": "Incident Response: The Plan Before You Need It",
+      "file": "blockchain-incident-response-steps.webp",
+      "alt": "Six-step blockchain incident response runbook: detect and confirm the alert; triage severity by whether funds are at risk; contain with pause or role controls approved by your signers; communicate to users and partners with drafted messages; fix with independent review of changed contract code; report with a written post-incident timeline and cause"
+    },
+    {
+      "heading": "Upgrades and Migrations",
+      "file": "blockchain-upgrades-and-migrations.webp",
+      "alt": "How blockchain systems change after launch: Pectra on 7 May 2025, Fusaka on 3 December 2025, OpenZeppelin Defender's planned shutdown on 1 July 2026 and a tentative Glamsterdam target of 26 January 2027; upgradeable proxy contracts ship changes behind the same address with multisig approval, timelock and independent review, while immutable contracts need a new deployment and a user migration"
+    }
+  ]
+}

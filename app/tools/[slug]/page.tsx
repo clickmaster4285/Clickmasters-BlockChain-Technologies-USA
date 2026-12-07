@@ -23,6 +23,8 @@ import {
 import RelatedLinks from "@/components/RelatedLinks";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { faqPageSchema } from "@/lib/structured-data";
+import ContentPage from "@/components/content-page/ContentPage";
+import { getContentPage } from "@/data/content-pages";
 
 export async function generateStaticParams() {
   return getAllTools()
@@ -41,6 +43,19 @@ export async function generateMetadata({
   const item = getToolBySlug(slug);
 
   if (!item) return {};
+
+  // Tools rebuilt as content pages (from /content) use the content-page
+  // metadata.
+  const contentPage = getContentPage(`/tools/${slug}`);
+  if (contentPage) {
+    return createPageMetadata({
+      title: contentPage.meta.title,
+      description: contentPage.meta.description,
+      path: contentPage.path,
+      image: contentPage.ogImage?.src ?? contentPage.hero.image.src,
+      type: "article",
+    });
+  }
 
   const title =
     item?.seo?.title || item?.hero?.title || item?.title || "Blockchain Tool";
@@ -74,6 +89,15 @@ export default async function SingleToolPage({
 
   if (!item) {
     return notFound();
+  }
+
+  // A content page registered at this path takes precedence over the legacy
+  // tool template (same pattern as /service and /blogs).
+  const contentPage = getContentPage(`/tools/${slug}`);
+  if (contentPage) {
+    return (
+      <ContentPage page={contentPage} relatedType="tools" relatedSlug={slug} />
+    );
   }
 
   const readTime = estimateToolReadTime(item);

@@ -1,0 +1,51 @@
+{
+  "key": "clickmasters-difference",
+  "source": "clickmasters-difference-seo/11-page-content.md",
+  "h1": "The ClickMasters Difference: What to Expect From a Blockchain Development Partner",
+  "path": "/service/clickmasters-difference",
+  "navLabel": "The ClickMasters Difference",
+  "kicker": "Why ClickMasters",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Blockchain Development Partner: How We Differ",
+    "description": "What sets a blockchain development partner apart: engineers who write the code, security in every step, tools picked per project and one accountable team."
+  },
+  "seoTitleWithSuffix": "Blockchain Development Partner: How We Differ | Clickmasters",
+  "imageDir": "clickmasters-difference",
+  "og": "og-clickmasters-difference.webp",
+  "hero": {
+    "file": "clickmasters-difference-hub.webp",
+    "alt": "What makes the difference in a blockchain development partner: how it delivers, with engineers and one accountable project lead; what it can build, from planning to Web3 apps; and what it builds with, established tools chosen per project; security runs through all three"
+  },
+  "images": [
+    {
+      "heading": "Our Difference at a Glance",
+      "file": "clickmasters-difference-three-areas.webp",
+      "alt": "Our difference at a glance in three areas: how we deliver, with engineers and architects owning the work and one project lead from discovery to support; what we can build, covering planning and architecture, smart contracts, security readiness and Web3 apps; what we build with, established chains, languages, audited libraries and test tools chosen per project"
+    },
+    {
+      "heading": "What Separates Blockchain Development Partners",
+      "file": "what-separates-blockchain-development-partners.webp",
+      "alt": "Six things that separate blockchain development partners, with the warning sign for each: who writes the code, not sales only; when security starts, at design, not an audit at the end; keys and admin control, multisig and timelocks, not one wallet; decisions on paper, not only on calls; testing depth, fuzz and invariant tests delivered with the code; after launch, named support, not on request. In H1 2026 CertiK counted about $445 million lost to 33 wallet compromises and about $152 million to 204 code incidents"
+    },
+    {
+      "heading": "Security Built Into Every Step",
+      "file": "security-built-into-every-step.webp",
+      "alt": "Security built into every step of a blockchain build: design, with a threat model and a plan for keys, admin roles and upgrades; build, with internal code review and fuzz and invariant testing; audit readiness, with documented code and tests for an independent auditor, then fixes; launch, with staged release, limits and monitoring"
+    },
+    {
+      "heading": "How to Check Any Partner's Claims",
+      "file": "how-to-check-a-blockchain-partners-claims.webp",
+      "alt": "Six pieces of evidence to request from any blockchain development partner: code and tests, independent audit history, an example decision record, client references, the named people who will do the work, and written post-launch support terms"
+    }
+  ]
+}

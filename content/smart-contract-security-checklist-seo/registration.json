@@ -1,0 +1,41 @@
+{
+  "key": "smart-contract-security-checklist",
+  "source": "smart-contract-security-checklist-seo/11-page-content.md",
+  "h1": "Smart Contract Security Checklist: 60 Checks Before Your Audit",
+  "path": "/tools/smart-contract-security-checklist",
+  "navLabel": "Smart Contract Security Checklist",
+  "kicker": "Why ClickMasters",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Tools",
+      "path": "/tools"
+    }
+  ],
+  "meta": {
+    "title": "Smart Contract Security Checklist: 60 Checks",
+    "description": "A 60-point smart contract security checklist for audit readiness: access control, logic, oracles, signatures, upgrades and testing, mapped to OWASP 2026."
+  },
+  "seoTitleWithSuffix": "Smart Contract Security Checklist: 60 Checks | Clickmasters",
+  "imageDir": "smart-contract-security-checklist",
+  "og": "og-smart-contract-security-checklist.webp",
+  "hero": {
+    "file": "smart-contract-security-checklist-hub.webp",
+    "alt": "Smart contract security checklist with 60 pre-audit checks in 10 sections: access control and keys, business logic, oracles and prices, flash loans and accounting, inputs and signatures, external calls, arithmetic and rounding, upgradeability, testing, and deployment and response; a score of 54 or more means audit-ready"
+  },
+  "images": [
+    {
+      "heading": "How the Checklist Maps to the OWASP Smart Contract Top 10: 2026",
+      "file": "security-checklist-owasp-2026-mapping.webp",
+      "alt": "The 60-point smart contract security checklist mapped to the OWASP Smart Contract Top 10 2026: SC01 access control, checks 1 to 8; SC02 business logic, 9 to 14; SC03 price oracle manipulation, 15 to 19; SC04 flash loan attacks, 20 to 23; SC05 input validation, 24 to 29; SC06 unchecked external calls, 30 to 35; SC07 arithmetic errors, 36 to 39; SC08 reentrancy, 30 to 31; SC09 integer overflow, 36 and 40; SC10 proxy and upgradeability, 41 to 45"
+    },
+    {
+      "heading": "Scoring",
+      "file": "security-checklist-scoring.webp",
+      "alt": "Smart contract security checklist scoring: 54 to 60 is audit-ready, submit; 48 to 53 has minor gaps, fix then submit; 42 to 47 has moderate gaps, fix failed sections first; below 42 has significant gaps, fix before booking; any failed access control or upgradeability check must be fixed whatever the score"
+    }
+  ]
+}

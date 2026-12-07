@@ -379,6 +379,20 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Blockchain Development for Businesses | Clickmasters",
   "/service/blockchain-project-planning":
     "Blockchain Project Planning | Clickmasters",
+  "/service/clickmasters-difference":
+    "Blockchain Development Partner: How We Differ | Clickmasters",
+  "/service/blockchain-quality-outcomes":
+    "Blockchain Development Quality and Outcomes | Clickmasters",
+  "/service/why-choose-clickmasters":
+    "Why Choose ClickMasters: Reasons to Verify | Clickmasters",
+  "/service/blockchain-expertise":
+    "Blockchain Development Expertise | Clickmasters",
+  "/service/blockchain-technology-stack":
+    "Our Blockchain Technology Stack | Clickmasters",
+  "/service/blockchain-development-benefits":
+    "Blockchain Development Benefits | Clickmasters",
+  "/service/blockchain-post-launch-support":
+    "Blockchain Maintenance and Support | Clickmasters",
   "/service/blockchain-development-startups":
     "Blockchain Development for Startups | Clickmasters",
   "/service/blockchain-data-marketplace-platform":
@@ -499,4 +513,6 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "ERC-20 Token Contract Template | Clickmasters",
   "/tools/ethereum-vs-hyperledger-fabric":
     "Ethereum or Hyperledger Fabric? Quick Guide | Clickmasters",
+  "/tools/smart-contract-security-checklist":
+    "Smart Contract Security Checklist: 60 Checks | Clickmasters",
 };

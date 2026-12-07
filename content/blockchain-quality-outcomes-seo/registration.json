@@ -1,0 +1,51 @@
+{
+  "key": "blockchain-quality-outcomes",
+  "source": "blockchain-quality-outcomes-seo/11-page-content.md",
+  "h1": "Blockchain Development Quality and Outcomes: What Good Looks Like and How to Measure It",
+  "path": "/service/blockchain-quality-outcomes",
+  "navLabel": "Blockchain Quality and Outcomes",
+  "kicker": "Why ClickMasters",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Blockchain Development Quality and Outcomes",
+    "description": "Blockchain development quality you can measure: quality gates from design to launch, the outcome metrics to track, and what support looks like after go-live."
+  },
+  "seoTitleWithSuffix": "Blockchain Development Quality and Outcomes | Clickmasters",
+  "imageDir": "blockchain-quality-outcomes",
+  "og": "og-blockchain-quality-outcomes.webp",
+  "hero": {
+    "file": "blockchain-quality-outcomes-hub.webp",
+    "alt": "Blockchain development quality across three stages: standards before launch, checked at quality gates and an independent audit; results for your business, measured with numbers such as audit findings, gas cost and milestones; and support after go-live, with monitoring, incident response and upgrades"
+  },
+  "images": [
+    {
+      "heading": "Quality and Outcomes at a Glance",
+      "file": "blockchain-quality-outcomes-three-stages.webp",
+      "alt": "Quality and outcomes at a glance in three stages: standards before launch, covering vulnerability review, fuzz and invariant tests and a pre-audit checklist; results for your business, covering faster time to production, fewer audit findings and lower long-term cost; support after go-live, covering contract and node monitoring, incident response, upgrades and migrations and new features"
+    },
+    {
+      "heading": "Quality Gates From Design to Launch",
+      "file": "blockchain-quality-gates-design-to-launch.webp",
+      "alt": "Five blockchain quality gates from design to launch: design review, with a threat model, permission and upgrade model and gas budget; build, with every change reviewed and unit, fuzz and invariant tests passing; audit readiness, with the pre-audit checklist complete and code frozen; independent audit, with findings fixed and re-checked; launch, with staged release limits, live monitoring and an agreed incident runbook"
+    },
+    {
+      "heading": "Outcomes Worth Measuring",
+      "file": "blockchain-outcomes-worth-measuring.webp",
+      "alt": "Blockchain outcomes worth measuring: before launch, audit findings by severity, test coverage and invariants, and gas cost per key action against budget; during delivery, milestones against plan and logged scope changes; after launch, change fail rate, failed deployment recovery time, and incidents with time to detect and contain, using DORA definitions for the release measures"
+    },
+    {
+      "heading": "Why Quality Doesn't Stop at Launch",
+      "file": "why-blockchain-quality-doesnt-stop-at-launch.webp",
+      "alt": "Four reasons blockchain quality work continues after launch: new bugs are found in live code, with 93.9% of bug bounty programmes running five years or more paying at least one critical bug according to Immunefi; most losses come from keys and operations, with about $445 million from 33 wallet compromises in H1 2026 according to CertiK; the network changes, such as Ethereum's Fusaka upgrade on 3 December 2025; and tools change, such as OpenZeppelin's planned Defender shutdown on 1 July 2026"
+    }
+  ]
+}

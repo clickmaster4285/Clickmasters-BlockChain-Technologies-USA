@@ -288,6 +288,8 @@ Costs rise with the value at risk, the number of chains and integrations, custod
 - [Web3 and digital asset development](/service/web3-digital-assets) for tokens, wallets, exchanges and tokenized assets.
 - [Blockchain development for businesses](/service/blockchain-development-for-businesses) for the right starting point by business type, from startups and small businesses to banks and enterprises.
 - [Blockchain project planning](/service/blockchain-project-planning) for deciding whether you need a blockchain and turning the idea into a build-ready plan before development starts.
+- [The ClickMasters difference](/service/clickmasters-difference) for what to expect from a blockchain development partner and how to check any partner's claims.
+- [Blockchain quality and outcomes](/service/blockchain-quality-outcomes) for the quality gates, outcome measures and post-launch support we work to.
 - [Smart contract audit process](/process/smart-contract-audit-process) for each stage of an audit.
 - [Blockchain consulting](/service/blockchain-consulting) for feasibility, platform and vendor decisions.
 - [Blockchain solutions by use case](/solution) and [blockchain platforms compared](/technologies) to explore your options.

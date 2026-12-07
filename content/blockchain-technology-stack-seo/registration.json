@@ -1,0 +1,46 @@
+{
+  "key": "blockchain-technology-stack",
+  "source": "blockchain-technology-stack-seo/11-page-content.md",
+  "h1": "Our Blockchain Technology Stack: What We Build With and Why",
+  "path": "/service/blockchain-technology-stack",
+  "navLabel": "Blockchain Technology Stack",
+  "kicker": "Why ClickMasters",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Our Blockchain Technology Stack",
+    "description": "Our blockchain technology stack: the networks, contract languages, standards and infrastructure we build with, why we choose each, and how we keep it current."
+  },
+  "seoTitleWithSuffix": "Our Blockchain Technology Stack | Clickmasters",
+  "imageDir": "blockchain-technology-stack",
+  "og": "og-blockchain-technology-stack.webp",
+  "hero": {
+    "file": "blockchain-technology-stack-hub.webp",
+    "alt": "The ClickMasters blockchain technology stack in four layers: networks such as Ethereum, layer-2s, Solana and permissioned ledgers; smart contracts in Solidity, Vyper and Rust with OpenZeppelin, Hardhat and Foundry; applications with React, Next.js, Ethers.js and Node.js; infrastructure on AWS with Docker, CI/CD, PostgreSQL and Redis"
+  },
+  "images": [
+    {
+      "heading": "Our Stack at a Glance",
+      "file": "clickmasters-blockchain-stack-four-layers.webp",
+      "alt": "Our blockchain stack at a glance in four layers with the reason for each: blockchain networks chosen by users, fees, partners and privacy rules; smart contract tools chosen for widely used languages, strong test tools and audited libraries; application tools familiar to most product teams; infrastructure for repeatable builds and standard operations"
+    },
+    {
+      "heading": "How We Choose Technology for a Project",
+      "file": "how-we-choose-blockchain-technology.webp",
+      "alt": "Six questions that decide a blockchain project's technology: who the users are and which wallets they have; what each key action costs in fees; who else must join or integrate; what privacy and regulation require; how mature the tooling is; and who maintains the system after launch"
+    },
+    {
+      "heading": "Keeping the Stack Current",
+      "file": "keeping-the-blockchain-stack-current.webp",
+      "alt": "A blockchain stack keeps changing after launch: Ethereum's Pectra upgrade on 7 May 2025 added smart-account features through EIP-7702; OpenZeppelin closed Defender sign-ups on 30 June 2025; Fusaka activated on 3 December 2025; Defender's planned shutdown was 1 July 2026; each change needs review, testing and sometimes migration"
+    }
+  ]
+}
