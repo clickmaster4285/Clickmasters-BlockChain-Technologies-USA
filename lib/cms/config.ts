@@ -9,8 +9,24 @@ export const CMS_API_URL =
 export const CMS_SITE_DOMAIN = process.env.CMS_SITE_DOMAIN?.trim() || "";
 export const CMS_ENABLED = Boolean(CMS_API_URL && CMS_SITE_DOMAIN);
 
-/** Seconds cached responses are reused for (spec: ~60s). */
-export const CMS_REVALIDATE_SECONDS = 60;
+/**
+ * Seconds cached ERP responses are reused for before a time-based refresh.
+ *
+ * Every page's metadata reads the ERP edits overlay through this cache, so
+ * this value is also each page's ISR interval. At 60s almost every crawler or
+ * visitor hit found the page STALE and triggered a background re-render plus
+ * ERP calls (measured locally: ~3.4x the server CPU of a cache hit), which
+ * slowed responses on the shared production server (Dec 2026 audit BCT-01).
+ *
+ * Publishes still appear immediately: /api/cms-live compares the fresh ERP
+ * snapshot with the cached one and calls revalidateTag on any change. This
+ * interval is only the fallback for pages nobody has opened since a publish.
+ * Override with CMS_REVALIDATE_SECONDS (min 30).
+ */
+export const CMS_REVALIDATE_SECONDS = (() => {
+  const v = Number(process.env.CMS_REVALIDATE_SECONDS);
+  return Number.isFinite(v) && v >= 30 ? Math.floor(v) : 300;
+})();
 export const CMS_TIMEOUT_MS = 4000;
 
 export const isDev = process.env.NODE_ENV === "development";
