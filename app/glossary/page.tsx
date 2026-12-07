@@ -17,8 +17,9 @@ import { createMetadata } from "@/config/metadata";
 import { getPageHref, withPageContext } from "@/lib/pagination";
 import { getAvailableGlossaryLetters, getGlossaryCards } from "@/lib/glossary";
 import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
+import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
 
-const PER_PAGE = 9;
+const PER_PAGE = LISTING_PAGE_SIZE.glossary;
 
 type GlossaryPageProps = {
   searchParams?: Promise<{
@@ -412,7 +413,15 @@ export default async function GlossaryPage({
                 Search results and letter filters can help locate related
                 vocabulary, but a term by itself rarely describes an entire
                 architecture. Consider how components interact and document
-                which interpretation applies to your project.
+                which interpretation applies to your project. For consensus,
+                finality and other protocol internals, see the{" "}
+                <Link
+                  href="/news/blockchain-glossary-protocol-level"
+                  className="text-amber-base underline-offset-4 hover:underline"
+                >
+                  technical glossary of 50 protocol-level terms
+                </Link>
+                .
               </p>
             </div>
           </section>

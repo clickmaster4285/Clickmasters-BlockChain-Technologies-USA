@@ -53,6 +53,7 @@ import { getResourceBySlug } from "@/lib/resources";
 import { getToolBySlug } from "@/lib/tools";
 import { getServiceBySlug } from "@/data/services";
 import { getBlogBySlug } from "@/data/blogs";
+import { getListingPagePaths } from "@/lib/listing-pagination";
 
 export const SITE_URL = siteConfig.url.replace(/\/$/, "");
 
@@ -285,6 +286,12 @@ export async function getSitemapUrls(
           ? { changefreq: "daily" as const, priority: 0.8 }
           : { changefreq: "monthly" as const, priority: 0.6 })),
     });
+  }
+  // Pages 2..N of paginated listings (/news/page/2, …) are indexable and
+  // self-canonical, so they belong in their section after the index page.
+  for (const { section, path: p } of getListingPagePaths()) {
+    if (sectionOf(`/${section}`) !== name || !listable(p)) continue;
+    urls.push({ loc: toLoc(p), changefreq: "weekly", priority: 0.4 });
   }
   if (name === "main") {
     // Homepage first.

@@ -338,12 +338,19 @@ export default function ContentPage({
   relatedType,
   relatedSlug,
   slots,
+  listingPage,
 }: {
   page: ContentPageData;
   relatedType: ContentType;
   relatedSlug: string;
   /** Live components for slot placeholders in the content (e.g. a listing grid). */
   slots?: Record<string, ReactNode>;
+  /**
+   * Page of a paginated library slot (/industries/page/2, …). Pages after the
+   * first get " — Page N of M" in the H1, like the other listings, so they
+   * do not repeat page 1's H1.
+   */
+  listingPage?: { current: number; total: number };
 }) {
   const main = page.sections.filter((s) => !s.kind);
   const faq = page.sections.find((s) => s.kind === "faq");
@@ -379,7 +386,23 @@ export default function ContentPage({
       />
 
       <main>
-        <Hero page={page} blocks={intro.hero} />
+        <Hero
+          page={
+            listingPage && listingPage.current > 1
+              ? {
+                  ...page,
+                  title: [
+                    ...page.title,
+                    {
+                      t: "text",
+                      v: ` — Page ${listingPage.current} of ${listingPage.total}`,
+                    },
+                  ],
+                }
+              : page
+          }
+          blocks={intro.hero}
+        />
 
         <div className="site-container px-6 py-14 lg:py-20">
           {intro.rest.length > 0 && (

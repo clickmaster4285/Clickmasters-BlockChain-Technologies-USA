@@ -287,6 +287,7 @@ export default async function IndustriesPage({
         relatedType="industries"
         relatedSlug=""
         slots={{ library: <IndustryLibrary page={currentPage} /> }}
+        listingPage={{ current: currentPage, total: totalPages }}
       />
     );
   }

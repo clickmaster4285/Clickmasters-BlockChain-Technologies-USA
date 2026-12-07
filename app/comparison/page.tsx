@@ -19,8 +19,9 @@ import { createMetadata } from "@/config/metadata";
 import { getAllComparisonArticles } from "@/lib/comparison";
 import { getPageHref, withPageContext } from "@/lib/pagination";
 import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
+import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
 
-const ITEMS_PER_PAGE = 24;
+const ITEMS_PER_PAGE = LISTING_PAGE_SIZE.comparison;
 
 const comparisonCards = getAllComparisonArticles().map((item) => ({
   title: item.title,

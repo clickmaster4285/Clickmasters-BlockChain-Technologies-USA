@@ -16,8 +16,9 @@ import NewsCard from "@/components/news/NewsCard";
 import { createMetadata } from "@/config/metadata";
 import { getNewsCards } from "@/lib/news";
 import { getPageHref, withPageContext } from "@/lib/pagination";
+import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
 
-const PER_PAGE = 18;
+const PER_PAGE = LISTING_PAGE_SIZE.news;
 
 type NewsPageProps = {
   searchParams?: Promise<{ page?: string }>;

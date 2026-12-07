@@ -35,8 +35,9 @@ import BackToTop from "@/components/ui/BackToTop";
 import { createMetadata } from "@/config/metadata";
 import { getFeaturedHirePages, getHireCards } from "@/lib/hire";
 import { getPageHref, withPageContext } from "@/lib/pagination";
+import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
 
-const ITEMS_PER_PAGE = 12;
+const ITEMS_PER_PAGE = LISTING_PAGE_SIZE.hire;
 
 type HirePageProps = {
   searchParams?: Promise<{
@@ -245,6 +246,7 @@ export default async function HirePage({ searchParams }: HirePageProps) {
         relatedType="hire"
         relatedSlug=""
         slots={{ library: <HireLibrary page={safeCurrentPage} /> }}
+        listingPage={{ current: safeCurrentPage, total: totalPages }}
       />
     );
   }

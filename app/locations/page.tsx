@@ -35,12 +35,13 @@ import { createMetadata } from "@/config/metadata";
 import { getPageHref, withPageContext } from "@/lib/pagination";
 
 import { getLocationCards, getLocationsCount } from "@/lib/location";
+import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
 
 /* =========================================================
    Metadata
 ========================================================= */
 
-const LOCATIONS_PER_PAGE = 9;
+const LOCATIONS_PER_PAGE = LISTING_PAGE_SIZE.locations;
 
 export async function generateMetadata({ searchParams }: LocationsPageProps) {
   const resolvedSearchParams = await searchParams;

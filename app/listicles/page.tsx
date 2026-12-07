@@ -17,8 +17,9 @@ import { getListicleCards } from "@/lib/listicles";
 import { getPageHref, withPageContext } from "@/lib/pagination";
 import Image from "next/image";
 import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
+import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
 
-const PER_PAGE = 18;
+const PER_PAGE = LISTING_PAGE_SIZE.listicles;
 
 type ListiclesPageProps = {
   searchParams?: Promise<{ page?: string }>;

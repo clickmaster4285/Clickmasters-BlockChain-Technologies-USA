@@ -11,10 +11,11 @@ import { Process } from "@/components/landing/Process";
 import BackToTop from "@/components/ui/BackToTop";
 import { getPageHref, withPageContext } from "@/lib/pagination";
 import { getServiceHubGroups } from "@/lib/related-links";
+import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
 
 // Kept high so paginated listing pages stay shallow; the category hub below
 // links every service directly from page 1 as well.
-const ITEMS_PER_PAGE = 24;
+const ITEMS_PER_PAGE = LISTING_PAGE_SIZE.service;
 
 type ServicesIndexProps = {
   searchParams?: Promise<{ page?: string }>;
