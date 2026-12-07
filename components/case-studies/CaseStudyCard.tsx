@@ -58,6 +58,12 @@ export default function CaseStudyCard({
                 </span>
               )}
 
+              {/* Every case study on this site is an illustrative scenario,
+                  not a verified client result (Dec 2026 audit). */}
+              <span className="rounded-full border border-white/15 bg-black/30 px-3 py-1.5 text-[10px] font-black uppercase tracking-[0.15em] text-white backdrop-blur-xl">
+                Illustrative
+              </span>
+
               {item.featured && (
                 <span className="rounded-full bg-amber-400 px-3 py-1.5 text-[10px] font-black uppercase tracking-[0.15em] text-[#111827]">
                   Featured
@@ -163,7 +169,9 @@ export default function CaseStudyCard({
 
         <div className="min-w-0 flex-1">
           <p className="text-[9px] font-black uppercase tracking-[0.15em] text-amber-400">
-            {item.industry || "Case Study"}
+            {item.industry
+              ? `${item.industry} · Illustrative`
+              : "Illustrative case study"}
           </p>
 
           <h2 className="mt-2 line-clamp-2 text-sm font-black leading-5 text-white">
@@ -211,6 +219,10 @@ export default function CaseStudyCard({
                 {item.industry}
               </span>
             )}
+
+            <span className="rounded-full border border-white/15 bg-black/25 px-3 py-1.5 text-[9px] font-black uppercase tracking-[0.14em] text-white backdrop-blur-xl">
+              Illustrative
+            </span>
 
             {item.featured && (
               <span className="rounded-full bg-amber-400 px-3 py-1.5 text-[9px] font-black uppercase tracking-[0.14em] text-[#111827]">

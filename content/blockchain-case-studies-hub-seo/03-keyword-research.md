@@ -28,8 +28,8 @@ what is a blockchain case study · why are case studies anonymized · can I spea
 | Element | Use |
 |---|---|
 | Title | "Blockchain Case Studies and Real Examples" |
-| Meta description | "blockchain case studies", "client projects", "public deployments", "failed projects" |
-| H1 | "Blockchain Case Studies: Client Projects and Real-World Deployments" |
+| Meta description | "blockchain case studies", "illustrative case studies", "public deployments", "failed projects" |
+| H1 | "Blockchain Case Studies: Illustrative Scenarios and Real Deployments" |
 | H2s | By industry, results, public deployments, failures, verification |
 | Image file names | blockchain-case-studies-by-industry, blockchain-project-failures-tradelens-asx-marco-polo |
 

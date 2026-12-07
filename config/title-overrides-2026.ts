@@ -41,33 +41,33 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/comparison/custodial-vs-non-custodial-wallet":
     "Custodial vs Non-Custodial Wallet: Business Guide | Clickmasters",
   "/case-studies/case-study-token-launch-dao-governance":
-    "Token Launch and DAO Case Study: 3,400 Holders | Clickmasters",
+    "Token Launch and DAO: Illustrative Case Study | Clickmasters",
   "/case-studies/case-study-defi-yield-aggregator":
-    "DeFi Yield Aggregator Case Study: $28M TVL | Clickmasters",
+    "DeFi Yield Aggregator: Illustrative Case | Clickmasters",
   "/case-studies/case-study-cross-border-payment-blockchain":
-    "US–Philippines USDC Payment Rail: 94% Lower Cost | Clickmasters",
+    "USDC Payment Rail: Illustrative Case Study | Clickmasters",
   "/case-studies/case-study-stablecoin-payroll-protocol":
-    "Stablecoin Payroll Case Study: $418K Saved a Year | Clickmasters",
+    "Stablecoin Payroll: Illustrative Case Study | Clickmasters",
   "/case-studies/case-study-blockchain-settlement-financial-services":
-    "Blockchain Settlement Case Study: $1.86M Saved | Clickmasters",
+    "Blockchain Settlement: Illustrative Case | Clickmasters",
   "/case-studies/case-study-carbon-credit-tokenization":
-    "Carbon Credit Tokenization: 30-Second Transfers | Clickmasters",
+    "Carbon Credit Tokenization: Illustrative Case | Clickmasters",
   "/case-studies/case-study-blockchain-government-procurement":
-    "Procurement Blockchain: 78% Fewer Bid Complaints | Clickmasters",
+    "Procurement Blockchain: Illustrative Case | Clickmasters",
   "/case-studies/case-study-luxury-goods-authentication-blockchain":
-    "Luxury Goods Authentication Case Study: NFC + NFT | Clickmasters",
+    "Luxury Authentication: Illustrative Case | Clickmasters",
   "/case-studies/case-study-nft-loyalty-program-retail":
-    "NFT Loyalty Case Study: 340% More Repeat Visits | Clickmasters",
+    "NFT Loyalty Program: Illustrative Case Study | Clickmasters",
   "/case-studies/case-study-smart-contract-escrow-real-estate":
-    "Smart Contract Escrow Case Study: 47-Hour Closings | Clickmasters",
+    "Smart Contract Escrow: Illustrative Case | Clickmasters",
   "/case-studies/case-study-real-estate-tokenization":
-    "Real Estate Tokenization Case Study: 340 Investors | Clickmasters",
+    "Real Estate Tokenization: Illustrative Case | Clickmasters",
   "/case-studies/case-study-supply-chain-transparency-coffee":
-    "Coffee Blockchain Traceability: $3–5/lb Premium | Clickmasters",
+    "Coffee Traceability: Illustrative Case Study | Clickmasters",
   "/case-studies/case-study-supply-chain-blockchain-pharma":
-    "DSCSA Blockchain Case Study: 90% Lower Audit Cost | Clickmasters",
+    "DSCSA Blockchain: Illustrative Case Study | Clickmasters",
   "/case-studies/case-study-defi-lending-protocol":
-    "DeFi Lending Case Study: $48M TVL, Zero Bad Debt | Clickmasters",
+    "DeFi Lending Protocol: Illustrative Case | Clickmasters",
   "/calculators": "Blockchain Calculators & Planning Tools | Clickmasters",
   "/templates/technical-scope-document-template":
     "Technical Scope Document Template | Clickmasters",
@@ -80,17 +80,17 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/calculators/smart-contract-upgrade-patterns":
     "Smart Contract Upgrade Patterns Guide | Clickmasters",
   "/case-studies/case-study-clinical-trial-blockchain":
-    "Clinical Trial Blockchain: Part 11 Audit Trail Fix | Clickmasters",
+    "Clinical Trial Ledger: Illustrative Case | Clickmasters",
   "/case-studies/case-study-defi-protocol-launch-arbitrum":
-    "DeFi Vault Launch on Arbitrum: $15M TVL in 90 Days | Clickmasters",
+    "DeFi Vault on Arbitrum: Illustrative Case | Clickmasters",
   "/case-studies/case-study-gamefi-tokenomics-bear-market":
-    "GameFi Tokenomics Case Study: +34% in a Bear Market | Clickmasters",
+    "GameFi Tokenomics: Illustrative Case Study | Clickmasters",
   "/case-studies/case-study-manufacturing-supply-chain-blockchain":
-    "Auto Parts Blockchain Case Study: 5-Second Trace | Clickmasters",
+    "Auto Parts Traceability: Illustrative Case | Clickmasters",
   "/case-studies/case-study-nft-ticketing-music-festival":
-    "NFT Ticketing Case Study: $47,200 Resale Revenue | Clickmasters",
+    "NFT Ticketing: Illustrative Case Study | Clickmasters",
   "/case-studies/case-study-tokenized-real-estate-fund":
-    "Tokenized Real Estate Fund: $2M From 182 Investors | Clickmasters",
+    "Tokenized Real Estate Fund: Illustrative Case | Clickmasters",
   "/comparison/arbitrum-vs-optimism-vs-base":
     "Arbitrum vs Optimism vs Base Compared | Clickmasters",
   "/comparison/blockchain-government-solutions":
@@ -466,7 +466,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/service/blockchain-qa-testing-strategy":
     "Blockchain Testing Services and QA | Clickmasters",
   "/process": "Blockchain Development Process: 6 Phases | Clickmasters",
-  "/case-studies": "Blockchain Case Studies and Real Examples | Clickmasters",
+  "/case-studies": "Blockchain Case Studies and Examples | Clickmasters",
   "/portfolio": "Blockchain Development Portfolio | Clickmasters",
   "/example-engagements":
     "Example Blockchain Engagements: Scope and Cost | Clickmasters",

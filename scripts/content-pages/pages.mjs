@@ -2462,35 +2462,35 @@ export const PAGES = [
   {
     key: "blockchain-case-studies-hub",
     source: "blockchain-case-studies-hub-seo/11-page-content.md",
-    h1: "Blockchain Case Studies: Client Projects and Real-World Deployments",
+    h1: "Blockchain Case Studies: Illustrative Scenarios and Real Deployments",
     path: "/case-studies",
     navLabel: "Case Studies",
     kicker: "Blockchain Case Studies",
     breadcrumb: [{ name: "Home", path: "/" }],
     meta: {
-      title: "Blockchain Case Studies and Real Examples",
+      title: "Blockchain Case Studies and Examples",
       description:
-        "Blockchain case studies from 20 client projects in 11 industries, plus sourced public deployments, failed projects, and how to check any vendor's results.",
+        "Blockchain case studies: 20 illustrative scenarios in 11 industries, plus sourced public deployments, failed projects, and how to check vendor results.",
     },
     imageDir: "blockchain-case-studies",
     og: "og-blockchain-case-studies.webp",
     hero: {
       file: "blockchain-case-studies-by-industry.webp",
-      alt: "Twenty blockchain case studies from client projects in eleven industries: DeFi (4), financial services (3), real estate (3), supply chain (3), retail, luxury goods, entertainment, gaming, climate, healthcare and government",
+      alt: "Twenty illustrative blockchain case studies in eleven industries: DeFi (4), financial services (3), real estate (3), supply chain (3), retail, luxury goods, entertainment, gaming, climate, healthcare and government",
     },
     slots: {
       library: "Case study library grid",
     },
     images: [
       {
-        heading: "Client Case Studies by Industry",
+        heading: "Illustrative Case Studies by Industry",
         file: "blockchain-case-studies-public-vs-permissioned-networks.webp",
-        alt: "Network choice across the client case studies: public networks (Arbitrum, Polygon, Ethereum) for DeFi, payments, payroll, tokenized real estate, ticketing, loyalty, authentication and carbon credits; permissioned Hyperledger Fabric for procurement, clinical trials, pharmaceutical and automotive traceability and interbank settlement",
+        alt: "Network choice across the illustrative case studies: public networks (Arbitrum, Polygon, Ethereum) for DeFi, payments, payroll, tokenized real estate, ticketing, loyalty, authentication and carbon credits; permissioned Hyperledger Fabric for procurement, clinical trials, pharmaceutical and automotive traceability and interbank settlement",
       },
       {
-        heading: "Selected Results From Client Projects",
+        heading: "Selected Figures From the Illustrative Case Studies",
         file: "blockchain-case-study-results-before-after.webp",
-        alt: "Reported before and after figures from five client case studies: payment rail costs $24,000 to $1,400 a month; procurement complaints 34 to 7.5 a year; audit preparation 60 days to about 4 hours; FDA data requests 2–5 days to about 15 minutes; lending protocol $3.2 million undercollateralized scenario found before launch, zero bad debt at 12 months",
+        alt: "Modeled before and after figures from five illustrative case studies: payment rail costs $24,000 to $1,400 a month; procurement complaints 34 to 7.5 a year; audit preparation 60 days to about 4 hours; FDA data requests 2–5 days to about 15 minutes; lending protocol $3.2 million undercollateralized scenario found before launch, zero bad debt at 12 months",
       },
       {
         heading: "What Public Blockchain Deployments Show",
@@ -2520,7 +2520,7 @@ export const PAGES = [
     meta: {
       title: "Blockchain Development Portfolio",
       description:
-        "Our blockchain development portfolio: DeFi protocols, NFT marketplaces, wallets, DAO tooling, tokenization platforms and enterprise ledgers, with client case studies.",
+        "Blockchain development portfolio: DeFi protocols, NFT marketplaces, wallets, DAO tooling, tokenization and enterprise ledgers, with illustrative case studies.",
     },
     imageDir: "blockchain-portfolio",
     og: "og-blockchain-portfolio.webp",

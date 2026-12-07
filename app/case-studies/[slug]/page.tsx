@@ -590,6 +590,11 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
                   <span className="rounded-full border border-white/15 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.16em] text-slate-300">
                     {caseStudy.service}
                   </span>
+                  {/* Stated up front, not only in the footer note: this is an
+                      illustrative scenario with modeled figures. */}
+                  <span className="rounded-full border border-[var(--cs-accent)]/60 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.16em] text-[var(--cs-accent)]">
+                    Illustrative case study
+                  </span>
                 </div>
 
                 <h1 className="mt-6 text-4xl font-black leading-[1.04] tracking-[-0.035em] sm:text-5xl lg:text-[3.6rem]">
@@ -826,7 +831,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
                     Next case files
                   </p>
                   <h2 className="mt-2 text-3xl font-black tracking-[-0.02em] text-text-primary">
-                    More client projects
+                    More illustrative case studies
                   </h2>
                 </div>
                 <Link

@@ -5,8 +5,8 @@
 | Element | Value | Notes |
 |---|---|---|
 | Title | Blockchain Case Studies and Real Examples \| Clickmasters | 56 chars; new override in `config/title-overrides-2026.ts`; was "Blockchain Case Studies \| Clickmasters" |
-| Meta description | Blockchain case studies from 20 client projects in 11 industries, plus sourced public deployments, failed projects, and how to check any vendor's results. | 154 chars; new override in `config/description-overrides.ts` |
-| H1 | Blockchain Case Studies: Client Projects and Real-World Deployments | |
+| Meta description | Blockchain case studies: 20 illustrative scenarios in 11 industries, plus sourced public deployments, failed projects, and how to check vendor results. | 154 chars; new override in `config/description-overrides.ts` |
+| H1 | Blockchain Case Studies: Illustrative Scenarios and Real Deployments | |
 | URL / canonical | /case-studies | `/case-studies/page/N` now 308-redirects to `/case-studies` |
 | Breadcrumb | Home › Case Studies | |
 | OG image | og-blockchain-case-studies.webp (1200×630) | Was the site default |
@@ -14,9 +14,9 @@
 ## 2. Heading tree (published)
 
 ```
-H1 Blockchain Case Studies: Client Projects and Real-World Deployments
-  H2 Client Case Studies by Industry
-  H2 Selected Results From Client Projects
+H1 Blockchain Case Studies: Illustrative Scenarios and Real Deployments
+  H2 Illustrative Case Studies by Industry
+  H2 Selected Figures From the Illustrative Case Studies
   H2 How We Write Case Studies
   H2 What Public Blockchain Deployments Show
   H2 Blockchain Projects That Failed, and Why

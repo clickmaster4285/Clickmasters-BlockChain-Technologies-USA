@@ -14,7 +14,7 @@
 
 ## 2. Client case study figures used on the hub
 
-**Status:** the company confirmed on 4 December 2026 that all 20 case studies are real client projects. Figures below were checked against the text of each study, not against client records.
+**Status update (7 December 2026, audit fix BCT-07):** on 4 December 2026 the company said all 20 case studies are real client projects, but no project records are in the repository, every detail page and the site navigation label them illustrative, and the December audit asked that unsupported results not be presented as client work. The hub, titles and descriptions now present them as illustrative scenarios with modeled figures. If the projects are confirmed with records (client permission, contract addresses, audit reports), revert the "illustrative" wording commit and update the detail-page notice at the same time. Figures below were checked against the text of each study, not against client records.
 
 | Figure on hub | Matches study text | Notes |
 |---|---|---|

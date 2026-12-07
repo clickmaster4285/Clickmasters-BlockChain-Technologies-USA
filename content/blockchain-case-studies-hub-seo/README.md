@@ -24,8 +24,8 @@
 ## Metadata
 
 - **Title:** Blockchain Case Studies and Real Examples | Clickmasters (56 chars)
-- **Meta description:** Blockchain case studies from 20 client projects in 11 industries, plus sourced public deployments, failed projects, and how to check any vendor's results. (154 chars)
-- **H1:** Blockchain Case Studies: Client Projects and Real-World Deployments
+- **Meta description:** Blockchain case studies: 20 illustrative scenarios in 11 industries, plus sourced public deployments, failed projects, and how to check vendor results. (154 chars)
+- **H1:** Blockchain Case Studies: Illustrative Scenarios and Real Deployments
 
 ## Key decisions
 

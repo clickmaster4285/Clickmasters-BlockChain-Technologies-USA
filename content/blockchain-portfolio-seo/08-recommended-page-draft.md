@@ -3,7 +3,7 @@
 ## Metadata
 
 - **Title:** Blockchain Development Portfolio | Clickmasters (47 chars)
-- **Meta description:** Our blockchain development portfolio: DeFi protocols, NFT marketplaces, wallets, DAO tooling, tokenization platforms and enterprise ledgers, with client case studies. (166 chars; may truncate after "case")
+- **Meta description:** Blockchain development portfolio: DeFi protocols, NFT marketplaces, wallets, DAO tooling, tokenization and enterprise ledgers, with illustrative case studies. (166 chars; may truncate after "case")
 - **URL:** /portfolio
 - **H1:** Blockchain Development Portfolio: Products We Design and Build
 
@@ -17,16 +17,16 @@
 
 # Blockchain Development Portfolio: Products We Design and Build
 
-**Our blockchain development portfolio covers eight kinds of product: DeFi protocols, NFT platforms, wallets, DAO and governance tooling, tokenization platforms, payment rails, enterprise ledgers and token launches.** For each one this page shows what the product needs to get right, the stack we use and the client case studies where we built it. Four concept builds show how we approach the most common product types end to end.
+**Our blockchain development portfolio covers eight kinds of product: DeFi protocols, NFT platforms, wallets, DAO and governance tooling, tokenization platforms, payment rails, enterprise ledgers and token launches.** For each one this page shows what the product needs to get right, the stack we use and illustrative case studies for that product type. Four concept builds show how we approach the most common product types end to end.
 
-**[Book a Free Strategy Call](/contact)** · [See client case studies](/case-studies)
+**[Book a Free Strategy Call](/contact)** · [See the case studies](/case-studies)
 
-- 20 client case studies in 11 industries
+- 20 illustrative case studies in 11 industries
 - Public chains and permissioned networks
 - Security review before every mainnet release
 - Mutual NDA before the first call [CONFIRM]
 
-> - **What it is:** a portfolio of the blockchain products we design and build, organized by product type, with links to the client case studies behind each one.
+> - **What it is:** a portfolio of the blockchain products we design and build, organized by product type, with links to illustrative case studies for each one.
 > - **Who it is for:** founders and product teams checking whether we have built something like their product, and on which chains.
 > - **Key trade-off:** most clients ask us not to name them, so the portfolio describes the work in technical detail instead of showing logos. Ask for more detail under NDA.
 
@@ -36,7 +36,7 @@
 
 Each product type has its own hard problem. The table shows what that problem is and where to read about a project of that type.
 
-| Product type | What it has to get right | Typical stack | Client case studies |
+| Product type | What it has to get right | Typical stack | Illustrative case studies |
 |---|---|---|---|
 | DeFi protocols | Liquidation and oracle safety, economic modeling, audits | Solidity, Foundry, Chainlink, Arbitrum | [Lending protocol](/case-studies/case-study-defi-lending-protocol), [yield aggregator](/case-studies/case-study-defi-yield-aggregator), [vault launch](/case-studies/case-study-defi-protocol-launch-arbitrum) |
 | NFT platforms | Minting cost, royalties, resale rules | ERC-721, ERC-1155, ERC-2981, Polygon | [Festival ticketing](/case-studies/case-study-nft-ticketing-music-festival), [retail loyalty](/case-studies/case-study-nft-loyalty-program-retail), [luxury goods authentication](/case-studies/case-study-luxury-goods-authentication-blockchain) |
@@ -116,11 +116,11 @@ A portfolio is a claim. Check it the same way with every vendor:
 4. **Ask which parts the vendor built.** Design, contracts, frontend and audit are often split between firms.
 5. **Ask for a demo** on a testnet or in production.
 
-We answer these for any project in our portfolio where the client agrees. [CONFIRM: reference calls and evidence sharing]
+Ask us the same questions; the answers depend on what each client agrees to share.
 
 ## Related Pages
 
-- [Blockchain case studies](/case-studies): all 20 client projects, with public deployments and failures.
+- [Blockchain case studies](/case-studies): 20 illustrative scenarios, with public deployments and failures.
 - [Example engagements](/example-engagements): scope, team, timeline and budget for typical projects.
 - [Blockchain development services](/service/blockchain-development-services): the full service.
 - [Hire blockchain developers](/hire): dedicated developers and teams.
@@ -129,7 +129,7 @@ We answer these for any project in our portfolio where the client agrees. [CONFI
 
 ### What is in your blockchain development portfolio?
 
-Eight product types: DeFi protocols, NFT platforms, wallets, DAO tooling, tokenization platforms, payment rails, enterprise ledgers and game economies. Each links to the client case studies where we built that type of product, and four concept builds show how we structure the most common ones.
+Eight product types: DeFi protocols, NFT platforms, wallets, DAO tooling, tokenization platforms, payment rails, enterprise ledgers and game economies. Each links to illustrative case studies for that type of product, and four concept builds show how we structure the most common ones.
 
 ### Why don't you show client logos?
 
@@ -137,7 +137,7 @@ Most of our clients ask not to be named. DeFi teams avoid linking their contract
 
 ### Are the concept builds real products?
 
-No. They are design references that show how we would structure a lending protocol, NFT marketplace, wallet and DAO suite. Our client work is in the case studies, described without client names.
+No. They are design references that show how we would structure a lending protocol, NFT marketplace, wallet and DAO suite. The case studies are illustrative scenarios with modeled figures, not verified client results.
 
 ### Which blockchains have you built on?
 

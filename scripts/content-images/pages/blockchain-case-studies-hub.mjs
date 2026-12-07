@@ -31,14 +31,14 @@ export default {
     {
       file: "blockchain-case-studies-by-industry.webp",
       placement: "Hero",
-      alt: "Twenty blockchain case studies from client projects in eleven industries: DeFi (4), financial services (3), real estate (3), supply chain (3), retail, luxury goods, entertainment, gaming, climate, healthcare and government",
+      alt: "Twenty illustrative blockchain case studies in eleven industries: DeFi (4), financial services (3), real estate (3), supply chain (3), retail, luxury goods, entertainment, gaming, climate, healthcare and government",
       svg: () => {
         const tiles = [
           ["DeFi", 4], ["Financial services", 3], ["Real estate", 3], ["Supply chain", 3],
           ["Retail", 1], ["Luxury goods", 1], ["Entertainment", 1], ["Gaming", 1],
           ["Climate", 1], ["Healthcare", 1], ["Government", 1],
         ];
-        let body = text(80, 250, "20 client case studies", { size: 44, weight: 700 });
+        let body = text(80, 250, "20 illustrative case studies", { size: 44, weight: 700 });
         body += text(80, 304, "in 11 industries", { size: 44, weight: 700, fill: C.amber });
         body += text(80, 358, "Starting point, build, timeline and reported\noutcome for each project. Client names withheld.", { size: 20, fill: C.muted, lh: 29 });
         body += text(80, 480, "Plus public deployments and failed projects,\ncited to their own announcements.", { size: 20, fill: C.text, lh: 29 });
@@ -52,8 +52,8 @@ export default {
     },
     {
       file: "blockchain-case-studies-public-vs-permissioned-networks.webp",
-      placement: 'H2 "Client Case Studies by Industry"',
-      alt: "Network choice across the client case studies: public networks (Arbitrum, Polygon, Ethereum) for DeFi, payments, payroll, tokenized real estate, ticketing, loyalty, authentication and carbon credits; permissioned Hyperledger Fabric for procurement, clinical trials, pharmaceutical and automotive traceability and interbank settlement",
+      placement: 'H2 "Illustrative Case Studies by Industry"',
+      alt: "Network choice across the illustrative case studies: public networks (Arbitrum, Polygon, Ethereum) for DeFi, payments, payroll, tokenized real estate, ticketing, loyalty, authentication and carbon credits; permissioned Hyperledger Fabric for procurement, clinical trials, pharmaceutical and automotive traceability and interbank settlement",
       svg: () => {
         let body = board(
           [
@@ -71,8 +71,8 @@ export default {
     },
     {
       file: "blockchain-case-study-results-before-after.webp",
-      placement: 'H2 "Selected Results From Client Projects"',
-      alt: "Reported before and after figures from five client case studies: payment rail costs $24,000 to $1,400 a month; procurement complaints 34 to 7.5 a year; audit preparation 60 days to about 4 hours; FDA data requests 2–5 days to about 15 minutes; lending protocol $3.2 million undercollateralized scenario found before launch, zero bad debt at 12 months",
+      placement: 'H2 "Selected Figures From the Illustrative Case Studies"',
+      alt: "Modeled before and after figures from five illustrative case studies: payment rail costs $24,000 to $1,400 a month; procurement complaints 34 to 7.5 a year; audit preparation 60 days to about 4 hours; FDA data requests 2–5 days to about 15 minutes; lending protocol $3.2 million undercollateralized scenario found before launch, zero bad debt at 12 months",
       svg: () => {
         const rows = [
           ["US–Philippines payment rail", "$24,000 / month", "$1,400 / month"],
@@ -83,15 +83,15 @@ export default {
         ];
         let body = pill(80, 192, "PROJECT", { size: 14, w: 470, ls: 2 });
         body += pill(570, 192, "BEFORE", { size: 14, w: 420, ls: 2, color: C.red, fill: "rgba(248,113,113,0.1)" });
-        body += pill(1010, 192, "REPORTED AFTER", { size: 14, w: 510, ls: 2, color: C.green, fill: "rgba(52,211,153,0.1)" });
+        body += pill(1010, 192, "MODELED AFTER", { size: 14, w: 510, ls: 2, color: C.green, fill: "rgba(52,211,153,0.1)" });
         rows.forEach(([p, b, a], i) => {
           const y = 244 + i * 92;
           body += box(80, y, 470, 78, { title: p, titleSize: 19, align: "left", pad: 22 });
           body += box(570, y, 420, 78, { title: b, titleSize: 19, align: "left", pad: 22, stroke: "rgba(248,113,113,0.45)" });
           body += box(1010, y, 510, 78, { title: a, titleSize: 19, align: "left", pad: 22, stroke: "rgba(52,211,153,0.5)", accent: i === 0 });
         });
-        body += text(80, 750, "Figures as reported in each case study. Results depend on the starting point and volume.", { size: 18, fill: C.muted, maxWidth: 1440 });
-        return frame({ kicker: K, title: "Before and after, as reported", body });
+        body += text(80, 750, "Modeled figures from illustrative scenarios, not verified client results.", { size: 18, fill: C.muted, maxWidth: 1440 });
+        return frame({ kicker: K, title: "Before and after, as modeled", body });
       },
     },
     {
@@ -159,11 +159,11 @@ export default {
       file: "og-blockchain-case-studies.webp",
       og: true,
       placement: "OG / social image (1200×630, not rendered on page)",
-      alt: "Blockchain case studies: 20 client projects in 11 industries, public deployments and lessons from failures",
+      alt: "Blockchain case studies: 20 illustrative scenarios in 11 industries, public deployments and lessons from failures",
       svg: () => {
         let body = text(80, 220, "Blockchain", { size: 54, weight: 700 });
         body += text(80, 286, "Case Studies", { size: 54, weight: 700, fill: C.amber });
-        body += text(80, 342, "20 client projects · Public deployments · Failures", { size: 22, fill: C.muted });
+        body += text(80, 342, "20 illustrative scenarios · Public deployments · Failures", { size: 22, fill: C.muted });
         ["DeFi", "Payments", "Tokenization", "Supply chain", "Healthcare", "Government"].forEach((l, i) => {
           body += box(80 + (i % 3) * 230, 400 + Math.floor(i / 3) * 80, 210, 64, { title: l, titleSize: 18, accent: i === 0 });
         });

@@ -64,41 +64,41 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/comparison/hardhat-vs-foundry":
     "Hardhat vs Foundry compared on test speed, fuzzing, deployment scripts and team fit. When to pick Foundry vs Hardhat, and how to run both in one repo.",
   "/case-studies/case-study-gamefi-tokenomics-bear-market":
-    "How a dual-token model with compulsory sinks and activity-gated emission kept a mobile RPG's game token 34% above launch at six months, with no death spiral.",
+    "Illustrative scenario: a dual-token model with compulsory sinks and activity-gated emission for a mobile RPG, and how token stability is modeled.",
   "/case-studies/case-study-token-launch-dao-governance":
-    "How we designed a fixed-supply governance token, vesting, a 12,000-address airdrop and an on-chain DAO for a DeFi protocol, with governance live in 90 days.",
+    "Illustrative scenario: designing a fixed-supply governance token, vesting, an airdrop and an on-chain DAO, with the timeline and modeled figures.",
   "/case-studies/case-study-defi-yield-aggregator":
-    "How an audit caught a critical harvest race condition in a USDC yield aggregator on Arbitrum before launch, and how it reached $28.4M TVL with zero incidents.",
+    "Illustrative scenario: building a USDC yield aggregator on Arbitrum, how an audit can catch a harvest race condition, and the modeled results to track.",
   "/case-studies/case-study-defi-protocol-launch-arbitrum":
-    "How we built and launched an audited ERC-4626 yield vault on Arbitrum with Aave, Compound and Morpho strategies, and how it reached $15.2M TVL in 90 days.",
+    "Illustrative scenario: building and launching an audited ERC-4626 yield vault on Arbitrum with lending-market strategies, and the modeled growth path.",
   "/case-studies/case-study-cross-border-payment-blockchain":
-    "How a US staffing company paid 200 contractors in the Philippines in USDC on Polygon with local peso cash-out: 15-minute settlement, $271,200 saved a year.",
+    "Illustrative scenario: paying overseas contractors in USDC on Polygon with local cash-out, with modeled settlement times and fee savings explained.",
   "/case-studies/case-study-stablecoin-payroll-protocol":
-    "How a US SaaS company moved 340 contractors in 47 countries from wires to USDC payroll on Polygon: one batch transaction a run and $417,840 saved a year.",
+    "Illustrative scenario: moving international contractor payroll from wires to USDC on Polygon, with batch payouts and modeled cost savings explained.",
   "/case-studies/case-study-blockchain-settlement-financial-services":
-    "How a US financial services firm moved 2,200 monthly vendor payments to USDC settlement on Hyperledger Fabric: 10 days to 4 minutes and $1.86M saved a year.",
+    "Illustrative scenario: moving vendor payments to USDC settlement on Hyperledger Fabric, with the architecture and modeled time and cost savings.",
   "/case-studies/case-study-carbon-credit-tokenization":
-    "How a carbon registry issued ERC-1155 credit tokens on Polygon with on-chain retirement: transfers cut from 5–15 days to 30 seconds, zero double counting.",
+    "Illustrative scenario: issuing ERC-1155 carbon credit tokens on Polygon with on-chain retirement, and how transfer times and double counting are modeled.",
   "/case-studies/case-study-clinical-trial-blockchain":
-    "How a CRO replaced an audit log its admin could edit with a Fabric ledger shared with the sponsor and an auditor. FDA data requests now take 15 minutes.",
+    "Illustrative scenario: replacing an editable clinical-trial audit log with a Hyperledger Fabric ledger shared with the sponsor, for 21 CFR Part 11 needs.",
   "/case-studies/case-study-blockchain-government-procurement":
-    "How a US state procurement office used Hyperledger Fabric to make bids tamper-evident: 78% fewer bid complaints and audit prep cut from 60 days to 4 hours.",
+    "Illustrative scenario: using Hyperledger Fabric to make public procurement bids tamper-evident, with the design and the modeled audit-preparation savings.",
   "/case-studies/case-study-luxury-goods-authentication-blockchain":
-    "How a US leather brand added NFC chips and Ethereum NFT passports to 14,200 products: 763 counterfeits found, 31% scan rate, warranty signups 12% to 67%.",
+    "Illustrative scenario: NFC chips and NFT passports for luxury goods authentication, with the architecture and the modeled scan and warranty figures.",
   "/case-studies/case-study-nft-ticketing-music-festival":
-    "How a mid-size festival moved to ERC-1155 NFT tickets with a 2.5× resale cap and 20% royalty: $47,200 in resale revenue and zero fake tickets at the gate.",
+    "Illustrative scenario: ERC-1155 NFT festival tickets with a resale cap and royalty, and how secondary revenue and fake-ticket losses are modeled.",
   "/case-studies/case-study-nft-loyalty-program-retail":
-    "How a 14-location restaurant group replaced a $4,800/month points platform with NFT loyalty tokens on Polygon: 340% more repeat visits, 6.4-month payback.",
+    "Illustrative scenario: replacing a points platform with NFT loyalty tokens on Polygon for a restaurant group, with the design and modeled payback.",
   "/case-studies/case-study-real-estate-tokenization":
-    "How a developer tokenized a $5M mixed-use property under SEC Rule 506(c): 340 investors at a $1,000 minimum, fully subscribed in 22 days, USDC payouts.",
+    "Illustrative scenario: tokenizing a mixed-use property under SEC Rule 506(c), with investor onboarding, USDC payouts and the modeled raise explained.",
   "/case-studies/case-study-tokenized-real-estate-fund":
-    "How a Texas fund manager tokenized a $2.4M Austin multifamily property under SEC Rule 506(c): $2M raised from 182 accredited investors at a $1,000 minimum.",
+    "Illustrative scenario: tokenizing a multifamily property fund under SEC Rule 506(c), with accredited-investor onboarding and the modeled raise.",
   "/case-studies/case-study-supply-chain-transparency-coffee":
-    "How a specialty coffee roaster put farm-to-roast origin records on Polygon with QR codes: a 52% scan rate, 7 new wholesale accounts and a $3–5/lb premium.",
+    "Illustrative scenario: farm-to-roast origin records on Polygon with QR codes for a specialty coffee roaster, and how scan rates and premiums are modeled.",
   "/case-studies/case-study-manufacturing-supply-chain-blockchain":
-    "How a Tier 1 auto parts maker put 22 suppliers on Hyperledger Fabric: component tracing from 3–5 days to 5 seconds, audit cost down 86%, payback 11.3 months.",
+    "Illustrative scenario: putting an auto parts maker and its suppliers on Hyperledger Fabric, with the design and the modeled tracing and audit savings.",
   "/case-studies/case-study-supply-chain-blockchain-pharma":
-    "How a US drug distributor serving 4,200 pharmacies cut FDA query time from 3–5 days to 200ms and audit cost by 90% with a DSCSA ledger on Hyperledger Fabric.",
+    "Illustrative scenario: a DSCSA traceability ledger on Hyperledger Fabric for a drug distributor, with the design and modeled query and audit savings.",
   /* Cost guides ------------------------------------------------------ */
   "/cost":
     "Indicative pricing guides for blockchain projects — smart contracts, DeFi, NFTs, exchanges, wallets, tokenization and enterprise builds — with key cost drivers.",
@@ -131,9 +131,9 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/service/blockchain-qa-testing-strategy":
     "Blockchain testing services for smart contracts and dApps: invariant and fuzz testing, mutation scores, fork and testnet rehearsals, and wallet E2E tests.",
   "/process": "The blockchain development process in six phases, from discovery to mainnet: deliverables, exit gates, timelines and cost for each phase, plus 12 guides.",
-  "/case-studies": "Blockchain case studies from 20 client projects in 11 industries, plus sourced public deployments, failed projects, and how to check any vendor's results.",
+  "/case-studies": "Blockchain case studies: 20 illustrative scenarios in 11 industries, plus sourced public deployments, failed projects, and how to check vendor results.",
   "/portfolio":
-    "Our blockchain development portfolio: DeFi protocols, NFT marketplaces, wallets, DAO tooling, tokenization platforms and enterprise ledgers, with client case studies.",
+    "Blockchain development portfolio: DeFi protocols, NFT marketplaces, wallets, DAO tooling, tokenization and enterprise ledgers, with illustrative case studies.",
   "/example-engagements":
     "Six example blockchain engagements with scope, team, timeline, deliverables and budget ranges: DeFi, tokenization, supply chain, NFT gaming, logistics and wallets.",
   "/hire/hire-security-token-developer":
@@ -417,7 +417,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/news/ethereum-staking-yields-2025":
     "Ethereum staking yields after the Merge: what drives validator returns, solo vs liquid staking trade-offs, and how 2025 upgrades changed staking.",
   "/case-studies/case-study-defi-lending-protocol":
-    "How pre-launch stress testing found a $3.2M bad-debt scenario in a DeFi lending protocol on Arbitrum, and the fix that led to $48M TVL and zero bad debt.",
+    "Illustrative scenario: how pre-launch stress testing of a DeFi lending protocol on Arbitrum can expose a bad-debt risk, and the parameter fix modeled.",
   "/case-studies/case-study-smart-contract-escrow-real-estate":
-    "How a PropTech company used smart contract escrow for commercial real estate: 5 wallet-confirmed conditions, closings cut from 23 days to 47 hours, 0 disputes.",
+    "Illustrative scenario: smart contract escrow for commercial real estate with wallet-confirmed closing conditions, and how closing times are modeled.",
 };
