@@ -12,7 +12,7 @@
  *       internal links, robots.txt and sitemaps — plus the December 2026
  *       fix checks over all 284 audit entries in
  *       docs/seo-fix-2026-12/audit-entries.csv (descriptions complete,
- *       ≤160 chars and unique; one H1; no stray year in evergreen titles;
+ *       ≤155 chars and unique; one H1; no stray year in evergreen titles;
  *       redirects and topic-cluster links resolve).
  *
  * Exit code 1 when any check fails. Warnings never fail the run.
@@ -259,7 +259,7 @@ function inspectPage(pathname, html, pages) {
   else if (title.length > 65)
     warn("title-length", `${pathname} (${title.length}): ${title}`);
   if (!desc) fail("description-missing", pathname);
-  else if (desc.length > 160)
+  else if (desc.length > 155)
     warn("description-length", `${pathname} (${desc.length})`);
 
   const expected = `${PROD}${pathname === "/" ? "" : pathname}`;
@@ -526,7 +526,7 @@ function fix2026StaticChecks() {
   const seen = new Map();
   for (const [, key, value] of pairs) {
     if (REDIRECTS[key]) fail("override-for-redirect", key);
-    if (value.length > 160)
+    if (value.length > 155)
       fail("override-too-long", `${key} (${value.length})`);
     else if (/…|\.\.\.\s*$/.test(value)) fail("override-ellipsis", key);
     else if (seen.has(value))
@@ -577,7 +577,7 @@ async function fix2026HttpChecks() {
     if (!desc) fail("audit-desc-missing", p);
     else if (/…|\.\.\.$/.test(desc))
       fail("audit-desc-ellipsis", `${p}: ${desc}`);
-    else if (desc.length > 160)
+    else if (desc.length > 155)
       fail("audit-desc-length", `${p} (${desc.length})`);
     else ok();
     if (desc && descs.has(desc))

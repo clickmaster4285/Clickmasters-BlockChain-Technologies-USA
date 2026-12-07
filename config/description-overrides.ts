@@ -6,7 +6,7 @@
  * openers, sentence fragments, stale statistics, unsupported superlatives, or
  * pages in an overlap group that needed a distinct search intent.
  *
- * Rules: ≤160 characters, unique, describes what the page actually contains,
+ * Rules: ≤155 characters, unique, describes what the page actually contains,
  * no unverifiable numbers, no claims of local offices, no trailing ellipsis.
  * Checked by scripts/seo-validate.cjs.
  */
@@ -20,13 +20,13 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/resources":
     "Blockchain infrastructure implementation resources by phase: specifications, vendor selection, RPC and deployment, audit prep, monitoring and launch.",
   "/listicles":
-    "Every blockchain list here explains its criteria: platforms, tools, auditors, payment gateways and vendors, plus how to build a crypto fund list from databases.",
+    "Every blockchain list here explains its criteria: platforms, tools, auditors, payment gateways and vendors, plus how to build a crypto fund list from data.",
   "/listicles/blockchain-infrastructure-cost-calculator":
     "Blockchain infrastructure costs by component and stage: RPC vs self-hosted nodes, indexing, storage, monitoring, key management, audits and L2 gas.",
   "/listicles/best-crypto-payment-gateways":
     "How to choose the best crypto payment gateway in 2026: USDC and bitcoin processors compared, custody and settlement, fees, and when to build your own.",
   "/listicles/best-blockchain-platforms-enterprise":
-    "Top enterprise blockchain platforms for 2026: Fabric, Besu, Corda, Canton and Ethereum L2s compared, plus the software stack, vendor types and how to choose.",
+    "Top enterprise blockchain platforms for 2026: Fabric, Besu, Corda, Canton and Ethereum L2s compared, plus software stack, vendor types and how to choose.",
   "/howto":
     "Step-by-step blockchain guides, plus how to set up blockchain infrastructure: environments, RPC nodes, key management, CI/CD, monitoring and indexing.",
   "/howto/how-to-launch-nft-collection":
@@ -38,9 +38,9 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/hire/hire-hyperledger-fabric-developer":
     "Hire Hyperledger Fabric developers who have run production networks: skills to check, interview questions, engagement models, typical rates and onboarding.",
   "/glossary":
-    "Blockchain terminology explained for builders and buyers: the blockchain keywords in proposals and specs, what they commit you to, and which term set to read.",
+    "Blockchain terminology for builders and buyers: the blockchain keywords in proposals and specs, what they commit you to, and which term set to read.",
   "/faqs/blockchain-api-comparison":
-    "Alchemy vs Infura and QuickNode vs Infura compared on chains, archive and trace data, enhanced APIs, pricing and SLAs, and when to use an Infura alternative.",
+    "Alchemy vs Infura and QuickNode vs Infura: chains, archive and trace data, enhanced APIs, pricing and SLAs, and when to use an Infura alternative.",
   "/comparison/zksync-vs-arbitrum-vs-optimism":
     "zkSync Era vs Arbitrum vs Optimism in 2026: ZK Stack, Arbitrum Orbit and Stylus, the OP Stack Superchain, proof systems, and where Xai and Bitcoin L2s fit.",
   "/comparison/public-vs-private-blockchain":
@@ -52,15 +52,15 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/comparison/hyperledger-vs-corda":
     "Corda vs Hyperledger Fabric compared on data model, privacy, notaries vs ordering, licensing, Corda 5 status and which suits finance or supply chain.",
   "/comparison":
-    "Blockchain platform comparison for builders: Ethereum, Solana, Polygon, Arbitrum, Base, Avalanche, Fabric, Corda and Besu side by side, plus enterprise guides.",
+    "Blockchain platform comparison: Ethereum, Solana, Polygon, Arbitrum, Base, Avalanche, Fabric, Corda and Besu side by side, plus enterprise guides.",
   "/comparison/ethereum-vs-solana":
     "A Solana vs. Ethereum blockchain comparison for 2026: architecture, scaling roadmap, token standards, wallets, MEV, development cost and how to choose.",
   "/comparison/ethereum-vs-hyperledger-fabric-enterprise":
     "Ethereum vs Hyperledger Fabric for enterprise buyers: governance, consortium setup, running costs, talent, compliance, and typical budgets and timelines.",
   "/comparison/defi-vs-traditional-finance-institutional":
-    "DeFi vs traditional finance for banks, asset managers and fintechs: key differences, which DeFi institutional products are live, and the controls each needs.",
+    "DeFi vs traditional finance for banks, asset managers and fintechs: the differences, which institutional DeFi products are live, and controls each needs.",
   "/comparison/chainlink-vs-band-vs-pyth":
-    "Chainlink vs Band Protocol vs Pyth: how each oracle delivers data, push vs pull updates, chain coverage, integration code and which to pick for your protocol.",
+    "Chainlink vs Band Protocol vs Pyth: how each oracle delivers data, push vs pull updates, chain coverage, integration code and which fits your protocol.",
   "/comparison/hardhat-vs-foundry":
     "Hardhat vs Foundry compared on test speed, fuzzing, deployment scripts and team fit. When to pick Foundry vs Hardhat, and how to run both in one repo.",
   "/case-studies/case-study-gamefi-tokenomics-bear-market":
@@ -101,11 +101,11 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Illustrative scenario: a DSCSA traceability ledger on Hyperledger Fabric for a drug distributor, with the design and modeled query and audit savings.",
   /* Cost guides ------------------------------------------------------ */
   "/cost":
-    "Indicative pricing guides for blockchain projects — smart contracts, DeFi, NFTs, exchanges, wallets, tokenization and enterprise builds — with key cost drivers.",
+    "Indicative pricing guides for blockchain projects: smart contracts, DeFi, NFTs, exchanges, wallets, tokenization and enterprise builds, with cost drivers.",
   "/cost/crypto-wallet-development-cost":
-    "Indicative crypto wallet development costs, from Web3 wallet integration to custodial systems with HSM or MPC key management, and the features that drive price.",
+    "Indicative crypto wallet development costs, from Web3 wallet integration to custodial systems with HSM or MPC key management, and what drives price.",
   "/cost/smart-contract-development-cost":
-    "Indicative smart contract development costs by contract type — tokens, NFTs, DeFi protocols, chaincode — including security audit fees and what drives price.",
+    "Indicative smart contract development costs by contract type (tokens, NFTs, DeFi, chaincode), including security audit fees and what drives price.",
   "/cost/gamefi-development-cost":
     "Indicative GameFi development costs for blockchain games, play-to-earn mechanics and NFT gaming platforms, with tokenomics design as the main cost driver.",
   "/cost/blockchain-development-cost":
@@ -113,7 +113,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/cost/nft-development-cost":
     "Indicative NFT development costs for minting contracts, marketplaces and platforms, from a single audited collection to a full marketplace build.",
   "/cost/asset-tokenization-cost":
-    "Indicative asset tokenization costs for real estate, securities and RWA platforms, including legal structuring, compliance architecture and smart contracts.",
+    "Indicative asset tokenization costs for real estate, securities and RWA platforms, including legal structuring, compliance and smart contract work.",
   "/cost/crypto-exchange-development-cost":
     "Indicative crypto exchange development costs for CEX, DEX and white-label platforms: matching engine, wallets, liquidity, compliance and security.",
   "/cost/defi-development-cost":
@@ -121,7 +121,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/cost/enterprise-blockchain-cost":
     "Indicative enterprise blockchain costs for pilots, Hyperledger networks and full platforms, with ERP and legacy-system integration as the main budget risk.",
   "/cost/web3-development-cost":
-    "Indicative Web3 development costs for dApps, platforms and integrations, including indexing, wallet onboarding and compliance work often missing from quotes.",
+    "Indicative Web3 development costs for dApps, platforms and integrations, including indexing, wallet onboarding and compliance work quotes often miss.",
 
   /* Services, hire, technologies ------------------------------------- */
   "/service/defi-development-company":
@@ -133,17 +133,17 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/process": "The blockchain development process in six phases, from discovery to mainnet: deliverables, exit gates, timelines and cost for each phase, plus 12 guides.",
   "/case-studies": "Blockchain case studies: 20 illustrative scenarios in 11 industries, plus sourced public deployments, failed projects, and how to check vendor results.",
   "/portfolio":
-    "Blockchain development portfolio: DeFi protocols, NFT marketplaces, wallets, DAO tooling, tokenization and enterprise ledgers, with illustrative case studies.",
+    "Blockchain development portfolio: DeFi, NFT marketplaces, wallets, DAO tooling, tokenization and enterprise ledgers, with illustrative case studies.",
   "/example-engagements":
-    "Six example blockchain engagements with scope, team, timeline, deliverables and budget ranges: DeFi, tokenization, supply chain, NFT gaming, logistics and wallets.",
+    "Six example blockchain engagements with scope, team, timeline and budget ranges: DeFi, tokenization, supply chain, NFT gaming, logistics and wallets.",
   "/hire/hire-security-token-developer":
-    "Hire security token developers for transfer-restricted ERC-20 and ERC-3643 tokens, KYC/AML integration, investor registries and compliant issuance platforms.",
+    "Hire security token developers for transfer-restricted ERC-20 and ERC-3643 tokens, KYC/AML integration, investor registries and compliant issuance.",
   "/hire/hire-solidity-developer":
     "Hire Solidity developers for Ethereum and EVM smart contracts: the skills to test, the security experience to look for, and how to evaluate candidates.",
   "/hire/hire-hyperledger-developer":
     "Hire Hyperledger Fabric developers for permissioned networks: Go chaincode, channel design, CA and MSP setup, and ERP integration for enterprise consortia.",
   "/hire/hire-defi-developer":
-    "Hire DeFi developers with protocol economics and security expertise: what to test for, the attack vectors they must know and how to structure the engagement.",
+    "Hire DeFi developers with protocol economics and security expertise: what to test for, the attack vectors they must know and how to set up the engagement.",
   "/hire/hire-crypto-exchange-engineering-team":
     "Hire a crypto exchange engineering team covering the matching engine, wallet and custody infrastructure, and compliance systems an exchange needs.",
   "/hire/hire-crypto-exchange-developer":
@@ -161,7 +161,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/technologies/solana-development":
     "Solana blockchain software development services: Anchor programs, Token-2022 tokens, Solana Pay, compressed NFTs, audits, timelines and pricing.",
   "/technologies/avalanche-blockchain-development":
-    "Avalanche development: custom Avalanche L1s (formerly subnets) with their own gas tokens and rules, C-Chain smart contracts and enterprise network deployment.",
+    "Avalanche development: custom Avalanche L1s (formerly subnets) with their own gas tokens and rules, C-Chain smart contracts and enterprise networks.",
   "/technologies/base-blockchain-development":
     "Base development: building consumer apps on Coinbase's Ethereum L2 — smart contracts, smart wallets, onchain payments and Coinbase ecosystem integrations.",
   "/technologies/bnb-chain-development":
@@ -181,19 +181,19 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/industries/blockchain-development-fintech":
     "Blockchain development for fintech: stablecoin payments and payouts, crypto features through licensed partners, crypto-backed lending and compliance.",
   "/industries/blockchain-development-finance":
-    "Blockchain development for banks, asset managers and capital markets: tokenized funds, deposit tokens, repo and settlement systems built to US compliance rules.",
+    "Blockchain development for banks, asset managers and capital markets: tokenized funds, deposit tokens, repo and settlement built to US compliance rules.",
   "/industries/blockchain-development-hr":
     "Blockchain development for HR: verifiable work history and credentials, candidate identity checks, stablecoin contractor payouts and portable records.",
   "/industries/blockchain-development-healthcare":
-    "Blockchain development for healthcare: consent registries, access audit trails and clinical trial records, with PHI kept off-chain and HIPAA and Part 11 mapped.",
+    "Blockchain development for healthcare: consent registries, access audit trails and clinical trial records, with PHI off-chain and HIPAA and Part 11 mapped.",
   "/industries/blockchain-development-insurance":
-    "Blockchain development for insurance: parametric products, claims data exchange, subrogation and reinsurance records, mapped to state law, NAIC and OFAC rules.",
+    "Blockchain development for insurance: parametric products, claims data exchange, subrogation and reinsurance records, mapped to state, NAIC and OFAC rules.",
   "/industries/blockchain-development-gaming":
     "Blockchain development for gaming: NFT in-game assets, player-owned economies and reward systems, built around app store rules and SEC, FTC and COPPA law.",
   "/industries/blockchain-development-energy":
-    "Blockchain development for energy: REC and carbon credit platforms, hourly certificates and peer-to-peer trading, built around registry, FERC and state rules.",
+    "Blockchain development for energy: REC and carbon credit platforms, hourly certificates and P2P trading, built around registry, FERC and state rules.",
   "/industries/blockchain-development-real-estate":
-    "Blockchain development for real estate: tokenized property offerings, deed and title records and closing settlement, built around SEC, county and title rules.",
+    "Blockchain development for real estate: tokenized offerings, deed and title records and closing settlement, built around SEC, county and title rules.",
   "/industries/blockchain-development-retail":
     "Blockchain development for retail: product authentication and passports, tokenized loyalty and stablecoin checkout, built around FTC, FinCEN and EU rules.",
   "/industries/blockchain-development-agriculture":
@@ -235,13 +235,13 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/service/clickmasters-difference":
     "What sets a blockchain development partner apart: engineers who write the code, security in every step, tools picked per project and one accountable team.",
   "/service/blockchain-quality-outcomes":
-    "Blockchain development quality you can measure: quality gates from design to launch, the outcome metrics to track, and what support looks like after go-live.",
+    "Blockchain development quality you can measure: quality gates from design to launch, outcome metrics to track, and what support looks like after go-live.",
   "/service/why-choose-clickmasters":
     "Why choose ClickMasters for blockchain development: seven reasons you can check, how we compare with your other options, and when we're not the right fit.",
   "/service/blockchain-expertise":
-    "Our blockchain development expertise in planning, smart contracts, security and Web3 apps: the hard problems we solve, the sectors we know and where we stop.",
+    "Our blockchain expertise in planning, smart contracts, security and Web3 apps: the hard problems we solve, the sectors we know and where we stop.",
   "/service/blockchain-technology-stack":
-    "Our blockchain technology stack: the networks, contract languages, standards and infrastructure we build with, why we choose each, and how we keep it current.",
+    "Our blockchain technology stack: the networks, contract languages, standards and infrastructure we use, why we chose each, and how we keep it current.",
   "/service/blockchain-development-benefits":
     "Blockchain development benefits of a specialist team: built-in security, faster production, lower long-term cost, no lock-in, compliance and support.",
   "/service/blockchain-post-launch-support":
@@ -251,7 +251,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
 
   /* Locations (service relevance only — no office claims) ------------- */
   "/locations/blockchain-development-chicago":
-    "Blockchain development for Chicago businesses in derivatives, commodities and Midwest financial services: tokenization, settlement and compliance-ready builds.",
+    "Blockchain development for Chicago firms in derivatives, commodities and Midwest financial services: tokenization, settlement and compliance-ready builds.",
   "/locations/blockchain-development-denver":
     "Blockchain development for Denver and Colorado businesses in energy, mining, aerospace and tech: traceability, tokenization and compliance-aware builds.",
   "/locations/blockchain-development-san-francisco":
@@ -261,14 +261,14 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/locations/blockchain-development-detroit":
     "Blockchain development for Detroit's automotive manufacturers and suppliers: parts traceability, supplier data sharing and supply chain records.",
   "/locations/blockchain-development-portland":
-    "Blockchain development for Portland businesses in technology, apparel and sustainable goods: product authentication, supply chain provenance and tokenization.",
+    "Blockchain development for Portland businesses in technology, apparel and sustainable goods: product authentication, supply chain provenance, tokenization.",
   "/locations/blockchain-development-phoenix":
-    "Blockchain development for Phoenix and Arizona businesses — payments, tokenization and records — with Arizona's fintech sandbox and blockchain laws in mind.",
+    "Blockchain development for Phoenix and Arizona businesses (payments, tokenization and records) with Arizona's fintech sandbox and blockchain laws in mind.",
 
 
   /* Partners ----------------------------------------------------------- */
   "/partners/blockchain-partner-fireblocks":
-    "Fireblocks MPC custody explained — wallet infrastructure, policy controls and transaction workflows — and when it fits exchanges and institutional platforms.",
+    "Fireblocks MPC custody explained: wallet infrastructure, policy controls and transaction workflows, and when it fits exchanges and institutional platforms.",
   "/partners/blockchain-partner-chainlink":
     "How we use Chainlink in client builds: price feeds, VRF randomness, Automation and CCIP, with integration patterns and oracle security considerations.",
   "/partners/blockchain-partner-openzeppelin":
@@ -286,13 +286,13 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/process/crypto-wallet-key-management":
     "Crypto wallet key management: generation, storage, signing and recovery with HSM, MPC and multisig, and the controls that prevent custodial hacks.",
   "/process/defi-protocol-security":
-    "DeFi protocol security process: threat modeling, oracle and flash-loan defenses, invariant testing, audits and monitoring against documented exploit patterns.",
+    "DeFi protocol security process: threat modeling, oracle and flash-loan defenses, invariant testing, audits and monitoring against known exploit patterns.",
   "/process/dao-governance-design":
     "DAO governance design: voting models, quorum, delegation and safeguards against gridlock and whale capture — the failures that break most DAOs.",
   "/process/enterprise-blockchain-governance":
     "Consortium blockchain governance design: membership, voting, onboarding, upgrades and dispute rules that keep multi-organization networks working.",
   "/service/healthcare-data-exchange-blockchain":
-    "Healthcare data exchange on blockchain: consent records and audit trails that complement TEFCA-based exchange for health systems, HIEs and digital health apps.",
+    "Healthcare data exchange on blockchain: consent records and audit trails that complement TEFCA exchange for health systems, HIEs and digital health apps.",
 
   /* Smart contract audit cluster (distinct intents) ------------------- */
   "/tools/smart-contract-security-checklist":
@@ -304,9 +304,9 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
 
   /* Tools, templates, calculators ------------------------------------ */
   "/tools/enterprise-blockchain-business-case":
-    "A CFO-ready enterprise blockchain business case template: problem definition, cost model, benefit assumptions and risk sections that survive finance review.",
+    "A CFO-ready enterprise blockchain business case template: problem definition, cost model, benefit assumptions and risk sections that hold up in review.",
   "/templates/blockchain-scope-document-template":
-    "Blockchain project scope document template: overview, in-scope and out-of-scope items, deliverables, acceptance criteria, change orders and payment schedule.",
+    "Blockchain project scope document template: overview, in-scope and out-of-scope items, deliverables, acceptance criteria, change orders and payments.",
   "/templates/technical-scope-document-template":
     "Scope document template for blockchain builds: system overview, smart contract, front-end and integration scope, exclusions and acceptance criteria.",
   "/calculators/defi-yield-calculator":
@@ -337,21 +337,21 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/tools/token-launch-checklist-40-steps":
     "A week-by-week token launch timeline: preparation, pre-launch, launch week and the first 30 days, with each step placed when it needs to happen.",
   "/howto/how-to-launch-token-checklist":
-    "How to launch a token step by step: legal analysis, tokenomics, smart contract development, audit, liquidity and launch, with the reasoning behind each stage.",
+    "How to launch a token step by step: legal analysis, tokenomics, smart contract development, audit, liquidity and launch, with the reasoning for each stage.",
 
   /* Comparisons -------------------------------------------------------- */
   "/comparison/custodial-vs-non-custodial-wallet":
     "Custodial vs non-custodial wallets for businesses and exchanges: liability, hot/warm/cold design, proof of reserves, licensing and a decision table.",
   "/comparison/hyperledger-fabric-vs-ethereum":
-    "Hyperledger Fabric vs Ethereum under the hood: execute-order-validate vs order-execute, chaincode vs Solidity, channels vs zk privacy, Raft/BFT vs PoS and QBFT.",
+    "Hyperledger Fabric vs Ethereum: execute-order-validate vs order-execute, chaincode vs Solidity, channels vs zk privacy, Raft/BFT vs PoS and QBFT.",
   "/comparison/ethereum-vs-hyperledger":
-    "Ethereum vs Hyperledger explained: public Ethereum, L2s and Besu vs the LF Decentralized Trust family (Fabric, Indy, AnonCreds), and which fits your project.",
+    "Ethereum vs Hyperledger: public Ethereum, L2s and Besu vs the LF Decentralized Trust family (Fabric, Indy, AnonCreds), and which fits your project.",
   "/tools/ethereum-vs-hyperledger-fabric":
     "A quick decision guide: when to choose Ethereum, when to choose Hyperledger Fabric, the cases where neither fits, and the most misunderstood differences.",
   "/comparison/defi-vs-cefi":
-    "DeFi vs CeFi compared for builders and businesses: custody, compliance, failure modes, revenue models, and when a CeFi web3 solution or hybrid model fits best.",
+    "DeFi vs CeFi for builders and businesses: custody, compliance, failure modes, revenue models, and when a CeFi web3 solution or hybrid model fits best.",
   "/comparison/ethereum-vs-solana-dapp":
-    "Ethereum vs Solana node requirements for dApp teams: hardware, bandwidth, validator vs RPC nodes, client diversity, monthly cost and when to use a provider.",
+    "Ethereum vs Solana node requirements for dApps: hardware, bandwidth, validator vs RPC nodes, client diversity, monthly cost and when to use a provider.",
   "/comparison/blockchain-nonprofit-solutions":
     "Blockchain for nonprofits: transparent donation tracking, grant disbursement and impact reporting that show donors where their funds go.",
   "/comparison/blockchain-vs-traditional-database":
@@ -373,19 +373,19 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
 
   /* Listicles ------------------------------------------------------------ */
   "/listicles/best-blockchain-use-cases-real-estate":
-    "Blockchain real estate use cases explained: tokenization, title records, escrow, rent, REIT and lending workflows, what is live vs pilot, and US legal limits.",
+    "Blockchain real estate use cases: tokenization, title records, escrow, rent, REIT and lending workflows, what is live vs pilot, and US legal limits.",
   "/listicles/best-blockchain-development-companies":
-    "How to compare top blockchain engineering firms for custom DeFi protocol development: a weighted scorecard covering audits, invariant tests, economics and MEV.",
+    "How to compare blockchain engineering firms for custom DeFi protocol development: a weighted scorecard covering audits, invariant tests, economics and MEV.",
   "/listicles/best-blockchain-developer-resources":
     "The best blockchain resources for developers in 2026: Solidity courses, Ethereum docs, security practice, and the libraries production teams use.",
   "/listicles/us-blockchain-regulations-complete":
     "US blockchain regulation agency by agency — SEC, CFTC, FinCEN, IRS, OCC and the states — and how overlapping jurisdiction affects your project.",
   "/listicles/best-blockchain-for-finance":
-    "Blockchain solutions for financial services compared: Canton, Corda, Fabric, Besu and Ethereum L2s for regulated finance, US rules, and what to ask vendors.",
+    "Blockchain solutions for financial services: Canton, Corda, Fabric, Besu and Ethereum L2s for regulated finance, US rules, and what to ask vendors.",
   "/listicles/best-blockchain-development-tools":
     "The best blockchain development tools in 2026 by category: frameworks, RPC, testing, security analyzers, indexers, SDKs, monitoring, plus the free options.",
   "/listicles/best-blockchain-use-cases-supply-chain":
-    "Blockchain supply chain use cases ranked by production maturity — traceability, provenance, compliance and trade finance — separating deployments from pilots.",
+    "Blockchain supply chain use cases ranked by production maturity: traceability, provenance, compliance and trade finance, with live deployments vs pilots.",
   "/listicles/best-blockchain-use-cases-enterprise":
     "Enterprise blockchain use cases that reached production — supply chain, trade finance, settlement, identity and records — with the evidence behind each.",
   "/listicles/how-to-evaluate-blockchain-roi":
@@ -401,9 +401,9 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
 
   /* News / case studies ------------------------------------------------ */
   "/news/eigenlayer-restaking-analysis":
-    "EigenLayer restaking explained: how validators re-stake ETH to secure other services, the risks of shared security, and what it means for protocol builders.",
+    "EigenLayer restaking explained: how validators restake ETH to secure other services, the risks of shared security, and what it means for protocol builders.",
   "/news/blackrock-buidl-fund-analysis":
-    "What BlackRock's BUIDL tokenized money market fund is, how its Ethereum-based structure and compliance model work, and the lessons for tokenization builders.",
+    "What BlackRock's BUIDL tokenized money market fund is, how its Ethereum-based structure and compliance model work, and lessons for tokenization builders.",
   "/news/mica-regulation-vs-us-policy":
     "MiCA versus US crypto policy: how Europe's crypto-asset framework compares with the US approach, and what US builders serving EU users need to know.",
   "/news/enterprise-blockchain-faq-it-operations":
@@ -420,4 +420,44 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Illustrative scenario: how pre-launch stress testing of a DeFi lending protocol on Arbitrum can expose a bad-debt risk, and the parameter fix modeled.",
   "/case-studies/case-study-smart-contract-escrow-real-estate":
     "Illustrative scenario: smart contract escrow for commercial real estate with wallet-confirmed closing conditions, and how closing times are modeled.",
+  // Audit fix BCT S2 (7 Dec 2026): generated descriptions that ran past 155
+  // characters, written by hand instead of cut.
+  "/service/dapp-development":
+    "DApp development from smart contracts to wallet onboarding: decentralized apps with clear transactions, fast data and production-grade UX.",
+  "/locations/blockchain-development-boston":
+    "Blockchain development for Boston organizations in financial services, research and healthcare: tokenization, data records and compliance-ready builds.",
+  "/locations/blockchain-development-charlotte":
+    "Blockchain development for Charlotte's banking and financial services sector: tokenization, settlement, payments and compliance-ready builds.",
+  "/comparison/blockchain-government-solutions":
+    "Blockchain for government: federal and municipal uses in identity, property records, benefits distribution and procurement transparency, and their limits.",
+  "/comparison/upgradeable-vs-immutable-smart-contracts":
+    "Upgradeable vs immutable smart contracts: what an upgrade proxy lets you change, the attack surface it adds, and how to choose for your protocol.",
+  "/comparison/erc20-vs-erc721-vs-erc1155":
+    "ERC-20 vs ERC-721 vs ERC-1155: fungible tokens, unique NFTs and multi-token contracts with batch transfers, compared on cost, use cases and tooling.",
+  "/comparison/blockchain-oracle-comparison":
+    "Blockchain oracle comparison: how oracles bring off-chain data into smart contracts, how the choice shapes your attack surface, and which to use.",
+  "/comparison/layer3-blockchain-development":
+    "Layer 3 blockchain development: app-specific rollups on top of L2s, with their own gas tokens and rules, inheriting L2 security. When an L3 makes sense.",
+  "/faqs/defi-development-faq":
+    "DeFi development FAQ: economic modeling, flash loan resistance, liquidation cascades, collateralization ratios and other questions DeFi teams ask.",
+  "/faqs/blockchain-deployment-automation":
+    "Blockchain deployment automation FAQ: reproducible deployment scripts instead of manual deploys, Foundry scripts, multi-chain releases and verification.",
+  "/glossary/advanced-blockchain-glossary":
+    "Advanced blockchain glossary: 50 developer terms used in production DeFi, zero-knowledge systems, Ethereum, Cosmos and enterprise blockchain.",
+  "/howto/how-to-build-blockchain-loyalty-program":
+    "How to build a blockchain loyalty program: program design, token selection, smart contract development and point-of-sale integration, step by step.",
+  "/howto/how-to-implement-multichain-nft":
+    "How to implement multi-chain NFT collections: one NFT living natively on several blockchains, for cross-chain game items, identity tokens and collectibles.",
+  "/news/layer3-networks-2025":
+    "Layer 3 networks: rollups built on Layer 2 rollups, now a production option for applications that need dedicated blockspace and custom gas tokens.",
+  "/process/crypto-exchange-matching-engine":
+    "How a crypto exchange matching engine works, and why race conditions or priority queue errors cause incorrect fills and financial liability.",
+  "/templates/erc20-token-template":
+    "ERC-20 token contract template: fixed supply, EIP-2612 permit, capped minting, vesting integration hooks and OpenZeppelin best practices.",
+  "/calculators/blockchain-gas-calculator":
+    "Blockchain gas cost calculator: estimate smart contract transaction costs by chain, transaction type and network congestion before you deploy.",
+  "/technologies/hyperledger-development":
+    "Hyperledger Fabric development: permissioned, private networks with channel-based data separation, designed for multi-organization business processes.",
+  "/technologies/cosmos-blockchain-development":
+    "Cosmos SDK development: custom application-specific blockchains connected through the Inter-Blockchain Communication (IBC) protocol.",
 };

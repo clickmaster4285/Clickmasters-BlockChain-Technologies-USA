@@ -10,7 +10,7 @@
  * Dependency-free so it can be unit-checked with plain Node.
  */
 
-export const DESCRIPTION_MAX = 160;
+export const DESCRIPTION_MAX = 155;
 export const DESCRIPTION_MIN = 70;
 
 /** Words a shortened description must not end on. */
