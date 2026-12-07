@@ -468,7 +468,7 @@ export function BlogCard({
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={image.replace(/\.webp$/, "-1920.webp")}
-          alt=""
+          alt={`${title} cover image`}
           loading={featured ? "eager" : "lazy"}
           className="aspect-[16/9] h-full w-full object-cover"
         />

@@ -5,6 +5,7 @@ import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import { getIndustryCards } from "@/lib/industry";
 import { getPageHref } from "@/lib/pagination";
 import { getContentPage } from "@/data/content-pages";
+import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
 
 /**
  * The /industries guide library: every industry page as a card, 6 per page (2 rows),
@@ -13,7 +14,7 @@ import { getContentPage } from "@/data/content-pages";
  * the light card styling of content pages. Card titles are H3 (the section
  * heading is the H2).
  */
-export const INDUSTRY_ITEMS_PER_PAGE = 6;
+export const INDUSTRY_ITEMS_PER_PAGE = LISTING_PAGE_SIZE.industries;
 
 export function getIndustryLibraryPage(requested: number) {
   const cards = getIndustryCards();
@@ -79,7 +80,7 @@ export default function IndustryLibrary({ page: requested }: { page: number }) {
                   <div className="relative grid aspect-[16/9] place-items-center border-b border-slate-100 bg-gradient-to-br from-slate-50 to-amber-50">
                     <Image
                       src={img.src}
-                      alt=""
+                      alt={`${item.title} icon`}
                       width={88}
                       height={88}
                       className="h-20 w-20 object-contain"
