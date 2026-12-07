@@ -517,7 +517,7 @@ No. Launch readiness also requires verified deployment, secure key management, a
 
 ClickMasters works on the engineering around an independent audit. We help teams get code ready for review, respond to findings, and put deployment controls in place before launch:
 
-- **Before the audit:** specification and architecture documentation, test strategy, fuzz and fork testing through [blockchain QA testing](https://clickmastersblockchaintechnologies.com/service/blockchain-qa-testing-strategy), and scope preparation with the [project scope template](https://clickmastersblockchaintechnologies.com/tools/blockchain-scope-document-template).
+- **Before the audit:** specification and architecture documentation, test strategy, fuzz and fork testing through [blockchain QA testing](https://clickmastersblockchaintechnologies.com/service/blockchain-qa-testing-strategy), and scope preparation with the [project scope template](https://clickmastersblockchaintechnologies.com/templates/blockchain-scope-document-template).
 - **During remediation:** implementing and regression-testing fixes in line with auditor recommendations, as part of [smart contract development](https://clickmastersblockchaintechnologies.com/service/smart-contract-development).
 - **Before and after launch:** deployment verification, role and multisig configuration, timelocks, and monitoring.
 
