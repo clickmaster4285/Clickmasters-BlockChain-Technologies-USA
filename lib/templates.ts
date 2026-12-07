@@ -105,7 +105,7 @@ export function getTemplateCTA(item: TemplateItem) {
 
     description:
       item?.cta?.description ||
-      "Talk with ClickMasters and get a professionally tailored blockchain template for your project, team, or business requirements.",
+      "Talk with ClickMasters and get a blockchain template adapted to your project, team, or business requirements.",
 
     primaryText: item?.cta?.primaryText || "Use This Template",
 

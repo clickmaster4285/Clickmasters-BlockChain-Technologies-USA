@@ -589,7 +589,7 @@ export const calculators = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Four upgrade patterns: No Upgrade (immutable — maximum trust, no bug fixes), Transparent Proxy (EIP-1967 — robust admin/user conflict resolution), UUPS Proxy (EIP-1822 — recommended for new projects, best gas efficiency), Diamond (EIP-2535 — unlimited contract size, granular upgrades). All production upgrades require a timelock (minimum 48 hours). UUPS is OpenZeppelin's recommended default for new deployments.",
+        text: "Four upgrade patterns: No Upgrade (immutable — maximum trust, no bug fixes), Transparent Proxy (EIP-1967 — reliable admin/user conflict resolution), UUPS Proxy (EIP-1822 — recommended for new projects, best gas efficiency), Diamond (EIP-2535 — unlimited contract size, granular upgrades). All production upgrades require a timelock (minimum 48 hours). UUPS is OpenZeppelin's recommended default for new deployments.",
       },
       {
         type: "heading",
@@ -605,7 +605,7 @@ export const calculators = [
       },
       {
         type: "paragraph",
-        text: "Use when: Protocol needs upgradeability, multiple implementation contracts, or the admin and user function selectors may conflict. Pros: Robust against admin/user selector conflicts, standard and well-audited. Cons: Admin cannot call implementation functions, slightly more gas than UUPS.",
+        text: "Use when: Protocol needs upgradeability, multiple implementation contracts, or the admin and user function selectors may conflict. Pros: Resistant to admin/user selector conflicts, standard and well-audited. Cons: Admin cannot call implementation functions, slightly more gas than UUPS.",
       },
       {
         type: "heading",

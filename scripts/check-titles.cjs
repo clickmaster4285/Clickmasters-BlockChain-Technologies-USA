@@ -113,6 +113,11 @@ for (const file of htmlFiles(APP_DIR)) {
   const html = fs.readFileSync(file, "utf8");
   if (/<meta name="robots" content="[^"]*noindex/.test(html)) continue;
   const url = route === "/index" ? "/" : route;
+  // Alias pages that canonicalize to another URL are not indexed themselves.
+  const canonical = html.match(
+    /<link rel="canonical" href="https?:\/\/[^/"]+([^"]*)"/,
+  );
+  if (canonical && (canonical[1].replace(/\/$/, "") || "/") !== url) continue;
   const match = html.match(/<title>([^<]*)<\/title>/);
   const title = match ? decode(match[1]).trim() : "";
   if (!title) {

@@ -184,6 +184,7 @@ export default function ResourceCTA({
                       setStatus("idle");
                     }}
                     placeholder="Enter your email address"
+                    aria-label="Email address"
                     className="h-14 w-full rounded-[1.1rem] border border-white/10 bg-bg-base pl-11 pr-4 text-sm font-semibold text-text-primary outline-none transition-all duration-300 placeholder:text-silver-mid focus:border-amber-base/30 focus:ring-4 focus:ring-amber-base/[0.08]"
                   />
                 </label>

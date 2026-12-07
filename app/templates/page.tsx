@@ -488,6 +488,7 @@ export default async function TemplatesPage({
                       name="search"
                       defaultValue={searchQuery}
                       placeholder="Search planning, tokenomics, security templates..."
+                      aria-label="Search templates"
                       className="h-13 w-full rounded-full border border-border-default bg-bg-base pl-12 pr-5 text-sm text-text-primary outline-none transition-all placeholder:text-text-muted focus:border-amber-base/40"
                     />
                   </div>

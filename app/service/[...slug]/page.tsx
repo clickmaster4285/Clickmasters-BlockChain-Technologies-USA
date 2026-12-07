@@ -553,8 +553,8 @@ export default async function ServicePage({
           <div className="mt-16 rounded-3xl p-10 md:p-14 bg-gradient-to-r from-amber-base via-amber-light to-surface text-bg-base text-center">
             <h2 className="text-3xl md:text-4xl font-bold">Ready to talk?</h2>
             <p className="mt-3 text-bg-base/80 max-w-xl mx-auto">
-              Schedule a discovery call and receive a tailored scope and
-              estimate. No commitment required.
+              Schedule a discovery call and receive a scope and estimate for
+              your project. No commitment required.
             </p>
             <div className="mt-6">
               <Link

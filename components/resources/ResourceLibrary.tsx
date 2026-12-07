@@ -328,6 +328,7 @@ export default function ResourceLibrary({
               value={searchQuery}
               onChange={(event) => setSearchQuery(event.target.value)}
               placeholder="Search by topic, title, or keyword..."
+              aria-label="Search resources"
               className="h-14 w-full rounded-[1rem] border border-white/10 bg-surface/80 pl-12 pr-12 text-sm font-semibold text-text-primary outline-none transition-all duration-300 placeholder:text-silver-mid focus:border-amber-base/35 focus:bg-bg-base focus:ring-4 focus:ring-amber-base/[0.08]"
             />
 
@@ -351,6 +352,7 @@ export default function ResourceLibrary({
             <select
               value={sortBy}
               onChange={(event) => setSortBy(event.target.value as SortOption)}
+              aria-label="Sort resources"
               className="h-14 w-full appearance-none rounded-[1rem] border border-white/10 bg-surface/80 pl-11 pr-11 text-sm font-bold text-text-primary outline-none transition-all duration-300 focus:border-amber-base/35 focus:bg-bg-base focus:ring-4 focus:ring-amber-base/[0.08]"
             >
               {sortOptions.map((option) => (

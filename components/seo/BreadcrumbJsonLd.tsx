@@ -4,6 +4,7 @@ import { usePathname } from "next/navigation";
 
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbSchema, type BreadcrumbItem } from "@/lib/schema-primitives";
+import contentPagePaths from "@/data/content-pages/paths.json";
 
 /**
  * Site-wide BreadcrumbList derived from the URL path.
@@ -149,8 +150,13 @@ export function buildBreadcrumbs(pathname: string): BreadcrumbItem[] {
   return items;
 }
 
+// Content pages emit their own, hand-labelled BreadcrumbList (ContentPage).
+const OWN_BREADCRUMBS = new Set<string>(contentPagePaths);
+
 export function BreadcrumbJsonLd() {
   const pathname = usePathname() || "/";
+  const base = pathname.replace(/\/page\/\d+\/?$/, "").replace(/\/$/, "");
+  if (OWN_BREADCRUMBS.has(base || "/")) return null;
   return <JsonLd data={breadcrumbSchema(buildBreadcrumbs(pathname))} />;
 }
 

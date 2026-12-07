@@ -487,7 +487,7 @@ export function getToolCTA(tool: ToolData): {
       normalizeText(tool.cta?.title) || `Need help with ${getToolTitle(tool)}?`,
     description:
       normalizeText(tool.cta?.description) ||
-      "Talk with ClickMasters and get expert guidance tailored to your product, architecture, budget, timeline, and technical goals.",
+      "Talk with ClickMasters and get expert guidance on your product, architecture, budget, timeline, and technical goals.",
     primaryText:
       normalizeText(tool.cta?.primaryText) || "Book a Free Strategy Call",
     secondaryText: normalizeText(tool.cta?.secondaryText),

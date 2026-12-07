@@ -13,7 +13,7 @@ type TemplateCTAData = {
 export default function TemplateCTA({
   cta,
   title = "Need a custom version of this template?",
-  description = "Get a professionally tailored blockchain template designed around your project, team, documentation, and business requirements.",
+  description = "Get a blockchain template adapted to your project, team, documentation, and business requirements.",
   compact = false,
 }: {
   cta?: TemplateCTAData;

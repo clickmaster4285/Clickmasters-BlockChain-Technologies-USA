@@ -374,6 +374,22 @@ function build(page) {
   // Internal review sections in the drafts are never published.
   sections = sections.filter((s) => !/not for publication/i.test(plain(s.title)));
 
+  // HTML ids must be unique on the page. Section ids (the table-of-contents
+  // targets) win; a sub-heading that repeats one gets a numeric suffix.
+  const usedIds = new Set(sections.map((s) => s.id));
+  const dedupe = (node) => {
+    if (Array.isArray(node)) return node.forEach(dedupe);
+    if (!node || typeof node !== "object") return;
+    if (node.t === "h" && node.id) {
+      let id = node.id;
+      for (let n = 2; usedIds.has(id); n++) id = `${node.id}-${n}`;
+      node.id = id;
+      usedIds.add(id);
+    }
+    Object.values(node).forEach(dedupe);
+  };
+  sections.forEach((s) => dedupe(s.blocks));
+
   // Slots: a placeholder paragraph (matched by page.slots[name]) becomes a
   // { t: "slot", name } block that the page fills with a live component,
   // e.g. the /hire library grid with pagination.
@@ -542,5 +558,13 @@ for (const page of isMain ? PAGES : []) {
     ok = false;
     console.error(e.message);
   }
+}
+// Paths that render their own BreadcrumbList (ContentPage), so the
+// site-wide URL-derived breadcrumb (components/seo/BreadcrumbJsonLd) skips them.
+if (isMain && ok) {
+  fs.writeFileSync(
+    path.join(outDir, "paths.json"),
+    JSON.stringify(PAGES.map((p) => p.path).sort()),
+  );
 }
 if (isMain && !ok) process.exit(1);

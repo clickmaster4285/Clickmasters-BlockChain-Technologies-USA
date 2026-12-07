@@ -535,7 +535,7 @@ export const technologies = [
       {
         question: "Is Arbitrum as secure as Ethereum mainnet?",
         answer:
-          "Arbitrum inherits Ethereum's security with one additional assumption: the sequencer is trusted for ordering (though users can bypass the sequencer if it goes offline). In practice: Arbitrum's security model is considered extremely robust. The bridge to Ethereum L1 has a 7-day challenge period for withdrawal of assets.",
+          "Arbitrum inherits Ethereum's security with one additional assumption: the sequencer is trusted for ordering (though users can bypass the sequencer if it goes offline). In practice: Arbitrum's security model is considered very secure. The bridge to Ethereum L1 has a 7-day challenge period for withdrawal of assets.",
       },
     ],
     cta: {

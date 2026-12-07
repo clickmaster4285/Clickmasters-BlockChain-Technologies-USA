@@ -4157,7 +4157,7 @@ const industries = [
         rows: [
           [
             "Recording the deed or mortgage",
-            "County recorder. PRIA lists 2,750 jurisdictions in 49 states that accept electronic recording as of 31 October 2026; Vermont has none ([PRIA](https://pria.us/))",
+            "County recorder. PRIA lists 2,750 jurisdictions in 49 states that accept electronic recording as of 31 October 2026; Vermont has none ([PRIA](https://www.pria.us/))",
             "A ledger entry does not give public notice. The deed still has to be recorded, on paper or electronically"
           ],
           [

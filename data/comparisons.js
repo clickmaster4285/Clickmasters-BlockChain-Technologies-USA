@@ -958,7 +958,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "Choose Base when: Your users are likely Coinbase customers (seamless integration), you want maximum user growth potential (Coinbase distribution), or you prioritize transaction throughput.",
+        text: "Choose Base when: Your users are likely Coinbase customers (direct Coinbase account and wallet integration), you want maximum user growth potential (Coinbase distribution), or you prioritize transaction throughput.",
       },
     ],
     faqs: [
@@ -4816,7 +4816,7 @@ export const comparisons = [
         question:
           "Is Ethereum's Proof of Stake as battle-tested as Bitcoin's Proof of Work?",
         answer:
-          "No — Bitcoin's PoW has been operating since 2009 (15+ years). Ethereum's PoS has been live since September 2022 (~3 years). Both have operated without a consensus-layer exploit. Bitcoin's longer track record provides stronger empirical confidence; Ethereum's PoS has proven robust through multiple market cycles since the Merge.",
+          "No — Bitcoin's PoW has been operating since 2009 (15+ years). Ethereum's PoS has been live since September 2022 (~3 years). Both have operated without a consensus-layer exploit. Bitcoin's longer track record provides stronger empirical confidence; Ethereum's PoS has proven resilient through multiple market cycles since the Merge.",
       },
     ],
 

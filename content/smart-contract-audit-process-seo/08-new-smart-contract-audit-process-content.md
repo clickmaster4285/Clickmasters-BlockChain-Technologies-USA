@@ -266,7 +266,7 @@ Code can do exactly what it was written to do and still be exploitable. Economic
 ### What the analysis examines
 
 - **Single-transaction capital.** Can someone with flash-loaned funds pass a vote, move an oracle or trigger liquidations? Beanstalk's April 2022 loss came from governance power acquired with a flash loan.
-- **Oracle robustness.** How much would it cost to move each price source, and what could an attacker gain? Mango Markets (October 2022) showed how an illiquid collateral price can be pushed up and borrowed against.
+- **Oracle resilience.** How much would it cost to move each price source, and what could an attacker gain? Mango Markets (October 2022) showed how an illiquid collateral price can be pushed up and borrowed against.
 - **Stress scenarios.** Does the liquidation mechanism remain solvent when prices fall fast and liquidity dries up?
 - **Incentive alignment.** Can liquidators, keepers or LPs profit by acting against the protocol?
 - **Parameter sensitivity.** Which parameters, at which values, turn a safe design unsafe?
@@ -283,7 +283,7 @@ The **OWASP Smart Contract Top 10 (2026)** is a current industry reference. Its 
 |---|---|---|---|
 | **Access control** | Missing checks, open initializers, single-key admin | Manual review, static analysis, deployment review | Least privilege, role separation, multisig and timelock for powerful roles |
 | **Business logic** | Code diverges from intended behaviour | Manual review against the specification, invariant tests | Clear specification, invariants, design review |
-| **Oracle manipulation** | Manipulable or stale price sources | Economic analysis, fork tests | Robust feeds, staleness and deviation checks, caps on illiquid assets |
+| **Oracle manipulation** | Manipulable or stale price sources | Economic analysis, fork tests | Reliable feeds, staleness and deviation checks, caps on illiquid assets |
 | **Flash-loan-facilitated attacks** | Assumptions that capital is scarce within one transaction | Economic analysis, simulations | Snapshot-based voting, multi-block pricing, delays |
 | **Reentrancy** | External call before state is updated; token callbacks | Manual review, detectors, malicious-callback tests | Checks-effects-interactions, reentrancy guards, pull payments |
 | **Arithmetic and precision** | Rounding direction, precision loss, unsafe casts, unchecked math | Manual math review, fuzzing, differential tests | Consistent rounding in the protocol's favour, checked conversions |
