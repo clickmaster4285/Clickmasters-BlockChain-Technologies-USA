@@ -66,7 +66,7 @@ Every serious blockchain project meets some of these. They are where inexperienc
 | Fees users will pay | Gas costs can make a feature unusable | Gas budgets per key action, gas reports in testing, lean on-chain logic |
 | Wallet onboarding | Seed phrases and gas tokens put new users off | Smart accounts (ERC-4337), sponsored transactions where they fit |
 | Regulated tokens | Securities and permissioned assets need transfer rules | Identity-checked transfers (ERC-3643) and transfer restrictions designed into the contract |
-| Oracles and prices | Manipulated prices drain lending and trading protocols | Robust feeds, sanity bounds, delays and circuit breakers |
+| Oracles and prices | Manipulated prices drain lending and trading protocols | Reliable feeds, sanity bounds, delays and circuit breakers |
 | Cross-chain messaging | A bridge is only as safe as its verifiers | Multiple independent verifiers, rate limits and monitoring |
 | Indexing and data | Chain data is slow to query and can reorganise | Indexers with reorg handling; APIs and dashboards on top |
 | Keys in operations | Most value lost comes from compromised keys and signers | Multisig or MPC, signing policies, recovery and rotation plans |

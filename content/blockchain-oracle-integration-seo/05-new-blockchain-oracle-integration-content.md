@@ -429,7 +429,7 @@ Not directly. A contract can't make an HTTP call. The API is called off-chain by
 All major smart contract networks, including Ethereum, Arbitrum, Base, Optimism, Polygon, BNB Chain, Avalanche and Solana, are served by at least one oracle provider. Coverage varies by provider and by asset, so we confirm availability for each feed on each target chain.
 
 ### How secure are blockchain oracles?
-Well-run oracle networks are robust, but security also depends on your integration. Most oracle-related losses come from contracts using manipulable prices or skipping freshness and bounds checks. No integration is completely risk-free. Good design means known risks are tested and limited.
+Well-run oracle networks are resilient, but security also depends on your integration. Most oracle-related losses come from contracts using manipulable prices or skipping freshness and bounds checks. No integration is completely risk-free. Good design means known risks are tested and limited.
 
 ### What happens if an oracle provides incorrect data?
 That depends on what your contract was built to do. A well-designed integration rejects values that are stale, out of range or inconsistent with a second source, then pauses risky actions or switches to a fallback. Without those checks, the contract will act on the bad data.

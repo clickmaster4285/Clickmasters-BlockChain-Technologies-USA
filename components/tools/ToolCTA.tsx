@@ -3,7 +3,7 @@ import { ArrowRight, Sparkles, Wrench } from "lucide-react";
 
 export default function ToolCTA({
   title = "Need help using this tool for your blockchain project?",
-  description = "Talk with ClickMasters and get expert guidance tailored to your product, architecture, budget, timeline, and technical goals.",
+  description = "Talk with ClickMasters and get expert guidance on your product, architecture, budget, timeline, and technical goals.",
   cta,
   compact = false,
 }: {

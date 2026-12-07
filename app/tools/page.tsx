@@ -396,6 +396,7 @@ export default async function ToolsPage({ searchParams }: ToolsPageProps) {
                     name="search"
                     defaultValue={searchQuery}
                     placeholder="Search tools by topic, checklist, calculator, audit..."
+                    aria-label="Search tools"
                     className="min-h-12 w-full rounded-xl border border-white/10 bg-bg-base/70 pl-11 pr-4 text-sm font-medium text-text-primary outline-none transition-all placeholder:text-silver/70 focus:border-amber-base/40 focus:bg-bg-base"
                   />
                 </form>

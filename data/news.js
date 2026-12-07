@@ -1182,7 +1182,7 @@ export const news = [
       },
       {
         type: "paragraph",
-        text: "Wormhole recovered from its $320M 2022 exploit (Jump Crypto covered the loss). Wormhole v2 has a more robust guardian set (19 validators) and additional security layers. Still widely used in Solana cross-chain applications.",
+        text: "Wormhole recovered from its $320M 2022 exploit (Jump Crypto covered the loss). Wormhole v2 has a more resilient guardian set (19 validators) and additional security layers. Still widely used in Solana cross-chain applications.",
       },
       {
         type: "heading",

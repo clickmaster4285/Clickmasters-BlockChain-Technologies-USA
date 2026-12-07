@@ -3,7 +3,7 @@ import { ArrowRight, Sparkles } from "lucide-react";
 
 export default function HowToCTA({
   title = "Need expert help implementing this guide?",
-  description = "Talk with our blockchain engineers and get a production-ready solution tailored to your business.",
+  description = "Talk with our blockchain engineers and get a production-ready solution built around your business.",
   cta,
   compact = false,
 }: {

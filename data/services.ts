@@ -5841,7 +5841,7 @@ const rawServices: RawService[] = [
     faqs: [
       {
         question: "Do impact NFTs increase donor retention?",
-        answer: "There is not yet robust, independent evidence that impact NFTs improve retention compared with good conventional reporting. They can make updates more specific and shareable, and some digitally engaged donors value a verifiable record. Treat them as an experiment: run a pilot with a defined donor segment, compare retention against a control group, and keep the experience free of crypto jargon and speculation.",
+        answer: "There is not yet strong, independent evidence that impact NFTs improve retention compared with good conventional reporting. They can make updates more specific and shareable, and some digitally engaged donors value a verifiable record. Treat them as an experiment: run a pilot with a defined donor segment, compare retention against a control group, and keep the experience free of crypto jargon and speculation.",
       },
       {
         question: "Does a crypto donation over $5,000 need a qualified appraisal?",
@@ -7509,7 +7509,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "LP Distribution Automation",
         content:
-          "Private equity and venture capital firms can leverage blockchain for: LP capital tracking and distribution automation, portfolio company token cap table management, blockchain-native venture fund structures, and tokenized carry/carried interest management. Smart contracts automating waterfall distributions (returning capital → preferred return → carried interest) eliminate errors in complex distribution calculations and provide LPs with real-time distribution status.",
+          "Private equity and venture capital firms can use blockchain for: LP capital tracking and distribution automation, portfolio company token cap table management, blockchain-native venture fund structures, and tokenized carry/carried interest management. Smart contracts automating waterfall distributions (returning capital → preferred return → carried interest) eliminate errors in complex distribution calculations and provide LPs with real-time distribution status.",
       },
       {
         type: "text",
@@ -7639,7 +7639,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Regulation CF (Equity Crowdfunding)",
         content:
-          "Real estate crowdfunding platforms (Fundrise, RealtyMogul, CrowdStreet model) can leverage blockchain to improve investor experience, reduce administrative costs, and potentially expand investor access through tokenized interests. Regulation CF: Up to $5M per offering, open to all US investors (not just accredited). Requires FINRA-registered funding portal. Lower minimums (some platforms allow $100-500 investments) make real estate accessible to retail investors.",
+          "Real estate crowdfunding platforms (Fundrise, RealtyMogul, CrowdStreet model) can use blockchain to improve investor experience, reduce administrative costs, and potentially expand investor access through tokenized interests. Regulation CF: Up to $5M per offering, open to all US investors (not just accredited). Requires FINRA-registered funding portal. Lower minimums (some platforms allow $100-500 investments) make real estate accessible to retail investors.",
       },
       {
         type: "text",

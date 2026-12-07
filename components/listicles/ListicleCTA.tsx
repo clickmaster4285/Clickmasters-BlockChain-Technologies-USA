@@ -3,7 +3,7 @@ import { ArrowRight, Sparkles } from "lucide-react";
 
 export default function ListicleCTA({
   title = "Need expert help choosing the right option?",
-  description = "Talk with our blockchain experts and get practical recommendations tailored to your project.",
+  description = "Talk with our blockchain experts and get practical recommendations for your project.",
   cta,
   compact = false,
 }: {
