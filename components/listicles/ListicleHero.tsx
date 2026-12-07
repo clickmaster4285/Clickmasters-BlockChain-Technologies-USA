@@ -11,6 +11,7 @@ import {
 import { splitHeading } from "@/lib/seo";
 import type { ListicleItem } from "@/lib/content-types";
 import { ArticleDates } from "@/components/seo/ArticleDates";
+import { getListingHref } from "@/lib/listing-pagination";
 
 export default function ListicleHero({
   item,
@@ -30,7 +31,7 @@ export default function ListicleHero({
 
       <div className="relative">
         <Link
-          href="/listicles"
+          href={getListingHref("listicles", item.slug)}
           className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-4 py-2 text-xs font-semibold text-silver transition-all hover:border-amber-base/30 hover:text-amber-base"
         >
           <ArrowLeft className="h-4 w-4" />

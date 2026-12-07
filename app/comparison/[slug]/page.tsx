@@ -17,6 +17,7 @@ import {
   getRelatedComparisons,
 } from "@/lib/comparison";
 import RelatedLinks from "@/components/RelatedLinks";
+import { getListingHref } from "@/lib/listing-pagination";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { faqPageSchema } from "@/lib/structured-data";
 import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
@@ -89,6 +90,12 @@ export default async function SingleComparisonPage({
             </Link>
             <span>/</span>
             <span className="text-silver-light">{article.title}</span>
+            <Link
+              href={getListingHref("comparison", article.slug)}
+              className="ml-auto hover:text-amber-base"
+            >
+              ← Back to the comparison list
+            </Link>
           </nav>
 
           <ComparisonHero article={article} readTime={readTime} />

@@ -65,6 +65,8 @@ type LocationDetailPageProps = {
   relatedLocations: LocationEntry[];
   /** Server-rendered contextual cross-links (Related services / guides). */
   relatedLinks?: ReactNode;
+  /** Listing page that shows this location (e.g. /locations/page/2). */
+  listingHref?: string;
 };
 
 type SectionId =
@@ -304,6 +306,7 @@ export default function LocationDetailPage({
   location,
   relatedLocations,
   relatedLinks,
+  listingHref = "/locations",
 }: LocationDetailPageProps) {
   const [readingProgress, setReadingProgress] = useState(0);
 
@@ -949,10 +952,10 @@ export default function LocationDetailPage({
                 />
 
                 <Link
-                  href="/locations"
+                  href={listingHref}
                   className="group inline-flex shrink-0 items-center gap-2 text-sm font-black text-amber-base"
                 >
-                  View all locations
+                  Back to the location list
                   <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                 </Link>
               </div>

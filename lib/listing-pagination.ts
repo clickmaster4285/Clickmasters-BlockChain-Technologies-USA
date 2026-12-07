@@ -13,6 +13,7 @@ import { getListicleCards } from "@/lib/listicles";
 import { getLocationCards } from "@/lib/location";
 import { getNewsCards } from "@/lib/news";
 import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
+import { getPageHref } from "@/lib/pagination";
 
 export { LISTING_PAGE_SIZE };
 type Listing = keyof typeof LISTING_PAGE_SIZE;
@@ -29,6 +30,27 @@ const ITEM_COUNT: Record<Listing, () => number> = {
   howto: () => getHowToCards().length,
   industries: () => getIndustryCards().length,
 };
+
+const ITEM_SLUGS = {
+  news: () => getNewsCards().map((x) => x.slug),
+  listicles: () => getListicleCards().map((x) => x.slug),
+  comparison: () => getAllComparisonArticles().map((x) => x.slug),
+  locations: () => getLocationCards().map((x) => x.slug),
+} satisfies Partial<Record<Listing, () => string[]>>;
+
+/**
+ * The unfiltered listing page that shows this item, e.g. "/news/page/2", for
+ * "Back to …" links on detail pages. Same order and page size as the listing.
+ */
+export function getListingHref(
+  section: keyof typeof ITEM_SLUGS,
+  slug: string,
+): string {
+  const index = ITEM_SLUGS[section]().indexOf(slug);
+  const page =
+    index < 0 ? 1 : Math.floor(index / LISTING_PAGE_SIZE[section]) + 1;
+  return getPageHref(`/${section}`, page);
+}
 
 /**
  * Unfiltered pages 2..N of each listing, e.g. "/news/page/2". Page 1 is the
