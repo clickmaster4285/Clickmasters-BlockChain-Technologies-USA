@@ -659,6 +659,8 @@ export const PAGES = [
     source: "how-to-launch-a-token-seo/07-new-how-to-launch-a-token-article.md",
     h1: "How to Launch a Token",
     path: "/howto/how-to-launch-a-token",
+    // Real history: first committed 2026-12-01, H1 revised 2026-12-07.
+    dates: { published: "2026-12-01", modified: "2026-12-07" },
     navLabel: "Token Development",
     kicker: "Token Development",
     breadcrumb: [

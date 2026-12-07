@@ -126,6 +126,8 @@ export type ContentPageData = {
   titleText: string;
   hero: { blocks: Block[]; image: Extract<Block, { t: "img" }> };
   ogImage?: { src: string; w: number; h: number };
+  /** Article pages only: shown as Published/Updated and added as Article schema. */
+  dates?: { published: string; modified?: string };
   sections: ContentSection[];
   faq: { q: string; a: Block[]; text: string }[];
 };

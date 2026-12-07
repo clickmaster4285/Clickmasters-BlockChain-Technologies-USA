@@ -13,10 +13,12 @@ import BackToTop from "@/components/ui/BackToTop";
 import RelatedLinks from "@/components/RelatedLinks";
 import { JsonLd } from "@/components/seo/JsonLd";
 import {
+  articleSchema,
   breadcrumbSchema,
   faqPageSchema,
   serviceSchema,
 } from "@/lib/structured-data";
+import { ArticleDates } from "@/components/seo/ArticleDates";
 import type { Block, ContentPageData, Inline } from "@/data/content-pages";
 import type { ContentType } from "@/lib/related-links";
 
@@ -143,6 +145,14 @@ function Hero({ page, blocks }: { page: ContentPageData; blocks: Block[] }) {
           <h1 className="mt-5 text-4xl font-extrabold leading-[1.08] tracking-tight md:text-5xl lg:text-[clamp(2.25rem,5.4vh,3.4rem)]">
             <Inlines nodes={page.title} />
           </h1>
+
+          {page.dates && (
+            <ArticleDates
+              date={page.dates.published}
+              dateModified={page.dates.modified}
+              className="mt-4 text-sm text-slate-400"
+            />
+          )}
 
           <div className="mt-6 space-y-4 [&_li_a]:text-amber-light [&_p_a]:text-amber-light [&_p_a:hover]:text-amber-200 [&_strong]:text-white">
             {blocks.map((b, i) => {
@@ -378,6 +388,16 @@ export default function ContentPage({
             serviceType: page.kicker,
             image: page.ogImage?.src ?? page.hero.image.src,
           }),
+          page.dates
+            ? articleSchema({
+                headline: page.titleText,
+                description: page.meta.description,
+                path: page.path,
+                image: page.ogImage?.src ?? page.hero.image.src,
+                datePublished: page.dates.published,
+                dateModified: page.dates.modified,
+              })
+            : null,
           breadcrumbSchema(crumbs),
           faqPageSchema(
             page.faq.map((f) => ({ question: f.q, answer: f.text })),

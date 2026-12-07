@@ -514,6 +514,7 @@ function build(page) {
     ogImage: page.og
       ? { src: `/images/${page.imageDir}/${page.og}`, w: 1200, h: 630 }
       : undefined,
+    ...(page.dates ? { dates: page.dates } : {}),
     sections,
     faq: faq.map((f) => ({ q: f.q, a: f.a, text: textOf(f.a) })),
   };
