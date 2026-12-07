@@ -88,7 +88,7 @@ If your answers lean toward the second list, we'll tell you. You'll save money, 
 
 ## Our Enterprise Blockchain Development Services
 
-Working with an enterprise blockchain development company usually means several of these services. Some clients come to us for one, such as an architecture review, or help integrating an existing network with SAP. Enterprise work is one part of our wider [blockchain development services](/service/blockchain-development-services).
+Working with an enterprise blockchain development company usually means several of these services. Some clients come to us for one, such as an architecture review, or help integrating an existing network with SAP. Enterprise work is one part of what we do as a [private blockchain development company](/service/blockchain-development-services) that also builds on public chains.
 
 ### Enterprise Blockchain Consulting and Use-Case Validation
 

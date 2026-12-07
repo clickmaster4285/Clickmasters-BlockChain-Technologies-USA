@@ -22,7 +22,7 @@ export const homeFaqs = [
   },
   {
     q: "How do you choose the best blockchain development company for a project?",
-    a: "Look past rankings: a list that names the top blockchain development company rarely shows how it was scored. The best blockchain development company for your project can show contracts it has deployed with verified source code, explain how its code is tested and independently audited, name the people who will do the work, and describe its support after launch. If your product needs more than a template, make sure you are talking to a custom blockchain development company rather than a reseller of white-label code. Ask us for the same evidence.",
+    a: "Look past rankings: a list that names the top blockchain development company rarely shows how it was scored. The best blockchain development company for your project can show contracts it has deployed with verified source code, explain how its code is tested and independently audited, name the people who will do the work, and describe its support after launch. If your product needs more than a template, make sure you are talking to a custom blockchain development company rather than a reseller of white-label code. Before you hire a blockchain development company, ask for this evidence, and ask us for it too.",
   },
   {
     q: "Is blockchain technology only for finance and crypto companies?",

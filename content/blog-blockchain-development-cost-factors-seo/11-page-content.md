@@ -30,7 +30,7 @@ This guide is for anyone who has to plan, approve or compare a blockchain budget
 Every blockchain project, from a single token to a bank network, is built from the same layers. A quote that skips one of them is not cheaper; it has simply left that cost for later.
 
 1. **Discovery and architecture.** Requirements, chain choice, data model, key management and a security model. An architecture and scoping sprint for one product on one chain costs $8,000–$20,000 ([our process](/process)).
-2. **Smart contracts.** The rules that run on-chain: tokens, escrow, lending logic, access control. This is the most security-sensitive code in the project, and the work of [smart contract development services](/service/smart-contract-development).
+2. **Smart contracts.** The rules that run on-chain: tokens, escrow, lending logic, access control. This is the most security-sensitive code in the project, and the work of a [smart contract development company](/service/smart-contract-development).
 3. **Applications.** The web app, mobile app, admin panel and back-end services people actually use, plus an indexing layer so screens load quickly. Users judge the product by this layer, so [blockchain app development](/service/web3-mobile-app-development) is often the largest single line.
 4. **Integration.** Connections to ERP, payment, identity and data systems, and oracles that bring outside data on-chain. Without [blockchain integration solutions](/process/blockchain-oracle-integration) the ledger becomes an island nobody updates.
 5. **Security.** Automated tests, fuzzing, an internal review and an independent audit by a firm that did not write the code, followed by fixes and a re-audit pass.

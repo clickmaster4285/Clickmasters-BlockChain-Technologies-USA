@@ -553,7 +553,7 @@ Choosing a partner for Cosmos SDK appchain development means choosing who will m
 - **Built on the current stack.** We target supported release lines of the SDK, CometBFT, IBC, CosmWasm and Cosmos EVM, and we track deprecations and retracted releases. Your chain won't launch on software that is about to lose security support.
 - **Full lifecycle in one team.** Architecture, Go modules, smart contracts, economics, infrastructure, launch and operations. You don't have to integrate four vendors at the riskiest moment of the project.
 - **Security as a process.** Threat modelling, simulation, multi-chain testing, independent audits and conservative launch controls.
-- **Broader blockchain depth.** Our [blockchain development services](/service/blockchain-development-services) team also delivers EVM, DeFi, wallet and enterprise systems. That helps when your appchain must reach Ethereum-based users and products.
+- **Broader blockchain depth.** As a [Cosmos blockchain development company](/service/blockchain-development-services) that also delivers EVM, DeFi, wallet and enterprise systems, we can help when your appchain must reach Ethereum-based users and products.
 - **You own what we build.** Specifications, source code, runbooks and operational procedures are documented and handed over, so your team can run the chain without depending on us.
 
 > **[EDITOR NOTE — remove before publishing]:** Verified evidence will carry the most weight in this section. Competitors claim "50+ chains" without naming one, so specific, checkable facts will set ClickMasters apart. Supply any of the following that are **true and publishable**:

@@ -139,7 +139,7 @@ The talent pool is small. Electric Capital counted about 23,613 monthly active c
 - a DevOps engineer who understands nodes, keys and monitoring;
 - an independent auditor, and for tokens or payments, legal and compliance advice.
 
-Companies building networks shared with partners also need people who can design governance, permissions and onboarding, which is where [enterprise blockchain development](/service/enterprise-blockchain-solutions) differs most from a typical IT project.
+Companies building networks shared with partners also need people who can design governance, permissions and onboarding, which is where an [enterprise blockchain development company](/service/enterprise-blockchain-solutions) differs most from a typical IT vendor.
 
 ## Timelines and Cost
 

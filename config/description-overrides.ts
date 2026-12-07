@@ -27,6 +27,8 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "How to choose the best crypto payment gateway in 2026: USDC and bitcoin processors compared, custody and settlement, fees, and when to build your own.",
   "/listicles/best-blockchain-platforms-enterprise":
     "Top enterprise blockchain platforms for 2026: Fabric, Besu, Corda, Canton and Ethereum L2s compared, plus software stack, vendor types and how to choose.",
+  "/locations/blockchain-development-new-york":
+    "Looking for a blockchain development company in New York? Enterprise, DeFi and tokenization builds that account for NYDFS BitLicense and SEC rules.",
   "/howto":
     "Step-by-step blockchain guides, plus how to set up blockchain infrastructure: environments, RPC nodes, key management, CI/CD, monitoring and indexing.",
   "/howto/how-to-launch-nft-collection":

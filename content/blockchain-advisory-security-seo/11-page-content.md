@@ -36,7 +36,7 @@ Most teams come to this page with one of three questions. Should we build this o
 | Independent audit | Does this exact code, at this commit, contain flaws an expert can find? | A separate firm that did not write the code |
 | Incident response | What do we do in the first hour of an attack? | Your team, following a runbook written and rehearsed in advance |
 
-Clickmasters is a blockchain development company. We have built blockchain systems since 2014 across 1,000+ projects. We do the advisory and security engineering work, and we prepare code for its audit. We do not audit our own code for launch: when your contracts need an audit, an independent firm does it, and we get the code ready, answer the auditors' questions, fix what they find and check the deployment.
+Clickmasters is a [blockchain development company](https://clickmastersblockchaintechnologies.com/). We have built blockchain systems since 2014 across 1,000+ projects. We do the advisory and security engineering work, and we prepare code for its audit. We do not audit our own code for launch: when your contracts need an audit, an independent firm does it, and we get the code ready, answer the auditors' questions, fix what they find and check the deployment.
 
 This page is about deciding, reviewing and protecting. For the build itself, see our [blockchain engineering services](/service/blockchain-engineering); for tokens, wallets, exchanges and tokenized assets, see [Web3 and digital asset development](/service/web3-digital-assets).
 

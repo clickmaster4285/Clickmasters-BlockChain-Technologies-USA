@@ -73,7 +73,7 @@ We build complete decentralized applications: a React or Next.js frontend, typed
 ### Smart Contract Development and Integration
 
 We write, test and deploy smart contracts in Solidity for Ethereum and EVM-compatible networks. Where a project calls for Solana, we use Rust. Contracts are built on established, audited libraries where possible. Access control, upgrade and pause mechanisms are designed in from the start, not bolted on later. If your contracts already exist, we integrate them into a new application or extend them safely.
-For contract-only engagements, see our dedicated [smart contract development services](/service/smart-contract-development).
+For contract-only engagements, see our dedicated [blockchain smart contract development services](/service/smart-contract-development).
 
 ### Web3 Frontend Development
 

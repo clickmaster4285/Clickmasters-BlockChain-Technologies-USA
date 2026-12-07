@@ -30,7 +30,7 @@ Most teams ask "which blockchain?" as if they were picking a cloud region. In pr
 
 1. **The network model.** Your records can sit on a public chain, on an Ethereum layer 2, on one of the [custom blockchain networks](/service/cosmos-sdk-appchain-development) built for a single application, or on a permissioned ledger shared by known companies.
 2. **The platform.** Within that model you pick a specific network or framework: Ethereum, Base or Arbitrum, Solana, a Cosmos SDK chain, Hyperledger Fabric or Besu.
-3. **The contract layer.** The platform fixes the language your business rules are written in (Solidity, Rust or Go), and with it the pool of engineers and auditors. Anyone comparing [smart contract development services](/service/smart-contract-development) should check that the provider has shipped audited code in that language.
+3. **The contract layer.** The platform fixes the language your business rules are written in (Solidity, Rust or Go), and with it the pool of engineers and auditors. Anyone comparing [smart contract development service providers](/service/smart-contract-development) should check that the provider has shipped audited code in that language.
 4. **The app and wallet layer.** Wallet support, embedded sign-in options and app-store rules differ by chain, so [blockchain application development](/service/web3-mobile-app-development) has to be scoped together with the platform, not after it.
 5. **The integration layer.** Oracles, bridges, ERP connectors and payment rails vary by platform. For many companies, the available [blockchain integration solutions](/process/blockchain-oracle-integration) decide the matter, because a ledger that existing systems cannot write to will not be used.
 

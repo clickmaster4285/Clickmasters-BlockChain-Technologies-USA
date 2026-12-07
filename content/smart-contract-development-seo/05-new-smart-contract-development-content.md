@@ -149,6 +149,10 @@ Solidity is the most widely used smart contract language and our primary languag
 
 We use Vyper where a project's design or an existing codebase calls for it. Its deliberately limited feature set makes some classes of mistakes harder to write.
 
+BNB Smart Chain, still often called Binance Smart Chain, is EVM-compatible, so Binance smart contract development uses the same Solidity code, tooling and tests as our Ethereum work. Before deploying there we check the differences that matter: faster block times, a smaller validator set, BEP-20 token conventions and the bridges a project depends on. Our [BNB Chain development](/technologies/bnb-chain-development) page covers the network in more detail.
+
+TRON smart contract development is a separate case. TRON's virtual machine also runs Solidity, but it is not fully EVM-equivalent: execution is paid for in energy and bandwidth rather than gas, tokens follow the TRC-20 standard, and some opcodes and precompiles behave differently. Contracts and tooling written for Ethereum need to be reviewed and re-tested before they are deployed on TRON. TRON is not one of the networks listed above, so if your project needs it, raise it during scoping and we will confirm what we can support.
+
 > Editor: For readers comparing languages, link to `/comparison/solidity-vs-vyper`.
 
 ### Rust Smart Contract Development on Solana

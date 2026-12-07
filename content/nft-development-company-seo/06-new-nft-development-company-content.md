@@ -61,7 +61,7 @@ You get one team for the whole build: discovery, contracts, minting or marketpla
 
 ### NFT Smart Contract Development
 
-We build ERC-721, ERC-721A and ERC-1155 contracts using audited OpenZeppelin components. They include the minting rules, supply caps, allowlists, royalty information (ERC-2981), access control and upgrade decisions your product needs. All contracts are tested and verified on the block explorer. [More on our contract work below](#nft-smart-contract-development).
+We build ERC-721, ERC-721A and ERC-1155 contracts using audited OpenZeppelin components. They include the minting rules, supply caps, allowlists, royalty information (ERC-2981), access control and upgrade decisions your product needs. All contracts are tested and verified on the block explorer. [More on our contract work below](#nft-smart-contract-development). Teams that need only the contracts can work with us as an [NFT smart contract development company](/service/smart-contract-development#nft-smart-contract-development) on a contract-only engagement.
 
 ### NFT Minting Platform Development
 
