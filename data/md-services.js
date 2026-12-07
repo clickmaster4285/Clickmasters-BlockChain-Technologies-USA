@@ -645,7 +645,7 @@ const mdServices = [
           "### H1: Blockchain Development Services That Deliver Business Outcomes — Not Just Code\n\n**H2: Since 2014, we have delivered 1,000+ blockchain projects across finance, real estate, and enterprise. We build systems that reduce cost, eliminate intermediaries, and create defensible competitive advantage.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n**[BUTTON] Download Our Capability Deck →*",
         bullets: [
           "✦ Founded 2014 — 11+ years of blockchain delivery",
-          "✦ 1,000+ projects completed across 4 continents",
+          "✦ 1,000+ projects completed since 2014",
           "✦ Clients in real estate, finance, supply chain, and enterprise",
           "✦ End-to-end delivery: strategy → architecture → development → launch → support",
         ],
@@ -658,7 +658,7 @@ const mdServices = [
       {
         heading: "SECTION 2: THE CLICKMASTERS METHODOLOGY",
         content:
-          "### H2: The ANCHOR Framework — Our 11-Year Blockchain Delivery Methodology\n\nAfter delivering over 1,000 blockchain projects, we formalized what works into a repeatable delivery system. We call it the ANCHOR Framework:\n\n**A — Audit:*\n**N — Navigate:*\n**C — Choose:*\n**H — Harden:*\n**O — Operate:*\n**R — Release:*\n---",
+          "### H2: The ANCHOR Framework — Our Blockchain Delivery Methodology\n\nAfter delivering over 1,000 blockchain projects, we formalized what works into a repeatable delivery system. We call it the ANCHOR Framework:\n\n**A — Audit:*\n**N — Navigate:*\n**C — Choose:*\n**H — Harden:*\n**O — Operate:*\n**R — Release:*\n---",
       },
       {
         heading: "SECTION 3: WHAT WE BUILD",
@@ -761,7 +761,7 @@ const mdServices = [
     category: "service",
     trustIndicators: [
       "Founded 2014 — 11+ years of blockchain delivery",
-      "1,000+ projects completed across 4 continents",
+      "1,000+ projects completed since 2014",
       "Clients in real estate, finance, supply chain, and enterprise",
       "End-to-end delivery: strategy → architecture → development → launch → support",
     ],
