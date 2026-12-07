@@ -11,7 +11,7 @@ Reserved for the inner pages (not targeted here): "why choose ClickMasters" (Why
 No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2014" and "1,000+ projects" plus the homepage's published delivery commitments. "Fixed-price scoping" is NOT used (unconfirmed; file 10 §3). No Clickmasters prices are quoted.
 -->
 
-# The ClickMasters Difference: What to Expect From a Blockchain Development Partner
+# The ClickMasters Difference: What to Expect From a Blockchain Partner
 
 **A good blockchain development partner is defined less by the chains it lists and more by how it works: who actually writes the code, when security is checked, how tools are chosen and who answers for the result after launch. This page sets out how we work on each of those points, and how to check any partner, including us, before you sign.**
 

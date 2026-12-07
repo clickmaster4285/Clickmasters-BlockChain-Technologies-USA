@@ -1683,7 +1683,7 @@ export const comparisons = [
     hero: {
       badge: "COMPARISON",
       title:
-        "Blockchain vs Traditional Database — Honest Comparison With Decision Framework",
+        "Blockchain vs Traditional Database: A Decision Framework",
       description:
         "The most expensive blockchain mistake is using blockchain where a database would work better. Here is the definitive decision framework.",
     },
@@ -1815,7 +1815,7 @@ export const comparisons = [
     hero: {
       badge: "COMPARISON",
       title:
-        "Blockchain vs Traditional Database — The Honest Comparison Every CTO Needs Before Deciding",
+        "Blockchain vs Traditional Database: What CTOs Should Compare",
       description:
         "After 1,000+ blockchain projects since 2014, we have told as many clients that a database is the right choice as we have told them blockchain is. Here is the technical and business case for each — and the specific conditions that make blockchain the better decision.",
     },
@@ -2767,7 +2767,7 @@ export const comparisons = [
     hero: {
       badge: "COMPARISON",
       title:
-        "DeFi vs Traditional Finance — A Business-Level Comparison for Institutions Considering On-Chain Finance",
+        "DeFi vs Traditional Finance: A Business Comparison for Institutions",
       description:
         "DeFi is not a replacement for traditional finance — it is a parallel infrastructure with specific properties that traditional finance cannot replicate, and specific limitations that traditional finance does not have. After 1,000+ blockchain projects since 2014, here is an honest comparison for institutional and enterprise decision-makers.",
     },
@@ -3176,7 +3176,7 @@ export const comparisons = [
     hero: {
       badge: "COMPARISON",
       title:
-        "Blockchain vs Traditional Database — Honest Comparison With Decision Framework",
+        "Blockchain vs Traditional Database: A Decision Framework",
       description:
         "The most expensive blockchain mistake is using blockchain where a database would work better. The second most expensive is using a database where blockchain would solve your problem. Here is the definitive decision framework.",
     },
@@ -3425,7 +3425,7 @@ export const comparisons = [
     hero: {
       badge: "COMPARISON",
       title:
-        "Ethereum vs Hyperledger Fabric — Detailed Comparison for Enterprise Deployment",
+        "Ethereum vs Hyperledger Fabric for Enterprise Deployment",
       description:
         "Ethereum and Hyperledger Fabric are both production-grade blockchain platforms — but they solve different problems. Ethereum is a global, permissionless, smart contract platform. Hyperledger Fabric is an enterprise-grade, permissioned, privacy-first distributed ledger. Here is the full Hyperledger vs Ethereum comparison.",
     },
@@ -3699,7 +3699,7 @@ export const comparisons = [
     hero: {
       badge: "COMPARISON",
       title:
-        "DeFi vs Traditional Finance — How Decentralized Finance Compares on Cost, Speed, Risk, and Access",
+        "DeFi vs Traditional Finance on Cost, Speed, Risk and Access",
       description:
         "Compare fintech vs DeFi and institutional DeFi with traditional finance across cost, speed, settlement, custody, privacy, credit, reversibility, and compliance.",
     },

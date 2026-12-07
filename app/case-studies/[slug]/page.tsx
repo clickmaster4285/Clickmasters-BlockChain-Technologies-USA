@@ -599,12 +599,14 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
 
                 <h1 className="mt-6 text-4xl font-black leading-[1.04] tracking-[-0.035em] sm:text-5xl lg:text-[3.6rem]">
                   {heading}
-                  {continuation && (
-                    <span className="mt-3 block text-2xl font-bold leading-snug tracking-[-0.01em] text-[var(--cs-accent)] sm:text-3xl">
-                      {continuation}
-                    </span>
-                  )}
                 </h1>
+                {/* The scenario line sits under the H1, not inside it, so the
+                    H1 stays a short topic (Dec 2026 audit S3). */}
+                {continuation && (
+                  <p className="mt-3 text-2xl font-bold leading-snug tracking-[-0.01em] text-[var(--cs-accent)] sm:text-3xl">
+                    {continuation}
+                  </p>
+                )}
 
                 <div
                   className={`cs-intro mt-6 max-w-2xl text-base leading-8 text-slate-300 sm:text-lg [&_a]:text-[var(--cs-accent)] [&_a]:underline [&_b]:text-white [&_strong]:text-white ${DARK_VARS}`}
@@ -853,7 +855,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
                       <div className="relative aspect-[16/9] overflow-hidden rounded-xl bg-[var(--cs-hero)]">
                         <Image
                           {...caseStudyImageProps(item.image, "card")}
-                          alt=""
+                          alt={`${item.title} cover image`}
                           fill
                           className="object-cover transition-transform duration-500 group-hover:scale-105"
                           sizes="200px"

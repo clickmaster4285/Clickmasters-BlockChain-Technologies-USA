@@ -871,7 +871,7 @@ export const resources = [
     hero: {
       badge: "HIRE",
       title:
-        "Hire Crypto Exchange Developer — Matching Engine, Wallet Infrastructure, and Compliance",
+        "Hire Crypto Exchange Developers for Matching Engines and Wallets",
       description:
         "Crypto exchange development requires specialized expertise in three areas: matching engine (Go, concurrent systems), wallet infrastructure (HSM/MPC, blockchain monitoring), and compliance integration (KYC, AML, SAR). Here is the skill breakdown.",
     },
@@ -2304,7 +2304,7 @@ export const resources = [
     hero: {
       badge: "HIRE",
       title:
-        "Hire Crypto Exchange Developer — Matching Engine, Wallet, and Compliance Engineering",
+        "Hire a Crypto Exchange Engineering Team",
       description:
         "A crypto exchange requires specialized skills across 3 distinct engineering domains. Here is the complete team structure, what each role costs, and why the matching engine is the component most developers underestimate.",
     },

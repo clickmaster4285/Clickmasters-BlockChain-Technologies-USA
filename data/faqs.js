@@ -962,7 +962,7 @@ const faqHubs = [
     id: 15,
     slug: "blockchain-glossary-defi-protocol-architecture",
     title:
-      "Blockchain Glossary — DeFi Protocol Architecture Terms for Senior Engineers",
+      "Blockchain Glossary: DeFi Protocol Architecture Terms",
     excerpt:
       "Abstract Account, Clone Factory, Dead Shares, Flash Accounting, Hook, Reentrancy Guard, and more — deep technical glossary for protocol engineers.",
     category: "Glossary",
@@ -973,7 +973,7 @@ const faqHubs = [
     hero: {
       badge: "GLOSSARY",
       title:
-        "Blockchain Glossary — DeFi Protocol Architecture Terms for Senior Engineers",
+        "Blockchain Glossary: DeFi Protocol Architecture Terms",
       description:
         "Abstract Account, Clone Factory, Dead Shares, Flash Accounting, Hook, Reentrancy Guard, and more — deep technical glossary for protocol engineers.",
     },

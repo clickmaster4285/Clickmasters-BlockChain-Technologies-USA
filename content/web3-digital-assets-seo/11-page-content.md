@@ -9,7 +9,7 @@ Primary keyword: web3 and digital asset development (+ digital asset development
 No [CONFIRM] items are left in this file: company claims are limited to the approved "since 2014" and "1,000+ projects", and policies already published on live pages.
 -->
 
-# Web3 and Digital Asset Development: Tokens, Wallets, NFTs and Tokenization
+# Web3 Digital Asset Development: Tokens, Wallets, NFTs and Tokenization
 
 **Web3 and digital asset development is the work of building software that issues, holds, moves or trades assets recorded on a blockchain, such as tokens, stablecoins, NFTs and tokenized funds or property, together with the wallets, exchanges and apps people use to reach them.** This page shows how those products fit together, what each one typically costs, where the security and legal risk sits, and which of our specialist services matches your project.
 

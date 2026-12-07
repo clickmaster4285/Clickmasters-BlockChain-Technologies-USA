@@ -21,6 +21,10 @@ export const homeFaqs = [
     a: "Both, depending on what fits the project. Many products can launch faster on proven, audited standards, but when a business model needs something a template can't support, our custom blockchain development team builds it from the ground up.",
   },
   {
+    q: "How do you choose the best blockchain development company for a project?",
+    a: "Look past rankings: a list that names the top blockchain development company rarely shows how it was scored. The best blockchain development company for your project can show contracts it has deployed with verified source code, explain how its code is tested and independently audited, name the people who will do the work, and describe its support after launch. If your product needs more than a template, make sure you are talking to a custom blockchain development company rather than a reseller of white-label code. Ask us for the same evidence.",
+  },
+  {
     q: "Is blockchain technology only for finance and crypto companies?",
     a: "No. While DeFi is a common use case, blockchain technology solutions are increasingly used in supply chain tracking, healthcare data sharing, real estate tokenization, gaming, and loyalty programs — anywhere verified, tamper-resistant records add value.",
   },

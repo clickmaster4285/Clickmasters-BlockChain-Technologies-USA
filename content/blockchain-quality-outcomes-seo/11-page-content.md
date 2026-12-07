@@ -11,7 +11,7 @@ Reserved for the inner pages (not targeted here): "smart contract security check
 No [CONFIRM] items are in this file. Company claims: approved "since 2014" and "1,000+ projects"; the homepage's published testing and post-launch support lists; the site policy that an independent firm audits code for launch. Not used: "fixed-price scoping", "independent-style", response-time SLAs, uptime guarantees. No Clickmasters prices are quoted.
 -->
 
-# Blockchain Development Quality and Outcomes: What Good Looks Like and How to Measure It
+# Blockchain Development Quality and Outcomes: How to Measure Them
 
 **Quality in blockchain development means code that does what it should, resists attack, costs what was planned to run, and keeps working after launch. Because deployed contracts are hard to change and often hold money directly, quality has to be checked at every stage, not tested in at the end. This page sets out the quality gates we use, the outcomes worth measuring and what support looks like after go-live.**
 

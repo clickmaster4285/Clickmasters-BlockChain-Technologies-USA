@@ -13,7 +13,7 @@
 
 <!-- HERO -->
 
-# Enterprise Blockchain Solutions for Business Processes That Cross Company Lines
+# Enterprise Blockchain Solutions for Processes That Cross Company Lines
 
 When your organization, its suppliers, banks, insurers or regulators each keep their own version of the same transaction, someone pays for the gap. That cost shows up as reconciliation teams, disputed invoices, slow audits and paperwork that nobody fully trusts.
 
@@ -88,7 +88,7 @@ If your answers lean toward the second list, we'll tell you. You'll save money, 
 
 ## Our Enterprise Blockchain Development Services
 
-Most projects need several of these services. Some clients come to us for one, such as an architecture review, or help integrating an existing network with SAP. Enterprise work is one part of our wider [blockchain development services](/service/blockchain-development-services).
+Working with an enterprise blockchain development company usually means several of these services. Some clients come to us for one, such as an architecture review, or help integrating an existing network with SAP. Enterprise work is one part of our wider [blockchain development services](/service/blockchain-development-services).
 
 ### Enterprise Blockchain Consulting and Use-Case Validation
 

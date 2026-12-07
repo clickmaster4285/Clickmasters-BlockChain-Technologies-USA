@@ -288,7 +288,8 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "DeFi Protocols to Study Before Building | Clickmasters",
   "/listicles/biggest-smart-contract-exploits":
     "10 Biggest Smart Contract Exploits | Clickmasters",
-  "/listicles/how-daos-work": "How DAOs Work | Clickmasters",
+  "/listicles/how-daos-work":
+    "How DAOs Work: Governance and Implementation | Clickmasters",
   "/listicles/questions-before-hiring-blockchain-firm":
     "Questions Before Hiring a Blockchain Firm | Clickmasters",
   "/listicles/us-blockchain-regulations-complete":

@@ -14,7 +14,7 @@
 
 <!-- HERO -->
 
-# Crypto Exchange Development Company for Platforms That Handle Real Money
+# Crypto Exchange Development Company for Real-Money Platforms
 
 **We engineer centralized, decentralized and hybrid crypto exchanges. That covers the matching engine, the ledger, wallet and withdrawal infrastructure, trading APIs, and the web, mobile and admin applications built on top of them.**
 

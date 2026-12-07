@@ -13,7 +13,7 @@
 
 ---
 
-# Blockchain Consulting Services for Feasibility, Platform and Vendor Decisions
+# Blockchain Consulting Services for Feasibility and Vendor Decisions
 
 Before you commit budget to a blockchain project, you need a clear answer to a narrower question. Does a shared ledger solve a problem your organisation actually has, and if it does, which approach, platform and partner fit your requirements?
 

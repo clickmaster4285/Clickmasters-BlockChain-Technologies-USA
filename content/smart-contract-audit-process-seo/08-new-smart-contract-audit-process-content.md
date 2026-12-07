@@ -1,4 +1,4 @@
-# Smart Contract Audit Process: Scope, Review, Findings and Launch Readiness
+# Smart Contract Audit Process: Scope, Review, Findings and Launch
 
 *Process guide · Last reviewed: [publication date] · Author/reviewer: [to be supplied by ClickMasters]*
 

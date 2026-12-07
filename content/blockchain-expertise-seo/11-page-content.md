@@ -11,7 +11,7 @@ Not targeted (owned elsewhere): "blockchain engineering services" (/service/bloc
 No [CONFIRM] items are in this file. Company claims: approved "since 2014" and "1,000+ projects"; homepage capability copy (Dominate.tsx, Benefits.tsx, Audience.tsx); engineering pillar policies. External facts are dated and sourced (file 06). No Clickmasters prices are quoted.
 -->
 
-# Our Blockchain Development Expertise: Hard Problems We Know How to Solve
+# Our Blockchain Development Expertise: Hard Problems We Solve
 
 **Blockchain development expertise is not a list of chains. It shows in the hard problems a team has already solved: upgrades that don't corrupt storage, signatures that can't be replayed, fees users will pay, bridges that don't trust a single verifier, and tokens that obey transfer rules. This page sets out our expertise in four areas, the problems we handle in each, the sectors we know and where our expertise ends.**
 
