@@ -52,3 +52,5 @@ The monitoring half of the legacy page is fully duplicated. The onboarding half 
 ## Decision
 
 Distinct slot, duplicate copy (file 05). Keep the URL; rebuild it as the KYC / onboarding page with a full package. Strip the monitoring and SAR material. Delete the dead `data/services.ts` copy now. Nothing registered; nothing outside this folder edited.
+
+**Update (8 December 2026, later the same day):** the full package was built and the page registered as a content page at the same URL; see README and file 10.

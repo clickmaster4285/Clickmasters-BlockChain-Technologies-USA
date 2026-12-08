@@ -14,6 +14,8 @@
 
 **Decision:** keep `/service/crypto-exchange-kyc-aml`. No redirect. Full package next (README "What a full package should target"). Not registered here.
 
+**Update (8 December 2026, later the same day):** the full package was built and the page registered as a content page at the same URL; see README and file 10.
+
 ## 2. Related pages
 
 | Page | Overlap with the legacy copy | Resolution |
