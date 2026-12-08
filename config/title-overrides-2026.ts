@@ -462,6 +462,8 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Blockchain Development in Winston-Salem | Clickmasters",
   "/service/blockchain-development-publishing-ebooks":
     "Blockchain for Publishing and eBooks | Clickmasters",
+  "/service/blockchain-development-pharmaceutical":
+    "Pharmaceutical Blockchain for DSCSA & GMP | Clickmasters",
   "/service/blockchain-development-real-estate-agents":
     "Blockchain for Real Estate Agents & Brokers | Clickmasters",
   "/service/blockchain-private-equity-venture-capital":

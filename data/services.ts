@@ -2890,57 +2890,6 @@ const rawServices: RawService[] = [
   },
   {
     title:
-      "Blockchain for Pharmaceutical Manufacturers — GMP and CMC Data Integrity",
-    slug: "blockchain-development-pharmaceutical",
-    url: "/blockchain-development-pharmaceutical/",
-    schema: ["Service", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/enterprise-blockchain-pharmaceutical/",
-      "/enterprise-blockchain-solutions/",
-      "/blockchain-regulatory-compliance-us/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "GMP Data Integrity (FDA 21 CFR Part 11)",
-        content:
-          "Pharmaceutical manufacturers face unique blockchain applications beyond DSCSA distribution compliance: GMP data integrity, CMC documentation, and clinical supply chain management.",
-      },
-      {
-        type: "text",
-        heading: "FDA's ALCOA+ principles",
-        content:
-          "**Attributable:** Every blockchain transaction is signed by the submitting party's cryptographic key. Who submitted what, when, is mathematically verifiable. **Contemporaneous:** Blockchain timestamps are immutable and cannot be backdated. **Original:** Blockchain records cannot be altered after submission. **Accurate:** Cryptographic hashing ensures content matches what was submitted.",
-      },
-      {
-        type: "code",
-        heading: "GMP Batch Record on Blockchain",
-        language: "solidity",
-        content:
-          '// GMP Batch Record on Blockchain\ncontract GMPBatchRecord {\n  \n    struct BatchRecord {\n        string  productCode;\n        string  batchNumber;\n        address responsible;     // Manufacturing site\'s blockchain address\n        bytes32 batchDocHash;    // IPFS hash of full batch record\n        uint256 manufacturingDate;\n        string  status;          // "RELEASED", "QUARANTINED", "REJECTED"\n        bytes32[] testResultHashes; // Individual test result hashes\n    }\n  \n    mapping(bytes32 => BatchRecord) public batches;\n  \n    // Manufacturing records batch completion\n    function recordBatchCompletion(\n        string calldata batchNumber,\n        string calldata productCode,\n        bytes32 batchDocHash\n    ) external onlyManufacturing returns (bytes32 batchId) {\n      \n        batchId = keccak256(abi.encodePacked(productCode, batchNumber));\n        batches[batchId].productCode = productCode;\n        batches[batchId].batchNumber = batchNumber;\n        batches[batchId].responsible = msg.sender;\n        batches[batchId].batchDocHash = batchDocHash;\n        batches[batchId].manufacturingDate = block.timestamp;\n        batches[batchId].status = "PENDING_QA";\n      \n        emit BatchRecorded(batchId, batchNumber, productCode);\n    }\n  \n    // QA releases or rejects batch\n    function updateBatchStatus(\n        bytes32 batchId,\n        string calldata newStatus,\n        bytes32 qaDocHash\n    ) external onlyQA {\n        batches[batchId].status = newStatus;\n        batches[batchId].testResultHashes.push(qaDocHash);\n      \n        emit BatchStatusUpdated(batchId, newStatus, msg.sender);\n    }\n  \n    event BatchRecorded(bytes32 batchId, string batchNumber, string productCode);\n    event BatchStatusUpdated(bytes32 batchId, string status, address qa);\n}',
-      },
-      {
-        type: "text",
-        heading: "CMC (Chemistry, Manufacturing, Controls) Documentation",
-        content:
-          "CMC is the section of drug applications covering manufacturing process, specifications, and controls. FDA requires any changes to CMC be reported (prior approval supplement, changes being effected, or annual report depending on change impact). Blockchain application: Version-controlled CMC documentation with cryptographic change records. Every document version is recorded with: who made the change, when, what changed (hash of delta), and regulatory reporting status.",
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "Can blockchain replace our Laboratory Information Management System (LIMS)?",
-        answer:
-          "No — blockchain is not a LIMS replacement. It is a layer on top of your LIMS providing immutable audit trail. Your LIMS stores the detailed test data; the blockchain records that a specific test result (identified by hash) was submitted by a specific analyst at a specific time. The two systems are complementary.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
       "Cosmos SDK Appchain Development — Building Your Own Application-Specific Blockchain",
     slug: "cosmos-sdk-appchain-development",
     url: "/cosmos-sdk-appchain-development/",

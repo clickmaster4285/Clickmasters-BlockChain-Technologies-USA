@@ -323,6 +323,8 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Blockchain consulting for banks and credit unions: digital asset strategy, OCC and GENIUS Act readiness, custody, tokenized deposits and vendor diligence.",
   "/service/blockchain-development-real-estate-agents":
     "Blockchain for real estate agents and brokerages: earnest money records, signed wire instructions, agreement trails and commission splits under state law.",
+  "/service/blockchain-development-pharmaceutical":
+    "Pharmaceutical blockchain development for DSCSA: package-level tracing, product verification, saleable returns, suspect product records and GMP data.",
 
   /* Smart contract audit cluster (distinct intents) ------------------- */
   "/tools/smart-contract-security-checklist":
