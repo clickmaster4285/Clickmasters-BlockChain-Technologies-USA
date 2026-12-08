@@ -63,7 +63,7 @@ A biometric prompt that only hides the app's home screen protects nothing once t
 
 ## Passkeys as Smart Account Signers
 
-A passkey is a WebAuthn credential: a P-256 key pair created by the device or a password manager for one website or app. WebAuthn Level 3 became a W3C Recommendation on 25 August 2026 ([W3C](https://www.w3.org/TR/webauthn-3/)). ERC-4337 leaves signature checking to each account ("the `signature` field usage is not defined by the protocol, but by the Smart Contract Account implementation", [ERC-4337](https://eips.ethereum.org/EIPS/eip-4337)), so a smart account can accept a passkey signature as its owner's approval.
+A passkey is a WebAuthn credential: a P-256 key pair created by the device or a password manager for one website or app. WebAuthn Level 3 became a W3C Recommendation on 25 August 2026 ([W3C](https://www.w3.org/TR/webauthn-3/)). ERC-4337 leaves signature checking to each account ("the `signature` field usage is not defined by the protocol, but by the Smart Contract Account implementation", [ERC-4337](https://eips.ethereum.org/EIPS/eip-4337)), so a smart account can accept a passkey signature as its owner's approval. Fee sponsorship, batching and session keys for the same account are part of our [smart account wallet development](/service/crypto-wallet-development) work.
 
 What has to be right in the contract:
 
