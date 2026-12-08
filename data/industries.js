@@ -2096,7 +2096,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Mechanism: the cedant records ceded premium and losses per treaty as structured entries, and the reinsurer and broker confirm or query each entry on the same record, using ACORD data standards where they apply. Settlement status and collateral movements are recorded against the same treaty. Outcome: both sides work from one record of what was ceded and paid, so queries are raised on individual entries during the period instead of at quarter-end. B3i built this pattern for catastrophe excess-of-loss contracts and the technology worked; it closed for lack of volume. A reinsurance network needs brokers and reinsurers committed before the build, and pilots should line up with renewal dates such as 1 January and 1 June. Our page on [enterprise blockchain for insurance](/service/enterprise-blockchain-insurance) covers the settlement architecture in more depth."
+        text: "Mechanism: the cedant records ceded premium and losses per treaty as structured entries, and the reinsurer and broker confirm or query each entry on the same record, using ACORD data standards where they apply. Settlement status and collateral movements are recorded against the same treaty. Outcome: both sides work from one record of what was ceded and paid, so queries are raised on individual entries during the period instead of at quarter-end. B3i built this pattern for catastrophe excess-of-loss contracts and the technology worked; it closed for lack of volume. A reinsurance network needs brokers and reinsurers committed before the build, and pilots should line up with renewal dates such as 1 January and 1 June."
       },
       {
         type: "subheading",

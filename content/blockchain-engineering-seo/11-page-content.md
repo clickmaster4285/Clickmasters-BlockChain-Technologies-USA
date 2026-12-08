@@ -57,7 +57,7 @@ Each track below has its own detailed page. Use this table to find yours, then r
 | Share one record across companies, suppliers or regulators | Enterprise blockchain development | [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions) |
 | Connect contracts to prices, APIs, ERP or other systems | Blockchain integration | [Blockchain oracle integration](/process/blockchain-oracle-integration) |
 
-If you are not sure any of these fit, start with [blockchain consulting](/service/blockchain-consulting) or our guide to [when to use blockchain over a database](/service/blockchain-vs-traditional-database). Sometimes the right answer is a conventional system, and we will say so.
+If you are not sure any of these fit, start with [blockchain consulting](/service/blockchain-consulting) or our guide to [when to use blockchain over a database](/comparison/blockchain-vs-traditional-database). Sometimes the right answer is a conventional system, and we will say so.
 
 ### Blockchain development
 

@@ -37,7 +37,7 @@ Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On 
 
 ## Should Your Startup Build On-Chain at All?
 
-A blockchain earns its cost when several parties who do not trust each other need the same record, when users must hold an asset without depending on you, or when other applications must be able to use your contracts without asking. If none of those is true, a conventional app is faster and cheaper. Our page on [when to use blockchain over a database](/service/blockchain-vs-traditional-database) goes deeper.
+A blockchain earns its cost when several parties who do not trust each other need the same record, when users must hold an asset without depending on you, or when other applications must be able to use your contracts without asking. If none of those is true, a conventional app is faster and cheaper. Our page on [when to use blockchain over a database](/comparison/blockchain-vs-traditional-database) goes deeper.
 
 | Your product needs… | On-chain? | What to build first |
 |---|---|---|

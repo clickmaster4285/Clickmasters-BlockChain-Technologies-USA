@@ -28,7 +28,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 ## What Our Blockchain Architecture Design Covers
 
-This page is for teams that have decided a blockchain belongs in the product and now need to design it. If you are still deciding whether to use a blockchain at all, or which vendor to hire, start with our [blockchain consulting](/service/blockchain-consulting) service or our guide to [when a blockchain beats a database](/service/blockchain-vs-traditional-database).
+This page is for teams that have decided a blockchain belongs in the product and now need to design it. If you are still deciding whether to use a blockchain at all, or which vendor to hire, start with our [blockchain consulting](/service/blockchain-consulting) service or our guide to [when a blockchain beats a database](/comparison/blockchain-vs-traditional-database).
 
 An architecture engagement covers:
 

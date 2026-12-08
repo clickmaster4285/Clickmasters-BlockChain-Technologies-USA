@@ -291,7 +291,7 @@ Costs rise with the value at risk, the number of chains and integrations, custod
 - [Blockchain solutions by use case](/solution) and [blockchain platforms compared](/technologies) to explore your options.
 - [Hire blockchain developers](/hire) for dedicated engineers and teams.
 - [DeFi protocol security](/process/defi-protocol-security) for attack patterns specific to DeFi.
-- [Blockchain vs a traditional database](/service/blockchain-vs-traditional-database) if you are still deciding whether you need a blockchain.
+- [Blockchain vs a traditional database](/comparison/blockchain-vs-traditional-database) if you are still deciding whether you need a blockchain.
 
 ## Frequently Asked Questions
 

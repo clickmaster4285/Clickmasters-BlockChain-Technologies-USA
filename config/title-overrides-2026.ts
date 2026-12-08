@@ -494,10 +494,6 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Blockchain for Private Equity & VC | Clickmasters",
   "/service/blockchain-regenerative-agriculture":
     "Blockchain for Regenerative Agriculture | Clickmasters",
-  "/service/blockchain-vs-traditional-database":
-    "When to Use Blockchain Over a Database | Clickmasters",
-  "/service/complete-blockchain-services-overview":
-    "Blockchain Services Overview | Clickmasters",
   "/service/crypto-exchange-customer-support":
     "Crypto Exchange Customer Support Systems | Clickmasters",
   "/service/defi-development-company":

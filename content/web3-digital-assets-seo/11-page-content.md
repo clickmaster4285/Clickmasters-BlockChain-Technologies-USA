@@ -245,7 +245,7 @@ What moves the price most:
 
 ## Five Questions to Answer Before You Build
 
-1. **Does the asset need a blockchain?** Only if others must verify or move it without trusting you. See [when to use blockchain over a database](/service/blockchain-vs-traditional-database).
+1. **Does the asset need a blockchain?** Only if others must verify or move it without trusting you. See [when to use blockchain over a database](/comparison/blockchain-vs-traditional-database).
 2. **Is it a security?** If it represents ownership, income or debt, assume so until counsel says otherwise.
 3. **Who holds the keys?** That decides custody, audit scope and licensing.
 4. **How will holders exit?** Name the market, redemption process or buyer before launch.

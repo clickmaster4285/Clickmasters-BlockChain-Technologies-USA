@@ -72,6 +72,11 @@
     "/calculators/tools-blockchain-development-cost-estimator": "/calculators/blockchain-development-cost-estimator",
     "/calculators/tools-defi-launch-checklist": "/calculators/defi-launch-checklist",
     "/calculators/tools-nft-launch-cost-calculator": "/calculators/nft-launch-cost-calculator",
-    "/service/blockchain-insurance-claims-processing": "/industries/blockchain-development-insurance"
+    "/service/blockchain-insurance-claims-processing": "/industries/blockchain-development-insurance",
+    "/service/blockchain-vs-traditional-database": "/comparison/blockchain-vs-traditional-database",
+    "/service/defi-stablecoin-mechanics": "/service/defi-stablecoin-mechanisms",
+    "/service/complete-blockchain-services-overview": "/service",
+    "/service/enterprise-blockchain-insurance": "/industries/blockchain-development-insurance",
+    "/service/hire-solidity-developer": "/hire/hire-solidity-developer"
   }
 }
