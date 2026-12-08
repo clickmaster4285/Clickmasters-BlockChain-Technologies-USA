@@ -22,7 +22,7 @@ const locations = [
       "Building blockchain systems since 2014",
       "1,000+ projects",
       "NYDFS BitLicense–aware",
-      "SEC-compliant tokenization",
+      "Tokenization built around SEC offering exemptions",
     ],
     content: [
       {
@@ -47,7 +47,7 @@ const locations = [
       },
       {
         type: "paragraph",
-        text: "Fractional ownership platforms for Manhattan and outer-borough commercial properties. SEC Regulation D compliant. Automated distributions.",
+        text: "Fractional ownership platforms for Manhattan and outer-borough commercial properties. Designed to support SEC Regulation D offerings structured by your securities counsel. Automated distributions.",
       },
       {
         type: "heading",

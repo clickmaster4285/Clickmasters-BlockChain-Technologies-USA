@@ -96,7 +96,7 @@ const displayNames: Record<string, string> = {
   "bnb-chain-development": "BNB Chain",
   "avalanche-blockchain-development": "Avalanche",
   "cosmos-blockchain-development": "Cosmos SDK",
-  "immutable-x-development": "Immutable X",
+  "immutable-x-development": "Immutable zkEVM",
   "polkadot-development": "Polkadot",
 };
 

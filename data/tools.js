@@ -250,7 +250,7 @@ export const tools = [
       {
         type: "list",
         items: [
-          "WalletConnect 2.0 integration working (test with 5 different wallets)",
+          "WalletConnect (Reown AppKit) integration working (test with 5 different wallets)",
           "Allowlist proof generation working",
           "Live supply counter updating correctly",
           "Gas estimation showing before signing",

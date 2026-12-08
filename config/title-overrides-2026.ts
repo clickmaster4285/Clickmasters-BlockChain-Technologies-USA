@@ -8,6 +8,8 @@
  * scripts/check-titles.cjs. Takes precedence over config/title-overrides.ts.
  */
 export const TITLE_OVERRIDES_2026: Record<string, string> = {
+  "/technologies/immutable-x-development":
+    "Immutable X Migration & Immutable zkEVM | Clickmasters",
   "/about":
     "About Us: Blockchain Engineers Since 2014 | Clickmasters",
   "/partners/blockchain-partner-alchemy":

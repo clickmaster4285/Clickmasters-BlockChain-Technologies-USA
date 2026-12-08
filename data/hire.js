@@ -315,7 +315,7 @@ export const resources = [
       },
     ],
     cta: {
-      title: "Ready to Set Up Your Compliant Exchange?",
+      title: "Ready to Set Up Your US Exchange?",
       description: "Let's navigate US exchange compliance together.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Explore Our Exchange Services",
@@ -1107,7 +1107,7 @@ export const resources = [
     faqs: [],
     cta: {
       title: "Ready to Hire a Security Token Developer?",
-      description: "Let's build your compliant tokenization platform.",
+      description: "Let's build your tokenization platform.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Explore Our Tokenization Services",
     },
@@ -1257,7 +1257,7 @@ export const resources = [
       {
         question: "Is HIPAA compatible with blockchain?",
         answer:
-          "HIPAA does not require data to be stored off-chain — the HIPAA Safe Harbor standard for de-identification can be applied to data stored on-chain. Most healthcare blockchain implementations store only hashes of PHI on-chain (not the PHI itself), with encrypted PHI stored off-chain in HIPAA-compliant systems. This satisfies both HIPAA and blockchain immutability requirements.",
+          "HIPAA does not require data to be stored off-chain — the HIPAA Safe Harbor standard for de-identification can be applied to data stored on-chain. Most healthcare blockchain implementations store only hashes of PHI on-chain (not the PHI itself), with encrypted PHI stored off-chain in systems covered by the organization's HIPAA safeguards and business associate agreements. This design is meant to support HIPAA obligations while keeping PHI off an immutable ledger; whether a deployment meets HIPAA is decided by the covered entity and its counsel.",
       },
     ],
     cta: {
@@ -1546,7 +1546,7 @@ export const resources = [
     cta: {
       title: "Ready to Tokenize Real Estate?",
       description:
-        "Let's build your SEC-compliant real estate tokenization platform.",
+        "Let's build your real estate tokenization platform.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Explore Our Real Estate Services",
     },
@@ -2098,7 +2098,7 @@ export const resources = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Web3 development roles: Smart contract developer ($130–$350/hr), Web3 front-end (React/wagmi/viem, $100–$220/hr), The Graph/indexing ($100–$180/hr), Web3 back-end (Node.js/Go, $120–$250/hr), DevOps ($120–$220/hr). Hardest skills to find: WalletConnect 2.0 + wagmi expertise, The Graph subgraph development, Account abstraction (ERC-4337), Social login wallet integration. Full 3-person Web3 team monthly cost: $42,000–$77,000.",
+        text: "Web3 development roles: Smart contract developer ($130–$350/hr), Web3 front-end (React/wagmi/viem, $100–$220/hr), The Graph/indexing ($100–$180/hr), Web3 back-end (Node.js/Go, $120–$250/hr), DevOps ($120–$220/hr). Hardest skills to find: WalletConnect (Reown AppKit) + wagmi expertise, The Graph subgraph development, Account abstraction (ERC-4337), Social login wallet integration. Full 3-person Web3 team monthly cost: $42,000–$77,000.",
       },
       {
         type: "heading",
@@ -2126,7 +2126,7 @@ export const resources = [
       },
       {
         type: "heading",
-        text: "WalletConnect 2.0 + wagmi expertise:",
+        text: "WalletConnect (Reown AppKit) + wagmi expertise:",
       },
       {
         type: "paragraph",

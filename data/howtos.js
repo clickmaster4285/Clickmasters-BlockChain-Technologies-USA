@@ -2060,7 +2060,7 @@ myth analyze src/MyToken.sol`,
       {
         type: "list",
         items: [
-          "Multi-sig for parameter changes (Gnosis Safe, 3-of-5 minimum)",
+          "Multi-sig for parameter changes (Safe, 3-of-5 minimum)",
           "Timelock for code upgrades (48+ hours minimum)",
           "On-chain governance (if decentralized) — Governor + TimelockController",
         ],
@@ -2224,7 +2224,7 @@ myth analyze src/MyToken.sol`,
       },
       {
         type: "paragraph",
-        text: "Regulation D, Rule 506(b): Up to unlimited capital from accredited investors. No general solicitation (cannot advertise publicly). Fastest to close. Most common for real estate tokenization. Minimum investment can be as low as $1. Tokens restricted for 12 months.",
+        text: "Regulation D, Rule 506(b): Unlimited capital from accredited investors, plus up to 35 non-accredited investors who meet a sophistication test (which brings extra disclosure duties). No general solicitation (cannot advertise publicly). Fastest to close. Most common for real estate tokenization. The rule sets no minimum investment; the issuer sets it, usually in the thousands of dollars. Tokens are restricted securities and generally cannot be resold for 12 months.",
       },
       {
         type: "paragraph",
@@ -2382,7 +2382,7 @@ myth analyze src/MyToken.sol`,
     cta: {
       title: "Ready to Tokenize Your Real Estate?",
       description:
-        "Get expert guidance on tokenizing real estate with SEC-compliant structure.",
+        "Get expert guidance on tokenizing real estate, with an offering structure set by your securities counsel.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Real Estate Tokenization Guide",
     },
@@ -2537,7 +2537,7 @@ myth analyze src/MyToken.sol`,
     cta: {
       title: "Ready to Start Your Crypto Exchange?",
       description:
-        "Get expert guidance on building a US-compliant crypto exchange.",
+        "Get expert guidance on building a crypto exchange designed to support US registration, licensing and AML requirements.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Exchange Startup Guide",
     },
@@ -2858,7 +2858,19 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
     content: [
       {
         type: "featuredAnswer",
-        text: "Creating a DAO requires: Legal structure (Wyoming DAO LLC recommended, $2,000–$8,000), Governance token (ERC-20 with ERC20Votes, 15-25% core team, 30-50% treasury), OpenZeppelin Governor contracts, Gnosis Safe treasury, and governance interface (Tally or custom). Total cost: $80,000–$174,000. Quorum should be set at 4-6% of total supply.",
+        text: "Creating a DAO requires: Legal structure (Wyoming DAO LLC recommended, $2,000–$8,000), Governance token (ERC-20 with ERC20Votes, 15-25% core team, 30-50% treasury), OpenZeppelin Governor contracts, Safe treasury, and governance interface (Tally or custom). Total cost: $80,000–$174,000. Quorum should be set at 4-6% of total supply.",
+      },
+      {
+        type: "heading",
+        text: "Before You Start: Define What the DAO Controls",
+      },
+      {
+        type: "paragraph",
+        text: "The fundamental question: what decisions does the DAO make, and what assets or protocol parameters does it control? A DAO that controls nothing is governance theater. A DAO that controls a $50M treasury with a 1% quorum requirement is a governance attack target.",
+      },
+      {
+        type: "paragraph",
+        text: "Define: what protocol parameters can be changed by governance vote (fee rates, collateral factors, emission rates)? What treasury actions require a vote (grant allocations, investment decisions)? What requires unanimous or supermajority consent (code upgrades, emergency pauses)?",
       },
       {
         type: "heading",
@@ -2890,11 +2902,23 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       },
       {
         type: "paragraph",
+        text: "Cayman Foundation:",
+      },
+      {
+        type: "paragraph",
+        text: "Common for DeFi protocols: provides legal personality and limits member liability.",
+      },
+      {
+        type: "paragraph",
         text: "Traditional Delaware LLC (if DAO is not primary governance mechanism):",
       },
       {
         type: "paragraph",
         text: "For DAOs that want maximum legal flexibility. More expensive to administer; does not natively recognize on-chain governance as binding.",
+      },
+      {
+        type: "paragraph",
+        text: "Legal counsel is required for DAO legal structuring. The tax treatment of DAO treasury income and token distributions is also legally complex.",
       },
       {
         type: "heading",
@@ -2919,6 +2943,10 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       },
       {
         type: "paragraph",
+        text: "The critical risk: if the core team holds more than a third of voting power, the DAO is not decentralized. It is centralized governance with a decentralized aesthetic. Design the distribution so no single party can block or force governance outcomes.",
+      },
+      {
+        type: "paragraph",
         text: "Vote delegation: All tokens are delegated before they can be used in governance (prevents snapshot manipulation). New token holders receive a prompt to delegate — either to themselves or to a delegate they trust.",
       },
       {
@@ -2935,7 +2963,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
           "ERC-20 governance token with ERC20Votes",
           "OpenZeppelin Governor contract (configurable: voting period, quorum, proposal threshold, vote delay)",
           "TimelockController (mandatory delay between vote passing and execution — minimum 48 hours)",
-          "Gnosis Safe treasury (holds DAO funds, executions triggered by Governor after timelock)",
+          "Safe treasury (holds DAO funds, executions triggered by Governor after timelock)",
         ],
       },
       {
@@ -2957,11 +2985,11 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       },
       {
         type: "paragraph",
-        text: "Gnosis Safe multi-sig controlled by the Governor contract (after timelock). Initial setup: Guardian multi-sig (3-of-5 founding members) retains emergency veto during the first 6–12 months — transitions to full on-chain governance as the protocol matures.",
+        text: "Safe multi-sig controlled by the Governor contract (after timelock). Initial setup: Guardian multi-sig (3-of-5 founding members) retains emergency veto during the first 6–12 months — transitions to full on-chain governance as the protocol matures.",
       },
       {
         type: "paragraph",
-        text: "Token allocation to treasury: Transfer team-designated treasury tokens to the Gnosis Safe immediately at launch.",
+        text: "Token allocation to treasury: Transfer team-designated treasury tokens to the Safe immediately at launch.",
       },
       {
         type: "heading",
@@ -2986,7 +3014,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
           ["Wyoming DAO LLC formation (legal)", "$2,000–$8,000"],
           ["Governance token + Governor + Timelock", "$35,000–$70,000"],
           ["Smart contract audit", "$20,000–$40,000"],
-          ["Gnosis Safe setup", "$3,000–$6,000"],
+          ["Safe multi-sig setup", "$3,000–$6,000"],
           ["Custom governance UI", "$20,000–$50,000"],
           ["Total", "$80,000–$174,000"],
         ],
@@ -3003,6 +3031,11 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
         question: "Can a DAO own property or enter contracts?",
         answer:
           "A Wyoming DAO LLC can own property and enter contracts under its LLC name. An unincorporated DAO cannot — all contracts would be with individual members personally.",
+      },
+      {
+        question: "How do we prevent governance attacks?",
+        answer:
+          "Timelock delay (gives time to detect malicious proposals before execution), quorum requirements (attacks require significant token acquisition), vote delegation (allows passive holders to delegate to active community members), and guardian veto (emergency cancel for clearly malicious proposals, removed once governance is established).",
       },
     ],
 
@@ -3114,7 +3147,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       {
         type: "list",
         items: [
-          "HSM (Hardware Security Module): Keys generated and stored in FIPS 140-2 Level 3+ certified hardware. AWS CloudHSM or on-premise Thales Luna. Never exposed to software.",
+          "HSM (Hardware Security Module): Keys generated and stored in FIPS 140-3 Level 3 validated hardware (or a FIPS 140-2 Level 3 module still within its validation). AWS CloudHSM or on-premise Thales Luna. Never exposed to software.",
           "MPC (Multi-Party Computation) alternative: Fireblocks, Curv (now part of PayPal), or Sepior. Key shares distributed between parties — no single complete key exists.",
         ],
       },
@@ -3162,7 +3195,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       {
         question: "Should I build or use WalletConnect?",
         answer:
-          "For a custom wallet app that users will use to interact with dApps: integrate WalletConnect 2.0. Without WalletConnect, your wallet cannot connect to any external dApp — severely limiting its utility.",
+          "For a custom wallet app that users will use to interact with dApps: integrate WalletConnect (Reown WalletKit, the wallet-side SDK; Reown is the September 2024 rebrand of WalletConnect Inc.). Without WalletConnect, your wallet cannot connect to any external dApp — severely limiting its utility.",
       },
     ],
 
@@ -3403,7 +3436,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       },
       {
         type: "paragraph",
-        text: "Deploy to mainnet. Distribute to team (locked vesting contract), investors (separate vesting contracts per investor with their specific terms), treasury (Gnosis Safe multi-sig), and community allocation (airdrop or sale).",
+        text: "Deploy to mainnet. Distribute to team (locked vesting contract), investors (separate vesting contracts per investor with their specific terms), treasury (Safe multi-sig), and community allocation (airdrop or sale).",
       },
       {
         type: "heading",
@@ -3439,7 +3472,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
     cta: {
       title: "Ready to Launch Your Token?",
       description:
-        "Get expert guidance on launching your token with SEC-compliant structure.",
+        "Get expert guidance on launching your token, with the legal structure set by your securities counsel.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Token Launch Checklist",
     },
@@ -3468,7 +3501,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
     credibility: [
       "Full-stack Web3 architecture",
       "The Graph integration",
-      "WalletConnect v2",
+      "WalletConnect (Reown AppKit)",
       "12-32 week timeline",
     ],
 
@@ -3515,7 +3548,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       },
       {
         type: "paragraph",
-        text: "Step 4: Build the React front-end. Install wagmi, viem, WalletConnect v2. Set up providers and chain configuration. Build components that read from The Graph via GraphQL and write to contracts via wagmi hooks.",
+        text: "Step 4: Build the React front-end. Install wagmi, viem and WalletConnect (Reown AppKit). Set up providers and chain configuration. Build components that read from The Graph via GraphQL and write to contracts via wagmi hooks.",
       },
       {
         type: "paragraph",
@@ -3538,7 +3571,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
           "Wallet onboarding: Magic Link or Privy (social login)",
           "Node provider: Alchemy + Infura (fallback)",
           "Monitoring: Tenderly",
-          "Admin: Gnosis Safe multi-sig",
+          "Admin: Safe multi-sig",
         ],
       },
     ],
@@ -4290,7 +4323,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       },
       {
         type: "paragraph",
-        text: "Set up on-chain monitoring: Tenderly or OpenZeppelin Defender for real-time transaction monitoring and alert conditions. Configure alerts for unusual activity patterns, admin function calls, and state changes above threshold values.",
+        text: "Set up on-chain monitoring: Tenderly or the open-source OpenZeppelin Monitor (OpenZeppelin retired its hosted Defender service on 1 July 2026) for real-time transaction monitoring and alert conditions. Configure alerts for unusual activity patterns, admin function calls, and state changes above threshold values.",
       },
       {
         type: "heading",
@@ -4774,7 +4807,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
     cta: {
       title: "Ready to Tokenize Your Real Estate?",
       description:
-        "Get expert guidance on tokenizing real estate with SEC-compliant structure.",
+        "Get expert guidance on tokenizing real estate, with an offering structure set by your securities counsel.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Real Estate Tokenization Guide",
     },
@@ -4911,159 +4944,9 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
     cta: {
       title: "Ready to Start Your Crypto Exchange?",
       description:
-        "Get expert guidance on building a US-compliant crypto exchange.",
+        "Get expert guidance on building a crypto exchange designed to support US registration, licensing and AML requirements.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Exchange Startup Guide",
-    },
-  },
-  {
-    id: 30,
-    slug: "how-to-create-dao",
-    title:
-      "How to Create a DAO — Technical and Governance Guide",
-    excerpt:
-      "A complete guide to creating a DAO — technical architecture, legal structure, governance token design, and smart contract implementation.",
-    category: "How-To Guide",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "14 min read",
-    image: "/assets/how-to-create-dao.webp",
-
-    hero: {
-      badge: "HOW-TO",
-      title:
-        "How to Create a DAO — Technical Architecture, Legal Structure, and Governance Design",
-      description:
-        "A DAO is not a Discord server with a governance token. It is an economic entity with on-chain decision-making authority and a treasury. Here is how to build one that works — technically and legally — in the US regulatory environment.",
-    },
-
-    credibility: [
-      "Technical architecture",
-      "Legal structure guidance",
-      "Governance token design",
-      "Cost breakdown: $50,000–$110,000",
-    ],
-
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Creating a DAO requires 5 steps: Define what the DAO actually controls, Design the governance token (15-25% core team, 40-60% treasury, 4-year vesting), Choose a governance framework (Governor Bravo, Snapshot, or OpenZeppelin Governor), Build the smart contract suite (Governance token + Governor + TimelockController + Treasury), and Establish legal structure (Wyoming DAO LLC, Cayman Foundation, or Marshall Islands DAO LLC). Smart contract suite cost: $50,000–$110,000 including audit.",
-      },
-      {
-        type: "heading",
-        text: "Step 1: Define What the DAO Actually Controls",
-      },
-      {
-        type: "paragraph",
-        text: "The fundamental question: what decisions does the DAO make, and what assets or protocol parameters does it control? A DAO that controls nothing is a governance theater. A DAO that controls a $50M treasury with a 1% quorum requirement is a governance attack target.",
-      },
-      {
-        type: "paragraph",
-        text: "Define: what protocol parameters can be changed by governance vote (fee rates, collateral factors, emission rates)? What treasury actions require a vote (grant allocations, investment decisions)? What requires unanimous or supermajority consent (code upgrades, emergency pauses)?",
-      },
-      {
-        type: "heading",
-        text: "Step 2: Design the Governance Token",
-      },
-      {
-        type: "paragraph",
-        text: "Token distribution determines governance power. Common distributions:",
-      },
-      {
-        type: "list",
-        items: [
-          "Core team / founders: 15–25% (with 4-year vesting, 1-year cliff)",
-          "Investors: 10–20% (with vesting)",
-          "Protocol treasury / DAO: 40–60% (for grants, liquidity mining, future emissions)",
-          "Community / airdrop: 10–20%",
-        ],
-      },
-      {
-        type: "paragraph",
-        text: "The critical risk: if the core team holds >33% of voting power, the DAO is not decentralized — it is centralized governance with a decentralized aesthetic. Design the distribution to ensure no single party can block or force governance outcomes.",
-      },
-      {
-        type: "heading",
-        text: "Step 3: Choose a Governance Framework",
-      },
-      {
-        type: "paragraph",
-        text: "Governor Bravo (Compound-style): On-chain governance with proposal, voting, timelock, and execution. Well-audited, widely forked, trusted by institutional participants. Suitable for most DeFi protocols and DAOs.",
-      },
-      {
-        type: "paragraph",
-        text: "Snapshot (off-chain): Gasless voting using token balances at a snapshot block. Cheaper, more accessible, but not trustlessly on-chain — a multisig executes approved proposals. Suitable for early-stage DAOs or for signaling votes before formal on-chain governance.",
-      },
-      {
-        type: "paragraph",
-        text: "OpenZeppelin Governor: Flexible, audited Governor implementation with pluggable vote counting, quorum, and timelock. Our recommended starting point for new DAOs.",
-      },
-      {
-        type: "heading",
-        text: "Step 4: Build the Smart Contract Suite",
-      },
-      {
-        type: "paragraph",
-        text: "Governance token contract: ERC-20 with vote delegation (OpenZeppelin's ERC20Votes extension).",
-      },
-      {
-        type: "paragraph",
-        text: "Governor contract: Proposal creation, voting period, quorum enforcement, and execution logic.",
-      },
-      {
-        type: "paragraph",
-        text: "TimelockController: Mandatory time delay between vote passing and execution — gives the community time to exit if a malicious proposal passes. Minimum 48 hours for non-emergency actions; 1–7 days for most protocols.",
-      },
-      {
-        type: "paragraph",
-        text: "Treasury: Multi-sig or DAO-governed treasury holding protocol assets. OpenZeppelin's Governor includes built-in treasury management.",
-      },
-      {
-        type: "heading",
-        text: "Step 5: Legal Structure",
-      },
-      {
-        type: "paragraph",
-        text: "A DAO without a legal wrapper is an unincorporated association in most US states — meaning members may have unlimited personal liability for the DAO's obligations. Options:",
-      },
-      {
-        type: "list",
-        items: [
-          "Wyoming DAO LLC: Wyoming passed DAO LLC legislation in 2021 — DAOs can register as LLCs with liability protection. Requires at least one member.",
-          "Cayman Foundation: Common for DeFi protocols — provides legal personality and limits member liability.",
-          "Marshall Islands DAO LLC: Similar to Wyoming, popular for decentralized protocols.",
-        ],
-      },
-      {
-        type: "paragraph",
-        text: "Legal counsel is required for DAO legal structuring. The tax treatment of DAO treasury income and token distributions is also legally complex.",
-      },
-    ],
-
-    faqs: [
-      {
-        question: "What quorum is appropriate for a DAO?",
-        answer:
-          "Low quorum (1–4%) is accessible but susceptible to governance attacks by large holders voting while most token holders are inactive. High quorum (10%+) risks proposal gridlock. Most established DAOs use 4–6% quorum with Snapshot-based signaling for pre-vote temperature checks.",
-      },
-      {
-        question: "How do we prevent governance attacks?",
-        answer:
-          "Timelock delay (gives time to detect malicious proposals before execution), quorum requirements (attacks require significant token acquisition), vote delegation (allows passive holders to delegate to active community members), and guardian veto (emergency cancel for clearly malicious proposals, removed once governance is established).",
-      },
-      {
-        question: "What does a DAO smart contract suite cost?",
-        answer:
-          "Governance token + Governor contract + TimelockController + treasury: $50,000–$110,000 including audit.",
-      },
-    ],
-
-    cta: {
-      title: "Ready to Create Your DAO?",
-      description:
-        "Get expert guidance on structuring, launching, and governing your DAO.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the DAO Creation Guide",
     },
   },
   {
@@ -5159,7 +5042,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       },
       {
         type: "paragraph",
-        text: "Mobile (non-custodial): React Native (cross-platform iOS/Android) with WalletConnect 2.0 for dApp connectivity. Native modules for secure enclave access. Ethers.js or viem for Ethereum, @solana/web3.js for Solana.",
+        text: "Mobile (non-custodial): React Native (cross-platform iOS/Android) with WalletConnect (Reown WalletKit) for dApp connectivity. Native modules for secure enclave access. Ethers.js or viem for Ethereum, @solana/web3.js for Solana.",
       },
       {
         type: "paragraph",
@@ -5458,7 +5341,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
     cta: {
       title: "Ready to Launch Your Token?",
       description:
-        "Get expert guidance on launching your token with SEC-compliant structure.",
+        "Get expert guidance on launching your token, with the legal structure set by your securities counsel.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Token Launch Checklist",
     },
@@ -5538,7 +5421,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       },
       {
         type: "paragraph",
-        text: "Wallet connection (WalletConnect 2.0 + wagmi hooks for EVM). Contract interaction via ethers.js or viem. The Graph integration for data queries. Wallet onboarding UX (non-MetaMask flow for mainstream users). Transaction confirmation UI. Error handling for every failure mode.",
+        text: "Wallet connection (WalletConnect (Reown AppKit) + wagmi hooks for EVM). Contract interaction via ethers.js or viem. The Graph integration for data queries. Wallet onboarding UX (non-MetaMask flow for mainstream users). Transaction confirmation UI. Error handling for every failure mode.",
       },
       {
         type: "paragraph",
@@ -6275,7 +6158,7 @@ mythril analyze src/LendingPool.sol --execution-timeout 900
     cta: {
       title: "Ready to Launch Your Token?",
       description:
-        "Get expert guidance on launching your token with SEC-compliant structure.",
+        "Get expert guidance on launching your token, with the legal structure set by your securities counsel.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Token Launch Checklist",
     },

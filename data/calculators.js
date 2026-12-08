@@ -186,11 +186,15 @@ export const calculators = [
     content: [
       {
         type: "featuredAnswer",
-        text: "DeFi yields range from 3.5% (ETH staking) to 40%+ (high-risk AMM LP positions). Lending protocol stablecoin yields: 4-9% APY. Risk-adjusted comparison: Aave USDC at 6% with 0.98 risk factor = 5.88% risk-adjusted APY; new protocol at 25% with 0.60 risk factor = 15% risk-adjusted APY. Compounding matters: $10,000 at 6% APY compounded daily for 2 years = $11,275.",
+        text: "In an illustrative mid-2025 snapshot (unsourced, not current rates), DeFi yields ranged from about 3.5% (ETH staking) to 40%+ (high-risk AMM LP positions), and lending protocol stablecoin yields from about 4-9% APY. Risk-adjusted comparison: Aave USDC at 6% with 0.98 risk factor = 5.88% risk-adjusted APY; new protocol at 25% with 0.60 risk factor = 15% risk-adjusted APY. Compounding matters: $10,000 at 6% APY compounded daily for 2 years = $11,275.",
       },
       {
         type: "heading",
-        text: "Yield Reference (as of Mid-2025)",
+        text: "Illustrative Yield Ranges (Mid-2025 Snapshot)",
+      },
+      {
+        type: "paragraph",
+        text: "The ranges below are an illustrative snapshot from mid-2025, not sourced or current rates. DeFi yields change daily with utilization, liquidity and incentives, so check each protocol's live dashboard before you rely on a number.",
       },
       {
         type: "heading",
@@ -198,7 +202,7 @@ export const calculators = [
       },
       {
         type: "table",
-        headers: ["Protocol", "Chain", "Current Range", "Risk Profile"],
+        headers: ["Protocol", "Chain", "Mid-2025 Range (Illustrative)", "Risk Profile"],
         rows: [
           ["Aave V3 (USDC)", "Arbitrum", "4–8% APY", "Low (blue chip)"],
           ["Compound V3 (USDC)", "Ethereum", "4–7% APY", "Low (blue chip)"],
@@ -215,7 +219,7 @@ export const calculators = [
         headers: [
           "Protocol",
           "Fee Tier",
-          "Typical APY",
+          "Mid-2025 APY (Illustrative)",
           "Impermanent Loss Risk",
         ],
         rows: [
@@ -230,7 +234,7 @@ export const calculators = [
       },
       {
         type: "table",
-        headers: ["Protocol", "Asset", "Current APY", "Risk"],
+        headers: ["Protocol", "Asset", "Mid-2025 APY (Illustrative)", "Risk"],
         rows: [
           ["Lido (stETH)", "ETH", "~3.5%", "Low (consensus layer)"],
           ["Rocket Pool (rETH)", "ETH", "~3.8%", "Low (decentralized)"],

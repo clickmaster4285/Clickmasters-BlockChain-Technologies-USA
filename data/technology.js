@@ -837,78 +837,78 @@ export const technologies = [
     id: 11,
     slug: "immutable-x-development",
     title:
-      "Immutable X Development — Zero-Gas NFT Gaming and Marketplace Infrastructure",
+      "Immutable X Migration and Immutable zkEVM Development — Moving Games and NFT Projects After the Immutable X Shutdown",
     excerpt:
-      "Immutable X is purpose-built for gaming and NFT applications: zero gas fees for NFT minting and trading, 9,000 TPS, Ethereum security via ZK-rollup.",
+      "Immutable X shut down on 11 February 2026 and remaining assets were migrated to Immutable zkEVM on 5–9 March 2026. We help gaming and NFT teams check what moved, replace Immutable X integrations and build on Immutable zkEVM.",
     category: "Technology",
     author: "ClickMasters Team",
-    date: "2025-06-23",
+    date: "2026-12-08",
     readTime: "4 min read",
     image: "/assets/immutable-x-development.webp",
     hero: {
       badge: "TECHNOLOGY",
       title:
-        "Immutable X Development — Zero-Gas NFT Gaming and Marketplace Infrastructure",
+      "Immutable X Migration and Immutable zkEVM Development — Moving Games and NFT Projects After the Immutable X Shutdown",
       description:
-        "Immutable X is purpose-built for gaming and NFT applications: zero gas fees for NFT minting and trading, 9,000 TPS, Ethereum security via ZK-rollup. We have been building on Immutable since its launch. For high-volume NFT gaming applications, it is our recommended chain.",
+        "Immutable X shut down on 11 February 2026, and Immutable migrated remaining funds to Immutable zkEVM between 5 and 9 March 2026 (source: Immutable's imx-migration-contracts repository on GitHub (github.com/immutable/imx-migration-contracts), checked December 2026). New work belongs on Immutable zkEVM. We help teams check migrated assets, replace Immutable X integrations and build new game contracts there.",
     },
     credibility: [
-      "Immutable since launch",
+      "Immutable X migration review",
+      "Immutable zkEVM contracts",
+      "Building blockchain systems since 2014",
       "1,000+ projects",
-      "Zero gas NFT",
-      "Gaming ecosystem",
     ],
     content: [
       {
         type: "featuredAnswer",
-        text: "Immutable X eliminates the primary UX barrier in blockchain gaming: gas fees. A game with 10,000 daily active users minting and trading NFTs on Ethereum mainnet would generate $50,000–$500,000 in daily gas costs borne by players. On Immutable X, NFT minting and trading is gas-free. The trade-off: Immutable X is a ZK-rollup — EVM compatible via Immutable zkEVM, but with specific constraints around contract types and ecosystem integrations.",
+        text: "Immutable X is closed. The chain shut down on 11 February 2026, which was also the last day for manual withdrawals, and Immutable migrated remaining funds to Immutable zkEVM between 5 and 9 March 2026. Withdrawals started on or before 11 February but not finalised on Ethereum are held separately by the bridge contract (source: Immutable's imx-migration-contracts repository on GitHub (github.com/immutable/imx-migration-contracts), checked December 2026). If your game or marketplace still depends on Immutable X APIs, SDKs or contracts, plan a migration; new builds should target Immutable zkEVM.",
       },
       {
         type: "heading",
-        text: "What Immutable X Provides",
+        text: "What an Immutable X Migration Covers",
+      },
+      {
+        type: "list",
+        items: [
+          "Asset check: confirm which tokens and NFTs moved to Immutable zkEVM in the March 2026 migration and which withdrawals are still held by the Ethereum bridge contract",
+          "Integration replacement: remove Immutable X API, SDK and marketplace calls and point wallets, indexers and order flows at Immutable zkEVM",
+          "Contract review: Immutable zkEVM is EVM-compatible, so game contracts are written in Solidity, but check Immutable's documentation for supported patterns and deployment rules first",
+          "Player wallets: Immutable Passport for login-based wallets, plus a plan for players who held assets in external wallets",
+          "Gas model: decide who pays gas for in-game actions and check Immutable's current documentation for sponsorship options",
+          "Exit plan: document how contracts and balances would move if the chain or a partner changes again",
+        ],
       },
       {
         type: "heading",
-        text: "Zero gas for NFT minting and trading:",
+        text: "Building New Games on Immutable zkEVM",
       },
       {
         type: "paragraph",
-        text: "The protocol covers gas costs for standard NFT operations. Players do not pay gas to mint game items, trade with other players, or list on the marketplace.",
-      },
-      {
-        type: "heading",
-        text: "9,000 TPS:",
-      },
-      {
-        type: "paragraph",
-        text: "Sufficient for large-scale gaming applications with thousands of simultaneous users performing on-chain actions.",
-      },
-      {
-        type: "heading",
-        text: "Immutable Passport:",
-      },
-      {
-        type: "paragraph",
-        text: "Account abstraction wallet (no seed phrase). Google or Apple authentication. Native to the Immutable ecosystem. For games that want to onboard non-crypto users: Immutable Passport provides the friction-free entry.",
+        text: "Immutable zkEVM is the chain Immutable now runs for games, with Immutable Passport as its player wallet. Choose it when you want Immutable's gaming tools and player ecosystem, and weigh the operator trust model and Immutable's roadmap the way you would for any chain run by a single company.",
       },
     ],
     faqs: [
       {
-        question: "Is Immutable X the same as Ethereum?",
+        question: "Is Immutable X still running?",
         answer:
-          "Immutable X uses Immutable zkEVM — EVM-compatible, but with specific differences in supported contract patterns and gas mechanics. Solidity contracts require review for zkEVM compatibility.",
+          "No. Immutable X shut down on 11 February 2026, and remaining funds were migrated to Immutable zkEVM between 5 and 9 March 2026, according to Immutable's imx-migration-contracts repository. Do not start new work on Immutable X.",
       },
       {
-        question: "How does Immutable X's revenue model work for game studios?",
+        question: "What happens to withdrawals that were in flight at the shutdown?",
         answer:
-          "Immutable charges a royalty fee on NFT trades (varies by agreement). Studios set their own game NFT pricing. The zero-gas model shifts transaction costs from players to the platform's revenue model — reducing player friction while maintaining studio economics.",
+          "Immutable's repository says withdrawals initiated on or before 11 February 2026 but not finalised on Ethereum are held by the bridge contract and are separate from the automated migration. Check Immutable's documentation and support channels for how to claim them.",
+      },
+      {
+        question: "Is Immutable zkEVM the same as Ethereum?",
+        answer:
+          "No. It is a separate EVM-compatible chain run for games. Solidity contracts and EVM tooling work, but review contracts against Immutable's documentation before deploying.",
       },
     ],
     cta: {
-      title: "Ready to Build on Immutable X?",
-      description: "Let's build your zero-gas gaming application.",
+      title: "Moving Off Immutable X or Building on Immutable zkEVM?",
+      description: "Let's review your migration and plan your next build.",
       primaryText: "Book a Free Strategy Call",
-      secondaryText: "Explore Our Immutable X Services",
+      secondaryText: "Explore Our GameFi Development Services",
     },
   },
   {

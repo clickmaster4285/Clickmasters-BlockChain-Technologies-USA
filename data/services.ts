@@ -169,8 +169,8 @@ const rawServices: RawService[] = [
       },
     ],
     cta: {
-      title: "Ready to Build a Compliant Exchange?",
-      description: "Let's build your AML-compliant exchange architecture.",
+      title: "Ready to Build Your Exchange?",
+      description: "Let's build exchange architecture designed to support your AML obligations.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Explore Our Exchange Services",
     },
@@ -197,13 +197,13 @@ const rawServices: RawService[] = [
     credibility: [
       "Ledger integration",
       "Trezor support",
-      "WalletConnect v2",
+      "WalletConnect (Reown AppKit)",
       "Institutional signing",
     ],
     content: [
       {
         type: "featuredAnswer",
-        text: "Hardware wallet integration for dApps and exchanges: Ledger integration via @ledgerhq/hw-transport-webusb (connect to device, get address, sign EIP-1559 transactions, sign messages). WalletConnect v2 supports all hardware wallets including Ledger Live and Keystone. For institutional custody platforms, hardware wallet support (Ledger Enterprise and GridPlus Lattice1) is required. WalletConnect v2 one integration supports both Ledger and Trezor.",
+        text: "Hardware wallet integration for dApps and exchanges: Ledger integration via @ledgerhq/hw-transport-webusb (connect to device, get address, sign EIP-1559 transactions, sign messages). WalletConnect (Reown AppKit) connects hardware-backed wallets such as Ledger Live and Keystone. For institutional custody platforms, hardware wallet support (Ledger Enterprise and GridPlus Lattice1) is required. With WalletConnect (Reown AppKit), one integration supports both Ledger and Trezor.",
       },
       {
         type: "heading",
@@ -218,7 +218,7 @@ const rawServices: RawService[] = [
       {
         question: "Should we support hardware wallets from day one?",
         answer:
-          "For consumer dApps: add hardware wallet support at launch for Ledger and Trezor via WalletConnect v2 (one integration supports both). For institutional custody platforms: hardware wallet support (specifically Ledger Enterprise and GridPlus Lattice1) is required — institutional users will not hold exchange assets in software wallets.",
+          "For consumer dApps: add hardware wallet support at launch for Ledger and Trezor via WalletConnect (Reown AppKit) (one integration supports both). For institutional custody platforms: hardware wallet support (specifically Ledger Enterprise and GridPlus Lattice1) is required — institutional users will not hold exchange assets in software wallets.",
       },
     ],
     cta: {
@@ -235,7 +235,7 @@ const rawServices: RawService[] = [
     title:
       "Real Estate Tokenization Platform — Fractional Ownership and REIT Structure",
     excerpt:
-      "Real estate tokenization converts property ownership into digital securities — enabling fractional ownership from $1,000+, automated rent distribution, and secondary market liquidity.",
+      "Real estate tokenization converts property ownership into digital securities — enabling fractional ownership at lower investment minimums, automated rent distribution, and secondary market liquidity.",
     category: "Services",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -246,7 +246,7 @@ const rawServices: RawService[] = [
       title:
         "Real Estate Tokenization Platform — Fractional Ownership and REIT Structure",
       description:
-        "Real estate tokenization converts property ownership into digital securities — enabling fractional ownership from $1,000+, automated rent distribution, and secondary market liquidity. Here is the production architecture.",
+        "Real estate tokenization converts property ownership into digital securities — enabling fractional ownership at lower investment minimums, automated rent distribution, and secondary market liquidity. Here is the production architecture.",
     },
     credibility: [
       "Reg D 506(c)",
@@ -257,7 +257,7 @@ const rawServices: RawService[] = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Real estate tokenization uses SEC-compliant structures: LLC with Operating Agreement (most common — Reg D 506(c) accredited investors only), Delaware Statutory Trust (DST) — 1031 exchange eligible, up to 499 beneficial interests, or Reg A+ Public Offering — any US investor, up to $75M, SEC qualification required (3-6 months). Smart contract architecture includes ERC-1400 tokens with KYC/Accreditation whitelist, automated rent distribution via USDC, and pro-rata investor payouts.",
+        text: "Real estate tokenization typically uses one of these SEC offering structures: LLC with Operating Agreement (most common — Reg D 506(c) accredited investors only), Delaware Statutory Trust (DST) — 1031 exchange eligible, up to 499 beneficial interests, or Reg A+ Public Offering — any US investor, up to $75M, SEC qualification required (3-6 months). Smart contract architecture includes ERC-1400 tokens with KYC/Accreditation whitelist, automated rent distribution via USDC, and pro-rata investor payouts.",
       },
       {
         type: "heading",
@@ -286,7 +286,7 @@ const rawServices: RawService[] = [
     cta: {
       title: "Ready to Tokenize Your Real Estate?",
       description:
-        "Let's build your SEC-compliant real estate tokenization platform.",
+        "Let's build your real estate tokenization platform, designed to support SEC requirements.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Explore Our Tokenization Services",
     },
@@ -468,7 +468,7 @@ const rawServices: RawService[] = [
     cta: {
       title: "Ready to Build Healthcare Blockchain?",
       description:
-        "Let's build compliant healthcare data exchange infrastructure.",
+        "Let's build healthcare data exchange infrastructure designed to support HIPAA requirements.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Explore Our Healthcare Services",
     },
@@ -665,7 +665,7 @@ const rawServices: RawService[] = [
       },
       {
         type: "paragraph",
-        text: "We build centralized and decentralized exchanges. Matching engines (Go), order books, wallet infrastructure, and FinCEN-compliant KYC/AML integration.",
+        text: "We build centralized and decentralized exchanges. Matching engines (Go), order books, wallet infrastructure, and KYC/AML integration designed to support FinCEN requirements.",
       },
       {
         type: "heading",
@@ -681,7 +681,7 @@ const rawServices: RawService[] = [
       },
       {
         type: "paragraph",
-        text: "We build SEC-compliant asset tokenization platforms for real estate, private equity, and RWA. Reg D 506(c), Reg A+, and Reg CF structures.",
+        text: "We build asset tokenization platforms designed to support SEC requirements for real estate, private equity, and RWA. Reg D 506(c), Reg A+, and Reg CF structures.",
       },
       {
         type: "heading",
@@ -713,7 +713,7 @@ const rawServices: RawService[] = [
       },
       {
         type: "paragraph",
-        text: "Every engagement begins with a discovery session. We learn your business problem before proposing a technical solution. If blockchain is not the right answer, we tell you — and we tell you what is. NDA signed before the first call. Fixed-scope proposals after specification. Independent audit on every production deployment.",
+        text: "Every engagement begins with a discovery session. We learn your business problem before proposing a technical solution. If blockchain is not the right answer, we tell you — and we tell you what is. Confidentiality terms can be agreed before you share sensitive details, if you need them. A written scope and estimate follow the specification. Independent audit on every production deployment.",
       },
     ],
     faqs: [],
@@ -1169,7 +1169,7 @@ const rawServices: RawService[] = [
           "Biometric or PIN authentication",
           "Encrypted at rest and in transit",
           "Hardware wallet integration (Ledger, Trezor)",
-          "FIPS 140-2 Level 3 HSM for institutional tier",
+          "FIPS 140-3 Level 3 HSM (or a FIPS 140-2 Level 3 module still within its validation) for institutional tier",
         ],
       },
     ],
@@ -1198,7 +1198,7 @@ const rawServices: RawService[] = [
     title:
       "Crypto Exchange Development — CEX and DEX Matching Engines and Infrastructure",
     excerpt:
-      "We build centralized and decentralized exchanges: matching engines, order books, wallet infrastructure, and FinCEN-compliant KYC/AML integration.",
+      "We build centralized and decentralized exchanges: matching engines, order books, wallet infrastructure, and KYC/AML integration designed to support FinCEN requirements.",
     category: "Services",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1209,7 +1209,7 @@ const rawServices: RawService[] = [
       title:
         "Crypto Exchange Development — CEX and DEX Matching Engines and Infrastructure",
       description:
-        "We build centralized and decentralized exchanges: matching engines, order books, wallet infrastructure, and FinCEN-compliant KYC/AML integration.",
+        "We build centralized and decentralized exchanges: matching engines, order books, wallet infrastructure, and KYC/AML integration designed to support FinCEN requirements.",
     },
     credibility: [
       "Matching engine expertise",
@@ -1283,7 +1283,7 @@ const rawServices: RawService[] = [
     ],
     cta: {
       title: "Ready to Build Your Crypto Exchange?",
-      description: "Let's build a secure, compliant exchange platform.",
+      description: "Let's build a secure exchange platform designed to support your compliance obligations.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Explore Our Exchange Services",
     },
@@ -1413,7 +1413,7 @@ const rawServices: RawService[] = [
     title:
       "Asset Tokenization Platform — Real Estate, Private Equity, and RWA Tokenization",
     excerpt:
-      "We build SEC-compliant asset tokenization platforms for real estate, private equity, debt, and real-world assets. Reg D 506(c), Reg A+, and Reg CF structures.",
+      "We build asset tokenization platforms designed to support SEC requirements for real estate, private equity, debt, and real-world assets. Reg D 506(c), Reg A+, and Reg CF structures.",
     category: "Services",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1424,10 +1424,10 @@ const rawServices: RawService[] = [
       title:
         "Asset Tokenization Platform — Real Estate, Private Equity, and RWA Tokenization",
       description:
-        "We build SEC-compliant asset tokenization platforms for real estate, private equity, debt, and real-world assets. Reg D 506(c), Reg A+, and Reg CF structures.",
+        "We build asset tokenization platforms designed to support SEC requirements for real estate, private equity, debt, and real-world assets. Reg D 506(c), Reg A+, and Reg CF structures.",
     },
     credibility: [
-      "SEC-compliant architecture",
+      "Architecture designed to support SEC requirements",
       "ERC-1400 security tokens",
       "KYC/AML integration",
       "Automated distributions",
@@ -1435,7 +1435,7 @@ const rawServices: RawService[] = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Asset tokenization platforms convert real-world assets into digital securities — enabling fractional ownership, automated distributions, and secondary market liquidity. We build SEC-compliant tokenization platforms for real estate, private equity, debt instruments, and infrastructure assets. Key components: Security token contracts (ERC-20 with transfer restrictions or ERC-1400), KYC/AML integration (Parallel Markets, Jumio, Persona), investor onboarding (DocuSign subscription agreements), automated USDC distributions, cap table management, and ATS integration for secondary trading. Costs: $80,000–$180,000 for single-asset platform; $180,000–$350,000 for multi-asset platform with ATS integration. Timeline: 18–28 weeks.",
+        text: "Asset tokenization platforms convert real-world assets into digital securities — enabling fractional ownership, automated distributions, and secondary market liquidity. We build tokenization platforms designed to support SEC requirements for real estate, private equity, debt instruments, and infrastructure assets. Key components: Security token contracts (ERC-20 with transfer restrictions or ERC-1400), KYC/AML integration (Parallel Markets, Jumio, Persona), investor onboarding (DocuSign subscription agreements), automated USDC distributions, cap table management, and ATS integration for secondary trading. Costs: $80,000–$180,000 for single-asset platform; $180,000–$350,000 for multi-asset platform with ATS integration. Timeline: 18–28 weeks.",
       },
       {
         type: "heading",
@@ -1503,7 +1503,7 @@ const rawServices: RawService[] = [
     ],
     cta: {
       title: "Ready to Tokenize Your Assets?",
-      description: "Let's build your SEC-compliant tokenization platform.",
+      description: "Let's build your tokenization platform, designed to support SEC requirements.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Explore Our Tokenization Services",
     },
@@ -1546,7 +1546,7 @@ const rawServices: RawService[] = [
         items: [
           "Next.js/React with TypeScript",
           "wagmi + viem for smart contract interaction",
-          "WalletConnect 2.0 (MetaMask, Coinbase, Rainbow, 300+ wallets)",
+          "WalletConnect via Reown AppKit (MetaMask, Coinbase Wallet, Rainbow and other wallets)",
           "Social login wallets (Magic Link, Privy, Web3Auth)",
           "Real-time blockchain data (WebSocket subscriptions, polling)",
           "Transaction signing UI (human-readable summaries)",
@@ -1707,7 +1707,7 @@ const rawServices: RawService[] = [
       {
         question: "What blockchain is best for GameFi?",
         answer:
-          "Polygon for mobile and browser games (sub-$0.01 gas, large gaming ecosystem). Immutable X for NFT-heavy games (zero gas on NFT minting/trading). Solana for high-throughput MMO-style games requiring sub-second transaction confirmation. Arbitrum for DeFi-heavy GameFi economies.",
+          "Polygon for mobile and browser games (sub-$0.01 gas, large gaming ecosystem). Solana for high-throughput MMO-style games requiring sub-second transaction confirmation. Arbitrum for DeFi-heavy GameFi economies.",
       },
     ],
     cta: {
@@ -1785,7 +1785,7 @@ const rawServices: RawService[] = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Crypto payment gateway development services: Accept Bitcoin, Ethereum, USDC, and USDT payments on your website or app. Per-order unique payment addresses for accurate attribution, blockchain transaction monitoring with configurable confirmation requirements, auto-conversion to USD (eliminates volatility risk), webhook notifications to your order management system, and accounting integration (QuickBooks, Xero, NetSuite). Third-party processor (BitPay, Coinbase Commerce): $0 development, 1% fee. Custom API integration: $15,000–$40,000, 5–8 weeks. Full custom gateway: $40,000–$80,000, 8–14 weeks. FinCEN regulatory assessment included.",
+        text: "Crypto payment gateway development services: Accept Bitcoin, Ethereum, USDC, and USDT payments on your website or app. Per-order unique payment addresses for accurate attribution, blockchain transaction monitoring with configurable confirmation requirements, auto-conversion to USD (eliminates volatility risk), webhook notifications to your order management system, and accounting integration (QuickBooks, Xero, NetSuite). Third-party processor (BitPay, NOWPayments): $0 development, 1% fee. Custom API integration: $15,000–$40,000, 5–8 weeks. Full custom gateway: $40,000–$80,000, 8–14 weeks. FinCEN regulatory assessment included.",
       },
       {
         type: "heading",
@@ -1797,7 +1797,7 @@ const rawServices: RawService[] = [
       },
       {
         type: "paragraph",
-        text: "BitPay, Coinbase Commerce, or NOWPayments plugin for WooCommerce, Shopify, or Magento. Setup time: 1–3 days. Fee: 1–2% per transaction. No development required — IT installs and configures plugin.",
+        text: "BitPay or NOWPayments plugin for WooCommerce, Shopify, or Magento. Setup time: 1–3 days. Fee: 1–2% per transaction. No development required — IT installs and configures plugin.",
       },
       {
         type: "heading",
@@ -2447,7 +2447,7 @@ const rawServices: RawService[] = [
   },
   {
     title:
-      "Crypto Tax Reporting Software Integration — Building Tax-Compliant DeFi Products",
+      "Crypto Tax Reporting Software Integration — Building DeFi Products Ready for Tax Reporting",
     slug: "crypto-tax-reporting-integration",
     url: "/crypto-tax-reporting-integration/",
     schema: ["Service", "FAQPage", "BreadcrumbList"],
@@ -2578,10 +2578,10 @@ const rawServices: RawService[] = [
       },
       {
         type: "code",
-        heading: "React Native Web3 Integration using WalletConnect v2 + viem",
+        heading: "React Native Web3 Integration using WalletConnect (Reown AppKit) + viem",
         language: "typescript",
         content:
-          "// React Native Web3 integration using WalletConnect v2 + viem\n\nimport { createWalletConnectModal } from '@walletconnect/modal-react-native';\nimport { createPublicClient, createWalletClient, custom, http } from 'viem';\nimport { arbitrum } from 'viem/chains';\n\nconst projectId = 'YOUR_WALLETCONNECT_PROJECT_ID';\n\nconst { open, isConnected, address, provider } = createWalletConnectModal({\n    projectId,\n    metadata: {\n        name: 'MyApp',\n        description: 'My Web3 Mobile App',\n        url: 'https://myapp.com',\n        icons: ['https://myapp.com/icon.png'],\n        redirect: {\n            native: 'myapp://', // Deep link back to app after wallet interaction\n        }\n    },\n    chains: [arbitrum.id]\n});\n\nfunction ConnectButton() {\n    return (\n        <TouchableOpacity onPress={() => open()}>\n            <Text>{isConnected ? `Connected: ${address}` : 'Connect Wallet'}</Text>\n        </TouchableOpacity>\n    );\n}\n\nasync function sendTransaction() {\n    const walletClient = createWalletClient({\n        chain: arbitrum,\n        transport: custom(provider)\n    });\n  \n    // This triggers deep link to the user's wallet app (MetaMask, Rainbow, etc.)\n    const hash = await walletClient.sendTransaction({\n        account: address,\n        to: contractAddress,\n        data: encodedFunctionData,\n    });\n  \n    // App returns to foreground after user confirms in wallet app\n    return hash;\n}",
+          "// React Native Web3 integration using WalletConnect + viem\n// WalletConnect's SDKs are now published by Reown as AppKit; check current Reown package names before use.\n\nimport { createWalletConnectModal } from '@walletconnect/modal-react-native';\nimport { createPublicClient, createWalletClient, custom, http } from 'viem';\nimport { arbitrum } from 'viem/chains';\n\nconst projectId = 'YOUR_WALLETCONNECT_PROJECT_ID';\n\nconst { open, isConnected, address, provider } = createWalletConnectModal({\n    projectId,\n    metadata: {\n        name: 'MyApp',\n        description: 'My Web3 Mobile App',\n        url: 'https://myapp.com',\n        icons: ['https://myapp.com/icon.png'],\n        redirect: {\n            native: 'myapp://', // Deep link back to app after wallet interaction\n        }\n    },\n    chains: [arbitrum.id]\n});\n\nfunction ConnectButton() {\n    return (\n        <TouchableOpacity onPress={() => open()}>\n            <Text>{isConnected ? `Connected: ${address}` : 'Connect Wallet'}</Text>\n        </TouchableOpacity>\n    );\n}\n\nasync function sendTransaction() {\n    const walletClient = createWalletClient({\n        chain: arbitrum,\n        transport: custom(provider)\n    });\n  \n    // This triggers deep link to the user's wallet app (MetaMask, Rainbow, etc.)\n    const hash = await walletClient.sendTransaction({\n        account: address,\n        to: contractAddress,\n        data: encodedFunctionData,\n    });\n  \n    // App returns to foreground after user confirms in wallet app\n    return hash;\n}",
       },
       {
         type: "code",
@@ -2625,7 +2625,7 @@ const rawServices: RawService[] = [
     sections: [
       {
         type: "text",
-        heading: "UDI-Compliant Device Registration on Blockchain",
+        heading: "UDI-Based Device Registration on Blockchain",
         content:
           "Medical device manufacturers face layered FDA compliance requirements — UDI registration, quality system records, and adverse event reporting — that blockchain-based quality management systems can satisfy more efficiently than paper-based alternatives.",
       },
@@ -3103,7 +3103,7 @@ const rawServices: RawService[] = [
             "Typical Exchange Dev Agency": "Usually single market",
           },
           {
-            "Quality Criteria": "Fixed-scope pricing",
+            "Quality Criteria": "Written scope and estimate",
             Clickmasters: "Yes",
             "Typical Exchange Dev Agency": "Often time-and-materials",
           },
@@ -3749,7 +3749,7 @@ const rawServices: RawService[] = [
   },
   {
     title:
-      "Crypto Wallet Development — Secure, Scalable, and Compliant Wallet Infrastructure",
+      "Crypto Wallet Development — Secure and Scalable Wallet Infrastructure",
     slug: "crypto-wallet-development",
     url: "/crypto-wallet-development/",
     schema: ["Service", "FAQPage", "BreadcrumbList", "Organization"],
@@ -3766,7 +3766,7 @@ const rawServices: RawService[] = [
       {
         type: "text",
         heading:
-          "Crypto Wallet Development — Secure, Scalable, and Compliant Wallet Infrastructure for Your Business",
+          "Crypto Wallet Development — Secure and Scalable Wallet Infrastructure for Your Business",
         content:
           "We have been building cryptocurrency wallet infrastructure since 2014. 1,000+ blockchain projects delivered. Custodial, non-custodial, multi-signature, multi-chain — we build the wallet architecture that your business and your users can trust. Wallet vulnerabilities accounted for over $1.2 billion in cryptocurrency theft in 2023 alone. — Chainalysis, 2024. The security of your users' funds is not a product feature — it is the product. Every wallet architecture decision either protects capital or exposes it.",
       },
@@ -3863,7 +3863,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "The ROI of Crypto Wallet Development",
         content:
-          "**Transaction fee revenue.** Every transaction sent or received through a branded wallet generates a potential fee — network fee markup, in-wallet swap fee, or withdrawal fee. At meaningful user scale, this generates substantial recurring revenue.\n\n**DeFi and staking integration revenue.** Non-custodial wallets that integrate DeFi protocols can generate referral or interface fees on every staking, lending, or swapping transaction initiated from within the wallet. This revenue stream grows with DeFi TVL.\n\n**User acquisition and retention.** A branded wallet creates a daily touchpoint with your users. Users who hold assets in your wallet visit your platform regularly, generating engagement that no push notification campaign can replicate.\n\n**White-label wallet monetization.** Businesses that build wallet infrastructure can white-label it to partner businesses — generating SaaS-style licensing revenue from the same technology investment.\n\n**Cost of dependency on third-party wallets.** If your users rely on MetaMask, Coinbase Wallet, or Trust Wallet to interact with your platform, you have no visibility into their behaviour and no ability to influence their experience. Building a branded wallet removes this dependency and gives you direct ownership of the user relationship.\n\n**Regulatory positioning.** Businesses with audited, compliant wallet infrastructure are better positioned to obtain and maintain regulatory licences in jurisdictions where wallet custody is regulated. This is increasingly a competitive moat as regulation tightens globally.",
+          "**Transaction fee revenue.** Every transaction sent or received through a branded wallet generates a potential fee — network fee markup, in-wallet swap fee, or withdrawal fee. At meaningful user scale, this generates substantial recurring revenue.\n\n**DeFi and staking integration revenue.** Non-custodial wallets that integrate DeFi protocols can generate referral or interface fees on every staking, lending, or swapping transaction initiated from within the wallet. This revenue stream grows with DeFi TVL.\n\n**User acquisition and retention.** A branded wallet creates a daily touchpoint with your users. Users who hold assets in your wallet visit your platform regularly, generating engagement that no push notification campaign can replicate.\n\n**White-label wallet monetization.** Businesses that build wallet infrastructure can white-label it to partner businesses — generating SaaS-style licensing revenue from the same technology investment.\n\n**Cost of dependency on third-party wallets.** If your users rely on MetaMask, Coinbase Wallet, or Trust Wallet to interact with your platform, you have no visibility into their behaviour and no ability to influence their experience. Building a branded wallet removes this dependency and gives you direct ownership of the user relationship.\n\n**Regulatory positioning.** Businesses with audited wallet infrastructure designed around their compliance obligations are better positioned to obtain and maintain regulatory licences in jurisdictions where wallet custody is regulated. This is increasingly a competitive moat as regulation tightens globally.",
       },
     ],
     faqs: [
@@ -4094,7 +4094,7 @@ const rawServices: RawService[] = [
         content: "We are a remote-first team with no Fort Collins office. Projects start with a discovery workshop over video in Mountain Time business hours, followed by a written architecture and scope. On-site visits to labs or facilities can be arranged when a project needs them.",
         bullets: [
           "Discovery workshop mapping participants, data flows and trust gaps",
-          "Fixed-scope pilot proposal with success criteria agreed up front",
+          "Pilot proposal with a written scope, estimate and success criteria agreed up front",
           "Weekly demos scheduled in Mountain Time",
           "Handover documentation for your internal or university IT team",
         ],
@@ -5013,7 +5013,7 @@ const rawServices: RawService[] = [
         heading: "How Engagements Work for West Palm Beach Teams",
         content: "Delivery is remote-first on US Eastern working hours. Engagements start with a discovery workshop over video, followed by a written technical specification you approve before coding. On-site sessions in West Palm Beach can be arranged for key milestones; we do not maintain a local office.",
         bullets: [
-          "Mutual NDA in place before any fund documents are shared",
+          "Confidentiality terms agreed before any fund documents are shared, if you need them",
           "Discovery workshop with investment, operations and compliance leads",
           "Written specification approved before development starts",
           "Optional in-person reviews scheduled around milestones",
@@ -5193,7 +5193,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Blockchain's Role",
         content:
-          "For both exemptions, blockchain adds: automated distribution calculations (faster than spreadsheet-based waterfall calculations), transparent on-chain cap table, potential secondary market liquidity via compliant ATS integration, and reduced administrative overhead for managing large numbers of small investors.",
+          "For both exemptions, blockchain adds: automated distribution calculations (faster than spreadsheet-based waterfall calculations), transparent on-chain cap table, potential secondary market liquidity via integration with a registered ATS, and reduced administrative overhead for managing large numbers of small investors.",
       },
     ],
     faqs: [
@@ -5338,7 +5338,7 @@ const rawServices: RawService[] = [
       },
       {
         question: "Can patient records be stored on a blockchain?",
-        answer: "They should not be. Protected health information belongs in the EHR or another HIPAA-compliant system, because blockchain data is difficult to delete and is replicated across nodes. The ledger should hold only hashes, pointers, and access or consent events. That design gives an independent audit trail while keeping the ability to amend records and meet privacy obligations.",
+        answer: "They should not be. Protected health information belongs in the EHR or another system covered by your HIPAA controls, because blockchain data is difficult to delete and is replicated across nodes. The ledger should hold only hashes, pointers, and access or consent events. That design gives an independent audit trail while keeping the ability to amend records and meet privacy obligations.",
       },
       {
         question: "What does a healthcare blockchain pilot cost?",
@@ -5690,7 +5690,7 @@ const rawServices: RawService[] = [
       },
       {
         question: "Can a blockchain be used with ITAR-controlled data?",
-        answer: "Only with care. Controlled technical data should never be written to a ledger, and certainly not to a public chain, because it is replicated and hard to remove. A private network hosted in US-only, access-controlled infrastructure can store hashes and access events that prove a document existed and was not altered, while the data itself stays in your compliant systems.",
+        answer: "Only with care. Controlled technical data should never be written to a ledger, and certainly not to a public chain, because it is replicated and hard to remove. A private network hosted in US-only, access-controlled infrastructure can store hashes and access events that prove a document existed and was not altered, while the data itself stays in your existing controlled systems.",
       },
       {
         question: "What does a parts traceability pilot cost?",
@@ -6010,7 +6010,7 @@ const rawServices: RawService[] = [
       {
         type: "text",
         heading: "How Engagements Are Scoped and Run",
-        content: "Work starts under a mutual NDA, and a technical specification is agreed before code is written. Contracts are tested and reviewed internally, then audited by an independent firm. Projects run as fixed-price builds, dedicated teams or advisory retainers.",
+        content: "If you need them, confidentiality terms are agreed before you share sensitive details, and a technical specification is agreed before code is written. Contracts are tested and reviewed internally, then audited by an independent firm. Projects run as builds with a written scope and estimate, dedicated teams or advisory retainers.",
         bullets: [
           "Discovery and specification sign-off before development begins",
           "Independent third-party audit for contracts that hold user funds",
@@ -6128,7 +6128,7 @@ const rawServices: RawService[] = [
             "Typical Web3 Agency": "Rarely",
           },
           {
-            "Quality Criteria": "Fixed-scope pricing",
+            "Quality Criteria": "Written scope and estimate",
             Clickmasters: "Yes",
             "Typical Web3 Agency": "Often time-and-materials",
           },
@@ -6295,7 +6295,7 @@ const rawServices: RawService[] = [
             "Typical Blockchain Developer": "Often separate",
           },
           {
-            "Quality Criteria": "Fixed-scope pricing",
+            "Quality Criteria": "Written scope and estimate",
             Clickmasters: "Yes",
             "Typical Blockchain Developer": "Often time-and-materials",
           },
@@ -6312,7 +6312,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Case Study: Commercial Property Tokenization",
         content:
-          "A commercial real estate business owned a £8M office building generating £480,000 annual rental income. They wanted to raise equity against the property from a broader investor base than the traditional HNW private placement route — and to provide investors with a secondary market exit mechanism. We built a property tokenization platform for the specific asset. The property was structured in an SPV. 8,000 property tokens were minted (ERC-1155), each representing 1/8,000 of the SPV equity and entitling the holder to a pro-rata share of net rental income. KYC-verified investors could purchase tokens from £1,000 per token. Quarterly rental income was distributed automatically by smart contract to token holders. A P2P secondary trading module allowed investors to list and purchase tokens from each other with a 1% platform fee. Results: £8M total equity raised (fully subscribed), 22 days to fully subscribed, 340 investors (average investment: £23,500), £1,000 minimum investment (vs. £50,000+ traditional), first quarterly distribution processed automatically in 4 minutes for all 340 investors, 47 secondary market trades totalling £340,000 in first 6 months, compliant with UK FCA financial promotion requirements.",
+          "A commercial real estate business owned a £8M office building generating £480,000 annual rental income. They wanted to raise equity against the property from a broader investor base than the traditional HNW private placement route — and to provide investors with a secondary market exit mechanism. We built a property tokenization platform for the specific asset. The property was structured in an SPV. 8,000 property tokens were minted (ERC-1155), each representing 1/8,000 of the SPV equity and entitling the holder to a pro-rata share of net rental income. KYC-verified investors could purchase tokens from £1,000 per token. Quarterly rental income was distributed automatically by smart contract to token holders. A P2P secondary trading module allowed investors to list and purchase tokens from each other with a 1% platform fee. Results: £8M total equity raised (fully subscribed), 22 days to fully subscribed, 340 investors (average investment: £23,500), £1,000 minimum investment (vs. £50,000+ traditional), first quarterly distribution processed automatically in 4 minutes for all 340 investors, 47 secondary market trades totalling £340,000 in first 6 months, with the platform designed to support UK FCA financial promotion requirements.",
       },
       {
         type: "text",
@@ -6772,7 +6772,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Hardware",
         content:
-          "Air-gapped computers (never connected to internet after key generation). Hardware Security Modules (HSMs) in FIPS 140-2 Level 3 certified offline devices. Dedicated Ledger Enterprise or Trezor hardware wallets for smaller exchanges.",
+          "Air-gapped computers (never connected to internet after key generation). Hardware Security Modules (HSMs) validated to FIPS 140-3 Level 3 (or a FIPS 140-2 Level 3 module still within its validation) in offline devices. Dedicated Ledger Enterprise or Trezor hardware wallets for smaller exchanges.",
       },
       {
         type: "text",
@@ -6997,12 +6997,7 @@ const rawServices: RawService[] = [
             "Typical IT Integrator": "Retrofitted",
           },
           {
-            "Quality Criteria": "NDA before first call",
-            Clickmasters: "Yes — mutual",
-            "Typical IT Integrator": "Usually on request",
-          },
-          {
-            "Quality Criteria": "Fixed-scope proposals",
+            "Quality Criteria": "Written scope and estimate",
             Clickmasters: "Yes",
             "Typical IT Integrator": "Often T&M",
           },
@@ -7165,12 +7160,7 @@ const rawServices: RawService[] = [
             "Typical IT Integrator": "Retrofitted",
           },
           {
-            "Quality Criteria": "NDA before first call",
-            Clickmasters: "Yes — mutual",
-            "Typical IT Integrator": "Usually on request",
-          },
-          {
-            "Quality Criteria": "Fixed-scope proposals",
+            "Quality Criteria": "Written scope and estimate",
             Clickmasters: "Yes",
             "Typical IT Integrator": "Often T&M",
           },
@@ -8271,7 +8261,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Trust indicators",
         content:
-          "✦ Blockchain gaming infrastructure since 2014\n✦ 1,000+ blockchain projects across gaming, finance, and digital assets\n✦ Smart contracts, NFT in-game assets, P2E mechanics, tokenomics design\n✦ Ethereum, Polygon, Solana, BNB Chain, Avalanche, Immutable X\n✦ Every game contract independently audited before mainnet deployment",
+          "✦ Blockchain gaming infrastructure since 2014\n✦ 1,000+ blockchain projects across gaming, finance, and digital assets\n✦ Smart contracts, NFT in-game assets, P2E mechanics, tokenomics design\n✦ Ethereum, Polygon, Solana, BNB Chain, Avalanche\n✦ Every game contract independently audited before mainnet deployment",
       },
       {
         type: "text",
@@ -8360,7 +8350,7 @@ const rawServices: RawService[] = [
       {
         question: "How much does GameFi development cost?",
         answer:
-          "Tokenomics design only: $15,000–$40,000. Smart contracts only (no game client): $40,000–$120,000. Full GameFi platform (smart contracts + game client + marketplace): $150,000–$600,000+. The largest cost variable is the game client — a mobile game in Unity adds significantly more development time than a browser-based game. We provide fixed-scope proposals after the economic model and game design documents are agreed.",
+          "Tokenomics design only: $15,000–$40,000. Smart contracts only (no game client): $40,000–$120,000. Full GameFi platform (smart contracts + game client + marketplace): $150,000–$600,000+. The largest cost variable is the game client — a mobile game in Unity adds significantly more development time than a browser-based game. We provide a written scope and estimate after the economic model and game design documents are agreed.",
       },
       {
         question: "How long does GameFi development take?",
@@ -8375,7 +8365,7 @@ const rawServices: RawService[] = [
       {
         question: "Which blockchain should our game run on?",
         answer:
-          "Polygon and Immutable X for most mobile and web gaming use cases — low gas costs, high throughput, and established gaming ecosystems. Solana for games requiring sub-second transaction confirmation. Ethereum for games targeting the highest-value NFT collector segment. BNB Chain for games targeting Southeast Asian markets. The selection depends on your players' existing blockchain experience and your transaction cost tolerance.",
+          "Polygon for most mobile and web gaming use cases — low gas costs, high throughput, and established gaming ecosystems. Solana for games requiring sub-second transaction confirmation. Ethereum for games targeting the highest-value NFT collector segment. BNB Chain for games targeting Southeast Asian markets. The selection depends on your players' existing blockchain experience and your transaction cost tolerance.",
       },
       {
         question: "Do players need cryptocurrency to start playing?",
@@ -8430,7 +8420,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Trust indicators",
         content:
-          "✦ Blockchain gaming infrastructure since 2014\n✦ 1,000+ blockchain projects across gaming, finance, and digital assets\n✦ Smart contracts, NFT in-game assets, P2E mechanics, tokenomics design\n✦ Ethereum, Polygon, Solana, BNB Chain, Avalanche, Immutable X\n✦ Every game contract independently audited before mainnet deployment",
+          "✦ Blockchain gaming infrastructure since 2014\n✦ 1,000+ blockchain projects across gaming, finance, and digital assets\n✦ Smart contracts, NFT in-game assets, P2E mechanics, tokenomics design\n✦ Ethereum, Polygon, Solana, BNB Chain, Avalanche\n✦ Every game contract independently audited before mainnet deployment",
       },
       {
         type: "text",
@@ -8519,7 +8509,7 @@ const rawServices: RawService[] = [
       {
         question: "How much does GameFi development cost?",
         answer:
-          "Tokenomics design only: $15,000–$40,000. Smart contracts only (no game client): $40,000–$120,000. Full GameFi platform (smart contracts + game client + marketplace): $150,000–$600,000+. The largest cost variable is the game client — a mobile game in Unity adds significantly more development time than a browser-based game. We provide fixed-scope proposals after the economic model and game design documents are agreed.",
+          "Tokenomics design only: $15,000–$40,000. Smart contracts only (no game client): $40,000–$120,000. Full GameFi platform (smart contracts + game client + marketplace): $150,000–$600,000+. The largest cost variable is the game client — a mobile game in Unity adds significantly more development time than a browser-based game. We provide a written scope and estimate after the economic model and game design documents are agreed.",
       },
       {
         question: "How long does GameFi development take?",
@@ -8534,7 +8524,7 @@ const rawServices: RawService[] = [
       {
         question: "Which blockchain should our game run on?",
         answer:
-          "Polygon and Immutable X for most mobile and web gaming use cases — low gas costs, high throughput, and established gaming ecosystems. Solana for games requiring sub-second transaction confirmation. Ethereum for games targeting the highest-value NFT collector segment. BNB Chain for games targeting Southeast Asian markets. The selection depends on your players' existing blockchain experience and your transaction cost tolerance.",
+          "Polygon for most mobile and web gaming use cases — low gas costs, high throughput, and established gaming ecosystems. Solana for games requiring sub-second transaction confirmation. Ethereum for games targeting the highest-value NFT collector segment. BNB Chain for games targeting Southeast Asian markets. The selection depends on your players' existing blockchain experience and your transaction cost tolerance.",
       },
       {
         question: "Do players need cryptocurrency to start playing?",
@@ -8710,7 +8700,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Attack Vector 4: Missing Access Control on Revoke",
         content:
-          '**The vulnerability:** The `revoke()` function should only be callable by the owner (typically a Gnosis Safe multi-sig). If accessible to the beneficiary or any address, they can front-run a revocation and extract all remaining tokens.\n\n**The correct pattern:**\n\n```solidity\nfunction revoke(bytes32 scheduleId) external onlyOwner { // MUST be owner only\n    VestingSchedule storage schedule = vestingSchedules[scheduleId];\n    require(schedule.revocable, "Not revocable");\n    require(!schedule.revoked, "Already revoked");\n  \n    uint256 releasable = _computeReleasable(schedule);\n    if (releasable > 0) {\n        // Pay out what\'s already vested\n        schedule.released += releasable;\n        token.transfer(schedule.beneficiary, releasable);\n    }\n  \n    uint256 unreleased = schedule.totalAmount - schedule.released;\n    schedule.revoked = true;\n    token.transfer(owner(), unreleased);\n}\n```',
+          '**The vulnerability:** The `revoke()` function should only be callable by the owner (typically a Safe multisig). If accessible to the beneficiary or any address, they can front-run a revocation and extract all remaining tokens.\n\n**The correct pattern:**\n\n```solidity\nfunction revoke(bytes32 scheduleId) external onlyOwner { // MUST be owner only\n    VestingSchedule storage schedule = vestingSchedules[scheduleId];\n    require(schedule.revocable, "Not revocable");\n    require(!schedule.revoked, "Already revoked");\n  \n    uint256 releasable = _computeReleasable(schedule);\n    if (releasable > 0) {\n        // Pay out what\'s already vested\n        schedule.released += releasable;\n        token.transfer(schedule.beneficiary, releasable);\n    }\n  \n    uint256 unreleased = schedule.totalAmount - schedule.released;\n    schedule.revoked = true;\n    token.transfer(owner(), unreleased);\n}\n```',
       },
       {
         type: "text",
@@ -9387,37 +9377,31 @@ const rawServices: RawService[] = [
         rows: [
           {
             Metric: "Transaction fee",
-            "Coinbase Commerce": "1.0%",
             BitPay: "1.0%",
             "Custom Gateway": "0% (only gas)",
           },
           {
             Metric: "Setup cost",
-            "Coinbase Commerce": "$0",
             BitPay: "$0",
             "Custom Gateway": "$40,000–$80,000",
           },
           {
             Metric: "Monthly fee",
-            "Coinbase Commerce": "$0",
             BitPay: "$300+",
             "Custom Gateway": "$500–$2,000 (infra)",
           },
           {
             Metric: "Break-even volume",
-            "Coinbase Commerce": "—",
             BitPay: "—",
             "Custom Gateway": "$5M–$8M annually",
           },
           {
             Metric: "Customization",
-            "Coinbase Commerce": "Limited",
             BitPay: "Limited",
             "Custom Gateway": "Full",
           },
           {
             Metric: "Data ownership",
-            "Coinbase Commerce": "Coinbase",
             BitPay: "BitPay",
             "Custom Gateway": "You",
           },
@@ -9427,7 +9411,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Recommendation",
         content:
-          "Under $1M/year crypto revenue → use Coinbase Commerce. Over $5M/year → custom gateway. Between $1M–$5M → depends on customization requirements.",
+          "Under $1M/year crypto revenue → use a hosted processor such as BitPay or NOWPayments. Over $5M/year → custom gateway. Between $1M–$5M → depends on customization requirements.",
       },
     ],
     faqs: [

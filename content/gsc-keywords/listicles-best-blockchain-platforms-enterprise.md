@@ -59,7 +59,7 @@ The label enterprise blockchain companies covers very different businesses. Know
 | Type | What they provide | Examples | Watch for |
 |---|---|---|---|
 | Platform stewards | The core ledger and its roadmap | R3 (Corda), Digital Asset (Canton, Daml), LF Decentralized Trust (Fabric, Besu) | Commercial licensing terms and support tiers vary by vendor |
-| Cloud and managed-node providers | Hosted nodes and networks | AWS Managed Blockchain, Oracle Blockchain Platform, Kaleido | Which ledgers and versions they actually support today |
+| Cloud and managed-node providers | Hosted nodes and networks | Oracle Blockchain Platform, Kaleido (Amazon Managed Blockchain closed to new customers on 29 Oct 2026) | Which ledgers and versions they actually support today, and their end-of-support notices |
 | Systems integrators and development firms | Discovery, build, integration, operations | Large consultancies and specialist studios like ours | Hands-on delivery experience with your specific platform |
 | Infrastructure and custody vendors | Key management, custody, compliance tooling | MPC custody and analytics providers | Whether they support permissioned networks or only public chains |
 

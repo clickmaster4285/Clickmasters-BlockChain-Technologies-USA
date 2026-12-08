@@ -26,12 +26,12 @@ export const costs = [
       {
         heading: "ABOVE THE FOLD",
         content:
-          "### H1: Asset Tokenization Cost — What US Businesses Pay to Tokenize Real Estate, Securities, and Revenue Streams\n\n**H2: We have been building tokenization infrastructure since 2014 across 1,000+ blockchain projects. Here is what a compliant, production-ready tokenization platform costs in the US market — and why legal architecture is the largest single cost variable, not the blockchain development.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
+          "### H1: Asset Tokenization Cost — What US Businesses Pay to Tokenize Real Estate, Securities, and Revenue Streams\n\n**H2: We have been building tokenization infrastructure since 2014 across 1,000+ blockchain projects. Here is what a production-ready tokenization platform, designed to support the offering structure your securities counsel sets, costs in the US market — and why legal architecture is the largest single cost variable, not the blockchain development.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
         bullets: [
           "Asset tokenization is one of the few blockchain use cases where legal costs consistently equal or exceed development costs. An asset tokenization platform for a US audience that has not been reviewed by securities counsel and structured for SEC compliance is not an asset tokenization platform — it is an unregistered securities offering with criminal liability attached. This guide separates legal from technical costs and explains both.",
           "- ✦ Asset tokenization since 2014",
           "✦ 1,000+ blockchain projects across real estate and finance",
-          "✦ SEC Regulation D and Regulation A+ compliant platform architectures",
+          "✦ Platform architectures designed to support Regulation D and Regulation A+ offerings",
           "✦ Every smart contract independently audited before deployment",
           "*Pricing note: all figures are indicative ranges from ClickMasters project scoping, last reviewed December 2026. They are not a quote; final cost depends on scope, chains, integrations and audit requirements.*",
           "*Get a scoped tokenization platform estimate in 30 minutes.*",
@@ -49,7 +49,7 @@ export const costs = [
         heading:
           "SECTION 2: THE LEGAL COST COMPONENT — WHY IT CANNOT BE IGNORED",
         content:
-          "### H2: What the SEC Requires for Asset Tokenization in the US Market — and What That Costs\n\nAny token that represents an ownership interest in an asset, entitles holders to income distributions, or is offered as an investment in the US market is a security under the Securities Act of 1933 — regardless of what the issuer calls it. The Howey Test applies. The consequences of issuing an unregistered security are not civil penalties — they are criminal prosecution of the founders, mandatory rescission to investors, and disgorgement of all proceeds.\n\n**SEC Regulation D (Reg D) — Private Placement*\nLegal cost: $30,000–$80,000 for securities counsel to structure the offering, draft the Private Placement Memorandum (PPM), draft subscription agreements, and file Form D. Ongoing: $5,000–$15,000/quarter for compliance counsel.\n\nTechnical implications: KYC/AML verification of accredited investor status, transfer restrictions enforced by smart contract (whitelisted investor addresses only), SEC-compliant disclosure integrated into the investor onboarding flow.\n\n**SEC Regulation A+ — Mini IPO*\nLegal cost: $100,000–$300,000+ for the offering circular preparation, SEC review process, and ongoing reporting. This is the correct structure for tokenized assets targeting retail investors at scale.\n\nTechnical implications: more complex investor verification (income limits rather than net worth), ongoing SEC reporting integration, potentially an ATS (Alternative Trading System) for secondary market compliance.\n\n**JOBS Act Regulation CF (Crowdfunding)*\nLegal cost: $15,000–$40,000 for offering document preparation. Requires use of a registered crowdfunding portal.\n\n---",
+          "### H2: What the SEC Requires for Asset Tokenization in the US Market — and What That Costs\n\nAny token that represents an ownership interest in an asset, entitles holders to income distributions, or is offered as an investment in the US market is a security under the Securities Act of 1933 — regardless of what the issuer calls it. The Howey Test applies. The consequences of issuing an unregistered security are not civil penalties — they are criminal prosecution of the founders, mandatory rescission to investors, and disgorgement of all proceeds.\n\n**SEC Regulation D (Reg D) — Private Placement*\nLegal cost: $30,000–$80,000 for securities counsel to structure the offering, draft the Private Placement Memorandum (PPM), draft subscription agreements, and file Form D. Ongoing: $5,000–$15,000/quarter for compliance counsel.\n\nTechnical implications: KYC/AML verification of accredited investor status, transfer restrictions enforced by smart contract (whitelisted investor addresses only), counsel-prepared offering disclosures integrated into the investor onboarding flow.\n\n**SEC Regulation A+ — Mini IPO*\nLegal cost: $100,000–$300,000+ for the offering circular preparation, SEC review process, and ongoing reporting. This is the correct structure for tokenized assets targeting retail investors at scale.\n\nTechnical implications: more complex investor verification (income limits rather than net worth), ongoing SEC reporting integration, potentially an ATS (Alternative Trading System) for secondary market compliance.\n\n**JOBS Act Regulation CF (Crowdfunding)*\nLegal cost: $15,000–$40,000 for offering document preparation. Requires use of a registered crowdfunding portal.\n\n---",
         bullets: [
           "The most common structure for US tokenized asset offerings. Allows issuance to accredited investors without SEC registration, subject to Form D filing and restrictions on general solicitation (under Rule 506(b)) or limited general solicitation (under Rule 506(c)).",
           "Allows issuance to the general public (non-accredited investors) up to $75 million per 12-month period, subject to SEC review and qualification of the offering circular.",
@@ -63,7 +63,7 @@ export const costs = [
         bullets: [
           "The token contract representing the asset: ERC-20 (fungible shares) or ERC-1155 (multi-class shares). Transfer restriction mechanisms (investor whitelist). Distribution contract for automated income payments. Oracle integration for real-world asset data (NAV, occupancy, yield rate).",
           "KYC verification flow (accredited investor verification for Reg D, or income verification for Reg CF). SEC subscription agreement e-signing integration. Investor dashboard (portfolio view, distribution history, document access). Mobile-responsive design.",
-          "P2P trading with transfer restriction enforcement (trades only between whitelisted investors). Order book or request-for-quote model. SEC-compliant trade reporting. ATS integration if required. This is the largest single technical cost variable — platforms without secondary market capability cost significantly less but provide no liquidity to investors.",
+          "P2P trading with transfer restriction enforcement (trades only between whitelisted investors). Order book or request-for-quote model. Trade reporting designed to support SEC and ATS requirements. ATS integration if required. This is the largest single technical cost variable — platforms without secondary market capability cost significantly less but provide no liquidity to investors.",
           "Automated income distribution to token holders: stablecoin (USDC/USDT) payment to each holder's wallet proportional to their token balance at the distribution snapshot. Scheduled quarterly or monthly. Distribution record on-chain for tax reporting and audit purposes.",
           "Asset manager view: upload asset data, trigger distributions, manage investor whitelist, view cap table. Compliance view: investor verification status, transaction monitoring, SEC reporting workflow.",
           "Smart contract audit covering: transfer restriction enforcement (can a token move to a non-whitelisted address?), distribution calculation accuracy (is pro-rata math correct at scale?), access control on admin functions, oracle manipulation risk.",
@@ -84,10 +84,10 @@ export const costs = [
       {
         heading: "SECTION 5: CASE STUDY",
         content:
-          "### H2: Commercial Real Estate Tokenization Platform — $12M in Assets Funded, 470 Investors, 20 Weeks\n\n**The challenge:*\n**What we built:*\n**Cost breakdown:*\n**Timeline:*\n**Results at 6 months:*\n---",
+          "### H2: Illustrative Example — Commercial Real Estate Tokenization Platform: $12M in Assets, 470 Investors, 20 Weeks\n\n**The challenge:*\n**What the build includes:*\n**Cost breakdown:*\n**Timeline:*\n**Illustrative results at 6 months:*\n---",
         bullets: [
-          "A US commercial real estate investment firm wanted to open their institutional-grade property portfolio to accredited retail investors. Their minimum ticket size of $250,000 excluded the majority of accredited investors. They needed a Regulation D-compliant platform that would allow fractional investment at $5,000 minimum, with automated quarterly distributions and a secondary trading mechanism.",
-          "A Reg D compliant tokenization platform: Delaware LLC SPV structure for each property; ERC-20 property share tokens with transfer restrictions enforced by smart contract whitelist (transfers only between verified accredited investors); Jumio-powered accredited investor verification; DocuSign subscription agreement integration; USDC quarterly distribution contract; P2P secondary trading with 0.75% platform fee; admin dashboard for the asset management team.",
+          "Illustrative example: a composite scenario built from typical scoping figures, not a named client engagement or a verified result. A US commercial real estate investment firm wanted to open their institutional-grade property portfolio to accredited retail investors. Their minimum ticket size of $250,000 excluded the majority of accredited investors. They needed a platform designed to support a Regulation D offering that would allow fractional investment at $5,000 minimum, with automated quarterly distributions and a secondary trading mechanism.",
+          "A tokenization platform designed for a Reg D offering: Delaware LLC SPV structure for each property; ERC-20 property share tokens with transfer restrictions enforced by smart contract whitelist (transfers only between verified accredited investors); Jumio-powered accredited investor verification; DocuSign subscription agreement integration; USDC quarterly distribution contract; P2P secondary trading with 0.75% platform fee; admin dashboard for the asset management team.",
           "- SPV legal structure (3 properties): $28,000",
           "Securities counsel (Reg D PPM + subscription agreement × 3): $68,000",
           "Smart contracts (token + distribution + secondary trading): $52,000",
@@ -457,7 +457,7 @@ export const costs = [
       {
         heading: "SECTION 5: CASE STUDY",
         content:
-          "### H2: US-Facing Fintech Exchange — FinCEN-Compliant Platform Delivered in 28 Weeks\n\n**The challenge:*\n**What we built:*\n**Cost breakdown:*\n**Timeline:*\n**Audit results:*\n---",
+          "### H2: US-Facing Fintech Exchange — Platform Built for FinCEN MSB Obligations, Delivered in 28 Weeks\n\n**The challenge:*\n**What we built:*\n**Cost breakdown:*\n**Timeline:*\n**Audit results:*\n---",
         bullets: [
           "A US fintech business wanted to launch a spot trading platform for 8 cryptocurrency pairs, targeting retail US investors. Requirements: FinCEN MSB registration compliance, state money transmitter license-ready architecture, ACH fiat deposits and withdrawals, and mobile apps for iOS and Android.",
           "A custom spot CEX with: a matching engine handling 1,200 TPS with sub-8ms latency, multi-signature hot and cold wallet infrastructure (HSM-backed), Jumio KYC integration with tiered verification levels, Chainalysis transaction monitoring with automated SAR flag generation, ACH on-ramp via a partner bank integration, web trading interface with TradingView charting, iOS and Android apps, and an operations dashboard for compliance staff.",
@@ -495,9 +495,9 @@ export const costs = [
       },
       {
         question:
-          "Do I need a FinCEN license to operate a crypto exchange in the US?",
+          "Do I need FinCEN registration or a license to operate a crypto exchange in the US?",
         answer:
-          "Yes. Any business that exchanges cryptocurrency for fiat (or one cryptocurrency for another) for US persons is required to register with FinCEN as a Money Services Business and implement a written AML program. Operating without FinCEN registration exposes the business and its principals to civil and criminal liability under the Bank Secrecy Act. State money transmitter licenses are additionally required in most states.",
+          "Usually both, but from different regulators. FinCEN does not issue licenses: a business that exchanges cryptocurrency for fiat (or one cryptocurrency for another) for US persons generally must register with FinCEN as a Money Services Business and run a written AML program. Operating without that registration exposes the business and its principals to civil and criminal liability under the Bank Secrecy Act. Licensing is done by the states: most require a money transmitter license, and New York requires a BitLicense or a limited-purpose trust charter. Your counsel confirms which apply.",
       },
       {
         question:
@@ -574,7 +574,7 @@ export const costs = [
         content:
           "### H1: Crypto Wallet Development Cost — Custodial, Non-Custodial, and Multi-Chain Wallet Pricing\n\n**H2: Based on 1,000+ blockchain projects delivered since 2014, here is what US businesses pay to build crypto wallet infrastructure — and why the key management architecture decision, made in week one, determines more of your final cost than any other single variable.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
         bullets: [
-          "Crypto wallet development cost ranges from $15,000 for a Web3 wallet integration into an existing app to $300,000+ for a custodial wallet system with HSM key management, institutional-grade security, and FinCEN-compliant AML monitoring. The spread is explained almost entirely by two variables: custody model and multi-chain scope.",
+          "Crypto wallet development cost ranges from $15,000 for a Web3 wallet integration into an existing app to $300,000+ for a custodial wallet system with HSM key management, institutional-grade security, and AML monitoring designed to support FinCEN obligations. The spread is explained almost entirely by two variables: custody model and multi-chain scope.",
           "- ✦ Crypto wallet development since 2014",
           "✦ 1,000+ blockchain projects across finance, exchange infrastructure, and fintech",
           "✦ HSM, MPC, and multi-sig architectures delivered for institutional clients",
@@ -603,7 +603,7 @@ export const costs = [
         bullets: [
           "The business builds the software; users control their private keys. Keys are generated on the user's device and stored in the device's secure enclave or encrypted local storage. The business has no access to user keys and cannot recover them if lost.",
           "The business generates and stores private keys on behalf of users. Users can recover access through identity verification. The business can freeze, reverse (on-chain transactions cannot be reversed, but the business can decline to sign), or restrict withdrawals.",
-          "A business operating a custodial wallet without FinCEN MSB registration and the required AML program is operating illegally under the Bank Secrecy Act. Enforcement penalties include civil money penalties of up to $1 million per violation day and criminal prosecution. The cost of compliant custodial wallet infrastructure is not optional — it is the cost of legal operation.",
+          "A business operating a custodial wallet without FinCEN MSB registration and the required AML program is operating illegally under the Bank Secrecy Act. Enforcement penalties include civil money penalties of up to $1 million per violation day and criminal prosecution. The cost of custodial wallet infrastructure built for these obligations is not optional — it is the cost of legal operation.",
         ],
       },
       {
@@ -663,7 +663,7 @@ export const costs = [
       {
         question: "Is a custodial wallet regulated in the US?",
         answer:
-          "Yes. A business that holds private keys on behalf of customers is a Money Services Business under FinCEN's Bank Secrecy Act rules. MSB registration is required. A written AML program is required. Transaction monitoring and SAR filing obligations apply. Depending on the state, money transmitter licenses may also be required. The compliance architecture for a compliant custodial wallet in the US market is a real cost that must be designed into the project from the start.",
+          "Yes. A business that holds private keys on behalf of customers is a Money Services Business under FinCEN's Bank Secrecy Act rules. MSB registration is required. A written AML program is required. Transaction monitoring and SAR filing obligations apply. Depending on the state, money transmitter licenses may also be required. The compliance architecture for a custodial wallet in the US market is a real cost that must be designed into the project from the start.",
       },
       {
         question: "What is the difference between HSM and MPC key management?",
@@ -1185,7 +1185,7 @@ export const costs = [
       {
         question: "Which blockchain should we build our game on?",
         answer:
-          "Polygon is the most common choice for mobile and browser-based GameFi: Ethereum-compatible smart contracts, sub-$0.01 gas costs per transaction (viable for frequent in-game transactions), and a large existing gaming ecosystem. Immutable X is optimized for gaming NFTs (zero gas for NFT minting and trading). Solana is appropriate for games requiring very high transaction throughput (MMO-style games with thousands of concurrent state changes). Avalanche subnets allow custom gas token configuration — eliminating gas cost volatility for players.",
+          "Polygon is the most common choice for mobile and browser-based GameFi: Ethereum-compatible smart contracts, sub-$0.01 gas costs per transaction (viable for frequent in-game transactions), and a large existing gaming ecosystem. Immutable zkEVM is Immutable's gaming chain, with Immutable Passport as the player wallet (the earlier Immutable X rollup shut down on 11 February 2026 and its remaining assets moved to Immutable zkEVM in March 2026). Solana is appropriate for games requiring very high transaction throughput (MMO-style games with thousands of concurrent state changes). Avalanche subnets allow custom gas token configuration — eliminating gas cost volatility for players.",
       },
       {
         question:

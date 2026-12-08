@@ -131,7 +131,7 @@ export const templates = [
     credibility: [
       "Curated audit firms",
       "Protocol-type specialization",
-      "Independence guaranteed",
+      "Independent audit of a frozen commit",
       "Full audit management",
     ],
 
@@ -687,7 +687,7 @@ export const templates = [
           "All integration tests pass against testnet",
           "Admin key management confirmed (multi-sig, not single key)",
           "TimelockController configured for upgrades (minimum 48 hours)",
-          "Gnosis Safe signers confirmed and tested",
+          "Safe multi-sig signers confirmed and tested",
           "Monitoring configured (Tenderly alerts for critical events)",
           "Bug bounty program listed on Immunefi (before or at launch)",
           "Incident response plan written and distributed to team",

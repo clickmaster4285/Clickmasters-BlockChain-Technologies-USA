@@ -201,24 +201,6 @@ export default function ComparisonSection({
                           )}
                         </div>
 
-                        {/* Feature tags */}
-                        <div className="mt-4 flex flex-wrap gap-2">
-                          {[
-                            "✓ Best in class",
-                            "✓ Premium support",
-                            "✓ Enterprise grade",
-                          ]
-                            .slice(0, i + 2)
-                            .map((tag, idx) => (
-                              <span
-                                key={idx}
-                                className="text-xs text-slate-500 bg-white/60 px-2.5 py-1 rounded-full border border-slate-200"
-                              >
-                                {tag}
-                              </span>
-                            ))}
-                        </div>
-
                         {/* Animated border line */}
                         <div
                           className={`absolute bottom-0 left-0 h-0.5 bg-gradient-to-r ${style.bg} transition-all duration-700 ${

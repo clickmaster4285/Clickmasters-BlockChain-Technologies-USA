@@ -518,7 +518,7 @@ export const news = [
     content: [
       {
         type: "featuredAnswer",
-        text: "MiCA (Markets in Crypto-Assets Regulation) took full effect December 30, 2024. It covers: Asset-Referenced Tokens (ARTs — multi-asset stablecoins), E-Money Tokens (EMTs — single-currency stablecoins like USDC), and Crypto-Asset Service Providers (CASPs — exchanges, custodians, advisors). Fully decentralized protocols and NFTs are mostly exempt. US builders serving EU users need CASP authorization for exchanges/custodians. MiCA has renewed pressure on the US to produce comparable legislation (GENIUS Act, FIT21).",
+        text: "MiCA (Markets in Crypto-Assets Regulation) took full effect December 30, 2024. It covers: Asset-Referenced Tokens (ARTs — multi-asset stablecoins), E-Money Tokens (EMTs — single-currency stablecoins like USDC), and Crypto-Asset Service Providers (CASPs — exchanges, custodians, advisors). Fully decentralized protocols and NFTs are mostly exempt. US builders serving EU users need CASP authorization for exchanges/custodians. MiCA added pressure on the US to produce comparable legislation: the GENIUS Act (stablecoins) became law on 18 July 2025, while broader market-structure bills (FIT21, later the CLARITY Act) have not become law.",
       },
       {
         type: "heading",
@@ -555,7 +555,7 @@ export const news = [
       },
       {
         type: "paragraph",
-        text: "The US context: MiCA has renewed pressure on the US to produce comparable legislation. The GENIUS Act (stablecoins), FIT21 (comprehensive crypto framework), and ongoing SEC/CFTC jurisdictional battle all show US regulatory development accelerating in response to MiCA's clarity advantage.",
+        text: "The US context: MiCA added pressure on the US to produce comparable legislation. The GENIUS Act (stablecoins) was signed into law on 18 July 2025; a comprehensive market-structure statute (FIT21, later the CLARITY Act) has not been enacted, and SEC/CFTC jurisdiction is still being worked out.",
       },
     ],
 
@@ -1248,7 +1248,7 @@ export const news = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Enterprise blockchain FAQ covers 20 questions: infrastructure requirements (3 orderer nodes, 2+ peers per org, 4 vCPU/8GB RAM min, 500GB SSD), uptime SLA (99.9% with proper architecture), backup (ledger is its own backup, CA data backed up daily), monitoring (block height consistency, certificate expiry), certificate expiry (build rotation process — automated renewal at 60 days), throughput (3,000-15,000 TPS), PII handling (hash on-chain, data off-chain), channel vs network, adding orgs (2-5 days), Fabric-Ethereum integration, testing, logging, chaincode upgrades, cloud cost ($5,000-$10,000/month for 3-org network), and common failures (certificate expiry, disk full, chaincode container crash).",
+        text: "Enterprise blockchain FAQ covers 20 questions: infrastructure requirements (3 orderer nodes, 2+ peers per org, 4 vCPU/8GB RAM min, 500GB SSD), high availability (3+ orderers across availability zones), backup (ledger is its own backup, CA data backed up daily), monitoring (block height consistency, certificate expiry), certificate expiry (build rotation process — automated renewal at 60 days), throughput (3,000-15,000 TPS), PII handling (hash on-chain, data off-chain), channel vs network, adding orgs (2-5 days), Fabric-Ethereum integration, testing, logging, chaincode upgrades, cloud cost ($5,000-$10,000/month for 3-org network), and common failures (certificate expiry, disk full, chaincode container crash).",
       },
       {
         type: "heading",
@@ -1264,7 +1264,7 @@ export const news = [
       },
       {
         type: "paragraph",
-        text: "A properly architected Fabric network (3+ orderers, 2+ peers per org) can achieve 99.9% uptime. The ordering service is the critical path: if the majority of orderer nodes are down, the network stops accepting new transactions. Design for no single point of failure: orderers in different availability zones, peers in different regions.",
+        text: "A properly architected Fabric network (3+ orderers, 2+ peers per org) can be highly available; the uptime figure you can commit to in an SLA depends on your infrastructure and operations, not on Fabric itself. The ordering service is the critical path: if the majority of orderer nodes are down, the network stops accepting new transactions. Design for no single point of failure: orderers in different availability zones, peers in different regions.",
       },
       {
         type: "heading",
@@ -1312,7 +1312,7 @@ export const news = [
       },
       {
         type: "paragraph",
-        text: "Best practice: never store PII on-chain. Store a hash of the PII document on-chain; store the actual PII in a HIPAA/GDPR-compliant off-chain system. This satisfies 'right to be forgotten' requests (delete the off-chain data; the on-chain hash becomes meaningless) while maintaining tamper-evident audit trail.",
+        text: "Best practice: never store PII on-chain. Store a hash of the PII document on-chain; store the actual PII in an off-chain system designed to support HIPAA/GDPR requirements. This satisfies 'right to be forgotten' requests (delete the off-chain data; the on-chain hash becomes meaningless) while maintaining tamper-evident audit trail.",
       },
       {
         type: "heading",
@@ -1368,7 +1368,7 @@ export const news = [
       },
       {
         type: "paragraph",
-        text: "Cloud infrastructure cost (AWS): 3 orderers + 2 peers per org (3 org network) = ~$2,500–$5,000/month. AWS Managed Blockchain: ~$2,000–$4,000/month for the same configuration plus SLA guarantees. CloudHSM for key management: $2,100/month (2 HSMs for HA). Total for a 3-org production network: $5,000–$10,000/month infrastructure.",
+        text: "Cloud infrastructure cost (AWS): 3 orderers + 2 peers per org (3 org network) = ~$2,500–$5,000/month self-hosted. Amazon Managed Blockchain closed to new customers on 29 October 2026 (AWS end-of-support notice), so new networks are self-hosted on Kubernetes (for example EKS) or run by another managed provider. CloudHSM for key management: $2,100/month (2 HSMs for HA). Total for a 3-org production network: $5,000–$10,000/month infrastructure.",
       },
       {
         type: "heading",
@@ -3481,7 +3481,7 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       },
       {
         type: "paragraph",
-        text: "Tokenization: SEC-compliant tokenization (Regulation D, A+, CF) remains available. The enforcement emphasis has increased focus on unregistered offerings — properly registered tokenization is less affected.",
+        text: "Tokenization: tokenized offerings under SEC exemptions (Regulation D, A+, CF) remain available. The enforcement emphasis has increased focus on unregistered offerings — properly registered tokenization is less affected.",
       },
       {
         type: "heading",
@@ -3650,7 +3650,7 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       title:
         "US Stablecoin Legislation — The GENIUS Act Is Law: What Businesses Should Know",
       description:
-        "The US Congress is advancing stablecoin legislation. The GENIUS Act would create a federal regulatory framework for payment stablecoins. Here is what it would change and what businesses using USDC should know.",
+        "The GENIUS Act, signed into law on 18 July 2025, creates a federal regulatory framework for payment stablecoins. Here is what it changes and what businesses using USDC should know.",
     },
     credibility: [
       "GENIUS Act provisions",
@@ -3661,12 +3661,12 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
     content: [
       {
         type: "featuredAnswer",
-        text: "The GENIUS Act (Guiding and Establishing National Innovation for US Stablecoins) would: establish federal framework for payment stablecoins, require 1:1 reserve backing (US dollars, T-bills, or Fed deposits), mandate monthly reserve attestations, and create licensing pathway through OCC or state regulators. USDC already largely complies (1:1 backed, monthly attested by Grant Thornton, Circle applied for national bank charter). USDT's reserve transparency and offshore domicile may not meet requirements. For businesses: GENIUS Act progress provides clarity for USDC payment infrastructure.",
+        text: "The GENIUS Act (Guiding and Establishing National Innovation for US Stablecoins), signed into law on 18 July 2025, establishes a federal framework for payment stablecoins, requires 1:1 reserve backing in liquid assets such as cash and short-term Treasuries, mandates monthly public reserve reports, and creates federal (OCC) and state licensing paths. It takes effect at the earlier of 18 months after enactment or 120 days after final regulations. Circle publishes USDC reserve composition and monthly independent attestation reports on its transparency page. Offshore issuers such as Tether must meet the Act's foreign-issuer conditions to keep serving US users. For businesses: USDC payment infrastructure now has a federal framework to plan against.",
       },
       {
         type: "update",
         title: "2026 update — GENIUS Act signed",
-        text: "The GENIUS Act was signed into law on 18 July 2025. It creates federal and state licensing paths for payment-stablecoin issuers, requires 1:1 reserves in liquid assets such as cash and short-term Treasuries with monthly public disclosure, puts holders first in an issuer insolvency, and applies Bank Secrecy Act obligations to issuers. It takes effect at the earlier of 18 months after enactment or 120 days after final regulations. The analysis below was written while the bill was pending.",
+        text: "The GENIUS Act was signed into law on 18 July 2025. It creates federal and state licensing paths for payment-stablecoin issuers, requires 1:1 reserves in liquid assets such as cash and short-term Treasuries with monthly public disclosure, puts holders first in an issuer insolvency, and applies Bank Secrecy Act obligations to issuers. It takes effect at the earlier of 18 months after enactment or 120 days after final regulations. The analysis below has been revised to reflect the enacted law.",
       },
       {
         type: "heading",
@@ -3674,15 +3674,15 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       },
       {
         type: "paragraph",
-        text: "The GENIUS Act would: establish a federal framework for 'payment stablecoins,' require 1:1 reserve backing (US dollars, Treasury bills, or Fed deposits), mandate monthly reserve attestations by registered public accounting firms, and create a licensing pathway through either the OCC (national license) or state banking regulators.",
+        text: "The GENIUS Act establishes a federal framework for 'payment stablecoins,' requires 1:1 reserve backing (cash, deposits, short-term Treasury bills, and similar liquid assets), mandates monthly public reserve reports examined by a registered public accounting firm, and creates a licensing pathway through either the OCC (federal) or state regulators.",
       },
       {
         type: "paragraph",
-        text: "Impact on USDC: Circle, which issues USDC, already largely complies with the GENIUS Act's proposed requirements. USDC is 1:1 reserve-backed, attested monthly by Grant Thornton, and Circle has applied for a national bank charter. Passage of the GENIUS Act would formalize USDC's regulatory status and potentially increase institutional adoption.",
+        text: "Impact on USDC: Circle reports that USDC is backed 1:1 by cash and short-dated US government obligations and publishes monthly independent attestation reports on its transparency page. Circle applied for a national trust bank charter in 2025. As implementing rules are finalized, the Act formalizes the regulatory status of US-issued payment stablecoins such as USDC.",
       },
       {
         type: "paragraph",
-        text: "Impact on Tether (USDT): Tether's reserve transparency and offshore domicile (British Virgin Islands) may not meet GENIUS Act requirements for a US-accessible stablecoin. If passed, USDT may face restrictions for US transactions.",
+        text: "Impact on Tether (USDT): Tether issues USDT from outside the US. Under the Act, a foreign issuer can serve US users only if it meets the Act's foreign-issuer conditions, so USDT's US availability depends on how those rules are applied once the Act takes effect.",
       },
       {
         type: "heading",
@@ -3690,7 +3690,7 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       },
       {
         type: "paragraph",
-        text: "For businesses that have deferred crypto payment adoption pending regulatory clarity: the GENIUS Act progress provides that clarity for USDC. Payment infrastructure using USDC that complies with AML requirements should be low regulatory risk under any likely final legislation.",
+        text: "For businesses that have deferred crypto payment adoption pending regulatory clarity: the GENIUS Act now provides a federal framework. Payment infrastructure using USDC, with your own AML and sanctions controls in place, can be planned against the enacted law; watch for implementing rules from the OCC, Treasury, and state regulators.",
       },
     ],
     faqs: [],
@@ -3700,7 +3700,7 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Stablecoin Compliance Guide",
     },
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-08",
     sources: [
       {
         title:
@@ -3713,9 +3713,14 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
         url: "https://www.cov.com/en/news-and-insights/insights/2025/07/the-genius-act-becomes-law-key-provisions-from-the-federal-stablecoin-regulatory-framework",
         publisher: "Covington & Burling",
       },
+      {
+        title: "USDC transparency and reserve reports",
+        url: "https://www.circle.com/transparency",
+        publisher: "Circle",
+      },
     ],
     editorialNote:
-      "Updated 2026-12-01: the GENIUS Act has since become law. The pre-enactment analysis is preserved below the update. Facts added in this revision are linked under Sources. The original publication date is unchanged.",
+      "Updated 2026-12-08: the GENIUS Act became law on 18 July 2025, and this article has been revised to describe the enacted law rather than the pending bill. Facts added in this revision are linked under Sources. The original publication date is unchanged.",
   },
   {
     id: 35,
@@ -3871,7 +3876,7 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       },
       {
         type: "paragraph",
-        text: "Gaming assets: Immutable X's ecosystem (Gods Unchained, Guild of Guardians) maintains genuine player activity. The key: these games are genuinely fun — the NFTs are ownership tools, not the point.",
+        text: "Gaming assets: Immutable's ecosystem (Gods Unchained, Guild of Guardians) maintained genuine player activity; the original Immutable X chain has since been merged into Immutable zkEVM. The key: these games are genuinely fun — the NFTs are ownership tools, not the point.",
       },
       {
         type: "paragraph",

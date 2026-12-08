@@ -288,7 +288,7 @@ Plenty of Web3 apps work perfectly and still get rejected. We plan for store pol
 
 - **Regulation beyond the stores:** if your company holds user funds or runs an exchange, it may need licences or registration, such as MiCA authorization in the EU or money transmission rules in the US. KYC/AML checks for fiat on-ramps are usually handled by the on-ramp provider. We design the custody model with your legal counsel; we are engineers, not lawyers.
 
-These rules affect product decisions: whether you are custodial or non-custodial, where purchase buttons go, what token ownership is allowed to do, and which countries you launch in. We flag the issues early and design compliant alternatives. Final approval is always Apple's and Google's decision, so we never promise it.
+These rules affect product decisions: whether you are custodial or non-custodial, where purchase buttons go, what token ownership is allowed to do, and which countries you launch in. We flag the issues early and design alternatives that fit the store rules. Final approval is always Apple's and Google's decision, so we never promise it.
 
 ---
 
