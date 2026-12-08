@@ -18,7 +18,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 - Building blockchain systems since 2014 [CONFIRM]
 - Policyholder data kept off-chain
 - State law, NAIC and OFAC rules mapped
-- Mutual NDA before the first call [CONFIRM]
+- You own the code, keys and accounts
 
 > - **What it is:** Blockchain development for insurance is the design and engineering of shared ledgers and smart contracts that let carriers, MGAs, reinsurers, brokers and capital providers agree on policy, trigger, claim and payment records without one company running everyone's database. Policyholder data stays in each company's own systems. The ledger holds identifiers, event records, trigger results and fingerprints.
 > - **Who it is for:** carriers, MGAs, reinsurers, brokers and capital providers that exchange policy, claim, trigger or payment records with other companies.
@@ -80,7 +80,7 @@ Not every claim can be parametric. Mechanism: for routine, low-value claims such
 
 ### Subrogation between carriers
 
-Mechanism: when one carrier pays its policyholder and recovers from the at-fault party's insurer, both carriers record the demand, the agreed amount and the settlement on a shared ledger, and net settlements replace individual checks. Outcome: fewer paper checks and reconciliation items. State Farm and USAA have run this in production since 2021. The value depends on how many carriers you subrogate against join, which is why our [insurance claims processing service](/service/blockchain-insurance-claims-processing) starts with a counterparty map.
+Mechanism: when one carrier pays its policyholder and recovers from the at-fault party's insurer, both carriers record the demand, the agreed amount and the settlement on a shared ledger, and net settlements replace individual checks. Outcome: fewer paper checks and reconciliation items. State Farm and USAA have run this in production since 2021. The value depends on how many carriers you subrogate against join, which is why a subrogation project starts with a counterparty map.
 
 ### Fraud reduction with a shared duplicate-claim registry
 
@@ -88,7 +88,7 @@ Mechanism: each participating carrier writes a keyed fingerprint of a claim's id
 
 ### Reinsurance accounts, bordereaux and settlement
 
-Mechanism: the cedant records ceded premium and losses per treaty as structured entries, and the reinsurer and broker confirm or query each entry on the same record, using ACORD data standards where they apply. Settlement status and collateral movements are recorded against the same treaty. Outcome: both sides work from one record of what was ceded and paid, so queries are raised on individual entries during the period instead of at quarter-end. B3i built this pattern for catastrophe excess-of-loss contracts and the technology worked; it closed for lack of volume. A reinsurance network needs brokers and reinsurers committed before the build, and pilots should line up with renewal dates such as 1 January and 1 June. Our page on [enterprise blockchain for insurance](/service/enterprise-blockchain-insurance) covers the settlement architecture in more depth.
+Mechanism: the cedant records ceded premium and losses per treaty as structured entries, and the reinsurer and broker confirm or query each entry on the same record, using ACORD data standards where they apply. Settlement status and collateral movements are recorded against the same treaty. Outcome: both sides work from one record of what was ceded and paid, so queries are raised on individual entries during the period instead of at quarter-end. B3i built this pattern for catastrophe excess-of-loss contracts and the technology worked; it closed for lack of volume. A reinsurance network needs brokers and reinsurers committed before the build, and pilots should line up with renewal dates such as 1 January and 1 June.
 
 ### Proof of insurance and certificates of insurance
 
@@ -193,7 +193,7 @@ Governance work follows our [enterprise blockchain governance process](/process/
 
 ## Cost and Timeline Ranges
 
-The figures below are starting points, not quotes. Scope, the number of participating companies and integrations, and review depth set the final price. We give a fixed-scope proposal after discovery. [CONFIRM: cost and timeline ranges]
+The figures below are starting points, not quotes. Scope, the number of participating companies and integrations, and review depth set the final price. We give a written scope and estimate after discovery. [CONFIRM: cost and timeline ranges]
 
 | Engagement | Starting from | Typical timeline |
 |---|---|---|
@@ -237,12 +237,11 @@ We recommend against a ledger in these situations, and we say so in the Fit Asse
 | Network governance | Rulebook on node ownership, cost sharing, member exit and data return | Often deferred until after the pilot |
 | Platform choice | Permissioned, public or no ledger, chosen against written criteria | Often defaults to the chain the team already knows |
 | Independent review | Independent contract review, penetration testing, privacy review and a parallel run before go-live | Varies |
-| Pricing | Published starting ranges and a fixed-scope proposal after discovery | Often hourly, with open-ended scope |
+| Pricing | Published starting ranges and a written scope and estimate after discovery | Often hourly, with open-ended scope |
 | Where we are not the right choice | We are not an insurer, broker or licensed ILS platform, and we do not sell a ready-made policy administration system. If an existing industry network covers your counterparties, joining it is usually faster | Packaged insurance platforms start faster but give less control over data and governance |
 
 ## Related Services for Insurance Teams
 
-- [Blockchain for insurance services](/service/blockchain-development-insurance): an overview of our insurance engagements and deliverables.
 - [Smart contract development](/service/smart-contract-development): contract design, testing and deployment for parametric and settlement logic.
 - [Blockchain consulting](/service/blockchain-consulting): use-case selection, business cases and member workshops before any build.
 - [On-chain vs off-chain storage](/comparison/on-chain-vs-off-chain-storage): how to decide what belongs on a ledger.
@@ -254,7 +253,7 @@ We recommend against a ledger in these situations, and we say so in the Fit Asse
 
 ### How much does blockchain development for insurance cost?
 
-An assessment with coverage and regulatory mapping starts from $15,000–$30,000, a parametric smart contract with oracle integration for one product from $25,000, a focused pilot from $80,000, and a full implementation of one workflow with policy and claims system integration from $185,000, each depending on scope. Multi-company networks start from $430,000. Running costs add monitoring and node hosting. We give a fixed-scope proposal after discovery.
+An assessment with coverage and regulatory mapping starts from $15,000–$30,000, a parametric smart contract with oracle integration for one product from $25,000, a focused pilot from $80,000, and a full implementation of one workflow with policy and claims system integration from $185,000, each depending on scope. Multi-company networks start from $430,000. Running costs add monitoring and node hosting. We give a written scope and estimate after discovery.
 
 ### How long does an insurance blockchain project take?
 
@@ -304,11 +303,11 @@ B3i was a reinsurance consortium formed in 2016 by large re/insurers including A
 
 ## Discuss Your Insurance Blockchain Project
 
-Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Here is what happens next:
+Book a 30-minute call with a solution architect. Here is what happens next:
 
 1. We map your product or workflow, counterparties and the state, sanctions and data rules that apply.
 2. We run a fit assessment against your existing systems and industry networks, including the case for not building.
-3. You receive a fixed-scope proposal, or a written recommendation not to build.
+3. You receive a written scope and estimate, or a written recommendation not to build.
 
 **[Book a Free Strategy Call](/contact)** · [Request an insurance blockchain assessment](/contact)
 

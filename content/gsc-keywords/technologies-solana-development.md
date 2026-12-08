@@ -41,7 +41,7 @@ Every engagement in our Solana blockchain software development services follows 
 
 ## Engagement models
 
-- **Fixed-scope project.** For a defined product: token launch tooling, an NFT drop, a payment integration. Clear milestones and price.
+- **Scoped project.** For a defined product: token launch tooling, an NFT drop, a payment integration. Clear milestones and a written estimate.
 - **Dedicated team.** A Solana engineering squad (Rust, TypeScript, QA, part-time architect) working in your sprints. Best when scope will evolve.
 - **Audit preparation and review.** For teams with an existing program who need a second pair of eyes before an external audit.
 

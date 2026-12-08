@@ -47,3 +47,7 @@ For a single-chain dApp using managed RPC, typically two to four weeks of engine
 ### Do I need to run my own blockchain node?
 
 Not at the start. Managed providers are enough for most applications. Running your own node makes sense when you need guaranteed archive or trace access, predictable costs at high volume, or independence from third-party rate limits.
+
+### Which how-to guide should I start with?
+
+If you are new to building on a blockchain, start with [how to create a smart contract](/howto/how-to-create-smart-contract) and then [how to build a Web3 application](/howto/how-to-build-web3-application). For planning rather than code, read [how to write a blockchain business case](/howto/how-to-write-blockchain-business-case).

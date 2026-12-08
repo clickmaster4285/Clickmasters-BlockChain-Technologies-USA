@@ -1,21 +1,19 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
 import Link from "next/link";
-import {
-  ArrowRight,
-  ChevronLeft,
-  ChevronRight,
-  ListChecks,
-  Star,
-} from "lucide-react";
+import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import SectionIndex from "@/components/SectionIndex";
 import BackToTop from "@/components/ui/BackToTop";
 import ListicleCard from "@/components/listicles/ListicleCard";
-import { createMetadata } from "@/config/metadata";
 import { getListicleCards } from "@/lib/listicles";
 import { getPageHref, withPageContext } from "@/lib/pagination";
-import Image from "next/image";
+import HubHero, {
+  HubCTA,
+  HUB_H2_CLASS,
+  HUB_KICKER_CLASS,
+  HUB_PAGE_CLASS,
+} from "@/components/hub/HubHero";
 import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
 import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
 
@@ -65,155 +63,94 @@ export default async function ListiclesPage({
   const lists = allLists.slice(start, start + PER_PAGE);
 
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className={HUB_PAGE_CLASS}>
       <Navbar />
 
-      <main className="relative overflow-hidden bg-gradient-to-b from-bg-base via-surface/40 to-bg-base pt-32 pb-24">
-        <div className="pointer-events-none absolute left-[-12rem] top-[-8rem] h-[28rem] w-[28rem] rounded-full bg-amber-base/10 blur-3xl" />
-        <div className="pointer-events-none absolute right-[-10rem] top-60 h-[26rem] w-[26rem] rounded-full bg-amber-base/10 blur-3xl" />
-
-        <section className="container relative mx-auto max-w-7xl px-4 sm:px-6">
-          {/* Hero */}
-          <div className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-bg-base/70 p-6 shadow-[0_30px_100px_rgba(0,0,0,0.45)] backdrop-blur-2xl md:rounded-[2.5rem] md:p-10">
-            <div className="absolute inset-x-10 top-0 h-px bg-gradient-to-r from-transparent via-amber-base/80 to-transparent" />
-            <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-amber-base/15 blur-3xl" />
-
-            <div className="grid items-center gap-10 lg:grid-cols-2">
-              <div>
-                <div className="inline-flex items-center gap-2 rounded-full border border-amber-base/20 bg-amber-base/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.22em] text-amber-base">
-                  <ListChecks className="h-4 w-4" />
-                  Curated Web3 Lists
-                </div>
-
-                <h1 className="mt-6 max-w-3xl font-display text-4xl font-black leading-tight tracking-tight text-text-primary md:text-6xl">
-                  Smart Lists for Better Blockchain Decisions
-                  {safeCurrentPage > 1 &&
-                    ` — Page ${safeCurrentPage} of ${totalPages}`}
-                </h1>
-
-                <p className="mt-5 max-w-2xl text-lg leading-8 text-silver">
-                  Explore curated rankings, expert picks, useful tools,
-                  practical recommendations, and Web3 ideas selected for
-                  founders, developers, and enterprise teams.
-                </p>
-
-                <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-                  <a
-                    href="#listicles"
-                    className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-amber-base px-6 py-3 text-sm font-bold text-bg-base shadow-glow transition-transform hover:-translate-y-1 sm:w-auto"
-                  >
-                    Browse Lists
-                    <ArrowRight className="h-4 w-4" />
-                  </a>
-
-                  <Link
-                    href="/contact"
-                    className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-6 py-3 text-sm font-semibold text-silver transition-colors hover:border-amber-base/30 hover:text-amber-base sm:w-auto"
-                  >
-                    Ask an Expert
-                  </Link>
-                </div>
-
-                <div className="mt-10 grid gap-4 sm:grid-cols-3">
-                  {[
-                    { value: allLists.length, label: "Curated Lists" },
-                    { value: "Expert", label: "Recommendations" },
-                    { value: "2026", label: "Updated Picks" },
-                  ].map((stat) => (
-                    <div
-                      key={stat.label}
-                      className="rounded-2xl border border-white/10 bg-white/[0.03] p-4"
-                    >
-                      <div className="font-display text-2xl font-black text-amber-base">
-                        {stat.value}
-                      </div>
-                      <div className="mt-1 text-xs font-medium text-silver">
-                        {stat.label}
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              <div className="relative flex justify-center lg:justify-end">
-                <div className="relative w-full max-w-xl">
-                  <div className="absolute inset-6 rounded-full bg-amber-base/15 blur-3xl" />
-
-                  <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem]">
-                    <Image
-                      src="/media/listicles-hero.webp"
-                      alt="Curated blockchain listicles"
-                      width={1600}
-                      height={900}
-                      priority
-                      sizes="(max-width: 1024px) 100vw, 45vw"
-                      className="absolute inset-0 h-full w-full animate-float object-contain object-center drop-shadow-[0_30px_80px_rgba(0,0,0,0.45)] transition-transform duration-[3500ms] ease-out hover:scale-105"
-                    />
-                  </div>
-
-                  <div className="absolute left-4 top-4 rounded-2xl border border-white/10 bg-bg-base/70 px-4 py-3 backdrop-blur-xl">
-                    <p className="text-xs font-black uppercase tracking-[0.2em] text-amber-base">
-                      Curated Picks
-                    </p>
-                    <p className="mt-1 text-sm font-bold text-text-primary">
-                      Expert selected lists
-                    </p>
-                  </div>
-
-                  <div className="absolute bottom-4 right-4 rounded-2xl border border-white/10 bg-bg-base/70 px-4 py-3 backdrop-blur-xl">
-                    <p className="text-xs font-black uppercase tracking-[0.2em] text-amber-base">
-                      Updated
-                    </p>
-                    <p className="mt-1 text-sm font-bold text-text-primary">
-                      2026 insights
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
+      <main>
+        <HubHero
+          breadcrumbs={[{ label: "Lists" }]}
+          pill="Curated Web3 Lists"
+          title={
+            <>
+              Smart Lists for Better Blockchain Decisions
+              {safeCurrentPage > 1 &&
+                ` — Page ${safeCurrentPage} of ${totalPages}`}
+            </>
+          }
+          lead={
+            <p>
+              Explore curated rankings, expert picks, useful tools, practical
+              recommendations, and Web3 ideas selected for founders, developers,
+              and enterprise teams.
+            </p>
+          }
+          stats={[
+            { value: `${allLists.length}`, label: "Curated Lists" },
+            { value: "Expert", label: "Recommendations" },
+            { value: "2026", label: "Updated Picks" },
+          ]}
+        >
+          <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <a
+              href="#listicles"
+              className="inline-flex items-center justify-center gap-2 rounded-full bg-amber-base px-5 py-2.5 font-semibold text-[#0a1020] transition-colors hover:bg-amber-light"
+            >
+              Browse Lists
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </a>
+            <Link
+              href="/contact"
+              className="inline-flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/[0.05] px-5 py-2.5 font-semibold text-slate-200 transition-colors hover:border-amber-light/50 hover:text-amber-light"
+            >
+              Ask an Expert
+            </Link>
           </div>
+        </HubHero>
 
-          {/* Cards */}
-          <section id="listicles" className="mt-20">
-            <div className="mb-8 flex flex-col justify-between gap-4 md:flex-row md:items-end">
+        {/* ───────── LIBRARY ───────── */}
+        <section
+          id="listicles"
+          aria-labelledby="listicles-h"
+          className="scroll-mt-28 py-14 lg:py-20"
+        >
+          <div className="site-container px-6">
+            <div className="flex flex-col justify-between gap-3 md:flex-row md:items-end">
               <div>
-                <p className="font-mono text-xs uppercase tracking-[0.3em] text-amber-base">
-                  Listicle Library
-                </p>
-                <h2 className="mt-3 text-3xl font-black tracking-tight md:text-5xl">
+                <p className={HUB_KICKER_CLASS}>Listicle Library</p>
+                <h2 id="listicles-h" className={`mt-2 ${HUB_H2_CLASS}`}>
                   Latest Curated Lists
                 </h2>
               </div>
-
-              <p className="max-w-xl text-sm leading-6 text-silver">
+              <p className="max-w-xl text-sm text-text-secondary">
                 Showing {lists.length} of {allLists.length} curated guides. Open
                 any card to explore the full list.
               </p>
             </div>
 
-            <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+            <ul className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
               {lists.map((item, index: number) => (
-                <ListicleCard
-                  key={item.slug}
-                  item={item}
-                  index={start + index}
-                />
+                <li key={item.slug}>
+                  <ListicleCard item={item} index={start + index} />
+                </li>
               ))}
-            </div>
+            </ul>
 
             {totalPages > 1 && (
-              <div className="mt-16 flex flex-wrap items-center justify-center gap-3">
+              <nav
+                aria-label="List pages"
+                className="mt-12 flex flex-wrap items-center justify-center gap-2"
+              >
                 {safeCurrentPage > 1 ? (
                   <Link
                     href={getPageHref("/listicles", safeCurrentPage - 1)}
-                    className="inline-flex h-11 items-center gap-2 rounded-full border border-white/10 bg-surface px-5 text-sm font-bold text-silver transition-all hover:border-amber-base/40 hover:text-amber-base"
+                    className="inline-flex h-10 items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 text-sm font-semibold text-text-primary transition-colors hover:border-amber-base/50 hover:text-amber-700"
                   >
-                    <ChevronLeft className="h-4 w-4" />
+                    <ChevronLeft className="h-4 w-4" aria-hidden="true" />
                     Back
                   </Link>
                 ) : (
-                  <span className="inline-flex h-11 cursor-not-allowed items-center gap-2 rounded-full border border-white/5 bg-white/[0.02] px-5 text-sm font-bold text-silver/40">
-                    <ChevronLeft className="h-4 w-4" />
+                  <span className="inline-flex h-10 cursor-not-allowed items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 text-sm font-semibold text-slate-300">
+                    <ChevronLeft className="h-4 w-4" aria-hidden="true" />
                     Back
                   </span>
                 )}
@@ -233,10 +170,11 @@ export default async function ListiclesPage({
                     <Link
                       key={pageNumber}
                       href={getPageHref("/listicles", pageNumber)}
-                      className={`grid h-11 w-11 place-items-center rounded-full border text-sm font-black transition-all ${
+                      aria-current={isActive ? "page" : undefined}
+                      className={`grid h-10 w-10 place-items-center rounded-full border text-sm font-bold transition-colors ${
                         isActive
-                          ? "border-amber-base bg-amber-base text-bg-base shadow-glow"
-                          : "border-white/10 bg-surface text-silver hover:border-amber-base/40 hover:text-amber-base"
+                          ? "border-[#0a1020] bg-[#0a1020] text-amber-light"
+                          : "border-slate-200 bg-white text-text-primary hover:border-amber-base/50 hover:text-amber-700"
                       }`}
                     >
                       {pageNumber}
@@ -247,24 +185,32 @@ export default async function ListiclesPage({
                 {safeCurrentPage < totalPages ? (
                   <Link
                     href={getPageHref("/listicles", safeCurrentPage + 1)}
-                    className="inline-flex h-11 items-center gap-2 rounded-full bg-amber-base px-5 text-sm font-bold text-bg-base transition-transform hover:-translate-y-0.5"
+                    className="inline-flex h-10 items-center gap-1.5 rounded-full bg-amber-base px-4 text-sm font-semibold text-[#0a1020] transition-colors hover:bg-amber-light"
                   >
                     Next
-                    <ChevronRight className="h-4 w-4" />
+                    <ChevronRight className="h-4 w-4" aria-hidden="true" />
                   </Link>
                 ) : (
-                  <span className="inline-flex h-11 cursor-not-allowed items-center gap-2 rounded-full bg-amber-base/30 px-5 text-sm font-bold text-bg-base/50">
+                  <span className="inline-flex h-10 cursor-not-allowed items-center gap-1.5 rounded-full bg-slate-200 px-4 text-sm font-semibold text-slate-400">
                     Next
-                    <ChevronRight className="h-4 w-4" />
+                    <ChevronRight className="h-4 w-4" aria-hidden="true" />
                   </span>
                 )}
-              </div>
+              </nav>
             )}
-          </section>
+          </div>
         </section>
-        <div className="site-container px-4 sm:px-6">
-          <KeywordSupplement path="/listicles" schema className="mx-auto mt-16 max-w-5xl" />
-        </div>
+
+        <section className="border-t border-slate-200 bg-white py-14 lg:py-20">
+          <div className="site-container px-6">
+            <KeywordSupplement
+              path="/listicles"
+              schema
+              className="mx-auto max-w-5xl"
+            />
+            <HubCTA className="mt-12" />
+          </div>
+        </section>
       </main>
 
       <SectionIndex type="listicles" noun="lists and explainers" />

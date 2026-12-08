@@ -527,7 +527,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A security token standard for Ethereum implementing: transfer restrictions (KYC/AML compliance), forced transfers (regulatory requirement), issuance and redemption, and document management. The primary standard for compliant security token issuance on Ethereum.",
+        text: "A security token standard for Ethereum implementing: transfer restrictions (KYC/AML compliance), forced transfers (regulatory requirement), issuance and redemption, and document management. A widely used standard for security token issuance on Ethereum, designed to support securities-law transfer restrictions.",
       },
       {
         type: "heading",
@@ -559,7 +559,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A physical device that stores cryptographic keys in tamper-resistant hardware. FIPS 140-2 Level 3 HSMs are required for institutional-grade key management. AWS CloudHSM and Thales Luna HSMs are common in enterprise blockchain deployments.",
+        text: "A physical device that stores cryptographic keys in tamper-resistant hardware. HSMs validated to FIPS 140-3 Level 3 (or a FIPS 140-2 Level 3 module still within its validation) are the usual baseline for institutional-grade key management. AWS CloudHSM and Thales Luna HSMs are common in enterprise blockchain deployments.",
       },
       {
         type: "heading",
@@ -1144,7 +1144,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A physical device that generates, stores, and uses cryptographic keys without exposing key material to software. Required for production exchange hot wallets. FIPS 140-2 Level 3 is the enterprise standard.",
+        text: "A physical device that generates, stores, and uses cryptographic keys without exposing key material to software. Required for production exchange hot wallets. FIPS 140-3 Level 3 (or a FIPS 140-2 Level 3 module still within its validation) is the enterprise standard.",
       },
       {
         type: "heading",
@@ -1208,7 +1208,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A wallet requiring M-of-N private key signatures to authorize any transaction. Gnosis Safe is the industry-standard multi-sig implementation. Used for DAO treasuries, exchange admin keys, and protocol governance.",
+        text: "A wallet requiring M-of-N private key signatures to authorize any transaction. Safe (formerly Gnosis Safe) is the industry-standard multi-sig implementation. Used for DAO treasuries, exchange admin keys, and protocol governance.",
       },
       {
         type: "heading",
@@ -2962,7 +2962,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "An open protocol enabling secure connection between cryptocurrency wallets and dApps via QR code or deep link. WalletConnect v2 supports 300+ wallets with a single integration.",
+        text: "An open protocol enabling secure connection between cryptocurrency wallets and dApps via QR code or deep link. The company behind it rebranded from WalletConnect Inc. to Reown in September 2024; its WalletConnect (Reown AppKit) SDK connects a wide range of wallets through a single integration.",
       },
       {
         type: "heading",

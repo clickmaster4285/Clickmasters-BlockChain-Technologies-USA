@@ -79,6 +79,21 @@ import blockchainExpertise from "./blockchain-expertise.json";
 import blockchainTechnologyStack from "./blockchain-technology-stack.json";
 import blockchainDevelopmentBenefits from "./blockchain-development-benefits.json";
 import blockchainPostLaunchSupport from "./blockchain-post-launch-support.json";
+import cryptoExchangeAmlCompliance from "./crypto-exchange-aml-compliance.json";
+import hardwareWalletIntegration from "./hardware-wallet-integration.json";
+import realEstateTokenizationPlatform from "./real-estate-tokenization-platform.json";
+import concentratedLiquidityMarketMaking from "./concentrated-liquidity-market-making.json";
+import tokenBurnMechanisms from "./token-burn-mechanisms.json";
+import healthcareDataExchangeBlockchain from "./healthcare-data-exchange-blockchain.json";
+import gamefiDevelopmentCompany from "./gamefi-development-company.json";
+import cryptoPaymentGatewayDevelopment from "./crypto-payment-gateway-development.json";
+import blockchainConsultingBanks from "./blockchain-consulting-banks.json";
+import blockchainDevelopmentRealEstateAgents from "./blockchain-development-real-estate-agents.json";
+import blockchainDevelopmentPharmaceutical from "./blockchain-development-pharmaceutical.json";
+import blockchainDevelopmentFoodSafety from "./blockchain-development-food-safety.json";
+import biometricWalletAuthentication from "./biometric-wallet-authentication.json";
+import cryptoExchangeKycAml from "./crypto-exchange-kyc-aml.json";
+import assetTokenizationMultiTrancheArchitecture from "./asset-tokenization-multi-tranche-architecture.json";
 import smartContractSecurityChecklist from "./smart-contract-security-checklist.json";
 import blogWhatIsBlockchainDevelopment from "./blog-what-is-blockchain-development.json";
 import blogHowToChooseTheRightBlockchain from "./blog-how-to-choose-the-right-blockchain.json";
@@ -210,6 +225,21 @@ const pages = [
   blockchainTechnologyStack,
   blockchainDevelopmentBenefits,
   blockchainPostLaunchSupport,
+  cryptoExchangeAmlCompliance,
+  hardwareWalletIntegration,
+  realEstateTokenizationPlatform,
+  concentratedLiquidityMarketMaking,
+  tokenBurnMechanisms,
+  healthcareDataExchangeBlockchain,
+  gamefiDevelopmentCompany,
+  cryptoPaymentGatewayDevelopment,
+  blockchainConsultingBanks,
+  blockchainDevelopmentRealEstateAgents,
+  blockchainDevelopmentPharmaceutical,
+  blockchainDevelopmentFoodSafety,
+  biometricWalletAuthentication,
+  cryptoExchangeKycAml,
+  assetTokenizationMultiTrancheArchitecture,
   smartContractSecurityChecklist,
   blogWhatIsBlockchainDevelopment,
   blogHowToChooseTheRightBlockchain,

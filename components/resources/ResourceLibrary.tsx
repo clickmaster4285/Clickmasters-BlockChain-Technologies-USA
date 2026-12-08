@@ -1,16 +1,17 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
 import {
   ArrowLeft,
   ArrowRight,
-  BookOpen,
   ChevronDown,
+  Clock,
   Search,
   SlidersHorizontal,
   X,
 } from "lucide-react";
-import ResourceCard from "./ResourceCard";
+import HubHero, { HUB_H2_CLASS } from "@/components/hub/HubHero";
 
 type ResourceItem = {
   id?: number | string;
@@ -253,204 +254,202 @@ export default function ResourceLibrary({
   }
 
   return (
-    <section
-      id="resource-library"
-      className="relative overflow-hidden bg-gradient-to-b from-bg-base via-surface/40 to-bg-base pb-16 pt-32 sm:pb-20 sm:pt-36 lg:pb-24 lg:pt-40"
-    >
-      <div className="pointer-events-none absolute left-[-10rem] top-[-6rem] h-[26rem] w-[26rem] rounded-full bg-amber-base/10 blur-3xl" />
-      <div className="pointer-events-none absolute right-[-10rem] top-72 h-[24rem] w-[24rem] rounded-full bg-emerald-base/10 blur-3xl" />
-      <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-border-default to-transparent" />
-
-      <div className="container relative mx-auto max-w-7xl px-4 sm:px-6">
-        <div className="mb-8 flex flex-col gap-5 lg:mb-10 lg:flex-row lg:items-end lg:justify-between">
-          <div className="max-w-3xl">
-            <div className="inline-flex items-center gap-2 rounded-full border border-amber-base/20 bg-amber-base/[0.08] px-4 py-2 text-[10px] font-black uppercase tracking-[0.2em] text-amber-base">
-              <BookOpen className="h-4 w-4" />
-              Resource Articles
-            </div>
-
-            <h1 className="mt-5 text-4xl font-black leading-tight text-text-primary sm:text-5xl lg:text-6xl">
-              {selectedCategory === "All"
-                ? "Guides, checklists, and playbooks"
-                : `${selectedCategory} blockchain resources`}
-            </h1>
-
-            <p className="mt-4 max-w-2xl text-sm font-medium leading-7 text-silver sm:text-base">
-              Browse practical blockchain resources written like focused
-              articles, with clear takeaways and direct next steps.
-            </p>
-          </div>
-
-          <div className="rounded-2xl border border-white/10 bg-bg-base/75 px-5 py-4 shadow-soft backdrop-blur-xl">
-            <p className="text-2xl font-black text-text-primary">
-              {resources.length}
-            </p>
-
-            <p className="mt-1 text-[10px] font-black uppercase tracking-[0.16em] text-silver">
-              Total resources
-            </p>
-          </div>
-        </div>
-
-        {selectedCategory !== "All" && (
-          <section className="mb-8 rounded-2xl border border-white/10 bg-surface/60 p-6 sm:p-8">
-            <h2 className="text-xl font-bold text-text-primary">
-              Using these {selectedCategory.toLowerCase()} resources
-            </h2>
-            <div className="mt-3 grid gap-4 text-sm leading-7 text-silver md:grid-cols-2">
-              <p>
-                Start with the resource that matches your current decision:
-                defining a use case, comparing an architecture, planning
-                delivery, or preparing a review. Check each item&apos;s scope
-                and intended audience, then adapt its questions and
-                recommendations to your product, users, and technical
-                constraints.
-              </p>
-              <p>
-                Treat examples and planning material as starting points, not
-                guarantees or legal, financial, or security advice. Verify
-                changing protocol details against primary documentation, and
-                validate assumptions with the people responsible for
-                implementation, operations, and compliance before acting.
-              </p>
-            </div>
-          </section>
-        )}
-
-        <div className="mb-5 grid gap-3 rounded-[1.5rem] border border-white/10 bg-bg-base/80 p-3 shadow-[0_24px_70px_rgba(15,23,42,0.08)] backdrop-blur-xl sm:p-4 lg:grid-cols-[minmax(0,1fr)_210px]">
-          <label className="group relative min-w-0">
-            <span className="sr-only">Search resources</span>
-
-            <Search className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-silver transition-colors duration-300 group-focus-within:text-amber-base" />
-
-            <input
-              type="search"
-              value={searchQuery}
-              onChange={(event) => setSearchQuery(event.target.value)}
-              placeholder="Search by topic, title, or keyword..."
-              aria-label="Search resources"
-              className="h-14 w-full rounded-[1rem] border border-white/10 bg-surface/80 pl-12 pr-12 text-sm font-semibold text-text-primary outline-none transition-all duration-300 placeholder:text-silver-mid focus:border-amber-base/35 focus:bg-bg-base focus:ring-4 focus:ring-amber-base/[0.08]"
-            />
-
-            {searchQuery && (
-              <button
-                type="button"
-                onClick={() => setSearchQuery("")}
-                aria-label="Clear search"
-                className="absolute right-3 top-1/2 grid h-8 w-8 -translate-y-1/2 place-items-center rounded-full text-silver transition-all duration-300 hover:bg-amber-base/10 hover:text-amber-base"
-              >
-                <X className="h-4 w-4" />
-              </button>
-            )}
-          </label>
-
-          <label className="relative">
-            <span className="sr-only">Sort resources</span>
-
-            <SlidersHorizontal className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-amber-base" />
-
-            <select
-              value={sortBy}
-              onChange={(event) => setSortBy(event.target.value as SortOption)}
-              aria-label="Sort resources"
-              className="h-14 w-full appearance-none rounded-[1rem] border border-white/10 bg-surface/80 pl-11 pr-11 text-sm font-bold text-text-primary outline-none transition-all duration-300 focus:border-amber-base/35 focus:bg-bg-base focus:ring-4 focus:ring-amber-base/[0.08]"
-            >
-              {sortOptions.map((option) => (
-                <option
-                  key={option.value}
-                  value={option.value}
-                  className="bg-bg-base text-text-primary"
-                >
-                  {option.label}
-                </option>
-              ))}
-            </select>
-
-            <ChevronDown className="pointer-events-none absolute right-4 top-1/2 h-4 w-4 -translate-y-1/2 text-silver" />
-          </label>
-        </div>
-
-        <div className="mb-8 flex flex-wrap gap-2">
-          <button
-            type="button"
-            onClick={() => setSelectedCategory("All")}
-            className={`rounded-full border px-4 py-2.5 text-xs font-black transition-all duration-300 ${
-              selectedCategory === "All"
-                ? "border-amber-base bg-amber-base text-[#101827]"
-                : "border-white/10 bg-bg-base/70 text-silver hover:border-amber-base/30 hover:bg-amber-base/10 hover:text-amber-base"
-            }`}
-          >
-            All ({resources.length})
-          </button>
-
-          {availableCategories.map((category) => (
-            <button
-              key={category}
-              type="button"
-              onClick={() => setSelectedCategory(category)}
-              className={`rounded-full border px-4 py-2.5 text-xs font-black transition-all duration-300 ${
-                selectedCategory === category
-                  ? "border-amber-base bg-amber-base text-[#101827]"
-                  : "border-white/10 bg-bg-base/70 text-silver hover:border-amber-base/30 hover:bg-amber-base/10 hover:text-amber-base"
-              }`}
-            >
-              {category} ({categoryCounts.get(category) || 0})
-            </button>
-          ))}
-        </div>
-
-        <div className="mb-6 flex flex-col gap-3 border-y border-white/10 py-4 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-sm font-bold text-silver">
-            Showing {startResult}-{endResult} of {filteredResources.length}{" "}
-            resources
+    <>
+      <HubHero
+        breadcrumbs={[{ label: "Resources" }]}
+        pill="Resource Articles"
+        title={
+          selectedCategory === "All"
+            ? "Guides, checklists, and playbooks"
+            : `${selectedCategory} blockchain resources`
+        }
+        lead={
+          <p>
+            Browse practical blockchain resources written like focused articles,
+            with clear takeaways and direct next steps.
           </p>
+        }
+        stats={[{ value: `${resources.length}`, label: "Total resources" }]}
+      />
 
-          {(searchQuery ||
-            selectedCategory !== "All" ||
-            sortBy !== "latest") && (
-            <button
-              type="button"
-              onClick={clearFilters}
-              className="inline-flex w-fit items-center gap-2 rounded-full border border-white/10 bg-bg-base/70 px-4 py-2 text-xs font-black text-silver transition-all duration-300 hover:border-amber-base/30 hover:bg-amber-base/10 hover:text-amber-base"
-            >
-              Clear filters
-              <X className="h-3.5 w-3.5" />
-            </button>
+      <section
+        id="resource-library"
+        aria-labelledby="resource-library-h"
+        className="scroll-mt-28 py-14 lg:py-20"
+      >
+        <div className="site-container px-6">
+          {selectedCategory !== "All" && (
+            <section className="mb-8 rounded-2xl border border-slate-200 bg-white p-6 shadow-sm sm:p-8">
+              <h2 className="text-xl font-bold text-text-primary">
+                Using these {selectedCategory.toLowerCase()} resources
+              </h2>
+              <div className="mt-3 grid gap-4 text-sm leading-7 text-text-secondary md:grid-cols-2">
+                <p>
+                  Start with the resource that matches your current decision:
+                  defining a use case, comparing an architecture, planning
+                  delivery, or preparing a review. Check each item&apos;s scope
+                  and intended audience, then adapt its questions and
+                  recommendations to your product, users, and technical
+                  constraints.
+                </p>
+                <p>
+                  Treat examples and planning material as starting points, not
+                  guarantees or legal, financial, or security advice. Verify
+                  changing protocol details against primary documentation, and
+                  validate assumptions with the people responsible for
+                  implementation, operations, and compliance before acting.
+                </p>
+              </div>
+            </section>
           )}
-        </div>
 
-        {paginatedResources.length > 0 ? (
-          <>
-            <h2 className="sr-only">Resource library</h2>
-            <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
-              {paginatedResources.map((resource, index) => (
-                <ResourceCard
-                  key={resource.id || resource.slug}
-                  item={resource}
-                  index={index}
-                />
-              ))}
-            </div>
+          <div className="mb-5 grid gap-3 lg:grid-cols-[minmax(0,1fr)_210px]">
+            <label className="group relative min-w-0">
+              <span className="sr-only">Search resources</span>
 
-            {totalPages > 1 && (
-              <div className="mt-12 flex flex-col items-center justify-between gap-5 rounded-[1.3rem] border border-white/10 bg-bg-base/80 p-4 shadow-soft sm:flex-row sm:p-5">
+              <Search
+                aria-hidden="true"
+                className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400 transition-colors group-focus-within:text-amber-700"
+              />
+
+              <input
+                type="search"
+                value={searchQuery}
+                onChange={(event) => setSearchQuery(event.target.value)}
+                placeholder="Search by topic, title, or keyword..."
+                aria-label="Search resources"
+                className="h-12 w-full rounded-full border border-slate-200 bg-white pl-11 pr-12 text-sm text-text-primary shadow-sm outline-none transition-colors placeholder:text-slate-400 focus:border-amber-base/60 focus:ring-2 focus:ring-amber-base/20"
+              />
+
+              {searchQuery && (
                 <button
                   type="button"
-                  onClick={() => changePage(currentPage - 1)}
-                  disabled={currentPage === 1}
-                  className="group inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/10 bg-surface px-5 py-3 text-xs font-black text-silver transition-all duration-300 hover:border-amber-base/25 hover:text-amber-base disabled:cursor-not-allowed disabled:opacity-35 sm:w-auto"
+                  onClick={() => setSearchQuery("")}
+                  aria-label="Clear search"
+                  className="absolute right-3 top-1/2 grid h-8 w-8 -translate-y-1/2 place-items-center rounded-full text-slate-400 transition-colors hover:bg-slate-100 hover:text-text-primary"
                 >
-                  <ArrowLeft className="h-4 w-4 transition-transform duration-300 group-hover:-translate-x-1" />
-                  Previous
+                  <X className="h-4 w-4" aria-hidden="true" />
                 </button>
+              )}
+            </label>
 
-                <div className="flex flex-wrap items-center justify-center gap-2">
+            <label className="relative">
+              <span className="sr-only">Sort resources</span>
+
+              <SlidersHorizontal
+                aria-hidden="true"
+                className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-amber-700"
+              />
+
+              <select
+                value={sortBy}
+                onChange={(event) =>
+                  setSortBy(event.target.value as SortOption)
+                }
+                aria-label="Sort resources"
+                className="h-12 w-full appearance-none rounded-full border border-slate-200 bg-white pl-11 pr-11 text-sm font-semibold text-text-primary shadow-sm outline-none transition-colors focus:border-amber-base/60 focus:ring-2 focus:ring-amber-base/20"
+              >
+                {sortOptions.map((option) => (
+                  <option key={option.value} value={option.value}>
+                    {option.label}
+                  </option>
+                ))}
+              </select>
+
+              <ChevronDown
+                aria-hidden="true"
+                className="pointer-events-none absolute right-4 top-1/2 h-4 w-4 -translate-y-1/2 text-slate-400"
+              />
+            </label>
+          </div>
+
+          <div
+            className="mb-8 flex flex-wrap gap-2"
+            role="group"
+            aria-label="Filter by category"
+          >
+            {["All", ...availableCategories].map((category) => {
+              const isActive = selectedCategory === category;
+              const count =
+                category === "All"
+                  ? resources.length
+                  : categoryCounts.get(category) || 0;
+
+              return (
+                <button
+                  key={category}
+                  type="button"
+                  onClick={() => setSelectedCategory(category)}
+                  aria-pressed={isActive}
+                  className={`rounded-full border px-3.5 py-1.5 text-sm font-semibold transition-colors ${
+                    isActive
+                      ? "border-[#0a1020] bg-[#0a1020] text-amber-light"
+                      : "border-slate-200 bg-white text-text-primary hover:border-amber-base/50 hover:text-amber-700"
+                  }`}
+                >
+                  {category} ({count})
+                </button>
+              );
+            })}
+          </div>
+
+          <div className="mb-6 flex flex-col gap-3 border-y border-slate-200 py-4 sm:flex-row sm:items-center sm:justify-between">
+            <h2 id="resource-library-h" className={HUB_H2_CLASS}>
+              Resource library
+            </h2>
+
+            <div className="flex flex-wrap items-center gap-3">
+              <p className="text-sm text-text-secondary" aria-live="polite">
+                Showing {startResult}-{endResult} of {filteredResources.length}{" "}
+                resources
+              </p>
+
+              {(searchQuery ||
+                selectedCategory !== "All" ||
+                sortBy !== "latest") && (
+                <button
+                  type="button"
+                  onClick={clearFilters}
+                  className="inline-flex w-fit items-center gap-1.5 rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-sm font-semibold text-text-primary transition-colors hover:border-amber-base/50 hover:text-amber-700"
+                >
+                  Clear filters
+                  <X className="h-3.5 w-3.5" aria-hidden="true" />
+                </button>
+              )}
+            </div>
+          </div>
+
+          {paginatedResources.length > 0 ? (
+            <>
+              <ul className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+                {paginatedResources.map((resource) => (
+                  <li key={resource.id || resource.slug}>
+                    <HubResourceCard item={resource} />
+                  </li>
+                ))}
+              </ul>
+
+              {totalPages > 1 && (
+                <nav
+                  aria-label="Resource pages"
+                  className="mt-12 flex flex-wrap items-center justify-center gap-2"
+                >
+                  <button
+                    type="button"
+                    onClick={() => changePage(currentPage - 1)}
+                    disabled={currentPage === 1}
+                    className="inline-flex h-10 items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 text-sm font-semibold text-text-primary transition-colors hover:border-amber-base/50 hover:text-amber-700 disabled:cursor-not-allowed disabled:text-slate-300 disabled:hover:border-slate-200"
+                  >
+                    <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+                    Previous
+                  </button>
+
                   {visiblePageNumbers.map((page, index) => {
                     if (page === "ellipsis") {
                       return (
                         <span
                           key={`ellipsis-${index}`}
-                          className="grid h-10 w-8 place-items-center text-xs font-black text-silver"
+                          className="grid h-10 w-8 place-items-center text-sm font-bold text-slate-400"
                         >
                           ...
                         </span>
@@ -465,56 +464,111 @@ export default function ResourceLibrary({
                         type="button"
                         onClick={() => changePage(page)}
                         aria-current={isCurrent ? "page" : undefined}
-                        className={`grid h-10 w-10 place-items-center rounded-full text-xs font-black transition-all duration-300 ${
+                        className={`grid h-10 w-10 place-items-center rounded-full border text-sm font-bold transition-colors ${
                           isCurrent
-                            ? "bg-amber-base text-[#101827]"
-                            : "border border-white/10 bg-surface text-silver hover:border-amber-base/25 hover:text-amber-base"
+                            ? "border-[#0a1020] bg-[#0a1020] text-amber-light"
+                            : "border-slate-200 bg-white text-text-primary hover:border-amber-base/50 hover:text-amber-700"
                         }`}
                       >
                         {page}
                       </button>
                     );
                   })}
-                </div>
 
-                <button
-                  type="button"
-                  onClick={() => changePage(currentPage + 1)}
-                  disabled={currentPage === totalPages}
-                  className="group inline-flex w-full items-center justify-center gap-2 rounded-full border border-white/10 bg-surface px-5 py-3 text-xs font-black text-silver transition-all duration-300 hover:border-amber-base/25 hover:text-amber-base disabled:cursor-not-allowed disabled:opacity-35 sm:w-auto"
-                >
-                  Next
-                  <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
-                </button>
+                  <button
+                    type="button"
+                    onClick={() => changePage(currentPage + 1)}
+                    disabled={currentPage === totalPages}
+                    className="inline-flex h-10 items-center gap-1.5 rounded-full bg-amber-base px-4 text-sm font-semibold text-[#0a1020] transition-colors hover:bg-amber-light disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-400"
+                  >
+                    Next
+                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  </button>
+                </nav>
+              )}
+            </>
+          ) : (
+            <div className="rounded-2xl border border-slate-200 bg-white px-6 py-16 text-center shadow-sm">
+              <div className="mx-auto grid h-14 w-14 place-items-center rounded-full bg-[#0a1020] text-amber-light">
+                <Search className="h-6 w-6" aria-hidden="true" />
               </div>
-            )}
-          </>
-        ) : (
-          <div className="rounded-[1.5rem] border border-white/10 bg-bg-base/80 px-6 py-16 text-center shadow-soft">
-            <div className="mx-auto grid h-16 w-16 place-items-center rounded-2xl border border-amber-base/20 bg-amber-base/[0.08] text-amber-base">
-              <Search className="h-7 w-7" />
+
+              <h3 className="mt-6 text-2xl font-extrabold text-text-primary">
+                No resources found
+              </h3>
+
+              <p className="mx-auto mt-3 max-w-lg text-sm leading-7 text-text-secondary">
+                Try a broader keyword or reset the filters to view the complete
+                resource library.
+              </p>
+
+              <button
+                type="button"
+                onClick={clearFilters}
+                className="mt-6 inline-flex items-center gap-2 rounded-full bg-amber-base px-5 py-2.5 text-sm font-semibold text-[#0a1020] transition-colors hover:bg-amber-light"
+              >
+                Reset Filters
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </button>
             </div>
-
-            <h2 className="mt-6 text-2xl font-black text-text-primary">
-              No resources found
-            </h2>
-
-            <p className="mx-auto mt-3 max-w-lg text-sm leading-7 text-silver">
-              Try a broader keyword or reset the filters to view the complete
-              resource library.
-            </p>
-
-            <button
-              type="button"
-              onClick={clearFilters}
-              className="mt-6 inline-flex items-center gap-2 rounded-full bg-amber-base px-6 py-3 text-sm font-black text-[#101827] transition-transform duration-300 hover:-translate-y-0.5"
-            >
-              Reset Filters
-              <ArrowRight className="h-4 w-4" />
-            </button>
-          </div>
-        )}
-      </div>
-    </section>
+          )}
+        </div>
+      </section>
+    </>
   );
+}
+
+/** Light hub-style card used only on the /resources index. */
+function HubResourceCard({ item }: { item: ResourceItem }) {
+  const formattedDate = formatResourceDate(item.date);
+
+  return (
+    <Link
+      href={`/resources/${item.slug}`}
+      className="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all hover:-translate-y-0.5 hover:border-amber-base/40 hover:shadow-md"
+    >
+      <span className="text-xs font-bold uppercase tracking-[0.14em] text-amber-700">
+        {item.badge || item.category || "Resource"}
+      </span>
+      <h3 className="mt-3 text-lg font-bold leading-snug text-text-primary group-hover:text-amber-700">
+        {item.title}
+      </h3>
+      {item.excerpt && (
+        <p className="mt-3 line-clamp-4 flex-1 text-sm leading-6 text-text-secondary">
+          {item.excerpt}
+        </p>
+      )}
+      <span className="mt-5 flex items-center justify-between gap-3">
+        <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-text-primary">
+          Read
+          <ArrowRight
+            className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
+            aria-hidden="true"
+          />
+        </span>
+        {(item.readTime || formattedDate) && (
+          <span className="inline-flex items-center gap-1 text-xs text-text-secondary">
+            <Clock className="h-3.5 w-3.5" aria-hidden="true" />
+            {[item.readTime, formattedDate].filter(Boolean).join(" · ")}
+          </span>
+        )}
+      </span>
+    </Link>
+  );
+}
+
+function formatResourceDate(date?: string) {
+  if (!date) return "";
+
+  const parsedDate = new Date(date);
+
+  if (Number.isNaN(parsedDate.getTime())) {
+    return date;
+  }
+
+  return new Intl.DateTimeFormat("en-US", {
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+  }).format(parsedDate);
 }

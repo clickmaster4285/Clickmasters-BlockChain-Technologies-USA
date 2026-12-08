@@ -890,13 +890,13 @@ export const PAGES = [
     ],
     meta: {
       title: "Hire Blockchain Developers & Dedicated Teams",
-      description: "Hire blockchain developers through a dedicated team or a fixed-scope project. See the roles we cover, how engagements work and what to send to get started."
+      description: "Hire blockchain developers through a dedicated team or a scoped project. See the roles we cover, how engagements work and what to send to get started."
     },
     imageDir: "hire-blockchain-developers",
     og: "og-hire-blockchain-developers.webp",
     hero: {
       file: "hire-blockchain-developers-engagement-models.webp",
-      alt: "Three ways to hire blockchain developers through ClickMasters: dedicated developer, dedicated team, fixed-scope project"
+      alt: "Three ways to hire blockchain developers through ClickMasters: dedicated developer, dedicated team, scoped project"
     },
     slots: {
       library: "Existing library grid"
@@ -1507,7 +1507,7 @@ export const PAGES = [
       {
         heading: "US Regulatory and Compliance Requirements",
         file: "real-estate-blockchain-us-rules-by-date.webp",
-        alt: "US rules affecting real estate blockchain projects by date: Wyoming DAO LLC law in 2021, SEC 506(c) verification relief and the GENIUS Act in 2025, the DTC tokenization no-action letter in December 2025, the SEC staff statement on tokenized securities in January 2026, the FinCEN residential real estate rule vacated in March 2026, and ALTA Best Practices 5.0 in October 2026",
+        alt: "US rules affecting real estate blockchain projects by date: Wyoming DAO LLC law in 2021, SEC 506(c) verification relief and the GENIUS Act in 2025, the DTC tokenization no-action letter in December 2025, the SEC staff statement on tokenized securities in January 2026, the FinCEN residential real estate rule vacated in March 2026, and ALTA's draft Best Practices 5.0 in July 2026",
       },
       {
         heading: "The DEED Delivery Method",
@@ -2427,12 +2427,12 @@ export const PAGES = [
       {
         heading: "The Six Phases at a Glance",
         file: "blockchain-development-phase-exit-gates.webp",
-        alt: "Exit gates between blockchain development phases: business case accepted before architecture; design questions closed and a fixed quote before build; code frozen with passing invariant and fuzz suites before audit; no open critical or high findings, keys in a multisig and monitoring live before mainnet",
+        alt: "Exit gates between blockchain development phases: business case accepted before architecture; design questions closed and a written scope and estimate before build; code frozen with passing invariant and fuzz suites before audit; no open critical or high findings, keys in a multisig and monitoring live before mainnet",
       },
       {
         heading: "2. Architecture and Threat Model",
         file: "blockchain-architecture-phase-deliverables.webp",
-        alt: "Architecture phase deliverables: architecture decision records for network, data placement and contracts; a threat model with trust boundaries; a key and admin-role matrix; contract interface specifications; a phased estimate and fixed quote",
+        alt: "Architecture phase deliverables: architecture decision records for network, data placement and contracts; a threat model with trust boundaries; a key and admin-role matrix; contract interface specifications; a written scope and an estimate per phase",
       },
       {
         heading: "4. Build and Test",
@@ -2571,12 +2571,12 @@ export const PAGES = [
       {
         heading: "What Every Engagement Includes",
         file: "blockchain-engagement-phases-scoping-to-launch.webp",
-        alt: "How a blockchain engagement runs: a 2–3 week scoping sprint ends in a fixed quote, the build runs in sprints with weekly testnet demos, contracts that hold value go to an independent audit, then a staged mainnet launch and ongoing support",
+        alt: "How a blockchain engagement runs: a 2–3 week scoping sprint ends in a written scope and estimate, the build runs in sprints with weekly testnet demos, contracts that hold value go to an independent audit, then a staged mainnet launch and ongoing support",
       },
       {
         heading: "How Engagements Are Structured",
         file: "blockchain-engagement-models-fixed-team-retainer.webp",
-        alt: "Three blockchain engagement models: fixed-scope phases with a fixed quote per phase when the scope can be written down; a dedicated team on a monthly fee for products that keep changing; a retainer for operations, upgrades and monitoring after launch",
+        alt: "Three blockchain engagement models: a phased build with an estimate per phase when the scope can be written down; a dedicated team on a monthly fee for products that keep changing; a retainer for operations, upgrades and monitoring after launch",
       },
       {
         heading: "What Changes the Budget",
@@ -4313,6 +4313,46 @@ export const PAGES = [
     ],
   },
   {
+    key: "crypto-exchange-aml-compliance",
+    source: "crypto-exchange-aml-compliance-seo/11-page-content.md",
+    h1: "Crypto Exchange AML Compliance Systems: Monitoring, Screening and Travel Rule",
+    path: "/service/crypto-exchange-aml-compliance",
+    navLabel: "Crypto Exchange AML Compliance",
+    kicker: "Crypto Exchange Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Crypto Exchange AML Compliance Systems",
+      description:
+        "Crypto exchange AML compliance systems for US operators: transaction monitoring, OFAC screening, Travel Rule messaging and SAR case management.",
+    },
+    imageDir: "crypto-exchange-aml-compliance",
+    og: "og-crypto-exchange-aml-compliance.webp",
+    hero: {
+      file: "crypto-exchange-aml-compliance-hub.webp",
+      alt: "Crypto exchange AML compliance systems in four parts: sanctions and address screening before withdrawals are signed and deposits are credited; transaction monitoring rules; Travel Rule data exchange for transfers of $3,000 or more; and SAR case management with a 30-day filing clock; the exchange's compliance officer owns the program and every filing decision",
+    },
+    images: [
+      {
+        heading: "What Changed in 2025 and 2026",
+        file: "crypto-aml-rule-changes-2025-2026.webp",
+        alt: "US and global crypto AML changes in 2025 and 2026: Tornado Cash removed from the SDN list on 21 March 2025; FATF revised Recommendation 16 in June 2025; GENIUS Act signed 18 July 2025 with the OCC rule effective 18 January 2027; FinCEN SAR FAQs on 9 October 2025; FinCEN AML program proposal on 10 April 2026; California DFAL licensing from 1 July 2026; FATF reports 83% of jurisdictions with Travel Rule laws in July 2026; FinCEN withdrew the unhosted wallet and mixing proposals on 6 October 2026 and the $250 Travel Rule proposal on 9 November 2026, so the US threshold stays $3,000; MEXC Global order effective 10 December 2026",
+      },
+      {
+        heading: "How an Exchange AML Compliance Engine Fits Together",
+        file: "crypto-exchange-aml-engine-architecture.webp",
+        alt: "Crypto exchange AML compliance engine architecture: the matching engine, ledger and wallet services publish deposit, withdrawal, trade and login events to an event stream; screening checks addresses and counterparty exchanges before signing and crediting; the customer risk profile from KYC sets monitoring thresholds; monitoring rules and the Travel Rule gateway raise alerts into case management; the compliance officer decides on SAR filing; an append-only evidence store keeps records for five years",
+      },
+      {
+        heading: "SAR Case Management: From Alert to Filing",
+        file: "crypto-exchange-sar-case-workflow.webp",
+        alt: "SAR case management for a crypto exchange in six steps: alert from a rule, screening hit, Travel Rule failure or staff referral; triage by an analyst; investigation with transaction history, on-chain tracing and linked accounts; decision by the compliance officer, which records the date of initial detection that starts the 30-day SAR deadline; filing by the exchange's own team through FinCEN BSA E-Filing; follow-up reviews and five-year record retention",
+      },
+    ],
+  },
+  {
     key: "smart-contract-security-checklist",
     source: "smart-contract-security-checklist-seo/11-page-content.md",
     h1: "Smart Contract Security Checklist: 60 Checks Before Your Audit",
@@ -4344,6 +4384,566 @@ export const PAGES = [
         heading: "Scoring",
         file: "security-checklist-scoring.webp",
         alt: "Smart contract security checklist scoring: 54 to 60 is audit-ready, submit; 48 to 53 has minor gaps, fix then submit; 42 to 47 has moderate gaps, fix failed sections first; below 42 has significant gaps, fix before booking; any failed access control or upgradeability check must be fixed whatever the score",
+      },
+    ],
+  },
+  {
+    key: "hardware-wallet-integration",
+    source: "hardware-wallet-integration-seo/11-page-content.md",
+    h1: "Hardware Wallet Integration: Ledger, Trezor and QR Signers, With Clear Signing",
+    path: "/service/hardware-wallet-integration",
+    navLabel: "Hardware Wallet Integration",
+    kicker: "Crypto Wallet Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Hardware Wallet Integration: Ledger, Trezor",
+      description:
+        "Hardware wallet integration for wallets, exchanges and dApps: Ledger DMK, Trezor Connect 10, QR signers, PSBT and ERC-7730 clear signing.",
+    },
+    imageDir: "hardware-wallet-integration",
+    og: "og-hardware-wallet-integration.webp",
+    hero: {
+      file: "hardware-wallet-integration-hub.webp",
+      alt: "Hardware wallet integration in four parts: transport through USB, Bluetooth, QR or relay; addresses derived with BIP-32 and BIP-44 and confirmed on the device; transaction and message signing with EIP-712 typed data and Bitcoin PSBTs; and clear signing with ERC-7730 descriptors so the device shows what is approved; private keys never leave the device",
+    },
+    images: [
+      {
+        heading: "What Changed in 2025 and 2026",
+        file: "hardware-wallet-changes-2025-2026.webp",
+        alt: "Hardware wallet integration changes in 2025 and 2026: Bybit theft of about $1.5 billion on 21 February 2025 through a disguised transaction; Ledger Generic Parser on ERC-7730 on 7 April 2025; Trezor Safe 7 with Bluetooth on 21 October 2025; Ledger Nano Gen5 and the Ledger Wallet rename on 23 October 2025; Ledger Device Management Kit 1.0.0 on 9 January 2026; Ethereum Foundation stewardship of clear signing in May 2026; LedgerJS transports deprecated on npm on 30 June 2026; LedgerJS stops working for EIP-712 signing in September 2026; Trezor Connect 10 removes the web popup on 22 September 2026; FIPS 140-2 validations move to the historical list in September 2026",
+      },
+      {
+        heading: "Four Ways to Connect a Hardware Wallet",
+        file: "hardware-wallet-connection-paths.webp",
+        alt: "Four ways to connect a hardware wallet to an app: direct SDK over USB or Bluetooth with Ledger's Device Management Kit or Trezor Connect through Trezor Suite; through a wallet app using EIP-1193, EIP-6963 or WalletConnect; air-gapped QR signing with Uniform Resources and ERC-4527, as used by Keystone; and an encrypted relay after one-time pairing, as used by GridPlus Lattice1; in every path the key stays on the device and the user confirms on its screen",
+      },
+      {
+        heading: "Clear Signing vs. Blind Signing",
+        file: "hardware-wallet-clear-vs-blind-signing.webp",
+        alt: "Clear signing versus blind signing on a hardware wallet: with clear signing the app sends EIP-712 typed data and an ERC-7730 descriptor, and the device shows the function, recipient and amounts so the user can check them against the app; with blind signing the app sends a pre-hashed message or unknown contract call, and the device shows only a hash, so a compromised interface can get a malicious transaction approved",
+      },
+    ],
+  },
+  {
+    key: "real-estate-tokenization-platform",
+    source: "real-estate-tokenization-platform-seo/11-page-content.md",
+    h1: "Real Estate Tokenization Platform Development: SPVs, Investors and Rent Payouts",
+    path: "/service/real-estate-tokenization-platform",
+    navLabel: "Real Estate Tokenization Platform",
+    kicker: "Asset Tokenization",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Real Estate Tokenization Platform Development",
+      description:
+        "Real estate tokenization platform development: property SPV tokens, ERC-3643 transfer rules, investor onboarding, rent payouts, registers and exits.",
+    },
+    imageDir: "real-estate-tokenization-platform",
+    og: "og-real-estate-tokenization-platform.webp",
+    hero: {
+      file: "real-estate-tokenization-platform-hub.webp",
+      alt: "Real estate tokenization platform modules from offering to exit: property SPV setup with hashed documents; investor onboarding with KYC and accreditation checks; ERC-3643 transfer-restricted tokens with holder caps and lock-ups; the holder register reconciled with the chain; rent distributions net of expenses and reserves; and the final payout and token redemption when the property is sold",
+    },
+    images: [
+      {
+        heading: "What Changed in 2025 and 2026",
+        file: "real-estate-tokenization-changes-2025-2026.webp",
+        alt: "Real estate tokenization changes in 2025 and 2026: SEC staff letter on 506(c) minimum investments on 12 March 2025; Dubai Land Department Prypco Mint pilot on 25 May 2025; Bergen County blockchain property records contract in May 2025; GENIUS Act signed on 18 July 2025; Detroit court bars RealT rent collection at non-compliant homes on 22 July 2025; SEC Project Crypto on 31 July 2025; SEC staff statement on tokenized securities on 28 January 2026; SEC interpretation naming digital securities on 17 March 2026; FinCEN residential real estate rule vacated on 19 March 2026; SEC transfer agent proposal on 1 September 2026",
+      },
+      {
+        heading: "Three Records: the Deed, the Register and the Token",
+        file: "real-estate-tokenization-three-records.webp",
+        alt: "Three records in a real estate tokenization platform: the deed, recorded with the county in the name of the property-owning entity and unchanged by token transfers; the official register of investors, kept by the issuer or a registered transfer agent; and the token balances on the chain, which either are the register or mirror it; an indexer and daily reconciliation keep the register and the chain in agreement",
+      },
+      {
+        heading: "Rent Distributions, Reserves and Tax Data",
+        file: "real-estate-tokenization-rent-distribution.webp",
+        alt: "Rent distribution flow in a real estate tokenization platform: collect gross rent from the property manager's books; deduct operating expenses, management fee, property taxes, insurance and debt service; hold capital expenditure and vacancy reserves; sponsor approval through a multisig; record-date snapshot from the register; pro rata payout in USD by ACH or a payment stablecoin through claim-based withdrawals; and per-investor statements with year-end Schedule K-1 or Form 1099 data; a hold state can suspend payouts for a property",
+      },
+    ],
+  },
+  {
+    key: "concentrated-liquidity-market-making",
+    source: "concentrated-liquidity-market-making-seo/11-page-content.md",
+    h1: "Concentrated Liquidity Market Making: Range Strategies, LP Vaults and v4 Hooks",
+    path: "/service/concentrated-liquidity-market-making",
+    navLabel: "Concentrated Liquidity Market Making",
+    kicker: "DeFi Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Concentrated Liquidity Market Making Systems",
+      description:
+        "Concentrated liquidity market making systems: Uniswap v3 and v4 range strategies, LP vaults, rebalancing keepers, liquidity hooks and LVR monitoring.",
+    },
+    imageDir: "concentrated-liquidity-market-making",
+    og: "og-concentrated-liquidity-market-making.webp",
+    hero: {
+      file: "concentrated-liquidity-market-making-hub.webp",
+      alt: "Concentrated liquidity market making system components: a strategy engine that backtests and simulates range moves; vault or position-manager contracts with safe deposit pricing; a rebalancing keeper with limits enforced on-chain; Uniswap v4 hooks for dynamic fees and range logic; risk monitoring of fees against loss-versus-rebalancing; and treasury tooling for protocol-owned liquidity",
+    },
+    images: [
+      {
+        heading: "How Concentrated Liquidity Works",
+        file: "concentrated-liquidity-capital-efficiency.webp",
+        alt: "Capital efficiency of a concentrated liquidity position compared with a full-range position, by range width around the current price: about 4x for plus or minus 50 percent, 8x for 25 percent, 20x for 10 percent, 40x for 5 percent, 200x for 1 percent and about 4,000x for a single 0.10 percent range; the gain applies only while the price is inside the range, and an out-of-range position holds one token and earns no fees",
+      },
+      {
+        heading: "What Changed in 2025 and 2026",
+        file: "concentrated-liquidity-changes-2025-2026.webp",
+        alt: "Concentrated liquidity changes in 2025 and 2026: Uniswap v4 live on 31 January 2025; SEC drops its appeal over the vacated dealer rule in February 2025; Cetus concentrated-liquidity exploit on 22 May 2025; Cork and Bunni Uniswap v4 hook exploits in May and September 2025; SEC Project Crypto on 31 July 2025; Bunni shuts down on 22 October 2025; Uniswap protocol fees executed on 29 December 2025; SEC staff statement on non-custodial interfaces on 13 April 2026; SEC exemptive order for permissioned AMM pools trading tokenized stock on 17 September 2026; Aerodrome and Velodrome merge into Aero on 21 October 2026",
+      },
+      {
+        heading: "The Rebalancing Loop",
+        file: "concentrated-liquidity-rebalancing-loop.webp",
+        alt: "Rebalancing loop for a concentrated liquidity strategy: observe pool price, time-weighted and reference prices, volume, fees and inventory; decide whether the expected gain covers gas, swap fees, price impact and the realized loss; simulate the transaction on a fork; guard against manipulated prices; execute privately with a price limit and minimum output; then reconcile and report against hold and rebalancing benchmarks; the vault contract enforces limits on range width, frequency, price deviation and size so a compromised keeper key cannot drain it",
+      },
+    ],
+  },
+  {
+    key: "token-burn-mechanisms",
+    source: "token-burn-mechanisms-seo/11-page-content.md",
+    h1: "Token Burn Mechanisms: Fee Burns, Buyback-and-Burn and Burn Contracts",
+    path: "/service/token-burn-mechanisms",
+    navLabel: "Token Burn Mechanisms",
+    kicker: "Token Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Token Burn Mechanisms: Design and Contracts",
+      description:
+        "Token burn mechanisms designed and built: fee burns, buyback-and-burn, redemption burns and ERC-20 burn contracts, with supply models and audits.",
+    },
+    imageDir: "token-burn-mechanisms",
+    og: "og-token-burn-mechanisms.webp",
+    hero: {
+      file: "token-burn-mechanisms-hub.webp",
+      alt: "Token burn mechanisms we design and build: fee burns, buyback-and-burn with on-chain limits, redemption burns for stablecoins and wrapped tokens, burn-and-mint models, ERC-20 and Solana burn contracts, and public supply reporting; a burn reduces supply but does not create demand or guarantee price",
+    },
+    images: [
+      {
+        heading: "What a Token Burn Is, and What Only Looks Like One",
+        file: "token-burn-methods-total-supply.webp",
+        alt: "Four ways tokens are called burned and whether each lowers the total supply a token contract reports: a contract burn such as ERC20Burnable or Solana's Burn instruction lowers totalSupply; a protocol-level burn such as Ethereum's EIP-1559 base fee means the native supply grows more slowly or shrinks; sending tokens to a dead address leaves totalSupply unchanged, as with Uniswap's 100 million UNI treasury burn; tokens treated as burned at an address with no key depend on how supply is reported, as with Hyperliquid's Assistance Fund",
+      },
+      {
+        heading: "How the Largest Burns Work",
+        file: "token-burn-eth-supply-since-merge.webp",
+        alt: "Line chart of ETH supply since the Merge, from ultrasound.money: 120.52 million ETH on 15 September 2022, falling to a low of 120.06 million on 14 April 2024 while mainnet fees were high, then rising after the Dencun upgrade of 13 March 2024 and the Pectra upgrade of 7 May 2025 to 122.28 million on 8 December 2026, despite about 4.65 million ETH burned since August 2021; supply rose 0.83 percent in the last 12 months",
+      },
+      {
+        heading: "What Changed in 2025 and 2026",
+        file: "token-burn-changes-2025-2026.webp",
+        alt: "Token burn changes in 2025 and 2026: Ethereum's Pectra upgrade doubles the blob target on 7 May 2025; Fusaka adds a blob fee reserve price on 3 December 2025; Hyperliquid's Assistance Fund HYPE is treated as burned in December 2025; Uniswap executes UNIfication with a 100 million UNI burn on 29 December 2025; SOF and LAXO burn-from-pool exploits in February 2026; SEC Release 33-11412 withdraws the 2019 framework on 17 March 2026; BFB price-defense burn exploit on 8 July 2026; CLARITY Act cloture fails on 15 September 2026; SEC staff FAQ on buybacks on 25 and 28 September 2026; BNB's 37th quarterly burn on 19 October 2026",
+      },
+    ],
+  },
+  {
+    key: "healthcare-data-exchange-blockchain",
+    source: "healthcare-data-exchange-blockchain-seo/11-page-content.md",
+    h1: "Healthcare Data Exchange Blockchain: Consent, Record Locators and Audit Trails",
+    path: "/service/healthcare-data-exchange-blockchain",
+    navLabel: "Healthcare Data Exchange Blockchain",
+    kicker: "Healthcare",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Healthcare Data Exchange Blockchain Systems",
+      description:
+        "Healthcare data exchange blockchain systems beside FHIR and TEFCA: consent registries, record locators and access audit trails, with PHI kept off-chain.",
+    },
+    imageDir: "healthcare-data-exchange-blockchain",
+    og: "og-healthcare-data-exchange-blockchain.webp",
+    hero: {
+      file: "healthcare-data-exchange-blockchain-hub.webp",
+      alt: "Healthcare data exchange blockchain services: consent registries, record locators and access audit anchoring built beside FHIR, HIE and TEFCA exchange, with keyed pseudonyms and a network rulebook; patient records stay in each organization's systems and no PHI goes on-chain",
+    },
+    images: [
+      {
+        heading: "What a Ledger Adds to Health Data Exchange, and What It Does Not",
+        file: "healthcare-ledger-beside-tefca-fhir.webp",
+        alt: "Where a shared ledger sits in health data exchange: health systems, HIEs, payers and digital health apps keep records in their own EHRs and FHIR servers and exchange them over TEFCA QHINs, HIEs and FHIR APIs, unchanged; beside that, a permissioned ledger holds only consent states, record locator entries and fingerprints of access logs; PHI, encrypted PHI, plain hashes of identifiers and facility types never go on the ledger",
+      },
+      {
+        heading: "Three Patterns: Consent Registry, Record Locator and Audit Anchoring",
+        file: "healthcare-consent-check-audit-flow.webp",
+        alt: "How a consent check and audit anchoring work in a healthcare data exchange ledger: a requesting member asks over FHIR or its QHIN; the record holder's gateway derives a keyed pseudonym and reads the current consent entry and version from the ledger; it releases records over FHIR or denies with a logged reason; access events go to the holder's own audit log; every few minutes a Merkle root of the latest batch is anchored on the ledger so any later change to the log is detectable",
+      },
+      {
+        heading: "What Changed in 2025 and 2026",
+        file: "healthcare-data-exchange-changes-2025-2026.webp",
+        alt: "Health data exchange changes in 2025 and 2026: HIPAA Security Rule update proposed on 6 January 2025; TEFCA QHIN rules in 45 CFR Part 172 effective 15 January 2025; CMS Interoperability Framework pledge on 30 July 2025; information blocking enforcement alert on 4 September 2025; Oracle becomes the 11th QHIN on 28 November 2025; CMS prior authorization timeframes from 1 January 2026; 42 CFR Part 2 compliance on 16 February 2026; TEFCA passes 1 billion records in June 2026; HTI-5 final rule in October 2026; Privacy Rule 15-day right of access finalized on 19 November 2026; CMS payer APIs due 1 January 2027",
+      },
+    ],
+  },
+  {
+    key: "gamefi-development-company",
+    source: "gamefi-development-company-seo/11-page-content.md",
+    h1: "GameFi Development Company: Game Economies, Item Contracts and Player Wallets",
+    path: "/service/gamefi-development-company",
+    navLabel: "GameFi Development Company",
+    kicker: "GameFi",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "GameFi Development Company and Services",
+      description:
+        "GameFi development company building game economies, NFT item and token contracts, embedded player wallets and store-ready builds, audited before launch.",
+    },
+    imageDir: "gamefi-development-company",
+    og: "og-gamefi-development-company.webp",
+    hero: {
+      file: "gamefi-development-company-hub.webp",
+      alt: "GameFi development company services: fit check and economy model, item and currency contracts, embedded player wallets with sponsored gas, a game server bridge with capped reward vouchers, marketplace and store-ready builds, audited before launch; gameplay stays on the studio's servers",
+    },
+    images: [
+      {
+        heading: "Reference Stack: What Runs Where",
+        file: "gamefi-reference-stack-on-off-chain.webp",
+        alt: "GameFi reference stack: the game client and game server stay off-chain and keep gameplay, matchmaking, anti-cheat and player data; a backend layer with the server bridge, signing keys in an HSM, the indexer and monitoring connects them to the chain; on-chain contracts hold items, currency, marketplace and reward claims with mint budgets, a pause role and a timelocked multisig; the embedded wallet with sponsored gas sits between the player and the contracts",
+      },
+      {
+        heading: "Player Wallets: Embedded Wallets, ERC-4337 and EIP-7702",
+        file: "gamefi-embedded-wallet-sponsored-gas-flow.webp",
+        alt: "How a player claims an item without buying gas: the player signs in with email or a social login; the wallet provider creates an embedded wallet and an ERC-4337 smart account; the game server signs a single-use reward voucher; the client submits it with a session key; a paymaster sponsors the gas within a per-player daily cap; the reward contract checks the voucher and the epoch mint budget and mints the item; the indexer updates the game inventory. Players who bring their own wallet can use EIP-7702 for the same flow",
+      },
+      {
+        heading: "What Changed in 2025 and 2026",
+        file: "gamefi-changes-2025-2026.webp",
+        alt: "GameFi changes in 2025 and 2026: FTC Genshin Impact loot box order on 17 January 2025; SEC staff statement on meme coins on 27 February 2025; Epic v. Apple order on US purchase links on 30 April 2025; EIP-7702 live with Pectra on 7 May 2025; amended COPPA Rule effective 23 June 2025; Immutable X closed on 11 February 2026; SEC and CFTC interpretation treating in-game items as digital collectibles effective 23 March 2026; Ronin becomes an Ethereum layer 2 in May 2026; Supreme Court takes Apple v. Epic on 30 June 2026; YGG Play and Proof of Play close in July and August 2026; Regulation Crypto Assets proposed on 18 August 2026",
+      },
+    ],
+  },
+  {
+    key: "crypto-payment-gateway-development",
+    source: "crypto-payment-gateway-development-seo/11-page-content.md",
+    h1: "Crypto Payment Gateway Development: Stablecoin Checkout, Settlement and Reconciliation",
+    path: "/service/crypto-payment-gateway-development",
+    navLabel: "Crypto Payment Gateway Development",
+    kicker: "Payments",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Crypto Payment Gateway Development",
+      description:
+        "Crypto payment gateway development for US merchants and platforms: stablecoin checkout, confirmation rules, refunds, fiat settlement and reconciliation.",
+    },
+    imageDir: "crypto-payment-gateway-development",
+    og: "og-crypto-payment-gateway-development.webp",
+    hero: {
+      file: "crypto-payment-gateway-development-hub.webp",
+      alt: "Crypto payment gateway development: dollar quotes and invoices, deposit addresses or a checkout contract, chain watchers with a confirmation rule per chain, refunds as new payments, settlement through treasury wallets or a licensed partner, and a ledger entry for every payment; the legal model of who holds funds is decided first",
+    },
+    images: [
+      {
+        heading: "Buy, Integrate or Build: Choose the Model First",
+        file: "crypto-payment-gateway-model-choice.webp",
+        alt: "Four crypto payment gateway models compared by who holds the funds: a processor such as Stripe, Shopify, BitPay or Coinbase Business holds funds and the merchant builds little; a merchant-direct gateway pays the merchant's own wallets, so the merchant is a user and not a money transmitter; a platform on a licensed partner lets the partner hold, convert and pay out funds; an own licensed gateway holds funds and needs FinCEN registration, state licences and an AML program",
+      },
+      {
+        heading: "How a Stablecoin Checkout Works, Step by Step",
+        file: "stablecoin-checkout-flow-quote-to-reconcile.webp",
+        alt: "Stablecoin checkout in eight steps: the order system requests a dollar quote and the gateway creates an invoice with an expiry; the customer pays from a wallet or an exchange account; a chain watcher detects the transfer and matches it to the invoice; the sending address is screened; the gateway waits for the chain's confirmation rule and sends a signed webhook; the order is fulfilled; funds settle to the treasury or through a licensed partner to dollars; and the payment is reconciled to one ledger entry. Underpayment, overpayment, late and wrong-chain payments follow written rules, and refunds are new outbound payments",
+      },
+      {
+        heading: "What Changed in 2025 and 2026",
+        file: "crypto-payments-changes-2025-2026.webp",
+        alt: "Crypto payment changes in 2025 and 2026: Stripe completed the Bridge acquisition on 4 February 2025; Coinbase launched x402 on 6 May 2025; Shopify announced USDC on Base on 12 June 2025; the GENIUS Act became law on 18 July 2025; Visa launched US USDC settlement on 16 December 2025; Coinbase Commerce's self-managed product ended on 31 March 2026; Mastercard announced stablecoin settlement on 3 June 2026; California DFAL licensing began on 1 July 2026; the OCC issued its GENIUS Act final rule on 21 October 2026; FinCEN kept the Travel Rule threshold at 3,000 dollars on 9 November 2026; the GENIUS Act takes effect on 18 January 2027",
+      },
+    ],
+  },
+  {
+    key: "blockchain-consulting-banks",
+    source: "blockchain-consulting-banks-seo/11-page-content.md",
+    h1: "Blockchain Consulting for Banks: Digital Asset Strategy, Permissions and Vendor Choice",
+    path: "/service/blockchain-consulting-banks",
+    navLabel: "Blockchain Consulting for Banks",
+    kicker: "Banking",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Blockchain Consulting for Banks",
+      description:
+        "Blockchain consulting for banks and credit unions: digital asset strategy, OCC and GENIUS Act readiness, custody, tokenized deposits and vendor diligence.",
+    },
+    imageDir: "blockchain-consulting-banks",
+    og: "og-blockchain-consulting-banks.webp",
+    hero: {
+      file: "blockchain-consulting-banks-hub.webp",
+      alt: "Blockchain consulting for banks and credit unions: a permission map by charter and regulator, a use case and business case, the choice between a tokenized deposit, a stablecoin subsidiary or a partner, a custody and key management model, network choice, vendor due diligence and a controls pack for the board and examiners, before any build",
+    },
+    images: [
+      {
+        heading: "What Changed for Banks in 2025 and 2026",
+        file: "bank-digital-asset-rules-2025-2026.webp",
+        alt: "US bank digital asset rule changes in 2025 and 2026: OCC Interpretive Letter 1183 removed the non-objection step on 7 March 2025; FDIC FIL-7-2025 removed prior approval on 28 March 2025; the Federal Reserve withdrew its crypto notice letters on 24 April 2025; the agencies issued a joint statement on crypto safekeeping on 14 July 2025; the GENIUS Act became law on 18 July 2025; the Fed sunset its novel activities program on 15 August 2025; OCC letters 1186 and 1188 covered network fees and riskless principal trades in November and December 2025; the FDIC proposed GENIUS standards with a technology-neutral deposit definition on 7 April 2026; the agencies proposed new third-party risk guidance on 11 September 2026; the OCC issued its final GENIUS rule on 21 October 2026; the Act takes effect on 18 January 2027",
+      },
+      {
+        heading: "Choose the Instrument: Tokenized Deposit, Stablecoin Subsidiary or Partner",
+        file: "tokenized-deposit-vs-stablecoin-subsidiary-vs-partner.webp",
+        alt: "Four options for a bank's on-chain dollar: a tokenized deposit stays an insured deposit on the bank's balance sheet, can pay interest and usually moves only among the bank's customers or network; a payment stablecoin needs an approved subsidiary, one-for-one reserves, redemption and AML programs, pays no yield and its reserves get no pass-through insurance; a partner's stablecoin or custody is the fastest route, with vendor risk instead of build risk; waiting keeps a permission map and vendor shortlist current until demand is clear",
+      },
+      {
+        heading: "How an Engagement Works",
+        file: "bank-blockchain-consulting-engagement-steps.webp",
+        alt: "Six steps of a bank blockchain consulting engagement: discovery and a permission map reviewed by counsel; a use case and instrument decision; architecture and a scored vendor shortlist; controls and documentation including key management runbooks, BSA/AML touchpoints and a board paper; a bounded pilot with launch limits and an independent audit of a frozen commit; then handover to the bank's team or a build, with the bank owning every deliverable, key and account",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-real-estate-agents",
+    source: "blockchain-development-real-estate-agents-seo/11-page-content.md",
+    h1: "Blockchain for Real Estate Agents and Brokerages: Earnest Money, Wire Safety and Deal Records",
+    path: "/service/blockchain-development-real-estate-agents",
+    navLabel: "Blockchain for Real Estate Agents",
+    kicker: "Real Estate Brokerages",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Blockchain for Real Estate Agents & Brokers",
+      description:
+        "Blockchain for real estate agents and brokerages: earnest money records, signed wire instructions, agreement trails and commission splits under state law.",
+    },
+    imageDir: "blockchain-development-real-estate-agents",
+    og: "og-blockchain-development-real-estate-agents.webp",
+    hero: {
+      file: "blockchain-for-real-estate-agents-hub.webp",
+      alt: "Blockchain for real estate agents and brokerages: one tamper-evident record shared by the listing brokerage, the buyer's brokerage, the title or escrow holder and the client, covering wire instructions signed by the title company, earnest money receipt and deposit times, signed buyer and listing agreement versions, deal milestones and commission disbursements, while the funds stay in trust or escrow accounts and the listing stays in the MLS",
+    },
+    images: [
+      {
+        heading: "Brokerage Rules That Shape the Design",
+        file: "brokerage-rules-2024-2026.webp",
+        alt: "US rules that shape brokerage software, 2024 to 2026: NAR settlement practice changes on 17 August 2024 requiring written buyer agreements before touring and removing compensation offers from the MLS; final court approval on 26 November 2024; NAR's Multiple Listing Options for Sellers policy effective 25 March 2025; the GENIUS Act signed on 18 July 2025 and effective 18 January 2027; FinCEN's residential real estate rule vacated on 19 March 2026 and under appeal; the FBI counting 24,768 business email compromise complaints and about 3.05 billion dollars in losses in 2025; a 2,000 dollar Form 1099-NEC threshold for tax years after 2025; and ALTA Best Practices 5.0 proposed on 14 July 2026, with version 4.2 still published",
+      },
+      {
+        heading: "Earnest Money: What a Smart Contract Can and Cannot Do",
+        file: "earnest-money-smart-contract-can-cannot.webp",
+        alt: "Earnest money on a ledger: the deposit is received by the agent, delivered to the broker and placed in a trust or escrow account within the state deadline, such as three business days in California and the end of the third business day in Florida, while the ledger records each timestamp, the holder's signed receipt and the parties' release signatures; the funds themselves stay with the broker, title company, escrow holder or attorney, and disputes follow state procedures and the purchase contract",
+      },
+      {
+        heading: "Wire Fraud: Signed Payment Instructions",
+        file: "signed-wire-instructions-flow.webp",
+        alt: "Signed payment instructions in four steps: the title or escrow holder publishes instructions signed with its registered key; the buyer's agent and client see a verified status in their portal instead of instructions in an email; any change to the account needs a new signature from the same key and is visible to every party; the client still calls the title company on an independently obtained number before sending money",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-pharmaceutical",
+    source: "blockchain-development-pharmaceutical-seo/11-page-content.md",
+    h1: "Pharmaceutical Blockchain Development: DSCSA Tracing, Product Verification and GMP Records",
+    path: "/service/blockchain-development-pharmaceutical",
+    navLabel: "Pharmaceutical Blockchain",
+    kicker: "Pharmaceutical Companies",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Pharmaceutical Blockchain for DSCSA & GMP",
+      description:
+        "Pharmaceutical blockchain development for DSCSA: package-level tracing, product verification, saleable returns, suspect product records and GMP data.",
+    },
+    imageDir: "blockchain-development-pharmaceutical",
+    og: "og-blockchain-development-pharmaceutical.webp",
+    hero: {
+      file: "pharmaceutical-blockchain-dscsa-hub.webp",
+      alt: "Pharmaceutical blockchain: a shared, permissioned record used by manufacturers and repackagers, wholesale distributors, dispensers and 3PLs on top of GS1 EPCIS exchange, holding fingerprints of transaction data, signed product verification responses, saleable return links, suspect product investigation timelines, batch release fingerprints and cold chain decisions, while EPCIS documents, batch records and case files stay in each company's own systems",
+    },
+    images: [
+      {
+        heading: "DSCSA Dates and Who They Apply To",
+        file: "dscsa-dates-2013-2027.webp",
+        alt: "DSCSA dates from 2013 to 2027: enacted on 27 November 2013; manufacturer product identifiers from 27 November 2017; wholesale distributor saleable return verification from 27 November 2019; enhanced drug distribution security with interoperable, electronic, package-level tracing from 27 November 2023; FDA's stabilization period ended 27 November 2024; exemptions ended 27 May 2025 for manufacturers and repackagers, 27 August 2025 for wholesale distributors and 27 November 2025 for dispensers with 26 or more full-time pharmacists and technicians; on 6 August 2026 FDA extended the small dispenser exemption to 27 November 2027",
+      },
+      {
+        heading: "EPCIS Exchange First: What a Ledger Adds and What It Doesn't",
+        file: "epcis-exchange-vs-shared-ledger.webp",
+        alt: "EPCIS exchange compared with a shared ledger: the baseline is GS1 EPCIS documents sent between each pair of trading partners and stored in each partner's repository, which FDA recommends; a ledger can add proof of what each partner sent and when, one audit trail across many repositories and shared rules for who writes which event; it cannot fix wrong serial numbers, missed aggregation or shipments sent without data, and it adds nothing when partners exchange EPCIS data reliably",
+      },
+      {
+        heading: "Suspect and Illegitimate Product Investigations",
+        file: "suspect-product-investigation-timeline.webp",
+        alt: "A suspect product investigation on one shared timeline in four steps: the partner holding the product records identifiers, the reason for suspicion and the quarantine; partners add verification responses, transaction history and findings; the responsible party signs the determination, which starts the 24-hour clock for notifying FDA and immediate trading partners if the product is illegitimate; the notices, product disposition and close-out are recorded against the same case, while case files and filings stay in each company's quality system",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-food-safety",
+    source: "blockchain-development-food-safety-seo/11-page-content.md",
+    h1: "Food Safety Blockchain Development: FSMA 204 Traceability Records for Food Companies",
+    path: "/service/blockchain-development-food-safety",
+    navLabel: "Food Safety Blockchain",
+    kicker: "Food Companies",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Food Safety Blockchain for FSMA 204 Records",
+      description:
+        "Food safety blockchain for FSMA 204: Key Data Elements, traceability lot codes and the 24-hour FDA spreadsheet, shared by processors and distributors.",
+    },
+    imageDir: "blockchain-development-food-safety",
+    og: "og-blockchain-development-food-safety.webp",
+    hero: {
+      file: "food-safety-blockchain-fsma-204-hub.webp",
+      alt: "Food safety blockchain: a shared, permissioned record used by packers, food manufacturers and processors, distributors and grocers, holding fingerprints of shipping and receiving Key Data Elements, links from input lots to new traceability lot codes, the history behind FDA's 24-hour sortable spreadsheet, recall scope and supplier document fingerprints, while full records stay in each company's ERP, warehouse and traceability systems",
+    },
+    images: [
+      {
+        heading: "Where the Food Traceability Rule Stands in December 2026",
+        file: "fsma-204-dates-2022-2028.webp",
+        alt: "FDA Food Traceability Rule dates from 2022 to 2028: final rule published on 21 November 2022 with an original compliance date of 20 January 2026; FDA proposed a 30-month extension on 7 August 2025; Public Law 119-37 of 12 November 2025 directed FDA not to enforce the rule before 20 July 2028; question-and-answer guidance in February 2026; a lot-level tracking discussion paper on 27 May 2026; a draft enforcement policy for retailers and restaurants with $250,000 to $1 million in food sales on 8 October 2026; a public meeting on 6 November 2026; and enforcement no earlier than 20 July 2028",
+      },
+      {
+        heading: "Critical Tracking Events and Key Data Elements",
+        file: "fsma-204-tracking-events-lot-codes.webp",
+        alt: "Critical Tracking Events past the farm gate: a packer assigns a traceability lot code at initial packing and ships it with seven Key Data Elements; the processor records receiving, then transformation, where input lot codes are linked to a new traceability lot code at a new lot code source; the distributor receives and ships without creating a new code; the grocer receives; FDA can ask any of them for records within 24 hours, with a sortable spreadsheet during an outbreak or recall",
+      },
+      {
+        heading: "What a Shared Ledger Adds to a Traceability Platform, and Where It Doesn't",
+        file: "traceability-platform-vs-shared-ledger.webp",
+        alt: "A traceability platform compared with a shared ledger: the baseline is ERP and warehouse data, a traceability platform or GS1 EDI and EPCIS exchange; a ledger can add signed proof of what each partner shipped and received, a lot graph that no single company controls, shared rules for corrections and access and one confirmed history for the FDA spreadsheet; it cannot fix wrong lot codes, relabelled cases or suppliers who send nothing, and it adds nothing when one company collects all the records",
+      },
+    ],
+  },
+  {
+    key: "biometric-wallet-authentication",
+    source: "biometric-wallet-authentication-seo/11-page-content.md",
+    h1: "Biometric Wallet Authentication: Passkeys, Face ID and P-256 Smart Account Signers",
+    path: "/service/biometric-wallet-authentication",
+    navLabel: "Biometric Wallet Authentication",
+    kicker: "Wallet Security",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Biometric Wallet Authentication and Passkeys",
+      description:
+        "Biometric wallet authentication with passkeys: Face ID unlock, P-256 smart account signers, RIP-7212 and EIP-7951 by chain, and lost-phone recovery.",
+    },
+    imageDir: "biometric-wallet-authentication",
+    og: "og-biometric-wallet-authentication.webp",
+    hero: {
+      file: "biometric-wallet-authentication-passkeys-hub.webp",
+      alt: "Biometric wallet authentication: Face ID, a fingerprint or a device PIN is checked inside the phone's secure hardware and never leaves the device; the check releases a key that either decrypts a conventional wallet seed, signs as a P-256 passkey owner of a smart account verified on-chain, or signs the user in to an embedded wallet provider, with recovery through a synced passkey, a second signer or guardians",
+    },
+    images: [
+      {
+        heading: "What a Biometric Actually Does in a Wallet",
+        file: "biometric-wallet-three-patterns.webp",
+        alt: "Three ways a biometric works in a wallet: the biometric check on the device releases a key; in the first pattern it is a wrapping key that decrypts a conventional wallet seed for a moment so the app can sign on any chain; in the second it is a P-256 passkey that signs directly for a smart account which verifies the signature on-chain; in the third it is a login credential that signs the user in to an embedded wallet provider whose own key infrastructure signs",
+      },
+      {
+        heading: "P-256 Verification by Chain, December 2026",
+        file: "p256-passkey-verification-by-chain.webp",
+        alt: "P-256 passkey signature verification by network in December 2026: Ethereum mainnet has the EIP-7951 precompile at address 0x100 since the Fusaka upgrade on 3 December 2025 at 6,900 gas; OP Mainnet and Base have the RIP-7212 precompile since the Fjord upgrade on 10 July 2024 at 3,450 gas; Arbitrum One supports RIP-7212 from ArbOS 32; Polygon PoS since the Napoli fork in March 2024; other EVM chains vary and need a Solidity fallback verifier; Solana has a separate secp256r1 program; Bitcoin has no P-256 support",
+      },
+      {
+        heading: "Recovery When a Device Is Lost",
+        file: "passkey-wallet-recovery-paths.webp",
+        alt: "Recovery paths for a passkey wallet when a phone is lost: a synced passkey returns when the user signs in to the same Apple, Google or password manager account on a new device; a second signer registered earlier, such as another device, a hardware wallet or an offline recovery key, can add a new passkey; guardians can approve replacing the lost signer after a time delay that the owner can cancel but cannot move funds; embedded wallet providers have their own recovery; before launch two cases are tested: losing the phone and the password manager account together, and an attacker taking over the user's Apple or Google account",
+      },
+    ],
+  },
+  {
+    key: "crypto-exchange-kyc-aml",
+    source: "crypto-exchange-kyc-aml-seo/11-page-content.md",
+    h1: "Crypto Exchange KYC Integration: Identity Verification and Onboarding",
+    path: "/service/crypto-exchange-kyc-aml",
+    navLabel: "Crypto Exchange KYC",
+    kicker: "Crypto Exchange Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Crypto Exchange KYC and Identity Verification",
+      description:
+        "Crypto exchange KYC built into onboarding: ID and liveness checks, deepfake defenses, KYB beneficial owners and risk tiers your compliance team sets.",
+    },
+    imageDir: "crypto-exchange-kyc-aml",
+    og: "og-crypto-exchange-kyc-aml.webp",
+    hero: {
+      file: "crypto-exchange-kyc-onboarding-hub.webp",
+      alt: "Crypto exchange KYC onboarding in four parts: identity verification with an ID document, selfie and liveness check; KYB for business accounts with owners and controllers verified; verification tiers and limits set by the exchange's compliance officer; and an evidence store with retention set per data class; verified customers are then handed to transaction monitoring",
+    },
+    images: [
+      {
+        heading: "The Onboarding Flow, Step by Step",
+        file: "crypto-exchange-kyc-onboarding-flow.webp",
+        alt: "Crypto exchange onboarding flow in eight stages: account and consent including consent before face data is captured; identity data; ID document check; selfie and liveness with presentation attack and injected video detection; database checks; sanctions and PEP name screening where a fuzzy match goes to an analyst; risk rating and decision, with automatic approval only inside rules the compliance officer approved and everything else in a review queue; hand-off of the approved profile to transaction monitoring; profile changes, expired documents and alerts send the customer back for re-verification",
+      },
+      {
+        heading: "Verification Tiers Your Compliance Officer Sets",
+        file: "crypto-exchange-kyc-verification-tiers.webp",
+        alt: "Example verification tier pattern for a crypto exchange: registered users with email or phone and device signals can explore but not deposit; verified individuals with identity data, document, selfie, liveness and name screening can deposit, trade and withdraw within limits the compliance officer sets; enhanced customers add proof of address, source of funds and expected activity for higher limits and fiat rails; business accounts go through KYB on owners, controllers and authorized users; limits are configuration owned by compliance with a change history, and a step-up check pauses the action that triggered it",
+      },
+      {
+        heading: "How the KYC Integration Is Built",
+        file: "crypto-exchange-kyc-integration-architecture.webp",
+        alt: "Crypto exchange KYC integration architecture: the exchange app starts a verification session in a provider-neutral orchestrator; provider adapters connect to one or more identity verification providers whose callbacks arrive at a webhook receiver that verifies signatures, rejects replays, processes each event once and confirms results through the provider's API; decision rules approved by the compliance officer approve, decline or send cases to a review console where overrides need a reason; an evidence store keeps documents, results and decisions with retention per data class; the customer profile service passes the verified profile and risk rating to transaction monitoring; if a provider is down, applications queue and nothing is approved by default",
+      },
+    ],
+  },
+  {
+    key: "asset-tokenization-multi-tranche-architecture",
+    source: "asset-tokenization-multi-tranche-architecture-seo/11-page-content.md",
+    h1: "Multi-Tranche Tokenization: Waterfall Smart Contract Architecture",
+    path: "/service/asset-tokenization-multi-tranche-architecture",
+    navLabel: "Multi-Tranche Tokenization",
+    kicker: "Asset Tokenization",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Multi-Tranche Tokenization and Waterfalls",
+      description:
+        "Multi-tranche tokenization built as contracts: senior and junior tranche tokens, waterfalls, arrears, bottom-up losses, OC/IC triggers and pull payouts.",
+    },
+    imageDir: "asset-tokenization-multi-tranche-architecture",
+    og: "og-asset-tokenization-multi-tranche-architecture.webp",
+    hero: {
+      file: "multi-tranche-tokenization-stack.webp",
+      alt: "Multi-tranche tokenization: one pool of assets backs three classes of tokens; the senior tranche is paid first and absorbs losses last, the mezzanine tranche is paid next, and the junior or first-loss tranche is paid last and absorbs losses first; cash is paid from the top down and losses are allocated from the bottom up; each tranche is its own permissioned token with its own transfer rules",
+    },
+    images: [
+      {
+        heading: "How a Payment Waterfall Works",
+        file: "tranche-payment-waterfall.webp",
+        alt: "Example payment waterfall for a tokenized tranche structure, paid in order each period: first senior fees and expenses for the trustee, servicer, administrator and calculation agent; then senior interest including arrears; then mezzanine interest including arrears where deferral is allowed; then the reserve account top-up to its target; then principal, paid sequentially, pro rata, or redirected to senior principal when an OC, IC or loss trigger is breached; then junior or residual payments only after everything above is paid; a shortfall at any step is recorded as arrears for that class and paid first in a later period",
+      },
+      {
+        heading: "Where the Waterfall Math Runs",
+        file: "tranche-waterfall-calculation-split.webp",
+        alt: "Where the waterfall is calculated and paid: the servicer uploads a signed, versioned loan tape; the calculation agent or administrator runs a reproducible waterfall model off-chain and proposes the period's figures and holder entitlements as a hash; the trustee approves and funds exactly the proposed figures in stablecoin; the on-chain distribution contract rejects anything that differs from the proposal, pays principal beyond a class's balance, or writes down a class while a more junior class still has a balance; it stores arrears per class and holders pull their share with a Merkle proof; every step leaves an event log for auditors",
+      },
+      {
+        heading: "Representing Tranches On-Chain: Separate Tokens or Partitions",
+        file: "tranche-token-representation-options.webp",
+        alt: "Three ways to represent tranches on-chain, statuses checked 8 December 2026: one permissioned token per tranche using ERC-3643, a final standard, where each class has its own identity checks and transfer rules, our default; one token with partitions for each class following the ERC-1400 pattern, which was never finalized, where wallets may see only one balance; and one ERC-7540 asynchronous vault per tranche, a final standard, for subscriptions and redemptions with the class price set at fulfilment and senior redemptions met first",
       },
     ],
   },

@@ -18,7 +18,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 - Building blockchain systems since 2014 [CONFIRM]
 - Invariants written before campaigns run
 - Mutation score reported, not only coverage
-- Mutual NDA before the first call [CONFIRM]
+- You own the code, keys and accounts
 
 > - **What it is:** blockchain QA and testing is the work that shows smart contracts and the apps around them behave correctly under any order of calls, any input and any wallet, before and after launch. It runs from static analysis and unit tests through fuzzing, invariant testing, fork and testnet rehearsals, wallet end-to-end tests and production monitoring.
 > - **Who it is for:** teams preparing for an audit or a mainnet launch, teams shipping dApp releases to real users, and teams that inherited code with few tests.
@@ -283,11 +283,11 @@ It should. The invariants from testing become monitoring rules that alert when a
 
 ## Discuss Your Testing Strategy
 
-Book a 30-minute call with a QA lead, with a mutual NDA signed before the call. Here is what happens next:
+Book a 30-minute call with a QA lead. Here is what happens next:
 
 1. We review your code, existing tests and launch or audit dates.
 2. We run a quick baseline and list the properties and risks to test first.
-3. You receive a fixed-scope proposal for a review, a sprint, release QA or a retainer.
+3. You receive a written scope and estimate for a review, a sprint, release QA or a retainer.
 
 **[Book a Free Strategy Call](/contact)** · [Request a test strategy review](/contact)
 

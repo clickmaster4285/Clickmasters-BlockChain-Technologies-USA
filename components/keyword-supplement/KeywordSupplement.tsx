@@ -1,7 +1,20 @@
 import { Blocks, Inlines } from "@/components/content-page/Blocks";
+import TableOfContents from "@/components/content-page/TableOfContents";
+import type { Inline } from "@/data/content-pages";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { getKeywordSupplement } from "@/lib/keyword-supplement";
 import { faqPageSchema } from "@/lib/structured-data";
+
+const plain = (nodes: Inline[]): string =>
+  nodes.map((n) => ("v" in n ? n.v : plain(n.c))).join("");
+
+/** Shortens long H2s for the contents list ("A: B" → "A"), as blog posts do. */
+const tocLabel = (title: string) => {
+  const short = title.split(/:\s|\s—\s/)[0];
+  return short.length > 12 ? short : title;
+};
+
+const FAQ_ID = "supplement-faq-heading";
 
 /**
  * Extra long-form sections and FAQs written for the Search Console queries a
@@ -23,10 +36,24 @@ export default function KeywordSupplement({
   const data = getKeywordSupplement(path);
   if (!data || (!data.sections.length && !data.faqs.length)) return null;
 
-  return (
-    <div className={`space-y-8 ${className}`}>
+  const toc = [
+    ...data.sections.map((s) => ({
+      id: s.id,
+      label: tocLabel(plain(s.title)),
+    })),
+    ...(data.faqs.length ? [{ id: FAQ_ID, label: "More questions" }] : []),
+  ];
+  // A contents bar only earns its space on longer blocks.
+  const withToc = toc.length >= 3;
+
+  const body = (
+    <div className="min-w-0 space-y-8">
       {schema && data.faqs.length > 0 && (
-        <JsonLd data={faqPageSchema(data.faqs.map((f) => ({ question: f.q, answer: f.text })))} />
+        <JsonLd
+          data={faqPageSchema(
+            data.faqs.map((f) => ({ question: f.q, answer: f.text })),
+          )}
+        />
       )}
 
       {data.sections.length > 0 && (
@@ -54,12 +81,12 @@ export default function KeywordSupplement({
 
       {data.faqs.length > 0 && (
         <section
-          aria-labelledby="supplement-faq-heading"
+          aria-labelledby={FAQ_ID}
           className="rounded-[1.5rem] border border-slate-200 bg-white/90 p-6 shadow-sm md:rounded-[2rem] md:p-10"
         >
           <h2
-            id="supplement-faq-heading"
-            className="text-2xl font-bold tracking-tight text-text-primary md:text-[1.75rem]"
+            id={FAQ_ID}
+            className="scroll-mt-28 text-2xl font-bold tracking-tight text-text-primary md:text-[1.75rem]"
           >
             More questions we get asked
           </h2>
@@ -83,6 +110,41 @@ export default function KeywordSupplement({
           </div>
         </section>
       )}
+    </div>
+  );
+
+  if (!withToc) return <div className={className}>{body}</div>;
+
+  return (
+    <div
+      // The contents bar needs more room than the usual max-w-5xl column.
+      className={`${className.replace(/(^|\s)max-w-\S+/g, "")} max-w-7xl lg:grid lg:grid-cols-[minmax(0,1fr)_17rem] lg:gap-8`}
+    >
+      <div className="min-w-0">
+        <details className="mb-6 rounded-2xl border border-slate-200 bg-white p-4 shadow-sm lg:hidden">
+          <summary className="cursor-pointer text-sm font-bold uppercase tracking-[0.14em] text-amber-700">
+            On this page
+          </summary>
+          <ol className="mt-3 space-y-1.5 text-sm">
+            {toc.map((t, i) => (
+              <li key={t.id}>
+                <a
+                  href={`#${t.id}`}
+                  className="text-text-secondary hover:text-amber-700"
+                >
+                  {String(i + 1).padStart(2, "0")} · {t.label}
+                </a>
+              </li>
+            ))}
+          </ol>
+        </details>
+        {body}
+      </div>
+      <aside className="hidden self-stretch lg:block">
+        <div className="sticky top-24">
+          <TableOfContents items={toc} />
+        </div>
+      </aside>
     </div>
   );
 }

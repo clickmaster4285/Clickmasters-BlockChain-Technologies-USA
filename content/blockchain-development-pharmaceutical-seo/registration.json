@@ -1,0 +1,46 @@
+{
+  "key": "blockchain-development-pharmaceutical",
+  "source": "blockchain-development-pharmaceutical-seo/11-page-content.md",
+  "h1": "Pharmaceutical Blockchain Development: DSCSA Tracing, Product Verification and GMP Records",
+  "path": "/service/blockchain-development-pharmaceutical",
+  "navLabel": "Pharmaceutical Blockchain",
+  "kicker": "Pharmaceutical Companies",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Pharmaceutical Blockchain for DSCSA & GMP",
+    "description": "Pharmaceutical blockchain development for DSCSA: package-level tracing, product verification, saleable returns, suspect product records and GMP data."
+  },
+  "seoTitleWithSuffix": "Pharmaceutical Blockchain for DSCSA & GMP | Clickmasters",
+  "imageDir": "blockchain-development-pharmaceutical",
+  "og": "og-blockchain-development-pharmaceutical.webp",
+  "hero": {
+    "file": "pharmaceutical-blockchain-dscsa-hub.webp",
+    "alt": "Pharmaceutical blockchain: a shared, permissioned record used by manufacturers and repackagers, wholesale distributors, dispensers and 3PLs on top of GS1 EPCIS exchange, holding fingerprints of transaction data, signed product verification responses, saleable return links, suspect product investigation timelines, batch release fingerprints and cold chain decisions, while EPCIS documents, batch records and case files stay in each company's own systems"
+  },
+  "images": [
+    {
+      "heading": "DSCSA Dates and Who They Apply To",
+      "file": "dscsa-dates-2013-2027.webp",
+      "alt": "DSCSA dates from 2013 to 2027: enacted on 27 November 2013; manufacturer product identifiers from 27 November 2017; wholesale distributor saleable return verification from 27 November 2019; enhanced drug distribution security with interoperable, electronic, package-level tracing from 27 November 2023; FDA's stabilization period ended 27 November 2024; exemptions ended 27 May 2025 for manufacturers and repackagers, 27 August 2025 for wholesale distributors and 27 November 2025 for dispensers with 26 or more full-time pharmacists and technicians; on 6 August 2026 FDA extended the small dispenser exemption to 27 November 2027"
+    },
+    {
+      "heading": "EPCIS Exchange First: What a Ledger Adds and What It Doesn't",
+      "file": "epcis-exchange-vs-shared-ledger.webp",
+      "alt": "EPCIS exchange compared with a shared ledger: the baseline is GS1 EPCIS documents sent between each pair of trading partners and stored in each partner's repository, which FDA recommends; a ledger can add proof of what each partner sent and when, one audit trail across many repositories and shared rules for who writes which event; it cannot fix wrong serial numbers, missed aggregation or shipments sent without data, and it adds nothing when partners exchange EPCIS data reliably"
+    },
+    {
+      "heading": "Suspect and Illegitimate Product Investigations",
+      "file": "suspect-product-investigation-timeline.webp",
+      "alt": "A suspect product investigation on one shared timeline in four steps: the partner holding the product records identifiers, the reason for suspicion and the quarantine; partners add verification responses, transaction history and findings; the responsible party signs the determination, which starts the 24-hour clock for notifying FDA and immediate trading partners if the product is illegitimate; the notices, product disposition and close-out are recorded against the same case, while case files and filings stay in each company's quality system"
+    }
+  ]
+}

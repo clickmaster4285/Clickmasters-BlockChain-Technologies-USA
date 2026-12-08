@@ -250,7 +250,7 @@ export const tools = [
       {
         type: "list",
         items: [
-          "WalletConnect 2.0 integration working (test with 5 different wallets)",
+          "WalletConnect (Reown AppKit) integration working (test with 5 different wallets)",
           "Allowlist proof generation working",
           "Live supply counter updating correctly",
           "Gas estimation showing before signing",
@@ -869,7 +869,7 @@ export const tools = [
     id: 7,
     slug: "contact",
     title:
-      "Book a Free Blockchain Strategy Call — NDA Signed Before the First Call",
+      "Book a Free Blockchain Strategy Call",
     excerpt:
       "A 30-minute call. You describe your project. We tell you honestly whether blockchain is the right solution and what an engagement would look like. No obligation, no sales pitch.",
     category: "Contact",
@@ -881,14 +881,14 @@ export const tools = [
     hero: {
       badge: "CONTACT",
       title:
-        "Book a Free Blockchain Strategy Call — NDA Signed Before the First Call",
+        "Book a Free Blockchain Strategy Call",
       description:
         "A 30-minute call. You describe your project. We tell you honestly whether blockchain is the right solution and what an engagement would look like. No obligation, no sales pitch.",
     },
 
     credibility: [
       "Senior architect-led calls",
-      "NDA signed before first call",
+      "You own the code, keys and accounts",
       "No sales pitch",
       "Honest fit assessment",
     ],
@@ -896,7 +896,7 @@ export const tools = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Book a free 30-minute blockchain strategy call with a senior architect. You describe your project; we honestly tell you whether blockchain is the right solution. NDA signed before the first call. No obligation, no sales pitch. After the call: if there is a fit, we schedule a discovery session and produce a Technical Specification Document with a fixed-scope proposal.",
+        text: "Book a free 30-minute blockchain strategy call with a senior architect. You describe your project; we honestly tell you whether blockchain is the right solution. No obligation, no sales pitch. After the call: if there is a fit, we schedule a discovery session and produce a Technical Specification Document with a written scope and estimate.",
       },
       {
         type: "heading",
@@ -920,7 +920,7 @@ export const tools = [
       },
       {
         type: "paragraph",
-        text: "NDA: We send a standard 2-page mutual NDA. Both parties sign via DocuSign before we discuss any business-sensitive details. Takes 5 minutes. Mutual — we protect your information; you protect ours.",
+        text: "Confidentiality: Tell us what you can share at the start. If you need confidentiality terms in place before sharing sensitive details, say so when you get in touch and we'll agree them before you send anything.",
       },
       {
         type: "paragraph",
@@ -941,7 +941,7 @@ export const tools = [
       {
         type: "list",
         items: [
-          "Full project delivery: We build the complete system — specification, development, audit coordination, deployment. Fixed scope, fixed price.",
+          "Full project delivery: We build the complete system — specification, development, audit coordination, deployment. Scoped engagement with a written estimate.",
           "Audit coordination only: For teams with in-house development who need audit management and post-audit remediation verification.",
           "Technical due diligence: For investors or acquirers reviewing existing blockchain code. Written assessment of security, architecture quality, and technical debt.",
           "Strategic advisory: For executives evaluating blockchain for a specific business case. ROI modeling, platform selection, vendor evaluation framework.",

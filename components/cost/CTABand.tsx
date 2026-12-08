@@ -98,8 +98,9 @@ export default function CTABand({
               </h2>
 
               <p className="mt-4 max-w-lg text-sm leading-relaxed text-text-secondary md:text-base">
-                A 30-minute call is enough to give you a real, fixed-scope
-                number — not a range pulled from a price table.
+                A 30-minute call is enough to talk through your scope. After
+                discovery you get a written scope and estimate — not a range
+                pulled from a price table.
               </p>
 
               <div className="mt-8 flex flex-wrap items-center gap-4">

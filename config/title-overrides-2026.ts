@@ -8,12 +8,42 @@
  * scripts/check-titles.cjs. Takes precedence over config/title-overrides.ts.
  */
 export const TITLE_OVERRIDES_2026: Record<string, string> = {
+  "/technologies/immutable-x-development":
+    "Immutable X Migration & Immutable zkEVM | Clickmasters",
+  "/about":
+    "About Us: Blockchain Engineers Since 2014 | Clickmasters",
+  "/partners/blockchain-partner-alchemy":
+    "Alchemy Partnership: RPC Infrastructure | Clickmasters",
+  "/partners/blockchain-partner-chainlink":
+    "Chainlink Partnership: Price Feeds and VRF | Clickmasters",
+  "/partners/blockchain-partner-fireblocks":
+    "Fireblocks Partnership: MPC Custody | Clickmasters",
+  "/partners/blockchain-partner-magic-privy":
+    "Magic and Privy: Embedded Wallet Partnerships | Clickmasters",
+  "/partners/blockchain-partner-openzeppelin":
+    "OpenZeppelin Partnership: Contract Libraries | Clickmasters",
+  "/partners/partners-aws-blockchain":
+    "AWS Blockchain Partnership: Fabric and KMS | Clickmasters",
+  "/partners/partners-blockchain-legal-counsel":
+    "Cooley LLP Partnership: Blockchain Legal | Clickmasters",
+  "/partners/partners-trail-of-bits":
+    "Trail of Bits Partnership: Security Audits | Clickmasters",
   "/templates": "Blockchain RFP and Project Templates | Clickmasters",
   "/technologies/solana-development":
     "Solana Blockchain Development Services | Clickmasters",
   "/service/defi-liquidation-bot-architecture":
     "Best Infrastructure for DeFi Liquidation Bots | Clickmasters",
   "/resources": "Blockchain Implementation Resources | Clickmasters",
+  "/resources/blockchain-guides":
+    "Blockchain Guides and Playbooks | Clickmasters",
+  "/resources/blockchain-research-reports":
+    "Blockchain Research and Market Reports | Clickmasters",
+  "/resources/blockchain-insights":
+    "Blockchain Insights: Articles and Updates | Clickmasters",
+  "/resources/blockchain-decision-toolkit":
+    "Blockchain Decision Toolkit | Clickmasters",
+  "/resources/blockchain-reference-library":
+    "Blockchain Reference Library | Clickmasters",
   "/listicles": "Blockchain Lists: Rankings, Tools and Picks | Clickmasters",
   "/listicles/blockchain-infrastructure-cost-calculator":
     "Blockchain Infrastructure Cost Calculator | Clickmasters",
@@ -22,7 +52,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/listicles/best-blockchain-for-finance":
     "Blockchain Solutions for Financial Services | Clickmasters",
   "/listicles/best-blockchain-development-tools":
-    "Best Blockchain Development Tools for 2026 | Clickmasters",
+    "Best Blockchain Development Tools | Clickmasters",
   "/howto": "How to Set Up Blockchain Infrastructure | Clickmasters",
   "/hire/hire-hyperledger-fabric-developer":
     "Hire Hyperledger Fabric Developers | Clickmasters",
@@ -224,8 +254,6 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Deploy a Smart Contract to Multiple Chains | Clickmasters",
   "/howto/how-to-integrate-blockchain-existing-business":
     "Integrate Blockchain Into Your Business | Clickmasters",
-  "/howto/how-to-integrate-crypto-payment-gateway":
-    "Crypto Payment Gateway Integration Guide | Clickmasters",
   "/howto/how-to-launch-a-token":
     "How to Launch a Token: Step-by-Step Guide | Clickmasters",
   "/howto/how-to-launch-defi-protocol":
@@ -353,7 +381,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/resources/top-blockchain-conferences":
     "Blockchain Conferences 2026 and 2027 | Clickmasters",
   "/service/asset-tokenization-multi-tranche-architecture":
-    "Multi-Tranche Tokenization Contracts | Clickmasters",
+    "Multi-Tranche Tokenization and Waterfalls | Clickmasters",
   "/service/blockchain-consulting":
     "Blockchain Consulting Services | Clickmasters",
   "/service/blockchain-engineering":
@@ -392,6 +420,24 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Blockchain Development Benefits | Clickmasters",
   "/service/blockchain-post-launch-support":
     "Blockchain Maintenance and Support | Clickmasters",
+  "/service/crypto-exchange-aml-compliance":
+    "Crypto Exchange AML Compliance Systems | Clickmasters",
+  "/service/hardware-wallet-integration":
+    "Hardware Wallet Integration: Ledger, Trezor | Clickmasters",
+  "/service/real-estate-tokenization-platform":
+    "Real Estate Tokenization Platform Development | Clickmasters",
+  "/service/concentrated-liquidity-market-making":
+    "Concentrated Liquidity Market Making Systems | Clickmasters",
+  "/service/token-burn-mechanisms":
+    "Token Burn Mechanisms: Design and Contracts | Clickmasters",
+  "/service/healthcare-data-exchange-blockchain":
+    "Healthcare Data Exchange Blockchain Systems | Clickmasters",
+  "/service/gamefi-development-company":
+    "GameFi Development Company and Services | Clickmasters",
+  "/service/crypto-payment-gateway-development":
+    "Crypto Payment Gateway Development | Clickmasters",
+  "/service/blockchain-consulting-banks":
+    "Blockchain Consulting for Banks | Clickmasters",
   "/service/blockchain-development-startups":
     "Blockchain Development for Startups | Clickmasters",
   "/service/blockchain-data-marketplace-platform":
@@ -434,28 +480,22 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Blockchain Development in West Palm Beach | Clickmasters",
   "/service/blockchain-development-company-winston-salem":
     "Blockchain Development in Winston-Salem | Clickmasters",
-  "/service/blockchain-development-energy":
-    "Energy Blockchain: RECs & Carbon Credits | Clickmasters",
-  "/service/blockchain-development-hr":
-    "Blockchain for HR: Credentials & Payroll | Clickmasters",
-  "/service/blockchain-development-media":
-    "Blockchain for Media: Royalties & IP | Clickmasters",
   "/service/blockchain-development-publishing-ebooks":
     "Blockchain for Publishing and eBooks | Clickmasters",
+  "/service/blockchain-development-pharmaceutical":
+    "Pharmaceutical Blockchain for DSCSA & GMP | Clickmasters",
+  "/service/blockchain-development-food-safety":
+    "Food Safety Blockchain for FSMA 204 Records | Clickmasters",
+  "/service/biometric-wallet-authentication":
+    "Biometric Wallet Authentication and Passkeys | Clickmasters",
+  "/service/crypto-exchange-kyc-aml":
+    "Crypto Exchange KYC and Identity Verification | Clickmasters",
   "/service/blockchain-development-real-estate-agents":
-    "Blockchain for Real Estate Agents | Clickmasters",
-  "/service/blockchain-development-retail":
-    "Blockchain for Retail: Loyalty & Payments | Clickmasters",
-  "/service/blockchain-for-small-business":
-    "Small Business Blockchain Use Cases | Clickmasters",
+    "Blockchain for Real Estate Agents & Brokers | Clickmasters",
   "/service/blockchain-private-equity-venture-capital":
     "Blockchain for Private Equity & VC | Clickmasters",
   "/service/blockchain-regenerative-agriculture":
     "Blockchain for Regenerative Agriculture | Clickmasters",
-  "/service/blockchain-vs-traditional-database":
-    "When to Use Blockchain Over a Database | Clickmasters",
-  "/service/complete-blockchain-services-overview":
-    "Blockchain Services Overview | Clickmasters",
   "/service/crypto-exchange-customer-support":
     "Crypto Exchange Customer Support Systems | Clickmasters",
   "/service/defi-development-company":
@@ -475,10 +515,6 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "ESOP Tokenization Smart Contracts | Clickmasters",
   "/service/enterprise-blockchain-governance":
     "Blockchain Consortium Governance | Clickmasters",
-  "/service/hardware-wallet-dapp-integration":
-    "Hardware Wallet Integration for dApps | Clickmasters",
-  "/service/hire-gamefi-developer":
-    "GameFi Developers for Game Economies | Clickmasters",
   "/service/nft-development-company": "NFT Development Company | Clickmasters",
   "/service/sustainable-play-to-earn-design":
     "Sustainable Play-to-Earn Game Design | Clickmasters",

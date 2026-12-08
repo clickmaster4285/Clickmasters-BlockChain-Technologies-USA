@@ -82,7 +82,7 @@ Blockchain adds real cost and coordination overhead. It earns its place only whe
 - You need very high transaction throughput with sub-millisecond response, and no multi-party trust problem exists
 - Partners aren't willing to run nodes, share governance or agree on data standards
 
-If your answers lean toward the second list, we'll tell you. You'll save money, and so will we. Our breakdown of [blockchain vs a traditional database](/service/blockchain-vs-traditional-database) walks through the trade-offs in more detail.
+If your answers lean toward the second list, we'll tell you. You'll save money, and so will we. Our breakdown of [blockchain vs a traditional database](/comparison/blockchain-vs-traditional-database) walks through the trade-offs in more detail.
 
 ---
 
@@ -242,7 +242,7 @@ The strongest use cases share a pattern: several organizations, a shared process
 
 **The challenge:** bilateral and multi-bank processes, such as syndicated loans, interbank settlement and KYC information sharing, rely on messages, spreadsheets and repeated checks at each institution.
 **How blockchain helps:** a shared ledger gives all parties the same view of positions and obligations, smart contracts can automate settlement conditions, and tokenized deposits or securities can move with clear ownership records.
-**Limitations:** regulatory approval, integration with core banking systems and the willingness of counterparties to join a shared network usually determine success more than the technology. Explore [enterprise blockchain for banking](/service/enterprise-blockchain-banking) and broader [blockchain for financial services](/service/blockchain-development-finance).
+**Limitations:** regulatory approval, integration with core banking systems and the willingness of counterparties to join a shared network usually determine success more than the technology. Explore [enterprise blockchain for banking](/service/enterprise-blockchain-banking) and broader [blockchain for financial services](/industries/blockchain-development-finance).
 
 ### Trade Finance
 
@@ -254,7 +254,7 @@ The strongest use cases share a pattern: several organizations, a shared process
 
 **The challenge:** brands, manufacturers, carriers and retailers can't easily prove where goods came from or what happened to them in transit. Recalls take too long, and sustainability or origin claims are hard to verify.
 **How blockchain helps:** each handoff is recorded by the party responsible for it, creating a verifiable chain of custody from raw material to shelf. Fabric's private collections let competitors share a network without seeing each other's pricing.
-**Limitations:** the ledger records what participants enter. If data at the source is wrong, the blockchain preserves the error. IoT sensors, tamper-evident packaging and audits are still needed at the physical layer. See our work on [blockchain for supply chain](/service/blockchain-development-supply-chain).
+**Limitations:** the ledger records what participants enter. If data at the source is wrong, the blockchain preserves the error. IoT sensors, tamper-evident packaging and audits are still needed at the physical layer. See our work on [blockchain for supply chain](/industries/blockchain-development-supply-chain).
 
 ### Manufacturing
 
@@ -266,25 +266,25 @@ The strongest use cases share a pattern: several organizations, a shared process
 
 **The challenge:** patient consent, credentials and data-sharing agreements between hospitals, payers, labs and researchers are fragmented, and every exchange must be auditable.
 **How blockchain helps:** the ledger can record consent, access events and data-sharing permissions, giving all parties a common audit trail. Clinical data itself stays in existing systems.
-**Limitations:** protected health information should not be written to a ledger. Health-data regulations still apply in full, and integration with EHR systems requires standards such as HL7 FHIR. Learn about [healthcare data exchange on blockchain](/service/healthcare-data-exchange-blockchain) and [blockchain for healthcare](/service/blockchain-development-healthcare).
+**Limitations:** protected health information should not be written to a ledger. Health-data regulations still apply in full, and integration with EHR systems requires standards such as HL7 FHIR. Learn about [healthcare data exchange on blockchain](/service/healthcare-data-exchange-blockchain) and [blockchain for healthcare](/industries/blockchain-development-healthcare).
 
 ### Insurance
 
 **The challenge:** claims, subrogation and reinsurance involve several firms re-validating the same information, which slows payment and invites duplicate or fraudulent claims.
 **How blockchain helps:** insurers, brokers and reinsurers can work from one shared claim record. Smart contracts can trigger parametric payouts when agreed external data, such as weather readings or flight delays, meets defined conditions.
-**Limitations:** parametric triggers depend on trustworthy data feeds, and contract wording must match the code exactly. Read more on [enterprise blockchain for insurance](/service/enterprise-blockchain-insurance) and [insurance claims processing on blockchain](/service/blockchain-insurance-claims-processing).
+**Limitations:** parametric triggers depend on trustworthy data feeds, and contract wording must match the code exactly. Read more on [blockchain development for insurance](/industries/blockchain-development-insurance).
 
 ### Real Estate
 
 **The challenge:** title, escrow and ownership records move slowly between registries, lenders, agents and buyers, and fractional ownership is hard to administer.
 **How blockchain helps:** tokenized ownership interests, automated escrow conditions and a shared transaction history can reduce administrative steps between parties.
-**Limitations:** in most jurisdictions the legal title still lives in a government registry. A token represents a claim only as far as the legal structure behind it allows. See [blockchain for real estate](/service/blockchain-development-real-estate).
+**Limitations:** in most jurisdictions the legal title still lives in a government registry. A token represents a claim only as far as the legal structure behind it allows. See [blockchain for real estate](/industries/blockchain-development-real-estate).
 
 ### Government and Public Sector
 
 **The challenge:** procurement, grants and registries must be transparent and auditable across agencies and contractors, yet records are siloed and hard to verify independently.
 **How blockchain helps:** a permissioned ledger shared by agencies and approved suppliers creates a tamper-evident record of bids, awards and payments that auditors can check.
-**Limitations:** public-sector projects must meet procurement, security authorization and data-residency requirements that vary by jurisdiction and add time to delivery. See [blockchain for government procurement](/service/blockchain-government-solutions).
+**Limitations:** public-sector projects must meet procurement, security authorization and data-residency requirements that vary by jurisdiction and add time to delivery. See [blockchain for government](/industries/blockchain-development-government).
 
 ### Retail and Product Authentication
 
@@ -357,7 +357,7 @@ Costs vary widely enough that any single price would be misleading. The main fac
 - Ongoing support, monitoring and upgrade commitments
 
 A focused proof of concept costs a fraction of a production consortium network. We recommend starting with discovery and a scoped PoC, so investment decisions are based on evidence. Our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) explains the cost drivers in more detail.
-[CONFIRM: the cost guide's title and H1 still say "in 2025". Update it before linking prominently. Also confirm whether fixed-price scoping after discovery (mentioned on the homepage) applies to enterprise projects.]
+[CONFIRM: the cost guide's title and H1 still say "in 2025". Update it before linking prominently. Also confirm the pricing approach that applies to enterprise projects.]
 
 ---
 
@@ -368,7 +368,6 @@ A focused proof of concept costs a fraction of a production consortium network. 
 - **Enterprise ledger experience.** We work with Hyperledger Fabric (including certificate authority and membership services, channels and private data) and Hyperledger Besu permissioned networks, and we deploy across major cloud providers or on-premises.
 - **Integration-first approach.** We plan ERP and legacy integration from the architecture stage, because that's where enterprise projects succeed or stall.
 - **Portable, open-source foundations.** We avoid locking your network into a hosting service that could disappear, and we deploy so you can move it.
-- **Confidentiality from the first conversation.** [CONFIRM: the homepage states "NDA signed before the first meeting". Keep this bullet only if that is standard practice for enterprise enquiries.]
 - **Flexible engagement.** Engage us for a full project, a specific stage such as architecture review or integration, or [hire an enterprise blockchain developer](/hire/hire-enterprise-blockchain-developer) to extend your own team. For Fabric networks you can also [hire Hyperledger developers](/hire/hire-hyperledger-developer) for chaincode and network operations.
 
 [CONFIRM: Add verified proof here. This section is the page's biggest E-E-A-T gap. In priority order:

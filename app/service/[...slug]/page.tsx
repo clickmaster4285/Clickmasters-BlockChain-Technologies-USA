@@ -505,8 +505,9 @@ export default async function ServicePage({
               <div className="rounded-2xl border border-border bg-surface p-6">
                 <h2 className="text-lg font-semibold">Integrations</h2>
                 <p className="mt-2 text-sm text-silver-base">
-                  Common integrations: The Graph, Alchemy/Infura, OpenZeppelin
-                  Defender, and popular wallet providers.
+                  Common integrations: The Graph, Alchemy and Infura RPC,
+                  OpenZeppelin Contracts, Safe multisig and popular wallet
+                  providers.
                 </p>
               </div>
 

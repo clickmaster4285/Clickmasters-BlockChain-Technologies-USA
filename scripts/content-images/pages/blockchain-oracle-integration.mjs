@@ -434,7 +434,7 @@ export default {
           ],
           [
             "Architecture design",
-            "Architecture diagram; failure-handling spec; fixed-price proposal",
+            "Architecture diagram; failure-handling spec; scope and estimate",
           ],
           [
             "Oracle & contract integration",

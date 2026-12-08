@@ -39,7 +39,7 @@ This is the full page draft. Its body is identical to `11-page-content.md`, whic
 - Building blockchain systems since 2014 [CONFIRM]
 - Evidence rules and bar opinions mapped
 - Hashes on-chain, client documents off-chain
-- Mutual NDA before the first call [CONFIRM]
+- You own the code, keys and accounts
 
 > - **What it is:** Blockchain development for legal services is the design and engineering of ledgers, smart contracts and integrations that let law firms, legal technology companies and legal departments record when a document existed and that it has not changed, track evidence and escrow conditions across parties, and run governance for entities such as DAO LLCs, within the evidence, ethics and entity rules that apply to them.
 > - **Who it is for:** law firm knowledge management, legal operations and IT teams, e-signature, notarization, contract management and e-discovery vendors, corporate legal departments, transaction and litigation teams, and DAO founders working with counsel.
@@ -329,11 +329,11 @@ Use a public chain when you need anyone, including an opposing party, to verify 
 
 ## Discuss Your Legal Blockchain Project
 
-Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Here is what happens next:
+Book a 30-minute call with a solution architect. Here is what happens next:
 
 1. We map your documents, parties, funds, keys and confidential data, and the evidence, ethics, escrow and entity rules that apply, with your counsel.
 2. We compare blockchain options with e-signature audit trails and timestamp services you already have, and test the weakest point, usually key control, escrow arrangements or confidentiality.
-3. You receive a fixed-scope proposal, or a written recommendation not to build.
+3. You receive a written scope and estimate, or a written recommendation not to build.
 
 **[Book a Free Strategy Call](/contact)** · [Request a legal project assessment](/contact)
 

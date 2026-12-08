@@ -36,7 +36,7 @@ const MODELS = [
     who: "ClickMasters, with your product owner",
   },
   {
-    t: "Fixed-scope project",
+    t: "Scoped project",
     d: "A defined outcome against an agreed specification and milestones",
     who: "ClickMasters delivers",
   },
@@ -50,7 +50,7 @@ export default {
     {
       file: "hire-blockchain-developers-engagement-models.webp",
       placement: "Hero",
-      alt: "Three ways to hire blockchain developers through ClickMasters: dedicated developer, dedicated team, fixed-scope project",
+      alt: "Three ways to hire blockchain developers through ClickMasters: dedicated developer, dedicated team, scoped project",
       svg: () => {
         let body = "";
         body += text(80, 260, "Blockchain developers", { size: 46, weight: 700 });
@@ -349,7 +349,7 @@ export default {
       file: "og-hire-blockchain-developers.webp",
       og: true,
       placement: "OG / social image (1200×630, not rendered on page)",
-      alt: "Hire blockchain developers through ClickMasters: a dedicated developer, a dedicated team or a fixed-scope project",
+      alt: "Hire blockchain developers through ClickMasters: a dedicated developer, a dedicated team or a scoped project",
       svg: () => {
         let body = text(80, 220, "Hire Blockchain", { size: 60, weight: 700 });
         body += text(80, 292, "Developers", { size: 60, weight: 700, fill: C.amber });
@@ -359,7 +359,7 @@ export default {
           "For your team or project · Smart contracts, Web3 and protocols",
           { size: 22, fill: C.muted },
         );
-        ["Dedicated developer", "Dedicated team", "Fixed-scope project"].forEach(
+        ["Dedicated developer", "Dedicated team", "Scoped project"].forEach(
           (l, i) =>
             (body += box(80 + i * 340, 410, 316, 84, {
               title: l,

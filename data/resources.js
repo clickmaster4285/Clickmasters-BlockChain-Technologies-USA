@@ -428,7 +428,7 @@ const resources = [
         items: [
           "The Graph subgraph integration",
           "ERC-4337 smart account UX patterns",
-          "WalletConnect v2 integration",
+          "WalletConnect (Reown AppKit) integration",
           "Experience with real-time blockchain data (WebSocket, event listeners)",
         ],
       },
@@ -610,7 +610,7 @@ const resources = [
       "Verifiable on-chain deployments",
       "Published audit reports",
       "Named team members",
-      "Fixed-scope pricing",
+      "Specification-first process",
     ],
     content: [
       {

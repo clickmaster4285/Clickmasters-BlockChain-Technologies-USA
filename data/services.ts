@@ -169,8 +169,8 @@ const rawServices: RawService[] = [
       },
     ],
     cta: {
-      title: "Ready to Build a Compliant Exchange?",
-      description: "Let's build your AML-compliant exchange architecture.",
+      title: "Ready to Build Your Exchange?",
+      description: "Let's build exchange architecture designed to support your AML obligations.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Explore Our Exchange Services",
     },
@@ -197,13 +197,13 @@ const rawServices: RawService[] = [
     credibility: [
       "Ledger integration",
       "Trezor support",
-      "WalletConnect v2",
+      "WalletConnect (Reown AppKit)",
       "Institutional signing",
     ],
     content: [
       {
         type: "featuredAnswer",
-        text: "Hardware wallet integration for dApps and exchanges: Ledger integration via @ledgerhq/hw-transport-webusb (connect to device, get address, sign EIP-1559 transactions, sign messages). WalletConnect v2 supports all hardware wallets including Ledger Live and Keystone. For institutional custody platforms, hardware wallet support (Ledger Enterprise and GridPlus Lattice1) is required. WalletConnect v2 one integration supports both Ledger and Trezor.",
+        text: "Hardware wallet integration for dApps and exchanges: Ledger integration via @ledgerhq/hw-transport-webusb (connect to device, get address, sign EIP-1559 transactions, sign messages). WalletConnect (Reown AppKit) connects hardware-backed wallets such as Ledger Live and Keystone. For institutional custody platforms, hardware wallet support (Ledger Enterprise and GridPlus Lattice1) is required. With WalletConnect (Reown AppKit), one integration supports both Ledger and Trezor.",
       },
       {
         type: "heading",
@@ -218,7 +218,7 @@ const rawServices: RawService[] = [
       {
         question: "Should we support hardware wallets from day one?",
         answer:
-          "For consumer dApps: add hardware wallet support at launch for Ledger and Trezor via WalletConnect v2 (one integration supports both). For institutional custody platforms: hardware wallet support (specifically Ledger Enterprise and GridPlus Lattice1) is required — institutional users will not hold exchange assets in software wallets.",
+          "For consumer dApps: add hardware wallet support at launch for Ledger and Trezor via WalletConnect (Reown AppKit) (one integration supports both). For institutional custody platforms: hardware wallet support (specifically Ledger Enterprise and GridPlus Lattice1) is required — institutional users will not hold exchange assets in software wallets.",
       },
     ],
     cta: {
@@ -235,7 +235,7 @@ const rawServices: RawService[] = [
     title:
       "Real Estate Tokenization Platform — Fractional Ownership and REIT Structure",
     excerpt:
-      "Real estate tokenization converts property ownership into digital securities — enabling fractional ownership from $1,000+, automated rent distribution, and secondary market liquidity.",
+      "Real estate tokenization converts property ownership into digital securities — enabling fractional ownership at lower investment minimums, automated rent distribution, and secondary market liquidity.",
     category: "Services",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -246,7 +246,7 @@ const rawServices: RawService[] = [
       title:
         "Real Estate Tokenization Platform — Fractional Ownership and REIT Structure",
       description:
-        "Real estate tokenization converts property ownership into digital securities — enabling fractional ownership from $1,000+, automated rent distribution, and secondary market liquidity. Here is the production architecture.",
+        "Real estate tokenization converts property ownership into digital securities — enabling fractional ownership at lower investment minimums, automated rent distribution, and secondary market liquidity. Here is the production architecture.",
     },
     credibility: [
       "Reg D 506(c)",
@@ -257,7 +257,7 @@ const rawServices: RawService[] = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Real estate tokenization uses SEC-compliant structures: LLC with Operating Agreement (most common — Reg D 506(c) accredited investors only), Delaware Statutory Trust (DST) — 1031 exchange eligible, up to 499 beneficial interests, or Reg A+ Public Offering — any US investor, up to $75M, SEC qualification required (3-6 months). Smart contract architecture includes ERC-1400 tokens with KYC/Accreditation whitelist, automated rent distribution via USDC, and pro-rata investor payouts.",
+        text: "Real estate tokenization typically uses one of these SEC offering structures: LLC with Operating Agreement (most common — Reg D 506(c) accredited investors only), Delaware Statutory Trust (DST) — 1031 exchange eligible, up to 499 beneficial interests, or Reg A+ Public Offering — any US investor, up to $75M, SEC qualification required (3-6 months). Smart contract architecture includes ERC-1400 tokens with KYC/Accreditation whitelist, automated rent distribution via USDC, and pro-rata investor payouts.",
       },
       {
         type: "heading",
@@ -286,7 +286,7 @@ const rawServices: RawService[] = [
     cta: {
       title: "Ready to Tokenize Your Real Estate?",
       description:
-        "Let's build your SEC-compliant real estate tokenization platform.",
+        "Let's build your real estate tokenization platform, designed to support SEC requirements.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Explore Our Tokenization Services",
     },
@@ -468,7 +468,7 @@ const rawServices: RawService[] = [
     cta: {
       title: "Ready to Build Healthcare Blockchain?",
       description:
-        "Let's build compliant healthcare data exchange infrastructure.",
+        "Let's build healthcare data exchange infrastructure designed to support HIPAA requirements.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Explore Our Healthcare Services",
     },
@@ -665,7 +665,7 @@ const rawServices: RawService[] = [
       },
       {
         type: "paragraph",
-        text: "We build centralized and decentralized exchanges. Matching engines (Go), order books, wallet infrastructure, and FinCEN-compliant KYC/AML integration.",
+        text: "We build centralized and decentralized exchanges. Matching engines (Go), order books, wallet infrastructure, and KYC/AML integration designed to support FinCEN requirements.",
       },
       {
         type: "heading",
@@ -681,7 +681,7 @@ const rawServices: RawService[] = [
       },
       {
         type: "paragraph",
-        text: "We build SEC-compliant asset tokenization platforms for real estate, private equity, and RWA. Reg D 506(c), Reg A+, and Reg CF structures.",
+        text: "We build asset tokenization platforms designed to support SEC requirements for real estate, private equity, and RWA. Reg D 506(c), Reg A+, and Reg CF structures.",
       },
       {
         type: "heading",
@@ -713,7 +713,7 @@ const rawServices: RawService[] = [
       },
       {
         type: "paragraph",
-        text: "Every engagement begins with a discovery session. We learn your business problem before proposing a technical solution. If blockchain is not the right answer, we tell you — and we tell you what is. NDA signed before the first call. Fixed-scope proposals after specification. Independent audit on every production deployment.",
+        text: "Every engagement begins with a discovery session. We learn your business problem before proposing a technical solution. If blockchain is not the right answer, we tell you — and we tell you what is. Confidentiality terms can be agreed before you share sensitive details, if you need them. A written scope and estimate follow the specification. Independent audit on every production deployment.",
       },
     ],
     faqs: [],
@@ -1169,7 +1169,7 @@ const rawServices: RawService[] = [
           "Biometric or PIN authentication",
           "Encrypted at rest and in transit",
           "Hardware wallet integration (Ledger, Trezor)",
-          "FIPS 140-2 Level 3 HSM for institutional tier",
+          "FIPS 140-3 Level 3 HSM (or a FIPS 140-2 Level 3 module still within its validation) for institutional tier",
         ],
       },
     ],
@@ -1198,7 +1198,7 @@ const rawServices: RawService[] = [
     title:
       "Crypto Exchange Development — CEX and DEX Matching Engines and Infrastructure",
     excerpt:
-      "We build centralized and decentralized exchanges: matching engines, order books, wallet infrastructure, and FinCEN-compliant KYC/AML integration.",
+      "We build centralized and decentralized exchanges: matching engines, order books, wallet infrastructure, and KYC/AML integration designed to support FinCEN requirements.",
     category: "Services",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1209,7 +1209,7 @@ const rawServices: RawService[] = [
       title:
         "Crypto Exchange Development — CEX and DEX Matching Engines and Infrastructure",
       description:
-        "We build centralized and decentralized exchanges: matching engines, order books, wallet infrastructure, and FinCEN-compliant KYC/AML integration.",
+        "We build centralized and decentralized exchanges: matching engines, order books, wallet infrastructure, and KYC/AML integration designed to support FinCEN requirements.",
     },
     credibility: [
       "Matching engine expertise",
@@ -1283,7 +1283,7 @@ const rawServices: RawService[] = [
     ],
     cta: {
       title: "Ready to Build Your Crypto Exchange?",
-      description: "Let's build a secure, compliant exchange platform.",
+      description: "Let's build a secure exchange platform designed to support your compliance obligations.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Explore Our Exchange Services",
     },
@@ -1413,7 +1413,7 @@ const rawServices: RawService[] = [
     title:
       "Asset Tokenization Platform — Real Estate, Private Equity, and RWA Tokenization",
     excerpt:
-      "We build SEC-compliant asset tokenization platforms for real estate, private equity, debt, and real-world assets. Reg D 506(c), Reg A+, and Reg CF structures.",
+      "We build asset tokenization platforms designed to support SEC requirements for real estate, private equity, debt, and real-world assets. Reg D 506(c), Reg A+, and Reg CF structures.",
     category: "Services",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1424,10 +1424,10 @@ const rawServices: RawService[] = [
       title:
         "Asset Tokenization Platform — Real Estate, Private Equity, and RWA Tokenization",
       description:
-        "We build SEC-compliant asset tokenization platforms for real estate, private equity, debt, and real-world assets. Reg D 506(c), Reg A+, and Reg CF structures.",
+        "We build asset tokenization platforms designed to support SEC requirements for real estate, private equity, debt, and real-world assets. Reg D 506(c), Reg A+, and Reg CF structures.",
     },
     credibility: [
-      "SEC-compliant architecture",
+      "Architecture designed to support SEC requirements",
       "ERC-1400 security tokens",
       "KYC/AML integration",
       "Automated distributions",
@@ -1435,7 +1435,7 @@ const rawServices: RawService[] = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Asset tokenization platforms convert real-world assets into digital securities — enabling fractional ownership, automated distributions, and secondary market liquidity. We build SEC-compliant tokenization platforms for real estate, private equity, debt instruments, and infrastructure assets. Key components: Security token contracts (ERC-20 with transfer restrictions or ERC-1400), KYC/AML integration (Parallel Markets, Jumio, Persona), investor onboarding (DocuSign subscription agreements), automated USDC distributions, cap table management, and ATS integration for secondary trading. Costs: $80,000–$180,000 for single-asset platform; $180,000–$350,000 for multi-asset platform with ATS integration. Timeline: 18–28 weeks.",
+        text: "Asset tokenization platforms convert real-world assets into digital securities — enabling fractional ownership, automated distributions, and secondary market liquidity. We build tokenization platforms designed to support SEC requirements for real estate, private equity, debt instruments, and infrastructure assets. Key components: Security token contracts (ERC-20 with transfer restrictions or ERC-1400), KYC/AML integration (Parallel Markets, Jumio, Persona), investor onboarding (DocuSign subscription agreements), automated USDC distributions, cap table management, and ATS integration for secondary trading. Costs: $80,000–$180,000 for single-asset platform; $180,000–$350,000 for multi-asset platform with ATS integration. Timeline: 18–28 weeks.",
       },
       {
         type: "heading",
@@ -1503,7 +1503,7 @@ const rawServices: RawService[] = [
     ],
     cta: {
       title: "Ready to Tokenize Your Assets?",
-      description: "Let's build your SEC-compliant tokenization platform.",
+      description: "Let's build your tokenization platform, designed to support SEC requirements.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Explore Our Tokenization Services",
     },
@@ -1546,7 +1546,7 @@ const rawServices: RawService[] = [
         items: [
           "Next.js/React with TypeScript",
           "wagmi + viem for smart contract interaction",
-          "WalletConnect 2.0 (MetaMask, Coinbase, Rainbow, 300+ wallets)",
+          "WalletConnect via Reown AppKit (MetaMask, Coinbase Wallet, Rainbow and other wallets)",
           "Social login wallets (Magic Link, Privy, Web3Auth)",
           "Real-time blockchain data (WebSocket subscriptions, polling)",
           "Transaction signing UI (human-readable summaries)",
@@ -1707,7 +1707,7 @@ const rawServices: RawService[] = [
       {
         question: "What blockchain is best for GameFi?",
         answer:
-          "Polygon for mobile and browser games (sub-$0.01 gas, large gaming ecosystem). Immutable X for NFT-heavy games (zero gas on NFT minting/trading). Solana for high-throughput MMO-style games requiring sub-second transaction confirmation. Arbitrum for DeFi-heavy GameFi economies.",
+          "Polygon for mobile and browser games (sub-$0.01 gas, large gaming ecosystem). Solana for high-throughput MMO-style games requiring sub-second transaction confirmation. Arbitrum for DeFi-heavy GameFi economies.",
       },
     ],
     cta: {
@@ -1785,7 +1785,7 @@ const rawServices: RawService[] = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Crypto payment gateway development services: Accept Bitcoin, Ethereum, USDC, and USDT payments on your website or app. Per-order unique payment addresses for accurate attribution, blockchain transaction monitoring with configurable confirmation requirements, auto-conversion to USD (eliminates volatility risk), webhook notifications to your order management system, and accounting integration (QuickBooks, Xero, NetSuite). Third-party processor (BitPay, Coinbase Commerce): $0 development, 1% fee. Custom API integration: $15,000–$40,000, 5–8 weeks. Full custom gateway: $40,000–$80,000, 8–14 weeks. FinCEN regulatory assessment included.",
+        text: "Crypto payment gateway development services: Accept Bitcoin, Ethereum, USDC, and USDT payments on your website or app. Per-order unique payment addresses for accurate attribution, blockchain transaction monitoring with configurable confirmation requirements, auto-conversion to USD (eliminates volatility risk), webhook notifications to your order management system, and accounting integration (QuickBooks, Xero, NetSuite). Third-party processor (BitPay, NOWPayments): $0 development, 1% fee. Custom API integration: $15,000–$40,000, 5–8 weeks. Full custom gateway: $40,000–$80,000, 8–14 weeks. FinCEN regulatory assessment included.",
       },
       {
         type: "heading",
@@ -1797,7 +1797,7 @@ const rawServices: RawService[] = [
       },
       {
         type: "paragraph",
-        text: "BitPay, Coinbase Commerce, or NOWPayments plugin for WooCommerce, Shopify, or Magento. Setup time: 1–3 days. Fee: 1–2% per transaction. No development required — IT installs and configures plugin.",
+        text: "BitPay or NOWPayments plugin for WooCommerce, Shopify, or Magento. Setup time: 1–3 days. Fee: 1–2% per transaction. No development required — IT installs and configures plugin.",
       },
       {
         type: "heading",
@@ -1847,1385 +1847,6 @@ const rawServices: RawService[] = [
       description: "Let's build your crypto payment gateway.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Explore Our Payment Solutions",
-    },
-  },
-  {
-    id: 13,
-    slug: "blockchain-development-healthcare",
-    title:
-      "Blockchain for Healthcare — Patient Data, Clinical Trials, and Pharma Supply Chain",
-    excerpt:
-      "We build HIPAA-aware blockchain solutions for healthcare: patient consent management, clinical trial data integrity, pharmaceutical supply chain (DSCSA), and provider credentialing.",
-    category: "Services",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "7 min read",
-    image: "/assets/healthcare-blockchain.webp",
-    hero: {
-      badge: "SERVICES",
-      title:
-        "Blockchain for Healthcare — Patient Data, Clinical Trials, and Pharma Supply Chain",
-      description:
-        "We build HIPAA-aware blockchain solutions for healthcare: patient consent management, clinical trial data integrity, pharmaceutical supply chain (DSCSA), and provider credentialing.",
-    },
-    credibility: [
-      "HIPAA-aware architecture",
-      "DSCSA compliance",
-      "Clinical trial data integrity",
-      "Provider credentialing",
-    ],
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Healthcare blockchain solutions: Pharmaceutical supply chain traceability (DSCSA compliance — 200ms query response, 90% audit cost reduction), clinical trial data integrity (FDA 21 CFR Part 11 compliant), patient consent management (on-chain consent records with HIPAA-aware PHI handling), healthcare provider credentialing (soulbound tokens for licenses and certifications), medical device supply chain (UDI tracking), and healthcare data sharing (TEFCA-compliant consent architecture). We build HIPAA-aware systems: PHI stored off-chain in encrypted storage; only hashes and access permissions on-chain.",
-      },
-      {
-        type: "heading",
-        text: "Healthcare Blockchain Solutions",
-      },
-      {
-        type: "heading",
-        text: "Pharmaceutical Supply Chain (DSCSA)",
-      },
-      {
-        type: "list",
-        items: [
-          "Hyperledger Fabric network connecting manufacturers, distributors, and pharmacies",
-          "Lot-level traceability with 24-hour FDA query response (<200ms)",
-          "Audit preparation time reduction: 3 weeks → 4 hours",
-          "Suspect product verification: 3 days → 4 minutes",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Clinical Trial Data Integrity",
-      },
-      {
-        type: "list",
-        items: [
-          "FDA 21 CFR Part 11 compliant audit trail",
-          "Immutable trial data records (prevents post-hoc data manipulation)",
-          "Multi-site trial data sharing with permissioned access",
-          "Real-time trial monitoring and auditability",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Patient Consent Management",
-      },
-      {
-        type: "list",
-        items: [
-          "On-chain consent records (patient authorizes provider access)",
-          "HIPAA-aware architecture: PHI off-chain, hashes on-chain",
-          "Real-time consent verification before data access",
-          "Auditable consent history (every access event recorded)",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Provider Credentialing",
-      },
-      {
-        type: "list",
-        items: [
-          "Soulbound tokens for medical licenses and certifications",
-          "Instant verification (3 seconds vs 30-day manual verification)",
-          "Expiring credentials with automatic renewal tracking",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Medical Device Supply Chain",
-      },
-      {
-        type: "list",
-        items: [
-          "FDA UDI tracking on blockchain",
-          "Device provenance (manufacture → distribution → patient implant)",
-          "Recall scope determination: days → minutes",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question: "Can PHI be stored on a blockchain?",
-        answer:
-          "PHI should not be stored on a blockchain — it is impossible to delete, which conflicts with HIPAA's right-to-access and correction requirements. The correct architecture stores PHI in encrypted off-chain storage (under the covered entity's control) and stores only hashes, access permissions, and audit events on-chain. This provides blockchain's immutability and auditability benefits without storing PHI in an un-deletable record.",
-      },
-      {
-        question: "Is blockchain HIPAA compliant?",
-        answer:
-          "Blockchain is a technology, not a system. A blockchain-based system can be designed to comply with HIPAA when PHI handling follows HIPAA's technical safeguard requirements. Our designs keep PHI off-chain and use the blockchain only for consent management, access control, and audit trails — all of which are appropriate for on-chain storage.",
-      },
-    ],
-    cta: {
-      title: "Ready to Build Healthcare Blockchain?",
-      description: "Let's build HIPAA-aware healthcare blockchain solutions.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Explore Our Healthcare Services",
-    },
-  },
-  {
-    id: 14,
-    slug: "blockchain-development-finance",
-    title:
-      "Blockchain for Financial Services — Settlement, Compliance, and Capital Markets",
-    excerpt:
-      "We build FinCEN-aligned blockchain solutions for financial services: settlement, compliance, tokenization, and DeFi infrastructure.",
-    category: "Services",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "7 min read",
-    image: "/assets/finance-blockchain.webp",
-    hero: {
-      badge: "SERVICES",
-      title:
-        "Blockchain for Financial Services — Settlement, Compliance, and Capital Markets",
-      description:
-        "We build FinCEN-aligned blockchain solutions for financial services: settlement, compliance, tokenization, and DeFi infrastructure.",
-    },
-    credibility: [
-      "FinCEN-aligned",
-      "SEC-compliant tokenization",
-      "Settlement automation",
-      "DeFi for institutions",
-    ],
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Financial services blockchain solutions: Cross-border payment settlement (10 business days → 4 minutes, $1.2M annual saving), securities and asset tokenization (Reg D, Reg A+, Reg CF compliant), trade finance automation (letters of credit, trade receivables), interbank reconciliation (permissioned ledger eliminating T+3 delays), institutional DeFi (permissioned lending, yield optimization for KYC'd counterparties), and crypto payment gateways. We build FinCEN-aligned AML architecture from day one — not retrofitted after the system is built.",
-      },
-      {
-        type: "heading",
-        text: "Financial Services Blockchain Solutions",
-      },
-      {
-        type: "heading",
-        text: "Payment and Settlement Automation",
-      },
-      {
-        type: "list",
-        items: [
-          "Cross-border payment settlement: 3–5 days → 4 minutes",
-          "Per-transaction cost: $45 → $0.08",
-          "Interbank reconciliation: T+3 → same-session",
-          "Working capital float reduction: 10 days → 4 minutes",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Securities and Asset Tokenization",
-      },
-      {
-        type: "list",
-        items: [
-          "SEC-compliant tokenization (Reg D 506(c), Reg A+, Reg CF)",
-          "Security token contracts with transfer restrictions",
-          "KYC/AML investor onboarding",
-          "Automated distribution (USDC to token holders)",
-          "ATS integration for secondary trading",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Trade Finance Automation",
-      },
-      {
-        type: "list",
-        items: [
-          "Digital letters of credit (hours vs 5–10 days)",
-          "Trade receivables tokenization",
-          "Multi-party document verification",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Institutional DeFi",
-      },
-      {
-        type: "list",
-        items: [
-          "Permissioned DeFi lending (KYC'd counterparties)",
-          "Yield optimization for institutional investors",
-          "Compliance architecture compatible with investment mandates",
-          "On-chain yield inside compliance framework",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "Does blockchain settlement require our counterparties to hold cryptocurrency?",
-        answer:
-          "Not for stablecoin-settled systems. Counterparties receive USDC (a dollar-pegged stablecoin) which auto-converts to their local currency at settlement. From the counterparty's perspective, it is a wire transfer that arrives in 4 minutes instead of 10 days. No cryptocurrency knowledge required.",
-      },
-      {
-        question:
-          "How does our AML program apply to a blockchain payment system?",
-        answer:
-          "A US financial institution operating a blockchain-based payment system has the same Bank Secrecy Act obligations as its conventional payment infrastructure: transaction monitoring, SAR filing for suspicious activity, OFAC sanctions screening, and CTR reporting for transactions above $10,000. We integrate FinCEN-compliant transaction monitoring (Chainalysis or equivalent) into every US financial services build.",
-      },
-    ],
-    cta: {
-      title: "Ready to Build Financial Services Blockchain?",
-      description: "Let's build FinCEN-aligned financial blockchain solutions.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Explore Our Financial Services",
-    },
-  },
-  {
-    id: 15,
-    slug: "blockchain-development-supply-chain",
-    title:
-      "Blockchain for Supply Chain — Traceability, Provenance, and Compliance",
-    excerpt:
-      "We build supply chain blockchain solutions: product traceability, supplier compliance, FSMA and DSCSA compliance, and cold chain monitoring.",
-    category: "Services",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "7 min read",
-    image: "/assets/supply-chain-blockchain.webp",
-    hero: {
-      badge: "SERVICES",
-      title:
-        "Blockchain for Supply Chain — Traceability, Provenance, and Compliance",
-      description:
-        "We build supply chain blockchain solutions: product traceability, supplier compliance, FSMA and DSCSA compliance, and cold chain monitoring.",
-    },
-    credibility: [
-      "FDA FSMA compliance",
-      "DSCSA compliance",
-      "Cold chain monitoring",
-      "Supplier onboarding",
-    ],
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Supply chain blockchain solutions: Product traceability (farm-to-shelf, ingredient-to-product), supplier compliance documentation (organic certification, conflict minerals, fair trade), FDA FSMA Section 204 compliance (24-hour traceability for high-risk foods), DSCSA pharmaceutical compliance (200ms query response), cold chain monitoring (IoT sensors anchored on blockchain), and recall response automation (scope identification: 3 days → 45 minutes). We build Hyperledger Fabric networks with web portal onboarding for non-technical suppliers (2–4 hours onboarding time).",
-      },
-      {
-        type: "heading",
-        text: "Supply Chain Blockchain Solutions",
-      },
-      {
-        type: "heading",
-        text: "Traceability and Provenance",
-      },
-      {
-        type: "list",
-        items: [
-          "Product provenance from raw material to retail shelf",
-          "Custody transfer tracking (every handoff recorded on-chain)",
-          "Quality certification verification (immutable certificate records)",
-          "Consumer-facing QR code verification",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Regulatory Compliance",
-      },
-      {
-        type: "list",
-        items: [
-          "FDA FSMA Section 204 (high-risk food traceability, 24-hour response)",
-          "DSCSA pharmaceutical lot-level traceability (200ms query)",
-          "USDA organic certification audit trail",
-          "Dodd-Frank conflict minerals compliance",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Supplier Management",
-      },
-      {
-        type: "list",
-        items: [
-          "Web portal onboarding for non-technical suppliers (2–4 hours)",
-          "Supplier compliance documentation verification",
-          "Performance tracking and audit trails",
-        ],
-      },
-      {
-        type: "heading",
-        text: "IoT and Cold Chain",
-      },
-      {
-        type: "list",
-        items: [
-          "Temperature, humidity, GPS sensor data anchored on blockchain",
-          "Cold chain excursion detection and immutable records",
-          "Pharmaceutical and food cold chain integrity",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "Does supply chain blockchain require all our suppliers to adopt the same system?",
-        answer:
-          "No. Suppliers interact with the blockchain via an API or a simple web portal — they do not need to run blockchain nodes or understand the underlying technology. From a supplier's perspective, it is a digital form submission. The blockchain layer is invisible. Our supplier onboarding web portal requires no technical knowledge — suppliers submit data through a form, not through API integration.",
-      },
-      {
-        question: "What is the ROI of supply chain blockchain?",
-        answer:
-          "Documented enterprise supply chain blockchain ROI: audit cost reduction of 80–90%, reconciliation FTE reduction of 75–90%, and recall scope determination from 3 days to 45 minutes. Payback: 11–14 months for well-specified projects.",
-      },
-    ],
-    cta: {
-      title: "Ready to Build Supply Chain Blockchain?",
-      description: "Let's build transparent, compliant supply chain solutions.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Explore Our Supply Chain Services",
-    },
-  },
-  {
-    id: 16,
-    slug: "blockchain-development-real-estate",
-    title:
-      "Blockchain for Real Estate — Tokenization, Escrow, and Title Management",
-    excerpt:
-      "We build real estate blockchain solutions: fractional ownership tokenization, smart contract escrow (21-day closing → 48 hours), and title management.",
-    category: "Services",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "6 min read",
-    image: "/assets/real-estate-blockchain.webp",
-    hero: {
-      badge: "SERVICES",
-      title:
-        "Blockchain for Real Estate — Tokenization, Escrow, and Title Management",
-      description:
-        "We build real estate blockchain solutions: fractional ownership tokenization, smart contract escrow (21-day closing → 48 hours), and title management.",
-    },
-    credibility: [
-      "SEC-compliant tokenization",
-      "Smart contract escrow",
-      "Title management",
-      "Automated distributions",
-    ],
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Real estate blockchain solutions: Fractional ownership tokenization (SEC-compliant, $1,000 minimums, 340 investors, 22-day close), smart contract escrow (multi-condition closing: 21 days → 48 hours), rental income distribution (USDC to 340 holders in 4 minutes, $12 gas), property title management (immutable ownership records), and automated distribution for tokenized REITs and portfolios. We build SEC-compliant platforms under Reg D 506(c) (accredited investors) and Reg A+ (all investors).",
-      },
-      {
-        type: "heading",
-        text: "Real Estate Blockchain Solutions",
-      },
-      {
-        type: "heading",
-        text: "Fractional Ownership Tokenization",
-      },
-      {
-        type: "list",
-        items: [
-          "SEC-compliant security token platforms (Reg D 506(c), Reg A+)",
-          "Minimum investment reduced from $250,000 to $1,000",
-          "Investor pool expanded from 8–15 to 340+ investors",
-          "Time to fully subscribed: 60–90 days → 22 days",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Smart Contract Escrow",
-      },
-      {
-        type: "list",
-        items: [
-          "Multi-condition escrow (title, inspection, financing, appraisal)",
-          "Closing time: 21 days → 48 hours",
-          "Zero-dispute closing in documented deployments",
-          "Automated fund release on condition satisfaction",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Rental Income Distribution",
-      },
-      {
-        type: "list",
-        items: [
-          "Automated USDC distribution to token holders",
-          "340 holders: 4 minutes, $12 gas (vs 3 days, $12,600 ACH)",
-          "Pro-rata distribution enforced by smart contract",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Property Title Management",
-      },
-      {
-        type: "list",
-        items: [
-          "Immutable ownership records on blockchain",
-          "Title search and verification (seconds vs days)",
-          "Title fraud prevention (tamper-evident records)",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question: "Is fractional real estate tokenization legal in the US?",
-        answer:
-          "Yes, under SEC exemptions — primarily Regulation D 506(c) for accredited investors. The property interest represented by the token must be properly structured through a legal entity (typically a Delaware LLC or Series LLC), and the offering must comply with applicable securities laws. Securities counsel alignment before development is mandatory.",
-      },
-      {
-        question:
-          "Can smart contracts replace closing attorneys in US real estate transactions?",
-        answer:
-          "Smart contracts can automate the mechanical verification and fund release steps that closing attorneys currently perform manually. They do not replace the legal judgment required for complex transactions. The practical outcome for standard residential and commercial closings: the attorney reviews the conditions, digitally confirms their satisfaction, and the smart contract executes the fund release — reducing closing from days to hours.",
-      },
-    ],
-    cta: {
-      title: "Ready to Build Real Estate Blockchain?",
-      description:
-        "Let's build SEC-compliant real estate blockchain solutions.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Explore Our Real Estate Services",
-    },
-  },
-  {
-    id: 17,
-    slug: "blockchain-development-media",
-    title:
-      "Blockchain for Media and Entertainment — Royalties, NFTs, and IP Management",
-    excerpt:
-      "We build media blockchain solutions: music royalty automation, NFT drops, IP rights management, and direct fan monetization.",
-    category: "Services",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "6 min read",
-    image: "/assets/media-blockchain.webp",
-    hero: {
-      badge: "SERVICES",
-      title:
-        "Blockchain for Media and Entertainment — Royalties, NFTs, and IP Management",
-      description:
-        "We build media blockchain solutions: music royalty automation, NFT drops, IP rights management, and direct fan monetization.",
-    },
-    credibility: [
-      "Royalty automation",
-      "NFT drops",
-      "IP management",
-      "Creator monetization",
-    ],
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Media and entertainment blockchain solutions: Music royalty automation (streaming royalties distributed in hours vs 6–18 months), NFT drops for artists and brands (collectibles, access passes, ticket NFTs), IP rights management (copyright registration, licensing smart contracts), direct fan monetization (NFT memberships, token-gated content), and film/TV residual automation. We build on Polygon for consumer-facing NFT applications (sub-cent gas) and Ethereum for high-value collectibles.",
-      },
-      {
-        type: "heading",
-        text: "Media and Entertainment Blockchain Solutions",
-      },
-      {
-        type: "heading",
-        text: "Music Royalty Automation",
-      },
-      {
-        type: "list",
-        items: [
-          "Smart contract royalty distribution (hours vs 6–18 months)",
-          "Splits for songwriter, performer, producer, publisher",
-          "On-chain royalty tracking and reporting",
-          "Music catalog tokenization (revenue rights trading)",
-        ],
-      },
-      {
-        type: "heading",
-        text: "NFT Drops and Collectibles",
-      },
-      {
-        type: "list",
-        items: [
-          "NFT minting contracts for artists, musicians, and brands",
-          "Limited edition digital collectibles",
-          "Access passes and membership NFTs",
-          "Event ticketing NFTs with secondary market royalties",
-          "EIP-2981 royalty enforcement on secondary sales",
-        ],
-      },
-      {
-        type: "heading",
-        text: "IP Rights Management",
-      },
-      {
-        type: "list",
-        items: [
-          "On-chain copyright registration",
-          "Licensing smart contracts (auto-distribute royalties)",
-          "IP ownership provenance (immutable creation timestamps)",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Direct Fan Monetization",
-      },
-      {
-        type: "list",
-        items: [
-          "Token-gated content (exclusive releases, behind-the-scenes)",
-          "Fan community NFTs (governance, voting, experiences)",
-          "Creator-to-fan payment rails (no intermediary margins)",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "How does blockchain royalty distribution work for music with multiple rights holders?",
-        answer:
-          "A smart contract receives incoming royalty payments and splits them automatically according to the registered rights splits — e.g., 50% to publisher, 30% to performer, 20% to songwriter. Each party receives their share in USDC within hours of the payment arriving. The rights split table is set at contract deployment and can only be modified with multi-signature consent from all parties.",
-      },
-      {
-        question: "Can blockchain solve music sampling disputes?",
-        answer:
-          "Blockchain creates immutable timestamps for original recordings and samples, providing evidence of creation date for priority disputes. Smart contract licensing can encode sampling permissions and royalty rates directly — allowing a sampler to pay a micro-royalty automatically whenever the track streams, eliminating the need for a separate licensing negotiation.",
-      },
-    ],
-    cta: {
-      title: "Ready to Build Media Blockchain?",
-      description: "Let's build fair, transparent creator monetization.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Explore Our Media Services",
-    },
-  },
-  {
-    id: 18,
-    slug: "blockchain-development-energy",
-    title: "Blockchain for Energy — RECs, Carbon Credits, and Grid Management",
-    excerpt:
-      "We build energy blockchain solutions: REC tokenization, carbon credit trading, peer-to-peer energy trading, and grid management.",
-    category: "Services",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "6 min read",
-    image: "/assets/energy-blockchain.webp",
-    hero: {
-      badge: "SERVICES",
-      title:
-        "Blockchain for Energy — RECs, Carbon Credits, and Grid Management",
-      description:
-        "We build energy blockchain solutions: REC tokenization, carbon credit trading, peer-to-peer energy trading, and grid management.",
-    },
-    credibility: [
-      "REC tokenization",
-      "Carbon credits",
-      "Peer-to-peer trading",
-      "Grid management",
-    ],
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Energy blockchain solutions: Renewable Energy Certificate (REC) tokenization — each REC tokenized as NFT with embedded generation data, preventing double-counting. Carbon credit tokenization — on-chain retirement records, immutable proof of offset. Peer-to-peer energy trading — prosumers trade excess solar generation with neighbors via smart contract. Grid management — demand response smart contracts, IoT sensor data integrity for grid operations. We build on Polygon for low-cost REC trading and Hyperledger Fabric for utility-grade grid management.",
-      },
-      {
-        type: "heading",
-        text: "Energy Blockchain Solutions",
-      },
-      {
-        type: "heading",
-        text: "Renewable Energy Certificate (REC) Tokenization",
-      },
-      {
-        type: "list",
-        items: [
-          "ERC-721 REC tokens with embedded generation metadata",
-          "Prevents double-counting (immutable transfer records)",
-          "Automated retirement for corporate ESG reporting",
-          "Secondary market trading (24/7 vs registry hours)",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Carbon Credit Tokenization",
-      },
-      {
-        type: "list",
-        items: [
-          "ERC-1155 carbon credits (1 tonne CO2e per token)",
-          "Verra and Gold Standard bridge integration",
-          "On-chain retirement (permanent, immutable, publicly verifiable)",
-          "Corporate ESG audit trail",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Peer-to-Peer Energy Trading",
-      },
-      {
-        type: "list",
-        items: [
-          "Smart contract settlement for residential solar excess",
-          "Automated pricing based on real-time grid conditions",
-          "FERC-aware design for wholesale market compliance",
-          "Microgrid and community solar projects",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Grid Management",
-      },
-      {
-        type: "list",
-        items: [
-          "Demand response smart contracts (grid operator → DER assets)",
-          "IoT sensor data integrity (tamper-evident grid data)",
-          "Settlement automation for ISO/RTO wholesale markets",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "Do RECs on blockchain count toward corporate sustainability goals?",
-        answer:
-          "Yes — blockchain-based REC retirements are recognized for Scope 2 electricity emissions claims when the underlying generation is verified by a NERC-certified issuer and the retirement is recorded in a recognized registry.",
-      },
-      {
-        question: "Is peer-to-peer energy trading regulated?",
-        answer:
-          "Yes, by FERC at the federal level and by state PUCs. The regulatory framework varies by state and depends on whether the transaction is classified as a wholesale sale. We design P2P energy trading platforms with FERC regulatory awareness and recommend energy regulatory counsel for any commercial deployment.",
-      },
-    ],
-    cta: {
-      title: "Ready to Build Energy Blockchain?",
-      description: "Let's build transparent energy and carbon markets.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Explore Our Energy Services",
-    },
-  },
-  {
-    id: 19,
-    slug: "blockchain-development-government",
-    title:
-      "Blockchain for Government — Procurement, Land Records, and Benefits",
-    excerpt:
-      "We build government blockchain solutions: procurement transparency, land registry, benefits distribution, and identity management.",
-    category: "Services",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "6 min read",
-    image: "/assets/government-blockchain.webp",
-    hero: {
-      badge: "SERVICES",
-      title:
-        "Blockchain for Government — Procurement, Land Records, and Benefits",
-      description:
-        "We build government blockchain solutions: procurement transparency, land registry, benefits distribution, and identity management.",
-    },
-    credibility: [
-      "Procurement transparency",
-      "Land registry",
-      "Benefits automation",
-      "FedRAMP-ready",
-    ],
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Government blockchain solutions: Procurement transparency — immutable bid records (78% reduction in bid manipulation complaints documented), land registry — county-level property title records on blockchain, benefits distribution — automated eligibility verification and payment, and identity management — government-issued verifiable credentials. We design FedRAMP-ready architecture for federal systems and state-specific compliance for local government deployments.",
-      },
-      {
-        type: "heading",
-        text: "Government Blockchain Solutions",
-      },
-      {
-        type: "heading",
-        text: "Procurement Transparency",
-      },
-      {
-        type: "list",
-        items: [
-          "Immutable bid submission records (prevents bid manipulation)",
-          "Publicly verifiable contract award history",
-          "Audit preparation time: 60 days → 4 hours",
-          "Bid manipulation complaints: 78% reduction documented",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Land Registry",
-      },
-      {
-        type: "list",
-        items: [
-          "County-level property title records on blockchain",
-          "Instant title search and verification",
-          "Title fraud prevention (tamper-evident records)",
-          "Cook County, IL and Pima County, AZ pilots",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Benefits Distribution",
-      },
-      {
-        type: "list",
-        items: [
-          "Automated eligibility verification (smart contract checks)",
-          "Payment automation on eligibility confirmation",
-          "Fraud reduction (duplicate claim prevention)",
-          "SNAP, TANF, Medicaid program potential",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Identity Management",
-      },
-      {
-        type: "list",
-        items: [
-          "Government-issued verifiable credentials",
-          "Driver's licenses and professional licenses on-chain",
-          "Instant verification by employers and agencies",
-          "DHS SVIP and military veteran credential pilots",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "Can a blockchain record be used as a legal government record?",
-        answer:
-          "In several US states: yes. Arizona HB 2417, Nevada Blockchain Technology Act, and Illinois Blockchain Technology Act all provide legal recognition for blockchain records. Federal agencies can adopt blockchain records under the E-SIGN Act framework.",
-      },
-      {
-        question: "How long does government blockchain deployment take?",
-        answer:
-          "Federal agencies: 28–52 weeks including FedRAMP/ATO process. State agencies: 20–40 weeks. The technical deployment is 12–18 weeks; compliance documentation and procurement process add the balance.",
-      },
-    ],
-    cta: {
-      title: "Ready to Build Government Blockchain?",
-      description: "Let's build transparent, efficient public sector systems.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Explore Our Government Services",
-    },
-  },
-  {
-    id: 20,
-    slug: "blockchain-development-agriculture",
-    title:
-      "Blockchain for Agriculture — Traceability, Crop Insurance, and Commodities",
-    excerpt:
-      "We build agricultural blockchain solutions: farm-to-table traceability, parametric crop insurance, and commodity trading automation.",
-    category: "Services",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "5 min read",
-    image: "/assets/agriculture-blockchain.webp",
-    hero: {
-      badge: "SERVICES",
-      title:
-        "Blockchain for Agriculture — Traceability, Crop Insurance, and Commodities",
-      description:
-        "We build agricultural blockchain solutions: farm-to-table traceability, parametric crop insurance, and commodity trading automation.",
-    },
-    credibility: [
-      "Farm-to-table traceability",
-      "Parametric crop insurance",
-      "Commodity trading",
-      "FSMA compliance",
-    ],
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Agricultural blockchain solutions: Farm-to-table traceability — every custody transfer from farm to processor to retailer recorded on-chain (FDA FSMA Section 204 compliance), parametric crop insurance — smart contracts pay automatically on NOAA weather triggers (drought, frost, excessive rainfall), agricultural commodity trading — grain, livestock, and commodity contracts with smart contract settlement on delivery verification, and sustainable agriculture certification — organic and fair-trade certification verification. We build for the Central Valley, Midwest, and global agricultural supply chains.",
-      },
-      {
-        type: "heading",
-        text: "Agricultural Blockchain Solutions",
-      },
-      {
-        type: "heading",
-        text: "Farm-to-Table Traceability",
-      },
-      {
-        type: "list",
-        items: [
-          "Every custody transfer recorded on-chain (farm → processor → distributor → retailer)",
-          "Consumer QR code verification (3 seconds)",
-          "Regulator traceback query: 10 days → minutes",
-          "FDA FSMA Section 204 compliance (24-hour response)",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Parametric Crop Insurance",
-      },
-      {
-        type: "list",
-        items: [
-          "Smart contract pays automatically on NOAA weather trigger",
-          "No claims adjustment (no fraud, zero processing cost)",
-          "Payout in hours vs 60–90 days",
-          "Drought, frost, excessive rainfall, temperature triggers",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Agricultural Commodity Trading",
-      },
-      {
-        type: "list",
-        items: [
-          "Grain, livestock, and commodity contracts on-chain",
-          "Smart contract settlement on delivery verification",
-          "Eliminates 30–60 day payment cycle",
-          "Price discovery and provenance verification",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Sustainability Certification",
-      },
-      {
-        type: "list",
-        items: [
-          "Organic certification verification (USDA-compliant)",
-          "Fair trade and ethical sourcing verification",
-          "Carbon sequestration tracking for ESG reporting",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "How do farmers participate in a blockchain traceability system?",
-        answer:
-          "Via a mobile app or a simple web portal. Farmers scan or photograph product containers at key custody points. The data is submitted to the blockchain automatically. No blockchain knowledge required.",
-      },
-      {
-        question: "Does FDA FSMA Section 204 require blockchain?",
-        answer:
-          "No — it requires traceback records accessible within 24 hours. Blockchain is one way to satisfy this requirement. For supply chains with multiple participants who maintain separate records, blockchain provides the fastest and most reliable compliance path.",
-      },
-    ],
-    cta: {
-      title: "Ready to Build Agricultural Blockchain?",
-      description: "Let's build transparent, verifiable food supply chains.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Explore Our Agriculture Services",
-    },
-  },
-  {
-    id: 21,
-    slug: "blockchain-development-education",
-    title:
-      "Blockchain for Education — Credential Verification and Academic Records",
-    excerpt:
-      "We build education blockchain solutions: digital diplomas, transcript verification, continuing education credits, and academic IP management.",
-    category: "Services",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "5 min read",
-    image: "/assets/education-blockchain.webp",
-    hero: {
-      badge: "SERVICES",
-      title:
-        "Blockchain for Education — Credential Verification and Academic Records",
-      description:
-        "We build education blockchain solutions: digital diplomas, transcript verification, continuing education credits, and academic IP management.",
-    },
-    credibility: [
-      "Digital diplomas",
-      "Transcript verification",
-      "Continuing education",
-      "Academic IP",
-    ],
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Education blockchain solutions: Digital diploma issuance (MIT Blockcerts-style, employer verification in seconds), transcript verification (3 seconds vs 3–7 days), continuing education credits (CPE, CLE, CME — single verifiable portfolio), academic IP and research records (timestamped research data, grant documentation), and student record portability (permissioned access across institutions). We build Blockcerts-compliant credential issuance and FERPA-aware student consent management.",
-      },
-      {
-        type: "heading",
-        text: "Education Blockchain Solutions",
-      },
-      {
-        type: "heading",
-        text: "Digital Diploma Issuance",
-      },
-      {
-        type: "list",
-        items: [
-          "Blockcerts-compliant credential issuance (MIT-style)",
-          "Employer verification in seconds (vs 3–7 days)",
-          "Fraud prevention (cryptographically verifiable signatures)",
-          "Student-controlled sharing (FERPA-compliant)",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Transcript Verification",
-      },
-      {
-        type: "list",
-        items: [
-          "On-chain transcript hash with institutional signature",
-          "Instant verification by employers and other institutions",
-          "Transfer student record portability",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Continuing Education Credits",
-      },
-      {
-        type: "list",
-        items: [
-          "CPE, CLE, CME credits in verifiable portfolio",
-          "Multi-provider aggregation (one portfolio, multiple issuers)",
-          "License renewal verification (seconds vs weeks)",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Academic IP and Research Records",
-      },
-      {
-        type: "list",
-        items: [
-          "Timestamped research data (priority establishment)",
-          "Grant deliverable documentation (immutable submission records)",
-          "IRB-approved research protocols (tamper-evident)",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question: "How does a blockchain credential work technically?",
-        answer:
-          "The institution hashes the credential data (student name, degree, date, institution) and records the hash on a blockchain with the institution's cryptographic signature. The student receives a verifiable link or a QR code. An employer scans the QR, the verifier app checks the hash against the on-chain record — if it matches and the institution's signature is valid, the credential is authentic.",
-      },
-      {
-        question: "Does the student's personal data go on the blockchain?",
-        answer:
-          "No. The hash of the credential data goes on-chain — not the data itself. The hash cannot be reverse-engineered to reveal personal data. FERPA compliance is maintained by keeping the actual record off-chain and under institutional control.",
-      },
-    ],
-    cta: {
-      title: "Ready to Build Education Blockchain?",
-      description: "Let's build verifiable academic credentials.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Explore Our Education Services",
-    },
-  },
-  {
-    id: 22,
-    slug: "blockchain-development-legal",
-    title:
-      "Blockchain for Legal — Smart Contracts, Escrow, and Evidence Management",
-    excerpt:
-      "We build legal blockchain solutions: smart contract escrow, document notarization, evidence management, and IP rights registration.",
-    category: "Services",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "5 min read",
-    image: "/assets/legal-blockchain.webp",
-    hero: {
-      badge: "SERVICES",
-      title:
-        "Blockchain for Legal — Smart Contracts, Escrow, and Evidence Management",
-      description:
-        "We build legal blockchain solutions: smart contract escrow, document notarization, evidence management, and IP rights registration.",
-    },
-    credibility: [
-      "Smart contract escrow",
-      "Document notarization",
-      "Evidence management",
-      "IP rights",
-    ],
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Legal blockchain solutions: Smart contract escrow — conditional release of funds on multi-party confirmation (21-day closing → 48 hours), document notarization — blockchain timestamp of document hash (tamper-evident proof of existence), evidence chain of custody — immutable records of evidence access and modification, IP rights registration — copyright and trademark registration with on-chain timestamps, and corporate records management — cap table and board minutes on immutable ledger. We build for law firms, in-house legal teams, and legal tech platforms.",
-      },
-      {
-        type: "heading",
-        text: "Legal Blockchain Solutions",
-      },
-      {
-        type: "heading",
-        text: "Smart Contract Escrow",
-      },
-      {
-        type: "list",
-        items: [
-          "Multi-condition escrow (funds release on all conditions met)",
-          "M&A deal escrow, real estate closing, litigation settlement",
-          "21-day closing → 48 hours documented",
-          "Dispute resolution with neutral arbitrator",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Document Notarization",
-      },
-      {
-        type: "list",
-        items: [
-          "Blockchain timestamp of document hash (tamper-evident proof of existence)",
-          "Legally admissible under UETA and ESIGN Act",
-          "Cost reduction vs traditional notarization",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Evidence Chain of Custody",
-      },
-      {
-        type: "list",
-        items: [
-          "Immutable records of evidence access and modification",
-          "Digital forensics integration",
-          "Court-admissible audit trail",
-        ],
-      },
-      {
-        type: "heading",
-        text: "IP Rights Registration",
-      },
-      {
-        type: "list",
-        items: [
-          "Copyright registration with on-chain timestamp",
-          "Trademark and patent priority evidence",
-          "Licensing smart contracts (auto-distribute royalties)",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question: "Are smart contracts legally enforceable in the US?",
-        answer:
-          "Yes, in an increasing number of jurisdictions. UCC Article 12 (adopted by several states) specifically addresses electronic records including blockchain records. The ESIGN Act (federal) provides legal effect to electronic contracts and signatures. Courts in Arizona, Nevada, and Tennessee have statutory recognition of smart contracts. The enforceability landscape is evolving rapidly.",
-      },
-      {
-        question: "Is a blockchain timestamp legally binding?",
-        answer:
-          "A blockchain timestamp provides strong evidence that a document existed in a specific state at or before a specific time — not legally binding by itself (a court can choose what evidentiary weight to assign it) but highly probative. Several courts have admitted blockchain timestamping evidence. For legally binding notarization: some states (Nevada, Arizona) have enacted explicit laws recognizing blockchain records.",
-      },
-    ],
-    cta: {
-      title: "Ready to Build Legal Blockchain?",
-      description: "Let's build efficient, verifiable legal technology.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Explore Our Legal Services",
-    },
-  },
-  {
-    id: 23,
-    slug: "blockchain-development-insurance",
-    title:
-      "Blockchain for Insurance — Parametric Claims, Fraud Detection, and Reinsurance",
-    excerpt:
-      "We build insurance blockchain solutions: parametric insurance claims, fraud detection, reinsurance settlement, and certificate of insurance verification.",
-    category: "Services",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "6 min read",
-    image: "/assets/insurance-blockchain.webp",
-    hero: {
-      badge: "SERVICES",
-      title:
-        "Blockchain for Insurance — Parametric Claims, Fraud Detection, and Reinsurance",
-      description:
-        "We build insurance blockchain solutions: parametric insurance claims, fraud detection, reinsurance settlement, and certificate of insurance verification.",
-    },
-    credibility: [
-      "Parametric insurance",
-      "Claims fraud detection",
-      "Reinsurance settlement",
-      "Certificate verification",
-    ],
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Insurance blockchain solutions: Parametric insurance claims — smart contracts pay automatically on oracle trigger (NOAA weather, flight data, earthquake sensor), fraud detection — cross-carrier claim history prevents duplicate claims, reinsurance settlement — shared ledger between cedant and reinsurer (30–90 days → hours), and certificate of insurance verification — instant COI verification via QR scan. We build on Polygon for cost-effective parametric insurance products and Hyperledger Fabric for enterprise reinsurance networks.",
-      },
-      {
-        type: "heading",
-        text: "Insurance Blockchain Solutions",
-      },
-      {
-        type: "heading",
-        text: "Parametric Insurance Claims",
-      },
-      {
-        type: "list",
-        items: [
-          "Smart contract pays automatically on oracle trigger",
-          "No claims adjuster required (zero claims processing cost)",
-          "Payout in 4 hours vs 60–90 days",
-          "Weather (NOAA), flight (FlightAware), earthquake (USGS), commodity price (CME) triggers",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Claims Fraud Detection",
-      },
-      {
-        type: "list",
-        items: [
-          "Cross-carrier claim history (detects duplicate claims)",
-          "Immutable provider records (detects billing fraud)",
-          "Fraud reduction ROI: 10–15% of premiums",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Reinsurance Settlement",
-      },
-      {
-        type: "list",
-        items: [
-          "Shared ledger between cedant and reinsurer",
-          "30–90 day settlement → hours",
-          "Reconciliation disputes eliminated",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Certificate of Insurance (COI) Verification",
-      },
-      {
-        type: "list",
-        items: [
-          "Instant COI verification via QR scan",
-          "Current verification: calling broker (days) → seconds",
-          "Fraudulent COI prevention",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "What is parametric insurance and how does blockchain enable it?",
-        answer:
-          "Parametric insurance pays a defined amount when a measurable trigger event occurs — regardless of actual loss. Blockchain smart contracts make parametric insurance commercially scalable by automating the trigger verification (via oracle) and the payment execution — eliminating the manual steps that make parametric products uneconomical for small ticket sizes.",
-      },
-      {
-        question: "Can blockchain reduce insurance fraud?",
-        answer:
-          "Yes, in specific claim types. A shared industry blockchain for claim history (opt-in between participating insurers) detects duplicate claims across carriers. An immutable provider record (for health insurance) detects billing fraud by comparing billed services against documented encounters. The fraud reduction ROI varies by line of business.",
-      },
-    ],
-    cta: {
-      title: "Ready to Build Insurance Blockchain?",
-      description: "Let's automate claims and reduce fraud.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Explore Our Insurance Services",
-    },
-  },
-  {
-    id: 24,
-    slug: "blockchain-development-retail",
-    title: "Blockchain for Retail — Loyalty, Authentication, and Payments",
-    excerpt:
-      "We build retail blockchain solutions: NFT loyalty programs, product authentication, crypto payments, and supply chain traceability.",
-    category: "Services",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "5 min read",
-    image: "/assets/retail-blockchain.webp",
-    hero: {
-      badge: "SERVICES",
-      title: "Blockchain for Retail — Loyalty, Authentication, and Payments",
-      description:
-        "We build retail blockchain solutions: NFT loyalty programs, product authentication, crypto payments, and supply chain traceability.",
-    },
-    credibility: [
-      "NFT loyalty programs",
-      "Product authentication",
-      "Crypto payments",
-      "Supply chain transparency",
-    ],
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Retail blockchain solutions: NFT loyalty programs — tradeable loyalty tokens with scarcity mechanics (340% repeat visit increase documented), product authentication — NFC chip + NFT digital passport (counterfeit detection in seconds), crypto payment acceptance — Bitcoin, Ethereum, USDC at checkout (auto-convert to USD, 0.5% vs 2.9% processing), and supply chain transparency — farm-to-shelf traceability for sustainability claims. We build on Polygon for consumer applications (sub-cent gas) and with Magic Link for zero-friction customer onboarding.",
-      },
-      {
-        type: "heading",
-        text: "Retail Blockchain Solutions",
-      },
-      {
-        type: "heading",
-        text: "NFT Loyalty Programs",
-      },
-      {
-        type: "list",
-        items: [
-          "Tradeable loyalty tokens (ERC-1155 with tiers)",
-          "340% repeat visit increase documented",
-          "Magic Link onboarding (78% completion)",
-          "Viral gifting mechanic (customers send NFTs to friends)",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Product Authentication",
-      },
-      {
-        type: "list",
-        items: [
-          "NFC chip + NFT digital passport",
-          "Counterfeit detection in seconds",
-          "Consumer verification rate: 31% documented",
-          "Counterfeit market reduction: ~35% documented",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Crypto Payment Acceptance",
-      },
-      {
-        type: "list",
-        items: [
-          "Bitcoin, Ethereum, USDC, USDT at checkout",
-          "Auto-convert to USD (eliminates volatility)",
-          "Processing cost: 0.5% vs 2.9% card",
-          "Zero chargeback fraud",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Supply Chain Transparency",
-      },
-      {
-        type: "list",
-        items: [
-          "Farm-to-shelf traceability for sustainability claims",
-          "Consumer QR code verification",
-          "Organic, fair-trade, and cruelty-free certification",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "How does product authentication blockchain prevent counterfeits?",
-        answer:
-          "The physical item carries a tamper-evident NFC chip or QR code linked to a unique blockchain token. The token records were created at the time of manufacture by the brand. A counterfeit cannot have a matching blockchain record — the counterfeit manufacturer does not have the brand's cryptographic signing key.",
-      },
-      {
-        question: "Can we accept crypto in a physical retail store?",
-        answer:
-          "Yes. In-store crypto acceptance uses a QR code displayed at the point of sale. The customer scans with their wallet app, confirms the payment, and the transaction is recorded within 1–4 block confirmations. For stablecoin payments (USDC), settlement is final in under 60 seconds.",
-      },
-    ],
-    cta: {
-      title: "Ready to Build Retail Blockchain?",
-      description:
-        "Let's create loyalty, authentication, and payment solutions.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Explore Our Retail Services",
-    },
-  },
-  {
-    id: 25,
-    slug: "blockchain-development-hr",
-    title: "Blockchain for HR — Credential Verification, Payroll, and Benefits",
-    excerpt:
-      "We build HR blockchain solutions: credential verification, global payroll, benefits automation, and employee onboarding.",
-    category: "Services",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "5 min read",
-    image: "/assets/hr-blockchain.webp",
-    hero: {
-      badge: "SERVICES",
-      title:
-        "Blockchain for HR — Credential Verification, Payroll, and Benefits",
-      description:
-        "We build HR blockchain solutions: credential verification, global payroll, benefits automation, and employee onboarding.",
-    },
-    credibility: [
-      "Credential verification",
-      "Global payroll",
-      "Benefits automation",
-      "Employee onboarding",
-    ],
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "HR blockchain solutions: Credential verification — employee degrees, licenses, and employment history on blockchain (verification in seconds vs 3–7 days), global payroll — USDC payroll for international contractors (4 minutes vs 3–7 days, 94% cost reduction), benefits automation — insurance eligibility verification on blockchain, and employee onboarding — I-9 verification, training certifications on immutable record. We build USDC payroll on Polygon for 340 contractors in 47 countries: $41/month vs $42,000–$63,000/month wire fees, 91% contractor satisfaction.",
-      },
-      {
-        type: "heading",
-        text: "HR Blockchain Solutions",
-      },
-      {
-        type: "heading",
-        text: "Credential Verification",
-      },
-      {
-        type: "list",
-        items: [
-          "Employee degrees, licenses, and employment history on-chain",
-          "Verification in seconds vs 3–7 days",
-          "Fraud prevention (31% of applicants misrepresent credentials)",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Global Payroll (USDC)",
-      },
-      {
-        type: "list",
-        items: [
-          "USDC payroll for international contractors",
-          "4 minutes vs 3–7 business days",
-          "94% cost reduction vs wire transfer",
-          "91% contractor satisfaction (vs 54% wire)",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Benefits Automation",
-      },
-      {
-        type: "list",
-        items: [
-          "Insurance eligibility verification on-chain",
-          "Benefits claim automation on eligibility confirmation",
-          "Provider credentialing (instant verification)",
-        ],
-      },
-      {
-        type: "heading",
-        text: "Employee Onboarding",
-      },
-      {
-        type: "list",
-        items: [
-          "I-9 verification on immutable record",
-          "OSHA training certifications",
-          "Benefits enrollment documentation",
-        ],
-      },
-    ],
-    faqs: [
-      {
-        question: "Is USDC payroll legal in the US?",
-        answer:
-          "Paying US employees in USDC requires careful treatment under federal and state wage laws, which generally require payment in US dollars. Most employers use USDC for contractor payments (where wage law is more flexible) rather than W-2 employees. We assess the regulatory classification for each payroll use case before development.",
-      },
-      {
-        question:
-          "Can we verify a job applicant's credentials on blockchain instantly?",
-        answer:
-          "Yes — if the credential was issued on blockchain by the institution. We build both the credential issuance system (for institutions) and the verification tool (for employers). Existing paper credentials require an institutional issuance step before they can be verified on-chain.",
-      },
-    ],
-    cta: {
-      title: "Ready to Build HR Blockchain?",
-      description:
-        "Let's create verifiable workforce records and global payroll.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Explore Our HR Services",
     },
   },
   {
@@ -3346,228 +1967,6 @@ const rawServices: RawService[] = [
   },
   {
     title:
-      "Blockchain for Insurance Companies — Claims Automation and Fraud Prevention",
-    slug: "blockchain-insurance-solutions",
-    url: "/blockchain-insurance-solutions/",
-    schema: ["Service", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/enterprise-blockchain-solutions/",
-      "/blockchain-development-finance/",
-      "/blockchain-parametric-insurance/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "Parametric Insurance Smart Contracts",
-        content:
-          "Insurance blockchain applications range from parametric claims automation (trigger payouts automatically when measured events occur) to multi-carrier fraud detection networks.",
-      },
-      {
-        type: "code",
-        heading: "Parametric Crop Insurance Contract",
-        language: "solidity",
-        content:
-          '// Auto-pay crop insurance when drought conditions are met\ncontract ParametricCropInsurance {\n  \n    AggregatorV3Interface public weatherOracle;\n    AggregatorV3Interface public yieldOracle;\n  \n    struct Policy {\n        address farmer;\n        uint256 coverage;         // USD coverage in USDC (6 decimals)\n        uint256 triggerRainfall;  // mm, below triggers payout\n        uint256 season;           // Year of coverage\n        bool claimed;\n    }\n  \n    mapping(bytes32 => Policy) public policies;\n    IERC20 public usdc;\n  \n    function createPolicy(\n        address farmer,\n        uint256 coverage,\n        uint256 triggerRainfall,\n        uint256 season\n    ) external onlyUnderwriter returns (bytes32 policyId) {\n      \n        policyId = keccak256(abi.encodePacked(farmer, season, block.timestamp));\n        policies[policyId] = Policy({\n            farmer: farmer,\n            coverage: coverage,\n            triggerRainfall: triggerRainfall,\n            season: season,\n            claimed: false\n        });\n      \n        // Collect premium (not shown)\n        // Lock coverage funds\n        usdc.transferFrom(msg.sender, address(this), coverage);\n    }\n  \n    // Anyone can trigger payout if conditions are met\n    function triggerPayout(bytes32 policyId) external {\n        Policy storage policy = policies[policyId];\n        require(!policy.claimed, "Already claimed");\n        require(policy.season == getCurrentSeason(), "Wrong season");\n      \n        // Get verified rainfall data from oracle\n        (, int256 rainfall,,,) = weatherOracle.latestRoundData();\n        require(rainfall >= 0, "Invalid oracle data");\n      \n        // Trigger if below threshold\n        require(uint256(rainfall) < policy.triggerRainfall, "Threshold not met");\n      \n        policy.claimed = true;\n        usdc.transfer(policy.farmer, policy.coverage);\n      \n        emit PayoutTriggered(policyId, policy.farmer, policy.coverage, uint256(rainfall));\n    }\n  \n    event PayoutTriggered(bytes32 policyId, address farmer, uint256 amount, uint256 rainfall);\n}',
-      },
-      {
-        type: "text",
-        heading: "Multi-Carrier Fraud Detection Network",
-        content:
-          'Insurance fraud costs the US industry $80B+ annually. A blockchain-based shared fraud database allows carriers to share fraud signals without sharing competitively sensitive policyholder data. **Architecture:** Hyperledger Fabric consortium. Each carrier runs a node. Only fraud signals (hashed policyholder IDs, claim patterns) stored on-chain. No PII on the blockchain. **Query pattern:** When a new claim arrives, carrier queries the blockchain: "Has any participant seen suspicious activity associated with this hashed identity in the past 12 months?" Positive response: flag for enhanced review. **Adoption:** ACORD (Association for Cooperative Operations Research and Development) has a blockchain working group standardizing insurance data formats for shared ledger use.',
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "Is blockchain insurance fraud detection compliant with CCPA and HIPAA?",
-        answer:
-          "With proper design: yes. Store only hashed identifiers on-chain (not names, SSNs, or health information). The hash is not PII under CCPA or HIPAA because it is non-reversible. The underlying data stays in each carrier's own HIPAA-compliant systems. Sharing a hash is legally equivalent to sharing a risk score — common practice in insurance with appropriate consent language in policy agreements.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
-      "Blockchain for Small Business — Affordable Options and Use Cases Under $25,000",
-    slug: "blockchain-for-small-business",
-    url: "/blockchain-for-small-business/",
-    schema: ["Service", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/blockchain-development-services/",
-      "/blockchain-development-cost/",
-      "/smart-contract-development-cost/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "SMB-Appropriate Blockchain Applications",
-        content:
-          "Most blockchain coverage focuses on enterprise deployments with six-figure budgets. Small businesses have different needs and constraints. Here is what blockchain can do for SMBs at $25,000 or less.",
-      },
-      {
-        type: "text",
-        heading: "1. Loyalty program NFTs ($12,000–$18,000)",
-        content:
-          "Replace paper punch cards with NFT loyalty tokens. Minimum viable: ERC-1155 tokens on Polygon, QR code scanning via smartphone, one-tap redemption. No crypto knowledge required for customers (Magic Link email wallets). Best for: restaurants, cafes, retail shops with 50–500 regular customers.",
-      },
-      {
-        type: "text",
-        heading:
-          "2. Digital invoice with payment milestone release ($8,000–$15,000)",
-        content:
-          'Smart contract holds payment milestone (net-30 invoice amount in USDC). Releases automatically when client digitally signs delivery confirmation. Eliminates "the check is in the mail" disputes. Best for: freelancers, consultants, small service businesses with invoice payment delays.',
-      },
-      {
-        type: "text",
-        heading: "3. Product authenticity NFT ($8,000–$20,000)",
-        content:
-          "NFC chip + NFT authentication for premium products. Customer scans chip to verify authenticity and view product history. Builds brand trust and discourages counterfeiting. Best for: artisan goods, premium handcrafted products, specialty food producers.",
-      },
-      {
-        type: "text",
-        heading: "4. Agricultural produce traceability ($10,000–$25,000)",
-        content:
-          "Record farm-to-market journey for specialty produce. QR code on packaging links to blockchain provenance record. Premium positioning for farmers' market or specialty grocery distribution. Best for: specialty farms, organic producers, small food brands.",
-      },
-      {
-        type: "text",
-        heading: "What SMBs Should NOT Build",
-        content:
-          "Do not build a crypto payment system unless you have specific demand from crypto-holding customers and a compliance plan. Do not launch a token — the legal cost alone exceeds most SMB budgets. Do not build an NFT collection for speculative value — focus on utility NFTs with genuine business purpose.",
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "Can a small business use a white-label blockchain solution rather than building custom?",
-        answer:
-          "Yes — for loyalty programs specifically, platforms like Commise, Uptop, and Hang provide NFT loyalty infrastructure at SaaS pricing ($200–$2,000/month). For unique business needs (authentication, traceability), custom is usually needed because white-label solutions don't address your specific product characteristics.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
-      "Hire GameFi Developer — Tokenomics Design and On-Chain Game Economy Specialists",
-    slug: "hire-gamefi-developer",
-    url: "/hire-gamefi-developer/",
-    schema: ["Service", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/hire-blockchain-developers/",
-      "/gamefi-development-company/",
-      "/web3-gaming-blockchain-integration/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "The GameFi Developer Skill Stack",
-        content:
-          "GameFi development requires a rare combination: game design understanding, smart contract expertise, and tokenomics modeling. Here is how to identify and attract this talent.",
-      },
-      {
-        type: "text",
-        heading: "Smart contract skills (mandatory)",
-        content:
-          "ERC-1155 multi-token implementation (gaming items, currencies, resources), Crafting and upgrade mechanics on-chain, Random number generation (Chainlink VRF) for drop rates, Anti-bot mechanics (commit-reveal, Merkle tree allowlist), ERC-4907 rental standard for item lending.",
-      },
-      {
-        type: "text",
-        heading: "Game economy knowledge (differentiator)",
-        content:
-          "Sink-emission balance modeling (can they build a spreadsheet of your token economy?), P2E sustainability: can they identify death spiral risks in proposed tokenomics?, Dual-token model design and tradeoffs, GameFi-specific attack vectors (farming bot prevention, Sybil resistance).",
-      },
-      {
-        type: "text",
-        heading: "Backend integration",
-        content:
-          "Game server to blockchain integration (reading on-chain state, writing game results), Event listener architecture (Transfer events → update off-chain game database), Oracle integration (bringing game scores on-chain for reward settlement).",
-      },
-      {
-        type: "text",
-        heading: "Interview question for GameFi roles",
-        content:
-          '"Design a crafting system where players burn two Common item NFTs to create one Rare item NFT. What contract design prevents bots from automating this at scale?" Strong answer: rate limiting at contract level (cooldown per wallet), higher minimum gas operations, or requiring a signed commitment from a game-authenticated session.',
-      },
-      {
-        type: "text",
-        heading: "Salary range 2025",
-        content:
-          "Game economy architect: $160,000–$220,000. GameFi smart contract engineer: $140,000–$190,000.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
-      "Hire Web3 Full-Stack Developer — Frontend to Smart Contract Integration Specialists",
-    slug: "hire-web3-full-stack-developer",
-    url: "/hire-web3-full-stack-developer/",
-    schema: ["Service", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/hire-blockchain-developers/",
-      "/web3-development-company/",
-      "/web3-dapp-architecture/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "Web3 Full-Stack Skill Requirements",
-        content:
-          "A Web3 full-stack developer bridges smart contracts and user-facing applications. They are the rarest and most in-demand engineers in the blockchain ecosystem.",
-      },
-      {
-        type: "text",
-        heading: "Frontend (required)",
-        content:
-          "React or Next.js proficiency. TypeScript. viem and wagmi for Ethereum interaction. RainbowKit or ConnectKit for wallet connection. The Graph for historical data querying.",
-      },
-      {
-        type: "text",
-        heading: "Backend (required)",
-        content:
-          "Node.js or Python backend. Database (PostgreSQL standard). Redis for caching blockchain state. Event listener architecture (ethers.js or viem `watchContractEvent`). Docker and deployment experience.",
-      },
-      {
-        type: "text",
-        heading: "Smart contracts (working knowledge)",
-        content:
-          "Can read and understand Solidity contracts well enough to: correctly call contract functions from frontend, handle reverts gracefully in the UI, and identify when a user experience problem is a frontend bug vs smart contract behavior.",
-      },
-      {
-        type: "text",
-        heading: 'The "full-stack" distinction in Web3',
-        content:
-          "Most frontend engineers can connect to MetaMask and call `balanceOf`. A full-stack Web3 developer can also: design a proper off-chain indexing layer, implement real-time price feeds, handle transaction lifecycle (pending → confirmed → failed), and debug why a contract call is reverting.",
-      },
-      {
-        type: "text",
-        heading: "Hiring differentiation",
-        content:
-          "Ask candidates to explain their experience with The Graph. Can they write a subgraph schema and mapping handler? This is the clearest signal of full-stack Web3 experience beyond basic wallet connection.",
-      },
-      {
-        type: "text",
-        heading: "Salary range",
-        content:
-          "$140,000–$200,000 depending on Solidity depth and experience level.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
       "Blockchain for Pharmaceutical Manufacturers — GMP and CMC Data Integrity",
     slug: "blockchain-development-pharmaceutical",
     url: "/blockchain-development-pharmaceutical/",
@@ -3610,68 +2009,6 @@ const rawServices: RawService[] = [
           "Can blockchain replace our Laboratory Information Management System (LIMS)?",
         answer:
           "No — blockchain is not a LIMS replacement. It is a layer on top of your LIMS providing immutable audit trail. Your LIMS stores the detailed test data; the blockchain records that a specific test result (identified by hash) was submitted by a specific analyst at a specific time. The two systems are complementary.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
-      "Blockchain for Government Procurement — Transparency and Anti-Corruption",
-    slug: "blockchain-government-solutions",
-    url: "/blockchain-government-solutions/",
-    schema: ["Service", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/enterprise-blockchain-solutions/",
-      "/blockchain-development-services/",
-      "/blockchain-regulatory-compliance-us/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "Government Procurement Blockchain Applications",
-        content:
-          "Government procurement is one of the largest blockchain use cases globally — and one of the most underdeveloped in the US. $700B+ in annual US government procurement suffers from opacity and inconsistent audit trails.",
-      },
-      {
-        type: "text",
-        heading: "Contract award transparency",
-        content:
-          "Every contract award, amendment, and payment posted to an immutable blockchain record. Citizens can verify: who received contracts, for how much, whether deliverables were certified before payment. Reduces corruption risk: no undocumented after-the-fact contract modifications.",
-      },
-      {
-        type: "text",
-        heading: "Vendor performance tracking",
-        content:
-          "Past performance data (currently siloed in CPARS — Contractor Performance Assessment Reporting System) on blockchain. Immutable vendor performance history that agencies can query without relying on self-reported data.",
-      },
-      {
-        type: "text",
-        heading: "Milestone payment automation",
-        content:
-          "Smart contracts that release payments automatically when certified deliverables are accepted by the contracting officer. Reduces the 30–90 day payment lag that burdens small government contractors.",
-      },
-      {
-        type: "text",
-        heading: "Source selection documentation",
-        content:
-          "Evaluation panel scores and selection rationale recorded on blockchain before award announcement. Prevents retroactive scoring adjustments in response to protests (a documented problem in competitive acquisitions).",
-      },
-      {
-        type: "text",
-        heading: "Federal Implementation Context",
-        content:
-          "**FAR (Federal Acquisition Regulation) compatibility:** Smart contract payments must comply with FAR 32.904 (assignment of claims, payment requirements). Legal review required for any smart contract payment mechanism. **FedRAMP:** Any blockchain platform used for federal data must be FedRAMP-authorized. AWS GovCloud (which supports AWS Managed Blockchain) is FedRAMP authorized. IBM Blockchain Platform for Kubernetes can be deployed in FedRAMP environments. Hyperledger Fabric on Azure Government is FedRAMP authorized. **FISMA compliance:** All federal information systems must comply with FISMA (Federal Information Security Management Act). Blockchain deployments require FedRAMP-authorized infrastructure and FISMA controls documentation.",
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "Which US federal agencies have deployed blockchain in production?",
-        answer:
-          "DHS (CBP blockchain for import documentation), FDA (drug supply chain traceability exploration), USDA (agricultural subsidy payment tracking pilot), GSA (federal procurement blockchain pilot). Most remain in pilot phase. State-level deployments are more advanced: Colorado DMV, Wyoming land title records.",
       },
     ],
     cta: {
@@ -3766,52 +2103,6 @@ const rawServices: RawService[] = [
           "How many validators does a Cosmos SDK chain need to be secure?",
         answer:
           "For economic security: validators staking enough value that a 33% attack is prohibitively expensive. For decentralization: 50+ active validators (current Cosmos Hub has 180). For initial launch: start with 10–20 trusted validators, expand over time. The validator set's total stake value determines security — quality and distribution matter more than raw count.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
-      "Blockchain Development for Energy Companies — Grid Management and REC Tokenization",
-    slug: "blockchain-energy-solutions",
-    url: "/blockchain-energy-solutions/",
-    schema: ["Service", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/enterprise-blockchain-solutions/",
-      "/carbon-credit-tokenization/",
-      "/iot-blockchain-integration/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "Renewable Energy Certificate (REC) Tokenization",
-        content:
-          "Energy companies face multi-party coordination challenges: renewable energy certificate (REC) markets, peer-to-peer energy trading, and complex multi-party power purchase agreements. Blockchain addresses all three.",
-      },
-      {
-        type: "code",
-        heading: "Tokenized REC on Ethereum",
-        language: "solidity",
-        content:
-          '// Tokenized REC on Ethereum\ncontract RECToken is ERC20 {\n  \n    struct RECData {\n        string  generatorId;        // EIA plant ID\n        string  generatorState;\n        string  fuelType;           // "WIND", "SOLAR", "HYDRO", "GEOTHERMAL"\n        uint256 generationDate;     // When electricity was generated\n        uint256 vintage;            // Calendar year of generation\n        uint256 capacity;           // MW nameplate capacity\n        string  certificationBody;  // "PJM-GATS", "M-RETS", "WREGIS"\n        bool    retired;            // Has this REC been retired?\n    }\n  \n    mapping(uint256 => RECData) public recData;\n    uint256 public recCount;\n  \n    // Certification body mints RECs when verified\n    function mintREC(\n        address generator,\n        uint256 mwhGenerated,\n        RECData memory data\n    ) external onlyCertificationBody returns (uint256 recId) {\n      \n        recId = ++recCount;\n        recData[recId] = data;\n      \n        // 1 token = 1 MWh (with 18 decimal precision for fractional RECs)\n        _mint(generator, mwhGenerated * 1e18);\n      \n        emit RECMinted(recId, generator, mwhGenerated, data.fuelType);\n    }\n  \n    // Corporate buyer retires RECs for ESG reporting\n    function retireRECs(uint256 amount, string calldata purpose) external {\n        require(amount > 0, "Cannot retire 0");\n      \n        _burn(msg.sender, amount);\n      \n        emit RECRetired(msg.sender, amount, purpose, block.timestamp);\n    }\n  \n    event RECMinted(uint256 indexed recId, address generator, uint256 mwh, string fuel);\n    event RECRetired(address indexed retiree, uint256 amount, string purpose, uint256 timestamp);\n}',
-      },
-      {
-        type: "code",
-        heading: "Microgrid P2P Energy Trading Smart Contract",
-        language: "solidity",
-        content:
-          '// Microgrid P2P energy trading smart contract\n// Producers with solar panels sell surplus to neighbors\n\ncontract P2PEnergyMarket {\n  \n    struct EnergyListing {\n        address producer;\n        uint256 pricePerKwh;      // USDC per kWh (6 decimals)\n        uint256 availableKwh;     // From smart meter reading\n        uint256 validUntil;       // Listing expiry\n    }\n  \n    mapping(address => EnergyListing) public listings;\n    IERC20 public usdc;\n  \n    // Smart meter reports generation to blockchain\n    function updateListing(uint256 availableKwh, uint256 pricePerKwh) \n        external onlyRegisteredProducer \n    {\n        listings[msg.sender] = EnergyListing({\n            producer: msg.sender,\n            pricePerKwh: pricePerKwh,\n            availableKwh: availableKwh,\n            validUntil: block.timestamp + 1 hours\n        });\n      \n        emit ListingUpdated(msg.sender, availableKwh, pricePerKwh);\n    }\n  \n    // Consumer purchases energy from neighbor\n    function purchaseEnergy(address producer, uint256 kwh) external {\n        EnergyListing storage listing = listings[producer];\n        require(block.timestamp < listing.validUntil, "Listing expired");\n        require(listing.availableKwh >= kwh, "Insufficient availability");\n      \n        uint256 cost = kwh * listing.pricePerKwh / 1e3; // Adjust for kWh scale\n      \n        usdc.transferFrom(msg.sender, producer, cost);\n        listing.availableKwh -= kwh;\n      \n        // Signal to smart meter/grid manager to route energy\n        emit EnergyPurchased(producer, msg.sender, kwh, cost);\n    }\n  \n    event ListingUpdated(address producer, uint256 kwh, uint256 price);\n    event EnergyPurchased(address producer, address consumer, uint256 kwh, uint256 cost);\n}',
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "Do energy blockchain projects require FERC or state utility commission approval?",
-        answer:
-          "It depends on the project scope. P2P energy trading that crosses utility grid wires may require FERC (interstate) or state PUC approval, as it effectively constitutes power marketing. RECs trading: no utility commission approval needed — RECs are certificates, not energy itself. Smart contracts for REC retirement: no regulatory approval. Any project that involves physical grid operations: engage energy regulatory counsel.",
       },
     ],
     cta: {
@@ -3976,7 +2267,7 @@ const rawServices: RawService[] = [
   },
   {
     title:
-      "Asset Tokenization Smart Contract Architecture — Multi-Tranche Real Estate Fund",
+      "Multi-Tranche Tokenization: Waterfall Smart Contract Architecture",
     slug: "asset-tokenization-multi-tranche-architecture",
     url: "/asset-tokenization-multi-tranche-architecture/",
     schema: ["Article", "FAQPage", "BreadcrumbList"],
@@ -4012,66 +2303,6 @@ const rawServices: RawService[] = [
           "Are multi-tranche tokenized real estate funds more complex to regulate than single-tranche?",
         answer:
           "Yes — each tranche may have different investor eligibility requirements (senior debt might be open to a broader investor base than equity), different risk disclosures, and potentially different securities exemptions. Legal structuring for multi-tranche offerings typically costs 2-3x more than single-tranche due to the additional complexity of waterfall mechanics, subordination agreements, and tranche-specific disclosure documents.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
-      "Hire DAO Governance Consultant — Tokenomics and Voting Mechanism Design",
-    slug: "hire-dao-governance-consultant",
-    url: "/hire-dao-governance-consultant/",
-    schema: ["Service", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/how-daos-work/",
-      "/hire-tokenomics-designer/",
-      "/token-governance-smart-contract/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "DAO Governance Consultant Skill Requirements",
-        content:
-          "DAO governance design requires expertise spanning political science, mechanism design, and blockchain implementation. Here is what to look for when hiring governance expertise.",
-      },
-      {
-        type: "text",
-        heading: "Mechanism design literacy",
-        content:
-          "Understanding of voting systems (token-weighted, quadratic, conviction voting), their failure modes, and tradeoffs. Can explain why pure token-weighted voting often leads to plutocracy and what alternatives address this.",
-      },
-      {
-        type: "text",
-        heading: "Historical pattern recognition",
-        content:
-          "Familiarity with governance failures across the DAO ecosystem (low participation, whale capture, governance attacks) and the design choices that led to them.",
-      },
-      {
-        type: "text",
-        heading: "Implementation pragmatism",
-        content:
-          "Can translate theoretical governance models into actually-implementable smart contracts. A beautiful governance theory that can't be coded efficiently is not useful.",
-      },
-      {
-        type: "text",
-        heading: "Legal awareness",
-        content:
-          "Understanding of DAO legal wrapper options (Wyoming DAO LLC, Marshall Islands DAO, unincorporated association risk) and how governance structure interacts with legal liability.",
-      },
-      {
-        type: "text",
-        heading: "Common DAO Governance Pitfalls Consultants Address",
-        content:
-          "**Low voter participation:** Most DAOs see <10% of token holders participating in any given vote. Solutions: delegation systems, governance mining (rewards for participation), simplified proposal interfaces. **Whale capture:** A small number of large holders effectively control all decisions. Solutions: quadratic voting, conviction voting, vote-escrow with decay, governance caps per address. **Voter apathy from complexity:** Token holders don't understand technical proposals well enough to vote meaningfully. Solutions: plain-English proposal summaries required, structured proposal templates, delegate systems where domain experts vote on behalf of less-engaged holders. **Governance attacks:** Flash loan or accumulation-based attacks on token-weighted voting. Solutions: snapshot-based voting (historical balance, not current), timelocks between vote and execution.",
-      },
-      {
-        type: "text",
-        heading: "Salary/consulting rate",
-        content:
-          "Senior DAO governance consultants: $250-450/hour. Full governance design engagement (8-12 weeks): $60,000-$150,000.",
       },
     ],
     cta: {
@@ -4216,7 +2447,7 @@ const rawServices: RawService[] = [
   },
   {
     title:
-      "Crypto Tax Reporting Software Integration — Building Tax-Compliant DeFi Products",
+      "Crypto Tax Reporting Software Integration — Building DeFi Products Ready for Tax Reporting",
     slug: "crypto-tax-reporting-integration",
     url: "/crypto-tax-reporting-integration/",
     schema: ["Service", "FAQPage", "BreadcrumbList"],
@@ -4347,10 +2578,10 @@ const rawServices: RawService[] = [
       },
       {
         type: "code",
-        heading: "React Native Web3 Integration using WalletConnect v2 + viem",
+        heading: "React Native Web3 Integration using WalletConnect (Reown AppKit) + viem",
         language: "typescript",
         content:
-          "// React Native Web3 integration using WalletConnect v2 + viem\n\nimport { createWalletConnectModal } from '@walletconnect/modal-react-native';\nimport { createPublicClient, createWalletClient, custom, http } from 'viem';\nimport { arbitrum } from 'viem/chains';\n\nconst projectId = 'YOUR_WALLETCONNECT_PROJECT_ID';\n\nconst { open, isConnected, address, provider } = createWalletConnectModal({\n    projectId,\n    metadata: {\n        name: 'MyApp',\n        description: 'My Web3 Mobile App',\n        url: 'https://myapp.com',\n        icons: ['https://myapp.com/icon.png'],\n        redirect: {\n            native: 'myapp://', // Deep link back to app after wallet interaction\n        }\n    },\n    chains: [arbitrum.id]\n});\n\nfunction ConnectButton() {\n    return (\n        <TouchableOpacity onPress={() => open()}>\n            <Text>{isConnected ? `Connected: ${address}` : 'Connect Wallet'}</Text>\n        </TouchableOpacity>\n    );\n}\n\nasync function sendTransaction() {\n    const walletClient = createWalletClient({\n        chain: arbitrum,\n        transport: custom(provider)\n    });\n  \n    // This triggers deep link to the user's wallet app (MetaMask, Rainbow, etc.)\n    const hash = await walletClient.sendTransaction({\n        account: address,\n        to: contractAddress,\n        data: encodedFunctionData,\n    });\n  \n    // App returns to foreground after user confirms in wallet app\n    return hash;\n}",
+          "// React Native Web3 integration using WalletConnect + viem\n// WalletConnect's SDKs are now published by Reown as AppKit; check current Reown package names before use.\n\nimport { createWalletConnectModal } from '@walletconnect/modal-react-native';\nimport { createPublicClient, createWalletClient, custom, http } from 'viem';\nimport { arbitrum } from 'viem/chains';\n\nconst projectId = 'YOUR_WALLETCONNECT_PROJECT_ID';\n\nconst { open, isConnected, address, provider } = createWalletConnectModal({\n    projectId,\n    metadata: {\n        name: 'MyApp',\n        description: 'My Web3 Mobile App',\n        url: 'https://myapp.com',\n        icons: ['https://myapp.com/icon.png'],\n        redirect: {\n            native: 'myapp://', // Deep link back to app after wallet interaction\n        }\n    },\n    chains: [arbitrum.id]\n});\n\nfunction ConnectButton() {\n    return (\n        <TouchableOpacity onPress={() => open()}>\n            <Text>{isConnected ? `Connected: ${address}` : 'Connect Wallet'}</Text>\n        </TouchableOpacity>\n    );\n}\n\nasync function sendTransaction() {\n    const walletClient = createWalletClient({\n        chain: arbitrum,\n        transport: custom(provider)\n    });\n  \n    // This triggers deep link to the user's wallet app (MetaMask, Rainbow, etc.)\n    const hash = await walletClient.sendTransaction({\n        account: address,\n        to: contractAddress,\n        data: encodedFunctionData,\n    });\n  \n    // App returns to foreground after user confirms in wallet app\n    return hash;\n}",
       },
       {
         type: "code",
@@ -4394,7 +2625,7 @@ const rawServices: RawService[] = [
     sections: [
       {
         type: "text",
-        heading: "UDI-Compliant Device Registration on Blockchain",
+        heading: "UDI-Based Device Registration on Blockchain",
         content:
           "Medical device manufacturers face layered FDA compliance requirements — UDI registration, quality system records, and adverse event reporting — that blockchain-based quality management systems can satisfy more efficiently than paper-based alternatives.",
       },
@@ -4411,44 +2642,6 @@ const rawServices: RawService[] = [
         question: "Does FDA mandate blockchain for UDI records?",
         answer:
           "No — FDA mandates UDI registration in the Global UDI Database (GUDID) which is FDA-operated, not blockchain-based. Blockchain adds a supplementary layer that manufacturers, hospitals, and distributors can use for supply chain tracking and adverse event investigation speed, beyond the minimum FDA requirement. The business case is operational efficiency and liability management, not regulatory mandate.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
-      "Blockchain for Insurance Claims Processing — Automated Subrogation and Fraud Detection",
-    slug: "blockchain-insurance-claims-processing",
-    url: "/blockchain-insurance-claims-processing/",
-    schema: ["Service", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/blockchain-insurance-solutions/",
-      "/enterprise-blockchain-solutions/",
-      "/smart-contract-development/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "Automated Subrogation Smart Contract",
-        content:
-          "Property and casualty insurance claims involve subrogation (collecting from at-fault third parties), fraud detection, and multi-party settlement coordination — all blockchain-addressable problems.",
-      },
-      {
-        type: "code",
-        heading: "InsuranceSubrogationPool Contract",
-        language: "solidity",
-        content:
-          'contract InsuranceSubrogationPool {\n  \n    struct SubrogationClaim {\n        address primaryInsurer;\n        address faultPartyInsurer;\n        address claimant;\n        uint256 primaryPayoutAmount;\n        uint256 recoveredAmount;\n        SubrogationStatus status;\n        bytes32 accidentReportHash;  // Police report, photos, witness statements\n    }\n  \n    enum SubrogationStatus { PENDING, NEGOTIATING, SETTLED, ARBITRATION }\n  \n    mapping(bytes32 => SubrogationClaim) public claims;\n    IERC20 public usdc;\n  \n    function filePrimaryPayout(\n        bytes32 claimId,\n        address claimant,\n        uint256 amount,\n        bytes32 accidentReportHash\n    ) external onlyAuthorizedInsurer {\n      \n        usdc.transferFrom(msg.sender, claimant, amount);\n      \n        claims[claimId] = SubrogationClaim({\n            primaryInsurer: msg.sender,\n            faultPartyInsurer: address(0),\n            claimant: claimant,\n            primaryPayoutAmount: amount,\n            recoveredAmount: 0,\n            status: SubrogationStatus.PENDING,\n            accidentReportHash: accidentReportHash\n        });\n      \n        emit PrimaryPayoutMade(claimId, claimant, amount);\n    }\n  \n    function recordSubrogationRecovery(\n        bytes32 claimId,\n        address faultPartyInsurer,\n        uint256 recoveryAmount\n    ) external {\n        SubrogationClaim storage claim = claims[claimId];\n        require(msg.sender == claim.primaryInsurer, "Not primary insurer");\n      \n        usdc.transferFrom(faultPartyInsurer, claim.primaryInsurer, recoveryAmount);\n        claim.recoveredAmount = recoveryAmount;\n        claim.faultPartyInsurer = faultPartyInsurer;\n        claim.status = SubrogationStatus.SETTLED;\n      \n        emit SubrogationSettled(claimId, recoveryAmount);\n    }\n  \n    event PrimaryPayoutMade(bytes32 claimId, address claimant, uint256 amount);\n    event SubrogationSettled(bytes32 claimId, uint256 recovered);\n}',
-      },
-    ],
-    faqs: [
-      {
-        question: "Can blockchain fraud detection prevent insurance fraud?",
-        answer:
-          "Blockchain helps with a specific type of fraud: duplicate claim submission across multiple insurers for the same incident. A shared blockchain registry where claims are anchored makes duplicate filing detectable in real-time. It does not directly prevent: staged accidents, inflated damage estimates, or false injury claims — these require human investigation and data analysis.",
       },
     ],
     cta: {
@@ -4502,7 +2695,7 @@ const rawServices: RawService[] = [
     url: "/blockchain-political-campaign-finance/",
     schema: ["Service", "FAQPage", "BreadcrumbList"],
     internalLinks: [
-      "/blockchain-government-solutions/",
+      "/industries/blockchain-development-government/",
       "/enterprise-blockchain-solutions/",
       "/blockchain-development-services/",
     ],
@@ -4590,496 +2783,6 @@ const rawServices: RawService[] = [
           "Why did Axie Infinity's SLP token collapse when the game was generating hundreds of millions in revenue?",
         answer:
           "Axie's revenue went primarily to the company and NFT sellers, not into the SLP reward pool sustainably. SLP was minted by gameplay as a fixed emission (not revenue-backed), creating unlimited sell pressure as millions of players in developing countries sold 100% of their SLP rewards daily. Revenue didn't scale with SLP supply: even during peak revenue, there was never a mechanism tying SLP emission to actual game revenue, so the token price was entirely driven by speculative demand from new entrants. When new player growth slowed, speculative demand evaporated — and the reward emission continued inflating supply regardless.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
-      "Concentrated Liquidity Healthcare Tokenomics — Token Burns and Deflationary Mechanisms",
-    slug: "healthcare-token-burn-mechanisms",
-    url: "/healthcare-token-burn-mechanisms/",
-    schema: ["Article", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/blockchain-development-healthcare/",
-      "/blockchain-tokenomics-design/",
-      "/defi-tokenomics-stress-testing/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "Protocol Revenue-Based Token Burn",
-        content:
-          "Healthcare data tokenization projects and health-adjacent DeFi protocols can integrate token burn mechanics to create sustainable deflationary pressure from actual service revenue.",
-      },
-      {
-        type: "code",
-        heading: "HealthDataProtocolBurn Contract",
-        language: "solidity",
-        content:
-          "contract HealthDataProtocolBurn is Ownable {\n  \n    IERC20 public protocolToken;\n    address public buybackTreasury;\n  \n    uint256 public totalBurned;\n    uint256 public burnRateBps = 2000; // 20% of protocol revenue used to buy+burn tokens\n  \n    // Called monthly/quarterly with protocol revenue\n    function executeBuybackAndBurn(uint256 revenueAmount, address dex) external onlyOwner {\n      \n        // Calculate buyback amount from protocol revenue\n        uint256 buybackAmount = revenueAmount * burnRateBps / 10000;\n      \n        // Swap revenue tokens for protocol token via DEX\n        uint256 tokensBought = _swapForProtocolToken(buybackAmount, dex);\n      \n        // Burn the purchased tokens permanently\n        protocolToken.transfer(address(0), tokensBought);\n        totalBurned += tokensBought;\n      \n        emit TokensBurnedFromRevenue(tokensBought, revenueAmount, block.timestamp);\n    }\n  \n    function _swapForProtocolToken(uint256 amount, address dex) internal returns (uint256 bought) {\n        // DEX swap implementation (Uniswap V3 or V2)\n        // Returns amount of protocol tokens purchased\n        return 0; // Placeholder\n    }\n  \n    event TokensBurnedFromRevenue(uint256 tokensBurned, uint256 revenueUsed, uint256 timestamp);\n}",
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "What is the right percentage of protocol revenue to allocate to buyback-and-burn vs reinvestment?",
-        answer:
-          "There's no universal answer — it depends on protocol maturity and growth stage. Early-stage protocols with strong growth opportunities: reinvest 80-90% in development, community, and growth; minimal buyback. Growth-stage: 70% reinvestment, 30% to token value accrual mechanisms including buyback. Mature protocols with slower growth: up to 50% of excess revenue to buyback-and-burn is defensible. The key principle: don't buy back tokens if the capital would generate better returns invested in protocol growth.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
-      "Blockchain Consulting for Banks — Digital Asset Strategy and Implementation",
-    slug: "blockchain-consulting-banks",
-    url: "/blockchain-consulting-banks/",
-    schema: ["Service", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/blockchain-consulting/",
-      "/enterprise-blockchain-solutions/",
-      "/blockchain-development-finance/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "Banking Blockchain Engagement Model",
-        content:
-          "Banks face a unique set of blockchain challenges: regulatory compliance across multiple frameworks (OCC, FDIC, Federal Reserve), legacy core banking integration, and the need to justify ROI to conservative boards. Our banking blockchain consulting addresses all three.",
-      },
-      {
-        type: "text",
-        heading: "Phase 1: Digital Asset Strategy (Weeks 1–6)",
-        content:
-          "Assessment of your bank's current position and competitive landscape. Deliverables: digital asset readiness report, regulatory risk analysis, three-scenario roadmap (conservative/moderate/aggressive), board presentation materials. Topics covered: crypto custody (OCC Interpretive Letter 1170), tokenized deposit programs (OCC 2021 guidance), stablecoin integration, CBDC preparation, DeFi banking protocols.",
-      },
-      {
-        type: "text",
-        heading: "Phase 2: Pilot Architecture (Weeks 7–16)",
-        content:
-          "Select one high-value use case for pilot: tokenized deposits (internal), cross-border payment rails (USDC settlement), trade finance blockchain (for commercial banking clients), or mortgage tokenization. Deliver: technical architecture, vendor selection, integration design, regulatory approval pathway.",
-      },
-      {
-        type: "text",
-        heading: "Phase 3: Production Implementation (Weeks 17–40+)",
-        content:
-          "Full development and deployment. Regulatory filing support. Staff training. Go-live support.",
-      },
-      {
-        type: "text",
-        heading: "Use Case Prioritization for Banks",
-        content:
-          "**Highest ROI (12–18 month payback):** Cross-border payment settlement (USDC/stablecoin), tokenized money market funds for institutional clients, trade finance digital documentation. **Medium ROI (24–36 month payback):** Tokenized deposits, mortgage-backed security tokenization, syndicated loan blockchain. **Strategic/Long-term:** CBDC infrastructure preparation, retail digital dollar program, DeFi yield access for wealth management clients.",
-      },
-    ],
-    faqs: [
-      {
-        question: "Do US banks need OCC approval to hold crypto assets?",
-        answer:
-          "OCC Interpretive Letter 1170 (2020) allows national banks to provide crypto custody services. OCC 2021 guidance confirmed banks can use stablecoins for payment activities. Federal Reserve, FDIC, and OCC issued joint guidance in 2023 on crypto-asset risks for banking organizations. Comprehensive legal review is required before any bank crypto activity — consult your banking counsel.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title: "Blockchain Development for Real Estate Agents and Brokerages",
-    slug: "blockchain-development-real-estate-agents",
-    url: "/blockchain-development-real-estate-agents/",
-    schema: ["Service", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/real-estate-tokenization-platform/",
-      "/blockchain-real-estate-title/",
-      "/enterprise-blockchain-solutions/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "Services Blockchain Enables for Real Estate",
-        content:
-          "Real estate agencies can differentiate by offering blockchain-enabled services: instant title verification, tokenized listing investments, and smart contract earnest money escrow.",
-      },
-      {
-        type: "text",
-        heading: "Smart contract escrow",
-        content:
-          "Earnest money deposited into a smart contract. Released automatically when closing conditions are met (title search cleared, inspection passed). If the deal falls through: funds return to buyer per the agreed conditions. No escrow company disputes about fund release.",
-      },
-      {
-        type: "text",
-        heading: "Title verification portal",
-        content:
-          "Integration with county recorder blockchain (or our own title blockchain layer) enabling instant, cryptographic title verification rather than 3–5 day manual title search. Premium service for luxury buyers who don't want to wait.",
-      },
-      {
-        type: "text",
-        heading: "Fractional property investment listing",
-        content:
-          "Offer your commercial clients the ability to tokenize their investment properties and sell fractional interests to accredited investors. You earn commission on the underlying property transaction plus ongoing referral from the tokenization operator.",
-      },
-      {
-        type: "text",
-        heading: "NFT listing packages",
-        content:
-          "Some forward-thinking agencies are issuing limited NFT packages for exclusive buyer/seller representation. Proof of engagement with a specific agent, tradeable rights to scheduling priority, or exclusive access to unlisted properties.",
-      },
-      {
-        type: "text",
-        heading: "Technology Requirements",
-        content:
-          "**Smart contract escrow:** Custom escrow contract + integration with your transaction management system (Dotloop, DocuSign, Skyslope). 10–14 weeks. $35,000–$55,000. **Fractional investment platform:** Significant project — full tokenization platform with SEC compliance. 24–36 weeks. $150,000–$300,000. Requires securities counsel.",
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "Can real estate agents in all US states offer blockchain escrow?",
-        answer:
-          "Escrow regulations vary by state. In some states, only licensed escrow companies or attorneys can hold earnest money — smart contract escrow may need to be structured as a licensed escrow agent managing the smart contract rather than the agent managing it directly. Check your state's escrow licensing requirements before offering this service.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
-      "Blockchain for Insurance Companies — Claims Automation and Fraud Prevention",
-    slug: "blockchain-insurance-solutions",
-    url: "/blockchain-insurance-solutions/",
-    schema: ["Service", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/enterprise-blockchain-solutions/",
-      "/blockchain-development-finance/",
-      "/blockchain-parametric-insurance/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "Parametric Insurance Smart Contracts",
-        content:
-          "Insurance blockchain applications range from parametric claims automation (trigger payouts automatically when measured events occur) to multi-carrier fraud detection networks.",
-      },
-      {
-        type: "code",
-        heading: "Parametric Crop Insurance Contract",
-        language: "solidity",
-        content:
-          '// Auto-pay crop insurance when drought conditions are met\ncontract ParametricCropInsurance {\n  \n    AggregatorV3Interface public weatherOracle;\n    AggregatorV3Interface public yieldOracle;\n  \n    struct Policy {\n        address farmer;\n        uint256 coverage;         // USD coverage in USDC (6 decimals)\n        uint256 triggerRainfall;  // mm, below triggers payout\n        uint256 season;           // Year of coverage\n        bool claimed;\n    }\n  \n    mapping(bytes32 => Policy) public policies;\n    IERC20 public usdc;\n  \n    function createPolicy(\n        address farmer,\n        uint256 coverage,\n        uint256 triggerRainfall,\n        uint256 season\n    ) external onlyUnderwriter returns (bytes32 policyId) {\n      \n        policyId = keccak256(abi.encodePacked(farmer, season, block.timestamp));\n        policies[policyId] = Policy({\n            farmer: farmer,\n            coverage: coverage,\n            triggerRainfall: triggerRainfall,\n            season: season,\n            claimed: false\n        });\n      \n        // Collect premium (not shown)\n        // Lock coverage funds\n        usdc.transferFrom(msg.sender, address(this), coverage);\n    }\n  \n    // Anyone can trigger payout if conditions are met\n    function triggerPayout(bytes32 policyId) external {\n        Policy storage policy = policies[policyId];\n        require(!policy.claimed, "Already claimed");\n        require(policy.season == getCurrentSeason(), "Wrong season");\n      \n        // Get verified rainfall data from oracle\n        (, int256 rainfall,,,) = weatherOracle.latestRoundData();\n        require(rainfall >= 0, "Invalid oracle data");\n      \n        // Trigger if below threshold\n        require(uint256(rainfall) < policy.triggerRainfall, "Threshold not met");\n      \n        policy.claimed = true;\n        usdc.transfer(policy.farmer, policy.coverage);\n      \n        emit PayoutTriggered(policyId, policy.farmer, policy.coverage, uint256(rainfall));\n    }\n  \n    event PayoutTriggered(bytes32 policyId, address farmer, uint256 amount, uint256 rainfall);\n}',
-      },
-      {
-        type: "text",
-        heading: "Multi-Carrier Fraud Detection Network",
-        content:
-          'Insurance fraud costs the US industry $80B+ annually. A blockchain-based shared fraud database allows carriers to share fraud signals without sharing competitively sensitive policyholder data. **Architecture:** Hyperledger Fabric consortium. Each carrier runs a node. Only fraud signals (hashed policyholder IDs, claim patterns) stored on-chain. No PII on the blockchain. **Query pattern:** When a new claim arrives, carrier queries the blockchain: "Has any participant seen suspicious activity associated with this hashed identity in the past 12 months?" Positive response: flag for enhanced review. **Adoption:** ACORD (Association for Cooperative Operations Research and Development) has a blockchain working group standardizing insurance data formats for shared ledger use.',
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "Is blockchain insurance fraud detection compliant with CCPA and HIPAA?",
-        answer:
-          "With proper design: yes. Store only hashed identifiers on-chain (not names, SSNs, or health information). The hash is not PII under CCPA or HIPAA because it is non-reversible. The underlying data stays in each carrier's own HIPAA-compliant systems. Sharing a hash is legally equivalent to sharing a risk score — common practice in insurance with appropriate consent language in policy agreements.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
-      "Blockchain for Small Business — Affordable Options and Use Cases Under $25,000",
-    slug: "blockchain-for-small-business",
-    url: "/blockchain-for-small-business/",
-    schema: ["Service", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/blockchain-development-services/",
-      "/blockchain-development-cost/",
-      "/smart-contract-development-cost/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "SMB-Appropriate Blockchain Applications",
-        content:
-          "Most blockchain coverage focuses on enterprise deployments with six-figure budgets. Small businesses have different needs and constraints. Here is what blockchain can do for SMBs at $25,000 or less.",
-      },
-      {
-        type: "text",
-        heading: "1. Loyalty program NFTs ($12,000–$18,000)",
-        content:
-          "Replace paper punch cards with NFT loyalty tokens. Minimum viable: ERC-1155 tokens on Polygon, QR code scanning via smartphone, one-tap redemption. No crypto knowledge required for customers (Magic Link email wallets). Best for: restaurants, cafes, retail shops with 50–500 regular customers.",
-      },
-      {
-        type: "text",
-        heading:
-          "2. Digital invoice with payment milestone release ($8,000–$15,000)",
-        content:
-          'Smart contract holds payment milestone (net-30 invoice amount in USDC). Releases automatically when client digitally signs delivery confirmation. Eliminates "the check is in the mail" disputes. Best for: freelancers, consultants, small service businesses with invoice payment delays.',
-      },
-      {
-        type: "text",
-        heading: "3. Product authenticity NFT ($8,000–$20,000)",
-        content:
-          "NFC chip + NFT authentication for premium products. Customer scans chip to verify authenticity and view product history. Builds brand trust and discourages counterfeiting. Best for: artisan goods, premium handcrafted products, specialty food producers.",
-      },
-      {
-        type: "text",
-        heading: "4. Agricultural produce traceability ($10,000–$25,000)",
-        content:
-          "Record farm-to-market journey for specialty produce. QR code on packaging links to blockchain provenance record. Premium positioning for farmers' market or specialty grocery distribution. Best for: specialty farms, organic producers, small food brands.",
-      },
-      {
-        type: "text",
-        heading: "What SMBs Should NOT Build",
-        content:
-          "Do not build a crypto payment system unless you have specific demand from crypto-holding customers and a compliance plan. Do not launch a token — the legal cost alone exceeds most SMB budgets. Do not build an NFT collection for speculative value — focus on utility NFTs with genuine business purpose.",
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "Can a small business use a white-label blockchain solution rather than building custom?",
-        answer:
-          "Yes — for loyalty programs specifically, platforms like Commise, Uptop, and Hang provide NFT loyalty infrastructure at SaaS pricing ($200–$2,000/month). For unique business needs (authentication, traceability), custom is usually needed because white-label solutions don't address your specific product characteristics.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
-      "Hire GameFi Developer — Tokenomics Design and On-Chain Game Economy Specialists",
-    slug: "hire-gamefi-developer",
-    url: "/hire-gamefi-developer/",
-    schema: ["Service", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/hire-blockchain-developers/",
-      "/gamefi-development-company/",
-      "/web3-gaming-blockchain-integration/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "The GameFi Developer Skill Stack",
-        content:
-          "GameFi development requires a rare combination: game design understanding, smart contract expertise, and tokenomics modeling. Here is how to identify and attract this talent.",
-      },
-      {
-        type: "text",
-        heading: "Smart contract skills (mandatory)",
-        content:
-          "ERC-1155 multi-token implementation (gaming items, currencies, resources), Crafting and upgrade mechanics on-chain, Random number generation (Chainlink VRF) for drop rates, Anti-bot mechanics (commit-reveal, Merkle tree allowlist), ERC-4907 rental standard for item lending.",
-      },
-      {
-        type: "text",
-        heading: "Game economy knowledge (differentiator)",
-        content:
-          "Sink-emission balance modeling (can they build a spreadsheet of your token economy?), P2E sustainability: can they identify death spiral risks in proposed tokenomics?, Dual-token model design and tradeoffs, GameFi-specific attack vectors (farming bot prevention, Sybil resistance).",
-      },
-      {
-        type: "text",
-        heading: "Backend integration",
-        content:
-          "Game server to blockchain integration (reading on-chain state, writing game results), Event listener architecture (Transfer events → update off-chain game database), Oracle integration (bringing game scores on-chain for reward settlement).",
-      },
-      {
-        type: "text",
-        heading: "Interview question for GameFi roles",
-        content:
-          '"Design a crafting system where players burn two Common item NFTs to create one Rare item NFT. What contract design prevents bots from automating this at scale?" Strong answer: rate limiting at contract level (cooldown per wallet), higher minimum gas operations, or requiring a signed commitment from a game-authenticated session.',
-      },
-      {
-        type: "text",
-        heading: "Salary range 2025",
-        content:
-          "Game economy architect: $160,000–$220,000. GameFi smart contract engineer: $140,000–$190,000.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
-      "Hire Web3 Full-Stack Developer — Frontend to Smart Contract Integration Specialists",
-    slug: "hire-web3-full-stack-developer",
-    url: "/hire-web3-full-stack-developer/",
-    schema: ["Service", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/hire-blockchain-developers/",
-      "/web3-development-company/",
-      "/web3-dapp-architecture/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "Web3 Full-Stack Skill Requirements",
-        content:
-          "A Web3 full-stack developer bridges smart contracts and user-facing applications. They are the rarest and most in-demand engineers in the blockchain ecosystem.",
-      },
-      {
-        type: "text",
-        heading: "Frontend (required)",
-        content:
-          "React or Next.js proficiency. TypeScript. viem and wagmi for Ethereum interaction. RainbowKit or ConnectKit for wallet connection. The Graph for historical data querying.",
-      },
-      {
-        type: "text",
-        heading: "Backend (required)",
-        content:
-          "Node.js or Python backend. Database (PostgreSQL standard). Redis for caching blockchain state. Event listener architecture (ethers.js or viem `watchContractEvent`). Docker and deployment experience.",
-      },
-      {
-        type: "text",
-        heading: "Smart contracts (working knowledge)",
-        content:
-          "Can read and understand Solidity contracts well enough to: correctly call contract functions from frontend, handle reverts gracefully in the UI, and identify when a user experience problem is a frontend bug vs smart contract behavior.",
-      },
-      {
-        type: "text",
-        heading: 'The "full-stack" distinction in Web3',
-        content:
-          "Most frontend engineers can connect to MetaMask and call `balanceOf`. A full-stack Web3 developer can also: design a proper off-chain indexing layer, implement real-time price feeds, handle transaction lifecycle (pending → confirmed → failed), and debug why a contract call is reverting.",
-      },
-      {
-        type: "text",
-        heading: "Hiring differentiation",
-        content:
-          "Ask candidates to explain their experience with The Graph. Can they write a subgraph schema and mapping handler? This is the clearest signal of full-stack Web3 experience beyond basic wallet connection.",
-      },
-      {
-        type: "text",
-        heading: "Salary range",
-        content:
-          "$140,000–$200,000 depending on Solidity depth and experience level.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
-      "Blockchain for Pharmaceutical Manufacturers — GMP and CMC Data Integrity",
-    slug: "blockchain-development-pharmaceutical",
-    url: "/blockchain-development-pharmaceutical/",
-    schema: ["Service", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/enterprise-blockchain-pharmaceutical/",
-      "/enterprise-blockchain-solutions/",
-      "/blockchain-regulatory-compliance-us/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "GMP Data Integrity (FDA 21 CFR Part 11)",
-        content:
-          "Pharmaceutical manufacturers face unique blockchain applications beyond DSCSA distribution compliance: GMP data integrity, CMC documentation, and clinical supply chain management.",
-      },
-      {
-        type: "text",
-        heading: "FDA's ALCOA+ principles",
-        content:
-          "**Attributable:** Every blockchain transaction is signed by the submitting party's cryptographic key. Who submitted what, when, is mathematically verifiable. **Contemporaneous:** Blockchain timestamps are immutable and cannot be backdated. **Original:** Blockchain records cannot be altered after submission. **Accurate:** Cryptographic hashing ensures content matches what was submitted.",
-      },
-      {
-        type: "code",
-        heading: "GMP Batch Record on Blockchain",
-        language: "solidity",
-        content:
-          '// GMP Batch Record on Blockchain\ncontract GMPBatchRecord {\n  \n    struct BatchRecord {\n        string  productCode;\n        string  batchNumber;\n        address responsible;     // Manufacturing site\'s blockchain address\n        bytes32 batchDocHash;    // IPFS hash of full batch record\n        uint256 manufacturingDate;\n        string  status;          // "RELEASED", "QUARANTINED", "REJECTED"\n        bytes32[] testResultHashes; // Individual test result hashes\n    }\n  \n    mapping(bytes32 => BatchRecord) public batches;\n  \n    // Manufacturing records batch completion\n    function recordBatchCompletion(\n        string calldata batchNumber,\n        string calldata productCode,\n        bytes32 batchDocHash\n    ) external onlyManufacturing returns (bytes32 batchId) {\n      \n        batchId = keccak256(abi.encodePacked(productCode, batchNumber));\n        batches[batchId].productCode = productCode;\n        batches[batchId].batchNumber = batchNumber;\n        batches[batchId].responsible = msg.sender;\n        batches[batchId].batchDocHash = batchDocHash;\n        batches[batchId].manufacturingDate = block.timestamp;\n        batches[batchId].status = "PENDING_QA";\n      \n        emit BatchRecorded(batchId, batchNumber, productCode);\n    }\n  \n    // QA releases or rejects batch\n    function updateBatchStatus(\n        bytes32 batchId,\n        string calldata newStatus,\n        bytes32 qaDocHash\n    ) external onlyQA {\n        batches[batchId].status = newStatus;\n        batches[batchId].testResultHashes.push(qaDocHash);\n      \n        emit BatchStatusUpdated(batchId, newStatus, msg.sender);\n    }\n  \n    event BatchRecorded(bytes32 batchId, string batchNumber, string productCode);\n    event BatchStatusUpdated(bytes32 batchId, string status, address qa);\n}',
-      },
-      {
-        type: "text",
-        heading: "CMC (Chemistry, Manufacturing, Controls) Documentation",
-        content:
-          "CMC is the section of drug applications covering manufacturing process, specifications, and controls. FDA requires any changes to CMC be reported (prior approval supplement, changes being effected, or annual report depending on change impact). Blockchain application: Version-controlled CMC documentation with cryptographic change records. Every document version is recorded with: who made the change, when, what changed (hash of delta), and regulatory reporting status.",
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "Can blockchain replace our Laboratory Information Management System (LIMS)?",
-        answer:
-          "No — blockchain is not a LIMS replacement. It is a layer on top of your LIMS providing immutable audit trail. Your LIMS stores the detailed test data; the blockchain records that a specific test result (identified by hash) was submitted by a specific analyst at a specific time. The two systems are complementary.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
-      "Blockchain for Government Procurement — Transparency and Anti-Corruption",
-    slug: "blockchain-government-solutions",
-    url: "/blockchain-government-solutions/",
-    schema: ["Service", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/enterprise-blockchain-solutions/",
-      "/blockchain-development-services/",
-      "/blockchain-regulatory-compliance-us/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "Government Procurement Blockchain Applications",
-        content:
-          "Government procurement is one of the largest blockchain use cases globally — and one of the most underdeveloped in the US. $700B+ in annual US government procurement suffers from opacity and inconsistent audit trails.",
-      },
-      {
-        type: "text",
-        heading: "Contract award transparency",
-        content:
-          "Every contract award, amendment, and payment posted to an immutable blockchain record. Citizens can verify: who received contracts, for how much, whether deliverables were certified before payment. Reduces corruption risk: no undocumented after-the-fact contract modifications.",
-      },
-      {
-        type: "text",
-        heading: "Vendor performance tracking",
-        content:
-          "Past performance data (currently siloed in CPARS — Contractor Performance Assessment Reporting System) on blockchain. Immutable vendor performance history that agencies can query without relying on self-reported data.",
-      },
-      {
-        type: "text",
-        heading: "Milestone payment automation",
-        content:
-          "Smart contracts that release payments automatically when certified deliverables are accepted by the contracting officer. Reduces the 30–90 day payment lag that burdens small government contractors.",
-      },
-      {
-        type: "text",
-        heading: "Source selection documentation",
-        content:
-          "Evaluation panel scores and selection rationale recorded on blockchain before award announcement. Prevents retroactive scoring adjustments in response to protests (a documented problem in competitive acquisitions).",
-      },
-      {
-        type: "text",
-        heading: "Federal Implementation Context",
-        content:
-          "**FAR (Federal Acquisition Regulation) compatibility:** Smart contract payments must comply with FAR 32.904 (assignment of claims, payment requirements). Legal review required for any smart contract payment mechanism. **FedRAMP:** Any blockchain platform used for federal data must be FedRAMP-authorized. AWS GovCloud (which supports AWS Managed Blockchain) is FedRAMP authorized. IBM Blockchain Platform for Kubernetes can be deployed in FedRAMP environments. Hyperledger Fabric on Azure Government is FedRAMP authorized. **FISMA compliance:** All federal information systems must comply with FISMA (Federal Information Security Management Act). Blockchain deployments require FedRAMP-authorized infrastructure and FISMA controls documentation.",
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "Which US federal agencies have deployed blockchain in production?",
-        answer:
-          "DHS (CBP blockchain for import documentation), FDA (drug supply chain traceability exploration), USDA (agricultural subsidy payment tracking pilot), GSA (federal procurement blockchain pilot). Most remain in pilot phase. State-level deployments are more advanced: Colorado DMV, Wyoming land title records.",
       },
     ],
     cta: {
@@ -5183,252 +2886,6 @@ const rawServices: RawService[] = [
   },
   {
     title:
-      "Blockchain Development for Energy Companies — Grid Management and REC Tokenization",
-    slug: "blockchain-energy-solutions",
-    url: "/blockchain-energy-solutions/",
-    schema: ["Service", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/enterprise-blockchain-solutions/",
-      "/carbon-credit-tokenization/",
-      "/iot-blockchain-integration/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "Renewable Energy Certificate (REC) Tokenization",
-        content:
-          "Energy companies face multi-party coordination challenges: renewable energy certificate (REC) markets, peer-to-peer energy trading, and complex multi-party power purchase agreements. Blockchain addresses all three.",
-      },
-      {
-        type: "code",
-        heading: "Tokenized REC on Ethereum",
-        language: "solidity",
-        content:
-          '// Tokenized REC on Ethereum\ncontract RECToken is ERC20 {\n  \n    struct RECData {\n        string  generatorId;        // EIA plant ID\n        string  generatorState;\n        string  fuelType;           // "WIND", "SOLAR", "HYDRO", "GEOTHERMAL"\n        uint256 generationDate;     // When electricity was generated\n        uint256 vintage;            // Calendar year of generation\n        uint256 capacity;           // MW nameplate capacity\n        string  certificationBody;  // "PJM-GATS", "M-RETS", "WREGIS"\n        bool    retired;            // Has this REC been retired?\n    }\n  \n    mapping(uint256 => RECData) public recData;\n    uint256 public recCount;\n  \n    // Certification body mints RECs when verified\n    function mintREC(\n        address generator,\n        uint256 mwhGenerated,\n        RECData memory data\n    ) external onlyCertificationBody returns (uint256 recId) {\n      \n        recId = ++recCount;\n        recData[recId] = data;\n      \n        // 1 token = 1 MWh (with 18 decimal precision for fractional RECs)\n        _mint(generator, mwhGenerated * 1e18);\n      \n        emit RECMinted(recId, generator, mwhGenerated, data.fuelType);\n    }\n  \n    // Corporate buyer retires RECs for ESG reporting\n    function retireRECs(uint256 amount, string calldata purpose) external {\n        require(amount > 0, "Cannot retire 0");\n      \n        _burn(msg.sender, amount);\n      \n        emit RECRetired(msg.sender, amount, purpose, block.timestamp);\n    }\n  \n    event RECMinted(uint256 indexed recId, address generator, uint256 mwh, string fuel);\n    event RECRetired(address indexed retiree, uint256 amount, string purpose, uint256 timestamp);\n}',
-      },
-      {
-        type: "code",
-        heading: "Microgrid P2P Energy Trading Smart Contract",
-        language: "solidity",
-        content:
-          '// Microgrid P2P energy trading smart contract\n// Producers with solar panels sell surplus to neighbors\n\ncontract P2PEnergyMarket {\n  \n    struct EnergyListing {\n        address producer;\n        uint256 pricePerKwh;      // USDC per kWh (6 decimals)\n        uint256 availableKwh;     // From smart meter reading\n        uint256 validUntil;       // Listing expiry\n    }\n  \n    mapping(address => EnergyListing) public listings;\n    IERC20 public usdc;\n  \n    // Smart meter reports generation to blockchain\n    function updateListing(uint256 availableKwh, uint256 pricePerKwh) \n        external onlyRegisteredProducer \n    {\n        listings[msg.sender] = EnergyListing({\n            producer: msg.sender,\n            pricePerKwh: pricePerKwh,\n            availableKwh: availableKwh,\n            validUntil: block.timestamp + 1 hours\n        });\n      \n        emit ListingUpdated(msg.sender, availableKwh, pricePerKwh);\n    }\n  \n    // Consumer purchases energy from neighbor\n    function purchaseEnergy(address producer, uint256 kwh) external {\n        EnergyListing storage listing = listings[producer];\n        require(block.timestamp < listing.validUntil, "Listing expired");\n        require(listing.availableKwh >= kwh, "Insufficient availability");\n      \n        uint256 cost = kwh * listing.pricePerKwh / 1e3; // Adjust for kWh scale\n      \n        usdc.transferFrom(msg.sender, producer, cost);\n        listing.availableKwh -= kwh;\n      \n        // Signal to smart meter/grid manager to route energy\n        emit EnergyPurchased(producer, msg.sender, kwh, cost);\n    }\n  \n    event ListingUpdated(address producer, uint256 kwh, uint256 price);\n    event EnergyPurchased(address producer, address consumer, uint256 kwh, uint256 cost);\n}',
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "Do energy blockchain projects require FERC or state utility commission approval?",
-        answer:
-          "It depends on the project scope. P2P energy trading that crosses utility grid wires may require FERC (interstate) or state PUC approval, as it effectively constitutes power marketing. RECs trading: no utility commission approval needed — RECs are certificates, not energy itself. Smart contracts for REC retirement: no regulatory approval. Any project that involves physical grid operations: engage energy regulatory counsel.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
-      "Blockchain for Food and Beverage Companies — FSMA Traceability and Premium Positioning",
-    slug: "blockchain-development-food-safety",
-    url: "/blockchain-development-food-safety/",
-    schema: ["Service", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/blockchain-development-supply-chain/",
-      "/enterprise-blockchain-solutions/",
-      "/iot-blockchain-integration/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "FSMA Section 204 Requirements",
-        content:
-          "FDA's Food Safety Modernization Act (FSMA) Section 204 requires enhanced traceability records for high-risk foods by January 2026. Blockchain is the most defensible compliance architecture.",
-      },
-      {
-        type: "text",
-        heading: "Required records per event",
-        content:
-          "**Growing (KDE: Key Data Element):** grower ID, field/greenhouse ID, commodity, variety, harvest date. **Receiving:** lot code, source TLC (Traceability Lot Code), date of harvest, quantity. **Transformation:** input lots, output lots, date/time, location. **Shipping:** carrier, destination, date. **Response requirement:** When FDA requests traceability records: respond within 24 hours.",
-      },
-      {
-        type: "text",
-        heading: "Blockchain FSMA Solution Architecture",
-        content:
-          '**WHAT GOES ON-CHAIN:** TLC (Traceability Lot Code) — links all events for a lot, KDE hash (Key Data Elements) — proof of what was recorded, Event type and timestamp, Location (GPS hash or business identifier). **WHAT GOES OFF-CHAIN:** Detailed test results, Full receiving documents, Business-sensitive pricing, Large media files. **QUERY EXAMPLE:** FDA asks "Where did lot FARM-2024-ABC-0042 go?" → Blockchain query returns all events linked to that TLC in <1 second → Full document details retrieved from off-chain storage → FDA receives complete traceability in 15 minutes, not days.',
-      },
-      {
-        type: "text",
-        heading: "Premium Positioning Beyond Compliance",
-        content:
-          '**QR-code consumer transparency:** Walmart\'s Food Trust created consumer demand for traceable food. Brands that voluntarily publish their supply chain data command premium pricing: 10–20% price premium for "blockchain-verified" claims in premium grocery channels. **Retailer requirements:** Whole Foods, Wegmans, and Target Fresh have explored blockchain traceability requirements for premium produce suppliers. Getting ahead of these requirements differentiates your brand.',
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "Is blockchain required for FSMA 204 compliance, or just one option?",
-        answer:
-          "FDA does not require blockchain — any technology that produces the required records and enables 24-hour response is acceptable. Blockchain is the preferred solution when multiple organizations are in the supply chain (eliminating reconciliation) or when regulatory credibility matters (immutable records are more defensible in enforcement actions than editable databases).",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
-      "Biometric Wallet Authentication — Passkeys and Face ID Integration for Crypto Wallets",
-    slug: "biometric-wallet-authentication",
-    url: "/biometric-wallet-authentication/",
-    schema: ["Article", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/crypto-wallet-development/",
-      "/account-abstraction-erc4337-deep-dive/",
-      "/erc-4337-smart-account-development/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "Passkey-Based Wallet Architecture",
-        content:
-          "Biometric wallet authentication (Face ID, fingerprint, passkeys) eliminates seed phrase friction — the single biggest UX barrier to crypto adoption. Here is the implementation architecture.",
-      },
-      {
-        type: "code",
-        heading: "WebAuthn (Passkeys) Integration with Smart Contract Wallets",
-        language: "typescript",
-        content:
-          "// WebAuthn (Passkeys) integration with smart contract wallets\n// Combines: device biometric + smart contract account (ERC-4337)\n\nimport { startRegistration, startAuthentication } from '@simplewebauthn/browser';\n\nasync function createPasskeyWallet() {\n    // 1. Request registration options from your backend\n    const optionsResponse = await fetch('/api/passkey/register-options');\n    const options = await optionsResponse.json();\n  \n    // 2. Trigger native biometric prompt (Face ID, Touch ID, Windows Hello)\n    const attestation = await startRegistration(options);\n  \n    // 3. Send attestation to backend for verification\n    const verifyResponse = await fetch('/api/passkey/register-verify', {\n        method: 'POST',\n        body: JSON.stringify(attestation)\n    });\n  \n    const { publicKeyX, publicKeyY, credentialId } = await verifyResponse.json();\n  \n    // 4. Deploy smart account using the passkey's public key as the signer\n    const smartAccountAddress = await deploySmartAccount({\n        signerType: 'passkey',\n        publicKeyX,\n        publicKeyY,\n        credentialId\n    });\n  \n    return smartAccountAddress;\n}\n\nasync function signWithPasskey(challenge: string) {\n    const optionsResponse = await fetch(`/api/passkey/auth-options?challenge=${challenge}`);\n    const options = await optionsResponse.json();\n  \n    // Triggers Face ID / Touch ID prompt\n    const assertion = await startAuthentication(options);\n  \n    return assertion; // Contains the signature\n}",
-      },
-      {
-        type: "code",
-        heading: "On-Chain P256 Signature Verification (ERC-7212/RIP-7212)",
-        language: "solidity",
-        content:
-          '// Passkeys use P256 (secp256r1) curve — different from Ethereum\'s standard secp256k1\n// EIP-7212 precompile enables efficient on-chain P256 verification (available on most L2s)\n\ncontract PasskeyAccount is BaseAccount {\n  \n    uint256 public publicKeyX;\n    uint256 public publicKeyY;\n  \n    address constant P256_VERIFIER = 0x0000000000000000000000000000000000000100; // EIP-7212 precompile\n  \n    function _validateSignature(\n        UserOperation calldata userOp,\n        bytes32 userOpHash\n    ) internal view override returns (uint256 validationData) {\n      \n        // Decode P256 signature (r, s) from userOp.signature\n        (uint256 r, uint256 s) = abi.decode(userOp.signature, (uint256, uint256));\n      \n        // Call P256 verification precompile\n        (bool success, bytes memory result) = P256_VERIFIER.staticcall(\n            abi.encode(userOpHash, r, s, publicKeyX, publicKeyY)\n        );\n      \n        bool isValid = success && abi.decode(result, (bool));\n      \n        return isValid ? SIG_VALIDATION_SUCCESS : SIG_VALIDATION_FAILED;\n    }\n  \n    function initialize(uint256 _publicKeyX, uint256 _publicKeyY) external {\n        require(publicKeyX == 0, "Already initialized");\n        publicKeyX = _publicKeyX;\n        publicKeyY = _publicKeyY;\n    }\n}',
-      },
-      {
-        type: "code",
-        heading: "Multi-Device Passkey Sync",
-        language: "typescript",
-        content:
-          "// Passkeys sync across a user's devices via iCloud Keychain (Apple) \n// or Google Password Manager (Android/Chrome)\n// This provides built-in backup without seed phrases\n\n// Adding a second device to the same smart account\nasync function addDevicePasskey(existingAccountAddress: string) {\n    // 1. Create new passkey on new device\n    const newPasskey = await createPasskeyWallet();\n  \n    // 2. Add as additional signer to existing smart account\n    // (Requires approval from existing device — multi-factor for security)\n    const smartAccount = new ethers.Contract(existingAccountAddress, ACCOUNT_ABI, existingSigner);\n  \n    await smartAccount.addSigner(newPasskey.publicKeyX, newPasskey.publicKeyY);\n  \n    // Now both devices can sign transactions for the same account\n}",
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "What happens if a user loses all devices with their passkey?",
-        answer:
-          "This is the critical recovery question. Solutions: (1) iCloud Keychain / Google Password Manager backup means passkeys persist even after device loss (as long as the user can sign into their Apple/Google account on a new device), (2) Social recovery as a backup mechanism (guardians can recover the account if passkey access is fully lost), (3) Email-based recovery flow that re-establishes a new passkey after identity verification. Production wallets should implement at least one backup mechanism beyond the passkey itself.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
-      "Crypto Exchange KYC/AML Pipeline — Complete Compliance Architecture",
-    slug: "crypto-exchange-kyc-aml",
-    url: "/crypto-exchange-kyc-aml/",
-    schema: ["Article", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/crypto-exchange-development/",
-      "/crypto-exchange-fincen-compliance/",
-      "/blockchain-regulatory-compliance-us/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "KYC/AML Pipeline Architecture",
-        content:
-          "A production crypto exchange KYC/AML pipeline involves multiple integrated systems working together. Here is the complete technical architecture.",
-      },
-      {
-        type: "text",
-        heading: "Pipeline Stages",
-        content:
-          "**USER SIGNUP** → **TIER 1: Email + Phone verification (Twilio Verify)** → Limits: $1,000/day deposit, no withdrawal. → **TIER 2: Identity Document Verification (Persona/Jumio/Onfido)** → ID document scan + liveness check (selfie matching), OFAC sanctions screening (automated), PEP (Politically Exposed Person) screening → Limits: $10,000/day, full trading access. → **TIER 3: Source of Funds (Manual review + enhanced documentation)** → Required for: $50,000+ daily volume, high-risk countries → Bank statements, employment verification → Limits: $100,000+/day. → **ONGOING MONITORING (Chainalysis/TRM Labs)** → Real-time transaction screening, Wallet risk scoring (connected to sanctioned/illicit addresses?), Pattern analysis (structuring, rapid movement, mixing services).",
-      },
-      {
-        type: "code",
-        heading: "KYC Verification Webhook Handler",
-        language: "typescript",
-        content:
-          "// KYC verification webhook handler\nimport { PersonaClient } from '@persona/node';\n\nconst persona = new PersonaClient(process.env.PERSONA_API_KEY);\n\napp.post('/webhooks/persona', async (req, res) => {\n    const event = req.body;\n  \n    if (event.data.attributes.payload.data.type === 'inquiry') {\n        const inquiryId = event.data.attributes.payload.data.id;\n        const status = event.data.attributes.payload.data.attributes.status;\n      \n        if (status === 'completed') {\n            const inquiry = await persona.inquiries.retrieve(inquiryId);\n            const userId = inquiry.referenceId;\n          \n            // Check verification result\n            const verified = inquiry.attributes.status === 'approved';\n          \n            if (verified) {\n                await db.users.update(userId, { \n                    kycTier: 2, \n                    kycVerifiedAt: new Date(),\n                    dailyLimit: 10_000_00 // $10,000 in cents\n                });\n              \n                // Trigger OFAC screening as part of verification\n                await screenOFAC(userId);\n            } else {\n                await db.users.update(userId, { \n                    kycStatus: 'declined',\n                    declineReason: inquiry.attributes.declineReasons\n                });\n            }\n        }\n    }\n  \n    res.status(200).send('OK');\n});\n\n// OFAC Screening\nasync function screenOFAC(userId: string) {\n    const user = await db.users.get(userId);\n  \n    const ofacResult = await chainalysis.screenAddress({\n        name: user.fullName,\n        dateOfBirth: user.dob,\n        address: user.address\n    });\n  \n    if (ofacResult.match) {\n        // CRITICAL: block account, file SAR, do not allow any transactions\n        await db.users.update(userId, { status: 'BLOCKED_SANCTIONS' });\n        await fileSARWithFinCEN(userId, ofacResult);\n        await notifyComplianceTeam(userId, 'OFAC_MATCH', ofacResult);\n    }\n}\n\n// Transaction monitoring (real-time)\nasync function screenTransaction(txHash: string, fromAddress: string, toAddress: string) {\n    const riskScore = await chainalysis.getAddressRisk(toAddress);\n  \n    if (riskScore.category === 'sanctions' || riskScore.category === 'darknet_market') {\n        // Block withdrawal, flag for compliance review\n        await blockWithdrawal(txHash);\n        await createComplianceAlert({\n            txHash, fromAddress, toAddress, \n            riskCategory: riskScore.category,\n            severity: 'HIGH'\n        });\n    } else if (riskScore.score > 70) {\n        // Medium risk: allow but flag for review\n        await createComplianceAlert({\n            txHash, fromAddress, toAddress,\n            riskCategory: riskScore.category,\n            severity: 'MEDIUM'\n        });\n    }\n}",
-      },
-      {
-        type: "code",
-        heading: "SAR Filing Triggers",
-        language: "typescript",
-        content:
-          "const SAR_TRIGGERS = {\n    structuring: 'Multiple transactions just below $10K reporting threshold',\n    rapidMovement: 'Funds deposited and immediately withdrawn (<1 hour)',\n    highRiskJurisdiction: 'Transaction involving FATF grey/black list country',\n    mixerUsage: 'Funds traced to mixing service (Tornado Cash, etc.)',\n    unusualPattern: 'Trading pattern inconsistent with stated purpose/income',\n    velocityAnomaly: 'Transaction volume 10x+ above account history'\n};\n\nasync function evaluateSARTriggers(userId: string, transaction: Transaction) {\n    const triggers = [];\n  \n    // Check structuring pattern\n    const recentTxs = await getRecentTransactions(userId, 7); // Last 7 days\n    const justBelowThreshold = recentTxs.filter(tx => tx.amount >= 9000 && tx.amount < 10000);\n    if (justBelowThreshold.length >= 3) {\n        triggers.push(SAR_TRIGGERS.structuring);\n    }\n  \n    // Check rapid movement\n    const account = await db.accounts.get(userId);\n    if (transaction.type === 'withdrawal') {\n        const matchingDeposit = recentTxs.find(tx => \n            tx.type === 'deposit' && \n            Math.abs(tx.amount - transaction.amount) < 100 &&\n            (transaction.timestamp - tx.timestamp) < 3600000 // 1 hour\n        );\n        if (matchingDeposit) triggers.push(SAR_TRIGGERS.rapidMovement);\n    }\n  \n    if (triggers.length > 0) {\n        await createSARCase(userId, transaction, triggers);\n    }\n}",
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "How long do we have to file a SAR after detecting suspicious activity?",
-        answer:
-          "FinCEN requires SAR filing within 30 calendar days of initial detection of facts that may constitute a basis for filing. If no suspect is identified, the filing period can extend to 60 days. Late filing is a compliance violation subject to penalties. Build automated alerting so your compliance team has maximum time within the window to investigate and file.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
-      "Asset Tokenization Smart Contract Architecture — Multi-Tranche Real Estate Fund",
-    slug: "asset-tokenization-multi-tranche-architecture",
-    url: "/asset-tokenization-multi-tranche-architecture/",
-    schema: ["Article", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/real-estate-tokenization-platform/",
-      "/asset-tokenization-platform/",
-      "/debt-tokenization-platform/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "Multi-Tranche Architecture",
-        content:
-          "Sophisticated tokenized real estate funds use multi-tranche structures (similar to traditional CMBS) to offer different risk/return profiles to different investor classes.",
-      },
-      {
-        type: "text",
-        heading: "Tranche Types",
-        content:
-          "**EQUITY TRANCHE (highest risk, highest potential return):** Bears first losses from property value decline, Receives residual cash flow after debt service, Typical target return: 12-18% IRR. **MEZZANINE TRANCHE (medium risk):** Subordinate to senior debt, senior to equity, Fixed coupon + some upside participation, Typical target return: 8-12%. **SENIOR DEBT TRANCHE (lowest risk):** First priority on cash flows and liquidation proceeds, Fixed coupon, no upside participation, Typical target return: 5-7%.",
-      },
-      {
-        type: "code",
-        heading: "Multi-Tranche Smart Contract",
-        language: "solidity",
-        content:
-          'contract MultiTrancheRealEstateFund {\n  \n    enum TrancheType { SENIOR_DEBT, MEZZANINE, EQUITY }\n  \n    struct Tranche {\n        TrancheType trancheType;\n        IERC20Tranche token;        // Separate ERC-20 for this tranche\n        uint256 totalValue;          // Total USD allocated to this tranche\n        uint256 fixedCouponBps;      // Annual coupon rate (0 for equity)\n        uint256 priority;            // Lower number = higher priority for payments\n    }\n  \n    Tranche[] public tranches;\n    IERC20 public usdc;\n  \n    address public propertyManager;\n    uint256 public propertyValue;     // Current appraised value\n  \n    // Monthly rent collection distributed waterfall-style\n    function distributeRentalIncome(uint256 amount) external onlyPropertyManager {\n        usdc.transferFrom(msg.sender, address(this), amount);\n      \n        uint256 remaining = amount;\n      \n        // Distribute in priority order (senior debt first, equity last)\n        for (uint256 i = 0; i < tranches.length; i++) {\n            Tranche storage t = tranches[i];\n          \n            // Calculate this tranche\'s monthly coupon obligation\n            uint256 monthlyObligation = t.totalValue * t.fixedCouponBps / 10000 / 12;\n            uint256 payment = monthlyObligation < remaining ? monthlyObligation : remaining;\n          \n            if (payment > 0) {\n                IERC20Tranche(t.token).distributeIncome(payment);\n                remaining -= payment;\n            }\n        }\n      \n        // Any remaining goes to equity tranche (last priority)\n        if (remaining > 0) {\n            Tranche storage equityTranche = _getEquityTranche();\n            IERC20Tranche(equityTranche.token).distributeIncome(remaining);\n        }\n      \n        emit RentalIncomeDistributed(amount, block.timestamp);\n    }\n  \n    // Property sale/refinance proceeds: waterfall distribution\n    function distributeSaleProceeds(uint256 totalProceeds) external onlyPropertyManager {\n        usdc.transferFrom(msg.sender, address(this), totalProceeds);\n      \n        uint256 remaining = totalProceeds;\n      \n        // Pay off senior debt principal first\n        for (uint256 i = 0; i < tranches.length; i++) {\n            if (tranches[i].trancheType == TrancheType.SENIOR_DEBT) {\n                uint256 principalDue = tranches[i].totalValue;\n                uint256 payment = principalDue < remaining ? principalDue : remaining;\n                IERC20Tranche(tranches[i].token).distributePrincipal(payment);\n                remaining -= payment;\n            }\n        }\n      \n        // Then mezzanine\n        for (uint256 i = 0; i < tranches.length; i++) {\n            if (tranches[i].trancheType == TrancheType.MEZZANINE) {\n                uint256 principalDue = tranches[i].totalValue;\n                uint256 payment = principalDue < remaining ? principalDue : remaining;\n                IERC20Tranche(tranches[i].token).distributePrincipal(payment);\n                remaining -= payment;\n            }\n        }\n      \n        // Equity gets the residual\n        Tranche storage equityTranche = _getEquityTranche();\n        IERC20Tranche(equityTranche.token).distributePrincipal(remaining);\n      \n        emit SaleProceedsDistributed(totalProceeds, block.timestamp);\n    }\n  \n    function _getEquityTranche() internal view returns (Tranche storage) {\n        for (uint256 i = 0; i < tranches.length; i++) {\n            if (tranches[i].trancheType == TrancheType.EQUITY) {\n                return tranches[i];\n            }\n        }\n        revert("No equity tranche found");\n    }\n  \n    event RentalIncomeDistributed(uint256 amount, uint256 timestamp);\n    event SaleProceedsDistributed(uint256 amount, uint256 timestamp);\n}',
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "Are multi-tranche tokenized real estate funds more complex to regulate than single-tranche?",
-        answer:
-          "Yes — each tranche may have different investor eligibility requirements (senior debt might be open to a broader investor base than equity), different risk disclosures, and potentially different securities exemptions. Legal structuring for multi-tranche offerings typically costs 2-3x more than single-tranche due to the additional complexity of waterfall mechanics, subordination agreements, and tranche-specific disclosure documents.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
       "Crypto Exchange Development — Build a Regulated, High-Performance Trading Platform",
     slug: "crypto-exchange-development",
     url: "/crypto-exchange-development/",
@@ -5510,7 +2967,7 @@ const rawServices: RawService[] = [
             "Typical Exchange Dev Agency": "Usually single market",
           },
           {
-            "Quality Criteria": "Fixed-scope pricing",
+            "Quality Criteria": "Written scope and estimate",
             Clickmasters: "Yes",
             "Typical Exchange Dev Agency": "Often time-and-materials",
           },
@@ -5662,50 +3119,6 @@ const rawServices: RawService[] = [
   },
   {
     title:
-      "Blockchain vs Traditional Database — When Blockchain Is the Right Choice",
-    slug: "blockchain-vs-traditional-database",
-    url: "/blockchain-vs-traditional-database/",
-    schema: ["Article", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/how-to-evaluate-blockchain-use-case/",
-      "/enterprise-blockchain-solutions/",
-      "/blockchain-consulting/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "Where Traditional Databases Win Decisively",
-        content:
-          "The most common blockchain mistake: choosing blockchain before clearly understanding why you can't use a traditional database. This article gives you the decision framework to choose correctly.\n\n**Speed:** PostgreSQL handles millions of transactions per second with sub-millisecond latency. Ethereum mainnet: ~15 transactions per second with 12-second block time. Even high-performance blockchains are orders of magnitude slower than databases.\n\n**Simplicity:** A database with proper authentication and backup is much simpler to build, operate, and debug than a blockchain system.\n\n**Cost:** Running a database costs $50-500/month. Running a significant blockchain application can cost $1,000-50,000+/month in infrastructure and transaction fees.\n\n**Data modification:** If you ever need to update, correct, or delete records, blockchain's immutability is a bug, not a feature. GDPR's right to be forgotten is difficult to implement on a permanent ledger.\n\n**Query complexity:** SQL enables complex joins, aggregations, and filtering. Querying blockchain data requires either indexing infrastructure (The Graph) or accepting slow, expensive on-chain reads.",
-      },
-      {
-        type: "text",
-        heading: "Where Blockchain Wins Decisively",
-        content:
-          "**Multi-party trust without a central operator:** If three organizations need to share data and none trusts the others to control a central database, blockchain provides shared truth without trusting any party.\n\n**Immutable audit trail:** When tamper-evident proof that data hasn't changed is genuinely required (by regulator, counterparty, or legal context) and not just operationally useful.\n\n**Programmable financial settlement:** When payment should automatically execute when verifiable conditions are met, without requiring a trusted intermediary.\n\n**Decentralized access:** When anyone in the world should be able to read or write data without permission from a gatekeeper.",
-      },
-      {
-        type: "text",
-        heading: "The Decision Checklist",
-        content:
-          'Answer "yes" to all three before choosing blockchain:\n\n1. Is there genuine multi-party distrust that prevents a single trusted database operator?\n2. Is the immutability of records genuinely necessary (not just "nice to have")?\n3. Is the additional cost and complexity of blockchain justified by the value of #1 and #2?',
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "We want immutable records. Can't we just use append-only logging with a traditional database?",
-        answer:
-          'Yes — and for many use cases, this is the better choice. PostgreSQL supports immutable audit tables (using row-level security and triggers to prevent DELETE/UPDATE on audit rows). AWS QLDB (Quantum Ledger Database) provides a cryptographically verifiable, immutable ledger without blockchain. If your immutability requirement is "protect against internal modification by privileged DB administrators" rather than "provide external verification to multiple independent parties," these simpler tools may be sufficient and significantly cheaper to operate.',
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
       "NFT Art Platform Development — Creator Tools and Secondary Market Infrastructure",
     slug: "nft-art-platform-development",
     url: "/nft-art-platform-development/",
@@ -5759,7 +3172,7 @@ const rawServices: RawService[] = [
     internalLinks: [
       "/token-vesting-lockup-contracts/",
       "/asset-tokenization-platform/",
-      "/blockchain-development-hr/",
+      "/industries/blockchain-development-hr/",
     ],
     sections: [
       {
@@ -5926,7 +3339,7 @@ const rawServices: RawService[] = [
     url: "/blockchain-regenerative-agriculture/",
     schema: ["Service", "FAQPage", "BreadcrumbList"],
     internalLinks: [
-      "/blockchain-development-agriculture/",
+      "/industries/blockchain-development-agriculture/",
       "/carbon-credit-tokenization/",
       "/enterprise-blockchain-solutions/",
     ],
@@ -6156,7 +3569,7 @@ const rawServices: RawService[] = [
   },
   {
     title:
-      "Crypto Wallet Development — Secure, Scalable, and Compliant Wallet Infrastructure",
+      "Crypto Wallet Development — Secure and Scalable Wallet Infrastructure",
     slug: "crypto-wallet-development",
     url: "/crypto-wallet-development/",
     schema: ["Service", "FAQPage", "BreadcrumbList", "Organization"],
@@ -6173,7 +3586,7 @@ const rawServices: RawService[] = [
       {
         type: "text",
         heading:
-          "Crypto Wallet Development — Secure, Scalable, and Compliant Wallet Infrastructure for Your Business",
+          "Crypto Wallet Development — Secure and Scalable Wallet Infrastructure for Your Business",
         content:
           "We have been building cryptocurrency wallet infrastructure since 2014. 1,000+ blockchain projects delivered. Custodial, non-custodial, multi-signature, multi-chain — we build the wallet architecture that your business and your users can trust. Wallet vulnerabilities accounted for over $1.2 billion in cryptocurrency theft in 2023 alone. — Chainalysis, 2024. The security of your users' funds is not a product feature — it is the product. Every wallet architecture decision either protects capital or exposes it.",
       },
@@ -6270,7 +3683,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "The ROI of Crypto Wallet Development",
         content:
-          "**Transaction fee revenue.** Every transaction sent or received through a branded wallet generates a potential fee — network fee markup, in-wallet swap fee, or withdrawal fee. At meaningful user scale, this generates substantial recurring revenue.\n\n**DeFi and staking integration revenue.** Non-custodial wallets that integrate DeFi protocols can generate referral or interface fees on every staking, lending, or swapping transaction initiated from within the wallet. This revenue stream grows with DeFi TVL.\n\n**User acquisition and retention.** A branded wallet creates a daily touchpoint with your users. Users who hold assets in your wallet visit your platform regularly, generating engagement that no push notification campaign can replicate.\n\n**White-label wallet monetization.** Businesses that build wallet infrastructure can white-label it to partner businesses — generating SaaS-style licensing revenue from the same technology investment.\n\n**Cost of dependency on third-party wallets.** If your users rely on MetaMask, Coinbase Wallet, or Trust Wallet to interact with your platform, you have no visibility into their behaviour and no ability to influence their experience. Building a branded wallet removes this dependency and gives you direct ownership of the user relationship.\n\n**Regulatory positioning.** Businesses with audited, compliant wallet infrastructure are better positioned to obtain and maintain regulatory licences in jurisdictions where wallet custody is regulated. This is increasingly a competitive moat as regulation tightens globally.",
+          "**Transaction fee revenue.** Every transaction sent or received through a branded wallet generates a potential fee — network fee markup, in-wallet swap fee, or withdrawal fee. At meaningful user scale, this generates substantial recurring revenue.\n\n**DeFi and staking integration revenue.** Non-custodial wallets that integrate DeFi protocols can generate referral or interface fees on every staking, lending, or swapping transaction initiated from within the wallet. This revenue stream grows with DeFi TVL.\n\n**User acquisition and retention.** A branded wallet creates a daily touchpoint with your users. Users who hold assets in your wallet visit your platform regularly, generating engagement that no push notification campaign can replicate.\n\n**White-label wallet monetization.** Businesses that build wallet infrastructure can white-label it to partner businesses — generating SaaS-style licensing revenue from the same technology investment.\n\n**Cost of dependency on third-party wallets.** If your users rely on MetaMask, Coinbase Wallet, or Trust Wallet to interact with your platform, you have no visibility into their behaviour and no ability to influence their experience. Building a branded wallet removes this dependency and gives you direct ownership of the user relationship.\n\n**Regulatory positioning.** Businesses with audited wallet infrastructure designed around their compliance obligations are better positioned to obtain and maintain regulatory licences in jurisdictions where wallet custody is regulated. This is increasingly a competitive moat as regulation tightens globally.",
       },
     ],
     faqs: [
@@ -6379,57 +3792,6 @@ const rawServices: RawService[] = [
     },
   },
   {
-    title: "Hardware Wallet Integration for dApps — Ledger and Trezor Connect",
-    slug: "hardware-wallet-dapp-integration",
-    url: "/hardware-wallet-dapp-integration/",
-    schema: ["Article", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/blockchain-wallet-integration/",
-      "/crypto-wallet-development/",
-      "/walletconnect-2-integration/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "Why Hardware Wallet Support Matters",
-        content:
-          "Hardware wallet users have a specific profile: Average holdings: $50,000+ (vs $2,000 for software wallet users). Highest spending power of any user segment. Security-conscious — they chose hardware specifically for security. Likely to be disappointed if your dApp does not support their wallet. Transaction amounts: A DeFi protocol serving hardware wallet users processes significantly larger average transactions. An AMM that works only with MetaMask misses users moving $500,000+ who would use a hardware wallet for that size transaction.",
-      },
-      {
-        type: "code",
-        heading: "Integration via WalletConnect 2.0",
-        language: "typescript",
-        content:
-          "// WalletConnect 2.0 already handles hardware wallets\n// Users connect Ledger Live or Trezor Suite → WalletConnect QR code\n// Your dApp code is identical for hardware and software wallets\n\nimport { createConfig } from 'wagmi'\nimport { walletConnect } from 'wagmi/connectors'\n\nconst config = createConfig({\n    connectors: [\n        walletConnect({ projectId: process.env.WALLETCONNECT_PROJECT_ID }),\n    ],\n    // Hardware wallet users connect via WalletConnect — no additional code needed\n})",
-      },
-      {
-        type: "code",
-        heading: "Direct Ledger Integration (Ledger Connect Kit)",
-        language: "typescript",
-        content:
-          "import { LedgerLive } from '@ledgerhq/connect-kit';\n\nclass LedgerDirectIntegration {\n    private ledgerLive: LedgerLive;\n  \n    async connectLedger() {\n        const connectKit = await import('@ledgerhq/connect-kit-loader');\n        const kit = await connectKit.loadConnectKit();\n      \n        // Check if Ledger Live is installed\n        const checkResult = await kit.checkSupport({\n            walletConnectVersion: 2,\n            providerOptions: {\n                walletConnectV2: {\n                    projectId: process.env.WALLETCONNECT_PROJECT_ID,\n                    chains: [1, 137], // Ethereum, Polygon\n                    optionalChains: [42161], // Arbitrum\n                },\n            },\n        });\n      \n        if (checkResult.isLedgerConnectSupported) {\n            // Use Ledger Connect (browser extension or desktop app)\n            const provider = await kit.getProvider();\n            await provider.request({ method: 'eth_requestAccounts' });\n            return new ethers.BrowserProvider(provider);\n        } else {\n            // Fall back to WalletConnect (works with Ledger Live mobile)\n            return await this.connectViaWalletConnect();\n        }\n    }\n  \n    async signTransaction(provider: ethers.BrowserProvider, tx: TransactionRequest) {\n        const signer = await provider.getSigner();\n      \n        // Ledger displays transaction details on the device screen\n        // User must physically confirm on the Ledger device\n        // This is the security advantage — the private key never leaves hardware\n      \n        const signedTx = await signer.signTransaction(tx);\n        return signedTx;\n    }\n}",
-      },
-      {
-        type: "text",
-        heading: "Hardware Wallet UX Considerations",
-        content:
-          "**Longer confirmation time:** Hardware wallet transactions require physical device confirmation. Users tap 'Sign' on your dApp → they must press a physical button on their device. Typical: 5–15 seconds. Design your UI to: Show 'Please confirm on your Ledger/Trezor' message, Not show loading spinners that timeout in 5 seconds, Not show error messages for delays up to 60 seconds.\n\n**Blind signing risk:** Hardware wallets can only display what their firmware understands. For custom smart contract calls, Ledger and Trezor may show 'Unknown Transaction' — requiring the user to 'blind sign' (approve without seeing details). This is a security risk. Ledger's 'Ethereum app' supports ERC-20 transfers and standard DeFi operations with full display. Custom contract ABIs require integration with Ledger's Clear Signing program.\n\n**Ethereum vs EVM chains:** Ledger and Trezor support Ethereum by default. For Arbitrum, Polygon, Optimism: users must manually add the network in Ledger Live. Your dApp's network switching UI should guide users through this process.",
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "Do hardware wallets work with Uniswap, Aave, and other major dApps?",
-        answer:
-          "Yes — all major DeFi dApps support hardware wallets through their WalletConnect integration. Hardware wallet users regularly use Uniswap, Aave, and Compound. The integration is mature. Newer or custom dApps sometimes have UX issues with hardware wallet confirmation timing but not functional issues.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
     title:
       "Crypto Wallet Push Notifications — Real-Time Blockchain Transaction Alerts",
     slug: "crypto-wallet-push-notifications",
@@ -6491,8 +3853,8 @@ const rawServices: RawService[] = [
     url: "/blockchain-development-company-fort-collins/",
     schema: ["LocalBusiness", "FAQPage", "BreadcrumbList"],
     internalLinks: [
-      "/blockchain-energy-solutions/",
-      "/blockchain-development-agriculture/",
+      "/industries/blockchain-development-energy/",
+      "/industries/blockchain-development-agriculture/",
     ],
     faqs: [
       {
@@ -6552,7 +3914,7 @@ const rawServices: RawService[] = [
         content: "We are a remote-first team with no Fort Collins office. Projects start with a discovery workshop over video in Mountain Time business hours, followed by a written architecture and scope. On-site visits to labs or facilities can be arranged when a project needs them.",
         bullets: [
           "Discovery workshop mapping participants, data flows and trust gaps",
-          "Fixed-scope pilot proposal with success criteria agreed up front",
+          "Pilot proposal with a written scope, estimate and success criteria agreed up front",
           "Weekly demos scheduled in Mountain Time",
           "Handover documentation for your internal or university IT team",
         ],
@@ -6767,7 +4129,7 @@ const rawServices: RawService[] = [
     url: "/blockchain-development-company-shreveport/",
     schema: ["LocalBusiness", "FAQPage", "BreadcrumbList"],
     internalLinks: [
-      "/blockchain-energy-solutions/",
+      "/industries/blockchain-development-energy/",
       "/blockchain-development-healthcare/",
     ],
     faqs: [
@@ -6951,7 +4313,7 @@ const rawServices: RawService[] = [
     url: "/blockchain-development-company-corpus-christi/",
     schema: ["LocalBusiness", "FAQPage", "BreadcrumbList"],
     internalLinks: [
-      "/blockchain-energy-solutions/",
+      "/industries/blockchain-development-energy/",
       "/blockchain-development-supply-chain/",
     ],
     faqs: [
@@ -7043,7 +4405,7 @@ const rawServices: RawService[] = [
     url: "/blockchain-development-company-knoxville/",
     schema: ["LocalBusiness", "FAQPage", "BreadcrumbList"],
     internalLinks: [
-      "/blockchain-energy-solutions/",
+      "/industries/blockchain-development-energy/",
       "/blockchain-development-education-institutions/",
     ],
     faqs: [
@@ -7227,7 +4589,7 @@ const rawServices: RawService[] = [
     url: "/blockchain-development-company-tallahassee/",
     schema: ["LocalBusiness", "FAQPage", "BreadcrumbList"],
     internalLinks: [
-      "/blockchain-government-solutions/",
+      "/industries/blockchain-development-government/",
       "/blockchain-development-education-institutions/",
     ],
     faqs: [
@@ -7471,7 +4833,7 @@ const rawServices: RawService[] = [
         heading: "How Engagements Work for West Palm Beach Teams",
         content: "Delivery is remote-first on US Eastern working hours. Engagements start with a discovery workshop over video, followed by a written technical specification you approve before coding. On-site sessions in West Palm Beach can be arranged for key milestones; we do not maintain a local office.",
         bullets: [
-          "Mutual NDA in place before any fund documents are shared",
+          "Confidentiality terms agreed before any fund documents are shared, if you need them",
           "Discovery workshop with investment, operations and compliance leads",
           "Written specification approved before development starts",
           "Optional in-person reviews scheduled around milestones",
@@ -7651,7 +5013,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Blockchain's Role",
         content:
-          "For both exemptions, blockchain adds: automated distribution calculations (faster than spreadsheet-based waterfall calculations), transparent on-chain cap table, potential secondary market liquidity via compliant ATS integration, and reduced administrative overhead for managing large numbers of small investors.",
+          "For both exemptions, blockchain adds: automated distribution calculations (faster than spreadsheet-based waterfall calculations), transparent on-chain cap table, potential secondary market liquidity via integration with a registered ATS, and reduced administrative overhead for managing large numbers of small investors.",
       },
     ],
     faqs: [
@@ -7796,7 +5158,7 @@ const rawServices: RawService[] = [
       },
       {
         question: "Can patient records be stored on a blockchain?",
-        answer: "They should not be. Protected health information belongs in the EHR or another HIPAA-compliant system, because blockchain data is difficult to delete and is replicated across nodes. The ledger should hold only hashes, pointers, and access or consent events. That design gives an independent audit trail while keeping the ability to amend records and meet privacy obligations.",
+        answer: "They should not be. Protected health information belongs in the EHR or another system covered by your HIPAA controls, because blockchain data is difficult to delete and is replicated across nodes. The ledger should hold only hashes, pointers, and access or consent events. That design gives an independent audit trail while keeping the ability to amend records and meet privacy obligations.",
       },
       {
         question: "What does a healthcare blockchain pilot cost?",
@@ -7877,7 +5239,7 @@ const rawServices: RawService[] = [
     url: "/blockchain-development-company-columbia-sc/",
     schema: ["LocalBusiness", "FAQPage", "BreadcrumbList"],
     internalLinks: [
-      "/blockchain-government-solutions/",
+      "/industries/blockchain-development-government/",
       "/blockchain-development-education-institutions/",
     ],
     faqs: [
@@ -8052,7 +5414,7 @@ const rawServices: RawService[] = [
     schema: ["LocalBusiness", "FAQPage", "BreadcrumbList"],
     internalLinks: [
       "/blockchain-development-supply-chain/",
-      "/blockchain-development-agriculture/",
+      "/industries/blockchain-development-agriculture/",
     ],
     faqs: [
       {
@@ -8148,7 +5510,7 @@ const rawServices: RawService[] = [
       },
       {
         question: "Can a blockchain be used with ITAR-controlled data?",
-        answer: "Only with care. Controlled technical data should never be written to a ledger, and certainly not to a public chain, because it is replicated and hard to remove. A private network hosted in US-only, access-controlled infrastructure can store hashes and access events that prove a document existed and was not altered, while the data itself stays in your compliant systems.",
+        answer: "Only with care. Controlled technical data should never be written to a ledger, and certainly not to a public chain, because it is replicated and hard to remove. A private network hosted in US-only, access-controlled infrastructure can store hashes and access events that prove a document existed and was not altered, while the data itself stays in your existing controlled systems.",
       },
       {
         question: "What does a parts traceability pilot cost?",
@@ -8391,109 +5753,6 @@ const rawServices: RawService[] = [
     },
   },
   {
-    title: "Blockchain Consulting and Development — Complete Service Overview",
-    slug: "complete-blockchain-services-overview",
-    description: "An overview of our blockchain services: development, smart contracts, DeFi, NFTs, wallets, exchanges, tokenization, enterprise and consulting.",
-    excerpt: "One page covering every core service, from smart contracts and DeFi to wallets, exchanges, tokenization and enterprise networks, plus how engagements are scoped and run.",
-    url: "/complete-blockchain-services-overview/",
-    schema: ["Service", "BreadcrumbList"],
-    internalLinks: [
-      "/blockchain-development-services/",
-      "/enterprise-blockchain-solutions/",
-      "/hire-blockchain-developers/",
-    ],
-    faqs: [
-      {
-        question: "Which service should I start with if I am not sure blockchain fits?",
-        answer: "Start with blockchain consulting. A short discovery engagement reviews the business problem, who needs to trust whom, regulatory constraints and the realistic cost of a build. The outcome is either a technical specification and platform recommendation, or a clear explanation of why a conventional system would serve you better. Either answer is cheaper than building the wrong thing.",
-      },
-      {
-        question: "How much does a blockchain project cost?",
-        answer: "Indicatively, a single audited smart contract starts around $8,000, a crypto payment gateway around $15,000, a white-label NFT marketplace around $40,000, and a full DeFi protocol from about $150,000. Final cost depends on business logic complexity, chain choice, audit scope, integrations and user interface work. Legal and regulatory costs are separate and vary by use case.",
-      },
-      {
-        question: "Which blockchains do you build on?",
-        answer: "Public work typically targets Ethereum and EVM-compatible Layer 2 networks, Solana, and Cosmos-based chains. Enterprise and consortium projects use permissioned platforms such as Hyperledger Fabric and Corda. Chain selection is made during architecture, based on fees, security, ecosystem, regulatory needs and where your users already are, and is locked before development to avoid costly rewrites.",
-      },
-      {
-        question: "Are smart contracts audited before launch?",
-        answer: "Contracts that will hold user funds or valuable assets should be audited by an independent firm before mainnet deployment. Internal testing, fuzzing and code review happen first so the audit focuses on deeper issues, and findings are remediated and re-checked before launch. Audit scope and cost scale with the number of contracts, lines of code and how they interact.",
-      },
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "Blockchain, Smart Contract and Web3 Engineering",
-        content: "The foundation of most projects is custom engineering: protocol and application architecture, smart contracts that encode business rules, and the web front ends and back-end services that let ordinary users interact with them safely.",
-        bullets: [
-          "Blockchain development: architecture, nodes, indexers and integrations",
-          "Smart contracts: Solidity and Rust contracts, tested and prepared for audit",
-          "Web3 development: dApps with wallet login, signing flows and APIs",
-          "Oracles, bridges and Layer 2 deployment where the design needs them",
-        ],
-      },
-      {
-        type: "text",
-        heading: "DeFi, Exchanges and Crypto Payments",
-        content: "Financial products carry the highest security stakes. These services cover lending, staking and liquidity protocols, centralised and decentralised exchanges, and payment gateways that let merchants accept crypto and settle in stablecoins or fiat.",
-        bullets: [
-          "DeFi development: lending, staking, AMMs and tokenomics modelling",
-          "Crypto exchange development: CEX, DEX and hybrid trading platforms",
-          "Crypto payment gateways: checkout, invoicing and settlement for merchants",
-          "Economic attack review for any protocol that will hold pooled funds",
-        ],
-      },
-      {
-        type: "text",
-        heading: "NFTs, GameFi and Crypto Wallets",
-        content: "Consumer-facing products succeed or fail on user experience. These services cover NFT collections and marketplaces, blockchain game economies, and wallets that balance self-custody with recovery options ordinary users can manage.",
-        bullets: [
-          "NFT development: collections, minting, marketplaces and royalty logic",
-          "GameFi development: in-game assets, reward economies and marketplaces",
-          "Crypto wallet development: non-custodial, MPC and embedded wallets",
-          "Account abstraction and gas sponsorship to simplify onboarding",
-        ],
-      },
-      {
-        type: "text",
-        heading: "Enterprise, Tokenization and Consulting",
-        content: "Regulated businesses and consortia need different trade-offs: permissioned networks, compliance-aware token design and independent advice on whether blockchain is justified at all before any build begins.",
-        bullets: [
-          "Enterprise blockchain: Hyperledger Fabric, Corda and private EVM networks",
-          "Asset tokenization: security tokens with transfer restrictions and KYC",
-          "Blockchain consulting: use-case review, platform choice and due diligence",
-          "Regulatory strategy coordinated with your own legal counsel",
-        ],
-      },
-      {
-        type: "text",
-        heading: "How Engagements Are Scoped and Run",
-        content: "Work starts under a mutual NDA, and a technical specification is agreed before code is written. Contracts are tested and reviewed internally, then audited by an independent firm. Projects run as fixed-price builds, dedicated teams or advisory retainers.",
-        bullets: [
-          "Discovery and specification sign-off before development begins",
-          "Independent third-party audit for contracts that hold user funds",
-          "Monitoring, incident response and support after launch",
-          "White-label partnerships for agencies serving their own clients",
-        ],
-      },
-      {
-        type: "text",
-        heading: "Choosing a Service, or Choosing Not to Use Blockchain",
-        content: "Blockchain helps when several parties who do not fully trust each other need shared records, programmable assets or open settlement. If one organisation controls the data and the process, a conventional database is usually cheaper, faster and easier to run.",
-        bullets: [
-          "Unsure where to start: begin with a consulting and discovery engagement",
-          "Proving an idea: ship the smallest contract that tests the core assumption",
-          "Regulated assets: budget legal and audit costs alongside development",
-          "Single owner, no shared trust problem: blockchain is likely unnecessary",
-        ],
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
     title:
       "Web3 Development Company — Decentralized Applications Built for Business",
     slug: "web3-development-company",
@@ -8586,7 +5845,7 @@ const rawServices: RawService[] = [
             "Typical Web3 Agency": "Rarely",
           },
           {
-            "Quality Criteria": "Fixed-scope pricing",
+            "Quality Criteria": "Written scope and estimate",
             Clickmasters: "Yes",
             "Typical Web3 Agency": "Often time-and-materials",
           },
@@ -8753,7 +6012,7 @@ const rawServices: RawService[] = [
             "Typical Blockchain Developer": "Often separate",
           },
           {
-            "Quality Criteria": "Fixed-scope pricing",
+            "Quality Criteria": "Written scope and estimate",
             Clickmasters: "Yes",
             "Typical Blockchain Developer": "Often time-and-materials",
           },
@@ -8770,7 +6029,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Case Study: Commercial Property Tokenization",
         content:
-          "A commercial real estate business owned a £8M office building generating £480,000 annual rental income. They wanted to raise equity against the property from a broader investor base than the traditional HNW private placement route — and to provide investors with a secondary market exit mechanism. We built a property tokenization platform for the specific asset. The property was structured in an SPV. 8,000 property tokens were minted (ERC-1155), each representing 1/8,000 of the SPV equity and entitling the holder to a pro-rata share of net rental income. KYC-verified investors could purchase tokens from £1,000 per token. Quarterly rental income was distributed automatically by smart contract to token holders. A P2P secondary trading module allowed investors to list and purchase tokens from each other with a 1% platform fee. Results: £8M total equity raised (fully subscribed), 22 days to fully subscribed, 340 investors (average investment: £23,500), £1,000 minimum investment (vs. £50,000+ traditional), first quarterly distribution processed automatically in 4 minutes for all 340 investors, 47 secondary market trades totalling £340,000 in first 6 months, compliant with UK FCA financial promotion requirements.",
+          "A commercial real estate business owned a £8M office building generating £480,000 annual rental income. They wanted to raise equity against the property from a broader investor base than the traditional HNW private placement route — and to provide investors with a secondary market exit mechanism. We built a property tokenization platform for the specific asset. The property was structured in an SPV. 8,000 property tokens were minted (ERC-1155), each representing 1/8,000 of the SPV equity and entitling the holder to a pro-rata share of net rental income. KYC-verified investors could purchase tokens from £1,000 per token. Quarterly rental income was distributed automatically by smart contract to token holders. A P2P secondary trading module allowed investors to list and purchase tokens from each other with a 1% platform fee. Results: £8M total equity raised (fully subscribed), 22 days to fully subscribed, 340 investors (average investment: £23,500), £1,000 minimum investment (vs. £50,000+ traditional), first quarterly distribution processed automatically in 4 minutes for all 340 investors, 47 secondary market trades totalling £340,000 in first 6 months, with the platform designed to support UK FCA financial promotion requirements.",
       },
       {
         type: "text",
@@ -9230,7 +6489,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Hardware",
         content:
-          "Air-gapped computers (never connected to internet after key generation). Hardware Security Modules (HSMs) in FIPS 140-2 Level 3 certified offline devices. Dedicated Ledger Enterprise or Trezor hardware wallets for smaller exchanges.",
+          "Air-gapped computers (never connected to internet after key generation). Hardware Security Modules (HSMs) validated to FIPS 140-3 Level 3 (or a FIPS 140-2 Level 3 module still within its validation) in offline devices. Dedicated Ledger Enterprise or Trezor hardware wallets for smaller exchanges.",
       },
       {
         type: "text",
@@ -9455,12 +6714,7 @@ const rawServices: RawService[] = [
             "Typical IT Integrator": "Retrofitted",
           },
           {
-            "Quality Criteria": "NDA before first call",
-            Clickmasters: "Yes — mutual",
-            "Typical IT Integrator": "Usually on request",
-          },
-          {
-            "Quality Criteria": "Fixed-scope proposals",
+            "Quality Criteria": "Written scope and estimate",
             Clickmasters: "Yes",
             "Typical IT Integrator": "Often T&M",
           },
@@ -9623,12 +6877,7 @@ const rawServices: RawService[] = [
             "Typical IT Integrator": "Retrofitted",
           },
           {
-            "Quality Criteria": "NDA before first call",
-            Clickmasters: "Yes — mutual",
-            "Typical IT Integrator": "Usually on request",
-          },
-          {
-            "Quality Criteria": "Fixed-scope proposals",
+            "Quality Criteria": "Written scope and estimate",
             Clickmasters: "Yes",
             "Typical IT Integrator": "Often T&M",
           },
@@ -10407,49 +7656,6 @@ const rawServices: RawService[] = [
   },
   {
     title:
-      "Enterprise Blockchain for Insurance — Production Architecture for Parametric, Claims, and Reinsurance",
-    slug: "enterprise-blockchain-insurance",
-    url: "/enterprise-blockchain-insurance/",
-    schema: ["Article", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/blockchain-development-insurance/",
-      "/enterprise-blockchain-solutions/",
-      "/smart-contract-development/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "Parametric Insurance Smart Contract Architecture",
-        content:
-          "Insurance blockchain is not theoretical — AXA, Lemonade, and Etherisc have deployed live parametric products. The Blockchain Insurance Industry Initiative (B3i) ran a reinsurance consortium. Here is the production architecture.\n\nPARAMETRIC PRODUCT ARCHITECTURE\n\n1. Policy Issuance:\n   Insured purchases policy → smart contract parameters set\n   Policy parameters: trigger event, threshold, coverage amount, policy period\n\n2. Oracle Data Feed:\n   Chainlink oracle monitors parametric trigger source:\n   - NOAA API → drought/weather triggers\n   - FlightAware API → flight delay triggers\n   - US Geological Survey → earthquake magnitude triggers\n   \n3. Trigger Check:\n   Oracle updates data → smart contract checks against threshold\n   If triggered: payment initiates automatically\n   If period expires without trigger: policy expires, premium earned by insurer\n\n4. Claims Payment:\n   USDC transferred to insured wallet within minutes of trigger confirmation\n   No claims adjuster needed\n   No documentation required\n   No waiting period\n\nIMPLEMENTATION COMPONENTS:\n- Chainlink oracle integration ($15,000–$25,000)\n- Smart contract (policy management, trigger logic, payment) ($30,000–$60,000)\n- Policy issuance portal ($20,000–$40,000)\n- State regulatory filing for insurance product (legal cost, $25,000–$80,000)",
-      },
-      {
-        type: "text",
-        heading: "Claims Fraud Detection Architecture",
-        content:
-          "MULTI-INSURER FRAUD DETECTION CONSORTIUM\n\nArchitecture: Hyperledger Fabric permissioned network\nParticipants: 5–10 P&C insurers\nData shared: Claim hashes (not claim details — privacy preserved)\n\nProcess:\n1. Insurer A receives claim → hash claim data\n2. Submit hash to consortium network\n3. Network checks: has identical claim hash been submitted by another insurer?\n4. If duplicate detected: alert fraud investigation team at both insurers\n5. If no duplicate: claim proceeds normally\n\nWhat is shared: SHA-256 hash of (claimant ID + incident date + incident location + approximate amount)\nWhat is NOT shared: Claim details, customer personal information, settlement terms\n\nPrivacy: The hash reveals nothing about the claim unless you know the specific values used\nSecurity: Collision resistance means two different claims produce different hashes\n\nImplementation cost: $150,000–$300,000 (Fabric network + 5 insurer onboarding + hash submission API)",
-      },
-      {
-        type: "text",
-        heading: "Reinsurance Settlement Architecture",
-        content:
-          "AUTOMATED REINSURANCE SETTLEMENT\n\nTraditional process:\nMonth end → Cedant aggregates all ceded claims → Sends loss bordereau to reinsurer\nReinsurer reviews → Disputes some claims → Back-and-forth resolution\nAverage settlement: 45-60 days after month end\n\nBlockchain process:\nPer-claim → Cedant records claim event on shared ledger\nReinsurer → Views all ceded claims in real time\nMonth end → Smart contract calculates net settlement automatically\nSettlement → USDC transferred on settlement date\n\nData on blockchain:\n- Claim ID, ceded amount, reinsurance treaty reference\n- NOT: claim details, claimant identity, investigation notes (stays in cedant system)\n\nSettlement code:\nfunction calculateMonthlySettlement(\n    uint256 month,\n    address cedant,\n    address reinsurer\n) external view returns (int256 netSettlement) {\n    uint256 totalCededClaims = getCededClaims(month, cedant, reinsurer);\n    uint256 totalCededPremiums = getCededPremiums(month, cedant, reinsurer);\n  \n    // Positive: reinsurer owes cedant (claims > premiums)\n    // Negative: cedant owes reinsurer (premiums > claims)\n    return int256(totalCededClaims) - int256(totalCededPremiums);\n}",
-      },
-    ],
-    faqs: [
-      {
-        question: "Did B3i (Blockchain Insurance Industry Initiative) succeed?",
-        answer:
-          "B3i launched in 2016 as a consortium of major reinsurers (Swiss Re, Munich Re, Zurich Insurance). They built a working reinsurance settlement platform. B3i shut down in 2022 — not because the technology failed, but because commercial adoption was too slow to sustain operations. The technical lessons are valid; the timing and adoption strategy were the challenges.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
       "Hyperledger Fabric Network Setup — Production Deployment on Kubernetes",
     slug: "hyperledger-fabric-network-setup",
     url: "/hyperledger-fabric-network-setup/",
@@ -10654,7 +7860,7 @@ const rawServices: RawService[] = [
     internalLinks: [
       "/asset-tokenization-platform/",
       "/carbon-credit-tokenization/",
-      "/blockchain-development-energy/",
+      "/industries/blockchain-development-energy/",
       "/smart-contract-development/",
     ],
     sections: [
@@ -10729,7 +7935,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Trust indicators",
         content:
-          "✦ Blockchain gaming infrastructure since 2014\n✦ 1,000+ blockchain projects across gaming, finance, and digital assets\n✦ Smart contracts, NFT in-game assets, P2E mechanics, tokenomics design\n✦ Ethereum, Polygon, Solana, BNB Chain, Avalanche, Immutable X\n✦ Every game contract independently audited before mainnet deployment",
+          "✦ Blockchain gaming infrastructure since 2014\n✦ 1,000+ blockchain projects across gaming, finance, and digital assets\n✦ Smart contracts, NFT in-game assets, P2E mechanics, tokenomics design\n✦ Ethereum, Polygon, Solana, BNB Chain, Avalanche\n✦ Every game contract independently audited before mainnet deployment",
       },
       {
         type: "text",
@@ -10818,7 +8024,7 @@ const rawServices: RawService[] = [
       {
         question: "How much does GameFi development cost?",
         answer:
-          "Tokenomics design only: $15,000–$40,000. Smart contracts only (no game client): $40,000–$120,000. Full GameFi platform (smart contracts + game client + marketplace): $150,000–$600,000+. The largest cost variable is the game client — a mobile game in Unity adds significantly more development time than a browser-based game. We provide fixed-scope proposals after the economic model and game design documents are agreed.",
+          "Tokenomics design only: $15,000–$40,000. Smart contracts only (no game client): $40,000–$120,000. Full GameFi platform (smart contracts + game client + marketplace): $150,000–$600,000+. The largest cost variable is the game client — a mobile game in Unity adds significantly more development time than a browser-based game. We provide a written scope and estimate after the economic model and game design documents are agreed.",
       },
       {
         question: "How long does GameFi development take?",
@@ -10833,7 +8039,7 @@ const rawServices: RawService[] = [
       {
         question: "Which blockchain should our game run on?",
         answer:
-          "Polygon and Immutable X for most mobile and web gaming use cases — low gas costs, high throughput, and established gaming ecosystems. Solana for games requiring sub-second transaction confirmation. Ethereum for games targeting the highest-value NFT collector segment. BNB Chain for games targeting Southeast Asian markets. The selection depends on your players' existing blockchain experience and your transaction cost tolerance.",
+          "Polygon for most mobile and web gaming use cases — low gas costs, high throughput, and established gaming ecosystems. Solana for games requiring sub-second transaction confirmation. Ethereum for games targeting the highest-value NFT collector segment. BNB Chain for games targeting Southeast Asian markets. The selection depends on your players' existing blockchain experience and your transaction cost tolerance.",
       },
       {
         question: "Do players need cryptocurrency to start playing?",
@@ -10888,7 +8094,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Trust indicators",
         content:
-          "✦ Blockchain gaming infrastructure since 2014\n✦ 1,000+ blockchain projects across gaming, finance, and digital assets\n✦ Smart contracts, NFT in-game assets, P2E mechanics, tokenomics design\n✦ Ethereum, Polygon, Solana, BNB Chain, Avalanche, Immutable X\n✦ Every game contract independently audited before mainnet deployment",
+          "✦ Blockchain gaming infrastructure since 2014\n✦ 1,000+ blockchain projects across gaming, finance, and digital assets\n✦ Smart contracts, NFT in-game assets, P2E mechanics, tokenomics design\n✦ Ethereum, Polygon, Solana, BNB Chain, Avalanche\n✦ Every game contract independently audited before mainnet deployment",
       },
       {
         type: "text",
@@ -10977,7 +8183,7 @@ const rawServices: RawService[] = [
       {
         question: "How much does GameFi development cost?",
         answer:
-          "Tokenomics design only: $15,000–$40,000. Smart contracts only (no game client): $40,000–$120,000. Full GameFi platform (smart contracts + game client + marketplace): $150,000–$600,000+. The largest cost variable is the game client — a mobile game in Unity adds significantly more development time than a browser-based game. We provide fixed-scope proposals after the economic model and game design documents are agreed.",
+          "Tokenomics design only: $15,000–$40,000. Smart contracts only (no game client): $40,000–$120,000. Full GameFi platform (smart contracts + game client + marketplace): $150,000–$600,000+. The largest cost variable is the game client — a mobile game in Unity adds significantly more development time than a browser-based game. We provide a written scope and estimate after the economic model and game design documents are agreed.",
       },
       {
         question: "How long does GameFi development take?",
@@ -10992,7 +8198,7 @@ const rawServices: RawService[] = [
       {
         question: "Which blockchain should our game run on?",
         answer:
-          "Polygon and Immutable X for most mobile and web gaming use cases — low gas costs, high throughput, and established gaming ecosystems. Solana for games requiring sub-second transaction confirmation. Ethereum for games targeting the highest-value NFT collector segment. BNB Chain for games targeting Southeast Asian markets. The selection depends on your players' existing blockchain experience and your transaction cost tolerance.",
+          "Polygon for most mobile and web gaming use cases — low gas costs, high throughput, and established gaming ecosystems. Solana for games requiring sub-second transaction confirmation. Ethereum for games targeting the highest-value NFT collector segment. BNB Chain for games targeting Southeast Asian markets. The selection depends on your players' existing blockchain experience and your transaction cost tolerance.",
       },
       {
         question: "Do players need cryptocurrency to start playing?",
@@ -11168,7 +8374,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Attack Vector 4: Missing Access Control on Revoke",
         content:
-          '**The vulnerability:** The `revoke()` function should only be callable by the owner (typically a Gnosis Safe multi-sig). If accessible to the beneficiary or any address, they can front-run a revocation and extract all remaining tokens.\n\n**The correct pattern:**\n\n```solidity\nfunction revoke(bytes32 scheduleId) external onlyOwner { // MUST be owner only\n    VestingSchedule storage schedule = vestingSchedules[scheduleId];\n    require(schedule.revocable, "Not revocable");\n    require(!schedule.revoked, "Already revoked");\n  \n    uint256 releasable = _computeReleasable(schedule);\n    if (releasable > 0) {\n        // Pay out what\'s already vested\n        schedule.released += releasable;\n        token.transfer(schedule.beneficiary, releasable);\n    }\n  \n    uint256 unreleased = schedule.totalAmount - schedule.released;\n    schedule.revoked = true;\n    token.transfer(owner(), unreleased);\n}\n```',
+          '**The vulnerability:** The `revoke()` function should only be callable by the owner (typically a Safe multisig). If accessible to the beneficiary or any address, they can front-run a revocation and extract all remaining tokens.\n\n**The correct pattern:**\n\n```solidity\nfunction revoke(bytes32 scheduleId) external onlyOwner { // MUST be owner only\n    VestingSchedule storage schedule = vestingSchedules[scheduleId];\n    require(schedule.revocable, "Not revocable");\n    require(!schedule.revoked, "Already revoked");\n  \n    uint256 releasable = _computeReleasable(schedule);\n    if (releasable > 0) {\n        // Pay out what\'s already vested\n        schedule.released += releasable;\n        token.transfer(schedule.beneficiary, releasable);\n    }\n  \n    uint256 unreleased = schedule.totalAmount - schedule.released;\n    schedule.revoked = true;\n    token.transfer(owner(), unreleased);\n}\n```',
       },
       {
         type: "text",
@@ -11448,159 +8654,6 @@ const rawServices: RawService[] = [
   },
   {
     title:
-      "DeFi Stablecoin Mechanics — CDP, Algorithmic, and RWA-Backed Designs Compared",
-    slug: "defi-stablecoin-mechanics",
-    url: "/defi-stablecoin-mechanics/",
-    schema: ["Article", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/defi-development-company/",
-      "/lending-protocol-development/",
-      "/blockchain-tokenomics-design/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading:
-          "Architecture 1: Collateralized Debt Position (CDP) — MakerDAO Model",
-        content:
-          "Three stablecoin architectures have survived market cycles: overcollateralized CDPs (DAI model), centralized reserve (USDC), and RWA-backed. Algorithmic stablecoins without full collateral have failed consistently. Here is the mechanics of each.\n\n```\nUser deposits 1.5 ETH ($4,500) as collateral\nMinimum CR: 150%\nMaximum mint: $4,500 / 1.5 = $3,000 DAI\n\nStability mechanisms:\n- Stability Fee (interest rate): 5% annually on outstanding DAI\n  → Creates demand for DAI buyback to repay debt\n  → Revenue to MakerDAO protocol\n  \n- Liquidation: If ETH price falls and CR < 150%:\n  → Auction of ETH collateral at slight discount\n  → Proceeds cover outstanding DAI + liquidation penalty\n  \n- PSM (Peg Stability Module):\n  → Users can swap 1 USDC for 1 DAI and vice versa at 0.1% fee\n  → Maintains peg mechanically when DAI drifts\n```\n\n**Key design insight:** DAI is backed by more collateral than it represents in value. The excess collateral creates a buffer that absorbs price volatility. The stability fee creates ongoing demand for DAI (users must earn and repay it). Multiple collateral types (ETH, WBTC, USDC, RWA) diversify collateral risk.",
-      },
-      {
-        type: "text",
-        heading: "Architecture 2: Fractional-Algorithmic (FRAX Model)",
-        content:
-          "```\nFRAX = partially collateralized (USDC) + partially algorithmic (FXS)\nInitial: 100% collateral ratio\nTarget: Optimal ratio based on market conditions\n\nIf FRAX trades above $1.00:\n  → Decrease collateral ratio (more algorithmic)\n  → More FXS burned per FRAX minted (creates buying pressure on FXS)\n  \nIf FRAX trades below $1.00:\n  → Increase collateral ratio (more collateral)\n  → More USDC required per FRAX minted (tighter backing)\n```\n\nFRAX maintained its peg through the UST collapse in May 2022 because its algorithmic component was only 10–20% of backing — not the primary mechanism.",
-      },
-      {
-        type: "text",
-        heading: "Architecture 3: RWA-Backed Stablecoin (Emerging)",
-        content:
-          "```\nIssuer holds:\n  US Treasury Bills + Repo Agreements + Money Market Funds\n  (held by regulated custodian — e.g., BNY Mellon)\n\nUser can:\n  Deposit $1M USDC → receive 1M RWA stablecoin tokens\n  Hold and earn ~4.5-5% APY (Treasury bill yield passed through)\n  Redeem 1M tokens → receive $1M USDC + accrued yield\n\nExamples:\n  - Ondo Finance USDY: 1:1 USD, 5%+ APY from T-bills\n  - Franklin Templeton BENJI: SEC-registered, 5%+ APY\n  - Mountain Protocol USDM: Carries yield automatically\n```\n\n**The regulatory difference:** USDC is an e-money token (no yield, 1:1 reserve). RWA yield stablecoins may be classified as securities (they bear investment income). Securities registration or exemption required for RWA yield stablecoins.",
-      },
-      {
-        type: "table",
-        heading: "Building a Stablecoin: Cost and Complexity",
-        rows: [
-          {
-            Type: "RWA-backed (simple)",
-            "Development Cost": "$80,000–$150,000",
-            "Audit Cost": "$30,000–$60,000",
-            Timeline: "6–10 months (legal delays)",
-            "Risk Level": "Low (if fully reserved)",
-          },
-          {
-            Type: "CDP stablecoin",
-            "Development Cost": "$200,000–$400,000",
-            "Audit Cost": "$80,000–$160,000",
-            Timeline: "12–18 months",
-            "Risk Level": "Medium",
-          },
-          {
-            Type: "Fractional-algorithmic",
-            "Development Cost": "$300,000–$500,000",
-            "Audit Cost": "$100,000–$200,000",
-            Timeline: "18–24 months",
-            "Risk Level": "High",
-          },
-          {
-            Type: "Pure algorithmic",
-            "Development Cost": "Do not build",
-            "Audit Cost": "—",
-            Timeline: "—",
-            "Risk Level": "Extreme (UST, IRON, BAC all failed)",
-          },
-        ],
-      },
-      {
-        type: "text",
-        heading: "Our Position",
-        content:
-          "We do not build pure algorithmic stablecoins without significant collateral backing. The entire category has failed in production without exception.",
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "Has any pure algorithmic stablecoin maintained its peg long-term?",
-        answer:
-          "No. Every major pure algorithmic stablecoin has depegged catastrophically: Terra UST ($40B to near-zero in 72 hours, May 2022), IRON Finance (IRON depegged, TITAN went to zero, June 2021), Basis Cash (BASIS depegged within weeks of launch, 2020). The reflexive death spiral — stablecoin sells below peg → algorithmic expansion fails → confidence falls further → accelerated sell-off — cannot be stopped without collateral reserves to provide a price floor.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
-      "How to Hire a Solidity Developer — The Vetting Process That Filters Out Pretenders",
-    slug: "hire-solidity-developer",
-    url: "/hire-solidity-developer/",
-    schema: ["Service", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/blockchain-development-services/",
-      "/smart-contract-development/",
-      "/how-to-choose-blockchain-development-company/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "The Three-Stage Vetting Process",
-        content:
-          "The Solidity developer market is flooded with candidates who completed tutorials but cannot write production code. Here is the technical vetting process that identifies genuine blockchain developers.\n\n**Stage 1: Portfolio Review (30 minutes)**\nRequest 3 deployed mainnet contract addresses. Go to Etherscan. Check: verified source code, real transaction history, code complexity. A developer who has shipped real production code will have this immediately. A tutorial-only developer will not.\n\n**Stage 2: Security Knowledge Screen (20-minute call)**\nAsk these questions — accept no vague answers:\n\n1. 'Walk me through a reentrancy attack — what causes it, show me the vulnerable code pattern, then show me the fix.'\n   Expected: Explains checks-effects-interactions clearly, writes the vulnerable code with the external call before state update, fixes with CEI + ReentrancyGuard.\n\n2. 'I have a lending protocol. My collateral price comes from Uniswap V2's spot price. What's the attack?'\n   Expected: Immediately identifies flash loan oracle manipulation. Explains how an attacker borrows $1B, moves the spot price, exploits the inflated collateral, repays. Solution: TWAP or Chainlink.\n\n3. 'What's the storage layout for an upgradeable proxy and why does it matter?'\n   Expected: Explains that the proxy and implementation share the same storage layout; that a storage collision between proxy admin variables and implementation variables is a critical vulnerability; how OpenZeppelin's storage gap (`uint256[50] __gap`) prevents this.\n\nIf they cannot answer these three questions fluently: they are not production-ready.\n\n**Stage 3: Code Review Assignment (2 hours)**\nProvide a 200-line contract with 3–5 deliberately introduced vulnerabilities. Ask them to find all issues and write a brief report. Grade: found all Critical/High issues = pass. Found only surface-level issues = junior only. Found nothing meaningful = do not hire.",
-      },
-      {
-        type: "table",
-        heading: "Compensation Benchmarks (US Market, 2025)",
-        rows: [
-          {
-            Level: "Junior Solidity",
-            Experience: "1–2 years, no production deploys",
-            "Base Salary": "$90K–$130K",
-            Equity: "0.1–0.3%",
-          },
-          {
-            Level: "Mid-Level Solidity",
-            Experience: "2–4 years, 3+ production projects",
-            "Base Salary": "$130K–$180K",
-            Equity: "0.2–0.5%",
-          },
-          {
-            Level: "Senior Solidity",
-            Experience: "4+ years, audited protocols",
-            "Base Salary": "$180K–$250K",
-            Equity: "0.4–1.0%",
-          },
-          {
-            Level: "Blockchain Architect",
-            Experience: "6+ years, led security-critical protocols",
-            "Base Salary": "$250K–$400K",
-            Equity: "0.5–1.5%",
-          },
-        ],
-      },
-      {
-        type: "text",
-        heading: "Remote and Contract Rates",
-        content:
-          "Remote: add 0–15% for candidates in high-cost areas. Contract rates: 1.5–2× annual salary equivalent divided by 2080 hours.",
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "Is a candidate who passed the Cyfrin Audit Competitive Analysis or Code4rena audit ready to hire?",
-        answer:
-          "Having participations or findings in Code4rena is a strong positive signal — it means they have been reviewing real production code in competitive environments. However: audit participation is not equivalent to shipping production code. Look for both: C4 participation shows security knowledge; deployed mainnet contracts with real usage show shipping ability.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
       "Blockchain Consulting — Technical Strategy Before You Spend a Dollar on Development",
     slug: "blockchain-consulting",
     url: "/blockchain-consulting/",
@@ -11828,7 +8881,7 @@ const rawServices: RawService[] = [
     url: "/crypto-payment-gateway-development/",
     schema: ["Service", "FAQPage", "BreadcrumbList"],
     internalLinks: [
-      "/how-to-integrate-crypto-payment-gateway/",
+      "/how-to-accept-crypto-payments/",
       "/stablecoin-payroll-technical/",
       "/blockchain-development-services/",
     ],
@@ -11845,37 +8898,31 @@ const rawServices: RawService[] = [
         rows: [
           {
             Metric: "Transaction fee",
-            "Coinbase Commerce": "1.0%",
             BitPay: "1.0%",
             "Custom Gateway": "0% (only gas)",
           },
           {
             Metric: "Setup cost",
-            "Coinbase Commerce": "$0",
             BitPay: "$0",
             "Custom Gateway": "$40,000–$80,000",
           },
           {
             Metric: "Monthly fee",
-            "Coinbase Commerce": "$0",
             BitPay: "$300+",
             "Custom Gateway": "$500–$2,000 (infra)",
           },
           {
             Metric: "Break-even volume",
-            "Coinbase Commerce": "—",
             BitPay: "—",
             "Custom Gateway": "$5M–$8M annually",
           },
           {
             Metric: "Customization",
-            "Coinbase Commerce": "Limited",
             BitPay: "Limited",
             "Custom Gateway": "Full",
           },
           {
             Metric: "Data ownership",
-            "Coinbase Commerce": "Coinbase",
             BitPay: "BitPay",
             "Custom Gateway": "You",
           },
@@ -11885,7 +8932,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Recommendation",
         content:
-          "Under $1M/year crypto revenue → use Coinbase Commerce. Over $5M/year → custom gateway. Between $1M–$5M → depends on customization requirements.",
+          "Under $1M/year crypto revenue → use a hosted processor such as BitPay or NOWPayments. Over $5M/year → custom gateway. Between $1M–$5M → depends on customization requirements.",
       },
     ],
     faqs: [
@@ -11894,75 +8941,6 @@ const rawServices: RawService[] = [
           "How do we handle crypto price volatility for product pricing?",
         answer:
           "Two approaches: (1) Display USD price, calculate crypto amount at time of checkout — customer pays exact USDC/ETH equivalent; (2) Accept stablecoins only (USDC/USDT) — no price exposure. For most merchants: stablecoin-only acceptance with USDC is the simplest path — the customer converts their ETH to USDC before purchasing.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
-      "Blockchain Development for Real Estate — Tokenization, Smart Contract Escrow, and Title Management",
-    slug: "blockchain-development-real-estate",
-    url: "/blockchain-development-real-estate/",
-    schema: ["Service", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/asset-tokenization-platform/",
-      "/real-estate-tokenization-development/",
-      "/smart-contract-escrow/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "Real Estate Blockchain Applications",
-        content:
-          "Our 21-day-to-48-hour closing time case study demonstrates blockchain's impact on real estate transactions. Here is the architecture for smart contract escrow, property tokenization, and title management.\n\n**Smart contract escrow (deployed, proven ROI):** Closing conditions encoded as smart contract. Funds held in USDC escrow. Conditions: title search clear, inspection contingency met, financing confirmed. All conditions met → escrow releases automatically. Our case study: 21-day closing reduced to 48 hours.\n\n**Property tokenization (growing adoption):** Fractionalize commercial real estate into ERC-20 tokens. Lower minimums, automatic distributions, secondary trading on ATS. Hamilton Lane, Ondo Finance, and RealT are production examples.\n\n**Land title management (government pilots):** Blockchain title registry eliminates duplicate filing, title fraud, and slow manual searches. Cook County, Illinois pilot. Particularly valuable in markets with weak title infrastructure.",
-      },
-    ],
-    faqs: [
-      {
-        question: "Is blockchain real estate title legally recognized?",
-        answer:
-          "In the US: no jurisdiction currently treats blockchain records as the primary title record. Title insurance is still required. Blockchain provides: supplementary immutable audit trail, faster search, and fraud detection — not replacement of official county records. Wyoming, Arizona, and Vermont have the most permissive legal frameworks for blockchain records.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
-      "Blockchain Development for Supply Chain — Multi-Tier Traceability That Delivers ROI",
-    slug: "blockchain-development-supply-chain",
-    url: "/blockchain-development-supply-chain/",
-    schema: ["Service", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/enterprise-blockchain-solutions/",
-      "/case-study/blockchain-supply-chain-manufacturing/",
-      "/hyperledger-development/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "Why Supply Chain Blockchain Works",
-        content:
-          "Our supply chain blockchain deployments have delivered documented ROI: 78% reduction in audit preparation time, 90% reduction in reconciliation disputes, and query response times from 5 days to 200 milliseconds. Here is how.\n\nSupply chain has the classic multi-party trust problem blockchain is designed to solve. A pharmaceutical distributor, their 22 suppliers, and their 340 pharmacy customers all have conflicting data about the same shipments. Every reconciliation dispute costs $800 and 4 hours.\n\nOn a shared blockchain: each custody event is recorded once by the party who created it. Disputes are mathematically eliminated — there is only one record, and all parties can see it.",
-      },
-      {
-        type: "text",
-        heading: "What We Build",
-        content:
-          "**Hyperledger Fabric network:** One node per organization. Chaincode handles custody transfer logic. Channel architecture keeps commercial data private while sharing traceability data.\n\n**ERP integration middleware:** Listens to your existing ERP for shipment events → translates to blockchain transactions → records automatically. Your team does not manually interact with the blockchain.\n\n**Compliance query API:** Single endpoint for regulatory queries. DSCSA/FSMA lot queries: response in 200ms vs. the 3–5 day manual process.\n\n**Web portal for non-technical participants:** Small suppliers without API integration can submit custody events via a simple web form. Reduces the 'everyone needs a developer' barrier to consortium adoption.",
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "How do we get all our suppliers to join the blockchain network?",
-        answer:
-          "This is the hardest part of supply chain blockchain — not the technology. Our approach: (1) Start with your top 5 suppliers by volume, prove the value proposition, (2) Use economic incentives — suppliers who join get faster payment processing (smart contract triggers payment on receipt), (3) Mandate participation for new supplier contracts, (4) Provide a zero-cost web portal so small suppliers don't need technical integration.",
       },
     ],
     cta: {

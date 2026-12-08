@@ -19,7 +19,7 @@ Your protocol has outgrown shared block space. You need control of transaction o
 We build on the current, supported Cosmos stack: the Cosmos SDK, CometBFT consensus, IBC (including IBC v2 connections to Ethereum), and CosmWasm or Cosmos EVM where you need smart contracts. We also tell you plainly when an appchain is the wrong choice.
 
 **[Book a Cosmos Appchain Architecture Review →](/contact)**
-*Free 30-minute session with an engineer. NDA signed before the first meeting.*
+*Free 30-minute session with an engineer.*
 
 > **[EDITOR NOTE — remove before publishing]:** The site already offers "Free 30-min strategy call. NDA signed before the first meeting." Confirm that the person on this call is an engineer before keeping "with an engineer". Otherwise use "Free 30-minute strategy call."
 
@@ -495,7 +495,7 @@ This example shows how the pieces combine. It is not a client case study.
 Every phase ends with a review point where you approve scope before the next phase starts. Our [blockchain architecture design process](/process/blockchain-architecture-design) describes how architecture work runs. If you are preparing internal documentation, our guide on [how to write a blockchain technical specification](/howto/how-to-write-blockchain-technical-specification) shows what we look for.
 
 **Engagement models**
-- **Discovery engagement:** a fixed-scope feasibility and architecture phase you can take to any build team.
+- **Discovery engagement:** a scoped feasibility and architecture phase you can take to any build team.
 - **Phase-based delivery:** each phase is estimated and approved separately.
 - **Dedicated team:** ClickMasters engineers working alongside your in-house Go or Rust developers.
 - **Managed operations:** infrastructure, relayers, monitoring and upgrade coordination after launch.
@@ -633,6 +633,6 @@ Tell us what you are building. In a free architecture review we will:
 
 **[Book a Cosmos Appchain Architecture Review →](/contact)**
 
-*NDA signed before the first meeting. No commitment required.*
+*No commitment required.*
 
 *Technical details reviewed: November 2026.*

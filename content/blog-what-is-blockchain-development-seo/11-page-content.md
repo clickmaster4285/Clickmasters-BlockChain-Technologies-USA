@@ -222,7 +222,7 @@ Keys deserve as much attention as code. Our guide to [crypto wallet key manageme
 
 Blockchain earns its cost when several parties who do not fully trust each other need the same record, when assets or rights move between them, and when an independent check of the history has real value. It is usually the wrong tool when one company controls the data and its users already trust it; a conventional database is cheaper, faster and easier to change.
 
-If you are unsure, compare the two on our [blockchain vs traditional database](/service/blockchain-vs-traditional-database) page, or start with [blockchain consulting](/service/blockchain-consulting), which tests the use case before any build is scoped.
+If you are unsure, compare the two on our [blockchain vs traditional database](/comparison/blockchain-vs-traditional-database) page, or start with [blockchain consulting](/service/blockchain-consulting), which tests the use case before any build is scoped.
 
 ## How to Choose a Blockchain Development Partner
 

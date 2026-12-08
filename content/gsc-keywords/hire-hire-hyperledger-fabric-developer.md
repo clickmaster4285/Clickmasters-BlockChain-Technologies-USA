@@ -59,7 +59,7 @@ There are three common ways to hire Hyperledger Fabric developers:
 
 - **Staff augmentation.** One or two engineers join your team under your management. Best when you have an architect and need delivery capacity.
 - **Dedicated team.** A small cross-functional team (see below) works only on your network, with its own lead. Best for a consortium build of six months or more.
-- **Fixed-scope project.** A defined deliverable, such as a proof of concept or a network audit, at an agreed price. Best when the scope is clear and short.
+- **Scoped project.** A defined deliverable, such as a proof of concept or a network audit, with a written scope and estimate. Best when the scope is clear and short.
 
 If you need to hire Hyperledger Fabric developer capacity quickly, staff augmentation is fastest. If you want to hire Hyperledger developers for a full production network, a dedicated team usually costs less overall because the operations and chaincode work stay coordinated.
 

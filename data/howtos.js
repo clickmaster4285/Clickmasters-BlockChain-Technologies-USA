@@ -2060,7 +2060,7 @@ myth analyze src/MyToken.sol`,
       {
         type: "list",
         items: [
-          "Multi-sig for parameter changes (Gnosis Safe, 3-of-5 minimum)",
+          "Multi-sig for parameter changes (Safe, 3-of-5 minimum)",
           "Timelock for code upgrades (48+ hours minimum)",
           "On-chain governance (if decentralized) — Governor + TimelockController",
         ],
@@ -2224,7 +2224,7 @@ myth analyze src/MyToken.sol`,
       },
       {
         type: "paragraph",
-        text: "Regulation D, Rule 506(b): Up to unlimited capital from accredited investors. No general solicitation (cannot advertise publicly). Fastest to close. Most common for real estate tokenization. Minimum investment can be as low as $1. Tokens restricted for 12 months.",
+        text: "Regulation D, Rule 506(b): Unlimited capital from accredited investors, plus up to 35 non-accredited investors who meet a sophistication test (which brings extra disclosure duties). No general solicitation (cannot advertise publicly). Fastest to close. Most common for real estate tokenization. The rule sets no minimum investment; the issuer sets it, usually in the thousands of dollars. Tokens are restricted securities and generally cannot be resold for 12 months.",
       },
       {
         type: "paragraph",
@@ -2382,7 +2382,7 @@ myth analyze src/MyToken.sol`,
     cta: {
       title: "Ready to Tokenize Your Real Estate?",
       description:
-        "Get expert guidance on tokenizing real estate with SEC-compliant structure.",
+        "Get expert guidance on tokenizing real estate, with an offering structure set by your securities counsel.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Real Estate Tokenization Guide",
     },
@@ -2537,7 +2537,7 @@ myth analyze src/MyToken.sol`,
     cta: {
       title: "Ready to Start Your Crypto Exchange?",
       description:
-        "Get expert guidance on building a US-compliant crypto exchange.",
+        "Get expert guidance on building a crypto exchange designed to support US registration, licensing and AML requirements.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Exchange Startup Guide",
     },
@@ -2547,11 +2547,12 @@ myth analyze src/MyToken.sol`,
     slug: "how-to-accept-crypto-payments",
     title: "How to Accept Crypto Payments for Your Business",
     excerpt:
-      "A complete guide to accepting cryptocurrency payments — four approaches compared, with cost and timeline analysis for each.",
+      "How to accept cryptocurrency payments: four approaches compared, how to integrate a crypto payment gateway (hosted, API or custom), and how to handle confirmations, edge cases, refunds and reconciliation.",
     category: "How-To Guide",
     author: "ClickMasters Team",
     date: "2025-06-23",
-    readTime: "8 min read",
+    dateModified: "2026-12-08",
+    readTime: "14 min read",
     image: "/assets/how-to-accept-crypto.webp",
 
     hero: {
@@ -2559,20 +2560,20 @@ myth analyze src/MyToken.sol`,
       title:
         "How to Accept Crypto Payments for Your Business — Four Approaches Compared",
       description:
-        "Accepting cryptocurrency payments for your business can take 3 days (third-party processor) or 8 weeks (custom gateway). Here is each approach, what it costs, and which to choose based on your transaction volume.",
+        "A hosted processor can be live in days; a custom gateway is a multi-week build. Here is each approach, how the integration actually works, the edge cases to handle before launch, and how to choose based on your volume and needs.",
     },
 
     credibility: [
       "Four approaches compared",
-      "Cost analysis",
-      "Tax compliance covered",
-      "Volume-based recommendations",
+      "Integration options by complexity",
+      "Edge cases and refunds covered",
+      "Tax and FinCEN basics",
     ],
 
     content: [
       {
         type: "featuredAnswer",
-        text: "Accepting crypto payments offers four approaches: Third-Party Processor (1-3 days, 1% fee, best for under $500K/year), Custom Gateway (5-8 weeks, 0.2-0.4% fee, best for over $1M/year), Crypto Wallet QR Code (immediate, 0% fee, best for very low volume), and Stablecoin-Only (for B2B). USDC is the recommended starting currency.",
+        text: "There are four main ways to accept crypto payments: a third-party payment processor (fastest; live in days through a plugin, hosted checkout or API, for a per-transaction fee), a custom payment gateway (a multi-week build that suits high or unusual volume), a wallet QR code (no processor, manual and only for occasional payments), and stablecoin invoicing for B2B. Most businesses should start with a processor, accept a dollar stablecoin such as USDC plus Bitcoin, and auto-convert to dollars so they carry no price risk.",
       },
       {
         type: "heading",
@@ -2580,11 +2581,11 @@ myth analyze src/MyToken.sol`,
       },
       {
         type: "paragraph",
-        text: "Time to live: 1–3 days. Fee: 1% per transaction. Best for: Under $500K/year in crypto transaction volume.",
+        text: "Time to live: typically a few days, mostly spent on account verification. Cost: a per-transaction fee set by the processor (check each provider's current pricing, as fees and tiers change). Best for: most businesses starting out, and any business whose crypto volume does not justify owning infrastructure.",
       },
       {
         type: "paragraph",
-        text: "Options: BitPay (most established, widest currency support), Coinbase Commerce (best for Coinbase ecosystem users, USDC fee-free), NOWPayments (widest currency list, 0.5–0.8% fee).",
+        text: "Options include BitPay and NOWPayments, and some card processors (Stripe, for example) now offer stablecoin acceptance alongside cards. Coinbase discontinued the self-managed (decentralized) version of Coinbase Commerce on 31 March 2026, so do not build a new integration on it; if you used it, plan a migration.",
       },
       {
         type: "paragraph",
@@ -2593,33 +2594,33 @@ myth analyze src/MyToken.sol`,
       {
         type: "list",
         items: [
-          "Create account at BitPay.com or commerce.coinbase.com",
-          "Install plugin (WooCommerce, Shopify, Magento — all have official plugins)",
-          "Connect your bank account for USD settlement",
-          "Set the currencies you accept",
-          "Test with a small payment",
+          "Open a business account with the processor and complete its business verification (KYB)",
+          "Install its plugin for your store platform (most processors support common platforms such as WooCommerce and Shopify; check the provider's list) or use its hosted checkout or API",
+          "Connect your bank account for dollar settlement",
+          "Choose the currencies and networks you accept",
+          "Test with a small real payment, including a refund",
           "Go live",
         ],
       },
       {
         type: "paragraph",
-        text: "What you receive: USD in your bank account, typically next business day. You never hold crypto — the processor handles conversion.",
+        text: "What you receive: dollars in your bank account on the processor's settlement schedule. If you choose fiat settlement, you never hold crypto; the processor handles conversion.",
       },
       {
         type: "heading",
-        text: "Approach 2: Custom Payment Gateway (Best for High Volume)",
+        text: "Approach 2: Custom Payment Gateway (Best for High or Unusual Volume)",
       },
       {
         type: "paragraph",
-        text: "Time to live: 5–8 weeks. Fee: 0.2–0.4% (conversion spread only). Best for: Over $1M/year in crypto transactions.",
+        text: "Time to live: usually several weeks to a few months, depending on chains, currencies and integrations. Cost: a one-time build plus ongoing hosting, node or RPC access, monitoring and conversion costs, instead of a percentage processor fee. Best for: businesses with high crypto volume, marketplaces that pay out to many sellers, or payment flows a processor does not support.",
       },
       {
         type: "paragraph",
-        text: "At $2M/year transaction volume: 1% processor fee = $20,000/year. 0.3% custom conversion cost = $6,000/year. Annual saving: $14,000. Custom gateway development cost: $20,000–$40,000. Payback: 1.4–2.9 years.",
+        text: "Illustrative break-even only, not a quote: at $2M a year in crypto volume, each percentage point of processor fee is $20,000 a year. If a custom gateway cuts your effective cost by around 0.7 points, it saves roughly $14,000 a year, so a build costing several tens of thousands of dollars takes a few years to pay back. Run the numbers with your actual volume, real processor pricing and a scoped build estimate.",
       },
       {
         type: "paragraph",
-        text: "How it works: Your checkout page calls your payment API, which generates a unique payment address for each order. A blockchain listener monitors that address for confirmed transactions. On confirmation, your order management system receives a webhook. Auto-conversion to USD/USDC eliminates price volatility risk.",
+        text: "How it works: your checkout calls your payment API, which issues a unique payment address or payment request for each order. A blockchain listener watches for the payment, waits for enough confirmations, then notifies your order system by webhook. Optional auto-conversion to dollars or USDC removes price risk.",
       },
       {
         type: "heading",
@@ -2627,35 +2628,159 @@ myth analyze src/MyToken.sol`,
       },
       {
         type: "paragraph",
-        text: "Time to live: Immediate. Fee: 0% (no processor). Best for: Very low volume, occasional crypto acceptance, in-person businesses.",
+        text: "Time to live: immediate. Fee: no processor fee, only network fees. Best for: occasional crypto payments and in-person sales at very low volume.",
       },
       {
         type: "paragraph",
-        text: "Display your wallet QR code. Customer scans and sends. You monitor the wallet for the transaction and confirm receipt.",
+        text: "Display your wallet's QR code. The customer scans and sends. You check the wallet for the transaction and confirm receipt.",
       },
       {
         type: "paragraph",
-        text: "Risks: Manual confirmation required for every transaction. Price volatility between invoice and payment. No automatic accounting integration. Not recommended for more than 10 transactions/month.",
+        text: "Risks: every payment is matched by hand, the price can move between invoice and payment, wrong amounts and wrong networks are on you to sort out, and nothing flows into your accounting automatically. Once payments become regular, move to a processor.",
       },
       {
         type: "heading",
-        text: "Approach 4: Stablecoin-Only Acceptance (B2B)",
+        text: "Approach 4: Stablecoin Invoicing (B2B)",
       },
       {
         type: "paragraph",
-        text: "Best for: B2B businesses where counterparties want USDC settlement. No volatility risk (USDC = $1). Direct bank-grade settlement without the correspondent banking system.",
+        text: "Best for: B2B businesses whose counterparties prefer to pay in USDC or another dollar stablecoin. Stablecoins are designed to hold a $1 value, so there is little price risk, and payments settle on-chain without correspondent banks.",
       },
       {
         type: "paragraph",
-        text: "Setup: USDC wallet, share your USDC wallet address or set up automated invoicing via Request Network or similar.",
+        text: "Setup: a business wallet (or a processor that settles stablecoins), plus invoices that state the exact token, network and address. Add a QR code and the stablecoin amount for the invoice total, and tell the customer which network to use; a stablecoin sent on the wrong network is the most common B2B payment problem.",
       },
       {
         type: "heading",
-        text: "Tax Compliance Note",
+        text: "Which Cryptocurrencies to Accept",
+      },
+      {
+        type: "list",
+        items: [
+          "USDC: dollar-pegged stablecoin with little price risk. A sensible default for B2B and professional services.",
+          "Bitcoin (BTC): the most widely held cryptocurrency. Accept it with instant conversion to remove price risk.",
+          "Ethereum (ETH): widely held, especially by Web3 and DeFi users.",
+          "USDT (Tether): very widely used, particularly outside the US. Review its reserve disclosures and your own risk policy before adding it.",
+        ],
       },
       {
         type: "paragraph",
-        text: "All crypto payments received by a US business are ordinary income at the fair market value at time of receipt. Auto-conversion to USD simplifies bookkeeping — your accounting records show a dollar amount, not a crypto amount. For businesses holding crypto after receipt, capital gain/loss tracking is required on disposal.",
+        text: "Start with USDC and BTC, and add more only when customers ask. Each extra currency and network adds support work, especially wrong-network payments. Display prices in dollars and show the crypto amount only at checkout, at a rate locked for a short window you choose (for example 15 minutes).",
+      },
+      {
+        type: "heading",
+        text: "How to Integrate a Crypto Payment Gateway: Three Options by Technical Complexity",
+      },
+      {
+        type: "table",
+        columns: ["Option", "What you build", "Who holds the funds", "Typical effort"],
+        rows: [
+          [
+            "Hosted processor (plugin or payment link)",
+            "Install a plugin or add a payment button that redirects to the processor's hosted checkout",
+            "Processor, then settles to your bank",
+            "Days; little or no custom code",
+          ],
+          [
+            "Processor API integration",
+            "Your own checkout UI; your server creates a charge through the processor's API and fulfils orders from signed webhooks",
+            "Processor, then settles to your bank",
+            "A few weeks of backend work",
+          ],
+          [
+            "Custom gateway",
+            "Address or payment-request generation, blockchain listeners, confirmation logic, conversion, refunds, reconciliation and an admin console",
+            "You (or a custody provider you choose)",
+            "Several weeks to months, plus a security review",
+          ],
+        ],
+      },
+      {
+        type: "paragraph",
+        text: "Whichever option you choose, the order should be marked paid only by your server after it verifies a webhook or checks the chain itself. Never trust a 'payment complete' redirect from the browser.",
+      },
+      {
+        type: "codeBlock",
+        language: "javascript",
+        code: `// Processor-agnostic webhook handler (Node.js / Express).
+// Header names, signature schemes and event names differ by provider:
+// follow your processor's webhook documentation.
+const crypto = require("crypto");
+
+app.post("/webhooks/payments", express.raw({ type: "application/json" }), async (req, res) => {
+  const signature = req.get("X-Signature") || "";
+  const expected = crypto
+    .createHmac("sha256", process.env.PAYMENT_WEBHOOK_SECRET)
+    .update(req.body)
+    .digest("hex");
+
+  const valid =
+    signature.length === expected.length &&
+    crypto.timingSafeEqual(Buffer.from(signature), Buffer.from(expected));
+  if (!valid) return res.status(401).send("Invalid signature");
+
+  const event = JSON.parse(req.body.toString("utf8"));
+
+  // Webhooks can arrive twice or out of order: make handling idempotent.
+  if (await db.processedEvents.exists(event.id)) return res.sendStatus(200);
+
+  if (event.type === "payment.confirmed") {
+    await markOrderPaid(event.data.orderId, event.data.txHash, event.data.amount);
+  }
+  await db.processedEvents.add(event.id);
+  res.sendStatus(200);
+});`,
+      },
+      {
+        type: "paragraph",
+        text: "For a custom gateway, generate a fresh deposit address per order from an extended public key (xpub) so the web server can derive addresses without holding private keys. Keep signing keys in an HSM, MPC wallet or custody provider, never in the application database. Run listeners against more than one node or RPC provider, and store every detected transaction with its hash, amount, token, network and confirmation count.",
+      },
+      {
+        type: "heading",
+        text: "Handle Confirmations and Edge Cases Before Launch",
+      },
+      {
+        type: "list",
+        items: [
+          "Confirmations: a transaction seen in the mempool or a recent block is not final. Set a confirmation threshold per chain, and raise it for larger amounts. Processors apply their own thresholds; check them.",
+          "Underpayment: keep the invoice open and ask for the balance, or accept within a small tolerance you define (wallet and network fees often cause tiny shortfalls).",
+          "Overpayment: refund the excess or credit it to the customer's account, per a published policy.",
+          "Expired quotes: if payment arrives after the rate lock ends, either re-quote at the current rate and ask for the difference, or refund. Decide which in advance.",
+          "Wrong network or wrong token: for example USDC sent on a different chain than the invoice specified. On EVM chains, the same key may control that address on the other chain, so funds can sometimes be recovered manually; with processor-managed addresses, recovery depends on the processor's policy. Show the network clearly at checkout to prevent it.",
+          "Refunds: crypto payments cannot be reversed. A refund is a new outgoing payment. Ask the customer for a refund address (the sending address may belong to an exchange), and state in your policy whether refunds are made in the original asset or in USDC, and at which date's rate.",
+        ],
+      },
+      {
+        type: "heading",
+        text: "Reconciliation and Accounting",
+      },
+      {
+        type: "paragraph",
+        text: "Each order should map to one payment record: order ID, transaction hash, token, network, amount received, dollar value at receipt, processor or network fees, and conversion details. Reconcile processor settlement reports (or your gateway's ledger) against bank deposits daily, and export the records to your accounting system (QuickBooks, Xero, NetSuite and similar) rather than keying them in by hand.",
+      },
+      {
+        type: "heading",
+        text: "Tax Note (US)",
+      },
+      {
+        type: "paragraph",
+        text: "The IRS treats digital assets as property. If your business receives crypto as payment, you include its fair market value in dollars at the time of receipt in gross income. If you later sell or spend crypto you held, you have a capital gain or loss against that value. If your processor settles to you in dollars, your books simply show dollar sales revenue. This is general information, not tax advice; confirm the treatment with your accountant.",
+      },
+      {
+        type: "heading",
+        text: "Licensing and FinCEN",
+      },
+      {
+        type: "paragraph",
+        text: "Under FinCEN's guidance, a business that accepts crypto as payment for its own goods and services is generally not a money transmitter. Businesses that transmit or exchange crypto for others are generally money services businesses (MSBs), which must register with FinCEN and may also need state money transmitter licenses. Marketplaces that collect payments for sellers, or businesses that convert crypto for customers, should get legal advice before launch.",
+      },
+      {
+        type: "heading",
+        text: "When to Bring In a Development Team",
+      },
+      {
+        type: "paragraph",
+        text: "A processor plugin rarely needs outside help. API integrations and custom gateways do, because the hard parts are the edge cases, key management and reconciliation rather than the checkout button. ClickMasters has been building blockchain systems since 2014 and has delivered 1,000+ projects. On a custom gateway, you own the code, keys and accounts, and the system gets an independent security audit before launch.",
       },
     ],
 
@@ -2663,19 +2788,41 @@ myth analyze src/MyToken.sol`,
       {
         question: "Which cryptocurrencies should I accept?",
         answer:
-          "Start with USDC (no volatility, instant settlement, no price tracking needed) and Bitcoin (largest user base). Add ETH if your customers are DeFi/Web3 users. Do not accept more than 3–5 currencies until you understand your customer demand.",
+          "Start with USDC (little price risk, simple bookkeeping) and Bitcoin (the most widely held). Add ETH if your customers are Web3 users. Keep the list short until you see real customer demand; every extra currency and network adds support work.",
       },
       {
-        question: "Do I need a crypto license to accept payments?",
+        question: "Do I need a license to accept crypto payments?",
         answer:
-          "No — accepting crypto as payment is not money transmission. You are the merchant receiving payment, not transmitting funds on behalf of third parties. Consult your attorney if your specific business model creates any ambiguity.",
+          "Generally no. Under FinCEN guidance, accepting crypto as payment for your own goods and services does not make you a money transmitter. If you transmit or exchange crypto for others, for example as a marketplace paying sellers, you may need to register with FinCEN as a money services business and hold state money transmitter licenses. Ask a lawyer if your model is anywhere near that line.",
+      },
+      {
+        question: "How do we handle crypto price volatility?",
+        answer:
+          "Auto-convert to dollars on receipt, or accept stablecoins. With a processor set to fiat settlement, the customer pays in crypto and you receive dollars, so your business is not exposed to price movements. Show prices in dollars and lock the crypto amount for a short window at checkout.",
+      },
+      {
+        question:
+          "What happens if a customer sends too little or too much cryptocurrency?",
+        answer:
+          "Decide the rules before launch. Underpayment: keep the invoice open and ask for the balance, or accept within a small tolerance. Overpayment: refund the excess or credit the account. Processors handle this according to their own settings; a custom gateway needs this logic built in.",
+      },
+      {
+        question: "How do we refund a crypto payment?",
+        answer:
+          "Crypto payments cannot be reversed, so a refund is a new outgoing payment. Ask the customer for a refund address rather than sending to the address the payment came from, and state in your policy whether refunds are made in the original asset or in USDC and at which date's exchange rate.",
+      },
+      {
+        question:
+          "Should we use a processor's API or build a custom crypto payment gateway?",
+        answer:
+          "Use a processor (plugin first, API if you need your own checkout) unless your volume makes the fees significant, you need payment flows a processor does not support, or you want to control custody and settlement yourself. A custom gateway means you also take on key management, node infrastructure, monitoring and reconciliation.",
       },
     ],
 
     cta: {
       title: "Ready to Accept Crypto Payments?",
       description:
-        "Get expert guidance on setting up crypto payment acceptance for your business.",
+        "Get expert guidance on choosing a processor or building a custom crypto payment gateway for your business.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Crypto Payments Guide",
     },
@@ -2711,7 +2858,19 @@ myth analyze src/MyToken.sol`,
     content: [
       {
         type: "featuredAnswer",
-        text: "Creating a DAO requires: Legal structure (Wyoming DAO LLC recommended, $2,000–$8,000), Governance token (ERC-20 with ERC20Votes, 15-25% core team, 30-50% treasury), OpenZeppelin Governor contracts, Gnosis Safe treasury, and governance interface (Tally or custom). Total cost: $80,000–$174,000. Quorum should be set at 4-6% of total supply.",
+        text: "Creating a DAO requires: Legal structure (Wyoming DAO LLC recommended, $2,000–$8,000), Governance token (ERC-20 with ERC20Votes, 15-25% core team, 30-50% treasury), OpenZeppelin Governor contracts, Safe treasury, and governance interface (Tally or custom). Total cost: $80,000–$174,000. Quorum should be set at 4-6% of total supply.",
+      },
+      {
+        type: "heading",
+        text: "Before You Start: Define What the DAO Controls",
+      },
+      {
+        type: "paragraph",
+        text: "The fundamental question: what decisions does the DAO make, and what assets or protocol parameters does it control? A DAO that controls nothing is governance theater. A DAO that controls a $50M treasury with a 1% quorum requirement is a governance attack target.",
+      },
+      {
+        type: "paragraph",
+        text: "Define: what protocol parameters can be changed by governance vote (fee rates, collateral factors, emission rates)? What treasury actions require a vote (grant allocations, investment decisions)? What requires unanimous or supermajority consent (code upgrades, emergency pauses)?",
       },
       {
         type: "heading",
@@ -2743,11 +2902,23 @@ myth analyze src/MyToken.sol`,
       },
       {
         type: "paragraph",
+        text: "Cayman Foundation:",
+      },
+      {
+        type: "paragraph",
+        text: "Common for DeFi protocols: provides legal personality and limits member liability.",
+      },
+      {
+        type: "paragraph",
         text: "Traditional Delaware LLC (if DAO is not primary governance mechanism):",
       },
       {
         type: "paragraph",
         text: "For DAOs that want maximum legal flexibility. More expensive to administer; does not natively recognize on-chain governance as binding.",
+      },
+      {
+        type: "paragraph",
+        text: "Legal counsel is required for DAO legal structuring. The tax treatment of DAO treasury income and token distributions is also legally complex.",
       },
       {
         type: "heading",
@@ -2772,6 +2943,10 @@ myth analyze src/MyToken.sol`,
       },
       {
         type: "paragraph",
+        text: "The critical risk: if the core team holds more than a third of voting power, the DAO is not decentralized. It is centralized governance with a decentralized aesthetic. Design the distribution so no single party can block or force governance outcomes.",
+      },
+      {
+        type: "paragraph",
         text: "Vote delegation: All tokens are delegated before they can be used in governance (prevents snapshot manipulation). New token holders receive a prompt to delegate — either to themselves or to a delegate they trust.",
       },
       {
@@ -2788,7 +2963,7 @@ myth analyze src/MyToken.sol`,
           "ERC-20 governance token with ERC20Votes",
           "OpenZeppelin Governor contract (configurable: voting period, quorum, proposal threshold, vote delay)",
           "TimelockController (mandatory delay between vote passing and execution — minimum 48 hours)",
-          "Gnosis Safe treasury (holds DAO funds, executions triggered by Governor after timelock)",
+          "Safe treasury (holds DAO funds, executions triggered by Governor after timelock)",
         ],
       },
       {
@@ -2810,11 +2985,11 @@ myth analyze src/MyToken.sol`,
       },
       {
         type: "paragraph",
-        text: "Gnosis Safe multi-sig controlled by the Governor contract (after timelock). Initial setup: Guardian multi-sig (3-of-5 founding members) retains emergency veto during the first 6–12 months — transitions to full on-chain governance as the protocol matures.",
+        text: "Safe multi-sig controlled by the Governor contract (after timelock). Initial setup: Guardian multi-sig (3-of-5 founding members) retains emergency veto during the first 6–12 months — transitions to full on-chain governance as the protocol matures.",
       },
       {
         type: "paragraph",
-        text: "Token allocation to treasury: Transfer team-designated treasury tokens to the Gnosis Safe immediately at launch.",
+        text: "Token allocation to treasury: Transfer team-designated treasury tokens to the Safe immediately at launch.",
       },
       {
         type: "heading",
@@ -2839,7 +3014,7 @@ myth analyze src/MyToken.sol`,
           ["Wyoming DAO LLC formation (legal)", "$2,000–$8,000"],
           ["Governance token + Governor + Timelock", "$35,000–$70,000"],
           ["Smart contract audit", "$20,000–$40,000"],
-          ["Gnosis Safe setup", "$3,000–$6,000"],
+          ["Safe multi-sig setup", "$3,000–$6,000"],
           ["Custom governance UI", "$20,000–$50,000"],
           ["Total", "$80,000–$174,000"],
         ],
@@ -2856,6 +3031,11 @@ myth analyze src/MyToken.sol`,
         question: "Can a DAO own property or enter contracts?",
         answer:
           "A Wyoming DAO LLC can own property and enter contracts under its LLC name. An unincorporated DAO cannot — all contracts would be with individual members personally.",
+      },
+      {
+        question: "How do we prevent governance attacks?",
+        answer:
+          "Timelock delay (gives time to detect malicious proposals before execution), quorum requirements (attacks require significant token acquisition), vote delegation (allows passive holders to delegate to active community members), and guardian veto (emergency cancel for clearly malicious proposals, removed once governance is established).",
       },
     ],
 
@@ -2967,7 +3147,7 @@ myth analyze src/MyToken.sol`,
       {
         type: "list",
         items: [
-          "HSM (Hardware Security Module): Keys generated and stored in FIPS 140-2 Level 3+ certified hardware. AWS CloudHSM or on-premise Thales Luna. Never exposed to software.",
+          "HSM (Hardware Security Module): Keys generated and stored in FIPS 140-3 Level 3 validated hardware (or a FIPS 140-2 Level 3 module still within its validation). AWS CloudHSM or on-premise Thales Luna. Never exposed to software.",
           "MPC (Multi-Party Computation) alternative: Fireblocks, Curv (now part of PayPal), or Sepior. Key shares distributed between parties — no single complete key exists.",
         ],
       },
@@ -3015,7 +3195,7 @@ myth analyze src/MyToken.sol`,
       {
         question: "Should I build or use WalletConnect?",
         answer:
-          "For a custom wallet app that users will use to interact with dApps: integrate WalletConnect 2.0. Without WalletConnect, your wallet cannot connect to any external dApp — severely limiting its utility.",
+          "For a custom wallet app that users will use to interact with dApps: integrate WalletConnect (Reown WalletKit, the wallet-side SDK; Reown is the September 2024 rebrand of WalletConnect Inc.). Without WalletConnect, your wallet cannot connect to any external dApp — severely limiting its utility.",
       },
     ],
 
@@ -3256,7 +3436,7 @@ myth analyze src/MyToken.sol`,
       },
       {
         type: "paragraph",
-        text: "Deploy to mainnet. Distribute to team (locked vesting contract), investors (separate vesting contracts per investor with their specific terms), treasury (Gnosis Safe multi-sig), and community allocation (airdrop or sale).",
+        text: "Deploy to mainnet. Distribute to team (locked vesting contract), investors (separate vesting contracts per investor with their specific terms), treasury (Safe multi-sig), and community allocation (airdrop or sale).",
       },
       {
         type: "heading",
@@ -3292,7 +3472,7 @@ myth analyze src/MyToken.sol`,
     cta: {
       title: "Ready to Launch Your Token?",
       description:
-        "Get expert guidance on launching your token with SEC-compliant structure.",
+        "Get expert guidance on launching your token, with the legal structure set by your securities counsel.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Token Launch Checklist",
     },
@@ -3321,7 +3501,7 @@ myth analyze src/MyToken.sol`,
     credibility: [
       "Full-stack Web3 architecture",
       "The Graph integration",
-      "WalletConnect v2",
+      "WalletConnect (Reown AppKit)",
       "12-32 week timeline",
     ],
 
@@ -3368,7 +3548,7 @@ myth analyze src/MyToken.sol`,
       },
       {
         type: "paragraph",
-        text: "Step 4: Build the React front-end. Install wagmi, viem, WalletConnect v2. Set up providers and chain configuration. Build components that read from The Graph via GraphQL and write to contracts via wagmi hooks.",
+        text: "Step 4: Build the React front-end. Install wagmi, viem and WalletConnect (Reown AppKit). Set up providers and chain configuration. Build components that read from The Graph via GraphQL and write to contracts via wagmi hooks.",
       },
       {
         type: "paragraph",
@@ -3391,7 +3571,7 @@ myth analyze src/MyToken.sol`,
           "Wallet onboarding: Magic Link or Privy (social login)",
           "Node provider: Alchemy + Infura (fallback)",
           "Monitoring: Tenderly",
-          "Admin: Gnosis Safe multi-sig",
+          "Admin: Safe multi-sig",
         ],
       },
     ],
@@ -4143,7 +4323,7 @@ myth analyze src/MyToken.sol`,
       },
       {
         type: "paragraph",
-        text: "Set up on-chain monitoring: Tenderly or OpenZeppelin Defender for real-time transaction monitoring and alert conditions. Configure alerts for unusual activity patterns, admin function calls, and state changes above threshold values.",
+        text: "Set up on-chain monitoring: Tenderly or the open-source OpenZeppelin Monitor (OpenZeppelin retired its hosted Defender service on 1 July 2026) for real-time transaction monitoring and alert conditions. Configure alerts for unusual activity patterns, admin function calls, and state changes above threshold values.",
       },
       {
         type: "heading",
@@ -4627,7 +4807,7 @@ myth analyze src/MyToken.sol`,
     cta: {
       title: "Ready to Tokenize Your Real Estate?",
       description:
-        "Get expert guidance on tokenizing real estate with SEC-compliant structure.",
+        "Get expert guidance on tokenizing real estate, with an offering structure set by your securities counsel.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Real Estate Tokenization Guide",
     },
@@ -4764,306 +4944,9 @@ myth analyze src/MyToken.sol`,
     cta: {
       title: "Ready to Start Your Crypto Exchange?",
       description:
-        "Get expert guidance on building a US-compliant crypto exchange.",
+        "Get expert guidance on building a crypto exchange designed to support US registration, licensing and AML requirements.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Exchange Startup Guide",
-    },
-  },
-  {
-    id: 29,
-    slug: "how-to-accept-crypto-payments",
-    title:
-      "How to Accept Crypto Payments in 2025 — US Business Guide",
-    excerpt:
-      "A complete guide to accepting crypto payments for US businesses — setup, settlement, and compliance across three approaches.",
-    category: "How-To Guide",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "12 min read",
-    image: "/assets/how-to-accept-crypto.webp",
-
-    hero: {
-      badge: "HOW-TO",
-      title:
-        "How to Accept Crypto Payments for Your Business — Setup, Settlement, and Compliance",
-      description:
-        "Accepting cryptocurrency payments reduces processing fees, eliminates chargebacks, and opens your business to 420 million crypto users globally. Here is the complete setup guide for a US business — from payment method selection to accounting integration.",
-    },
-
-    credibility: [
-      "Three approach comparison",
-      "Tax compliance covered",
-      "FinCEN assessment",
-      "Volume-based recommendations",
-    ],
-
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Accepting crypto payments offers three approaches: Third-party processor (BitPay, Coinbase Commerce — 1-3 days, 1-2% fee), Custom payment gateway (6-14 weeks, $15,000–$80,000, under 0.5% fees), and Self-hosted QR code (immediate, 0% fee, manual processing). Start with USDC and BTC — cover 80%+ of business crypto payment use cases. Auto-convert to USD to eliminate volatility risk.",
-      },
-      {
-        type: "heading",
-        text: "Step 1: Choose Your Payment Approach",
-      },
-      {
-        type: "paragraph",
-        text: "Option A: Third-party processor (BitPay, Coinbase Commerce, NOWPayments)",
-      },
-      {
-        type: "paragraph",
-        text: "Time to implement: 1–3 days. Cost: 1–2% per transaction. Suitable for: small businesses with low transaction volume. Limitation: you do not own the infrastructure, you share fees, and customization is limited.",
-      },
-      {
-        type: "paragraph",
-        text: "Option B: Custom payment gateway",
-      },
-      {
-        type: "paragraph",
-        text: "Time to implement: 6–14 weeks. Cost: $15,000–$80,000 one-time. Suitable for: businesses with significant transaction volume or unique payment flow requirements. Advantage: lower ongoing fees (under 0.5%), full customization, complete IP ownership.",
-      },
-      {
-        type: "heading",
-        text: "Step 2: Select Which Cryptocurrencies to Accept",
-      },
-      {
-        type: "paragraph",
-        text: "For most US businesses:",
-      },
-      {
-        type: "list",
-        items: [
-          "USDC (USD Coin): dollar-pegged stablecoin — no volatility risk. Recommended for B2B and professional services.",
-          "Bitcoin (BTC): largest user base, highest liquidity. Accept with instant conversion to eliminate price risk.",
-          "Ethereum (ETH): second-largest user base, widely held.",
-          "USDT (Tether): highest global stablecoin volume. Note: less transparent reserves than USDC; assess risk for your use case.",
-        ],
-      },
-      {
-        type: "paragraph",
-        text: "Recommendation: Start with USDC and BTC. These cover 80%+ of business crypto payment use cases with minimal operational complexity.",
-      },
-      {
-        type: "heading",
-        text: "Step 3: Configure Settlement Currency",
-      },
-      {
-        type: "paragraph",
-        text: "Do not hold cryptocurrency unless your treasury policy explicitly permits it. Configure your payment processor or gateway to auto-convert received crypto to USD on receipt. This eliminates price volatility exposure entirely. The conversion happens in seconds using a DEX or centralized exchange API.",
-      },
-      {
-        type: "heading",
-        text: "Step 4: Integrate With Your Checkout",
-      },
-      {
-        type: "paragraph",
-        text: "E-commerce (WooCommerce, Shopify): Plugin-based integration. BitPay, Coinbase Commerce, and most custom gateways provide plugins. Install, configure API keys, select accepted currencies, set price display to local currency.",
-      },
-      {
-        type: "paragraph",
-        text: "Custom checkout: Embed a payment widget or redirect to a hosted payment page. The gateway generates a unique payment address per invoice with a QR code. Customer scans, pays, and your system is notified via webhook.",
-      },
-      {
-        type: "paragraph",
-        text: "B2B invoicing: Add a crypto payment option to your invoice template. Include a QR code, the payment address, and the USDC or BTC amount equivalent to the invoice total at a locked exchange rate for 15 minutes.",
-      },
-      {
-        type: "heading",
-        text: "Step 5: Tax and Accounting Configuration",
-      },
-      {
-        type: "paragraph",
-        text: "For US businesses, receiving cryptocurrency as payment is a taxable event for the payor — not for your business. Your business receives USD equivalent (after auto-conversion), which is recorded as ordinary income. No special accounting treatment required if you auto-convert to fiat immediately.",
-      },
-      {
-        type: "paragraph",
-        text: "If you hold cryptocurrency received as payment without immediate conversion: the IRS classifies crypto as property. Any subsequent sale at a price different from receipt-date value generates capital gain or loss. Configure your accounting software (QuickBooks, Xero, NetSuite) to record crypto receipt date and USD FMV.",
-      },
-      {
-        type: "heading",
-        text: "Step 6: FinCEN Assessment",
-      },
-      {
-        type: "paragraph",
-        text: "A business accepting crypto as payment for goods and services — without holding or transmitting crypto on behalf of others — is generally not classified as a Money Services Business under FinCEN rules. If your business provides crypto conversion or transmission services to others, different rules apply. If transaction volumes are significant and your business model resembles money transmission, consult legal counsel.",
-      },
-    ],
-
-    faqs: [
-      {
-        question:
-          "What happens if a customer sends too little or too much cryptocurrency?",
-        answer:
-          "A correctly built payment system handles both automatically: partial payment → invoice remains open, customer is notified of remaining balance. Overpayment → refund the excess to the original address. Configure these edge cases before launch — they will occur.",
-      },
-      {
-        question: "How do we handle crypto refunds?",
-        answer:
-          "Crypto payments are irreversible — you initiate a refund by sending a new outbound payment to the customer's address. Refund policies should specify the refund currency (original crypto or USDC at refund-date rate) and processing timeline.",
-      },
-      {
-        question: "Do we need to display prices in crypto?",
-        answer:
-          "No. Display prices in USD. Generate the crypto equivalent amount at a locked exchange rate when the customer selects crypto as payment. The 15-minute lock period gives the customer time to complete the transaction at a predictable cost.",
-      },
-    ],
-
-    cta: {
-      title: "Ready to Accept Crypto Payments?",
-      description:
-        "Get expert guidance on setting up crypto payment acceptance for your business.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the Crypto Payments Guide",
-    },
-  },
-  {
-    id: 30,
-    slug: "how-to-create-dao",
-    title:
-      "How to Create a DAO — Technical and Governance Guide",
-    excerpt:
-      "A complete guide to creating a DAO — technical architecture, legal structure, governance token design, and smart contract implementation.",
-    category: "How-To Guide",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "14 min read",
-    image: "/assets/how-to-create-dao.webp",
-
-    hero: {
-      badge: "HOW-TO",
-      title:
-        "How to Create a DAO — Technical Architecture, Legal Structure, and Governance Design",
-      description:
-        "A DAO is not a Discord server with a governance token. It is an economic entity with on-chain decision-making authority and a treasury. Here is how to build one that works — technically and legally — in the US regulatory environment.",
-    },
-
-    credibility: [
-      "Technical architecture",
-      "Legal structure guidance",
-      "Governance token design",
-      "Cost breakdown: $50,000–$110,000",
-    ],
-
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Creating a DAO requires 5 steps: Define what the DAO actually controls, Design the governance token (15-25% core team, 40-60% treasury, 4-year vesting), Choose a governance framework (Governor Bravo, Snapshot, or OpenZeppelin Governor), Build the smart contract suite (Governance token + Governor + TimelockController + Treasury), and Establish legal structure (Wyoming DAO LLC, Cayman Foundation, or Marshall Islands DAO LLC). Smart contract suite cost: $50,000–$110,000 including audit.",
-      },
-      {
-        type: "heading",
-        text: "Step 1: Define What the DAO Actually Controls",
-      },
-      {
-        type: "paragraph",
-        text: "The fundamental question: what decisions does the DAO make, and what assets or protocol parameters does it control? A DAO that controls nothing is a governance theater. A DAO that controls a $50M treasury with a 1% quorum requirement is a governance attack target.",
-      },
-      {
-        type: "paragraph",
-        text: "Define: what protocol parameters can be changed by governance vote (fee rates, collateral factors, emission rates)? What treasury actions require a vote (grant allocations, investment decisions)? What requires unanimous or supermajority consent (code upgrades, emergency pauses)?",
-      },
-      {
-        type: "heading",
-        text: "Step 2: Design the Governance Token",
-      },
-      {
-        type: "paragraph",
-        text: "Token distribution determines governance power. Common distributions:",
-      },
-      {
-        type: "list",
-        items: [
-          "Core team / founders: 15–25% (with 4-year vesting, 1-year cliff)",
-          "Investors: 10–20% (with vesting)",
-          "Protocol treasury / DAO: 40–60% (for grants, liquidity mining, future emissions)",
-          "Community / airdrop: 10–20%",
-        ],
-      },
-      {
-        type: "paragraph",
-        text: "The critical risk: if the core team holds >33% of voting power, the DAO is not decentralized — it is centralized governance with a decentralized aesthetic. Design the distribution to ensure no single party can block or force governance outcomes.",
-      },
-      {
-        type: "heading",
-        text: "Step 3: Choose a Governance Framework",
-      },
-      {
-        type: "paragraph",
-        text: "Governor Bravo (Compound-style): On-chain governance with proposal, voting, timelock, and execution. Well-audited, widely forked, trusted by institutional participants. Suitable for most DeFi protocols and DAOs.",
-      },
-      {
-        type: "paragraph",
-        text: "Snapshot (off-chain): Gasless voting using token balances at a snapshot block. Cheaper, more accessible, but not trustlessly on-chain — a multisig executes approved proposals. Suitable for early-stage DAOs or for signaling votes before formal on-chain governance.",
-      },
-      {
-        type: "paragraph",
-        text: "OpenZeppelin Governor: Flexible, audited Governor implementation with pluggable vote counting, quorum, and timelock. Our recommended starting point for new DAOs.",
-      },
-      {
-        type: "heading",
-        text: "Step 4: Build the Smart Contract Suite",
-      },
-      {
-        type: "paragraph",
-        text: "Governance token contract: ERC-20 with vote delegation (OpenZeppelin's ERC20Votes extension).",
-      },
-      {
-        type: "paragraph",
-        text: "Governor contract: Proposal creation, voting period, quorum enforcement, and execution logic.",
-      },
-      {
-        type: "paragraph",
-        text: "TimelockController: Mandatory time delay between vote passing and execution — gives the community time to exit if a malicious proposal passes. Minimum 48 hours for non-emergency actions; 1–7 days for most protocols.",
-      },
-      {
-        type: "paragraph",
-        text: "Treasury: Multi-sig or DAO-governed treasury holding protocol assets. OpenZeppelin's Governor includes built-in treasury management.",
-      },
-      {
-        type: "heading",
-        text: "Step 5: Legal Structure",
-      },
-      {
-        type: "paragraph",
-        text: "A DAO without a legal wrapper is an unincorporated association in most US states — meaning members may have unlimited personal liability for the DAO's obligations. Options:",
-      },
-      {
-        type: "list",
-        items: [
-          "Wyoming DAO LLC: Wyoming passed DAO LLC legislation in 2021 — DAOs can register as LLCs with liability protection. Requires at least one member.",
-          "Cayman Foundation: Common for DeFi protocols — provides legal personality and limits member liability.",
-          "Marshall Islands DAO LLC: Similar to Wyoming, popular for decentralized protocols.",
-        ],
-      },
-      {
-        type: "paragraph",
-        text: "Legal counsel is required for DAO legal structuring. The tax treatment of DAO treasury income and token distributions is also legally complex.",
-      },
-    ],
-
-    faqs: [
-      {
-        question: "What quorum is appropriate for a DAO?",
-        answer:
-          "Low quorum (1–4%) is accessible but susceptible to governance attacks by large holders voting while most token holders are inactive. High quorum (10%+) risks proposal gridlock. Most established DAOs use 4–6% quorum with Snapshot-based signaling for pre-vote temperature checks.",
-      },
-      {
-        question: "How do we prevent governance attacks?",
-        answer:
-          "Timelock delay (gives time to detect malicious proposals before execution), quorum requirements (attacks require significant token acquisition), vote delegation (allows passive holders to delegate to active community members), and guardian veto (emergency cancel for clearly malicious proposals, removed once governance is established).",
-      },
-      {
-        question: "What does a DAO smart contract suite cost?",
-        answer:
-          "Governance token + Governor contract + TimelockController + treasury: $50,000–$110,000 including audit.",
-      },
-    ],
-
-    cta: {
-      title: "Ready to Create Your DAO?",
-      description:
-        "Get expert guidance on structuring, launching, and governing your DAO.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the DAO Creation Guide",
     },
   },
   {
@@ -5159,7 +5042,7 @@ myth analyze src/MyToken.sol`,
       },
       {
         type: "paragraph",
-        text: "Mobile (non-custodial): React Native (cross-platform iOS/Android) with WalletConnect 2.0 for dApp connectivity. Native modules for secure enclave access. Ethers.js or viem for Ethereum, @solana/web3.js for Solana.",
+        text: "Mobile (non-custodial): React Native (cross-platform iOS/Android) with WalletConnect (Reown WalletKit) for dApp connectivity. Native modules for secure enclave access. Ethers.js or viem for Ethereum, @solana/web3.js for Solana.",
       },
       {
         type: "paragraph",
@@ -5458,7 +5341,7 @@ myth analyze src/MyToken.sol`,
     cta: {
       title: "Ready to Launch Your Token?",
       description:
-        "Get expert guidance on launching your token with SEC-compliant structure.",
+        "Get expert guidance on launching your token, with the legal structure set by your securities counsel.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Token Launch Checklist",
     },
@@ -5538,7 +5421,7 @@ myth analyze src/MyToken.sol`,
       },
       {
         type: "paragraph",
-        text: "Wallet connection (WalletConnect 2.0 + wagmi hooks for EVM). Contract interaction via ethers.js or viem. The Graph integration for data queries. Wallet onboarding UX (non-MetaMask flow for mainstream users). Transaction confirmation UI. Error handling for every failure mode.",
+        text: "Wallet connection (WalletConnect (Reown AppKit) + wagmi hooks for EVM). Contract interaction via ethers.js or viem. The Graph integration for data queries. Wallet onboarding UX (non-MetaMask flow for mainstream users). Transaction confirmation UI. Error handling for every failure mode.",
       },
       {
         type: "paragraph",
@@ -6275,204 +6158,11 @@ mythril analyze src/LendingPool.sol --execution-timeout 900
     cta: {
       title: "Ready to Launch Your Token?",
       description:
-        "Get expert guidance on launching your token with SEC-compliant structure.",
+        "Get expert guidance on launching your token, with the legal structure set by your securities counsel.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Token Launch Checklist",
     },
     dateModified: "2026-12-01",
-  },
-  {
-    id: 39,
-    slug: "how-to-integrate-crypto-payment-gateway",
-    title:
-      "How to Integrate a Crypto Payment Gateway — Technical Guide",
-    excerpt:
-      "A complete technical guide to integrating crypto payments — three options by complexity: third-party processor, API integration, and full custom gateway.",
-    category: "How-To Guide",
-    author: "ClickMasters Team",
-    date: "2025-06-23",
-    readTime: "12 min read",
-    image: "/assets/how-to-accept-crypto.webp",
-
-    hero: {
-      badge: "HOW-TO",
-      title:
-        "How to Integrate a Crypto Payment Gateway — Three Options by Technical Complexity",
-      description:
-        "Adding crypto payment to your website takes 1–3 days with a third-party processor, or 5–8 weeks for a custom integration. Here is the complete technical guide for each option.",
-    },
-
-    credibility: [
-      "3 integration options",
-      "Code examples included",
-      "Cost and timeline analysis",
-      "Price volatility guidance",
-    ],
-
-    content: [
-      {
-        type: "featuredAnswer",
-        text: "Integrating crypto payments offers 3 options: Third-Party Processor (1-3 days, 0% dev cost, 1% fee — Coinbase Commerce, BitPay), API Integration (5-8 weeks, $15,000–$40,000 — custom checkout with webhooks), and Full Custom Gateway (8-14 weeks, $40,000–$80,000 — direct blockchain integration with HD wallet address management). Auto-conversion to USD eliminates price volatility risk. Break-even vs. custom: ~3 years at $1M/year volume.",
-      },
-      {
-        type: "heading",
-        text: "Option 1: Third-Party Processor (1–3 days, $0 dev cost)",
-      },
-      {
-        type: "paragraph",
-        text: "Coinbase Commerce or BitPay provides a hosted checkout page. You embed a payment button; customers pay with crypto; you receive USD in your bank account within 1–3 business days.",
-      },
-      {
-        type: "codeBlock",
-        language: "html",
-        code: `<!-- Coinbase Commerce button -->
-<script src="https://commerce.coinbase.com/v1/checkout.js?version=201807"></script>
-<button class="buy-with-crypto"
-  data-custom="Your-Order-ID"
-  data-code="YOUR-CHECKOUT-CODE">
-  Pay with Crypto
-</button>`,
-      },
-      {
-        type: "paragraph",
-        text: "Fee: 1% per transaction (Coinbase Commerce).",
-      },
-      {
-        type: "paragraph",
-        text: "Break-even vs. custom: At $1M/year in crypto payments, 1% = $10,000/year in fees. Custom integration (no ongoing fees) pays back in ~3 years.",
-      },
-      {
-        type: "heading",
-        text: "Option 2: API Integration (5–8 weeks, $15,000–$40,000)",
-      },
-      {
-        type: "paragraph",
-        text: "Build your own payment flow using crypto payment APIs:",
-      },
-      {
-        type: "codeBlock",
-        language: "javascript",
-        code: `// Create payment request (Coinbase Commerce API example)
-async function createPayment(orderId, amount, currency = 'USD') {
-    const response = await fetch('https://api.commerce.coinbase.com/charges', {
-        method: 'POST',
-        headers: {
-            'X-CC-Api-Key': process.env.COINBASE_COMMERCE_KEY,
-            'X-CC-Version': '2018-03-22',
-            'Content-Type': 'application/json'
-        },
-        body: JSON.stringify({
-            name: 'Order Payment',
-            description: 'Order ' + orderId,
-            local_price: { amount: amount.toFixed(2), currency },
-            pricing_type: 'fixed_price',
-            metadata: { orderId }
-        })
-    });
-    
-    const charge = await response.json();
-    return charge.data.hosted_url; // Redirect user to this URL
-}
-
-// Webhook handler for payment confirmation
-app.post('/webhooks/coinbase', express.raw({ type: 'application/json' }), (req, res) => {
-    const signature = req.headers['x-cc-webhook-signature'];
-    const payload = req.body.toString('utf8');
-    
-    // Verify webhook signature
-    const hmac = crypto.createHmac('sha256', process.env.COINBASE_WEBHOOK_SECRET);
-    const digest = hmac.update(payload).digest('hex');
-    
-    if (digest !== signature) {
-        return res.status(401).send('Invalid signature');
-    }
-    
-    const event = JSON.parse(payload);
-    
-    if (event.type === 'charge:confirmed') {
-        const orderId = event.data.metadata.orderId;
-        fulfillOrder(orderId); // Your order fulfillment logic
-    }
-    
-    res.status(200).send('OK');
-});`,
-      },
-      {
-        type: "heading",
-        text: "Option 3: Full Custom (8–14 weeks, $40,000–$80,000)",
-      },
-      {
-        type: "paragraph",
-        text: "Direct blockchain integration with your own wallet infrastructure:",
-      },
-      {
-        type: "codeBlock",
-        language: "javascript",
-        code: `// Generate unique deposit address per order using HD wallet
-const { ethers } = require('ethers');
-
-class PaymentAddressManager {
-    constructor(hdWalletMnemonic) {
-        this.wallet = ethers.HDNodeWallet.fromPhrase(hdWalletMnemonic);
-        this.provider = new ethers.JsonRpcProvider(process.env.RPC_URL);
-    }
-    
-    async generateDepositAddress(orderId) {
-        // Derive unique child address for each order
-        const orderIndex = await this.db.orders.getIndex(orderId);
-        const childWallet = this.wallet.derivePath(\`m/44'/60'/0'/0/\${orderIndex}\`);
-        
-        await this.db.depositAddresses.create({
-            orderId,
-            address: childWallet.address,
-            privateKey: childWallet.privateKey, // Encrypted at rest
-            createdAt: new Date(),
-            expiresAt: new Date(Date.now() + 3600000) // 1 hour expiry
-        });
-        
-        return childWallet.address;
-    }
-    
-    async monitorForPayment(address, expectedAmount) {
-        // Poll for incoming transactions
-        const filter = {
-            address: USDC_CONTRACT_ADDRESS,
-            topics: [
-                ethers.id('Transfer(address,address,uint256)'),
-                null,
-                ethers.zeroPadValue(address, 32)
-            ]
-        };
-        
-        return new Promise((resolve) => {
-            this.provider.on(filter, (log) => {
-                const amount = ethers.toBigInt(log.data);
-                if (amount >= BigInt(expectedAmount * 1e6)) { // USDC has 6 decimals
-                    resolve({ confirmed: true, txHash: log.transactionHash });
-                }
-            });
-        });
-    }
-}`,
-      },
-    ],
-
-    faqs: [
-      {
-        question:
-          "How do we handle crypto price volatility when accepting payments?",
-        answer:
-          "Auto-conversion to USD on receipt eliminates price risk. The customer pays with crypto; your payment processor or custom integration sells it immediately (within seconds) and credits you in USD. Your business is never exposed to crypto price movements.",
-      },
-    ],
-
-    cta: {
-      title: "Ready to Integrate Crypto Payments?",
-      description:
-        "Get expert guidance on setting up crypto payment acceptance for your business.",
-      primaryText: "Book a Free Strategy Call",
-      secondaryText: "Download the Crypto Payments Guide",
-    },
   },
   {
     id: 40,

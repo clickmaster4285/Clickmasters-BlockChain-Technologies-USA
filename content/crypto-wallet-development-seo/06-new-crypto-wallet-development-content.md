@@ -23,8 +23,8 @@ Every wallet we build gets the same core treatment:
 
 **[Discuss Your Wallet Architecture](/contact)** · [Compare custody models](#custodial-vs-non-custodial-wallet-development)
 
-- NDA before the first meeting
-- Fixed-price scope after discovery
+- You own the code, keys and accounts
+- Written scope and estimate
 - One accountable project lead
 - Support after launch
 
@@ -475,7 +475,7 @@ We build the technical side:
 
 | Stage | Purpose | Deliverables |
 |---|---|---|
-| 1. Discovery and requirements | Understand users, assets, regions, business model and constraints | Requirements document, risk register, fixed-price scope proposal |
+| 1. Discovery and requirements | Understand users, assets, regions, business model and constraints | Requirements document, risk register, written scope and estimate |
 | 2. Custody model and wallet architecture | Choose custodial, non-custodial, MPC, multisig, smart account or a hybrid | Architecture decision record, key-management design |
 | 3. Security and threat modeling | Identify assets, attackers and failure scenarios before code exists | Threat model, security requirements, recovery design |
 | 4. Blockchain and network selection | Confirm networks, assets and token standards | Network matrix with derivation paths, fee models and confirmation policies |
@@ -501,7 +501,7 @@ The cost of crypto wallet development depends far more on the custody model and 
 - **Security assurance:** depth of testing, independent audits and penetration testing.
 - **Third-party services:** custody platforms, embedded wallet providers, RPC and indexing, with their own usage fees.
 
-After discovery, you receive a fixed-price scope for the agreed work. For indicative ranges by wallet type, see our [crypto wallet development cost guide](/cost/crypto-wallet-development-cost). **[CONFIRM: reconcile the figures in the cost guide with any figures shown on this page before publishing ranges]**
+After discovery, you receive a written scope and estimate for the agreed work. For indicative ranges by wallet type, see our [crypto wallet development cost guide](/cost/crypto-wallet-development-cost). **[CONFIRM: reconcile the figures in the cost guide with any figures shown on this page before publishing ranges]**
 
 ---
 
@@ -512,7 +512,7 @@ After discovery, you receive a fixed-price scope for the agreed work. For indica
 - **Experience across the wallet stack.** Our related work spans [hardware wallet integration](/service/hardware-wallet-integration), [biometric and passkey authentication](/service/biometric-wallet-authentication), [social recovery](/service/social-recovery-wallet), [institutional MPC custody integration](/partners/blockchain-partner-fireblocks), [cold storage operations](/service/crypto-exchange-cold-storage) and [push notifications](/service/crypto-wallet-push-notifications).
 - **Your keys, your code.** You own the source code and the key infrastructure. We document key ceremonies, recovery procedures and vendor dependencies, so you can change providers or take operations in-house without migrating user funds under pressure.
 - **Honest security.** We explain what each control does and doesn't protect, separate internal review from independent audits, and never promise invulnerability.
-- **Clear engagement terms.** NDA before the first meeting, fixed-price scope after discovery, one accountable project lead, and support after launch.
+- **Clear engagement terms.** A written scope and estimate after discovery, one accountable project lead, and support after launch.
 
 **[CONFIRM: add verifiable proof if available, such as wallet case studies, client testimonials, review-platform profiles, or the nature of the Fireblocks relationship. Do not publish unverified counts or claims.]**
 
@@ -556,7 +556,7 @@ It depends mainly on:
 - compliance integrations
 - the level of security assurance required
 
-We provide a fixed-price scope after discovery. Our [cost guide](/cost/crypto-wallet-development-cost) shows indicative ranges by wallet type.
+We provide a written scope and estimate after discovery. Our [cost guide](/cost/crypto-wallet-development-cost) shows indicative ranges by wallet type.
 
 ### 8. How long does it take to develop a crypto wallet?
 - A focused, single-chain non-custodial wallet takes considerably less time than a multi-chain wallet with smart accounts.
@@ -631,7 +631,6 @@ In a free 30-minute strategy call, we'll walk through the architecture options, 
 
 **[Book a Free Wallet Strategy Call](/contact)**
 
-*NDA available before the first meeting.*
 
 <!--
 Author / technical reviewer: [CONFIRM name and role]

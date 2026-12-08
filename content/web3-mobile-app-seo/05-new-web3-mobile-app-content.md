@@ -23,7 +23,7 @@ ClickMasters builds iOS and Android apps where a wallet is how people sign in an
 
 **[Book a Free Strategy Call]** **[Get a Project Estimate]**
 
-*Free 30-minute call. We sign an NDA before the first meeting.*
+*Free 30-minute call.*
 
 > - **What we build:** iOS and Android apps with wallet onboarding, readable transaction signing, smart contract calls, multi-chain RPC, indexing, notifications, and protected backend services.
 > - **Who it is for:** teams that need a mobile product to hold, trade, or interact with digital assets without exposing users to an unclear signing flow or fragile wallet integration.
@@ -288,7 +288,7 @@ Plenty of Web3 apps work perfectly and still get rejected. We plan for store pol
 
 - **Regulation beyond the stores:** if your company holds user funds or runs an exchange, it may need licences or registration, such as MiCA authorization in the EU or money transmission rules in the US. KYC/AML checks for fiat on-ramps are usually handled by the on-ramp provider. We design the custody model with your legal counsel; we are engineers, not lawyers.
 
-These rules affect product decisions: whether you are custodial or non-custodial, where purchase buttons go, what token ownership is allowed to do, and which countries you launch in. We flag the issues early and design compliant alternatives. Final approval is always Apple's and Google's decision, so we never promise it.
+These rules affect product decisions: whether you are custodial or non-custodial, where purchase buttons go, what token ownership is allowed to do, and which countries you launch in. We flag the issues early and design alternatives that fit the store rules. Final approval is always Apple's and Google's decision, so we never promise it.
 
 ---
 
@@ -325,7 +325,7 @@ These rules affect product decisions: whether you are custodial or non-custodial
 
 ### 1. Discovery and Architecture (typically 1–2 weeks)
 
-We define your users, the on-chain vs off-chain split, the wallet model, target networks, store-policy risks and the framework choice. **You receive:** an architecture document, a wallet and custody recommendation, a fixed-price scope and a delivery plan.
+We define your users, the on-chain vs off-chain split, the wallet model, target networks, store-policy risks and the framework choice. **You receive:** an architecture document, a wallet and custody recommendation, a written scope and estimate, and a delivery plan.
 
 ### 2. UX and Interface Design
 
@@ -353,7 +353,7 @@ This stage covers:
 
 We prepare store listings, privacy declarations and the financial-features forms, then support you through review. After launch we monitor transactions and infrastructure, update wallet SDKs as they change, and plan app releases alongside any contract upgrades.
 
-*Every engagement has one accountable project lead, and core deliverables are scoped at a fixed price after discovery. We don't use open-ended hourly billing.*
+*Every engagement has one accountable project lead, and you get a written scope and estimate after discovery.*
 
 ---
 
@@ -410,7 +410,7 @@ Some costs sit outside the development budget, and we itemize each one in your p
 
 **We plan for store review from the start.** Apple and Google policy is a discovery item, not a surprise at submission.
 
-**Commercial terms are clear.** You get a free strategy call, an NDA before the first meeting, fixed-price scoping after discovery, and one accountable project lead.
+**Commercial terms are clear.** You get a free strategy call, a written scope and estimate after discovery, and one accountable project lead.
 
 **We support the app after launch.** Wallet SDKs, chain upgrades and store policies keep changing. We keep your app current and plan contract upgrades and mobile releases together.
 
@@ -447,7 +447,7 @@ React Native usually wins for Web3 because it has the widest choice of wallet, e
 
 ### How much does it cost to build a Web3 mobile app?
 
-Based on ClickMasters' published cost guides, adding wallet connection to an existing app typically starts around $17,000. A full iOS and Android app for a Web3 product typically costs $60,000–$140,000, and a multi-chain non-custodial wallet can reach $165,000. Audits and third-party service fees are extra. A discovery phase produces a fixed-price quote for your scope.
+Based on ClickMasters' published cost guides, adding wallet connection to an existing app typically starts around $17,000. A full iOS and Android app for a Web3 product typically costs $60,000–$140,000, and a multi-chain non-custodial wallet can reach $165,000. Audits and third-party service fees are extra. A discovery phase produces a written scope and estimate for your build.
 
 ### How long does it take to build a Web3 mobile app?
 
@@ -477,11 +477,11 @@ We offer ongoing support: monitoring transactions and infrastructure, updating w
 
 ## Plan Your Web3 Mobile App with Engineers Who Build Both Sides
 
-Bring your idea, an existing app or a half-finished dApp. In a free 30-minute strategy call we'll talk through your wallet model, target chains, framework choice and store-policy risks. You'll get a clear recommendation and, after discovery, a fixed-price scope.
+Bring your idea, an existing app or a half-finished dApp. In a free 30-minute strategy call we'll talk through your wallet model, target chains, framework choice and store-policy risks. You'll get a clear recommendation and, after discovery, a written scope and estimate.
 
 **[Book a Free Strategy Call]** **[Email sales@clickmastersblockchaintechnologies.com]**
 
-*NDA available before the first meeting. No commitment required.*
+*No commitment required.*
 
 ---
 

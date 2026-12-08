@@ -118,7 +118,7 @@ Figures as reported by the client. Holders at 90 days were fewer than airdrop re
 
 - [How to launch a token](/howto/how-to-launch-a-token): the steps from tokenomics to listing.
 - [DAO governance design](/process/dao-governance-design): how we choose quorum, thresholds and timelocks.
-- [Token economics simulator](/calculators/tools-token-economics-simulator): model supply, vesting and sell pressure.
+- [Token economics simulator](/calculators/token-economics-simulator): model supply, vesting and sell pressure.
 - [GameFi tokenomics case study](/case-studies/case-study-gamefi-tokenomics-bear-market): a dual-token model stress-tested for a 70% price drop.
 - [Smart contract development](/service/smart-contract-development): token, vesting and governance contracts.
 - [All case studies](/case-studies)

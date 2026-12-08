@@ -22,7 +22,7 @@ Some teams arrive with a whitepaper. Others have an existing app and want to add
 
 **[Book a Free Strategy Call](/contact)** · [See how we price Web3 projects](/cost/web3-development-cost)
 
-<small>Free 30-minute call. NDA signed before the first meeting if you need one.</small>
+<small>Free 30-minute call.</small>
 
 [IMAGE: Hero illustration. A layered diagram of a dApp (interface → wallet → contracts → chain), not stock "blockchain cubes".]
 
@@ -304,7 +304,7 @@ We test whether blockchain genuinely helps. Then we compare candidate networks o
 ### 3. Architecture and UX Design
 
 We document the contract architecture: roles, upgrade and pause controls, and how assets flow. We also specify the off-chain services and indexing approach, and design the user journey through wallet connection, signing and transaction states.
-**You receive:** an architecture document, a threat model, UX flows, and a fixed-price scope for the core build. You won't get open-ended hourly billing on core deliverables.
+**You receive:** an architecture document, a threat model, UX flows, and a written scope and estimate for the core build.
 
 ### 4. Smart Contract and Application Development
 
@@ -403,7 +403,7 @@ We build with actively maintained tools (Foundry, Hardhat, viem, wagmi, OpenZepp
 Testing, review and audit preparation are built into the schedule. They aren't sold as an add-on at the end.
 
 **Clear scope before commitment.**
-Discovery ends with an architecture document, a threat model and a fixed-price scope for core deliverables, so you know what you're buying before development starts.
+Discovery ends with an architecture document, a threat model and a written scope and estimate for core deliverables, so you know what you're buying before development starts.
 
 **One accountable team.**
 You work with the same project lead from discovery through launch and post-launch support.
@@ -422,7 +422,7 @@ Web3 products need monitoring, dependency updates and planned upgrades. We stay 
 
 Browse all [blockchain case studies](/case-studies).
 
-**How we work with you.** You'll work with an engineering-first team of blockchain engineers and architects, not generalist developers learning Solidity on your project. We'll sign an NDA before the first meeting if you need one. You'll get direct access to the engineers building your product, and written documentation at every stage, from the discovery report through to the launch runbook.
+**How we work with you.** You'll work with an engineering-first team of blockchain engineers and architects, not generalist developers learning Solidity on your project. If you need confidentiality terms in place before sharing sensitive details, tell us when you get in touch and we'll agree them before you send anything. You'll get direct access to the engineers building your product, and written documentation at every stage, from the discovery report through to the launch runbook.
 
 Need extra capacity on your own team instead of a full project? You can also [hire dedicated Web3 developers](/hire/hire-web3-developer).
 

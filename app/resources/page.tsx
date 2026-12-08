@@ -7,7 +7,7 @@ import SectionIndex from "@/components/SectionIndex";
 import BackToTop from "@/components/ui/BackToTop";
 import ResourceLibrary from "@/components/resources/ResourceLibrary";
 import ResourceCTA from "@/components/resources/ResourceCTA";
-import { createMetadata } from "@/config/metadata";
+import { HubCTA, HUB_PAGE_CLASS } from "@/components/hub/HubHero";
 import { getPageHref, resolveListingCategory } from "@/lib/pagination";
 
 import {
@@ -78,10 +78,10 @@ export default async function ResourcesPage({
   );
 
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className={HUB_PAGE_CLASS}>
       <Navbar />
 
-      <main className="overflow-hidden bg-gradient-to-b from-bg-base via-surface/40 to-bg-base">
+      <main>
         <ResourceLibrary
           resources={resourceCards}
           categories={categories}
@@ -91,9 +91,17 @@ export default async function ResourcesPage({
         />
 
         <ResourceCTA />
-        <div className="site-container px-4 sm:px-6">
-          <KeywordSupplement path="/resources" schema className="mx-auto mt-16 max-w-5xl" />
-        </div>
+
+        <section className="border-t border-slate-200 py-14 lg:py-20">
+          <div className="site-container px-6">
+            <KeywordSupplement
+              path="/resources"
+              schema
+              className="mx-auto max-w-5xl"
+            />
+            <HubCTA className="mt-12" />
+          </div>
+        </section>
       </main>
 
       <SectionIndex type="resources" noun="resources" />

@@ -31,7 +31,7 @@ export const listicles = [
     content: [
       {
         type: "featuredAnswer",
-        text: "The best blockchain for NFT projects depends on use case: Ethereum L1 for high-value art and PFP collections, Polygon PoS for gaming items and mass-market NFTs, Immutable X for gaming-specific NFTs, Solana for high-speed low-cost minting, Arbitrum for NFT+DeFi integration, and Hyperledger Fabric for private enterprise NFT programs. For high-value pieces, Ethereum's prestige justifies gas costs; for consumer applications under $200, consider L2 solutions.",
+        text: "The best blockchain for NFT projects depends on use case: Ethereum L1 for high-value art and PFP collections, Polygon PoS for gaming items and mass-market NFTs, Immutable zkEVM for gaming-specific NFTs, Solana for high-speed low-cost minting, Arbitrum for NFT+DeFi integration, and Hyperledger Fabric for private enterprise NFT programs. For high-value pieces, Ethereum's prestige justifies gas costs; for consumer applications under $200, consider L2 solutions.",
       },
       {
         type: "heading",
@@ -853,13 +853,13 @@ export const listicles = [
       "Law firm partnership model",
       "4 common scenarios",
       "Referral terms included",
-      "NDA available",
+      "Client owns code, keys and accounts",
     ],
 
     content: [
       {
         type: "featuredAnswer",
-        text: "Our law firm partnership model provides technical delivery for your clients: tokenization (Regulation D SPV + ERC-20 token + investor platform), DAO legal structure (Wyoming DAO LLC + OpenZeppelin Governor + Gnosis Safe treasury), token securities counsel support (technical documentation for SEC responses), and smart contract review for litigation (technical expert opinions). Standard referral arrangement: 10% of project revenue for referring firms.",
+        text: "Our law firm partnership model provides technical delivery for your clients: tokenization (Regulation D SPV + ERC-20 token + investor platform), DAO legal structure (Wyoming DAO LLC + OpenZeppelin Governor + Safe treasury), token securities counsel support (technical documentation for SEC responses), and smart contract review for litigation (technical expert opinions). Standard referral arrangement: 10% of project revenue for referring firms.",
       },
       {
         type: "heading",
@@ -891,7 +891,7 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "You form the Wyoming DAO LLC and draft the operating agreement. We build the OpenZeppelin Governor contract + TimelockController + Gnosis Safe treasury. We ensure on-chain governance parameters are consistent with the operating agreement voting provisions.",
+        text: "You form the Wyoming DAO LLC and draft the operating agreement. We build the OpenZeppelin Governor contract + TimelockController + Safe treasury. We ensure on-chain governance parameters are consistent with the operating agreement voting provisions.",
       },
       {
         type: "heading",
@@ -919,7 +919,7 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "NDA available for execution before discussing specific client matters.",
+        text: "If you need confidentiality terms in place before discussing specific client matters, say so when you get in touch and we'll agree them before you share anything.",
       },
     ],
 
@@ -1404,11 +1404,11 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "Founded 2014. 1,000+ projects delivered across finance, real estate, and enterprise. US market focus (FinCEN/SEC compliance architecture on every regulated build). Mandatory independent audit on every smart contract deployment. Fixed-scope proposals — specification before development.",
+        text: "Founded 2014. 1,000+ projects delivered across finance, real estate, and enterprise. US market focus (FinCEN/SEC compliance architecture on every regulated build). Mandatory independent audit on every smart contract deployment. Written scope and estimate — specification before development.",
       },
       {
         type: "paragraph",
-        text: "We are not the cheapest option. We are the option that produces audited, production-ready systems that work in the US regulatory environment. NDA signed before the first call.",
+        text: "We are not the cheapest option. We are the option that produces audited, production-ready systems that work in the US regulatory environment.",
       },
       {
         type: "heading",
@@ -3787,7 +3787,7 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "Multi-sig governance: 3-of-5 Gnosis Safe holds all admin keys. Decisions made by founders. Transparent: publicly announce all significant decisions before making them. Community forum for discussion (Discourse or Commonwealth).",
+        text: "Multi-sig governance: 3-of-5 Safe (formerly Gnosis Safe) holds all admin keys. Decisions made by founders. Transparent: publicly announce all significant decisions before making them. Community forum for discussion (Discourse or Commonwealth).",
       },
       {
         type: "paragraph",

@@ -19,8 +19,6 @@ We build on Ethereum and EVM-compatible networks in Solidity and Vyper, on Solan
 
 **[Book a smart contract scoping call]** · **[Send us your specification for a written estimate]**
 
-*NDA available before the first technical conversation.* **[VERIFY: confirm the NDA policy stated on the homepage is current.]**
-
 > - **What we build:** Solidity, Vyper, Rust, or Go contracts for tokens, DeFi, NFTs, governance, enterprise workflows, and smart accounts.
 > - **Who it is for:** teams deploying contracts that hold assets or enforce rules, or teams inheriting, extending, reviewing, or upgrading existing contract code.
 > - **Key trade-off:** code and assets become transparent and difficult to reverse after deployment, so the upgrade model, permissions, invariants, testing, and incident procedures must be specified early.
@@ -320,7 +318,7 @@ A deployed contract still needs operating.
 
 | Phase | What happens | What you receive |
 |---|---|---|
-| **1. Discovery** | Requirements workshops; on-chain versus off-chain decisions; chain and language selection | Written specification draft, scope and fixed estimate **[VERIFY: fixed-price quoting after discovery]** |
+| **1. Discovery** | Requirements workshops; on-chain versus off-chain decisions; chain and language selection | Written specification draft, scope and estimate |
 | **2. Architecture** | Contract structure, roles, upgrade strategy, invariants, threat model | Architecture document, admin powers table, invariant list |
 | **3. Build** | Implementation in short iterations with tests written alongside the code | Access to the code repository; demos on testnet |
 | **4. Test and harden** | Fuzz, invariant, fork and static analysis; internal peer review; gas review | Test suite and reports, coverage report, gas report |

@@ -25,8 +25,8 @@ const NEXT_STEPS = [
 ];
 
 const TRUST = [
-  "NDA before the first meeting",
-  "Fixed-price scope after discovery",
+  "You own the code, keys and accounts",
+  "Written scope and estimate after discovery",
   "One accountable project lead",
 ];
 

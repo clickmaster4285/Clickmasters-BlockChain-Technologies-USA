@@ -757,7 +757,7 @@ export default {
       alt: "Nine-stage DApp development process from discovery and UX planning to deployment, monitoring and maintenance",
       svg: () => {
         const steps = [
-          ["Discovery and requirements", "Requirements, risk list, fixed-price scope"],
+          ["Discovery and requirements", "Requirements, risk list, scope and estimate"],
           ["Product and UX planning", "User flows, wireframes, wallet plan, UX state map"],
           ["Blockchain and architecture selection", "Network recommendation, admin-powers table"],
           ["Smart contract development", "Contract source, test suite, gas reports", true],

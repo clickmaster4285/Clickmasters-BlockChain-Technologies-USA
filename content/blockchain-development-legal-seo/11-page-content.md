@@ -18,7 +18,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 - Building blockchain systems since 2014 [CONFIRM]
 - Evidence rules and bar opinions mapped
 - Hashes on-chain, client documents off-chain
-- Mutual NDA before the first call [CONFIRM]
+- You own the code, keys and accounts
 
 > - **What it is:** Blockchain development for legal services is the design and engineering of ledgers, smart contracts and integrations that let law firms, legal technology companies and legal departments record when a document existed and that it has not changed, track evidence and escrow conditions across parties, and run governance for entities such as DAO LLCs, within the evidence, ethics and entity rules that apply to them.
 > - **Who it is for:** law firm knowledge management, legal operations and IT teams, e-signature, notarization, contract management and e-discovery vendors, corporate legal departments, transaction and litigation teams, and DAO founders working with counsel.
@@ -32,7 +32,7 @@ This page is for teams that build or buy technology for legal work: law firms an
 
 The live version of this page described three uses: smart contract escrow, digital signatures with on-chain attestation and DAO legal structures, plus one FAQ. All stay and are rewritten below, with corrections. The claim that smart contract escrow cut a 21-day closing to 48 hours had no source and has been removed. Escrow is no longer described as "proven, in production" for M&A and litigation settlements: we found no public example, and in practice a licensed escrow holder or a lawyer's trust account still holds the money. And the description of Wyoming DAO LLCs is corrected: the articles and smart contracts govern the DAO, and membership can be defined by tokens but does not have to be.
 
-Courts, clerks and public records are covered on our page on [blockchain development for government](/industries/blockchain-development-government), and deed recording and real estate closings on our page on [blockchain development for real estate](/industries/blockchain-development-real-estate). Contract engineering is covered on our [smart contract development](/service/smart-contract-development) page and our [legal blockchain development services](/service/blockchain-development-legal) page. This page covers the legal use: what to build, for whom, under which rules.
+Courts, clerks and public records are covered on our page on [blockchain development for government](/industries/blockchain-development-government), and deed recording and real estate closings on our page on [blockchain development for real estate](/industries/blockchain-development-real-estate). Contract engineering is covered on our [smart contract development](/service/smart-contract-development) page page. This page covers the legal use: what to build, for whom, under which rules.
 
 Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a legal project the first deliverable is not a smart contract. It is a matter and rules map: which documents, parties and funds are involved, who holds keys and money, what must stay confidential, which evidence and ethics rules apply, and which outside counsel signs off. [CONFIRM: since 2014 and 1,000+ projects are approved positioning; no named legal client appears on the site]
 
@@ -247,7 +247,7 @@ Running costs are separate: ledger fees, node hosting, key management, security 
 
 - [Smart contract development](/service/smart-contract-development) for escrow, attestation and governance contracts.
 - [Smart contract audit process](/process/smart-contract-audit-process) for independent review before launch.
-- [DAO governance design](/process/dao-governance-design) and [DAO governance consultants](/service/hire-dao-governance-consultant) for governance models.
+- [DAO governance design](/process/dao-governance-design) for governance models.
 - [Asset tokenization legal structure](/process/asset-tokenization-legal-structure) for tokenized securities.
 - [Blockchain legal glossary](/templates/blockchain-legal-glossary) for terms used in agreements.
 - [Blockchain development for government](/industries/blockchain-development-government) for courts and public records.
@@ -308,11 +308,11 @@ Use a public chain when you need anyone, including an opposing party, to verify 
 
 ## Discuss Your Legal Blockchain Project
 
-Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Here is what happens next:
+Book a 30-minute call with a solution architect. Here is what happens next:
 
 1. We map your documents, parties, funds, keys and confidential data, and the evidence, ethics, escrow and entity rules that apply, with your counsel.
 2. We compare blockchain options with e-signature audit trails and timestamp services you already have, and test the weakest point, usually key control, escrow arrangements or confidentiality.
-3. You receive a fixed-scope proposal, or a written recommendation not to build.
+3. You receive a written scope and estimate, or a written recommendation not to build.
 
 **[Book a Free Strategy Call](/contact)** · [Request a legal project assessment](/contact)
 

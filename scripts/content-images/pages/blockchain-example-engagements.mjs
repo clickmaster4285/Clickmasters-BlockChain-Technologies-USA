@@ -35,7 +35,7 @@ export default {
     {
       file: "blockchain-engagement-phases-scoping-to-launch.webp",
       placement: 'H2 "What Every Engagement Includes"',
-      alt: "How a blockchain engagement runs: a 2–3 week scoping sprint ends in a fixed quote, the build runs in sprints with weekly testnet demos, contracts that hold value go to an independent audit, then a staged mainnet launch and ongoing support",
+      alt: "How a blockchain engagement runs: a 2–3 week scoping sprint ends in a written scope and estimate, the build runs in sprints with weekly testnet demos, contracts that hold value go to an independent audit, then a staged mainnet launch and ongoing support",
       svg: () =>
         frame({
           kicker: K,
@@ -43,7 +43,7 @@ export default {
           subtitle: "Every engagement follows the same six-phase process.",
           body: timeline(
             [
-              { kicker: "2–3 WEEKS", title: "Scoping sprint", sub: "Architecture, threat model, fixed quote", accent: true },
+              { kicker: "2–3 WEEKS", title: "Scoping sprint", sub: "Architecture, threat model, estimate", accent: true },
               { kicker: "SPRINTS", title: "Build and test", sub: "Weekly testnet demos, tests in CI" },
               { kicker: "BEFORE MAINNET", title: "Independent audit", sub: "Every finding fixed and re-checked" },
               { kicker: "LAUNCH", title: "Staged launch", sub: "Caps, monitoring, rollback plan" },
@@ -56,10 +56,10 @@ export default {
     {
       file: "blockchain-engagement-models-fixed-team-retainer.webp",
       placement: 'H2 "How Engagements Are Structured"',
-      alt: "Three blockchain engagement models: fixed-scope phases with a fixed quote per phase when the scope can be written down; a dedicated team on a monthly fee for products that keep changing; a retainer for operations, upgrades and monitoring after launch",
+      alt: "Three blockchain engagement models: a phased build with an estimate per phase when the scope can be written down; a dedicated team on a monthly fee for products that keep changing; a retainer for operations, upgrades and monitoring after launch",
       svg: () => {
         const cols = [
-          ["Fixed-scope phases", "When the scope can be written down: a token, an MVP, an integration", "Fixed quote per phase, agreed after discovery", C.amber],
+          ["Phased build", "When the scope can be written down: a token, an MVP, an integration", "An estimate per phase, agreed after discovery", C.amber],
           ["Dedicated team", "For a product that will keep changing after launch", "Monthly fee for an agreed team", C.blue],
           ["Retainer", "Operations, upgrades and monitoring after launch", "Monthly fee", C.green],
         ];
@@ -70,7 +70,7 @@ export default {
           body += box(x, 258, 460, 200, { title: "When it fits", sub: w, align: "left", titleSize: 20, subSize: 18, pad: 26, stroke: col, accent: i === 0 });
           body += box(x, 476, 460, 170, { title: "How it is priced", sub: p, align: "left", titleSize: 20, subSize: 18, pad: 26, stroke: col });
         });
-        body += text(80, 740, "Many clients start fixed-scope and move to a team or retainer after launch.", { size: 19, fill: C.muted, maxWidth: 1440 });
+        body += text(80, 740, "Many clients start with a phased build and move to a team or retainer after launch.", { size: 19, fill: C.muted, maxWidth: 1440 });
         return frame({ kicker: K, title: "Three engagement models", body });
       },
     },

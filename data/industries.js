@@ -428,7 +428,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "The figures below are starting points, not quotes. Scope, the number of integrations and the regulatory work set the final price, and we give a fixed-scope proposal after discovery.",
+        text: "The figures below are starting points, not quotes. Scope, the number of integrations and the regulatory work set the final price, and we give a written scope and estimate after discovery.",
       },
       {
         type: "table",
@@ -554,13 +554,13 @@ const industries = [
           ],
           [
             "Pricing",
-            "Published starting ranges and a fixed-scope proposal after discovery",
+            "Published starting ranges and a written scope and estimate after discovery",
             "Often hourly, with open-ended scope",
           ],
           [
-            "Confidentiality",
-            "Mutual NDA before the first call",
-            "Usually available on request",
+            "Ownership",
+            "You own the code, keys and accounts",
+            "Varies. Check who holds the repositories, deployer keys and cloud accounts",
           ],
           [
             "Where we are not the right choice",
@@ -585,7 +585,7 @@ const industries = [
     faqs: [
       {
         question: "How much does blockchain development for financial services cost?",
-        answer: "A production pilot for one workflow starts from $80,000, depending on scope. Asset or fund tokenization platforms start from $60,000, settlement and payment gateways from $15,000, and permissioned DeFi protocols from $150,000. Core banking integration is usually priced separately at $50,000–$120,000. The final figure depends on counterparties, integrations, regulatory scope and audit depth, and we issue a fixed-scope proposal after discovery. See the [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) for line items.",
+        answer: "A production pilot for one workflow starts from $80,000, depending on scope. Asset or fund tokenization platforms start from $60,000, settlement and payment gateways from $15,000, and permissioned DeFi protocols from $150,000. Core banking integration is usually priced separately at $50,000–$120,000. The final figure depends on counterparties, integrations, regulatory scope and audit depth, and we issue a written scope and estimate after discovery. See the [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) for line items.",
       },
       {
         question: "How long does a financial services blockchain project take?",
@@ -634,7 +634,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Financial Services Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we review the workflow and its regulatory context, 2) we run discovery and a fit assessment, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we review the workflow and its regulatory context, 2) we run discovery and a fit assessment, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request a Financial Services Blockchain Proposal",
     },
@@ -1066,7 +1066,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "The figures below are starting points, not quotes. Scope, the number of partners and integrations, and the regulatory work set the final price. We give a fixed-scope proposal after discovery.",
+        text: "The figures below are starting points, not quotes. Scope, the number of partners and integrations, and the regulatory work set the final price. We give a written scope and estimate after discovery.",
       },
       {
         type: "table",
@@ -1189,7 +1189,7 @@ const industries = [
           ],
           [
             "Pricing",
-            "Published starting ranges and a fixed-scope proposal after discovery",
+            "Published starting ranges and a written scope and estimate after discovery",
             "Often hourly, with open-ended scope",
           ],
           [
@@ -1263,7 +1263,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Supply Chain Traceability Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your partners, products and the rules that apply, 2) we run a fit assessment against your existing data exchange, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your partners, products and the rules that apply, 2) we run a fit assessment against your existing data exchange, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request a Traceability Assessment",
     },
@@ -1715,7 +1715,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "The figures below are starting points, not quotes. Scope, the number of participating organizations and integrations, and validation work set the final price. We give a fixed-scope proposal after discovery.",
+        text: "The figures below are starting points, not quotes. Scope, the number of participating organizations and integrations, and validation work set the final price. We give a written scope and estimate after discovery.",
       },
       {
         type: "table",
@@ -1833,7 +1833,7 @@ const industries = [
           ],
           [
             "Pricing",
-            "Published starting ranges and a fixed-scope proposal after discovery",
+            "Published starting ranges and a written scope and estimate after discovery",
             "Often hourly, with open-ended scope",
           ],
           [
@@ -1850,7 +1850,6 @@ const industries = [
       {
         type: "list",
         items: [
-          "[Blockchain for healthcare services](/service/blockchain-development-healthcare): an overview of our healthcare engagements and deliverables.",
           "[Blockchain consulting](/service/blockchain-consulting): use-case selection, business cases and member workshops before any build.",
           "[On-chain vs off-chain storage](/comparison/on-chain-vs-off-chain-storage): how to decide what belongs on a ledger.",
           "[Enterprise blockchain vendor evaluation](/resources/enterprise-blockchain-vendor-evaluation): questions to ask any healthcare blockchain vendor, including us.",
@@ -1909,7 +1908,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Healthcare Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your data flows, members and the rules that apply, 2) we run a fit assessment against your existing exchange and systems, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your data flows, members and the rules that apply, 2) we run a fit assessment against your existing exchange and systems, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request a Healthcare Blockchain Assessment",
     },
@@ -2081,7 +2080,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Mechanism: when one carrier pays its policyholder and recovers from the at-fault party's insurer, both carriers record the demand, the agreed amount and the settlement on a shared ledger, and net settlements replace individual checks. Outcome: fewer paper checks and reconciliation items. State Farm and USAA have run this in production since 2021. The value depends on how many carriers you subrogate against join, which is why our [insurance claims processing service](/service/blockchain-insurance-claims-processing) starts with a counterparty map."
+        text: "Mechanism: when one carrier pays its policyholder and recovers from the at-fault party's insurer, both carriers record the demand, the agreed amount and the settlement on a shared ledger, and net settlements replace individual checks. Outcome: fewer paper checks and reconciliation items. State Farm and USAA have run this in production since 2021. The value depends on how many carriers you subrogate against join, which is why a subrogation project starts with a counterparty map."
       },
       {
         type: "subheading",
@@ -2097,7 +2096,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Mechanism: the cedant records ceded premium and losses per treaty as structured entries, and the reinsurer and broker confirm or query each entry on the same record, using ACORD data standards where they apply. Settlement status and collateral movements are recorded against the same treaty. Outcome: both sides work from one record of what was ceded and paid, so queries are raised on individual entries during the period instead of at quarter-end. B3i built this pattern for catastrophe excess-of-loss contracts and the technology worked; it closed for lack of volume. A reinsurance network needs brokers and reinsurers committed before the build, and pilots should line up with renewal dates such as 1 January and 1 June. Our page on [enterprise blockchain for insurance](/service/enterprise-blockchain-insurance) covers the settlement architecture in more depth."
+        text: "Mechanism: the cedant records ceded premium and losses per treaty as structured entries, and the reinsurer and broker confirm or query each entry on the same record, using ACORD data standards where they apply. Settlement status and collateral movements are recorded against the same treaty. Outcome: both sides work from one record of what was ceded and paid, so queries are raised on individual entries during the period instead of at quarter-end. B3i built this pattern for catastrophe excess-of-loss contracts and the technology worked; it closed for lack of volume. A reinsurance network needs brokers and reinsurers committed before the build, and pilots should line up with renewal dates such as 1 January and 1 June."
       },
       {
         type: "subheading",
@@ -2372,7 +2371,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "The figures below are starting points, not quotes. Scope, the number of participating companies and integrations, and review depth set the final price. We give a fixed-scope proposal after discovery."
+        text: "The figures below are starting points, not quotes. Scope, the number of participating companies and integrations, and review depth set the final price. We give a written scope and estimate after discovery."
       },
       {
         type: "table",
@@ -2503,7 +2502,7 @@ const industries = [
           ],
           [
             "Pricing",
-            "Published starting ranges and a fixed-scope proposal after discovery",
+            "Published starting ranges and a written scope and estimate after discovery",
             "Often hourly, with open-ended scope"
           ],
           [
@@ -2520,7 +2519,6 @@ const industries = [
       {
         type: "list",
         items: [
-          "[Blockchain for insurance services](/service/blockchain-development-insurance): an overview of our insurance engagements and deliverables.",
           "[Smart contract development](/service/smart-contract-development): contract design, testing and deployment for parametric and settlement logic.",
           "[Blockchain consulting](/service/blockchain-consulting): use-case selection, business cases and member workshops before any build.",
           "[On-chain vs off-chain storage](/comparison/on-chain-vs-off-chain-storage): how to decide what belongs on a ledger.",
@@ -2533,7 +2531,7 @@ const industries = [
     faqs: [
       {
         question: "How much does blockchain development for insurance cost?",
-        answer: "An assessment with coverage and regulatory mapping starts from $15,000–$30,000, a parametric smart contract with oracle integration for one product from $25,000, a focused pilot from $80,000, and a full implementation of one workflow with policy and claims system integration from $185,000, each depending on scope. Multi-company networks start from $430,000. Running costs add monitoring and node hosting. We give a fixed-scope proposal after discovery."
+        answer: "An assessment with coverage and regulatory mapping starts from $15,000–$30,000, a parametric smart contract with oracle integration for one product from $25,000, a focused pilot from $80,000, and a full implementation of one workflow with policy and claims system integration from $185,000, each depending on scope. Multi-company networks start from $430,000. Running costs add monitoring and node hosting. We give a written scope and estimate after discovery."
       },
       {
         question: "How long does an insurance blockchain project take?",
@@ -2582,7 +2580,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Insurance Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your product or workflow, counterparties and the rules that apply, 2) we run a fit assessment against your existing systems and industry networks, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your product or workflow, counterparties and the rules that apply, 2) we run a fit assessment against your existing systems and industry networks, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request an Insurance Blockchain Assessment"
     }
@@ -3152,7 +3150,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "The figures below are starting points, not quotes. Scope, the number of item types and integrations, and review depth set the final price. We give a fixed-scope proposal after discovery."
+        text: "The figures below are starting points, not quotes. Scope, the number of item types and integrations, and review depth set the final price. We give a written scope and estimate after discovery."
       },
       {
         type: "table",
@@ -3283,7 +3281,7 @@ const industries = [
           ],
           [
             "Pricing",
-            "Published starting ranges and a fixed-scope proposal",
+            "Published starting ranges and a written scope and estimate",
             "Often hourly with open scope"
           ],
           [
@@ -3314,7 +3312,7 @@ const industries = [
     faqs: [
       {
         question: "How much does blockchain game development cost?",
-        answer: "It depends on scope. Economy design alone starts from $15,000–$40,000. Adding wallet sign-in and NFT inventory to an existing game starts from about $15,000, an NFT asset system with marketplace contracts from about $70,000, and a reward or play-to-earn layer for an existing Unity game from about $85,000. A full GameFi platform starts from $150,000, and most land between $300,000 and $400,000. We give a fixed-scope proposal after discovery."
+        answer: "It depends on scope. Economy design alone starts from $15,000–$40,000. Adding wallet sign-in and NFT inventory to an existing game starts from about $15,000, an NFT asset system with marketplace contracts from about $70,000, and a reward or play-to-earn layer for an existing Unity game from about $85,000. A full GameFi platform starts from $150,000, and most land between $300,000 and $400,000. We give a written scope and estimate after discovery."
       },
       {
         question: "How long does it take to build a blockchain game?",
@@ -3363,7 +3361,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Blockchain Game Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your game loop, the stores you ship on and the rules that apply, 2) we model the economy and compare it with a no-chain design, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your game loop, the stores you ship on and the rules that apply, 2) we model the economy and compare it with a no-chain design, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request a Game Economy Assessment"
     }
@@ -3882,7 +3880,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "The figures below are starting points, not quotes. The number of registries, participants and integrations, and the regulatory work, set the final price. We give a fixed-scope proposal after discovery."
+        text: "The figures below are starting points, not quotes. The number of registries, participants and integrations, and the regulatory work, set the final price. We give a written scope and estimate after discovery."
       },
       {
         type: "table",
@@ -4008,7 +4006,7 @@ const industries = [
           ],
           [
             "Pricing",
-            "Published starting ranges and a fixed-scope proposal",
+            "Published starting ranges and a written scope and estimate",
             "Often hourly with open scope"
           ],
           [
@@ -4029,8 +4027,6 @@ const industries = [
       {
         type: "list",
         items: [
-          "[Blockchain for energy service](/service/blockchain-development-energy): REC, carbon and grid modules as a service engagement.",
-          "[Blockchain development for energy companies](/service/blockchain-energy-solutions): REC and microgrid contract patterns for utilities and developers.",
           "[Commodity tokenization](/service/commodity-tokenization): carbon credits, RECs and physical commodities with custody and reserves.",
           "[Asset tokenization platform](/service/asset-tokenization-platform): issuance, investor onboarding and transfer controls.",
           "[Enterprise blockchain solutions](/service/enterprise-blockchain-solutions): permissioned networks for utilities and consortia.",
@@ -4043,7 +4039,7 @@ const industries = [
     faqs: [
       {
         question: "How much does energy blockchain development cost?",
-        answer: "It depends on scope. A market, registry and regulatory assessment starts from $15,000–$30,000. Connecting to a registry or an existing marketplace starts from about $15,000, a REC or carbon credit marketplace with registry locking from about $60,000, and a consortium ledger pilot from about $80,000. A multi-registry platform with hourly matching typically runs $150,000–$250,000. We give a fixed-scope proposal after discovery."
+        answer: "It depends on scope. A market, registry and regulatory assessment starts from $15,000–$30,000. Connecting to a registry or an existing marketplace starts from about $15,000, a REC or carbon credit marketplace with registry locking from about $60,000, and a consortium ledger pilot from about $80,000. A multi-registry platform with hourly matching typically runs $150,000–$250,000. We give a written scope and estimate after discovery."
       },
       {
         question: "How long does an energy blockchain project take?",
@@ -4092,7 +4088,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Energy Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map the registries, data sources, and FERC, state and disclosure rules that apply, 2) we assess the data and compare a ledger with a registry integration or an existing marketplace, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map the registries, data sources, and FERC, state and disclosure rules that apply, 2) we assess the data and compare a ledger with a registry integration or an existing marketplace, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request an Energy Market Assessment"
     }
@@ -4172,7 +4168,7 @@ const industries = [
           ],
           [
             "Escrow and settlement",
-            "Escrow, title or closing attorneys, depending on the state, holding funds in trust accounts. ALTA Best Practices 5.0 took effect on 8 October 2026",
+            "Escrow, title or closing attorneys, depending on the state, holding funds in trust accounts. ALTA's Best Practices 4.2 is the published version; a draft 5.0 was released for comment in July 2026",
             "Whoever holds funds is regulated. A smart contract that holds buyer funds raises escrow and money transmission questions"
           ],
           [
@@ -4341,7 +4337,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "The FBI's Internet Crime Complaint Center received 12,368 real estate fraud complaints with $275.1 million in losses in 2025, and 24,768 business email compromise complaints with losses of about $3.05 billion ([IC3 2025 report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf)). Many closing frauds start with a fake email changing wiring instructions. A ledger can hold payment instructions signed by verified parties, so a change of account has to be signed by a known key rather than sent by email. It does not stop a party whose own keys or accounts are compromised."
+        text: "Most closing wire fraud starts with a fake email changing wiring instructions, which the FBI's Internet Crime Complaint Center counts as business email compromise: 24,768 complaints with losses of about $3.05 billion across all industries in 2025 ([IC3 2025 report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf)). IC3's separate \"real estate\" category covers investment, rental and timeshare fraud, not closing wire theft. A ledger can hold payment instructions signed by verified parties, so a change of account has to be signed by a known key rather than sent by email. It does not stop a party whose own keys or accounts are compromised."
       },
       {
         type: "subheading",
@@ -4836,12 +4832,12 @@ const industries = [
       },
       {
         question: "How does blockchain help reduce wire fraud in closings?",
-        answer: "The FBI recorded 12,368 real estate fraud complaints with $275.1 million in losses in 2025, and many closing losses come from fake emails changing wiring instructions. A ledger can hold payment instructions signed by verified parties, so any change must be signed with a known key and is visible to everyone in the transaction. It does not protect a party whose own keys or accounts are compromised, so call-back checks stay in place."
+        answer: "Most closing wire fraud starts with a fake email changing wiring instructions; the FBI counted 24,768 business email compromise complaints, with about $3.05 billion in losses across all industries, in 2025. A ledger can hold payment instructions signed by verified parties, so any change must be signed with a known key and is visible to everyone in the transaction. It does not protect a party whose own keys or accounts are compromised, so call-back checks stay in place."
       }
     ],
     cta: {
       title: "Discuss Your Real Estate Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map the parties, entities, recording jurisdictions, money flows and the securities, escrow and anti-money-laundering rules that apply, 2) we compare a ledger with your current systems and a no-chain option and confirm the structure with your counsel, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map the parties, entities, recording jurisdictions, money flows and the securities, escrow and anti-money-laundering rules that apply, 2) we compare a ledger with your current systems and a no-chain option and confirm the structure with your counsel, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request a Real Estate Project Assessment"
     }
@@ -5431,7 +5427,6 @@ const industries = [
           "[Smart contract development](/service/smart-contract-development) for loyalty, transfer and redemption rules.",
           "[Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for multi-tier traceability.",
           "[Blockchain for small business](/industries/blockchain-for-small-business) for smaller retailers starting with payments.",
-          "[Retail blockchain services overview](/service/blockchain-development-retail) for a short summary of the same services.",
           "[All industries we serve](/industries).",
         ],
       },
@@ -5488,7 +5483,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Retail Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your products, channels, tags, systems and payment flows and the consumer, payment and privacy rules that apply, 2) we compare a ledger with your current systems and a no-chain option and test the weakest point, usually the tag or the customer sign-up, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your products, channels, tags, systems and payment flows and the consumer, payment and privacy rules that apply, 2) we compare a ledger with your current systems and a no-chain option and test the weakest point, usually the tag or the customer sign-up, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request a Retail Project Assessment",
     },
@@ -6121,7 +6116,6 @@ const industries = [
           "[Commodity tokenization](/service/commodity-tokenization) for custody-backed commodity tokens.",
           "[Smart contract development](/service/smart-contract-development) for payment release and payout logic.",
           "[Illustrative coffee traceability case study](/case-studies/case-study-supply-chain-transparency-coffee): an example scenario, not a verified client result.",
-          "[Agriculture blockchain services overview](/service/blockchain-development-agriculture) for a short summary of the same services.",
           "[All industries we serve](/industries)."
         ]
       }
@@ -6178,7 +6172,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Agriculture Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your lots, fields, partners, documents and payment flows and the rules that apply, 2) we compare a ledger with your current systems and a no-chain option, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your lots, fields, partners, documents and payment flows and the rules that apply, 2) we compare a ledger with your current systems and a no-chain option, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request an Agriculture Project Assessment"
     }
@@ -6597,7 +6591,6 @@ const industries = [
           "[Crypto wallet development](/service/crypto-wallet-development) for learner wallet apps.",
           "[Blockchain architecture design](/process/blockchain-architecture-design) for platform and governance choices.",
           "[Blockchain development for healthcare](/industries/blockchain-development-healthcare) for provider credentialing and clinical records.",
-          "[Education blockchain services overview](/service/blockchain-development-education) for a short summary of the same services.",
           "[All industries we serve](/industries)."
         ]
       }
@@ -6654,7 +6647,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Education Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your credentials, issuers, source systems and verifiers and the rules that apply, 2) we compare signed credentials with no ledger, a ledger and a bought platform, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your credentials, issuers, source systems and verifiers and the rules that apply, 2) we compare signed credentials with no ledger, a ledger and a bought platform, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request an Education Project Assessment"
     }
@@ -7083,7 +7076,6 @@ const industries = [
           "[Crypto wallet development](/service/crypto-wallet-development) for fan and payee wallets.",
           "[Blockchain development for gaming](/industries/blockchain-development-gaming) for in-game assets.",
           "[Blockchain for media rights and royalties](/comparison/blockchain-media-entertainment) for a short comparison of music and film use cases.",
-          "[Media blockchain services overview](/service/blockchain-development-media) for a short summary of the same services.",
           "[All industries we serve](/industries)."
         ]
       }
@@ -7140,7 +7132,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Media Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your works, rights holders, revenue sources and payees and the rules that apply, 2) we compare a ledger with your current royalty and ticketing systems and a no-chain option, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your works, rights holders, revenue sources and payees and the rules that apply, 2) we compare a ledger with your current royalty and ticketing systems and a no-chain option, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request a Media Project Assessment"
     }
@@ -7561,7 +7553,6 @@ const industries = [
         type: "list",
         items: [
           "[Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for product traceability, DSCSA, FSMA 204 and the TradeLens story.",
-          "[Supply chain blockchain services](/service/blockchain-development-supply-chain) for a short summary of traceability services.",
           "[Blockchain development for fintech](/industries/blockchain-development-fintech) for payments and lending products.",
           "[Smart contract development](/service/smart-contract-development) for payment release and document logic.",
           "[Blockchain architecture design](/process/blockchain-architecture-design) for platform and governance choices.",
@@ -7623,7 +7614,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Logistics Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your lanes, partners, documents, charges and payment flows and the rules that apply, 2) we compare a ledger with your current TMS, EDI and eBL options and a no-chain option, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your lanes, partners, documents, charges and payment flows and the rules that apply, 2) we compare a ledger with your current TMS, EDI and eBL options and a no-chain option, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request a Logistics Project Assessment"
     }
@@ -7767,7 +7758,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Bids received, opening times, evaluator scores and award decisions can be recorded as signed fingerprints when they happen, kept confidential before award and checkable by auditors and protest reviewers. After award, the agency can publish the records the law allows and let anyone confirm they match what was recorded at the time. Our [government procurement blockchain service](/service/blockchain-government-solutions) covers this in more detail, and our [illustrative procurement case study](/case-studies/case-study-blockchain-government-procurement) shows an example scenario, not a verified result."
+        text: "Bids received, opening times, evaluator scores and award decisions can be recorded as signed fingerprints when they happen, kept confidential before award and checkable by auditors and protest reviewers. After award, the agency can publish the records the law allows and let anyone confirm they match what was recorded at the time. The step-by-step flow below shows how this works, and our [illustrative procurement case study](/case-studies/case-study-blockchain-government-procurement) shows an example scenario, not a verified result."
       },
       {
         type: "subheading",
@@ -8054,12 +8045,10 @@ const industries = [
           "[Blockchain development for real estate](/industries/blockchain-development-real-estate) for deeds, title records and recording.",
           "[Blockchain development for education](/industries/blockchain-development-education) for academic credentials.",
           "[Blockchain customer identity management](/comparison/blockchain-customer-identity-management) for verifiable credential and identity patterns.",
-          "[Government procurement blockchain](/service/blockchain-government-solutions) for procurement audit trails.",
           "[Blockchain architecture design](/process/blockchain-architecture-design) for platform and governance choices.",
           "[Crypto wallet key management](/process/crypto-wallet-key-management) for signing key custody.",
           "[Blockchain in government: 2025 roundup](/listicles/blockchain-news-government-2025) for recent public-sector programs.",
           "[Blockchain for government use cases](/comparison/blockchain-government-solutions) for a short list of use cases.",
-          "[Government blockchain services overview](/service/blockchain-development-government) for a short summary of the same services.",
           "[All industries we serve](/industries)."
         ]
       }
@@ -8116,7 +8105,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Government Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your records, decisions, parties and verifiers and the rules that apply, 2) we compare a ledger with an audit log or signed database and a no-chain option, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your records, decisions, parties and verifiers and the rules that apply, 2) we compare a ledger with an audit log or signed database and a no-chain option, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request a Government Project Assessment"
     }
@@ -8543,7 +8532,6 @@ const industries = [
           "[Smart contract development](/service/smart-contract-development) for payout and registry contracts.",
           "[Crypto wallet development](/service/crypto-wallet-development) for worker and contractor wallets.",
           "[Illustrative cross-border payment case study](/case-studies/case-study-cross-border-payment-blockchain): an example scenario, not a verified client result.",
-          "[HR blockchain services overview](/service/blockchain-development-hr) for a short summary of the same services.",
           "[All industries we serve](/industries)."
         ]
       }
@@ -8600,7 +8588,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your HR Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your checks, consents, worker classifications, countries and payout routes and the rules that apply, 2) we compare credential checks with and without a ledger, existing platforms and payout providers, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your checks, consents, worker classifications, countries and payout routes and the rules that apply, 2) we compare credential checks with and without a ledger, existing platforms and payout providers, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request an HR Project Assessment"
     }
@@ -9041,7 +9029,6 @@ const industries = [
           "[Blockchain development for HR](/industries/blockchain-development-hr) for FCRA-aware verification patterns.",
           "[Smart contract development](/service/smart-contract-development) for deposit and payment logic.",
           "[Blockchain architecture design](/process/blockchain-architecture-design) for platform and governance choices.",
-          "[Real estate blockchain services](/service/blockchain-development-real-estate) for a short summary of property transaction services.",
           "[All industries we serve](/industries)."
         ]
       }
@@ -9098,7 +9085,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your PropTech Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your properties, parties, records and payment flows and the rules that apply, 2) we compare a ledger with your property management software and an audit log, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your properties, parties, records and payment flows and the rules that apply, 2) we compare a ledger with your property management software and an audit log, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request a PropTech Project Assessment"
     }
@@ -9583,7 +9570,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your FinTech Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your money flows, licences, partner bank, issuers and ramp providers and the rules that apply, 2) we compare stablecoin routes with your existing rails corridor by corridor, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your money flows, licences, partner bank, issuers and ramp providers and the rules that apply, 2) we compare stablecoin routes with your existing rails corridor by corridor, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request a FinTech Project Assessment"
     }
@@ -9628,7 +9615,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Courts, clerks and public records are covered on our page on [blockchain development for government](/industries/blockchain-development-government), and deed recording and real estate closings on our page on [blockchain development for real estate](/industries/blockchain-development-real-estate). Contract engineering is covered on our [smart contract development](/service/smart-contract-development) page and our [legal blockchain development services](/service/blockchain-development-legal) page. This page covers the legal use: what to build, for whom, under which rules."
+        text: "Courts, clerks and public records are covered on our page on [blockchain development for government](/industries/blockchain-development-government), and deed recording and real estate closings on our page on [blockchain development for real estate](/industries/blockchain-development-real-estate). Contract engineering is covered on our [smart contract development](/service/smart-contract-development) page page. This page covers the legal use: what to build, for whom, under which rules."
       },
       {
         type: "paragraph",
@@ -10007,7 +9994,7 @@ const industries = [
         items: [
           "[Smart contract development](/service/smart-contract-development) for escrow, attestation and governance contracts.",
           "[Smart contract audit process](/process/smart-contract-audit-process) for independent review before launch.",
-          "[DAO governance design](/process/dao-governance-design) and [DAO governance consultants](/service/hire-dao-governance-consultant) for governance models.",
+          "[DAO governance design](/process/dao-governance-design) for governance models.",
           "[Asset tokenization legal structure](/process/asset-tokenization-legal-structure) for tokenized securities.",
           "[Blockchain legal glossary](/templates/blockchain-legal-glossary) for terms used in agreements.",
           "[Blockchain development for government](/industries/blockchain-development-government) for courts and public records.",
@@ -10068,7 +10055,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Legal Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your documents, parties, funds, keys and confidential data and the rules that apply, with your counsel, 2) we compare blockchain options with the e-signature audit trails and timestamp services you already have, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your documents, parties, funds, keys and confidential data and the rules that apply, with your counsel, 2) we compare blockchain options with the e-signature audit trails and timestamp services you already have, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request a Legal Project Assessment"
     }
@@ -10113,7 +10100,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Brand-scale loyalty, product authentication and store checkout are covered on our page on [blockchain development for retail](/industries/blockchain-development-retail), farm and food traceability on our page on [blockchain development for agriculture](/industries/blockchain-development-agriculture), and stablecoin payouts in depth on our page on [blockchain development for fintech](/industries/blockchain-development-fintech). Our [small business blockchain services](/service/blockchain-for-small-business) page lists engagement options. This page helps you decide."
+        text: "Brand-scale loyalty, product authentication and store checkout are covered on our page on [blockchain development for retail](/industries/blockchain-development-retail), farm and food traceability on our page on [blockchain development for agriculture](/industries/blockchain-development-agriculture), and stablecoin payouts in depth on our page on [blockchain development for fintech](/industries/blockchain-development-fintech). This page helps you decide."
       },
       {
         type: "paragraph",
@@ -10407,7 +10394,7 @@ const industries = [
         rows: [
           ["1. Size up","Which customers, partners or payees want this; current fees and payment delays; tax and refund needs","Fit and Cost Review, with a no-build option","1–2 weeks"],
           ["2. Test off the shelf","Switch on a processor or hosted tool for a limited period and measure use","Test results and running costs","4–12 weeks (your team, with our checklist)"],
-          ["3. Architect","Only if the test shows a gap: design the smallest contract or integration that fills it","Architecture and fixed quote","1–2 weeks"],
+          ["3. Architect","Only if the test shows a gap: design the smallest contract or integration that fills it","Architecture and estimate","1–2 weeks"],
           ["4. Release","Build, independent smart contract review, launch to a few customers or partners","Tested release and review report","4–12 weeks"],
           ["5. Track","Monitor use, fees and keys; update for tax and rule changes","Monthly summary","Ongoing"]
         ]
@@ -10552,7 +10539,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Small Business Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we look at who wants to pay or be paid this way, your current fees and payment delays, and your refund and tax needs, 2) we compare processor and hosted options with a small custom build, including monthly running costs, 3) you receive a fixed-scope proposal or a written recommendation to use a processor and not build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we look at who wants to pay or be paid this way, your current fees and payment delays, and your refund and tax needs, 2) we compare processor and hosted options with a small custom build, including monthly running costs, 3) you receive a written scope and estimate or a written recommendation to use a processor and not build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request a Small Business Fit Review"
     }

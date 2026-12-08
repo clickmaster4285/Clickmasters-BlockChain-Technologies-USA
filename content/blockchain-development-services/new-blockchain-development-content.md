@@ -65,7 +65,7 @@ A blockchain is a shared database that no single party controls, where every cha
 - **You need very high-frequency, low-value writes** where response time matters more than independent verification.
 - **The main reason for "blockchain" in the plan is marketing.** Users rarely care which database you use. They care whether the product is better.
 
-If you're unsure which side of the line your idea sits on, that is a normal starting point. Our [blockchain consulting](/service/blockchain-consulting) work often begins with exactly this assessment, and we've written a plain-language comparison of [blockchain vs. a traditional database](/service/blockchain-vs-traditional-database).
+If you're unsure which side of the line your idea sits on, that is a normal starting point. Our [blockchain consulting](/service/blockchain-consulting) work often begins with exactly this assessment, and we've written a plain-language comparison of [blockchain vs. a traditional database](/comparison/blockchain-vs-traditional-database).
 
 **[Not sure blockchain fits? Ask us before you commit budget →](/contact)**
 

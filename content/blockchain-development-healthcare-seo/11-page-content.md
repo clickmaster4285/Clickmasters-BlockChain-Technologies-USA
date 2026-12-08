@@ -18,7 +18,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 - Building blockchain systems since 2014 [CONFIRM]
 - PHI kept off-chain by design
 - HIPAA, Part 11 and TEFCA mapped
-- Mutual NDA before the first call [CONFIRM]
+- You own the code, keys and accounts
 
 > - **What it is:** Blockchain development for healthcare is the design and engineering of a shared, permissioned ledger that lets hospitals, payers, research sponsors and pharmaceutical companies agree on consent, access and record-integrity events without pooling patient data in one database. Protected health information stays in each organization's own systems. The ledger holds identifiers, permissions and tamper-evident fingerprints.
 > - **Who it is for:** health systems, payers, research sponsors and pharmaceutical companies that need several organizations to agree on consent, access or record integrity.
@@ -195,7 +195,7 @@ Governance work follows our [enterprise blockchain governance process](/process/
 
 ## Cost and Timeline Ranges
 
-The figures below are starting points, not quotes. Scope, the number of participating organizations and integrations, and validation work set the final price. We give a fixed-scope proposal after discovery.
+The figures below are starting points, not quotes. Scope, the number of participating organizations and integrations, and validation work set the final price. We give a written scope and estimate after discovery.
 
 | Engagement | Starting from | Typical timeline |
 |---|---|---|
@@ -238,12 +238,11 @@ We recommend against a ledger in these situations, and we say so in the Fit Asse
 | Network governance | Rulebook on node ownership, cost sharing, member exit and data return | Often deferred until after the pilot |
 | Platform choice | Permissioned, public anchoring or no ledger, chosen against written criteria | Often defaults to the chain the team already knows |
 | Independent review | Independent contract review, penetration testing and an on-chain privacy review before go-live | Varies |
-| Pricing | Published starting ranges and a fixed-scope proposal after discovery | Often hourly, with open-ended scope |
+| Pricing | Published starting ranges and a written scope and estimate after discovery | Often hourly, with open-ended scope |
 | Where we are not the right choice | We do not sell a ready-made EHR, HIE or credentialing product. If an existing network already covers your members, joining it is usually faster | Packaged platforms start faster but give less control over data and governance |
 
 ## Related Services for Healthcare Teams
 
-- [Blockchain for healthcare services](/service/blockchain-development-healthcare): an overview of our healthcare engagements and deliverables.
 - [Blockchain consulting](/service/blockchain-consulting): use-case selection, business cases and member workshops before any build.
 - [On-chain vs off-chain storage](/comparison/on-chain-vs-off-chain-storage): how to decide what belongs on a ledger.
 - [Enterprise blockchain vendor evaluation](/resources/enterprise-blockchain-vendor-evaluation): questions to ask any healthcare blockchain vendor, including us.
@@ -302,11 +301,11 @@ Mostly because no member paid to keep the network running after the pilot. Synap
 
 ## Discuss Your Healthcare Blockchain Project
 
-Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Here is what happens next:
+Book a 30-minute call with a solution architect. Here is what happens next:
 
 1. We map your data flows, member organizations and the rules that apply to them.
 2. We run a fit assessment against your existing exchange and systems, including the case for not building.
-3. You receive a fixed-scope proposal, or a written recommendation not to build.
+3. You receive a written scope and estimate, or a written recommendation not to build.
 
 **[Book a Free Strategy Call](/contact)** · [Request a healthcare blockchain assessment](/contact)
 

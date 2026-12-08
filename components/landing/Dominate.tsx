@@ -242,7 +242,7 @@ export function Dominate() {
                 Ready to scope your blockchain project?
               </h3>
               <p className="mt-2 text-[15px] leading-7 text-slate-300">
-                Free 30-min strategy call. NDA signed before the first meeting.
+                Free 30-min strategy call.
               </p>
             </div>
             <Link

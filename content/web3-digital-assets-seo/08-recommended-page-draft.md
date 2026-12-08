@@ -215,7 +215,7 @@ Our [layer 1 vs layer 2 comparison](/comparison/layer1-vs-layer2-blockchain) and
 Every product here runs through the same six phases as our [blockchain development process](/process), sized to the money at risk. Each ends with something you can review and a go or no-go decision.
 
 1. **Discovery and feasibility (1–3 weeks).** What the asset is, who holds it, who controls the keys, which jurisdictions apply and how success is measured. It can end with advice to use an existing provider, or no blockchain at all.
-2. **Architecture and threat modeling (2–8 weeks).** Asset standard, custody model, compliance flows, chain, admin roles and how each part could fail, plus the legal questions for your counsel. Ends with a fixed quote for the build.
+2. **Architecture and threat modeling (2–8 weeks).** Asset standard, custody model, compliance flows, chain, admin roles and how each part could fail, plus the legal questions for your counsel. Ends with a written scope and estimate for the build.
 3. **Proof of concept (optional, 3–6 weeks).** Only when one assumption carries most of the risk, such as exchange throughput or an unusual transfer rule.
 4. **Build and test (2–6 months).** Contracts, apps, indexer and integrations, with tests running on every change and testnet releases you can try.
 5. **Audit and launch (3–10 weeks).** An independent audit of frozen code, reviewed fixes, then a guarded mainnet release with caps, multisig and monitoring.
@@ -353,7 +353,7 @@ Book a 30-minute call with a solution architect. Here is what happens next:
 
 1. We review the asset, your users and who should hold the keys.
 2. We outline the architecture, chain, custody model and audit plan, with the legal questions to take to counsel.
-3. You receive a fixed-scope proposal for the first phase, or a written recommendation to use an existing provider or no blockchain at all.
+3. You receive a written scope and estimate for the first phase, or a written recommendation to use an existing provider or no blockchain at all.
 
 **[Book a Free Strategy Call](/contact)** · [Request a digital asset architecture review](/contact)
 

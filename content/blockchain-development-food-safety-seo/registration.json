@@ -1,0 +1,46 @@
+{
+  "key": "blockchain-development-food-safety",
+  "source": "blockchain-development-food-safety-seo/11-page-content.md",
+  "h1": "Food Safety Blockchain Development: FSMA 204 Traceability Records for Food Companies",
+  "path": "/service/blockchain-development-food-safety",
+  "navLabel": "Food Safety Blockchain",
+  "kicker": "Food Companies",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Food Safety Blockchain for FSMA 204 Records",
+    "description": "Food safety blockchain for FSMA 204: Key Data Elements, traceability lot codes and the 24-hour FDA spreadsheet, shared by processors and distributors."
+  },
+  "seoTitleWithSuffix": "Food Safety Blockchain for FSMA 204 Records | Clickmasters",
+  "imageDir": "blockchain-development-food-safety",
+  "og": "og-blockchain-development-food-safety.webp",
+  "hero": {
+    "file": "food-safety-blockchain-fsma-204-hub.webp",
+    "alt": "Food safety blockchain: a shared, permissioned record used by packers, food manufacturers and processors, distributors and grocers, holding fingerprints of shipping and receiving Key Data Elements, links from input lots to new traceability lot codes, the history behind FDA's 24-hour sortable spreadsheet, recall scope and supplier document fingerprints, while full records stay in each company's ERP, warehouse and traceability systems"
+  },
+  "images": [
+    {
+      "heading": "Where the Food Traceability Rule Stands in December 2026",
+      "file": "fsma-204-dates-2022-2028.webp",
+      "alt": "FDA Food Traceability Rule dates from 2022 to 2028: final rule published on 21 November 2022 with an original compliance date of 20 January 2026; FDA proposed a 30-month extension on 7 August 2025; Public Law 119-37 of 12 November 2025 directed FDA not to enforce the rule before 20 July 2028; question-and-answer guidance in February 2026; a lot-level tracking discussion paper on 27 May 2026; a draft enforcement policy for retailers and restaurants with $250,000 to $1 million in food sales on 8 October 2026; a public meeting on 6 November 2026; and enforcement no earlier than 20 July 2028"
+    },
+    {
+      "heading": "Critical Tracking Events and Key Data Elements",
+      "file": "fsma-204-tracking-events-lot-codes.webp",
+      "alt": "Critical Tracking Events past the farm gate: a packer assigns a traceability lot code at initial packing and ships it with seven Key Data Elements; the processor records receiving, then transformation, where input lot codes are linked to a new traceability lot code at a new lot code source; the distributor receives and ships without creating a new code; the grocer receives; FDA can ask any of them for records within 24 hours, with a sortable spreadsheet during an outbreak or recall"
+    },
+    {
+      "heading": "What a Shared Ledger Adds to a Traceability Platform, and Where It Doesn't",
+      "file": "traceability-platform-vs-shared-ledger.webp",
+      "alt": "A traceability platform compared with a shared ledger: the baseline is ERP and warehouse data, a traceability platform or GS1 EDI and EPCIS exchange; a ledger can add signed proof of what each partner shipped and received, a lot graph that no single company controls, shared rules for corrections and access and one confirmed history for the FDA spreadsheet; it cannot fix wrong lot codes, relabelled cases or suppliers who send nothing, and it adds nothing when one company collects all the records"
+    }
+  ]
+}

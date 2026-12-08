@@ -1,0 +1,46 @@
+{
+  "key": "gamefi-development-company",
+  "source": "gamefi-development-company-seo/11-page-content.md",
+  "h1": "GameFi Development Company: Game Economies, Item Contracts and Player Wallets",
+  "path": "/service/gamefi-development-company",
+  "navLabel": "GameFi Development Company",
+  "kicker": "GameFi",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "GameFi Development Company and Services",
+    "description": "GameFi development company building game economies, NFT item and token contracts, embedded player wallets and store-ready builds, audited before launch."
+  },
+  "seoTitleWithSuffix": "GameFi Development Company and Services | Clickmasters",
+  "imageDir": "gamefi-development-company",
+  "og": "og-gamefi-development-company.webp",
+  "hero": {
+    "file": "gamefi-development-company-hub.webp",
+    "alt": "GameFi development company services: fit check and economy model, item and currency contracts, embedded player wallets with sponsored gas, a game server bridge with capped reward vouchers, marketplace and store-ready builds, audited before launch; gameplay stays on the studio's servers"
+  },
+  "images": [
+    {
+      "heading": "Reference Stack: What Runs Where",
+      "file": "gamefi-reference-stack-on-off-chain.webp",
+      "alt": "GameFi reference stack: the game client and game server stay off-chain and keep gameplay, matchmaking, anti-cheat and player data; a backend layer with the server bridge, signing keys in an HSM, the indexer and monitoring connects them to the chain; on-chain contracts hold items, currency, marketplace and reward claims with mint budgets, a pause role and a timelocked multisig; the embedded wallet with sponsored gas sits between the player and the contracts"
+    },
+    {
+      "heading": "Player Wallets: Embedded Wallets, ERC-4337 and EIP-7702",
+      "file": "gamefi-embedded-wallet-sponsored-gas-flow.webp",
+      "alt": "How a player claims an item without buying gas: the player signs in with email or a social login; the wallet provider creates an embedded wallet and an ERC-4337 smart account; the game server signs a single-use reward voucher; the client submits it with a session key; a paymaster sponsors the gas within a per-player daily cap; the reward contract checks the voucher and the epoch mint budget and mints the item; the indexer updates the game inventory. Players who bring their own wallet can use EIP-7702 for the same flow"
+    },
+    {
+      "heading": "What Changed in 2025 and 2026",
+      "file": "gamefi-changes-2025-2026.webp",
+      "alt": "GameFi changes in 2025 and 2026: FTC Genshin Impact loot box order on 17 January 2025; SEC staff statement on meme coins on 27 February 2025; Epic v. Apple order on US purchase links on 30 April 2025; EIP-7702 live with Pectra on 7 May 2025; amended COPPA Rule effective 23 June 2025; Immutable X closed on 11 February 2026; SEC and CFTC interpretation treating in-game items as digital collectibles effective 23 March 2026; Ronin becomes an Ethereum layer 2 in May 2026; Supreme Court takes Apple v. Epic on 30 June 2026; YGG Play and Proof of Play close in July and August 2026; Regulation Crypto Assets proposed on 18 August 2026"
+    }
+  ]
+}

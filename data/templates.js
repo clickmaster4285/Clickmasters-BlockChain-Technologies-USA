@@ -102,7 +102,7 @@ export const templates = [
 
     cta: {
       title: "Ready to Partner?",
-      description: "NDA signed before the first call.",
+      description: "Talk to us about how a partnership would work.",
       primaryText: "Book a Partner Discovery Call",
       secondaryText: "Contact Our Partner Team",
     },
@@ -131,7 +131,7 @@ export const templates = [
     credibility: [
       "Curated audit firms",
       "Protocol-type specialization",
-      "Independence guaranteed",
+      "Independent audit of a frozen commit",
       "Full audit management",
     ],
 
@@ -294,11 +294,11 @@ export const templates = [
       },
       {
         type: "paragraph",
-        text: "NDA signed before the first call. We work on sensitive business problems; discretion is default.",
+        text: "Tell us what you can share at the start. If you need confidentiality terms in place before sharing sensitive details, say so when you get in touch and we'll agree them before you send anything.",
       },
       {
         type: "paragraph",
-        text: "Fixed-scope proposals. After discovery, we produce a detailed specification and fixed-scope proposal. You know exactly what you are buying before any development begins.",
+        text: "Written scope and estimate. After discovery, we produce a detailed specification and a written scope and estimate. You know what you are buying before any development begins.",
       },
       {
         type: "paragraph",
@@ -314,7 +314,7 @@ export const templates = [
       },
       {
         type: "paragraph",
-        text: "NDA signed before the first call. Standard 2-page mutual NDA, DocuSign, 5 minutes.",
+        text: "Tell us what you can share at the start. If you need confidentiality terms in place before sharing sensitive details, say so when you get in touch and we'll agree them before you send anything.",
       },
       {
         type: "paragraph",
@@ -506,7 +506,7 @@ export const templates = [
     cta: {
       title: "Protect Your Blockchain Project",
       description:
-        "Get a fixed-scope proposal and a detailed engagement contract.",
+        "Get a written scope and estimate and a detailed engagement contract.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Full Template (Word)",
     },
@@ -546,7 +546,7 @@ export const templates = [
       },
       {
         type: "paragraph",
-        text: "Q: What does blockchain cost for a business of our size? A: Depends entirely on scope. The minimum viable enterprise blockchain pilot: $80,000–$150,000. A full production enterprise blockchain (multi-organization, ERP-integrated): $300,000–$700,000. A consumer-facing DeFi or NFT application: $80,000–$300,000. A crypto exchange: $350,000–$800,000+. Every project starts with a free strategy call and a fixed-scope proposal.",
+        text: "Q: What does blockchain cost for a business of our size? A: Depends entirely on scope. The minimum viable enterprise blockchain pilot: $80,000–$150,000. A full production enterprise blockchain (multi-organization, ERP-integrated): $300,000–$700,000. A consumer-facing DeFi or NFT application: $80,000–$300,000. A crypto exchange: $350,000–$800,000+. Every project starts with a free strategy call, followed by a written scope and estimate.",
       },
       {
         type: "paragraph",
@@ -687,7 +687,7 @@ export const templates = [
           "All integration tests pass against testnet",
           "Admin key management confirmed (multi-sig, not single key)",
           "TimelockController configured for upgrades (minimum 48 hours)",
-          "Gnosis Safe signers confirmed and tested",
+          "Safe multi-sig signers confirmed and tested",
           "Monitoring configured (Tenderly alerts for critical events)",
           "Bug bounty program listed on Immunefi (before or at launch)",
           "Incident response plan written and distributed to team",
@@ -860,7 +860,7 @@ export const templates = [
     title:
       "Blockchain RFP Response Template — How to Respond to Enterprise RFPs Effectively",
     excerpt:
-      "Enterprise RFP responses for blockchain projects require specific content: verifiable portfolio, specific technical approach, team credentials, and fixed-scope pricing.",
+      "Enterprise RFP responses for blockchain projects require specific content: verifiable portfolio, specific technical approach, team credentials, and a written scope and estimate.",
     category: "Consulting",
     author: "ClickMasters Team",
     date: "2026-07-16",
@@ -872,12 +872,12 @@ export const templates = [
       title:
         "Blockchain RFP Response Template — How to Respond to Enterprise RFPs Effectively",
       description:
-        "Enterprise RFP responses for blockchain projects require specific content: verifiable portfolio, specific technical approach, team credentials, and fixed-scope pricing.",
+        "Enterprise RFP responses for blockchain projects require specific content: verifiable portfolio, specific technical approach, team credentials, and a written scope and estimate.",
     },
 
     credibility: [
       "Enterprise-ready",
-      "Fixed-scope commitment",
+      "Written scope and estimate",
       "Team credentials",
       "Comparable projects",
     ],
@@ -897,7 +897,7 @@ export const templates = [
       },
       {
         type: "paragraph",
-        text: "We propose to deliver [project description] in [X weeks] for $[fixed price]. Based on our review of your RFP requirements and [X years / X comparable deployments], we are confident this project can achieve [primary success criterion from RFP] within the stated timeline and budget.",
+        text: "We propose to deliver [project description] in [X weeks] for an estimated $[amount]. Based on our review of your RFP requirements and [X years / X comparable deployments], we are confident this project can achieve [primary success criterion from RFP] within the stated timeline and budget.",
       },
       {
         type: "paragraph",
@@ -1449,7 +1449,7 @@ export const templates = [
     cta: {
       title: "Ready to Protect Your Blockchain Project?",
       description:
-        "Get a fixed-scope proposal and a detailed development contract.",
+        "Get a written scope and estimate and a detailed development contract.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Full Template",
     },

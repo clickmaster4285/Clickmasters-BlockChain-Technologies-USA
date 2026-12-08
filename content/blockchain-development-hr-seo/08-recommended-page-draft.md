@@ -38,7 +38,7 @@ This is the full page draft. Its body is identical to `11-page-content.md`, whic
 - Building blockchain systems since 2014 [CONFIRM]
 - FCRA, I-9 and wage rules mapped
 - No candidate data on-chain
-- Mutual NDA before the first call [CONFIRM]
+- You own the code, keys and accounts
 
 > - **What it is:** Blockchain development for HR is the design and engineering of systems that let employers check signed records of a candidate's work history, education and licences, confirm who the candidate is, and pay contractors across borders, using verifiable credentials, shared ledgers and regulated stablecoins where they help, so that employers, workers, screening firms and payroll providers can each check the same record.
 > - **Who it is for:** HR and talent acquisition teams, staffing and recruiting firms, background screening companies, HR technology and payroll platforms, employer-of-record providers, and companies paying contractors in many countries.
@@ -327,11 +327,11 @@ Through APIs. We connect credential verification to applicant tracking systems s
 
 ## Discuss Your HR Blockchain Project
 
-Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Here is what happens next:
+Book a 30-minute call with a solution architect. Here is what happens next:
 
 1. We map your checks, consents, issuers, worker classifications, countries and payout routes, and the background-check, anti-discrimination, immigration, wage, tax, privacy and sanctions rules that apply.
 2. We compare credential checks with and without a ledger, existing platforms and payout providers, and test the weakest point, usually identity or classification.
-3. You receive a fixed-scope proposal, or a written recommendation not to build.
+3. You receive a written scope and estimate, or a written recommendation not to build.
 
 **[Book a Free Strategy Call](/contact)** · [Request an HR project assessment](/contact)
 

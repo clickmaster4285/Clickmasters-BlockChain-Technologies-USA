@@ -1,0 +1,46 @@
+{
+  "key": "real-estate-tokenization-platform",
+  "source": "real-estate-tokenization-platform-seo/11-page-content.md",
+  "h1": "Real Estate Tokenization Platform Development: SPVs, Investors and Rent Payouts",
+  "path": "/service/real-estate-tokenization-platform",
+  "navLabel": "Real Estate Tokenization Platform",
+  "kicker": "Asset Tokenization",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Real Estate Tokenization Platform Development",
+    "description": "Real estate tokenization platform development: property SPV tokens, ERC-3643 transfer rules, investor onboarding, rent payouts, registers and exits."
+  },
+  "seoTitleWithSuffix": "Real Estate Tokenization Platform Development | Clickmasters",
+  "imageDir": "real-estate-tokenization-platform",
+  "og": "og-real-estate-tokenization-platform.webp",
+  "hero": {
+    "file": "real-estate-tokenization-platform-hub.webp",
+    "alt": "Real estate tokenization platform modules from offering to exit: property SPV setup with hashed documents; investor onboarding with KYC and accreditation checks; ERC-3643 transfer-restricted tokens with holder caps and lock-ups; the holder register reconciled with the chain; rent distributions net of expenses and reserves; and the final payout and token redemption when the property is sold"
+  },
+  "images": [
+    {
+      "heading": "What Changed in 2025 and 2026",
+      "file": "real-estate-tokenization-changes-2025-2026.webp",
+      "alt": "Real estate tokenization changes in 2025 and 2026: SEC staff letter on 506(c) minimum investments on 12 March 2025; Dubai Land Department Prypco Mint pilot on 25 May 2025; Bergen County blockchain property records contract in May 2025; GENIUS Act signed on 18 July 2025; Detroit court bars RealT rent collection at non-compliant homes on 22 July 2025; SEC Project Crypto on 31 July 2025; SEC staff statement on tokenized securities on 28 January 2026; SEC interpretation naming digital securities on 17 March 2026; FinCEN residential real estate rule vacated on 19 March 2026; SEC transfer agent proposal on 1 September 2026"
+    },
+    {
+      "heading": "Three Records: the Deed, the Register and the Token",
+      "file": "real-estate-tokenization-three-records.webp",
+      "alt": "Three records in a real estate tokenization platform: the deed, recorded with the county in the name of the property-owning entity and unchanged by token transfers; the official register of investors, kept by the issuer or a registered transfer agent; and the token balances on the chain, which either are the register or mirror it; an indexer and daily reconciliation keep the register and the chain in agreement"
+    },
+    {
+      "heading": "Rent Distributions, Reserves and Tax Data",
+      "file": "real-estate-tokenization-rent-distribution.webp",
+      "alt": "Rent distribution flow in a real estate tokenization platform: collect gross rent from the property manager's books; deduct operating expenses, management fee, property taxes, insurance and debt service; hold capital expenditure and vacancy reserves; sponsor approval through a multisig; record-date snapshot from the register; pro rata payout in USD by ACH or a payment stablecoin through claim-based withdrawals; and per-investor statements with year-end Schedule K-1 or Form 1099 data; a hold state can suspend payouts for a property"
+    }
+  ]
+}

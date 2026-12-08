@@ -58,8 +58,7 @@ export function FAQ() {
                 Still have questions?
               </h3>
               <p className="relative mt-2 text-[15px] leading-7 text-slate-300">
-                Talk to a blockchain engineer about your project. NDA available
-                before the first meeting.
+                Talk to a blockchain engineer about your project.
               </p>
               <Link
                 href="/contact"

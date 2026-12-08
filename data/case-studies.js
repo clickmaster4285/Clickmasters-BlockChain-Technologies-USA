@@ -80,7 +80,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "All engagements begin with a discovery call and NDA. NDA signed before the first call.",
+        text: "All engagements begin with a discovery call.",
       },
     ],
     faqs: [],
@@ -339,7 +339,7 @@ export const comparisons = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Seattle blockchain opportunities include: Amazon supply chain integration on AWS Managed Blockchain, Azure Blockchain for Microsoft partners, and Boeing aerospace supply chain for ITAR compliance and counterfeit prevention.",
+        text: "Seattle blockchain opportunities include: Amazon supply chain integration with Hyperledger Fabric self-hosted on AWS, Azure Blockchain for Microsoft partners, and Boeing aerospace supply chain for ITAR compliance and counterfeit prevention.",
       },
       {
         type: "heading",
@@ -351,7 +351,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "Amazon Managed Blockchain provides Hyperledger Fabric infrastructure. Seattle-area Amazon suppliers and logistics partners are ideal candidates for supply chain blockchain integration on AWS infrastructure — simplifying cloud compliance for existing AWS customers.",
+        text: "Amazon Managed Blockchain stopped accepting new customers on 29 October 2026, so new Hyperledger Fabric networks on AWS run self-managed on EC2 or EKS in the customer's own account. Seattle-area Amazon suppliers and logistics partners already on AWS can keep supply chain networks inside the cloud accounts and controls they already operate.",
       },
       {
         type: "heading",
@@ -641,7 +641,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "AI tools (Code4rena's AI tools, OpenZeppelin Defender's Threat Intel) that scan smart contracts for vulnerability patterns. The audit result is still reviewed by human experts — AI accelerates the initial scan.",
+        text: "AI-assisted scanners, now offered by several audit firms and audit-contest platforms, that check smart contracts for known vulnerability patterns. The audit result is still reviewed by human experts — AI accelerates the initial scan.",
       },
     ],
     faqs: [
@@ -909,7 +909,7 @@ export const comparisons = [
     faqs: [],
     cta: {
       title: "Ready to Tokenize Your Real Estate?",
-      description: "Let's build your SEC-compliant tokenization platform.",
+      description: "Let's build your tokenization platform.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Explore Our Tokenization Services",
     },
@@ -1220,7 +1220,7 @@ export const comparisons = [
     ],
     cta: {
       title: "Ready to Tokenize Your Real Estate?",
-      description: "Let's build your SEC-compliant tokenization platform.",
+      description: "Let's build your tokenization platform.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Explore Our Tokenization Services",
     },
@@ -2390,7 +2390,7 @@ export const comparisons = [
     faqs: [],
     cta: {
       title: "Ready to Improve Clinical Trial Data Integrity?",
-      description: "Let's build your FDA-compliant blockchain system.",
+      description: "Let's build a clinical trial data system designed to support your 21 CFR Part 11 obligations.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Explore Our Healthcare Services",
     },

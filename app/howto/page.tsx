@@ -1,11 +1,16 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
-import Image from "next/image";
+import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import SectionIndex from "@/components/SectionIndex";
 import BackToTop from "@/components/ui/BackToTop";
 import HowToCard from "@/components/howto/HowToCard";
-import { createMetadata } from "@/config/metadata";
+import HubHero, {
+  HubCTA,
+  HUB_H2_CLASS,
+  HUB_INTRO_CLASS,
+  HUB_PAGE_CLASS,
+} from "@/components/hub/HubHero";
 import { getHowToCards } from "@/lib/howto";
 import { getPageHref, withPageContext } from "@/lib/pagination";
 import Link from "next/link";
@@ -55,174 +60,148 @@ export default async function HowToPage({ searchParams }: HowToPageProps) {
   const guides = allGuides.slice(start, start + PER_PAGE);
 
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className={HUB_PAGE_CLASS}>
       <Navbar />
 
-      <main className="pt-32 pb-24 overflow-hidden">
-        {/* Hero */}
-
-        <section className="site-container px-6">
-          <div className="relative overflow-hidden rounded-[2.5rem] border border-white/10 bg-surface/80 p-10 md:p-14">
-            <div className="absolute -right-24 -top-24 h-96 w-96 rounded-full bg-amber-base/10 blur-3xl" />
-
-            <div className="grid items-center gap-12 lg:grid-cols-2">
-              <div>
-                <span className="rounded-full bg-amber-base/10 px-4 py-2 text-xs font-bold uppercase tracking-[0.22em] text-amber-base">
-                  How-To Guides
-                </span>
-
-                <h1 className="mt-6 text-5xl font-black leading-tight md:text-6xl">
-                  Learn Blockchain Step by Step
-                  {currentPage > 1 && ` — Page ${currentPage} of ${totalPages}`}
-                </h1>
-
-                <p className="mt-6 max-w-2xl text-lg leading-8 text-silver">
-                  Production-ready implementation guides for founders,
-                  developers and enterprises.
-                </p>
-
-                <div className="mt-8 flex flex-wrap gap-4">
-                  <Link
-                    href="/contact"
-                    className="rounded-full bg-amber-base px-7 py-3.5 font-bold text-bg-base"
-                  >
-                    Book Free Call
-                  </Link>
-
-                  <a
-                    href="#guides"
-                    className="rounded-full border border-white/10 px-7 py-3.5"
-                  >
-                    Browse Guides
-                  </a>
-                </div>
-
-                <div className="mt-10 grid grid-cols-3 gap-4">
-                  <div className="rounded-2xl border border-white/10 bg-bg-base/50 p-5 text-center">
-                    <p className="text-3xl font-black text-amber-base">
-                      {allGuides.length}
-                    </p>
-                    <p className="mt-2 text-xs uppercase tracking-[0.16em] text-silver">
-                      Guides
-                    </p>
-                  </div>
-
-                  <div className="rounded-2xl border border-white/10 bg-bg-base/50 p-5 text-center">
-                    <p className="text-3xl font-black text-amber-base">100%</p>
-                    <p className="mt-2 text-xs uppercase tracking-[0.16em] text-silver">
-                      Practical
-                    </p>
-                  </div>
-
-                  <div className="rounded-2xl border border-white/10 bg-bg-base/50 p-5 text-center">
-                    <p className="text-3xl font-black text-amber-base">2026</p>
-                    <p className="mt-2 text-xs uppercase tracking-[0.16em] text-silver">
-                      Updated
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              {/* Image */}
-
-              <div className="flex justify-center">
-                {/* Replace later with your image */}
-                <Image
-                  src="/media/howto-hero.webp"
-                  alt="Step-by-step blockchain how-to guides"
-                  width={320}
-                  height={459}
-                  sizes="320px"
-                  priority
-                  className="w-full max-w-[320px] h-auto object-contain animate-float transition-all duration-500 ease-out hover:scale-105 hover:rotate-1 hover:drop-shadow-[0_0_20px_rgba(59,130,246,0.5)]"
-                />
-              </div>
-            </div>
+      <main>
+        <HubHero
+          breadcrumbs={[{ label: "How-To Guides" }]}
+          pill="How-To Guides"
+          title={
+            <>
+              Learn Blockchain Step by Step
+              {currentPage > 1 && ` — Page ${currentPage} of ${totalPages}`}
+            </>
+          }
+          lead={
+            <p>
+              Production-ready implementation guides for founders, developers
+              and enterprises.
+            </p>
+          }
+          stats={[
+            { value: `${allGuides.length}`, label: "Guides" },
+            { value: "100%", label: "Practical" },
+            { value: "2026", label: "Updated" },
+          ]}
+        >
+          <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+            <Link
+              href="/contact"
+              className="inline-flex items-center justify-center gap-2 rounded-full bg-amber-base px-5 py-2.5 font-semibold text-[#0a1020] transition-colors hover:bg-amber-light"
+            >
+              Book Free Call
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
+            <a
+              href="#guides"
+              className="inline-flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/[0.05] px-5 py-2.5 font-semibold text-slate-200 transition-colors hover:border-amber-light/50 hover:text-amber-light"
+            >
+              Browse Guides
+            </a>
           </div>
+        </HubHero>
 
-          {/* Cards */}
-
-          <section id="guides" className="mt-20">
-            <h2 className="max-w-3xl text-3xl font-black leading-tight text-text-primary md:text-4xl">
+        {/* ───────── GUIDES ───────── */}
+        <section
+          id="guides"
+          aria-labelledby="guides-h"
+          className="scroll-mt-28 py-14 lg:py-20"
+        >
+          <div className="site-container px-6">
+            <h2 id="guides-h" className={HUB_H2_CLASS}>
               Implementation guides
             </h2>
-            <p className="mt-3 max-w-2xl text-base leading-7 text-silver">
+            <p className={HUB_INTRO_CLASS}>
               Step-by-step blockchain tutorials for founders, developers, and
               enterprise teams.
             </p>
 
-            <div className="mt-8 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+            <ul className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
               {guides.map((guide, index) => (
-                <HowToCard
-                  key={guide.slug}
-                  item={guide}
-                  index={start + index}
-                />
+                <li key={guide.slug}>
+                  <HowToCard item={guide} index={start + index} />
+                </li>
               ))}
-            </div>
-          </section>
+            </ul>
 
-          {/* Pagination */}
-
-          {totalPages > 1 && (
-            <div className="mt-16 flex flex-wrap items-center justify-center gap-3">
-              {currentPage > 1 ? (
-                <Link
-                  href={getPageHref("/howto", currentPage - 1)}
-                  className="inline-flex h-11 items-center gap-2 rounded-full border border-white/10 bg-surface px-5 text-sm font-bold text-silver transition-all hover:border-amber-base/40 hover:text-amber-base"
-                >
-                  Back
-                </Link>
-              ) : (
-                <span className="inline-flex h-11 cursor-not-allowed items-center gap-2 rounded-full border border-white/5 bg-white/[0.02] px-5 text-sm font-bold text-silver/40">
-                  Back
-                </span>
-              )}
-
-              {Array.from({ length: Math.min(3, totalPages) }).map((_, i) => {
-                const startPage =
-                  currentPage >= totalPages - 1
-                    ? Math.max(totalPages - 2, 1)
-                    : currentPage;
-
-                const pageNumber = startPage + i;
-                const isActive = pageNumber === currentPage;
-
-                if (pageNumber > totalPages) return null;
-
-                return (
+            {/* Pagination */}
+            {totalPages > 1 && (
+              <nav
+                aria-label="How-to guide pages"
+                className="mt-12 flex flex-wrap items-center justify-center gap-2"
+              >
+                {currentPage > 1 ? (
                   <Link
-                    key={pageNumber}
-                    href={getPageHref("/howto", pageNumber)}
-                    className={`grid h-11 w-11 place-items-center rounded-full border text-sm font-black transition-all ${
-                      isActive
-                        ? "border-amber-base bg-amber-base text-bg-base shadow-glow"
-                        : "border-white/10 bg-surface text-silver hover:border-amber-base/40 hover:text-amber-base"
-                    }`}
+                    href={getPageHref("/howto", currentPage - 1)}
+                    className="inline-flex h-10 items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 text-sm font-semibold text-text-primary transition-colors hover:border-amber-base/50 hover:text-amber-700"
                   >
-                    {pageNumber}
+                    <ChevronLeft className="h-4 w-4" aria-hidden="true" />
+                    Back
                   </Link>
-                );
-              })}
+                ) : (
+                  <span className="inline-flex h-10 cursor-not-allowed items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 text-sm font-semibold text-slate-300">
+                    <ChevronLeft className="h-4 w-4" aria-hidden="true" />
+                    Back
+                  </span>
+                )}
 
-              {currentPage < totalPages ? (
-                <Link
-                  href={getPageHref("/howto", currentPage + 1)}
-                  className="inline-flex h-11 items-center gap-2 rounded-full bg-amber-base px-5 text-sm font-bold text-bg-base transition-transform hover:-translate-y-0.5"
-                >
-                  Next
-                </Link>
-              ) : (
-                <span className="inline-flex h-11 cursor-not-allowed items-center gap-2 rounded-full bg-amber-base/30 px-5 text-sm font-bold text-bg-base/50">
-                  Next
-                </span>
-              )}
-            </div>
-          )}
+                {Array.from({ length: Math.min(3, totalPages) }).map((_, i) => {
+                  const startPage =
+                    currentPage >= totalPages - 1
+                      ? Math.max(totalPages - 2, 1)
+                      : currentPage;
+
+                  const pageNumber = startPage + i;
+                  const isActive = pageNumber === currentPage;
+
+                  if (pageNumber > totalPages) return null;
+
+                  return (
+                    <Link
+                      key={pageNumber}
+                      href={getPageHref("/howto", pageNumber)}
+                      aria-current={isActive ? "page" : undefined}
+                      className={`grid h-10 w-10 place-items-center rounded-full border text-sm font-bold transition-colors ${
+                        isActive
+                          ? "border-[#0a1020] bg-[#0a1020] text-amber-light"
+                          : "border-slate-200 bg-white text-text-primary hover:border-amber-base/50 hover:text-amber-700"
+                      }`}
+                    >
+                      {pageNumber}
+                    </Link>
+                  );
+                })}
+
+                {currentPage < totalPages ? (
+                  <Link
+                    href={getPageHref("/howto", currentPage + 1)}
+                    className="inline-flex h-10 items-center gap-1.5 rounded-full bg-amber-base px-4 text-sm font-semibold text-[#0a1020] transition-colors hover:bg-amber-light"
+                  >
+                    Next
+                    <ChevronRight className="h-4 w-4" aria-hidden="true" />
+                  </Link>
+                ) : (
+                  <span className="inline-flex h-10 cursor-not-allowed items-center gap-1.5 rounded-full bg-slate-200 px-4 text-sm font-semibold text-slate-400">
+                    Next
+                    <ChevronRight className="h-4 w-4" aria-hidden="true" />
+                  </span>
+                )}
+              </nav>
+            )}
+          </div>
         </section>
-        <div className="site-container px-4 sm:px-6">
-          <KeywordSupplement path="/howto" schema className="mx-auto mt-16 max-w-5xl" />
-        </div>
+
+        <section className="border-t border-slate-200 bg-white py-14 lg:py-20">
+          <div className="site-container px-6">
+            <KeywordSupplement
+              path="/howto"
+              schema
+              className="mx-auto max-w-5xl"
+            />
+            <HubCTA className="mt-12" />
+          </div>
+        </section>
       </main>
 
       <SectionIndex type="howto" noun="how-to guides" />

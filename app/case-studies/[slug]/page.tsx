@@ -903,7 +903,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
               </h2>
               <p className="mt-3 max-w-2xl text-slate-300">
                 We scope the architecture, timeline, compliance needs and launch
-                plan, and give you a fixed quote for each phase.
+                plan, and give you a written scope and estimate for each phase.
               </p>
             </div>
             <Link

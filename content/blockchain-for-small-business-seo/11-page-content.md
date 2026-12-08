@@ -18,7 +18,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 - Building blockchain systems since 2014 [CONFIRM]
 - Processor options compared before any build
 - Fees, refunds and tax records mapped
-- Mutual NDA before the first call [CONFIRM]
+- You own the code, keys and accounts
 
 > - **What it is:** Blockchain for small business means using stablecoin and crypto payment processors, simple smart contracts and shared records where they solve a specific problem, such as card fees, cross-border payments, slow invoices or proving a product's history, at a cost a small business can recover.
 > - **Who it is for:** online stores, restaurants and local retailers, freelancers and small service firms, small importers and exporters, makers and premium small brands, small farms and food producers, and the bookkeepers who keep their records.
@@ -32,7 +32,7 @@ This page is for owners and managers of the 36.2 million US small businesses cou
 
 The live version of this page described three uses: crypto payment acceptance, NFT customer loyalty and smart contract invoice payments, plus two FAQs. All stay and are rewritten below, with corrections. Crypto acceptance was priced as a $15,000–$40,000 build; today a small business can switch it on through Stripe, PayPal, Shopify or Coinbase without building anything. The claimed processing cost "under 0.5%" was too low for those processors, and "no chargebacks" left out that refunds and consumer-protection duties remain. We found no evidence that NFT loyalty keeps customers better than points, and the best-known brand programs have closed. And a smart contract cannot end 30–60 day payment terms on its own: it can only release money a client has already put in escrow.
 
-Brand-scale loyalty, product authentication and store checkout are covered on our page on [blockchain development for retail](/industries/blockchain-development-retail), farm and food traceability on our page on [blockchain development for agriculture](/industries/blockchain-development-agriculture), and stablecoin payouts in depth on our page on [blockchain development for fintech](/industries/blockchain-development-fintech). Our [small business blockchain services](/service/blockchain-for-small-business) page lists engagement options. This page helps you decide.
+Brand-scale loyalty, product authentication and store checkout are covered on our page on [blockchain development for retail](/industries/blockchain-development-retail), farm and food traceability on our page on [blockchain development for agriculture](/industries/blockchain-development-agriculture), and stablecoin payouts in depth on our page on [blockchain development for fintech](/industries/blockchain-development-fintech). This page helps you decide.
 
 Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a small business project the first deliverable is not a smart contract. It is a short fit and cost review: which customers or partners actually want to pay or be paid this way, which processor already offers it, what it costs per month, and the one or two places a small build might pay for itself. [CONFIRM: since 2014 and 1,000+ projects are approved positioning; no named small-business client appears on the site]
 
@@ -197,7 +197,7 @@ We deliver small business projects in five stages. Each ends with a short docume
 |---|---|---|---|
 | 1. Size up | Which customers, partners or payees want this; current fees and payment delays; tax and refund needs | Fit and Cost Review, with a no-build option | 1–2 weeks |
 | 2. Test off the shelf | Switch on a processor or hosted tool for a limited period and measure use | Test results and running costs | 4–12 weeks (your team, with our checklist) |
-| 3. Architect | Only if the test shows a gap: design the smallest contract or integration that fills it | Architecture and fixed quote | 1–2 weeks |
+| 3. Architect | Only if the test shows a gap: design the smallest contract or integration that fills it | Architecture and estimate | 1–2 weeks |
 | 4. Release | Build, independent smart contract review, launch to a few customers or partners | Tested release and review report | 4–12 weeks |
 | 5. Track | Monitor use, fees and keys; update for tax and rule changes | Monthly summary | Ongoing |
 
@@ -310,11 +310,11 @@ Switching on a processor takes 1–2 weeks. A fit and cost review takes 1–2 we
 
 ## Discuss Your Small Business Blockchain Project
 
-Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Here is what happens next:
+Book a 30-minute call with a solution architect. Here is what happens next:
 
 1. We look at who wants to pay or be paid this way, your current fees and payment delays, and your refund and tax needs.
 2. We compare processor and hosted options with a small custom build, including monthly running costs.
-3. You receive a fixed-scope proposal, or a written recommendation to use a processor and not build.
+3. You receive a written scope and estimate, or a written recommendation to use a processor and not build.
 
 **[Book a Free Strategy Call](/contact)** · [Request a small business fit review](/contact)
 

@@ -1,42 +1,49 @@
 // app/locations/page.tsx
+// Locations index in the hub look (navy hero, light body, white cards, dark
+// closing bar). City pages describe markets we work with remotely: do NOT
+// claim offices, local teams, addresses, team size, client names, awards,
+// ratings, NDA-before-first-call or fixed prices. Approved facts: building
+// blockchain systems since 2014, 1,000+ projects, US as the primary market,
+// client owns code and keys, independent audit before launch.
 
 import { createPageMetadata } from "@/lib/cms/page-metadata";
-import Image from "next/image";
 import Link from "next/link";
 
 import { redirect } from "next/navigation";
 
 import {
   ArrowRight,
-  ArrowUpRight,
-  BadgeCheck,
   Building2,
-  ChevronRight,
-  CheckCircle2,
-  Globe2,
-  Home,
+  CalendarClock,
+  FileText,
+  KeyRound,
   Landmark,
-  Map,
   MapPin,
-  Network,
-  Rocket,
+  Scale,
   ShieldCheck,
-  Sparkles,
-  Users2,
+  Wallet,
 } from "lucide-react";
 
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import SectionIndex from "@/components/SectionIndex";
 import BackToTop from "@/components/ui/BackToTop";
+import { JsonLd } from "@/components/seo/JsonLd";
+import HubHero, {
+  HUB_CARD_CLASS,
+  HUB_H2_CLASS,
+  HUB_INTRO_CLASS,
+  HUB_KICKER_CLASS,
+  HUB_PAGE_CLASS,
+  HubCTA,
+} from "@/components/hub/HubHero";
 
 import LocationPagination from "@/components/locations/LocationPagination";
-import { createMetadata } from "@/config/metadata";
 import { getPageHref, withPageContext } from "@/lib/pagination";
+import { faqPageSchema } from "@/lib/schema-primitives";
 
 import { getLocationCards, getLocationsCount } from "@/lib/location";
 import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
-import { titleAlt } from "@/lib/alt-text";
 
 /* =========================================================
    Metadata
@@ -59,7 +66,7 @@ export async function generateMetadata({ searchParams }: LocationsPageProps) {
     currentPage > 1
       ? "Blockchain Locations"
       : "Blockchain Development Locations",
-    "Explore blockchain development topics for cities and regional markets, including local industries, regulations, integrations, and project requirements.",
+    "US city guides for blockchain projects: the state licensing rules, industries and system integrations that shape a build in each market, and how remote delivery works.",
     currentPage,
     totalPages,
   );
@@ -71,85 +78,172 @@ export async function generateMetadata({ searchParams }: LocationsPageProps) {
 }
 
 /* =========================================================
+   Helpers
+========================================================= */
+
+/** State for each city slug; unknown slugs simply show no state. */
+const CITY_STATE: Record<string, string> = {
+  "new-york": "NY",
+  "san-francisco": "CA",
+  "los-angeles": "CA",
+  "san-diego": "CA",
+  chicago: "IL",
+  miami: "FL",
+  austin: "TX",
+  dallas: "TX",
+  houston: "TX",
+  seattle: "WA",
+  boston: "MA",
+  denver: "CO",
+  phoenix: "AZ",
+  atlanta: "GA",
+  "las-vegas": "NV",
+  charlotte: "NC",
+  nashville: "TN",
+  portland: "OR",
+  detroit: "MI",
+  indianapolis: "IN",
+};
+
+function getCityKey(slug: string) {
+  return slug.replace(/^blockchain-development-/, "");
+}
+
+function getCityName(slug: string) {
+  return getCityKey(slug)
+    .split("-")
+    .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
+    .join(" ");
+}
+
+function getCityLabel(slug: string) {
+  const state = CITY_STATE[getCityKey(slug)];
+  return state ? `${getCityName(slug)}, ${state}` : getCityName(slug);
+}
+
+/* =========================================================
    Static Content
 ========================================================= */
 
-const heroProofPoints = [
-  "Regional business understanding",
-  "Enterprise blockchain delivery",
-  "Global engineering capabilities",
+const pageCovers = [
+  {
+    icon: Scale,
+    title: "State rules that apply",
+    description:
+      "Money transmission, securities and privacy rules differ by state. Each page lists the ones that most often change scope for projects there.",
+  },
+  {
+    icon: Building2,
+    title: "The industries that buy",
+    description:
+      "Finance in New York and Charlotte, energy in Houston, logistics in Chicago and Atlanta. We note which use cases come up most and why.",
+  },
+  {
+    icon: Wallet,
+    title: "Common integrations",
+    description:
+      "Banking rails, custody providers, ERPs and KYC vendors that projects in that market tend to connect to, and what each adds to the build.",
+  },
+  {
+    icon: FileText,
+    title: "Answers to local questions",
+    description:
+      "A short FAQ per city covering the licensing, cost and timeline questions businesses there ask before starting.",
+  },
 ];
 
-const heroStats = [
+const stateRules = [
   {
-    value: "Global",
-    label: "Delivery coverage",
+    kicker: "Most states",
+    title: "Money transmitter licensing",
+    description:
+      "If your product holds or moves customer funds, including some crypto activity, you may need a money transmitter license in each state where your customers live, plus FinCEN registration as a money services business. That decides whether we build custodial flows, partner with a licensed custodian, or keep the product non-custodial.",
   },
   {
-    value: "360°",
-    label: "Product development",
+    kicker: "New York",
+    title: "The NYDFS BitLicense",
+    description:
+      "New York requires a BitLicense, or a limited-purpose trust charter, for virtual currency business involving the state or its residents. Many teams launch elsewhere first or exclude New York users until licensed, so we design geo-restriction and onboarding checks in from the start.",
   },
   {
-    value: "24/7",
-    label: "Technical support",
+    kicker: "Wyoming",
+    title: "DAO LLCs and SPDI charters",
+    description:
+      "Wyoming lets a DAO register as a limited liability company and charters special purpose depository institutions (SPDIs) for digital assets. For DAO projects, that affects how governance contracts map to the legal entity and who can sign for it.",
+  },
+  {
+    kicker: "California",
+    title: "Digital asset licensing and privacy",
+    description:
+      "California has its own digital financial assets licensing law, administered by the DFPI, and the CCPA governs personal data. Both shape how we separate on-chain records from personal information that has to stay correctable and deletable.",
   },
 ];
 
-const deliveryBenefits = [
+const pickSteps = [
   {
-    icon: Globe2,
-    title: "Global Technical Expertise",
+    title: "Start with where your customers are",
     description:
-      "Access experienced blockchain engineers, product designers, architects, security specialists, and integration experts.",
+      "Licensing usually follows your users, not your headquarters. A Texas company serving New York residents still has to plan for New York rules.",
   },
   {
-    icon: Landmark,
-    title: "Regional Business Context",
+    title: "Then look at your industry",
     description:
-      "Solutions are designed around local industries, regulations, customer expectations, infrastructure, and market conditions.",
+      "If your city is not listed, pick the nearest page in the same state, or the city whose main industry matches yours.",
   },
   {
-    icon: Network,
-    title: "Connected Delivery Model",
+    title: "Use the page as a briefing, not a quote",
     description:
-      "Strategy, design, engineering, integrations, testing, deployment, optimization, and support are handled through one coordinated process.",
-  },
-  {
-    icon: ShieldCheck,
-    title: "Security-First Architecture",
-    description:
-      "Smart contract security, access control, data protection, transaction integrity, infrastructure, and monitoring are considered from day one.",
+      "Each guide explains the rules and options. Scope, cost and timeline come from a call about your specific product.",
   },
 ];
 
 const engagementSteps = [
   {
-    number: "01",
-    icon: MapPin,
-    title: "Understand Your Market",
+    icon: CalendarClock,
+    title: "Agree working hours in your time zone",
     description:
-      "We evaluate your target users, business model, industry, regulations, competitors, integrations, and operational requirements.",
+      "The US spans four main time zones. We set a fixed overlap window for calls and reviews in yours, whether you work on Eastern or Pacific time.",
   },
   {
-    number: "02",
-    icon: Building2,
-    title: "Define the Right Solution",
+    icon: FileText,
+    title: "Decide in writing",
     description:
-      "We identify the blockchain use case, product scope, architecture, participants, permissions, workflows, and business logic.",
+      "Architecture choices, scope changes and open questions are written down in a shared document, so nothing depends on who was on which call.",
   },
   {
-    number: "03",
-    icon: Rocket,
-    title: "Build and Launch",
+    icon: KeyRound,
+    title: "You own the code and keys",
     description:
-      "Our team handles product design, development, smart contracts, integrations, testing, deployment, and production readiness.",
+      "Repositories, cloud accounts and admin keys sit in accounts you control from day one. You can see every commit as it lands.",
   },
   {
-    number: "04",
-    icon: Users2,
-    title: "Support and Scale",
+    icon: ShieldCheck,
+    title: "Independent audit before launch",
     description:
-      "We monitor, optimize, maintain, and expand the product as users, transaction volume, integrations, and business requirements grow.",
+      "Smart contracts are reviewed by an independent auditor before mainnet deployment, and findings are fixed before release.",
+  },
+];
+
+const faqs = [
+  {
+    q: "Do you have an office in my city?",
+    a: "No. The city pages describe markets we work with, not offices. Our projects are delivered remotely, with calls scheduled in your time zone and all code, documents and decisions kept in shared tools you can access.",
+  },
+  {
+    q: "Why do you publish separate pages for each city?",
+    a: "Because the rules and buyers change from state to state. Money transmitter licensing, New York's BitLicense and California's digital asset law can each change what a product needs before launch. Each city page sets out what usually applies there.",
+  },
+  {
+    q: "Which page should I read if my city is not listed?",
+    a: "Read the page for the nearest listed city in your state, since state rules are the biggest difference. If your state has no page, read the one whose main industry matches yours and raise your state on the first call.",
+  },
+  {
+    q: "Can you work with teams outside the United States?",
+    a: "Yes. The US is our primary market and the city pages are written for US businesses, but the same remote process works for teams elsewhere. We agree on an overlap window that suits both sides.",
+  },
+  {
+    q: "Do you give legal advice on licensing?",
+    a: "No. We explain how a rule affects the architecture and build the product to meet it, but licensing decisions should be confirmed with your own counsel. We work alongside your lawyers when they need technical detail.",
   },
 ];
 
@@ -198,501 +292,123 @@ export default async function LocationsPage({
     startIndex + cardsPerPage,
   );
 
+  const isFirstPage = currentPage === 1;
+
+  const schema = isFirstPage
+    ? faqPageSchema(faqs.map((f) => ({ question: f.q, answer: f.a })))
+    : null;
+
   return (
-    <div className="min-h-screen bg-background text-text-primary">
+    <div className={HUB_PAGE_CLASS}>
       <Navbar />
+      {schema && <JsonLd data={schema} />}
 
-      <main className="relative overflow-hidden bg-gradient-to-b from-background via-bg-base to-background pb-24 pt-32">
-        {/* =====================================================
-            Global Background Decoration
-        ====================================================== */}
-
-        <div className="pointer-events-none absolute inset-0">
-          <div className="absolute -left-72 -top-52 h-[44rem] w-[44rem] rounded-full bg-amber-base/[0.06] blur-[135px]" />
-
-          <div className="absolute -right-64 top-[34rem] h-[40rem] w-[40rem] rounded-full bg-amber-base/[0.045] blur-[135px]" />
-
-          <div className="absolute bottom-[28rem] left-[32%] h-[34rem] w-[34rem] rounded-full bg-amber-base/[0.025] blur-[140px]" />
-
-          <div
-            className="absolute inset-0 opacity-[0.018]"
-            style={{
-              backgroundImage:
-                "linear-gradient(rgba(255,255,255,0.7) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.7) 1px, transparent 1px)",
-
-              backgroundSize: "64px 64px",
-            }}
-          />
-        </div>
-
-        <div className="site-container relative px-6">
-          <nav
-            aria-label="Breadcrumb"
-            className="mb-6 overflow-hidden rounded-2xl border border-border-default bg-bg-surface/80 px-4 py-3 backdrop-blur-xl transition-all duration-500 hover:border-amber-base/20 sm:px-5"
+      <main>
+        <HubHero
+          breadcrumbs={[{ label: "Locations" }]}
+          pill="US City Guides"
+          title={
+            <>
+              Blockchain Development Across Global Markets
+              {currentPage > 1 && ` — Page ${currentPage} of ${totalPages}`}
+            </>
+          }
+          lead="We work with businesses across the United States, remotely. Each city guide covers the state rules, industries and integrations that shape a blockchain project there, so you know what to plan for before the first call."
+          stats={[
+            { value: `${totalLocations}`, label: "City guides" },
+            { value: "2014", label: "Building blockchain systems since" },
+            { value: "1,000+", label: "Projects delivered" },
+          ]}
+          sections={
+            isFirstPage
+              ? [
+                  { href: "#cities", label: "City guides" },
+                  { href: "#state-rules", label: "State rules" },
+                  { href: "#pick-your-city", label: "Pick your city" },
+                  { href: "#how-we-work", label: "Working remotely" },
+                  { href: "#faq", label: "FAQ" },
+                ]
+              : undefined
+          }
+        >
+          <Link
+            href="/contact"
+            className="inline-flex items-center gap-2 rounded-full bg-amber-base px-5 py-2.5 font-semibold text-[#0a1020] transition-colors hover:bg-amber-light"
           >
-            <div className="flex min-w-0 items-center gap-2 overflow-hidden text-xs font-semibold text-text-secondary sm:text-sm">
-              <Link
-                href="/"
-                className="inline-flex shrink-0 items-center gap-2 transition-colors duration-300 hover:text-amber-base"
-              >
-                <Home className="h-4 w-4" />
-                <span className="hidden sm:inline">Home</span>
-              </Link>
+            Discuss Your Project
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          </Link>
+        </HubHero>
 
-              <ChevronRight className="h-4 w-4 shrink-0 text-text-muted" />
-
-              <span className="min-w-0 truncate font-bold text-text-primary">
-                Locations
-              </span>
-            </div>
-          </nav>
-
-          {/* =====================================================
-              Hero
-          ====================================================== */}
-
-          <section className="relative min-h-[680px] overflow-hidden rounded-[2.5rem] border border-white/10 bg-gradient-to-br from-surface via-bg-base to-background shadow-[0_40px_140px_rgba(0,0,0,0.32)]">
-            <div className="absolute inset-x-12 top-0 h-px bg-gradient-to-r from-transparent via-amber-base/80 to-transparent" />
-
-            <div className="absolute -right-40 -top-40 h-[34rem] w-[34rem] rounded-full bg-amber-base/[0.08] blur-[110px]" />
-
-            <div className="absolute -bottom-48 left-[20%] h-[30rem] w-[30rem] rounded-full bg-amber-base/[0.035] blur-[120px]" />
-
-            <div
-              className="pointer-events-none absolute inset-0 opacity-[0.025]"
-              style={{
-                backgroundImage:
-                  "radial-gradient(circle, rgba(255,255,255,0.8) 1px, transparent 1px)",
-
-                backgroundSize: "30px 30px",
-              }}
-            />
-
-            <div className="grid min-h-[680px] gap-14 p-6 md:p-10 lg:grid-cols-[1.03fr_0.97fr] lg:items-center lg:p-14 xl:p-16">
-              {/* Hero Content */}
-
-              <div className="relative z-10">
-                <div className="inline-flex items-center gap-2 rounded-full border border-amber-base/20 bg-amber-base/[0.075] px-4 py-2 text-xs font-bold uppercase tracking-[0.22em] text-amber-base">
-                  <Sparkles className="h-4 w-4" />
-                  Global Blockchain Delivery
-                </div>
-
-                <h1 className="mt-8 max-w-4xl font-display text-4xl font-black leading-[1.04] tracking-[-0.04em] text-text-primary sm:text-5xl md:text-6xl xl:text-[4.5rem]">
-                  Blockchain Development Across{" "}
-                  <span className="bg-gradient-to-r from-amber-base via-amber-light to-amber-base bg-clip-text text-transparent">
-                    Global Markets
-                  </span>
-                  {currentPage > 1 && ` — Page ${currentPage} of ${totalPages}`}
-                </h1>
-
-                <p className="mt-7 max-w-2xl text-base leading-8 text-silver md:text-lg">
-                  Explore our blockchain development services across major
-                  cities and technology markets. We combine global engineering
-                  expertise with regional business understanding to build
-                  secure, scalable, and production-ready digital products.
-                </p>
-
-                <div className="mt-9 flex flex-wrap gap-3">
-                  <Link
-                    href="/contact"
-                    className="group inline-flex items-center gap-2 rounded-full bg-amber-base px-7 py-4 text-sm font-black text-bg-base shadow-glow transition-all duration-300 hover:-translate-y-1 hover:bg-amber-light"
-                  >
-                    Discuss Your Project
-                    <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
-                  </Link>
-
-                  <Link
-                    href="/service"
-                    className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.035] px-7 py-4 text-sm font-bold text-text-primary transition-all duration-300 hover:-translate-y-1 hover:border-amber-base/35 hover:bg-amber-base/[0.05] hover:text-amber-base"
-                  >
-                    Explore Services
-                    <ArrowUpRight className="h-4 w-4" />
-                  </Link>
-                </div>
-
-                <div className="mt-10 grid gap-3 sm:grid-cols-3">
-                  {heroProofPoints.map((point) => (
-                    <div
-                      key={point}
-                      className="flex items-start gap-2 rounded-2xl border border-white/[0.075] bg-white/[0.025] px-4 py-3.5 backdrop-blur-sm"
-                    >
-                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-amber-base" />
-
-                      <span className="text-xs font-medium leading-5 text-silver">
-                        {point}
-                      </span>
-                    </div>
-                  ))}
-                </div>
-
-                <div className="mt-10 flex flex-wrap items-center gap-x-10 gap-y-5 border-t border-white/[0.08] pt-8">
-                  {heroStats.map((stat) => (
-                    <div key={stat.label}>
-                      <div className="font-display text-2xl font-black text-text-primary">
-                        {stat.value}
-                      </div>
-
-                      <div className="mt-1 text-xs text-silver">
-                        {stat.label}
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              {/* Hero Visual */}
-
-              <div className="relative mx-auto w-full max-w-[590px]">
-                <div className="absolute -inset-8 rounded-[3rem] bg-amber-base/[0.07] blur-[90px]" />
-
-                <div className="relative overflow-hidden rounded-[2.35rem] border border-white/10 bg-surface p-3 shadow-[0_35px_110px_rgba(0,0,0,0.32)]">
-                  <div className="relative aspect-[4/4.45] overflow-hidden rounded-[1.85rem] bg-bg-base">
-                    <div
-                      className="absolute inset-0 opacity-[0.16]"
-                      style={{
-                        backgroundImage:
-                          "linear-gradient(rgba(225,157,45,0.18) 1px, transparent 1px), linear-gradient(90deg, rgba(225,157,45,0.18) 1px, transparent 1px)",
-
-                        backgroundSize: "34px 34px",
-                      }}
-                    />
-
-                    <div className="absolute left-1/2 top-1/2 h-[70%] w-[70%] -translate-x-1/2 -translate-y-1/2 rounded-full border border-amber-base/10" />
-
-                    <div className="absolute left-1/2 top-1/2 h-[52%] w-[52%] -translate-x-1/2 -translate-y-1/2 rounded-full border border-amber-base/20" />
-
-                    <div className="absolute left-1/2 top-1/2 h-[35%] w-[35%] -translate-x-1/2 -translate-y-1/2 rounded-full border border-amber-base/30" />
-
-                    <div className="absolute left-1/2 top-1/2 grid h-28 w-28 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-[2rem] border border-amber-base/25 bg-amber-base text-bg-base shadow-glow">
-                      <Globe2 className="h-14 w-14" />
-                    </div>
-
-                    {[
-                      {
-                        left: "18%",
-                        top: "24%",
-                      },
-                      {
-                        left: "74%",
-                        top: "18%",
-                      },
-                      {
-                        left: "82%",
-                        top: "61%",
-                      },
-                      {
-                        left: "24%",
-                        top: "76%",
-                      },
-                      {
-                        left: "58%",
-                        top: "82%",
-                      },
-                    ].map((position, index) => (
-                      <span
-                        key={`${position.left}-${position.top}`}
-                        className="absolute"
-                        style={position}
-                      >
-                        <span className="relative flex h-4 w-4">
-                          <span
-                            className="absolute inline-flex h-full w-full animate-ping rounded-full bg-amber-base opacity-40"
-                            style={{
-                              animationDelay: `${index * 250}ms`,
-                            }}
-                          />
-
-                          <span className="relative inline-flex h-4 w-4 rounded-full border-2 border-bg-base bg-amber-base" />
-                        </span>
-                      </span>
-                    ))}
-
-                    <div className="absolute left-5 top-5 inline-flex items-center gap-2 rounded-full border border-white/10 bg-bg-base/75 px-4 py-2 text-xs font-bold text-text-primary backdrop-blur-xl">
-                      <span className="relative flex h-2.5 w-2.5">
-                        <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-amber-base opacity-60" />
-
-                        <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-amber-base" />
-                      </span>
-                      Global delivery network
-                    </div>
-
-                    <div className="absolute inset-x-5 bottom-5 rounded-[1.7rem] border border-white/10 bg-bg-base/80 p-5 backdrop-blur-xl md:p-6">
-                      <div className="flex items-end justify-between gap-5">
-                        <div>
-                          <p className="text-[10px] font-black uppercase tracking-[0.22em] text-amber-base">
-                            Regional Expertise
-                          </p>
-
-                          <p className="mt-2 max-w-sm text-lg font-black leading-snug text-text-primary md:text-xl">
-                            Global engineering connected to local business
-                            requirements
-                          </p>
-
-                          <div className="mt-4 flex flex-wrap gap-2">
-                            {["Global", "Secure", "Scalable"].map((item) => (
-                              <span
-                                key={item}
-                                className="rounded-full border border-white/10 bg-white/[0.035] px-3 py-1 text-[10px] font-medium text-silver"
-                              >
-                                {item}
-                              </span>
-                            ))}
-                          </div>
-                        </div>
-
-                        <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-amber-base text-bg-base shadow-glow">
-                          <Map className="h-6 w-6" />
-                        </span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="absolute -left-5 top-[27%] hidden rounded-2xl border border-white/10 bg-bg-base/90 p-4 shadow-[0_18px_60px_rgba(0,0,0,0.28)] backdrop-blur-xl md:block">
-                  <div className="flex items-center gap-3">
-                    <span className="grid h-10 w-10 place-items-center rounded-xl bg-amber-base/10 text-amber-base">
-                      <ShieldCheck className="h-5 w-5" />
-                    </span>
-
-                    <div>
-                      <p className="text-[10px] text-silver">Development</p>
-
-                      <p className="text-xs font-black text-text-primary">
-                        Enterprise ready
-                      </p>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="absolute -right-5 bottom-[25%] hidden rounded-2xl border border-white/10 bg-bg-base/90 p-4 shadow-[0_18px_60px_rgba(0,0,0,0.28)] backdrop-blur-xl md:block">
-                  <div className="flex items-center gap-3">
-                    <span className="grid h-10 w-10 place-items-center rounded-xl bg-amber-base/10 text-amber-base">
-                      <Globe2 className="h-5 w-5" />
-                    </span>
-
-                    <div>
-                      <p className="text-[10px] text-silver">Coverage</p>
-
-                      <p className="text-xs font-black text-text-primary">
-                        Worldwide
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
-
-          {/* =====================================================
-              Delivery Benefits
-          ====================================================== */}
-
-          <section className="mt-24">
-            <div className="grid gap-8 lg:grid-cols-[0.82fr_1.18fr] lg:items-end">
+        {/* ───────── CITY GUIDES ───────── */}
+        <section
+          id="cities"
+          aria-labelledby="cities-h"
+          className="scroll-mt-28 py-14 lg:py-20"
+        >
+          <div className="site-container px-6">
+            <div className="flex flex-col justify-between gap-3 md:flex-row md:items-end">
               <div>
-                <p className="font-mono text-xs uppercase tracking-[0.3em] text-amber-base">
-                  Global Delivery
-                </p>
-
-                <h2 className="mt-4 text-3xl font-black tracking-[-0.035em] text-text-primary md:text-5xl">
-                  Global Capabilities With Regional Business Understanding
+                <h2 id="cities-h" className={HUB_H2_CLASS}>
+                  Blockchain Development by City
                 </h2>
-              </div>
-
-              <p className="max-w-2xl text-sm leading-7 text-silver lg:justify-self-end">
-                Successful blockchain products require more than technical
-                development. They require understanding the market, users,
-                regulations, integrations, and operating environment surrounding
-                the product.
-              </p>
-            </div>
-
-            <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
-              {deliveryBenefits.map((benefit) => {
-                const Icon = benefit.icon;
-
-                return (
-                  <article
-                    key={benefit.title}
-                    className="group rounded-[1.8rem] border border-white/[0.085] bg-surface p-7 transition-all duration-300 hover:-translate-y-1 hover:border-amber-base/30 hover:bg-surface/90"
-                  >
-                    <span className="grid h-12 w-12 place-items-center rounded-2xl bg-amber-base/10 text-amber-base transition-transform duration-300 group-hover:scale-110">
-                      <Icon className="h-6 w-6" />
-                    </span>
-
-                    <h2 className="mt-7 text-xl font-black text-text-primary">
-                      {benefit.title}
-                    </h2>
-
-                    <p className="mt-4 text-sm leading-7 text-silver">
-                      {benefit.description}
-                    </p>
-                  </article>
-                );
-              })}
-            </div>
-          </section>
-
-          {/* =====================================================
-              Location Explorer
-          ====================================================== */}
-
-          <section className="pt-24">
-            <div className="grid gap-8 lg:grid-cols-[1fr_0.72fr] lg:items-end">
-              <div>
-                <div className="inline-flex items-center gap-2 rounded-full border border-amber-base/20 bg-amber-base/[0.065] px-4 py-2 text-xs font-bold uppercase tracking-[0.2em] text-amber-base">
-                  <MapPin className="h-4 w-4" />
-                  Development Locations
-                </div>
-
-                <h2 className="mt-5 max-w-4xl text-3xl font-black tracking-[-0.035em] text-text-primary md:text-5xl">
-                  Explore Blockchain Development Services by Location
-                </h2>
-              </div>
-
-              <div className="lg:text-right">
-                <p className="text-sm leading-7 text-silver">
-                  Select a location to explore regional blockchain expertise,
-                  business opportunities, technology services, delivery
-                  capabilities, and local market insights.
+                <p className={HUB_INTRO_CLASS}>
+                  Pick the city closest to your customers. Each guide covers the
+                  local rules, the industries driving demand and the questions
+                  businesses there ask most.
                 </p>
-
-                <div className="mt-4 inline-flex items-center gap-2 rounded-full border border-white/[0.08] bg-white/[0.025] px-4 py-2 text-xs font-bold text-amber-base">
-                  {totalLocations} location guides available
-                </div>
               </div>
+              {visibleLocations.length > 0 && (
+                <p className="shrink-0 text-sm text-text-secondary">
+                  Showing {startIndex + 1}–
+                  {startIndex + visibleLocations.length} of {totalLocations}{" "}
+                  guides
+                </p>
+              )}
             </div>
 
             {visibleLocations.length > 0 ? (
               <>
-                <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
-                  {visibleLocations.map((location, index) => {
-                    const globalIndex = startIndex + index + 1;
-
-                    const locationName =
-                      location.city ||
-                      location.country ||
-                      location.region ||
-                      "Global";
-
-                    return (
+                <ul className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+                  {visibleLocations.map((location) => (
+                    <li key={location.slug}>
                       <Link
-                        key={location.slug}
                         href={`/locations/${location.slug}`}
-                        className="group relative flex min-h-[510px] flex-col overflow-hidden rounded-[2rem] border border-white/[0.09] bg-surface shadow-[0_20px_65px_rgba(0,0,0,0.16)] transition-all duration-500 hover:-translate-y-2 hover:border-amber-base/35 hover:bg-surface/90 hover:shadow-[0_30px_90px_rgba(0,0,0,0.25)]"
+                        className={HUB_CARD_CLASS}
                       >
-                        <div className="absolute -right-20 -top-20 h-52 w-52 rounded-full bg-amber-base/[0.045] blur-[60px] transition-colors duration-500 group-hover:bg-amber-base/[0.09]" />
-
-                        {/* Card Visual */}
-
-                        <div className="relative h-[230px] overflow-hidden border-b border-white/[0.08] bg-bg-base sm:h-[245px]">
-                          {location.image ? (
-                            <>
-                              <Image
-                                src={location.image}
-                                alt={titleAlt(location.title)}
-                                width={1600}
-                                height={900}
-                                sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
-                                className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
-                              />
-
-                              <div className="absolute inset-0 bg-gradient-to-t from-surface via-surface/25 to-transparent" />
-
-                              <div className="absolute inset-0 bg-gradient-to-br from-bg-base/65 via-transparent to-amber-base/10" />
-                            </>
-                          ) : (
-                            <>
-                              <div
-                                className="absolute inset-0 opacity-[0.16]"
-                                style={{
-                                  backgroundImage:
-                                    "linear-gradient(rgba(225,157,45,0.18) 1px, transparent 1px), linear-gradient(90deg, rgba(225,157,45,0.18) 1px, transparent 1px)",
-
-                                  backgroundSize: "28px 28px",
-                                }}
-                              />
-
-                              <div className="absolute inset-0 grid place-items-center">
-                                <span className="grid h-24 w-24 place-items-center rounded-[1.7rem] border border-amber-base/25 bg-surface text-amber-base transition-transform duration-500 group-hover:rotate-3 group-hover:scale-110">
-                                  <MapPin className="h-11 w-11" />
-                                </span>
-                              </div>
-                            </>
-                          )}
-
-                          <div className="absolute -left-14 -top-14 h-44 w-44 rounded-full bg-amber-base/[0.10] blur-3xl" />
-
-                          <div className="absolute -bottom-16 right-8 h-52 w-52 rounded-full bg-amber-base/[0.05] blur-3xl" />
-
-                          <div className="absolute inset-x-10 bottom-0 h-px bg-gradient-to-r from-transparent via-amber-base/55 to-transparent" />
-
-                          <div className="absolute left-5 top-5">
-                            <span className="inline-flex items-center gap-2 rounded-full border border-amber-base/20 bg-bg-base/75 px-3.5 py-1.5 text-[10px] font-black uppercase tracking-[0.16em] text-amber-base backdrop-blur-xl">
-                              <MapPin className="h-3.5 w-3.5" />
-
-                              {locationName}
-                            </span>
-                          </div>
-
-                          <span className="absolute right-5 top-5 grid h-9 min-w-9 place-items-center rounded-full border border-white/10 bg-bg-base/70 px-2 font-mono text-[10px] font-bold text-silver backdrop-blur-xl">
-                            {String(globalIndex).padStart(2, "0")}
+                        <span className="flex items-center justify-between gap-3">
+                          <span
+                            className={`inline-flex items-center gap-1.5 ${HUB_KICKER_CLASS}`}
+                          >
+                            <MapPin
+                              className="h-3.5 w-3.5"
+                              aria-hidden="true"
+                            />
+                            {getCityLabel(location.slug)}
                           </span>
-                        </div>
-
-                        {/* Card Content */}
-
-                        <div className="relative flex flex-1 flex-col p-6 md:p-7">
-                          <div className="flex items-center justify-between gap-4">
-                            <p className="text-[10px] font-black uppercase tracking-[0.2em] text-amber-base">
-                              Blockchain Development
-                            </p>
-
-                            <span className="shrink-0 text-xs font-medium text-silver">
-                              {location.readTime || "Location guide"}
+                          {location.readTime && (
+                            <span className="text-xs text-text-secondary">
+                              {location.readTime}
                             </span>
-                          </div>
-
-                          <h2 className="mt-4 text-2xl font-black leading-[1.2] tracking-[-0.025em] text-text-primary transition-colors duration-300 group-hover:text-amber-base">
-                            {location.title}
-                          </h2>
-
-                          <p className="mt-4 line-clamp-3 text-sm leading-7 text-silver">
-                            {location.excerpt}
-                          </p>
-
-                          {location.credibility &&
-                            location.credibility.length > 0 && (
-                              <div className="mt-5 flex flex-wrap gap-2">
-                                {location.credibility
-                                  .slice(0, 3)
-                                  .map((item) => (
-                                    <span
-                                      key={item}
-                                      className="rounded-full border border-white/[0.085] bg-white/[0.025] px-3 py-1.5 text-[10px] font-medium text-silver"
-                                    >
-                                      {item}
-                                    </span>
-                                  ))}
-                              </div>
-                            )}
-
-                          <div className="mt-auto pt-7">
-                            <div className="flex items-center justify-between border-t border-white/[0.08] pt-5">
-                              <span className="text-sm font-black text-text-primary transition-colors duration-300 group-hover:text-amber-base">
-                                Explore location
-                              </span>
-
-                              <span className="grid h-10 w-10 place-items-center rounded-full border border-white/[0.09] bg-white/[0.025] text-amber-base transition-all duration-300 group-hover:border-amber-base/30 group-hover:bg-amber-base group-hover:text-bg-base">
-                                <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-                              </span>
-                            </div>
-                          </div>
-                        </div>
+                          )}
+                        </span>
+                        <h3 className="mt-3 text-lg font-bold leading-snug text-text-primary group-hover:text-amber-700">
+                          {location.title}
+                        </h3>
+                        <p className="mt-3 line-clamp-4 flex-1 text-sm leading-6 text-text-secondary">
+                          {location.excerpt}
+                        </p>
+                        <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-text-primary">
+                          Read the {getCityName(location.slug)} guide
+                          <ArrowRight
+                            className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
+                            aria-hidden="true"
+                          />
+                        </span>
                       </Link>
-                    );
-                  })}
-                </div>
+                    </li>
+                  ))}
+                </ul>
 
                 <LocationPagination
                   currentPage={currentPage}
@@ -700,132 +416,243 @@ export default async function LocationsPage({
                 />
               </>
             ) : (
-              <div className="mt-12 rounded-[2rem] border border-white/10 bg-surface p-12 text-center">
-                <span className="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-amber-base/10 text-amber-base">
-                  <MapPin className="h-7 w-7" />
+              <div className="mt-8 rounded-2xl border border-slate-200 bg-white p-10 text-center shadow-sm">
+                <span className="mx-auto grid h-12 w-12 place-items-center rounded-full bg-[#0a1020] text-amber-light">
+                  <MapPin className="h-5 w-5" aria-hidden="true" />
                 </span>
-
-                <h2 className="mt-5 text-2xl font-black text-text-primary">
-                  No location pages found
-                </h2>
-
-                <p className="mx-auto mt-3 max-w-lg text-sm leading-7 text-silver">
-                  Confirm that your location entries include a valid title and
-                  slug inside the locations data file.
+                <h3 className="mt-4 text-lg font-bold text-text-primary">
+                  No city guides yet
+                </h3>
+                <p className="mx-auto mt-2 max-w-lg text-sm leading-6 text-text-secondary">
+                  City guides are being prepared. In the meantime, tell us where
+                  your customers are and we will cover the rules that apply.
                 </p>
               </div>
             )}
-          </section>
+          </div>
+        </section>
 
-          {/* =====================================================
-              Engagement Process
-          ====================================================== */}
+        {isFirstPage && (
+          <>
+            {/* ───────── WHAT A CITY PAGE COVERS + STATE RULES ───────── */}
+            <section
+              id="state-rules"
+              aria-labelledby="state-rules-h"
+              className="scroll-mt-28 border-t border-slate-200 bg-white py-14 lg:py-20"
+            >
+              <div className="site-container px-6">
+                <h2 id="state-rules-h" className={HUB_H2_CLASS}>
+                  Why Location Changes a Blockchain Build
+                </h2>
+                <p className={HUB_INTRO_CLASS}>
+                  The code for a wallet or tokenization platform is much the
+                  same in Miami and Seattle. What changes is the licensing your
+                  product needs, who your buyers are and which systems it has to
+                  connect to. Those differences decide scope, so each city page
+                  covers four things.
+                </p>
 
-          <section className="mt-24 overflow-hidden rounded-[2.5rem] border border-white/10 bg-gradient-to-br from-surface via-bg-base to-background p-6 shadow-[0_30px_100px_rgba(0,0,0,0.18)] md:p-10 lg:p-14">
-            <div className="mx-auto max-w-3xl text-center">
-              <p className="font-mono text-xs uppercase tracking-[0.3em] text-amber-base">
-                Engagement Process
-              </p>
+                <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                  {pageCovers.map((item) => {
+                    const Icon = item.icon;
+                    return (
+                      <li
+                        key={item.title}
+                        className="flex gap-4 rounded-2xl border border-slate-200 bg-[#fafafa] p-5"
+                      >
+                        <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-[#0a1020] text-amber-light">
+                          <Icon className="h-4 w-4" aria-hidden="true" />
+                        </span>
+                        <span>
+                          <h3 className="font-bold leading-snug text-text-primary">
+                            {item.title}
+                          </h3>
+                          <span className="mt-1.5 block text-sm leading-6 text-text-secondary">
+                            {item.description}
+                          </span>
+                        </span>
+                      </li>
+                    );
+                  })}
+                </ul>
 
-              <h2 className="mt-4 text-3xl font-black tracking-[-0.035em] text-text-primary md:text-5xl">
-                From Local Opportunity to Production-Ready Blockchain Product
-              </h2>
+                <h3 className="mt-14 text-xl font-extrabold tracking-tight text-text-primary">
+                  State Rules That Most Often Change Scope
+                </h3>
+                <p className={HUB_INTRO_CLASS}>
+                  A general summary, not legal advice. Your counsel should
+                  confirm what applies to your product; we build to the answer.
+                </p>
 
-              <p className="mt-5 text-sm leading-7 text-silver md:text-base">
-                We combine market understanding, product strategy, technical
-                architecture, engineering, integrations, security, and long-term
-                support.
-              </p>
-            </div>
-
-            <div className="relative mt-12">
-              <div className="absolute left-0 right-0 top-8 hidden h-px bg-gradient-to-r from-transparent via-amber-base/25 to-transparent lg:block" />
-
-              <div className="grid gap-5 lg:grid-cols-4">
-                {engagementSteps.map((step) => {
-                  const Icon = step.icon;
-
-                  return (
-                    <article
-                      key={step.number}
-                      className="group relative rounded-[1.75rem] border border-white/[0.085] bg-surface/75 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-amber-base/30 hover:bg-surface"
+                <ul className="mt-6 grid gap-5 md:grid-cols-2">
+                  {stateRules.map((rule) => (
+                    <li
+                      key={rule.title}
+                      className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
                     >
-                      <div className="relative z-10 flex items-center justify-between">
-                        <span className="grid h-16 w-16 place-items-center rounded-2xl border border-amber-base/20 bg-bg-base text-amber-base shadow-[0_10px_35px_rgba(0,0,0,0.18)]">
-                          <Icon className="h-6 w-6" />
-                        </span>
-
-                        <span className="font-mono text-xs font-bold text-amber-base/45">
-                          {step.number}
-                        </span>
-                      </div>
-
-                      <h2 className="mt-6 text-xl font-black text-text-primary">
-                        {step.title}
-                      </h2>
-
-                      <p className="mt-3 text-sm leading-7 text-silver">
-                        {step.description}
+                      <span
+                        className={`inline-flex items-center gap-1.5 ${HUB_KICKER_CLASS}`}
+                      >
+                        <Landmark className="h-3.5 w-3.5" aria-hidden="true" />
+                        {rule.kicker}
+                      </span>
+                      <h4 className="mt-3 text-lg font-bold leading-snug text-text-primary">
+                        {rule.title}
+                      </h4>
+                      <p className="mt-2 text-sm leading-6 text-text-secondary">
+                        {rule.description}
                       </p>
-                    </article>
-                  );
-                })}
+                    </li>
+                  ))}
+                </ul>
               </div>
-            </div>
-          </section>
+            </section>
 
-          {/* =====================================================
-              Final CTA
-          ====================================================== */}
+            {/* ───────── PICK YOUR CITY ───────── */}
+            <section
+              id="pick-your-city"
+              aria-labelledby="pick-h"
+              className="scroll-mt-28 border-t border-slate-200 py-14 lg:py-20"
+            >
+              <div className="site-container px-6">
+                <h2 id="pick-h" className={HUB_H2_CLASS}>
+                  How to Pick the Right City Page
+                </h2>
+                <p className={HUB_INTRO_CLASS}>
+                  You do not need to be based in a listed city. Use the guide
+                  that matches the rules and market you will operate in.
+                </p>
 
-          <section className="mt-24">
-            <div className="relative overflow-hidden rounded-[2.5rem] border border-amber-base/20 bg-bg-base p-8 shadow-[0_30px_120px_rgba(0,0,0,0.22)] md:p-12 lg:p-16">
-              <div className="absolute inset-0 bg-gradient-to-r from-amber-base/[0.13] via-transparent to-amber-base/[0.035]" />
+                <ol className="mt-8 grid gap-4 md:grid-cols-3">
+                  {pickSteps.map((step, i) => (
+                    <li
+                      key={step.title}
+                      className="flex gap-4 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm"
+                    >
+                      <span
+                        aria-hidden="true"
+                        className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-[#0a1020] text-sm font-bold text-amber-light"
+                      >
+                        {i + 1}
+                      </span>
+                      <span>
+                        <h3 className="font-bold leading-snug text-text-primary">
+                          {step.title}
+                        </h3>
+                        <span className="mt-1.5 block text-sm leading-6 text-text-secondary">
+                          {step.description}
+                        </span>
+                      </span>
+                    </li>
+                  ))}
+                </ol>
 
-              <div className="absolute -right-24 -top-24 h-80 w-80 rounded-full border border-amber-base/10" />
+                {locations.length > 0 && (
+                  <nav aria-label="All city guides" className="mt-10">
+                    <p className={HUB_KICKER_CLASS}>All city guides</p>
+                    <ul className="mt-4 flex flex-wrap gap-2">
+                      {locations.map((location) => (
+                        <li key={location.slug}>
+                          <Link
+                            href={`/locations/${location.slug}`}
+                            className="inline-flex rounded-full border border-slate-200 bg-white px-3.5 py-1.5 text-sm font-medium text-text-primary transition-colors hover:border-amber-base/50 hover:text-amber-700"
+                          >
+                            {getCityLabel(location.slug)}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </nav>
+                )}
+              </div>
+            </section>
 
-              <div className="absolute -right-10 -top-10 h-52 w-52 rounded-full border border-amber-base/20" />
+            {/* ───────── REMOTE ENGAGEMENT ───────── */}
+            <section
+              id="how-we-work"
+              aria-labelledby="how-h"
+              className="scroll-mt-28 border-t border-slate-200 bg-white py-14 lg:py-20"
+            >
+              <div className="site-container px-6">
+                <h2 id="how-h" className={HUB_H2_CLASS}>
+                  How Remote Engagement Works Across US Time Zones
+                </h2>
+                <p className={HUB_INTRO_CLASS}>
+                  We have been building blockchain systems since 2014, across
+                  1,000+ projects. The process is the same whichever city you
+                  are in; only the meeting times change.
+                </p>
 
-              <div className="relative grid gap-10 lg:grid-cols-[1fr_auto] lg:items-center">
-                <div>
-                  <div className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-[0.22em] text-amber-base">
-                    <Sparkles className="h-4 w-4" />
-                    Build From Anywhere
-                  </div>
+                <ol className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+                  {engagementSteps.map((step, i) => {
+                    const Icon = step.icon;
+                    return (
+                      <li
+                        key={step.title}
+                        className="flex flex-col rounded-2xl border border-slate-200 bg-[#fafafa] p-6"
+                      >
+                        <span className="flex items-center justify-between">
+                          <span className="grid h-10 w-10 place-items-center rounded-full bg-[#0a1020] text-amber-light">
+                            <Icon className="h-5 w-5" aria-hidden="true" />
+                          </span>
+                          <span className="text-xs font-bold text-text-secondary">
+                            Step {i + 1}
+                          </span>
+                        </span>
+                        <h3 className="mt-4 font-bold leading-snug text-text-primary">
+                          {step.title}
+                        </h3>
+                        <p className="mt-2 text-sm leading-6 text-text-secondary">
+                          {step.description}
+                        </p>
+                      </li>
+                    );
+                  })}
+                </ol>
+              </div>
+            </section>
 
-                  <h2 className="mt-5 max-w-4xl text-3xl font-black leading-tight text-text-primary md:text-5xl">
-                    Build a Secure Blockchain Product for Your Market
+            {/* ───────── FAQ ───────── */}
+            <section
+              id="faq"
+              aria-labelledby="faq-h"
+              className="scroll-mt-28 border-t border-slate-200 py-14 lg:py-20"
+            >
+              <div className="site-container px-6">
+                <div className="mx-auto max-w-4xl">
+                  <h2 id="faq-h" className={HUB_H2_CLASS}>
+                    Questions About Our City Guides
                   </h2>
-
-                  <p className="mt-5 max-w-2xl text-sm leading-7 text-silver md:text-base">
-                    Share your location, industry, business challenge, or
-                    product idea. Our team will help define the correct use
-                    case, architecture, integrations, roadmap, and delivery
-                    model.
-                  </p>
-                </div>
-
-                <div className="flex flex-col gap-3 sm:flex-row lg:flex-col">
-                  <Link
-                    href="/contact"
-                    className="group inline-flex items-center justify-center gap-2 rounded-full bg-amber-base px-8 py-4 text-sm font-black text-bg-base shadow-glow transition-transform duration-300 hover:-translate-y-1 hover:bg-amber-light"
-                  >
-                    Book a Free Consultation
-                    <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
-                  </Link>
-
-                  <Link
-                    href="/industries"
-                    className="inline-flex items-center justify-center gap-2 rounded-full border border-white/10 bg-white/[0.035] px-8 py-4 text-sm font-bold text-text-primary transition-all duration-300 hover:border-amber-base/30 hover:bg-amber-base/[0.05] hover:text-amber-base"
-                  >
-                    Explore Industries
-                    <ArrowUpRight className="h-4 w-4" />
-                  </Link>
+                  <div className="mt-8 divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-white">
+                    {faqs.map((f) => (
+                      <details key={f.q} className="group p-5">
+                        <summary className="flex cursor-pointer list-none items-start justify-between gap-4 font-bold text-text-primary marker:hidden">
+                          <h3 className="text-base">{f.q}</h3>
+                          <span
+                            aria-hidden="true"
+                            className="mt-0.5 text-amber-base transition-transform group-open:rotate-45"
+                          >
+                            +
+                          </span>
+                        </summary>
+                        <p className="mt-3 leading-7 text-text-secondary">
+                          {f.a}
+                        </p>
+                      </details>
+                    ))}
+                  </div>
                 </div>
               </div>
-            </div>
-          </section>
-        </div>
+            </section>
+          </>
+        )}
+
+        {/* ───────── CTA ───────── */}
+        <section className="border-t border-slate-200 bg-white py-14 lg:py-20">
+          <div className="site-container px-6">
+            <HubCTA text="Tell us where your customers are, and we will walk through the rules and build options that apply." />
+          </div>
+        </section>
       </main>
 
       <SectionIndex type="locations" noun="location pages" />

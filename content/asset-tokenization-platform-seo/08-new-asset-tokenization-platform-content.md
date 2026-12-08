@@ -620,8 +620,8 @@ Our asset tokenization services run in phases. Each phase produces something you
 - **You own the outcome:** code, keys, documentation and runbooks.
 - **Clear engagement terms:**
   - a free strategy call;
-  - an NDA before the first meeting if you need one;
-  - a fixed-price scope after discovery;
+  - confidentiality terms agreed before you share sensitive details, if you need them;
+  - a written scope and estimate after discovery;
   - one accountable project lead;
   - support after launch.
 

@@ -18,7 +18,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 - Building blockchain systems since 2014 [CONFIRM]
 - Licensing, BSA and GENIUS Act mapped
 - Ledgers reconciled to bank records
-- Mutual NDA before the first call [CONFIRM]
+- You own the code, keys and accounts
 
 > - **What it is:** Blockchain development for fintech is the design and engineering of stablecoin, wallet, payment and lending features, smart contracts and integrations that let a fintech move and hold digital dollars and crypto assets for its customers, through licensed partners where required, with the compliance and reconciliation that regulators and partner banks expect.
 > - **Who it is for:** payment companies and payment facilitators, neobanks and their sponsor banks, remittance and payout platforms, wallet apps, lenders, marketplaces and payroll platforms adding stablecoin or crypto features.
@@ -308,11 +308,11 @@ The one where your stablecoin, partners and recipients already operate, with low
 
 ## Discuss Your FinTech Blockchain Project
 
-Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Here is what happens next:
+Book a 30-minute call with a solution architect. Here is what happens next:
 
 1. We map your money flows, licences, partner bank, issuers and ramp providers, and the state and federal rules that apply.
 2. We compare stablecoin routes with your existing rails corridor by corridor, and test the weakest point, usually licensing, off-ramps or reconciliation.
-3. You receive a fixed-scope proposal, or a written recommendation not to build.
+3. You receive a written scope and estimate, or a written recommendation not to build.
 
 **[Book a Free Strategy Call](/contact)** · [Request a fintech project assessment](/contact)
 

@@ -17,6 +17,16 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "The best infrastructure for DeFi liquidation bots: dedicated nodes vs RPC, private bundles, flash loans, simulation, latency, monitoring and keys.",
   "/resources/top-blockchain-conferences":
     "Blockchain conferences 2026 recap and 2027 dates: Consensus, ETHDenver, TOKEN2049, Digital Asset Summit and Signal Week, and which event suits your team.",
+  "/resources/blockchain-guides":
+    "Blockchain guides grouped by task: choosing a vendor, planning a launch, preparing for an audit, hiring engineers and building your first application.",
+  "/resources/blockchain-research-reports":
+    "Blockchain research and reports: project failure analysis, tokenization and DeFi market reports, US and EU regulation briefings and protocol roadmaps.",
+  "/resources/blockchain-insights":
+    "Blockchain insights from working engineers: long-form articles, ranked lists, planning playbooks, step-by-step builds and market updates, sorted by format.",
+  "/resources/blockchain-decision-toolkit":
+    "A blockchain decision toolkit: side-by-side platform choices, budget benchmarks, interactive estimators and launch readiness checks in one place.",
+  "/resources/blockchain-reference-library":
+    "A blockchain reference library: plain-English definitions, answers by project type, editable project documents, failure analysis and market research.",
   "/resources":
     "Blockchain infrastructure implementation resources by phase: specifications, vendor selection, RPC and deployment, audit prep, monitoring and launch.",
   "/listicles":
@@ -248,6 +258,16 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Blockchain development benefits of a specialist team: built-in security, faster production, lower long-term cost, no lock-in, compliance and support.",
   "/service/blockchain-post-launch-support":
     "Blockchain maintenance and support after launch: smart contract and node monitoring, incident response, upgrades and migrations, and new features.",
+  "/service/crypto-exchange-aml-compliance":
+    "Crypto exchange AML compliance systems for US operators: transaction monitoring, OFAC screening, Travel Rule messaging and SAR case management.",
+  "/service/hardware-wallet-integration":
+    "Hardware wallet integration for wallets, exchanges and dApps: Ledger DMK, Trezor Connect 10, QR signers, PSBT and ERC-7730 clear signing.",
+  "/service/real-estate-tokenization-platform":
+    "Real estate tokenization platform development: property SPV tokens, ERC-3643 transfer rules, investor onboarding, rent payouts, registers and exits.",
+  "/service/concentrated-liquidity-market-making":
+    "Concentrated liquidity market making systems: Uniswap v3 and v4 range strategies, LP vaults, rebalancing keepers, liquidity hooks and LVR monitoring.",
+  "/service/token-burn-mechanisms":
+    "Token burn mechanisms designed and built: fee burns, buyback-and-burn, redemption burns and ERC-20 burn contracts, with supply models and audits.",
   "/service/blockchain-development-startups":
     "Blockchain development for startups: test if you need a chain, scope an MVP, budget for audits, add a token only after traction, and launch safely.",
 
@@ -294,7 +314,25 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/process/enterprise-blockchain-governance":
     "Consortium blockchain governance design: membership, voting, onboarding, upgrades and dispute rules that keep multi-organization networks working.",
   "/service/healthcare-data-exchange-blockchain":
-    "Healthcare data exchange on blockchain: consent records and audit trails that complement TEFCA exchange for health systems, HIEs and digital health apps.",
+    "Healthcare data exchange blockchain systems beside FHIR and TEFCA: consent registries, record locators and access audit trails, with PHI kept off-chain.",
+  "/service/gamefi-development-company":
+    "GameFi development company building game economies, NFT item and token contracts, embedded player wallets and store-ready builds, audited before launch.",
+  "/service/crypto-payment-gateway-development":
+    "Crypto payment gateway development for US merchants and platforms: stablecoin checkout, confirmation rules, refunds, fiat settlement and reconciliation.",
+  "/service/blockchain-consulting-banks":
+    "Blockchain consulting for banks and credit unions: digital asset strategy, OCC and GENIUS Act readiness, custody, tokenized deposits and vendor diligence.",
+  "/service/blockchain-development-real-estate-agents":
+    "Blockchain for real estate agents and brokerages: earnest money records, signed wire instructions, agreement trails and commission splits under state law.",
+  "/service/blockchain-development-pharmaceutical":
+    "Pharmaceutical blockchain development for DSCSA: package-level tracing, product verification, saleable returns, suspect product records and GMP data.",
+  "/service/blockchain-development-food-safety":
+    "Food safety blockchain for FSMA 204: Key Data Elements, traceability lot codes and the 24-hour FDA spreadsheet, shared by processors and distributors.",
+  "/service/biometric-wallet-authentication":
+    "Biometric wallet authentication with passkeys: Face ID unlock, P-256 smart account signers, RIP-7212 and EIP-7951 by chain, and lost-phone recovery.",
+  "/service/crypto-exchange-kyc-aml":
+    "Crypto exchange KYC built into onboarding: ID and liveness checks, deepfake defenses, KYB beneficial owners and risk tiers your compliance team sets.",
+  "/service/asset-tokenization-multi-tranche-architecture":
+    "Multi-tranche tokenization built as contracts: senior and junior tranche tokens, waterfalls, arrears, bottom-up losses, OC/IC triggers and pull payouts.",
 
   /* Smart contract audit cluster (distinct intents) ------------------- */
   "/tools/smart-contract-security-checklist":

@@ -62,11 +62,11 @@ export default {
     {
       file: "blockchain-development-phase-exit-gates.webp",
       placement: 'H2 "The Six Phases at a Glance"',
-      alt: "Exit gates between blockchain development phases: business case accepted before architecture; design questions closed and a fixed quote before build; code frozen with passing invariant and fuzz suites before audit; no open critical or high findings, keys in a multisig and monitoring live before mainnet",
+      alt: "Exit gates between blockchain development phases: business case accepted before architecture; design questions closed and a written scope and estimate before build; code frozen with passing invariant and fuzz suites before audit; no open critical or high findings, keys in a multisig and monitoring live before mainnet",
       svg: () => {
         const gates = [
           ["Discovery → Architecture", "Business case accepted, or a decision not to build"],
-          ["Architecture → Build", "Custody, upgrade and data questions closed; fixed quote agreed"],
+          ["Architecture → Build", "Custody, upgrade and data questions closed; scope and estimate agreed"],
           ["Proof of concept → Build", "Riskiest assumption proven, or scope changed"],
           ["Build → Audit", "Code frozen at a tag; invariant and fuzz suites pass; evidence ready"],
           ["Audit → Mainnet", "No open critical or high findings; keys in multisig; monitoring live"],
@@ -83,12 +83,12 @@ export default {
     {
       file: "blockchain-architecture-phase-deliverables.webp",
       placement: 'H2 "2. Architecture and Threat Model"',
-      alt: "Architecture phase deliverables: architecture decision records for network, data placement and contracts; a threat model with trust boundaries; a key and admin-role matrix; contract interface specifications; a phased estimate and fixed quote",
+      alt: "Architecture phase deliverables: architecture decision records for network, data placement and contracts; a threat model with trust boundaries; a key and admin-role matrix; contract interface specifications; a written scope and an estimate per phase",
       svg: () => {
         let body = board([
           { label: "DECISIONS", col: C.amber, accent: true, items: [["Decision records", "Network, data placement, contracts, upgrades"], ["System diagrams", "Contracts, services, indexer, wallets"]] },
           { label: "RISKS", col: C.red, items: [["Threat model", "Trust boundaries and attack paths"], ["Key and role matrix", "Who signs what, with which threshold"]] },
-          { label: "PLAN", col: C.green, items: [["Interface specs", "Functions, events, errors"], ["Estimate", "Phased plan and fixed quote for the build"]] },
+          { label: "PLAN", col: C.green, items: [["Interface specs", "Functions, events, errors"], ["Estimate", "Written scope and an estimate per phase"]] },
         ], 210, 190);
         body += text(80, 740, "Nothing moves to build until custody, upgrades and data placement are decided and written down.", { size: 19, fill: C.text, maxWidth: 1440 });
         return frame({ kicker: K, title: "What the architecture phase produces", body });

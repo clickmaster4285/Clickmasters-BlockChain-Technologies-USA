@@ -103,7 +103,7 @@ Figures as reported by the client six months after launch. Over the same period,
 
 - [Blockchain development for gaming](/industries/blockchain-development-gaming): how we build game economies and in-game assets.
 - [Token launch and DAO governance case study](/case-studies/case-study-token-launch-dao-governance): a governance token stress-tested for investor sell pressure.
-- [Token economics simulator](/calculators/tools-token-economics-simulator): model emission, sinks and supply.
+- [Token economics simulator](/calculators/token-economics-simulator): model emission, sinks and supply.
 - [How to launch a token](/howto/how-to-launch-a-token): the steps from tokenomics to launch.
 - [Smart contract development](/service/smart-contract-development): token and game contracts.
 - [All case studies](/case-studies)

@@ -6,7 +6,7 @@ export const homeFaqs = [
   },
   {
     q: "How much do blockchain development services cost?",
-    a: "Cost depends on scope: a single audited smart contract is a much smaller project than a full platform with a custom token and mobile app. Most engagements are priced after a short discovery phase, once requirements are clear, so you get a fixed quote instead of an open-ended estimate.",
+    a: "Cost depends on scope: a single audited smart contract is a much smaller project than a full platform with a custom token and mobile app. Most engagements are priced after a short discovery phase, once requirements are clear, so you get a written scope and estimate before development starts.",
   },
   {
     q: "How long does it take to build a blockchain application?",

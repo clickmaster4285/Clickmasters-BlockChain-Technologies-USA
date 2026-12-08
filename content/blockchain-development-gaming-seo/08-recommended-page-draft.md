@@ -251,7 +251,7 @@ Contract review follows our [smart contract audit process](/process/smart-contra
 
 ## Cost and Timeline Ranges
 
-The figures below are starting points, not quotes. Scope, the number of item types and integrations, and review depth set the final price. We give a fixed-scope proposal after discovery. [CONFIRM: cost and timeline ranges]
+The figures below are starting points, not quotes. Scope, the number of item types and integrations, and review depth set the final price. We give a written scope and estimate after discovery. [CONFIRM: cost and timeline ranges]
 
 | Engagement | Starting from | Typical timeline |
 |---|---|---|
@@ -295,7 +295,7 @@ We recommend against on-chain features in these situations, and we say so in the
 | Player experience | Embedded wallets and gas sponsorship as default | Often requires players to buy crypto first |
 | Security | Independent contract review, economic attack review, key management plan and withdrawal limits | Varies |
 | Chain choice | Chosen against written criteria, including no chain | Often defaults to the chain the team knows |
-| Pricing | Published starting ranges and a fixed-scope proposal | Often hourly with open scope |
+| Pricing | Published starting ranges and a written scope and estimate | Often hourly with open scope |
 | Where we are not the right choice | We are not a game art or full-service game studio for a whole title, and we do not run token sales or market tokens. If you need a complete game built from concept, a game studio partner leads and we build the blockchain layer | Full-service game studios build the whole game but may treat blockchain as an add-on |
 
 ## Related Services for Game Studios
@@ -313,7 +313,7 @@ We recommend against on-chain features in these situations, and we say so in the
 
 ### How much does blockchain game development cost?
 
-It depends on scope. Economy design alone starts from $15,000–$40,000. Adding wallet sign-in and NFT inventory to an existing game starts from about $15,000, an NFT asset system with marketplace contracts from about $70,000, and a reward or play-to-earn layer for an existing Unity game from about $85,000. A full GameFi platform starts from $150,000, and most land between $300,000 and $400,000. We give a fixed-scope proposal after discovery.
+It depends on scope. Economy design alone starts from $15,000–$40,000. Adding wallet sign-in and NFT inventory to an existing game starts from about $15,000, an NFT asset system with marketplace contracts from about $70,000, and a reward or play-to-earn layer for an existing Unity game from about $85,000. A full GameFi platform starts from $150,000, and most land between $300,000 and $400,000. We give a written scope and estimate after discovery.
 
 ### How long does it take to build a blockchain game?
 
@@ -363,11 +363,11 @@ In March 2022 attackers took control of five of the nine validator keys securing
 
 ## Discuss Your Blockchain Game Project
 
-Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Here is what happens next:
+Book a 30-minute call with a solution architect. Here is what happens next:
 
 1. We map your game loop, the stores you ship on, and the securities, money transmission, gambling and children's privacy questions that apply.
 2. We model the economy and compare it with a no-chain design, including the case for not building.
-3. You receive a fixed-scope proposal, or a written recommendation not to build.
+3. You receive a written scope and estimate, or a written recommendation not to build.
 
 **[Book a Free Strategy Call](/contact)** · [Request a game economy assessment](/contact)
 

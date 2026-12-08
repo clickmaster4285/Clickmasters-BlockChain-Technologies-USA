@@ -208,7 +208,7 @@ Governance work follows our [enterprise blockchain governance process](/process/
 
 ## Cost and Timeline Ranges
 
-The figures below are starting points, not quotes. Scope, the number of participating organizations and integrations, and validation work set the final price. We give a fixed-scope proposal after discovery.
+The figures below are starting points, not quotes. Scope, the number of participating organizations and integrations, and validation work set the final price. We give a written scope and estimate after discovery.
 
 | Engagement | Starting from | Typical timeline |
 |---|---|---|
@@ -251,7 +251,7 @@ We recommend against a ledger in these situations, and we say so in the Fit Asse
 | Network governance | Rulebook on node ownership, cost sharing, member exit and data return | Often deferred until after the pilot |
 | Platform choice | Permissioned, public anchoring or no ledger, chosen against written criteria | Often defaults to the chain the team already knows |
 | Independent review | Independent contract review, penetration testing and an on-chain privacy review before go-live | Varies |
-| Pricing | Published starting ranges and a fixed-scope proposal after discovery | Often hourly, with open-ended scope |
+| Pricing | Published starting ranges and a written scope and estimate after discovery | Often hourly, with open-ended scope |
 | Where we are not the right choice | We do not sell a ready-made EHR, HIE or credentialing product. If an existing network already covers your members, joining it is usually faster | Packaged platforms start faster but give less control over data and governance |
 
 ## Related Services for Healthcare Teams
@@ -315,7 +315,7 @@ Mostly because no member paid to keep the network running after the pilot. Synap
 
 **Discuss Your Healthcare Blockchain Project**
 
-Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your data flows, members and the rules that apply, 2) we run a fit assessment against your existing exchange and systems, 3) you receive a fixed-scope proposal or a written recommendation not to build.
+Book a 30-minute call with a solution architect. Then: 1) we map your data flows, members and the rules that apply, 2) we run a fit assessment against your existing exchange and systems, 3) you receive a written scope and estimate or a written recommendation not to build.
 
 - Primary button: Book a Free Strategy Call
 - Secondary button: Request a Healthcare Blockchain Assessment

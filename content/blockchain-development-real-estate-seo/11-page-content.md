@@ -18,7 +18,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 - Building blockchain systems since 2014 [CONFIRM]
 - County record stays the legal title
 - Securities route chosen before code
-- Mutual NDA before the first call [CONFIRM]
+- You own the code, keys and accounts
 
 > - **What it is:** Blockchain development for real estate is the design and engineering of tokens, smart contracts and integrations that record fractional ownership of a property-owning entity, track deed and title events, and automate closing and distribution steps. In the US the recorded deed and title insurance still decide who owns the land; the ledger adds a shared, checkable record.
 > - **Who it is for:** real estate sponsors and fund managers raising capital, title and escrow companies, mortgage lenders and servicers, county recorders and the platforms that serve them.
@@ -43,7 +43,7 @@ US land ownership is not held in one national register. Deeds, mortgages and lie
 | Recording the deed or mortgage | County recorder. PRIA lists 2,750 jurisdictions in 49 states that accept electronic recording as of 31 October 2026; Vermont has none ([PRIA](https://www.pria.us/)) | A ledger entry does not give public notice. The deed still has to be recorded, on paper or electronically |
 | Title search and clearance | Title agents and title insurers. ALTA's March 2026 study found nearly 60% of transactions need three to five title issues cleared before closing, and mortgage payoffs occur in more than 90% of them ([ALTA](https://www.alta.org/file/Measuring-the-Complexity-of-Title-Production.pdf)) | Most closing work is clearing old liens, payoffs and HOA items held in other systems. A ledger cannot see those unless they are fed to it |
 | Title insurance | Owner's and lender's policies. ALTA describes the owner's policy as a one-time fee of around 0.5% of the purchase price ([ALTA FAQ](https://www.alta.org/business-operations/marketing/resource-files/homeowner-the-faqs-of-title-insurance-for-homeowners.pdf)) | Insurers and lenders still expect a policy. A tokenized structure insures the property-owning entity's title |
-| Escrow and settlement | Escrow, title or closing attorneys, depending on the state, holding funds in trust accounts. ALTA Best Practices 5.0 took effect on 8 October 2026 | Whoever holds funds is regulated. A smart contract that holds buyer funds raises escrow and money transmission questions |
+| Escrow and settlement | Escrow, title or closing attorneys, depending on the state, holding funds in trust accounts. ALTA's Best Practices 4.2 is the published version; a draft 5.0 was released for comment in July 2026 | Whoever holds funds is regulated. A smart contract that holds buyer funds raises escrow and money transmission questions |
 | Notarization | In person, or remote online notarization (RON). At least 45 states had passed RON laws by September 2023 ([ALTA](https://www.alta.org/news-and-publications/news/20230914-California-Passes-RON-Legislation)) | Signatures and notarization stay with notaries and e-signature platforms; a ledger can record that they happened |
 | The mortgage note | Paper notes or eNotes. The MERS eRegistry passed 3 million eNotes in March 2026 ([ICE](https://ir.theice.com/press/news-details/2026/ICE-Announces-MERS-eRegistry-Surpasses-3-Million-eNotes/default.aspx)) | eNotes already have a registry of record that Fannie Mae and Freddie Mac require |
 
@@ -106,7 +106,7 @@ Lenders already sign eNotes and register them on the MERS eRegistry, which Fanni
 
 ### Wire-fraud resistant payment instructions
 
-The FBI's Internet Crime Complaint Center received 12,368 real estate fraud complaints with $275.1 million in losses in 2025, and 24,768 business email compromise complaints with losses of about $3.05 billion ([IC3 2025 report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf)). Many closing frauds start with a fake email changing wiring instructions. A ledger can hold payment instructions signed by verified parties, so a change of account has to be signed by a known key rather than sent by email. It does not stop a party whose own keys or accounts are compromised.
+Most closing wire fraud starts with a fake email changing wiring instructions, which the FBI's Internet Crime Complaint Center counts as business email compromise: 24,768 complaints with losses of about $3.05 billion across all industries in 2025 ([IC3 2025 report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf)). IC3's separate "real estate" category covers investment, rental and timeshare fraud, not closing wire theft. A ledger can hold payment instructions signed by verified parties, so a change of account has to be signed by a known key rather than sent by email. It does not stop a party whose own keys or accounts are compromised.
 
 ### Co-ownership through a Wyoming DAO LLC
 
@@ -312,17 +312,17 @@ The City of Detroit sued RealT and related entities in July 2025 over code viola
 
 ### How does blockchain help reduce wire fraud in closings?
 
-The FBI recorded 12,368 real estate fraud complaints with $275.1 million in losses in 2025, and many closing losses come from fake emails changing wiring instructions. A ledger can hold payment instructions signed by verified parties, so any change must be signed with a known key and is visible to everyone in the transaction. It does not protect a party whose own keys or accounts are compromised, so call-back checks stay in place.
+Most closing wire fraud starts with a fake email changing wiring instructions; the FBI counted 24,768 business email compromise complaints, with about $3.05 billion in losses across all industries, in 2025. A ledger can hold payment instructions signed by verified parties, so any change must be signed with a known key and is visible to everyone in the transaction. It does not protect a party whose own keys or accounts are compromised, so call-back checks stay in place.
 
 ---
 
 ## Discuss Your Real Estate Blockchain Project
 
-Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Here is what happens next:
+Book a 30-minute call with a solution architect. Here is what happens next:
 
 1. We map the parties, entities, recording jurisdictions and money flows, and the securities, escrow and anti-money-laundering rules that apply.
 2. We compare a ledger with your current systems and a no-chain option, and confirm the structure with your counsel.
-3. You receive a fixed-scope proposal, or a written recommendation not to build.
+3. You receive a written scope and estimate, or a written recommendation not to build.
 
 **[Book a Free Strategy Call](/contact)** · [Request a real estate project assessment](/contact)
 

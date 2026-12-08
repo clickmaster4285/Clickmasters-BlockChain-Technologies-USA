@@ -36,7 +36,7 @@ type ListBlockT = Extract<Block, { t: "ul" | "ol" }>;
 const isNote = (b: Block) =>
   b.t === "p" && b.c.length === 1 && b.c[0].t === "i";
 
-/** Short trust points ("NDA before the first meeting") render as chips in the hero. */
+/** Short trust points ("One accountable project lead") render as chips in the hero. */
 const isChipList = (b: Block): b is ListBlockT =>
   b.t === "ul" &&
   b.items.every((it) => !it.children && plain(it.c).length <= 40);

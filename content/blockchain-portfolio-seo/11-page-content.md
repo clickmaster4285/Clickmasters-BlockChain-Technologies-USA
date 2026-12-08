@@ -18,11 +18,11 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 - 20 illustrative case studies in 11 industries
 - Public chains and permissioned networks
 - Security review before every mainnet release
-- Mutual NDA before the first call [CONFIRM]
+- You own the code, keys and accounts
 
 > - **What it is:** a portfolio of the blockchain products we design and build, organized by product type, with links to illustrative case studies for each one.
 > - **Who it is for:** founders and product teams checking whether we have built something like their product, and on which chains.
-> - **Key trade-off:** most clients ask us not to name them, so the portfolio describes the work in technical detail instead of showing logos. Ask for more detail under NDA.
+> - **Key trade-off:** most clients ask us not to name them, so the portfolio describes the work in technical detail instead of showing logos. Ask us on a call for more technical detail.
 
 ---
 
@@ -127,7 +127,7 @@ Eight product types: DeFi protocols, NFT platforms, wallets, DAO tooling, tokeni
 
 ### Why don't you show client logos?
 
-Most of our clients ask not to be named. DeFi teams avoid linking their contracts to a vendor, and enterprises keep supplier relationships confidential. We describe the industry, size and technical work instead and can share more under NDA.
+Most of our clients ask not to be named. DeFi teams avoid linking their contracts to a vendor, and enterprises keep supplier relationships confidential. We describe the industry, size and technical work instead and can go into more technical detail on a call.
 
 ### Are the concept builds real products?
 

@@ -1,0 +1,46 @@
+{
+  "key": "healthcare-data-exchange-blockchain",
+  "source": "healthcare-data-exchange-blockchain-seo/11-page-content.md",
+  "h1": "Healthcare Data Exchange Blockchain: Consent, Record Locators and Audit Trails",
+  "path": "/service/healthcare-data-exchange-blockchain",
+  "navLabel": "Healthcare Data Exchange Blockchain",
+  "kicker": "Healthcare",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Healthcare Data Exchange Blockchain Systems",
+    "description": "Healthcare data exchange blockchain systems beside FHIR and TEFCA: consent registries, record locators and access audit trails, with PHI kept off-chain."
+  },
+  "seoTitleWithSuffix": "Healthcare Data Exchange Blockchain Systems | Clickmasters",
+  "imageDir": "healthcare-data-exchange-blockchain",
+  "og": "og-healthcare-data-exchange-blockchain.webp",
+  "hero": {
+    "file": "healthcare-data-exchange-blockchain-hub.webp",
+    "alt": "Healthcare data exchange blockchain services: consent registries, record locators and access audit anchoring built beside FHIR, HIE and TEFCA exchange, with keyed pseudonyms and a network rulebook; patient records stay in each organization's systems and no PHI goes on-chain"
+  },
+  "images": [
+    {
+      "heading": "What a Ledger Adds to Health Data Exchange, and What It Does Not",
+      "file": "healthcare-ledger-beside-tefca-fhir.webp",
+      "alt": "Where a shared ledger sits in health data exchange: health systems, HIEs, payers and digital health apps keep records in their own EHRs and FHIR servers and exchange them over TEFCA QHINs, HIEs and FHIR APIs, unchanged; beside that, a permissioned ledger holds only consent states, record locator entries and fingerprints of access logs; PHI, encrypted PHI, plain hashes of identifiers and facility types never go on the ledger"
+    },
+    {
+      "heading": "Three Patterns: Consent Registry, Record Locator and Audit Anchoring",
+      "file": "healthcare-consent-check-audit-flow.webp",
+      "alt": "How a consent check and audit anchoring work in a healthcare data exchange ledger: a requesting member asks over FHIR or its QHIN; the record holder's gateway derives a keyed pseudonym and reads the current consent entry and version from the ledger; it releases records over FHIR or denies with a logged reason; access events go to the holder's own audit log; every few minutes a Merkle root of the latest batch is anchored on the ledger so any later change to the log is detectable"
+    },
+    {
+      "heading": "What Changed in 2025 and 2026",
+      "file": "healthcare-data-exchange-changes-2025-2026.webp",
+      "alt": "Health data exchange changes in 2025 and 2026: HIPAA Security Rule update proposed on 6 January 2025; TEFCA QHIN rules in 45 CFR Part 172 effective 15 January 2025; CMS Interoperability Framework pledge on 30 July 2025; information blocking enforcement alert on 4 September 2025; Oracle becomes the 11th QHIN on 28 November 2025; CMS prior authorization timeframes from 1 January 2026; 42 CFR Part 2 compliance on 16 February 2026; TEFCA passes 1 billion records in June 2026; HTI-5 final rule in October 2026; Privacy Rule 15-day right of access finalized on 19 November 2026; CMS payer APIs due 1 January 2027"
+    }
+  ]
+}

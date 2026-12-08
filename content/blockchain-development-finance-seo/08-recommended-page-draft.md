@@ -183,7 +183,7 @@ The audit stage follows our documented [smart contract audit process](/process/s
 
 ## Cost and Timeline Ranges
 
-The figures below are starting points, not quotes. Scope, the number of integrations and the regulatory work set the final price, and we give a fixed-scope proposal after discovery.
+The figures below are starting points, not quotes. Scope, the number of integrations and the regulatory work set the final price, and we give a written scope and estimate after discovery.
 
 | Engagement | Starting from | Typical timeline |
 |---|---|---|
@@ -226,8 +226,8 @@ We recommend against a ledger in these situations, and we say so in the Fit Asse
 | Core system integration | Scoped and priced as its own workstream | Sometimes underestimated in the first quote |
 | Independent audit | Independent audit where assets are at risk, completed before production go-live [CONFIRM] | Usually recommended, sometimes optional |
 | Key custody | HSM or MPC design with documented key ceremonies [CONFIRM] | Varies. Hot wallets are common in pilots |
-| Pricing | Published starting ranges and a fixed-scope proposal after discovery | Often hourly, with open-ended scope |
-| Confidentiality | Mutual NDA before the first call | Usually available on request |
+| Pricing | Published starting ranges and a written scope and estimate after discovery | Often hourly, with open-ended scope |
+| Ownership | You own the code, keys and accounts | Varies. Check who holds the repositories, deployer keys and cloud accounts |
 | Where we are not the right choice | We do not run our own chain or custody product, so node hosting and custody are contracted separately [CONFIRM] | Platform vendors bundle hosting and custody, with less choice |
 
 ## Related Services for Financial Institutions
@@ -242,7 +242,7 @@ We recommend against a ledger in these situations, and we say so in the Fit Asse
 
 ### Q1. How much does blockchain development for financial services cost?
 
-A production pilot for one workflow starts from $80,000, depending on scope. Asset or fund tokenization platforms start from $60,000, settlement and payment gateways from $15,000, and permissioned DeFi protocols from $150,000. Core banking integration is usually priced separately at $50,000–$120,000. The final figure depends on counterparties, integrations, regulatory scope and audit depth, and we issue a fixed-scope proposal after discovery. See the [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) for line items.
+A production pilot for one workflow starts from $80,000, depending on scope. Asset or fund tokenization platforms start from $60,000, settlement and payment gateways from $15,000, and permissioned DeFi protocols from $150,000. Core banking integration is usually priced separately at $50,000–$120,000. The final figure depends on counterparties, integrations, regulatory scope and audit depth, and we issue a written scope and estimate after discovery. See the [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) for line items.
 
 ### Q2. How long does a financial services blockchain project take?
 
@@ -293,7 +293,7 @@ Yes, on a separate track. This page covers banks, asset managers, broker-dealers
 ## Call to Action (template CTA block)
 
 - **Title:** Discuss Your Financial Services Blockchain Project
-- **Description:** Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we review the workflow and its regulatory context, 2) we run discovery and a fit assessment, 3) you receive a fixed-scope proposal or a written recommendation not to build.
+- **Description:** Book a 30-minute call with a solution architect. Then: 1) we review the workflow and its regulatory context, 2) we run discovery and a fit assessment, 3) you receive a written scope and estimate or a written recommendation not to build.
 - **Primary button:** Book a Free Strategy Call → /contact
 - **Secondary button:** Request a Financial Services Blockchain Proposal
 

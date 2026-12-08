@@ -15,7 +15,7 @@
 ---
 
 **Title tag:** Hire Blockchain Developers & Dedicated Teams | Clickmasters
-**Meta description:** Hire blockchain developers through a dedicated team or a fixed-scope project. See the roles we cover, how engagements work and what to send to get started.
+**Meta description:** Hire blockchain developers through a dedicated team or a scoped project. See the roles we cover, how engagements work and what to send to get started.
 **URL:** /hire (unchanged)
 
 ---
@@ -42,15 +42,15 @@ A blockchain specialist joins your existing team and works within your tools, wo
 ### Dedicated blockchain development team
 A cross-functional team brings together smart contract and application engineers, quality assurance, and project coordination under one engagement. This suits sustained product builds where you want delivery managed for you and the team adjusted as the work changes. [CONFIRM-3]
 
-### Fixed-scope project
-We deliver a defined outcome, such as an MVP, a set of smart contracts, a token platform or an integration, against an agreed specification and milestones. If new requirements come up, they're documented as a change request and priced before the work proceeds.
+### Scoped project
+We deliver a defined outcome, such as an MVP, a set of smart contracts, a token platform or an integration, against an agreed specification and milestones, with a written scope and estimate before work starts. If new requirements come up, they're documented as a change request and estimated before the work proceeds.
 
-| | Dedicated developer [CONFIRM-2] | Dedicated team | Fixed-scope project |
+| | Dedicated developer [CONFIRM-2] | Dedicated team | Scoped project |
 |---|---|---|---|
 | **Best for** | Filling a specific skill gap in a team you already run | Ongoing builds that need several disciplines | A defined deliverable with clear requirements |
 | **Who manages day-to-day work** | You | ClickMasters, with your product owner [CONFIRM-3] | ClickMasters |
 | **How scope is set** | Your backlog | An agreed roadmap that can change | A technical specification agreed before code is written |
-| **Changes** | Re-prioritised in your backlog | Adjusted with the team | Documented and priced as a change request |
+| **Changes** | Re-prioritised in your backlog | Adjusted with the team | Documented and estimated as a change request |
 
 Not sure which model fits? [Ask us](https://clickmastersblockchaintechnologies.com/contact). We'll recommend one after hearing what you're building.
 
@@ -99,7 +99,7 @@ These are the blockchain roles our hiring guides cover. Each guide explains the 
 
 ## What's included in every engagement
 
-- **Confidentiality from the start.** Work begins under a mutual non-disclosure agreement.
+- **Confidentiality when you need it.** If you need confidentiality terms in place before sharing sensitive details, say so when you get in touch and we'll agree them before you send anything.
 - **Agreed scope before code.** For project work, a technical specification is agreed before development starts.
 - **Security built into delivery.** Smart contracts are tested and reviewed internally, then audited by an independent firm before launch.
 - **Clear ownership.** [CONFIRM-6: state who owns the code and intellectual property, and when ownership transfers.]
@@ -141,8 +141,8 @@ Please don't send private keys, seed phrases or confidential documents in a firs
 
 ## Frequently asked questions
 
-**What's the difference between a dedicated team and a fixed-scope project?**
-A dedicated team works on an evolving roadmap and can be adjusted as priorities change. A fixed-scope project delivers an agreed specification to milestones, and any additions are handled as priced change requests.
+**What's the difference between a dedicated team and a scoped project?**
+A dedicated team works on an evolving roadmap and can be adjusted as priorities change. A scoped project delivers an agreed specification to milestones, with a written scope and estimate, and any additions are handled as change requests with their own estimate.
 
 **Can I add a single blockchain developer to my existing team?** [CONFIRM-2]
 Yes. A dedicated developer works within your tools, workflow and roadmap, and your team manages the day-to-day work.
@@ -154,7 +154,7 @@ You review the proposed expertise, engagement model and delivery plan before any
 [Ownership statement to be supplied by ClickMasters.]
 
 **How much does it cost to hire blockchain developers?**
-It depends on the roles and seniority you need, the platforms involved, the engagement model, the duration and the level of security work. We provide a quote after the requirements discussion. For general market context by role, see our [blockchain developer hiring guide](https://clickmastersblockchaintechnologies.com/hire/hire-blockchain-developer).
+It depends on the roles and seniority you need, the platforms involved, the engagement model, the duration and the level of security work. We provide a written scope and estimate after the requirements discussion. For general market context by role, see our [blockchain developer hiring guide](https://clickmastersblockchaintechnologies.com/hire/hire-blockchain-developer).
 
 **How do you handle smart contract security?**
 Contracts are tested and reviewed internally, then audited by an independent firm before launch. An audit lowers risk but doesn't guarantee security, so plan monitoring and key management for launch as well.
@@ -188,5 +188,5 @@ Share the roles, stack and timeline, and we'll recommend the engagement that fit
 | CONFIRM-10 | "Free" consultation | Use "Discuss your hiring needs" |
 | CONFIRM-11 | Team location and time zones | Don't mention location |
 | CONFIRM-12 | Whether any "auditors" offered are independent of the development team | Keep the auditor link framed as guidance only (as drafted) |
-| Corroborated (no action) | NDA before work; specification before code; internal review plus independent audit firm; fixed-priced change requests; dedicated-team and fixed-price models | Sources: /service/complete-blockchain-services-overview and service page copy in `data/md-services.js` |
+| Corroborated (no action) | NDA before work; specification before code; internal review plus independent audit firm; documented change requests; dedicated-team and scoped-project models (fixed price/fixed quote wording rejected by the owner, 8 Dec 2026) | Sources: /service/complete-blockchain-services-overview and service page copy in `data/md-services.js` |
 | Guides | The 18 guides contain unsourced rate ranges (e.g., "$200–$350/hr", "$300–$500/hr") that conflict with public benchmarks, and are dated June 2025 | Source or remove figures; refresh dates (file 12) |

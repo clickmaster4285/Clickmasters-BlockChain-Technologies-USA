@@ -1,10 +1,10 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
 import { Navbar } from "@/components/landing/Navbar";
+import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
 import { Footer } from "@/components/landing/Footer";
-import { createMetadata } from "@/config/metadata";
 import { getCostCards } from "@/data/costs";
 import CostCard from "@/components/cost/CostCard";
-import RevealOnScroll from "@/components/cost/RevealOnScroll";
+import HubHero, { HubCTA, HUB_PAGE_CLASS } from "@/components/hub/HubHero";
 
 export const generateMetadata = () =>
   createPageMetadata({
@@ -18,48 +18,47 @@ export default function CostIndexPage() {
   const cards = getCostCards();
 
   return (
-    <>
+    <div className={HUB_PAGE_CLASS}>
       <Navbar />
-      <main className="relative w-full bg-bg-base">
-        <section className="relative overflow-hidden pb-16 pt-28 md:pt-36">
-          <div className="pointer-events-none absolute inset-0 bg-hex-light opacity-50" />
-          <div className="pointer-events-none absolute -top-32 left-[10%] h-[420px] w-[520px] rounded-full bg-amber-glow blur-3xl animate-orb" />
-          <div className="pointer-events-none absolute top-1/4 right-[6%] h-[300px] w-[300px] rounded-full bg-emerald-glow blur-3xl animate-orb animation-delay-2000" />
+      <main>
+        <HubHero
+          breadcrumbs={[{ label: "Cost" }]}
+          pill="Pricing, not guesswork"
+          title="What blockchain projects actually cost"
+          lead={
+            <p>
+              Explore indicative ranges for smart contracts, DeFi, NFTs,
+              exchanges, wallets, tokenization, and more. Pick a category below
+              for a breakdown of the factors that affect project scope and cost.
+            </p>
+          }
+        />
 
-          <div className="site-container relative mx-auto px-4">
-            <div className="max-w-2xl text-left">
-              <RevealOnScroll effect="pop-bounce">
-                <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-border-amber bg-amber-glow px-4 py-1.5 text-xs font-mono uppercase tracking-[0.18em] text-amber-dim">
-                  Pricing, not guesswork
-                </div>
-              </RevealOnScroll>
-              <RevealOnScroll effect="blast-in">
-                <h1 className="text-balance font-display text-4xl font-semibold leading-[1.08] text-text-primary md:text-6xl">
-                  What blockchain projects actually cost
-                </h1>
-              </RevealOnScroll>
-              <RevealOnScroll effect="slide-left" delay={140}>
-                <p className="mt-5 text-pretty text-base leading-relaxed text-text-secondary md:text-lg">
-                  Explore indicative ranges for smart contracts, DeFi, NFTs,
-                  exchanges, wallets, tokenization, and more. Pick a category
-                  below for a breakdown of the factors that affect project scope
-                  and cost.
-                </p>
-              </RevealOnScroll>
-            </div>
+        <section className="py-14 lg:py-20">
+          <div className="site-container px-6">
+            <h2 className="sr-only">All blockchain cost guides</h2>
+            <ul className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {cards.map((card, i) => (
+                <li key={card.slug}>
+                  <CostCard card={card} index={i} />
+                </li>
+              ))}
+            </ul>
           </div>
         </section>
 
-        <section className="site-container relative mx-auto px-4 pb-24">
-          <h2 className="sr-only">All blockchain cost guides</h2>
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {cards.map((card, i) => (
-              <CostCard key={card.slug} card={card} index={i} />
-            ))}
+        <section className="border-t border-slate-200 bg-white py-14 lg:py-20">
+          <div className="site-container px-6">
+            <KeywordSupplement
+              path="/cost"
+              schema
+              className="mx-auto max-w-5xl"
+            />
+            <HubCTA className="mt-12" />
           </div>
         </section>
       </main>
       <Footer />
-    </>
+    </div>
   );
 }

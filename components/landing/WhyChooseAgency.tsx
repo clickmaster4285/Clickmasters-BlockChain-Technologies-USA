@@ -25,8 +25,8 @@ const reasons = [
   },
   {
     icon: FileCheck2,
-    title: "Clear, fixed-price scoping",
-    text: "After discovery, you get a defined scope and price, with no open-ended hourly billing on core deliverables.",
+    title: "Clear scope and written estimate",
+    text: "After discovery, you get a defined scope and a written estimate, with no open-ended hourly billing on core deliverables.",
   },
   {
     icon: UsersRound,

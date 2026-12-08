@@ -564,7 +564,7 @@ export const comparisons = [
     cta: {
       title: "Need Government-Grade Blockchain Solutions?",
       description:
-        "Get expert guidance on building FedRAMP-compliant blockchain applications for government use cases.",
+        "Get expert guidance on building blockchain applications designed to support FedRAMP requirements for government use cases.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Government Blockchain Guide",
     },
@@ -2370,7 +2370,7 @@ export const comparisons = [
       {
         question: "Can we run Hyperledger Fabric on AWS or Azure?",
         answer:
-          "Yes. AWS Managed Blockchain supports Hyperledger Fabric. IBM offers IBM Support for Hyperledger Fabric (its earlier IBM Blockchain Platform reached end of support in April 2023). Azure provides Hyperledger Fabric templates on Azure Kubernetes Service. We deploy Fabric on whichever cloud infrastructure your organization uses.",
+          "Yes, but not through Amazon Managed Blockchain for new networks: AWS closed that service to new customers on 29 October 2026, and existing networks must move off it by late September 2027 (AWS end-of-support notice: https://docs.aws.amazon.com/managed-blockchain/latest/hyperledger-fabric-dev/managed-blockchain-end-of-support.html). New Fabric networks on AWS, Azure, or Google Cloud are usually self-hosted on Kubernetes (EKS, AKS, or GKE) or run by another managed provider. IBM offers IBM Support for Hyperledger Fabric (its earlier IBM Blockchain Platform reached end of support in April 2023). Azure provides Hyperledger Fabric templates on Azure Kubernetes Service. We deploy Fabric on whichever cloud infrastructure your organization uses.",
       },
       {
         question: "Hyperledger vs Ethereum: which is better for enterprise?",
@@ -3522,7 +3522,7 @@ export const comparisons = [
       {
         question: "Is Hyperledger Fabric still actively developed?",
         answer:
-          "Yes — Hyperledger Fabric v2.x is actively maintained by the Linux Foundation. IBM, Oracle, and other major vendors provide commercial deployments. AWS Managed Blockchain provides managed Fabric infrastructure.",
+          "Yes — Hyperledger Fabric v2.x is actively maintained by the Linux Foundation. IBM, Oracle, and other major vendors provide commercial deployments. Amazon Managed Blockchain closed to new customers on 29 October 2026, so new Fabric networks are usually self-hosted on Kubernetes in AWS, Azure, or Google Cloud, or run by another managed provider.",
       },
       {
         question: "Hyperledger vs Ethereum: which should an enterprise choose?",
@@ -3611,7 +3611,7 @@ export const comparisons = [
           ],
           [
             "Uptime history",
-            "99.9%+ (no L1 outages)",
+            "No chain halts (finality briefly lost twice in May 2023)",
             "Network outages occurred (2022–2023)",
           ],
           ["Security model", "PoS, $100B+ staked", "PoSol, 400+ validators"],
@@ -3666,7 +3666,7 @@ export const comparisons = [
       {
         question: "Is Solana safe after its network outages?",
         answer:
-          "Solana has improved significantly since the 2022–2023 outages. Network stability has been substantially better through 2024. However, Ethereum's L1 has never had a consensus-layer outage — for maximum uptime guarantee, Ethereum or Ethereum L2 is still the more conservative choice.",
+          "Solana has improved significantly since the 2022–2023 outages. Network stability has been substantially better through 2024. However, Ethereum's L1 has never halted (it briefly lost finality twice in May 2023 while still producing blocks) — where uptime is a hard requirement, Ethereum or an Ethereum L2 is still the more conservative choice.",
       },
       {
         question: "Can I deploy the same app on both chains?",
@@ -4307,7 +4307,7 @@ export const comparisons = [
         items: [
           "Optimistic rollups (Arbitrum, Optimism, Base): Assume transactions are valid; fraud proofs can challenge within a 7-day window. ~4,000 TPS, $0.01–$0.50, full EVM compatibility.",
           "ZK rollups (zkSync Era, Starknet, Polygon zkEVM): Cryptographic proof of validity submitted to L1. Faster finality than optimistic. $0.001–$0.10. EVM compatibility varies.",
-          "Validiums (Immutable X): ZK proofs + off-chain data availability. Near-zero cost for NFT operations. Slightly weaker security than full rollup.",
+          "Validiums (historically Immutable X, whose chain has since been merged into Immutable zkEVM): ZK proofs + off-chain data availability. Near-zero cost for NFT operations. Slightly weaker security than full rollup.",
         ],
       },
       {
@@ -4369,7 +4369,27 @@ export const comparisons = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Stablecoins (USDC, USDT) are privately issued, permissioned, and live today — USDC is 100% backed by US Treasuries, settles in 4 minutes, and costs $0.08 per transaction. CBDCs are government-issued, not yet available in the US, and would be legal tender. For settlement today: use stablecoins. For future planning: monitor wholesale CBDC developments.",
+        text: "Stablecoins (USDC, USDT) are privately issued, permissioned, and live today — Circle reports that USDC is backed by cash and short-dated US government obligations, and settlement time and fees depend on the chain you use. CBDCs are government-issued and not available in the US; a January 2025 executive order bars federal agencies from creating one. For settlement today: use stablecoins. For future planning: monitor wholesale tokenized-deposit and CBDC developments abroad.",
+      },
+      {
+        type: "heading",
+        text: "Reviewed December 2026",
+      },
+      {
+        type: "paragraph",
+        text: "Updated for the GENIUS Act, signed into law on 18 July 2025, which created federal and state licensing for payment-stablecoin issuers with 1:1 reserves and monthly public reserve disclosure; it takes effect at the earlier of 18 months after enactment or 120 days after final regulations. Executive Order 14178 (January 2025) bars federal agencies from establishing or promoting a CBDC. USDC reserve and circulation figures change: check Circle's transparency page rather than relying on a number quoted here.",
+      },
+      {
+        type: "paragraph",
+        text: "Sources:",
+      },
+      {
+        type: "list",
+        items: [
+          "Circle: USDC transparency and reserve reports — https://www.circle.com/transparency",
+          "The White House: GENIUS Act signed into law (18 July 2025) — https://www.whitehouse.gov/fact-sheets/2025/07/fact-sheet-president-donald-j-trump-signs-genius-act-into-law/",
+          "The White House: Executive Order 14178, Strengthening American Leadership in Digital Financial Technology (23 January 2025) — https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/",
+        ],
       },
       {
         type: "heading",
@@ -4377,15 +4397,15 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "Issuer: Private companies. USDC issued by Circle (backed by Coinbase). USDT issued by Tether Ltd.",
+        text: "Issuer: Private companies. USDC issued by Circle. USDT issued by Tether.",
       },
       {
         type: "paragraph",
-        text: "Backing: USDC: 100% backed by US Treasury bills and bank cash (as of 2024). USDT: claims to be fully backed; historically held commercial paper; now mostly T-bills.",
+        text: "Backing: USDC: Circle publishes its reserve composition (cash and short-dated US government obligations) and monthly independent attestation reports on its transparency page. USDT: Tether publishes its own reserve reports; review them directly before relying on USDT.",
       },
       {
         type: "paragraph",
-        text: "Regulation: FinCEN oversight as money services businesses. No banking charter. Not FDIC-insured. Circle holds USDC reserves in regulated US financial institutions.",
+        text: "Regulation: The GENIUS Act (signed 18 July 2025) sets federal and state licensing, 1:1 reserve, and monthly disclosure rules for payment-stablecoin issuers, phasing in as regulators finalize rules. Stablecoin balances are not FDIC-insured.",
       },
       {
         type: "paragraph",
@@ -4393,7 +4413,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "Availability: Live today. $35B+ USDC circulating; $100B+ USDT circulating.",
+        text: "Availability: Live today. Circulation changes daily — see each issuer's transparency page for current figures.",
       },
       {
         type: "heading",
@@ -4417,7 +4437,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "Availability: US has not issued a CBDC as of 2025. The Federal Reserve's FedNow instant payment system is not a CBDC. The Fed is researching (Project Hamilton, Boston Fed collaboration with MIT) but has not committed to a retail CBDC.",
+        text: "Availability: The US has not issued a CBDC. Executive Order 14178 (January 2025) bars federal agencies from establishing, issuing, or promoting one. The Federal Reserve's FedNow instant payment system is not a CBDC.",
       },
       {
         type: "heading",
@@ -4425,7 +4445,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "For settlement and payment today: stablecoins (USDC) are the practical option. USDC settles in 4 minutes, costs $0.08 per transaction, and integrates with existing smart contract infrastructure.",
+        text: "For settlement and payment today: stablecoins (USDC) are the practical option. Settlement time and fees depend on the chain and network conditions, and USDC integrates with existing smart contract infrastructure.",
       },
       {
         type: "paragraph",
@@ -4437,7 +4457,7 @@ export const comparisons = [
       {
         question: "Should my business use USDC or USDT for settlement?",
         answer:
-          "USDC for US businesses. Circle (USDC issuer) is US-regulated, provides monthly reserve attestations from Grant Thornton, and has a more transparent reserve composition than Tether. USDC is the standard for US institutional and enterprise blockchain applications.",
+          "USDC is the usual choice for US businesses. Circle is US-based and publishes its reserve composition and monthly independent attestation reports on its transparency page (circle.com/transparency). Compare those with Tether's own disclosures before deciding.",
       },
     ],
 
@@ -4859,7 +4879,7 @@ export const comparisons = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Immutable contracts cannot be changed — offering predictability and maximum trustlessness, but bugs cannot be patched. Upgradeable contracts use a proxy pattern — bugs can be patched, but require multi-sig admin (3-of-5 Gnosis Safe) and timelock (48-hour delay). Use immutable for simple, stable contracts. Use upgradeable for complex protocols where upgrades are expected.",
+        text: "Immutable contracts cannot be changed — offering predictability and maximum trustlessness, but bugs cannot be patched. Upgradeable contracts use a proxy pattern — bugs can be patched, but require multi-sig admin (3-of-5 Safe) and timelock (48-hour delay). Use immutable for simple, stable contracts. Use upgradeable for complex protocols where upgrades are expected.",
       },
       {
         type: "heading",
@@ -4911,7 +4931,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "Security requirements: Multi-sig admin (minimum 3-of-5 Gnosis Safe). TimelockController (minimum 48-hour delay between upgrade proposal and execution). Public upgrade announcement policy.",
+        text: "Security requirements: Multi-sig admin (minimum 3-of-5 Safe). TimelockController (minimum 48-hour delay between upgrade proposal and execution). Public upgrade announcement policy.",
       },
     ],
 
@@ -5326,7 +5346,7 @@ export const comparisons = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Multi-sig (Gnosis Safe) requires M-of-N signers — free, industry standard for DeFi admin. Hardware wallets (Ledger) defend against software attacks — best for individual/small-team key storage. MPC wallets distribute key shares with no complete key — $50,000–$400,000+, industry standard for institutional custodians (Fireblocks, BitGo). Use multi-sig + hardware wallets for DAOs; use MPC for exchanges and institutional custody.",
+        text: "Multi-sig (Safe, formerly Gnosis Safe) requires M-of-N signers — free, industry standard for DeFi admin. Hardware wallets (Ledger) defend against software attacks — best for individual/small-team key storage. MPC wallets distribute key shares with no complete key — $50,000–$400,000+, industry standard for institutional custodians (Fireblocks, BitGo). Use multi-sig + hardware wallets for DAOs; use MPC for exchanges and institutional custody.",
       },
       {
         type: "heading",
@@ -5422,12 +5442,12 @@ export const comparisons = [
         question:
           "Which key management approach does Clickmasters use for exchange builds?",
         answer:
-          "HSM (Hardware Security Module) or MPC for hot wallet operations. Gnosis Safe multi-sig for admin and governance keys. Cold storage in physically secured MPC or multi-sig for the majority of reserves.",
+          "HSM (Hardware Security Module) or MPC for hot wallet operations. Safe multi-sig for admin and governance keys. Cold storage in physically secured MPC or multi-sig for the majority of reserves.",
       },
       {
-        question: "Can I use a hardware wallet as a Gnosis Safe signer?",
+        question: "Can I use a hardware wallet as a Safe signer?",
         answer:
-          "Yes — and this is the recommended setup. Each Gnosis Safe signer stores their key in a Ledger or Trezor. An attacker who compromises one signer's computer still needs physical access to the hardware wallet to sign.",
+          "Yes — and this is the recommended setup. Each Safe signer stores their key in a Ledger or Trezor. An attacker who compromises one signer's computer still needs physical access to the hardware wallet to sign.",
       },
     ],
 
@@ -7244,7 +7264,27 @@ contract EquipmentMaintenanceLedger {
     content: [
       {
         type: "featuredAnswer",
-        text: "Cryptocurrency (Bitcoin, Ether) is decentralized with no central issuer — used for investment and native chain fees. Stablecoins (USDC, USDT) are privately issued and pegged to USD — used for payments and settlement ($35B+ USDC, $100B+ USDT circulating). CBDCs are government-issued digital fiat — not yet available in the US. For business settlement today: use stablecoins (USDC). For future: monitor wholesale CBDC developments.",
+        text: "Cryptocurrency (Bitcoin, Ether) is decentralized with no central issuer — used for investment and native chain fees. Stablecoins (USDC, USDT) are privately issued and pegged to USD — used for payments and settlement (current circulation is published by each issuer). CBDCs are government-issued digital fiat — not available in the US, and a January 2025 executive order bars federal agencies from creating one. For business settlement today: use stablecoins (USDC). For future: monitor wholesale CBDC developments abroad.",
+      },
+      {
+        type: "heading",
+        text: "Reviewed December 2026",
+      },
+      {
+        type: "paragraph",
+        text: "Updated for the GENIUS Act, signed into law on 18 July 2025, which created federal and state licensing for payment-stablecoin issuers with 1:1 reserves and monthly public reserve disclosure; it takes effect at the earlier of 18 months after enactment or 120 days after final regulations. Executive Order 14178 (January 2025) bars federal agencies from establishing or promoting a CBDC. USDC reserve and circulation figures change: check Circle's transparency page rather than relying on a number quoted here.",
+      },
+      {
+        type: "paragraph",
+        text: "Sources:",
+      },
+      {
+        type: "list",
+        items: [
+          "Circle: USDC transparency and reserve reports — https://www.circle.com/transparency",
+          "The White House: GENIUS Act signed into law (18 July 2025) — https://www.whitehouse.gov/fact-sheets/2025/07/fact-sheet-president-donald-j-trump-signs-genius-act-into-law/",
+          "The White House: Executive Order 14178, Strengthening American Leadership in Digital Financial Technology (23 January 2025) — https://www.whitehouse.gov/presidential-actions/2025/01/strengthening-american-leadership-in-digital-financial-technology/",
+        ],
       },
       {
         type: "heading",
@@ -7272,11 +7312,11 @@ contract EquipmentMaintenanceLedger {
       },
       {
         type: "paragraph",
-        text: "Stablecoins (USDC, USDT): Legal to hold and transact. Regulatory classification under active legislative debate. Stablecoin legislation (proposed 2024) would require reserve requirements and federal supervision of issuers. USDC (Circle) is fully reserved and audited; most US businesses consider USDC the safest stablecoin for enterprise use.",
+        text: "Stablecoins (USDC, USDT): Legal to hold and transact. The GENIUS Act, signed into law on 18 July 2025, requires payment-stablecoin issuers to hold 1:1 reserves, publish monthly reserve reports, and be licensed at federal or state level; it phases in as regulators finalize rules. Circle publishes USDC reserve composition and monthly independent attestation reports on its transparency page.",
       },
       {
         type: "paragraph",
-        text: "CBDC (Digital Dollar): No US CBDC exists as of 2025. The Federal Reserve's CBDC research (Project Hamilton, with MIT) is ongoing. Congressional opposition to a retail CBDC is significant. Wholesale CBDC (between institutions) is more likely in the near term than retail.",
+        text: "CBDC (Digital Dollar): No US CBDC exists. Executive Order 14178 (January 2025) bars federal agencies from establishing, issuing, or promoting a CBDC, and Congressional opposition to a retail CBDC is significant.",
       },
       {
         type: "heading",
@@ -7288,7 +7328,7 @@ contract EquipmentMaintenanceLedger {
       },
       {
         type: "paragraph",
-        text: "Use stablecoins for settlement: Yes — USDC is the appropriate choice for business applications requiring stable-value digital payments. Real-time settlement, global reach, FinCEN-compliant transaction monitoring available.",
+        text: "Use stablecoins for settlement: Yes — USDC is a common choice for business applications requiring stable-value digital payments. Near-real-time settlement and global reach; transaction-monitoring tools are available to support your own FinCEN/BSA obligations.",
       },
       {
         type: "paragraph",
@@ -7300,7 +7340,7 @@ contract EquipmentMaintenanceLedger {
       {
         question: "Is USDC safe for business use?",
         answer:
-          "USDC is issued by Circle, which holds reserves in US Treasury bills and cash at regulated US financial institutions. Monthly reserve attestations are published by a Big Four accounting firm. For business payment applications, USDC is considered the most regulatory-compliant major stablecoin.",
+          "USDC is issued by Circle, which reports holding reserves in cash and short-dated US government obligations and publishes monthly independent attestation reports on its transparency page (circle.com/transparency). Read the latest report, and plan for depeg and issuer-freeze risk, before using any stablecoin for business payments.",
       },
       {
         question: "Will a US CBDC replace stablecoins?",
@@ -7311,7 +7351,7 @@ contract EquipmentMaintenanceLedger {
         question:
           "What stablecoin should I use for my business payment application?",
         answer:
-          "USDC for US-facing applications (US-headquartered issuer, regulated reserves, FinCEN-compliant). USDT for international applications where USDT has higher liquidity on local exchanges. Both for maximum global compatibility.",
+          "USDC for US-facing applications (US-headquartered issuer with published monthly reserve reports). USDT for international applications where USDT has higher liquidity on local exchanges. Both for maximum global compatibility.",
       },
     ],
 
@@ -7940,7 +7980,7 @@ contract EquipmentMaintenanceLedger {
     content: [
       {
         type: "featuredAnswer",
-        text: "Regulation D 506(c) is fastest (3-6 weeks) for accredited investors only — unlimited raise, allows general solicitation ($30,000–$75,000 legal cost). Regulation A+ Tier 2 allows all US investors with $75M max raise — requires SEC review (3-6 months, $100,000–$350,000 legal cost). Regulation CF allows all US investors with $5M max raise — filed with FINRA portal (4-8 weeks, $15,000–$40,000 legal cost). Choose based on investor type, raise amount, and timeline.",
+        text: "Regulation D 506(c) is fastest (3-6 weeks) for accredited investors only — unlimited raise, allows general solicitation ($30,000–$75,000 legal cost). Regulation A+ Tier 2 allows all US investors with $75M max raise — requires SEC review (3-6 months, $100,000–$350,000 legal cost). Regulation CF allows all US investors with $5M max raise — offered through an SEC-registered funding portal that is a FINRA member (4-8 weeks, $15,000–$40,000 legal cost). Choose based on investor type, raise amount, and timeline.",
       },
       {
         type: "heading",
@@ -8030,7 +8070,7 @@ contract EquipmentMaintenanceLedger {
         items: [
           "Raising from institutions (VCs, family offices, HNW individuals): Regulation D 506(c) — fastest, cheapest, accredited investors only, but allows general solicitation so you can market publicly.",
           "Raising from the retail public at scale: Regulation A+ — requires SEC review (takes 3–6 months) but allows unlimited public marketing and all US investors. Best for: consumer-facing tokenization where broad retail participation is the value.",
-          "Raising under $5M from the community: Regulation CF — available to all US investors, filed with FINRA-registered funding portal, no SEC review required. Best for: community-backed projects where the cap fits.",
+          "Raising under $5M from the community: Regulation CF — available to all US investors, offered through an SEC-registered funding portal that is a FINRA member; Form C is filed with the SEC but there is no SEC review or qualification. Best for: community-backed projects where the cap fits.",
           "Quiet institutional round: Regulation D 506(b) — no general solicitation allowed, but no third-party accreditation verification required (self-certification sufficient). Lower compliance cost.",
         ],
       },

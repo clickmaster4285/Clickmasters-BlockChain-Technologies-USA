@@ -67,7 +67,7 @@ Legal work and design can overlap, but deployment should wait for the entity. If
 - **Admin keys that never go away.** A guardian multi-sig is sensible early on; one with no published sunset undermines the whole point.
 - **Everything on-chain.** Binding votes for every operational choice slow the DAO down. Keep on-chain governance for treasury moves and upgrades.
 
-If you want help with how to form a DAO end to end, our [DAO governance consultants](/service/hire-dao-governance-consultant) work alongside your legal counsel on structure, token design and contracts. For the background on how governance works day to day, read [how DAOs work](/listicles/how-daos-work), and if a token launch is part of the plan, see [how to launch a token](/howto/how-to-launch-a-token).
+If you want help with how to form a DAO end to end, our team works alongside your legal counsel on structure, token design and contracts; see how we approach [DAO governance design](/process/dao-governance-design). For the background on how governance works day to day, read [how DAOs work](/listicles/how-daos-work), and if a token launch is part of the plan, see [how to launch a token](/howto/how-to-launch-a-token).
 
 ## FAQ
 

@@ -206,7 +206,7 @@ Governance work follows our [enterprise blockchain governance process](/process/
 
 ## Cost and Timeline Ranges
 
-The figures below are starting points, not quotes. Scope, the number of participating companies and integrations, and review depth set the final price. We give a fixed-scope proposal after discovery. [CONFIRM: cost and timeline ranges]
+The figures below are starting points, not quotes. Scope, the number of participating companies and integrations, and review depth set the final price. We give a written scope and estimate after discovery. [CONFIRM: cost and timeline ranges]
 
 | Engagement | Starting from | Typical timeline |
 |---|---|---|
@@ -250,7 +250,7 @@ We recommend against a ledger in these situations, and we say so in the Fit Asse
 | Network governance | Rulebook on node ownership, cost sharing, member exit and data return | Often deferred until after the pilot |
 | Platform choice | Permissioned, public or no ledger, chosen against written criteria | Often defaults to the chain the team already knows |
 | Independent review | Independent contract review, penetration testing, privacy review and a parallel run before go-live | Varies |
-| Pricing | Published starting ranges and a fixed-scope proposal after discovery | Often hourly, with open-ended scope |
+| Pricing | Published starting ranges and a written scope and estimate after discovery | Often hourly, with open-ended scope |
 | Where we are not the right choice | We are not an insurer, broker or licensed ILS platform, and we do not sell a ready-made policy administration system. If an existing industry network covers your counterparties, joining it is usually faster | Packaged insurance platforms start faster but give less control over data and governance |
 
 ## Related Services for Insurance Teams
@@ -267,7 +267,7 @@ We recommend against a ledger in these situations, and we say so in the Fit Asse
 
 ### Q1. How much does blockchain development for insurance cost?
 
-An assessment with coverage and regulatory mapping starts from $15,000–$30,000, a parametric smart contract with oracle integration for one product from $25,000, a focused pilot from $80,000, and a full implementation of one workflow with policy and claims system integration from $185,000, each depending on scope. Multi-company networks start from $430,000. Running costs add monitoring and node hosting. We give a fixed-scope proposal after discovery.
+An assessment with coverage and regulatory mapping starts from $15,000–$30,000, a parametric smart contract with oracle integration for one product from $25,000, a focused pilot from $80,000, and a full implementation of one workflow with policy and claims system integration from $185,000, each depending on scope. Multi-company networks start from $430,000. Running costs add monitoring and node hosting. We give a written scope and estimate after discovery.
 
 ### Q2. How long does an insurance blockchain project take?
 
@@ -317,11 +317,11 @@ B3i was a reinsurance consortium formed in 2016 by large re/insurers including A
 
 ## Discuss Your Insurance Blockchain Project
 
-Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Here is what happens next:
+Book a 30-minute call with a solution architect. Here is what happens next:
 
 1. We map your product or workflow, counterparties and the state, sanctions and data rules that apply.
 2. We run a fit assessment against your existing systems and industry networks, including the case for not building.
-3. You receive a fixed-scope proposal, or a written recommendation not to build.
+3. You receive a written scope and estimate, or a written recommendation not to build.
 
 **[Book a Free Strategy Call](/contact)** · [Request an insurance blockchain assessment](/contact)
 

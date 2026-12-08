@@ -39,7 +39,7 @@ This is the full page draft. Its body is identical to `11-page-content.md`, whic
 - Building blockchain systems since 2014 [CONFIRM]
 - Processor options compared before any build
 - Fees, refunds and tax records mapped
-- Mutual NDA before the first call [CONFIRM]
+- You own the code, keys and accounts
 
 > - **What it is:** Blockchain for small business means using stablecoin and crypto payment processors, simple smart contracts and shared records where they solve a specific problem, such as card fees, cross-border payments, slow invoices or proving a product's history, at a cost a small business can recover.
 > - **Who it is for:** online stores, restaurants and local retailers, freelancers and small service firms, small importers and exporters, makers and premium small brands, small farms and food producers, and the bookkeepers who keep their records.
@@ -218,7 +218,7 @@ We deliver small business projects in five stages. Each ends with a short docume
 |---|---|---|---|
 | 1. Size up | Which customers, partners or payees want this; current fees and payment delays; tax and refund needs | Fit and Cost Review, with a no-build option | 1–2 weeks |
 | 2. Test off the shelf | Switch on a processor or hosted tool for a limited period and measure use | Test results and running costs | 4–12 weeks (your team, with our checklist) |
-| 3. Architect | Only if the test shows a gap: design the smallest contract or integration that fills it | Architecture and fixed quote | 1–2 weeks |
+| 3. Architect | Only if the test shows a gap: design the smallest contract or integration that fills it | Architecture and estimate | 1–2 weeks |
 | 4. Release | Build, independent smart contract review, launch to a few customers or partners | Tested release and review report | 4–12 weeks |
 | 5. Track | Monitor use, fees and keys; update for tax and rule changes | Monthly summary | Ongoing |
 
@@ -331,11 +331,11 @@ Switching on a processor takes 1–2 weeks. A fit and cost review takes 1–2 we
 
 ## Discuss Your Small Business Blockchain Project
 
-Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Here is what happens next:
+Book a 30-minute call with a solution architect. Here is what happens next:
 
 1. We look at who wants to pay or be paid this way, your current fees and payment delays, and your refund and tax needs.
 2. We compare processor and hosted options with a small custom build, including monthly running costs.
-3. You receive a fixed-scope proposal, or a written recommendation to use a processor and not build.
+3. You receive a written scope and estimate, or a written recommendation to use a processor and not build.
 
 **[Book a Free Strategy Call](/contact)** · [Request a small business fit review](/contact)
 

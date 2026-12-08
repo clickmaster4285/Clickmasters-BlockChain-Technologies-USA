@@ -21,7 +21,7 @@ ClickMasters is an NFT development company for brands, game studios, event organ
 
 **[Book a Free Strategy Call](/contact)** · [See what drives NFT development cost](/cost/nft-development-cost)
 
-<small>A free 30-minute call, with an NDA available before the first meeting. [CONFIRM: both offers are still current. They appear on the homepage.]</small>
+<small>A free 30-minute call. [CONFIRM: the free call offer is still current.]</small>
 
 [IMAGE: Hero. A clean illustration of one NFT shown four ways: a ticket, a membership card, a game item and an artwork, all linked to one smart contract.]
 
@@ -402,7 +402,6 @@ NFT contracts handle money at mint time and assets for as long as tokens exist. 
 **Current, maintained tooling.** OpenZeppelin Contracts 5.x, Foundry and Hardhat, wagmi and viem, verifiable randomness, and current wallet standards.
 
 **Clear scope before commitment.** Discovery ends with an architecture document and a defined scope and estimate.
-[CONFIRM: whether this is fixed-price after discovery, as stated on the homepage.]
 
 **One accountable team.** The same project lead from discovery through launch and support.
 [CONFIRM: homepage claim.]

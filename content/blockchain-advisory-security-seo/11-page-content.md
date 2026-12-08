@@ -62,7 +62,7 @@ Our [smart contract audit process](/process/smart-contract-audit-process) guide 
 
 ### Hire blockchain developers
 
-[Hire blockchain developers](/hire) covers adding engineers to your own team or handing us a fixed-scope project, for example to write invariant tests, fix audit findings or lock down a deployment pipeline.
+[Hire blockchain developers](/hire) covers adding engineers to your own team or handing us a scoped project, for example to write invariant tests, fix audit findings or lock down a deployment pipeline.
 
 ### Supporting guides by question
 
@@ -208,11 +208,11 @@ Security controls double as compliance evidence. Regulators, banks and enterpris
 | DORA | EU financial entities, including crypto-asset service providers | Rules for ICT risk, incident reporting and third-party risk, applying since 17 January 2025 ([European Commission](https://finance.ec.europa.eu/news/digital-finance-2024-12-19_en)) |
 | SOC 2 and CCSS | Firms whose customers or banks ask for an attestation | Evidence that access, change, key and incident controls exist and work |
 
-Rules are current to 5 December 2026. For exchanges, our [crypto exchange KYC and AML](/service/crypto-exchange-kyc-aml) page covers identity checks and transaction monitoring.
+Rules are current to 5 December 2026. For exchanges, see [crypto exchange KYC](/service/crypto-exchange-kyc-aml) for identity checks and [crypto exchange AML compliance](/service/crypto-exchange-aml-compliance) for transaction monitoring.
 
 ## Security-Minded Engineers for Your Team
 
-Some teams need people rather than a project: a smart contract engineer who writes invariant tests, a DevOps engineer who can lock down signing infrastructure, or extra hands for a sprint of audit fixes. Our [hire blockchain developers](/hire) page explains the options: a dedicated developer inside your team, a dedicated team, or a fixed-scope project.
+Some teams need people rather than a project: a smart contract engineer who writes invariant tests, a DevOps engineer who can lock down signing infrastructure, or extra hands for a sprint of audit fixes. Our [hire blockchain developers](/hire) page explains the options: a dedicated developer inside your team, a dedicated team, or a scoped project.
 
 If you are hiring a security specialist yourself, our guide to [hiring a smart contract auditor](/hire/hire-smart-contract-auditor) explains how to check credentials and public findings. Whichever route you choose, keep one rule: the engineers who build the code should not give it its final independent review.
 
@@ -291,7 +291,7 @@ Costs rise with the value at risk, the number of chains and integrations, custod
 - [Blockchain solutions by use case](/solution) and [blockchain platforms compared](/technologies) to explore your options.
 - [Hire blockchain developers](/hire) for dedicated engineers and teams.
 - [DeFi protocol security](/process/defi-protocol-security) for attack patterns specific to DeFi.
-- [Blockchain vs a traditional database](/service/blockchain-vs-traditional-database) if you are still deciding whether you need a blockchain.
+- [Blockchain vs a traditional database](/comparison/blockchain-vs-traditional-database) if you are still deciding whether you need a blockchain.
 
 ## Frequently Asked Questions
 
@@ -351,7 +351,7 @@ Book a 30-minute call with a solution architect. Here is what happens next:
 
 1. We ask what you are protecting, how much value is at risk and when you plan to launch or change the system.
 2. We name the three to five controls that matter most at your stage, and which service or page covers each.
-3. You receive a fixed-scope proposal, or a short note on what to do yourself and which specialists to involve.
+3. You receive a written scope and estimate, or a short note on what to do yourself and which specialists to involve.
 
 **[Book a Free Security and Strategy Call](/contact)** · [Request an architecture review](/contact)
 

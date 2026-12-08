@@ -217,7 +217,7 @@ const mdServices = [
       {
         heading: "SECTION 4: WHY ENTERPRISES CHOOSE CLICKMASTERS",
         content:
-          "### H2: Why Real Estate and Finance Clients Trust Clickmasters for Tokenization\n\n**We work with legal counsel from day one.*\n**We have real estate and finance domain expertise.*\n**We build secondary market infrastructure.*\n**We audit against the tokenization-specific threat model.*\n| Tokenization Quality Criteria | Clickmasters | Typical Blockchain Developer |\n|---|---|---|\n| Legal counsel alignment before build | Yes — mandatory | Rarely |\n| Real estate and finance domain expertise | Yes — delivered projects | Usually not |\n| Secondary market infrastructure included | Yes — designed from start | Often omitted |\n| Transfer restriction smart contract | Yes — legal compliance | Sometimes |\n| Distribution contract audited | Yes | Sometimes |\n| Oracle integration for real-world data | Yes | If specified |\n| Investor KYC/AML in platform | Yes | Often separate |\n| Fixed-scope pricing | Yes | Often time-and-materials |\n\n---",
+          "### H2: Why Real Estate and Finance Clients Trust Clickmasters for Tokenization\n\n**We work with legal counsel from day one.*\n**We have real estate and finance domain expertise.*\n**We build secondary market infrastructure.*\n**We audit against the tokenization-specific threat model.*\n| Tokenization Quality Criteria | Clickmasters | Typical Blockchain Developer |\n|---|---|---|\n| Legal counsel alignment before build | Yes — mandatory | Rarely |\n| Real estate and finance domain expertise | Yes — delivered projects | Usually not |\n| Secondary market infrastructure included | Yes — designed from start | Often omitted |\n| Transfer restriction smart contract | Yes — legal compliance | Sometimes |\n| Distribution contract audited | Yes | Sometimes |\n| Oracle integration for real-world data | Yes | If specified |\n| Investor KYC/AML in platform | Yes | Often separate |\n| Written scope and estimate | Yes | Varies |\n\n---",
       },
       {
         heading: "SECTION 5: OUR DELIVERY PROCESS",
@@ -668,7 +668,7 @@ const mdServices = [
       {
         heading: "SECTION 4: WHY ENTERPRISES CHOOSE CLICKMASTERS",
         content:
-          "### H2: What Separates Us From Every Other Blockchain Development Company\n\n**1. We have been doing this since 2014 — before most competitors knew what a smart contract was.*\n**2. We deliver production systems, not prototypes.*\n**3. Our architecture team leads every engagement.*\n**4. We work under NDA from day one.*\n**5. We price transparently and scope honestly.*\n| Criteria | Clickmasters | Typical Blockchain Agency |\n|---|---|---|\n| Years in blockchain | 11+ (since 2014) | 3–5 average |\n| Projects delivered | 1,000+ | 50–200 |\n| Architecture-first process | Yes — dedicated architects | Developers do both |\n| NDA from day one | Yes — mutual NDA | Usually on request |\n| Fixed-scope proposals | Yes | Often time-and-materials |\n| Post-launch support | Structured SLA | Ad hoc |\n| Industries with deep experience | Finance, Real Estate, Enterprise | Generalist |\n\n---",
+          "### H2: What Separates Us From Every Other Blockchain Development Company\n\n**1. We have been doing this since 2014 — before most competitors knew what a smart contract was.*\n**2. We deliver production systems, not prototypes.*\n**3. Our architecture team leads every engagement.*\n**4. You own the code, keys and accounts.*\n**5. We price transparently and scope honestly.*\n| Criteria | Clickmasters | Typical Blockchain Agency |\n|---|---|---|\n| Years in blockchain | 11+ (since 2014) | 3–5 average |\n| Projects delivered | 1,000+ | 50–200 |\n| Architecture-first process | Yes — dedicated architects | Developers do both |\n| Written scope and estimate | Yes | Varies |\n| Post-launch support | Structured SLA | Ad hoc |\n| Industries with deep experience | Finance, Real Estate, Enterprise | Generalist |\n\n---",
       },
       {
         heading: "SECTION 5: OUR DELIVERY PROCESS",
@@ -697,7 +697,7 @@ const mdServices = [
       {
         question: "How much does blockchain development cost?",
         answer:
-          "Blockchain projects range from $25,000 for a focused smart contract implementation to $500,000+ for a full enterprise blockchain platform with custom chain, wallet infrastructure, and exchange components. The most important cost driver is the complexity of your business logic, not the size of your team. We provide fixed-scope proposals after a discovery session, so you know the full cost before committing.",
+          "Blockchain projects range from $25,000 for a focused smart contract implementation to $500,000+ for a full enterprise blockchain platform with custom chain, wallet infrastructure, and exchange components. The most important cost driver is the complexity of your business logic, not the size of your team. We provide a written scope and estimate after a discovery session, so you know the expected cost before committing.",
       },
       {
         question: "How long does a blockchain project take?",
@@ -712,7 +712,7 @@ const mdServices = [
       {
         question: "Do you sign NDAs?",
         answer:
-          "Yes. A mutual NDA is signed before the first discovery call. Your business logic, technical architecture, and project details remain confidential.",
+          "Tell us what you can share at the start. If you need confidentiality terms in place before sharing sensitive details, say so when you get in touch and we'll agree them before you send anything.",
       },
       {
         question: "Do you offer post-launch support?",
@@ -727,7 +727,7 @@ const mdServices = [
       {
         question: "What happens if the project goes over budget?",
         answer:
-          "We work on fixed-scope proposals. If new requirements emerge during development, we document them as a change request with a fixed price before proceeding. You are never presented with a surprise invoice.",
+          "We work from a written scope and estimate. If new requirements emerge during development, we document them as a change request with its own estimate before proceeding, so changes are agreed in writing first.",
       },
       {
         question: "What if we are not sure blockchain is the right solution?",
@@ -1065,7 +1065,7 @@ const mdServices = [
       {
         heading: "SECTION 4: WHY ENTERPRISES CHOOSE CLICKMASTERS",
         content:
-          "### H2: What Eleven Years of Exchange Development Experience Delivers\n\n**We have built exchanges for regulated markets.*\n**Our matching engines are built for production throughput.*\n**We separate hot and cold wallet infrastructure properly.*\n**We scope honestly — and price in writing.*\n| Exchange Quality Criteria | Clickmasters | Typical Exchange Dev Agency |\n|---|---|---|\n| Matching engine throughput specification | Yes — defined before build | Rarely specified upfront |\n| Cold/hot wallet separation architecture | Yes — first-class design | Often an afterthought |\n| KYC/AML compliance architecture | Yes — built in from day one | Usually retrofitted |\n| Independent security audit | Yes — every system surface | Sometimes |\n| Regulatory market experience | Multi-jurisdiction | Usually single market |\n| Fixed-scope pricing | Yes | Often time-and-materials |\n| Load testing to throughput spec | Yes | Rarely |\n| Post-launch support SLA | Yes — structured | Ad hoc |\n\n---",
+          "### H2: What Eleven Years of Exchange Development Experience Delivers\n\n**We have built exchanges for regulated markets.*\n**Our matching engines are built for production throughput.*\n**We separate hot and cold wallet infrastructure properly.*\n**We scope honestly — and price in writing.*\n| Exchange Quality Criteria | Clickmasters | Typical Exchange Dev Agency |\n|---|---|---|\n| Matching engine throughput specification | Yes — defined before build | Rarely specified upfront |\n| Cold/hot wallet separation architecture | Yes — first-class design | Often an afterthought |\n| KYC/AML compliance architecture | Yes — built in from day one | Usually retrofitted |\n| Independent security audit | Yes — every system surface | Sometimes |\n| Regulatory market experience | Multi-jurisdiction | Usually single market |\n| Written scope and estimate | Yes | Varies |\n| Load testing to throughput spec | Yes | Rarely |\n| Post-launch support SLA | Yes — structured | Ad hoc |\n\n---",
       },
       {
         heading: "SECTION 5: OUR DELIVERY PROCESS",
@@ -1764,7 +1764,7 @@ const mdServices = [
         heading:
           "H1: Blockchain Partnership Models — Joint Ventures, White-Label, and Revenue Sharing",
         content:
-          "URL:*Schema:***Internal Links:*\nCompanies entering blockchain often seek a development partner rather than building entirely in-house. Here are the partnership structures and when each makes sense.\n\n### Model 1: Fixed-Price Project (Most Common)\n\n**Structure:*\n**Best for:*\n**Typical terms:*\n**NDA signed before the first call.*\n### Model 2: White-Label Revenue Share\n\n**Structure:*\n**Best for:*\n**Typical terms:*\n### Model 3: Dedicated Team (Retainer)\n\n**Structure:*\n**Best for:*\n**Typical pricing:*\n### Model 4: IP Joint Venture\n\n**Structure:*\n**Best for:*\n**Typical terms:*\n### FAQ\n\n**Which partnership model is right for a first-time blockchain project?*\n[BUTTON — PRIMARY] Book a Free Strategy Call →",
+          "URL:*Schema:***Internal Links:*\nCompanies entering blockchain often seek a development partner rather than building entirely in-house. Here are the partnership structures and when each makes sense.\n\n### Model 1: Scoped Project With a Written Estimate (Most Common)\n\n**Structure:*\n**Best for:*\n**Typical terms:*\n### Model 2: White-Label Revenue Share\n\n**Structure:*\n**Best for:*\n**Typical terms:*\n### Model 3: Dedicated Team (Retainer)\n\n**Structure:*\n**Best for:*\n**Typical pricing:*\n### Model 4: IP Joint Venture\n\n**Structure:*\n**Best for:*\n**Typical terms:*\n### FAQ\n\n**Which partnership model is right for a first-time blockchain project?*\n[BUTTON — PRIMARY] Book a Free Strategy Call →",
         bullets: [
           "25% at contract signing",
           "25% at TSD approval",
@@ -1805,7 +1805,7 @@ const mdServices = [
         question:
           "Which partnership model is right for a first-time blockchain project?",
         answer:
-          "Fixed-price project for initial development — predictable cost, clear deliverables, clean code ownership. After launch: transition to retainer for ongoing enhancements if volume justifies. Revenue share is best for later-stage partnerships when both parties understand the market and value the recurring revenue model.",
+          "A scoped project with a written estimate for initial development — clear deliverables, clean code ownership. After launch: transition to retainer for ongoing enhancements if volume justifies. Revenue share is best for later-stage partnerships when both parties understand the market and value the recurring revenue model.",
       },
     ],
     ctas: [
@@ -1881,7 +1881,7 @@ const mdServices = [
       {
         heading: "SECTION 4: WHY ENTERPRISES CHOOSE CLICKMASTERS",
         content:
-          '### H2: What Eleven Years of Blockchain Delivery Means for Your DeFi Protocol\n\n**We have been building financial systems on blockchain since before "DeFi" was a term.*\n**We audit our own work before any external audit.*\n**We model the economics before we write the code.*\n**We understand the regulatory environment.*\n| Protocol Quality Criteria | Clickmasters | Typical DeFi Dev Shop |\n|---|---|---|\n| Economic modelling before architecture | Yes — mandatory | Rarely |\n| Independent security audit | Yes — every protocol | Often optional |\n| Economic attack modelling (flash loans, etc.) | Yes | Sometimes |\n| Regulatory architecture awareness | Yes | Usually not |\n| Bug bounty structuring | Yes | On request |\n| Post-launch parameter governance | Yes | Not included |\n| On-chain monitoring and alerts | Yes | Not included |\n| Fixed-scope pricing | Yes | Usually time-and-materials |\n\n---',
+          '### H2: What Eleven Years of Blockchain Delivery Means for Your DeFi Protocol\n\n**We have been building financial systems on blockchain since before "DeFi" was a term.*\n**We audit our own work before any external audit.*\n**We model the economics before we write the code.*\n**We understand the regulatory environment.*\n| Protocol Quality Criteria | Clickmasters | Typical DeFi Dev Shop |\n|---|---|---|\n| Economic modelling before architecture | Yes — mandatory | Rarely |\n| Independent security audit | Yes — every protocol | Often optional |\n| Economic attack modelling (flash loans, etc.) | Yes | Sometimes |\n| Regulatory architecture awareness | Yes | Usually not |\n| Bug bounty structuring | Yes | On request |\n| Post-launch parameter governance | Yes | Not included |\n| On-chain monitoring and alerts | Yes | Not included |\n| Written scope and estimate | Yes | Varies |\n\n---',
       },
       {
         heading: "SECTION 5: OUR DELIVERY PROCESS",
@@ -1910,7 +1910,7 @@ const mdServices = [
       {
         question: "How much does DeFi protocol development cost?",
         answer:
-          "A single DeFi contract (a staking pool, a simple lending contract): $30,000–$80,000 including audit. A full DeFi protocol with multiple interacting contracts, tokenomics, governance, and audit: $150,000–$500,000+. The main cost driver is protocol complexity — the number of contract interactions, the sophistication of the economic model, and the number of chains supported. We provide fixed-scope proposals after the concept validation phase.",
+          "A single DeFi contract (a staking pool, a simple lending contract): $30,000–$80,000 including audit. A full DeFi protocol with multiple interacting contracts, tokenomics, governance, and audit: $150,000–$500,000+. The main cost driver is protocol complexity — the number of contract interactions, the sophistication of the economic model, and the number of chains supported. We provide a written scope and estimate after the concept validation phase.",
       },
       {
         question: "How long does DeFi protocol development take?",
@@ -2489,7 +2489,7 @@ const mdServices = [
       {
         heading: "SECTION 4: WHY ENTERPRISES CHOOSE CLICKMASTERS",
         content:
-          "### H2: What Eleven Years of Enterprise Blockchain Delivery Looks Like\n\n**We have delivered in regulated industries — not just crypto.*\n**We integrate with your existing systems — not around them.*\n**We scope pilots correctly — small, fast, and measurable.*\n**We have delivered projects under NDA for major institutions.*\n| Enterprise Quality Criteria | Clickmasters | Typical IT Integrator |\n|---|---|---|\n| Use case assessment (honest) | Yes — before any technical work | Usually not offered |\n| Regulated industry experience | Yes — finance, real estate | General enterprise IT |\n| ERP/CRM integration architecture | Yes — first-class design | Sometimes |\n| Pilot-first delivery model | Yes — recommended for all enterprise | Rarely |\n| Compliance architecture included | Yes — built in | Retrofitted |\n| NDA before first call | Yes — mutual | Usually on request |\n| Fixed-scope proposals | Yes | Often T&M |\n| Post-launch network management | Yes | Separate contract |\n\n---",
+          "### H2: What Eleven Years of Enterprise Blockchain Delivery Looks Like\n\n**We have delivered in regulated industries — not just crypto.*\n**We integrate with your existing systems — not around them.*\n**We scope pilots correctly — small, fast, and measurable.*\n| Enterprise Quality Criteria | Clickmasters | Typical IT Integrator |\n|---|---|---|\n| Use case assessment (honest) | Yes — before any technical work | Usually not offered |\n| Regulated industry experience | Yes — finance, real estate | General enterprise IT |\n| ERP/CRM integration architecture | Yes — first-class design | Sometimes |\n| Pilot-first delivery model | Yes — recommended for all enterprise | Rarely |\n| Compliance architecture included | Yes — built in | Retrofitted |\n| Written scope and estimate | Yes | Varies |\n| Post-launch network management | Yes | Separate contract |\n\n---",
       },
       {
         heading: "SECTION 5: OUR DELIVERY PROCESS",
@@ -2865,7 +2865,7 @@ const mdServices = [
         heading:
           "H1: Blockchain Consulting and Development — Complete Service Overview",
         content:
-          "URL:*Schema:***Internal Links:*\nClickmasters Blockchain Technologies has delivered 1,000+ blockchain projects since 2014. Our full service portfolio spans smart contract development, DeFi protocol engineering, NFT platforms, crypto exchanges, enterprise consortium networks, crypto wallets, and tokenization platforms — across Ethereum, Solana, Cosmos, Hyperledger Fabric, and all major public blockchains.\n\n**Development Services:*\n**Consulting Services:*\n**Security Services:*\n**Engagement Models:*\nEvery engagement begins with a mutual NDA. Technical Specification Documents are approved before any code is written. 90-day post-launch support is included in all development engagements.\n\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*",
+          "URL:*Schema:***Internal Links:*\nClickmasters Blockchain Technologies has delivered 1,000+ blockchain projects since 2014. Our full service portfolio spans smart contract development, DeFi protocol engineering, NFT platforms, crypto exchanges, enterprise consortium networks, crypto wallets, and tokenization platforms — across Ethereum, Solana, Cosmos, Hyperledger Fabric, and all major public blockchains.\n\n**Development Services:*\n**Consulting Services:*\n**Security Services:*\n**Engagement Models:*\nTechnical Specification Documents are approved before any code is written. 90-day post-launch support is included in all development engagements.\n\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*",
       },
     ],
     faq: [],
@@ -3395,7 +3395,7 @@ const mdServices = [
         question:
           "Q8: What is included in Clickmasters' standard blockchain development engagement?",
         answer:
-          "Technical specification document (TSD) development, smart contract development, unit/integration/fork testing, pre-audit code review, coordination with your chosen audit firm, remediation after audit findings, testnet deployment and validation, mainnet deployment, 90-day post-launch support, and complete documentation. All engagements begin with an NDA and TSD approval before any code is written.",
+          "Technical specification document (TSD) development, smart contract development, unit/integration/fork testing, pre-audit code review, coordination with your chosen audit firm, remediation after audit findings, testnet deployment and validation, mainnet deployment, 90-day post-launch support, and complete documentation. All engagements begin with TSD approval before any code is written.",
       },
     ],
     ctas: [
@@ -3544,7 +3544,7 @@ const mdServices = [
         heading:
           "H1: Blockchain Integration Services — Our Approach to Technical Partnership",
         content:
-          "URL:*Schema:***Internal Links:*\nClickmasters delivers end-to-end blockchain integration — from initial discovery through production deployment and post-launch support. Here is how we work.\n\n### Our Development Process\n\n**Week 1-2: Discovery and Technical Specification*\n**Weeks 3-10: Development*\n**Weeks 11-14: Testing*\n**Weeks 15-22: Security Audit*\n**Weeks 23-24: Deployment*\n**Post-Launch: 90-Day Support*\n**NDA signed before the first call.*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*",
+          "URL:*Schema:***Internal Links:*\nClickmasters delivers end-to-end blockchain integration — from initial discovery through production deployment and post-launch support. Here is how we work.\n\n### Our Development Process\n\n**Week 1-2: Discovery and Technical Specification*\n**Weeks 3-10: Development*\n**Weeks 11-14: Testing*\n**Weeks 15-22: Security Audit*\n**Weeks 23-24: Deployment*\n**Post-Launch: 90-Day Support*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*",
       },
     ],
     faq: [
@@ -4533,7 +4533,7 @@ const mdServices = [
       {
         question: "How much does GameFi development cost?",
         answer:
-          "Tokenomics design only: $15,000–$40,000. Smart contracts only (no game client): $40,000–$120,000. Full GameFi platform (smart contracts + game client + marketplace): $150,000–$600,000+. The largest cost variable is the game client — a mobile game in Unity adds significantly more development time than a browser-based game. We provide fixed-scope proposals after the economic model and game design documents are agreed.",
+          "Tokenomics design only: $15,000–$40,000. Smart contracts only (no game client): $40,000–$120,000. Full GameFi platform (smart contracts + game client + marketplace): $150,000–$600,000+. The largest cost variable is the game client — a mobile game in Unity adds significantly more development time than a browser-based game. We provide a written scope and estimate after the economic model and game design documents are agreed.",
       },
       {
         question: "How long does GameFi development take?",
@@ -4681,7 +4681,7 @@ const mdServices = [
         question:
           "Q8: What is included in Clickmasters' standard blockchain development engagement?",
         answer:
-          "Technical specification document (TSD) development, smart contract development, unit/integration/fork testing, pre-audit code review, coordination with your chosen audit firm, remediation after audit findings, testnet deployment and validation, mainnet deployment, 90-day post-launch support, and complete documentation. All engagements begin with an NDA and TSD approval before any code is written.",
+          "Technical specification document (TSD) development, smart contract development, unit/integration/fork testing, pre-audit code review, coordination with your chosen audit firm, remediation after audit findings, testnet deployment and validation, mainnet deployment, 90-day post-launch support, and complete documentation. All engagements begin with TSD approval before any code is written.",
       },
     ],
     ctas: [
@@ -7142,7 +7142,7 @@ const mdServices = [
       {
         question: "How much does NFT marketplace development cost?",
         answer:
-          "A white-label NFT marketplace: $40,000–$90,000. A fully custom marketplace with bespoke features: $90,000–$250,000+. A standalone minting platform for a single collection: $15,000–$40,000. The main cost drivers are the number of custom features, the complexity of the business model, and the number of blockchain networks supported. We provide fixed-scope proposals after a discovery session.",
+          "A white-label NFT marketplace: $40,000–$90,000. A fully custom marketplace with bespoke features: $90,000–$250,000+. A standalone minting platform for a single collection: $15,000–$40,000. The main cost drivers are the number of custom features, the complexity of the business model, and the number of blockchain networks supported. We provide a written scope and estimate after a discovery session.",
       },
       {
         question: "How long does it take to build an NFT marketplace?",
@@ -7619,7 +7619,7 @@ const mdServices = [
         heading:
           "H1: Blockchain Development Consulting — Technical Advisory for Enterprise Decision Makers",
         content:
-          "URL:*Schema:***Internal Links:*\nEnterprise blockchain consulting at Clickmasters goes beyond technology recommendation to provide the complete decision framework your leadership team needs to commit confidently.\n\n### What Enterprise Consulting Engagements Deliver\n\n**Use case evaluation:*\n**Platform selection:*\n**Build vs buy vs partner:*\n**Vendor evaluation:*\n**Board and investor communication:*\n### Engagement Structure\n\nDiscovery Retainer: $15,000-$30,000 for a 4-6 week engagement producing the complete analysis and recommendation. Optional: extend into implementation advisory (monthly retainer reviewing vendor work, advising on decisions, and attending key architecture reviews).\n\n**NDA signed before the first call*",
+          "URL:*Schema:***Internal Links:*\nEnterprise blockchain consulting at Clickmasters goes beyond technology recommendation to provide the complete decision framework your leadership team needs to commit confidently.\n\n### What Enterprise Consulting Engagements Deliver\n\n**Use case evaluation:*\n**Platform selection:*\n**Build vs buy vs partner:*\n**Vendor evaluation:*\n**Board and investor communication:*\n### Engagement Structure\n\nDiscovery Retainer: $15,000-$30,000 for a 4-6 week engagement producing the complete analysis and recommendation. Optional: extend into implementation advisory (monthly retainer reviewing vendor work, advising on decisions, and attending key architecture reviews).",
       },
     ],
     faq: [
@@ -8431,7 +8431,7 @@ const mdServices = [
       {
         question: "How much does smart contract development cost?",
         answer:
-          "A standard ERC-20 token contract with vesting and governance integration costs $8,000–$25,000 depending on complexity. A full DeFi protocol with multiple interacting contracts, an audit, and deployment costs $60,000–$250,000+. The primary cost driver is the number of contract interactions and the complexity of the business logic. We provide fixed-scope proposals after a specification workshop.",
+          "A standard ERC-20 token contract with vesting and governance integration costs $8,000–$25,000 depending on complexity. A full DeFi protocol with multiple interacting contracts, an audit, and deployment costs $60,000–$250,000+. The primary cost driver is the number of contract interactions and the complexity of the business logic. We provide a written scope and estimate after a specification workshop.",
       },
       {
         question: "How long does smart contract development take?",
@@ -8900,7 +8900,7 @@ const mdServices = [
         heading:
           "H1: Blockchain Development Consulting — Technical Advisory for Enterprise Decision Makers",
         content:
-          "URL:*Schema:***Internal Links:*\nEnterprise blockchain consulting at Clickmasters goes beyond technology recommendation to provide the complete decision framework your leadership team needs to commit confidently.\n\n### What Enterprise Consulting Engagements Deliver\n\n**Use case evaluation:*\n**Platform selection:*\n**Build vs buy vs partner:*\n**Vendor evaluation:*\n**Board and investor communication:*\n### Engagement Structure\n\nDiscovery Retainer: $15,000-$30,000 for a 4-6 week engagement producing the complete analysis and recommendation. Optional: extend into implementation advisory (monthly retainer reviewing vendor work, advising on decisions, and attending key architecture reviews).\n\n**NDA signed before the first call*",
+          "URL:*Schema:***Internal Links:*\nEnterprise blockchain consulting at Clickmasters goes beyond technology recommendation to provide the complete decision framework your leadership team needs to commit confidently.\n\n### What Enterprise Consulting Engagements Deliver\n\n**Use case evaluation:*\n**Platform selection:*\n**Build vs buy vs partner:*\n**Vendor evaluation:*\n**Board and investor communication:*\n### Engagement Structure\n\nDiscovery Retainer: $15,000-$30,000 for a 4-6 week engagement producing the complete analysis and recommendation. Optional: extend into implementation advisory (monthly retainer reviewing vendor work, advising on decisions, and attending key architecture reviews).",
       },
     ],
     faq: [
@@ -14604,7 +14604,7 @@ const mdServices = [
         question:
           "Do you consult for competitors of businesses you have built systems for?",
         answer:
-          "We sign NDAs before every engagement. We do not share client information between engagements. We disclose any conflict of interest before accepting a consulting engagement.",
+          "We do not share client information between engagements. We disclose any conflict of interest before accepting a consulting engagement.",
       },
       {
         question:
@@ -15560,7 +15560,7 @@ const mdServices = [
       {
         heading: "SECTION 4: WHY ENTERPRISES CHOOSE CLICKMASTERS",
         content:
-          "### H2: The Difference Between a Web3 Agency That Knows Crypto and One That Knows Business\n\n**We start with the business model, not the blockchain.*\n**We design Web3 UX for the users who are not already in crypto.*\n**We have built for regulated industries.*\n**We architect for multi-chain from the start.*\n| Web3 Delivery Quality | Clickmasters | Typical Web3 Agency |\n|---|---|---|\n| Business model workshop before architecture | Yes — mandatory | Rarely |\n| Web3 UX for non-crypto-native users | Yes — explicit design requirement | Often overlooked |\n| Regulated industry experience | Yes — finance, real estate | Usually consumer focus |\n| Multi-chain architecture from start | Yes — designed in | Often single-chain |\n| Indexing layer design (The Graph / custom) | Yes | Sometimes |\n| Smart contract audit | Yes — independent | Sometimes |\n| Analytics and on-chain monitoring | Yes | Rarely |\n| Fixed-scope pricing | Yes | Often time-and-materials |\n\n---",
+          "### H2: The Difference Between a Web3 Agency That Knows Crypto and One That Knows Business\n\n**We start with the business model, not the blockchain.*\n**We design Web3 UX for the users who are not already in crypto.*\n**We have built for regulated industries.*\n**We architect for multi-chain from the start.*\n| Web3 Delivery Quality | Clickmasters | Typical Web3 Agency |\n|---|---|---|\n| Business model workshop before architecture | Yes — mandatory | Rarely |\n| Web3 UX for non-crypto-native users | Yes — explicit design requirement | Often overlooked |\n| Regulated industry experience | Yes — finance, real estate | Usually consumer focus |\n| Multi-chain architecture from start | Yes — designed in | Often single-chain |\n| Indexing layer design (The Graph / custom) | Yes | Sometimes |\n| Smart contract audit | Yes — independent | Sometimes |\n| Analytics and on-chain monitoring | Yes | Rarely |\n| Written scope and estimate | Yes | Varies |\n\n---",
       },
       {
         heading: "SECTION 5: OUR DELIVERY PROCESS",

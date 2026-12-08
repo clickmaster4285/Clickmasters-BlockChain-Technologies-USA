@@ -383,7 +383,7 @@ const processData = [
       },
       {
         type: "paragraph",
-        text: "Web and mobile front-ends. Wallet integration: WalletConnect 2.0 for cross-wallet compatibility, wagmi hooks for React applications, social login wallets for mainstream users. RPC provider: Alchemy or Infura with fallback provider. State management: React Query for server state, Zustand or Jotai for client state, real-time state from WebSocket subscriptions.",
+        text: "Web and mobile front-ends. Wallet integration: WalletConnect (Reown AppKit) for cross-wallet compatibility, wagmi hooks for React applications, social login wallets for mainstream users. RPC provider: Alchemy or Infura with fallback provider. State management: React Query for server state, Zustand or Jotai for client state, real-time state from WebSocket subscriptions.",
       },
       {
         type: "heading",
@@ -393,7 +393,7 @@ const processData = [
         type: "list",
         items: [
           "Storing user PII on-chain: permanent, public, undeletable — conflicts with CCPA and GDPR.",
-          "Single-admin key control of production contracts: use Gnosis Safe multi-sig.",
+          "Single-admin key control of production contracts: use a Safe multi-sig.",
           "Direct RPC queries in the front-end for complex data: always use an indexing layer.",
           "Synchronous front-end blocking on transaction confirmation: use optimistic UI updates with confirmation status tracking.",
         ],
@@ -763,7 +763,7 @@ const processData = [
     ],
     cta: {
       title: "Ready to Tokenize Your Assets?",
-      description: "Let's design a legally compliant tokenization structure.",
+      description: "Let's design your tokenization structure with your legal counsel.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Explore Our Tokenization Services",
     },
@@ -1160,7 +1160,7 @@ const processData = [
       {
         type: "list",
         items: [
-          "Multi-sig control: The DAO treasury (typically a Gnosis Safe) requires M-of-N signatures for any outbound transaction.",
+          "Multi-sig control: The DAO treasury (typically a Safe multi-sig) requires M-of-N signatures for any outbound transaction.",
           "Spending limits by category: Routine operational spending (up to $50K) executable without a governance vote. Larger expenditures require a formal governance proposal.",
           "Diversification: Maintain a reserve in stablecoins (USDC) sufficient to fund 18–24 months of operations at current burn rate.",
         ],
