@@ -1,0 +1,46 @@
+{
+  "key": "crypto-payment-gateway-development",
+  "source": "crypto-payment-gateway-development-seo/11-page-content.md",
+  "h1": "Crypto Payment Gateway Development: Stablecoin Checkout, Settlement and Reconciliation",
+  "path": "/service/crypto-payment-gateway-development",
+  "navLabel": "Crypto Payment Gateway Development",
+  "kicker": "Payments",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Crypto Payment Gateway Development",
+    "description": "Crypto payment gateway development for US merchants and platforms: stablecoin checkout, confirmation rules, refunds, fiat settlement and reconciliation."
+  },
+  "seoTitleWithSuffix": "Crypto Payment Gateway Development | Clickmasters",
+  "imageDir": "crypto-payment-gateway-development",
+  "og": "og-crypto-payment-gateway-development.webp",
+  "hero": {
+    "file": "crypto-payment-gateway-development-hub.webp",
+    "alt": "Crypto payment gateway development: dollar quotes and invoices, deposit addresses or a checkout contract, chain watchers with a confirmation rule per chain, refunds as new payments, settlement through treasury wallets or a licensed partner, and a ledger entry for every payment; the legal model of who holds funds is decided first"
+  },
+  "images": [
+    {
+      "heading": "Buy, Integrate or Build: Choose the Model First",
+      "file": "crypto-payment-gateway-model-choice.webp",
+      "alt": "Four crypto payment gateway models compared by who holds the funds: a processor such as Stripe, Shopify, BitPay or Coinbase Business holds funds and the merchant builds little; a merchant-direct gateway pays the merchant's own wallets, so the merchant is a user and not a money transmitter; a platform on a licensed partner lets the partner hold, convert and pay out funds; an own licensed gateway holds funds and needs FinCEN registration, state licences and an AML program"
+    },
+    {
+      "heading": "How a Stablecoin Checkout Works, Step by Step",
+      "file": "stablecoin-checkout-flow-quote-to-reconcile.webp",
+      "alt": "Stablecoin checkout in eight steps: the order system requests a dollar quote and the gateway creates an invoice with an expiry; the customer pays from a wallet or an exchange account; a chain watcher detects the transfer and matches it to the invoice; the sending address is screened; the gateway waits for the chain's confirmation rule and sends a signed webhook; the order is fulfilled; funds settle to the treasury or through a licensed partner to dollars; and the payment is reconciled to one ledger entry. Underpayment, overpayment, late and wrong-chain payments follow written rules, and refunds are new outbound payments"
+    },
+    {
+      "heading": "What Changed in 2025 and 2026",
+      "file": "crypto-payments-changes-2025-2026.webp",
+      "alt": "Crypto payment changes in 2025 and 2026: Stripe completed the Bridge acquisition on 4 February 2025; Coinbase launched x402 on 6 May 2025; Shopify announced USDC on Base on 12 June 2025; the GENIUS Act became law on 18 July 2025; Visa launched US USDC settlement on 16 December 2025; Coinbase Commerce's self-managed product ended on 31 March 2026; Mastercard announced stablecoin settlement on 3 June 2026; California DFAL licensing began on 1 July 2026; the OCC issued its GENIUS Act final rule on 21 October 2026; FinCEN kept the Travel Rule threshold at 3,000 dollars on 9 November 2026; the GENIUS Act takes effect on 18 January 2027"
+    }
+  ]
+}
