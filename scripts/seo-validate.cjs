@@ -121,7 +121,9 @@ function staticChecks(cols) {
         "redirect-key-format",
         `${from} must be lowercase, no trailing slash`,
       );
-    if (from === to) fail("redirect-loop", `${from} redirects to itself`);
+    if (!/^\/[a-z0-9]/.test(to))
+      fail("redirect-target-format", `${from} -> ${to} must be a site-relative path`);
+    else if (from === to) fail("redirect-loop", `${from} redirects to itself`);
     else if (REDIRECTS[to])
       fail("redirect-chain", `${from} -> ${to} -> ${REDIRECTS[to]}`);
     else ok();

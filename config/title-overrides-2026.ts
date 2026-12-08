@@ -464,6 +464,8 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Blockchain for Publishing and eBooks | Clickmasters",
   "/service/blockchain-development-pharmaceutical":
     "Pharmaceutical Blockchain for DSCSA & GMP | Clickmasters",
+  "/service/blockchain-development-food-safety":
+    "Food Safety Blockchain for FSMA 204 Records | Clickmasters",
   "/service/blockchain-development-real-estate-agents":
     "Blockchain for Real Estate Agents & Brokers | Clickmasters",
   "/service/blockchain-private-equity-venture-capital":

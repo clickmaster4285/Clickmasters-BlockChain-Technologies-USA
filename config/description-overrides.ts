@@ -325,6 +325,8 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Blockchain for real estate agents and brokerages: earnest money records, signed wire instructions, agreement trails and commission splits under state law.",
   "/service/blockchain-development-pharmaceutical":
     "Pharmaceutical blockchain development for DSCSA: package-level tracing, product verification, saleable returns, suspect product records and GMP data.",
+  "/service/blockchain-development-food-safety":
+    "Food safety blockchain for FSMA 204: Key Data Elements, traceability lot codes and the 24-hour FDA spreadsheet, shared by processors and distributors.",
 
   /* Smart contract audit cluster (distinct intents) ------------------- */
   "/tools/smart-contract-security-checklist":

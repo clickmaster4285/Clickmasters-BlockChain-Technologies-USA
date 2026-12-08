@@ -208,7 +208,7 @@ Security controls double as compliance evidence. Regulators, banks and enterpris
 | DORA | EU financial entities, including crypto-asset service providers | Rules for ICT risk, incident reporting and third-party risk, applying since 17 January 2025 ([European Commission](https://finance.ec.europa.eu/news/digital-finance-2024-12-19_en)) |
 | SOC 2 and CCSS | Firms whose customers or banks ask for an attestation | Evidence that access, change, key and incident controls exist and work |
 
-Rules are current to 5 December 2026. For exchanges, our [crypto exchange KYC and AML](/service/crypto-exchange-kyc-aml) page covers identity checks and transaction monitoring.
+Rules are current to 5 December 2026. For exchanges, see [crypto exchange KYC](/service/crypto-exchange-kyc-aml) for identity checks and [crypto exchange AML compliance](/service/crypto-exchange-aml-compliance) for transaction monitoring.
 
 ## Security-Minded Engineers for Your Team
 

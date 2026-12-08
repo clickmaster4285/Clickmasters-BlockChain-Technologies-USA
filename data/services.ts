@@ -2312,66 +2312,6 @@ const rawServices: RawService[] = [
   },
   {
     title:
-      "Hire DAO Governance Consultant — Tokenomics and Voting Mechanism Design",
-    slug: "hire-dao-governance-consultant",
-    url: "/hire-dao-governance-consultant/",
-    schema: ["Service", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/how-daos-work/",
-      "/hire-tokenomics-designer/",
-      "/token-governance-smart-contract/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "DAO Governance Consultant Skill Requirements",
-        content:
-          "DAO governance design requires expertise spanning political science, mechanism design, and blockchain implementation. Here is what to look for when hiring governance expertise.",
-      },
-      {
-        type: "text",
-        heading: "Mechanism design literacy",
-        content:
-          "Understanding of voting systems (token-weighted, quadratic, conviction voting), their failure modes, and tradeoffs. Can explain why pure token-weighted voting often leads to plutocracy and what alternatives address this.",
-      },
-      {
-        type: "text",
-        heading: "Historical pattern recognition",
-        content:
-          "Familiarity with governance failures across the DAO ecosystem (low participation, whale capture, governance attacks) and the design choices that led to them.",
-      },
-      {
-        type: "text",
-        heading: "Implementation pragmatism",
-        content:
-          "Can translate theoretical governance models into actually-implementable smart contracts. A beautiful governance theory that can't be coded efficiently is not useful.",
-      },
-      {
-        type: "text",
-        heading: "Legal awareness",
-        content:
-          "Understanding of DAO legal wrapper options (Wyoming DAO LLC, Marshall Islands DAO, unincorporated association risk) and how governance structure interacts with legal liability.",
-      },
-      {
-        type: "text",
-        heading: "Common DAO Governance Pitfalls Consultants Address",
-        content:
-          "**Low voter participation:** Most DAOs see <10% of token holders participating in any given vote. Solutions: delegation systems, governance mining (rewards for participation), simplified proposal interfaces. **Whale capture:** A small number of large holders effectively control all decisions. Solutions: quadratic voting, conviction voting, vote-escrow with decay, governance caps per address. **Voter apathy from complexity:** Token holders don't understand technical proposals well enough to vote meaningfully. Solutions: plain-English proposal summaries required, structured proposal templates, delegate systems where domain experts vote on behalf of less-engaged holders. **Governance attacks:** Flash loan or accumulation-based attacks on token-weighted voting. Solutions: snapshot-based voting (historical balance, not current), timelocks between vote and execution.",
-      },
-      {
-        type: "text",
-        heading: "Salary/consulting rate",
-        content:
-          "Senior DAO governance consultants: $250-450/hour. Full governance design engagement (8-12 weeks): $60,000-$150,000.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
       "Blockchain for Sports Teams and Leagues — Fan Tokens and Ticketing Integration",
     slug: "blockchain-development-sports",
     url: "/blockchain-development-sports/",
@@ -2716,7 +2656,7 @@ const rawServices: RawService[] = [
     url: "/blockchain-insurance-claims-processing/",
     schema: ["Service", "FAQPage", "BreadcrumbList"],
     internalLinks: [
-      "C:/Program Files/Git/industries/blockchain-development-insurance/",
+      "/industries/blockchain-development-insurance/",
       "/enterprise-blockchain-solutions/",
       "/smart-contract-development/",
     ],
@@ -3078,58 +3018,6 @@ const rawServices: RawService[] = [
           "What happens if a user loses all devices with their passkey?",
         answer:
           "This is the critical recovery question. Solutions: (1) iCloud Keychain / Google Password Manager backup means passkeys persist even after device loss (as long as the user can sign into their Apple/Google account on a new device), (2) Social recovery as a backup mechanism (guardians can recover the account if passkey access is fully lost), (3) Email-based recovery flow that re-establishes a new passkey after identity verification. Production wallets should implement at least one backup mechanism beyond the passkey itself.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
-      "Crypto Exchange KYC/AML Pipeline — Complete Compliance Architecture",
-    slug: "crypto-exchange-kyc-aml",
-    url: "/crypto-exchange-kyc-aml/",
-    schema: ["Article", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/crypto-exchange-development/",
-      "/crypto-exchange-fincen-compliance/",
-      "/blockchain-regulatory-compliance-us/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "KYC/AML Pipeline Architecture",
-        content:
-          "A production crypto exchange KYC/AML pipeline involves multiple integrated systems working together. Here is the complete technical architecture.",
-      },
-      {
-        type: "text",
-        heading: "Pipeline Stages",
-        content:
-          "**USER SIGNUP** → **TIER 1: Email + Phone verification (Twilio Verify)** → Limits: $1,000/day deposit, no withdrawal. → **TIER 2: Identity Document Verification (Persona/Jumio/Onfido)** → ID document scan + liveness check (selfie matching), OFAC sanctions screening (automated), PEP (Politically Exposed Person) screening → Limits: $10,000/day, full trading access. → **TIER 3: Source of Funds (Manual review + enhanced documentation)** → Required for: $50,000+ daily volume, high-risk countries → Bank statements, employment verification → Limits: $100,000+/day. → **ONGOING MONITORING (Chainalysis/TRM Labs)** → Real-time transaction screening, Wallet risk scoring (connected to sanctioned/illicit addresses?), Pattern analysis (structuring, rapid movement, mixing services).",
-      },
-      {
-        type: "code",
-        heading: "KYC Verification Webhook Handler",
-        language: "typescript",
-        content:
-          "// KYC verification webhook handler\nimport { PersonaClient } from '@persona/node';\n\nconst persona = new PersonaClient(process.env.PERSONA_API_KEY);\n\napp.post('/webhooks/persona', async (req, res) => {\n    const event = req.body;\n  \n    if (event.data.attributes.payload.data.type === 'inquiry') {\n        const inquiryId = event.data.attributes.payload.data.id;\n        const status = event.data.attributes.payload.data.attributes.status;\n      \n        if (status === 'completed') {\n            const inquiry = await persona.inquiries.retrieve(inquiryId);\n            const userId = inquiry.referenceId;\n          \n            // Check verification result\n            const verified = inquiry.attributes.status === 'approved';\n          \n            if (verified) {\n                await db.users.update(userId, { \n                    kycTier: 2, \n                    kycVerifiedAt: new Date(),\n                    dailyLimit: 10_000_00 // $10,000 in cents\n                });\n              \n                // Trigger OFAC screening as part of verification\n                await screenOFAC(userId);\n            } else {\n                await db.users.update(userId, { \n                    kycStatus: 'declined',\n                    declineReason: inquiry.attributes.declineReasons\n                });\n            }\n        }\n    }\n  \n    res.status(200).send('OK');\n});\n\n// OFAC Screening\nasync function screenOFAC(userId: string) {\n    const user = await db.users.get(userId);\n  \n    const ofacResult = await chainalysis.screenAddress({\n        name: user.fullName,\n        dateOfBirth: user.dob,\n        address: user.address\n    });\n  \n    if (ofacResult.match) {\n        // CRITICAL: block account, file SAR, do not allow any transactions\n        await db.users.update(userId, { status: 'BLOCKED_SANCTIONS' });\n        await fileSARWithFinCEN(userId, ofacResult);\n        await notifyComplianceTeam(userId, 'OFAC_MATCH', ofacResult);\n    }\n}\n\n// Transaction monitoring (real-time)\nasync function screenTransaction(txHash: string, fromAddress: string, toAddress: string) {\n    const riskScore = await chainalysis.getAddressRisk(toAddress);\n  \n    if (riskScore.category === 'sanctions' || riskScore.category === 'darknet_market') {\n        // Block withdrawal, flag for compliance review\n        await blockWithdrawal(txHash);\n        await createComplianceAlert({\n            txHash, fromAddress, toAddress, \n            riskCategory: riskScore.category,\n            severity: 'HIGH'\n        });\n    } else if (riskScore.score > 70) {\n        // Medium risk: allow but flag for review\n        await createComplianceAlert({\n            txHash, fromAddress, toAddress,\n            riskCategory: riskScore.category,\n            severity: 'MEDIUM'\n        });\n    }\n}",
-      },
-      {
-        type: "code",
-        heading: "SAR Filing Triggers",
-        language: "typescript",
-        content:
-          "const SAR_TRIGGERS = {\n    structuring: 'Multiple transactions just below $10K reporting threshold',\n    rapidMovement: 'Funds deposited and immediately withdrawn (<1 hour)',\n    highRiskJurisdiction: 'Transaction involving FATF grey/black list country',\n    mixerUsage: 'Funds traced to mixing service (Tornado Cash, etc.)',\n    unusualPattern: 'Trading pattern inconsistent with stated purpose/income',\n    velocityAnomaly: 'Transaction volume 10x+ above account history'\n};\n\nasync function evaluateSARTriggers(userId: string, transaction: Transaction) {\n    const triggers = [];\n  \n    // Check structuring pattern\n    const recentTxs = await getRecentTransactions(userId, 7); // Last 7 days\n    const justBelowThreshold = recentTxs.filter(tx => tx.amount >= 9000 && tx.amount < 10000);\n    if (justBelowThreshold.length >= 3) {\n        triggers.push(SAR_TRIGGERS.structuring);\n    }\n  \n    // Check rapid movement\n    const account = await db.accounts.get(userId);\n    if (transaction.type === 'withdrawal') {\n        const matchingDeposit = recentTxs.find(tx => \n            tx.type === 'deposit' && \n            Math.abs(tx.amount - transaction.amount) < 100 &&\n            (transaction.timestamp - tx.timestamp) < 3600000 // 1 hour\n        );\n        if (matchingDeposit) triggers.push(SAR_TRIGGERS.rapidMovement);\n    }\n  \n    if (triggers.length > 0) {\n        await createSARCase(userId, transaction, triggers);\n    }\n}",
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "How long do we have to file a SAR after detecting suspicious activity?",
-        answer:
-          "FinCEN requires SAR filing within 30 calendar days of initial detection of facts that may constitute a basis for filing. If no suspect is identified, the filing period can extend to 60 days. Late filing is a compliance violation subject to penalties. Build automated alerting so your compliance team has maximum time within the window to investigate and file.",
       },
     ],
     cta: {

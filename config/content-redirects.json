@@ -55,9 +55,10 @@
     "/service/blockchain-development-hr": "/industries/blockchain-development-hr",
     "/service/blockchain-development-legal": "/industries/blockchain-development-legal",
     "/service/blockchain-for-small-business": "/industries/blockchain-for-small-business",
-    "/service/blockchain-insurance-solutions": "C:/Program Files/Git/industries/blockchain-development-insurance",
-    "/service/hire-web3-full-stack-developer": "C:/Program Files/Git/hire/hire-web3-developer",
+    "/service/blockchain-insurance-solutions": "/industries/blockchain-development-insurance",
+    "/service/hire-web3-full-stack-developer": "/hire/hire-web3-developer",
     "/service/blockchain-government-solutions": "/industries/blockchain-development-government",
-    "/service/blockchain-energy-solutions": "/industries/blockchain-development-energy"
+    "/service/blockchain-energy-solutions": "/industries/blockchain-development-energy",
+    "/service/hire-dao-governance-consultant": "/process/dao-governance-design"
   }
 }

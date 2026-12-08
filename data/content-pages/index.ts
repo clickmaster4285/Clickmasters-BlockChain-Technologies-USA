@@ -90,6 +90,7 @@ import cryptoPaymentGatewayDevelopment from "./crypto-payment-gateway-developmen
 import blockchainConsultingBanks from "./blockchain-consulting-banks.json";
 import blockchainDevelopmentRealEstateAgents from "./blockchain-development-real-estate-agents.json";
 import blockchainDevelopmentPharmaceutical from "./blockchain-development-pharmaceutical.json";
+import blockchainDevelopmentFoodSafety from "./blockchain-development-food-safety.json";
 import smartContractSecurityChecklist from "./smart-contract-security-checklist.json";
 import blogWhatIsBlockchainDevelopment from "./blog-what-is-blockchain-development.json";
 import blogHowToChooseTheRightBlockchain from "./blog-how-to-choose-the-right-blockchain.json";
@@ -232,6 +233,7 @@ const pages = [
   blockchainConsultingBanks,
   blockchainDevelopmentRealEstateAgents,
   blockchainDevelopmentPharmaceutical,
+  blockchainDevelopmentFoodSafety,
   smartContractSecurityChecklist,
   blogWhatIsBlockchainDevelopment,
   blogHowToChooseTheRightBlockchain,

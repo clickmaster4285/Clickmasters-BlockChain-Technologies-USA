@@ -247,7 +247,7 @@ Running costs are separate: ledger fees, node hosting, key management, security 
 
 - [Smart contract development](/service/smart-contract-development) for escrow, attestation and governance contracts.
 - [Smart contract audit process](/process/smart-contract-audit-process) for independent review before launch.
-- [DAO governance design](/process/dao-governance-design) and [DAO governance consultants](/service/hire-dao-governance-consultant) for governance models.
+- [DAO governance design](/process/dao-governance-design) for governance models.
 - [Asset tokenization legal structure](/process/asset-tokenization-legal-structure) for tokenized securities.
 - [Blockchain legal glossary](/templates/blockchain-legal-glossary) for terms used in agreements.
 - [Blockchain development for government](/industries/blockchain-development-government) for courts and public records.
