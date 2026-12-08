@@ -93,6 +93,7 @@ import blockchainDevelopmentPharmaceutical from "./blockchain-development-pharma
 import blockchainDevelopmentFoodSafety from "./blockchain-development-food-safety.json";
 import biometricWalletAuthentication from "./biometric-wallet-authentication.json";
 import cryptoExchangeKycAml from "./crypto-exchange-kyc-aml.json";
+import assetTokenizationMultiTrancheArchitecture from "./asset-tokenization-multi-tranche-architecture.json";
 import smartContractSecurityChecklist from "./smart-contract-security-checklist.json";
 import blogWhatIsBlockchainDevelopment from "./blog-what-is-blockchain-development.json";
 import blogHowToChooseTheRightBlockchain from "./blog-how-to-choose-the-right-blockchain.json";
@@ -238,6 +239,7 @@ const pages = [
   blockchainDevelopmentFoodSafety,
   biometricWalletAuthentication,
   cryptoExchangeKycAml,
+  assetTokenizationMultiTrancheArchitecture,
   smartContractSecurityChecklist,
   blogWhatIsBlockchainDevelopment,
   blogHowToChooseTheRightBlockchain,

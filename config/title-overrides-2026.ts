@@ -381,7 +381,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/resources/top-blockchain-conferences":
     "Blockchain Conferences 2026 and 2027 | Clickmasters",
   "/service/asset-tokenization-multi-tranche-architecture":
-    "Multi-Tranche Tokenization Contracts | Clickmasters",
+    "Multi-Tranche Tokenization and Waterfalls | Clickmasters",
   "/service/blockchain-consulting":
     "Blockchain Consulting Services | Clickmasters",
   "/service/blockchain-engineering":

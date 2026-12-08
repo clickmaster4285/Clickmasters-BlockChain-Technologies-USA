@@ -4907,4 +4907,44 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "asset-tokenization-multi-tranche-architecture",
+    source: "asset-tokenization-multi-tranche-architecture-seo/11-page-content.md",
+    h1: "Multi-Tranche Tokenization: Waterfall Smart Contract Architecture",
+    path: "/service/asset-tokenization-multi-tranche-architecture",
+    navLabel: "Multi-Tranche Tokenization",
+    kicker: "Asset Tokenization",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Multi-Tranche Tokenization and Waterfalls",
+      description:
+        "Multi-tranche tokenization built as contracts: senior and junior tranche tokens, waterfalls, arrears, bottom-up losses, OC/IC triggers and pull payouts.",
+    },
+    imageDir: "asset-tokenization-multi-tranche-architecture",
+    og: "og-asset-tokenization-multi-tranche-architecture.webp",
+    hero: {
+      file: "multi-tranche-tokenization-stack.webp",
+      alt: "Multi-tranche tokenization: one pool of assets backs three classes of tokens; the senior tranche is paid first and absorbs losses last, the mezzanine tranche is paid next, and the junior or first-loss tranche is paid last and absorbs losses first; cash is paid from the top down and losses are allocated from the bottom up; each tranche is its own permissioned token with its own transfer rules",
+    },
+    images: [
+      {
+        heading: "How a Payment Waterfall Works",
+        file: "tranche-payment-waterfall.webp",
+        alt: "Example payment waterfall for a tokenized tranche structure, paid in order each period: first senior fees and expenses for the trustee, servicer, administrator and calculation agent; then senior interest including arrears; then mezzanine interest including arrears where deferral is allowed; then the reserve account top-up to its target; then principal, paid sequentially, pro rata, or redirected to senior principal when an OC, IC or loss trigger is breached; then junior or residual payments only after everything above is paid; a shortfall at any step is recorded as arrears for that class and paid first in a later period",
+      },
+      {
+        heading: "Where the Waterfall Math Runs",
+        file: "tranche-waterfall-calculation-split.webp",
+        alt: "Where the waterfall is calculated and paid: the servicer uploads a signed, versioned loan tape; the calculation agent or administrator runs a reproducible waterfall model off-chain and proposes the period's figures and holder entitlements as a hash; the trustee approves and funds exactly the proposed figures in stablecoin; the on-chain distribution contract rejects anything that differs from the proposal, pays principal beyond a class's balance, or writes down a class while a more junior class still has a balance; it stores arrears per class and holders pull their share with a Merkle proof; every step leaves an event log for auditors",
+      },
+      {
+        heading: "Representing Tranches On-Chain: Separate Tokens or Partitions",
+        file: "tranche-token-representation-options.webp",
+        alt: "Three ways to represent tranches on-chain, statuses checked 8 December 2026: one permissioned token per tranche using ERC-3643, a final standard, where each class has its own identity checks and transfer rules, our default; one token with partitions for each class following the ERC-1400 pattern, which was never finalized, where wallets may see only one balance; and one ERC-7540 asynchronous vault per tranche, a final standard, for subscriptions and redemptions with the class price set at fulfilment and senior redemptions met first",
+      },
+    ],
+  },
 ];

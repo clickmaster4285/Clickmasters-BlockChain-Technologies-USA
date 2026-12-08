@@ -1,81 +1,55 @@
-# /service/asset-tokenization-multi-tranche-architecture: Distinctness Check
+# Multi-Tranche Tokenization (service depth page under Asset Tokenization): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/asset-tokenization-multi-tranche-architecture (legacy `slug: "asset-tokenization-multi-tranche-architecture"`, `data/services.ts` 2268–2312, which renders, and an identical dead copy at 2978–3022)
+**Page:** https://clickmastersblockchaintechnologies.com/service/asset-tokenization-multi-tranche-architecture (URL unchanged)
 **Prepared:** 8 December 2026
-**Status:** decision documented. **Lightweight package** (01 + 05 only). Nothing registered, no redirect added, no 02–11 written; no file outside this folder edited.
+**Status:** cannibalization decision (keep as the tranche / waterfall architecture page, no redirect) followed by the full package. Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (17 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (764/0/0) and `tsc` pass. **Not render-checked**: no dev server was running and none was started. Not committed or deployed.
 
 ## Files
 
 | File | What's in it |
 |---|---|
-| `01-page-audit.md` | What the legacy page renders (from source), every claim and the code sample with its problems, topic coverage elsewhere |
-| `05-cannibalization-audit.md` | Decision and evidence, related pages, inbound links (repo grep), keyword ownership, what a full package should target |
+| `01-page-audit.md` | Legacy state and its errors (unsourced IRR ranges and "2-3x" legal cost, non-compiling contract that never pays holders, no arrears, principal paid twice, no loss allocation, "Real Estate Fund" H1) |
+| `02-competitor-research.md` | 3 queries; protocol docs, explainers, agency pages scored (typical ≈ 40, best ≈ 55); gaps |
+| `03-keyword-research.md` | Primary "multi-tranche tokenization"; head terms kept apart from the pillar and real estate pages; must-not-target list |
+| `04-audience-and-search-intent.md` | Segments (issuer, structurer/counsel, administrator, trustee, engineer, operator with inherited code) |
+| `05-cannibalization-audit.md` | **Decision: distinct, keep**; related pages; inbound links; keyword ownership |
+| `06-fact-check-and-evidence.md` | EIP statuses, ERC-1400 issue, Centrifuge code and READMEs, eCFR (506, 502, 144, 903, 229.1100), compiled sketch; legacy claims removed |
+| `07-content-strategy.md` | Positioning, pillar split table, outline |
+| **`08-recommended-page-draft.md`** | **Metadata, owner-confirm items, plus a body identical to file 11** |
+| `09-on-page-seo-and-internal-links.md` | Metadata, heading tree, 14 internal destinations, inbound links, schema |
+| `10-images.md` | Images and alt text (generated) |
+| `10-quality-review.md` | Verification, **SEO score 22 → 88** (typical competitor ~40), owner confirmations, problems on other pages |
+| `11-page-content.md` | Build source |
+| `registration.json` | `PAGES` entry |
 
-## Decision
+Images: `scripts/content-images/pages/asset-tokenization-multi-tranche-architecture.mjs` → `public/images/asset-tokenization-multi-tranche-architecture/` (`node scripts/content-images/generate.mjs asset-tokenization-multi-tranche-architecture`).
 
-**Distinct. Keep the URL and replace its content with a full package (02–11, registered content page).**
+## Metadata
 
-- Intent differs from the pillar `/service/asset-tokenization-platform` (whole platform, commercial) and `/service/real-estate-tokenization-platform` (property SPVs): this URL answers how tranche payment priority, arrears and losses are built into contracts.
-- The pillar covers tranches in one bullet and hands "tranche contract design" to this URL; three earlier packages assigned "multi-tranche tokenization" here; a title override already exists.
-- The current copy is not keepable: unsourced "12-18% IRR / 8-12% / 5-7%" target returns, an unsourced "2-3x" legal-cost multiple, and a contract that does not compile, never moves USDC to the tranche tokens, has no arrears or loss allocation, and can pay principal twice (file 01).
-- **Now, regardless of the rewrite:** delete the dead duplicate entry 2978–3022.
-- **Fallback** if no rewrite is funded: 301 to `/service/asset-tokenization-platform` (spec and link changes below).
+- **SEO title (56, 505px):** Multi-Tranche Tokenization and Waterfalls | Clickmasters (was "Multi-Tranche Tokenization Contracts | Clickmasters"; "waterfalls" added)
+- **Meta description (152):** Multi-tranche tokenization built as contracts: senior and junior tranche tokens, waterfalls, arrears, bottom-up losses, OC/IC triggers and pull payouts.
+- **H1 (65):** Multi-Tranche Tokenization: Waterfall Smart Contract Architecture
 
-## Redirect spec
+## Key decisions
 
-**None for the distinct decision.** Fallback only:
+1. **Distinct, not a redirect** (file 05). The pillar `/service/asset-tokenization-platform` keeps platform terms and links here for "tranche contract design"; this page links back from the key-points box and Related. "Asset tokenization platform" and "real estate tokenization" stay out of the title, H1 and H2s.
+2. **Off-chain calculation, on-chain check-and-pay**, consistent with the pillar, made concrete as a two-key pattern (calculation agent proposes a hash of the figures; trustee approves and funds the same figures; contract enforces invariants; holders pull with Merkle proofs).
+3. **Token per tranche by default** (ERC-3643, Final), ERC-1400-style partitions as an option (never finalized; issue #1411 closed June 2022), ERC-7540 (Final) vaults per tranche for ongoing dealing.
+4. **Per-tranche transfer rules from eCFR text:** 506(b) 35 non-accredited / 90 days, 506(c) verification, 502(d) resale limits, 144(d) six months / one year, Reg S Category 3 (debt 40 days, equity one year / six months).
+5. **One dated example read from code:** Centrifuge (Tinlake assessor pricing and senior-ratio bounds; one ERC-7540 vault + tranche token per tranche in Liquidity Pools; share classes in the current protocol). No relationship claimed.
+6. **Corrected contract sketch** compiled with solc 0.8.28 and OpenZeppelin 5.4.0; labelled illustrative and not audited.
+7. **No invented proof:** no return figures, no prices (cost page linked), "written scope and estimate", not legal or investment advice.
 
-| From | To | Type |
-|---|---|---|
-| `/service/asset-tokenization-multi-tranche-architecture` | `/service/asset-tokenization-platform` | 301 |
+## Owner to confirm
 
-```json
-"/service/asset-tokenization-multi-tranche-architecture": "/service/asset-tokenization-platform"
-```
+Tranche/waterfall work and "takeover or rescue" as offered services; no price on the page; "no relationship with Centrifuge"; legal review of the transfer-rule table and trigger wording; re-check docs.centrifuge.io (403 to automated clients) before publishing (file 10 §5).
 
-The target is not a key in `config/content-redirects.json` (checked 8 December 2026), so one hop. Type the leading `/` in an editor, not through Git Bash argument expansion (a past edit turned `/` into `C:/Program Files/Git/`). With the fallback, also delete both `data/services.ts` entries and the title override (383–384).
+## Corrections found during research
 
-## How many `services.ts` entries?
+- **Dead duplicate entry** (`data/services.ts` 2978–3022 in file 01): already removed by another session; one entry remains at 2268–2312 (now shadowed by the content page).
+- **Pillar ERC-7540 wording** ("the price is set when the request is fulfilled"): the standard leaves the rate to the implementation (file 10 §6).
 
-**Two, identical.** `grep -n 'slug: "asset-tokenization-multi-tranche-architecture"' data/services.ts` → 2271 and 2981. Blocks 2268–2312 and 2978–3022 (45 lines each) were extracted and compared with `diff`: no output (identical). The first renders; the second is dead.
+## Owner notes (carried over)
 
-## Inbound links
-
-Grep scope: `app`, `components`, `lib`, `config`, `data` (excluding generated `data/content-pages/*.json`), `middleware.ts`, `content/gsc-keywords`, and every `source:` markdown in `scripts/content-pages/pages.mjs`, for `/service/asset-tokenization-multi-tranche-architecture` followed by `"`, `'`, `)`, `#`, `?` or line end.
-
-| # | File | Line | Current link text (verbatim) | Distinct decision | Fallback (redirect) replacement |
-|---|---|---|---|---|---|
-| 1 | `content/asset-tokenization-platform-seo/08-new-asset-tokenization-platform-content.md` (**fallback target page itself**) | 133 | `For credit-specific architecture, see [private credit tokenization](/service/private-credit-tokenization). For tranche contract design, see our [multi-tranche tokenization architecture](/service/asset-tokenization-multi-tranche-architecture).` | Keep | Remove the item: replace the full line with `For credit-specific architecture, see [private credit tokenization](/service/private-credit-tokenization).` Then `node scripts/content-pages/build.mjs` |
-| 2 | `content/real-estate-tokenization-platform-seo/11-page-content.md` | 75 | `See [REIT tokenization](/service/blockchain-reit-tokenization) and [multi-tranche tokenization contracts](/service/asset-tokenization-multi-tranche-architecture) \|` | Keep | `See [REIT tokenization](/service/blockchain-reit-tokenization) and [multi-tranche tokenization contracts](/service/asset-tokenization-platform) \|` (the real estate page has other links to the pillar; acceptable, or drop the clause to `See [REIT tokenization](/service/blockchain-reit-tokenization) \|`). Rebuild |
-| 3 | Same file | 10 | `"multi-tranche tokenization" (/service/asset-tokenization-multi-tranche-architecture)` inside the `<!-- PAGE METADATA -->` comment (not rendered) | Keep | `"multi-tranche tokenization" (/service/asset-tokenization-platform)` |
-| 4 | `data/content-pages/asset-tokenization-platform.json`, `data/content-pages/real-estate-tokenization-platform.json` | generated | rows 1–2 | — | Regenerated by the rebuild |
-| 5 | `data/services.ts` duplicate entry | 2978–3022 | dead copy | **Delete now** | Delete |
-| 6 | `/service` listing, related cards (`lib/related-links.ts`) | generated | card | Unchanged | Disappear when the first entry (2268–2312) is removed |
-
-Note on row 2: the old string is the end of the table row (the `|` is the row's closing cell border); the rest of the row is unchanged.
-
-Nothing in `app`, `components`, `lib`, `middleware.ts`, `content/gsc-keywords` or other registered sources links this URL.
-
-**Title / description overrides:** `config/title-overrides-2026.ts` lines 383–384:
-
-```
-  "/service/asset-tokenization-multi-tranche-architecture":
-    "Multi-Tranche Tokenization Contracts | Clickmasters",
-```
-
-No entry in `config/description-overrides.ts`. Fallback target overrides: title "Asset Tokenization Platform Development \| Clickmasters" (554–555); no description override.
-
-**Old-style unrendered `internalLinks` (`"/asset-tokenization-multi-tranche-architecture/"`):** none in other `data/services.ts` entries; only the two entries' own `url:` lines (2272, 2982). `data/md-services.js` ~580–600 holds a copy of the legacy text (file not imported by `app` or `lib`; note only).
-
-## What the full package should target
-
-See file 05 §4–5. In short: own "multi-tranche tokenization", "tokenized tranches", "waterfall distribution smart contract"; explain sequential vs pro-rata waterfalls, arrears, bottom-up loss allocation and triggers; keep the waterfall calculation off-chain with a distribution contract, consistent with the pillar; compare per-tranche ERC-3643 tokens with ERC-1400-style partitions; cite dated live examples from tokenized private credit; drop all return ranges and the legal-cost multiple; correct or remove the code; company claims limited to the approved list (since 2014, 1,000+ projects, US primary market, one project lead, client owns code, keys and accounts, independent audit before launch, four ways to work). No prices on the page.
-
-## Gaps worth adding to the pillar (`/service/asset-tokenization-platform`)
-
-None required. Optional: one clause in the "Private Credit and Debt" tranche bullet that a waterfall also needs arrears tracking and loss allocation, which strengthens the hand-off to this URL. No source needed (definitional).
-
-## Owner notes
-
-- `/service/private-credit-tokenization` (legacy, unaudited) carries an unsourced "$1.7T AUM" claim and is linked from the pillar line 133; worth its own twin check before the new page links it.
-- Render check: not run. Nothing here changes rendered output.
+- Legacy text (IRR ranges, "2-3x", the contract) still sits in the shadowed `data/services.ts` entry and in `data/md-services.js` ~580–600; listing cards may still show the old excerpt.
+- `/service/private-credit-tokenization` carries an unsourced "$1.7T AUM" claim; not linked from this page until it is checked.

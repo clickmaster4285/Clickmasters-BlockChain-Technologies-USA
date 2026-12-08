@@ -1,5 +1,7 @@
 # 05 — Cannibalization Audit
 
+> **Status 8 Dec 2026 (later the same day):** decision carried out. Full package written and registered; no redirect. Title override changed to "Multi-Tranche Tokenization and Waterfalls | Clickmasters"; description override added. See README and file 10.
+
 **Checked:** 8 December 2026 by repo grep (no live crawl) over `app`, `components`, `lib`, `config`, `data` (generated `data/content-pages/*.json` noted separately), `middleware.ts`, `content/gsc-keywords` and all 96 `source:` markdown files registered in `scripts/content-pages/pages.mjs` (including values on the line after `source:`), for `/service/asset-tokenization-multi-tranche-architecture` followed by `"`, `'`, `)`, `#`, `?` or line end. Compared against `content/asset-tokenization-platform-seo/08-new-asset-tokenization-platform-content.md`, `content/real-estate-tokenization-platform-seo/11-page-content.md`, and the legacy entries `private-credit-tokenization` (`data/services.ts` 8134–8177) and `commodity-tokenization` (from 8178).
 
 ## 1. Decision: distinct. Keep, rebuild as a full package

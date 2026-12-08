@@ -331,6 +331,8 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Biometric wallet authentication with passkeys: Face ID unlock, P-256 smart account signers, RIP-7212 and EIP-7951 by chain, and lost-phone recovery.",
   "/service/crypto-exchange-kyc-aml":
     "Crypto exchange KYC built into onboarding: ID and liveness checks, deepfake defenses, KYB beneficial owners and risk tiers your compliance team sets.",
+  "/service/asset-tokenization-multi-tranche-architecture":
+    "Multi-tranche tokenization built as contracts: senior and junior tranche tokens, waterfalls, arrears, bottom-up losses, OC/IC triggers and pull payouts.",
 
   /* Smart contract audit cluster (distinct intents) ------------------- */
   "/tools/smart-contract-security-checklist":

@@ -1,5 +1,7 @@
 # 01 — Page Audit
 
+> **Status 8 Dec 2026 (later the same day):** full package written (02–11) and registered as a content page at the same URL; see README and file 10. The dead duplicate entry noted below is no longer in `data/services.ts`.
+
 **Audited:** 8 December 2026, from source: the two `data/services.ts` entries plus the generic service template `app/service/[...slug]/page.tsx`. The live page was not fetched for this package (the local dev server was not used). Line numbers are from the committed working copy (`git status` clean at the start of the audit).
 
 ## Before (current state)
