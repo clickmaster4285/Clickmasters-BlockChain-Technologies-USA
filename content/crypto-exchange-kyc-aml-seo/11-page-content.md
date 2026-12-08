@@ -3,7 +3,7 @@ PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service depth page under /service/crypto-exchange-development (no nav item; not a pillar child). Sibling of /service/crypto-exchange-aml-compliance: this page owns onboarding (identity verification, CIP-style checks, KYB and beneficial owners, risk tiers, deepfake and document-fraud controls, biometric data handling, evidence retention); the AML page owns everything after the customer is verified (transaction monitoring, address and counterparty screening, Travel Rule, SAR case management).
 SEO title: Crypto Exchange KYC and Identity Verification | Clickmasters
-Meta description: Crypto exchange KYC built into onboarding: identity and liveness checks, deepfake defenses, KYB beneficial owners and risk tiers your compliance team sets.
+Meta description: Crypto exchange KYC built into onboarding: ID and liveness checks, deepfake defenses, KYB beneficial owners and risk tiers your compliance team sets.
 URL: /service/crypto-exchange-kyc-aml
 Breadcrumb: Home › Services › Crypto Exchange KYC
 Primary keyword: crypto exchange KYC (secondary: crypto exchange KYC integration, identity verification for crypto exchanges, KYC tiers / verification levels, KYB for crypto exchanges, crypto KYC deepfake detection, KYC selfie BIPA)
@@ -84,7 +84,7 @@ Most exchanges unlock features in steps, so a new customer can start with limite
 
 Two design rules matter more than the tier names. First, limits are configuration owned by compliance, with a change history, not constants in code. Second, a step-up request pauses the action that triggered it; it does not let the action through and ask for documents afterwards.
 
-New York licensees have one fixed point: identity verification of any accountholder initiating a transaction over $3,000 ([23 NYCRR 200.15(h)(4)](https://www.law.cornell.edu/regulations/new-york/23-NYCRR-200.15)).
+New York sets one rule here: identity verification of any accountholder initiating a transaction over $3,000 ([23 NYCRR 200.15(h)(4)](https://www.law.cornell.edu/regulations/new-york/23-NYCRR-200.15)).
 
 ## KYB: Business Accounts and Beneficial Owners
 

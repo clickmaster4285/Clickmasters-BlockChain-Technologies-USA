@@ -1,0 +1,46 @@
+{
+  "key": "crypto-exchange-kyc-aml",
+  "source": "crypto-exchange-kyc-aml-seo/11-page-content.md",
+  "h1": "Crypto Exchange KYC Integration: Identity Verification and Onboarding",
+  "path": "/service/crypto-exchange-kyc-aml",
+  "navLabel": "Crypto Exchange KYC",
+  "kicker": "Crypto Exchange Development",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Crypto Exchange KYC and Identity Verification",
+    "description": "Crypto exchange KYC built into onboarding: ID and liveness checks, deepfake defenses, KYB beneficial owners and risk tiers your compliance team sets."
+  },
+  "seoTitleWithSuffix": "Crypto Exchange KYC and Identity Verification | Clickmasters",
+  "imageDir": "crypto-exchange-kyc-aml",
+  "og": "og-crypto-exchange-kyc-aml.webp",
+  "hero": {
+    "file": "crypto-exchange-kyc-onboarding-hub.webp",
+    "alt": "Crypto exchange KYC onboarding in four parts: identity verification with an ID document, selfie and liveness check; KYB for business accounts with owners and controllers verified; verification tiers and limits set by the exchange's compliance officer; and an evidence store with retention set per data class; verified customers are then handed to transaction monitoring"
+  },
+  "images": [
+    {
+      "heading": "The Onboarding Flow, Step by Step",
+      "file": "crypto-exchange-kyc-onboarding-flow.webp",
+      "alt": "Crypto exchange onboarding flow in eight stages: account and consent including consent before face data is captured; identity data; ID document check; selfie and liveness with presentation attack and injected video detection; database checks; sanctions and PEP name screening where a fuzzy match goes to an analyst; risk rating and decision, with automatic approval only inside rules the compliance officer approved and everything else in a review queue; hand-off of the approved profile to transaction monitoring; profile changes, expired documents and alerts send the customer back for re-verification"
+    },
+    {
+      "heading": "Verification Tiers Your Compliance Officer Sets",
+      "file": "crypto-exchange-kyc-verification-tiers.webp",
+      "alt": "Example verification tier pattern for a crypto exchange: registered users with email or phone and device signals can explore but not deposit; verified individuals with identity data, document, selfie, liveness and name screening can deposit, trade and withdraw within limits the compliance officer sets; enhanced customers add proof of address, source of funds and expected activity for higher limits and fiat rails; business accounts go through KYB on owners, controllers and authorized users; limits are configuration owned by compliance with a change history, and a step-up check pauses the action that triggered it"
+    },
+    {
+      "heading": "How the KYC Integration Is Built",
+      "file": "crypto-exchange-kyc-integration-architecture.webp",
+      "alt": "Crypto exchange KYC integration architecture: the exchange app starts a verification session in a provider-neutral orchestrator; provider adapters connect to one or more identity verification providers whose callbacks arrive at a webhook receiver that verifies signatures, rejects replays, processes each event once and confirms results through the provider's API; decision rules approved by the compliance officer approve, decline or send cases to a review console where overrides need a reason; an evidence store keeps documents, results and decisions with retention per data class; the customer profile service passes the verified profile and risk rating to transaction monitoring; if a provider is down, applications queue and nothing is approved by default"
+    }
+  ]
+}
