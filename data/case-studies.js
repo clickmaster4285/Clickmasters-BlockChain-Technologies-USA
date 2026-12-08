@@ -80,7 +80,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "All engagements begin with a discovery call and NDA. NDA signed before the first call.",
+        text: "All engagements begin with a discovery call.",
       },
     ],
     faqs: [],

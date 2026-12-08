@@ -853,7 +853,7 @@ export const listicles = [
       "Law firm partnership model",
       "4 common scenarios",
       "Referral terms included",
-      "NDA available",
+      "Client owns code, keys and accounts",
     ],
 
     content: [
@@ -919,7 +919,7 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "NDA available for execution before discussing specific client matters.",
+        text: "If you need confidentiality terms in place before discussing specific client matters, say so when you get in touch and we'll agree them before you share anything.",
       },
     ],
 
@@ -1404,11 +1404,11 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "Founded 2014. 1,000+ projects delivered across finance, real estate, and enterprise. US market focus (FinCEN/SEC compliance architecture on every regulated build). Mandatory independent audit on every smart contract deployment. Fixed-scope proposals — specification before development.",
+        text: "Founded 2014. 1,000+ projects delivered across finance, real estate, and enterprise. US market focus (FinCEN/SEC compliance architecture on every regulated build). Mandatory independent audit on every smart contract deployment. Written scope and estimate — specification before development.",
       },
       {
         type: "paragraph",
-        text: "We are not the cheapest option. We are the option that produces audited, production-ready systems that work in the US regulatory environment. NDA signed before the first call.",
+        text: "We are not the cheapest option. We are the option that produces audited, production-ready systems that work in the US regulatory environment.",
       },
       {
         type: "heading",

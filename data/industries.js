@@ -428,7 +428,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "The figures below are starting points, not quotes. Scope, the number of integrations and the regulatory work set the final price, and we give a fixed-scope proposal after discovery.",
+        text: "The figures below are starting points, not quotes. Scope, the number of integrations and the regulatory work set the final price, and we give a written scope and estimate after discovery.",
       },
       {
         type: "table",
@@ -554,13 +554,13 @@ const industries = [
           ],
           [
             "Pricing",
-            "Published starting ranges and a fixed-scope proposal after discovery",
+            "Published starting ranges and a written scope and estimate after discovery",
             "Often hourly, with open-ended scope",
           ],
           [
-            "Confidentiality",
-            "Mutual NDA before the first call",
-            "Usually available on request",
+            "Ownership",
+            "You own the code, keys and accounts",
+            "Varies. Check who holds the repositories, deployer keys and cloud accounts",
           ],
           [
             "Where we are not the right choice",
@@ -585,7 +585,7 @@ const industries = [
     faqs: [
       {
         question: "How much does blockchain development for financial services cost?",
-        answer: "A production pilot for one workflow starts from $80,000, depending on scope. Asset or fund tokenization platforms start from $60,000, settlement and payment gateways from $15,000, and permissioned DeFi protocols from $150,000. Core banking integration is usually priced separately at $50,000–$120,000. The final figure depends on counterparties, integrations, regulatory scope and audit depth, and we issue a fixed-scope proposal after discovery. See the [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) for line items.",
+        answer: "A production pilot for one workflow starts from $80,000, depending on scope. Asset or fund tokenization platforms start from $60,000, settlement and payment gateways from $15,000, and permissioned DeFi protocols from $150,000. Core banking integration is usually priced separately at $50,000–$120,000. The final figure depends on counterparties, integrations, regulatory scope and audit depth, and we issue a written scope and estimate after discovery. See the [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) for line items.",
       },
       {
         question: "How long does a financial services blockchain project take?",
@@ -634,7 +634,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Financial Services Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we review the workflow and its regulatory context, 2) we run discovery and a fit assessment, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we review the workflow and its regulatory context, 2) we run discovery and a fit assessment, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request a Financial Services Blockchain Proposal",
     },
@@ -1066,7 +1066,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "The figures below are starting points, not quotes. Scope, the number of partners and integrations, and the regulatory work set the final price. We give a fixed-scope proposal after discovery.",
+        text: "The figures below are starting points, not quotes. Scope, the number of partners and integrations, and the regulatory work set the final price. We give a written scope and estimate after discovery.",
       },
       {
         type: "table",
@@ -1189,7 +1189,7 @@ const industries = [
           ],
           [
             "Pricing",
-            "Published starting ranges and a fixed-scope proposal after discovery",
+            "Published starting ranges and a written scope and estimate after discovery",
             "Often hourly, with open-ended scope",
           ],
           [
@@ -1263,7 +1263,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Supply Chain Traceability Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your partners, products and the rules that apply, 2) we run a fit assessment against your existing data exchange, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your partners, products and the rules that apply, 2) we run a fit assessment against your existing data exchange, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request a Traceability Assessment",
     },
@@ -1715,7 +1715,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "The figures below are starting points, not quotes. Scope, the number of participating organizations and integrations, and validation work set the final price. We give a fixed-scope proposal after discovery.",
+        text: "The figures below are starting points, not quotes. Scope, the number of participating organizations and integrations, and validation work set the final price. We give a written scope and estimate after discovery.",
       },
       {
         type: "table",
@@ -1833,7 +1833,7 @@ const industries = [
           ],
           [
             "Pricing",
-            "Published starting ranges and a fixed-scope proposal after discovery",
+            "Published starting ranges and a written scope and estimate after discovery",
             "Often hourly, with open-ended scope",
           ],
           [
@@ -1908,7 +1908,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Healthcare Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your data flows, members and the rules that apply, 2) we run a fit assessment against your existing exchange and systems, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your data flows, members and the rules that apply, 2) we run a fit assessment against your existing exchange and systems, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request a Healthcare Blockchain Assessment",
     },
@@ -2371,7 +2371,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "The figures below are starting points, not quotes. Scope, the number of participating companies and integrations, and review depth set the final price. We give a fixed-scope proposal after discovery."
+        text: "The figures below are starting points, not quotes. Scope, the number of participating companies and integrations, and review depth set the final price. We give a written scope and estimate after discovery."
       },
       {
         type: "table",
@@ -2502,7 +2502,7 @@ const industries = [
           ],
           [
             "Pricing",
-            "Published starting ranges and a fixed-scope proposal after discovery",
+            "Published starting ranges and a written scope and estimate after discovery",
             "Often hourly, with open-ended scope"
           ],
           [
@@ -2532,7 +2532,7 @@ const industries = [
     faqs: [
       {
         question: "How much does blockchain development for insurance cost?",
-        answer: "An assessment with coverage and regulatory mapping starts from $15,000–$30,000, a parametric smart contract with oracle integration for one product from $25,000, a focused pilot from $80,000, and a full implementation of one workflow with policy and claims system integration from $185,000, each depending on scope. Multi-company networks start from $430,000. Running costs add monitoring and node hosting. We give a fixed-scope proposal after discovery."
+        answer: "An assessment with coverage and regulatory mapping starts from $15,000–$30,000, a parametric smart contract with oracle integration for one product from $25,000, a focused pilot from $80,000, and a full implementation of one workflow with policy and claims system integration from $185,000, each depending on scope. Multi-company networks start from $430,000. Running costs add monitoring and node hosting. We give a written scope and estimate after discovery."
       },
       {
         question: "How long does an insurance blockchain project take?",
@@ -2581,7 +2581,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Insurance Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your product or workflow, counterparties and the rules that apply, 2) we run a fit assessment against your existing systems and industry networks, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your product or workflow, counterparties and the rules that apply, 2) we run a fit assessment against your existing systems and industry networks, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request an Insurance Blockchain Assessment"
     }
@@ -3151,7 +3151,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "The figures below are starting points, not quotes. Scope, the number of item types and integrations, and review depth set the final price. We give a fixed-scope proposal after discovery."
+        text: "The figures below are starting points, not quotes. Scope, the number of item types and integrations, and review depth set the final price. We give a written scope and estimate after discovery."
       },
       {
         type: "table",
@@ -3282,7 +3282,7 @@ const industries = [
           ],
           [
             "Pricing",
-            "Published starting ranges and a fixed-scope proposal",
+            "Published starting ranges and a written scope and estimate",
             "Often hourly with open scope"
           ],
           [
@@ -3313,7 +3313,7 @@ const industries = [
     faqs: [
       {
         question: "How much does blockchain game development cost?",
-        answer: "It depends on scope. Economy design alone starts from $15,000–$40,000. Adding wallet sign-in and NFT inventory to an existing game starts from about $15,000, an NFT asset system with marketplace contracts from about $70,000, and a reward or play-to-earn layer for an existing Unity game from about $85,000. A full GameFi platform starts from $150,000, and most land between $300,000 and $400,000. We give a fixed-scope proposal after discovery."
+        answer: "It depends on scope. Economy design alone starts from $15,000–$40,000. Adding wallet sign-in and NFT inventory to an existing game starts from about $15,000, an NFT asset system with marketplace contracts from about $70,000, and a reward or play-to-earn layer for an existing Unity game from about $85,000. A full GameFi platform starts from $150,000, and most land between $300,000 and $400,000. We give a written scope and estimate after discovery."
       },
       {
         question: "How long does it take to build a blockchain game?",
@@ -3362,7 +3362,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Blockchain Game Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your game loop, the stores you ship on and the rules that apply, 2) we model the economy and compare it with a no-chain design, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your game loop, the stores you ship on and the rules that apply, 2) we model the economy and compare it with a no-chain design, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request a Game Economy Assessment"
     }
@@ -3881,7 +3881,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "The figures below are starting points, not quotes. The number of registries, participants and integrations, and the regulatory work, set the final price. We give a fixed-scope proposal after discovery."
+        text: "The figures below are starting points, not quotes. The number of registries, participants and integrations, and the regulatory work, set the final price. We give a written scope and estimate after discovery."
       },
       {
         type: "table",
@@ -4007,7 +4007,7 @@ const industries = [
           ],
           [
             "Pricing",
-            "Published starting ranges and a fixed-scope proposal",
+            "Published starting ranges and a written scope and estimate",
             "Often hourly with open scope"
           ],
           [
@@ -4042,7 +4042,7 @@ const industries = [
     faqs: [
       {
         question: "How much does energy blockchain development cost?",
-        answer: "It depends on scope. A market, registry and regulatory assessment starts from $15,000–$30,000. Connecting to a registry or an existing marketplace starts from about $15,000, a REC or carbon credit marketplace with registry locking from about $60,000, and a consortium ledger pilot from about $80,000. A multi-registry platform with hourly matching typically runs $150,000–$250,000. We give a fixed-scope proposal after discovery."
+        answer: "It depends on scope. A market, registry and regulatory assessment starts from $15,000–$30,000. Connecting to a registry or an existing marketplace starts from about $15,000, a REC or carbon credit marketplace with registry locking from about $60,000, and a consortium ledger pilot from about $80,000. A multi-registry platform with hourly matching typically runs $150,000–$250,000. We give a written scope and estimate after discovery."
       },
       {
         question: "How long does an energy blockchain project take?",
@@ -4091,7 +4091,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Energy Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map the registries, data sources, and FERC, state and disclosure rules that apply, 2) we assess the data and compare a ledger with a registry integration or an existing marketplace, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map the registries, data sources, and FERC, state and disclosure rules that apply, 2) we assess the data and compare a ledger with a registry integration or an existing marketplace, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request an Energy Market Assessment"
     }
@@ -4840,7 +4840,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Real Estate Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map the parties, entities, recording jurisdictions, money flows and the securities, escrow and anti-money-laundering rules that apply, 2) we compare a ledger with your current systems and a no-chain option and confirm the structure with your counsel, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map the parties, entities, recording jurisdictions, money flows and the securities, escrow and anti-money-laundering rules that apply, 2) we compare a ledger with your current systems and a no-chain option and confirm the structure with your counsel, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request a Real Estate Project Assessment"
     }
@@ -5487,7 +5487,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Retail Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your products, channels, tags, systems and payment flows and the consumer, payment and privacy rules that apply, 2) we compare a ledger with your current systems and a no-chain option and test the weakest point, usually the tag or the customer sign-up, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your products, channels, tags, systems and payment flows and the consumer, payment and privacy rules that apply, 2) we compare a ledger with your current systems and a no-chain option and test the weakest point, usually the tag or the customer sign-up, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request a Retail Project Assessment",
     },
@@ -6177,7 +6177,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Agriculture Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your lots, fields, partners, documents and payment flows and the rules that apply, 2) we compare a ledger with your current systems and a no-chain option, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your lots, fields, partners, documents and payment flows and the rules that apply, 2) we compare a ledger with your current systems and a no-chain option, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request an Agriculture Project Assessment"
     }
@@ -6653,7 +6653,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Education Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your credentials, issuers, source systems and verifiers and the rules that apply, 2) we compare signed credentials with no ledger, a ledger and a bought platform, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your credentials, issuers, source systems and verifiers and the rules that apply, 2) we compare signed credentials with no ledger, a ledger and a bought platform, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request an Education Project Assessment"
     }
@@ -7139,7 +7139,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Media Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your works, rights holders, revenue sources and payees and the rules that apply, 2) we compare a ledger with your current royalty and ticketing systems and a no-chain option, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your works, rights holders, revenue sources and payees and the rules that apply, 2) we compare a ledger with your current royalty and ticketing systems and a no-chain option, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request a Media Project Assessment"
     }
@@ -7621,7 +7621,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Logistics Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your lanes, partners, documents, charges and payment flows and the rules that apply, 2) we compare a ledger with your current TMS, EDI and eBL options and a no-chain option, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your lanes, partners, documents, charges and payment flows and the rules that apply, 2) we compare a ledger with your current TMS, EDI and eBL options and a no-chain option, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request a Logistics Project Assessment"
     }
@@ -8114,7 +8114,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Government Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your records, decisions, parties and verifiers and the rules that apply, 2) we compare a ledger with an audit log or signed database and a no-chain option, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your records, decisions, parties and verifiers and the rules that apply, 2) we compare a ledger with an audit log or signed database and a no-chain option, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request a Government Project Assessment"
     }
@@ -8598,7 +8598,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your HR Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your checks, consents, worker classifications, countries and payout routes and the rules that apply, 2) we compare credential checks with and without a ledger, existing platforms and payout providers, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your checks, consents, worker classifications, countries and payout routes and the rules that apply, 2) we compare credential checks with and without a ledger, existing platforms and payout providers, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request an HR Project Assessment"
     }
@@ -9095,7 +9095,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your PropTech Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your properties, parties, records and payment flows and the rules that apply, 2) we compare a ledger with your property management software and an audit log, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your properties, parties, records and payment flows and the rules that apply, 2) we compare a ledger with your property management software and an audit log, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request a PropTech Project Assessment"
     }
@@ -9580,7 +9580,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your FinTech Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your money flows, licences, partner bank, issuers and ramp providers and the rules that apply, 2) we compare stablecoin routes with your existing rails corridor by corridor, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your money flows, licences, partner bank, issuers and ramp providers and the rules that apply, 2) we compare stablecoin routes with your existing rails corridor by corridor, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request a FinTech Project Assessment"
     }
@@ -10065,7 +10065,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Legal Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your documents, parties, funds, keys and confidential data and the rules that apply, with your counsel, 2) we compare blockchain options with the e-signature audit trails and timestamp services you already have, 3) you receive a fixed-scope proposal or a written recommendation not to build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we map your documents, parties, funds, keys and confidential data and the rules that apply, with your counsel, 2) we compare blockchain options with the e-signature audit trails and timestamp services you already have, 3) you receive a written scope and estimate or a written recommendation not to build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request a Legal Project Assessment"
     }
@@ -10404,7 +10404,7 @@ const industries = [
         rows: [
           ["1. Size up","Which customers, partners or payees want this; current fees and payment delays; tax and refund needs","Fit and Cost Review, with a no-build option","1–2 weeks"],
           ["2. Test off the shelf","Switch on a processor or hosted tool for a limited period and measure use","Test results and running costs","4–12 weeks (your team, with our checklist)"],
-          ["3. Architect","Only if the test shows a gap: design the smallest contract or integration that fills it","Architecture and fixed quote","1–2 weeks"],
+          ["3. Architect","Only if the test shows a gap: design the smallest contract or integration that fills it","Architecture and estimate","1–2 weeks"],
           ["4. Release","Build, independent smart contract review, launch to a few customers or partners","Tested release and review report","4–12 weeks"],
           ["5. Track","Monitor use, fees and keys; update for tax and rule changes","Monthly summary","Ongoing"]
         ]
@@ -10549,7 +10549,7 @@ const industries = [
     ],
     cta: {
       title: "Discuss Your Small Business Blockchain Project",
-      description: "Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we look at who wants to pay or be paid this way, your current fees and payment delays, and your refund and tax needs, 2) we compare processor and hosted options with a small custom build, including monthly running costs, 3) you receive a fixed-scope proposal or a written recommendation to use a processor and not build.",
+      description: "Book a 30-minute call with a solution architect. Then: 1) we look at who wants to pay or be paid this way, your current fees and payment delays, and your refund and tax needs, 2) we compare processor and hosted options with a small custom build, including monthly running costs, 3) you receive a written scope and estimate or a written recommendation to use a processor and not build.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Request a Small Business Fit Review"
     }

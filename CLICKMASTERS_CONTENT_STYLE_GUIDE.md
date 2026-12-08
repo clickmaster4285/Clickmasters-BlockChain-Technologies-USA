@@ -14,7 +14,7 @@
 | Projects delivered | 1,000+ |
 | Core industries | Finance, real estate, enterprise |
 | Geographic focus | United States (primary) |
-| NDA policy | Mutual NDA signed before first call — all case studies anonymized |
+| Confidentiality | Do not promise an NDA before the first call (owner decision, Dec 2026). Case studies stay anonymized; no client names |
 
 ---
 
@@ -232,7 +232,6 @@ Every page, regardless of type, must contain:
 - 3 "What happens next" steps (numbered)
 - Primary: `[BUTTON — PRIMARY] Book a Free Strategy Call →`
 - Secondary: proposal or download
-- NDA assurance line: "NDA signed before the first call."
 - Footer credential line: "Clickmasters Blockchain Technologies — Founded 2014. 1,000+ Projects."
 
 ---
@@ -309,7 +308,7 @@ All case studies must be:
 - Do not fabricate statistics — use only published, verifiable sources
 
 ### Trustworthiness
-- NDA policy mentioned on every service page
+- Never state "NDA before the first call", a fixed price or a "fixed-scope proposal"; say "written scope and estimate" instead
 - Pricing transparency (ranges, not vague)
 - Honest limitations section on educational pages
 - Schema markup on every page
@@ -493,7 +492,7 @@ Every page must pass this check before final delivery:
 - [ ] 8 FAQ questions minimum with complete answers
 - [ ] Anonymized case study with 3+ KPIs
 - [ ] CTA is exactly: `Book a Free Strategy Call`
-- [ ] NDA assurance line present: "NDA signed before the first call."
+- [ ] No NDA promise, fixed price or "fixed-scope proposal" in the copy
 - [ ] Minimum 4 internal links
 - [ ] USD pricing (not GBP)
 - [ ] US regulatory references (FinCEN, SEC, not FCA)

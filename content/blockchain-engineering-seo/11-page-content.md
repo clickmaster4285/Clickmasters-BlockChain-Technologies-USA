@@ -124,7 +124,7 @@ Pick the network where your users, partners and liquidity already are. Moving la
 We run every track through the same six phases. Each ends with a document or software you can review and a written gate before the next phase starts. The phases and lengths match our [blockchain development process](/process) guide.
 
 1. **Scope.** Decide whether the product needs a blockchain at all, and which kind. Output: scope summary, risk list and a recommendation, sometimes not to build. 1–3 weeks.
-2. **Threat model and architecture.** Choose the network, data placement, contracts, keys, upgrade path and integrations, and list how each could fail. Output: architecture decision records, threat model, key plan and a fixed quote. 2–8 weeks.
+2. **Threat model and architecture.** Choose the network, data placement, contracts, keys, upgrade path and integrations, and list how each could fail. Output: architecture decision records, threat model, key plan and an estimate. 2–8 weeks.
 3. **Risk proof.** Optional. Build the riskiest part on a testnet. Output: working prototype and findings. 3–6 weeks.
 4. **Assemble and test.** Contracts, services, apps and integrations, with unit, fuzz and invariant tests running on every change. Output: code frozen for audit, testnet releases. 2–6 months.
 5. **Third-party audit and launch.** Independent audit of a frozen commit, fixes reviewed, staged launch with value caps. Output: audit report, runbooks, live keys and monitoring. 3–10 weeks.
@@ -304,7 +304,7 @@ Book a 30-minute call with a solution architect. Here is what happens next:
 
 1. We review what you are building, who must trust whom, and what already exists.
 2. We recommend the track, network and engagement type, or tell you a conventional system is enough.
-3. You receive a fixed-scope proposal for the first phase, with ranges for the phases after it.
+3. You receive a written scope and estimate for the first phase, with ranges for the phases after it.
 
 **[Book a Free Strategy Call](/contact)** · [Request an architecture review](/contact)
 

@@ -18,7 +18,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 - Building blockchain systems since 2014 [CONFIRM]
 - Farm data stays off-chain
 - FSMA 204, NOP and EUDR fields mapped
-- Mutual NDA before the first call [CONFIRM]
+- You own the code, keys and accounts
 
 > - **What it is:** Blockchain development for agriculture is the design and engineering of shared ledgers, smart contracts and integrations that record where a crop or animal came from, who certified it, who holds title to it and when a payment or insurance payout is due, so that farms, buyers, lenders, certifiers and insurers can each check the same record.
 > - **Who it is for:** growers and cooperatives selling to demanding buyers, packers and food companies with lot-level traceability duties, grain and commodity merchants, organic and sustainability certifiers, agricultural lenders and the insurers and reinsurers behind index-based crop cover.
@@ -315,11 +315,11 @@ The farm, unless its contracts say otherwise. We put only identifiers, lot links
 
 ## Discuss Your Agriculture Blockchain Project
 
-Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Here is what happens next:
+Book a 30-minute call with a solution architect. Here is what happens next:
 
 1. We map your lots, fields, partners, documents and payment flows, and the food safety, organic, export, insurance and payment rules that apply.
 2. We compare a ledger with your current systems and a no-chain option, and test the weakest point, usually field capture or grower take-up.
-3. You receive a fixed-scope proposal, or a written recommendation not to build.
+3. You receive a written scope and estimate, or a written recommendation not to build.
 
 **[Book a Free Strategy Call](/contact)** · [Request an agriculture project assessment](/contact)
 

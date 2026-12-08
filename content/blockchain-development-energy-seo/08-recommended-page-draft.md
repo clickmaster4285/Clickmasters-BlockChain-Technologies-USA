@@ -44,7 +44,7 @@ The markers below appear in this draft and file 11 only; they are stripped from 
 - Building blockchain systems since 2014 [CONFIRM]
 - Registry stays the source of truth
 - FERC and state rules mapped first
-- Mutual NDA before the first call [CONFIRM]
+- You own the code, keys and accounts
 
 > - **What it is:** Blockchain development for energy is the design and engineering of shared ledgers, smart contracts and integrations that record who owns an energy attribute, such as a renewable energy certificate or a carbon credit, how it was traded and when it was retired. The issuing registry stays authoritative; the ledger adds a record every party can check.
 > - **Who it is for:** generators, utilities, retail suppliers, certificate traders, marketplaces, DER aggregators and corporate buyers who exchange certificates, credits or local energy across several organizations.
@@ -243,7 +243,7 @@ Contract review follows our [smart contract audit process](/process/smart-contra
 
 ## Cost and Timeline Ranges
 
-The figures below are starting points, not quotes. The number of registries, participants and integrations, and the regulatory work, set the final price. We give a fixed-scope proposal after discovery. [CONFIRM: cost and timeline ranges]
+The figures below are starting points, not quotes. The number of registries, participants and integrations, and the regulatory work, set the final price. We give a written scope and estimate after discovery. [CONFIRM: cost and timeline ranges]
 
 | Engagement | Starting from | Typical timeline |
 |---|---|---|
@@ -286,7 +286,7 @@ We recommend against a ledger in these situations, and we say so in the Fit Reco
 | Peer-to-peer trading | Designed around state utility law: certificates, bill credits or licensed partners | Often presented as direct neighbour-to-neighbour power sales |
 | Regulation | FERC, state, FTC, CFTC and disclosure questions listed for your counsel | Often limited to a note to consult lawyers |
 | Security | Independent contract review, parallel run and reconciliation, key management plan | Varies |
-| Pricing | Published starting ranges and a fixed-scope proposal | Often hourly with open scope |
+| Pricing | Published starting ranges and a written scope and estimate | Often hourly with open scope |
 | Where we are not the right choice | We are not a registry, verifier, licensed retail supplier or carbon project developer, and we do not issue or market tokens. If you need any of those roles, a licensed or accredited partner fills it and we build the software | Some vendors present themselves as covering every role |
 
 The live version of this page described a carbon credit marketplace case study with $4.2 million in volume and settlement cut from 30 days to real time. The related example on our site is labelled an [illustrative carbon credit tokenization case study](/case-studies/case-study-carbon-credit-tokenization), with different figures, not a verified client result, so we do not rely on it here.
@@ -306,7 +306,7 @@ The live version of this page described a carbon credit marketplace case study w
 
 ### How much does energy blockchain development cost?
 
-It depends on scope. A market, registry and regulatory assessment starts from $15,000–$30,000. Connecting to a registry or an existing marketplace starts from about $15,000, a REC or carbon credit marketplace with registry locking from about $60,000, and a consortium ledger pilot from about $80,000. A multi-registry platform with hourly matching typically runs $150,000–$250,000. We give a fixed-scope proposal after discovery.
+It depends on scope. A market, registry and regulatory assessment starts from $15,000–$30,000. Connecting to a registry or an existing marketplace starts from about $15,000, a REC or carbon credit marketplace with registry locking from about $60,000, and a consortium ledger pilot from about $80,000. A multi-registry platform with hourly matching typically runs $150,000–$250,000. We give a written scope and estimate after discovery.
 
 ### How long does an energy blockchain project take?
 
@@ -356,11 +356,11 @@ It can hold the evidence. Treasury's January 2025 rules require hydrogen produce
 
 ## Discuss Your Energy Blockchain Project
 
-Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Here is what happens next:
+Book a 30-minute call with a solution architect. Here is what happens next:
 
 1. We map the registries, data sources, and FERC, state and disclosure rules that apply to your certificates, credits or trades.
 2. We assess the data and compare a ledger with a registry integration or an existing marketplace, including the case for not building.
-3. You receive a fixed-scope proposal, or a written recommendation not to build.
+3. You receive a written scope and estimate, or a written recommendation not to build.
 
 **[Book a Free Strategy Call](/contact)** · [Request an energy market assessment](/contact)
 

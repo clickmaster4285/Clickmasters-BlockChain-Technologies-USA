@@ -610,7 +610,7 @@ const resources = [
       "Verifiable on-chain deployments",
       "Published audit reports",
       "Named team members",
-      "Fixed-scope pricing",
+      "Specification-first process",
     ],
     content: [
       {

@@ -15,14 +15,14 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **[Book a Free Strategy Call](/contact)** · [Compare the six engagements](#six-engagements-at-a-glance)
 
-- Fixed quote for each phase
+- Written estimate for each phase
 - Weekly demos and direct access to engineers
 - Independent audit before mainnet for contracts that hold value
-- Mutual NDA before the first call [CONFIRM]
+- You own the code, keys and accounts
 
 > - **What it is:** six worked examples of blockchain development engagements, each with scope, team, timeline, deliverables and a budget range.
 > - **Who it is for:** founders, product owners and enterprise teams planning a blockchain project and comparing how vendors run them.
-> - **Key trade-off:** these are typical shapes, not quotes. Your scope, chain, integrations and security needs move the numbers; discovery turns them into a fixed quote.
+> - **Key trade-off:** these are typical shapes, not quotes. Your scope, chain, integrations and security needs move the numbers; discovery turns them into a written scope and estimate.
 
 ---
 
@@ -117,11 +117,11 @@ Every engagement follows our [six-phase development process](/process). The comm
 
 | Model | When it fits | How it is priced |
 |---|---|---|
-| Fixed-scope phases | Scope can be written down: a token, an MVP, an integration | A fixed quote per phase, agreed after discovery |
+| Phased build | Scope can be written down: a token, an MVP, an integration | An estimate per phase, agreed after discovery |
 | Dedicated team | A product that will keep changing after launch | Monthly fee for an agreed team |
 | Retainer | Operations, upgrades and monitoring after launch | From $5,000 a month [CONFIRM] |
 
-Most projects start with an architecture and scoping sprint, typically $8,000–$20,000 over 2–3 weeks, which produces the fixed quote for the build. [CONFIRM] To hire individual developers instead, see [hire blockchain developers](/hire).
+Most projects start with an architecture and scoping sprint, typically $8,000–$20,000 over 2–3 weeks, which produces the written scope and estimate for the build. [CONFIRM] To hire individual developers instead, see [hire blockchain developers](/hire).
 
 ## What Every Engagement Includes
 
@@ -154,7 +154,7 @@ See the [blockchain development cost guide](/cost/blockchain-development-cost) f
 
 ### What does a typical blockchain development engagement look like?
 
-It starts with a 2–3 week architecture and scoping sprint that ends in a fixed quote. The build runs in short sprints with weekly testnet demos. Contracts that hold value then go to an independent audit, followed by a staged mainnet launch and ongoing support.
+It starts with a 2–3 week architecture and scoping sprint that ends in a written scope and estimate. The build runs in short sprints with weekly testnet demos. Contracts that hold value then go to an independent audit, followed by a staged mainnet launch and ongoing support.
 
 ### How much does a blockchain project cost?
 
@@ -164,9 +164,9 @@ Our six examples range from about $50,000 for a ledger integration to $300,000 f
 
 The examples take 2–6 months from the start of the build to launch. Integrations with existing systems are at the short end; DeFi protocols, wallets and multi-company networks at the long end. Audit booking and late compliance decisions cause most delays.
 
-### Fixed price or dedicated team?
+### Phased build or dedicated team?
 
-Fixed-scope phases suit work that can be written down in advance, such as a token, an MVP or an integration. A dedicated team suits a product that will keep changing after launch. Many clients start fixed-scope and move to a team or retainer after launch.
+A phased build suits work that can be written down in advance, such as a token, an MVP or an integration. A dedicated team suits a product that will keep changing after launch. Many clients start with a phased build and move to a team or retainer after launch.
 
 ### Who is on the team?
 

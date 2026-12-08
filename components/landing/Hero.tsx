@@ -42,8 +42,8 @@ const OPTIONS = PICKS.map((p) => ({
 })).filter((o): o is typeof o & { link: MenuLink } => !!o.link);
 
 const TRUST = [
-  "NDA before the first meeting",
-  "Fixed-price scope after discovery",
+  "You own the code, keys and accounts",
+  "Written scope and estimate after discovery",
   "One accountable project lead",
   "Support after launch",
 ];

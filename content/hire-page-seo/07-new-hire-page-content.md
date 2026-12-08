@@ -99,7 +99,7 @@ These are the blockchain roles our hiring guides cover. Each guide explains the 
 
 ## What's included in every engagement
 
-- **Confidentiality from the start.** Work begins under a mutual non-disclosure agreement.
+- **Confidentiality when you need it.** If you need confidentiality terms in place before sharing sensitive details, say so when you get in touch and we'll agree them before you send anything.
 - **Agreed scope before code.** For project work, a technical specification is agreed before development starts.
 - **Security built into delivery.** Smart contracts are tested and reviewed internally, then audited by an independent firm before launch.
 - **Clear ownership.** [CONFIRM-6: state who owns the code and intellectual property, and when ownership transfers.]

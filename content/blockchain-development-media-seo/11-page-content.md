@@ -18,7 +18,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 - Building blockchain systems since 2014 [CONFIRM]
 - DDEX, ISRC and ISWC data first
 - Securities and ticketing rules mapped
-- Mutual NDA before the first call [CONFIRM]
+- You own the code, keys and accounts
 
 > - **What it is:** Blockchain development for media and entertainment is the design and engineering of shared ledgers, smart contracts and integrations that record who owns and shares in a song, film or show, which licences apply, how revenue is split and paid, and whether a file, ticket or fan pass is authentic, so that labels, publishers, studios, artists and platforms can each check the same record.
 > - **Who it is for:** labels and distributors, music publishers and administrators, film and TV producers and studios, streaming and media platforms, live event promoters and ticketing companies, and news and photo organizations that need to show where content came from.
@@ -309,11 +309,11 @@ If they use open token standards, the media is stored somewhere that stays avail
 
 ## Discuss Your Media Blockchain Project
 
-Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Here is what happens next:
+Book a 30-minute call with a solution architect. Here is what happens next:
 
 1. We map your works, recordings, titles, rights holders, revenue sources and payees, and the copyright, securities, ticketing, payment and tax rules that apply.
 2. We compare a ledger with your current royalty and ticketing systems and a no-chain option, and test the weakest point, usually rights data quality.
-3. You receive a fixed-scope proposal, or a written recommendation not to build.
+3. You receive a written scope and estimate, or a written recommendation not to build.
 
 **[Book a Free Strategy Call](/contact)** · [Request a media project assessment](/contact)
 

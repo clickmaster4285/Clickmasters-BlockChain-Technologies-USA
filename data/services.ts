@@ -11194,7 +11194,7 @@ const rawServices: RawService[] = [
     url: "/crypto-payment-gateway-development/",
     schema: ["Service", "FAQPage", "BreadcrumbList"],
     internalLinks: [
-      "/how-to-integrate-crypto-payment-gateway/",
+      "/how-to-accept-crypto-payments/",
       "/stablecoin-payroll-technical/",
       "/blockchain-development-services/",
     ],

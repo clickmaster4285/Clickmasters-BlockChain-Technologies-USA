@@ -36,7 +36,7 @@ This is the full page draft. Its body is identical to `11-page-content.md`, whic
 - Building blockchain systems since 2014 [CONFIRM]
 - Risk parameters simulated before code
 - Independent audit before mainnet
-- Mutual NDA before the first call [CONFIRM]
+- You own the code, keys and accounts
 
 > - **What it is:** DeFi development is the design, smart contract engineering, testing, audit and launch of financial protocols such as exchanges, lending markets, vaults and derivatives that run on public blockchains without a company holding users' funds.
 > - **Who it is for:** DeFi founders and protocol teams, fintechs adding on-chain yield or trading, and DAOs extending or migrating a live protocol.
@@ -343,11 +343,11 @@ Yes. We monitor positions, oracles and admin actions, propose parameter and cap 
 
 ## Discuss Your DeFi Protocol
 
-Book a 30-minute call with a protocol architect, with a mutual NDA signed before the call. Here is what happens next:
+Book a 30-minute call with a protocol architect. Here is what happens next:
 
 1. We review your mechanism, target chain and whether to build, fork or integrate.
 2. We outline the oracle, admin-key, simulation and audit plan, with the legal questions for counsel.
-3. You receive a fixed-scope proposal by stage, with audit costs shown separately.
+3. You receive a written scope and estimate by stage, with audit costs shown separately.
 
 **[Book a Free Strategy Call](/contact)** · [Request a DeFi architecture review](/contact)
 

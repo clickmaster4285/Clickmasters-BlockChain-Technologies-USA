@@ -38,7 +38,7 @@ This is the full page draft. Its body is identical to `11-page-content.md`, whic
 - Building blockchain systems since 2014 [CONFIRM]
 - NIST SP 800-53 controls mapped
 - No personal data on-chain
-- Mutual NDA before the first call [CONFIRM]
+- You own the code, keys and accounts
 
 > - **What it is:** Blockchain development for government is the design and engineering of shared ledgers, smart contracts and integrations that let public agencies, their partners and auditors prove that a record, decision, payment or credential has not been changed since it was signed, without publishing information the law requires the agency to protect.
 > - **Who it is for:** state and local chief information officers, county recorders and clerks, procurement offices, benefits and payment-integrity teams, motor vehicle agencies and credential issuers, election officials, inspectors general and the systems integrators that work with them.
@@ -332,11 +332,11 @@ Any portal, wallet or verification page a public entity provides must meet WCAG 
 
 ## Discuss Your Government Blockchain Project
 
-Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Here is what happens next:
+Book a 30-minute call with a solution architect. Here is what happens next:
 
 1. We map your records, decisions, parties and verifiers, and the security, records, procurement, privacy, accessibility and election rules that apply.
 2. We compare a ledger with an audit log or signed database and a no-chain option, and test the weakest point, usually records quality or what the law lets you publish.
-3. You receive a fixed-scope proposal, or a written recommendation not to build.
+3. You receive a written scope and estimate, or a written recommendation not to build.
 
 **[Book a Free Strategy Call](/contact)** · [Request a government project assessment](/contact)
 

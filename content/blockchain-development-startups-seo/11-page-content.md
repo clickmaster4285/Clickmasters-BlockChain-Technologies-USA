@@ -18,7 +18,6 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 - Building blockchain systems since 2014 [CONFIRM]
 - Budgets by stage, audit included
 - Code, repositories and admin keys owned by you
-- Mutual NDA before the first call [CONFIRM]
 
 > - **What it is:** Blockchain development for startups means designing, building and launching the on-chain part of a young company's product, usually smart contracts plus the app, wallet sign-in and data indexing around them, in stages that match the company's funding and evidence.
 > - **Who it is for:** pre-seed to Series A founders building DeFi, payments, digital assets, tokenized products or Web3 features; non-technical founders who need a build partner before hiring; and technical teams who need smart contract and security depth for a launch.
@@ -210,7 +209,7 @@ We deliver startup projects in five stages. Each ends with something you can sho
 | Stage | What happens | Output | Typical length |
 |---|---|---|---|
 | 1. Problem fit | Thesis, users, why on-chain, success metric | One-page thesis and on-chain scope, or a no-blockchain recommendation | 1 week |
-| 2. Rules and risks | Chain, keys, threat model, legal questions for counsel, audit plan | Architecture note and fixed quote | 1–2 weeks |
+| 2. Rules and risks | Chain, keys, threat model, legal questions for counsel, audit plan | Architecture note and estimate | 1–2 weeks |
 | 3. On-chain MVP | Contracts, app, indexer, testnet launch with real users | Working testnet product and usage data | 8–14 weeks |
 | 4. Verify | Code freeze, independent audit, fixes, launch rehearsal | Audit report, deployment runbook | 3–8 weeks |
 | 5. Expand | Guarded mainnet launch, monitoring, bounty, next releases | Live product, monthly security and usage summary | Ongoing |
@@ -320,11 +319,11 @@ Yes. Base runs Base Batches with a $100,000 investment, the Solana Foundation of
 
 ## Discuss Your Startup Blockchain Project
 
-Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Here is what happens next:
+Book a 30-minute call with a solution architect. Here is what happens next:
 
 1. We review your thesis, users and what must be on-chain.
 2. We outline the architecture, chain, key setup and audit plan, with the legal questions to take to counsel.
-3. You receive a fixed-scope proposal by stage, or a written recommendation not to build on-chain.
+3. You receive a written scope and estimate by stage, or a written recommendation not to build on-chain.
 
 **[Book a Free Strategy Call](/contact)** · [Request a startup architecture review](/contact)
 

@@ -351,7 +351,7 @@ Book a 30-minute call with a solution architect. Here is what happens next:
 
 1. We ask what you are protecting, how much value is at risk and when you plan to launch or change the system.
 2. We name the three to five controls that matter most at your stage, and which service or page covers each.
-3. You receive a fixed-scope proposal, or a short note on what to do yourself and which specialists to involve.
+3. You receive a written scope and estimate, or a short note on what to do yourself and which specialists to involve.
 
 **[Book a Free Security and Strategy Call](/contact)** · [Request an architecture review](/contact)
 

@@ -18,7 +18,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 - Building blockchain systems since 2014 [CONFIRM]
 - Decisions recorded with the reasons behind them
 - Threat model before code
-- Mutual NDA before the first call [CONFIRM]
+- You own the code, keys and accounts
 
 > - **What it is:** blockchain architecture design is the set of decisions that shape a blockchain application before it is built: network, data placement, contracts, keys and admin roles, upgrades, indexing, infrastructure and monitoring.
 > - **Who it is for:** CTOs, founders and enterprise architects who have decided to build and need a design that holds up in production, or who want an existing design reviewed before launch or audit.
@@ -276,11 +276,11 @@ Yes. Stablecoin features must account for the GENIUS Act, which takes effect by 
 
 ## Discuss Your Blockchain Architecture
 
-Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Here is what happens next:
+Book a 30-minute call with a solution architect. Here is what happens next:
 
 1. We review what you are building, the assets involved and the decisions already made.
 2. We list the open architecture decisions and the risks to address first.
-3. You receive a fixed-scope proposal for a review, a sprint or a full design.
+3. You receive a written scope and estimate for a review, a sprint or a full design.
 
 **[Book a Free Strategy Call](/contact)** · [Request an architecture review](/contact)
 

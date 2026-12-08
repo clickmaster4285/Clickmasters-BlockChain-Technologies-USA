@@ -389,7 +389,7 @@ export default async function ServicesIndex({
                 Ready to launch?
               </h2>
               <p className="mt-3 text-bg-base/80 max-w-xl mx-auto">
-                Get a detailed roadmap and fixed-scope estimate for your
+                Get a detailed roadmap and written scope and estimate for your
                 product. No commitment, no pressure.
               </p>
               <div className="mt-6">

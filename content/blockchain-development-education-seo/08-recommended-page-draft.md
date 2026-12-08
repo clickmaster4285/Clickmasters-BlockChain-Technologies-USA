@@ -42,7 +42,7 @@ Stripped from the published page by the build script; the claims next to them st
 - Building blockchain systems since 2014 [CONFIRM]
 - Student records stay off-chain
 - W3C VC 2.0 and Open Badges 3.0
-- Mutual NDA before the first call [CONFIRM]
+- You own the code, keys and accounts
 
 > - **What it is:** Blockchain development for education is the design and engineering of systems that let a school, college or professional body issue diplomas, transcripts, badges and credit records as digitally signed credentials, and use a ledger where it helps, for issuer registries, revocation lists or proof that a record existed, so that employers, other schools and licensing boards can check them without calling the registrar.
 > - **Who it is for:** registrars and provosts' offices, community college systems and state education agencies, bootcamps and online course providers, certification and licensing bodies, continuing education providers, and university research offices.
@@ -327,11 +327,11 @@ If the credentials follow open standards and the institution controls its keys a
 
 ## Discuss Your Education Blockchain Project
 
-Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Here is what happens next:
+Book a 30-minute call with a solution architect. Here is what happens next:
 
 1. We map your credentials, issuers, source systems and verifiers, and the student privacy, accessibility and regulator rules that apply.
 2. We compare signed credentials with no ledger, a ledger and a bought platform, and test the weakest point, usually issuer vetting, key custody or revocation.
-3. You receive a fixed-scope proposal, or a written recommendation not to build.
+3. You receive a written scope and estimate, or a written recommendation not to build.
 
 **[Book a Free Strategy Call](/contact)** · [Request an education project assessment](/contact)
 

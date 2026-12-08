@@ -2580,7 +2580,7 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
     content: [
       {
         type: "featuredAnswer",
-        text: "Blockchain development pricing FAQ covers 20 questions: Why costs exceed traditional software (3 factors: immutable code requires expensive audits, security audits are mandatory, scarce engineering talent), MVP under $50K possible (simple token contract, not DeFi protocol), What's included (TSD, development, testing, audit coordination, deployment — excludes audit fees and infrastructure), Fixed-price vs T&M (fixed requires TSD first, T&M for research phases), Change requests (formal Change Order process), Audit fees (client pays auditor directly), Timeline accuracy (within 2 weeks for 80% of projects), Hourly rate ($250-$400 for consulting), Minimum engagement ($40,000), Ongoing maintenance ($5,000-$15,000/month).",
+        text: "Blockchain development pricing FAQ covers 20 questions: Why costs exceed traditional software (3 factors: immutable code requires expensive audits, security audits are mandatory, scarce engineering talent), MVP under $50K possible (simple token contract, not DeFi protocol), What's included (TSD, development, testing, audit coordination, deployment — excludes audit fees and infrastructure), Fixed-price vs T&M (written scope and estimate after an approved TSD, T&M for research phases), Change requests (formal Change Order process), Audit fees (client pays auditor directly), Timeline accuracy (within 2 weeks for 80% of projects), Hourly rate ($250-$400 for consulting), Minimum engagement ($40,000), Ongoing maintenance ($5,000-$15,000/month).",
       },
       {
         type: "heading",
@@ -2612,7 +2612,7 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       },
       {
         type: "paragraph",
-        text: "Fixed price is better for clients — you know your total cost. It requires a thorough Technical Specification Document first. We never begin development at fixed price without an approved TSD. Time-and-materials is appropriate for research/prototyping phases where scope is genuinely unknown.",
+        text: "A fixed price only works when the scope is fully defined in a thorough Technical Specification Document. We never begin development without an approved TSD, and we provide a written scope and estimate against it. Time-and-materials is appropriate for research/prototyping phases where scope is genuinely unknown.",
       },
       {
         type: "heading",
@@ -2660,7 +2660,7 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       },
       {
         type: "paragraph",
-        text: "We quote fixed-price by deliverable, not hourly. For consulting-only engagements (no development): $250–$400/hour depending on scope and consultant seniority.",
+        text: "For development, we provide a written scope and estimate per deliverable rather than an hourly rate. For consulting-only engagements (no development): $250–$400/hour depending on scope and consultant seniority.",
       },
       {
         type: "heading",

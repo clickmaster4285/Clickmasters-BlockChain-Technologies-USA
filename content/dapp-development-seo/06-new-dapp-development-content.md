@@ -16,8 +16,8 @@ The result is a DApp that behaves like a production product. Users understand wh
 
 **[Book a Free Strategy Call](/contact)** · [See how we build](#our-dapp-development-process)
 
-- NDA before the first meeting
-- Fixed-price scope after discovery
+- You own the code, keys and accounts
+- Written scope and estimate
 - One accountable project lead
 - Support after launch
 
@@ -371,7 +371,7 @@ We set up:
 
 | Stage | Purpose | Deliverables |
 |---|---|---|
-| 1. Discovery and requirements | Understand the business goal, users, constraints and whether a DApp is the right fit | Requirements document, risk list, fixed-price scope proposal |
+| 1. Discovery and requirements | Understand the business goal, users, constraints and whether a DApp is the right fit | Requirements document, risk list, written scope and estimate |
 | 2. Product and UX planning | Map user journeys, wallet strategy and every transaction state | User flows, wireframes, wallet and onboarding plan, UX state map |
 | 3. Blockchain and architecture selection | Choose the network(s) and decide what runs on-chain and what runs off-chain | Architecture document, network recommendation, admin-powers table |
 | 4. Smart contract development | Build and unit-test the contracts | Contract source, test suite, gas reports |
@@ -397,7 +397,7 @@ Every DApp is scoped individually, so we don't quote prices before discovery. Th
 - **Security requirements:** depth of testing, and whether an independent audit is needed.
 - **Compliance needs:** for example KYC or transfer restrictions on tokenized assets.
 
-After discovery, you receive a fixed-price scope for the agreed work. For indicative ranges across project types, see our [blockchain development cost guides](/cost). **[CONFIRM: whether to publish DApp-specific cost and timeline ranges here]**
+After discovery, you receive a written scope and estimate for the agreed work. For indicative ranges across project types, see our [blockchain development cost guides](/cost). **[CONFIRM: whether to publish DApp-specific cost and timeline ranges here]**
 
 ---
 
@@ -405,9 +405,9 @@ After discovery, you receive a fixed-price scope for the agreed work. For indica
 
 - **Specialists across the full stack.** Your DApp is built by blockchain engineers who work on contracts, frontends, backends and infrastructure, so decisions in one layer account for the others.
 - **UX treated as engineering.** Transaction states, error recovery, wallet onboarding and performance are planned from discovery and tested before launch, not left to the end.
-- **Fixed-price scope after discovery.** You know what you're paying for before development begins.
+- **Written scope and estimate after discovery.** You see the scope and the estimate before development begins.
 - **One accountable project lead.** A single point of contact owns delivery from kickoff to launch.
-- **Confidentiality from day one.** We sign an NDA before the first meeting.
+- **You own what we build.** The code, keys and accounts are yours.
 - **Honest security language.** We separate internal review from independent audits, and we don't make promises no engineer can keep.
 - **Support after launch.** Monitoring, maintenance and upgrades keep your DApp working as networks and wallets evolve.
 
@@ -435,7 +435,7 @@ A traditional application runs its logic on servers its operator controls and ca
 Typically: product and UX design, smart contract development, frontend and backend development, wallet integration, blockchain indexing, testing and security review, deployment, and ongoing maintenance. ClickMasters provides all of these, and coordinates independent audits where a project needs one.
 
 ### How much does DApp development cost?
-It depends on contract complexity, the number of networks, wallet requirements, off-chain services, mobile platforms and security needs. A focused DApp with a few contract interactions costs far less than a multi-chain financial protocol. We provide a fixed-price scope after discovery, and our [cost guides](/cost) show indicative ranges.
+It depends on contract complexity, the number of networks, wallet requirements, off-chain services, mobile platforms and security needs. A focused DApp with a few contract interactions costs far less than a multi-chain financial protocol. We provide a written scope and estimate after discovery, and our [cost guides](/cost) show indicative ranges.
 
 ### How long does it take to build a DApp?
 Timelines depend on scope. A focused DApp with wallet connection and basic contract interactions can be built in weeks. Complex protocols with indexing, multiple networks and independent audits take several months. You'll receive a timeline with your scope after discovery. **[CONFIRM: optionally add ClickMasters' published ranges]**
@@ -488,7 +488,7 @@ Tell us what you're building: the users, the network you're considering and the 
 
 **[Book a Free Strategy Call](/contact)**
 
-*NDA available before the first meeting. Plain answers, no obligation.*
+*Plain answers, no obligation.*
 
 <!--
 Author / reviewer attribution: [CONFIRM name and role of the ClickMasters engineer who technically reviews this page]

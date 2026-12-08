@@ -519,7 +519,7 @@ export const primaryNav: MenuSection[] = [
           {
             label: "Why Choose ClickMasters",
             href: "/service/why-choose-clickmasters",
-            desc: "Engineering culture, fixed-price scoping, one team.",
+            desc: "Engineering culture, written scope and estimate, one team.",
             icon: Star,
           },
           {

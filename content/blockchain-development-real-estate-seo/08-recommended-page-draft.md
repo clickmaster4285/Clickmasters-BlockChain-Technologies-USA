@@ -44,7 +44,7 @@ The markers below appear in this draft and file 11 only; they are stripped from 
 - Building blockchain systems since 2014 [CONFIRM]
 - County record stays the legal title
 - Securities route chosen before code
-- Mutual NDA before the first call [CONFIRM]
+- You own the code, keys and accounts
 
 > - **What it is:** Blockchain development for real estate is the design and engineering of tokens, smart contracts and integrations that record fractional ownership of a property-owning entity, track deed and title events, and automate closing and distribution steps. In the US the recorded deed and title insurance still decide who owns the land; the ledger adds a shared, checkable record.
 > - **Who it is for:** real estate sponsors and fund managers raising capital, title and escrow companies, mortgage lenders and servicers, county recorders and the platforms that serve them.
@@ -344,11 +344,11 @@ The FBI recorded 12,368 real estate fraud complaints with $275.1 million in loss
 
 ## Discuss Your Real Estate Blockchain Project
 
-Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Here is what happens next:
+Book a 30-minute call with a solution architect. Here is what happens next:
 
 1. We map the parties, entities, recording jurisdictions and money flows, and the securities, escrow and anti-money-laundering rules that apply.
 2. We compare a ledger with your current systems and a no-chain option, and confirm the structure with your counsel.
-3. You receive a fixed-scope proposal, or a written recommendation not to build.
+3. You receive a written scope and estimate, or a written recommendation not to build.
 
 **[Book a Free Strategy Call](/contact)** · [Request a real estate project assessment](/contact)
 

@@ -987,7 +987,7 @@ export const calculators = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Answer 8 questions about your project and get a realistic cost range: What are you building? What blockchain? Do you need a frontend? What integrations? Regulatory requirements? Timeline? Team preferences? Budget range? Ballpark estimates ±40% before detailed scoping; fixed-scope estimates ±10% after the Technical Specification Document is complete.",
+        text: "Answer 8 questions about your project and get a realistic cost range: What are you building? What blockchain? Do you need a frontend? What integrations? Regulatory requirements? Timeline? Team preferences? Budget range? Ballpark estimates ±40% before detailed scoping; detailed estimates ±10% after the Technical Specification Document is complete.",
       },
       {
         type: "heading",
@@ -1058,7 +1058,7 @@ export const calculators = [
       {
         question: "How accurate are these estimates?",
         answer:
-          "Ballpark estimates (±40%) before detailed scoping. Fixed-scope estimates (±10%) after the Technical Specification Document is complete. We provide fixed-scope pricing once we understand your exact requirements — the ballpark is a starting point for conversation.",
+          "Ballpark estimates (±40%) before detailed scoping. Detailed estimates (±10%) after the Technical Specification Document is complete. We provide a written scope and estimate once we understand your exact requirements — the ballpark is a starting point for conversation.",
       },
     ],
     cta: {

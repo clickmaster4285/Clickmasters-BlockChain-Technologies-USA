@@ -18,7 +18,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 - Building blockchain systems since 2014 [CONFIRM]
 - DCSA, UCC Article 7 and FMCSA rules mapped
 - TMS and freight audit integration
-- Mutual NDA before the first call [CONFIRM]
+- You own the code, keys and accounts
 
 > - **What it is:** Blockchain development for logistics is the design and engineering of shared ledgers, smart contracts and integrations that record who holds a shipment's documents, which carrier was checked and hired, what happened to the freight at each handover and what is owed for it, so that shippers, carriers, brokers, forwarders, banks and payers can each check the same record.
 > - **Who it is for:** shippers and their transportation teams, freight brokers and 3PLs, motor carriers, ocean carriers and forwarders, terminals and ports, freight audit and payment providers, factoring companies and trade finance banks.
@@ -305,11 +305,11 @@ Maersk and IBM closed TradeLens in early 2023 after it failed to win the full in
 
 ## Discuss Your Logistics Blockchain Project
 
-Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Here is what happens next:
+Book a 30-minute call with a solution architect. Here is what happens next:
 
 1. We map your lanes, partners, documents, events, charges and payment flows, and the document-of-title, FMCSA, ocean shipping, customs and payment rules that apply.
 2. We compare a ledger with your current TMS, EDI and eBL options and a no-chain option, and test the weakest point, usually partner participation or carrier identity.
-3. You receive a fixed-scope proposal, or a written recommendation not to build.
+3. You receive a written scope and estimate, or a written recommendation not to build.
 
 **[Book a Free Strategy Call](/contact)** · [Request a logistics project assessment](/contact)
 

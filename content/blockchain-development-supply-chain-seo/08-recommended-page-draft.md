@@ -206,7 +206,7 @@ Governance work follows our [enterprise blockchain governance process](/process/
 
 ## Cost and Timeline Ranges
 
-The figures below are starting points, not quotes. Scope, the number of partners and integrations, and the regulatory work set the final price. We give a fixed-scope proposal after discovery.
+The figures below are starting points, not quotes. Scope, the number of partners and integrations, and the regulatory work set the final price. We give a written scope and estimate after discovery.
 
 | Engagement | Starting from | Typical timeline |
 |---|---|---|
@@ -250,7 +250,7 @@ We recommend against a ledger in these situations, and we say so in the Fit Asse
 | Platform choice | Permissioned, public anchoring or no ledger, chosen against written criteria | Often defaults to the chain the team already knows |
 | ERP integration | Scoped and priced as its own workstream | Sometimes underestimated in the first quote |
 | Independent review | Independent audit where contracts control value or regulated records, before go-live | Varies |
-| Pricing | Published starting ranges and a fixed-scope proposal after discovery | Often hourly, with open-ended scope |
+| Pricing | Published starting ranges and a written scope and estimate after discovery | Often hourly, with open-ended scope |
 | Where we are not the right choice | We do not sell a ready-made traceability SaaS. If a packaged network already covers your products and partners, it is usually faster to join it | Packaged platforms start faster but give less control over data and governance |
 
 ## Related Services for Supply Chain Teams
@@ -312,7 +312,7 @@ Yes, on separate pages. Shipment tracking, freight documents and carrier complia
 
 **Discuss Your Supply Chain Traceability Project**
 
-Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Then: 1) we map your partners, products and the rules that apply, 2) we run a fit assessment against your existing data exchange, 3) you receive a fixed-scope proposal or a written recommendation not to build.
+Book a 30-minute call with a solution architect. Then: 1) we map your partners, products and the rules that apply, 2) we run a fit assessment against your existing data exchange, 3) you receive a written scope and estimate or a written recommendation not to build.
 
 - Primary button: Book a Free Strategy Call
 - Secondary button: Request a Traceability Assessment

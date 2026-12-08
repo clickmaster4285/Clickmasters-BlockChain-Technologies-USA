@@ -55,7 +55,7 @@ Every crypto gateway, hosted or custom, does the same five jobs:
 4. **Convert or hold** the funds, according to your settlement settings.
 5. **Notify your systems** with a webhook so your store or ERP updates the order.
 
-The hard parts are the edge cases: underpayments, overpayments, payments after the invoice expired, customers who send on the wrong network, and refunds, which in crypto are new outgoing payments, not reversals. When you compare options, ask how each option handles these cases, not just the happy path. Our [step-by-step integration guide](/howto/how-to-integrate-crypto-payment-gateway) covers the integration work.
+The hard parts are the edge cases: underpayments, overpayments, payments after the invoice expired, customers who send on the wrong network, and refunds, which in crypto are new outgoing payments, not reversals. When you compare options, ask how each option handles these cases, not just the happy path. Our [step-by-step integration guide](/howto/how-to-accept-crypto-payments) covers the integration work.
 
 ## Crypto gateway fees: the full cost
 

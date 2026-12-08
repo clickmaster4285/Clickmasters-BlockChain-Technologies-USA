@@ -1405,7 +1405,7 @@ export const resources = [
       },
       {
         type: "paragraph",
-        text: "Full-stack blockchain development with US regulatory expertise. 1,000+ projects since 2014. Best for: complete technical delivery from specification through production deployment. Fixed-scope, NDA before first call.",
+        text: "Full-stack blockchain development with US regulatory expertise. 1,000+ projects since 2014. Best for: complete technical delivery from specification through production deployment. Written scope and estimate before development.",
       },
     ],
     faqs: [],

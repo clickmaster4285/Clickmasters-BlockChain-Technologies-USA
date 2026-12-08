@@ -32,7 +32,7 @@ The published source is `11-page-content.md`; the body below is a copy of it.
 - Building blockchain systems since 2014 [CONFIRM]
 - Written exit gate at the end of every phase
 - Security work in every phase, not only the audit
-- Mutual NDA before the first call [CONFIRM]
+- You own the code, keys and accounts
 
 > - **What it is:** the blockchain development process is the sequence of work that takes a product from an idea to contracts running on a live network: deciding whether to use a blockchain, designing the system, proving the risky parts, building and testing, auditing and launching, then operating and upgrading it.
 > - **Who it is for:** founders, product owners and enterprise teams planning a blockchain build, and teams that want to check a vendor's process against a clear model.
@@ -47,7 +47,7 @@ Published lifecycles range from four steps to more than ten, and most stop at de
 | Phase | Question it answers | Main outputs | Exit gate | Typical length |
 |---|---|---|---|---|
 | 1. Discovery and feasibility | Should this be on a blockchain at all? | Scope summary, risk list, recommendation | Business case accepted, or a decision not to build | 1–3 weeks |
-| 2. Architecture and threat model | How will it work and how could it fail? | Architecture decision records, threat model, key plan, estimate | Open design questions closed; fixed quote agreed | 2–8 weeks |
+| 2. Architecture and threat model | How will it work and how could it fail? | Architecture decision records, threat model, key plan, estimate | Open design questions closed; estimate agreed | 2–8 weeks |
 | 3. Proof of concept (optional) | Does the riskiest part work? | Testnet prototype, findings report | Riskiest assumption proven or the scope changed | 3–6 weeks |
 | 4. Build and test | Does the product behave correctly under attack and real use? | Contracts, apps, test suite in CI, testnet releases | Code frozen; invariant and fuzz suites pass | 2–6 months |
 | 5. Audit and launch | Is it safe to put real value in it? | Audit report, fixes reviewed, runbooks, staged launch | No open critical or high findings; keys and monitoring live | 3–10 weeks |
@@ -73,7 +73,7 @@ Most long-term risk is removed or locked in here. We choose the network, decide 
 
 **You receive:** architecture decision records, system diagrams, a threat model, a key and admin-role matrix, contract interface specifications, and a phased estimate.
 
-**Gate to phase 3 or 4:** no open design questions on custody, upgrades or data placement; the estimate is agreed as a fixed quote for the next phase.
+**Gate to phase 3 or 4:** no open design questions on custody, upgrades or data placement; the estimate for the next phase is agreed.
 
 Our [blockchain architecture design](/process/blockchain-architecture-design) guide covers this phase in full. For specific decisions, see [crypto wallet key management](/process/crypto-wallet-key-management), [blockchain consensus mechanisms](/process/blockchain-consensus-mechanisms), [blockchain oracle integration](/process/blockchain-oracle-integration) and [cross-chain bridge architecture](/process/cross-chain-bridge-architecture).
 
@@ -202,7 +202,7 @@ You do not need a specification. A first call goes further with:
 4. Constraints we must respect: chain, custody model, jurisdictions, compliance requirements.
 5. Your budget range, so we can say early what fits.
 
-We reply with the phases your project needs, a range for each, and a fixed quote for the first phase. To compare vendors first, read [how to choose a blockchain development company](/howto/how-to-choose-blockchain-development-company).
+We reply with the phases your project needs, a range for each, and an estimate for the first phase. To compare vendors first, read [how to choose a blockchain development company](/howto/how-to-choose-blockchain-development-company).
 
 ## Related Services and Guides
 
@@ -265,6 +265,6 @@ Yes. Many teams come to us with code already written. We start with an architect
 
 ## Discuss Your Project
 
-Tell us what you are building and where you are in the process. We will reply with the phases you need, a range for each, and a fixed quote for the first one.
+Tell us what you are building and where you are in the process. We will reply with the phases you need, a range for each, and an estimate for the first one.
 
 **[Book a Free Strategy Call](/contact)** · [Read the audit process guide](/process/smart-contract-audit-process)

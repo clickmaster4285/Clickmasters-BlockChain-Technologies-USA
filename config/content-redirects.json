@@ -43,6 +43,7 @@
     "/service/blockchain-development-real-estate": "/industries/blockchain-development-real-estate",
     "/service/hardware-wallet-dapp-integration": "/service/hardware-wallet-integration",
     "/service/healthcare-token-burn-mechanisms": "/service/token-burn-mechanisms",
-    "/service/hire-gamefi-developer": "/hire/hire-gamefi-developer"
+    "/service/hire-gamefi-developer": "/hire/hire-gamefi-developer",
+    "/howto/how-to-integrate-crypto-payment-gateway": "/howto/how-to-accept-crypto-payments"
   }
 }

@@ -18,7 +18,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 - Building blockchain systems since 2014 [CONFIRM]
 - State landlord-tenant rules mapped
 - No tenant data on-chain
-- Mutual NDA before the first call [CONFIRM]
+- You own the code, keys and accounts
 
 > - **What it is:** Blockchain development for proptech is the design and engineering of shared ledgers, smart contracts and integrations that record lease terms, rent and deposit events, tenant-consented rental history, property condition and building performance data, so that landlords, tenants, lenders, appraisers, insurers and regulators can each check the same record.
 > - **Who it is for:** multifamily and single-family rental operators, property management companies, proptech and rent payment platforms, commercial building owners facing performance standards, and the lenders, appraisers and insurers who rely on property data.
@@ -312,11 +312,11 @@ Yes, on this site. Real estate projects deal with buying, selling, financing and
 
 ## Discuss Your PropTech Blockchain Project
 
-Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Here is what happens next:
+Book a 30-minute call with a solution architect. Here is what happens next:
 
 1. We map your properties, units, parties, records and payment flows, and the landlord-tenant, screening, fair housing, payment, building performance and privacy rules that apply.
 2. We compare a ledger with your property management software and an audit log, and test the weakest point, usually state rules or data quality.
-3. You receive a fixed-scope proposal, or a written recommendation not to build.
+3. You receive a written scope and estimate, or a written recommendation not to build.
 
 **[Book a Free Strategy Call](/contact)** · [Request a proptech project assessment](/contact)
 

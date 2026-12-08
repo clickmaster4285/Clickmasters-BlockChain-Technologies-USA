@@ -10,8 +10,9 @@ import { ArrowRight, Check, X } from "lucide-react";
  * The ClickMasters rows slide in one after another when the section is seen.
  *
  * Claims here must match what the service pages already state (audit-ready
- * delivery, fuzz/invariant testing, NDA before the first meeting, fixed price
- * after discovery). Don't add unverifiable superlatives (e.g. "24/7", "10+").
+ * delivery, fuzz/invariant testing, written scope and estimate after
+ * discovery). Do not promise an NDA before the first meeting or a fixed
+ * price. Don't add unverifiable superlatives (e.g. "24/7", "10+").
  *
  * Note: white-alpha colours use bracket values (bg-white/[0.06]) on purpose;
  * app/styles.css force-overrides the short forms (bg-white/5, border-white/10).
@@ -48,13 +49,8 @@ const rows = [
     them: "Basic ERC-20 only",
   },
   {
-    criteria: "NDA",
-    us: "Signed before the first meeting",
-    them: "Rarely offered upfront",
-  },
-  {
     criteria: "Pricing",
-    us: "Fixed price after discovery",
+    us: "Written scope and estimate after discovery",
     them: "Hourly or undefined scope",
   },
 ];
@@ -256,7 +252,7 @@ export function Comparison() {
             />
           </Link>
           <p className="text-sm text-slate-400">
-            Free 30-minute strategy call. NDA before the first meeting.
+            Free 30-minute strategy call.
           </p>
         </div>
       </div>

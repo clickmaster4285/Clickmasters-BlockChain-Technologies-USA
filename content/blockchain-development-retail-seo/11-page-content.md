@@ -18,7 +18,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 - Building blockchain systems since 2014 [CONFIRM]
 - Physical tag security designed first
 - Customer data kept off-chain
-- Mutual NDA before the first call [CONFIRM]
+- You own the code, keys and accounts
 
 > - **What it is:** Blockchain development for retail is the design and engineering of shared ledgers, tokens and integrations that record a product's identity and ownership, run loyalty rewards as tokens, and accept crypto or stablecoin payments. The ledger is one layer: tags on the item, the store's systems and payment providers do most of the work.
 > - **Who it is for:** brand owners fighting counterfeits, retailers and grocers running loyalty or traceability programs, marketplaces and resale platforms that must verify items, and ecommerce teams adding stablecoin checkout.
@@ -304,11 +304,11 @@ Consumer-facing loyalty tokens, passports and stablecoin payments usually suit a
 
 ## Discuss Your Retail Blockchain Project
 
-Book a 30-minute call with a solution architect, with a mutual NDA signed before the call. Here is what happens next:
+Book a 30-minute call with a solution architect. Here is what happens next:
 
 1. We map your products, channels, tags, systems and payment flows, and the consumer, payment and privacy rules that apply.
 2. We compare a ledger with your current systems and a no-chain option, and test the weakest point, usually the tag or the customer sign-up.
-3. You receive a fixed-scope proposal, or a written recommendation not to build.
+3. You receive a written scope and estimate, or a written recommendation not to build.
 
 **[Book a Free Strategy Call](/contact)** · [Request a retail project assessment](/contact)
 
