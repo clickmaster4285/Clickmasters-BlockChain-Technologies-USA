@@ -2886,59 +2886,6 @@ const rawServices: RawService[] = [
   },
   {
     title:
-      "Biometric Wallet Authentication — Passkeys and Face ID Integration for Crypto Wallets",
-    slug: "biometric-wallet-authentication",
-    url: "/biometric-wallet-authentication/",
-    schema: ["Article", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/crypto-wallet-development/",
-      "/account-abstraction-erc4337-deep-dive/",
-      "/erc-4337-smart-account-development/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "Passkey-Based Wallet Architecture",
-        content:
-          "Biometric wallet authentication (Face ID, fingerprint, passkeys) eliminates seed phrase friction — the single biggest UX barrier to crypto adoption. Here is the implementation architecture.",
-      },
-      {
-        type: "code",
-        heading: "WebAuthn (Passkeys) Integration with Smart Contract Wallets",
-        language: "typescript",
-        content:
-          "// WebAuthn (Passkeys) integration with smart contract wallets\n// Combines: device biometric + smart contract account (ERC-4337)\n\nimport { startRegistration, startAuthentication } from '@simplewebauthn/browser';\n\nasync function createPasskeyWallet() {\n    // 1. Request registration options from your backend\n    const optionsResponse = await fetch('/api/passkey/register-options');\n    const options = await optionsResponse.json();\n  \n    // 2. Trigger native biometric prompt (Face ID, Touch ID, Windows Hello)\n    const attestation = await startRegistration(options);\n  \n    // 3. Send attestation to backend for verification\n    const verifyResponse = await fetch('/api/passkey/register-verify', {\n        method: 'POST',\n        body: JSON.stringify(attestation)\n    });\n  \n    const { publicKeyX, publicKeyY, credentialId } = await verifyResponse.json();\n  \n    // 4. Deploy smart account using the passkey's public key as the signer\n    const smartAccountAddress = await deploySmartAccount({\n        signerType: 'passkey',\n        publicKeyX,\n        publicKeyY,\n        credentialId\n    });\n  \n    return smartAccountAddress;\n}\n\nasync function signWithPasskey(challenge: string) {\n    const optionsResponse = await fetch(`/api/passkey/auth-options?challenge=${challenge}`);\n    const options = await optionsResponse.json();\n  \n    // Triggers Face ID / Touch ID prompt\n    const assertion = await startAuthentication(options);\n  \n    return assertion; // Contains the signature\n}",
-      },
-      {
-        type: "code",
-        heading: "On-Chain P256 Signature Verification (ERC-7212/RIP-7212)",
-        language: "solidity",
-        content:
-          '// Passkeys use P256 (secp256r1) curve — different from Ethereum\'s standard secp256k1\n// EIP-7212 precompile enables efficient on-chain P256 verification (available on most L2s)\n\ncontract PasskeyAccount is BaseAccount {\n  \n    uint256 public publicKeyX;\n    uint256 public publicKeyY;\n  \n    address constant P256_VERIFIER = 0x0000000000000000000000000000000000000100; // EIP-7212 precompile\n  \n    function _validateSignature(\n        UserOperation calldata userOp,\n        bytes32 userOpHash\n    ) internal view override returns (uint256 validationData) {\n      \n        // Decode P256 signature (r, s) from userOp.signature\n        (uint256 r, uint256 s) = abi.decode(userOp.signature, (uint256, uint256));\n      \n        // Call P256 verification precompile\n        (bool success, bytes memory result) = P256_VERIFIER.staticcall(\n            abi.encode(userOpHash, r, s, publicKeyX, publicKeyY)\n        );\n      \n        bool isValid = success && abi.decode(result, (bool));\n      \n        return isValid ? SIG_VALIDATION_SUCCESS : SIG_VALIDATION_FAILED;\n    }\n  \n    function initialize(uint256 _publicKeyX, uint256 _publicKeyY) external {\n        require(publicKeyX == 0, "Already initialized");\n        publicKeyX = _publicKeyX;\n        publicKeyY = _publicKeyY;\n    }\n}',
-      },
-      {
-        type: "code",
-        heading: "Multi-Device Passkey Sync",
-        language: "typescript",
-        content:
-          "// Passkeys sync across a user's devices via iCloud Keychain (Apple) \n// or Google Password Manager (Android/Chrome)\n// This provides built-in backup without seed phrases\n\n// Adding a second device to the same smart account\nasync function addDevicePasskey(existingAccountAddress: string) {\n    // 1. Create new passkey on new device\n    const newPasskey = await createPasskeyWallet();\n  \n    // 2. Add as additional signer to existing smart account\n    // (Requires approval from existing device — multi-factor for security)\n    const smartAccount = new ethers.Contract(existingAccountAddress, ACCOUNT_ABI, existingSigner);\n  \n    await smartAccount.addSigner(newPasskey.publicKeyX, newPasskey.publicKeyY);\n  \n    // Now both devices can sign transactions for the same account\n}",
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "What happens if a user loses all devices with their passkey?",
-        answer:
-          "This is the critical recovery question. Solutions: (1) iCloud Keychain / Google Password Manager backup means passkeys persist even after device loss (as long as the user can sign into their Apple/Google account on a new device), (2) Social recovery as a backup mechanism (guardians can recover the account if passkey access is fully lost), (3) Email-based recovery flow that re-establishes a new passkey after identity verification. Production wallets should implement at least one backup mechanism beyond the passkey itself.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
       "Crypto Exchange Development — Build a Regulated, High-Performance Trading Platform",
     slug: "crypto-exchange-development",
     url: "/crypto-exchange-development/",
