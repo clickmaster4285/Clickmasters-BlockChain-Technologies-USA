@@ -8,7 +8,7 @@
 |---|---|
 | Source | Legacy entry `slug: "blockchain-vs-traditional-database"` in `data/services.ts` (lines 3173–3216 on 8 Dec 2026), rendered by the generic service template. Not a registered content page |
 | Duplicate entries | One. `grep -c 'slug: "blockchain-vs-traditional-database"' data/services.ts` → 1. No diff needed |
-| Title | Override in `config/title-overrides-2026.ts` 495–496: "When to Use Blockchain Over a Database \| Clickmasters". Entry title: "Blockchain vs Traditional Database — When Blockchain Is the Right Choice" |
+| Title | Override in `config/title-overrides-2026.ts` 497–498: "When to Use Blockchain Over a Database \| Clickmasters". Entry title: "Blockchain vs Traditional Database — When Blockchain Is the Right Choice" |
 | Meta description | No entry in `config/description-overrides.ts`; excerpt-derived from the first section |
 | Canonical / robots | Self-canonical; indexable; in the services sitemap (not a key in `config/content-redirects.json`) |
 | Body | Three short text sections (~450 words): "Where Traditional Databases Win Decisively", "Where Blockchain Wins Decisively", "The Decision Checklist" (three yes/no questions). Plus the template's generic service blocks |
@@ -36,7 +36,7 @@ No NDA, fixed-price, award, client-name or 24/7 claims on the legacy page.
 
 | Legacy topic | Where it is already covered |
 |---|---|
-| Head term "blockchain vs traditional database"; "when to use blockchain over a database" | `/comparison/blockchain-vs-traditional-database` (title override "Blockchain vs Database: When Each Fits \| Clickmasters", `config/title-overrides-2026.ts` 128; description override `config/description-overrides.ts` 391; `lib/comparison-topics.ts` 102 lists it as the answer to "Blockchain or a regular database?") |
+| Head term "blockchain vs traditional database"; "when to use blockchain over a database" | `/comparison/blockchain-vs-traditional-database` (title override "Blockchain vs Database: When Each Fits \| Clickmasters", `config/title-overrides-2026.ts` 128; description override `config/description-overrides.ts` 393; `lib/comparison-topics.ts` 102 lists it as the answer to "Blockchain or a regular database?") |
 | Same decision as a longer guide | `/comparison/blockchain-vs-traditional-database-comprehensive` (title override 130) |
 | Software-lifecycle angle, GDPR, speed, fees | `/blogs/blockchain-vs-traditional-software-development` (registered; already links the comparison page at source line 129) |
 | "Should we use blockchain at all?" as a service | `/service/blockchain-consulting` |

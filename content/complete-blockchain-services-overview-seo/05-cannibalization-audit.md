@@ -29,7 +29,7 @@
 
 | # | Source | Line | Current (verbatim) | Replacement |
 |---|---|---|---|---|
-| 1 | `config/title-overrides-2026.ts` | 497–498 | `"/service/complete-blockchain-services-overview":` / `"Blockchain Services Overview \| Clickmasters",` | Delete both lines |
+| 1 | `config/title-overrides-2026.ts` | 499–500 | `"/service/complete-blockchain-services-overview":` / `"Blockchain Services Overview \| Clickmasters",` | Delete both lines |
 | 2 | `data/services.ts` entry | 5852–5954 | the page | Delete |
 | 3 | `/service` listing and related cards | generated from `data/services.ts` | card "Blockchain Consulting and Development — Complete Service Overview" | Disappears when the entry is removed |
 

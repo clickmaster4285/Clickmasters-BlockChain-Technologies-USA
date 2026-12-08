@@ -48,7 +48,7 @@ Grep scope: `app`, `components`, `lib`, `config`, `data` (excluding and then sep
 
 The target (`/service`) does not link this URL except through the generated card, which goes with the entry.
 
-**Title / description overrides:** title override to delete, `config/title-overrides-2026.ts` 497–498:
+**Title / description overrides:** title override to delete, `config/title-overrides-2026.ts` 499–500:
 
 ```
   "/service/complete-blockchain-services-overview":

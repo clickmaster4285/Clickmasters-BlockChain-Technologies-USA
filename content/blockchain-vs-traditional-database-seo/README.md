@@ -56,14 +56,14 @@ Grep scope: `app`, `components`, `lib`, `config`, `data` (excluding generated `d
 
 Full sentences for each row are in file 05 §3. The target page does not link this URL, so there is no self-link to remove. Nothing in `app`, `components`, `lib`, `middleware.ts` or `content/gsc-keywords` links it.
 
-**Title / description overrides:** title override to delete, `config/title-overrides-2026.ts` 495–496:
+**Title / description overrides:** title override to delete, `config/title-overrides-2026.ts` 497–498:
 
 ```
   "/service/blockchain-vs-traditional-database":
     "When to Use Blockchain Over a Database | Clickmasters",
 ```
 
-No description override for the source. The target keeps its own: title "Blockchain vs Database: When Each Fits | Clickmasters" (`config/title-overrides-2026.ts` 128–129) and description (`config/description-overrides.ts` 391–392).
+No description override for the source. The target keeps its own: title "Blockchain vs Database: When Each Fits | Clickmasters" (`config/title-overrides-2026.ts` 128–129) and description (`config/description-overrides.ts` 393–394).
 
 ## Owner notes
 

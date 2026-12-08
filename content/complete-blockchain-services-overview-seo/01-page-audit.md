@@ -8,7 +8,7 @@
 |---|---|
 | Source | Legacy entry `slug: "complete-blockchain-services-overview"` in `data/services.ts` (5852–5954 on 8 Dec 2026), rendered by the generic service template. Not a registered content page |
 | Duplicate entries | One (`grep -c` → 1). No diff needed |
-| Title | Override `config/title-overrides-2026.ts` 497–498: "Blockchain Services Overview \| Clickmasters". Entry title "Blockchain Consulting and Development — Complete Service Overview" |
+| Title | Override `config/title-overrides-2026.ts` 499–500: "Blockchain Services Overview \| Clickmasters". Entry title "Blockchain Consulting and Development — Complete Service Overview" |
 | Meta description | No `config/description-overrides.ts` entry; the entry carries its own `description:` field ("An overview of our blockchain services: development, smart contracts, DeFi, NFTs, wallets, exchanges, tokenization, enterprise and consulting.") |
 | Canonical / robots | Self-canonical; indexable; in the services sitemap |
 | Body | Six short sections with bullets (~650 words): engineering; DeFi, exchanges and payments; NFTs, GameFi and wallets; enterprise, tokenization and consulting; how engagements run; choosing a service or not using blockchain |
