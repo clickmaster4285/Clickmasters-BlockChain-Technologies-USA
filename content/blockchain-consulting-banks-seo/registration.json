@@ -1,0 +1,46 @@
+{
+  "key": "blockchain-consulting-banks",
+  "source": "blockchain-consulting-banks-seo/11-page-content.md",
+  "h1": "Blockchain Consulting for Banks: Digital Asset Strategy, Permissions and Vendor Choice",
+  "path": "/service/blockchain-consulting-banks",
+  "navLabel": "Blockchain Consulting for Banks",
+  "kicker": "Banking",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Blockchain Consulting for Banks",
+    "description": "Blockchain consulting for banks and credit unions: digital asset strategy, OCC and GENIUS Act readiness, custody, tokenized deposits and vendor diligence."
+  },
+  "seoTitleWithSuffix": "Blockchain Consulting for Banks | Clickmasters",
+  "imageDir": "blockchain-consulting-banks",
+  "og": "og-blockchain-consulting-banks.webp",
+  "hero": {
+    "file": "blockchain-consulting-banks-hub.webp",
+    "alt": "Blockchain consulting for banks and credit unions: a permission map by charter and regulator, a use case and business case, the choice between a tokenized deposit, a stablecoin subsidiary or a partner, a custody and key management model, network choice, vendor due diligence and a controls pack for the board and examiners, before any build"
+  },
+  "images": [
+    {
+      "heading": "What Changed for Banks in 2025 and 2026",
+      "file": "bank-digital-asset-rules-2025-2026.webp",
+      "alt": "US bank digital asset rule changes in 2025 and 2026: OCC Interpretive Letter 1183 removed the non-objection step on 7 March 2025; FDIC FIL-7-2025 removed prior approval on 28 March 2025; the Federal Reserve withdrew its crypto notice letters on 24 April 2025; the agencies issued a joint statement on crypto safekeeping on 14 July 2025; the GENIUS Act became law on 18 July 2025; the Fed sunset its novel activities program on 15 August 2025; OCC letters 1186 and 1188 covered network fees and riskless principal trades in November and December 2025; the FDIC proposed GENIUS standards with a technology-neutral deposit definition on 7 April 2026; the agencies proposed new third-party risk guidance on 11 September 2026; the OCC issued its final GENIUS rule on 21 October 2026; the Act takes effect on 18 January 2027"
+    },
+    {
+      "heading": "Choose the Instrument: Tokenized Deposit, Stablecoin Subsidiary or Partner",
+      "file": "tokenized-deposit-vs-stablecoin-subsidiary-vs-partner.webp",
+      "alt": "Four options for a bank's on-chain dollar: a tokenized deposit stays an insured deposit on the bank's balance sheet, can pay interest and usually moves only among the bank's customers or network; a payment stablecoin needs an approved subsidiary, one-for-one reserves, redemption and AML programs, pays no yield and its reserves get no pass-through insurance; a partner's stablecoin or custody is the fastest route, with vendor risk instead of build risk; waiting keeps a permission map and vendor shortlist current until demand is clear"
+    },
+    {
+      "heading": "How an Engagement Works",
+      "file": "bank-blockchain-consulting-engagement-steps.webp",
+      "alt": "Six steps of a bank blockchain consulting engagement: discovery and a permission map reviewed by counsel; a use case and instrument decision; architecture and a scored vendor shortlist; controls and documentation including key management runbooks, BSA/AML touchpoints and a board paper; a bounded pilot with launch limits and an independent audit of a frozen commit; then handover to the bank's team or a build, with the bank owning every deliverable, key and account"
+    }
+  ]
+}

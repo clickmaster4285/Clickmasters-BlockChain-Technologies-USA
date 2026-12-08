@@ -250,7 +250,6 @@ Running costs are separate: hosting, identity verification and screening fees, p
 - [Smart contract development](/service/smart-contract-development) for payout and registry contracts.
 - [Crypto wallet development](/service/crypto-wallet-development) for worker and contractor wallets.
 - [Illustrative cross-border payment case study](/case-studies/case-study-cross-border-payment-blockchain): an example scenario, not a verified client result.
-- [HR blockchain services overview](/service/blockchain-development-hr) for a short summary of the same services.
 - [All industries we serve](/industries).
 
 ## Frequently Asked Questions

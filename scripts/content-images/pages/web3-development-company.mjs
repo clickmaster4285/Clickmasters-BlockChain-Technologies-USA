@@ -430,7 +430,7 @@ export default {
         const steps = [
           ["Discovery & requirements", "Requirements summary, open questions and risks"],
           ["Feasibility & chain selection", "Chain recommendation and a go/no-go view"],
-          ["Architecture & UX design", "Architecture doc, threat model, UX flows, fixed-price scope"],
+          ["Architecture & UX design", "Architecture doc, threat model, UX flows, scope and estimate"],
           ["Contract & app development", "Short iterations, tests with the code, testnet builds"],
           ["Integration", "Wallets, oracles, storage, payments and your existing systems"],
           ["Testing & security review", "Fuzz and invariant tests, testnet rehearsal, audit prep"],

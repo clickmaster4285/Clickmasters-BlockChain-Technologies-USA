@@ -413,7 +413,7 @@ After discovery, you receive a written scope and estimate for the agreed work. F
 
 **[CONFIRM: add verifiable proof here if available — named DApp case studies, client testimonials, third-party review profiles or partner program memberships. Do not publish unverified figures.]**
 
-Need extra engineering capacity on an existing team? You can also [hire a Web3 full-stack developer](/service/hire-web3-full-stack-developer).
+Need extra engineering capacity on an existing team? You can also [hire Web3 full-stack developers](/hire/hire-web3-developer).
 
 ---
 

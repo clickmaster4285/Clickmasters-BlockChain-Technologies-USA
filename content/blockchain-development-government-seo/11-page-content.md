@@ -87,7 +87,7 @@ Agencies can anchor a fingerprint of a record, such as a permit, inspection, mee
 
 ### Procurement audit trails
 
-Bids received, opening times, evaluator scores and award decisions can be recorded as signed fingerprints when they happen, kept confidential before award and checkable by auditors and protest reviewers. After award, the agency can publish the records the law allows and let anyone confirm they match what was recorded at the time. Our [government procurement blockchain service](/service/blockchain-government-solutions) covers this in more detail, and our [illustrative procurement case study](/case-studies/case-study-blockchain-government-procurement) shows an example scenario, not a verified result.
+Bids received, opening times, evaluator scores and award decisions can be recorded as signed fingerprints when they happen, kept confidential before award and checkable by auditors and protest reviewers. After award, the agency can publish the records the law allows and let anyone confirm they match what was recorded at the time. The step-by-step flow below shows how this works, and our [illustrative procurement case study](/case-studies/case-study-blockchain-government-procurement) shows an example scenario, not a verified result.
 
 ### Benefits eligibility and payment integrity
 
@@ -250,12 +250,10 @@ Running costs are separate: authorized hosting, node operation, key management, 
 - [Blockchain development for real estate](/industries/blockchain-development-real-estate) for deeds, title records and recording.
 - [Blockchain development for education](/industries/blockchain-development-education) for academic credentials.
 - [Blockchain customer identity management](/comparison/blockchain-customer-identity-management) for verifiable credential and identity patterns.
-- [Government procurement blockchain](/service/blockchain-government-solutions) for procurement audit trails.
 - [Blockchain architecture design](/process/blockchain-architecture-design) for platform and governance choices.
 - [Crypto wallet key management](/process/crypto-wallet-key-management) for signing key custody.
 - [Blockchain in government: 2025 roundup](/listicles/blockchain-news-government-2025) for recent public-sector programs.
 - [Blockchain for government use cases](/comparison/blockchain-government-solutions) for a short list of use cases.
-- [Government blockchain services overview](/service/blockchain-development-government) for a short summary of the same services.
 - [All industries we serve](/industries).
 
 ## Frequently Asked Questions

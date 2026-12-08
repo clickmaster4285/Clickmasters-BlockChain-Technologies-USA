@@ -290,7 +290,7 @@ export default {
               [
                 { kicker: "WEEKS 1–2", title: "Size up", sub: "Fit and Cost Review, with a no-build option" },
                 { kicker: "4–12 WEEKS", title: "Test off the shelf", sub: "Processor or hosted tool, measured", accent: true },
-                { kicker: "1–2 WEEKS", title: "Architect", sub: "Smallest build, fixed quote" },
+                { kicker: "1–2 WEEKS", title: "Architect", sub: "Smallest build, estimate" },
                 { kicker: "4–12 WEEKS", title: "Release", sub: "Build, review, small launch" },
                 { kicker: "ONGOING", title: "Track", sub: "Use, fees, keys, rule changes" },
               ],

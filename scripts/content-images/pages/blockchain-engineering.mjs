@@ -200,7 +200,7 @@ export default {
             timeline(
               [
                 { kicker: "1–3 WEEKS", title: "Scope", sub: "Need a chain at all? Which kind?" },
-                { kicker: "2–8 WEEKS", title: "Threat model", sub: "Architecture, keys, fixed quote" },
+                { kicker: "2–8 WEEKS", title: "Threat model", sub: "Architecture, keys, estimate" },
                 { kicker: "3–6 WEEKS", title: "Risk proof", sub: "Optional testnet prototype" },
                 { kicker: "2–6 MONTHS", title: "Assemble", sub: "Build with fuzz and invariant tests", accent: true },
                 { kicker: "3–10 WEEKS", title: "Audit + launch", sub: "Independent audit, caps, runbooks" },

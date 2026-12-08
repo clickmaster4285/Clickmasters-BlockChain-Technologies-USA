@@ -271,7 +271,7 @@ We build oracle integrations on the networks where ClickMasters already delivers
 **Data:** Weather readings, flight status, seismic data, or claim evidence.
 **How it works:** Request-response workflows against trusted APIs for objective triggers, or optimistic oracles for claims that need judgement.
 **Contract action:** Pays out automatically when a defined trigger is met.
-**Limits:** Payouts are only as good as the data source and how the trigger is defined. Basis risk (the trigger fires but the actual loss differs) remains. See [blockchain insurance solutions](/service/blockchain-insurance-solutions).
+**Limits:** Payouts are only as good as the data source and how the trigger is defined. Basis risk (the trigger fires but the actual loss differs) remains. See [blockchain development for insurance](/industries/blockchain-development-insurance).
 
 ### Real-world asset tokenization
 **Problem:** Tokenised funds, bonds and property need on-chain values that reflect off-chain reality.

@@ -252,7 +252,6 @@ Running costs are separate: hosting and monitoring, network fees, media storage,
 - [Crypto wallet development](/service/crypto-wallet-development) for fan and payee wallets.
 - [Blockchain development for gaming](/industries/blockchain-development-gaming) for in-game assets.
 - [Blockchain for media rights and royalties](/comparison/blockchain-media-entertainment) for a short comparison of music and film use cases.
-- [Media blockchain services overview](/service/blockchain-development-media) for a short summary of the same services.
 - [All industries we serve](/industries).
 
 ## Frequently Asked Questions

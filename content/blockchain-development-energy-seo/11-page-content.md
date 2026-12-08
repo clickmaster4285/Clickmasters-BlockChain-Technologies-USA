@@ -267,8 +267,6 @@ The live version of this page described a carbon credit marketplace case study w
 
 ## Related Services for Energy Companies
 
-- [Blockchain for energy service](/service/blockchain-development-energy): REC, carbon and grid modules as a service engagement.
-- [Blockchain development for energy companies](/service/blockchain-energy-solutions): REC and microgrid contract patterns for utilities and developers.
 - [Commodity tokenization](/service/commodity-tokenization): carbon credits, RECs and physical commodities with custody and reserves.
 - [Asset tokenization platform](/service/asset-tokenization-platform): issuance, investor onboarding and transfer controls.
 - [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions): permissioned networks for utilities and consortia.

@@ -258,7 +258,6 @@ Running costs are separate: node hosting and monitoring, oracle and data fees, n
 - [Commodity tokenization](/service/commodity-tokenization) for custody-backed commodity tokens.
 - [Smart contract development](/service/smart-contract-development) for payment release and payout logic.
 - [Illustrative coffee traceability case study](/case-studies/case-study-supply-chain-transparency-coffee): an example scenario, not a verified client result.
-- [Agriculture blockchain services overview](/service/blockchain-development-agriculture) for a short summary of the same services.
 - [All industries we serve](/industries).
 
 ## Frequently Asked Questions

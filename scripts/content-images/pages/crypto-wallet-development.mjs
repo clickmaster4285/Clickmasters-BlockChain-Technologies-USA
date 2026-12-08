@@ -861,7 +861,7 @@ export default {
       svg: () => {
         let body = "";
         const st = [
-          ["Discovery and requirements", "Requirements, risk register, fixed-price scope"],
+          ["Discovery and requirements", "Requirements, risk register, scope and estimate"],
           ["Custody model and architecture", "Architecture decision record, key-management design"],
           ["Security and threat modeling", "Threat model, security requirements, recovery design"],
           ["Blockchain and network selection", "Network matrix: paths, fee models, confirmations"],

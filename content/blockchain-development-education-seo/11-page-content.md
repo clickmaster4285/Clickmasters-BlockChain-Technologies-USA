@@ -246,7 +246,6 @@ Running costs are separate: hosting and monitoring, key management services, any
 - [Crypto wallet development](/service/crypto-wallet-development) for learner wallet apps.
 - [Blockchain architecture design](/process/blockchain-architecture-design) for platform and governance choices.
 - [Blockchain development for healthcare](/industries/blockchain-development-healthcare) for provider credentialing and clinical records.
-- [Education blockchain services overview](/service/blockchain-development-education) for a short summary of the same services.
 - [All industries we serve](/industries).
 
 ## Frequently Asked Questions

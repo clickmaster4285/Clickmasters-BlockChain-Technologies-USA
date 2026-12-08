@@ -594,7 +594,7 @@ export default {
         const steps = [
           [
             "Discovery & architecture",
-            "1–2 weeks: architecture doc, wallet model, fixed-price scope",
+            "1–2 weeks: architecture doc, wallet model, scope and estimate",
           ],
           [
             "UX & interface design",

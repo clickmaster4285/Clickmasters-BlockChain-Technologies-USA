@@ -416,6 +416,8 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "GameFi Development Company and Services | Clickmasters",
   "/service/crypto-payment-gateway-development":
     "Crypto Payment Gateway Development | Clickmasters",
+  "/service/blockchain-consulting-banks":
+    "Blockchain Consulting for Banks | Clickmasters",
   "/service/blockchain-development-startups":
     "Blockchain Development for Startups | Clickmasters",
   "/service/blockchain-data-marketplace-platform":
@@ -458,20 +460,10 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Blockchain Development in West Palm Beach | Clickmasters",
   "/service/blockchain-development-company-winston-salem":
     "Blockchain Development in Winston-Salem | Clickmasters",
-  "/service/blockchain-development-energy":
-    "Energy Blockchain: RECs & Carbon Credits | Clickmasters",
-  "/service/blockchain-development-hr":
-    "Blockchain for HR: Credentials & Payroll | Clickmasters",
-  "/service/blockchain-development-media":
-    "Blockchain for Media: Royalties & IP | Clickmasters",
   "/service/blockchain-development-publishing-ebooks":
     "Blockchain for Publishing and eBooks | Clickmasters",
   "/service/blockchain-development-real-estate-agents":
-    "Blockchain for Real Estate Agents | Clickmasters",
-  "/service/blockchain-development-retail":
-    "Blockchain for Retail: Loyalty & Payments | Clickmasters",
-  "/service/blockchain-for-small-business":
-    "Small Business Blockchain Use Cases | Clickmasters",
+    "Blockchain for Real Estate Agents & Brokers | Clickmasters",
   "/service/blockchain-private-equity-venture-capital":
     "Blockchain for Private Equity & VC | Clickmasters",
   "/service/blockchain-regenerative-agriculture":

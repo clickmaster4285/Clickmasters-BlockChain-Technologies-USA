@@ -87,6 +87,8 @@ import tokenBurnMechanisms from "./token-burn-mechanisms.json";
 import healthcareDataExchangeBlockchain from "./healthcare-data-exchange-blockchain.json";
 import gamefiDevelopmentCompany from "./gamefi-development-company.json";
 import cryptoPaymentGatewayDevelopment from "./crypto-payment-gateway-development.json";
+import blockchainConsultingBanks from "./blockchain-consulting-banks.json";
+import blockchainDevelopmentRealEstateAgents from "./blockchain-development-real-estate-agents.json";
 import smartContractSecurityChecklist from "./smart-contract-security-checklist.json";
 import blogWhatIsBlockchainDevelopment from "./blog-what-is-blockchain-development.json";
 import blogHowToChooseTheRightBlockchain from "./blog-how-to-choose-the-right-blockchain.json";
@@ -226,6 +228,8 @@ const pages = [
   healthcareDataExchangeBlockchain,
   gamefiDevelopmentCompany,
   cryptoPaymentGatewayDevelopment,
+  blockchainConsultingBanks,
+  blockchainDevelopmentRealEstateAgents,
   smartContractSecurityChecklist,
   blogWhatIsBlockchainDevelopment,
   blogHowToChooseTheRightBlockchain,

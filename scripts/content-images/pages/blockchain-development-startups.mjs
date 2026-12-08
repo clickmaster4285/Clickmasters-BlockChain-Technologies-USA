@@ -375,7 +375,7 @@ export default {
             timeline(
               [
                 { kicker: "WEEK 1", title: "Problem fit", sub: "Thesis, on-chain scope or no-build" },
-                { kicker: "1–2 WEEKS", title: "Rules and risks", sub: "Chain, keys, threats, fixed quote" },
+                { kicker: "1–2 WEEKS", title: "Rules and risks", sub: "Chain, keys, threats, estimate" },
                 { kicker: "8–14 WEEKS", title: "On-chain MVP", sub: "Testnet product, usage data", accent: true },
                 { kicker: "3–8 WEEKS", title: "Verify", sub: "Independent audit, runbook" },
                 { kicker: "ONGOING", title: "Expand", sub: "Guarded mainnet, monitoring" },

@@ -319,6 +319,10 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "GameFi development company building game economies, NFT item and token contracts, embedded player wallets and store-ready builds, audited before launch.",
   "/service/crypto-payment-gateway-development":
     "Crypto payment gateway development for US merchants and platforms: stablecoin checkout, confirmation rules, refunds, fiat settlement and reconciliation.",
+  "/service/blockchain-consulting-banks":
+    "Blockchain consulting for banks and credit unions: digital asset strategy, OCC and GENIUS Act readiness, custody, tokenized deposits and vendor diligence.",
+  "/service/blockchain-development-real-estate-agents":
+    "Blockchain for real estate agents and brokerages: earnest money records, signed wire instructions, agreement trails and commission splits under state law.",
 
   /* Smart contract audit cluster (distinct intents) ------------------- */
   "/tools/smart-contract-security-checklist":

@@ -44,6 +44,20 @@
     "/service/hardware-wallet-dapp-integration": "/service/hardware-wallet-integration",
     "/service/healthcare-token-burn-mechanisms": "/service/token-burn-mechanisms",
     "/service/hire-gamefi-developer": "/hire/hire-gamefi-developer",
-    "/howto/how-to-integrate-crypto-payment-gateway": "/howto/how-to-accept-crypto-payments"
+    "/howto/how-to-integrate-crypto-payment-gateway": "/howto/how-to-accept-crypto-payments",
+    "/service/blockchain-development-media": "/industries/blockchain-development-media",
+    "/service/blockchain-development-energy": "/industries/blockchain-development-energy",
+    "/service/blockchain-development-government": "/industries/blockchain-development-government",
+    "/service/blockchain-development-agriculture": "/industries/blockchain-development-agriculture",
+    "/service/blockchain-development-education": "/industries/blockchain-development-education",
+    "/service/blockchain-development-insurance": "/industries/blockchain-development-insurance",
+    "/service/blockchain-development-retail": "/industries/blockchain-development-retail",
+    "/service/blockchain-development-hr": "/industries/blockchain-development-hr",
+    "/service/blockchain-development-legal": "/industries/blockchain-development-legal",
+    "/service/blockchain-for-small-business": "/industries/blockchain-for-small-business",
+    "/service/blockchain-insurance-solutions": "C:/Program Files/Git/industries/blockchain-development-insurance",
+    "/service/hire-web3-full-stack-developer": "C:/Program Files/Git/hire/hire-web3-developer",
+    "/service/blockchain-government-solutions": "/industries/blockchain-development-government",
+    "/service/blockchain-energy-solutions": "/industries/blockchain-development-energy"
   }
 }

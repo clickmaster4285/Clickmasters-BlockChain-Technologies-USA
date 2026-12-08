@@ -1,0 +1,46 @@
+{
+  "key": "blockchain-development-real-estate-agents",
+  "source": "blockchain-development-real-estate-agents-seo/11-page-content.md",
+  "h1": "Blockchain for Real Estate Agents and Brokerages: Earnest Money, Wire Safety and Deal Records",
+  "path": "/service/blockchain-development-real-estate-agents",
+  "navLabel": "Blockchain for Real Estate Agents",
+  "kicker": "Real Estate Brokerages",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Blockchain for Real Estate Agents & Brokers",
+    "description": "Blockchain for real estate agents and brokerages: earnest money records, signed wire instructions, agreement trails and commission splits under state law."
+  },
+  "seoTitleWithSuffix": "Blockchain for Real Estate Agents & Brokers | Clickmasters",
+  "imageDir": "blockchain-development-real-estate-agents",
+  "og": "og-blockchain-development-real-estate-agents.webp",
+  "hero": {
+    "file": "blockchain-for-real-estate-agents-hub.webp",
+    "alt": "Blockchain for real estate agents and brokerages: one tamper-evident record shared by the listing brokerage, the buyer's brokerage, the title or escrow holder and the client, covering wire instructions signed by the title company, earnest money receipt and deposit times, signed buyer and listing agreement versions, deal milestones and commission disbursements, while the funds stay in trust or escrow accounts and the listing stays in the MLS"
+  },
+  "images": [
+    {
+      "heading": "Brokerage Rules That Shape the Design",
+      "file": "brokerage-rules-2024-2026.webp",
+      "alt": "US rules that shape brokerage software, 2024 to 2026: NAR settlement practice changes on 17 August 2024 requiring written buyer agreements before touring and removing compensation offers from the MLS; final court approval on 26 November 2024; NAR's Multiple Listing Options for Sellers policy effective 25 March 2025; the GENIUS Act signed on 18 July 2025 and effective 18 January 2027; FinCEN's residential real estate rule vacated on 19 March 2026 and under appeal; the FBI counting 24,768 business email compromise complaints and about 3.05 billion dollars in losses in 2025; a 2,000 dollar Form 1099-NEC threshold for tax years after 2025; and ALTA Best Practices 5.0 proposed on 14 July 2026, with version 4.2 still published"
+    },
+    {
+      "heading": "Earnest Money: What a Smart Contract Can and Cannot Do",
+      "file": "earnest-money-smart-contract-can-cannot.webp",
+      "alt": "Earnest money on a ledger: the deposit is received by the agent, delivered to the broker and placed in a trust or escrow account within the state deadline, such as three business days in California and the end of the third business day in Florida, while the ledger records each timestamp, the holder's signed receipt and the parties' release signatures; the funds themselves stay with the broker, title company, escrow holder or attorney, and disputes follow state procedures and the purchase contract"
+    },
+    {
+      "heading": "Wire Fraud: Signed Payment Instructions",
+      "file": "signed-wire-instructions-flow.webp",
+      "alt": "Signed payment instructions in four steps: the title or escrow holder publishes instructions signed with its registered key; the buyer's agent and client see a verified status in their portal instead of instructions in an email; any change to the account needs a new signature from the same key and is visible to every party; the client still calls the title company on an independently obtained number before sending money"
+    }
+  ]
+}

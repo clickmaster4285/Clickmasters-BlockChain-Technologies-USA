@@ -284,7 +284,7 @@ The strongest use cases share a pattern: several organizations, a shared process
 
 **The challenge:** procurement, grants and registries must be transparent and auditable across agencies and contractors, yet records are siloed and hard to verify independently.
 **How blockchain helps:** a permissioned ledger shared by agencies and approved suppliers creates a tamper-evident record of bids, awards and payments that auditors can check.
-**Limitations:** public-sector projects must meet procurement, security authorization and data-residency requirements that vary by jurisdiction and add time to delivery. See [blockchain for government procurement](/service/blockchain-government-solutions).
+**Limitations:** public-sector projects must meet procurement, security authorization and data-residency requirements that vary by jurisdiction and add time to delivery. See [blockchain for government](/industries/blockchain-development-government).
 
 ### Retail and Product Authentication
 

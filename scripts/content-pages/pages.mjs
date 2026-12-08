@@ -890,13 +890,13 @@ export const PAGES = [
     ],
     meta: {
       title: "Hire Blockchain Developers & Dedicated Teams",
-      description: "Hire blockchain developers through a dedicated team or a fixed-scope project. See the roles we cover, how engagements work and what to send to get started."
+      description: "Hire blockchain developers through a dedicated team or a scoped project. See the roles we cover, how engagements work and what to send to get started."
     },
     imageDir: "hire-blockchain-developers",
     og: "og-hire-blockchain-developers.webp",
     hero: {
       file: "hire-blockchain-developers-engagement-models.webp",
-      alt: "Three ways to hire blockchain developers through ClickMasters: dedicated developer, dedicated team, fixed-scope project"
+      alt: "Three ways to hire blockchain developers through ClickMasters: dedicated developer, dedicated team, scoped project"
     },
     slots: {
       library: "Existing library grid"
@@ -1507,7 +1507,7 @@ export const PAGES = [
       {
         heading: "US Regulatory and Compliance Requirements",
         file: "real-estate-blockchain-us-rules-by-date.webp",
-        alt: "US rules affecting real estate blockchain projects by date: Wyoming DAO LLC law in 2021, SEC 506(c) verification relief and the GENIUS Act in 2025, the DTC tokenization no-action letter in December 2025, the SEC staff statement on tokenized securities in January 2026, the FinCEN residential real estate rule vacated in March 2026, and ALTA Best Practices 5.0 in October 2026",
+        alt: "US rules affecting real estate blockchain projects by date: Wyoming DAO LLC law in 2021, SEC 506(c) verification relief and the GENIUS Act in 2025, the DTC tokenization no-action letter in December 2025, the SEC staff statement on tokenized securities in January 2026, the FinCEN residential real estate rule vacated in March 2026, and ALTA's draft Best Practices 5.0 in July 2026",
       },
       {
         heading: "The DEED Delivery Method",
@@ -2427,12 +2427,12 @@ export const PAGES = [
       {
         heading: "The Six Phases at a Glance",
         file: "blockchain-development-phase-exit-gates.webp",
-        alt: "Exit gates between blockchain development phases: business case accepted before architecture; design questions closed and a fixed quote before build; code frozen with passing invariant and fuzz suites before audit; no open critical or high findings, keys in a multisig and monitoring live before mainnet",
+        alt: "Exit gates between blockchain development phases: business case accepted before architecture; design questions closed and a written scope and estimate before build; code frozen with passing invariant and fuzz suites before audit; no open critical or high findings, keys in a multisig and monitoring live before mainnet",
       },
       {
         heading: "2. Architecture and Threat Model",
         file: "blockchain-architecture-phase-deliverables.webp",
-        alt: "Architecture phase deliverables: architecture decision records for network, data placement and contracts; a threat model with trust boundaries; a key and admin-role matrix; contract interface specifications; a phased estimate and fixed quote",
+        alt: "Architecture phase deliverables: architecture decision records for network, data placement and contracts; a threat model with trust boundaries; a key and admin-role matrix; contract interface specifications; a written scope and an estimate per phase",
       },
       {
         heading: "4. Build and Test",
@@ -2571,12 +2571,12 @@ export const PAGES = [
       {
         heading: "What Every Engagement Includes",
         file: "blockchain-engagement-phases-scoping-to-launch.webp",
-        alt: "How a blockchain engagement runs: a 2–3 week scoping sprint ends in a fixed quote, the build runs in sprints with weekly testnet demos, contracts that hold value go to an independent audit, then a staged mainnet launch and ongoing support",
+        alt: "How a blockchain engagement runs: a 2–3 week scoping sprint ends in a written scope and estimate, the build runs in sprints with weekly testnet demos, contracts that hold value go to an independent audit, then a staged mainnet launch and ongoing support",
       },
       {
         heading: "How Engagements Are Structured",
         file: "blockchain-engagement-models-fixed-team-retainer.webp",
-        alt: "Three blockchain engagement models: fixed-scope phases with a fixed quote per phase when the scope can be written down; a dedicated team on a monthly fee for products that keep changing; a retainer for operations, upgrades and monitoring after launch",
+        alt: "Three blockchain engagement models: a phased build with an estimate per phase when the scope can be written down; a dedicated team on a monthly fee for products that keep changing; a retainer for operations, upgrades and monitoring after launch",
       },
       {
         heading: "What Changes the Budget",
@@ -4664,6 +4664,86 @@ export const PAGES = [
         heading: "What Changed in 2025 and 2026",
         file: "crypto-payments-changes-2025-2026.webp",
         alt: "Crypto payment changes in 2025 and 2026: Stripe completed the Bridge acquisition on 4 February 2025; Coinbase launched x402 on 6 May 2025; Shopify announced USDC on Base on 12 June 2025; the GENIUS Act became law on 18 July 2025; Visa launched US USDC settlement on 16 December 2025; Coinbase Commerce's self-managed product ended on 31 March 2026; Mastercard announced stablecoin settlement on 3 June 2026; California DFAL licensing began on 1 July 2026; the OCC issued its GENIUS Act final rule on 21 October 2026; FinCEN kept the Travel Rule threshold at 3,000 dollars on 9 November 2026; the GENIUS Act takes effect on 18 January 2027",
+      },
+    ],
+  },
+  {
+    key: "blockchain-consulting-banks",
+    source: "blockchain-consulting-banks-seo/11-page-content.md",
+    h1: "Blockchain Consulting for Banks: Digital Asset Strategy, Permissions and Vendor Choice",
+    path: "/service/blockchain-consulting-banks",
+    navLabel: "Blockchain Consulting for Banks",
+    kicker: "Banking",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Blockchain Consulting for Banks",
+      description:
+        "Blockchain consulting for banks and credit unions: digital asset strategy, OCC and GENIUS Act readiness, custody, tokenized deposits and vendor diligence.",
+    },
+    imageDir: "blockchain-consulting-banks",
+    og: "og-blockchain-consulting-banks.webp",
+    hero: {
+      file: "blockchain-consulting-banks-hub.webp",
+      alt: "Blockchain consulting for banks and credit unions: a permission map by charter and regulator, a use case and business case, the choice between a tokenized deposit, a stablecoin subsidiary or a partner, a custody and key management model, network choice, vendor due diligence and a controls pack for the board and examiners, before any build",
+    },
+    images: [
+      {
+        heading: "What Changed for Banks in 2025 and 2026",
+        file: "bank-digital-asset-rules-2025-2026.webp",
+        alt: "US bank digital asset rule changes in 2025 and 2026: OCC Interpretive Letter 1183 removed the non-objection step on 7 March 2025; FDIC FIL-7-2025 removed prior approval on 28 March 2025; the Federal Reserve withdrew its crypto notice letters on 24 April 2025; the agencies issued a joint statement on crypto safekeeping on 14 July 2025; the GENIUS Act became law on 18 July 2025; the Fed sunset its novel activities program on 15 August 2025; OCC letters 1186 and 1188 covered network fees and riskless principal trades in November and December 2025; the FDIC proposed GENIUS standards with a technology-neutral deposit definition on 7 April 2026; the agencies proposed new third-party risk guidance on 11 September 2026; the OCC issued its final GENIUS rule on 21 October 2026; the Act takes effect on 18 January 2027",
+      },
+      {
+        heading: "Choose the Instrument: Tokenized Deposit, Stablecoin Subsidiary or Partner",
+        file: "tokenized-deposit-vs-stablecoin-subsidiary-vs-partner.webp",
+        alt: "Four options for a bank's on-chain dollar: a tokenized deposit stays an insured deposit on the bank's balance sheet, can pay interest and usually moves only among the bank's customers or network; a payment stablecoin needs an approved subsidiary, one-for-one reserves, redemption and AML programs, pays no yield and its reserves get no pass-through insurance; a partner's stablecoin or custody is the fastest route, with vendor risk instead of build risk; waiting keeps a permission map and vendor shortlist current until demand is clear",
+      },
+      {
+        heading: "How an Engagement Works",
+        file: "bank-blockchain-consulting-engagement-steps.webp",
+        alt: "Six steps of a bank blockchain consulting engagement: discovery and a permission map reviewed by counsel; a use case and instrument decision; architecture and a scored vendor shortlist; controls and documentation including key management runbooks, BSA/AML touchpoints and a board paper; a bounded pilot with launch limits and an independent audit of a frozen commit; then handover to the bank's team or a build, with the bank owning every deliverable, key and account",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-real-estate-agents",
+    source: "blockchain-development-real-estate-agents-seo/11-page-content.md",
+    h1: "Blockchain for Real Estate Agents and Brokerages: Earnest Money, Wire Safety and Deal Records",
+    path: "/service/blockchain-development-real-estate-agents",
+    navLabel: "Blockchain for Real Estate Agents",
+    kicker: "Real Estate Brokerages",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Blockchain for Real Estate Agents & Brokers",
+      description:
+        "Blockchain for real estate agents and brokerages: earnest money records, signed wire instructions, agreement trails and commission splits under state law.",
+    },
+    imageDir: "blockchain-development-real-estate-agents",
+    og: "og-blockchain-development-real-estate-agents.webp",
+    hero: {
+      file: "blockchain-for-real-estate-agents-hub.webp",
+      alt: "Blockchain for real estate agents and brokerages: one tamper-evident record shared by the listing brokerage, the buyer's brokerage, the title or escrow holder and the client, covering wire instructions signed by the title company, earnest money receipt and deposit times, signed buyer and listing agreement versions, deal milestones and commission disbursements, while the funds stay in trust or escrow accounts and the listing stays in the MLS",
+    },
+    images: [
+      {
+        heading: "Brokerage Rules That Shape the Design",
+        file: "brokerage-rules-2024-2026.webp",
+        alt: "US rules that shape brokerage software, 2024 to 2026: NAR settlement practice changes on 17 August 2024 requiring written buyer agreements before touring and removing compensation offers from the MLS; final court approval on 26 November 2024; NAR's Multiple Listing Options for Sellers policy effective 25 March 2025; the GENIUS Act signed on 18 July 2025 and effective 18 January 2027; FinCEN's residential real estate rule vacated on 19 March 2026 and under appeal; the FBI counting 24,768 business email compromise complaints and about 3.05 billion dollars in losses in 2025; a 2,000 dollar Form 1099-NEC threshold for tax years after 2025; and ALTA Best Practices 5.0 proposed on 14 July 2026, with version 4.2 still published",
+      },
+      {
+        heading: "Earnest Money: What a Smart Contract Can and Cannot Do",
+        file: "earnest-money-smart-contract-can-cannot.webp",
+        alt: "Earnest money on a ledger: the deposit is received by the agent, delivered to the broker and placed in a trust or escrow account within the state deadline, such as three business days in California and the end of the third business day in Florida, while the ledger records each timestamp, the holder's signed receipt and the parties' release signatures; the funds themselves stay with the broker, title company, escrow holder or attorney, and disputes follow state procedures and the purchase contract",
+      },
+      {
+        heading: "Wire Fraud: Signed Payment Instructions",
+        file: "signed-wire-instructions-flow.webp",
+        alt: "Signed payment instructions in four steps: the title or escrow holder publishes instructions signed with its registered key; the buyer's agent and client see a verified status in their portal instead of instructions in an email; any change to the account needs a new signature from the same key and is visible to every party; the client still calls the title company on an independently obtained number before sending money",
       },
     ],
   },

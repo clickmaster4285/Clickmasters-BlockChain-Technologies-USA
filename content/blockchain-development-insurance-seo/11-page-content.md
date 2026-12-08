@@ -242,7 +242,6 @@ We recommend against a ledger in these situations, and we say so in the Fit Asse
 
 ## Related Services for Insurance Teams
 
-- [Blockchain for insurance services](/service/blockchain-development-insurance): an overview of our insurance engagements and deliverables.
 - [Smart contract development](/service/smart-contract-development): contract design, testing and deployment for parametric and settlement logic.
 - [Blockchain consulting](/service/blockchain-consulting): use-case selection, business cases and member workshops before any build.
 - [On-chain vs off-chain storage](/comparison/on-chain-vs-off-chain-storage): how to decide what belongs on a ledger.

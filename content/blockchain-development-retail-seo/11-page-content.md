@@ -247,7 +247,6 @@ Running costs are separate: tags (per item), network fees, node or API services,
 - [Smart contract development](/service/smart-contract-development) for loyalty, transfer and redemption rules.
 - [Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for multi-tier traceability.
 - [Blockchain for small business](/industries/blockchain-for-small-business) for smaller retailers starting with payments.
-- [Retail blockchain services overview](/service/blockchain-development-retail) for a short summary of the same services.
 - [All industries we serve](/industries).
 
 ## Frequently Asked Questions

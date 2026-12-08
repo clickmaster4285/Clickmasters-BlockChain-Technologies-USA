@@ -213,7 +213,7 @@ export default {
     {
       file: "real-estate-blockchain-us-rules-by-date.webp",
       placement: 'H2 "US Regulatory and Compliance Requirements"',
-      alt: "US rules affecting real estate blockchain projects by date: Wyoming DAO LLC law in 2021, SEC 506(c) verification relief and the GENIUS Act in 2025, the DTC tokenization no-action letter in December 2025, the SEC staff statement on tokenized securities in January 2026, the FinCEN residential real estate rule vacated in March 2026, and ALTA Best Practices 5.0 in October 2026",
+      alt: "US rules affecting real estate blockchain projects by date: Wyoming DAO LLC law in 2021, SEC 506(c) verification relief and the GENIUS Act in 2025, the DTC tokenization no-action letter in December 2025, the SEC staff statement on tokenized securities in January 2026, the FinCEN residential real estate rule vacated in March 2026, and ALTA's draft Best Practices 5.0 in July 2026",
       svg: () =>
         frame({
           kicker: K,
@@ -227,7 +227,7 @@ export default {
               { kicker: "DEC 2025", title: "SEC and DTC", sub: "Tokenization pilot no-action letter" },
               { kicker: "JAN 2026", title: "SEC staff", sub: "Tokenized securities are still securities", accent: true },
               { kicker: "MAR 2026", title: "FinCEN rule", sub: "Residential rule vacated; appeal pending" },
-              { kicker: "OCT 2026", title: "ALTA", sub: "Best Practices 5.0 in effect" },
+              { kicker: "JUL 2026", title: "ALTA", sub: "Best Practices 5.0 draft" },
             ],
             { y: 390, cardH: 175 },
           ) + text(80, 690, "Deeds are still recorded county by county under state law: about 3,600 recording jurisdictions.", { size: 18, fill: C.muted, maxWidth: 1440 }),

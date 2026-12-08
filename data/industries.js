@@ -2519,7 +2519,6 @@ const industries = [
       {
         type: "list",
         items: [
-          "[Blockchain for insurance services](/service/blockchain-development-insurance): an overview of our insurance engagements and deliverables.",
           "[Smart contract development](/service/smart-contract-development): contract design, testing and deployment for parametric and settlement logic.",
           "[Blockchain consulting](/service/blockchain-consulting): use-case selection, business cases and member workshops before any build.",
           "[On-chain vs off-chain storage](/comparison/on-chain-vs-off-chain-storage): how to decide what belongs on a ledger.",
@@ -4028,8 +4027,6 @@ const industries = [
       {
         type: "list",
         items: [
-          "[Blockchain for energy service](/service/blockchain-development-energy): REC, carbon and grid modules as a service engagement.",
-          "[Blockchain development for energy companies](/service/blockchain-energy-solutions): REC and microgrid contract patterns for utilities and developers.",
           "[Commodity tokenization](/service/commodity-tokenization): carbon credits, RECs and physical commodities with custody and reserves.",
           "[Asset tokenization platform](/service/asset-tokenization-platform): issuance, investor onboarding and transfer controls.",
           "[Enterprise blockchain solutions](/service/enterprise-blockchain-solutions): permissioned networks for utilities and consortia.",
@@ -4171,7 +4168,7 @@ const industries = [
           ],
           [
             "Escrow and settlement",
-            "Escrow, title or closing attorneys, depending on the state, holding funds in trust accounts. ALTA Best Practices 5.0 took effect on 8 October 2026",
+            "Escrow, title or closing attorneys, depending on the state, holding funds in trust accounts. ALTA's Best Practices 4.2 is the published version; a draft 5.0 was released for comment in July 2026",
             "Whoever holds funds is regulated. A smart contract that holds buyer funds raises escrow and money transmission questions"
           ],
           [
@@ -4340,7 +4337,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "The FBI's Internet Crime Complaint Center received 12,368 real estate fraud complaints with $275.1 million in losses in 2025, and 24,768 business email compromise complaints with losses of about $3.05 billion ([IC3 2025 report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf)). Many closing frauds start with a fake email changing wiring instructions. A ledger can hold payment instructions signed by verified parties, so a change of account has to be signed by a known key rather than sent by email. It does not stop a party whose own keys or accounts are compromised."
+        text: "Most closing wire fraud starts with a fake email changing wiring instructions, which the FBI's Internet Crime Complaint Center counts as business email compromise: 24,768 complaints with losses of about $3.05 billion across all industries in 2025 ([IC3 2025 report](https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf)). IC3's separate \"real estate\" category covers investment, rental and timeshare fraud, not closing wire theft. A ledger can hold payment instructions signed by verified parties, so a change of account has to be signed by a known key rather than sent by email. It does not stop a party whose own keys or accounts are compromised."
       },
       {
         type: "subheading",
@@ -4835,7 +4832,7 @@ const industries = [
       },
       {
         question: "How does blockchain help reduce wire fraud in closings?",
-        answer: "The FBI recorded 12,368 real estate fraud complaints with $275.1 million in losses in 2025, and many closing losses come from fake emails changing wiring instructions. A ledger can hold payment instructions signed by verified parties, so any change must be signed with a known key and is visible to everyone in the transaction. It does not protect a party whose own keys or accounts are compromised, so call-back checks stay in place."
+        answer: "Most closing wire fraud starts with a fake email changing wiring instructions; the FBI counted 24,768 business email compromise complaints, with about $3.05 billion in losses across all industries, in 2025. A ledger can hold payment instructions signed by verified parties, so any change must be signed with a known key and is visible to everyone in the transaction. It does not protect a party whose own keys or accounts are compromised, so call-back checks stay in place."
       }
     ],
     cta: {
@@ -5430,7 +5427,6 @@ const industries = [
           "[Smart contract development](/service/smart-contract-development) for loyalty, transfer and redemption rules.",
           "[Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for multi-tier traceability.",
           "[Blockchain for small business](/industries/blockchain-for-small-business) for smaller retailers starting with payments.",
-          "[Retail blockchain services overview](/service/blockchain-development-retail) for a short summary of the same services.",
           "[All industries we serve](/industries).",
         ],
       },
@@ -6120,7 +6116,6 @@ const industries = [
           "[Commodity tokenization](/service/commodity-tokenization) for custody-backed commodity tokens.",
           "[Smart contract development](/service/smart-contract-development) for payment release and payout logic.",
           "[Illustrative coffee traceability case study](/case-studies/case-study-supply-chain-transparency-coffee): an example scenario, not a verified client result.",
-          "[Agriculture blockchain services overview](/service/blockchain-development-agriculture) for a short summary of the same services.",
           "[All industries we serve](/industries)."
         ]
       }
@@ -6596,7 +6591,6 @@ const industries = [
           "[Crypto wallet development](/service/crypto-wallet-development) for learner wallet apps.",
           "[Blockchain architecture design](/process/blockchain-architecture-design) for platform and governance choices.",
           "[Blockchain development for healthcare](/industries/blockchain-development-healthcare) for provider credentialing and clinical records.",
-          "[Education blockchain services overview](/service/blockchain-development-education) for a short summary of the same services.",
           "[All industries we serve](/industries)."
         ]
       }
@@ -7082,7 +7076,6 @@ const industries = [
           "[Crypto wallet development](/service/crypto-wallet-development) for fan and payee wallets.",
           "[Blockchain development for gaming](/industries/blockchain-development-gaming) for in-game assets.",
           "[Blockchain for media rights and royalties](/comparison/blockchain-media-entertainment) for a short comparison of music and film use cases.",
-          "[Media blockchain services overview](/service/blockchain-development-media) for a short summary of the same services.",
           "[All industries we serve](/industries)."
         ]
       }
@@ -7765,7 +7758,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Bids received, opening times, evaluator scores and award decisions can be recorded as signed fingerprints when they happen, kept confidential before award and checkable by auditors and protest reviewers. After award, the agency can publish the records the law allows and let anyone confirm they match what was recorded at the time. Our [government procurement blockchain service](/service/blockchain-government-solutions) covers this in more detail, and our [illustrative procurement case study](/case-studies/case-study-blockchain-government-procurement) shows an example scenario, not a verified result."
+        text: "Bids received, opening times, evaluator scores and award decisions can be recorded as signed fingerprints when they happen, kept confidential before award and checkable by auditors and protest reviewers. After award, the agency can publish the records the law allows and let anyone confirm they match what was recorded at the time. The step-by-step flow below shows how this works, and our [illustrative procurement case study](/case-studies/case-study-blockchain-government-procurement) shows an example scenario, not a verified result."
       },
       {
         type: "subheading",
@@ -8052,12 +8045,10 @@ const industries = [
           "[Blockchain development for real estate](/industries/blockchain-development-real-estate) for deeds, title records and recording.",
           "[Blockchain development for education](/industries/blockchain-development-education) for academic credentials.",
           "[Blockchain customer identity management](/comparison/blockchain-customer-identity-management) for verifiable credential and identity patterns.",
-          "[Government procurement blockchain](/service/blockchain-government-solutions) for procurement audit trails.",
           "[Blockchain architecture design](/process/blockchain-architecture-design) for platform and governance choices.",
           "[Crypto wallet key management](/process/crypto-wallet-key-management) for signing key custody.",
           "[Blockchain in government: 2025 roundup](/listicles/blockchain-news-government-2025) for recent public-sector programs.",
           "[Blockchain for government use cases](/comparison/blockchain-government-solutions) for a short list of use cases.",
-          "[Government blockchain services overview](/service/blockchain-development-government) for a short summary of the same services.",
           "[All industries we serve](/industries)."
         ]
       }
@@ -8541,7 +8532,6 @@ const industries = [
           "[Smart contract development](/service/smart-contract-development) for payout and registry contracts.",
           "[Crypto wallet development](/service/crypto-wallet-development) for worker and contractor wallets.",
           "[Illustrative cross-border payment case study](/case-studies/case-study-cross-border-payment-blockchain): an example scenario, not a verified client result.",
-          "[HR blockchain services overview](/service/blockchain-development-hr) for a short summary of the same services.",
           "[All industries we serve](/industries)."
         ]
       }
@@ -9625,7 +9615,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Courts, clerks and public records are covered on our page on [blockchain development for government](/industries/blockchain-development-government), and deed recording and real estate closings on our page on [blockchain development for real estate](/industries/blockchain-development-real-estate). Contract engineering is covered on our [smart contract development](/service/smart-contract-development) page and our [legal blockchain development services](/service/blockchain-development-legal) page. This page covers the legal use: what to build, for whom, under which rules."
+        text: "Courts, clerks and public records are covered on our page on [blockchain development for government](/industries/blockchain-development-government), and deed recording and real estate closings on our page on [blockchain development for real estate](/industries/blockchain-development-real-estate). Contract engineering is covered on our [smart contract development](/service/smart-contract-development) page page. This page covers the legal use: what to build, for whom, under which rules."
       },
       {
         type: "paragraph",
@@ -10110,7 +10100,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Brand-scale loyalty, product authentication and store checkout are covered on our page on [blockchain development for retail](/industries/blockchain-development-retail), farm and food traceability on our page on [blockchain development for agriculture](/industries/blockchain-development-agriculture), and stablecoin payouts in depth on our page on [blockchain development for fintech](/industries/blockchain-development-fintech). Our [small business blockchain services](/service/blockchain-for-small-business) page lists engagement options. This page helps you decide."
+        text: "Brand-scale loyalty, product authentication and store checkout are covered on our page on [blockchain development for retail](/industries/blockchain-development-retail), farm and food traceability on our page on [blockchain development for agriculture](/industries/blockchain-development-agriculture), and stablecoin payouts in depth on our page on [blockchain development for fintech](/industries/blockchain-development-fintech). This page helps you decide."
       },
       {
         type: "paragraph",
