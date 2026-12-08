@@ -2651,44 +2651,6 @@ const rawServices: RawService[] = [
   },
   {
     title:
-      "Blockchain for Insurance Claims Processing — Automated Subrogation and Fraud Detection",
-    slug: "blockchain-insurance-claims-processing",
-    url: "/blockchain-insurance-claims-processing/",
-    schema: ["Service", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/industries/blockchain-development-insurance/",
-      "/enterprise-blockchain-solutions/",
-      "/smart-contract-development/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "Automated Subrogation Smart Contract",
-        content:
-          "Property and casualty insurance claims involve subrogation (collecting from at-fault third parties), fraud detection, and multi-party settlement coordination — all blockchain-addressable problems.",
-      },
-      {
-        type: "code",
-        heading: "InsuranceSubrogationPool Contract",
-        language: "solidity",
-        content:
-          'contract InsuranceSubrogationPool {\n  \n    struct SubrogationClaim {\n        address primaryInsurer;\n        address faultPartyInsurer;\n        address claimant;\n        uint256 primaryPayoutAmount;\n        uint256 recoveredAmount;\n        SubrogationStatus status;\n        bytes32 accidentReportHash;  // Police report, photos, witness statements\n    }\n  \n    enum SubrogationStatus { PENDING, NEGOTIATING, SETTLED, ARBITRATION }\n  \n    mapping(bytes32 => SubrogationClaim) public claims;\n    IERC20 public usdc;\n  \n    function filePrimaryPayout(\n        bytes32 claimId,\n        address claimant,\n        uint256 amount,\n        bytes32 accidentReportHash\n    ) external onlyAuthorizedInsurer {\n      \n        usdc.transferFrom(msg.sender, claimant, amount);\n      \n        claims[claimId] = SubrogationClaim({\n            primaryInsurer: msg.sender,\n            faultPartyInsurer: address(0),\n            claimant: claimant,\n            primaryPayoutAmount: amount,\n            recoveredAmount: 0,\n            status: SubrogationStatus.PENDING,\n            accidentReportHash: accidentReportHash\n        });\n      \n        emit PrimaryPayoutMade(claimId, claimant, amount);\n    }\n  \n    function recordSubrogationRecovery(\n        bytes32 claimId,\n        address faultPartyInsurer,\n        uint256 recoveryAmount\n    ) external {\n        SubrogationClaim storage claim = claims[claimId];\n        require(msg.sender == claim.primaryInsurer, "Not primary insurer");\n      \n        usdc.transferFrom(faultPartyInsurer, claim.primaryInsurer, recoveryAmount);\n        claim.recoveredAmount = recoveryAmount;\n        claim.faultPartyInsurer = faultPartyInsurer;\n        claim.status = SubrogationStatus.SETTLED;\n      \n        emit SubrogationSettled(claimId, recoveryAmount);\n    }\n  \n    event PrimaryPayoutMade(bytes32 claimId, address claimant, uint256 amount);\n    event SubrogationSettled(bytes32 claimId, uint256 recovered);\n}',
-      },
-    ],
-    faqs: [
-      {
-        question: "Can blockchain fraud detection prevent insurance fraud?",
-        answer:
-          "Blockchain helps with a specific type of fraud: duplicate claim submission across multiple insurers for the same incident. A shared blockchain registry where claims are anchored makes duplicate filing detectable in real-time. It does not directly prevent: staged accidents, inflated damage estimates, or false injury claims — these require human investigation and data analysis.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
       "Blockchain for Nonprofit Grant Management — Transparent Fund Deployment",
     slug: "blockchain-nonprofit-grant-management",
     url: "/blockchain-nonprofit-grant-management/",
@@ -2968,51 +2930,6 @@ const rawServices: RawService[] = [
           "What happens if a user loses all devices with their passkey?",
         answer:
           "This is the critical recovery question. Solutions: (1) iCloud Keychain / Google Password Manager backup means passkeys persist even after device loss (as long as the user can sign into their Apple/Google account on a new device), (2) Social recovery as a backup mechanism (guardians can recover the account if passkey access is fully lost), (3) Email-based recovery flow that re-establishes a new passkey after identity verification. Production wallets should implement at least one backup mechanism beyond the passkey itself.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
-      "Asset Tokenization Smart Contract Architecture — Multi-Tranche Real Estate Fund",
-    slug: "asset-tokenization-multi-tranche-architecture",
-    url: "/asset-tokenization-multi-tranche-architecture/",
-    schema: ["Article", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/real-estate-tokenization-platform/",
-      "/asset-tokenization-platform/",
-      "/debt-tokenization-platform/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "Multi-Tranche Architecture",
-        content:
-          "Sophisticated tokenized real estate funds use multi-tranche structures (similar to traditional CMBS) to offer different risk/return profiles to different investor classes.",
-      },
-      {
-        type: "text",
-        heading: "Tranche Types",
-        content:
-          "**EQUITY TRANCHE (highest risk, highest potential return):** Bears first losses from property value decline, Receives residual cash flow after debt service, Typical target return: 12-18% IRR. **MEZZANINE TRANCHE (medium risk):** Subordinate to senior debt, senior to equity, Fixed coupon + some upside participation, Typical target return: 8-12%. **SENIOR DEBT TRANCHE (lowest risk):** First priority on cash flows and liquidation proceeds, Fixed coupon, no upside participation, Typical target return: 5-7%.",
-      },
-      {
-        type: "code",
-        heading: "Multi-Tranche Smart Contract",
-        language: "solidity",
-        content:
-          'contract MultiTrancheRealEstateFund {\n  \n    enum TrancheType { SENIOR_DEBT, MEZZANINE, EQUITY }\n  \n    struct Tranche {\n        TrancheType trancheType;\n        IERC20Tranche token;        // Separate ERC-20 for this tranche\n        uint256 totalValue;          // Total USD allocated to this tranche\n        uint256 fixedCouponBps;      // Annual coupon rate (0 for equity)\n        uint256 priority;            // Lower number = higher priority for payments\n    }\n  \n    Tranche[] public tranches;\n    IERC20 public usdc;\n  \n    address public propertyManager;\n    uint256 public propertyValue;     // Current appraised value\n  \n    // Monthly rent collection distributed waterfall-style\n    function distributeRentalIncome(uint256 amount) external onlyPropertyManager {\n        usdc.transferFrom(msg.sender, address(this), amount);\n      \n        uint256 remaining = amount;\n      \n        // Distribute in priority order (senior debt first, equity last)\n        for (uint256 i = 0; i < tranches.length; i++) {\n            Tranche storage t = tranches[i];\n          \n            // Calculate this tranche\'s monthly coupon obligation\n            uint256 monthlyObligation = t.totalValue * t.fixedCouponBps / 10000 / 12;\n            uint256 payment = monthlyObligation < remaining ? monthlyObligation : remaining;\n          \n            if (payment > 0) {\n                IERC20Tranche(t.token).distributeIncome(payment);\n                remaining -= payment;\n            }\n        }\n      \n        // Any remaining goes to equity tranche (last priority)\n        if (remaining > 0) {\n            Tranche storage equityTranche = _getEquityTranche();\n            IERC20Tranche(equityTranche.token).distributeIncome(remaining);\n        }\n      \n        emit RentalIncomeDistributed(amount, block.timestamp);\n    }\n  \n    // Property sale/refinance proceeds: waterfall distribution\n    function distributeSaleProceeds(uint256 totalProceeds) external onlyPropertyManager {\n        usdc.transferFrom(msg.sender, address(this), totalProceeds);\n      \n        uint256 remaining = totalProceeds;\n      \n        // Pay off senior debt principal first\n        for (uint256 i = 0; i < tranches.length; i++) {\n            if (tranches[i].trancheType == TrancheType.SENIOR_DEBT) {\n                uint256 principalDue = tranches[i].totalValue;\n                uint256 payment = principalDue < remaining ? principalDue : remaining;\n                IERC20Tranche(tranches[i].token).distributePrincipal(payment);\n                remaining -= payment;\n            }\n        }\n      \n        // Then mezzanine\n        for (uint256 i = 0; i < tranches.length; i++) {\n            if (tranches[i].trancheType == TrancheType.MEZZANINE) {\n                uint256 principalDue = tranches[i].totalValue;\n                uint256 payment = principalDue < remaining ? principalDue : remaining;\n                IERC20Tranche(tranches[i].token).distributePrincipal(payment);\n                remaining -= payment;\n            }\n        }\n      \n        // Equity gets the residual\n        Tranche storage equityTranche = _getEquityTranche();\n        IERC20Tranche(equityTranche.token).distributePrincipal(remaining);\n      \n        emit SaleProceedsDistributed(totalProceeds, block.timestamp);\n    }\n  \n    function _getEquityTranche() internal view returns (Tranche storage) {\n        for (uint256 i = 0; i < tranches.length; i++) {\n            if (tranches[i].trancheType == TrancheType.EQUITY) {\n                return tranches[i];\n            }\n        }\n        revert("No equity tranche found");\n    }\n  \n    event RentalIncomeDistributed(uint256 amount, uint256 timestamp);\n    event SaleProceedsDistributed(uint256 amount, uint256 timestamp);\n}',
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "Are multi-tranche tokenized real estate funds more complex to regulate than single-tranche?",
-        answer:
-          "Yes — each tranche may have different investor eligibility requirements (senior debt might be open to a broader investor base than equity), different risk disclosures, and potentially different securities exemptions. Legal structuring for multi-tranche offerings typically costs 2-3x more than single-tranche due to the additional complexity of waterfall mechanics, subordination agreements, and tranche-specific disclosure documents.",
       },
     ],
     cta: {

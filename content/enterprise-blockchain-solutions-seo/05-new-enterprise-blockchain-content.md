@@ -272,7 +272,7 @@ The strongest use cases share a pattern: several organizations, a shared process
 
 **The challenge:** claims, subrogation and reinsurance involve several firms re-validating the same information, which slows payment and invites duplicate or fraudulent claims.
 **How blockchain helps:** insurers, brokers and reinsurers can work from one shared claim record. Smart contracts can trigger parametric payouts when agreed external data, such as weather readings or flight delays, meets defined conditions.
-**Limitations:** parametric triggers depend on trustworthy data feeds, and contract wording must match the code exactly. Read more on [enterprise blockchain for insurance](/service/enterprise-blockchain-insurance) and [insurance claims processing on blockchain](/service/blockchain-insurance-claims-processing).
+**Limitations:** parametric triggers depend on trustworthy data feeds, and contract wording must match the code exactly. Read more on [enterprise blockchain for insurance](/service/enterprise-blockchain-insurance) and [blockchain development for insurance](/industries/blockchain-development-insurance).
 
 ### Real Estate
 

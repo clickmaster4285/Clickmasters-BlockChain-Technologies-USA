@@ -71,6 +71,7 @@
     "/calculators/tools-supply-chain-blockchain-roi-calculator": "/calculators/supply-chain-blockchain-roi-calculator",
     "/calculators/tools-blockchain-development-cost-estimator": "/calculators/blockchain-development-cost-estimator",
     "/calculators/tools-defi-launch-checklist": "/calculators/defi-launch-checklist",
-    "/calculators/tools-nft-launch-cost-calculator": "/calculators/nft-launch-cost-calculator"
+    "/calculators/tools-nft-launch-cost-calculator": "/calculators/nft-launch-cost-calculator",
+    "/service/blockchain-insurance-claims-processing": "/industries/blockchain-development-insurance"
   }
 }

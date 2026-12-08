@@ -4827,4 +4827,44 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "biometric-wallet-authentication",
+    source: "biometric-wallet-authentication-seo/11-page-content.md",
+    h1: "Biometric Wallet Authentication: Passkeys, Face ID and P-256 Smart Account Signers",
+    path: "/service/biometric-wallet-authentication",
+    navLabel: "Biometric Wallet Authentication",
+    kicker: "Wallet Security",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Biometric Wallet Authentication and Passkeys",
+      description:
+        "Biometric wallet authentication with passkeys: Face ID unlock, P-256 smart account signers, RIP-7212 and EIP-7951 by chain, and lost-phone recovery.",
+    },
+    imageDir: "biometric-wallet-authentication",
+    og: "og-biometric-wallet-authentication.webp",
+    hero: {
+      file: "biometric-wallet-authentication-passkeys-hub.webp",
+      alt: "Biometric wallet authentication: Face ID, a fingerprint or a device PIN is checked inside the phone's secure hardware and never leaves the device; the check releases a key that either decrypts a conventional wallet seed, signs as a P-256 passkey owner of a smart account verified on-chain, or signs the user in to an embedded wallet provider, with recovery through a synced passkey, a second signer or guardians",
+    },
+    images: [
+      {
+        heading: "What a Biometric Actually Does in a Wallet",
+        file: "biometric-wallet-three-patterns.webp",
+        alt: "Three ways a biometric works in a wallet: the biometric check on the device releases a key; in the first pattern it is a wrapping key that decrypts a conventional wallet seed for a moment so the app can sign on any chain; in the second it is a P-256 passkey that signs directly for a smart account which verifies the signature on-chain; in the third it is a login credential that signs the user in to an embedded wallet provider whose own key infrastructure signs",
+      },
+      {
+        heading: "P-256 Verification by Chain, December 2026",
+        file: "p256-passkey-verification-by-chain.webp",
+        alt: "P-256 passkey signature verification by network in December 2026: Ethereum mainnet has the EIP-7951 precompile at address 0x100 since the Fusaka upgrade on 3 December 2025 at 6,900 gas; OP Mainnet and Base have the RIP-7212 precompile since the Fjord upgrade on 10 July 2024 at 3,450 gas; Arbitrum One supports RIP-7212 from ArbOS 32; Polygon PoS since the Napoli fork in March 2024; other EVM chains vary and need a Solidity fallback verifier; Solana has a separate secp256r1 program; Bitcoin has no P-256 support",
+      },
+      {
+        heading: "Recovery When a Device Is Lost",
+        file: "passkey-wallet-recovery-paths.webp",
+        alt: "Recovery paths for a passkey wallet when a phone is lost: a synced passkey returns when the user signs in to the same Apple, Google or password manager account on a new device; a second signer registered earlier, such as another device, a hardware wallet or an offline recovery key, can add a new passkey; guardians can approve replacing the lost signer after a time delay that the owner can cancel but cannot move funds; embedded wallet providers have their own recovery; before launch two cases are tested: losing the phone and the password manager account together, and an attacker taking over the user's Apple or Google account",
+      },
+    ],
+  },
 ];

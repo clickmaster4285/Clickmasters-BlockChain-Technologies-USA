@@ -327,6 +327,8 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Pharmaceutical blockchain development for DSCSA: package-level tracing, product verification, saleable returns, suspect product records and GMP data.",
   "/service/blockchain-development-food-safety":
     "Food safety blockchain for FSMA 204: Key Data Elements, traceability lot codes and the 24-hour FDA spreadsheet, shared by processors and distributors.",
+  "/service/biometric-wallet-authentication":
+    "Biometric wallet authentication with passkeys: Face ID unlock, P-256 smart account signers, RIP-7212 and EIP-7951 by chain, and lost-phone recovery.",
 
   /* Smart contract audit cluster (distinct intents) ------------------- */
   "/tools/smart-contract-security-checklist":

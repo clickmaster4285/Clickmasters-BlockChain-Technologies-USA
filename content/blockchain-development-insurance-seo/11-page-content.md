@@ -80,7 +80,7 @@ Not every claim can be parametric. Mechanism: for routine, low-value claims such
 
 ### Subrogation between carriers
 
-Mechanism: when one carrier pays its policyholder and recovers from the at-fault party's insurer, both carriers record the demand, the agreed amount and the settlement on a shared ledger, and net settlements replace individual checks. Outcome: fewer paper checks and reconciliation items. State Farm and USAA have run this in production since 2021. The value depends on how many carriers you subrogate against join, which is why our [insurance claims processing service](/service/blockchain-insurance-claims-processing) starts with a counterparty map.
+Mechanism: when one carrier pays its policyholder and recovers from the at-fault party's insurer, both carriers record the demand, the agreed amount and the settlement on a shared ledger, and net settlements replace individual checks. Outcome: fewer paper checks and reconciliation items. State Farm and USAA have run this in production since 2021. The value depends on how many carriers you subrogate against join, which is why a subrogation project starts with a counterparty map.
 
 ### Fraud reduction with a shared duplicate-claim registry
 
