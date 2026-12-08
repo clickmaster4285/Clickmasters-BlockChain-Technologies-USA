@@ -36,6 +36,13 @@
     "/faqs/blockchain-development-company-augusta": "/service/blockchain-development-company-augusta",
     "/faqs/blockchain-content-library": "/service/resources/blockchain-content-library",
     "/resources/top-blockchain-conferences-2025": "/resources/top-blockchain-conferences",
-    "/privacy": "/privacy-policy"
+    "/privacy": "/privacy-policy",
+    "/service/blockchain-development-healthcare": "/industries/blockchain-development-healthcare",
+    "/service/blockchain-development-finance": "/industries/blockchain-development-finance",
+    "/service/blockchain-development-supply-chain": "/industries/blockchain-development-supply-chain",
+    "/service/blockchain-development-real-estate": "/industries/blockchain-development-real-estate",
+    "/service/hardware-wallet-dapp-integration": "/service/hardware-wallet-integration",
+    "/service/healthcare-token-burn-mechanisms": "/service/token-burn-mechanisms",
+    "/service/hire-gamefi-developer": "/hire/hire-gamefi-developer"
   }
 }

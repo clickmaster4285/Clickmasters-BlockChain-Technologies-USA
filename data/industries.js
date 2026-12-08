@@ -1850,7 +1850,6 @@ const industries = [
       {
         type: "list",
         items: [
-          "[Blockchain for healthcare services](/service/blockchain-development-healthcare): an overview of our healthcare engagements and deliverables.",
           "[Blockchain consulting](/service/blockchain-consulting): use-case selection, business cases and member workshops before any build.",
           "[On-chain vs off-chain storage](/comparison/on-chain-vs-off-chain-storage): how to decide what belongs on a ledger.",
           "[Enterprise blockchain vendor evaluation](/resources/enterprise-blockchain-vendor-evaluation): questions to ask any healthcare blockchain vendor, including us.",
@@ -7561,7 +7560,6 @@ const industries = [
         type: "list",
         items: [
           "[Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for product traceability, DSCSA, FSMA 204 and the TradeLens story.",
-          "[Supply chain blockchain services](/service/blockchain-development-supply-chain) for a short summary of traceability services.",
           "[Blockchain development for fintech](/industries/blockchain-development-fintech) for payments and lending products.",
           "[Smart contract development](/service/smart-contract-development) for payment release and document logic.",
           "[Blockchain architecture design](/process/blockchain-architecture-design) for platform and governance choices.",
@@ -9041,7 +9039,6 @@ const industries = [
           "[Blockchain development for HR](/industries/blockchain-development-hr) for FCRA-aware verification patterns.",
           "[Smart contract development](/service/smart-contract-development) for deposit and payment logic.",
           "[Blockchain architecture design](/process/blockchain-architecture-design) for platform and governance choices.",
-          "[Real estate blockchain services](/service/blockchain-development-real-estate) for a short summary of property transaction services.",
           "[All industries we serve](/industries)."
         ]
       }

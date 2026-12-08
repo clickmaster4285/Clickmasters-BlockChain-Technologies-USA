@@ -242,7 +242,7 @@ The strongest use cases share a pattern: several organizations, a shared process
 
 **The challenge:** bilateral and multi-bank processes, such as syndicated loans, interbank settlement and KYC information sharing, rely on messages, spreadsheets and repeated checks at each institution.
 **How blockchain helps:** a shared ledger gives all parties the same view of positions and obligations, smart contracts can automate settlement conditions, and tokenized deposits or securities can move with clear ownership records.
-**Limitations:** regulatory approval, integration with core banking systems and the willingness of counterparties to join a shared network usually determine success more than the technology. Explore [enterprise blockchain for banking](/service/enterprise-blockchain-banking) and broader [blockchain for financial services](/service/blockchain-development-finance).
+**Limitations:** regulatory approval, integration with core banking systems and the willingness of counterparties to join a shared network usually determine success more than the technology. Explore [enterprise blockchain for banking](/service/enterprise-blockchain-banking) and broader [blockchain for financial services](/industries/blockchain-development-finance).
 
 ### Trade Finance
 
@@ -254,7 +254,7 @@ The strongest use cases share a pattern: several organizations, a shared process
 
 **The challenge:** brands, manufacturers, carriers and retailers can't easily prove where goods came from or what happened to them in transit. Recalls take too long, and sustainability or origin claims are hard to verify.
 **How blockchain helps:** each handoff is recorded by the party responsible for it, creating a verifiable chain of custody from raw material to shelf. Fabric's private collections let competitors share a network without seeing each other's pricing.
-**Limitations:** the ledger records what participants enter. If data at the source is wrong, the blockchain preserves the error. IoT sensors, tamper-evident packaging and audits are still needed at the physical layer. See our work on [blockchain for supply chain](/service/blockchain-development-supply-chain).
+**Limitations:** the ledger records what participants enter. If data at the source is wrong, the blockchain preserves the error. IoT sensors, tamper-evident packaging and audits are still needed at the physical layer. See our work on [blockchain for supply chain](/industries/blockchain-development-supply-chain).
 
 ### Manufacturing
 
@@ -266,7 +266,7 @@ The strongest use cases share a pattern: several organizations, a shared process
 
 **The challenge:** patient consent, credentials and data-sharing agreements between hospitals, payers, labs and researchers are fragmented, and every exchange must be auditable.
 **How blockchain helps:** the ledger can record consent, access events and data-sharing permissions, giving all parties a common audit trail. Clinical data itself stays in existing systems.
-**Limitations:** protected health information should not be written to a ledger. Health-data regulations still apply in full, and integration with EHR systems requires standards such as HL7 FHIR. Learn about [healthcare data exchange on blockchain](/service/healthcare-data-exchange-blockchain) and [blockchain for healthcare](/service/blockchain-development-healthcare).
+**Limitations:** protected health information should not be written to a ledger. Health-data regulations still apply in full, and integration with EHR systems requires standards such as HL7 FHIR. Learn about [healthcare data exchange on blockchain](/service/healthcare-data-exchange-blockchain) and [blockchain for healthcare](/industries/blockchain-development-healthcare).
 
 ### Insurance
 
@@ -278,7 +278,7 @@ The strongest use cases share a pattern: several organizations, a shared process
 
 **The challenge:** title, escrow and ownership records move slowly between registries, lenders, agents and buyers, and fractional ownership is hard to administer.
 **How blockchain helps:** tokenized ownership interests, automated escrow conditions and a shared transaction history can reduce administrative steps between parties.
-**Limitations:** in most jurisdictions the legal title still lives in a government registry. A token represents a claim only as far as the legal structure behind it allows. See [blockchain for real estate](/service/blockchain-development-real-estate).
+**Limitations:** in most jurisdictions the legal title still lives in a government registry. A token represents a claim only as far as the legal structure behind it allows. See [blockchain for real estate](/industries/blockchain-development-real-estate).
 
 ### Government and Public Sector
 

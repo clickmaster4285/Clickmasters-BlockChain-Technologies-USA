@@ -112,7 +112,7 @@ We integrate:
 - embedded wallets with email, social or passkey login
 - hardware wallets such as Ledger and Trezor
 
-Where it suits the product, we use ERC-4337 smart accounts and paymasters for sponsored gas, and EIP-7702 for batching on existing wallets. See also [hardware wallet integration for dApps](/service/hardware-wallet-dapp-integration).
+Where it suits the product, we use ERC-4337 smart accounts and paymasters for sponsored gas, and EIP-7702 for batching on existing wallets. See also [hardware wallet integration for dApps](/service/hardware-wallet-integration).
 
 ### DeFi DApp Development
 

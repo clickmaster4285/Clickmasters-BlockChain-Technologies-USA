@@ -234,8 +234,6 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Deploy a Smart Contract to Multiple Chains | Clickmasters",
   "/howto/how-to-integrate-blockchain-existing-business":
     "Integrate Blockchain Into Your Business | Clickmasters",
-  "/howto/how-to-integrate-crypto-payment-gateway":
-    "Crypto Payment Gateway Integration Guide | Clickmasters",
   "/howto/how-to-launch-a-token":
     "How to Launch a Token: Step-by-Step Guide | Clickmasters",
   "/howto/how-to-launch-defi-protocol":
@@ -501,10 +499,6 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "ESOP Tokenization Smart Contracts | Clickmasters",
   "/service/enterprise-blockchain-governance":
     "Blockchain Consortium Governance | Clickmasters",
-  "/service/hardware-wallet-dapp-integration":
-    "Hardware Wallet Integration for dApps | Clickmasters",
-  "/service/hire-gamefi-developer":
-    "GameFi Developers for Game Economies | Clickmasters",
   "/service/nft-development-company": "NFT Development Company | Clickmasters",
   "/service/sustainable-play-to-earn-design":
     "Sustainable Play-to-Earn Game Design | Clickmasters",

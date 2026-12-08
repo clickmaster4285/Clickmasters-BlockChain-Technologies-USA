@@ -256,7 +256,6 @@ Running costs are separate: hosting, node operation, payment and screening provi
 - [Blockchain development for HR](/industries/blockchain-development-hr) for FCRA-aware verification patterns.
 - [Smart contract development](/service/smart-contract-development) for deposit and payment logic.
 - [Blockchain architecture design](/process/blockchain-architecture-design) for platform and governance choices.
-- [Real estate blockchain services](/service/blockchain-development-real-estate) for a short summary of property transaction services.
 - [All industries we serve](/industries).
 
 ## Frequently Asked Questions

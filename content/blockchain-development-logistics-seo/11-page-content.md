@@ -244,7 +244,6 @@ Running costs are separate: hosting and monitoring, node operation, eBL platform
 ## Related Services for Logistics Teams
 
 - [Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for product traceability, DSCSA, FSMA 204 and the TradeLens story.
-- [Supply chain blockchain services](/service/blockchain-development-supply-chain) for a short summary of traceability services.
 - [Blockchain development for fintech](/industries/blockchain-development-fintech) for payments and lending products.
 - [Smart contract development](/service/smart-contract-development) for payment release and document logic.
 - [Blockchain architecture design](/process/blockchain-architecture-design) for platform and governance choices.

@@ -285,7 +285,7 @@ We build oracle integrations on the networks where ClickMasters already delivers
 **Data:** IoT sensor readings (temperature, location), scans, customs events.
 **How it works:** Hardware and gateway data signed and delivered through a custom or first-party oracle, often to a permissioned chain.
 **Contract action:** Records custody changes and releases payment on verified delivery.
-**Limits:** An oracle can't confirm what's physically inside a container. Device security and onboarding matter. See [blockchain for supply chain](/service/blockchain-development-supply-chain).
+**Limits:** An oracle can't confirm what's physically inside a container. Device security and onboarding matter. See [blockchain for supply chain](/industries/blockchain-development-supply-chain).
 
 ### Gaming and verifiable randomness
 **Problem:** Players must trust that loot, reveals and matchmaking aren't rigged.

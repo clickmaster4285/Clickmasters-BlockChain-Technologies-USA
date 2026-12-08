@@ -243,7 +243,6 @@ We recommend against a ledger in these situations, and we say so in the Fit Asse
 
 ## Related Services for Healthcare Teams
 
-- [Blockchain for healthcare services](/service/blockchain-development-healthcare): an overview of our healthcare engagements and deliverables.
 - [Blockchain consulting](/service/blockchain-consulting): use-case selection, business cases and member workshops before any build.
 - [On-chain vs off-chain storage](/comparison/on-chain-vs-off-chain-storage): how to decide what belongs on a ledger.
 - [Enterprise blockchain vendor evaluation](/resources/enterprise-blockchain-vendor-evaluation): questions to ask any healthcare blockchain vendor, including us.
