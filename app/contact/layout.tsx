@@ -5,7 +5,7 @@ export const generateMetadata = () =>
   createPageMetadata({
     title: "Contact ClickMasters",
     description:
-      "Share your DeFi, NFT, DAO, or Web3 project goals and technical requirements to start a discussion about possible next steps.",
+      "Contact ClickMasters about a blockchain project: send a short brief, speak with a solution architect on a free strategy call, then get a written scope.",
     path: "/contact",
   });
 

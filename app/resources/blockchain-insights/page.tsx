@@ -41,7 +41,10 @@ export default function BlockchainInsightsPage() {
         "how-to-choose-the-right-blockchain",
         "blockchain-development-cost-factors",
       ]),
-      viewAll: { href: "/blogs", label: "Open the blockchain development blog" },
+      viewAll: {
+        href: "/blogs",
+        label: "Open the blockchain development blog",
+      },
     },
     {
       id: "lists",
@@ -53,7 +56,10 @@ export default function BlockchainInsightsPage() {
         "biggest-smart-contract-exploits",
         "best-blockchains-for-nft-projects",
       ]),
-      viewAll: { href: "/listicles", label: "See all blockchain lists and rankings" },
+      viewAll: {
+        href: "/listicles",
+        label: "See all blockchain lists and rankings",
+      },
     },
     {
       id: "playbooks",
@@ -80,7 +86,10 @@ export default function BlockchainInsightsPage() {
         "Hands-on walkthroughs for engineering teams, from deploying the same contract to several chains to standing up a permissioned network.",
       cards: howToCards([
         { kind: "Walkthrough", slug: "how-to-launch-defi-protocol" },
-        { kind: "Walkthrough", slug: "how-to-deploy-smart-contract-multi-chain" },
+        {
+          kind: "Walkthrough",
+          slug: "how-to-deploy-smart-contract-multi-chain",
+        },
         { kind: "Walkthrough", slug: "how-to-set-up-hyperledger-fabric" },
       ]),
       viewAll: { href: "/howto", label: "Start the Web3 tutorials" },

@@ -258,6 +258,16 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Blockchain development benefits of a specialist team: built-in security, faster production, lower long-term cost, no lock-in, compliance and support.",
   "/service/blockchain-post-launch-support":
     "Blockchain maintenance and support after launch: smart contract and node monitoring, incident response, upgrades and migrations, and new features.",
+  "/service/crypto-exchange-aml-compliance":
+    "Crypto exchange AML compliance systems for US operators: transaction monitoring, OFAC screening, Travel Rule messaging and SAR case management.",
+  "/service/hardware-wallet-integration":
+    "Hardware wallet integration for wallets, exchanges and dApps: Ledger DMK, Trezor Connect 10, QR signers, PSBT and ERC-7730 clear signing.",
+  "/service/real-estate-tokenization-platform":
+    "Real estate tokenization platform development: property SPV tokens, ERC-3643 transfer rules, investor onboarding, rent payouts, registers and exits.",
+  "/service/concentrated-liquidity-market-making":
+    "Concentrated liquidity market making systems: Uniswap v3 and v4 range strategies, LP vaults, rebalancing keepers, liquidity hooks and LVR monitoring.",
+  "/service/token-burn-mechanisms":
+    "Token burn mechanisms designed and built: fee burns, buyback-and-burn, redemption burns and ERC-20 burn contracts, with supply models and audits.",
   "/service/blockchain-development-startups":
     "Blockchain development for startups: test if you need a chain, scope an MVP, budget for audits, add a token only after traction, and launch safely.",
 
@@ -304,7 +314,9 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/process/enterprise-blockchain-governance":
     "Consortium blockchain governance design: membership, voting, onboarding, upgrades and dispute rules that keep multi-organization networks working.",
   "/service/healthcare-data-exchange-blockchain":
-    "Healthcare data exchange on blockchain: consent records and audit trails that complement TEFCA exchange for health systems, HIEs and digital health apps.",
+    "Healthcare data exchange blockchain systems beside FHIR and TEFCA: consent registries, record locators and access audit trails, with PHI kept off-chain.",
+  "/service/gamefi-development-company":
+    "GameFi development company building game economies, NFT item and token contracts, embedded player wallets and store-ready builds, audited before launch.",
 
   /* Smart contract audit cluster (distinct intents) ------------------- */
   "/tools/smart-contract-security-checklist":

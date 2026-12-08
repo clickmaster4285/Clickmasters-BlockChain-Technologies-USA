@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { getPageHref } from "@/lib/pagination";
 
-import { ArrowLeft, ArrowRight, MoreHorizontal } from "lucide-react";
+import { ChevronLeft, ChevronRight, MoreHorizontal } from "lucide-react";
 
 /* =========================================================
    Types
@@ -74,99 +74,83 @@ export default function PartnerPagination({
   return (
     <nav
       aria-label="Partners pagination"
-      className="mt-14 flex flex-col items-center gap-5"
+      className="mt-12 flex flex-wrap items-center justify-center gap-2"
     >
-      <p className="text-xs font-semibold text-silver">
-        Page <span className="font-black text-text-primary">{currentPage}</span>{" "}
-        of <span className="font-black text-text-primary">{totalPages}</span>
-      </p>
+      {/* Previous Button */}
 
-      <div className="flex flex-wrap items-center justify-center gap-2">
-        {/* Previous Button */}
+      {currentPage > 1 ? (
+        <Link
+          href={createPageHref(currentPage - 1)}
+          aria-label="Go to previous partners page"
+          className="inline-flex h-10 items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 text-sm font-semibold text-text-primary transition-colors hover:border-amber-base/50 hover:text-amber-700"
+        >
+          <ChevronLeft className="h-4 w-4" aria-hidden="true" />
+          Previous
+        </Link>
+      ) : (
+        <span
+          aria-disabled="true"
+          className="inline-flex h-10 cursor-not-allowed items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 text-sm font-semibold text-slate-300"
+        >
+          <ChevronLeft className="h-4 w-4" aria-hidden="true" />
+          Previous
+        </span>
+      )}
 
-        {currentPage > 1 ? (
-          <Link
-            href={createPageHref(currentPage - 1)}
-            aria-label="Go to previous partners page"
-            className="group inline-flex h-11 items-center justify-center gap-2 rounded-full border border-white/[0.09] bg-surface px-5 text-xs font-black text-text-primary transition-all duration-300 hover:-translate-y-1 hover:border-amber-base/35 hover:bg-amber-base/[0.07] hover:text-amber-base"
-          >
-            <ArrowLeft className="h-4 w-4 transition-transform duration-300 group-hover:-translate-x-1" />
+      {/* Page Numbers */}
 
-            <span className="hidden sm:inline">Previous</span>
-          </Link>
-        ) : (
-          <span
-            aria-disabled="true"
-            className="inline-flex h-11 cursor-not-allowed items-center justify-center gap-2 rounded-full border border-white/[0.05] bg-surface/40 px-5 text-xs font-black text-silver/40"
-          >
-            <ArrowLeft className="h-4 w-4" />
-
-            <span className="hidden sm:inline">Previous</span>
-          </span>
-        )}
-
-        {/* Page Numbers */}
-
-        {visiblePages.map((page, index) => {
-          if (page === "ellipsis") {
-            return (
-              <span
-                key={`ellipsis-${index}`}
-                aria-hidden="true"
-                className="grid h-11 w-11 place-items-center text-silver"
-              >
-                <MoreHorizontal className="h-5 w-5" />
-              </span>
-            );
-          }
-
-          const isActive = page === currentPage;
-
+      {visiblePages.map((page, index) => {
+        if (page === "ellipsis") {
           return (
-            <Link
-              key={page}
-              href={createPageHref(page)}
-              aria-label={`Go to partners page ${page}`}
-              aria-current={isActive ? "page" : undefined}
-              className={[
-                "relative grid h-11 min-w-11 place-items-center overflow-hidden rounded-full border px-3 text-xs font-black transition-all duration-300",
-                isActive
-                  ? "border-amber-base bg-amber-base text-bg-base shadow-[0_0_28px_rgba(225,157,45,0.25)]"
-                  : "border-white/[0.09] bg-surface text-silver hover:-translate-y-1 hover:border-amber-base/35 hover:bg-amber-base/[0.07] hover:text-amber-base",
-              ].join(" ")}
+            <span
+              key={`ellipsis-${index}`}
+              aria-hidden="true"
+              className="grid h-10 w-10 place-items-center text-text-secondary"
             >
-              {isActive && (
-                <span className="absolute inset-0 animate-pulse rounded-full bg-white/[0.08]" />
-              )}
-
-              <span className="relative">{page}</span>
-            </Link>
+              <MoreHorizontal className="h-5 w-5" />
+            </span>
           );
-        })}
+        }
 
-        {/* Next Button */}
+        const isActive = page === currentPage;
 
-        {currentPage < totalPages ? (
+        return (
           <Link
-            href={createPageHref(currentPage + 1)}
-            aria-label="Go to next partners page"
-            className="group inline-flex h-11 items-center justify-center gap-2 rounded-full border border-white/[0.09] bg-surface px-5 text-xs font-black text-text-primary transition-all duration-300 hover:-translate-y-1 hover:border-amber-base/35 hover:bg-amber-base/[0.07] hover:text-amber-base"
+            key={page}
+            href={createPageHref(page)}
+            aria-label={`Go to partners page ${page}`}
+            aria-current={isActive ? "page" : undefined}
+            className={`grid h-10 w-10 place-items-center rounded-full border text-sm font-bold transition-colors ${
+              isActive
+                ? "border-[#0a1020] bg-[#0a1020] text-amber-light"
+                : "border-slate-200 bg-white text-text-primary hover:border-amber-base/50 hover:text-amber-700"
+            }`}
           >
-            <span className="hidden sm:inline">Next</span>
-
-            <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+            {page}
           </Link>
-        ) : (
-          <span
-            aria-disabled="true"
-            className="inline-flex h-11 cursor-not-allowed items-center justify-center gap-2 rounded-full border border-white/[0.05] bg-surface/40 px-5 text-xs font-black text-silver/40"
-          >
-            <span className="hidden sm:inline">Next</span>
+        );
+      })}
 
-            <ArrowRight className="h-4 w-4" />
-          </span>
-        )}
-      </div>
+      {/* Next Button */}
+
+      {currentPage < totalPages ? (
+        <Link
+          href={createPageHref(currentPage + 1)}
+          aria-label="Go to next partners page"
+          className="inline-flex h-10 items-center gap-1.5 rounded-full bg-amber-base px-4 text-sm font-semibold text-[#0a1020] transition-colors hover:bg-amber-light"
+        >
+          Next
+          <ChevronRight className="h-4 w-4" aria-hidden="true" />
+        </Link>
+      ) : (
+        <span
+          aria-disabled="true"
+          className="inline-flex h-10 cursor-not-allowed items-center gap-1.5 rounded-full bg-slate-200 px-4 text-sm font-semibold text-slate-400"
+        >
+          Next
+          <ChevronRight className="h-4 w-4" aria-hidden="true" />
+        </span>
+      )}
     </nav>
   );
 }

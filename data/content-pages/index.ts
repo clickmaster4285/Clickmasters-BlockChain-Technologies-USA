@@ -79,6 +79,13 @@ import blockchainExpertise from "./blockchain-expertise.json";
 import blockchainTechnologyStack from "./blockchain-technology-stack.json";
 import blockchainDevelopmentBenefits from "./blockchain-development-benefits.json";
 import blockchainPostLaunchSupport from "./blockchain-post-launch-support.json";
+import cryptoExchangeAmlCompliance from "./crypto-exchange-aml-compliance.json";
+import hardwareWalletIntegration from "./hardware-wallet-integration.json";
+import realEstateTokenizationPlatform from "./real-estate-tokenization-platform.json";
+import concentratedLiquidityMarketMaking from "./concentrated-liquidity-market-making.json";
+import tokenBurnMechanisms from "./token-burn-mechanisms.json";
+import healthcareDataExchangeBlockchain from "./healthcare-data-exchange-blockchain.json";
+import gamefiDevelopmentCompany from "./gamefi-development-company.json";
 import smartContractSecurityChecklist from "./smart-contract-security-checklist.json";
 import blogWhatIsBlockchainDevelopment from "./blog-what-is-blockchain-development.json";
 import blogHowToChooseTheRightBlockchain from "./blog-how-to-choose-the-right-blockchain.json";
@@ -210,6 +217,13 @@ const pages = [
   blockchainTechnologyStack,
   blockchainDevelopmentBenefits,
   blockchainPostLaunchSupport,
+  cryptoExchangeAmlCompliance,
+  hardwareWalletIntegration,
+  realEstateTokenizationPlatform,
+  concentratedLiquidityMarketMaking,
+  tokenBurnMechanisms,
+  healthcareDataExchangeBlockchain,
+  gamefiDevelopmentCompany,
   smartContractSecurityChecklist,
   blogWhatIsBlockchainDevelopment,
   blogHowToChooseTheRightBlockchain,

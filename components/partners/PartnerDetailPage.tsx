@@ -360,7 +360,7 @@ export default function PartnerDetailPage({
     () => [
       {
         value: partnerName,
-        label: "Technology provider",
+        label: "Technology partner",
       },
       {
         value: partnerType,

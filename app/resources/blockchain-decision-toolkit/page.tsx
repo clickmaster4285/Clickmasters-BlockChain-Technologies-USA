@@ -13,7 +13,8 @@ import {
 } from "@/lib/insight-hubs";
 
 const PATH = "/resources/blockchain-decision-toolkit";
-const TITLE = "Blockchain Decision Toolkit: Weigh the Options Before You Commit";
+const TITLE =
+  "Blockchain Decision Toolkit: Weigh the Options Before You Commit";
 const LEAD =
   "Most blockchain budgets are set by four early decisions: which platform, what it will cost, whether the numbers work and whether the team is ready to launch. These pages help you make each one with evidence.";
 
@@ -39,7 +40,10 @@ export default function BlockchainDecisionToolkitPage() {
         "ethereum-vs-solana",
         "optimistic-rollup-vs-zk-rollup",
       ]),
-      viewAll: { href: "/comparison", label: "See every blockchain comparison" },
+      viewAll: {
+        href: "/comparison",
+        label: "See every blockchain comparison",
+      },
     },
     {
       id: "budget",
@@ -63,7 +67,10 @@ export default function BlockchainDecisionToolkitPage() {
         "crypto-exchange-volume-calculator",
         "defi-yield-calculator",
       ]),
-      viewAll: { href: "/calculators", label: "Try the blockchain calculators" },
+      viewAll: {
+        href: "/calculators",
+        label: "Try the blockchain calculators",
+      },
     },
     {
       id: "ready",
@@ -75,7 +82,10 @@ export default function BlockchainDecisionToolkitPage() {
         "nft-launch-checklist",
         "enterprise-blockchain-business-case",
       ]),
-      viewAll: { href: "/tools", label: "Use the blockchain tools and checklists" },
+      viewAll: {
+        href: "/tools",
+        label: "Use the blockchain tools and checklists",
+      },
     },
   ];
 

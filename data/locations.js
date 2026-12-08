@@ -5,7 +5,7 @@ const locations = [
     title:
       "Blockchain Development Company in New York — Enterprise, DeFi, and Tokenization",
     excerpt:
-      "New York is the US's largest financial services market — and the most demanding regulatory environment for blockchain businesses. We serve New York-based financial institutions, real estate firms, and fintech companies since 2014.",
+      "Building for New York customers: BitLicense and limited-purpose trust charters, NYDFS expectations, and use cases in banking, capital markets and real estate.",
     category: "Locations",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -16,10 +16,10 @@ const locations = [
       title:
         "Blockchain Development Company Serving New York — Enterprise, DeFi, and Tokenization",
       description:
-        "New York is the US's largest financial services market — and the most demanding regulatory environment for blockchain businesses. We have served New York-based financial institutions, real estate firms, and fintech companies since 2014. Here is what working with us looks like for a New York business.",
+        "Building for New York customers: BitLicense and limited-purpose trust charters, NYDFS expectations, and use cases in banking, capital markets and real estate.",
     },
     credibility: [
-      "Serving New York since 2014",
+      "Building blockchain systems since 2014",
       "1,000+ projects",
       "NYDFS BitLicense–aware",
       "SEC-compliant tokenization",
@@ -105,7 +105,7 @@ const locations = [
     title:
       "Blockchain Development Company in San Francisco — DeFi, Web3, and Institutional Blockchain",
     excerpt:
-      "San Francisco remains the global center of DeFi protocol development and Web3 infrastructure — home to Coinbase and dozens of the most sophisticated DeFi protocols.",
+      "Building for Bay Area teams: DeFi and Web3 infrastructure, California's digital financial assets licensing, and what investors and auditors expect before mainnet.",
     category: "Locations",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -116,10 +116,10 @@ const locations = [
       title:
         "Blockchain Development Company Serving San Francisco — DeFi, Web3, and Institutional Blockchain",
       description:
-        "San Francisco remains the global center of DeFi protocol development and Web3 infrastructure — home to Coinbase, Ripple (formerly), and dozens of the most sophisticated DeFi protocols. We serve SF's technically advanced blockchain teams.",
+        "Building for Bay Area teams: DeFi and Web3 infrastructure, California's digital financial assets licensing, and what investors and auditors expect before mainnet.",
     },
     credibility: [
-      "SF since 2014",
+      "Building blockchain systems since 2014",
       "1,000+ projects",
       "DeFi specialization",
       "Technical sophistication",
@@ -181,7 +181,7 @@ const locations = [
     title:
       "Blockchain Development Company Serving Chicago — Financial Services, Real Estate, and Enterprise",
     excerpt:
-      "Chicago is a hub for derivatives trading, commodities markets, and Midwest financial services. We serve Chicago-based financial institutions, real estate firms, and enterprise businesses.",
+      "Building for Chicago's markets: derivatives, commodities and clearing workflows, Illinois licensing, and where tokenization fits beside existing exchanges.",
     category: "Locations",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -192,10 +192,10 @@ const locations = [
       title:
         "Blockchain Development Company Serving Chicago — Financial Services, Real Estate, and Enterprise",
       description:
-        "Chicago is a hub for derivatives trading, commodities markets, and Midwest financial services. We serve Chicago-based financial institutions, real estate firms, and enterprise businesses with blockchain infrastructure since 2014.",
+        "Building for Chicago's markets: derivatives, commodities and clearing workflows, Illinois licensing, and where tokenization fits beside existing exchanges.",
     },
     credibility: [
-      "Chicago since 2014",
+      "Building blockchain systems since 2014",
       "1,000+ projects",
       "Derivatives expertise",
       "Manufacturing supply chain",
@@ -255,7 +255,7 @@ const locations = [
     title:
       "Blockchain Development Company Serving Miami — Crypto Hub, Real Estate Tokenization, and DeFi",
     excerpt:
-      "Miami has emerged as one of the top US crypto hubs since 2021. We serve Miami-based crypto companies, real estate developers, and fintech businesses.",
+      "Building for Florida crypto, real estate and fintech companies: money transmitter licensing, cross-border payments to Latin America, and property tokenization.",
     category: "Locations",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -266,10 +266,10 @@ const locations = [
       title:
         "Blockchain Development Company Serving Miami — Crypto Hub, Real Estate Tokenization, and DeFi",
       description:
-        "Miami has emerged as one of the top US crypto hubs since 2021. We serve Miami-based crypto companies, real estate developers, and fintech businesses with blockchain infrastructure since 2014.",
+        "Building for Florida crypto, real estate and fintech companies: money transmitter licensing, cross-border payments to Latin America, and property tokenization.",
     },
     credibility: [
-      "Miami since 2014",
+      "Building blockchain systems since 2014",
       "1,000+ projects",
       "Crypto hub expertise",
       "Latin American gateway",
@@ -328,7 +328,7 @@ const locations = [
     title:
       "Blockchain Development Company in Austin Texas — DeFi, Enterprise, and Web3",
     excerpt:
-      "Austin is the fastest-growing tech city in the US, home to Tesla, Dell, Apple's second campus, and a thriving fintech and blockchain startup ecosystem.",
+      "Building for Austin startups and enterprises: Texas money transmission rules for virtual currency, energy use cases, and integrating with existing products.",
     category: "Locations",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -339,10 +339,10 @@ const locations = [
       title:
         "Blockchain Development Company Serving Austin, Texas — DeFi, Enterprise, and Web3",
       description:
-        "Austin is the fastest-growing tech city in the US, home to Tesla, Dell, Apple's second campus, and a thriving fintech and blockchain startup ecosystem. We serve Austin-based companies across DeFi protocols, enterprise blockchain, and Web3 applications.",
+        "Building for Austin startups and enterprises: Texas money transmission rules for virtual currency, energy use cases, and integrating with existing products.",
     },
     credibility: [
-      "Austin since 2014",
+      "Building blockchain systems since 2014",
       "1,000+ projects",
       "Texas crypto-friendly",
       "Startup ecosystem",
@@ -408,7 +408,7 @@ const locations = [
     title:
       "Blockchain Development Company Serving Los Angeles — NFT, GameFi, and Entertainment Blockchain",
     excerpt:
-      "Los Angeles is the entertainment capital of the world — and the natural home of NFT and Web3 entertainment applications. We serve LA-based studios, creators, agencies, and blockchain startups.",
+      "Building for entertainment, media and creator businesses: NFT and royalty systems, rights management, wallet onboarding for mainstream users and California licensing.",
     category: "Locations",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -419,10 +419,10 @@ const locations = [
       title:
         "Blockchain Development Company Serving Los Angeles — NFT, GameFi, and Entertainment Blockchain",
       description:
-        "Los Angeles is the entertainment capital of the world — and the natural home of NFT and Web3 entertainment applications. We serve LA-based studios, creators, agencies, and blockchain startups.",
+        "Building for entertainment, media and creator businesses: NFT and royalty systems, rights management, wallet onboarding for mainstream users and California licensing.",
     },
     credibility: [
-      "LA since 2014",
+      "Building blockchain systems since 2014",
       "1,000+ projects",
       "Entertainment NFTs",
       "GameFi expertise",
@@ -488,7 +488,7 @@ const locations = [
     title:
       "Blockchain Development Company Serving Seattle — Enterprise and Web3",
     excerpt:
-      "Seattle is home to Amazon, Microsoft, and Boeing — three of the largest technology, cloud, and aerospace companies in the world.",
+      "Building for cloud-heavy Seattle teams: running blockchain workloads on AWS and Azure, enterprise integration, and Washington money transmitter rules.",
     category: "Locations",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -499,10 +499,10 @@ const locations = [
       title:
         "Blockchain Development Company Serving Seattle — Enterprise and Web3",
       description:
-        "Seattle is home to Amazon, Microsoft, and Boeing — three of the largest technology, cloud, and aerospace companies in the world. Enterprise blockchain development for Seattle companies comes with unique integration requirements: AWS, Azure, and complex supply chains.",
+        "Seattle is home to Amazon and Microsoft and a large aerospace supply chain. Blockchain work for Seattle companies usually means integrating with AWS or Azure, enterprise identity systems, and multi-tier supplier records.",
     },
     credibility: [
-      "Seattle since 2014",
+      "Building blockchain systems since 2014",
       "1,000+ projects",
       "AWS/Azure expertise",
       "Aerospace supply chain",
@@ -548,7 +548,7 @@ const locations = [
     title:
       "Blockchain Development Company Serving Boston — Fintech, Healthcare, and Research",
     excerpt:
-      "Boston is a center for financial services (State Street, Fidelity, Liberty Mutual), world-class research institutions (MIT, Harvard), and healthcare innovation.",
+      "Building for Boston's asset managers, insurers, research and healthcare organizations: tokenized funds, data integrity and Massachusetts compliance.",
     category: "Locations",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -559,10 +559,10 @@ const locations = [
       title:
         "Blockchain Development Company Serving Boston — Fintech, Healthcare, and Research",
       description:
-        "Boston is a center for financial services (State Street, Fidelity, Liberty Mutual), world-class research institutions (MIT, Harvard, MIT Media Lab's Digital Currency Initiative), and healthcare innovation. We serve Boston's concentration of financial and life sciences companies.",
+        "Building for Boston's asset managers, insurers, research and healthcare organizations: tokenized funds, data integrity and Massachusetts compliance.",
     },
     credibility: [
-      "Boston since 2014",
+      "Building blockchain systems since 2014",
       "1,000+ projects",
       "Institutional finance",
       "MIT DCI connection",
@@ -602,7 +602,7 @@ const locations = [
     title:
       "Blockchain Development Company Serving Denver, Colorado — Energy, Mining, and Cannabis Blockchain",
     excerpt:
-      "Colorado's diverse economy — energy sector, mining, cannabis (first legal US recreational market), aerospace (Lockheed Martin), and growing tech sector — creates unique blockchain use cases.",
+      "Building for Colorado's energy, mining, aerospace and tech companies: supply chain provenance, Colorado's Digital Token Act, and enterprise integration.",
     category: "Locations",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -613,10 +613,10 @@ const locations = [
       title:
         "Blockchain Development Company Serving Denver, Colorado — Energy, Mining, and Cannabis Blockchain",
       description:
-        "Colorado's diverse economy — energy sector, mining, cannabis (first legal US recreational market), aerospace (Lockheed Martin), and growing tech sector — creates unique blockchain use cases. We serve Denver's blockchain-forward industries.",
+        "Building for Colorado's energy, mining, aerospace and tech companies: supply chain provenance, Colorado's Digital Token Act, and enterprise integration.",
     },
     credibility: [
-      "Denver since 2014",
+      "Building blockchain systems since 2014",
       "1,000+ projects",
       "Digital Token Act",
       "Cannabis traceability",
@@ -663,7 +663,7 @@ const locations = [
     title:
       "Blockchain Development Company Serving Phoenix, Arizona — Crypto-Friendly State, Real Estate, and Finance",
     excerpt:
-      "Arizona is one of the most blockchain-friendly states in the US — home to the Blockchain Association-backed Virtual Currency Act, a blockchain sandbox program, and legal recognition of smart contracts.",
+      "Building for Arizona businesses: the state fintech sandbox, legal recognition of blockchain signatures and smart contracts, and real estate and payments use cases.",
     category: "Locations",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -674,10 +674,10 @@ const locations = [
       title:
         "Blockchain Development Company Serving Phoenix, Arizona — Crypto-Friendly State, Real Estate, and Finance",
       description:
-        "Arizona is one of the most blockchain-friendly states in the US — home to the Blockchain Association-backed Virtual Currency Act, a blockchain sandbox program, and legal recognition of smart contracts. We serve Phoenix's real estate and financial services sectors.",
+        "Building for Arizona businesses: the state fintech sandbox, legal recognition of blockchain signatures and smart contracts, and real estate and payments use cases.",
     },
     credibility: [
-      "Phoenix since 2014",
+      "Building blockchain systems since 2014",
       "1,000+ projects",
       "Smart contract recognition",
       "Blockchain sandbox",
@@ -711,7 +711,7 @@ const locations = [
     title:
       "Blockchain Development Company Serving Dallas-Fort Worth — Financial Services, Real Estate, and Enterprise",
     excerpt:
-      "Dallas-Fort Worth is the largest financial services hub in Texas and one of the fastest-growing enterprise markets in the US.",
+      "Building for Dallas-Fort Worth financial services and enterprise companies: Texas virtual currency rules, payments and settlement, and core banking integration.",
     category: "Locations",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -722,18 +722,18 @@ const locations = [
       title:
         "Blockchain Development Company Serving Dallas-Fort Worth — Financial Services, Real Estate, and Enterprise",
       description:
-        "Dallas-Fort Worth is the largest financial services hub in Texas and one of the fastest-growing enterprise markets in the US. We serve DFW-based financial institutions, real estate developers, and enterprise companies with blockchain infrastructure since 2014.",
+        "Building for Dallas-Fort Worth financial services and enterprise companies: Texas virtual currency rules, payments and settlement, and core banking integration.",
     },
     credibility: [
-      "DFW since 2014",
+      "Building blockchain systems since 2014",
       "1,000+ projects",
       "Insurance cluster",
       "Energy sector",
     ],
     content: [
       {
-        type: "featuredAnswer",
-        text: "DFW's financial services ecosystem — American Airlines, AT&T, ExxonMobil, and the largest insurance concentration in the US — creates significant enterprise blockchain demand for supply chain, settlement, and real estate applications.",
+        type: "er",
+        text: "DFW's financial services ecosystem — American Airlines, AT&T, ExxonMobil, and the largest insufeaturedAnswrance concentration in the US — creates significant enterprise blockchain demand for supply chain, settlement, and real estate applications.",
       },
       {
         type: "heading",
@@ -786,7 +786,7 @@ const locations = [
     title:
       "Blockchain Development Company Serving Atlanta — Fintech, Supply Chain, and Payments",
     excerpt:
-      "Atlanta is the fintech capital of the Southeast — home to NCR, Global Payments, First Data, and Square's Payments business.",
+      "Building for Atlanta's payments and fintech companies: settlement, card and merchant integrations, Georgia money transmitter licensing, and stablecoin payment flows.",
     category: "Locations",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -797,10 +797,10 @@ const locations = [
       title:
         "Blockchain Development Company Serving Atlanta — Fintech, Supply Chain, and Payments",
       description:
-        "Atlanta is the fintech capital of the Southeast — home to NCR, Global Payments, First Data, and Square's Payments business. We serve Atlanta-based fintech, supply chain, and enterprise companies with blockchain infrastructure since 2014.",
+        "Building for Atlanta's payments and fintech companies: settlement, card and merchant integrations, Georgia money transmitter licensing, and stablecoin payment flows.",
     },
     credibility: [
-      "Atlanta since 2014",
+      "Building blockchain systems since 2014",
       "1,000+ projects",
       "Payments expertise",
       "Supply chain",
@@ -852,7 +852,7 @@ const locations = [
     title:
       "Blockchain Development Company Serving Houston — Energy, Finance, and Supply Chain",
     excerpt:
-      "Houston is the energy capital of the US — and energy is one of blockchain's highest-ROI application domains.",
+      "Building for Houston's energy companies: commodity trading and settlement, emissions and carbon credit tracking, and supply chain records across joint ventures.",
     category: "Locations",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -863,10 +863,10 @@ const locations = [
       title:
         "Blockchain Development Company Serving Houston — Energy, Finance, and Supply Chain",
       description:
-        "Houston is the energy capital of the US — and energy is one of blockchain's highest-ROI application domains. We serve Houston-based energy companies, financial institutions, and enterprise businesses with blockchain infrastructure since 2014.",
+        "Building for Houston's energy companies: commodity trading and settlement, emissions and carbon credit tracking, and supply chain records across joint ventures.",
     },
     credibility: [
-      "Houston since 2014",
+      "Building blockchain systems since 2014",
       "1,000+ projects",
       "Energy expertise",
       "Carbon credit tokenization",
@@ -927,7 +927,7 @@ const locations = [
     title:
       "Blockchain Development Company in Las Vegas — Gaming, Hospitality, and Crypto-Friendly Nevada",
     excerpt:
-      "Nevada has the most crypto-friendly regulatory environment in the Western US — no state income tax, blockchain-recognized contracts, and the world's most sophisticated gaming industry.",
+      "Building for Nevada businesses: gaming and hospitality loyalty systems, Nevada's recognition of blockchain records and smart contracts, and trust company options.",
     category: "Locations",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -938,10 +938,10 @@ const locations = [
       title:
         "Blockchain Development Company in Las Vegas — Gaming, Hospitality, and Crypto-Friendly Nevada",
       description:
-        "Nevada has the most crypto-friendly regulatory environment in the Western US — no state income tax, blockchain-recognized contracts, and the world's most sophisticated gaming and hospitality industry. We serve Las Vegas's gaming and hospitality companies.",
+        "Building for Nevada businesses: gaming and hospitality loyalty systems, Nevada's recognition of blockchain records and smart contracts, and trust company options.",
     },
     credibility: [
-      "Las Vegas since 2014",
+      "Building blockchain systems since 2014",
       "1,000+ projects",
       "Hospitality loyalty",
       "Gaming expertise",
@@ -995,7 +995,7 @@ const locations = [
     title:
       "Blockchain Development Company in Charlotte — Banking Capital of the US",
     excerpt:
-      "Charlotte is the second-largest banking center in the US after New York — home to Bank of America, Truist, LendingTree, and major financial services operations.",
+      "Building for Charlotte's banks and financial services firms: tokenized deposits and settlement, permissioned networks, and how bank regulators view pilots.",
     category: "Locations",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1006,10 +1006,10 @@ const locations = [
       title:
         "Blockchain Development Company in Charlotte — Banking Capital of the US",
       description:
-        "Charlotte is the second-largest banking center in the US after New York — home to Bank of America, Truist, LendingTree, and major financial services operations. We serve Charlotte's financial institutions with compliant blockchain solutions.",
+        "Building for Charlotte's banks and financial services firms: tokenized deposits and settlement, permissioned networks, and how bank regulators view pilots.",
     },
     credibility: [
-      "Charlotte since 2014",
+      "Building blockchain systems since 2014",
       "1,000+ projects",
       "Banking expertise",
       "Regulatory compliance",
@@ -1054,7 +1054,7 @@ const locations = [
     title:
       "Blockchain Development Company Serving Nashville — Healthcare, Music, and Finance",
     excerpt:
-      "Nashville is the US healthcare capital, the music industry's legal home, and a growing fintech hub.",
+      "Building for Nashville's healthcare, music and fintech businesses: HIPAA-aware data design, music rights and royalty tracking, and Tennessee licensing.",
     category: "Locations",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1065,10 +1065,10 @@ const locations = [
       title:
         "Blockchain Development Company Serving Nashville — Healthcare, Music, and Finance",
       description:
-        "Nashville is the US healthcare capital (HCA Healthcare, Community Health Systems, Vanderbilt Medical Center), the music industry's legal home, and a growing fintech hub. We serve Nashville's concentration of healthcare and entertainment companies.",
+        "Building for Nashville's healthcare, music and fintech businesses: HIPAA-aware data design, music rights and royalty tracking, and Tennessee licensing.",
     },
     credibility: [
-      "Nashville since 2014",
+      "Building blockchain systems since 2014",
       "1,000+ projects",
       "Healthcare expertise",
       "Music royalty automation",
@@ -1128,7 +1128,7 @@ const locations = [
     title:
       "Blockchain Development Company Serving Portland, Oregon — Enterprise and Sustainable Blockchain",
     excerpt:
-      "Portland's economy — technology (Intel, Nike, Adidas), sustainable goods, craft manufacturing, and progressive policy environment — creates unique blockchain applications.",
+      "Building for Oregon's technology, apparel and manufacturing companies: product provenance, sustainability claims you can verify, and supply chain records.",
     category: "Locations",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1139,10 +1139,10 @@ const locations = [
       title:
         "Blockchain Development Company Serving Portland, Oregon — Enterprise and Sustainable Blockchain",
       description:
-        "Portland's economy — technology (Intel, Nike, Adidas), sustainable goods, craft manufacturing, and progressive policy environment — creates unique blockchain applications in supply chain transparency and sustainable commerce.",
+        "Portland-area companies in semiconductors, apparel and manufacturing use blockchain mainly for supply chain records: product provenance, sustainability claims that can be verified, and supplier data shared across companies.",
     },
     credibility: [
-      "Portland since 2014",
+      "Building blockchain systems since 2014",
       "1,000+ projects",
       "Sustainability focus",
       "Semiconductor supply chain",
@@ -1194,7 +1194,7 @@ const locations = [
     title:
       "Blockchain Development Company Serving Detroit — Automotive Supply Chain and Manufacturing Blockchain",
     excerpt:
-      "Detroit is the automotive capital of the world — home to Ford, GM, and Stellantis. Automotive supply chain blockchain is among the highest-value enterprise blockchain applications.",
+      "Building for Michigan's automotive manufacturers and suppliers: parts provenance, multi-tier supply chain records, and integration with existing ERP systems.",
     category: "Locations",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1205,10 +1205,10 @@ const locations = [
       title:
         "Blockchain Development Company Serving Detroit — Automotive Supply Chain and Manufacturing Blockchain",
       description:
-        "Detroit is the automotive capital of the world — home to Ford, GM, and Stellantis. Automotive supply chain blockchain is among the highest-value enterprise blockchain applications. We serve Detroit's automotive and manufacturing sectors.",
+        "Building for Michigan's automotive manufacturers and suppliers: parts provenance, multi-tier supply chain records, and integration with existing ERP systems.",
     },
     credibility: [
-      "Detroit since 2014",
+      "Building blockchain systems since 2014",
       "1,000+ projects",
       "Automotive expertise",
       "Parts traceability",
@@ -1260,7 +1260,7 @@ const locations = [
     title:
       "Blockchain Development Company Serving Indianapolis — Logistics, Healthcare, and Life Sciences",
     excerpt:
-      "Indianapolis is the crossroads of America — the nation's second-largest FedEx hub, Eli Lilly global headquarters, and a growing tech corridor.",
+      "Building for Indianapolis logistics, pharmaceutical and insurance companies: shipment tracking, drug supply chain traceability, and claims automation.",
     category: "Locations",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1271,10 +1271,10 @@ const locations = [
       title:
         "Blockchain Development Company Serving Indianapolis — Logistics, Healthcare, and Life Sciences",
       description:
-        "Indianapolis is the crossroads of America — the nation's second-largest FedEx hub, Eli Lilly global headquarters, and a growing tech corridor. We serve Indianapolis's logistics, pharmaceutical, and healthcare companies.",
+        "Building for Indianapolis logistics, pharmaceutical and insurance companies: shipment tracking, drug supply chain traceability, and claims automation.",
     },
     credibility: [
-      "Indianapolis since 2014",
+      "Building blockchain systems since 2014",
       "1,000+ projects",
       "Pharmaceutical expertise",
       "Logistics hub",
@@ -1320,7 +1320,7 @@ const locations = [
     title:
       "Blockchain Development Company Serving San Diego — Biotech, Defense, and Healthcare Blockchain",
     excerpt:
-      "San Diego is the biotech capital of the US (outside Boston) and a major defense hub. We serve San Diego's life sciences and defense technology companies.",
+      "Building for San Diego's life sciences and defense technology companies: research data integrity, clinical supply chains, and California licensing questions.",
     category: "Locations",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1331,10 +1331,10 @@ const locations = [
       title:
         "Blockchain Development Company Serving San Diego — Biotech, Defense, and Healthcare Blockchain",
       description:
-        "San Diego is the biotech capital of the US (outside Boston) and a major defense hub. We serve San Diego's life sciences and defense technology companies with compliant enterprise blockchain solutions.",
+        "Building for San Diego's life sciences and defense technology companies: research data integrity, clinical supply chains, and California licensing questions.",
     },
     credibility: [
-      "San Diego since 2014",
+      "Building blockchain systems since 2014",
       "1,000+ projects",
       "Biotech expertise",
       "Defense supply chain",

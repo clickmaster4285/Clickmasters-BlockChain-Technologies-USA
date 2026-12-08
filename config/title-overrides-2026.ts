@@ -402,6 +402,20 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Blockchain Development Benefits | Clickmasters",
   "/service/blockchain-post-launch-support":
     "Blockchain Maintenance and Support | Clickmasters",
+  "/service/crypto-exchange-aml-compliance":
+    "Crypto Exchange AML Compliance Systems | Clickmasters",
+  "/service/hardware-wallet-integration":
+    "Hardware Wallet Integration: Ledger, Trezor | Clickmasters",
+  "/service/real-estate-tokenization-platform":
+    "Real Estate Tokenization Platform Development | Clickmasters",
+  "/service/concentrated-liquidity-market-making":
+    "Concentrated Liquidity Market Making Systems | Clickmasters",
+  "/service/token-burn-mechanisms":
+    "Token Burn Mechanisms: Design and Contracts | Clickmasters",
+  "/service/healthcare-data-exchange-blockchain":
+    "Healthcare Data Exchange Blockchain Systems | Clickmasters",
+  "/service/gamefi-development-company":
+    "GameFi Development Company and Services | Clickmasters",
   "/service/blockchain-development-startups":
     "Blockchain Development for Startups | Clickmasters",
   "/service/blockchain-data-marketplace-platform":

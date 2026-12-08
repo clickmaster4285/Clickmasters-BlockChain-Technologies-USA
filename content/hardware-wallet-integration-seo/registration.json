@@ -1,0 +1,46 @@
+{
+  "key": "hardware-wallet-integration",
+  "source": "hardware-wallet-integration-seo/11-page-content.md",
+  "h1": "Hardware Wallet Integration: Ledger, Trezor and QR Signers, With Clear Signing",
+  "path": "/service/hardware-wallet-integration",
+  "navLabel": "Hardware Wallet Integration",
+  "kicker": "Crypto Wallet Development",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Hardware Wallet Integration: Ledger, Trezor",
+    "description": "Hardware wallet integration for wallets, exchanges and dApps: Ledger DMK, Trezor Connect 10, QR signers, PSBT and ERC-7730 clear signing."
+  },
+  "seoTitleWithSuffix": "Hardware Wallet Integration: Ledger, Trezor | Clickmasters",
+  "imageDir": "hardware-wallet-integration",
+  "og": "og-hardware-wallet-integration.webp",
+  "hero": {
+    "file": "hardware-wallet-integration-hub.webp",
+    "alt": "Hardware wallet integration in four parts: transport through USB, Bluetooth, QR or relay; addresses derived with BIP-32 and BIP-44 and confirmed on the device; transaction and message signing with EIP-712 typed data and Bitcoin PSBTs; and clear signing with ERC-7730 descriptors so the device shows what is approved; private keys never leave the device"
+  },
+  "images": [
+    {
+      "heading": "What Changed in 2025 and 2026",
+      "file": "hardware-wallet-changes-2025-2026.webp",
+      "alt": "Hardware wallet integration changes in 2025 and 2026: Bybit theft of about $1.5 billion on 21 February 2025 through a disguised transaction; Ledger Generic Parser on ERC-7730 on 7 April 2025; Trezor Safe 7 with Bluetooth on 21 October 2025; Ledger Nano Gen5 and the Ledger Wallet rename on 23 October 2025; Ledger Device Management Kit 1.0.0 on 9 January 2026; Ethereum Foundation stewardship of clear signing in May 2026; LedgerJS transports deprecated on npm on 30 June 2026; LedgerJS stops working for EIP-712 signing in September 2026; Trezor Connect 10 removes the web popup on 22 September 2026; FIPS 140-2 validations move to the historical list in September 2026"
+    },
+    {
+      "heading": "Four Ways to Connect a Hardware Wallet",
+      "file": "hardware-wallet-connection-paths.webp",
+      "alt": "Four ways to connect a hardware wallet to an app: direct SDK over USB or Bluetooth with Ledger's Device Management Kit or Trezor Connect through Trezor Suite; through a wallet app using EIP-1193, EIP-6963 or WalletConnect; air-gapped QR signing with Uniform Resources and ERC-4527, as used by Keystone; and an encrypted relay after one-time pairing, as used by GridPlus Lattice1; in every path the key stays on the device and the user confirms on its screen"
+    },
+    {
+      "heading": "Clear Signing vs. Blind Signing",
+      "file": "hardware-wallet-clear-vs-blind-signing.webp",
+      "alt": "Clear signing versus blind signing on a hardware wallet: with clear signing the app sends EIP-712 typed data and an ERC-7730 descriptor, and the device shows the function, recipient and amounts so the user can check them against the app; with blind signing the app sends a pre-hashed message or unknown contract call, and the device shows only a hash, so a compromised interface can get a malicious transaction approved"
+    }
+  ]
+}

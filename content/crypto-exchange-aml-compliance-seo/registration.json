@@ -1,0 +1,46 @@
+{
+  "key": "crypto-exchange-aml-compliance",
+  "source": "crypto-exchange-aml-compliance-seo/11-page-content.md",
+  "h1": "Crypto Exchange AML Compliance Systems: Monitoring, Screening and Travel Rule",
+  "path": "/service/crypto-exchange-aml-compliance",
+  "navLabel": "Crypto Exchange AML Compliance",
+  "kicker": "Crypto Exchange Development",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Crypto Exchange AML Compliance Systems",
+    "description": "Crypto exchange AML compliance systems for US operators: transaction monitoring, OFAC screening, Travel Rule messaging and SAR case management."
+  },
+  "seoTitleWithSuffix": "Crypto Exchange AML Compliance Systems | Clickmasters",
+  "imageDir": "crypto-exchange-aml-compliance",
+  "og": "og-crypto-exchange-aml-compliance.webp",
+  "hero": {
+    "file": "crypto-exchange-aml-compliance-hub.webp",
+    "alt": "Crypto exchange AML compliance systems in four parts: sanctions and address screening before withdrawals are signed and deposits are credited; transaction monitoring rules; Travel Rule data exchange for transfers of $3,000 or more; and SAR case management with a 30-day filing clock; the exchange's compliance officer owns the program and every filing decision"
+  },
+  "images": [
+    {
+      "heading": "What Changed in 2025 and 2026",
+      "file": "crypto-aml-rule-changes-2025-2026.webp",
+      "alt": "US and global crypto AML changes in 2025 and 2026: Tornado Cash removed from the SDN list on 21 March 2025; FATF revised Recommendation 16 in June 2025; GENIUS Act signed 18 July 2025 with the OCC rule effective 18 January 2027; FinCEN SAR FAQs on 9 October 2025; FinCEN AML program proposal on 10 April 2026; California DFAL licensing from 1 July 2026; FATF reports 83% of jurisdictions with Travel Rule laws in July 2026; FinCEN withdrew the unhosted wallet and mixing proposals on 6 October 2026 and the $250 Travel Rule proposal on 9 November 2026, so the US threshold stays $3,000; MEXC Global order effective 10 December 2026"
+    },
+    {
+      "heading": "How an Exchange AML Compliance Engine Fits Together",
+      "file": "crypto-exchange-aml-engine-architecture.webp",
+      "alt": "Crypto exchange AML compliance engine architecture: the matching engine, ledger and wallet services publish deposit, withdrawal, trade and login events to an event stream; screening checks addresses and counterparty exchanges before signing and crediting; the customer risk profile from KYC sets monitoring thresholds; monitoring rules and the Travel Rule gateway raise alerts into case management; the compliance officer decides on SAR filing; an append-only evidence store keeps records for five years"
+    },
+    {
+      "heading": "SAR Case Management: From Alert to Filing",
+      "file": "crypto-exchange-sar-case-workflow.webp",
+      "alt": "SAR case management for a crypto exchange in six steps: alert from a rule, screening hit, Travel Rule failure or staff referral; triage by an analyst; investigation with transaction history, on-chain tracing and linked accounts; decision by the compliance officer, which records the date of initial detection that starts the 30-day SAR deadline; filing by the exchange's own team through FinCEN BSA E-Filing; follow-up reviews and five-year record retention"
+    }
+  ]
+}

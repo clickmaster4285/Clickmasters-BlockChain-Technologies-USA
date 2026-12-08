@@ -1,42 +1,43 @@
 // app/partners/page.tsx
 
 import { createPageMetadata } from "@/lib/cms/page-metadata";
-import Image from "next/image";
 import Link from "next/link";
 
 import { redirect } from "next/navigation";
 
 import {
   ArrowRight,
-  ArrowUpRight,
-  BadgeCheck,
   Blocks,
-  Building2,
-  CheckCircle2,
-  ChevronRight,
-  Code2,
+  Clock,
+  Coins,
+  FileCheck2,
   Globe2,
-  Handshake,
-  Home,
-  Layers3,
+  KeyRound,
   Network,
-  Rocket,
+  Scale,
   ShieldCheck,
-  Sparkles,
-  Users2,
+  Unlock,
 } from "lucide-react";
 
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import SectionIndex from "@/components/SectionIndex";
 import BackToTop from "@/components/ui/BackToTop";
+import HubHero, {
+  HubCTA,
+  HUB_CARD_CLASS,
+  HUB_H2_CLASS,
+  HUB_INTRO_CLASS,
+  HUB_KICKER_CLASS,
+  HUB_PAGE_CLASS,
+} from "@/components/hub/HubHero";
+import { JsonLd } from "@/components/seo/JsonLd";
 
 import PartnerPagination from "@/components/partners/PartnerPagination";
-import { createMetadata } from "@/config/metadata";
 import { getPageHref, withPageContext } from "@/lib/pagination";
+import { faqPageSchema } from "@/lib/schema-primitives";
 
 import { getPartnerCards, getPartnersCount } from "@/lib/partner";
-import { titleAlt } from "@/lib/alt-text";
 
 /* =========================================================
    Metadata
@@ -57,7 +58,7 @@ export async function generateMetadata({ searchParams }: PartnersPageProps) {
   );
   const metadata = withPageContext(
     "Blockchain Technology Partners",
-    "Explore blockchain security, infrastructure, legal, custody, oracle, wallet, cloud, and development technologies and integration considerations.",
+    "Our blockchain technology partners for security audits, formal verification, legal counsel, cloud, RPC, custody, oracles, wallets and contract libraries.",
     currentPage,
     totalPages,
   );
@@ -72,82 +73,128 @@ export async function generateMetadata({ searchParams }: PartnersPageProps) {
    Static Content
 ========================================================= */
 
-const heroProofPoints = [
-  "Security-first technology selection",
-  "Production-ready infrastructure",
-  "Enterprise integration expertise",
-];
+/** Short label shown above each partner card, keyed by slug. */
+const PROVIDER_KIND: Record<string, string> = {
+  "partners-trail-of-bits": "Security audit",
+  "partners-certora": "Formal verification",
+  "partners-blockchain-legal-counsel": "Legal counsel",
+  "partners-aws-blockchain": "Cloud infrastructure",
+  "blockchain-partner-alchemy": "RPC infrastructure",
+  "blockchain-partner-magic-privy": "Wallet onboarding",
+  "blockchain-partner-fireblocks": "Institutional custody",
+  "blockchain-partner-chainlink": "Oracles",
+  "blockchain-partner-openzeppelin": "Contract library",
+};
 
-const heroStats = [
-  {
-    value: "9+",
-    label: "Technology integrations",
-  },
-  {
-    value: "360°",
-    label: "Product ecosystem",
-  },
-  {
-    value: "24/7",
-    label: "Infrastructure support",
-  },
-];
-
-const partnerBenefits = [
+const providerLayers = [
   {
     icon: ShieldCheck,
-    title: "Security Specialists",
+    title: "Security review",
     description:
-      "Smart contract auditing, formal verification, secure libraries, infrastructure protection, and institutional custody solutions.",
+      "Independent smart contract audits, formal verification of critical properties, and audited contract libraries as the starting point for new code.",
   },
   {
     icon: Network,
-    title: "Infrastructure Providers",
+    title: "Infrastructure",
     description:
-      "Reliable blockchain RPC, cloud hosting, managed networks, wallet infrastructure, monitoring, and production deployment systems.",
+      "RPC node providers, cloud hosting, hardware-backed key storage, and the monitoring that tells you when a node or endpoint falls behind.",
   },
   {
     icon: Blocks,
-    title: "Blockchain Integrations",
+    title: "Protocol integrations",
     description:
-      "Oracle networks, smart contract standards, custody systems, wallet onboarding, and multi-chain application integrations.",
+      "Price feeds and verifiable randomness from oracle networks, MPC custody for exchanges and custodians, and social-login wallets for users who have never held crypto.",
   },
   {
-    icon: Building2,
-    title: "Enterprise Support",
+    icon: Scale,
+    title: "Legal and compliance",
     description:
-      "Technology and professional services suitable for regulated businesses, institutions, enterprises, and high-value blockchain products.",
+      "Outside counsel for token issuance, exchange licensing and DAO formation, so the technical design matches what SEC, FinCEN and state regulators expect.",
+  },
+];
+
+const selectionCriteria = [
+  {
+    icon: ShieldCheck,
+    title: "Security track record",
+    description:
+      "Public incident history, how past incidents were disclosed, and whether the provider's own code or service has been independently reviewed.",
+  },
+  {
+    icon: FileCheck2,
+    title: "Audit independence",
+    description:
+      "The firm that reviews a contract must not be the team that wrote it, and must have no stake in the project passing.",
+  },
+  {
+    icon: Clock,
+    title: "Written SLAs",
+    description:
+      "Uptime, rate limits, support response times and maintenance windows in a contract, not on a marketing page.",
+  },
+  {
+    icon: Globe2,
+    title: "Data residency",
+    description:
+      "Where data and keys are physically stored, which jurisdictions can compel access, and whether that fits your US compliance obligations.",
+  },
+  {
+    icon: Unlock,
+    title: "Exit cost",
+    description:
+      "How hard it is to move to another provider later: standard APIs, exportable keys and data, and no contract terms that hold you in place.",
+  },
+  {
+    icon: Coins,
+    title: "Cost at your real volume",
+    description:
+      "Pricing at the request, transaction and asset volumes you expect in year two, not only at launch.",
   },
 ];
 
 const integrationSteps = [
   {
-    number: "01",
-    icon: Users2,
-    title: "Understand Requirements",
+    title: "Write down the requirements",
     description:
-      "We evaluate your product, users, security requirements, transaction volume, regulatory environment, integrations, and future growth.",
+      "Users, transaction volume, assets at risk, regulatory scope and the integrations the product needs. This list decides which partners and services fit, not the other way round.",
   },
   {
-    number: "02",
-    icon: Layers3,
-    title: "Select Technologies",
+    title: "Shortlist and compare options",
     description:
-      "We identify the right infrastructure, security tools, wallet providers, oracle systems, cloud services, and development standards.",
+      "We score two or three options per layer against the criteria above and explain the tradeoff, including when a simpler option is enough.",
   },
   {
-    number: "03",
-    icon: Code2,
-    title: "Integrate and Test",
+    title: "Integrate and test",
     description:
-      "Our team implements, configures, tests, secures, and validates each integration before production deployment.",
+      "We configure each service, test failure cases such as stale oracle prices or an RPC outage, and add the validations the provider's docs recommend.",
   },
   {
-    number: "04",
-    icon: Rocket,
-    title: "Launch and Optimize",
+    title: "Hand over and support",
     description:
-      "We monitor performance, improve reliability, manage upgrades, and scale integrations as product usage grows.",
+      "Accounts, API keys and admin access move to you before launch, with runbooks for rotating keys and switching providers.",
+  },
+];
+
+const faqs = [
+  {
+    q: "Are these official partnerships?",
+    a: "Yes. Each company listed here is one of our technology partners. Each guide explains what the partner does, the projects where we use it and how we integrate it. When your product uses a partner's service, the account is opened in your company's name, so you hold the contract directly.",
+  },
+  {
+    q: "Why do you use an independent firm to audit smart contracts?",
+    a: "A team reviewing its own code tends to miss the same mistakes it made while writing it. An outside audit firm has no stake in the contract passing and brings a different set of attack patterns. Every contract we deliver is reviewed by an independent auditor before it handles real funds.",
+  },
+  {
+    q: "Who owns the accounts and keys for these services?",
+    a: "You do. Cloud accounts, RPC provider accounts, custody workspaces and API keys are opened in your company's name or transferred to you before launch. You also own the code we write, so you can change provider or development team without asking us.",
+  },
+  {
+    q: "Can we use a provider that is not one of your partners?",
+    a: "Yes. Our partners are the services we use most often, not the only ones we work with. If you already have a cloud provider, auditor or custodian, we assess it against the same criteria and integrate it if it fits.",
+  },
+  {
+    q: "How do you choose between two similar providers?",
+    a: "We compare them on security history, contract terms, data location, cost at your expected volume and how hard it would be to switch later. Where two options are close, we pick the one that is easier to leave, and explain the tradeoff in writing so you can make the final call.",
   },
 ];
 
@@ -193,497 +240,169 @@ export default async function PartnersPage({
 
   const visiblePartners = partners.slice(startIndex, startIndex + cardsPerPage);
 
+  const isFirstPage = currentPage === 1;
+
+  const faqSchema = isFirstPage
+    ? faqPageSchema(faqs.map((f) => ({ question: f.q, answer: f.a })))
+    : null;
+
   return (
-    <div className="min-h-screen bg-background text-text-primary">
+    <div className={HUB_PAGE_CLASS}>
       <Navbar />
+      <JsonLd data={faqSchema} />
 
-      <main className="relative overflow-hidden bg-gradient-to-b from-background via-bg-base to-background pb-24 pt-32">
-        {/* =====================================================
-            Global Background Decoration
-        ====================================================== */}
+      <main>
+        <HubHero
+          breadcrumbs={[{ label: "Partners" }]}
+          pill="Technology Partners"
+          title={
+            <>
+              Blockchain Technology Partners
+              {currentPage > 1 && ` — Page ${currentPage} of ${totalPages}`}
+            </>
+          }
+          lead="Our technology partners: the audit firms, infrastructure platforms, custody systems, oracle networks, wallet tools and legal counsel we build blockchain products with. Each guide covers what the partner does, when we use it, and how we integrate it."
+          stats={[
+            { value: `${totalPartners}`, label: "Technology partners" },
+            { value: "2014", label: "Building blockchain systems since" },
+            { value: "1,000+", label: "Projects delivered" },
+          ]}
+          sections={
+            isFirstPage
+              ? [
+                  { href: "#layers", label: "By layer" },
+                  { href: "#providers", label: "Our partners" },
+                  { href: "#how-we-choose", label: "How we choose" },
+                  { href: "#independent-audits", label: "Independent audits" },
+                  { href: "#handover", label: "Integration and handover" },
+                  { href: "#faq", label: "FAQ" },
+                ]
+              : undefined
+          }
+        />
 
-        <div className="pointer-events-none absolute inset-0">
-          <div className="absolute -left-72 -top-52 h-[44rem] w-[44rem] rounded-full bg-amber-base/[0.06] blur-[135px]" />
-
-          <div className="absolute -right-64 top-[34rem] h-[40rem] w-[40rem] rounded-full bg-amber-base/[0.045] blur-[135px]" />
-
-          <div className="absolute bottom-[28rem] left-[32%] h-[34rem] w-[34rem] rounded-full bg-amber-base/[0.025] blur-[140px]" />
-
-          <div
-            className="absolute inset-0 opacity-[0.018]"
-            style={{
-              backgroundImage:
-                "linear-gradient(rgba(255,255,255,0.7) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.7) 1px, transparent 1px)",
-
-              backgroundSize: "64px 64px",
-            }}
-          />
-        </div>
-
-        <div className="site-container relative px-6">
-          {/* =====================================================
-              Breadcrumb
-          ====================================================== */}
-
-          <nav
-            aria-label="Breadcrumb"
-            className="mb-6 overflow-hidden rounded-2xl border border-border-default bg-bg-surface/80 px-4 py-3 backdrop-blur-xl transition-all duration-500 hover:border-amber-base/20 sm:px-5"
+        {/* ───────── LAYERS ───────── */}
+        {isFirstPage && (
+          <section
+            id="layers"
+            aria-labelledby="layers-h"
+            className="scroll-mt-28 py-14 lg:py-20"
           >
-            <div className="flex min-w-0 items-center gap-2 overflow-hidden text-xs font-semibold text-text-secondary sm:text-sm">
-              <Link
-                href="/"
-                className="inline-flex shrink-0 items-center gap-2 transition-colors duration-300 hover:text-amber-base"
-              >
-                <Home className="h-4 w-4" />
-
-                <span className="hidden sm:inline">Home</span>
-              </Link>
-
-              <ChevronRight className="h-4 w-4 shrink-0 text-text-muted" />
-
-              <span className="min-w-0 truncate font-bold text-text-primary">
-                Partners
-              </span>
-            </div>
-          </nav>
-
-          {/* =====================================================
-              Hero
-          ====================================================== */}
-
-          <section className="relative min-h-[680px] overflow-hidden rounded-[2.5rem] border border-white/10 bg-gradient-to-br from-surface via-bg-base to-background shadow-[0_40px_140px_rgba(0,0,0,0.32)]">
-            <div className="absolute inset-x-12 top-0 h-px bg-gradient-to-r from-transparent via-amber-base/80 to-transparent" />
-
-            <div className="absolute -right-40 -top-40 h-[34rem] w-[34rem] rounded-full bg-amber-base/[0.08] blur-[110px]" />
-
-            <div className="absolute -bottom-48 left-[20%] h-[30rem] w-[30rem] rounded-full bg-amber-base/[0.035] blur-[120px]" />
-
-            <div
-              className="pointer-events-none absolute inset-0 opacity-[0.025]"
-              style={{
-                backgroundImage:
-                  "radial-gradient(circle, rgba(255,255,255,0.8) 1px, transparent 1px)",
-
-                backgroundSize: "30px 30px",
-              }}
-            />
-
-            <div className="grid min-h-[680px] gap-14 p-6 md:p-10 lg:grid-cols-[1.03fr_0.97fr] lg:items-center lg:p-14 xl:p-16">
-              {/* Hero Content */}
-
-              <div className="relative z-10">
-                <div className="inline-flex items-center gap-2 rounded-full border border-amber-base/20 bg-amber-base/[0.075] px-4 py-2 text-xs font-bold uppercase tracking-[0.22em] text-amber-base">
-                  <Handshake className="h-4 w-4" />
-                  Blockchain Technology Ecosystem
-                </div>
-
-                <h1 className="mt-8 max-w-4xl font-display text-4xl font-black leading-[1.04] tracking-[-0.04em] text-text-primary sm:text-5xl md:text-6xl xl:text-[4.5rem]">
-                  Blockchain Technology Partners
-                  {currentPage > 1 && ` — Page ${currentPage} of ${totalPages}`}
-                </h1>
-
-                <p className="mt-7 max-w-2xl text-base leading-8 text-silver md:text-lg">
-                  Explore the blockchain security firms, infrastructure
-                  platforms, cloud providers, custody systems, oracle networks,
-                  wallet technologies, and development standards we integrate
-                  into secure and scalable blockchain products.
-                </p>
-
-                <div className="mt-9 flex flex-wrap gap-3">
-                  <Link
-                    href="/contact"
-                    className="group inline-flex items-center gap-2 rounded-full bg-amber-base px-7 py-4 text-sm font-black text-bg-base shadow-glow transition-all duration-300 hover:-translate-y-1 hover:bg-amber-light"
-                  >
-                    Discuss Your Project
-                    <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
-                  </Link>
-
-                  <Link
-                    href="/service"
-                    className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.035] px-7 py-4 text-sm font-bold text-text-primary transition-all duration-300 hover:-translate-y-1 hover:border-amber-base/35 hover:bg-amber-base/[0.05] hover:text-amber-base"
-                  >
-                    Explore Services
-                    <ArrowUpRight className="h-4 w-4" />
-                  </Link>
-                </div>
-
-                <div className="mt-10 grid gap-3 sm:grid-cols-3">
-                  {heroProofPoints.map((point) => (
-                    <div
-                      key={point}
-                      className="flex items-start gap-2 rounded-2xl border border-white/[0.075] bg-white/[0.025] px-4 py-3.5 backdrop-blur-sm"
-                    >
-                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-amber-base" />
-
-                      <span className="text-xs font-medium leading-5 text-silver">
-                        {point}
-                      </span>
-                    </div>
-                  ))}
-                </div>
-
-                <div className="mt-10 flex flex-wrap items-center gap-x-10 gap-y-5 border-t border-white/[0.08] pt-8">
-                  {heroStats.map((stat) => (
-                    <div key={stat.label}>
-                      <div className="font-display text-2xl font-black text-text-primary">
-                        {stat.value}
-                      </div>
-
-                      <div className="mt-1 text-xs text-silver">
-                        {stat.label}
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              {/* Hero Visual */}
-
-              <div className="relative mx-auto w-full max-w-[590px]">
-                <div className="absolute -inset-8 rounded-[3rem] bg-amber-base/[0.07] blur-[90px]" />
-
-                <div className="relative overflow-hidden rounded-[2.35rem] border border-white/10 bg-surface p-3 shadow-[0_35px_110px_rgba(0,0,0,0.32)]">
-                  <div className="relative aspect-[4/4.45] overflow-hidden rounded-[1.85rem] bg-bg-base">
-                    <div
-                      className="absolute inset-0 opacity-[0.16]"
-                      style={{
-                        backgroundImage:
-                          "linear-gradient(rgba(225,157,45,0.18) 1px, transparent 1px), linear-gradient(90deg, rgba(225,157,45,0.18) 1px, transparent 1px)",
-
-                        backgroundSize: "34px 34px",
-                      }}
-                    />
-
-                    <div className="absolute left-1/2 top-1/2 h-[74%] w-[74%] -translate-x-1/2 -translate-y-1/2 rounded-full border border-amber-base/10" />
-
-                    <div className="absolute left-1/2 top-1/2 h-[54%] w-[54%] -translate-x-1/2 -translate-y-1/2 rounded-full border border-amber-base/20" />
-
-                    <div className="absolute left-1/2 top-1/2 h-[35%] w-[35%] -translate-x-1/2 -translate-y-1/2 rounded-full border border-amber-base/30" />
-
-                    <div className="absolute left-1/2 top-1/2 grid h-28 w-28 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-[2rem] border border-amber-base/25 bg-amber-base text-bg-base shadow-glow">
-                      <Handshake className="h-14 w-14" />
-                    </div>
-
-                    {[
-                      {
-                        left: "18%",
-                        top: "24%",
-                      },
-                      {
-                        left: "74%",
-                        top: "18%",
-                      },
-                      {
-                        left: "82%",
-                        top: "61%",
-                      },
-                      {
-                        left: "24%",
-                        top: "76%",
-                      },
-                      {
-                        left: "58%",
-                        top: "82%",
-                      },
-                    ].map((position, index) => (
-                      <span
-                        key={`${position.left}-${position.top}`}
-                        className="absolute"
-                        style={position}
-                      >
-                        <span className="relative flex h-4 w-4">
-                          <span
-                            className="absolute inline-flex h-full w-full animate-ping rounded-full bg-amber-base opacity-40"
-                            style={{
-                              animationDelay: `${index * 250}ms`,
-                            }}
-                          />
-
-                          <span className="relative inline-flex h-4 w-4 rounded-full border-2 border-bg-base bg-amber-base" />
-                        </span>
-                      </span>
-                    ))}
-
-                    <div className="absolute left-5 top-5 inline-flex items-center gap-2 rounded-full border border-white/10 bg-bg-base/75 px-4 py-2 text-xs font-bold text-text-primary backdrop-blur-xl">
-                      <span className="relative flex h-2.5 w-2.5">
-                        <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-amber-base opacity-60" />
-
-                        <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-amber-base" />
-                      </span>
-                      Technology ecosystem
-                    </div>
-
-                    <div className="absolute inset-x-5 bottom-5 rounded-[1.7rem] border border-white/10 bg-bg-base/80 p-5 backdrop-blur-xl md:p-6">
-                      <div className="flex items-end justify-between gap-5">
-                        <div>
-                          <p className="text-[10px] font-black uppercase tracking-[0.22em] text-amber-base">
-                            Integrated Delivery
-                          </p>
-
-                          <p className="mt-2 max-w-sm text-lg font-black leading-snug text-text-primary md:text-xl">
-                            Security, infrastructure, custody, wallets, oracles,
-                            and cloud services
-                          </p>
-
-                          <div className="mt-4 flex flex-wrap gap-2">
-                            {["Secure", "Reliable", "Scalable"].map((item) => (
-                              <span
-                                key={item}
-                                className="rounded-full border border-white/10 bg-white/[0.035] px-3 py-1 text-[10px] font-medium text-silver"
-                              >
-                                {item}
-                              </span>
-                            ))}
-                          </div>
-                        </div>
-
-                        <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-amber-base text-bg-base shadow-glow">
-                          <Network className="h-6 w-6" />
-                        </span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="absolute -left-5 top-[27%] hidden rounded-2xl border border-white/10 bg-bg-base/90 p-4 shadow-[0_18px_60px_rgba(0,0,0,0.28)] backdrop-blur-xl md:block">
-                  <div className="flex items-center gap-3">
-                    <span className="grid h-10 w-10 place-items-center rounded-xl bg-amber-base/10 text-amber-base">
-                      <ShieldCheck className="h-5 w-5" />
-                    </span>
-
-                    <div>
-                      <p className="text-[10px] text-silver">Security</p>
-
-                      <p className="text-xs font-black text-text-primary">
-                        Production ready
-                      </p>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="absolute -right-5 bottom-[25%] hidden rounded-2xl border border-white/10 bg-bg-base/90 p-4 shadow-[0_18px_60px_rgba(0,0,0,0.28)] backdrop-blur-xl md:block">
-                  <div className="flex items-center gap-3">
-                    <span className="grid h-10 w-10 place-items-center rounded-xl bg-amber-base/10 text-amber-base">
-                      <Globe2 className="h-5 w-5" />
-                    </span>
-
-                    <div>
-                      <p className="text-[10px] text-silver">Ecosystem</p>
-
-                      <p className="text-xs font-black text-text-primary">
-                        Globally trusted
-                      </p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </section>
-
-          {/* =====================================================
-              Partner Benefits
-          ====================================================== */}
-
-          <section className="mt-24">
-            <div className="grid gap-8 lg:grid-cols-[0.82fr_1.18fr] lg:items-end">
-              <div>
-                <p className="font-mono text-xs uppercase tracking-[0.3em] text-amber-base">
-                  Technology Ecosystem
-                </p>
-
-                <h2 className="mt-4 text-3xl font-black tracking-[-0.035em] text-text-primary md:text-5xl">
-                  Specialist Technologies for Every Layer of Your Blockchain
-                  Product
-                </h2>
-              </div>
-
-              <p className="max-w-2xl text-sm leading-7 text-silver lg:justify-self-end">
-                Blockchain products depend on multiple specialist systems. We
-                select and integrate technologies based on security,
-                reliability, user experience, regulatory requirements, and
-                long-term scalability.
+            <div className="site-container px-6">
+              <h2 id="layers-h" className={HUB_H2_CLASS}>
+                Specialist Partners for Each Layer of a Blockchain Product
+              </h2>
+              <p className={HUB_INTRO_CLASS}>
+                A production blockchain product depends on more than its smart
+                contracts. Security review, node access, key storage, price
+                data, wallet sign-up and legal structure each come from a
+                specialist, and a weak choice in any one of them can cost more
+                than the rest of the build.
               </p>
-            </div>
-
-            <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
-              {partnerBenefits.map((benefit) => {
-                const Icon = benefit.icon;
-
-                return (
-                  <article
-                    key={benefit.title}
-                    className="group rounded-[1.8rem] border border-white/[0.085] bg-surface p-7 transition-all duration-300 hover:-translate-y-1 hover:border-amber-base/30 hover:bg-surface/90"
-                  >
-                    <span className="grid h-12 w-12 place-items-center rounded-2xl bg-amber-base/10 text-amber-base transition-transform duration-300 group-hover:scale-110">
-                      <Icon className="h-6 w-6" />
-                    </span>
-
-                    <h2 className="mt-7 text-xl font-black text-text-primary">
-                      {benefit.title}
-                    </h2>
-
-                    <p className="mt-4 text-sm leading-7 text-silver">
-                      {benefit.description}
-                    </p>
-                  </article>
-                );
-              })}
+              <ul className="mt-8 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
+                {providerLayers.map((layer) => {
+                  const Icon = layer.icon;
+                  return (
+                    <li
+                      key={layer.title}
+                      className="flex flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
+                    >
+                      <span className="grid h-10 w-10 place-items-center rounded-xl bg-[#0a1020] text-amber-light">
+                        <Icon className="h-5 w-5" aria-hidden="true" />
+                      </span>
+                      <h3 className="mt-4 text-lg font-bold leading-snug text-text-primary">
+                        {layer.title}
+                      </h3>
+                      <p className="mt-2 text-sm leading-6 text-text-secondary">
+                        {layer.description}
+                      </p>
+                    </li>
+                  );
+                })}
+              </ul>
             </div>
           </section>
+        )}
 
-          {/* =====================================================
-              Partner Explorer
-          ====================================================== */}
-
-          <section className="pt-24">
-            <div className="grid gap-8 lg:grid-cols-[1fr_0.72fr] lg:items-end">
+        {/* ───────── PROVIDER GUIDES ───────── */}
+        <section
+          id="providers"
+          aria-labelledby="providers-h"
+          className="scroll-mt-28 border-t border-slate-200 bg-white py-14 lg:py-20"
+        >
+          <div className="site-container px-6">
+            <div className="flex flex-col justify-between gap-3 md:flex-row md:items-end">
               <div>
-                <div className="inline-flex items-center gap-2 rounded-full border border-amber-base/20 bg-amber-base/[0.065] px-4 py-2 text-xs font-bold uppercase tracking-[0.2em] text-amber-base">
-                  <Handshake className="h-4 w-4" />
-                  Technology Integrations
-                </div>
-
-                <h2 className="mt-5 max-w-4xl text-3xl font-black tracking-[-0.035em] text-text-primary md:text-5xl">
-                  Explore Our Blockchain Technology Ecosystem
+                <h2 id="providers-h" className={HUB_H2_CLASS}>
+                  Our Technology Partners
                 </h2>
-              </div>
-
-              <div className="lg:text-right">
-                <p className="text-sm leading-7 text-silver">
-                  Explore the technologies, providers, platforms, security
-                  systems, and integration approaches used across production
-                  blockchain projects.
+                <p className={HUB_INTRO_CLASS}>
+                  One guide per partner: what it is for, the projects where we
+                  use it, and the integration details that are easy to get
+                  wrong.
                 </p>
-
-                <div className="mt-4 inline-flex items-center gap-2 rounded-full border border-white/[0.08] bg-white/[0.025] px-4 py-2 text-xs font-bold text-amber-base">
-                  {totalPartners} integration guides available
-                </div>
               </div>
+              {visiblePartners.length > 0 && (
+                <p className="shrink-0 text-sm text-text-secondary">
+                  Showing {startIndex + 1}–{startIndex + visiblePartners.length}{" "}
+                  of {totalPartners} guides
+                </p>
+              )}
             </div>
 
             {visiblePartners.length > 0 ? (
               <>
-                <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-3">
-                  {visiblePartners.map((partner, index) => {
-                    const globalIndex = startIndex + index + 1;
-
-                    return (
+                <ul className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+                  {visiblePartners.map((partner) => (
+                    <li key={partner.slug}>
                       <Link
-                        key={partner.slug}
                         href={`/partners/${partner.slug}`}
-                        className="group relative flex min-h-[540px] flex-col overflow-hidden rounded-[2rem] border border-white/[0.09] bg-surface shadow-[0_20px_65px_rgba(0,0,0,0.16)] transition-all duration-500 hover:-translate-y-2 hover:border-amber-base/35 hover:bg-surface/90 hover:shadow-[0_30px_90px_rgba(0,0,0,0.25)]"
+                        className={HUB_CARD_CLASS}
                       >
-                        <div className="absolute -right-20 -top-20 h-52 w-52 rounded-full bg-amber-base/[0.045] blur-[60px] transition-colors duration-500 group-hover:bg-amber-base/[0.09]" />
-
-                        {/* Card Visual */}
-
-                        <div className="relative h-[240px] overflow-hidden border-b border-white/[0.08] bg-bg-base">
-                          {partner.image ? (
-                            <>
-                              <Image
-                                src={partner.image}
-                                alt={titleAlt(partner.title)}
-                                width={1600}
-                                height={900}
-                                sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
-                                className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
-                              />
-
-                              <div className="absolute inset-0 bg-gradient-to-t from-surface via-surface/25 to-transparent" />
-
-                              <div className="absolute inset-0 bg-gradient-to-br from-bg-base/65 via-transparent to-amber-base/10" />
-                            </>
-                          ) : (
-                            <>
-                              <div
-                                className="absolute inset-0 opacity-[0.16]"
-                                style={{
-                                  backgroundImage:
-                                    "linear-gradient(rgba(225,157,45,0.18) 1px, transparent 1px), linear-gradient(90deg, rgba(225,157,45,0.18) 1px, transparent 1px)",
-
-                                  backgroundSize: "28px 28px",
-                                }}
-                              />
-
-                              <div className="absolute inset-0 grid place-items-center">
-                                <span className="grid h-24 w-24 place-items-center rounded-[1.7rem] border border-amber-base/25 bg-surface text-amber-base transition-transform duration-500 group-hover:rotate-3 group-hover:scale-110">
-                                  <Handshake className="h-11 w-11" />
-                                </span>
-                              </div>
-                            </>
-                          )}
-
-                          <div className="absolute -left-14 -top-14 h-44 w-44 rounded-full bg-amber-base/[0.10] blur-3xl" />
-
-                          <div className="absolute -bottom-16 right-8 h-52 w-52 rounded-full bg-amber-base/[0.05] blur-3xl" />
-
-                          <div className="absolute inset-x-10 bottom-0 h-px bg-gradient-to-r from-transparent via-amber-base/55 to-transparent" />
-
-                          <div className="absolute left-5 top-5">
-                            <span className="inline-flex items-center gap-2 rounded-full border border-amber-base/20 bg-bg-base/75 px-3.5 py-1.5 text-[10px] font-black uppercase tracking-[0.16em] text-amber-base backdrop-blur-xl">
-                              <BadgeCheck className="h-3.5 w-3.5" />
-
-                              {partner.hero?.badge ||
-                                partner.category ||
-                                "Partner"}
-                            </span>
-                          </div>
-
-                          <span className="absolute right-5 top-5 grid h-9 min-w-9 place-items-center rounded-full border border-white/10 bg-bg-base/70 px-2 font-mono text-[10px] font-bold text-silver backdrop-blur-xl">
-                            {String(globalIndex).padStart(2, "0")}
+                        <span className={HUB_KICKER_CLASS}>
+                          {PROVIDER_KIND[partner.slug] ??
+                            "Technology integration"}
+                        </span>
+                        <h3 className="mt-3 text-lg font-bold leading-snug text-text-primary group-hover:text-amber-700">
+                          {partner.title}
+                        </h3>
+                        <p className="mt-3 line-clamp-4 flex-1 text-sm leading-6 text-text-secondary">
+                          {partner.excerpt}
+                        </p>
+                        {partner.credibility.length > 0 && (
+                          <ul className="mt-4 flex flex-wrap gap-1.5">
+                            {partner.credibility.slice(0, 3).map((item) => (
+                              <li
+                                key={item}
+                                className="rounded-full border border-slate-200 bg-[#fafafa] px-2.5 py-1 text-xs text-text-secondary"
+                              >
+                                {item}
+                              </li>
+                            ))}
+                          </ul>
+                        )}
+                        <span className="mt-5 flex items-center justify-between gap-3 border-t border-slate-200 pt-4">
+                          <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-text-primary">
+                            Read the guide
+                            <ArrowRight
+                              className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
+                              aria-hidden="true"
+                            />
                           </span>
-                        </div>
-
-                        {/* Card Content */}
-
-                        <div className="relative flex flex-1 flex-col p-6 md:p-7">
-                          <div className="flex items-center justify-between gap-4">
-                            <p className="text-[10px] font-black uppercase tracking-[0.2em] text-amber-base">
-                              Technology Integration
-                            </p>
-
-                            <span className="shrink-0 text-xs font-medium text-silver">
-                              {partner.readTime || "Partner guide"}
+                          {partner.readTime && (
+                            <span className="inline-flex items-center gap-1 text-xs text-text-secondary">
+                              <Clock
+                                className="h-3.5 w-3.5"
+                                aria-hidden="true"
+                              />
+                              {partner.readTime}
                             </span>
-                          </div>
-
-                          <h2 className="mt-4 text-2xl font-black leading-[1.2] tracking-[-0.025em] text-text-primary transition-colors duration-300 group-hover:text-amber-base">
-                            {partner.title}
-                          </h2>
-
-                          <p className="mt-4 line-clamp-3 text-sm leading-7 text-silver">
-                            {partner.excerpt}
-                          </p>
-
-                          {partner.credibility.length > 0 && (
-                            <div className="mt-5 flex flex-wrap gap-2">
-                              {partner.credibility.slice(0, 3).map((item) => (
-                                <span
-                                  key={item}
-                                  className="rounded-full border border-white/[0.085] bg-white/[0.025] px-3 py-1.5 text-[10px] font-medium text-silver"
-                                >
-                                  {item}
-                                </span>
-                              ))}
-                            </div>
                           )}
-
-                          <div className="mt-auto pt-7">
-                            <div className="flex items-center justify-between border-t border-white/[0.08] pt-5">
-                              <span className="text-sm font-black text-text-primary transition-colors duration-300 group-hover:text-amber-base">
-                                Explore integration
-                              </span>
-
-                              <span className="grid h-10 w-10 place-items-center rounded-full border border-white/[0.09] bg-white/[0.025] text-amber-base transition-all duration-300 group-hover:border-amber-base/30 group-hover:bg-amber-base group-hover:text-bg-base">
-                                <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-                              </span>
-                            </div>
-                          </div>
-                        </div>
+                        </span>
                       </Link>
-                    );
-                  })}
-                </div>
+                    </li>
+                  ))}
+                </ul>
 
                 <PartnerPagination
                   currentPage={currentPage}
@@ -691,133 +410,214 @@ export default async function PartnersPage({
                 />
               </>
             ) : (
-              <div className="mt-12 rounded-[2rem] border border-white/10 bg-surface p-12 text-center">
-                <span className="mx-auto grid h-14 w-14 place-items-center rounded-2xl bg-amber-base/10 text-amber-base">
-                  <Handshake className="h-7 w-7" />
-                </span>
-
-                <h2 className="mt-5 text-2xl font-black text-text-primary">
-                  No partner entries found
-                </h2>
-
-                <p className="mx-auto mt-3 max-w-lg text-sm leading-7 text-silver">
-                  Confirm that your partner entries include a valid title and
-                  slug inside the partners data file.
+              <div className="mt-8 rounded-2xl border border-slate-200 bg-[#fafafa] p-10 text-center">
+                <h3 className="text-lg font-bold text-text-primary">
+                  No partner guides yet
+                </h3>
+                <p className="mx-auto mt-2 max-w-lg text-sm leading-6 text-text-secondary">
+                  New guides are being written. In the meantime, ask us about
+                  the provider you are considering.
                 </p>
               </div>
             )}
-          </section>
+          </div>
+        </section>
 
-          {/* =====================================================
-              Integration Process
-          ====================================================== */}
-
-          <section className="mt-24 overflow-hidden rounded-[2.5rem] border border-white/10 bg-gradient-to-br from-surface via-bg-base to-background p-6 shadow-[0_30px_100px_rgba(0,0,0,0.18)] md:p-10 lg:p-14">
-            <div className="mx-auto max-w-3xl text-center">
-              <p className="font-mono text-xs uppercase tracking-[0.3em] text-amber-base">
-                Integration Process
-              </p>
-
-              <h2 className="mt-4 text-3xl font-black tracking-[-0.035em] text-text-primary md:text-5xl">
-                From Technology Selection to Production Deployment
-              </h2>
-
-              <p className="mt-5 text-sm leading-7 text-silver md:text-base">
-                We evaluate, select, integrate, test, deploy, and optimize every
-                technology based on your product requirements and operational
-                environment.
-              </p>
-            </div>
-
-            <div className="relative mt-12">
-              <div className="absolute left-0 right-0 top-8 hidden h-px bg-gradient-to-r from-transparent via-amber-base/25 to-transparent lg:block" />
-
-              <div className="grid gap-5 lg:grid-cols-4">
-                {integrationSteps.map((step) => {
-                  const Icon = step.icon;
-
-                  return (
-                    <article
-                      key={step.number}
-                      className="group relative rounded-[1.75rem] border border-white/[0.085] bg-surface/75 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-amber-base/30 hover:bg-surface"
-                    >
-                      <div className="relative z-10 flex items-center justify-between">
-                        <span className="grid h-16 w-16 place-items-center rounded-2xl border border-amber-base/20 bg-bg-base text-amber-base shadow-[0_10px_35px_rgba(0,0,0,0.18)]">
-                          <Icon className="h-6 w-6" />
+        {isFirstPage && (
+          <>
+            {/* ───────── HOW WE CHOOSE ───────── */}
+            <section
+              id="how-we-choose"
+              aria-labelledby="choose-h"
+              className="scroll-mt-28 border-t border-slate-200 py-14 lg:py-20"
+            >
+              <div className="site-container px-6">
+                <h2 id="choose-h" className={HUB_H2_CLASS}>
+                  How We Choose Partners and Providers
+                </h2>
+                <p className={HUB_INTRO_CLASS}>
+                  Every third-party service becomes part of your product&apos;s
+                  attack surface and your running costs. Before we recommend
+                  one, partner or not, we check it against the same six points,
+                  and we tell you when a cheaper or simpler option does the job.
+                </p>
+                <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                  {selectionCriteria.map((c) => {
+                    const Icon = c.icon;
+                    return (
+                      <li
+                        key={c.title}
+                        className="flex gap-4 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm"
+                      >
+                        <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-[#0a1020] text-amber-light">
+                          <Icon className="h-4 w-4" aria-hidden="true" />
                         </span>
-
-                        <span className="font-mono text-xs font-bold text-amber-base/45">
-                          {step.number}
+                        <span>
+                          <h3 className="font-bold leading-snug text-text-primary">
+                            {c.title}
+                          </h3>
+                          <span className="mt-1.5 block text-sm leading-6 text-text-secondary">
+                            {c.description}
+                          </span>
                         </span>
-                      </div>
-
-                      <h2 className="mt-6 text-xl font-black text-text-primary">
-                        {step.title}
-                      </h2>
-
-                      <p className="mt-3 text-sm leading-7 text-silver">
-                        {step.description}
-                      </p>
-                    </article>
-                  );
-                })}
+                      </li>
+                    );
+                  })}
+                </ul>
               </div>
-            </div>
-          </section>
+            </section>
 
-          {/* =====================================================
-              Final CTA
-          ====================================================== */}
-
-          <section className="mt-24">
-            <div className="relative overflow-hidden rounded-[2.5rem] border border-amber-base/20 bg-bg-base p-8 shadow-[0_30px_120px_rgba(0,0,0,0.22)] md:p-12 lg:p-16">
-              <div className="absolute inset-0 bg-gradient-to-r from-amber-base/[0.13] via-transparent to-amber-base/[0.035]" />
-
-              <div className="absolute -right-24 -top-24 h-80 w-80 rounded-full border border-amber-base/10" />
-
-              <div className="absolute -right-10 -top-10 h-52 w-52 rounded-full border border-amber-base/20" />
-
-              <div className="relative grid gap-10 lg:grid-cols-[1fr_auto] lg:items-center">
+            {/* ───────── INDEPENDENT AUDITS ───────── */}
+            <section
+              id="independent-audits"
+              aria-labelledby="audits-h"
+              className="scroll-mt-28 border-t border-slate-200 bg-white py-14 lg:py-20"
+            >
+              <div className="site-container grid gap-10 px-6 lg:grid-cols-[1fr_1fr] lg:items-start">
                 <div>
-                  <div className="inline-flex items-center gap-2 text-xs font-black uppercase tracking-[0.22em] text-amber-base">
-                    <Sparkles className="h-4 w-4" />
-                    Build With Proven Technologies
-                  </div>
-
-                  <h2 className="mt-5 max-w-4xl text-3xl font-black leading-tight text-text-primary md:text-5xl">
-                    Select the Right Technology Stack for Your Blockchain
-                    Product
+                  <p className={HUB_KICKER_CLASS}>Security review</p>
+                  <h2 id="audits-h" className={`mt-3 ${HUB_H2_CLASS}`}>
+                    Why We Do Not Audit Our Own Code
                   </h2>
-
-                  <p className="mt-5 max-w-2xl text-sm leading-7 text-silver md:text-base">
-                    Share your product idea, business model, security
-                    requirements, target users, and expected scale. Our team
-                    will help select and integrate the right platforms and
-                    specialist technologies.
+                  <p className={HUB_INTRO_CLASS}>
+                    Our engineers test every contract they write, but testing is
+                    not an audit. Before a contract handles real funds, an
+                    independent firm reviews it. The reviewer has no stake in
+                    the release date and no attachment to the design choices, so
+                    it finds problems our own team is likely to overlook.
                   </p>
                 </div>
+                <ol className="space-y-4">
+                  {[
+                    {
+                      title: "Different blind spots",
+                      text: "Authors miss the same mistakes when they re-read their own code. An outside team brings attack patterns from other codebases.",
+                    },
+                    {
+                      title: "No conflict of interest",
+                      text: "A report from the firm that wrote the code is a sales document. A report from an independent firm is evidence you can show investors, exchanges and insurers.",
+                    },
+                    {
+                      title: "Findings fixed before launch",
+                      text: "Audit findings are fixed before launch, and the auditor's report is handed to you with the rest of the project files.",
+                    },
+                  ].map((item, i) => (
+                    <li
+                      key={item.title}
+                      className="flex gap-4 rounded-2xl border border-slate-200 bg-[#fafafa] p-5"
+                    >
+                      <span
+                        aria-hidden="true"
+                        className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-[#0a1020] text-sm font-bold text-amber-light"
+                      >
+                        {i + 1}
+                      </span>
+                      <span>
+                        <h3 className="font-bold leading-snug text-text-primary">
+                          {item.title}
+                        </h3>
+                        <span className="mt-1.5 block text-sm leading-6 text-text-secondary">
+                          {item.text}
+                        </span>
+                      </span>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            </section>
 
-                <div className="flex flex-col gap-3 sm:flex-row lg:flex-col">
-                  <Link
-                    href="/contact"
-                    className="group inline-flex items-center justify-center gap-2 rounded-full bg-amber-base px-8 py-4 text-sm font-black text-bg-base shadow-glow transition-transform duration-300 hover:-translate-y-1 hover:bg-amber-light"
-                  >
-                    Book a Free Consultation
-                    <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
-                  </Link>
+            {/* ───────── INTEGRATION AND HANDOVER ───────── */}
+            <section
+              id="handover"
+              aria-labelledby="handover-h"
+              className="scroll-mt-28 border-t border-slate-200 py-14 lg:py-20"
+            >
+              <div className="site-container px-6">
+                <h2 id="handover-h" className={HUB_H2_CLASS}>
+                  How Integrations Are Built and Handed Over
+                </h2>
+                <p className={HUB_INTRO_CLASS}>
+                  Every third-party service follows the same four steps. The
+                  last one matters most: when we finish, you hold every account
+                  and key, and nothing depends on us staying involved.
+                </p>
+                <ol className="mt-8 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
+                  {integrationSteps.map((step, i) => (
+                    <li
+                      key={step.title}
+                      className="flex flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
+                    >
+                      <span
+                        aria-hidden="true"
+                        className="grid h-10 w-10 place-items-center rounded-full bg-[#0a1020] text-sm font-bold text-amber-light"
+                      >
+                        {String(i + 1).padStart(2, "0")}
+                      </span>
+                      <h3 className="mt-4 text-lg font-bold leading-snug text-text-primary">
+                        {step.title}
+                      </h3>
+                      <p className="mt-2 text-sm leading-6 text-text-secondary">
+                        {step.description}
+                      </p>
+                    </li>
+                  ))}
+                </ol>
 
-                  <Link
-                    href="/service"
-                    className="inline-flex items-center justify-center gap-2 rounded-full border border-white/10 bg-white/[0.035] px-8 py-4 text-sm font-bold text-text-primary transition-all duration-300 hover:border-amber-base/30 hover:bg-amber-base/[0.05] hover:text-amber-base"
-                  >
-                    Explore Services
-                    <ArrowUpRight className="h-4 w-4" />
-                  </Link>
+                <div className="mt-8 flex gap-4 rounded-2xl border border-amber-base/30 bg-white p-5 shadow-sm">
+                  <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-[#0a1020] text-amber-light">
+                    <KeyRound className="h-4 w-4" aria-hidden="true" />
+                  </span>
+                  <p className="text-sm leading-6 text-text-secondary">
+                    <strong className="text-text-primary">
+                      You own the code, keys and accounts.
+                    </strong>{" "}
+                    Cloud, RPC, custody and wallet accounts are opened in your
+                    company&apos;s name or transferred to it before launch, so
+                    you can change provider or development team without asking
+                    us.
+                  </p>
                 </div>
               </div>
-            </div>
-          </section>
-        </div>
+            </section>
+          </>
+        )}
+
+        {/* ───────── FAQ + CTA ───────── */}
+        <section
+          id="faq"
+          aria-labelledby={isFirstPage ? "faq-h" : undefined}
+          className="scroll-mt-28 border-t border-slate-200 bg-white py-14 lg:py-20"
+        >
+          <div className="site-container px-6">
+            {isFirstPage && (
+              <div className="mx-auto mb-12 max-w-4xl">
+                <h2 id="faq-h" className={HUB_H2_CLASS}>
+                  Questions About Our Technology Partners
+                </h2>
+                <div className="mt-8 divide-y divide-slate-200 rounded-2xl border border-slate-200 bg-white">
+                  {faqs.map((f) => (
+                    <details key={f.q} className="group p-5">
+                      <summary className="flex cursor-pointer list-none items-start justify-between gap-4 font-bold text-text-primary marker:hidden">
+                        <h3 className="text-base">{f.q}</h3>
+                        <span
+                          aria-hidden="true"
+                          className="mt-0.5 text-amber-base transition-transform group-open:rotate-45"
+                        >
+                          +
+                        </span>
+                      </summary>
+                      <p className="mt-3 leading-7 text-text-secondary">
+                        {f.a}
+                      </p>
+                    </details>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            <HubCTA text="Not sure which of our technology partners fits your project? Talk it through with an engineer." />
+          </div>
+        </section>
       </main>
 
       <SectionIndex type="partners" noun="partner pages" />

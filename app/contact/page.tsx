@@ -2,12 +2,15 @@
 
 import { useEffect, useState } from "react";
 
+import Link from "next/link";
 import {
+  ArrowRight,
   Mail,
   Send,
   LoaderCircle,
   CircleCheckBig,
   CircleAlert,
+  ShieldAlert,
 } from "lucide-react";
 
 import { Navbar } from "@/components/landing/Navbar";
@@ -19,6 +22,83 @@ import { currentSourcePage, trackEvent } from "@/lib/analytics";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Label } from "@/components/ui/label";
+import HubHero, {
+  HUB_H2_CLASS,
+  HUB_INTRO_CLASS,
+  HUB_PAGE_CLASS,
+} from "@/components/hub/HubHero";
+
+const PROJECT_TYPES = [
+  "Blockchain Consulting",
+  "DeFi",
+  "NFT",
+  "DAO",
+  "Wallet",
+  "Smart Contracts",
+  "Tokenization",
+  "Enterprise Blockchain",
+  "Other",
+];
+
+const BRIEF_ITEMS = [
+  {
+    title: "The problem",
+    desc: "What the product should help people do, who uses it, and which process or trust issue it solves. If you are still exploring, describe the decision you need to make.",
+  },
+  {
+    title: "The constraints",
+    desc: "Target networks, existing systems, user roles, privacy needs, compliance requirements and the launch window you are working towards.",
+  },
+  {
+    title: "What exists already",
+    desc: "Specs, designs, a repository or deployed contracts. For an existing system, describe the component and the behaviour you want to change.",
+  },
+  {
+    title: "Budget and timing",
+    desc: "A rough range is enough. Our cost guides publish indicative ranges by project type if you need a starting point.",
+  },
+];
+
+const NEXT_STEPS = [
+  {
+    title: "We read your brief",
+    desc: "An engineer reviews what you sent and works out whether this is a discovery, design, build or existing-system question.",
+  },
+  {
+    title: "Strategy call",
+    desc: "You speak with a solution architect about the problem, the users and the systems involved. If a blockchain does not fit, we tell you.",
+  },
+  {
+    title: "Discovery and planning",
+    desc: "We test the idea, choose the network and write down the architecture, threat model and key plan.",
+  },
+  {
+    title: "Written scope and estimate",
+    desc: "You receive a scope and estimate tied to the planning documents, so any later change is visible.",
+  },
+];
+
+const FAQS = [
+  {
+    q: "Is the first call free?",
+    a: "Yes. The strategy call is free, and there is no obligation to continue afterwards.",
+  },
+  {
+    q: "Who will I speak to?",
+    a: "A solution architect: someone who designs and reviews blockchain systems, not a salesperson reading from a script.",
+  },
+  {
+    q: "Can I get a price before the call?",
+    a: "Our cost guides publish indicative ranges by project type. A firm estimate follows discovery, once the scope is written down.",
+  },
+  {
+    q: "What should I not send through the form?",
+    a: "Passwords, private keys, seed phrases, API secrets or confidential customer data. We will never ask for them by email or form.",
+  },
+];
+
+const FIELD_CLASS =
+  "bg-white border-slate-300 focus-visible:border-amber-base focus-visible:ring-amber-base/30";
 
 type SubmissionStatus = "idle" | "loading" | "success" | "error";
 
@@ -58,6 +138,8 @@ export default function ContactPage() {
 
     const message = String(formData.get("message") || "").trim();
 
+    const honeypot = String(formData.get("honeypot") || "");
+
     const searchParams = new URLSearchParams(window.location.search);
 
     const payload = {
@@ -88,6 +170,8 @@ export default function ContactPage() {
       utm_term: searchParams.get("utm_term") || "",
 
       utm_content: searchParams.get("utm_content") || "",
+
+      honeypot,
     };
 
     try {
@@ -118,158 +202,143 @@ export default function ContactPage() {
   }
 
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className={HUB_PAGE_CLASS}>
       <Navbar />
 
-      <main className="pb-24 pt-32">
-        <section className="site-container px-6">
-          <p className="font-mono text-xs uppercase tracking-[0.3em] text-primary">
-            Contact
-          </p>
+      <main>
+        <HubHero
+          breadcrumbs={[{ label: "Contact" }]}
+          pill="Contact"
+          title="Tell Us About Your Blockchain Project"
+          lead="Send a short brief and an engineer will review it before anyone calls you. The first strategy call is free, and if a blockchain is not the right answer for your problem, we will say so."
+          sections={[
+            { href: "#brief", label: "Send a brief" },
+            { href: "#what-to-include", label: "What to include" },
+            { href: "#next-steps", label: "What happens next" },
+            { href: "#contact-faq", label: "FAQ" },
+          ]}
+        />
 
-          <h1 className="mt-4 text-5xl font-bold tracking-tight md:text-6xl">
-            Let&apos;s build your{" "}
-            <span className="text-gradient">Web3 project</span>
-          </h1>
-
-          <p className="mt-6 max-w-2xl text-lg text-muted-foreground">
-            Tell us about your protocol, product, or DAO. Share your goals and
-            constraints so we can discuss a suitable next step. Include relevant
-            technical constraints, timelines, existing systems, or stakeholder
-            requirements.
-          </p>
-
-          <div className="mt-12 grid gap-10 md:grid-cols-[1.2fr_1fr]">
+        {/* ───────── FORM + DIRECT CONTACT ───────── */}
+        <section
+          id="brief"
+          aria-labelledby="brief-h"
+          className="scroll-mt-28 py-14 lg:py-20"
+        >
+          <div className="site-container grid gap-8 px-6 lg:grid-cols-[1.25fr_1fr] lg:items-start">
             <form
               onSubmit={handleSubmit}
-              className="rounded-3xl border border-border bg-surface p-6 md:p-8"
+              className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm md:p-8"
             >
-              <h2 className="text-2xl font-bold tracking-tight text-text-primary">
-                Send a project brief
+              <h2 id="brief-h" className={HUB_H2_CLASS}>
+                Send a Project Brief
               </h2>
-              <p className="mt-2 text-sm leading-6 text-muted-foreground">
-                Share the product, timeline, and chain so we can reply with a
-                scoped plan.
+              <p className="mt-2 text-sm leading-6 text-text-secondary">
+                Share the product, timeline and chain. Fields marked * are
+                required.
               </p>
               <div className="mt-6 grid gap-5">
-                <div className="grid gap-2">
-                  <Label htmlFor="name">Name</Label>
-
-                  <Input
-                    id="name"
-                    name="name"
-                    required
-                    placeholder="Jane Doe"
+                {/* Spam trap: hidden from people, filled in by bots. The
+                    server rejects any submission where it has a value. */}
+                <div
+                  aria-hidden="true"
+                  className="absolute -left-[9999px] h-px w-px overflow-hidden"
+                >
+                  <label htmlFor="contact-website">
+                    Leave this field empty
+                  </label>
+                  <input
+                    id="contact-website"
+                    name="honeypot"
+                    type="text"
+                    tabIndex={-1}
+                    autoComplete="off"
                   />
                 </div>
 
-                <div className="grid gap-2">
-                  <Label htmlFor="email">Email</Label>
-
-                  <Input
-                    id="email"
-                    name="email"
-                    type="email"
-                    required
-                    placeholder="you@protocol.xyz"
-                  />
+                <div className="grid gap-5 sm:grid-cols-2">
+                  <div className="grid gap-2">
+                    <Label htmlFor="name">Name *</Label>
+                    <Input
+                      id="name"
+                      name="name"
+                      required
+                      autoComplete="name"
+                      placeholder="Jane Doe"
+                      className={FIELD_CLASS}
+                    />
+                  </div>
+                  <div className="grid gap-2">
+                    <Label htmlFor="email">Work email *</Label>
+                    <Input
+                      id="email"
+                      name="email"
+                      type="email"
+                      required
+                      autoComplete="email"
+                      placeholder="you@company.com"
+                      className={FIELD_CLASS}
+                    />
+                  </div>
                 </div>
 
-                <div className="grid gap-2">
-                  <Label htmlFor="phone">Phone number</Label>
-
-                  <Input
-                    id="phone"
-                    name="phone"
-                    type="tel"
-                    placeholder="+1 555 000 0000"
-                  />
-                </div>
-
-                <div className="grid gap-2">
-                  <Label htmlFor="projectType">Project type</Label>
-
-                  <select
-                    id="projectType"
-                    name="projectType"
-                    className="h-10 rounded-md border border-input bg-transparent px-3 text-sm shadow-sm"
-                    value={projectType}
-                    onChange={(event) => setProjectType(event.target.value)}
-                    required
-                  >
-                    <option value="" disabled className="bg-background">
-                      Select…
-                    </option>
-
-                    <option
-                      value="Blockchain Consulting"
-                      className="bg-background"
+                <div className="grid gap-5 sm:grid-cols-2">
+                  <div className="grid gap-2">
+                    <Label htmlFor="phone">Phone number</Label>
+                    <Input
+                      id="phone"
+                      name="phone"
+                      type="tel"
+                      autoComplete="tel"
+                      placeholder="+1 555 000 0000"
+                      className={FIELD_CLASS}
+                    />
+                  </div>
+                  <div className="grid gap-2">
+                    <Label htmlFor="projectType">Project type *</Label>
+                    <select
+                      id="projectType"
+                      name="projectType"
+                      className="h-10 rounded-md border border-slate-300 bg-white px-3 text-sm text-text-primary shadow-sm focus-visible:border-amber-base focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-base/30"
+                      value={projectType}
+                      onChange={(event) => setProjectType(event.target.value)}
+                      required
                     >
-                      Blockchain Consulting
-                    </option>
-
-                    <option value="DeFi" className="bg-background">
-                      DeFi
-                    </option>
-
-                    <option value="NFT" className="bg-background">
-                      NFT
-                    </option>
-
-                    <option value="DAO" className="bg-background">
-                      DAO
-                    </option>
-
-                    <option value="Wallet" className="bg-background">
-                      Wallet
-                    </option>
-
-                    <option value="Smart Contracts" className="bg-background">
-                      Smart Contracts
-                    </option>
-
-                    <option value="Tokenization" className="bg-background">
-                      Tokenization
-                    </option>
-
-                    <option
-                      value="Enterprise Blockchain"
-                      className="bg-background"
-                    >
-                      Enterprise Blockchain
-                    </option>
-
-                    <option value="Other" className="bg-background">
-                      Other
-                    </option>
-                  </select>
+                      <option value="" disabled>
+                        Select…
+                      </option>
+                      {PROJECT_TYPES.map((t) => (
+                        <option key={t} value={t}>
+                          {t}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
                 </div>
 
                 <div className="grid gap-2">
-                  <Label htmlFor="message">Message</Label>
-
+                  <Label htmlFor="message">Message *</Label>
                   <Textarea
                     id="message"
                     name="message"
-                    rows={5}
+                    rows={6}
                     required
-                    placeholder="Tell us about your project…"
+                    placeholder="What are you building, who is it for, and what decision do you need help with?"
+                    className={FIELD_CLASS}
                   />
                 </div>
 
                 {status === "success" && (
                   <div
                     role="status"
-                    className="flex items-start gap-3 rounded-2xl border border-primary/25 bg-primary/10 p-4"
+                    className="flex items-start gap-3 rounded-2xl border border-emerald-200 bg-emerald-50 p-4"
                   >
-                    <CircleCheckBig className="mt-0.5 h-5 w-5 shrink-0 text-primary" />
-
+                    <CircleCheckBig className="mt-0.5 h-5 w-5 shrink-0 text-emerald-600" />
                     <div>
-                      <p className="text-sm font-semibold">
+                      <p className="text-sm font-semibold text-text-primary">
                         Message sent successfully
                       </p>
-
-                      <p className="mt-1 text-sm text-muted-foreground">
+                      <p className="mt-1 text-sm text-text-secondary">
                         Thank you. Our team will contact you shortly.
                       </p>
                     </div>
@@ -279,14 +348,14 @@ export default function ContactPage() {
                 {status === "error" && (
                   <div
                     role="alert"
-                    className="flex items-start gap-3 rounded-2xl border border-destructive/30 bg-destructive/10 p-4"
+                    className="flex items-start gap-3 rounded-2xl border border-red-200 bg-red-50 p-4"
                   >
-                    <CircleAlert className="mt-0.5 h-5 w-5 shrink-0 text-destructive" />
-
+                    <CircleAlert className="mt-0.5 h-5 w-5 shrink-0 text-red-600" />
                     <div>
-                      <p className="text-sm font-semibold">Submission failed</p>
-
-                      <p className="mt-1 text-sm text-muted-foreground">
+                      <p className="text-sm font-semibold text-text-primary">
+                        Submission failed
+                      </p>
+                      <p className="mt-1 text-sm text-text-secondary">
                         {errorMessage}
                       </p>
                     </div>
@@ -296,7 +365,7 @@ export default function ContactPage() {
                 <button
                   type="submit"
                   disabled={status === "loading"}
-                  className="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-glow transition-all hover:-translate-y-0.5 disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0"
+                  className="mt-1 inline-flex items-center justify-center gap-2 rounded-full bg-amber-base px-6 py-3 font-semibold text-[#0a1020] transition-colors hover:bg-amber-light disabled:cursor-not-allowed disabled:opacity-60"
                 >
                   {status === "loading" ? (
                     <>
@@ -314,92 +383,181 @@ export default function ContactPage() {
               </div>
             </form>
 
-            <div className="space-y-4">
-              <h2 className="text-2xl font-bold tracking-tight text-text-primary">
-                Talk to the team
-              </h2>
-              <a
-                href="mailto:sales@clickmastersblockchaintechnologies.com"
-                className="flex items-center gap-4 rounded-2xl border border-border bg-surface p-5 transition-colors hover:border-primary"
-              >
-                <span className="grid h-11 w-11 place-items-center rounded-xl bg-primary/10 text-primary">
-                  <Mail className="h-5 w-5" />
-                </span>
-
-                <div>
-                  <p className="font-semibold">Email</p>
-
-                  <p className="break-all text-sm text-muted-foreground">
+            <aside className="space-y-5 lg:sticky lg:top-28">
+              <div className="rounded-2xl bg-[#0a1020] p-6 text-white md:p-8">
+                <h2 className="text-xl font-extrabold tracking-tight">
+                  Prefer email?
+                </h2>
+                <p className="mt-2 text-sm leading-6 text-slate-300">
+                  Send the same details to our team directly.
+                </p>
+                <a
+                  href="mailto:sales@clickmastersblockchaintechnologies.com"
+                  className="mt-5 flex items-center gap-3 rounded-xl border border-white/[0.12] bg-white/[0.05] p-4 transition-colors hover:border-amber-light/50"
+                >
+                  <span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-amber-base text-[#0a1020]">
+                    <Mail className="h-5 w-5" aria-hidden="true" />
+                  </span>
+                  <span className="break-all text-sm font-semibold text-amber-light">
                     sales@clickmastersblockchaintechnologies.com
-                  </p>
-                </div>
-              </a>
+                  </span>
+                </a>
+              </div>
 
-              <div className="rounded-2xl border border-dashed border-border p-5">
-                <p className="font-semibold">Project discussion</p>
-
-                <p className="mt-1 text-sm text-muted-foreground">
-                  Share your goals and questions so the right topics can be
-                  covered in a follow-up conversation.
+              <div className="rounded-2xl border border-amber-base/30 bg-amber-50 p-5">
+                <p className="flex items-center gap-2 font-bold text-text-primary">
+                  <ShieldAlert
+                    className="h-5 w-5 text-amber-700"
+                    aria-hidden="true"
+                  />
+                  Never send keys or passwords
+                </p>
+                <p className="mt-2 text-sm leading-6 text-text-secondary">
+                  Do not include private keys, seed phrases, passwords, API
+                  secrets or customer data. We will never ask for them.
                 </p>
               </div>
-            </div>
+
+              <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+                <p className="font-bold text-text-primary">
+                  Want to prepare first?
+                </p>
+                <ul className="mt-3 space-y-2 text-sm">
+                  {[
+                    { href: "/cost", label: "Check indicative price ranges" },
+                    {
+                      href: "/resources/blockchain-decision-toolkit",
+                      label: "Compare your options",
+                    },
+                    {
+                      href: "/templates/blockchain-project-brief-template",
+                      label: "Use our project brief template",
+                    },
+                  ].map((l) => (
+                    <li key={l.href}>
+                      <Link
+                        href={l.href}
+                        className="group inline-flex items-center gap-1.5 font-medium text-text-primary hover:text-amber-700"
+                      >
+                        <ArrowRight
+                          className="h-4 w-4 text-amber-700 transition-transform group-hover:translate-x-0.5"
+                          aria-hidden="true"
+                        />
+                        {l.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </aside>
           </div>
+        </section>
 
-          <section className="mt-12 grid gap-6 md:grid-cols-3">
-            <article className="rounded-2xl border border-border bg-surface p-6">
-              <h2 className="text-xl font-semibold">Describe the problem</h2>
-              <p className="mt-3 text-sm leading-7 text-muted-foreground">
-                Explain what the product should help people do, who will use it,
-                and which process or trust issue it addresses. If you are still
-                exploring an idea, describe the decision you need to make rather
-                than committing to a particular blockchain or token.
-              </p>
-            </article>
-            <article className="rounded-2xl border border-border bg-surface p-6">
-              <h2 className="text-xl font-semibold">Share the constraints</h2>
-              <p className="mt-3 text-sm leading-7 text-muted-foreground">
-                Useful context can include target networks, existing systems,
-                user roles, data privacy needs, compliance considerations,
-                expected launch timing, and any technical documentation you
-                already have. Avoid sending passwords, private keys, seed
-                phrases, or other credentials through the form.
-              </p>
-            </article>
-            <article className="rounded-2xl border border-border bg-surface p-6">
-              <h2 className="text-xl font-semibold">
-                Plan a useful discussion
-              </h2>
-              <p className="mt-3 text-sm leading-7 text-muted-foreground">
-                A first project conversation can focus on feasibility, scope,
-                architecture options, integration dependencies, security
-                responsibilities, and open questions. The right next step
-                depends on the information available; no delivery estimate or
-                outcome is implied before requirements are reviewed.
-              </p>
-            </article>
-          </section>
-
-          <section className="mt-8 rounded-2xl border border-border bg-surface p-6 md:p-8">
-            <h2 className="text-xl font-semibold">
-              What happens after you reach out?
+        {/* ───────── WHAT TO INCLUDE ───────── */}
+        <section
+          id="what-to-include"
+          aria-labelledby="include-h"
+          className="scroll-mt-28 border-t border-slate-200 bg-white py-14 lg:py-20"
+        >
+          <div className="site-container px-6">
+            <h2 id="include-h" className={HUB_H2_CLASS}>
+              What to Include in Your Brief
             </h2>
-            <p className="mt-3 max-w-4xl text-sm leading-7 text-muted-foreground">
-              The information in your message helps determine whether the
-              question is about product discovery, a technical design,
-              implementation, or an existing system. If important details are
-              missing, they can be clarified before discussing scope. For an
-              existing application, describe the affected component and the
-              behavior you are trying to change without including confidential
-              customer data or access credentials.
+            <p className={HUB_INTRO_CLASS}>
+              A few sentences on each of these is enough. The clearer the brief,
+              the more useful the first call.
             </p>
-            <p className="mt-3 max-w-4xl text-sm leading-7 text-muted-foreground">
-              You can also use the service pages, technical guides, tools, and
-              checklists to prepare questions in advance. A clear description of
-              the intended outcome, constraints, and unresolved decisions makes
-              a project conversation more useful for everyone involved.
+            <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              {BRIEF_ITEMS.map((b) => (
+                <li
+                  key={b.title}
+                  className="rounded-2xl border border-slate-200 bg-[#fafafa] p-5"
+                >
+                  <h3 className="font-bold text-text-primary">{b.title}</h3>
+                  <p className="mt-2 text-sm leading-6 text-text-secondary">
+                    {b.desc}
+                  </p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
+        {/* ───────── NEXT STEPS ───────── */}
+        <section
+          id="next-steps"
+          aria-labelledby="next-h"
+          className="scroll-mt-28 border-t border-slate-200 py-14 lg:py-20"
+        >
+          <div className="site-container px-6">
+            <h2 id="next-h" className={HUB_H2_CLASS}>
+              What Happens After You Get in Touch
+            </h2>
+            <p className={HUB_INTRO_CLASS}>
+              No estimate or outcome is promised before your requirements are
+              reviewed. This is the usual sequence.
             </p>
-          </section>
+            <ol className="mt-8 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+              {NEXT_STEPS.map((s, i) => (
+                <li
+                  key={s.title}
+                  className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
+                >
+                  <span
+                    aria-hidden="true"
+                    className="grid h-9 w-9 place-items-center rounded-full bg-[#0a1020] text-sm font-bold text-amber-light"
+                  >
+                    {i + 1}
+                  </span>
+                  <h3 className="mt-4 font-bold text-text-primary">
+                    {s.title}
+                  </h3>
+                  <p className="mt-2 text-sm leading-6 text-text-secondary">
+                    {s.desc}
+                  </p>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+
+        {/* ───────── FAQ ───────── */}
+        <section
+          id="contact-faq"
+          aria-labelledby="contact-faq-h"
+          className="scroll-mt-28 border-t border-slate-200 bg-white py-14 lg:py-20"
+        >
+          <div className="site-container max-w-4xl px-6">
+            <h2 id="contact-faq-h" className={HUB_H2_CLASS}>
+              Before You Contact Us
+            </h2>
+            <div className="mt-8 divide-y divide-slate-200 rounded-2xl border border-slate-200">
+              {FAQS.map((f) => (
+                <details key={f.q} className="group p-5">
+                  <summary className="flex cursor-pointer list-none items-start justify-between gap-4 font-bold text-text-primary marker:hidden">
+                    <h3 className="text-base">{f.q}</h3>
+                    <span
+                      aria-hidden="true"
+                      className="mt-0.5 text-amber-base transition-transform group-open:rotate-45"
+                    >
+                      +
+                    </span>
+                  </summary>
+                  <p className="mt-3 leading-7 text-text-secondary">{f.a}</p>
+                </details>
+              ))}
+            </div>
+            <p className="mt-6 text-sm text-text-secondary">
+              Want to know more about us first? Read{" "}
+              <Link
+                href="/about"
+                className="font-semibold text-text-primary underline decoration-amber-base underline-offset-4"
+              >
+                about ClickMasters
+              </Link>
+              .
+            </p>
+          </div>
         </section>
       </main>
 

@@ -1,0 +1,46 @@
+{
+  "key": "concentrated-liquidity-market-making",
+  "source": "concentrated-liquidity-market-making-seo/11-page-content.md",
+  "h1": "Concentrated Liquidity Market Making: Range Strategies, LP Vaults and v4 Hooks",
+  "path": "/service/concentrated-liquidity-market-making",
+  "navLabel": "Concentrated Liquidity Market Making",
+  "kicker": "DeFi Development",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Concentrated Liquidity Market Making Systems",
+    "description": "Concentrated liquidity market making systems: Uniswap v3 and v4 range strategies, LP vaults, rebalancing keepers, liquidity hooks and LVR monitoring."
+  },
+  "seoTitleWithSuffix": "Concentrated Liquidity Market Making Systems | Clickmasters",
+  "imageDir": "concentrated-liquidity-market-making",
+  "og": "og-concentrated-liquidity-market-making.webp",
+  "hero": {
+    "file": "concentrated-liquidity-market-making-hub.webp",
+    "alt": "Concentrated liquidity market making system components: a strategy engine that backtests and simulates range moves; vault or position-manager contracts with safe deposit pricing; a rebalancing keeper with limits enforced on-chain; Uniswap v4 hooks for dynamic fees and range logic; risk monitoring of fees against loss-versus-rebalancing; and treasury tooling for protocol-owned liquidity"
+  },
+  "images": [
+    {
+      "heading": "How Concentrated Liquidity Works",
+      "file": "concentrated-liquidity-capital-efficiency.webp",
+      "alt": "Capital efficiency of a concentrated liquidity position compared with a full-range position, by range width around the current price: about 4x for plus or minus 50 percent, 8x for 25 percent, 20x for 10 percent, 40x for 5 percent, 200x for 1 percent and about 4,000x for a single 0.10 percent range; the gain applies only while the price is inside the range, and an out-of-range position holds one token and earns no fees"
+    },
+    {
+      "heading": "What Changed in 2025 and 2026",
+      "file": "concentrated-liquidity-changes-2025-2026.webp",
+      "alt": "Concentrated liquidity changes in 2025 and 2026: Uniswap v4 live on 31 January 2025; SEC drops its appeal over the vacated dealer rule in February 2025; Cetus concentrated-liquidity exploit on 22 May 2025; Cork and Bunni Uniswap v4 hook exploits in May and September 2025; SEC Project Crypto on 31 July 2025; Bunni shuts down on 22 October 2025; Uniswap protocol fees executed on 29 December 2025; SEC staff statement on non-custodial interfaces on 13 April 2026; SEC exemptive order for permissioned AMM pools trading tokenized stock on 17 September 2026; Aerodrome and Velodrome merge into Aero on 21 October 2026"
+    },
+    {
+      "heading": "The Rebalancing Loop",
+      "file": "concentrated-liquidity-rebalancing-loop.webp",
+      "alt": "Rebalancing loop for a concentrated liquidity strategy: observe pool price, time-weighted and reference prices, volume, fees and inventory; decide whether the expected gain covers gas, swap fees, price impact and the realized loss; simulate the transaction on a fork; guard against manipulated prices; execute privately with a price limit and minimum output; then reconcile and report against hold and rebalancing benchmarks; the vault contract enforces limits on range width, frequency, price deviation and size so a compromised keeper key cannot drain it"
+    }
+  ]
+}
