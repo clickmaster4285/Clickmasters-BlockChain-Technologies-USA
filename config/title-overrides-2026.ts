@@ -8,6 +8,24 @@
  * scripts/check-titles.cjs. Takes precedence over config/title-overrides.ts.
  */
 export const TITLE_OVERRIDES_2026: Record<string, string> = {
+  "/about":
+    "About Us: Blockchain Engineers Since 2014 | Clickmasters",
+  "/partners/blockchain-partner-alchemy":
+    "Alchemy Partnership: RPC Infrastructure | Clickmasters",
+  "/partners/blockchain-partner-chainlink":
+    "Chainlink Partnership: Price Feeds and VRF | Clickmasters",
+  "/partners/blockchain-partner-fireblocks":
+    "Fireblocks Partnership: MPC Custody | Clickmasters",
+  "/partners/blockchain-partner-magic-privy":
+    "Magic and Privy: Embedded Wallet Partnerships | Clickmasters",
+  "/partners/blockchain-partner-openzeppelin":
+    "OpenZeppelin Partnership: Contract Libraries | Clickmasters",
+  "/partners/partners-aws-blockchain":
+    "AWS Blockchain Partnership: Fabric and KMS | Clickmasters",
+  "/partners/partners-blockchain-legal-counsel":
+    "Cooley LLP Partnership: Blockchain Legal | Clickmasters",
+  "/partners/partners-trail-of-bits":
+    "Trail of Bits Partnership: Security Audits | Clickmasters",
   "/templates": "Blockchain RFP and Project Templates | Clickmasters",
   "/technologies/solana-development":
     "Solana Blockchain Development Services | Clickmasters",
@@ -32,7 +50,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/listicles/best-blockchain-for-finance":
     "Blockchain Solutions for Financial Services | Clickmasters",
   "/listicles/best-blockchain-development-tools":
-    "Best Blockchain Development Tools for 2026 | Clickmasters",
+    "Best Blockchain Development Tools | Clickmasters",
   "/howto": "How to Set Up Blockchain Infrastructure | Clickmasters",
   "/hire/hire-hyperledger-fabric-developer":
     "Hire Hyperledger Fabric Developers | Clickmasters",
