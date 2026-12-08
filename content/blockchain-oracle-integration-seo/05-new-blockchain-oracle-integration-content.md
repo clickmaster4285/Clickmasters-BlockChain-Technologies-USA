@@ -17,7 +17,7 @@ ClickMasters designs and builds blockchain oracle integrations for DeFi protocol
 
 - **Provider-neutral:** we choose the oracle for your data, chain and risk level.
 - **Failure-first:** staleness, bounds and fallback handling are designed in from day one.
-- **Under NDA from the first conversation**, with fixed-price scoping after discovery.
+- **Clear scope:** a written scope and estimate after discovery.
 
 **[Book a free 30-minute strategy call]** → `/contact`  **[Send us your requirements]** → `mailto:sales@clickmastersblockchaintechnologies.com`
 
@@ -348,7 +348,7 @@ We will never call an oracle integration "completely secure". What we can promis
 |---|---|---|
 | **1. Requirements and data-source assessment** | Pin down exactly which data you need, how fresh it must be, what is at stake if it's wrong, and which sources and licences apply | Data requirements document; risk rating per data point |
 | **2. Network and provider selection** | Check which providers actually cover your assets on your chains, and compare trust model, latency and cost | Provider recommendation with trade-offs; per-chain availability matrix |
-| **3. Architecture design** | Choose push, pull, request-response, optimistic or custom delivery. Define validation, fallback and admin controls | Architecture diagram; failure-handling specification; fixed-price proposal |
+| **3. Architecture design** | Choose push, pull, request-response, optimistic or custom delivery. Define validation, fallback and admin controls | Architecture diagram; failure-handling specification; written scope and estimate |
 | **4. Oracle and smart contract integration** | Build consumer contracts, adapters, off-chain workflows or custom oracle components | Source code in your repository; deployment scripts |
 | **5. Data validation and testing** | Prove the integration reads, scales and normalises data correctly on every target chain | Unit, integration and mainnet-fork test suites |
 | **6. Security and failure-condition testing** | Simulate stale, zero, out-of-range and manipulated data, sequencer downtime and feed shutdown | Failure-test report; fixes; audit-preparation package |
@@ -359,7 +359,7 @@ We will never call an oracle integration "completely secure". What we can promis
 
 ## What Affects the Cost and Timeline of Oracle Integration
 
-We don't publish one fixed price, because two oracle projects can differ by an order of magnitude. Your fixed-price quote is based on:
+We don't publish one price, because two oracle projects can differ by an order of magnitude. Your estimate is based on:
 
 - **Integration type.** Reading an existing price feed with proper checks is much smaller than building a custom oracle with its own nodes and keys.
 - **Number of feeds, assets and chains.** Each feed needs its own limits and tests on each chain.
@@ -393,7 +393,7 @@ If any of these apply, we'll say so on the strategy call.
 - **Up to date with oracle changes.** Oracle products change quickly. We track deprecations and migrations, such as Chainlink's move of Functions and Automation into CRE and the retirement of VRF v1/v2, so your integration isn't built on something that's being phased out.
 - **Testing that targets oracle failures.** Every integration ships with tests for stale, invalid and missing data, not just the happy path. See our [blockchain QA testing strategy](/service/blockchain-qa-testing-strategy).
 - **Audit-ready delivery.** Documentation and test evidence your auditor can use.
-- **Clear engagement terms.** NDA signed before the first meeting, a free 30-minute strategy call, and fixed-price quoting after discovery.
+- **Clear engagement terms.** A free 30-minute strategy call, and a written scope and estimate after discovery.
 
 > **[CONFIRM before adding any of the following. Do not publish without evidence]:** years in business, number of projects delivered, oracle-specific case studies, named clients, official provider partnerships or programme memberships, team certifications, and monitoring hours (e.g. 24/7).
 
@@ -435,7 +435,7 @@ Well-run oracle networks are resilient, but security also depends on your integr
 That depends on what your contract was built to do. A well-designed integration rejects values that are stale, out of range or inconsistent with a second source, then pauses risky actions or switches to a fallback. Without those checks, the contract will act on the bad data.
 
 ### How much does blockchain oracle integration cost?
-Cost depends on the integration type, the number of feeds and chains, whether custom data sources or oracle infrastructure are needed, the level of security testing, and ongoing provider and gas costs. We give a fixed-price quote after a discovery session.
+Cost depends on the integration type, the number of feeds and chains, whether custom data sources or oracle infrastructure are needed, the level of security testing, and ongoing provider and gas costs. We give a written scope and estimate after a discovery session.
 
 ### How long does oracle integration take?
 A focused integration of existing feeds is much quicker than a custom oracle with its own infrastructure. Audit scheduling can also add time. We confirm the timeline in writing after discovery.
@@ -447,7 +447,7 @@ Yes. When no oracle network covers your data, chain or trust requirements, we ca
 
 ## Talk to Us About Your Oracle Integration
 
-Tell us what data your contracts depend on, which chains you're targeting, and what would happen if that data were wrong. In a free 30-minute call, under NDA, we'll recommend an oracle approach, highlight the risks we see, and outline what a fixed-price engagement would cover.
+Tell us what data your contracts depend on, which chains you're targeting, and what would happen if that data were wrong. In a free 30-minute call, we'll recommend an oracle approach, highlight the risks we see, and outline what an engagement would cover.
 
 **[Book a free strategy call]** → `/contact`
 Or email **sales@clickmastersblockchaintechnologies.com**

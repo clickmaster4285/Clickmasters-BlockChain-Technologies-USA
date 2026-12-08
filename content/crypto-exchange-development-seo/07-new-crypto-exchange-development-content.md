@@ -22,7 +22,7 @@ An exchange is a financial system before it's a website. Every order changes bal
 
 **[Book an Exchange Architecture Call](/contact)** · [See what drives exchange development cost](/cost/crypto-exchange-development-cost)
 
-<small>Free 30-minute call. NDA available before the first meeting. [CONFIRM: both offers are still current. They appear on the homepage.]</small>
+<small>Free 30-minute call. [CONFIRM: the free call offer is still current.]</small>
 
 [IMAGE: Hero. A clean architecture illustration with a trader's screen on one side and a layered stack beneath it: API gateway → risk → matching engine → ledger → wallets/blockchains.]
 
@@ -530,7 +530,7 @@ Prefer to extend your own team instead? We also provide a [dedicated crypto exch
 
 **One accountable team.** The same project lead from discovery through launch. [CONFIRM: homepage claim.]
 
-**Clear scope before commitment.** Discovery ends with an architecture document and a defined scope and estimate. [CONFIRM: fixed-price scoping after discovery, as stated on the homepage.]
+**Clear scope before commitment.** Discovery ends with an architecture document and a defined scope and estimate.
 
 **Proof of work.**
 [CONFIRM: Add exchange or trading-platform projects ClickMasters can publicly stand behind, with the client's approval. Include the model, the scope delivered and what can be disclosed. Don't use the illustrative scenarios on /case-studies as client results.]

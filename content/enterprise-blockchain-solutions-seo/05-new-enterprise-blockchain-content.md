@@ -357,7 +357,7 @@ Costs vary widely enough that any single price would be misleading. The main fac
 - Ongoing support, monitoring and upgrade commitments
 
 A focused proof of concept costs a fraction of a production consortium network. We recommend starting with discovery and a scoped PoC, so investment decisions are based on evidence. Our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) explains the cost drivers in more detail.
-[CONFIRM: the cost guide's title and H1 still say "in 2025". Update it before linking prominently. Also confirm whether fixed-price scoping after discovery (mentioned on the homepage) applies to enterprise projects.]
+[CONFIRM: the cost guide's title and H1 still say "in 2025". Update it before linking prominently. Also confirm the pricing approach that applies to enterprise projects.]
 
 ---
 
@@ -368,7 +368,6 @@ A focused proof of concept costs a fraction of a production consortium network. 
 - **Enterprise ledger experience.** We work with Hyperledger Fabric (including certificate authority and membership services, channels and private data) and Hyperledger Besu permissioned networks, and we deploy across major cloud providers or on-premises.
 - **Integration-first approach.** We plan ERP and legacy integration from the architecture stage, because that's where enterprise projects succeed or stall.
 - **Portable, open-source foundations.** We avoid locking your network into a hosting service that could disappear, and we deploy so you can move it.
-- **Confidentiality from the first conversation.** [CONFIRM: the homepage states "NDA signed before the first meeting". Keep this bullet only if that is standard practice for enterprise enquiries.]
 - **Flexible engagement.** Engage us for a full project, a specific stage such as architecture review or integration, or [hire an enterprise blockchain developer](/hire/hire-enterprise-blockchain-developer) to extend your own team. For Fabric networks you can also [hire Hyperledger developers](/hire/hire-hyperledger-developer) for chaincode and network operations.
 
 [CONFIRM: Add verified proof here. This section is the page's biggest E-E-A-T gap. In priority order:
