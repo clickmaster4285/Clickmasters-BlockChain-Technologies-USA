@@ -14,6 +14,16 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/service/defi-liquidation-bot-architecture":
     "Best Infrastructure for DeFi Liquidation Bots | Clickmasters",
   "/resources": "Blockchain Implementation Resources | Clickmasters",
+  "/resources/blockchain-guides":
+    "Blockchain Guides and Playbooks | Clickmasters",
+  "/resources/blockchain-research-reports":
+    "Blockchain Research and Market Reports | Clickmasters",
+  "/resources/blockchain-insights":
+    "Blockchain Insights: Articles and Updates | Clickmasters",
+  "/resources/blockchain-decision-toolkit":
+    "Blockchain Decision Toolkit | Clickmasters",
+  "/resources/blockchain-reference-library":
+    "Blockchain Reference Library | Clickmasters",
   "/listicles": "Blockchain Lists: Rankings, Tools and Picks | Clickmasters",
   "/listicles/blockchain-infrastructure-cost-calculator":
     "Blockchain Infrastructure Cost Calculator | Clickmasters",

@@ -571,6 +571,7 @@ export const primaryNav: MenuSection[] = [
     groups: [
       {
         heading: "Read",
+        href: "/resources/blockchain-insights",
         links: [
           {
             label: "Blog",
@@ -586,7 +587,7 @@ export const primaryNav: MenuSection[] = [
           },
           {
             label: "Blockchain Guides",
-            href: "/resources",
+            href: "/resources/blockchain-guides",
             desc: "Guides, checklists and planning playbooks.",
             icon: BookOpen,
           },
@@ -606,6 +607,7 @@ export const primaryNav: MenuSection[] = [
       },
       {
         heading: "Plan & Compare",
+        href: "/resources/blockchain-decision-toolkit",
         links: [
           {
             label: "Comparisons",
@@ -635,6 +637,7 @@ export const primaryNav: MenuSection[] = [
       },
       {
         heading: "Reference",
+        href: "/resources/blockchain-reference-library",
         links: [
           {
             label: "Glossary",
@@ -659,6 +662,12 @@ export const primaryNav: MenuSection[] = [
             href: "/resources/blockchain-project-failure-analysis",
             desc: "The 8 root causes of blockchain project failure.",
             icon: FlaskConical,
+          },
+          {
+            label: "Research & Reports",
+            href: "/resources/blockchain-research-reports",
+            desc: "Market reports, regulation briefings and roadmaps.",
+            icon: FileText,
           },
         ],
       },
@@ -721,7 +730,6 @@ export const PLANNED_NAV_PAGES = [
   { section: "Our Work", label: "Crypto Wallet Projects" },
   { section: "Our Work", label: "Technical Demonstrations" },
   { section: "Why ClickMasters", label: "Development Philosophy" },
-  { section: "Insights", label: "Research & Reports" },
   { section: "Who We Are", label: "Our Team" },
   { section: "Who We Are", label: "Mission & Vision" },
   { section: "Who We Are", label: "Careers" },

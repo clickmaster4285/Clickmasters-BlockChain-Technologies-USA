@@ -17,6 +17,16 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "The best infrastructure for DeFi liquidation bots: dedicated nodes vs RPC, private bundles, flash loans, simulation, latency, monitoring and keys.",
   "/resources/top-blockchain-conferences":
     "Blockchain conferences 2026 recap and 2027 dates: Consensus, ETHDenver, TOKEN2049, Digital Asset Summit and Signal Week, and which event suits your team.",
+  "/resources/blockchain-guides":
+    "Blockchain guides grouped by task: choosing a vendor, planning a launch, preparing for an audit, hiring engineers and building your first application.",
+  "/resources/blockchain-research-reports":
+    "Blockchain research and reports: project failure analysis, tokenization and DeFi market reports, US and EU regulation briefings and protocol roadmaps.",
+  "/resources/blockchain-insights":
+    "Blockchain insights from working engineers: long-form articles, ranked lists, planning playbooks, step-by-step builds and market updates, sorted by format.",
+  "/resources/blockchain-decision-toolkit":
+    "A blockchain decision toolkit: side-by-side platform choices, budget benchmarks, interactive estimators and launch readiness checks in one place.",
+  "/resources/blockchain-reference-library":
+    "A blockchain reference library: plain-English definitions, answers by project type, editable project documents, failure analysis and market research.",
   "/resources":
     "Blockchain infrastructure implementation resources by phase: specifications, vendor selection, RPC and deployment, audit prep, monitoring and launch.",
   "/listicles":

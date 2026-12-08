@@ -506,3 +506,5 @@ Every page must pass this check before final delivery:
 
 *Clickmasters Blockchain Technologies — Content Style Guide v1.0*
 *Apply to all 1,331 pages. Questions: align to this document before writing.*
+
+----

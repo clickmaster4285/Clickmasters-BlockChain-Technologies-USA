@@ -64,3 +64,7 @@ Start with the specification and vendor evaluation resources. Infrastructure cho
 ### Are these resources useful for permissioned networks as well as public chains?
 
 Yes for specification, vendor selection, audit preparation and monitoring. Node, certificate and membership management for networks such as Hyperledger Fabric is covered separately in our how-to guides.
+
+### Is there a shorter reading list than the full library?
+
+Yes. [Blockchain guides and playbooks](/resources/blockchain-guides) is a curated reading list grouped by task, and [blockchain research and reports](/resources/blockchain-research-reports) collects the market, regulation and protocol analysis.

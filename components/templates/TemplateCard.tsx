@@ -1,11 +1,14 @@
 import Link from "next/link";
 import type { TemplateCardData } from "@/lib/templates";
+import { HUB_CARD_CLASS, HUB_KICKER_CLASS } from "@/components/hub/HubHero";
 
 /*
- * Styling lives in app/styles.css (.tpl-card*, .mask-icon). The card renders
- * many times per listing page, so named classes, pseudo-element decorations
- * and CSS mask icons keep each page's HTML and RSC payload small.
+ * Light hub-style card. Icons use the CSS mask classes from app/styles.css
+ * (.mask-icon) so each card stays small in the listing page's HTML/RSC payload.
  */
+const CHIP_CLASS =
+  "inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-[#fafafa] px-2.5 py-1 text-xs font-medium text-text-secondary";
+
 export default function TemplateCard({
   item,
   index,
@@ -14,118 +17,46 @@ export default function TemplateCard({
   index: number;
 }) {
   return (
-    <Link href={`/templates/${item.slug}`} className="tpl-card">
-      <div className="tpl-card__halo" />
-
-      <article className="tpl-card__body">
-        <div className="tpl-card__glow" />
-        <div className="tpl-card__light" />
-
-        <div className="tpl-card__content">
-          {/* Top row */}
-          <div className="flex items-start justify-between gap-4">
-            <span className="tpl-card__badge">
-              <span className="mask-icon icon-sparkles" aria-hidden="true" />
-              {item.badge || "Template"}
-            </span>
-
-            <span className="tpl-card__index">
-              {String(index + 1).padStart(2, "0")}
-            </span>
-          </div>
-
-          {/* Document preview */}
-          <div
-            className="relative mt-7 flex h-[150px] items-center justify-center"
+    <Link href={`/templates/${item.slug}`} className={HUB_CARD_CLASS}>
+      <div className="flex items-start justify-between gap-4">
+        <span className="grid h-10 w-10 place-items-center rounded-xl bg-[#0a1020] text-amber-light">
+          <span
+            className="mask-icon icon-file-text h-5 w-5"
             aria-hidden="true"
-          >
-            <div className="tpl-card__sheet tpl-card__sheet--left" />
-            <div className="tpl-card__sheet tpl-card__sheet--right" />
+          />
+        </span>
+        <span className="text-xs font-semibold text-text-secondary">
+          {String(index + 1).padStart(2, "0")}
+        </span>
+      </div>
 
-            <div className="tpl-card__doc">
-              <div className="flex items-center justify-between">
-                <span className="grid h-8 w-8 place-items-center rounded-lg bg-amber-base/10 text-amber-base">
-                  <span className="mask-icon icon-file-text h-4 w-4" />
-                </span>
-                <span className="h-2 w-8 rounded-full bg-amber-base/40" />
-              </div>
+      <span className={`mt-4 ${HUB_KICKER_CLASS}`}>
+        {item.category || "Blockchain Template"}
+      </span>
 
-              <div className="mt-5 space-y-2">
-                <div className="h-2 w-full rounded-full bg-silver-dim/55" />
-                <div className="h-2 w-5/6 rounded-full bg-silver-dim/45" />
-                <div className="h-2 w-3/4 rounded-full bg-silver-dim/45" />
-              </div>
+      <h3 className="mt-2 text-lg font-bold leading-snug text-text-primary group-hover:text-amber-700">
+        {item.title}
+      </h3>
 
-              <div className="mt-5 grid grid-cols-2 gap-2">
-                <div className="h-6 rounded-lg bg-bg-elevated" />
-                <div className="h-6 rounded-lg bg-bg-elevated" />
-              </div>
-            </div>
-          </div>
+      <p className="mt-3 line-clamp-4 flex-1 text-sm leading-6 text-text-secondary">
+        {item.excerpt}
+      </p>
 
-          {/* Category */}
-          <div className="mt-5">
-            <span className="tpl-card__category">
-              <span
-                className="mask-icon icon-layers h-4 w-4 text-amber-base"
-                aria-hidden="true"
-              />
-              {item.category || "Blockchain Template"}
-            </span>
-          </div>
+      <div className="mt-5 flex flex-wrap gap-2">
+        {item.format && <span className={CHIP_CLASS}>{item.format}</span>}
+        <span className={CHIP_CLASS}>
+          {item.sections || "Complete"} sections
+        </span>
+        {item.readTime && <span className={CHIP_CLASS}>{item.readTime}</span>}
+      </div>
 
-          <h2 className="tpl-card__title">{item.title}</h2>
-
-          <p className="mt-4 line-clamp-4 flex-1 text-sm leading-7 text-text-secondary">
-            {item.excerpt}
-          </p>
-
-          {/* Meta */}
-          <div className="mt-6 flex flex-wrap gap-2">
-            {item.format && (
-              <span className="tpl-card__chip">
-                <span
-                  className="mask-icon icon-file-text h-3.5 w-3.5 text-amber-base"
-                  aria-hidden="true"
-                />
-                {item.format}
-              </span>
-            )}
-
-            <span className="tpl-card__chip">
-              <span
-                className="mask-icon icon-layers h-3.5 w-3.5 text-amber-base"
-                aria-hidden="true"
-              />
-              {item.sections || "Complete"} sections
-            </span>
-
-            {item.readTime && (
-              <span className="tpl-card__chip">
-                <span
-                  className="mask-icon icon-clock h-3.5 w-3.5 text-amber-base"
-                  aria-hidden="true"
-                />
-                {item.readTime}
-              </span>
-            )}
-          </div>
-
-          {/* Footer */}
-          <div className="mt-7 flex items-center justify-between border-t border-border-default pt-5">
-            <span className="text-sm font-black text-amber-base">
-              View Template
-            </span>
-
-            <span className="tpl-card__arrow">
-              <span
-                className="mask-icon icon-arrow-up-right"
-                aria-hidden="true"
-              />
-            </span>
-          </div>
-        </div>
-      </article>
+      <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-text-primary">
+        View Template
+        <span
+          className="mask-icon icon-arrow-up-right h-4 w-4 transition-transform group-hover:translate-x-0.5"
+          aria-hidden="true"
+        />
+      </span>
     </Link>
   );
 }

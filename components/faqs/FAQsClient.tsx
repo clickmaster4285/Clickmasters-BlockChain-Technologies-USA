@@ -2,7 +2,6 @@ import Link from "next/link";
 import {
   ArrowLeft,
   ArrowRight,
-  ArrowUpRight,
   BookOpen,
   Code2,
   FileQuestion,
@@ -34,50 +33,54 @@ export default function FAQsClient({
   return (
     <section
       id="faq-browser"
-      className="relative bg-bg-base py-16 sm:py-20 lg:py-24"
+      className="scroll-mt-28 py-14 lg:py-20"
       aria-labelledby="faq-browser-title"
     >
-      <div className="container mx-auto max-w-7xl px-4 sm:px-6">
-        <div className="mb-8 flex flex-col gap-3 border-b border-border-default pb-5 sm:flex-row sm:items-end sm:justify-between">
+      <div className="site-container px-6">
+        <div className="mb-8 flex flex-col justify-between gap-3 md:flex-row md:items-end">
           <div>
-            <p className="text-sm font-black text-amber-base">FAQ cards</p>
+            <p className="text-xs font-bold uppercase tracking-[0.14em] text-amber-700">
+              FAQ cards
+            </p>
 
             <h2
               id="faq-browser-title"
-              className="mt-1 text-2xl font-black tracking-tight text-text-primary sm:text-3xl"
+              className="mt-2 text-2xl font-extrabold tracking-tight md:text-3xl"
             >
               Showing {items.length} of {totalItems} FAQ hubs
             </h2>
           </div>
 
-          <p className="max-w-xl text-sm font-medium leading-6 text-text-secondary">
+          <p className="max-w-xl text-sm leading-6 text-text-secondary">
             Open any card to view the full relevant guide, including tables,
             lists, and technical code blocks where available.
           </p>
         </div>
 
-        <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
+        <ul className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {items.map((faq, index) => (
-            <FAQCard key={faq.slug} faq={faq} index={startIndex + index} />
+            <li key={faq.slug}>
+              <FAQCard faq={faq} index={startIndex + index} />
+            </li>
           ))}
-        </div>
+        </ul>
 
         {totalPages > 1 ? (
           <nav
-            className="mt-14 flex flex-wrap items-center justify-center gap-3"
+            className="mt-12 flex flex-wrap items-center justify-center gap-2"
             aria-label="FAQ pagination"
           >
             {currentPage > 1 ? (
               <Link
                 href={getPageHref("/faqs", currentPage - 1)}
-                className="inline-flex h-11 items-center gap-2 rounded-full border border-border-default bg-white px-5 text-sm font-black text-text-secondary transition hover:border-amber-base/40 hover:text-amber-base"
+                className="inline-flex h-10 items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 text-sm font-semibold text-text-primary transition-colors hover:border-amber-base/50 hover:text-amber-700"
               >
-                <ArrowLeft className="h-4 w-4" />
+                <ArrowLeft className="h-4 w-4" aria-hidden="true" />
                 Back
               </Link>
             ) : (
-              <span className="inline-flex h-11 cursor-not-allowed items-center gap-2 rounded-full border border-border-default bg-bg-surface px-5 text-sm font-black text-text-muted">
-                <ArrowLeft className="h-4 w-4" />
+              <span className="inline-flex h-10 cursor-not-allowed items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 text-sm font-semibold text-slate-300">
+                <ArrowLeft className="h-4 w-4" aria-hidden="true" />
                 Back
               </span>
             )}
@@ -91,10 +94,10 @@ export default function FAQsClient({
                   href={getPageHref("/faqs", pageNumber)}
                   aria-current={isActive ? "page" : undefined}
                   className={[
-                    "grid h-11 w-11 place-items-center rounded-full border text-sm font-black transition",
+                    "grid h-10 w-10 place-items-center rounded-full border text-sm font-bold transition-colors",
                     isActive
-                      ? "border-amber-base bg-amber-base text-bg-base shadow-glow"
-                      : "border-border-default bg-white text-text-secondary hover:border-amber-base/40 hover:text-amber-base",
+                      ? "border-[#0a1020] bg-[#0a1020] text-amber-light"
+                      : "border-slate-200 bg-white text-text-primary hover:border-amber-base/50 hover:text-amber-700",
                   ].join(" ")}
                 >
                   {pageNumber}
@@ -105,15 +108,15 @@ export default function FAQsClient({
             {currentPage < totalPages ? (
               <Link
                 href={getPageHref("/faqs", currentPage + 1)}
-                className="inline-flex h-11 items-center gap-2 rounded-full bg-amber-base px-5 text-sm font-black text-bg-base transition hover:-translate-y-0.5"
+                className="inline-flex h-10 items-center gap-1.5 rounded-full bg-amber-base px-4 text-sm font-semibold text-[#0a1020] transition-colors hover:bg-amber-light"
               >
                 Next
-                <ArrowRight className="h-4 w-4" />
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             ) : (
-              <span className="inline-flex h-11 cursor-not-allowed items-center gap-2 rounded-full border border-border-default bg-bg-surface px-5 text-sm font-black text-text-muted">
+              <span className="inline-flex h-10 cursor-not-allowed items-center gap-1.5 rounded-full bg-slate-200 px-4 text-sm font-semibold text-slate-400">
                 Next
-                <ArrowRight className="h-4 w-4" />
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </span>
             )}
           </nav>
@@ -130,78 +133,63 @@ function FAQCard({ faq, index }: { faq: FAQItem; index: number }) {
   const questions = faq.content.filter((block) =>
     block.text?.startsWith("Q"),
   ).length;
+  const Icon = codeBlocks > 0 ? Code2 : questions > 0 ? FileQuestion : BookOpen;
 
   return (
     <Link
       href={`/faqs/${faq.slug}`}
-      className="group flex min-h-[340px] flex-col overflow-hidden rounded-2xl border border-border-default bg-white shadow-[0_18px_55px_rgba(15,23,42,0.06)] transition duration-300 hover:-translate-y-1 hover:border-amber-base/40 hover:shadow-[0_28px_80px_rgba(15,23,42,0.12)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-base"
+      className="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all hover:-translate-y-0.5 hover:border-amber-base/40 hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-base"
     >
-      <div className="relative overflow-hidden bg-gradient-to-br from-bg-surface via-white to-amber-base/10 p-5">
-        <div className="flex items-start justify-between gap-4">
-          <span className="grid h-12 w-12 place-items-center rounded-2xl border border-amber-base/20 bg-white text-amber-base shadow-sm">
-            {codeBlocks > 0 ? (
-              <Code2 className="h-5 w-5" />
-            ) : questions > 0 ? (
-              <FileQuestion className="h-5 w-5" />
-            ) : (
-              <BookOpen className="h-5 w-5" />
-            )}
-          </span>
+      <span className="flex items-center justify-between gap-3">
+        <span className="grid h-10 w-10 place-items-center rounded-xl bg-[#0a1020] text-amber-light">
+          <Icon className="h-5 w-5" aria-hidden="true" />
+        </span>
+        <span className="text-xs font-semibold text-text-secondary">
+          {String(index + 1).padStart(2, "0")}
+        </span>
+      </span>
 
-          <span className="rounded-full border border-border-default bg-white/80 px-3 py-1 text-xs font-black text-text-muted">
-            {String(index + 1).padStart(2, "0")}
-          </span>
-        </div>
+      <span className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-bold uppercase tracking-[0.14em] text-amber-700">
+        {faq.category}
+        <span className="font-semibold normal-case tracking-normal text-text-secondary">
+          {faq.readTime}
+        </span>
+      </span>
 
-        <div className="mt-6 flex flex-wrap gap-2">
-          <span className="rounded-full bg-amber-base/10 px-3 py-1 text-xs font-black text-amber-base">
-            {faq.category}
-          </span>
+      <h3 className="mt-2 line-clamp-3 text-lg font-bold leading-snug text-text-primary group-hover:text-amber-700">
+        {faq.hero?.title || faq.title}
+      </h3>
 
-          <span className="rounded-full bg-emerald-base/10 px-3 py-1 text-xs font-black text-emerald-base">
-            {faq.readTime}
-          </span>
-        </div>
-      </div>
+      <p className="mt-3 line-clamp-4 flex-1 text-sm leading-6 text-text-secondary">
+        {faq.excerpt || faq.hero?.description}
+      </p>
 
-      <div className="flex flex-1 flex-col p-5">
-        <h3 className="line-clamp-3 text-xl font-black leading-7 tracking-tight text-text-primary transition group-hover:text-amber-base">
-          {faq.hero?.title || faq.title}
-        </h3>
+      <span className="mt-5 grid grid-cols-2 gap-3 border-t border-slate-200 pt-4">
+        <CardMetric label="Sections" value={faq.content.length} />
+        <CardMetric
+          label={codeBlocks === 1 ? "Code block" : "Code blocks"}
+          value={codeBlocks}
+        />
+      </span>
 
-        <p className="mt-4 line-clamp-4 text-sm font-medium leading-7 text-text-secondary">
-          {faq.excerpt || faq.hero?.description}
-        </p>
-
-        <div className="mt-5 grid grid-cols-2 gap-3 border-t border-border-default pt-5">
-          <CardMetric label="Sections" value={faq.content.length} />
-          <CardMetric
-            label={codeBlocks === 1 ? "Code block" : "Code blocks"}
-            value={codeBlocks}
-          />
-        </div>
-
-        <div className="mt-auto flex items-center justify-between pt-6">
-          <span className="text-sm font-black text-amber-base">
-            View details
-          </span>
-
-          <span className="grid h-10 w-10 place-items-center rounded-full bg-bg-surface text-text-primary transition group-hover:bg-amber-base group-hover:text-bg-base">
-            <ArrowUpRight className="h-4 w-4" />
-          </span>
-        </div>
-      </div>
+      <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-text-primary">
+        View details
+        <ArrowRight
+          className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
+          aria-hidden="true"
+        />
+      </span>
     </Link>
   );
 }
 
 function CardMetric({ label, value }: { label: string; value: number }) {
   return (
-    <div className="rounded-xl border border-border-default bg-bg-base p-3">
-      <p className="text-lg font-black text-text-primary">{value}</p>
-      <p className="mt-1 text-[11px] font-bold uppercase tracking-[0.12em] text-text-muted">
+    <span className="block rounded-xl border border-slate-200 bg-[#fafafa] p-3">
+      <span className="block text-lg font-bold text-text-primary">{value}</span>
+      <span className="mt-0.5 block text-[11px] font-semibold uppercase tracking-[0.12em] text-text-secondary">
         {label}
-      </p>
-    </div>
+      </span>
+    </span>
   );
 }

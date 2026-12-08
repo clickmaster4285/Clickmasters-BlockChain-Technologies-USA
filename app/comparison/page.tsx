@@ -1,22 +1,27 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
-import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowRight,
-  BarChart3,
-  CheckCircle2,
   ChevronLeft,
   ChevronRight,
-  GitCompare,
-  Layers3,
-  Sparkles,
+  Clock,
+  Coins,
+  Gauge,
+  Scale,
+  ShieldCheck,
+  Unlock,
+  Users,
 } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import SectionIndex from "@/components/SectionIndex";
 import BackToTop from "@/components/ui/BackToTop";
-import { createMetadata } from "@/config/metadata";
 import { getAllComparisonArticles } from "@/lib/comparison";
+import {
+  COMPARISON_TOPICS,
+  QUICK_DECISIONS,
+  getComparisonTopic,
+} from "@/lib/comparison-topics";
 import { getPageHref, withPageContext } from "@/lib/pagination";
 import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
 import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
@@ -27,9 +32,52 @@ const comparisonCards = getAllComparisonArticles().map((item) => ({
   title: item.title,
   slug: item.slug,
   excerpt: item.excerpt || item.description || "",
-  parentSlug: item.slug,
   readTime: item.readTime,
+  hasFaqs: Array.isArray(item.faqs) && item.faqs.length > 0,
+  topic: getComparisonTopic(item.slug),
 }));
+
+const cardBySlug = new Map(comparisonCards.map((c) => [c.slug, c]));
+
+const topicGroups = COMPARISON_TOPICS.map((topic) => ({
+  topic,
+  items: comparisonCards.filter((c) => c.topic.id === topic.id),
+})).filter((g) => g.items.length > 0);
+
+const quickDecisions = QUICK_DECISIONS.filter((d) => cardBySlug.has(d.slug));
+
+const CRITERIA = [
+  {
+    icon: Coins,
+    title: "Total cost, not just build cost",
+    desc: "Development, audits, gas or node hosting, and the yearly cost to run and maintain the system.",
+  },
+  {
+    icon: ShieldCheck,
+    title: "Security and failure modes",
+    desc: "What breaks, who can lose funds when it does, and how mature the audit and tooling ecosystem is.",
+  },
+  {
+    icon: Gauge,
+    title: "Throughput and finality",
+    desc: "Realistic transactions per second, fee behavior under load, and how long until a transaction is final.",
+  },
+  {
+    icon: Users,
+    title: "Ecosystem and hiring",
+    desc: "Libraries, wallets, indexers and the size of the developer pool you will hire from.",
+  },
+  {
+    icon: Scale,
+    title: "US compliance fit",
+    desc: "How each option interacts with SEC, FinCEN and state licensing rules for your use case.",
+  },
+  {
+    icon: Unlock,
+    title: "Lock-in and exit cost",
+    desc: "How hard it is to migrate later, and which decisions are effectively permanent once you launch.",
+  },
+];
 
 type ComparisonPageProps = {
   searchParams?: Promise<{ page?: string }>;
@@ -37,15 +85,25 @@ type ComparisonPageProps = {
 
 function getRequestedPage(page?: string) {
   const parsedPage = Number(page || 1);
-  return Number.isFinite(parsedPage) && parsedPage > 0 ? parsedPage : 1;
+  return Number.isFinite(parsedPage) && parsedPage > 0
+    ? Math.floor(parsedPage)
+    : 1;
+}
+
+function getTotalPages() {
+  return Math.max(Math.ceil(comparisonCards.length / ITEMS_PER_PAGE), 1);
+}
+
+/** Up to five page numbers centered on the current page. */
+function getPageWindow(current: number, total: number) {
+  const size = Math.min(5, total);
+  const start = Math.min(Math.max(current - 2, 1), total - size + 1);
+  return Array.from({ length: size }, (_, i) => start + i);
 }
 
 export async function generateMetadata({ searchParams }: ComparisonPageProps) {
   const resolvedSearchParams = await searchParams;
-  const totalPages = Math.max(
-    Math.ceil(comparisonCards.length / ITEMS_PER_PAGE),
-    1,
-  );
+  const totalPages = getTotalPages();
   const currentPage = Math.min(
     getRequestedPage(resolvedSearchParams?.page),
     totalPages,
@@ -67,296 +125,420 @@ export default async function ComparisonPage({
   searchParams,
 }: ComparisonPageProps) {
   const resolvedSearchParams = await searchParams;
-  const currentPage = Math.max(Number(resolvedSearchParams?.page || 1), 1);
-  const totalPages = Math.max(
-    Math.ceil(comparisonCards.length / ITEMS_PER_PAGE),
-    1,
+  const totalPages = getTotalPages();
+  const safeCurrentPage = Math.min(
+    getRequestedPage(resolvedSearchParams?.page),
+    totalPages,
   );
+  const isFirstPage = safeCurrentPage === 1;
 
-  const safeCurrentPage = Math.min(currentPage, totalPages);
-
+  const startIndex = (safeCurrentPage - 1) * ITEMS_PER_PAGE;
   const paginatedCards = comparisonCards.slice(
-    (safeCurrentPage - 1) * ITEMS_PER_PAGE,
-    safeCurrentPage * ITEMS_PER_PAGE,
+    startIndex,
+    startIndex + ITEMS_PER_PAGE,
   );
 
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className="min-h-screen bg-[#fafafa] text-text-primary">
       <Navbar />
-
-      <main className="relative overflow-hidden bg-gradient-to-b from-bg-base via-surface/40 to-bg-base pt-32 pb-24">
-        <div className="pointer-events-none absolute left-[-12rem] top-[-8rem] h-[28rem] w-[28rem] rounded-full bg-amber-base/10 blur-3xl" />
-        <div className="pointer-events-none absolute right-[-10rem] top-60 h-[26rem] w-[26rem] rounded-full bg-amber-base/10 blur-3xl" />
-
-        <section className="site-container relative px-6">
-          <div className="relative overflow-hidden rounded-[2.2rem] border border-white/10 bg-bg-base/70 p-6 shadow-[0_30px_100px_rgba(0,0,0,0.45)] backdrop-blur-2xl md:p-10">
-            <div className="absolute inset-x-10 top-0 h-px bg-gradient-to-r from-transparent via-amber-base/80 to-transparent" />
-            <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-amber-base/15 blur-3xl" />
-
-            <div className="grid items-center gap-10 lg:grid-cols-2">
-              <div>
-                <div className="inline-flex items-center gap-2 rounded-full border border-amber-base/20 bg-amber-base/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.22em] text-amber-base">
-                  <GitCompare className="h-4 w-4" />
-                  Blockchain Comparisons
-                </div>
-
-                <h1 className="mt-6 max-w-3xl font-display text-4xl font-black leading-tight tracking-tight text-text-primary md:text-6xl">
-                  Compare Blockchain Choices Before You Build
-                  {safeCurrentPage > 1 &&
-                    ` — Page ${safeCurrentPage} of ${totalPages}`}
-                </h1>
-
-                <p className="mt-5 max-w-2xl text-lg leading-8 text-silver">
-                  Expert side-by-side comparisons for smart contracts, chains,
-                  exchanges, DeFi, enterprise systems, and Web3 architecture.
-                  Make better technical decisions with clear frameworks.
-                </p>
-
-                <div className="mt-8 flex flex-wrap gap-3">
+      <main>
+        {/* ───────── HERO ───────── */}
+        <section className="relative overflow-hidden bg-[#0a1020] pb-16 pt-32 text-white md:pb-20 md:pt-36">
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,rgba(255,255,255,0.035)_1px,transparent_1px),linear-gradient(to_bottom,rgba(255,255,255,0.035)_1px,transparent_1px)] bg-[size:48px_48px]"
+          />
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute -right-40 -top-40 h-[560px] w-[560px] rounded-full bg-amber-500/20 blur-[120px]"
+          />
+          <div className="site-container relative px-6">
+            <nav aria-label="Breadcrumb" className="mb-6">
+              <ol className="flex items-center gap-1.5 text-sm text-slate-400">
+                <li>
                   <Link
-                    href="#comparisons"
-                    className="inline-flex items-center gap-2 rounded-full bg-amber-base px-6 py-3 text-sm font-bold text-bg-base shadow-glow transition-transform hover:-translate-y-1"
+                    href="/"
+                    className="transition-colors hover:text-amber-light"
                   >
-                    Explore Comparisons
-                    <ArrowRight className="h-4 w-4" />
+                    Home
                   </Link>
-
-                  <Link
-                    href="/contact"
-                    className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-6 py-3 text-sm font-semibold text-silver transition-colors hover:border-amber-base/30 hover:text-amber-base"
-                  >
-                    Talk to an Expert
-                  </Link>
-                </div>
-
-                <div className="mt-10 grid gap-4 sm:grid-cols-3">
-                  {[
-                    {
-                      value: `${comparisonCards.length}`,
-                      label: "Decision Guides",
-                    },
-                    { value: "Tradeoffs", label: "Cost, Risk & Scale" },
-                    { value: "Expert", label: "Technical Review" },
-                  ].map((item) => (
-                    <div
-                      key={item.label}
-                      className="rounded-2xl border border-white/10 bg-white/[0.03] p-4"
-                    >
-                      <div className="font-display text-2xl font-black text-amber-base">
-                        {item.value}
-                      </div>
-                      <div className="mt-1 text-xs font-medium text-silver">
-                        {item.label}
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              <div className="relative">
-                <div className="relative aspect-[3/3] overflow-hidden rounded-[2rem]">
-                  <Image
-                    src="/media/blockchain.webp"
-                    alt="Blockchain comparison visual"
-                    sizes="100vw"
-                    width={1600}
-                    height={900}
-                    priority
-                    className="absolute inset-0 h-full w-full object-cover object-center transition-transform duration-[3500ms] ease-out hover:scale-105"
-                  />
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <section className="mt-16 grid gap-6 md:grid-cols-3">
-            {[
-              {
-                icon: Layers3,
-                title: "Architecture Clarity",
-                desc: "Understand which blockchain model, chain, or platform fits your product.",
-              },
-              {
-                icon: BarChart3,
-                title: "Practical Tradeoffs",
-                desc: "Compare cost, timeline, security, scalability, and engineering complexity.",
-              },
-              {
-                icon: Sparkles,
-                title: "Founder Friendly",
-                desc: "Clear recommendations without unnecessary technical noise.",
-              },
-            ].map((item) => {
-              const Icon = item.icon;
-
-              return (
-                <div
-                  key={item.title}
-                  className="rounded-3xl border border-white/10 bg-surface/70 p-6 transition-all duration-300 hover:-translate-y-1 hover:border-amber-base/30"
-                >
-                  <span className="grid h-12 w-12 place-items-center rounded-2xl bg-amber-base/10 text-amber-base">
-                    <Icon className="h-6 w-6" />
+                </li>
+                <li className="flex items-center gap-1.5">
+                  <ChevronRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  <span aria-current="page" className="text-slate-200">
+                    Comparisons
                   </span>
-                  <h2 className="mt-5 text-xl font-bold">{item.title}</h2>
-                  <p className="mt-3 text-sm leading-6 text-silver">
-                    {item.desc}
-                  </p>
+                </li>
+              </ol>
+            </nav>
+            <p className="inline-flex items-center gap-2 rounded-full border border-amber-light/30 bg-amber-light/10 px-3.5 py-1.5 text-xs font-bold uppercase tracking-[0.16em] text-amber-light">
+              <span
+                className="h-1.5 w-1.5 rounded-full bg-amber-light"
+                aria-hidden="true"
+              />
+              Blockchain Comparisons
+            </p>
+            <h1 className="mt-5 max-w-3xl text-4xl font-extrabold leading-[1.08] tracking-tight md:text-6xl">
+              Compare Blockchain Choices Before You Build
+              {!isFirstPage && ` — Page ${safeCurrentPage} of ${totalPages}`}
+            </h1>
+            <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-300">
+              Side-by-side guides for chains, rollups, smart contract languages,
+              wallets, exchanges and enterprise ledgers. Each one states the
+              tradeoffs in cost, security, speed and compliance, and says when
+              neither option is the right answer.
+            </p>
+
+            <dl className="mt-8 flex flex-wrap gap-x-10 gap-y-4">
+              {[
+                {
+                  value: `${comparisonCards.length}`,
+                  label: "Decision guides",
+                },
+                { value: `${topicGroups.length}`, label: "Topics covered" },
+                { value: "1,000+", label: "Projects since 2014" },
+              ].map((s) => (
+                <div key={s.label} className="flex flex-col-reverse">
+                  <dt className="text-sm text-slate-400">{s.label}</dt>
+                  <dd className="text-3xl font-extrabold text-amber-light">
+                    {s.value}
+                  </dd>
                 </div>
-              );
-            })}
+              ))}
+            </dl>
+
+            {isFirstPage && (
+              <nav aria-label="Sections on this page" className="mt-8">
+                <ul className="flex flex-wrap gap-2">
+                  {[
+                    { href: "#topics", label: "Browse by topic" },
+                    { href: "#quick-answers", label: "Quick answers" },
+                    { href: "#comparisons", label: "All comparisons" },
+                    { href: "#how-we-compare", label: "How we compare" },
+                  ].map((l) => (
+                    <li key={l.href}>
+                      <a
+                        href={l.href}
+                        className="inline-flex rounded-full border border-white/15 bg-white/[0.05] px-3.5 py-1.5 text-sm text-slate-200 transition-colors hover:border-amber-light/50 hover:text-amber-light"
+                      >
+                        {l.label}
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            )}
+          </div>
+        </section>
+
+        {/* ───────── TOPICS ───────── */}
+        {isFirstPage && (
+          <section
+            id="topics"
+            aria-labelledby="topics-h"
+            className="scroll-mt-28 py-14 lg:py-20"
+          >
+            <div className="site-container px-6">
+              <h2
+                id="topics-h"
+                className="text-2xl font-extrabold tracking-tight md:text-3xl"
+              >
+                Browse Comparisons by Topic
+              </h2>
+              <p className="mt-3 max-w-3xl leading-7 text-text-secondary">
+                Most projects hit the same choices in the same order: which
+                chain, which scaling layer, which contract language, how to hold
+                keys and data, and how to stay compliant. Start with the topic
+                you are stuck on.
+              </p>
+              <ul className="mt-8 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
+                {topicGroups.map(({ topic, items }) => {
+                  const Icon = topic.icon;
+                  return (
+                    <li
+                      key={topic.id}
+                      className="flex flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm"
+                    >
+                      <div className="flex items-center justify-between">
+                        <span className="grid h-10 w-10 place-items-center rounded-xl bg-[#0a1020] text-amber-light">
+                          <Icon className="h-5 w-5" aria-hidden="true" />
+                        </span>
+                        <span className="text-xs font-semibold text-text-secondary">
+                          {items.length}{" "}
+                          {items.length === 1 ? "guide" : "guides"}
+                        </span>
+                      </div>
+                      <h3 className="mt-4 text-lg font-bold leading-snug text-text-primary">
+                        {topic.label}
+                      </h3>
+                      <p className="mt-2 text-sm leading-6 text-text-secondary">
+                        {topic.desc}
+                      </p>
+                      <ul className="mt-4 space-y-2 border-t border-slate-200 pt-4">
+                        {items.slice(0, 3).map((item) => (
+                          <li key={item.slug}>
+                            <Link
+                              href={`/comparison/${item.slug}`}
+                              className="group flex items-start gap-2 text-sm font-medium text-text-primary transition-colors hover:text-amber-700"
+                            >
+                              <ArrowRight
+                                className="mt-0.5 h-4 w-4 shrink-0 text-amber-700 transition-transform group-hover:translate-x-0.5"
+                                aria-hidden="true"
+                              />
+                              <span className="line-clamp-2">
+                                {item.title.split(" — ")[0]}
+                              </span>
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
           </section>
+        )}
 
-          <section id="comparisons" className="mt-20">
-            <div className="mb-8 flex flex-col justify-between gap-4 md:flex-row md:items-end">
-              <div>
-                <p className="font-mono text-xs uppercase tracking-[0.3em] text-amber-base">
-                  Comparison Library
-                </p>
-                <h2 className="mt-3 text-3xl font-black tracking-tight md:text-5xl">
-                  Latest Web3 Comparisons
-                </h2>
-              </div>
+        {/* ───────── QUICK ANSWERS ───────── */}
+        {isFirstPage && quickDecisions.length > 0 && (
+          <section
+            id="quick-answers"
+            aria-labelledby="quick-h"
+            className="scroll-mt-28 border-t border-slate-200 bg-white py-14 lg:py-20"
+          >
+            <div className="site-container px-6">
+              <h2
+                id="quick-h"
+                className="text-2xl font-extrabold tracking-tight md:text-3xl"
+              >
+                Quick Answers: What Usually Settles Each Decision
+              </h2>
+              <p className="mt-3 max-w-3xl leading-7 text-text-secondary">
+                The questions we are asked most often, each with the one factor
+                that decides it in most projects. The full guide covers the
+                exceptions.
+              </p>
+              <ol className="mt-8 grid gap-4 md:grid-cols-2">
+                {quickDecisions.map((d, i) => (
+                  <li key={d.slug}>
+                    <Link
+                      href={`/comparison/${d.slug}`}
+                      className="group flex h-full gap-4 rounded-2xl border border-slate-200 bg-[#fafafa] p-5 transition-colors hover:border-amber-base/50"
+                    >
+                      <span
+                        aria-hidden="true"
+                        className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-[#0a1020] text-sm font-bold text-amber-light"
+                      >
+                        {i + 1}
+                      </span>
+                      <span>
+                        <span className="block font-bold leading-snug text-text-primary group-hover:text-amber-700">
+                          {d.question}
+                        </span>
+                        <span className="mt-1.5 block text-sm leading-6 text-text-secondary">
+                          {d.decider}
+                        </span>
+                        <span className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-text-primary">
+                          Read the full guide
+                          <ArrowRight
+                            className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
+                            aria-hidden="true"
+                          />
+                        </span>
+                      </span>
+                    </Link>
+                  </li>
+                ))}
+              </ol>
+            </div>
+          </section>
+        )}
 
-              <p className="max-w-xl text-sm leading-6 text-silver">
-                Showing {paginatedCards.length} of {comparisonCards.length}{" "}
-                comparison guides. Browse expert-written decision guides and
-                open the full article.
+        {/* ───────── LIBRARY ───────── */}
+        <section
+          id="comparisons"
+          aria-labelledby="library-h"
+          className={`scroll-mt-28 py-14 lg:py-20 ${isFirstPage ? "border-t border-slate-200" : ""}`}
+        >
+          <div className="site-container px-6">
+            <div className="flex flex-col justify-between gap-3 md:flex-row md:items-end">
+              <h2
+                id="library-h"
+                className="text-2xl font-extrabold tracking-tight md:text-3xl"
+              >
+                All Blockchain Comparisons
+              </h2>
+              <p className="text-sm text-text-secondary">
+                Showing {startIndex + 1}–{startIndex + paginatedCards.length} of{" "}
+                {comparisonCards.length} guides
               </p>
             </div>
 
-            <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
-              {paginatedCards.map((item, index: number) => (
-                <Link
-                  key={`${item.slug}-${index}`}
-                  href={`/comparison/${item.slug}`}
-                  className="group relative overflow-hidden rounded-3xl border border-white/10 bg-surface/80 p-6 shadow-[0_18px_60px_rgba(0,0,0,0.22)] transition-all duration-300 hover:-translate-y-2 hover:border-amber-base/40"
-                >
-                  <div className="absolute -right-16 -top-16 h-36 w-36 rounded-full bg-amber-base/10 blur-3xl" />
-
-                  <div className="relative">
-                    <div className="mb-5 flex items-center justify-between">
-                      <span className="rounded-full bg-amber-base/10 px-3 py-1 text-xs font-bold uppercase tracking-[0.16em] text-amber-base">
-                        Comparison
-                      </span>
-                      <span className="text-xs text-silver">
-                        {String(
-                          (safeCurrentPage - 1) * ITEMS_PER_PAGE + index + 1,
-                        ).padStart(2, "0")}
-                      </span>
-                    </div>
-
-                    <h2 className="min-h-[72px] text-xl font-black leading-tight text-text-primary transition-colors group-hover:text-amber-base">
+            <ul className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+              {paginatedCards.map((item) => (
+                <li key={item.slug}>
+                  <Link
+                    href={`/comparison/${item.slug}`}
+                    className="group flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition-all hover:-translate-y-0.5 hover:border-amber-base/40 hover:shadow-md"
+                  >
+                    <span className="text-xs font-bold uppercase tracking-[0.14em] text-amber-700">
+                      {item.topic.label}
+                    </span>
+                    <h3 className="mt-3 text-lg font-bold leading-snug text-text-primary group-hover:text-amber-700">
                       {item.title}
-                    </h2>
-
-                    <p className="mt-4 min-h-[96px] text-sm leading-6 text-silver">
+                    </h3>
+                    <p className="mt-3 line-clamp-4 flex-1 text-sm leading-6 text-text-secondary">
                       {item.excerpt}
                     </p>
-
-                    <div className="mt-5 flex flex-wrap gap-2">
-                      <span className="rounded-full border border-white/10 px-3 py-1 text-xs text-silver">
-                        {item.readTime || "Guide"}
+                    <span className="mt-5 flex items-center justify-between gap-3">
+                      <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-text-primary">
+                        Read
+                        <ArrowRight
+                          className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
+                          aria-hidden="true"
+                        />
                       </span>
-                      <span className="rounded-full border border-white/10 px-3 py-1 text-xs text-silver">
-                        FAQ included
-                      </span>
-                    </div>
-
-                    <div className="mt-6 inline-flex items-center gap-2 text-sm font-bold text-amber-base">
-                      Read full comparison
-                      <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-                    </div>
-                  </div>
-                </Link>
-              ))}
-            </div>
-
-            <div className="mt-12 flex flex-wrap items-center justify-center gap-3">
-              {/* BACK */}
-
-              {safeCurrentPage > 1 ? (
-                <Link
-                  href={getPageHref("/comparison", safeCurrentPage - 1)}
-                  className="inline-flex h-11 items-center gap-2 rounded-full border border-white/10 bg-surface px-5 text-sm font-bold text-silver transition-all hover:border-amber-base/40 hover:text-amber-base"
-                >
-                  <ChevronLeft className="h-4 w-4" />
-                  Back
-                </Link>
-              ) : (
-                <span className="inline-flex h-11 cursor-not-allowed items-center gap-2 rounded-full border border-white/5 bg-white/[0.02] px-5 text-sm font-bold text-silver/40">
-                  <ChevronLeft className="h-4 w-4" />
-                  Back
-                </span>
-              )}
-
-              {/* PAGE NUMBERS */}
-
-              {Array.from({ length: Math.min(3, totalPages) }).map((_, i) => {
-                const startPage =
-                  safeCurrentPage >= totalPages - 1
-                    ? Math.max(totalPages - 2, 1)
-                    : safeCurrentPage;
-
-                const page = startPage + i;
-                const isActive = page === safeCurrentPage;
-
-                if (page > totalPages) return null;
-
-                return (
-                  <Link
-                    key={page}
-                    href={getPageHref("/comparison", page)}
-                    className={`grid h-11 w-11 place-items-center rounded-full border text-sm font-black transition-all ${
-                      isActive
-                        ? "border-amber-base bg-amber-base text-bg-base shadow-glow"
-                        : "border-white/10 bg-surface text-silver hover:border-amber-base/40 hover:text-amber-base"
-                    }`}
-                  >
-                    {page}
+                      {item.readTime && (
+                        <span className="inline-flex items-center gap-1 text-xs text-text-secondary">
+                          <Clock className="h-3.5 w-3.5" aria-hidden="true" />
+                          {item.readTime}
+                        </span>
+                      )}
+                    </span>
                   </Link>
-                );
-              })}
+                </li>
+              ))}
+            </ul>
 
-              {/* NEXT */}
+            {totalPages > 1 && (
+              <nav
+                aria-label="Comparison pages"
+                className="mt-12 flex flex-wrap items-center justify-center gap-2"
+              >
+                {safeCurrentPage > 1 ? (
+                  <Link
+                    href={getPageHref("/comparison", safeCurrentPage - 1)}
+                    className="inline-flex h-10 items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 text-sm font-semibold text-text-primary transition-colors hover:border-amber-base/50 hover:text-amber-700"
+                  >
+                    <ChevronLeft className="h-4 w-4" aria-hidden="true" />
+                    Previous
+                  </Link>
+                ) : (
+                  <span className="inline-flex h-10 cursor-not-allowed items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 text-sm font-semibold text-slate-300">
+                    <ChevronLeft className="h-4 w-4" aria-hidden="true" />
+                    Previous
+                  </span>
+                )}
 
-              {safeCurrentPage < totalPages ? (
-                <Link
-                  href={getPageHref("/comparison", safeCurrentPage + 1)}
-                  className="inline-flex h-11 items-center gap-2 rounded-full bg-amber-base px-5 text-sm font-bold text-bg-base transition-transform hover:-translate-y-0.5"
+                {getPageWindow(safeCurrentPage, totalPages).map((page) => {
+                  const isActive = page === safeCurrentPage;
+                  return (
+                    <Link
+                      key={page}
+                      href={getPageHref("/comparison", page)}
+                      aria-current={isActive ? "page" : undefined}
+                      className={`grid h-10 w-10 place-items-center rounded-full border text-sm font-bold transition-colors ${
+                        isActive
+                          ? "border-[#0a1020] bg-[#0a1020] text-amber-light"
+                          : "border-slate-200 bg-white text-text-primary hover:border-amber-base/50 hover:text-amber-700"
+                      }`}
+                    >
+                      {page}
+                    </Link>
+                  );
+                })}
+
+                {safeCurrentPage < totalPages ? (
+                  <Link
+                    href={getPageHref("/comparison", safeCurrentPage + 1)}
+                    className="inline-flex h-10 items-center gap-1.5 rounded-full bg-amber-base px-4 text-sm font-semibold text-[#0a1020] transition-colors hover:bg-amber-light"
+                  >
+                    Next
+                    <ChevronRight className="h-4 w-4" aria-hidden="true" />
+                  </Link>
+                ) : (
+                  <span className="inline-flex h-10 cursor-not-allowed items-center gap-1.5 rounded-full bg-slate-200 px-4 text-sm font-semibold text-slate-400">
+                    Next
+                    <ChevronRight className="h-4 w-4" aria-hidden="true" />
+                  </span>
+                )}
+              </nav>
+            )}
+          </div>
+        </section>
+
+        {/* ───────── HOW WE COMPARE + CTA ───────── */}
+        <section
+          id="how-we-compare"
+          aria-labelledby="method-h"
+          className="scroll-mt-28 border-t border-slate-200 bg-white py-14 lg:py-20"
+        >
+          <div className="site-container px-6">
+            {isFirstPage && (
+              <>
+                <h2
+                  id="method-h"
+                  className="text-2xl font-extrabold tracking-tight md:text-3xl"
                 >
-                  Next
-                  <ChevronRight className="h-4 w-4" />
-                </Link>
-              ) : (
-                <span className="inline-flex h-11 cursor-not-allowed items-center gap-2 rounded-full bg-amber-base/30 px-5 text-sm font-bold text-bg-base/50">
-                  Next
-                  <ChevronRight className="h-4 w-4" />
-                </span>
-              )}
-            </div>
-          </section>
+                  How We Compare: Six Questions Behind Every Guide
+                </h2>
+                <p className="mt-3 max-w-3xl leading-7 text-text-secondary">
+                  Feature lists rarely decide a build. What decides it is what
+                  the option costs to run, how it fails, and how hard it is to
+                  undo. Every comparison is scored on the same six points, and
+                  where the honest answer is &quot;use a database&quot; or
+                  &quot;wait&quot;, the guide says so.
+                </p>
+                <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                  {CRITERIA.map((c) => {
+                    const Icon = c.icon;
+                    return (
+                      <li
+                        key={c.title}
+                        className="flex gap-4 rounded-2xl border border-slate-200 bg-[#fafafa] p-5"
+                      >
+                        <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-[#0a1020] text-amber-light">
+                          <Icon className="h-4 w-4" aria-hidden="true" />
+                        </span>
+                        <span>
+                          <h3 className="font-bold leading-snug text-text-primary">
+                            {c.title}
+                          </h3>
+                          <span className="mt-1.5 block text-sm leading-6 text-text-secondary">
+                            {c.desc}
+                          </span>
+                        </span>
+                      </li>
+                    );
+                  })}
+                </ul>
 
-          <section className="mt-20">
-            <div className="overflow-hidden rounded-[2rem] border border-amber-base/20 bg-gradient-to-r from-amber-base via-amber-light to-surface p-10 text-center text-bg-base md:p-14">
-              <h2 className="text-3xl font-black md:text-5xl">
-                Need help choosing the right blockchain stack?
-              </h2>
-              <p className="mx-auto mt-4 max-w-2xl text-bg-base/80">
-                Get a technical recommendation based on your product, budget,
-                timeline, compliance needs, and scale requirements.
+                <KeywordSupplement
+                  path="/comparison"
+                  schema
+                  className="mx-auto mt-14 max-w-5xl"
+                />
+              </>
+            )}
+
+            <div
+              className={`flex flex-col items-start gap-4 rounded-2xl bg-[#0a1020] p-6 text-white sm:flex-row sm:items-center sm:justify-between md:p-8 ${isFirstPage ? "mt-12" : ""}`}
+            >
+              <p className="text-lg font-semibold">
+                Still deciding between two options? Talk it through with an
+                architect.
               </p>
               <Link
                 href="/contact"
-                className="mt-7 inline-flex rounded-full bg-bg-base px-8 py-3.5 text-sm font-bold text-amber-base shadow-glow transition-transform hover:-translate-y-1"
+                className="inline-flex shrink-0 items-center gap-2 rounded-full bg-amber-base px-5 py-2.5 font-semibold text-[#0a1020] transition-colors hover:bg-amber-light"
               >
                 Book a Free Strategy Call
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             </div>
-          </section>
+          </div>
         </section>
-        <div className="site-container px-4 sm:px-6">
-          <KeywordSupplement path="/comparison" schema className="mx-auto mt-16 max-w-5xl" />
-        </div>
       </main>
 
       <SectionIndex type="comparison" noun="comparisons" />

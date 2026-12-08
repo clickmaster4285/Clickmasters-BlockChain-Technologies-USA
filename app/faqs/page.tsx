@@ -7,7 +7,8 @@ import FAQsClient from "@/components/faqs/FAQsClient";
 import { Footer } from "@/components/landing/Footer";
 import SectionIndex from "@/components/SectionIndex";
 import { Navbar } from "@/components/landing/Navbar";
-import { createMetadata } from "@/config/metadata";
+import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
+import { HUB_PAGE_CLASS } from "@/components/hub/HubHero";
 import { getAllFAQs } from "@/lib/faqs";
 import { getPageHref, withPageContext } from "@/lib/pagination";
 import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
@@ -60,10 +61,10 @@ export default async function FAQsPage({ searchParams }: FAQsPageProps) {
   const paginatedFAQs = faqs.slice(startIndex, startIndex + CARDS_PER_PAGE);
 
   return (
-    <>
+    <div className={HUB_PAGE_CLASS}>
       <Navbar />
 
-      <main className="min-h-screen bg-bg-base text-text-primary">
+      <main>
         <FAQHero
           totalQuestions={faqs.length}
           pageContext={
@@ -79,11 +80,22 @@ export default async function FAQsPage({ searchParams }: FAQsPageProps) {
           startIndex={startIndex}
         />
 
+        {currentPage === 1 && (
+          <section className="border-t border-slate-200 py-14 lg:py-20">
+            <div className="site-container px-6">
+              <KeywordSupplement
+                path="/faqs"
+                schema
+                className="mx-auto max-w-5xl"
+              />
+            </div>
+          </section>
+        )}
         <FAQCTA />
       </main>
 
       <SectionIndex type="faqs" noun="FAQ guides" />
       <Footer />
-    </>
+    </div>
   );
 }

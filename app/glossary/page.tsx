@@ -1,25 +1,29 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
 import Link from "next/link";
-import Image from "next/image";
-import {
-  ArrowRight,
-  BookOpen,
-  ChevronLeft,
-  ChevronRight,
-  Search,
-} from "lucide-react";
+import { ArrowRight, BookOpen, ChevronLeft, ChevronRight } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import SectionIndex from "@/components/SectionIndex";
 import BackToTop from "@/components/ui/BackToTop";
 import GlossaryCard from "@/components/glossary/GlossaryCard";
-import { createMetadata } from "@/config/metadata";
+import HubHero, {
+  HUB_H2_CLASS,
+  HUB_INTRO_CLASS,
+  HUB_KICKER_CLASS,
+  HUB_PAGE_CLASS,
+  HubCTA,
+} from "@/components/hub/HubHero";
 import { getPageHref, withPageContext } from "@/lib/pagination";
 import { getAvailableGlossaryLetters, getGlossaryCards } from "@/lib/glossary";
 import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
 import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
 
 const PER_PAGE = LISTING_PAGE_SIZE.glossary;
+
+const PAGER_BUTTON_CLASS =
+  "inline-flex h-10 items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 text-sm font-semibold text-text-primary transition-colors hover:border-amber-base/50 hover:text-amber-700";
+const PAGER_BUTTON_DISABLED_CLASS =
+  "inline-flex h-10 cursor-not-allowed items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 text-sm font-semibold text-slate-300";
 
 type GlossaryPageProps = {
   searchParams?: Promise<{
@@ -113,186 +117,114 @@ export default async function GlossaryPage({
   }
 
   return (
-    <div className="min-h-screen bg-background text-foreground">
+    <div className={HUB_PAGE_CLASS}>
       <Navbar />
 
-      <main className="relative overflow-hidden bg-gradient-to-b from-bg-base via-surface/40 to-bg-base pb-24 pt-32">
-        <div className="pointer-events-none absolute left-[-12rem] top-[-8rem] h-[28rem] w-[28rem] rounded-full bg-amber-base/10 blur-3xl" />
-        <div className="pointer-events-none absolute right-[-10rem] top-60 h-[26rem] w-[26rem] rounded-full bg-amber-base/10 blur-3xl" />
-
-        <section className="container relative mx-auto max-w-7xl px-4 sm:px-6">
-          {/* Hero */}
-          <div className="relative overflow-hidden rounded-[2rem] border border-white/10 bg-bg-base/70 p-6 shadow-[0_30px_100px_rgba(0,0,0,0.45)] backdrop-blur-2xl md:rounded-[2.5rem] md:p-10">
-            <div className="absolute inset-x-10 top-0 h-px bg-gradient-to-r from-transparent via-amber-base/80 to-transparent" />
-            <div className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-amber-base/15 blur-3xl" />
-
-            <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
-              <div>
-                <div className="inline-flex items-center gap-2 rounded-full border border-amber-base/20 bg-amber-base/10 px-4 py-2 text-xs font-black uppercase tracking-[0.22em] text-amber-base">
-                  <BookOpen className="h-4 w-4" />
-                  Blockchain Glossary
-                </div>
-
-                <h1 className="mt-6 max-w-4xl font-display text-4xl font-black leading-tight tracking-tight text-text-primary md:text-6xl">
-                  Blockchain Glossary: Understand Web3 Terms Clearly
-                  {safeCurrentPage > 1 &&
-                    ` — Page ${safeCurrentPage} of ${totalPages}`}
-                </h1>
-
-                <p className="mt-5 max-w-2xl text-base leading-8 text-silver md:text-lg">
-                  Use this blockchain glossary to explore simple definitions,
-                  practical examples, technical explanations, and real-world
-                  applications across crypto, Web3, DeFi, smart contracts,
-                  security, and enterprise blockchain terminology.
-                </p>
-
-                <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-                  <a
-                    href="#terms"
-                    className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-amber-base px-6 py-3 text-sm font-black text-bg-base shadow-glow transition-transform hover:-translate-y-1 sm:w-auto"
-                  >
-                    Explore Terms
-                    <ArrowRight className="h-4 w-4" />
-                  </a>
-
-                  <Link
-                    href="/contact"
-                    className="inline-flex w-full items-center justify-center rounded-full border border-white/10 bg-white/[0.03] px-6 py-3 text-sm font-semibold text-silver transition-colors hover:border-amber-base/30 hover:text-amber-base sm:w-auto"
-                  >
-                    Ask an Expert
-                  </Link>
-                </div>
-
-                <div className="mt-10 grid gap-4 sm:grid-cols-3">
-                  {[
-                    {
-                      value: allTerms.length,
-                      label: "Glossary Terms",
-                    },
-                    {
-                      value: availableLetters.length,
-                      label: "Active Letters",
-                    },
-                    {
-                      value: "Simple",
-                      label: "Explanations",
-                    },
-                  ].map((stat) => (
-                    <div
-                      key={stat.label}
-                      className="rounded-2xl border border-white/10 bg-white/[0.03] p-4"
-                    >
-                      <div className="font-display text-2xl font-black text-amber-base">
-                        {stat.value}
-                      </div>
-
-                      <div className="mt-1 text-xs font-medium text-silver">
-                        {stat.label}
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </div>
-
-              {/* Right hero image */}
-              <div className="relative flex items-center justify-center lg:justify-end">
-                <div className="relative w-full max-w-[560px]">
-                  {/* Soft glow behind image */}
-                  <div className="pointer-events-none absolute inset-x-12 inset-y-10 rounded-full bg-amber-base/15 blur-3xl" />
-
-                  {/* Main image area */}
-                  <div className="relative aspect-[4/3] w-full overflow-hidden">
-                    <Image
-                      src="/media/glossary-hero.webp"
-                      alt="Blockchain and Web3 glossary illustration"
-                      width={1600}
-                      height={900}
-                      priority
-                      sizes="(max-width: 1024px) 100vw, 45vw"
-                      className="absolute inset-0 h-full w-full animate-glossary-float object-contain object-center drop-shadow-[0_30px_70px_rgba(0,0,0,0.45)]"
-                    />
-                  </div>
-
-                  {/* Floating top label */}
-                  <div className="absolute left-2 top-6 rounded-2xl border border-white/10 bg-bg-base/75 px-4 py-3 shadow-xl backdrop-blur-xl sm:left-6">
-                    <p className="text-[10px] font-black uppercase tracking-[0.2em] text-amber-base">
-                      Blockchain Terms
-                    </p>
-
-                    <p className="mt-1 text-sm font-bold text-text-primary">
-                      Simple explanations
-                    </p>
-                  </div>
-
-                  {/* Floating bottom label */}
-                  <div className="absolute bottom-5 right-2 rounded-2xl border border-white/10 bg-bg-base/75 px-4 py-3 shadow-xl backdrop-blur-xl sm:right-6">
-                    <p className="text-[10px] font-black uppercase tracking-[0.2em] text-amber-base">
-                      Developer Ready
-                    </p>
-
-                    <p className="mt-1 text-sm font-bold text-text-primary">
-                      Practical definitions
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <section className="mt-12 rounded-[2rem] border border-white/10 bg-surface/80 p-6 md:p-10">
-            <p className="text-xs font-black uppercase tracking-[0.22em] text-amber-base">
-              Blockchain Glossary
+      <main>
+        <HubHero
+          breadcrumbs={[{ label: "Glossary" }]}
+          pill="Blockchain Glossary"
+          title={
+            <>
+              Blockchain Glossary: Understand Web3 Terms Clearly
+              {safeCurrentPage > 1 &&
+                ` — Page ${safeCurrentPage} of ${totalPages}`}
+            </>
+          }
+          lead={
+            <p>
+              Use this blockchain glossary to explore simple definitions,
+              practical examples, technical explanations, and real-world
+              applications across crypto, Web3, DeFi, smart contracts, security,
+              and enterprise blockchain terminology.
             </p>
-            <h2 className="mt-3 text-2xl font-black text-text-primary md:text-4xl">
+          }
+          stats={[
+            { value: `${allTerms.length}`, label: "Glossary Terms" },
+            { value: `${availableLetters.length}`, label: "Active Letters" },
+            { value: "Simple", label: "Explanations" },
+          ]}
+          sections={[
+            { href: "#find-term", label: "Find a term" },
+            { href: "#terms", label: "Explore Terms" },
+            { href: "#in-context", label: "Definitions in context" },
+          ]}
+        >
+          <Link
+            href="/contact"
+            className="inline-flex items-center gap-2 rounded-full bg-amber-base px-5 py-2.5 text-sm font-semibold text-[#0a1020] transition-colors hover:bg-amber-light"
+          >
+            Ask an Expert
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          </Link>
+        </HubHero>
+
+        {/* ───────── FIND A TERM ───────── */}
+        <section
+          id="find-term"
+          aria-labelledby="find-term-h"
+          className="scroll-mt-28 py-14 lg:py-20"
+        >
+          <div className="site-container px-6">
+            <p className={HUB_KICKER_CLASS}>Blockchain Glossary</p>
+            <h2 id="find-term-h" className={`mt-2 ${HUB_H2_CLASS}`}>
               Find the Blockchain Glossary Term You Need
             </h2>
-            <p className="mt-4 max-w-4xl text-sm leading-7 text-silver md:text-base">
+            <p className={HUB_INTRO_CLASS}>
               This blockchain glossary separates network, cryptography,
-              consensus, smart-contract, DeFi, wallet, and compliance terms.
-              Use the blockchain glossary search and letter filters to move
-              from a broad concept to an implementation-focused definition.
+              consensus, smart-contract, DeFi, wallet, and compliance terms. Use
+              the blockchain glossary search and letter filters to move from a
+              broad concept to an implementation-focused definition.
             </p>
-            <div className="mt-6 grid gap-4 md:grid-cols-3">
+            <ul className="mt-8 grid gap-4 md:grid-cols-3">
               {[
                 "Blockchain glossary terms explain the same concept across developer and business contexts.",
                 "Use the blockchain glossary to compare similar concepts before choosing an architecture.",
                 "The blockchain glossary connects core terminology with practical risks and real-world use cases.",
-              ].map((item) => (
-                <p
+              ].map((item, i) => (
+                <li
                   key={item}
-                  className="rounded-2xl border border-white/10 bg-white/[0.03] p-5 text-sm leading-7 text-silver"
+                  className="flex gap-4 rounded-2xl border border-slate-200 bg-white p-5 shadow-sm"
                 >
-                  {item}
-                </p>
+                  <span
+                    aria-hidden="true"
+                    className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-[#0a1020] text-sm font-bold text-amber-light"
+                  >
+                    {i + 1}
+                  </span>
+                  <span className="text-sm leading-6 text-text-secondary">
+                    {item}
+                  </span>
+                </li>
               ))}
-            </div>
-          </section>
+            </ul>
+          </div>
+        </section>
 
-          {/* Search and filters */}
-          <section id="terms" className="mt-16">
-            {/* Heading */}
-            <div className="mb-8 mt-14 flex flex-col justify-between gap-4 md:flex-row md:items-end">
+        {/* ───────── LIBRARY ───────── */}
+        <section
+          id="terms"
+          aria-labelledby="terms-h"
+          className="scroll-mt-28 border-t border-slate-200 bg-white py-14 lg:py-20"
+        >
+          <div className="site-container px-6">
+            <div className="flex flex-col justify-between gap-3 md:flex-row md:items-end">
               <div>
-                <p className="font-mono text-xs uppercase tracking-[0.3em] text-amber-base">
-                  Glossary Library
-                </p>
-
-                <h2 className="mt-3 text-3xl font-black tracking-tight md:text-5xl">
+                <p className={HUB_KICKER_CLASS}>Glossary Library</p>
+                <h2 id="terms-h" className={`mt-2 ${HUB_H2_CLASS}`}>
                   {selectedLetter === "ALL"
                     ? "All Blockchain Terms"
                     : `Terms Starting with “${selectedLetter}”`}
                 </h2>
               </div>
-
-              <p className="max-w-xl text-sm leading-6 text-silver">
+              <p className="text-sm text-text-secondary">
                 Showing {visibleTerms.length} of {filteredTerms.length} matching
                 terms.
               </p>
             </div>
 
-            {/* Cards */}
             {visibleTerms.length > 0 ? (
-              <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
+              <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
                 {visibleTerms.map((item, index: number) => (
                   <GlossaryCard
                     key={item.slug}
@@ -302,41 +234,42 @@ export default async function GlossaryPage({
                 ))}
               </div>
             ) : (
-              <div className="rounded-[2rem] border border-white/10 bg-surface/80 p-10 text-center md:p-16">
-                <BookOpen className="mx-auto h-12 w-12 text-amber-base" />
-
-                <h2 className="mt-5 text-2xl font-black text-text-primary">
+              <div className="mt-8 rounded-2xl border border-slate-200 bg-[#fafafa] p-10 text-center md:p-16">
+                <span className="mx-auto grid h-12 w-12 place-items-center rounded-full bg-[#0a1020] text-amber-light">
+                  <BookOpen className="h-6 w-6" aria-hidden="true" />
+                </span>
+                <h3 className="mt-5 text-xl font-bold text-text-primary">
                   No glossary terms found
-                </h2>
-
-                <p className="mx-auto mt-3 max-w-xl text-sm leading-7 text-silver">
+                </h3>
+                <p className="mx-auto mt-3 max-w-xl text-sm leading-7 text-text-secondary">
                   Try another search phrase or choose a different letter from
                   the alphabet filter.
                 </p>
-
                 <Link
                   href="/glossary"
-                  className="mt-6 inline-flex rounded-full bg-amber-base px-6 py-3 text-sm font-black text-bg-base"
+                  className="mt-6 inline-flex rounded-full bg-amber-base px-5 py-2.5 text-sm font-semibold text-[#0a1020] transition-colors hover:bg-amber-light"
                 >
                   View All Terms
                 </Link>
               </div>
             )}
 
-            {/* Pagination */}
             {totalPages > 1 && (
-              <div className="mt-16 flex flex-wrap items-center justify-center gap-3">
+              <nav
+                aria-label="Glossary pages"
+                className="mt-12 flex flex-wrap items-center justify-center gap-2"
+              >
                 {safeCurrentPage > 1 ? (
                   <Link
                     href={createPageHref(safeCurrentPage - 1)}
-                    className="inline-flex h-11 items-center gap-2 rounded-full border border-white/10 bg-surface px-5 text-sm font-bold text-silver transition-all hover:border-amber-base/40 hover:text-amber-base"
+                    className={PAGER_BUTTON_CLASS}
                   >
-                    <ChevronLeft className="h-4 w-4" />
+                    <ChevronLeft className="h-4 w-4" aria-hidden="true" />
                     Back
                   </Link>
                 ) : (
-                  <span className="inline-flex h-11 cursor-not-allowed items-center gap-2 rounded-full border border-white/5 bg-white/[0.02] px-5 text-sm font-bold text-silver/40">
-                    <ChevronLeft className="h-4 w-4" />
+                  <span className={PAGER_BUTTON_DISABLED_CLASS}>
+                    <ChevronLeft className="h-4 w-4" aria-hidden="true" />
                     Back
                   </span>
                 )}
@@ -361,10 +294,11 @@ export default async function GlossaryPage({
                     <Link
                       key={pageNumber}
                       href={createPageHref(pageNumber)}
-                      className={`grid h-11 w-11 place-items-center rounded-full border text-sm font-black transition-all ${
+                      aria-current={isActive ? "page" : undefined}
+                      className={`grid h-10 w-10 place-items-center rounded-full border text-sm font-bold transition-colors ${
                         isActive
-                          ? "border-amber-base bg-amber-base text-bg-base shadow-glow"
-                          : "border-white/10 bg-surface text-silver hover:border-amber-base/40 hover:text-amber-base"
+                          ? "border-[#0a1020] bg-[#0a1020] text-amber-light"
+                          : "border-slate-200 bg-white text-text-primary hover:border-amber-base/50 hover:text-amber-700"
                       }`}
                     >
                       {pageNumber}
@@ -375,25 +309,33 @@ export default async function GlossaryPage({
                 {safeCurrentPage < totalPages ? (
                   <Link
                     href={createPageHref(safeCurrentPage + 1)}
-                    className="inline-flex h-11 items-center gap-2 rounded-full bg-amber-base px-5 text-sm font-black text-bg-base transition-transform hover:-translate-y-0.5"
+                    className="inline-flex h-10 items-center gap-1.5 rounded-full bg-amber-base px-4 text-sm font-semibold text-[#0a1020] transition-colors hover:bg-amber-light"
                   >
                     Next
-                    <ChevronRight className="h-4 w-4" />
+                    <ChevronRight className="h-4 w-4" aria-hidden="true" />
                   </Link>
                 ) : (
-                  <span className="inline-flex h-11 cursor-not-allowed items-center gap-2 rounded-full bg-amber-base/30 px-5 text-sm font-black text-bg-base/50">
+                  <span className="inline-flex h-10 cursor-not-allowed items-center gap-1.5 rounded-full bg-slate-200 px-4 text-sm font-semibold text-slate-400">
                     Next
-                    <ChevronRight className="h-4 w-4" />
+                    <ChevronRight className="h-4 w-4" aria-hidden="true" />
                   </span>
                 )}
-              </div>
+              </nav>
             )}
-          </section>
-          <section className="mt-12 rounded-2xl border border-white/10 bg-surface/70 p-6 sm:p-8">
-            <h2 className="text-xl font-bold text-text-primary">
+          </div>
+        </section>
+
+        {/* ───────── IN CONTEXT + CTA ───────── */}
+        <section
+          id="in-context"
+          aria-labelledby="in-context-h"
+          className="scroll-mt-28 border-t border-slate-200 py-14 lg:py-20"
+        >
+          <div className="site-container px-6">
+            <h2 id="in-context-h" className={HUB_H2_CLASS}>
               Read definitions in context
             </h2>
-            <div className="mt-3 grid gap-4 text-sm leading-7 text-silver md:grid-cols-2">
+            <div className="mt-6 grid gap-5 text-sm leading-7 text-text-secondary md:grid-cols-2">
               <p>
                 Blockchain terminology often depends on the network,
                 application, or governance model being discussed. A token
@@ -418,18 +360,23 @@ export default async function GlossaryPage({
                 finality and other protocol internals, see the{" "}
                 <Link
                   href="/news/blockchain-glossary-protocol-level"
-                  className="text-amber-base underline-offset-4 hover:underline"
+                  className="font-semibold text-amber-700 underline-offset-4 hover:underline"
                 >
                   technical glossary of 50 protocol-level terms
                 </Link>
                 .
               </p>
             </div>
-          </section>
+
+            <KeywordSupplement
+              path="/glossary"
+              schema
+              className="mx-auto mt-14 max-w-5xl"
+            />
+
+            <HubCTA className="mt-12" />
+          </div>
         </section>
-        <div className="site-container px-4 sm:px-6">
-          <KeywordSupplement path="/glossary" schema className="mx-auto mt-16 max-w-5xl" />
-        </div>
       </main>
 
       <SectionIndex type="glossary" noun="glossaries" />
