@@ -2924,56 +2924,6 @@ const rawServices: RawService[] = [
   },
   {
     title:
-      "Blockchain for Food and Beverage Companies — FSMA Traceability and Premium Positioning",
-    slug: "blockchain-development-food-safety",
-    url: "/blockchain-development-food-safety/",
-    schema: ["Service", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/blockchain-development-supply-chain/",
-      "/enterprise-blockchain-solutions/",
-      "/iot-blockchain-integration/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "FSMA Section 204 Requirements",
-        content:
-          "FDA's Food Safety Modernization Act (FSMA) Section 204 requires enhanced traceability records for high-risk foods by January 2026. Blockchain is the most defensible compliance architecture.",
-      },
-      {
-        type: "text",
-        heading: "Required records per event",
-        content:
-          "**Growing (KDE: Key Data Element):** grower ID, field/greenhouse ID, commodity, variety, harvest date. **Receiving:** lot code, source TLC (Traceability Lot Code), date of harvest, quantity. **Transformation:** input lots, output lots, date/time, location. **Shipping:** carrier, destination, date. **Response requirement:** When FDA requests traceability records: respond within 24 hours.",
-      },
-      {
-        type: "text",
-        heading: "Blockchain FSMA Solution Architecture",
-        content:
-          '**WHAT GOES ON-CHAIN:** TLC (Traceability Lot Code) — links all events for a lot, KDE hash (Key Data Elements) — proof of what was recorded, Event type and timestamp, Location (GPS hash or business identifier). **WHAT GOES OFF-CHAIN:** Detailed test results, Full receiving documents, Business-sensitive pricing, Large media files. **QUERY EXAMPLE:** FDA asks "Where did lot FARM-2024-ABC-0042 go?" → Blockchain query returns all events linked to that TLC in <1 second → Full document details retrieved from off-chain storage → FDA receives complete traceability in 15 minutes, not days.',
-      },
-      {
-        type: "text",
-        heading: "Premium Positioning Beyond Compliance",
-        content:
-          '**QR-code consumer transparency:** Walmart\'s Food Trust created consumer demand for traceable food. Brands that voluntarily publish their supply chain data command premium pricing: 10–20% price premium for "blockchain-verified" claims in premium grocery channels. **Retailer requirements:** Whole Foods, Wegmans, and Target Fresh have explored blockchain traceability requirements for premium produce suppliers. Getting ahead of these requirements differentiates your brand.',
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "Is blockchain required for FSMA 204 compliance, or just one option?",
-        answer:
-          "FDA does not require blockchain — any technology that produces the required records and enables 24-hour response is acceptable. Blockchain is the preferred solution when multiple organizations are in the supply chain (eliminating reconciliation) or when regulatory credibility matters (immutable records are more defensible in enforcement actions than editable databases).",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
       "Biometric Wallet Authentication — Passkeys and Face ID Integration for Crypto Wallets",
     slug: "biometric-wallet-authentication",
     url: "/biometric-wallet-authentication/",
