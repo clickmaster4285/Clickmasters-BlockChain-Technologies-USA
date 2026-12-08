@@ -59,6 +59,18 @@
     "/service/hire-web3-full-stack-developer": "/hire/hire-web3-developer",
     "/service/blockchain-government-solutions": "/industries/blockchain-development-government",
     "/service/blockchain-energy-solutions": "/industries/blockchain-development-energy",
-    "/service/hire-dao-governance-consultant": "/process/dao-governance-design"
+    "/service/hire-dao-governance-consultant": "/process/dao-governance-design",
+    "/calculators/tools-token-economics-simulator": "/calculators/token-economics-simulator",
+    "/calculators/tools-blockchain-gas-calculator": "/calculators/blockchain-gas-calculator",
+    "/calculators/tools-defi-yield-calculator": "/calculators/defi-yield-calculator",
+    "/calculators/tools-nft-rarity-calculator": "/calculators/nft-rarity-calculator",
+    "/calculators/tools-smart-contract-audit-preparation": "/calculators/smart-contract-audit-preparation",
+    "/calculators/tools-crypto-exchange-volume-calculator": "/calculators/crypto-exchange-volume-calculator",
+    "/calculators/tools-smart-contract-upgrade-patterns": "/calculators/smart-contract-upgrade-patterns",
+    "/calculators/tools-ethereum-gas-calculator": "/calculators/ethereum-gas-calculator",
+    "/calculators/tools-supply-chain-blockchain-roi-calculator": "/calculators/supply-chain-blockchain-roi-calculator",
+    "/calculators/tools-blockchain-development-cost-estimator": "/calculators/blockchain-development-cost-estimator",
+    "/calculators/tools-defi-launch-checklist": "/calculators/defi-launch-checklist",
+    "/calculators/tools-nft-launch-cost-calculator": "/calculators/nft-launch-cost-calculator"
   }
 }

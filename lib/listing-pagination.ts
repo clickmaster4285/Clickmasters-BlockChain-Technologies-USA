@@ -12,6 +12,8 @@ import { getIndustryCards } from "@/lib/industry";
 import { getListicleCards } from "@/lib/listicles";
 import { getLocationCards } from "@/lib/location";
 import { getNewsCards } from "@/lib/news";
+import { getTemplateCards } from "@/lib/templates";
+import { getToolCards } from "@/lib/tools";
 import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
 import { getPageHref } from "@/lib/pagination";
 
@@ -29,6 +31,8 @@ const ITEM_COUNT: Record<Listing, () => number> = {
   hire: () => getHireCards().length,
   howto: () => getHowToCards().length,
   industries: () => getIndustryCards().length,
+  templates: () => getTemplateCards().length,
+  tools: () => getToolCards().length,
 };
 
 const ITEM_SLUGS = {

@@ -1,5 +1,6 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
 import Link from "next/link";
+import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
 import {
   ArrowRight,
   ChevronLeft,
@@ -36,7 +37,7 @@ import {
 } from "@/lib/templates";
 import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
 
-const PER_PAGE = 18;
+const PER_PAGE = LISTING_PAGE_SIZE.templates;
 
 const PAGER_BUTTON_CLASS =
   "inline-flex h-10 items-center gap-1.5 rounded-full border border-slate-200 bg-white px-4 text-sm font-semibold text-text-primary transition-colors hover:border-amber-base/50 hover:text-amber-700";

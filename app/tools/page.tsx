@@ -1,5 +1,6 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
 import Link from "next/link";
+import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
 import {
   ArrowRight,
   BarChart3,
@@ -32,7 +33,7 @@ import {
 
 import { getToolCards, getToolCategories } from "@/lib/tools";
 
-const PER_PAGE = 9;
+const PER_PAGE = LISTING_PAGE_SIZE.tools;
 
 const heroFeatures = [
   {

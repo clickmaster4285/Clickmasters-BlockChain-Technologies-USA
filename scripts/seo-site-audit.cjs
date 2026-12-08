@@ -129,7 +129,10 @@ function analyse(path, res) {
       ldBad++;
     }
   }
-  const main = (html.match(/<main[\s\S]*?<\/main>/i) || [html])[0]
+  // Streaming can emit a loading-skeleton <main> first; measure the one that holds the H1.
+  const mains = [...html.matchAll(/<main[\s\S]*?<\/main>/gi)].map((m) => m[0]);
+  const hiddenStream = /<div hidden id="S:\d+"/.test(html);
+  const main = (mains.find((m) => /<h1[\s>]/i.test(m)) || mains.sort((a, b) => b.length - a.length)[0] || html)
     .replace(/<script[\s\S]*?<\/script>/gi, " ")
     .replace(/<style[\s\S]*?<\/style>/gi, " ");
   const words = strip(main).split(" ").filter(Boolean).length;
@@ -156,6 +159,8 @@ function analyse(path, res) {
   add(5, noAlt === 0, `${noAlt} <img> without alt`);
   add(10, words >= 300, `thin content (${words} words)`);
   add(5, h2n >= 2, `${h2n} H2s`);
+  if (mains.length > 1) issues.push(`${mains.length} <main> elements`);
+  if (hiddenStream) issues.push("content streamed into hidden div (loading.tsx skeleton shown first)");
   return { path, status: 200, title, desc, canonical, h1: h1s[0] || "", h1n: h1s.length, h2n, words, ldTypes, noAlt, score, issues, links };
 }
 

@@ -13,4 +13,6 @@ export const LISTING_PAGE_SIZE = {
   hire: 12,
   howto: 24,
   industries: 6,
+  templates: 18,
+  tools: 9,
 } as const;
