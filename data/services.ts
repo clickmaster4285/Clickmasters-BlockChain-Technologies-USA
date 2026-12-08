@@ -2267,7 +2267,7 @@ const rawServices: RawService[] = [
   },
   {
     title:
-      "Asset Tokenization Smart Contract Architecture — Multi-Tranche Real Estate Fund",
+      "Multi-Tranche Tokenization: Waterfall Smart Contract Architecture",
     slug: "asset-tokenization-multi-tranche-architecture",
     url: "/asset-tokenization-multi-tranche-architecture/",
     schema: ["Article", "FAQPage", "BreadcrumbList"],
