@@ -354,8 +354,8 @@ export default function LocationDetailPage({
         label: "Product development",
       },
       {
-        value: "24/7",
-        label: "Technical support",
+        value: "1,000+",
+        label: "Projects since 2014",
       },
     ],
     [location.city, location.country, locationName],

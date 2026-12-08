@@ -371,8 +371,8 @@ export default function PartnerDetailPage({
         label: "Technical delivery",
       },
       {
-        value: "24/7",
-        label: "Production support",
+        value: "1,000+",
+        label: "Projects since 2014",
       },
     ],
     [partnerName, partnerType],
