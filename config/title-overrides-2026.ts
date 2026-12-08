@@ -416,6 +416,8 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Healthcare Data Exchange Blockchain Systems | Clickmasters",
   "/service/gamefi-development-company":
     "GameFi Development Company and Services | Clickmasters",
+  "/service/crypto-payment-gateway-development":
+    "Crypto Payment Gateway Development | Clickmasters",
   "/service/blockchain-development-startups":
     "Blockchain Development for Startups | Clickmasters",
   "/service/blockchain-data-marketplace-platform":
