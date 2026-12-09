@@ -1,0 +1,46 @@
+{
+  "key": "blockchain-regenerative-agriculture",
+  "source": "blockchain-regenerative-agriculture-seo/11-page-content.md",
+  "h1": "Blockchain for Regenerative Agriculture: Practice Verification, Soil Carbon MRV and Credits",
+  "path": "/service/blockchain-regenerative-agriculture",
+  "navLabel": "Blockchain for Regenerative Agriculture",
+  "kicker": "Industry Solutions",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Blockchain for Regenerative Agriculture",
+    "description": "Blockchain for regenerative agriculture: practice verification, soil carbon MRV evidence and credit records, built on Verra, ICVCM, FTC and USDA rules."
+  },
+  "imageDir": "blockchain-regenerative-agriculture",
+  "og": "og-blockchain-regenerative-agriculture.webp",
+  "hero": {
+    "file": "blockchain-for-regenerative-agriculture-evidence.webp",
+    "alt": "Blockchain for regenerative agriculture: a shared evidence record behind regenerative and soil carbon claims, holding scheme credentials signed by the certifier, practice records from the farm, soil sampling plans and lab results, verifier sign-offs, and the registry credits or supply chain insets that rely on them; the ledger proves who recorded what and when, but does not measure carbon"
+  },
+  "images": [
+    {
+      "heading": "Regenerative Practice Verification",
+      "file": "regenerative-practice-verification-records.webp",
+      "alt": "Four records behind a regenerative claim and who signs each: the scheme credential, signed by the certifier or program owner, with scheme and version, scope, level, dates and suspension; the practice record, entered by the farm and checked by the program, with practices, fields, dates and evidence by hash; the outcome measurement, signed by the sampler and lab or the model run; and the claim, made by the food company or project developer, linking the product or credit to the records and to a credential that was valid on the sale date; volume checks compare claimed regenerative output with what enrolled acres could produce"
+    },
+    {
+      "heading": "Soil Carbon MRV Evidence Trails",
+      "file": "soil-carbon-mrv-evidence-trail.webp",
+      "alt": "Soil carbon MRV evidence trail for one field and monitoring period in five steps: the sampling plan is hashed and recorded before fieldwork so points cannot be moved; chain of custody records who took each core and when the lab received it; lab results and the measurement technique are recorded by hash; practice data, remote sensing inputs and the model version and outputs are recorded by hash; and an accredited verifier accepts or rejects each evidence bundle and signs its report; corrections add a new entry pointing to the one they replace and nothing is deleted"
+    },
+    {
+      "heading": "Farm Carbon Credits and Insets Without Double Counting",
+      "file": "farm-carbon-credit-or-inset-one-use.webp",
+      "alt": "One verified tonne of soil carbon, one use: either a registry credit, where the crediting program issues a serialized credit after verification and a buyer retires it, with any token needing the registry's written consent, one token per serial, immobilization first and retirement and burn in one step; or an inset, where a food or beverage company counts the reduction inside its own supply chain toward its own targets and no credit is sold; claiming the same tonne both ways is double counting and the record refuses a second use"
+    }
+  ],
+  "seoTitleWithSuffix": "Blockchain for Regenerative Agriculture | Clickmasters"
+}

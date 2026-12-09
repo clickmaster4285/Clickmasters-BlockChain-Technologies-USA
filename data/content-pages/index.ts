@@ -106,7 +106,12 @@ import smartContractUpgradePatterns from "./smart-contract-upgrade-patterns.json
 import employeeStockOptionTokenizationEsop from "./employee-stock-option-tokenization-esop.json";
 import blockchainDevelopmentPublishingEbooks from "./blockchain-development-publishing-ebooks.json";
 import blockchainNonprofitDonorEngagement from "./blockchain-nonprofit-donor-engagement.json";
+import blockchainRegenerativeAgriculture from "./blockchain-regenerative-agriculture.json";
+import blockchainP2pLendingPlatform from "./blockchain-p2p-lending-platform.json";
+import blockchainReitTokenization from "./blockchain-reit-tokenization.json";
 import nftArtPlatformDevelopment from "./nft-art-platform-development.json";
+import nftGameAssetRoyalties from "./nft-game-asset-royalties.json";
+import defiStablecoinMechanisms from "./defi-stablecoin-mechanisms.json";
 import smartContractSecurityChecklist from "./smart-contract-security-checklist.json";
 import blogWhatIsBlockchainDevelopment from "./blog-what-is-blockchain-development.json";
 import blogHowToChooseTheRightBlockchain from "./blog-how-to-choose-the-right-blockchain.json";
@@ -265,7 +270,12 @@ const pages = [
   employeeStockOptionTokenizationEsop,
   blockchainDevelopmentPublishingEbooks,
   blockchainNonprofitDonorEngagement,
+  blockchainRegenerativeAgriculture,
+  blockchainP2pLendingPlatform,
+  blockchainReitTokenization,
   nftArtPlatformDevelopment,
+  nftGameAssetRoyalties,
+  defiStablecoinMechanisms,
   smartContractSecurityChecklist,
   blogWhatIsBlockchainDevelopment,
   blogHowToChooseTheRightBlockchain,

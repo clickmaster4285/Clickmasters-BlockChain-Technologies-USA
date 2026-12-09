@@ -1,0 +1,46 @@
+{
+  "key": "blockchain-nonprofit-donor-engagement",
+  "source": "blockchain-nonprofit-donor-engagement-seo/11-page-content.md",
+  "h1": "Blockchain for Nonprofit Donor Engagement: Crypto Donations, Receipts and Impact Updates",
+  "path": "/service/blockchain-nonprofit-donor-engagement",
+  "navLabel": "Blockchain Donor Engagement",
+  "kicker": "Industry Solutions",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Blockchain for Nonprofit Donor Engagement",
+    "description": "Blockchain for nonprofit donor engagement: crypto donations with correct IRS paperwork, impact updates donors can check, giving badges and donor privacy."
+  },
+  "seoTitleWithSuffix": "Blockchain for Nonprofit Donor Engagement | Clickmasters",
+  "imageDir": "blockchain-nonprofit-donor-engagement",
+  "og": "og-blockchain-nonprofit-donor-engagement.webp",
+  "hero": {
+    "file": "blockchain-nonprofit-donor-engagement-crypto-gifts.webp",
+    "alt": "Blockchain for nonprofit donor engagement: three things donors see, connected to the nonprofit's CRM and accounting systems: crypto donations accepted with receipts that describe the gift without valuing it and the IRS paperwork handled, including Form 8283 above $5,000 and Form 8282 when a gift is sold within three years; impact updates fingerprinted on a ledger so reports cannot quietly change; and non-transferable giving badges that record taking part, not the amount; donor names stay off-chain"
+  },
+  "images": [
+    {
+      "heading": "Accepting Crypto Donations Without Holding Keys",
+      "file": "crypto-donation-flow-without-holding-keys.webp",
+      "alt": "How a crypto donation moves through the system in six steps: the donor chooses a campaign and asset and gets a fresh deposit address; the sending address is screened against sanctions lists before the gift is credited; asset, quantity, date and time, sending address and transaction hash are recorded in the gift record and CRM; the donor receives an acknowledgment that describes the gift without valuing it, with a note on Form 8283 and appraisals above $5,000; the gift is sold or held under the gift acceptance policy, and selling a gift with a signed Section B within three years starts the 125-day Form 8282 clock; and the gift feeds year-end statements, Schedule M totals and impact updates. A processor that converts to dollars means the nonprofit never holds keys"
+    },
+    {
+      "heading": "Receipts and Tax Paperwork for Crypto Gifts",
+      "file": "crypto-donation-receipts-irs-paperwork.webp",
+      "alt": "IRS paperwork for crypto gifts by size: for every gift the nonprofit records asset, quantity, time, sending address and transaction hash; for gifts of $250 or more it sends a written acknowledgment that describes the gift but does not value it; for deductions over $500 the donor files Form 8283 Section A; over $5,000 the donor needs a qualified appraisal and Section B, and the charity signs the donee acknowledgment, which does not mean agreeing with the value; over $500,000 the appraisal is attached to the return; and if the charity sells a Section B gift within three years, even the same day, it files Form 8282 within 125 days and gives the donor a copy. IRS Chief Counsel Advice 202302012 says an exchange price does not replace the appraisal. Not tax advice"
+    },
+    {
+      "heading": "Giving Badges and Impact Tokens Without Speculation",
+      "file": "giving-badges-without-speculation.webp",
+      "alt": "Giving badge design choices: a badge stays a thank-you when it is bound to the donor's wallet and cannot be transferred, records only the campaign, has no market value, is called a badge rather than a receipt or investment, and is created behind an email login with the donor able to delete it; it turns into something else when it can be traded on marketplaces, puts the gift amount or the donor's name on a public chain, carries art, access or perks with real value that must be estimated on the receipt for gifts over $75, is called a receipt or a collectible that may rise in value, or requires a crypto wallet before anyone can give"
+    }
+  ]
+}

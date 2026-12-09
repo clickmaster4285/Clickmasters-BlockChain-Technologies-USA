@@ -1,0 +1,46 @@
+{
+  "key": "defi-stablecoin-mechanisms",
+  "source": "defi-stablecoin-mechanisms-seo/11-page-content.md",
+  "h1": "Stablecoin Mechanisms: How Each Design Holds Its Peg, and How We Build One",
+  "path": "/service/defi-stablecoin-mechanisms",
+  "navLabel": "Stablecoin Mechanisms",
+  "kicker": "DeFi Development",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Stablecoin Mechanisms: Peg Design and Risks",
+    "description": "Stablecoin mechanisms for builders: reserve-backed, CDP, delta-neutral and algorithmic designs, how each holds its peg, how each has failed, and US rules."
+  },
+  "seoTitleWithSuffix": "Stablecoin Mechanisms: Peg Design and Risks | Clickmasters",
+  "imageDir": "defi-stablecoin-mechanisms",
+  "og": "og-defi-stablecoin-mechanisms.webp",
+  "hero": {
+    "file": "stablecoin-mechanisms-five-designs.webp",
+    "alt": "Stablecoin mechanisms: five designs and what backs one token in each: reserve-backed coins hold cash, bank deposits and short-dated Treasuries; overcollateralized CDP coins lock more crypto than the coins minted; delta-neutral synthetic dollars hold crypto hedged with short perpetual futures; yield-bearing tokenized funds hold fund shares; algorithmic coins rely mainly on a second token from the same project; every peg rests on someone being able to redeem one token for about a dollar"
+  },
+  "images": [
+    {
+      "heading": "How a Stablecoin Holds Its Peg",
+      "file": "stablecoin-peg-arbitrage-loop.webp",
+      "alt": "How a stablecoin holds its peg through arbitrage: when the market price is below $1, traders buy the token cheaply and redeem it with the issuer or protocol for $1 of cash or collateral, and buying pushes the price up; when it is above $1, traders deposit $1 of cash or collateral, mint a new token and sell it, and selling pushes the price down; the loop works only while redemption is open, fast and trusted and the backing is worth at least a dollar per token; who may mint and redeem directly and where prices come from decide how it behaves under stress"
+    },
+    {
+      "heading": "The Five Stablecoin Designs Compared",
+      "file": "stablecoin-designs-compared.webp",
+      "alt": "Five stablecoin designs compared by backing, peg defense and main failure: reserve-backed coins such as USDC hold cash and Treasuries, are redeemed by the issuer, and break when reserves become hard to reach; overcollateralized CDP coins such as DAI, USDS and BOLD lock more crypto than they mint, defend the peg with liquidations, redemptions or a stability module, and break when collateral falls faster than liquidations; delta-neutral synthetic dollars such as USDe hedge crypto with short futures and break on negative funding, exchange failure or bad prices; tokenized funds redeem at net asset value and are usually securities; algorithmic coins such as UST relied on their own second token and collapsed in a spiral in May 2022"
+    },
+    {
+      "heading": "How Stablecoins Have Lost Their Peg",
+      "file": "stablecoin-depeg-events-timeline.webp",
+      "alt": "Stablecoin failures by date and what each taught: March 2020, MakerDAO liquidation auctions cleared at zero bids during network congestion, so liquidations need to settle instantly and be tested under high gas; May 2022, UST and LUNA collapsed because the backing was the project's own token, so backing must be external; March 2023, USDC fell to about $0.88 while $3.3 billion of reserves sat at Silicon Valley Bank and DAI followed through its stability module, so reserves must be spread and module exposure capped; 2025, Liquity V2 Stability Pools were withdrawn and redeployed after a flaw was found, so launch with audits, caps and a pause path; October 2025, USDe traded at about $0.65 on one exchange while on-chain markets held near $1, so price from several sources"
+    }
+  ]
+}

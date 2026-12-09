@@ -508,6 +508,10 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Blockchain for Private Equity & VC | Clickmasters",
   "/service/blockchain-regenerative-agriculture":
     "Blockchain for Regenerative Agriculture | Clickmasters",
+  "/service/blockchain-p2p-lending-platform":
+    "Blockchain P2P Lending Platform Development | Clickmasters",
+  "/service/blockchain-reit-tokenization":
+    "REIT Tokenization: Tokenized REIT Shares | Clickmasters",
   "/service/crypto-exchange-customer-support":
     "Crypto Exchange Customer Support Systems | Clickmasters",
   "/service/defi-development-company":
@@ -536,6 +540,10 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Smart Contract Upgrade Patterns and Proxies | Clickmasters",
   "/service/nft-art-platform-development":
     "NFT Art Platform Development for Galleries | Clickmasters",
+  "/service/nft-game-asset-royalties":
+    "NFT Royalties for Game Assets and Creators | Clickmasters",
+  "/service/defi-stablecoin-mechanisms":
+    "Stablecoin Mechanisms: Peg Design and Risks | Clickmasters",
   "/service/web3-development-company":
     "Web3 Development Company | Clickmasters",
   "/service/web3-mobile-app-development":

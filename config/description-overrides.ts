@@ -345,6 +345,12 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Blockchain grant management for foundations and nonprofits: tranche releases against evidence, restricted fund tracking, funder reports and an audit trail.",
   "/service/blockchain-nonprofit-donor-engagement":
     "Blockchain for nonprofit donor engagement: crypto donations with correct IRS paperwork, impact updates donors can check, giving badges and donor privacy.",
+  "/service/blockchain-regenerative-agriculture":
+    "Blockchain for regenerative agriculture: practice verification, soil carbon MRV evidence and credit records, built on Verra, ICVCM, FTC and USDA rules.",
+  "/service/blockchain-p2p-lending-platform":
+    "P2P lending platform development for US marketplace lenders: borrower-lender matching, loan notes, servicing and collections on a shared loan record.",
+  "/service/blockchain-reit-tokenization":
+    "REIT tokenization for private and non-traded REITs: share tokens with transfer agent records, 5/50 and 100-holder checks, NAV, distributions, redemptions.",
   "/service/blockchain-political-campaign-finance":
     "Blockchain campaign finance systems for US campaigns, PACs and vendors: crypto contributions, contributor checks, limits, aggregation and FEC reporting.",
   "/service/sustainable-play-to-earn-design":
@@ -355,6 +361,10 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Smart contract upgrade patterns compared: UUPS, transparent, beacon and diamond proxies, immutable contracts, ERC-7201 storage and timelocked upgrades.",
   "/service/nft-art-platform-development":
     "NFT art platform development for artists, galleries and museums: curated drops, generative art, certificates for physical works and artist royalties.",
+  "/service/nft-game-asset-royalties":
+    "NFT royalties for game assets: ERC-2981 item royalties, in-game markets that enforce them, UGC creator shares, and what outside marketplaces pay in 2026.",
+  "/service/defi-stablecoin-mechanisms":
+    "Stablecoin mechanisms for builders: reserve-backed, CDP, delta-neutral and algorithmic designs, how each holds its peg, how each has failed, and US rules.",
   "/service/employee-stock-option-tokenization-esop":
     "ESOP tokenization for US companies: on-chain stock ledgers, option and RSU records, vesting and token grants, built around Rule 701, 409A and 83(b).",
   "/service/blockchain-development-publishing-ebooks":

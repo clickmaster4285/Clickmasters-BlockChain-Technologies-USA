@@ -5467,4 +5467,204 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "blockchain-regenerative-agriculture",
+    source: "blockchain-regenerative-agriculture-seo/11-page-content.md",
+    h1: "Blockchain for Regenerative Agriculture: Practice Verification, Soil Carbon MRV and Credits",
+    path: "/service/blockchain-regenerative-agriculture",
+    navLabel: "Blockchain for Regenerative Agriculture",
+    kicker: "Industry Solutions",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Blockchain for Regenerative Agriculture",
+      description:
+        "Blockchain for regenerative agriculture: practice verification, soil carbon MRV evidence and credit records, built on Verra, ICVCM, FTC and USDA rules.",
+    },
+    imageDir: "blockchain-regenerative-agriculture",
+    og: "og-blockchain-regenerative-agriculture.webp",
+    hero: {
+      file: "blockchain-for-regenerative-agriculture-evidence.webp",
+      alt: "Blockchain for regenerative agriculture: a shared evidence record behind regenerative and soil carbon claims, holding scheme credentials signed by the certifier, practice records from the farm, soil sampling plans and lab results, verifier sign-offs, and the registry credits or supply chain insets that rely on them; the ledger proves who recorded what and when, but does not measure carbon",
+    },
+    images: [
+      {
+        heading: "Regenerative Practice Verification",
+        file: "regenerative-practice-verification-records.webp",
+        alt: "Four records behind a regenerative claim and who signs each: the scheme credential, signed by the certifier or program owner, with scheme and version, scope, level, dates and suspension; the practice record, entered by the farm and checked by the program, with practices, fields, dates and evidence by hash; the outcome measurement, signed by the sampler and lab or the model run; and the claim, made by the food company or project developer, linking the product or credit to the records and to a credential that was valid on the sale date; volume checks compare claimed regenerative output with what enrolled acres could produce",
+      },
+      {
+        heading: "Soil Carbon MRV Evidence Trails",
+        file: "soil-carbon-mrv-evidence-trail.webp",
+        alt: "Soil carbon MRV evidence trail for one field and monitoring period in five steps: the sampling plan is hashed and recorded before fieldwork so points cannot be moved; chain of custody records who took each core and when the lab received it; lab results and the measurement technique are recorded by hash; practice data, remote sensing inputs and the model version and outputs are recorded by hash; and an accredited verifier accepts or rejects each evidence bundle and signs its report; corrections add a new entry pointing to the one they replace and nothing is deleted",
+      },
+      {
+        heading: "Farm Carbon Credits and Insets Without Double Counting",
+        file: "farm-carbon-credit-or-inset-one-use.webp",
+        alt: "One verified tonne of soil carbon, one use: either a registry credit, where the crediting program issues a serialized credit after verification and a buyer retires it, with any token needing the registry's written consent, one token per serial, immobilization first and retirement and burn in one step; or an inset, where a food or beverage company counts the reduction inside its own supply chain toward its own targets and no credit is sold; claiming the same tonne both ways is double counting and the record refuses a second use",
+      },
+    ],
+  },
+  {
+    key: "blockchain-p2p-lending-platform",
+    source: "blockchain-p2p-lending-platform-seo/11-page-content.md",
+    h1: "Blockchain P2P Lending Platform Development: Matching, Loan Notes, Servicing and Collections",
+    path: "/service/blockchain-p2p-lending-platform",
+    navLabel: "P2P Lending Platform Development",
+    kicker: "Industry Solutions",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Blockchain P2P Lending Platform Development",
+      description:
+        "P2P lending platform development for US marketplace lenders: borrower-lender matching, loan notes, servicing and collections on a shared loan record.",
+    },
+    imageDir: "blockchain-p2p-lending-platform",
+    og: "og-blockchain-p2p-lending-platform.webp",
+    hero: {
+      file: "p2p-lending-platform-shared-loan-record.webp",
+      alt: "Blockchain P2P lending platform: borrowers apply and are matched with individual and institutional lenders; a partner bank makes each loan under its credit policy; lenders hold notes or whole loans tied to specific borrower loans; servicing splits each payment and handles returns, late payments and collections; and a shared, append-only loan and payment record lets the bank, platform, trustee, investors and a backup servicer check the same entries, while money moves through bank accounts and no credit data goes on-chain",
+    },
+    images: [
+      {
+        heading: "Borrower-Lender Matching and Loan Notes",
+        file: "p2p-lending-borrower-lender-matching-notes.webp",
+        alt: "How a loan moves through a US P2P lending platform in the bank partnership model, in six steps: the borrower applies and identity, income and credit checks run under the bank's credit policy; the model grades the loan and sets the rate or declines with specific reasons; the approved loan is listed for lenders without identifying the borrower; lenders commit amounts or an institution buys the whole loan, within each lender's limits and state eligibility; the partner bank makes the loan and pays the borrower; and the bank sells the loan to the platform, which issues notes that pay only from that loan's payments, less the servicing fee",
+      },
+      {
+        heading: "Servicing, Payments and Collections",
+        file: "p2p-lending-servicing-payments-collections.webp",
+        alt: "Loan servicing on a P2P lending platform: when a payment is due the borrower gets reminders and can use autopay or other ways to pay, since autopay cannot be required; a received payment is split into principal, interest and fees and then into each lender's share after the servicing fee; a returned bank debit is reversed as a new entry rather than edited; late loans get fees within state limits, hardship plans and accurate credit bureau reporting; defaulted loans are charged off under a written policy and placed with a collection agency with their history; and a backup servicer holds the same record so it can take over",
+      },
+      {
+        heading: "Credit Data, Scoring and Adverse Action",
+        file: "p2p-lending-credit-data-off-chain.webp",
+        alt: "Why credit scores do not go on a public chain: an on-chain score per wallet cannot be corrected after a dispute, cannot give the specific reasons Regulation B requires for a denial, exposes private credit data to anyone, and can be escaped by opening a new wallet; instead, underwriting runs in the platform under the bank's credit policy, each decision stores the model version, inputs and reasons, declined applicants get a notice with specific reasons, payment history is reported to credit bureaus from the servicing record where it can be corrected, and the ledger records only a hash of the decision and model version",
+      },
+    ],
+  },
+  {
+    key: "blockchain-reit-tokenization",
+    source: "blockchain-reit-tokenization-seo/11-page-content.md",
+    h1: "REIT Tokenization: Tokenized Shares for Private and Non-Traded REITs",
+    path: "/service/blockchain-reit-tokenization",
+    navLabel: "REIT Tokenization",
+    kicker: "Asset Tokenization",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "REIT Tokenization: Tokenized REIT Shares",
+      description:
+        "REIT tokenization for private and non-traded REITs: share tokens with transfer agent records, 5/50 and 100-holder checks, NAV, distributions, redemptions.",
+    },
+    imageDir: "blockchain-reit-tokenization",
+    og: "og-blockchain-reit-tokenization.webp",
+    hero: {
+      file: "reit-tokenization-share-token-register.webp",
+      alt: "REIT tokenization: shares of a private, Regulation A or non-traded REIT issued as tokens, with four parts around the share token: the transfer agent's investor register that maps wallets to investors and stays the controlling record; ownership rules that enforce the charter's ownership limit per investor and track the 100-holder count; NAV and distribution records with record-date snapshots; and a capped redemption queue the board controls; the token changes how shares are recorded, not the REIT's tax or securities position",
+    },
+    images: [
+      {
+        heading: "Ownership Limits and the 100-Holder Test in the Token",
+        file: "reit-ownership-limit-100-holder-checks.webp",
+        alt: "How a REIT share token enforces the ownership tests: the 5/50 test, where five or fewer individuals may not own more than 50% by value in the last half of the year, is protected by the charter's ownership limit, typically 9.8%, counted per investor across all wallets and checked on every issue and transfer, with board waivers recorded per investor and family or entity attribution reviewed off-chain by the transfer agent and counsel; the 100-holder test, 100 or more holders for 335 days of the year across all classes, is tracked daily with alerts and history, often met with a preferred class held by more than 100 investors; neither test applies in the first REIT year",
+      },
+      {
+        heading: "Transfer Agent Records and the On-Chain Register",
+        file: "reit-transfer-agent-register-reconciliation.webp",
+        alt: "Tokenized REIT register flow in five steps: the transfer agent registers each investor and links their wallets; shares are issued, transferred and cancelled on-chain under the token's rules; an indexer reads every on-chain event; a daily reconciliation compares chain balances with the transfer agent's register and stops dealing on any difference until the agent clears it; and record-date snapshots feed distributions, votes, the 100-holder history and the year-end actual-owner demand letters; under the issuer-integrated model the on-chain transfer is the transfer of the security, otherwise the off-chain register stays official",
+      },
+      {
+        heading: "NAV, Distributions and Redemptions",
+        file: "reit-nav-distribution-redemption-cycles.webp",
+        alt: "Three cycles in a tokenized REIT and who decides each: NAV per share is set by the valuation advisor and fund administrator and recorded with its date, method and approval, and stale NAV blocks pricing; distributions are declared by the board per share and class with a record date, paid from a record-date snapshot at the same rate for every share in a class, with reinvestment where offered and declaration, record and payment dates stored apart; redemptions follow the board's capped repurchase program: requests lock shares, the window closes against monthly and quarterly caps, oversubscribed requests are prorated, filled shares are priced at NAV, cancelled and paid, and the board can suspend the program; on-demand redemption is avoided because it can make shares redeemable securities",
+      },
+    ],
+  },
+  {
+    key: "nft-game-asset-royalties",
+    source: "nft-game-asset-royalties-seo/11-page-content.md",
+    h1: "NFT Royalties for Game Assets: In-Game Markets, Creator Shares and ERC-2981",
+    path: "/service/nft-game-asset-royalties",
+    navLabel: "NFT Royalties for Game Assets",
+    kicker: "GameFi",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "NFT Royalties for Game Assets and Creators",
+      description:
+        "NFT royalties for game assets: ERC-2981 item royalties, in-game markets that enforce them, UGC creator shares, and what outside marketplaces pay in 2026.",
+    },
+    imageDir: "nft-game-asset-royalties",
+    og: "og-nft-game-asset-royalties.webp",
+    hero: {
+      file: "nft-royalties-game-assets-overview.webp",
+      alt: "NFT royalties for game assets: an in-game item such as a skin, weapon, card or player-made creation records a royalty rate and receiver; when it is resold through the game's own market the market pays the seller, the item's creator and the studio fee in one transaction; outside marketplaces pay only under their own policy or a contract restriction, and direct wallet transfers pay nothing",
+    },
+    images: [
+      {
+        heading: "Where a Game Item Royalty Is Paid, and Where It Is Not",
+        file: "game-item-royalty-where-paid.webp",
+        alt: "Where a game item royalty is paid, in four places an item can change hands: the game's own market pays it on every trade because the market contract reads the royalty and pays it in the sale; an outside marketplace that enforces creator fees pays it only while the contract is set up for a restriction such as ERC-721C; an outside marketplace with optional fees pays it only if the buyer or seller chooses, since ERC-2981 says payment is voluntary; and a direct transfer between wallets pays nothing because the contract sees no sale price",
+      },
+      {
+        heading: "Enforcing Royalties: Three Designs and Their Costs",
+        file: "game-item-royalty-enforcement-designs.webp",
+        alt: "Three ways to set up a game item contract for royalties: signal only, an open ERC-721 or ERC-1155 with ERC-2981, where the game's market pays and other markets may not, and players lose nothing; approved markets, using the Creator Token Standards ERC-721C or ERC-1155C or a Metaplex Core allowlist, where royalties are paid on markets that honour the restriction and items trade only on approved markets; and game-only trading, where transfers between players run only through the game's market, royalties are paid on every trade and outside marketplaces are not available",
+      },
+      {
+        heading: "Creator and UGC Revenue Shares",
+        file: "game-ugc-creator-royalty-split.webp",
+        alt: "How a creator royalty on a player-made game item is paid: the item type records its creator and royalty rate when first minted, and later owners cannot change it; when the item is resold through the game's market, one transaction pays the seller the price less the shares, the creator's royalty, either to the creator's address or to a splitter contract that divides it among several creators, and the studio's market fee; holders of items never receive a share of game or market revenue, which keeps the item a collectible under the SEC and CFTC release of March 2026",
+      },
+    ],
+  },
+  {
+    key: "defi-stablecoin-mechanisms",
+    source: "defi-stablecoin-mechanisms-seo/11-page-content.md",
+    h1: "Stablecoin Mechanisms: How Each Design Holds Its Peg, and How We Build One",
+    path: "/service/defi-stablecoin-mechanisms",
+    navLabel: "Stablecoin Mechanisms",
+    kicker: "DeFi Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Stablecoin Mechanisms: Peg Design and Risks",
+      description:
+        "Stablecoin mechanisms for builders: reserve-backed, CDP, delta-neutral and algorithmic designs, how each holds its peg, how each has failed, and US rules.",
+    },
+    imageDir: "defi-stablecoin-mechanisms",
+    og: "og-defi-stablecoin-mechanisms.webp",
+    hero: {
+      file: "stablecoin-mechanisms-five-designs.webp",
+      alt: "Stablecoin mechanisms: five designs and what backs one token in each: reserve-backed coins hold cash, bank deposits and short-dated Treasuries; overcollateralized CDP coins lock more crypto than the coins minted; delta-neutral synthetic dollars hold crypto hedged with short perpetual futures; yield-bearing tokenized funds hold fund shares; algorithmic coins rely mainly on a second token from the same project; every peg rests on someone being able to redeem one token for about a dollar",
+    },
+    images: [
+      {
+        heading: "How a Stablecoin Holds Its Peg",
+        file: "stablecoin-peg-arbitrage-loop.webp",
+        alt: "How a stablecoin holds its peg through arbitrage: when the market price is below $1, traders buy the token cheaply and redeem it with the issuer or protocol for $1 of cash or collateral, and buying pushes the price up; when it is above $1, traders deposit $1 of cash or collateral, mint a new token and sell it, and selling pushes the price down; the loop works only while redemption is open, fast and trusted and the backing is worth at least a dollar per token; who may mint and redeem directly and where prices come from decide how it behaves under stress",
+      },
+      {
+        heading: "The Five Stablecoin Designs Compared",
+        file: "stablecoin-designs-compared.webp",
+        alt: "Five stablecoin designs compared by backing, peg defense and main failure: reserve-backed coins such as USDC hold cash and Treasuries, are redeemed by the issuer, and break when reserves become hard to reach; overcollateralized CDP coins such as DAI, USDS and BOLD lock more crypto than they mint, defend the peg with liquidations, redemptions or a stability module, and break when collateral falls faster than liquidations; delta-neutral synthetic dollars such as USDe hedge crypto with short futures and break on negative funding, exchange failure or bad prices; tokenized funds redeem at net asset value and are usually securities; algorithmic coins such as UST relied on their own second token and collapsed in a spiral in May 2022",
+      },
+      {
+        heading: "How Stablecoins Have Lost Their Peg",
+        file: "stablecoin-depeg-events-timeline.webp",
+        alt: "Stablecoin failures by date and what each taught: March 2020, MakerDAO liquidation auctions cleared at zero bids during network congestion, so liquidations need to settle instantly and be tested under high gas; May 2022, UST and LUNA collapsed because the backing was the project's own token, so backing must be external; March 2023, USDC fell to about $0.88 while $3.3 billion of reserves sat at Silicon Valley Bank and DAI followed through its stability module, so reserves must be spread and module exposure capped; 2025, Liquity V2 Stability Pools were withdrawn and redeployed after a flaw was found, so launch with audits, caps and a pause path; October 2025, USDe traded at about $0.65 on one exchange while on-chain markets held near $1, so price from several sources",
+      },
+    ],
+  },
 ];
