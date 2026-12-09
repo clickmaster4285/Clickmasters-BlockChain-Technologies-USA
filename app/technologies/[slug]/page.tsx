@@ -88,7 +88,7 @@ export default async function TechnologyDetailPage({
       <Navbar />
       <JsonLd data={faqPageSchema(withSupplementFaqs(technology.faqs, `/technologies/${slug}`))} />
 
-      <main className="overflow-hidden bg-bg-base">
+      <main className="overflow-clip bg-bg-base">
         <section className="relative isolate overflow-hidden border-b border-white/[0.07] pb-16 pt-32 lg:pb-24 lg:pt-40">
           <div className="pointer-events-none absolute inset-0 -z-30 bg-bg-base" />
 

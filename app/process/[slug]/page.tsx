@@ -98,7 +98,7 @@ export default async function ProcessSlugPage({
       <Navbar />
       <JsonLd data={faqPageSchema(process.faqs)} />
 
-      <main className="overflow-hidden bg-bg-base">
+      <main className="overflow-clip bg-bg-base">
         <ProcessHero process={process} />
 
         <section className="py-12 lg:py-16">

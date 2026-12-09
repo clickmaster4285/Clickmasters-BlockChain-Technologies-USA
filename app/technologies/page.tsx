@@ -82,7 +82,7 @@ export default function TechnologiesPage() {
     <div className="min-h-screen bg-bg-base text-text-primary">
       <Navbar />
 
-      <main className="overflow-hidden bg-bg-base">
+      <main className="overflow-clip bg-bg-base">
         <section className="relative isolate border-b border-white/[0.07] pb-20 pt-36 lg:pb-28 lg:pt-44">
           <div className="pointer-events-none absolute inset-0 -z-20 bg-bg-base" />
 

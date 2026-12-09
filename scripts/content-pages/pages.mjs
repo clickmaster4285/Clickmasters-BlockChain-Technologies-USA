@@ -5307,4 +5307,164 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "smart-contract-upgrade-patterns",
+    source: "smart-contract-upgrade-patterns-seo/11-page-content.md",
+    h1: "Smart Contract Upgrade Patterns: UUPS, Transparent, Beacon and Diamond Proxies",
+    path: "/service/smart-contract-upgrade-patterns",
+    navLabel: "Smart Contract Upgrade Patterns",
+    kicker: "Smart Contract Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Smart Contract Upgrade Patterns and Proxies",
+      description:
+        "Smart contract upgrade patterns compared: UUPS, transparent, beacon and diamond proxies, immutable contracts, ERC-7201 storage and timelocked upgrades.",
+    },
+    imageDir: "smart-contract-upgrade-patterns",
+    og: "og-smart-contract-upgrade-patterns.webp",
+    hero: {
+      file: "smart-contract-upgrade-patterns-overview.webp",
+      alt: "Smart contract upgrade patterns side by side: immutable contracts replaced by migration; UUPS proxies where the upgrade function lives in the implementation; transparent proxies upgraded through their own ProxyAdmin in OpenZeppelin 5.x; beacon proxies where many instances follow one beacon; and ERC-2535 diamonds for systems past the contract size limit; every proxy locks its implementation, keeps state in ERC-7201 namespaces and is upgraded only through a multisig and a timelock",
+    },
+    images: [
+      {
+        heading: "Choosing a Pattern: Immutable, UUPS, Transparent, Beacon or Diamond",
+        file: "choosing-a-smart-contract-upgrade-pattern.webp",
+        alt: "Decision path for a smart contract upgrade pattern: if the logic never needs to change after launch, stay immutable and plan a migration; if many identical instances must upgrade together, use a beacon proxy; for a single upgradeable contract use UUPS by default, or a transparent proxy when upgrade code should live outside every implementation; use an ERC-2535 diamond only when the contract cannot fit under the 24KB size limit; then decide who can upgrade, the timelock delay and how users are told",
+      },
+      {
+        heading: "Storage Layout: Why Upgrades Corrupt State and How ERC-7201 Prevents It",
+        file: "upgradeable-storage-layout-erc7201.webp",
+        alt: "Why upgrades corrupt state: with sequential storage, version 1 keeps feeBps in slot 0 and balances in slot 1; a version 2 that inserts a treasury address above them moves every later variable, so balances are read from the wrong slot; with ERC-7201 each module keeps a struct at a slot derived from its name, version 2 adds its withdrawal cap in a new namespace, and the OpenZeppelin validator rejects an inserted variable before deployment",
+      },
+      {
+        heading: "Upgrade Governance: Multisig, Timelock and an Exit Window",
+        file: "smart-contract-upgrade-governance-timelock.webp",
+        alt: "Upgrade governance flow: a multisig proposes the upgrade to a TimelockController; the proposal is announced with the verified new implementation, the diff, the storage-layout validation result and the earliest execution time; during the delay users who disagree can withdraw, so the delay is set longer than the exit time rather than to a fixed 48 hours; after the delay the upgrade executes and is monitored; emergencies use a guardian pause, not a fast upgrade; and an executor of address(0) would let anyone execute once the delay has passed",
+      },
+    ],
+  },
+  {
+    key: "employee-stock-option-tokenization-esop",
+    source: "employee-stock-option-tokenization-esop-seo/11-page-content.md",
+    h1: "Employee Stock Option Tokenization: On-Chain Equity Records, Vesting and Token Grants",
+    path: "/service/employee-stock-option-tokenization-esop",
+    navLabel: "ESOP Tokenization",
+    kicker: "Asset Tokenization",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "ESOP Tokenization: On-Chain Options, Vesting",
+      description:
+        "ESOP tokenization for US companies: on-chain stock ledgers, option and RSU records, vesting and token grants, built around Rule 701, 409A and 83(b).",
+    },
+    imageDir: "employee-stock-option-tokenization-esop",
+    og: "og-employee-stock-option-tokenization-esop.webp",
+    hero: {
+      file: "esop-tokenization-equity-records.webp",
+      alt: "Employee stock option tokenization for US companies: three things can be tokenized: the stock ledger, kept on a distributed network as Delaware section 224 has allowed since 2017; the plan records, meaning grants, vesting, exercises and cancellations; and token grants of a network's own token for crypto-native teams; the same securities and tax rules apply on-chain as off-chain, including Rule 701, 409A, ISO limits, 83(b) and resale restrictions",
+    },
+    images: [
+      {
+        heading: "What Goes On-Chain and What Stays Off-Chain",
+        file: "esop-on-chain-vs-off-chain-records.webp",
+        alt: "Which employee equity records go on a blockchain: share issues, transfers and cancellations, and each grant's ID, units, vesting start, cliff and end date go on the ledger, permissioned or as references without names; strike prices and valuation references stay on a permissioned ledger or off-chain with only a hash on-chain; names, addresses, tax IDs and employment status stay in HR and payroll systems; plan documents, grant agreements, board consents and 409A reports stay in a document store linked by hash; Rule 701 totals, ISO splits and 83(b) status are computed off-chain and reviewed by counsel",
+      },
+      {
+        heading: "Vesting, Cliffs and Exercise Flows",
+        file: "tokenized-option-vesting-exercise-flow.webp",
+        alt: "Exercise flow for a tokenized employee stock option in six steps: the board approves the grant; the grant record stores units, vesting dates, the strike price and the 409A valuation it rests on, and updates Rule 701 usage and the ISO $100,000 test; units vest on the plan's schedule after the cliff; the employee requests an exercise and the system checks expiry, the post-termination window and, above $10 million of Rule 701 sales, delivery of the disclosure package; the employee pays and payroll withholds tax where required; shares are recorded in the stock ledger as restricted securities with the acquisition date, and an early exercise flags the 30-day 83(b) deadline",
+      },
+      {
+        heading: "Token Grants for Crypto-Native Teams",
+        file: "employee-token-grant-vesting-tax.webp",
+        alt: "Token grants for crypto-native teams: the company funds a vesting contract; nothing vests before the cliff, then tokens vest linearly to the end date; each release to the employee is income at fair market value in US dollars and, for employees, wages subject to withholding and Form W-2 reporting; when employment ends, the grant is ended, vested tokens stay claimable and unvested tokens return to the treasury; whether the grant is a securities offering is for counsel, and the March 2026 SEC and CFTC release does not change existing positions on employee compensation",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-publishing-ebooks",
+    source: "blockchain-development-publishing-ebooks-seo/11-page-content.md",
+    h1: "Blockchain Development for Book Publishing: eBook Licences, Author Royalties and Rights Records",
+    path: "/service/blockchain-development-publishing-ebooks",
+    navLabel: "Blockchain for Book Publishing",
+    kicker: "Industry Solutions",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Blockchain Book Publishing: eBooks, Royalties",
+      description:
+        "Blockchain book publishing for publishers, authors and ebook stores: tokenized ebook licences, licensed resale, royalty splits and rights records.",
+    },
+    imageDir: "blockchain-development-publishing-ebooks",
+    og: "og-blockchain-development-publishing-ebooks.webp",
+    hero: {
+      file: "blockchain-book-publishing-ebook-licences.webp",
+      alt: "Blockchain for book publishing: a shared ledger holds three records: ebook licences, showing which reader holds which licence under which terms, with resale or lending only where the rights holder allows it; royalty splits, with signed shares for author, co-author, translator and agent and fingerprinted sales statements; and rights records, showing which rights the publisher holds in each title, format and territory, linked to the ISBN; the book file stays off-chain behind DRM or watermarking, and a token does not transfer copyright",
+    },
+    images: [
+      {
+        heading: "Why Ebook Resale Is a Licensing Question",
+        file: "ebook-resale-first-sale-licensing.webp",
+        alt: "Why ebook resale is a licensing question: a printed book is an owned copy, so under the first-sale rule in 17 U.S.C. section 109 its owner can resell it without permission; an ebook is usually sold as a licence, and the Second Circuit held in Capitol Records v. ReDigi (2018) that moving digital files between buyers makes new copies that first sale does not cover, and in Hachette v. Internet Archive (2024) that scanning and lending print books was not fair use; so resale or lending of an ebook is offered only where the rights holder licenses it, and the platform revokes the seller's access and delivers a fresh copy to the buyer",
+      },
+      {
+        heading: "Tokenized eBook Licences: How a Purchase Works",
+        file: "tokenized-ebook-licence-purchase-flow.webp",
+        alt: "How a tokenized ebook licence purchase works in five steps: the publisher sets up the edition with its ISBN, licence terms, edition limit and resale setting, and hashes of the terms and catalogue record go on the ledger; the reader pays off-chain and the store issues a licence token to the reader's wallet, created behind a normal login if needed; the store checks the licence and delivers the EPUB, PDF or audiobook through DRM or a watermark; if resale is allowed, the seller's reading licence is revoked, the transfer recorded, the resale royalty paid and a fresh copy issued to the buyer; refunds burn the token and revoke the reading licence",
+      },
+      {
+        heading: "Author Royalty Splits and Rights Records",
+        file: "author-royalty-splits-rights-records.webp",
+        alt: "Author royalty splits and rights records on a shared ledger: retailer and distributor sales statements are stored off-chain and fingerprinted on the ledger; the split signed by author, co-author, translator, illustrator and agent is applied after any advance earns out under the contract; each payout is recorded with the statement and rule behind it; a rights history shows which ebook, audio, translation and territory rights the publisher holds in each title, linked to its ISBN; tokens that pay holders a share of royalties may be securities and need securities counsel",
+      },
+    ],
+  },
+  {
+    key: "blockchain-nonprofit-donor-engagement",
+    source: "blockchain-nonprofit-donor-engagement-seo/11-page-content.md",
+    h1: "Blockchain for Nonprofit Donor Engagement: Crypto Donations, Receipts and Impact Updates",
+    path: "/service/blockchain-nonprofit-donor-engagement",
+    navLabel: "Blockchain Donor Engagement",
+    kicker: "Industry Solutions",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Blockchain for Nonprofit Donor Engagement",
+      description:
+        "Blockchain for nonprofit donor engagement: crypto donations with correct IRS paperwork, impact updates donors can check, giving badges and donor privacy.",
+    },
+    imageDir: "blockchain-nonprofit-donor-engagement",
+    og: "og-blockchain-nonprofit-donor-engagement.webp",
+    hero: {
+      file: "blockchain-nonprofit-donor-engagement-crypto-gifts.webp",
+      alt: "Blockchain for nonprofit donor engagement: three things donors see, connected to the nonprofit's CRM and accounting systems: crypto donations accepted with receipts that describe the gift without valuing it and the IRS paperwork handled, including Form 8283 above $5,000 and Form 8282 when a gift is sold within three years; impact updates fingerprinted on a ledger so reports cannot quietly change; and non-transferable giving badges that record taking part, not the amount; donor names stay off-chain",
+    },
+    images: [
+      {
+        heading: "Accepting Crypto Donations Without Holding Keys",
+        file: "crypto-donation-flow-without-holding-keys.webp",
+        alt: "How a crypto donation moves through the system in six steps: the donor chooses a campaign and asset and gets a fresh deposit address; the sending address is screened against sanctions lists before the gift is credited; asset, quantity, date and time, sending address and transaction hash are recorded in the gift record and CRM; the donor receives an acknowledgment that describes the gift without valuing it, with a note on Form 8283 and appraisals above $5,000; the gift is sold or held under the gift acceptance policy, and selling a gift with a signed Section B within three years starts the 125-day Form 8282 clock; and the gift feeds year-end statements, Schedule M totals and impact updates. A processor that converts to dollars means the nonprofit never holds keys",
+      },
+      {
+        heading: "Receipts and Tax Paperwork for Crypto Gifts",
+        file: "crypto-donation-receipts-irs-paperwork.webp",
+        alt: "IRS paperwork for crypto gifts by size: for every gift the nonprofit records asset, quantity, time, sending address and transaction hash; for gifts of $250 or more it sends a written acknowledgment that describes the gift but does not value it; for deductions over $500 the donor files Form 8283 Section A; over $5,000 the donor needs a qualified appraisal and Section B, and the charity signs the donee acknowledgment, which does not mean agreeing with the value; over $500,000 the appraisal is attached to the return; and if the charity sells a Section B gift within three years, even the same day, it files Form 8282 within 125 days and gives the donor a copy. IRS Chief Counsel Advice 202302012 says an exchange price does not replace the appraisal. Not tax advice",
+      },
+      {
+        heading: "Giving Badges and Impact Tokens Without Speculation",
+        file: "giving-badges-without-speculation.webp",
+        alt: "Giving badge design choices: a badge stays a thank-you when it is bound to the donor's wallet and cannot be transferred, records only the campaign, has no market value, is called a badge rather than a receipt or investment, and is created behind an email login with the donor able to delete it; it turns into something else when it can be traded on marketplaces, puts the gift amount or the donor's name on a public chain, carries art, access or perks with real value that must be estimated on the receipt for gifts over $75, is called a receipt or a collectible that may rise in value, or requires a crypto wallet before anyone can give",
+      },
+    ],
+  },
 ];

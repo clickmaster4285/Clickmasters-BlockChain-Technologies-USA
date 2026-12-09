@@ -30,7 +30,7 @@ export default function ToolSidebar({
   const tags = item?.tags || item?.credibility || item?.keywords || [];
 
   return (
-    <aside className="space-y-6">
+    <aside className="h-full space-y-6">
       <div className="space-y-6 lg:sticky lg:top-28">
         {/* Expert Help */}
         <div className="group relative overflow-hidden rounded-3xl border border-amber-base/20 bg-gradient-to-b from-amber-base/15 via-surface/90 to-surface/80 p-6 shadow-[0_24px_70px_rgba(0,0,0,0.22)]">

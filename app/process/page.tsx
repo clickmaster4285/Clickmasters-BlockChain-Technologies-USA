@@ -179,7 +179,7 @@ export default async function ProcessPage({ searchParams }: ProcessPageProps) {
     <>
       <Navbar />
 
-      <main className="overflow-hidden bg-bg-base">
+      <main className="overflow-clip bg-bg-base">
         {/* =================================================
             Hero
         ================================================== */}

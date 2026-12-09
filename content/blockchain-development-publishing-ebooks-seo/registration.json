@@ -1,0 +1,46 @@
+{
+  "key": "blockchain-development-publishing-ebooks",
+  "source": "blockchain-development-publishing-ebooks-seo/11-page-content.md",
+  "h1": "Blockchain Development for Book Publishing: eBook Licences, Author Royalties and Rights Records",
+  "path": "/service/blockchain-development-publishing-ebooks",
+  "navLabel": "Blockchain for Book Publishing",
+  "kicker": "Industry Solutions",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Blockchain Book Publishing: eBooks, Royalties",
+    "description": "Blockchain book publishing for publishers, authors and ebook stores: tokenized ebook licences, licensed resale, royalty splits and rights records."
+  },
+  "seoTitleWithSuffix": "Blockchain Book Publishing: eBooks, Royalties | Clickmasters",
+  "imageDir": "blockchain-development-publishing-ebooks",
+  "og": "og-blockchain-development-publishing-ebooks.webp",
+  "hero": {
+    "file": "blockchain-book-publishing-ebook-licences.webp",
+    "alt": "Blockchain for book publishing: a shared ledger holds three records: ebook licences, showing which reader holds which licence under which terms, with resale or lending only where the rights holder allows it; royalty splits, with signed shares for author, co-author, translator and agent and fingerprinted sales statements; and rights records, showing which rights the publisher holds in each title, format and territory, linked to the ISBN; the book file stays off-chain behind DRM or watermarking, and a token does not transfer copyright"
+  },
+  "images": [
+    {
+      "heading": "Why Ebook Resale Is a Licensing Question",
+      "file": "ebook-resale-first-sale-licensing.webp",
+      "alt": "Why ebook resale is a licensing question: a printed book is an owned copy, so under the first-sale rule in 17 U.S.C. section 109 its owner can resell it without permission; an ebook is usually sold as a licence, and the Second Circuit held in Capitol Records v. ReDigi (2018) that moving digital files between buyers makes new copies that first sale does not cover, and in Hachette v. Internet Archive (2024) that scanning and lending print books was not fair use; so resale or lending of an ebook is offered only where the rights holder licenses it, and the platform revokes the seller's access and delivers a fresh copy to the buyer"
+    },
+    {
+      "heading": "Tokenized eBook Licences: How a Purchase Works",
+      "file": "tokenized-ebook-licence-purchase-flow.webp",
+      "alt": "How a tokenized ebook licence purchase works in five steps: the publisher sets up the edition with its ISBN, licence terms, edition limit and resale setting, and hashes of the terms and catalogue record go on the ledger; the reader pays off-chain and the store issues a licence token to the reader's wallet, created behind a normal login if needed; the store checks the licence and delivers the EPUB, PDF or audiobook through DRM or a watermark; if resale is allowed, the seller's reading licence is revoked, the transfer recorded, the resale royalty paid and a fresh copy issued to the buyer; refunds burn the token and revoke the reading licence"
+    },
+    {
+      "heading": "Author Royalty Splits and Rights Records",
+      "file": "author-royalty-splits-rights-records.webp",
+      "alt": "Author royalty splits and rights records on a shared ledger: retailer and distributor sales statements are stored off-chain and fingerprinted on the ledger; the split signed by author, co-author, translator, illustrator and agent is applied after any advance earns out under the contract; each payout is recorded with the statement and rule behind it; a rights history shows which ebook, audio, translation and territory rights the publisher holds in each title, linked to its ISBN; tokens that pay holders a share of royalties may be securities and need securities counsel"
+    }
+  ]
+}

@@ -120,11 +120,11 @@ export default async function TemplateSlugPage({ params }: TemplatePageProps) {
   const category = item?.category || item?.type || item?.group || "Templates";
 
   return (
-    <div className="min-h-screen overflow-x-hidden bg-background text-foreground">
+    <div className="min-h-screen overflow-x-clip bg-background text-foreground">
       <Navbar />
       <JsonLd data={faqPageSchema(item?.faqs || item?.faq)} />
 
-      <main className="relative overflow-hidden bg-gradient-to-b from-bg-base via-amber-base/5 to-bg-base pb-24 pt-28 sm:pt-32">
+      <main className="relative overflow-clip bg-gradient-to-b from-bg-base via-amber-base/5 to-bg-base pb-24 pt-28 sm:pt-32">
         {/* Main background grid */}
         <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(rgba(100,116,139,0.055)_1px,transparent_1px),linear-gradient(90deg,rgba(100,116,139,0.055)_1px,transparent_1px)] bg-[size:68px_68px] opacity-70" />
 

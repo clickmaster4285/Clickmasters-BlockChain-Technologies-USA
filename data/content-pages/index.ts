@@ -102,6 +102,10 @@ import blockchainNonprofitGrantManagement from "./blockchain-nonprofit-grant-man
 import blockchainPoliticalCampaignFinance from "./blockchain-political-campaign-finance.json";
 import sustainablePlayToEarnDesign from "./sustainable-play-to-earn-design.json";
 import smartContractDesignPatterns from "./smart-contract-design-patterns.json";
+import smartContractUpgradePatterns from "./smart-contract-upgrade-patterns.json";
+import employeeStockOptionTokenizationEsop from "./employee-stock-option-tokenization-esop.json";
+import blockchainDevelopmentPublishingEbooks from "./blockchain-development-publishing-ebooks.json";
+import blockchainNonprofitDonorEngagement from "./blockchain-nonprofit-donor-engagement.json";
 import nftArtPlatformDevelopment from "./nft-art-platform-development.json";
 import smartContractSecurityChecklist from "./smart-contract-security-checklist.json";
 import blogWhatIsBlockchainDevelopment from "./blog-what-is-blockchain-development.json";
@@ -257,6 +261,10 @@ const pages = [
   blockchainPoliticalCampaignFinance,
   sustainablePlayToEarnDesign,
   smartContractDesignPatterns,
+  smartContractUpgradePatterns,
+  employeeStockOptionTokenizationEsop,
+  blockchainDevelopmentPublishingEbooks,
+  blockchainNonprofitDonorEngagement,
   nftArtPlatformDevelopment,
   smartContractSecurityChecklist,
   blogWhatIsBlockchainDevelopment,

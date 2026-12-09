@@ -1,0 +1,51 @@
+# 06 — Fact-Check and Evidence
+
+All checks 9 December 2026. "Fetched" = page read directly; "Search" = confirmed from search result text quoting the source named; "Package" = read in the installed `@openzeppelin/contracts@5.4.0` / `@openzeppelin/contracts-upgradeable@5.4.0`; "Compiled" / "Validated" = verified by running the tools.
+
+## Claims used on the page
+
+| Claim | Source | Status |
+|---|---|---|
+| ERC-1822 (UUPS): **Stagnant**, created 2019-03-04 | https://eips.ethereum.org/EIPS/eip-1822 | **Fetched** |
+| ERC-1967 Proxy Storage Slots: Final; implementation, beacon and admin slots; implementation slot = `bytes32(uint256(keccak256('eip1967.proxy.implementation')) - 1)` | https://eips.ethereum.org/EIPS/eip-1967 | **Fetched** |
+| ERC-2535 Diamonds: Final, created 2020-02-22; motivation cites the 24KB maximum contract size; `diamondCut` updates any number of functions from any number of facets in one transaction; four loupe functions | https://eips.ethereum.org/EIPS/eip-2535 | **Fetched** |
+| ERC-7201 Namespaced Storage Layout: Final, created 2023-06-20; formula `keccak256(abi.encode(uint256(keccak256(bytes(id))) - 1)) & ~bytes32(uint256(0xff))`; `@custom:storage-location erc7201:<id>` | https://eips.ethereum.org/EIPS/eip-7201 | **Fetched**. Formula re-computed in Node for `openzeppelin.storage.Ownable` and matched the constant in OZ's `OwnableUpgradeable` 5.4.0; the two example namespaces on the page were computed the same way |
+| EIP-6780: `SELFDESTRUCT` deletes code and storage only in the transaction that created the contract; otherwise it only transfers the balance | https://eips.ethereum.org/EIPS/eip-6780 | **Fetched** (Final) |
+| Dencun upgrade 13 March 2024 | https://ethereum.org/en/history/ | Fetched today for the sibling package (`smart-contract-design-patterns-seo` file 06); reused |
+| OZ docs: recommendation "shifting towards UUPS proxies, which are both lightweight and versatile"; transparent proxy "more expensive to deploy than what is possible with UUPS proxies"; the transparent proxy "deploys an instance of ProxyAdmin"; admin set "only during construction as an immutable variable"; beacon proxies read the implementation from an `UpgradeableBeacon` and all follow its upgrades; "An uninitialized contract can be taken over by an attacker" | https://docs.openzeppelin.com/contracts/5.x/api/proxy | **Fetched** |
+| OZ docs: no constructors in upgradeable contracts; `initializer`; "Do not leave an implementation contract uninitialized"; `_disableInitializers` in the constructor; namespaced storage needs Solidity ≥0.8.20 for the plugins; gaps named `__gap`; cannot change order or type of state variables | https://docs.openzeppelin.com/upgrades-plugins/writing-upgradeable | **Fetched** |
+| Upgrades Plugins support Hardhat and Foundry; `deployProxy` checks upgrade safety; `upgradeProxy` checks compatibility with the previous implementation | https://docs.openzeppelin.com/upgrades-plugins/ ; https://docs.openzeppelin.com/upgrades-plugins/faq | **Fetched** |
+| Upgrades Core `validate` command checks "upgrade safety and storage layout compatibility"; reference contracts via `@custom:oz-upgrades-from` | https://docs.openzeppelin.com/upgrades-plugins/api-core | **Fetched** |
+| OZ 5.4.0 code: `TransparentUpgradeableProxy(address _logic, address initialOwner, bytes _data)` runs `new ProxyAdmin(initialOwner)`; `ProxyAdmin` has only `upgradeAndCall(proxy, implementation, data)` plus `Ownable`; `UUPSUpgradeable.upgradeToAndCall` is `onlyProxy`; `_authorizeUpgrade` is virtual; `Initializable._disableInitializers`, `reinitializer`; `OwnableUpgradeable` and `PausableUpgradeable` use ERC-7201 namespaces; no `__gap` in contracts-upgradeable 5.4.0; `UpgradeableBeacon(implementation, initialOwner)` with `upgradeTo` `onlyOwner`; `TimelockController(minDelay, proposers, executors, admin)` grants proposers the canceller role, treats a role held by `address(0)` as open (`onlyRoleOrOpenRole` on `execute`/`executeBatch`), and grants `DEFAULT_ADMIN_ROLE` to `admin` only if it is not `address(0)` | Installed packages in the scratch folder | **Package** |
+| "Passing an existing ProxyAdmin as `initialOwner` makes the proxy un-upgradeable" | Reasoning from the 5.4.0 code above: the old `ProxyAdmin` can only call `upgradeToAndCall` on its argument, which the new `ProxyAdmin` does not implement | **Package** (derived; worded as a consequence of the code, not quoted from OZ) |
+| Parity multi-sig library, 6 Nov 2017; wallets deployed after 20 July 2017; init then kill; 513,774.16 ETH in 587 wallets | GitHub issue https://github.com/openethereum/parity-ethereum/issues/6995 ; Parity post-mortem (Medium) | Verified today for the sibling package: issue **fetched**; post-mortem figures **Search** (Medium returns 403 to the fetcher). Attributed to "Parity's post-mortem" |
+| OZ UUPSUpgradeable vulnerability: reported 3 Sept 2021; advisory 9 Sept; post-mortem 16 Sept; attacker initialises the implementation, becomes upgrade admin, calls `upgradeToAndCall` on the implementation to `delegatecall` a self-destructing contract, making backed proxies unusable; fix in 4.3.2 adds `onlyProxy`; OZ initialised "more than 150" implementations; no loss of funds | https://forum.openzeppelin.com/t/uupsupgradeable-vulnerability-post-mortem/15680 | **Fetched**. Affected range 4.1.0–4.3.1 per GHSA-5vp3-v4hc-gx76 / CVE-2021-41264 (**Search**); the page does not give the range |
+| Wormhole: whitehat report 24 February 2022; implementation uninitialised after a previous bugfix reverted the initialisation; attacker could set own guardian set, call `submitContractUpgrade` to `delegatecall` a self-destructing contract; "could have led to a potential lockup of user funds"; fixed the same day; $10 million bounty; no funds lost | https://immunefi.com/blog/bug-fix-reviews/wormhole-uninitialized-proxy-bugfix-review/ (post dated 20 May 2022) | **Fetched** (the post says "February 24th"; year from the post date and PortSwigger's coverage, **Search**) |
+| Audius governance takeover, 23 July 2022 UTC: proxy stored `proxyAdmin` in slot 0, colliding with `Initializable` flags so `initializer` always succeeded; Governance, Staking and DelegateManagerV2 re-initialised; proposal #85 moved 18,564,497 AUDIO from the community treasury; fixed using the same flaw, then patched `Initializable` with padding | https://blog.audius.co/posts/audius-governance-takeover-post-mortem-7-23-22 | **Fetched**. Dollar values differ between press reports (~$6M nominal, ~$1.08M realised), so the page gives the token amount only |
+| OWASP Smart Contract Top 10 2026 includes "SC10:2026 Proxy & Upgradeability Vulnerabilities" | https://scs.owasp.org/sctop10/SC10-ProxyAndUpgradeabilityVulnerabilities/ | **Fetched** |
+| Four sketches compile: FeeVaultV1, FeeVaultV2, PoolBeaconFactory, UpgradeTimelock | solc 0.8.28 (npm `solc`), `@openzeppelin/contracts@5.4.0`, `@openzeppelin/contracts-upgradeable@5.4.0` (installed today), scratch folder outside the repo (`compile-up.js`) | **Compiled: 0 errors, 0 warnings** (first version had 3 shadowing warnings; parameters renamed) |
+| V1 and V2 pass storage-layout and upgrade-safety validation; an inserted field fails | `npx @openzeppelin/upgrades-core validate` v1.48.0 on build-info generated from the same compiler run | **Validated**: "SUCCESS (2 upgradeable contracts detected, 2 passed, 0 failed)". Negative test (copy of V1 with `address treasury` inserted above `feeBps`, `@custom:oz-upgrades-from FeeVaultV1`): "Inserted `treasury` … New variables should be placed after all existing inherited variables", FAILED. The first V2 draft (a full copy without its own initializer) failed "Missing initializer"; V2 now inherits V1 and carries a documented `missing-initializer` exception because it is deployed only as an upgrade |
+| Cost starting points: staking $18,000–$40,000, DAO governance suite $50,000–$110,000, lending protocol (full) $120,000–$260,000, all incl. audit; proxy patterns "typically 20–35%" extra development and audit cost | `data/costs.ts` (`smart-contract-development-cost`), rendered at `/cost/smart-contract-development-cost` | Copied from our own cost guide |
+
+## Hedged statements (kept general, no single source)
+
+- "UUPS is our default for a single upgradeable contract" — our engineering preference, consistent with OZ's stated direction; not presented as an industry rule.
+- "A 'minimum 48 hours' timelock is common advice" — framed as advice seen widely (legacy pages, community guides); the page says no standard or library requires it.
+- Transparent proxies "remove selector clashes" — from OZ's contract documentation (selector-clashing rationale in `TransparentUpgradeableProxy.sol`).
+- Release steps, exit window and emergency-pause guidance — engineering practice, not sourced claims.
+
+## Legacy claims removed
+
+| Legacy claim | Source page | Why removed |
+|---|---|---|
+| "implementation can be self-destroyed to make protocol immutable" | Calculator page (body and FAQ) | Wrong: bricks proxies (2021 post-mortem); impossible after EIP-6780 |
+| "UUPS Proxy (EIP-1822 — recommended)" | Calculator | ERC-1822 is Stagnant; OZ UUPS uses ERC-1967 slots |
+| "All production upgrades require a timelock (minimum 48 hours)" / "At minimum … 48-hour delay" | Both | A choice, not a rule |
+| `[multisig, address(0)]` executors, unexplained | Calculator | Opens execution to anyone; explained on the page; snippet did not compile |
+| "`__gap` in V1 absorbs these new variables safely" / "V2 can use slots 2–51 (from the gap)" | Service page | Wrong as written |
+| `new TransparentUpgradeableProxy(impl, address(proxyAdmin), …)` | Service page | OZ 4.x usage; in 5.x it locks upgrades |
+| LendingPool samples | Service page | Do not compile; credit deposits without receiving funds; no `_disableInitializers` |
+| "Slightly safer than UUPS", "Most storage collision risk", "best gas efficiency", "higher gas overhead" | Both | Unsourced or unqualified |
+| "Uniswap V2 core contracts, WETH" as immutable examples | Calculator | Not needed; not verified here |
+| "No production protocol ships perfect code" | Service page | Rhetoric, unsupported |
+| Delay "(24–72 hours)" | Service page | Unsourced range |
