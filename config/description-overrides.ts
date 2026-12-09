@@ -333,6 +333,24 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Crypto exchange KYC built into onboarding: ID and liveness checks, deepfake defenses, KYB beneficial owners and risk tiers your compliance team sets.",
   "/service/asset-tokenization-multi-tranche-architecture":
     "Multi-tranche tokenization built as contracts: senior and junior tranche tokens, waterfalls, arrears, bottom-up losses, OC/IC triggers and pull payouts.",
+  "/service/blockchain-development-sports":
+    "Blockchain for sports teams and leagues: fan tokens, digital tickets, collectibles and memorabilia records, built around 2026 SEC, FTC and ticketing rules.",
+  "/service/crypto-tax-reporting-integration":
+    "Crypto tax reporting integration for US brokers, exchanges and DeFi apps: Form 1099-DA files, wallet-by-wallet cost basis, lot tracking and reconciliation.",
+  "/service/blockchain-disaster-recovery-planning":
+    "Blockchain disaster recovery planning: recovery targets for nodes and data, signer and key recovery, pause runbooks, RPC failover and tested drills.",
+  "/service/blockchain-medical-device-manufacturer":
+    "Blockchain for medical device manufacturers: UDI and lot records shared with partners, recall and complaint tracing, supplier provenance and SBOM records.",
+  "/service/blockchain-nonprofit-grant-management":
+    "Blockchain grant management for foundations and nonprofits: tranche releases against evidence, restricted fund tracking, funder reports and an audit trail.",
+  "/service/blockchain-political-campaign-finance":
+    "Blockchain campaign finance systems for US campaigns, PACs and vendors: crypto contributions, contributor checks, limits, aggregation and FEC reporting.",
+  "/service/sustainable-play-to-earn-design":
+    "Sustainable play-to-earn game design: rewards paid from revenue, faucets and sinks, dual-token or no-token models, emission caps and stress tests.",
+  "/service/smart-contract-design-patterns":
+    "Smart contract design patterns for Solidity: access control, checks-effects-interactions, pull payments, proxies, clones, oracle guards and anti-patterns.",
+  "/service/nft-art-platform-development":
+    "NFT art platform development for artists, galleries and museums: curated drops, generative art, certificates for physical works and artist royalties.",
 
   /* Smart contract audit cluster (distinct intents) ------------------- */
   "/tools/smart-contract-security-checklist":

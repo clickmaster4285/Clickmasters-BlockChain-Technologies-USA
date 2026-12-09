@@ -1,0 +1,46 @@
+{
+  "key": "blockchain-political-campaign-finance",
+  "source": "blockchain-political-campaign-finance-seo/11-page-content.md",
+  "h1": "Blockchain for Political Campaign Finance: Crypto Contributions, Limits and Reporting",
+  "path": "/service/blockchain-political-campaign-finance",
+  "navLabel": "Blockchain Campaign Finance",
+  "kicker": "Industry Solutions",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Blockchain Campaign Finance Systems",
+    "description": "Blockchain campaign finance systems for US campaigns, PACs and vendors: crypto contributions, contributor checks, limits, aggregation and FEC reporting."
+  },
+  "imageDir": "blockchain-political-campaign-finance",
+  "og": "og-blockchain-political-campaign-finance.webp",
+  "hero": {
+    "file": "blockchain-campaign-finance-contribution-controls.webp",
+    "alt": "Blockchain campaign finance for US campaign committees, PACs and their vendors: every crypto contribution passes four controls before it counts — the contributor is identified before a one-time deposit address is issued, the contribution is valued in dollars at receipt, it is aggregated with the same person's card and check gifts against the limits and screened for prohibited sources, and it is reported like an in-kind contribution and sold before anything is spent; contributor data stays in the committee's systems and only record hashes go on a ledger"
+  },
+  "images": [
+    {
+      "heading": "Accepting Crypto Contributions Step by Step",
+      "file": "crypto-campaign-contribution-six-steps.webp",
+      "alt": "Accepting a crypto campaign contribution in six steps: identify the contributor first with name, mailing address, occupation, employer and attestations; issue a one-time deposit address linked to that person; value the contribution at market value when received, keeping the rate, its source, the time and the transaction hash; check it against the person's other contributions and the limits and screen for prohibited sources; hold it in the committee wallet, convert it through a processor or refund the excess in dollars, and sell before spending; and report it like an in-kind contribution with an offsetting memo, then report the sale as a separate receipt. Based on FEC Advisory Opinion 2014-02 and FEC guidance"
+    },
+    {
+      "heading": "Contributor Identification and Aggregation",
+      "file": "campaign-contributor-aggregation-thresholds.webp",
+      "alt": "Contributor identification and aggregation: card, check, processor and crypto contributions from two wallets are matched to one contributor record by name, mailing address, occupation and employer, with close matches reviewed by a person; each counts in dollars at its value when received, toward the right election or calendar year; thresholds then act — over $50 name and address recorded, over $200 identification required and the contributor itemized, at the limit further money is held, and $1,000 or more in the last 20 days before an election triggers a 48-hour notice. For 2025–2026 an individual may give $3,500 per election to a candidate committee"
+    },
+    {
+      "heading": "Reporting and the Audit Trail",
+      "file": "campaign-finance-reporting-audit-trail.webp",
+      "alt": "One contribution record feeds every report: each contribution with its value at receipt, rate source, transaction hash, checks run and who cleared each flag is recorded once; from it come FEC report entries (itemized receipts, the in-kind entry and memo for crypto not yet sold, sale proceeds, refunds and processor fees), state reports mapped to each state's forms, and the auditor's view; contributor data stays in the committee's compliance database, only hashes of signed record batches go on a ledger, wrong entries are reversed by new signed entries, and records are kept for 3 years after the related report is filed"
+    }
+  ],
+  "seoTitleWithSuffix": "Blockchain Campaign Finance Systems | Clickmasters"
+}

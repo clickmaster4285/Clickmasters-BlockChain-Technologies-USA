@@ -2919,7 +2919,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "The live version of this page described a mobile strategy game case study with a token up 34% after six months. That example appears on our site only as an [illustrative tokenomics case study](/case-studies/case-study-gamefi-tokenomics-bear-market), not a verified client result, so we do not rely on it here. The method is what matters: model first, stress-test, and change the design before the build. For a detailed design engagement, see [blockchain gaming economy design](/service/blockchain-gaming-economy-design) and [token burn mechanisms](/service/token-burn-mechanisms)."
+        text: "The live version of this page described a mobile strategy game case study with a token up 34% after six months. That example appears on our site only as an [illustrative tokenomics case study](/case-studies/case-study-gamefi-tokenomics-bear-market), not a verified client result, so we do not rely on it here. The method is what matters: model first, stress-test, and change the design before the build. For a detailed design engagement, see [sustainable play-to-earn design](/service/sustainable-play-to-earn-design) and [token burn mechanisms](/service/token-burn-mechanisms)."
       },
       {
         type: "heading",
@@ -3299,8 +3299,7 @@ const industries = [
         type: "list",
         items: [
           "[GameFi development](/service/gamefi-development-company): full GameFi builds, from contracts to marketplace.",
-          "[Sustainable play-to-earn design](/service/sustainable-play-to-earn-design): reward models that do not depend on new buyers.",
-          "[Blockchain gaming economy design](/service/blockchain-gaming-economy-design): acquisition, retention and player segments.",
+          "[Sustainable play-to-earn design](/service/sustainable-play-to-earn-design): reward models that do not depend on new buyers, plus acquisition, retention and player segments.",
           "[GameFi smart contract suite](/service/gamefi-smart-contract-suite): token, NFT, staking and tournament contracts.",
           "[GameFi vs traditional gaming](/comparison/gamefi-vs-traditional-gaming): how the economic models differ.",
           "[GameFi development FAQ](/faqs/gamefi-development-faq): short answers on death spirals, scholarships and chains.",

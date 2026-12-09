@@ -45,7 +45,7 @@
 
 | Workstream | What you get | Go deeper |
 |---|---|---|
-| Fit check and economy model | A written recommendation on whether to put anything on-chain, and a simulation of faucets, sinks, player numbers and revenue under falling-price scenarios | [Sustainable play-to-earn design](/service/sustainable-play-to-earn-design), [blockchain gaming economy design](/service/blockchain-gaming-economy-design) |
+| Fit check and economy model | A written recommendation on whether to put anything on-chain, and a simulation of faucets, sinks, player numbers and revenue under falling-price scenarios | [Sustainable play-to-earn design](/service/sustainable-play-to-earn-design) |
 | Item and currency contracts | ERC-1155 or ERC-721 item contracts, an ERC-20 currency if one is justified, crafting, upgrades and rentals (ERC-4907), with admin roles and limits | [GameFi smart contract suite](/service/gamefi-smart-contract-suite) |
 | Player wallet and sign-in | Embedded wallets created at sign-up with email or social login, smart accounts, gas sponsorship and session keys, with recovery | [Crypto wallet development](/service/crypto-wallet-development) |
 | Game server bridge | Signed reward vouchers, mint and burn queues, an indexer that mirrors on-chain inventory into your game database, retries and reorg handling | This page, "A reward contract that limits the damage" |

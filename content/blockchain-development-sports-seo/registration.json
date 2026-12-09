@@ -1,0 +1,46 @@
+{
+  "key": "blockchain-development-sports",
+  "source": "blockchain-development-sports-seo/11-page-content.md",
+  "h1": "Blockchain for Sports Teams and Leagues: Fan Tokens, Ticketing and Collectibles",
+  "path": "/service/blockchain-development-sports",
+  "navLabel": "Blockchain for Sports",
+  "kicker": "Industry Solutions",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Blockchain for Sports: Fan Tokens, Ticketing",
+    "description": "Blockchain for sports teams and leagues: fan tokens, digital tickets, collectibles and memorabilia records, built around 2026 SEC, FTC and ticketing rules."
+  },
+  "seoTitleWithSuffix": "Blockchain for Sports: Fan Tokens, Ticketing | Clickmasters",
+  "imageDir": "blockchain-development-sports",
+  "og": "og-blockchain-development-sports.webp",
+  "hero": {
+    "file": "blockchain-for-sports-fan-products.webp",
+    "alt": "Blockchain for sports teams and leagues: four fan products behind a normal team app login: fan tokens and membership passes for votes on club questions and rewards; digital tickets with transfer and resale rules the club sets; collectibles and attendance badges; and memorabilia records linking a witnessed, tagged item to the game; sold as access and fandom, never as investments"
+  },
+  "images": [
+    {
+      "heading": "Fan Tokens Without Turning Them Into Securities",
+      "file": "fan-token-design-collectible-vs-investment.webp",
+      "alt": "Fan token design choices after the SEC and CFTC interpretive release of March 2026: a fan product is sold for access, votes and rewards, has published supply rules, gives holders experiences, merchandise and non-binding votes, and is sold as whole tokens; a token drifts toward an investment when it is sold on price gains, when buybacks or burns are described as supporting the price, when holders get a share of ticket, sponsorship or media revenue, when voting is presented as ownership, or when a valuable collectible is sold in fractions"
+    },
+    {
+      "heading": "How Blockchain Ticketing Works for Sports Events",
+      "file": "sports-blockchain-ticket-lifecycle.webp",
+      "alt": "Lifecycle of a blockchain ticket for a sports event in five steps: primary sale in the team app with the all-in price shown and a wallet created behind an email or phone login; holding, where the token carries seat, event and transfer rules while personal data stays off-chain; transfer and resale through the club's marketplace or approved partners with price caps and windows enforced in the transfer itself; entry with a rotating code generated from the current ticket record so screenshots do not get in; and after the game, the ticket becomes an attendance badge that feeds rewards; purchase limits are tied to verified fans, not wallets"
+    },
+    {
+      "heading": "Memorabilia Authentication on a Blockchain",
+      "file": "sports-memorabilia-authentication-record.webp",
+      "alt": "How a blockchain memorabilia record works: an authenticator witnesses the item being used in a game or signed; a tamper-evident tag or NFC chip is attached to the item; the authenticator signs a record holding the tag ID, game, date and item type, with photos stored off-chain and linked by hash; the record's history then follows each sale, consignment or display, and a lost or stolen item can be flagged; the token proves the record, not the item, and no personal data or player identity is stored on-chain"
+    }
+  ]
+}

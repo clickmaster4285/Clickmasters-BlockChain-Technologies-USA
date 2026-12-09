@@ -101,8 +101,6 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Crypto Exchange Volume Calculator | Clickmasters",
   "/calculators/nft-launch-cost-calculator":
     "NFT Launch Cost Calculator | Clickmasters",
-  "/calculators/smart-contract-upgrade-patterns":
-    "Smart Contract Upgrade Patterns Guide | Clickmasters",
   "/case-studies/case-study-clinical-trial-blockchain":
     "Clinical Trial Ledger: Illustrative Case | Clickmasters",
   "/case-studies/case-study-defi-protocol-launch-arbitrum":
@@ -382,6 +380,18 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Blockchain Conferences 2026 and 2027 | Clickmasters",
   "/service/asset-tokenization-multi-tranche-architecture":
     "Multi-Tranche Tokenization and Waterfalls | Clickmasters",
+  "/service/blockchain-development-sports":
+    "Blockchain for Sports: Fan Tokens, Ticketing | Clickmasters",
+  "/service/crypto-tax-reporting-integration":
+    "Crypto Tax Reporting Integration for 1099-DA | Clickmasters",
+  "/service/blockchain-disaster-recovery-planning":
+    "Blockchain Disaster Recovery Planning | Clickmasters",
+  "/service/blockchain-medical-device-manufacturer":
+    "Blockchain for Medical Device Manufacturers | Clickmasters",
+  "/service/blockchain-nonprofit-grant-management":
+    "Blockchain Grant Management for Nonprofits | Clickmasters",
+  "/service/blockchain-political-campaign-finance":
+    "Blockchain Campaign Finance Systems | Clickmasters",
   "/service/blockchain-consulting":
     "Blockchain Consulting Services | Clickmasters",
   "/service/blockchain-engineering":
@@ -518,6 +528,10 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/service/nft-development-company": "NFT Development Company | Clickmasters",
   "/service/sustainable-play-to-earn-design":
     "Sustainable Play-to-Earn Game Design | Clickmasters",
+  "/service/smart-contract-design-patterns":
+    "Smart Contract Design Patterns for Solidity | Clickmasters",
+  "/service/nft-art-platform-development":
+    "NFT Art Platform Development for Galleries | Clickmasters",
   "/service/web3-development-company":
     "Web3 Development Company | Clickmasters",
   "/service/web3-mobile-app-development":

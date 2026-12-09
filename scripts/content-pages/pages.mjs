@@ -4947,4 +4947,364 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "blockchain-development-sports",
+    source: "blockchain-development-sports-seo/11-page-content.md",
+    h1: "Blockchain for Sports Teams and Leagues: Fan Tokens, Ticketing and Collectibles",
+    path: "/service/blockchain-development-sports",
+    navLabel: "Blockchain for Sports",
+    kicker: "Industry Solutions",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Blockchain for Sports: Fan Tokens, Ticketing",
+      description:
+        "Blockchain for sports teams and leagues: fan tokens, digital tickets, collectibles and memorabilia records, built around 2026 SEC, FTC and ticketing rules.",
+    },
+    imageDir: "blockchain-development-sports",
+    og: "og-blockchain-development-sports.webp",
+    hero: {
+      file: "blockchain-for-sports-fan-products.webp",
+      alt: "Blockchain for sports teams and leagues: four fan products behind a normal team app login: fan tokens and membership passes for votes on club questions and rewards; digital tickets with transfer and resale rules the club sets; collectibles and attendance badges; and memorabilia records linking a witnessed, tagged item to the game; sold as access and fandom, never as investments",
+    },
+    images: [
+      {
+        heading: "Fan Tokens Without Turning Them Into Securities",
+        file: "fan-token-design-collectible-vs-investment.webp",
+        alt: "Fan token design choices after the SEC and CFTC interpretive release of March 2026: a fan product is sold for access, votes and rewards, has published supply rules, gives holders experiences, merchandise and non-binding votes, and is sold as whole tokens; a token drifts toward an investment when it is sold on price gains, when buybacks or burns are described as supporting the price, when holders get a share of ticket, sponsorship or media revenue, when voting is presented as ownership, or when a valuable collectible is sold in fractions",
+      },
+      {
+        heading: "How Blockchain Ticketing Works for Sports Events",
+        file: "sports-blockchain-ticket-lifecycle.webp",
+        alt: "Lifecycle of a blockchain ticket for a sports event in five steps: primary sale in the team app with the all-in price shown and a wallet created behind an email or phone login; holding, where the token carries seat, event and transfer rules while personal data stays off-chain; transfer and resale through the club's marketplace or approved partners with price caps and windows enforced in the transfer itself; entry with a rotating code generated from the current ticket record so screenshots do not get in; and after the game, the ticket becomes an attendance badge that feeds rewards; purchase limits are tied to verified fans, not wallets",
+      },
+      {
+        heading: "Memorabilia Authentication on a Blockchain",
+        file: "sports-memorabilia-authentication-record.webp",
+        alt: "How a blockchain memorabilia record works: an authenticator witnesses the item being used in a game or signed; a tamper-evident tag or NFC chip is attached to the item; the authenticator signs a record holding the tag ID, game, date and item type, with photos stored off-chain and linked by hash; the record's history then follows each sale, consignment or display, and a lost or stolen item can be flagged; the token proves the record, not the item, and no personal data or player identity is stored on-chain",
+      },
+    ],
+  },
+  {
+    key: "crypto-tax-reporting-integration",
+    source: "crypto-tax-reporting-integration-seo/11-page-content.md",
+    h1: "Crypto Tax Reporting Integration: Form 1099-DA, Cost Basis and Reconciliation",
+    path: "/service/crypto-tax-reporting-integration",
+    navLabel: "Crypto Tax Reporting Integration",
+    kicker: "Crypto Exchange Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Crypto Tax Reporting Integration for 1099-DA",
+      description:
+        "Crypto tax reporting integration for US brokers, exchanges and DeFi apps: Form 1099-DA files, wallet-by-wallet cost basis, lot tracking and reconciliation.",
+    },
+    imageDir: "crypto-tax-reporting-integration",
+    og: "og-crypto-tax-reporting-integration.webp",
+    hero: {
+      file: "crypto-tax-reporting-integration-1099-da.webp",
+      alt: "Crypto tax reporting integration for US brokers, exchanges, wallets and DeFi apps: trades, transfers and on-chain events become Form 1099-DA records, cost basis tracked lot by lot in each wallet or account, customer exports, and reconciliation against the ledger; tax advisers decide the positions and the system applies them",
+    },
+    images: [
+      {
+        heading: "What Changed: Form 1099-DA From 2025 to 2027",
+        file: "form-1099-da-timeline-2024-2027.webp",
+        alt: "Form 1099-DA timeline checked 9 December 2026: final custodial broker regulations in June 2024, published July 2024; gross proceeds reporting and wallet-by-wallet basis rules from 1 January 2025; the separate DeFi broker rule repealed under the Congressional Review Act on 10 April 2025; Notice 2025-33 in June 2025 removing backup withholding for 2025 and 2026 sales; basis reporting for covered units from 1 January 2026; first statements due 17 February 2026 and electronic filing through IRIS by 31 March 2026; Notice 2026-20 extending lot identification relief through 2026; backup withholding from 1 January 2027",
+      },
+      {
+        heading: "Cost Basis Wallet by Wallet",
+        file: "wallet-by-wallet-cost-basis-lots.webp",
+        alt: "Wallet-by-wallet cost basis: one customer holds the same asset in account A and account B, each with its own lots; a sale of 3 units from account A draws only on account A's two earliest lots, unless the customer identified specific lots, leaving its later lot and all of account B's lots untouched; units transferred in from another broker or wallet are noncovered, and customer-provided acquisition information may choose lots but may not set the basis reported on Form 1099-DA",
+      },
+      {
+        heading: "The Tax Data Pipeline We Build",
+        file: "crypto-tax-data-pipeline.webp",
+        alt: "Crypto tax data pipeline in six stages: ingest trades, deposits, withdrawals, fees, rewards and on-chain events with their source; classify each event into types defined by tax advisers, sending unknown events to review; price each event in dollars from a documented source; apply lots per wallet or account, keeping covered and noncovered apart; produce Form 1099-DA records, state files and customer exports; and reconcile totals against the ledger and custody balances before filing, with corrected returns from the same pipeline",
+      },
+    ],
+  },
+  {
+    key: "blockchain-disaster-recovery-planning",
+    source: "blockchain-disaster-recovery-planning-seo/11-page-content.md",
+    h1: "Blockchain Disaster Recovery Planning: Keys, Nodes, Contracts and Drills",
+    path: "/service/blockchain-disaster-recovery-planning",
+    navLabel: "Blockchain Disaster Recovery Planning",
+    kicker: "Advisory & Security",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Blockchain Disaster Recovery Planning",
+      description:
+        "Blockchain disaster recovery planning: recovery targets for nodes and data, signer and key recovery, pause runbooks, RPC failover and tested drills.",
+    },
+    imageDir: "blockchain-disaster-recovery-planning",
+    og: "og-blockchain-disaster-recovery-planning.webp",
+    hero: {
+      file: "blockchain-disaster-recovery-planning.webp",
+      alt: "Blockchain disaster recovery planning: a written, tested plan to recover signing keys and signers, pause or replace smart contracts, fail over nodes and RPC providers, respond to chain halts and reorgs, and restore off-chain data, with recovery targets set per component and proved in drills",
+    },
+    images: [
+      {
+        heading: "Recovery Targets: RTO and RPO for Each Component",
+        file: "blockchain-rto-rpo-by-component.webp",
+        alt: "Recovery targets set per component using NIST SP 800-34 definitions: on-chain state usually has nothing to restore, only a healthy node to read from; off-chain databases such as orders, accounts and KYC records have a real recovery point set by backups; indexers can be rebuilt from the chain but rebuilding takes time; keys and key shares are either recoverable from backups or lost; nodes and validators resync from peers or snapshots; frontends and APIs redeploy. Targets come from a business impact analysis, inside the maximum tolerable downtime",
+      },
+      {
+        heading: "Key and Signer Recovery",
+        file: "multisig-signer-recovery-threshold.webp",
+        alt: "Multisig signer recovery: a 3-of-5 multisig loses one signer's key; the four remaining signers still meet the threshold, approve an owner swap to a new signer on new hardware, and confirm the threshold, while a 3-of-3 setup that loses one signer can no longer move funds; key shares and backups are held by different people, places and accounts, permissions that are no longer used are revoked, and validator keys sign from one machine at a time",
+      },
+      {
+        heading: "When the Chain Itself Stops: Halts, Finality Loss and Reorgs",
+        file: "chain-halt-finality-loss-response.webp",
+        alt: "How a product should respond when the chain halts, loses finality or reorganizes, in five steps: stop trusting new data automatically by holding deposit crediting and price-dependent actions; wait for finality rather than new blocks and raise confirmation requirements; follow the chain's official restart instructions instead of guessing a slot; reconcile balances, orders and indexer data against the chain afterwards; and rehearse network upgrades on test networks. Examples: Ethereum finality loss in May 2023, Arbitrum One outage in December 2023, Solana halt in February 2024 and the Holesky testnet incident in February 2025",
+      },
+    ],
+  },
+  {
+    key: "blockchain-medical-device-manufacturer",
+    source: "blockchain-medical-device-manufacturer-seo/11-page-content.md",
+    h1: "Blockchain for Medical Device Manufacturers: UDI, Quality Records and Recall Traceability",
+    path: "/service/blockchain-medical-device-manufacturer",
+    navLabel: "Blockchain for Medical Device Manufacturers",
+    kicker: "Medical Device Manufacturers",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Blockchain for Medical Device Manufacturers",
+      description:
+        "Blockchain for medical device manufacturers: UDI and lot records shared with partners, recall and complaint tracing, supplier provenance and SBOM records.",
+    },
+    imageDir: "blockchain-medical-device-manufacturer",
+    og: "og-blockchain-medical-device-manufacturer.webp",
+    hero: {
+      file: "blockchain-medical-device-manufacturer.webp",
+      alt: "Blockchain for medical device manufacturers: a shared, tamper-evident record between the manufacturer, contract manufacturers, component suppliers and distributors, holding fingerprints of release records, component lot links, shipment events, software builds and SBOMs, and complaint and correction events, while each company keeps its own quality system and no patient data goes on the ledger",
+    },
+    images: [
+      {
+        heading: "UDI, GUDID and Where a Ledger Fits",
+        file: "udi-gudid-ledger-device-records.webp",
+        alt: "How a unique device identifier splits between systems: the label carries the UDI in plain text and barcode form; the device identifier names the labeler and model and goes to the FDA GUDID, public through AccessGUDID; the production identifier holds lot, serial number, expiry and manufacture date, is not in the GUDID and stays in the manufacturer's records; a shared ledger keys release, shipment, receipt, return and correction events by a salted hash of device identifier and production identifier, each signed by the company that recorded it with a hash of the document",
+      },
+      {
+        heading: "Recall and Complaint Traceability",
+        file: "medical-device-recall-complaint-traceability.webp",
+        alt: "Medical device complaint and recall traceability in six steps: a complaint is received with the reported UDI and time as 21 CFR 820.35 requires; the team decides whether it is reportable under Part 803, within 30 calendar days or 5 work days; the system scopes back to component lots and forward to every finished lot that used them; shipment events locate the distributors and accounts that received affected lots or serials; the correction or removal starts and the Part 806 report lists identifiers and lots within 10 working days; and notices, returns and field corrections are recorded until the action closes. The ledger makes the facts available; people make the decisions",
+      },
+      {
+        heading: "Software, SBOM and Cybersecurity Records for Cyber Devices",
+        file: "cyber-device-sbom-release-records.webp",
+        alt: "Software records for a cyber device under FD&C Act section 524B: each signed release build is anchored with its version and date together with the hash of its software bill of materials; when a component vulnerability is published, the assessment is anchored with the date; a patch release links the old version to the new one with the reason; and field update status by lot or serial range shows how much of the installed base has the fix, without device-level data on the ledger. Code signing, update delivery and vulnerability monitoring remain the manufacturer's product security program",
+      },
+    ],
+  },
+  {
+    key: "blockchain-nonprofit-grant-management",
+    source: "blockchain-nonprofit-grant-management-seo/11-page-content.md",
+    h1: "Blockchain for Nonprofit Grant Management: Tranches, Restricted Funds and Audit Trails",
+    path: "/service/blockchain-nonprofit-grant-management",
+    navLabel: "Blockchain Grant Management",
+    kicker: "Industry Solutions",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Blockchain Grant Management for Nonprofits",
+      description:
+        "Blockchain grant management for foundations and nonprofits: tranche releases against evidence, restricted fund tracking, funder reports and an audit trail.",
+    },
+    imageDir: "blockchain-nonprofit-grant-management",
+    og: "og-blockchain-nonprofit-grant-management.webp",
+    hero: {
+      file: "blockchain-grant-management-shared-record.webp",
+      alt: "Blockchain grant management for foundations and nonprofits: one shared, tamper-evident grant record that the funder, the grantee and their auditors can all check, holding tranches approved by a program officer and released by a separate finance signer, restricted funds tracked from award to release, reports to each funder generated from the same record, and an audit trail of signed entries and corrections; documents stay in your own systems and only their hashes go on the ledger",
+    },
+    images: [
+      {
+        heading: "Tranches Released Against Evidence",
+        file: "grant-tranche-release-against-evidence.webp",
+        alt: "Grant tranches released against evidence in five steps: award, where the signed agreement's hash, the tranche schedule and the grantee's account go into the record; evidence, where the grantee submits a report, invoices or a milestone and only their hashes go on the ledger; approval by the program officer against that evidence hash; release by a separate finance signer, by bank payment or on-chain transfer; and return of unreleased funds to the grantor if the grant ends early. Federal funds are advanced no faster than they are needed, so each tranche is funded when approved",
+      },
+      {
+        heading: "Restricted Funds From Award to Release",
+        file: "restricted-grant-funds-award-to-release.webp",
+        alt: "Restricted grant funds from award to release in four states: promised and conditional, where a barrier such as a match, milestone or report must be met and the funder keeps a right of return, so it is not yet revenue; received and restricted, held as net assets with donor restrictions with the purpose or time limit recorded; spent on purpose, where each expense meeting the restriction is linked to the grant with its approver; and released, where the amount moves to net assets without donor restrictions with the date and the expenses that satisfied it. Expenses that would overspend a restriction are refused, and accountants decide how each agreement is classified",
+      },
+      {
+        heading: "Reporting to Funders and the Audit Trail",
+        file: "grant-reporting-audit-trail-one-record.webp",
+        alt: "One grant record, many reports: awards, tranches, expenses and restriction releases are recorded once and signed by whoever approved them; from that record come each funder's report, with every funder seeing only its own grants, the auditor's view including federal expenditure per fiscal year against the $1,000,000 Single Audit threshold, Form 990 Schedule I recipient and purpose lines, and private foundation expenditure responsibility reports; documents stay in your systems with only hashes on the ledger, no beneficiary data goes on-chain, and wrong entries are reversed by new signed entries with a reason",
+      },
+    ],
+  },
+  {
+    key: "blockchain-political-campaign-finance",
+    source: "blockchain-political-campaign-finance-seo/11-page-content.md",
+    h1: "Blockchain for Political Campaign Finance: Crypto Contributions, Limits and Reporting",
+    path: "/service/blockchain-political-campaign-finance",
+    navLabel: "Blockchain Campaign Finance",
+    kicker: "Industry Solutions",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Blockchain Campaign Finance Systems",
+      description:
+        "Blockchain campaign finance systems for US campaigns, PACs and vendors: crypto contributions, contributor checks, limits, aggregation and FEC reporting.",
+    },
+    imageDir: "blockchain-political-campaign-finance",
+    og: "og-blockchain-political-campaign-finance.webp",
+    hero: {
+      file: "blockchain-campaign-finance-contribution-controls.webp",
+      alt: "Blockchain campaign finance for US campaign committees, PACs and their vendors: every crypto contribution passes four controls before it counts — the contributor is identified before a one-time deposit address is issued, the contribution is valued in dollars at receipt, it is aggregated with the same person's card and check gifts against the limits and screened for prohibited sources, and it is reported like an in-kind contribution and sold before anything is spent; contributor data stays in the committee's systems and only record hashes go on a ledger",
+    },
+    images: [
+      {
+        heading: "Accepting Crypto Contributions Step by Step",
+        file: "crypto-campaign-contribution-six-steps.webp",
+        alt: "Accepting a crypto campaign contribution in six steps: identify the contributor first with name, mailing address, occupation, employer and attestations; issue a one-time deposit address linked to that person; value the contribution at market value when received, keeping the rate, its source, the time and the transaction hash; check it against the person's other contributions and the limits and screen for prohibited sources; hold it in the committee wallet, convert it through a processor or refund the excess in dollars, and sell before spending; and report it like an in-kind contribution with an offsetting memo, then report the sale as a separate receipt. Based on FEC Advisory Opinion 2014-02 and FEC guidance",
+      },
+      {
+        heading: "Contributor Identification and Aggregation",
+        file: "campaign-contributor-aggregation-thresholds.webp",
+        alt: "Contributor identification and aggregation: card, check, processor and crypto contributions from two wallets are matched to one contributor record by name, mailing address, occupation and employer, with close matches reviewed by a person; each counts in dollars at its value when received, toward the right election or calendar year; thresholds then act — over $50 name and address recorded, over $200 identification required and the contributor itemized, at the limit further money is held, and $1,000 or more in the last 20 days before an election triggers a 48-hour notice. For 2025–2026 an individual may give $3,500 per election to a candidate committee",
+      },
+      {
+        heading: "Reporting and the Audit Trail",
+        file: "campaign-finance-reporting-audit-trail.webp",
+        alt: "One contribution record feeds every report: each contribution with its value at receipt, rate source, transaction hash, checks run and who cleared each flag is recorded once; from it come FEC report entries (itemized receipts, the in-kind entry and memo for crypto not yet sold, sale proceeds, refunds and processor fees), state reports mapped to each state's forms, and the auditor's view; contributor data stays in the committee's compliance database, only hashes of signed record batches go on a ledger, wrong entries are reversed by new signed entries, and records are kept for 3 years after the related report is filed",
+      },
+    ],
+  },
+  {
+    key: "sustainable-play-to-earn-design",
+    source: "sustainable-play-to-earn-design-seo/11-page-content.md",
+    h1: "Sustainable Play-to-Earn Game Design: Reward Budgets, Sinks and Tokenomics That Last",
+    path: "/service/sustainable-play-to-earn-design",
+    navLabel: "Sustainable Play-to-Earn Design",
+    kicker: "GameFi",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Sustainable Play-to-Earn Game Design",
+      description:
+        "Sustainable play-to-earn game design: rewards paid from revenue, faucets and sinks, dual-token or no-token models, emission caps and stress tests.",
+    },
+    imageDir: "sustainable-play-to-earn-design",
+    og: "og-sustainable-play-to-earn-design.webp",
+    hero: {
+      file: "sustainable-play-to-earn-reward-budget-model.webp",
+      alt: "Sustainable play-to-earn game design for studios and publishers: rewards are paid from a budget funded by game revenue rather than new tokens; four design choices make it hold — a reward budget set as a share of net revenue, sinks players choose to use such as cosmetics, entry fees and seasonal crafting, an earned currency that is account-bound or non-tradeable with tradeable items as the optional top layer, and emission caps enforced by the contract per period and per account; the economy is modelled and stress-tested before any contract is written",
+    },
+    images: [
+      {
+        heading: "Faucets, Sinks and the Reward Budget",
+        file: "play-to-earn-faucets-sinks-reward-budget.webp",
+        alt: "Faucets, sinks and the reward budget: game revenue from item sales, season passes, marketplace fees and sponsorships flows in, and a fixed share of net revenue becomes the next period's reward budget; the budget is split by the behaviour the game wants and paid out as capped emission per period and per account through faucets such as match rewards, prizes and events; currency leaves through sinks players choose, such as cosmetics, entry fees, seasonal crafting and marketplace fees; the gap between currency created and spent is measured daily. Illustrative example: $100,000 net revenue with 20% set aside funds a $20,000 budget, $2 average across 10,000 players or $0.50 across 40,000, with nothing minted to make up the difference",
+      },
+      {
+        heading: "Choosing a Currency Model: No Token, Dual Token or Single Token",
+        file: "play-to-earn-currency-models-risk-ladder.webp",
+        alt: "Four play-to-earn currency models from lowest to highest risk: no token, a soft currency that stays in the game plus tradeable items, which fits most games; an account-bound earned currency that cannot be transferred and is sold only through the game with a fee, the approach Axie announced for bAXS in January 2026; a dual token with a reward or utility token plus a capped governance or premium token, as in SLP and AXS or GST and GMT, where the reward token still inflates unless emission is capped and funded; and a single tradeable token for rewards, purchases and governance, where every reward is sell pressure on the only token",
+      },
+      {
+        heading: "Stress-Testing the Economy Before Launch",
+        file: "play-to-earn-economy-stress-tests.webp",
+        alt: "Stress-testing a play-to-earn economy before launch: the economy model, with every parameter owned, sourced and dated, is run against seven scenarios — a sharp token or item price fall, new players halving, a large holder or guild exiting, bot farms and multi-accounting, a leaked signing key or contract bug, a season with no new content, and revenue missing the plan; the design is changed until the reward budget still pays, nothing depends on new buyers and no more than one period's budget can leave, and only then do the contracts enforce the agreed caps",
+      },
+    ],
+  },
+  {
+    key: "smart-contract-design-patterns",
+    source: "smart-contract-design-patterns-seo/11-page-content.md",
+    h1: "Smart Contract Design Patterns: Access Control, Reentrancy, Upgrades and Oracles",
+    path: "/service/smart-contract-design-patterns",
+    navLabel: "Smart Contract Design Patterns",
+    kicker: "Smart Contract Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Smart Contract Design Patterns for Solidity",
+      description:
+        "Smart contract design patterns for Solidity: access control, checks-effects-interactions, pull payments, proxies, clones, oracle guards and anti-patterns.",
+    },
+    imageDir: "smart-contract-design-patterns",
+    og: "og-smart-contract-design-patterns.webp",
+    hero: {
+      file: "smart-contract-design-patterns-overview.webp",
+      alt: "Smart contract design patterns for Solidity grouped by the question each answers: who may change the contract (Ownable2Step, roles, a timelocked admin), how it pays out safely (checks-effects-interactions, reentrancy guards, pull payments), how it is fixed or stopped (pause, UUPS, transparent and beacon proxies with ERC-7201 storage), how it reads prices (guarded oracle feeds, never a pool spot price) and how it deploys copies and handles tokens (ERC-1167 clones, ERC-4626 vaults, permit and Permit2); built with OpenZeppelin Contracts 5.x and independently audited before launch",
+    },
+    images: [
+      {
+        heading: "Checks-Effects-Interactions, Reentrancy Guards and Pull Payments",
+        file: "checks-effects-interactions-pull-payments.webp",
+        alt: "Checks-effects-interactions in a claim function: first check the amount owed and the caller's permissions, then update the contract's own state by zeroing the balance and reducing the total, and only last make the external token transfer; if the recipient's code calls back in, it finds a zero balance; a reentrancy guard blocks a second entry as the backup; with pull payments the contract records what each address is owed and each recipient claims it, so one reverting recipient only blocks itself instead of the whole payout",
+      },
+      {
+        heading: "Upgradeability: Proxies or Immutable Contracts",
+        file: "smart-contract-proxy-vs-immutable-options.webp",
+        alt: "Upgradeability options for smart contracts: immutable contracts that cannot change and are replaced by migration; UUPS proxies where the upgrade function lives in the implementation; transparent proxies where the upgrade function lives in the proxy and an OpenZeppelin 5.x ProxyAdmin; beacon proxies where many instances read one beacon and upgrade together; and ERC-2535 diamonds for systems past the contract size limit; every proxy locks its implementation with _disableInitializers, keeps state in ERC-7201 namespaced storage, and puts upgrades behind a timelock and multisig",
+      },
+      {
+        heading: "Oracle Patterns: Push Feeds, Staleness Checks and TWAPs",
+        file: "smart-contract-oracle-price-guards.webp",
+        alt: "Oracle guards before a contract uses a price: reject a pool's spot reserves as a price source because a flash loan can move them in one transaction, as in the Harvest Finance exploit of October 2020; read a push feed or signed report instead; check the L2 sequencer uptime feed on rollups; reject zero or negative answers; reject answers older than the feed's own heartbeat; and if any check fails, switch to a safe mode that pauses new borrowing but allows repayments",
+      },
+    ],
+  },
+  {
+    key: "nft-art-platform-development",
+    source: "nft-art-platform-development-seo/11-page-content.md",
+    h1: "NFT Art Platform Development for Artists, Galleries and Museums",
+    path: "/service/nft-art-platform-development",
+    navLabel: "NFT Art Platform Development",
+    kicker: "NFT Development",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "NFT Art Platform Development for Galleries",
+      description:
+        "NFT art platform development for artists, galleries and museums: curated drops, generative art, certificates for physical works and artist royalties.",
+    },
+    imageDir: "nft-art-platform-development",
+    og: "og-nft-art-platform-development.webp",
+    hero: {
+      file: "nft-art-platform-development-overview.webp",
+      alt: "NFT art platform development for artists, galleries and museums: six products — curated drops and editions, generative and on-chain art, auctions and fixed-price sales, certificates for physical works, consignment and splits, and collector accounts behind an email login — designed so the art, the records and the artist's control survive if the platform closes",
+    },
+    images: [
+      {
+        heading: "Royalties and Resale Rights: What a Platform Can Enforce",
+        file: "nft-art-royalty-enforcement-levels.webp",
+        alt: "Four levels of artist royalties on an NFT art platform: primary sale splits paid to artist, gallery and collaborators in the same transaction, always enforced; resale royalties on the platform's own marketplace, enforced by reading ERC-2981 at settlement; royalties on other marketplaces, only requested because ERC-2981 is voluntary and OpenSea made creator fees optional in 2023; and transfers restricted to approved marketplaces, enforced but limiting where collectors can sell; US law gives artists no general resale royalty right, so contracts and the platform's own marketplace are the only protection",
+      },
+      {
+        heading: "Keeping the Art When the Platform Closes",
+        file: "nft-art-storage-survives-platform-closure.webp",
+        alt: "Where NFT artworks are stored and how long they last: fully on-chain, where the image or generating script is in the contract, strongest permanence at the highest cost; Arweave, paid once up front and designed to store files permanently; IPFS, content-addressed but only available while someone pins it, so the artist, gallery and platform each pin copies; and the platform's own server, which lasts only as long as the company, for previews only; plus five rules: the artist or gallery holds the contract and keys, a hash of the master file is on-chain, metadata is frozen when final, collectors can withdraw to their own wallets, and a full export runs without the platform",
+      },
+      {
+        heading: "Certificates for Physical Works",
+        file: "nft-certificate-physical-artwork-record.webp",
+        alt: "How a blockchain certificate for a physical artwork works: the artist or gallery signs the record when the work leaves the studio; a tamper-evident tag or NFC chip is fixed to the work and a salted hash of its ID goes in the record; photographs, condition reports and invoices are stored off-chain and linked by hash; and each sale, consignment, loan or exhibition is added by the party who handled it, with flags for lost or stolen works; the token proves the record, not the object, and title passes under the sale contract, not by transferring the token",
+      },
+    ],
+  },
 ];
