@@ -101,8 +101,6 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Crypto Exchange Volume Calculator | Clickmasters",
   "/calculators/nft-launch-cost-calculator":
     "NFT Launch Cost Calculator | Clickmasters",
-  "/calculators/smart-contract-upgrade-patterns":
-    "Smart Contract Upgrade Patterns Guide | Clickmasters",
   "/case-studies/case-study-clinical-trial-blockchain":
     "Clinical Trial Ledger: Illustrative Case | Clickmasters",
   "/case-studies/case-study-defi-protocol-launch-arbitrum":
@@ -382,6 +380,20 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Blockchain Conferences 2026 and 2027 | Clickmasters",
   "/service/asset-tokenization-multi-tranche-architecture":
     "Multi-Tranche Tokenization and Waterfalls | Clickmasters",
+  "/service/blockchain-development-sports":
+    "Blockchain for Sports: Fan Tokens, Ticketing | Clickmasters",
+  "/service/crypto-tax-reporting-integration":
+    "Crypto Tax Reporting Integration for 1099-DA | Clickmasters",
+  "/service/blockchain-disaster-recovery-planning":
+    "Blockchain Disaster Recovery Planning | Clickmasters",
+  "/service/blockchain-medical-device-manufacturer":
+    "Blockchain for Medical Device Manufacturers | Clickmasters",
+  "/service/blockchain-nonprofit-grant-management":
+    "Blockchain Grant Management for Nonprofits | Clickmasters",
+  "/service/blockchain-nonprofit-donor-engagement":
+    "Blockchain for Nonprofit Donor Engagement | Clickmasters",
+  "/service/blockchain-political-campaign-finance":
+    "Blockchain Campaign Finance Systems | Clickmasters",
   "/service/blockchain-consulting":
     "Blockchain Consulting Services | Clickmasters",
   "/service/blockchain-engineering":
@@ -481,7 +493,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/service/blockchain-development-company-winston-salem":
     "Blockchain Development in Winston-Salem | Clickmasters",
   "/service/blockchain-development-publishing-ebooks":
-    "Blockchain for Publishing and eBooks | Clickmasters",
+    "Blockchain Book Publishing: eBooks, Royalties | Clickmasters",
   "/service/blockchain-development-pharmaceutical":
     "Pharmaceutical Blockchain for DSCSA & GMP | Clickmasters",
   "/service/blockchain-development-food-safety":
@@ -496,6 +508,10 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Blockchain for Private Equity & VC | Clickmasters",
   "/service/blockchain-regenerative-agriculture":
     "Blockchain for Regenerative Agriculture | Clickmasters",
+  "/service/blockchain-p2p-lending-platform":
+    "Blockchain P2P Lending Platform Development | Clickmasters",
+  "/service/blockchain-reit-tokenization":
+    "REIT Tokenization: Tokenized REIT Shares | Clickmasters",
   "/service/crypto-exchange-customer-support":
     "Crypto Exchange Customer Support Systems | Clickmasters",
   "/service/defi-development-company":
@@ -512,12 +528,22 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/service/defi-impermanent-loss-deep-dive":
     "Impermanent Loss: Math and Mitigation | Clickmasters",
   "/service/employee-stock-option-tokenization-esop":
-    "ESOP Tokenization Smart Contracts | Clickmasters",
+    "ESOP Tokenization: On-Chain Options, Vesting | Clickmasters",
   "/service/enterprise-blockchain-governance":
     "Blockchain Consortium Governance | Clickmasters",
   "/service/nft-development-company": "NFT Development Company | Clickmasters",
   "/service/sustainable-play-to-earn-design":
     "Sustainable Play-to-Earn Game Design | Clickmasters",
+  "/service/smart-contract-design-patterns":
+    "Smart Contract Design Patterns for Solidity | Clickmasters",
+  "/service/smart-contract-upgrade-patterns":
+    "Smart Contract Upgrade Patterns and Proxies | Clickmasters",
+  "/service/nft-art-platform-development":
+    "NFT Art Platform Development for Galleries | Clickmasters",
+  "/service/nft-game-asset-royalties":
+    "NFT Royalties for Game Assets and Creators | Clickmasters",
+  "/service/defi-stablecoin-mechanisms":
+    "Stablecoin Mechanisms: Peg Design and Risks | Clickmasters",
   "/service/web3-development-company":
     "Web3 Development Company | Clickmasters",
   "/service/web3-mobile-app-development":

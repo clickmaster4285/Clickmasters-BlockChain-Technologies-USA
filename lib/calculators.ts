@@ -160,7 +160,6 @@ const resourceTypeMap: Record<string, CalculatorResourceType> = {
   "nft-rarity-calculator": "calculator",
   "smart-contract-audit-preparation": "checklist",
   "crypto-exchange-volume-calculator": "calculator",
-  "smart-contract-upgrade-patterns": "guide",
   "ethereum-gas-calculator": "calculator",
   "supply-chain-blockchain-roi-calculator": "calculator",
   "token-economics-simulator": "simulator",

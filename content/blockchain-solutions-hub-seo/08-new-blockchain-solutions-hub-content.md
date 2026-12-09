@@ -108,7 +108,7 @@ Decentralized applications pair on-chain components with ordinary web and mobile
 - **Fits when:** ownership of digital items, portability or open participation is part of what users value.
 - **Consider alternatives when:** items only exist inside one publisher's product. A server database is cheaper, faster and easier to moderate.
 
-[Web3 development](https://clickmastersblockchaintechnologies.com/service/web3-development-company) · [NFT development](https://clickmastersblockchaintechnologies.com/service/nft-development-company) · [GameFi development](https://clickmastersblockchaintechnologies.com/service/gamefi-development-company) · [Gaming economy design](https://clickmastersblockchaintechnologies.com/service/blockchain-gaming-economy-design) · [Web3 mobile apps](https://clickmastersblockchaintechnologies.com/service/web3-mobile-app-development)
+[Web3 development](https://clickmastersblockchaintechnologies.com/service/web3-development-company) · [NFT development](https://clickmastersblockchaintechnologies.com/service/nft-development-company) · [GameFi development](https://clickmastersblockchaintechnologies.com/service/gamefi-development-company) · [Play-to-earn game design](https://clickmastersblockchaintechnologies.com/service/sustainable-play-to-earn-design) · [Web3 mobile apps](https://clickmastersblockchaintechnologies.com/service/web3-mobile-app-development)
 
 ### Test, secure and launch with confidence
 *Security, testing and launch readiness*

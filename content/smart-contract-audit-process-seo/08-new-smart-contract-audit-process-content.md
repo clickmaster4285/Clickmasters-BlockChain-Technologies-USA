@@ -429,7 +429,7 @@ The Bybit incident is the clearest recent example of why signing procedures belo
 ## 16. After deployment: keeping security current
 
 - **Monitor continuously.** On-chain monitoring detects attacks in progress and configuration changes. If you used OpenZeppelin Defender, note that its hosted service was sunset in 2026, with open-source Monitor and Relayer tools named as successors. See [how to set up blockchain monitoring and alerting](https://clickmastersblockchaintechnologies.com/howto/how-to-set-up-blockchain-monitoring).
-- **Review every upgrade.** Treat each upgrade as new code. Review the diff, validate storage-layout compatibility, test against forked state and execute through the timelock. The [upgrade patterns decision guide](https://clickmastersblockchaintechnologies.com/calculators/smart-contract-upgrade-patterns) covers the trade-offs between proxy approaches.
+- **Review every upgrade.** Treat each upgrade as new code. Review the diff, validate storage-layout compatibility, test against forked state and execute through the timelock. The [upgrade patterns decision guide](https://clickmastersblockchaintechnologies.com/service/smart-contract-upgrade-patterns) covers the trade-offs between proxy approaches.
 - **Keep the bounty live and in scope** as contracts change.
 - **Rehearse incident response** and update contacts.
 - **Re-assess when the environment changes.** New integrations, new chains, oracle changes, or a large increase in value locked can turn an acceptable assumption into an unacceptable one.

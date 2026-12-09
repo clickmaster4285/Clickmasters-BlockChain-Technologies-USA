@@ -1,0 +1,46 @@
+{
+  "key": "smart-contract-design-patterns",
+  "source": "smart-contract-design-patterns-seo/11-page-content.md",
+  "h1": "Smart Contract Design Patterns: Access Control, Reentrancy, Upgrades and Oracles",
+  "path": "/service/smart-contract-design-patterns",
+  "navLabel": "Smart Contract Design Patterns",
+  "kicker": "Smart Contract Development",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Smart Contract Design Patterns for Solidity",
+    "description": "Smart contract design patterns for Solidity: access control, checks-effects-interactions, pull payments, proxies, clones, oracle guards and anti-patterns."
+  },
+  "seoTitleWithSuffix": "Smart Contract Design Patterns for Solidity | Clickmasters",
+  "imageDir": "smart-contract-design-patterns",
+  "og": "og-smart-contract-design-patterns.webp",
+  "hero": {
+    "file": "smart-contract-design-patterns-overview.webp",
+    "alt": "Smart contract design patterns for Solidity grouped by the question each answers: who may change the contract (Ownable2Step, roles, a timelocked admin), how it pays out safely (checks-effects-interactions, reentrancy guards, pull payments), how it is fixed or stopped (pause, UUPS, transparent and beacon proxies with ERC-7201 storage), how it reads prices (guarded oracle feeds, never a pool spot price) and how it deploys copies and handles tokens (ERC-1167 clones, ERC-4626 vaults, permit and Permit2); built with OpenZeppelin Contracts 5.x and independently audited before launch"
+  },
+  "images": [
+    {
+      "heading": "Checks-Effects-Interactions, Reentrancy Guards and Pull Payments",
+      "file": "checks-effects-interactions-pull-payments.webp",
+      "alt": "Checks-effects-interactions in a claim function: first check the amount owed and the caller's permissions, then update the contract's own state by zeroing the balance and reducing the total, and only last make the external token transfer; if the recipient's code calls back in, it finds a zero balance; a reentrancy guard blocks a second entry as the backup; with pull payments the contract records what each address is owed and each recipient claims it, so one reverting recipient only blocks itself instead of the whole payout"
+    },
+    {
+      "heading": "Upgradeability: Proxies or Immutable Contracts",
+      "file": "smart-contract-proxy-vs-immutable-options.webp",
+      "alt": "Upgradeability options for smart contracts: immutable contracts that cannot change and are replaced by migration; UUPS proxies where the upgrade function lives in the implementation; transparent proxies where the upgrade function lives in the proxy and an OpenZeppelin 5.x ProxyAdmin; beacon proxies where many instances read one beacon and upgrade together; and ERC-2535 diamonds for systems past the contract size limit; every proxy locks its implementation with _disableInitializers, keeps state in ERC-7201 namespaced storage, and puts upgrades behind a timelock and multisig"
+    },
+    {
+      "heading": "Oracle Patterns: Push Feeds, Staleness Checks and TWAPs",
+      "file": "smart-contract-oracle-price-guards.webp",
+      "alt": "Oracle guards before a contract uses a price: reject a pool's spot reserves as a price source because a flash loan can move them in one transaction, as in the Harvest Finance exploit of October 2020; read a push feed or signed report instead; check the L2 sequencer uptime feed on rollups; reject zero or negative answers; reject answers older than the feed's own heartbeat; and if any check fails, switch to a safe mode that pauses new borrowing but allows repayments"
+    }
+  ]
+}

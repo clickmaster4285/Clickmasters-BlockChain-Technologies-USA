@@ -1,0 +1,46 @@
+{
+  "key": "blockchain-nonprofit-grant-management",
+  "source": "blockchain-nonprofit-grant-management-seo/11-page-content.md",
+  "h1": "Blockchain for Nonprofit Grant Management: Tranches, Restricted Funds and Audit Trails",
+  "path": "/service/blockchain-nonprofit-grant-management",
+  "navLabel": "Blockchain Grant Management",
+  "kicker": "Industry Solutions",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Blockchain Grant Management for Nonprofits",
+    "description": "Blockchain grant management for foundations and nonprofits: tranche releases against evidence, restricted fund tracking, funder reports and an audit trail."
+  },
+  "seoTitleWithSuffix": "Blockchain Grant Management for Nonprofits | Clickmasters",
+  "imageDir": "blockchain-nonprofit-grant-management",
+  "og": "og-blockchain-nonprofit-grant-management.webp",
+  "hero": {
+    "file": "blockchain-grant-management-shared-record.webp",
+    "alt": "Blockchain grant management for foundations and nonprofits: one shared, tamper-evident grant record that the funder, the grantee and their auditors can all check, holding tranches approved by a program officer and released by a separate finance signer, restricted funds tracked from award to release, reports to each funder generated from the same record, and an audit trail of signed entries and corrections; documents stay in your own systems and only their hashes go on the ledger"
+  },
+  "images": [
+    {
+      "heading": "Tranches Released Against Evidence",
+      "file": "grant-tranche-release-against-evidence.webp",
+      "alt": "Grant tranches released against evidence in five steps: award, where the signed agreement's hash, the tranche schedule and the grantee's account go into the record; evidence, where the grantee submits a report, invoices or a milestone and only their hashes go on the ledger; approval by the program officer against that evidence hash; release by a separate finance signer, by bank payment or on-chain transfer; and return of unreleased funds to the grantor if the grant ends early. Federal funds are advanced no faster than they are needed, so each tranche is funded when approved"
+    },
+    {
+      "heading": "Restricted Funds From Award to Release",
+      "file": "restricted-grant-funds-award-to-release.webp",
+      "alt": "Restricted grant funds from award to release in four states: promised and conditional, where a barrier such as a match, milestone or report must be met and the funder keeps a right of return, so it is not yet revenue; received and restricted, held as net assets with donor restrictions with the purpose or time limit recorded; spent on purpose, where each expense meeting the restriction is linked to the grant with its approver; and released, where the amount moves to net assets without donor restrictions with the date and the expenses that satisfied it. Expenses that would overspend a restriction are refused, and accountants decide how each agreement is classified"
+    },
+    {
+      "heading": "Reporting to Funders and the Audit Trail",
+      "file": "grant-reporting-audit-trail-one-record.webp",
+      "alt": "One grant record, many reports: awards, tranches, expenses and restriction releases are recorded once and signed by whoever approved them; from that record come each funder's report, with every funder seeing only its own grants, the auditor's view including federal expenditure per fiscal year against the $1,000,000 Single Audit threshold, Form 990 Schedule I recipient and purpose lines, and private foundation expenditure responsibility reports; documents stay in your systems with only hashes on the ledger, no beneficiary data goes on-chain, and wrong entries are reversed by new signed entries with a reason"
+    }
+  ]
+}

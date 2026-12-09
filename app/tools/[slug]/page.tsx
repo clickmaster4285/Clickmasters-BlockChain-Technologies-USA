@@ -111,7 +111,7 @@ export default async function SingleToolPage({
       <Navbar />
       <JsonLd data={faqPageSchema(item?.faqs || item?.faq)} />
 
-      <main className="relative overflow-hidden bg-gradient-to-b from-bg-base via-surface/40 to-bg-base pb-24 pt-32">
+      <main className="relative overflow-clip bg-gradient-to-b from-bg-base via-surface/40 to-bg-base pb-24 pt-32">
         {/* Background decoration */}
         <div className="pointer-events-none absolute left-[-14rem] top-[-10rem] h-[32rem] w-[32rem] rounded-full bg-amber-base/10 blur-3xl" />
 

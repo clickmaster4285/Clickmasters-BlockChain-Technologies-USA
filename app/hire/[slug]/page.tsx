@@ -280,7 +280,7 @@ export default async function HireDetailPage({ params }: HireDetailPageProps) {
 
       <Navbar />
 
-      <main className="relative overflow-hidden bg-gradient-to-b from-bg-base via-surface/30 to-bg-base pb-24 pt-32">
+      <main className="relative overflow-clip bg-gradient-to-b from-bg-base via-surface/30 to-bg-base pb-24 pt-32">
         <div className="pointer-events-none absolute left-[-14rem] top-[-10rem] h-[34rem] w-[34rem] rounded-full bg-amber-base/10 blur-3xl" />
         <div className="pointer-events-none absolute right-[-14rem] top-[32rem] h-[30rem] w-[30rem] rounded-full bg-amber-base/10 blur-3xl" />
 

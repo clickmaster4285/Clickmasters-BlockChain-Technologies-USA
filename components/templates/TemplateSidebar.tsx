@@ -32,7 +32,7 @@ export default function TemplateSidebar({
   const tags = item?.tags || item?.credibility || item?.keywords || [];
 
   return (
-    <aside className="space-y-6">
+    <aside className="h-full space-y-6">
       <div className="space-y-6 lg:sticky lg:top-28">
         {/* Custom template CTA */}
         <div className="group relative overflow-hidden rounded-3xl border border-amber-base/20 bg-gradient-to-br from-amber-base/10 via-bg-base to-bg-surface p-6">

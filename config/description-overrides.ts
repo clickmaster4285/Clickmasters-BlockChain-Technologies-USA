@@ -333,6 +333,42 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Crypto exchange KYC built into onboarding: ID and liveness checks, deepfake defenses, KYB beneficial owners and risk tiers your compliance team sets.",
   "/service/asset-tokenization-multi-tranche-architecture":
     "Multi-tranche tokenization built as contracts: senior and junior tranche tokens, waterfalls, arrears, bottom-up losses, OC/IC triggers and pull payouts.",
+  "/service/blockchain-development-sports":
+    "Blockchain for sports teams and leagues: fan tokens, digital tickets, collectibles and memorabilia records, built around 2026 SEC, FTC and ticketing rules.",
+  "/service/crypto-tax-reporting-integration":
+    "Crypto tax reporting integration for US brokers, exchanges and DeFi apps: Form 1099-DA files, wallet-by-wallet cost basis, lot tracking and reconciliation.",
+  "/service/blockchain-disaster-recovery-planning":
+    "Blockchain disaster recovery planning: recovery targets for nodes and data, signer and key recovery, pause runbooks, RPC failover and tested drills.",
+  "/service/blockchain-medical-device-manufacturer":
+    "Blockchain for medical device manufacturers: UDI and lot records shared with partners, recall and complaint tracing, supplier provenance and SBOM records.",
+  "/service/blockchain-nonprofit-grant-management":
+    "Blockchain grant management for foundations and nonprofits: tranche releases against evidence, restricted fund tracking, funder reports and an audit trail.",
+  "/service/blockchain-nonprofit-donor-engagement":
+    "Blockchain for nonprofit donor engagement: crypto donations with correct IRS paperwork, impact updates donors can check, giving badges and donor privacy.",
+  "/service/blockchain-regenerative-agriculture":
+    "Blockchain for regenerative agriculture: practice verification, soil carbon MRV evidence and credit records, built on Verra, ICVCM, FTC and USDA rules.",
+  "/service/blockchain-p2p-lending-platform":
+    "P2P lending platform development for US marketplace lenders: borrower-lender matching, loan notes, servicing and collections on a shared loan record.",
+  "/service/blockchain-reit-tokenization":
+    "REIT tokenization for private and non-traded REITs: share tokens with transfer agent records, 5/50 and 100-holder checks, NAV, distributions, redemptions.",
+  "/service/blockchain-political-campaign-finance":
+    "Blockchain campaign finance systems for US campaigns, PACs and vendors: crypto contributions, contributor checks, limits, aggregation and FEC reporting.",
+  "/service/sustainable-play-to-earn-design":
+    "Sustainable play-to-earn game design: rewards paid from revenue, faucets and sinks, dual-token or no-token models, emission caps and stress tests.",
+  "/service/smart-contract-design-patterns":
+    "Smart contract design patterns for Solidity: access control, checks-effects-interactions, pull payments, proxies, clones, oracle guards and anti-patterns.",
+  "/service/smart-contract-upgrade-patterns":
+    "Smart contract upgrade patterns compared: UUPS, transparent, beacon and diamond proxies, immutable contracts, ERC-7201 storage and timelocked upgrades.",
+  "/service/nft-art-platform-development":
+    "NFT art platform development for artists, galleries and museums: curated drops, generative art, certificates for physical works and artist royalties.",
+  "/service/nft-game-asset-royalties":
+    "NFT royalties for game assets: ERC-2981 item royalties, in-game markets that enforce them, UGC creator shares, and what outside marketplaces pay in 2026.",
+  "/service/defi-stablecoin-mechanisms":
+    "Stablecoin mechanisms for builders: reserve-backed, CDP, delta-neutral and algorithmic designs, how each holds its peg, how each has failed, and US rules.",
+  "/service/employee-stock-option-tokenization-esop":
+    "ESOP tokenization for US companies: on-chain stock ledgers, option and RSU records, vesting and token grants, built around Rule 701, 409A and 83(b).",
+  "/service/blockchain-development-publishing-ebooks":
+    "Blockchain book publishing for publishers, authors and ebook stores: tokenized ebook licences, licensed resale, royalty splits and rights records.",
 
   /* Smart contract audit cluster (distinct intents) ------------------- */
   "/tools/smart-contract-security-checklist":

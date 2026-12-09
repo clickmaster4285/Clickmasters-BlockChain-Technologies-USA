@@ -1,0 +1,46 @@
+{
+  "key": "blockchain-reit-tokenization",
+  "source": "blockchain-reit-tokenization-seo/11-page-content.md",
+  "h1": "REIT Tokenization: Tokenized Shares for Private and Non-Traded REITs",
+  "path": "/service/blockchain-reit-tokenization",
+  "navLabel": "REIT Tokenization",
+  "kicker": "Asset Tokenization",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "REIT Tokenization: Tokenized REIT Shares",
+    "description": "REIT tokenization for private and non-traded REITs: share tokens with transfer agent records, 5/50 and 100-holder checks, NAV, distributions, redemptions."
+  },
+  "seoTitleWithSuffix": "REIT Tokenization: Tokenized REIT Shares | Clickmasters",
+  "imageDir": "blockchain-reit-tokenization",
+  "og": "og-blockchain-reit-tokenization.webp",
+  "hero": {
+    "file": "reit-tokenization-share-token-register.webp",
+    "alt": "REIT tokenization: shares of a private, Regulation A or non-traded REIT issued as tokens, with four parts around the share token: the transfer agent's investor register that maps wallets to investors and stays the controlling record; ownership rules that enforce the charter's ownership limit per investor and track the 100-holder count; NAV and distribution records with record-date snapshots; and a capped redemption queue the board controls; the token changes how shares are recorded, not the REIT's tax or securities position"
+  },
+  "images": [
+    {
+      "heading": "Ownership Limits and the 100-Holder Test in the Token",
+      "file": "reit-ownership-limit-100-holder-checks.webp",
+      "alt": "How a REIT share token enforces the ownership tests: the 5/50 test, where five or fewer individuals may not own more than 50% by value in the last half of the year, is protected by the charter's ownership limit, typically 9.8%, counted per investor across all wallets and checked on every issue and transfer, with board waivers recorded per investor and family or entity attribution reviewed off-chain by the transfer agent and counsel; the 100-holder test, 100 or more holders for 335 days of the year across all classes, is tracked daily with alerts and history, often met with a preferred class held by more than 100 investors; neither test applies in the first REIT year"
+    },
+    {
+      "heading": "Transfer Agent Records and the On-Chain Register",
+      "file": "reit-transfer-agent-register-reconciliation.webp",
+      "alt": "Tokenized REIT register flow in five steps: the transfer agent registers each investor and links their wallets; shares are issued, transferred and cancelled on-chain under the token's rules; an indexer reads every on-chain event; a daily reconciliation compares chain balances with the transfer agent's register and stops dealing on any difference until the agent clears it; and record-date snapshots feed distributions, votes, the 100-holder history and the year-end actual-owner demand letters; under the issuer-integrated model the on-chain transfer is the transfer of the security, otherwise the off-chain register stays official"
+    },
+    {
+      "heading": "NAV, Distributions and Redemptions",
+      "file": "reit-nav-distribution-redemption-cycles.webp",
+      "alt": "Three cycles in a tokenized REIT and who decides each: NAV per share is set by the valuation advisor and fund administrator and recorded with its date, method and approval, and stale NAV blocks pricing; distributions are declared by the board per share and class with a record date, paid from a record-date snapshot at the same rate for every share in a class, with reinvestment where offered and declaration, record and payment dates stored apart; redemptions follow the board's capped repurchase program: requests lock shares, the window closes against monthly and quarterly caps, oversubscribed requests are prorated, filled shares are priced at NAV, cancelled and paid, and the board can suspend the program; on-demand redemption is avoided because it can make shares redeemable securities"
+    }
+  ]
+}

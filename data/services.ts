@@ -7763,50 +7763,6 @@ const rawServices: RawService[] = [
   },
   {
     title:
-      "Blockchain Gaming Economy Design — From Player Acquisition to Long-Term Retention",
-    slug: "blockchain-gaming-economy-design",
-    url: "/blockchain-gaming-economy-design/",
-    schema: ["Article", "FAQPage", "BreadcrumbList"],
-    internalLinks: [
-      "/gamefi-development-company/",
-      "/gamefi-tokenomics-design/",
-      "/gamefi-play-to-earn-economics/",
-    ],
-    sections: [
-      {
-        type: "text",
-        heading: "The Acquisition Funnel",
-        content:
-          "Most Web3 games acquire players via token incentives and lose them when prices fall. The games that retain players long-term are fun first, with token economics as a reward layer. Here is the full acquisition-to-retention framework.\n\n**Stage 1 — Organic discovery (game quality):**\nPlayers find the game because it looks fun, friends recommended it, or media covered it. The Web3 element is secondary. Games that market 'play to earn' first and 'this is fun' second have high initial acquisition and low retention.\n\n**Stage 2 — Free onboarding:**\nThe single biggest barrier in Web3 games is the 'buy an NFT to start' requirement (Axie Infinity required $300–$1,000 in NFTs at peak). Free-to-start with optional NFT enhancement is the retention-compatible onboarding model.\n\n**Stage 3 — Early game loop (free tier):**\nPlayer experiences the core gameplay loop — combat, strategy, progression — without requiring tokens or NFTs. Tokens are a reward for achievement, not a requirement for participation.\n\n**Stage 4 — Token introduction (mid-game):**\nAfter the player is engaged and invested, introduce tokens as earned rewards for competitive achievements. The player already values the game; tokens add financial value to something they enjoy.\n\n**Stage 5 — NFT introduction (late game):**\nNFT items unlock as achievements or purchasable upgrades. The player who already loves the game converts to an NFT holder because they want the gameplay benefit — not primarily as an investment.",
-      },
-      {
-        type: "text",
-        heading: "Retention Mechanics",
-        content:
-          "**Daily active engagement (non-financial motivation):**\nPlayers who play primarily for financial return churn the moment earnings fall below their opportunity cost. Players who play because the game is fun continue through bear markets. Build for intrinsic motivation; let token rewards be a bonus.\n\n**Competitive ladder:**\nRanked competitive play where the competitive ranking is the primary status signal. Tournament prizes are secondary to the prestige of ranking. Top players stay because they are top players, not because they earn $X per day.\n\n**Social and guild mechanics:**\nGuild membership and social relationships create switching costs. A player who leaves the game loses their guild relationships — a switching cost beyond financial loss.\n\n**Seasonal content:**\nNew challenges, items, and narrative every 3 months keep engaged players returning and give lapsed players a reason to return.\n\n**Achievement permanence:**\nOn-chain achievement records that persist even if the game shuts down give players something real to own. A player's on-chain tournament win record is permanent — unlike in-game achievements that disappear with the game.",
-      },
-      {
-        type: "text",
-        heading: "Player Economic Segmentation",
-        content:
-          "**Casual players (60–70% of player base):**\nPlay for fun. Earn small amounts of tokens. Rarely buy NFTs. High volume, low ARPU. Provide the ecosystem activity that makes competitive play meaningful.\n\n**Competitive players (20–30%):**\nPlay intensively. Earn significant tokens through tournament wins and ranked play. May buy NFTs for competitive advantage. Medium volume, medium-high ARPU.\n\n**Investors (5–10%):**\nHold NFTs primarily as investments. May or may not play actively. High ARPU. Most sensitive to token price.\n\n**Guild managers (5%):**\nOwn multiple NFTs and loan them to scholars. Run game as a business. Very high ARPU. Most knowledgeable about token economics.\n\nThe healthy game economy serves casual players without subsidizing them at investor expense, and rewards competitive players with achievable financial upside.",
-      },
-    ],
-    faqs: [
-      {
-        question:
-          "Should we launch on a permissive regulatory jurisdiction to avoid US player restrictions?",
-        answer:
-          "US players are the largest market by ARPU. Excluding them voluntarily is a significant revenue sacrifice. Most US-accessible blockchain games are structured to: allow free gameplay with no token component (available to everyone), token earning only in jurisdictions where legal, NFT sales to verified non-securities purchasers. Consult legal counsel before structuring player token earning mechanics for US markets.",
-      },
-    ],
-    cta: {
-      text: "Book a Free Strategy Call →",
-      type: "primary",
-    },
-  },
-  {
-    title:
       "Private Credit Tokenization — Blockchain Infrastructure for Yield-Bearing Debt Tokens",
     slug: "private-credit-tokenization",
     url: "/private-credit-tokenization/",

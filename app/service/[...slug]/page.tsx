@@ -414,7 +414,7 @@ export default async function ServicePage({
           faqPageSchema(withSupplementFaqs(service.faq, `/service/${slug}`)),
         ]}
       />
-      <main className="pt-32 pb-24 bg-gradient-to-b from-surface/30 to-bg-base relative overflow-hidden">
+      <main className="pt-32 pb-24 bg-gradient-to-b from-surface/30 to-bg-base relative overflow-clip">
         {/* Decorative SVG waves */}
         <svg
           className="pointer-events-none absolute -left-20 -top-10 opacity-70 animate-wave"

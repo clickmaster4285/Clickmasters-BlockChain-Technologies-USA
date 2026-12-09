@@ -1,62 +1,51 @@
-# /service/defi-stablecoin-mechanisms: Survivor Package (lightweight)
+# Stablecoin Mechanisms (service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/defi-stablecoin-mechanisms (legacy `slug: "defi-stablecoin-mechanisms"`, `data/services.ts` 3622–3666 on 8 Dec 2026; single entry)
-**Prepared:** 8 December 2026
-**Status:** decision documented. **Lightweight package** (01 + 05 + README only). Nothing registered, no content written; no file outside this folder edited. Files 02–11 are a separate job.
+**Page:** https://clickmastersblockchaintechnologies.com/service/defi-stablecoin-mechanisms (URL unchanged; `/service/defi-stablecoin-mechanics` already 301s here)
+**Prepared:** 9 December 2026 (supersedes the lightweight decision package of 8 December 2026)
+**Status:** cannibalization decision (distinct; the surviving stablecoin page), then the full package. Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (16 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (786/0/0), `check-titles` and `tsc` pass. **Render-checked** on a temporary local dev server (port 3110, stopped afterwards). Not committed or deployed.
 
 ## Files
 
 | File | What's in it |
 |---|---|
-| `01-page-audit.md` | What the legacy page renders, each claim with its problem, twin comparison, topic coverage elsewhere |
-| `05-cannibalization-audit.md` | Decision and evidence, related pages, inbound links, proposed keyword ownership, what the full package should target |
+| `01-page-audit.md` | Legacy state and errors (BUIDL→USDC claim, USDe as RWA, pre-Sky naming, unsourced "$40B in 72 hours" and "66% LTV", dead `/stablecoin-development/`) |
+| `02-competitor-research.md` | 3 queries; Fed/academic explainers, infrastructure explainers, agency pages (typical ≈ 45); gaps |
+| `03-keyword-research.md` | Primary "stablecoin mechanisms"; "stablecoin development" secondary pending owner; must-not-target list |
+| `04-audience-and-search-intent.md` | Segments (protocol founders, DeFi integrators, fintech/bank teams, would-be issuers, rescues) |
+| `05-cannibalization-audit.md` | **Decision: distinct, keep**; twin check vs every registered DeFi/stablecoin page; who owns "stablecoin development" and the owner question |
+| `06-fact-check-and-evidence.md` | GENIUS Act text read (Sec. 2–20), OCC final rule, Circle, Sky, Liquity, Curve, Ethena docs, SEC Terraform release, dated events; legacy claims removed |
+| `07-content-strategy.md` | Positioning, split from related pages, outline |
+| **`08-recommended-page-draft.md`** | **Metadata, owner-confirm items, plus a body identical to file 11** |
+| `09-on-page-seo-and-internal-links.md` | Metadata, heading tree, 12 internal destinations, inbound suggestions, schema |
+| `10-images.md` | Images and alt text (generated) |
+| `10-quality-review.md` | Verification incl. render check, **SEO score 27 → 90** (typical competitor ~45), owner confirmations, problems on other pages |
+| `11-page-content.md` | Build source |
+| `registration.json` | `PAGES` entry |
 
-## Decision
+Images: `scripts/content-images/pages/defi-stablecoin-mechanisms.mjs` → `public/images/defi-stablecoin-mechanisms/` (`node scripts/content-images/generate.mjs defi-stablecoin-mechanisms`).
 
-**Distinct. Keep this URL as the site's one stablecoin-mechanisms page and rebuild it with a full package. Its twin `/service/defi-stablecoin-mechanics` 301s here.**
+## Metadata
 
-- The two `/service/` stablecoin pages duplicate each other; this one survives because it has all three inbound links (DeFi development, Web3 & Digital Assets pillar, `/solution`) and the slug those anchors use. The twin has none.
-- The DeFi development page covers stablecoins in one paragraph and explicitly links here for depth; no `/comparison/` or `/listicles/` page covers how stablecoin pegs work (the comparisons are CBDC vs stablecoin; no stablecoin listicle exists).
-- Redirecting both to `/service/defi-development-company` was rejected (file 05 §1.4).
-- Current copy has factual errors (USDe filed as RWA-backed, "BUIDL backs USDC", MakerDAO naming pre-Sky) and no sources, so it needs a full rewrite, not a patch.
+- **SEO title (58):** Stablecoin Mechanisms: Peg Design and Risks | Clickmasters (was "DeFi Stablecoin Mechanisms — Algorithmic, Overcollateralized, and RWA-Backed", 76 chars)
+- **Meta description (154):** Stablecoin mechanisms for builders: reserve-backed, CDP, delta-neutral and algorithmic designs, how each holds its peg, how each has failed, and US rules.
+- **H1:** Stablecoin Mechanisms: How Each Design Holds Its Peg, and How We Build One
 
-## Redirect spec
+## Key decisions
 
-None for this URL. The twin's redirect points here:
+1. **Keep, not redirect** (file 05): the only deep page on peg mechanics; the DeFi page, Web3 pillar and `/solution` all link here; the twin already 301s here.
+2. **"Stablecoin development":** no page owns it (the HR package points to a page that does not exist; fintech marks issuance out of scope). Taken here as a **secondary** keyword; promoting it to primary is an owner decision.
+3. **Five designs, each tied to a dated failure** (Black Thursday 2020, UST 2022, USDC/SVB 2023, Liquity V2 2025, USDe October 2025).
+4. **US rules as design inputs:** GENIUS Act read from the enrolled text; OCC final rule (21 Oct 2026, effective 18 Jan 2027); other agencies' rules still proposals as of 9 Dec 2026. Not legal advice; never "compliant".
+5. **Compiled mint-check sketch** (solc 0.8.28, OpenZeppelin 5.4.0), labelled illustrative, not tested or audited.
+6. **No invented proof:** no clients or relationships; cost copied from `/cost/defi-development-cost` and labelled a starting point.
 
-```json
-"/service/defi-stablecoin-mechanics": "/service/defi-stablecoin-mechanisms"
-```
+## Owner to confirm
 
-If this URL is ever retired later, repoint that entry at the same time (no chains).
+"Stablecoin development" ownership; services as described; no-algorithmic position; no relationships with named protocols; cost starting point; legal review of the rules table.
 
-## How many `services.ts` entries?
+## Problems found elsewhere
 
-One. `grep -c 'slug: "defi-stablecoin-mechanisms"' data/services.ts` → 1 (line 3625). The twin is a different slug (`defi-stablecoin-mechanics`, 8898–8982); a diff shows no shared text, only the same subject.
-
-## Internal links
-
-| # | File | Line | Current (verbatim) | Replacement |
-|---|---|---|---|---|
-| 1 | `content/defi-development-company-seo/11-page-content.md` | 35 | `[stablecoin mechanisms](/service/defi-stablecoin-mechanisms)` | None (keep) |
-| 2 | `content/defi-development-company-seo/11-page-content.md` | 112 | `See [stablecoin mechanisms](/service/defi-stablecoin-mechanisms).` | None (keep) |
-| 3 | `content/web3-digital-assets-seo/11-page-content.md` | 69 | `[DeFi stablecoin mechanisms](/service/defi-stablecoin-mechanisms)` | None (keep) |
-| 4 | `content/blockchain-solutions-hub-seo/08-new-blockchain-solutions-hub-content.md` | 91 | `[Stablecoin mechanisms](https://clickmastersblockchaintechnologies.com/service/defi-stablecoin-mechanisms)` | None (keep) |
-
-**Title / description overrides:** none for this URL. The full package should add both (via its registration).
-
-**Old-format `internalLinks`** on the entry (`/stablecoin-development/`, `/defi-development-company/`, `/blockchain-tokenomics-design/`) are not rendered; `/stablecoin-development/` points to a page that does not exist. They go when the entry is replaced by a registered content page.
-
-## What a full package should target
-
-Summary (detail in file 05 §4–5):
-
-- **Primary:** "stablecoin mechanisms" (matches URL and every inbound anchor). Secondary: how stablecoins maintain their peg, collateralized vs algorithmic stablecoins, CDP / delta-neutral / RWA-backed designs.
-- **Stay off:** "DeFi development company", "stablecoin protocol development", "overcollateralized stablecoin development" (DeFi page), "stablecoin payments for business" (Web3 & Digital Assets), "GENIUS Act" (news), "cbdc vs stablecoin" (comparisons).
-- **Owner decision needed:** whether this page also takes "stablecoin development" (payment-stablecoin issuer side). An HR package assigned it to a stablecoin services page that does not exist.
-- Merge the accurate parts of the twin (CDP mint example, PSM, FRAX updated, "no uncollateralized algorithmic stablecoins" position). Do not publish the twin's price table; link the DeFi page's cost row instead.
-
-## Owner notes
-
-- **Price conflict between pages (not edited).** The twin's table says a CDP stablecoin costs "$200,000–$400,000" to develop plus "$80,000–$160,000" audit over "12–18 months"; the DeFi page says "Stablecoin protocol (collateral-backed) $220,000–$420,000, 26–38 weeks". Both are unsourced; the redirect removes the twin's version.
-- Render check: not run. Nothing here changes rendered output.
+- Payroll and DeFi lending case studies show headline results without an "illustrative" label (not linked).
+- `/news/us-stablecoin-legislation` lacks the 18 January 2027 date and the OCC final rule.
+- `/hire/hire-defi-developer` has unsourced 2025 TVL figures.
+- Legacy stablecoin text remains in `md/services/` and `data/md-services.js`.

@@ -156,7 +156,7 @@ The tokenomics model is the part of a blockchain game that most often decides wh
 - Stress tests: a large token price fall, a halving of new players, a whale exit and bot farming, with the model's response to each.
 - Controls: who can change emission parameters, how players are told, and which limits are fixed in the contract.
 
-The live version of this page described a mobile strategy game case study with a token up 34% after six months. That example appears on our site only as an [illustrative tokenomics case study](/case-studies/case-study-gamefi-tokenomics-bear-market), not a verified client result, so we do not rely on it here. The method is what matters: model first, stress-test, and change the design before the build. For a detailed design engagement, see [blockchain gaming economy design](/service/blockchain-gaming-economy-design) and [token burn mechanisms](/service/token-burn-mechanisms).
+The live version of this page described a mobile strategy game case study with a token up 34% after six months. That example appears on our site only as an [illustrative tokenomics case study](/case-studies/case-study-gamefi-tokenomics-bear-market), not a verified client result, so we do not rely on it here. The method is what matters: model first, stress-test, and change the design before the build. For a detailed design engagement, see [sustainable play-to-earn design](/service/sustainable-play-to-earn-design) and [token burn mechanisms](/service/token-burn-mechanisms).
 
 ## Choosing a Chain for a Game in 2026
 
@@ -288,8 +288,7 @@ We recommend against on-chain features in these situations, and we say so in the
 ## Related Services for Game Studios
 
 - [GameFi development](/service/gamefi-development-company): full GameFi builds, from contracts to marketplace.
-- [Sustainable play-to-earn design](/service/sustainable-play-to-earn-design): reward models that do not depend on new buyers.
-- [Blockchain gaming economy design](/service/blockchain-gaming-economy-design): acquisition, retention and player segments.
+- [Sustainable play-to-earn design](/service/sustainable-play-to-earn-design): reward models that do not depend on new buyers, plus acquisition, retention and player segments.
 - [GameFi smart contract suite](/service/gamefi-smart-contract-suite): token, NFT, staking and tournament contracts.
 - [GameFi vs traditional gaming](/comparison/gamefi-vs-traditional-gaming): how the economic models differ.
 - [GameFi development FAQ](/faqs/gamefi-development-faq): short answers on death spirals, scholarships and chains.

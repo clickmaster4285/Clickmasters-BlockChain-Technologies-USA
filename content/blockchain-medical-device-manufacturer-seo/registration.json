@@ -1,0 +1,46 @@
+{
+  "key": "blockchain-medical-device-manufacturer",
+  "source": "blockchain-medical-device-manufacturer-seo/11-page-content.md",
+  "h1": "Blockchain for Medical Device Manufacturers: UDI, Quality Records and Recall Traceability",
+  "path": "/service/blockchain-medical-device-manufacturer",
+  "navLabel": "Blockchain for Medical Device Manufacturers",
+  "kicker": "Medical Device Manufacturers",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Blockchain for Medical Device Manufacturers",
+    "description": "Blockchain for medical device manufacturers: UDI and lot records shared with partners, recall and complaint tracing, supplier provenance and SBOM records."
+  },
+  "imageDir": "blockchain-medical-device-manufacturer",
+  "og": "og-blockchain-medical-device-manufacturer.webp",
+  "hero": {
+    "file": "blockchain-medical-device-manufacturer.webp",
+    "alt": "Blockchain for medical device manufacturers: a shared, tamper-evident record between the manufacturer, contract manufacturers, component suppliers and distributors, holding fingerprints of release records, component lot links, shipment events, software builds and SBOMs, and complaint and correction events, while each company keeps its own quality system and no patient data goes on the ledger"
+  },
+  "images": [
+    {
+      "heading": "UDI, GUDID and Where a Ledger Fits",
+      "file": "udi-gudid-ledger-device-records.webp",
+      "alt": "How a unique device identifier splits between systems: the label carries the UDI in plain text and barcode form; the device identifier names the labeler and model and goes to the FDA GUDID, public through AccessGUDID; the production identifier holds lot, serial number, expiry and manufacture date, is not in the GUDID and stays in the manufacturer's records; a shared ledger keys release, shipment, receipt, return and correction events by a salted hash of device identifier and production identifier, each signed by the company that recorded it with a hash of the document"
+    },
+    {
+      "heading": "Recall and Complaint Traceability",
+      "file": "medical-device-recall-complaint-traceability.webp",
+      "alt": "Medical device complaint and recall traceability in six steps: a complaint is received with the reported UDI and time as 21 CFR 820.35 requires; the team decides whether it is reportable under Part 803, within 30 calendar days or 5 work days; the system scopes back to component lots and forward to every finished lot that used them; shipment events locate the distributors and accounts that received affected lots or serials; the correction or removal starts and the Part 806 report lists identifiers and lots within 10 working days; and notices, returns and field corrections are recorded until the action closes. The ledger makes the facts available; people make the decisions"
+    },
+    {
+      "heading": "Software, SBOM and Cybersecurity Records for Cyber Devices",
+      "file": "cyber-device-sbom-release-records.webp",
+      "alt": "Software records for a cyber device under FD&C Act section 524B: each signed release build is anchored with its version and date together with the hash of its software bill of materials; when a component vulnerability is published, the assessment is anchored with the date; a patch release links the old version to the new one with the reason; and field update status by lot or serial range shows how much of the installed base has the fix, without device-level data on the ledger. Code signing, update delivery and vulnerability monitoring remain the manufacturer's product security program"
+    }
+  ],
+  "seoTitleWithSuffix": "Blockchain for Medical Device Manufacturers | Clickmasters"
+}

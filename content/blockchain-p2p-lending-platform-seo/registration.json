@@ -1,0 +1,46 @@
+{
+  "key": "blockchain-p2p-lending-platform",
+  "source": "blockchain-p2p-lending-platform-seo/11-page-content.md",
+  "h1": "Blockchain P2P Lending Platform Development: Matching, Loan Notes, Servicing and Collections",
+  "path": "/service/blockchain-p2p-lending-platform",
+  "navLabel": "P2P Lending Platform Development",
+  "kicker": "Industry Solutions",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Blockchain P2P Lending Platform Development",
+    "description": "P2P lending platform development for US marketplace lenders: borrower-lender matching, loan notes, servicing and collections on a shared loan record."
+  },
+  "seoTitleWithSuffix": "Blockchain P2P Lending Platform Development | Clickmasters",
+  "imageDir": "blockchain-p2p-lending-platform",
+  "og": "og-blockchain-p2p-lending-platform.webp",
+  "hero": {
+    "file": "p2p-lending-platform-shared-loan-record.webp",
+    "alt": "Blockchain P2P lending platform: borrowers apply and are matched with individual and institutional lenders; a partner bank makes each loan under its credit policy; lenders hold notes or whole loans tied to specific borrower loans; servicing splits each payment and handles returns, late payments and collections; and a shared, append-only loan and payment record lets the bank, platform, trustee, investors and a backup servicer check the same entries, while money moves through bank accounts and no credit data goes on-chain"
+  },
+  "images": [
+    {
+      "heading": "Borrower-Lender Matching and Loan Notes",
+      "file": "p2p-lending-borrower-lender-matching-notes.webp",
+      "alt": "How a loan moves through a US P2P lending platform in the bank partnership model, in six steps: the borrower applies and identity, income and credit checks run under the bank's credit policy; the model grades the loan and sets the rate or declines with specific reasons; the approved loan is listed for lenders without identifying the borrower; lenders commit amounts or an institution buys the whole loan, within each lender's limits and state eligibility; the partner bank makes the loan and pays the borrower; and the bank sells the loan to the platform, which issues notes that pay only from that loan's payments, less the servicing fee"
+    },
+    {
+      "heading": "Servicing, Payments and Collections",
+      "file": "p2p-lending-servicing-payments-collections.webp",
+      "alt": "Loan servicing on a P2P lending platform: when a payment is due the borrower gets reminders and can use autopay or other ways to pay, since autopay cannot be required; a received payment is split into principal, interest and fees and then into each lender's share after the servicing fee; a returned bank debit is reversed as a new entry rather than edited; late loans get fees within state limits, hardship plans and accurate credit bureau reporting; defaulted loans are charged off under a written policy and placed with a collection agency with their history; and a backup servicer holds the same record so it can take over"
+    },
+    {
+      "heading": "Credit Data, Scoring and Adverse Action",
+      "file": "p2p-lending-credit-data-off-chain.webp",
+      "alt": "Why credit scores do not go on a public chain: an on-chain score per wallet cannot be corrected after a dispute, cannot give the specific reasons Regulation B requires for a denial, exposes private credit data to anyone, and can be escaped by opening a new wallet; instead, underwriting runs in the platform under the bank's credit policy, each decision stores the model version, inputs and reasons, declined applicants get a notice with specific reasons, payment history is reported to credit bureaus from the servicing record where it can be corrected, and the ledger records only a hash of the decision and model version"
+    }
+  ]
+}

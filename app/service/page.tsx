@@ -61,7 +61,7 @@ export default async function ServicesIndex({
   return (
     <div className="min-h-screen bg-background text-foreground">
       <Navbar />
-      <main className="pt-32 pb-24 bg-background relative overflow-hidden">
+      <main className="pt-32 pb-24 bg-background relative overflow-clip">
         {/* Decorative SVG waves */}
         <svg
           className="pointer-events-none absolute -left-24 -top-16 opacity-60 animate-wave"

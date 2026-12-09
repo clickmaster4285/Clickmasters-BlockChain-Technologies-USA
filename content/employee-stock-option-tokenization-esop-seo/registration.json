@@ -1,0 +1,46 @@
+{
+  "key": "employee-stock-option-tokenization-esop",
+  "source": "employee-stock-option-tokenization-esop-seo/11-page-content.md",
+  "h1": "Employee Stock Option Tokenization: On-Chain Equity Records, Vesting and Token Grants",
+  "path": "/service/employee-stock-option-tokenization-esop",
+  "navLabel": "ESOP Tokenization",
+  "kicker": "Asset Tokenization",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "ESOP Tokenization: On-Chain Options, Vesting",
+    "description": "ESOP tokenization for US companies: on-chain stock ledgers, option and RSU records, vesting and token grants, built around Rule 701, 409A and 83(b)."
+  },
+  "seoTitleWithSuffix": "ESOP Tokenization: On-Chain Options, Vesting | Clickmasters",
+  "imageDir": "employee-stock-option-tokenization-esop",
+  "og": "og-employee-stock-option-tokenization-esop.webp",
+  "hero": {
+    "file": "esop-tokenization-equity-records.webp",
+    "alt": "Employee stock option tokenization for US companies: three things can be tokenized: the stock ledger, kept on a distributed network as Delaware section 224 has allowed since 2017; the plan records, meaning grants, vesting, exercises and cancellations; and token grants of a network's own token for crypto-native teams; the same securities and tax rules apply on-chain as off-chain, including Rule 701, 409A, ISO limits, 83(b) and resale restrictions"
+  },
+  "images": [
+    {
+      "heading": "What Goes On-Chain and What Stays Off-Chain",
+      "file": "esop-on-chain-vs-off-chain-records.webp",
+      "alt": "Which employee equity records go on a blockchain: share issues, transfers and cancellations, and each grant's ID, units, vesting start, cliff and end date go on the ledger, permissioned or as references without names; strike prices and valuation references stay on a permissioned ledger or off-chain with only a hash on-chain; names, addresses, tax IDs and employment status stay in HR and payroll systems; plan documents, grant agreements, board consents and 409A reports stay in a document store linked by hash; Rule 701 totals, ISO splits and 83(b) status are computed off-chain and reviewed by counsel"
+    },
+    {
+      "heading": "Vesting, Cliffs and Exercise Flows",
+      "file": "tokenized-option-vesting-exercise-flow.webp",
+      "alt": "Exercise flow for a tokenized employee stock option in six steps: the board approves the grant; the grant record stores units, vesting dates, the strike price and the 409A valuation it rests on, and updates Rule 701 usage and the ISO $100,000 test; units vest on the plan's schedule after the cliff; the employee requests an exercise and the system checks expiry, the post-termination window and, above $10 million of Rule 701 sales, delivery of the disclosure package; the employee pays and payroll withholds tax where required; shares are recorded in the stock ledger as restricted securities with the acquisition date, and an early exercise flags the 30-day 83(b) deadline"
+    },
+    {
+      "heading": "Token Grants for Crypto-Native Teams",
+      "file": "employee-token-grant-vesting-tax.webp",
+      "alt": "Token grants for crypto-native teams: the company funds a vesting contract; nothing vests before the cliff, then tokens vest linearly to the end date; each release to the employee is income at fair market value in US dollars and, for employees, wages subject to withholding and Form W-2 reporting; when employment ends, the grant is ended, vested tokens stay claimable and unvested tokens return to the treasury; whether the grant is a securities offering is for counsel, and the March 2026 SEC and CFTC release does not change existing positions on employee compensation"
+    }
+  ]
+}

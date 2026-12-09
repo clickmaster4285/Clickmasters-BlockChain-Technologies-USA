@@ -1,0 +1,46 @@
+{
+  "key": "crypto-tax-reporting-integration",
+  "source": "crypto-tax-reporting-integration-seo/11-page-content.md",
+  "h1": "Crypto Tax Reporting Integration: Form 1099-DA, Cost Basis and Reconciliation",
+  "path": "/service/crypto-tax-reporting-integration",
+  "navLabel": "Crypto Tax Reporting Integration",
+  "kicker": "Crypto Exchange Development",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Crypto Tax Reporting Integration for 1099-DA",
+    "description": "Crypto tax reporting integration for US brokers, exchanges and DeFi apps: Form 1099-DA files, wallet-by-wallet cost basis, lot tracking and reconciliation."
+  },
+  "seoTitleWithSuffix": "Crypto Tax Reporting Integration for 1099-DA | Clickmasters",
+  "imageDir": "crypto-tax-reporting-integration",
+  "og": "og-crypto-tax-reporting-integration.webp",
+  "hero": {
+    "file": "crypto-tax-reporting-integration-1099-da.webp",
+    "alt": "Crypto tax reporting integration for US brokers, exchanges, wallets and DeFi apps: trades, transfers and on-chain events become Form 1099-DA records, cost basis tracked lot by lot in each wallet or account, customer exports, and reconciliation against the ledger; tax advisers decide the positions and the system applies them"
+  },
+  "images": [
+    {
+      "heading": "What Changed: Form 1099-DA From 2025 to 2027",
+      "file": "form-1099-da-timeline-2024-2027.webp",
+      "alt": "Form 1099-DA timeline checked 9 December 2026: final custodial broker regulations in June 2024, published July 2024; gross proceeds reporting and wallet-by-wallet basis rules from 1 January 2025; the separate DeFi broker rule repealed under the Congressional Review Act on 10 April 2025; Notice 2025-33 in June 2025 removing backup withholding for 2025 and 2026 sales; basis reporting for covered units from 1 January 2026; first statements due 17 February 2026 and electronic filing through IRIS by 31 March 2026; Notice 2026-20 extending lot identification relief through 2026; backup withholding from 1 January 2027"
+    },
+    {
+      "heading": "Cost Basis Wallet by Wallet",
+      "file": "wallet-by-wallet-cost-basis-lots.webp",
+      "alt": "Wallet-by-wallet cost basis: one customer holds the same asset in account A and account B, each with its own lots; a sale of 3 units from account A draws only on account A's two earliest lots, unless the customer identified specific lots, leaving its later lot and all of account B's lots untouched; units transferred in from another broker or wallet are noncovered, and customer-provided acquisition information may choose lots but may not set the basis reported on Form 1099-DA"
+    },
+    {
+      "heading": "The Tax Data Pipeline We Build",
+      "file": "crypto-tax-data-pipeline.webp",
+      "alt": "Crypto tax data pipeline in six stages: ingest trades, deposits, withdrawals, fees, rewards and on-chain events with their source; classify each event into types defined by tax advisers, sending unknown events to review; price each event in dollars from a documented source; apply lots per wallet or account, keeping covered and noncovered apart; produce Form 1099-DA records, state files and customer exports; and reconcile totals against the ledger and custody balances before filing, with corrected returns from the same pipeline"
+    }
+  ]
+}

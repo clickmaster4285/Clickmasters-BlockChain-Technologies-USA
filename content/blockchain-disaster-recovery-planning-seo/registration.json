@@ -1,0 +1,46 @@
+{
+  "key": "blockchain-disaster-recovery-planning",
+  "source": "blockchain-disaster-recovery-planning-seo/11-page-content.md",
+  "h1": "Blockchain Disaster Recovery Planning: Keys, Nodes, Contracts and Drills",
+  "path": "/service/blockchain-disaster-recovery-planning",
+  "navLabel": "Blockchain Disaster Recovery Planning",
+  "kicker": "Advisory & Security",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Blockchain Disaster Recovery Planning",
+    "description": "Blockchain disaster recovery planning: recovery targets for nodes and data, signer and key recovery, pause runbooks, RPC failover and tested drills."
+  },
+  "seoTitleWithSuffix": "Blockchain Disaster Recovery Planning | Clickmasters",
+  "imageDir": "blockchain-disaster-recovery-planning",
+  "og": "og-blockchain-disaster-recovery-planning.webp",
+  "hero": {
+    "file": "blockchain-disaster-recovery-planning.webp",
+    "alt": "Blockchain disaster recovery planning: a written, tested plan to recover signing keys and signers, pause or replace smart contracts, fail over nodes and RPC providers, respond to chain halts and reorgs, and restore off-chain data, with recovery targets set per component and proved in drills"
+  },
+  "images": [
+    {
+      "heading": "Recovery Targets: RTO and RPO for Each Component",
+      "file": "blockchain-rto-rpo-by-component.webp",
+      "alt": "Recovery targets set per component using NIST SP 800-34 definitions: on-chain state usually has nothing to restore, only a healthy node to read from; off-chain databases such as orders, accounts and KYC records have a real recovery point set by backups; indexers can be rebuilt from the chain but rebuilding takes time; keys and key shares are either recoverable from backups or lost; nodes and validators resync from peers or snapshots; frontends and APIs redeploy. Targets come from a business impact analysis, inside the maximum tolerable downtime"
+    },
+    {
+      "heading": "Key and Signer Recovery",
+      "file": "multisig-signer-recovery-threshold.webp",
+      "alt": "Multisig signer recovery: a 3-of-5 multisig loses one signer's key; the four remaining signers still meet the threshold, approve an owner swap to a new signer on new hardware, and confirm the threshold, while a 3-of-3 setup that loses one signer can no longer move funds; key shares and backups are held by different people, places and accounts, permissions that are no longer used are revoked, and validator keys sign from one machine at a time"
+    },
+    {
+      "heading": "When the Chain Itself Stops: Halts, Finality Loss and Reorgs",
+      "file": "chain-halt-finality-loss-response.webp",
+      "alt": "How a product should respond when the chain halts, loses finality or reorganizes, in five steps: stop trusting new data automatically by holding deposit crediting and price-dependent actions; wait for finality rather than new blocks and raise confirmation requirements; follow the chain's official restart instructions instead of guessing a slot; reconcile balances, orders and indexer data against the chain afterwards; and rehearse network upgrades on test networks. Examples: Ethereum finality loss in May 2023, Arbitrum One outage in December 2023, Solana halt in February 2024 and the Holesky testnet incident in February 2025"
+    }
+  ]
+}

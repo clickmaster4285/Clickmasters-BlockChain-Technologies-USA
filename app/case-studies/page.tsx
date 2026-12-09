@@ -154,7 +154,7 @@ export default async function CaseStudiesPage({
     <div className="min-h-screen overflow-x-hidden bg-background text-foreground">
       <Navbar />
 
-      <main className="relative overflow-hidden bg-gradient-to-b from-bg-base via-amber-base/5 to-bg-base pb-24 pt-28 sm:pt-32">
+      <main className="relative overflow-clip bg-gradient-to-b from-bg-base via-amber-base/5 to-bg-base pb-24 pt-28 sm:pt-32">
         <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(rgba(100,116,139,0.055)_1px,transparent_1px),linear-gradient(90deg,rgba(100,116,139,0.055)_1px,transparent_1px)] bg-[size:68px_68px] opacity-70" />
         <div className="pointer-events-none absolute -left-72 -top-56 h-[46rem] w-[46rem] rounded-full bg-amber-base/[0.09] blur-[140px]" />
         <div className="pointer-events-none absolute -right-72 top-[34rem] h-[42rem] w-[42rem] rounded-full bg-emerald-base/[0.06] blur-[140px]" />

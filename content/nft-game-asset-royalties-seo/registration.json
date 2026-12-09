@@ -1,0 +1,46 @@
+{
+  "key": "nft-game-asset-royalties",
+  "source": "nft-game-asset-royalties-seo/11-page-content.md",
+  "h1": "NFT Royalties for Game Assets: In-Game Markets, Creator Shares and ERC-2981",
+  "path": "/service/nft-game-asset-royalties",
+  "navLabel": "NFT Royalties for Game Assets",
+  "kicker": "GameFi",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "NFT Royalties for Game Assets and Creators",
+    "description": "NFT royalties for game assets: ERC-2981 item royalties, in-game markets that enforce them, UGC creator shares, and what outside marketplaces pay in 2026."
+  },
+  "seoTitleWithSuffix": "NFT Royalties for Game Assets and Creators | Clickmasters",
+  "imageDir": "nft-game-asset-royalties",
+  "og": "og-nft-game-asset-royalties.webp",
+  "hero": {
+    "file": "nft-royalties-game-assets-overview.webp",
+    "alt": "NFT royalties for game assets: an in-game item such as a skin, weapon, card or player-made creation records a royalty rate and receiver; when it is resold through the game's own market the market pays the seller, the item's creator and the studio fee in one transaction; outside marketplaces pay only under their own policy or a contract restriction, and direct wallet transfers pay nothing"
+  },
+  "images": [
+    {
+      "heading": "Where a Game Item Royalty Is Paid, and Where It Is Not",
+      "file": "game-item-royalty-where-paid.webp",
+      "alt": "Where a game item royalty is paid, in four places an item can change hands: the game's own market pays it on every trade because the market contract reads the royalty and pays it in the sale; an outside marketplace that enforces creator fees pays it only while the contract is set up for a restriction such as ERC-721C; an outside marketplace with optional fees pays it only if the buyer or seller chooses, since ERC-2981 says payment is voluntary; and a direct transfer between wallets pays nothing because the contract sees no sale price"
+    },
+    {
+      "heading": "Enforcing Royalties: Three Designs and Their Costs",
+      "file": "game-item-royalty-enforcement-designs.webp",
+      "alt": "Three ways to set up a game item contract for royalties: signal only, an open ERC-721 or ERC-1155 with ERC-2981, where the game's market pays and other markets may not, and players lose nothing; approved markets, using the Creator Token Standards ERC-721C or ERC-1155C or a Metaplex Core allowlist, where royalties are paid on markets that honour the restriction and items trade only on approved markets; and game-only trading, where transfers between players run only through the game's market, royalties are paid on every trade and outside marketplaces are not available"
+    },
+    {
+      "heading": "Creator and UGC Revenue Shares",
+      "file": "game-ugc-creator-royalty-split.webp",
+      "alt": "How a creator royalty on a player-made game item is paid: the item type records its creator and royalty rate when first minted, and later owners cannot change it; when the item is resold through the game's market, one transaction pays the seller the price less the shares, the creator's royalty, either to the creator's address or to a splitter contract that divides it among several creators, and the studio's market fee; holders of items never receive a share of game or market revenue, which keeps the item a collectible under the SEC and CFTC release of March 2026"
+    }
+  ]
+}

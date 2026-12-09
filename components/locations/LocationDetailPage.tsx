@@ -440,7 +440,7 @@ export default function LocationDetailPage({
 
       <Navbar />
 
-      <main className="relative overflow-hidden bg-gradient-to-b from-background via-bg-base to-background pb-24 pt-28 md:pt-32">
+      <main className="relative overflow-clip bg-gradient-to-b from-background via-bg-base to-background pb-24 pt-28 md:pt-32">
         <PageBackground />
 
         <div className="site-container relative px-6">

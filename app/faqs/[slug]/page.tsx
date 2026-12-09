@@ -97,7 +97,7 @@ export default async function FAQDetailPage({ params }: FAQDetailPageProps) {
     <>
       <Navbar />
 
-      <main className="min-h-screen overflow-hidden bg-bg-base text-text-primary">
+      <main className="min-h-screen overflow-clip bg-bg-base text-text-primary">
         {faqSchema && (
           <script
             type="application/ld+json"

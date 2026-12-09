@@ -1,0 +1,46 @@
+{
+  "key": "smart-contract-upgrade-patterns",
+  "source": "smart-contract-upgrade-patterns-seo/11-page-content.md",
+  "h1": "Smart Contract Upgrade Patterns: UUPS, Transparent, Beacon and Diamond Proxies",
+  "path": "/service/smart-contract-upgrade-patterns",
+  "navLabel": "Smart Contract Upgrade Patterns",
+  "kicker": "Smart Contract Development",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Smart Contract Upgrade Patterns and Proxies",
+    "description": "Smart contract upgrade patterns compared: UUPS, transparent, beacon and diamond proxies, immutable contracts, ERC-7201 storage and timelocked upgrades."
+  },
+  "seoTitleWithSuffix": "Smart Contract Upgrade Patterns and Proxies | Clickmasters",
+  "imageDir": "smart-contract-upgrade-patterns",
+  "og": "og-smart-contract-upgrade-patterns.webp",
+  "hero": {
+    "file": "smart-contract-upgrade-patterns-overview.webp",
+    "alt": "Smart contract upgrade patterns side by side: immutable contracts replaced by migration; UUPS proxies where the upgrade function lives in the implementation; transparent proxies upgraded through their own ProxyAdmin in OpenZeppelin 5.x; beacon proxies where many instances follow one beacon; and ERC-2535 diamonds for systems past the contract size limit; every proxy locks its implementation, keeps state in ERC-7201 namespaces and is upgraded only through a multisig and a timelock"
+  },
+  "images": [
+    {
+      "heading": "Choosing a Pattern: Immutable, UUPS, Transparent, Beacon or Diamond",
+      "file": "choosing-a-smart-contract-upgrade-pattern.webp",
+      "alt": "Decision path for a smart contract upgrade pattern: if the logic never needs to change after launch, stay immutable and plan a migration; if many identical instances must upgrade together, use a beacon proxy; for a single upgradeable contract use UUPS by default, or a transparent proxy when upgrade code should live outside every implementation; use an ERC-2535 diamond only when the contract cannot fit under the 24KB size limit; then decide who can upgrade, the timelock delay and how users are told"
+    },
+    {
+      "heading": "Storage Layout: Why Upgrades Corrupt State and How ERC-7201 Prevents It",
+      "file": "upgradeable-storage-layout-erc7201.webp",
+      "alt": "Why upgrades corrupt state: with sequential storage, version 1 keeps feeBps in slot 0 and balances in slot 1; a version 2 that inserts a treasury address above them moves every later variable, so balances are read from the wrong slot; with ERC-7201 each module keeps a struct at a slot derived from its name, version 2 adds its withdrawal cap in a new namespace, and the OpenZeppelin validator rejects an inserted variable before deployment"
+    },
+    {
+      "heading": "Upgrade Governance: Multisig, Timelock and an Exit Window",
+      "file": "smart-contract-upgrade-governance-timelock.webp",
+      "alt": "Upgrade governance flow: a multisig proposes the upgrade to a TimelockController; the proposal is announced with the verified new implementation, the diff, the storage-layout validation result and the earliest execution time; during the delay users who disagree can withdraw, so the delay is set longer than the exit time rather than to a fixed 48 hours; after the delay the upgrade executes and is monitored; emergencies use a guardian pause, not a fast upgrade; and an executor of address(0) would let anyone execute once the delay has passed"
+    }
+  ]
+}

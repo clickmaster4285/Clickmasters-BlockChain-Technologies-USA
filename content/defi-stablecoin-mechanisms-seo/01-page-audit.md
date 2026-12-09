@@ -1,55 +1,38 @@
 # 01 — Page Audit
 
-**Audited:** 8 December 2026, from source: the `data/services.ts` entry, its near-twin `defi-stablecoin-mechanics`, and the generic service template `app/service/[...slug]/page.tsx`. The live page was not fetched (no dev server used; see README).
+**Audited:** 9 December 2026 (updates the lightweight audit of 8 December 2026), from source: the `data/services.ts` entry, `md/services/` and `data/md-services.js` copies, and the generic service template `app/service/[...slug]/page.tsx`.
 
-## Before (current state)
+## Before (legacy state)
 
 | Item | State |
 |---|---|
-| Source | Legacy entry `slug: "defi-stablecoin-mechanisms"` in `data/services.ts` (3622–3666 on 8 Dec 2026), rendered by the generic service template. Not a registered content page |
-| Duplicate entries | One for this slug (`grep -c` → 1). Its **topic twin** `slug: "defi-stablecoin-mechanics"` (8898–8982) is a different slug with different text, not a copy; same subject (see "Twin comparison") |
-| Title | No override in `config/title-overrides-2026.ts`; entry title "DeFi Stablecoin Mechanisms — Algorithmic, Overcollateralized, and RWA-Backed" |
-| Meta description | No override in `config/description-overrides.ts`; excerpt-derived |
-| Canonical / robots | Self-canonical; indexable; in the services sitemap |
-| Body | Three text sections (~600 words): Type 1 overcollateralized (MakerDAO / Liquity), Type 2 algorithmic (UST post-mortem), Type 3 RWA-backed. Plus the template's generic service blocks |
-| FAQs | One: "Which stablecoin type is best for a new DeFi protocol to integrate?" |
-| Sources | None |
-| `internalLinks` (not rendered) | `/stablecoin-development/` (no such page exists), `/defi-development-company/`, `/blockchain-tokenomics-design/` (old URL format) |
-| Inbound | Three registered pages link it (DeFi development, Web3 & Digital Assets pillar, `/solution`); see file 05 §3 |
+| Source | Legacy entry `slug: "defi-stablecoin-mechanisms"` in `data/services.ts` (line 3528 on 9 Dec 2026), rendered by the generic service template. Not a registered content page |
+| Duplicate entries | One (`grep -c` → 1). The twin `defi-stablecoin-mechanics` is no longer in `data/services.ts`; `config/content-redirects.json` line 78 already 301s `/service/defi-stablecoin-mechanics` here |
+| Other copies of the text | `md/services/05_nonprofit_organic_p2p_reit_game_royalty_stablecoin.md` (from line 269), `md/services/03_stablecoin_mechanisms.md`, `data/md-services.js`. Not rendered at this URL |
+| Title | "DeFi Stablecoin Mechanisms — Algorithmic, Overcollateralized, and RWA-Backed" (76 chars, no override) |
+| Meta description | None; excerpt-derived |
+| Body | Three text sections (~600 words): Type 1 overcollateralized, Type 2 algorithmic, Type 3 RWA-backed. No sources, no images, no code |
+| FAQs | One |
+| `internalLinks` (not rendered, old format) | `/stablecoin-development/` (**dead: no such page**), `/defi-development-company/`, `/blockchain-tokenomics-design/` (old URL format) |
+| Inbound | `/service/defi-development-company` (twice), `/service/web3-digital-assets`, `/solution` |
 
-## Claims in the legacy copy
+## Errors in the legacy copy
 
-| Legacy item | Problem | Action in a full package |
+| Legacy item | Problem | Action |
 |---|---|---|
-| "Blackrock's BUIDL → backs USDC via Circle" | **Inaccurate.** BUIDL is a tokenized money-market fund; Circle offered BUIDL holders a smart-contract route to swap into USDC. That does not make BUIDL USDC's backing. Verify against Circle and BlackRock announcements before any rewrite | Remove or restate with a source |
-| "USDe (Ethena, delta-neutral funded rate capture)" listed under **RWA-backed** | **Miscategorised.** USDe is a synthetic dollar backed by crypto collateral and short perpetual positions, not real-world assets | Give delta-neutral designs their own type (the DeFi page already names "delta-neutral designs") |
-| "USDC … regulatory clarity from Circle, proven reliability" | Puffery; USDC briefly lost its peg in March 2023 (Silicon Valley Bank reserves) | Replace with sourced reserve/attestation facts |
-| "USDY (Ondo, T-bill backed)" as a DeFi integration default | USDY is a tokenized note with holder restrictions (not offered to US persons per Ondo's terms; verify). A US-primary audience needs that caveat | Add eligibility caveat or drop |
-| "DAI (MakerDAO)" | MakerDAO rebranded to **Sky** in 2024 and launched USDS alongside DAI. Naming is out of date | Update naming with source |
-| "$40B in value destroyed in ~72 hours" (UST/LUNA) | Unsourced figure | Cite or drop the number |
-| "MakerDAO's Black Thursday 2020", "66% LTV" | Accurate in substance (150% minimum collateral ratio ≈ 66% max LTV); unsourced | Cite MakerDAO/Sky docs |
-| Mechanism descriptions (minting against collateral, stability fee, liquidation, reflexive algorithmic collapse) | Accurate | Keep, rewritten |
-| FAQ: "integrating one that experiences a depeg could be catastrophic" | Accurate risk framing | Keep |
+| "Blackrock's BUIDL → backs USDC via Circle" | Wrong. Circle says most USDC reserves are in the Circle Reserve Fund (USDXX), a BlackRock-managed registered government money market fund; BUIDL is a different, tokenized fund | Replaced with Circle's own reserve description, dated |
+| USDe listed under "RWA-backed" | Miscategorised. Ethena describes USDe as a synthetic dollar: crypto hedged with short futures plus some stablecoins | Own section (delta-neutral) |
+| "USDC … regulatory clarity, proven reliability" | Puffery; USDC traded as low as about $0.88 in March 2023 | Replaced with the dated SVB event |
+| "USDY (Ondo, T-bill backed)" as a DeFi default | Tokenized notes and fund shares are generally securities with holder restrictions; GENIUS Act excludes securities from "payment stablecoin" | Covered generically as "tokenized fund or note"; no product named |
+| "DAI (MakerDAO)" | Naming out of date: Sky runs DAI and USDS, convertible 1:1 | Updated, sourced to Sky docs |
+| "$40B in value destroyed in ~72 hours" | Unsourced; "72 hours" unverified | Replaced by the SEC's wording ("wiped out $40 billion in market value nearly overnight") |
+| "66% for ETH on MakerDAO" LTV | Unsourced and parameter-specific | Replaced with an illustrative worked example labelled as such |
+| "MakerDAO's Black Thursday 2020" | Accurate, unsourced | Kept with date and source |
+| Peg arbitrage, stability fee, liquidation, reflexive collapse | Accurate in substance | Kept, rewritten |
+| FAQ "USDC is the practical default …" | Recommends specific tokens; no risk framing | Replaced by per-coin risk limits and design questions |
 
-No NDA, fixed-price, award, client-name or 24/7 claims. No prices on this entry (the twin has an unmarked price table; see `content/defi-stablecoin-mechanics-seo/01-page-audit.md`).
+No NDA, fixed-price, award, client-name or 24/7 claims. No code, so nothing to compile. No prices on the legacy entry.
 
-## Twin comparison (`defi-stablecoin-mechanics`)
+## After
 
-Not a textual duplicate (no shared paragraphs), but the same page: both are "DeFi Stablecoin Mechanisms/Mechanics" articles walking through overcollateralized CDP (MakerDAO), algorithmic (UST, FRAX), and RWA-backed designs, each with one FAQ. The twin adds a worked CDP example, a FRAX fractional section, a cost table (unmarked, conflicting with the DeFi page) and an "Our Position" note. This page keeps the URL because it holds all three inbound links and its slug matches the anchor text "stablecoin mechanisms".
-
-## Topic coverage compared with existing pages
-
-| Topic | Where it is covered | Depth |
-|---|---|---|
-| Stablecoin mechanisms as a DeFi build line | `/service/defi-development-company` H3 "Stablecoin mechanisms" (source 110–112), cost row "Stablecoin protocol (collateral-backed) $220,000–$420,000, 26–38 weeks" (234), FAQ timing (282), GENIUS Act note (204) | One paragraph; explicitly hands depth to this URL (line 35, 112) |
-| Stablecoin payments for business | `/service/web3-digital-assets` stablecoin H3 and FAQ | Payments angle; hands collateral-backed designs to this URL (line 69) |
-| GENIUS Act / issuer rules | `/news/us-stablecoin-legislation` | Regulatory news |
-| CBDC vs stablecoin | `/comparison/cbdc-vs-stablecoin`, `/comparison/cbdc-vs-stablecoin-vs-cryptocurrency` | Different query |
-| Stablecoin in production | `/case-studies/case-study-stablecoin-payroll-protocol` | Case study |
-| `/listicles/*` on stablecoins | None exist (`grep slug: data/listicles.js` for "stable" → none) | — |
-
-How stablecoin designs hold a peg (collateral, liquidation, redemption, peg-defense, failure modes) has no other deep page on the site.
-
-## Decision
-
-**Distinct: keep as the single stablecoin-mechanisms page; rebuild with a full package.** Retire the twin (`/service/defi-stablecoin-mechanics` → 301 here). See file 05 and README.
+Registered content page at the same URL (16 sections, 10 FAQs), ~4,900 words incl. a compiled code sketch, 4 images and 20 distinct dated external sources. See 10-quality-review.

@@ -304,7 +304,7 @@ export default async function IndustriesPage({
     <div className="min-h-screen bg-background text-foreground">
       <Navbar />
 
-      <main className="relative overflow-hidden bg-gradient-to-b from-background via-bg-base to-background pb-24 pt-32">
+      <main className="relative overflow-clip bg-gradient-to-b from-background via-bg-base to-background pb-24 pt-32">
         {/* =====================================================
             Background Decoration
         ====================================================== */}

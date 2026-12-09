@@ -93,7 +93,7 @@ export default async function CalculatorPage({ params }: CalculatorPageProps) {
 
       <Navbar />
 
-      <main className="relative overflow-hidden bg-gradient-to-b from-bg-base via-surface/35 to-bg-base pb-24 pt-32">
+      <main className="relative overflow-clip bg-gradient-to-b from-bg-base via-surface/35 to-bg-base pb-24 pt-32">
         <PageBackground />
 
         <section className="site-container relative px-6">

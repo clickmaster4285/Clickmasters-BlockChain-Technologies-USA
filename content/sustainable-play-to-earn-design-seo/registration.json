@@ -1,0 +1,49 @@
+{
+  "key": "sustainable-play-to-earn-design",
+  "source": "sustainable-play-to-earn-design-seo/11-page-content.md",
+  "h1": "Sustainable Play-to-Earn Game Design: Reward Budgets, Sinks and Tokenomics That Last",
+  "path": "/service/sustainable-play-to-earn-design",
+  "navLabel": "Sustainable Play-to-Earn Design",
+  "kicker": "GameFi",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Sustainable Play-to-Earn Game Design",
+    "description": "Sustainable play-to-earn game design: rewards paid from revenue, faucets and sinks, dual-token or no-token models, emission caps and stress tests."
+  },
+  "imageDir": "sustainable-play-to-earn-design",
+  "og": "og-sustainable-play-to-earn-design.webp",
+  "hero": {
+    "file": "sustainable-play-to-earn-reward-budget-model.webp",
+    "alt": "Sustainable play-to-earn game design for studios and publishers: rewards are paid from a budget funded by game revenue rather than new tokens; four design choices make it hold — a reward budget set as a share of net revenue, sinks players choose to use such as cosmetics, entry fees and seasonal crafting, an earned currency that is account-bound or non-tradeable with tradeable items as the optional top layer, and emission caps enforced by the contract per period and per account; the economy is modelled and stress-tested before any contract is written"
+  },
+  "images": [
+    {
+      "heading": "Faucets, Sinks and the Reward Budget",
+      "file": "play-to-earn-faucets-sinks-reward-budget.webp",
+      "alt": "Faucets, sinks and the reward budget: game revenue from item sales, season passes, marketplace fees and sponsorships flows in, and a fixed share of net revenue becomes the next period's reward budget; the budget is split by the behaviour the game wants and paid out as capped emission per period and per account through faucets such as match rewards, prizes and events; currency leaves through sinks players choose, such as cosmetics, entry fees, seasonal crafting and marketplace fees; the gap between currency created and spent is measured daily. Illustrative example: $100,000 net revenue with 20% set aside funds a $20,000 budget, $2 average across 10,000 players or $0.50 across 40,000, with nothing minted to make up the difference"
+    },
+    {
+      "heading": "Choosing a Currency Model: No Token, Dual Token or Single Token",
+      "file": "play-to-earn-currency-models-risk-ladder.webp",
+      "alt": "Four play-to-earn currency models from lowest to highest risk: no token, a soft currency that stays in the game plus tradeable items, which fits most games; an account-bound earned currency that cannot be transferred and is sold only through the game with a fee, the approach Axie announced for bAXS in January 2026; a dual token with a reward or utility token plus a capped governance or premium token, as in SLP and AXS or GST and GMT, where the reward token still inflates unless emission is capped and funded; and a single tradeable token for rewards, purchases and governance, where every reward is sell pressure on the only token"
+    },
+    {
+      "heading": "Stress-Testing the Economy Before Launch",
+      "file": "play-to-earn-economy-stress-tests.webp",
+      "alt": "Stress-testing a play-to-earn economy before launch: the economy model, with every parameter owned, sourced and dated, is run against seven scenarios — a sharp token or item price fall, new players halving, a large holder or guild exiting, bot farms and multi-accounting, a leaked signing key or contract bug, a season with no new content, and revenue missing the plan; the design is changed until the reward budget still pays, nothing depends on new buyers and no more than one period's budget can leave, and only then do the contracts enforce the agreed caps"
+    }
+  ],
+  "seoTitleWithSuffix": "Sustainable Play-to-Earn Game Design | Clickmasters",
+  "redirectsIn": {
+    "/service/blockchain-gaming-economy-design": "/service/sustainable-play-to-earn-design"
+  }
+}
