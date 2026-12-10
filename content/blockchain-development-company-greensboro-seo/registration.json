@@ -1,0 +1,45 @@
+{
+  "key": "blockchain-development-company-greensboro",
+  "source": "blockchain-development-company-greensboro-seo/11-page-content.md",
+  "h1": "Blockchain Development Company for Greensboro: One Record per Fiber Claim, From Yarn Lot to Garment Label",
+  "path": "/service/blockchain-development-company-greensboro",
+  "navLabel": "Blockchain Development in Greensboro",
+  "kicker": "Greensboro, North Carolina",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Greensboro Blockchain Development Company",
+    "description": "Remote blockchain development for Greensboro yarn mills, finishers and apparel brands: one shared record per fiber claim, lot to label. No local office."
+  },
+  "imageDir": "blockchain-development-company-greensboro",
+  "og": "og-blockchain-development-company-greensboro.webp",
+  "hero": {
+    "file": "blockchain-development-greensboro-overview.webp",
+    "alt": "Blockchain development for Greensboro-area yarn spinners, textile mills, finishers and apparel brands, delivered remotely by a US engineering firm with no local office that is not a testing lab, certification body or customs broker: one shared, tamper-evident record per fiber claim linking the yarn lot's fiber content declaration and recycled content evidence, the supplier's guaranty, the fabric and cut lots built from it and the label and marketing wording; documents, test reports and prices stay in your systems"
+  },
+  "images": [
+    {
+      "heading": "Where Blockchain Fits in the Greensboro Economy",
+      "file": "greensboro-economy-blockchain-fit.webp",
+      "alt": "Greensboro economy and where a shared fiber claim record fits, from public data checked 10 December 2026: BLS counts 378.7 thousand nonfarm jobs in the Greensboro-High Point metro area in October 2026 (preliminary), 83.8 thousand of them in trade, transportation and utilities, the largest supersector; in 2025 Guilford County's textile mills had a location quotient of 7.23 and Rockingham County's fiber, yarn and thread mills a location quotient of 261; fits are yarn spinners, mills and finishers, and apparel brands; aviation, parcel and furniture records stay off this design; a supplier portal is better when suppliers will not sign"
+    },
+    {
+      "heading": "One Fiber Claim, One Record From Yarn Lot to Garment Label",
+      "file": "fiber-claim-record-yarn-lot-to-label-greensboro.webp",
+      "alt": "How one shared record follows a textile fiber claim in six steps: the yarn spinner records each lot's fiber content declaration and, for recycled fiber, fingerprints of the feedstock evidence; the supplier's Textile Act guaranty is linked to the lots it covers; the mill or finisher records which yarn lots went into each fabric lot, so a claim the inputs cannot support shows before shipping; the garment maker and brand tie the label text to the lots; the brand records the exact marketing claim; and the chain is exported when a retailer, certifier or regulator asks, with records kept at least three years; prices and reports stay off the ledger, and a ledger does not decide whether a fiber is recycled"
+    },
+    {
+      "heading": "Federal and North Carolina Rules That Shape the Design",
+      "file": "greensboro-textile-claim-blockchain-rules-2026.webp",
+      "alt": "Federal and North Carolina rules that shape a blockchain design for textile fiber claim records, checked 10 December 2026: the FTC's Textile Act rules, 16 CFR part 303, require fiber content, maker and country of origin records kept at least three years and allow supplier guaranties; the FTC Green Guides, 16 CFR part 260, cover business-to-business recycled content claims and ask for qualified partial claims; North Carolina's G.S. 75-1.1 makes unfair or deceptive practices unlawful, and good faith is not a defense; North Carolina's Money Transmitters Act covers virtual currency, which a fiber claim record does not use; not legal advice"
+    }
+  ]
+}

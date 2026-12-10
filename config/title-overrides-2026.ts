@@ -454,44 +454,46 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Blockchain Development for Startups | Clickmasters",
   "/service/blockchain-data-marketplace-platform":
     "Blockchain Data Marketplace Development | Clickmasters",
+  "/service/blockchain-real-estate-crowdfunding":
+    "Blockchain Real Estate Crowdfunding Platform | Clickmasters",
   "/service/blockchain-development-company-augusta":
-    "Blockchain Development Company in Augusta | Clickmasters",
+    "Augusta Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-brownsville":
-    "Blockchain Development in Brownsville, TX | Clickmasters",
+    "Brownsville Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-chattanooga":
-    "Blockchain Development in Chattanooga, TN | Clickmasters",
+    "Chattanooga Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-columbia-sc":
-    "Blockchain Development in Columbia, SC | Clickmasters",
+    "Columbia, SC Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-corpus-christi":
-    "Blockchain Development in Corpus Christi, TX | Clickmasters",
+    "Corpus Christi Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-fort-collins":
-    "Blockchain Development in Fort Collins, CO | Clickmasters",
+    "Fort Collins Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-fort-lauderdale":
     "Blockchain Development in Fort Lauderdale, FL | Clickmasters",
   "/service/blockchain-development-company-fremont":
     "Blockchain Development Company in Fremont | Clickmasters",
   "/service/blockchain-development-company-greensboro":
-    "Blockchain Development in Greensboro, NC | Clickmasters",
+    "Greensboro Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-huntington-beach":
     "Blockchain Development in Huntington Beach | Clickmasters",
   "/service/blockchain-development-company-huntsville":
-    "Blockchain Development in Huntsville, AL | Clickmasters",
+    "Huntsville Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-knoxville":
-    "Blockchain Development Company in Knoxville | Clickmasters",
+    "Knoxville Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-laredo":
-    "Blockchain Development Company in Laredo | Clickmasters",
+    "Laredo Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-ontario-ca":
     "Blockchain Development in Ontario, CA | Clickmasters",
   "/service/blockchain-development-company-savannah":
-    "Blockchain Development in Savannah, GA | Clickmasters",
+    "Savannah Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-shreveport":
-    "Blockchain Development in Shreveport, LA | Clickmasters",
+    "Shreveport Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-tallahassee":
-    "Blockchain Development in Tallahassee, FL | Clickmasters",
+    "Tallahassee Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-west-palm-beach":
-    "Blockchain Development in West Palm Beach | Clickmasters",
+    "Blockchain Development in West Palm Beach, FL | Clickmasters",
   "/service/blockchain-development-company-winston-salem":
-    "Blockchain Development in Winston-Salem | Clickmasters",
+    "Winston-Salem Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-publishing-ebooks":
     "Blockchain Book Publishing: eBooks, Royalties | Clickmasters",
   "/service/blockchain-development-pharmaceutical":
@@ -505,7 +507,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/service/blockchain-development-real-estate-agents":
     "Blockchain for Real Estate Agents & Brokers | Clickmasters",
   "/service/blockchain-private-equity-venture-capital":
-    "Blockchain for Private Equity & VC | Clickmasters",
+    "Private Equity and VC Fund Tokenization | Clickmasters",
   "/service/blockchain-regenerative-agriculture":
     "Blockchain for Regenerative Agriculture | Clickmasters",
   "/service/blockchain-p2p-lending-platform":
@@ -544,6 +546,10 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "NFT Royalties for Game Assets and Creators | Clickmasters",
   "/service/defi-stablecoin-mechanisms":
     "Stablecoin Mechanisms: Peg Design and Risks | Clickmasters",
+  "/service/social-recovery-wallet":
+    "Social Recovery Wallet Development | Clickmasters",
+  "/service/crypto-wallet-push-notifications":
+    "Crypto Wallet Push Notifications | Clickmasters",
   "/service/web3-development-company":
     "Web3 Development Company | Clickmasters",
   "/service/web3-mobile-app-development":

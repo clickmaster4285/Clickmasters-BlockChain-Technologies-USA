@@ -1,0 +1,46 @@
+{
+  "key": "blockchain-private-equity-venture-capital",
+  "source": "blockchain-private-equity-venture-capital-seo/11-page-content.md",
+  "h1": "Private Equity and Venture Capital Fund Tokenization: LP Interests, Feeder Vehicles and Transfer Rules",
+  "path": "/service/blockchain-private-equity-venture-capital",
+  "navLabel": "PE and VC Fund Tokenization",
+  "kicker": "Asset Tokenization",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Private Equity and VC Fund Tokenization",
+    "description": "Private equity fund tokenization for PE and VC managers: feeder-fund tokens, an LP register your administrator keeps, holder caps and transfer rules."
+  },
+  "seoTitleWithSuffix": "Private Equity and VC Fund Tokenization | Clickmasters",
+  "imageDir": "blockchain-private-equity-venture-capital",
+  "og": "og-blockchain-private-equity-venture-capital.webp",
+  "hero": {
+    "file": "pe-vc-fund-tokenization-lp-register.webp",
+    "alt": "Private equity and venture capital fund tokenization: LP interests in a fund, or in a feeder vehicle that invests in it, issued as tokens, with four parts around the fund interest token: the administrator's LP register that maps wallets to investors and stays the official record; eligibility checks for accredited investors and qualified purchasers with expiry dates; transfer rules where the GP approves each transfer between investors, investors are counted against the holder cap and counted transfers stay within an annual budget; and record-date snapshots for distributions, consents and K-1 data; the token changes how interests are recorded, not their legal or tax position"
+  },
+  "images": [
+    {
+      "heading": "Fund Structures: Feeder Vehicle, Share Class or Direct Interests",
+      "file": "pe-vc-fund-token-structures.webp",
+      "alt": "Three ways to tokenize a private equity or venture capital fund: a tokenized feeder vehicle, where a separate feeder invests in the main fund, the main fund sees one investor and its documents and administrator stay as they are, while the feeder needs its own register, eligibility rules, holder count and tax reporting; a tokenized class of the main fund beside conventional classes, with one register for two record formats reconciled daily; and direct tokenization of every LP interest from the first close, where the ledger is part of the main record and every LP needs a wallet or a custodian; tokens work cleanly for fully funded interests, so unfunded commitments and capital calls stay with the administrator"
+    },
+    {
+      "heading": "Transfer Rules in the Token: Eligibility, Holder Counts and PTP Limits",
+      "file": "pe-vc-fund-token-transfer-rules.webp",
+      "alt": "How a fund interest token checks a transfer between two investors in five steps: the seller requests the transfer; the GP approves it under the partnership agreement; the contract checks that the buyer's wallet is on the administrator's register with a current accredited investor or qualified purchaser check; it counts investors, not wallets, against the holder cap counsel set, 100 for a 3(c)(1) fund or 250 for a qualifying venture capital fund up to $12 million; and it counts the transfer against the annual budget for the 2% publicly traded partnership safe harbor unless it is excluded, such as a transfer at death or between family members, with the reason recorded by hash; look-through counts and the 25% plan asset test are run off-chain by the administrator and counsel"
+    },
+    {
+      "heading": "LP Onboarding and the Fund Register",
+      "file": "pe-vc-lp-onboarding-fund-register.webp",
+      "alt": "LP onboarding and the fund register in six steps: subscription documents, questionnaire and tax forms signed by the investor; KYC, AML and sanctions screening by the administrator or compliance team; eligibility evidence, or the Rule 506(c) minimum-investment representation and digital attestation kept as a record; a wallet linked by signature or held by a qualified custodian; units issued after funds clear on the GP's closing instruction; and the register of investor IDs, classes, units and tax data with personal data encrypted off-chain, reconciled daily against the chain with transfers stopped on any difference, and record-date snapshots for distributions, consents, LPAC votes and K-1 allocations"
+    }
+  ]
+}

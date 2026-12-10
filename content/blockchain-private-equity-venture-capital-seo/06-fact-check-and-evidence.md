@@ -1,0 +1,48 @@
+# 06 — Fact-Check and Evidence
+
+**All checks: 10 December 2026.** Primary sources preferred (eCFR/Cornell LII statute and regulation text, sec.gov). Where a PDF came back as binary, text was extracted with `python -I` + pypdf from the saved file.
+
+## Claims on the page
+
+| # | Claim (as on page) | Source | Status |
+|---|---|---|---|
+| 1 | Format of issuance "does not affect application of the federal securities laws"; two models (integrated into master securityholder file / not integrated); staff statement, no legal force | [SEC staff statement, 28 Jan 2026](https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities) (CorpFin, IM, Trading and Markets; updated 30 Jan 2026) | Verified (page opened) |
+| 2 | Rule 506(b): accredited + up to 35 non-accredited purchasers, no general solicitation; 506(c): all purchasers accredited, reasonable steps to verify | [17 CFR 230.506](https://www.law.cornell.edu/cfr/text/17/230.506) (506(c) conditions cite 501 and 502(a), (d) only, so 502(c) does not apply); accredited investors are excluded from the purchaser count under Rule 501(e) | Verified |
+| 3 | Staff accepted written representations + minimum investment ≥ $200,000 (natural persons) / ≥ $1,000,000 (entities), including binding commitments paid in installments as called, with no actual knowledge to the contrary | [SEC staff response, 12 Mar 2025](https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/latham-watkins-503c-031225); amounts and the installment footnote from the [incoming letter, 6 Mar 2025](https://www.sec.gov/files/corpfin/no-action/latham-watkins506c-031225-incoming.pdf) (PDF text extracted) | Verified |
+| 4 | CFI 260.40 (21 July 2026): a 506(c) tokenized offering may collect the representations programmatically through a digital attestation if the issuer keeps sufficient records | [SEC Securities Act Rules CFIs](https://www.sec.gov/rules-regulations/staff-guidance/corporation-finance-interpretations/securities-act-rules) (read at offset 270,000; Q 260.40 dated 21 July 2026; Q 256.35/256.36 dated 12 Mar 2025). Found first via Legal500 summary | Verified on sec.gov |
+| 5 | 3(c)(1): ≤ 100 beneficial owners (250 for a qualifying venture capital fund), no public offering; 10% look-through for investment-company holders | [15 U.S.C. 80a-3(c)(1)](https://www.law.cornell.edu/uscode/text/15/80a-3) | Verified |
+| 6 | QVCF limit $12,000,000 of aggregate capital contributions and uncalled committed capital; next adjustment on or about 1 Nov 2029 | [17 CFR 270.3c-7](https://www.law.cornell.edu/cfr/text/17/270.3c-7); SEC final rule Aug 2024 ([sec.gov](https://www.sec.gov/rules/2024/02/qvcf-inflation-adjustment)) | Verified |
+| 7 | 3(c)(7): owned exclusively by qualified purchasers at acquisition, no public offering; QP = individuals with ≥ $5,000,000 in investments; entities investing ≥ $25,000,000 on a discretionary basis | [15 U.S.C. 80a-3(c)(7)](https://www.law.cornell.edu/uscode/text/15/80a-3); [15 U.S.C. 80a-2(a)(51)](https://www.law.cornell.edu/uscode/text/15/80a-2) | Verified ("for example": other QP categories exist) |
+| 8 | PTP: readily tradable partnership taxed as a corporation unless 90% qualifying income | [26 U.S.C. 7704(a)–(c)](https://www.law.cornell.edu/uscode/text/26/7704) | Verified |
+| 9 | Safe harbors: private placement (unregistered issuance, ≤ 100 partners, with its own look-through); 2% annual transfer limit excluding (e)/(f)/(g) transfers; disregarded transfers include at death, between family members, block transfers (> 2% in 30 days by a partner and related persons) | [Treas. Reg. 1.7704-1](https://www.law.cornell.edu/cfr/text/26/1.7704-1) (a), (c), (e)(1)–(2), (h), (j) | Verified |
+| 10 | Plan assets: 25% of value of any class held by benefit plan investors, tested immediately after any acquisition; GP/affiliate holdings disregarded; VCOC: ≥ 50% of assets at cost in venture investments with management rights actually exercised | [29 CFR 2510.3-101(d), (f)](https://www.law.cornell.edu/cfr/text/29/2510.3-101) | Verified |
+| 11 | Transfer agent registration is required for agents of securities registered under Exchange Act Section 12 | [SEC Transfer Agents page](https://www.sec.gov/divisions/marketreg/mrtransfer.shtml) | Verified. "private fund interests usually are not [registered under Section 12]" is general; hedged with "usually" |
+| 12 | 1 Sep 2026 SEC proposal to modernize transfer agent rules; a transfer agent could use a blockchain or other DLT as its master securityholder file "or a component thereof"; proposal, not a rule | [SEC fact sheet](https://www.sec.gov/files/34-106246-fact-sheet.pdf) (PDF text extracted: "On Sep. 1, 2026…"); [proposing release 34-106246](https://www.sec.gov/files/rules/proposed/2026/34-106246.pdf) (p. ~86 text extracted; published in the Federal Register 4 Sep 2026, comments due 3 Nov 2026) | Verified |
+| 13 | 1 Oct 2026 SEC custody proposal for advisers and regulated funds incl. crypto; comments due 7 Dec 2026; still proposed | [SEC S7-2026-35](https://www.sec.gov/rules-regulations/2026/10/s7-2026-35) (IA-7023, IC-36353; FR 6 Oct 2026) | Verified |
+| 14 | Current custody rule: custody includes GP capacity giving legal ownership of or access to client assets; qualified custodian; audited pooled vehicle → (a)(2)/(a)(3) not required, deemed to comply with (a)(4) surprise exam, statements within 120 days, PCAOB-registered auditor; privately offered securities exception conditions | [17 CFR 275.206(4)-2](https://www.law.cornell.edu/cfr/text/17/275.206%284%29-2) (a)(1), (b)(2), (b)(4), (d)(2) | Verified. The page treats "recorded only on the books of the issuer or its transfer agent" vs a public ledger as an open counsel question (our framing, not a claim about SEC views) |
+| 15 | 2023 Safeguarding proposal withdrawn June 2025 | Search summaries (AIMA, Paul Hastings, S&C) | **Not used on page** (secondary only) |
+| 16 | "Innovation exemption": SEC order 17 Sep 2026 (Release 34-106402, File 4-927), five years to 17 Sep 2031, tokenized NMS stock trading on qualifying venues via AMMs; no primary issuance; no Investment Company Act relief | [SEC order PDF](https://www.sec.gov/files/rules/exorders/2026/34-106402.pdf) (located on sec.gov via search; text not extracted); [Mayer Brown summary](https://www.mayerbrown.com/en/insights/publications/2026/09/sec-innovation-exemption) (opened) | Verified (order existence and number on sec.gov; scope per Mayer Brown, consistent with Skadden, S&C, White & Case, Dechert summaries). "Does not cover private fund interests" follows from the NMS-stock-only scope |
+| 17 | Hamilton Lane + Securitize, 5 Oct 2022: qualified US-based investors; three Hamilton Lane funds via new tokenized feeder funds; Securitize digital transfer agency, Securitize Capital manages, Securitize Markets (SEC-registered broker-dealer) makes available | [Hamilton Lane news page](https://www.hamiltonlane.com/en-us/news/securitize-tokenize-funds) (issuer's own page, opened) | Verified. No AUM or minimum figures used (later press figures not on the issuer page) |
+| 18 | Skadden (13 Jan 2026): master-feeder "ideal"; tokens identical in rights; commitment 100% contributed before issuance; re-drawdowns hard | [Skadden](https://www.skadden.com/insights/publications/2026/2026-insights/sector-spotlights/tokenization-is-coming-to-a-fund-near-you) (opened) | Verified |
+| 19 | ERC-3643 Final: identity registry, modular compliance, freeze, forced transfer, recovery | [EIP-3643](https://eips.ethereum.org/EIPS/eip-3643) | Verified |
+| 20 | Cost: single-asset platform $110,000–$230,000; multi-asset (up to 10) $205,000–$405,000, incl. development, audit, legal estimate | `data/costs.ts` `asset-tokenization-cost` table (line ~43) | Copied exactly; labelled starting points |
+| 21 | FundInterestToken sketch compiles | solc 0.8.28 + OpenZeppelin Contracts 5.4.0, scratch folder outside the repo: 0 errors, 0 warnings | Verified; labelled "illustrative, not tested or audited" |
+
+## Claims considered and not used
+
+- KKR Health Care Strategic Growth Fund II tokenized feeder (Securitize, Avalanche, Sept 2022): Business Wire release returned 403; only press coverage reachable. Dropped in favour of Hamilton Lane's own page.
+- RWA.xyz holder/AUM snapshots, Hamilton Lane fund sizes and $20,000 minimums: press only; not on the issuer page.
+- Kaleido's "$24 trillion by 2027" and Bain's "$400 billion" figures: not relevant and not primary.
+- Section 12(g) holder-of-record thresholds for private funds: not verified this session; omitted (the sketch says the cap comes from counsel).
+- Safeguarding proposal withdrawal (June 2025): secondary sources only; the page cites the current rule and the October 2026 proposal instead.
+
+## Legacy claims removed
+
+| Legacy claim | Why removed |
+|---|---|
+| "blockchain-native fund structures are gaining acceptance faster than expected as of 2025" | Unsourced, stale market claim |
+| Institutional LPs "generally not yet" willing; crypto-native family offices "more receptive" | Unsourced generalisation about investor groups |
+| Waterfall contracts "eliminate errors… real-time distribution status" | Overclaim; administrator's calculation is the source |
+| DAO funds with "Regulatory pathway: Reg D 506(c)" | Incomplete and misleading without ICA, adviser, PTP, ERISA |
+| "fractional LP interests (lower minimums)" | Ignores 506(c) verification via minimums and QP requirements |
+| Links `/token-launch-services/`, `/blockchain-tokenomics-design/` | No such pages |

@@ -112,6 +112,27 @@ import blockchainReitTokenization from "./blockchain-reit-tokenization.json";
 import nftArtPlatformDevelopment from "./nft-art-platform-development.json";
 import nftGameAssetRoyalties from "./nft-game-asset-royalties.json";
 import defiStablecoinMechanisms from "./defi-stablecoin-mechanisms.json";
+import socialRecoveryWallet from "./social-recovery-wallet.json";
+import cryptoWalletPushNotifications from "./crypto-wallet-push-notifications.json";
+import blockchainDevelopmentCompanyFortCollins from "./blockchain-development-company-fort-collins.json";
+import blockchainDevelopmentCompanyHuntsville from "./blockchain-development-company-huntsville.json";
+import blockchainDevelopmentCompanyShreveport from "./blockchain-development-company-shreveport.json";
+import blockchainDevelopmentCompanyLaredo from "./blockchain-development-company-laredo.json";
+import blockchainDevelopmentCompanyCorpusChristi from "./blockchain-development-company-corpus-christi.json";
+import blockchainDevelopmentCompanyKnoxville from "./blockchain-development-company-knoxville.json";
+import blockchainDevelopmentCompanyChattanooga from "./blockchain-development-company-chattanooga.json";
+import blockchainDevelopmentCompanyTallahassee from "./blockchain-development-company-tallahassee.json";
+import blockchainDevelopmentCompanyFortLauderdale from "./blockchain-development-company-fort-lauderdale.json";
+import blockchainDevelopmentCompanyAugusta from "./blockchain-development-company-augusta.json";
+import blockchainDevelopmentCompanyWestPalmBeach from "./blockchain-development-company-west-palm-beach.json";
+import blockchainDevelopmentCompanyGreensboro from "./blockchain-development-company-greensboro.json";
+import blockchainDevelopmentCompanyWinstonSalem from "./blockchain-development-company-winston-salem.json";
+import blockchainDevelopmentCompanyColumbiaSc from "./blockchain-development-company-columbia-sc.json";
+import blockchainDevelopmentCompanySavannah from "./blockchain-development-company-savannah.json";
+import blockchainDevelopmentCompanyBrownsville from "./blockchain-development-company-brownsville.json";
+import blockchainPrivateEquityVentureCapital from "./blockchain-private-equity-venture-capital.json";
+import blockchainDataMarketplacePlatform from "./blockchain-data-marketplace-platform.json";
+import blockchainRealEstateCrowdfunding from "./blockchain-real-estate-crowdfunding.json";
 import smartContractSecurityChecklist from "./smart-contract-security-checklist.json";
 import blogWhatIsBlockchainDevelopment from "./blog-what-is-blockchain-development.json";
 import blogHowToChooseTheRightBlockchain from "./blog-how-to-choose-the-right-blockchain.json";
@@ -276,6 +297,27 @@ const pages = [
   nftArtPlatformDevelopment,
   nftGameAssetRoyalties,
   defiStablecoinMechanisms,
+  socialRecoveryWallet,
+  cryptoWalletPushNotifications,
+  blockchainDevelopmentCompanyFortCollins,
+  blockchainDevelopmentCompanyHuntsville,
+  blockchainDevelopmentCompanyShreveport,
+  blockchainDevelopmentCompanyLaredo,
+  blockchainDevelopmentCompanyCorpusChristi,
+  blockchainDevelopmentCompanyKnoxville,
+  blockchainDevelopmentCompanyChattanooga,
+  blockchainDevelopmentCompanyTallahassee,
+  blockchainDevelopmentCompanyFortLauderdale,
+  blockchainDevelopmentCompanyAugusta,
+  blockchainDevelopmentCompanyWestPalmBeach,
+  blockchainDevelopmentCompanyGreensboro,
+  blockchainDevelopmentCompanyWinstonSalem,
+  blockchainDevelopmentCompanyColumbiaSc,
+  blockchainDevelopmentCompanySavannah,
+  blockchainDevelopmentCompanyBrownsville,
+  blockchainPrivateEquityVentureCapital,
+  blockchainDataMarketplacePlatform,
+  blockchainRealEstateCrowdfunding,
   smartContractSecurityChecklist,
   blogWhatIsBlockchainDevelopment,
   blogHowToChooseTheRightBlockchain,

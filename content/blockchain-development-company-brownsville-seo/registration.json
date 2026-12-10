@@ -1,0 +1,45 @@
+{
+  "key": "blockchain-development-company-brownsville",
+  "source": "blockchain-development-company-brownsville-seo/11-page-content.md",
+  "h1": "Blockchain Development Company for Brownsville: Ship Recycling Records, From Hazardous Materials to Scrap Steel Sale",
+  "path": "/service/blockchain-development-company-brownsville",
+  "navLabel": "Blockchain Development in Brownsville",
+  "kicker": "Brownsville, Texas",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Brownsville Blockchain Development Company",
+    "description": "Remote blockchain development for Brownsville ship recyclers: one shared record per vessel, hazardous materials to scrap steel sale. No local office."
+  },
+  "imageDir": "blockchain-development-company-brownsville",
+  "og": "og-blockchain-development-company-brownsville.webp",
+  "hero": {
+    "file": "blockchain-development-brownsville-overview.webp",
+    "alt": "Blockchain development for Brownsville-area ship recycling yards and the vessel sellers, marine chemists, surveyors, waste haulers and scrap metal buyers who work with them, delivered remotely by a US engineering firm with no local office that is not a ship recycler, marine chemist, surveyor, environmental consultant, waste hauler, scrap dealer or law firm: one shared, tamper-evident record per end-of-life vessel linking its hazardous materials inventory, each removal and waste manifest, each hot work certificate and each scrap steel lot sold; prices, contracts and worker records stay in your systems"
+  },
+  "images": [
+    {
+      "heading": "Where Blockchain Fits in the Brownsville Economy",
+      "file": "brownsville-economy-blockchain-fit.webp",
+      "alt": "Brownsville economy and where a shared ship recycling record fits, from public data checked 10 December 2026: BLS counts 159.7 thousand nonfarm jobs in the Brownsville-Harlingen metro area in October 2026 (preliminary); in 2025 Cameron County's ship and boat building had 749 jobs and a location quotient of 5.09, and recyclable material merchant wholesalers, which include scrap metal dealers, had 519 jobs and a location quotient of 5.21; the Texas Comptroller reports 22.7 billion dollars of trade through the Port of Brownsville in 2024; fits are recycling yards, vessel sellers, marine chemists and surveyors, waste haulers and scrap buyers; health care, space and defense records stay off this design; a yard system is better when vessels are few"
+    },
+    {
+      "heading": "One Vessel, One Record From Arrival to Last Scrap Load",
+      "file": "ship-recycling-record-hazardous-materials-to-scrap-brownsville.webp",
+      "alt": "How one shared record follows an end-of-life vessel in six steps: the vessel's identity, flag, sale reference and any hazardous materials inventory and recycling plan are recorded as fingerprints; survey findings are recorded by location and type and signed by the surveyor's organization; each removal of asbestos, PCBs, fuel or oil is recorded with its weight and manifest reference, signed by the hauler and the disposal facility; each space certified Safe for Hot Work is recorded with the certificate's fingerprint before cutting; steel lots are recorded by grade and scale ticket; and each lot sold is signed by the buyer before the vessel record closes; prices and worker records stay off the ledger, and the ledger does not decide whether a space is safe"
+    },
+    {
+      "heading": "Federal, International and Texas Rules That Shape the Design",
+      "file": "brownsville-ship-recycling-blockchain-rules-2026.webp",
+      "alt": "Federal, international and Texas rules that shape a blockchain design for ship recycling records, checked 10 December 2026: OSHA's shipyard standards in 29 CFR part 1915 cover shipbreaking and require Safe for Hot Work certificates kept at least three months, and asbestos exposure records with employee names kept at least 30 years; EPA's PCB rules bar export of PCBs for disposal without an exemption and require manifests with removal dates and weights; the Hong Kong Convention has been in force since 26 June 2025 but the United States is not listed as a Party, and EU-flagged ships use the European List, which has one US facility; Texas metal recycling, privacy and money transmission rows sit last because the record holds no personal data and moves no money; not legal advice"
+    }
+  ]
+}

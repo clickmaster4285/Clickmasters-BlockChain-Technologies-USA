@@ -1,0 +1,46 @@
+{
+  "key": "blockchain-development-company-shreveport",
+  "source": "blockchain-development-company-shreveport-seo/11-page-content.md",
+  "h1": "Blockchain Development Company for Shreveport-Bossier: Gas Royalty Records, Healthcare Credentials and Freight Custody",
+  "path": "/service/blockchain-development-company-shreveport",
+  "navLabel": "Blockchain Development in Shreveport",
+  "kicker": "Shreveport, Louisiana",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Shreveport Blockchain Development Company",
+    "description": "Remote blockchain development for Shreveport-Bossier gas, healthcare and freight teams: royalty records, PHI kept off-chain, no local office."
+  },
+  "imageDir": "blockchain-development-company-shreveport",
+  "og": "og-blockchain-development-company-shreveport.webp",
+  "hero": {
+    "file": "blockchain-development-shreveport-overview.webp",
+    "alt": "Blockchain development for Shreveport-Bossier organizations, delivered remotely by a US engineering firm with no local office, no clearances and no defense work: shared, tamper-evident records for natural gas measurement, allocation and royalty statements, healthcare credential and consent records, and equipment and freight custody; owner, patient and personal data stay in your own systems and the ledger holds only approved fields, hashes and signatures"
+  },
+  "images": [
+    {
+      "heading": "Where Blockchain Fits in the Shreveport-Bossier Economy",
+      "file": "shreveport-bossier-economy-blockchain-fit.webp",
+      "alt": "Shreveport-Bossier economy and where a shared ledger fits, from public data checked 10 December 2026: the Shreveport-Bossier City metro had 171.5 thousand nonfarm jobs in October 2026 (BLS, preliminary), with 34.4 thousand in trade, transportation and utilities and 34.1 thousand in education and health services; the Haynesville region, which spans Louisiana and Texas, averaged 14.9 billion cubic feet of gas per day in 2025 (EIA); Louisiana Economic Development reports 18 billion dollars of planned Amazon data center investment across three campuses in Caddo and Bossier parishes; fits are gas royalty records, healthcare credentials and consent, equipment hand-offs on large builds and freight custody; an owner portal or a database is better when one company issues the record"
+    },
+    {
+      "heading": "Natural Gas Allocation and Royalty Records",
+      "file": "natural-gas-royalty-record-ledger.webp",
+      "alt": "How a shared natural gas royalty record works in five steps: the meter owner records the meter, period, volume and a hash of the measurement statement; the operator records allocation factors and the method version; the sale price and each deduction are recorded with a reference to the contract or lease clause; each owner statement is fingerprinted and linked to those inputs while payment still goes through the bank; and when an owner asks about a payment, the owner view shows how the figure was built and the dates of any written notice and response are recorded, reflecting the Louisiana Mineral Code notice rule in R.S. 31:137 and 31:138"
+    },
+    {
+      "heading": "Louisiana Rules That Shape the Design",
+      "file": "louisiana-blockchain-rules-2026.webp",
+      "alt": "Louisiana rules that shape a blockchain design, checked 10 December 2026: under the Virtual Currency Businesses Act, a license from the Office of Financial Institutions has been required since 1 July 2023, so custody of funds and keys decides licensing; Act 923 of 2026, effective 1 August 2026, repealed the 1 July 2027 sunset; the Louisiana Data Privacy Act takes effect 1 January 2027 with rights to correct and delete, so personal data stays off-chain; the Mineral Code requires written royalty notice and gives the lessee thirty days to respond; token offers are analysed under state and federal securities law; not legal advice"
+    }
+  ],
+  "seoTitleWithSuffix": "Shreveport Blockchain Development Company | Clickmasters"
+}

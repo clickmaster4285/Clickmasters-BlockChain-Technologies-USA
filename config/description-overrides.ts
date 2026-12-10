@@ -351,6 +351,12 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "P2P lending platform development for US marketplace lenders: borrower-lender matching, loan notes, servicing and collections on a shared loan record.",
   "/service/blockchain-reit-tokenization":
     "REIT tokenization for private and non-traded REITs: share tokens with transfer agent records, 5/50 and 100-holder checks, NAV, distributions, redemptions.",
+  "/service/blockchain-private-equity-venture-capital":
+    "Private equity fund tokenization for PE and VC managers: feeder-fund tokens, an LP register your administrator keeps, holder caps and transfer rules.",
+  "/service/blockchain-data-marketplace-platform":
+    "Blockchain data marketplace development: dataset licences and stablecoin payments on-chain, compute-to-data access, personal data kept off the chain.",
+  "/service/blockchain-real-estate-crowdfunding":
+    "Blockchain real estate crowdfunding for Reg CF and Reg A+ raises: investment limits, a one-year resale lock in the token and on-chain investor records.",
   "/service/blockchain-political-campaign-finance":
     "Blockchain campaign finance systems for US campaigns, PACs and vendors: crypto contributions, contributor checks, limits, aggregation and FEC reporting.",
   "/service/sustainable-play-to-earn-design":
@@ -365,6 +371,42 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "NFT royalties for game assets: ERC-2981 item royalties, in-game markets that enforce them, UGC creator shares, and what outside marketplaces pay in 2026.",
   "/service/defi-stablecoin-mechanisms":
     "Stablecoin mechanisms for builders: reserve-backed, CDP, delta-neutral and algorithmic designs, how each holds its peg, how each has failed, and US rules.",
+  "/service/social-recovery-wallet":
+    "Social recovery wallet development: guardians who can replace a lost key but not spend, recovery delays, Safe and ERC-7579 modules, and EIP-7702 limits.",
+  "/service/crypto-wallet-push-notifications":
+    "Crypto wallet push notifications: on-chain event monitoring, APNs and FCM delivery, reorg-safe transaction alerts, security alerts and private payloads.",
+  "/service/blockchain-development-company-fort-collins":
+    "Remote blockchain development for Fort Collins research, manufacturing, agtech and clean energy teams: shared records, Colorado rules, no local office.",
+  "/service/blockchain-development-company-huntsville":
+    "Remote blockchain development for Huntsville aerospace, defense supplier and research teams: part traceability, CUI kept off-chain, no local office.",
+  "/service/blockchain-development-company-shreveport":
+    "Remote blockchain development for Shreveport-Bossier gas, healthcare and freight teams: royalty records, PHI kept off-chain, no local office.",
+  "/service/blockchain-development-company-knoxville":
+    "Remote blockchain development for Knoxville nuclear suppliers and manufacturers: shared quality records, dedication evidence, no local office.",
+  "/service/blockchain-development-company-chattanooga":
+    "Remote blockchain development for Chattanooga carriers, shippers and cargo insurers: shared freight claim records, salvage trails, no local office.",
+  "/service/blockchain-development-company-tallahassee":
+    "Remote blockchain development for Tallahassee firms that act for Florida agencies: public records request and transfer trails, no local office.",
+  "/service/blockchain-development-company-augusta":
+    "Remote blockchain development for Augusta hospitals, clinics and firms: shared security incident and breach notice records, no local office.",
+  "/service/blockchain-development-company-greensboro":
+    "Remote blockchain development for Greensboro yarn mills, finishers and apparel brands: one shared record per fiber claim, lot to label. No local office.",
+  "/service/blockchain-development-company-winston-salem":
+    "Remote blockchain development for Winston-Salem hospitals, biobanks and labs: one shared record per research specimen, consent to use. No local office.",
+  "/service/blockchain-development-company-columbia-sc":
+    "Remote blockchain development for Columbia, SC insurers and third-party administrators: one shared record, premium in to claim paid. No local office.",
+  "/service/blockchain-development-company-savannah":
+    "Remote blockchain development for Savannah importers and port users: one shared record per container, free time to demurrage invoice. No local office.",
+  "/service/blockchain-development-company-brownsville":
+    "Remote blockchain development for Brownsville ship recyclers: one shared record per vessel, hazardous materials to scrap steel sale. No local office.",
+  "/service/blockchain-development-company-west-palm-beach":
+    "Remote blockchain development for West Palm Beach family offices, trustees and fund managers: one shared record per fund commitment, no local office.",
+  "/service/blockchain-development-company-fort-lauderdale":
+    "Remote blockchain development for Fort Lauderdale yacht brokers, yards and lenders: one shared vessel record from listing to closing, no local office.",
+  "/service/blockchain-development-company-corpus-christi":
+    "Remote blockchain development for Corpus Christi crude and LNG exporters and terminals: shared cargo records, inspection evidence, no local office.",
+  "/service/blockchain-development-company-laredo":
+    "Remote blockchain development for Laredo importers, carriers and forwarders: shared cross-border shipment records, USMCA origin files, no local office.",
   "/service/employee-stock-option-tokenization-esop":
     "ESOP tokenization for US companies: on-chain stock ledgers, option and RSU records, vesting and token grants, built around Rule 701, 409A and 83(b).",
   "/service/blockchain-development-publishing-ebooks":

@@ -1,0 +1,45 @@
+{
+  "key": "blockchain-development-company-chattanooga",
+  "source": "blockchain-development-company-chattanooga-seo/11-page-content.md",
+  "h1": "Blockchain Development Company for Chattanooga: Freight Claim Records, Delivery Exceptions and Salvage Trails",
+  "path": "/service/blockchain-development-company-chattanooga",
+  "navLabel": "Blockchain Development in Chattanooga",
+  "kicker": "Chattanooga, Tennessee",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Chattanooga Blockchain Development Company",
+    "description": "Remote blockchain development for Chattanooga carriers, shippers and cargo insurers: shared freight claim records, salvage trails, no local office."
+  },
+  "imageDir": "blockchain-development-company-chattanooga",
+  "og": "og-blockchain-development-company-chattanooga.webp",
+  "hero": {
+    "file": "blockchain-development-chattanooga-overview.webp",
+    "alt": "Blockchain development for Chattanooga-area carriers, shippers, third-party logistics providers, manufacturers and cargo insurers, delivered remotely by a US engineering firm with no local office that is not a carrier, freight broker, claims adjuster or insurance producer: one shared, tamper-evident record per freight loss and damage claim linking the delivery exception, the written claim, the carrier's acknowledgment and its decision; overlapping claims and salvage of refused goods leave a trail every party can check; claim files, photos and payments stay in your own systems"
+  },
+  "images": [
+    {
+      "heading": "Where Blockchain Fits in the Chattanooga Economy",
+      "file": "chattanooga-economy-blockchain-fit.webp",
+      "alt": "Chattanooga economy and where a shared claim record fits, from public data checked 10 December 2026: BLS counts 295.3 thousand nonfarm jobs in the Chattanooga TN-GA metro area in October 2026 (preliminary), 54.3 thousand of them in trade, transportation and utilities and 38.7 thousand in manufacturing; transportation and material moving occupations were 10.4 percent of local employment in May 2025 against 8.8 percent nationally; fits are carrier claim files, shipper and 3PL OS&D evidence, refused automotive parts and salvage, and cargo insurer recovery; a claims portal is better when one company holds every claim"
+    },
+    {
+      "heading": "One Claim, One Record From Delivery Exception to Decision",
+      "file": "freight-claim-record-ledger-chattanooga.webp",
+      "alt": "How one shared record follows a freight loss and damage claim in five steps: the receiver records a hash of the signed delivery receipt with exception notes and photos against the bill of lading number; the claimant records a hash of the written claim, the amount and the supporting documents; the carrier records its claim file number, date of receipt and acknowledgment, due within 30 days under 49 CFR 370.5; the carrier records inspection reports and status letters; and the carrier records whether it paid, declined or offered a compromise, due within 120 days under 49 CFR 370.9, with the payment reference; claim letters, photos, invoices and names stay where they are, and a ledger does not decide liability"
+    },
+    {
+      "heading": "Federal and Tennessee Rules That Shape the Design",
+      "file": "chattanooga-freight-claim-blockchain-rules-2026.webp",
+      "alt": "Federal and Tennessee rules that shape a blockchain design for freight claim records, checked 10 December 2026: under the Carmack Amendment, 49 U.S.C. 14706, a carrier may not give less than 9 months to file a claim or 2 years to sue after written disallowance; 49 CFR Part 370 requires acknowledgment within 30 days and a decision within 120 days or status letters every 60 days; 49 CFR Part 379 lets records be kept by any technology that accurately reflects them; Tennessee money transmission law matters only if claims are paid in tokens; Tennessee Code 47-10-202, enacted in 2018, recognizes records and signatures secured through distributed ledger technology and smart contract execution; under the Tennessee Information Protection Act, effective 1 July 2025, personal data stays off-chain; not legal or insurance advice"
+    }
+  ]
+}

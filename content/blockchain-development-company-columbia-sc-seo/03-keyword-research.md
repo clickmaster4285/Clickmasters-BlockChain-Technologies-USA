@@ -1,0 +1,30 @@
+# 03 — Keyword Research
+
+**Prepared:** 10 December 2026. No volume tool is connected; clusters come from the SERP in file 02, the legacy page and the site's ownership map.
+
+## Primary
+
+**blockchain development company Columbia SC** (in H1, first sentence, title, description, FAQ 1 and the closing FAQ).
+
+## Secondary (local variants and the lead record)
+
+| Cluster | Terms | Where |
+|---|---|---|
+| Local | blockchain developers Columbia South Carolina; blockchain development Columbia SC; Midlands blockchain development (used once); Richland County blockchain company | H2s 1–2, FAQs 1, 3, 10 |
+| Lead record | third-party administrator records blockchain; TPA fiduciary account reconciliation; insurer and administrator shared ledger; claim funding authorization record; premium to claim paid record | H1, H2s 3–4, FAQs 4–6 |
+| Rules | South Carolina TPA law 38-51; Insurance Data Security Act 38-99; 39-1-90 breach notice; gag clause attestation; 835 remittance trace number | H2 5, FAQs 7–8 |
+
+## Must not target (owned elsewhere)
+
+| Term | Owner |
+|---|---|
+| blockchain development for insurance; insurance blockchain; parametric insurance; claims processing automation; claims data exchange; subrogation; duplicate-claim registry; reinsurance bordereaux; certificates of insurance; insurance-linked securities | /industries/blockchain-development-insurance (the 301 target of /service/blockchain-insurance-solutions, /service/blockchain-insurance-claims-processing, /service/blockchain-development-insurance and /service/enterprise-blockchain-insurance) |
+| provider credentialing; claims and prior authorization status; consent registries | /industries/blockchain-development-healthcare, /service/healthcare-data-exchange-blockchain |
+| bank settlement, tokenized deposits | /service/blockchain-consulting-banks |
+| public records requests; government records | Tallahassee; government industry page |
+| security incident and breach notice records | Augusta |
+| fund commitments and capital calls | West Palm Beach |
+| research provenance; research specimens | Fort Collins; Winston-Salem |
+| verifiable credentials for graduates (legacy subject) | education industry page |
+| enterprise blockchain solutions / consulting / architecture / governance / cost | their service, process and cost pages (linked, not targeted) |
+| load, cargo, heat-number, freight claim, vessel, royalty, part traceability and fiber claim records | the other city pages |
