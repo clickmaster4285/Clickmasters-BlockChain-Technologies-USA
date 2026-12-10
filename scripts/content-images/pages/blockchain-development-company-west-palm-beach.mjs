@@ -13,8 +13,8 @@ export default {
       alt: "Blockchain development for West Palm Beach-area family offices, wealth managers, trustees and the fund managers they invest with, delivered remotely by a US engineering firm with no local office that is not an investment adviser, fund administrator, trust company or custodian: one shared, tamper-evident record per fund commitment linking each capital call notice as sent and as received, the wire instruction check, the trustee's approval, the funding and the distributions and statements that follow; amounts, names and account details stay in your systems",
       svg: () => {
         let body = "";
-        body += text(80, 226, "One record per commitment", { size: 46, weight: 700 });
-        body += text(80, 282, "from capital call to distribution", { size: 46, weight: 700, fill: C.amber });
+        body += text(80, 226, "One record per commitment", { size: 40, weight: 700 });
+        body += text(80, 282, "from capital call to distribution", { size: 40, weight: 700, fill: C.amber });
         body += text(80, 340, "Notices signed by the fund's side,\nchecks and approvals signed by\nthe investor's side.", { size: 20, fill: C.muted, lh: 29 });
         ["Since 2014", "1,000+ projects", "Remote, US-wide, no local office"].forEach((l, i) => {
           body += pill(80, 470 + i * 56, l, { size: 15, w: 360 });

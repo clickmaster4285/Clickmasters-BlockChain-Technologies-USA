@@ -489,7 +489,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/service/blockchain-development-company-tallahassee":
     "Tallahassee Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-west-palm-beach":
-    "Blockchain Development in West Palm Beach | Clickmasters",
+    "Blockchain Development in West Palm Beach, FL | Clickmasters",
   "/service/blockchain-development-company-winston-salem":
     "Blockchain Development in Winston-Salem | Clickmasters",
   "/service/blockchain-development-publishing-ebooks":

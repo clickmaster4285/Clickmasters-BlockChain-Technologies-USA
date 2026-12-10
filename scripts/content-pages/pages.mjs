@@ -6149,4 +6149,49 @@ export const PAGES = [
       }
     ]
   },
+  {
+    key: "blockchain-development-company-west-palm-beach",
+    source: "blockchain-development-company-west-palm-beach-seo/11-page-content.md",
+    h1: "Blockchain Development Company for West Palm Beach: One Record per Fund Commitment, From Capital Call to Distribution",
+    path: "/service/blockchain-development-company-west-palm-beach",
+    navLabel: "Blockchain Development in West Palm Beach",
+    kicker: "West Palm Beach, Florida",
+    breadcrumb: [
+      {
+        name: "Home",
+        path: "/"
+      },
+      {
+        name: "Services",
+        path: "/service"
+      }
+    ],
+    meta: {
+      title: "Blockchain Development in West Palm Beach, FL",
+      description: "Remote blockchain development for West Palm Beach family offices, trustees and fund managers: one shared record per fund commitment, no local office."
+    },
+    imageDir: "blockchain-development-company-west-palm-beach",
+    og: "og-blockchain-development-company-west-palm-beach.webp",
+    hero: {
+      file: "blockchain-development-west-palm-beach-overview.webp",
+      alt: "Blockchain development for West Palm Beach-area family offices, wealth managers, trustees and the fund managers they invest with, delivered remotely by a US engineering firm with no local office that is not an investment adviser, fund administrator, trust company or custodian: one shared, tamper-evident record per fund commitment linking each capital call notice as sent and as received, the wire instruction check, the trustee's approval, the funding and the distributions and statements that follow; amounts, names and account details stay in your systems"
+    },
+    images: [
+      {
+        heading: "Where Blockchain Fits in the West Palm Beach Economy",
+        file: "west-palm-beach-economy-blockchain-fit.webp",
+        alt: "West Palm Beach economy and where a shared commitment record fits, from public data checked 10 December 2026: BLS counts 708.9 thousand nonfarm jobs in the West Palm Beach metropolitan division (Palm Beach County) in October 2026 (preliminary), 139.5 thousand of them in professional and business services, the largest supersector; Palm Beach County's securities, commodity contracts and investments industry had a location quotient of 1.87 in 2025 and average annual pay of $410,105; fits are family offices and wealth managers, trustees and fund administrators; aerospace and healthcare records stay off this design; an administrator's portal is better when it is the only channel"
+      },
+      {
+        heading: "One Commitment, One Record From Capital Call to Distribution",
+        file: "capital-call-commitment-record-west-palm-beach.webp",
+        alt: "How one shared record follows an investor's commitment to a private fund in six steps: the family office or trustee opens a record with a commitment reference; the fund manager or administrator records the fingerprint of each capital call notice as sent and the investor's side records the fingerprint as received, so a mismatch shows before anyone acts; the person who confirms the wire instructions by calling a number already on file records who checked and when; the trustee or committee signs an approval naming the notice; the bank payment reference and the fund's receipt are recorded; distributions, statements and tax documents are recorded by fingerprint and date; amounts, names, account details and money stay off the ledger, and a ledger does not decide whether a notice is genuine"
+      },
+      {
+        heading: "Federal and Florida Rules That Shape the Design",
+        file: "west-palm-beach-family-office-blockchain-rules-2026.webp",
+        alt: "Federal and Florida rules that shape a blockchain design for fund commitment records, checked 10 December 2026: the SEC family office rule, 17 CFR 275.202(a)(11)(G)-1, says a family office with only family clients that does not hold itself out to the public is not an investment adviser; the SEC custody rule, 17 CFR 275.206(4)-2, keeps client funds with a qualified custodian and has audited pooled funds distribute statements within 120 days, so money stays with banks; the Florida Family Trust Company Act, chapter 662, requires fiduciary books kept separate and bars fiduciary services to the public; Chapter 560 adds payment stablecoin issuer licensing from 1 October 2026, which matters only if a project adds token payments; not legal, tax or investment advice"
+      }
+    ]
+  },
 ];
