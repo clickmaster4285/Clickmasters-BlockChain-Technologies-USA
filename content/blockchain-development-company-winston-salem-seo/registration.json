@@ -1,0 +1,45 @@
+{
+  "key": "blockchain-development-company-winston-salem",
+  "source": "blockchain-development-company-winston-salem-seo/11-page-content.md",
+  "h1": "Blockchain Development Company for Winston-Salem: One Record per Research Specimen, From Signed Consent to Last Aliquot",
+  "path": "/service/blockchain-development-company-winston-salem",
+  "navLabel": "Blockchain Development in Winston-Salem",
+  "kicker": "Winston-Salem, North Carolina",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Winston-Salem Blockchain Development Company",
+    "description": "Remote blockchain development for Winston-Salem hospitals, biobanks and labs: one shared record per research specimen, consent to use. No local office."
+  },
+  "imageDir": "blockchain-development-company-winston-salem",
+  "og": "og-blockchain-development-company-winston-salem.webp",
+  "hero": {
+    "file": "blockchain-development-winston-salem-overview.webp",
+    "alt": "Blockchain development for Winston-Salem-area hospitals, biorepositories, research labs and life sciences companies, delivered remotely by a US engineering firm with no local office that is not a CRO, IRB, biorepository or validation firm: one shared, tamper-evident record per research specimen linking the consent form version and choices the participant signed, the collection, every aliquot and derivative, each hand-off, each use checked against consent and any withdrawal; names, medical records and results stay in your systems"
+  },
+  "images": [
+    {
+      "heading": "Where Blockchain Fits in the Winston-Salem Economy",
+      "file": "winston-salem-economy-blockchain-fit.webp",
+      "alt": "Winston-Salem economy and where a shared research specimen record fits, from public data checked 10 December 2026: BLS counts 284.8 thousand nonfarm jobs in the Winston-Salem metro area in October 2026 (preliminary), 66.7 thousand of them in education and health services, the largest supersector; in 2025 Forsyth County's private hospitals had 25,208 jobs and a location quotient of 3.70, while scientific research and development services sat below the national share at 0.41; fits are collecting hospitals and clinics, biorepositories and core labs, and receiving labs and companies; banking, tobacco and apparel records stay off this design; a LIMS is better when one institution holds every specimen"
+    },
+    {
+      "heading": "One Specimen, One Record From Signed Consent to Last Aliquot",
+      "file": "research-specimen-record-consent-to-aliquot-winston-salem.webp",
+      "alt": "How one shared record follows a research specimen in six steps: the collecting site records a coded participant ID, the signed form's fingerprint, the IRB-approved version and the choices it offered, including refusals of broad consent; the specimen is collected and recorded; the biorepository records receipt and every aliquot and derivative with a link to its parent; a release request is checked against the consent choices for each aliquot and a mismatch goes to a person; a withdrawal or re-consent lists every affected aliquot and its holder, who records the disposition; and the chain is exported for an IRB, sponsor, auditor or inspector, with IRB records kept at least three years after the research; names and results stay off the ledger, and the ledger does not decide whether a use is allowed"
+    },
+    {
+      "heading": "Federal and North Carolina Rules That Shape the Design",
+      "file": "winston-salem-specimen-record-blockchain-rules-2026.webp",
+      "alt": "Federal and North Carolina rules that shape a blockchain design for research specimen records, checked 10 December 2026: the Common Rule, 45 CFR part 46, asks consent forms to state future use, commercial and genome sequencing choices for identifiable biospecimens and bars an IRB from waiving consent after a refused broad consent; FDA's rules in 21 CFR parts 50, 56 and 312 require signed, IRB-approved consent and keep records for set periods; 21 CFR part 11 asks for time-stamped audit trails that do not obscure earlier entries, a design input only, with validation left to your quality team; North Carolina's G.S. 75-65 requires breach notice without unreasonable delay; not legal or regulatory advice"
+    }
+  ]
+}

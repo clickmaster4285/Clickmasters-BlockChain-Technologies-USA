@@ -459,11 +459,11 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/service/blockchain-development-company-augusta":
     "Augusta Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-brownsville":
-    "Blockchain Development in Brownsville, TX | Clickmasters",
+    "Brownsville Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-chattanooga":
     "Chattanooga Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-columbia-sc":
-    "Blockchain Development in Columbia, SC | Clickmasters",
+    "Columbia, SC Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-corpus-christi":
     "Corpus Christi Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-fort-collins":
@@ -473,7 +473,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/service/blockchain-development-company-fremont":
     "Blockchain Development Company in Fremont | Clickmasters",
   "/service/blockchain-development-company-greensboro":
-    "Blockchain Development in Greensboro, NC | Clickmasters",
+    "Greensboro Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-huntington-beach":
     "Blockchain Development in Huntington Beach | Clickmasters",
   "/service/blockchain-development-company-huntsville":
@@ -485,7 +485,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/service/blockchain-development-company-ontario-ca":
     "Blockchain Development in Ontario, CA | Clickmasters",
   "/service/blockchain-development-company-savannah":
-    "Blockchain Development in Savannah, GA | Clickmasters",
+    "Savannah Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-shreveport":
     "Shreveport Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-tallahassee":
@@ -493,7 +493,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/service/blockchain-development-company-west-palm-beach":
     "Blockchain Development in West Palm Beach, FL | Clickmasters",
   "/service/blockchain-development-company-winston-salem":
-    "Blockchain Development in Winston-Salem | Clickmasters",
+    "Winston-Salem Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-publishing-ebooks":
     "Blockchain Book Publishing: eBooks, Royalties | Clickmasters",
   "/service/blockchain-development-pharmaceutical":

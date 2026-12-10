@@ -389,6 +389,16 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Remote blockchain development for Tallahassee firms that act for Florida agencies: public records request and transfer trails, no local office.",
   "/service/blockchain-development-company-augusta":
     "Remote blockchain development for Augusta hospitals, clinics and firms: shared security incident and breach notice records, no local office.",
+  "/service/blockchain-development-company-greensboro":
+    "Remote blockchain development for Greensboro yarn mills, finishers and apparel brands: one shared record per fiber claim, lot to label. No local office.",
+  "/service/blockchain-development-company-winston-salem":
+    "Remote blockchain development for Winston-Salem hospitals, biobanks and labs: one shared record per research specimen, consent to use. No local office.",
+  "/service/blockchain-development-company-columbia-sc":
+    "Remote blockchain development for Columbia, SC insurers and third-party administrators: one shared record, premium in to claim paid. No local office.",
+  "/service/blockchain-development-company-savannah":
+    "Remote blockchain development for Savannah importers and port users: one shared record per container, free time to demurrage invoice. No local office.",
+  "/service/blockchain-development-company-brownsville":
+    "Remote blockchain development for Brownsville ship recyclers: one shared record per vessel, hazardous materials to scrap steel sale. No local office.",
   "/service/blockchain-development-company-west-palm-beach":
     "Remote blockchain development for West Palm Beach family offices, trustees and fund managers: one shared record per fund commitment, no local office.",
   "/service/blockchain-development-company-fort-lauderdale":

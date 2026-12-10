@@ -1,0 +1,34 @@
+# 03 — Keyword Research
+
+**Prepared:** 10 December 2026. No volume tool is connected (Ubersuggest not authorized in this session); clusters come from the SERPs in file 02 and the page's intent.
+
+## Primary keyword
+
+**blockchain development company Brownsville** (title, H1, first sentence, meta description, FAQ 1 and closing FAQ)
+
+## Secondary (local variants and the lead record)
+
+| Cluster | Terms | Where used |
+|---|---|---|
+| Local variants | blockchain developers Brownsville TX, blockchain development Brownsville Texas, Cameron County blockchain company, Rio Grande Valley blockchain development | Kicker, economy H2, FAQs |
+| Lead record (long tail) | ship recycling record, shipbreaking chain of custody, hazardous materials inventory record, scrap steel lot record, hot work certificate record, PCB manifest record | H1, flow H2, record H2, FAQs 4–8 |
+| Rules (informational) | Hong Kong Convention United States, 29 CFR 1915.14 hot work certificate, 40 CFR 761.97 PCB export, EU ship recycling list US facility | Rules H2, FAQs 4–6 |
+
+## Must not target (owned by other pages)
+
+| Term | Owner |
+|---|---|
+| supply chain blockchain, traceability (head terms) | /industries/blockchain-development-supply-chain |
+| blockchain logistics, container tracking, bills of lading, freight payment | /industries/blockchain-development-logistics |
+| produce traceability, FSMA 204 (legacy angle) | /industries/blockchain-development-agriculture |
+| cross-border truck loads, USMCA origin files | /service/blockchain-development-company-laredo |
+| crude and LNG export cargo, export filings (15 CFR 30) | /service/blockchain-development-company-corpus-christi |
+| container demurrage and detention | /service/blockchain-development-company-savannah |
+| freight loss and damage claims | /service/blockchain-development-company-chattanooga |
+| vessel sales, vessel documentation (46 CFR 67) | /service/blockchain-development-company-fort-lauderdale |
+| supplier quality records, heat numbers, mill certificates | /service/blockchain-development-company-knoxville |
+| aircraft part traceability, aerospace | /service/blockchain-development-company-huntsville |
+| research specimens; healthcare records | /service/blockchain-development-company-winston-salem; healthcare pages |
+| carbon credit tokenization, commodity tokenization | case study and /service/commodity-tokenization |
+| enterprise blockchain solutions, blockchain consulting, enterprise blockchain cost | their own service and cost pages (linked, not targeted) |
+| "blockchain development Texas" (statewide) | No Texas /locations page rendered; not targeted here either |

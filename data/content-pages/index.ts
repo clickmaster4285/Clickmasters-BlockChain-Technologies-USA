@@ -125,6 +125,11 @@ import blockchainDevelopmentCompanyTallahassee from "./blockchain-development-co
 import blockchainDevelopmentCompanyFortLauderdale from "./blockchain-development-company-fort-lauderdale.json";
 import blockchainDevelopmentCompanyAugusta from "./blockchain-development-company-augusta.json";
 import blockchainDevelopmentCompanyWestPalmBeach from "./blockchain-development-company-west-palm-beach.json";
+import blockchainDevelopmentCompanyGreensboro from "./blockchain-development-company-greensboro.json";
+import blockchainDevelopmentCompanyWinstonSalem from "./blockchain-development-company-winston-salem.json";
+import blockchainDevelopmentCompanyColumbiaSc from "./blockchain-development-company-columbia-sc.json";
+import blockchainDevelopmentCompanySavannah from "./blockchain-development-company-savannah.json";
+import blockchainDevelopmentCompanyBrownsville from "./blockchain-development-company-brownsville.json";
 import blockchainPrivateEquityVentureCapital from "./blockchain-private-equity-venture-capital.json";
 import blockchainDataMarketplacePlatform from "./blockchain-data-marketplace-platform.json";
 import blockchainRealEstateCrowdfunding from "./blockchain-real-estate-crowdfunding.json";
@@ -305,6 +310,11 @@ const pages = [
   blockchainDevelopmentCompanyFortLauderdale,
   blockchainDevelopmentCompanyAugusta,
   blockchainDevelopmentCompanyWestPalmBeach,
+  blockchainDevelopmentCompanyGreensboro,
+  blockchainDevelopmentCompanyWinstonSalem,
+  blockchainDevelopmentCompanyColumbiaSc,
+  blockchainDevelopmentCompanySavannah,
+  blockchainDevelopmentCompanyBrownsville,
   blockchainPrivateEquityVentureCapital,
   blockchainDataMarketplacePlatform,
   blockchainRealEstateCrowdfunding,

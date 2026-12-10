@@ -6329,4 +6329,229 @@ export const PAGES = [
       }
     ]
   },
+  {
+    key: "blockchain-development-company-greensboro",
+    source: "blockchain-development-company-greensboro-seo/11-page-content.md",
+    "h1": "Blockchain Development Company for Greensboro: One Record per Fiber Claim, From Yarn Lot to Garment Label",
+    path: "/service/blockchain-development-company-greensboro",
+    navLabel: "Blockchain Development in Greensboro",
+    kicker: "Greensboro, North Carolina",
+    breadcrumb: [
+      {
+        name: "Home",
+        path: "/"
+      },
+      {
+        name: "Services",
+        path: "/service"
+      }
+    ],
+    meta: {
+      title: "Greensboro Blockchain Development Company",
+      description: "Remote blockchain development for Greensboro yarn mills, finishers and apparel brands: one shared record per fiber claim, lot to label. No local office."
+    },
+    imageDir: "blockchain-development-company-greensboro",
+    og: "og-blockchain-development-company-greensboro.webp",
+    hero: {
+      file: "blockchain-development-greensboro-overview.webp",
+      alt: "Blockchain development for Greensboro-area yarn spinners, textile mills, finishers and apparel brands, delivered remotely by a US engineering firm with no local office that is not a testing lab, certification body or customs broker: one shared, tamper-evident record per fiber claim linking the yarn lot's fiber content declaration and recycled content evidence, the supplier's guaranty, the fabric and cut lots built from it and the label and marketing wording; documents, test reports and prices stay in your systems"
+    },
+    images: [
+      {
+        heading: "Where Blockchain Fits in the Greensboro Economy",
+        file: "greensboro-economy-blockchain-fit.webp",
+        alt: "Greensboro economy and where a shared fiber claim record fits, from public data checked 10 December 2026: BLS counts 378.7 thousand nonfarm jobs in the Greensboro-High Point metro area in October 2026 (preliminary), 83.8 thousand of them in trade, transportation and utilities, the largest supersector; in 2025 Guilford County's textile mills had a location quotient of 7.23 and Rockingham County's fiber, yarn and thread mills a location quotient of 261; fits are yarn spinners, mills and finishers, and apparel brands; aviation, parcel and furniture records stay off this design; a supplier portal is better when suppliers will not sign"
+      },
+      {
+        heading: "One Fiber Claim, One Record From Yarn Lot to Garment Label",
+        file: "fiber-claim-record-yarn-lot-to-label-greensboro.webp",
+        alt: "How one shared record follows a textile fiber claim in six steps: the yarn spinner records each lot's fiber content declaration and, for recycled fiber, fingerprints of the feedstock evidence; the supplier's Textile Act guaranty is linked to the lots it covers; the mill or finisher records which yarn lots went into each fabric lot, so a claim the inputs cannot support shows before shipping; the garment maker and brand tie the label text to the lots; the brand records the exact marketing claim; and the chain is exported when a retailer, certifier or regulator asks, with records kept at least three years; prices and reports stay off the ledger, and a ledger does not decide whether a fiber is recycled"
+      },
+      {
+        heading: "Federal and North Carolina Rules That Shape the Design",
+        file: "greensboro-textile-claim-blockchain-rules-2026.webp",
+        alt: "Federal and North Carolina rules that shape a blockchain design for textile fiber claim records, checked 10 December 2026: the FTC's Textile Act rules, 16 CFR part 303, require fiber content, maker and country of origin records kept at least three years and allow supplier guaranties; the FTC Green Guides, 16 CFR part 260, cover business-to-business recycled content claims and ask for qualified partial claims; North Carolina's G.S. 75-1.1 makes unfair or deceptive practices unlawful, and good faith is not a defense; North Carolina's Money Transmitters Act covers virtual currency, which a fiber claim record does not use; not legal advice"
+      }
+    ]
+  },
+  {
+    key: "blockchain-development-company-winston-salem",
+    source: "blockchain-development-company-winston-salem-seo/11-page-content.md",
+    "h1": "Blockchain Development Company for Winston-Salem: One Record per Research Specimen, From Signed Consent to Last Aliquot",
+    path: "/service/blockchain-development-company-winston-salem",
+    navLabel: "Blockchain Development in Winston-Salem",
+    kicker: "Winston-Salem, North Carolina",
+    breadcrumb: [
+      {
+        name: "Home",
+        path: "/"
+      },
+      {
+        name: "Services",
+        path: "/service"
+      }
+    ],
+    meta: {
+      title: "Winston-Salem Blockchain Development Company",
+      description: "Remote blockchain development for Winston-Salem hospitals, biobanks and labs: one shared record per research specimen, consent to use. No local office."
+    },
+    imageDir: "blockchain-development-company-winston-salem",
+    og: "og-blockchain-development-company-winston-salem.webp",
+    hero: {
+      file: "blockchain-development-winston-salem-overview.webp",
+      alt: "Blockchain development for Winston-Salem-area hospitals, biorepositories, research labs and life sciences companies, delivered remotely by a US engineering firm with no local office that is not a CRO, IRB, biorepository or validation firm: one shared, tamper-evident record per research specimen linking the consent form version and choices the participant signed, the collection, every aliquot and derivative, each hand-off, each use checked against consent and any withdrawal; names, medical records and results stay in your systems"
+    },
+    images: [
+      {
+        heading: "Where Blockchain Fits in the Winston-Salem Economy",
+        file: "winston-salem-economy-blockchain-fit.webp",
+        alt: "Winston-Salem economy and where a shared research specimen record fits, from public data checked 10 December 2026: BLS counts 284.8 thousand nonfarm jobs in the Winston-Salem metro area in October 2026 (preliminary), 66.7 thousand of them in education and health services, the largest supersector; in 2025 Forsyth County's private hospitals had 25,208 jobs and a location quotient of 3.70, while scientific research and development services sat below the national share at 0.41; fits are collecting hospitals and clinics, biorepositories and core labs, and receiving labs and companies; banking, tobacco and apparel records stay off this design; a LIMS is better when one institution holds every specimen"
+      },
+      {
+        heading: "One Specimen, One Record From Signed Consent to Last Aliquot",
+        file: "research-specimen-record-consent-to-aliquot-winston-salem.webp",
+        alt: "How one shared record follows a research specimen in six steps: the collecting site records a coded participant ID, the signed form's fingerprint, the IRB-approved version and the choices it offered, including refusals of broad consent; the specimen is collected and recorded; the biorepository records receipt and every aliquot and derivative with a link to its parent; a release request is checked against the consent choices for each aliquot and a mismatch goes to a person; a withdrawal or re-consent lists every affected aliquot and its holder, who records the disposition; and the chain is exported for an IRB, sponsor, auditor or inspector, with IRB records kept at least three years after the research; names and results stay off the ledger, and the ledger does not decide whether a use is allowed"
+      },
+      {
+        heading: "Federal and North Carolina Rules That Shape the Design",
+        file: "winston-salem-specimen-record-blockchain-rules-2026.webp",
+        alt: "Federal and North Carolina rules that shape a blockchain design for research specimen records, checked 10 December 2026: the Common Rule, 45 CFR part 46, asks consent forms to state future use, commercial and genome sequencing choices for identifiable biospecimens and bars an IRB from waiving consent after a refused broad consent; FDA's rules in 21 CFR parts 50, 56 and 312 require signed, IRB-approved consent and keep records for set periods; 21 CFR part 11 asks for time-stamped audit trails that do not obscure earlier entries, a design input only, with validation left to your quality team; North Carolina's G.S. 75-65 requires breach notice without unreasonable delay; not legal or regulatory advice"
+      }
+    ]
+  },
+  {
+    key: "blockchain-development-company-columbia-sc",
+    source: "blockchain-development-company-columbia-sc-seo/11-page-content.md",
+    "h1": "Blockchain Development Company for Columbia, SC: Third-Party Administrator Records, From Premium Received to Claim Paid",
+    path: "/service/blockchain-development-company-columbia-sc",
+    navLabel: "Blockchain Development in Columbia, SC",
+    kicker: "Columbia, South Carolina",
+    breadcrumb: [
+      {
+        name: "Home",
+        path: "/"
+      },
+      {
+        name: "Services",
+        path: "/service"
+      }
+    ],
+    meta: {
+      title: "Columbia, SC Blockchain Development Company",
+      description: "Remote blockchain development for Columbia, SC insurers and third-party administrators: one shared record, premium in to claim paid. No local office."
+    },
+    imageDir: "blockchain-development-company-columbia-sc",
+    og: "og-blockchain-development-company-columbia-sc.webp",
+    hero: {
+      file: "blockchain-development-columbia-sc-overview.webp",
+      alt: "Blockchain development for Columbia, South Carolina-area insurers, third-party administrators and self-funded plan sponsors, delivered remotely by a US engineering firm with no local office that is not an insurer, administrator, producer or law firm: one shared, tamper-evident record per administration account linking the written agreement, each premium received, each fiduciary account deposit and withdrawal with its permitted purpose, each claim batch the insurer or plan authorized, and the payment and remittance that settled it; member, claim and bank data stay in your systems"
+    },
+    images: [
+      {
+        heading: "Where Blockchain Fits in the Columbia, SC Economy",
+        file: "columbia-sc-economy-blockchain-fit.webp",
+        alt: "Columbia, South Carolina economy and where a shared administrator record fits, from public data checked 10 December 2026: BLS counts 443.1 thousand nonfarm jobs in the Columbia metro area in October 2026 (preliminary), 34.3 thousand of them in financial activities; in 2025 Richland County's insurance carriers had 13,342 jobs and a location quotient of 7.56, while Lexington County's sat below the national share at 0.45; fits are life and health insurers using outside administrators, third-party administrators and employers with self-funded plans; state agency, manufacturing and retail records stay off this design; the insurer's own systems are better when it administers its own business"
+      },
+      {
+        heading: "One Account, One Record From Premium Received to Claim Paid",
+        file: "administrator-record-premium-to-claim-paid-columbia-sc.webp",
+        alt: "How one shared record follows an administration account in six steps: the written agreement between the administrator and the insurer or plan sponsor is recorded as a fingerprint with its delegated functions; each premium received is recorded with its insurer or plan, period and total; each deposit to the fiduciary account is recorded with the bank reference and each insurer's share; each withdrawal carries one of the six purposes South Carolina law permits and a withdrawal without one is flagged; each claim batch is authorized by the insurer or funded by the plan sponsor before payment; and each payment trace number is matched to its remittance advice and batch, with agreements and books kept for the agreement's duration and five years after; member, claim and bank data stay off the ledger, and the ledger does not decide whether a payment was proper"
+      },
+      {
+        heading: "South Carolina and Federal Rules That Shape the Design",
+        file: "columbia-sc-administrator-record-blockchain-rules-2026.webp",
+        alt: "South Carolina and federal rules that shape a blockchain design for third-party administrator records, checked 10 December 2026: South Carolina Code Title 38 Chapter 51 licenses administrators, requires premiums to be held in a fiduciary capacity with six permitted withdrawals, bars paying claims from the fiduciary account and requires claims to be paid as the insurer authorizes, with records kept for the agreement plus five years; the Insurance Data Security Act, Chapter 99, lists audit trails that can reconstruct material financial transactions and keeps cybersecurity event records five years, a design input only; S.C. Code 39-1-90 requires breach notice without unreasonable delay; HIPAA business associate rules and the 835 remittance standard apply to group health plan work; the Uniform Money Services Act does not reach a record that moves no money; not legal or regulatory advice"
+      }
+    ]
+  },
+  {
+    key: "blockchain-development-company-savannah",
+    source: "blockchain-development-company-savannah-seo/11-page-content.md",
+    "h1": "Blockchain Development Company for Savannah: Container Demurrage and Detention Records, From Free Time to Invoice Dispute",
+    path: "/service/blockchain-development-company-savannah",
+    navLabel: "Blockchain Development in Savannah",
+    kicker: "Savannah, Georgia",
+    breadcrumb: [
+      {
+        name: "Home",
+        path: "/"
+      },
+      {
+        name: "Services",
+        path: "/service"
+      }
+    ],
+    meta: {
+      title: "Savannah Blockchain Development Company",
+      description: "Remote blockchain development for Savannah importers and port users: one shared record per container, free time to demurrage invoice. No local office."
+    },
+    imageDir: "blockchain-development-company-savannah",
+    og: "og-blockchain-development-company-savannah.webp",
+    hero: {
+      file: "blockchain-development-savannah-overview.webp",
+      alt: "Blockchain development for Savannah-area importers, exporters, distribution centers and truckers whose containers move through the Port of Savannah, delivered remotely by a US engineering firm with no local office that is not an ocean carrier, terminal operator, forwarder, NVOCC, customs broker or law firm: one shared, tamper-evident record per container linking the free time and rate terms, the availability date and any holds, each gate move and refused empty return, the demurrage or detention invoice with each field federal rules require, and the dispute and outcome; contracts, rates and bank details stay in your systems"
+    },
+    images: [
+      {
+        heading: "Where Blockchain Fits in the Savannah Economy",
+        file: "savannah-economy-blockchain-fit.webp",
+        alt: "Savannah economy and where a shared container charge record fits, from public data checked 10 December 2026: BLS counts 219.2 thousand nonfarm jobs in the Savannah metro area in October 2026 (preliminary); transportation and material moving occupations were 13.1 percent of local employment in May 2025 against 8.8 percent nationally; in 2025 Chatham County's marine cargo handling had 2,386 jobs and a location quotient of 34.92; the Georgia Ports Authority reports 5.67 million TEUs in fiscal year 2026; fits are importers and exporters, distribution centers and truckers, with billing parties invited to join; aircraft, vehicle, tourism and film records stay off this design; a freight audit tool is better when charges are rare"
+      },
+      {
+        heading: "One Container, One Record From Free Time to Invoice",
+        file: "container-charge-record-free-time-to-invoice-savannah.webp",
+        alt: "How one shared record follows a container in six steps: the free time and rate terms are recorded as a fingerprint of the tariff rule or contract section; the availability date or earliest return date is recorded with any customs or carrier hold and its source; each gate-out, refused empty return and gate-in is signed by the trucker; the demurrage or detention invoice is checked field by field against 46 CFR 541.6 and its date against the 30-day issuing clock; a mitigation, refund or waiver request is recorded inside the at-least-30-day window and the billing party's 30 days to respond are counted; and the outcome is recorded with its reference; contracts, rates and bank details stay off the ledger, and the ledger does not decide whether a charge is owed"
+      },
+      {
+        heading: "Federal and Georgia Rules That Shape the Design",
+        file: "savannah-container-charge-blockchain-rules-2026.webp",
+        alt: "Federal and Georgia rules that shape a blockchain design for container demurrage and detention records, checked 10 December 2026: the Federal Maritime Commission's billing rule, 46 CFR part 541, in effect since 28 May 2024, lists the information every invoice must carry, says a missing item ends the obligation to pay, and sets 30-day clocks for issuing and disputing invoices; section 541.4 on who may be billed was set aside by the D.C. Circuit and removed on 29 December 2025; the interpretive rule at 46 CFR 545.5 and charge complaints under 46 U.S.C. 41310 look at availability, empty returns and inspections; Georgia's electronic transactions act, breach statute, lack of a privacy law and money transmission rules sit last because the record holds no personal data and moves no money; not legal advice"
+      }
+    ]
+  },
+  {
+    key: "blockchain-development-company-brownsville",
+    source: "blockchain-development-company-brownsville-seo/11-page-content.md",
+    "h1": "Blockchain Development Company for Brownsville: Ship Recycling Records, From Hazardous Materials to Scrap Steel Sale",
+    path: "/service/blockchain-development-company-brownsville",
+    navLabel: "Blockchain Development in Brownsville",
+    kicker: "Brownsville, Texas",
+    breadcrumb: [
+      {
+        name: "Home",
+        path: "/"
+      },
+      {
+        name: "Services",
+        path: "/service"
+      }
+    ],
+    meta: {
+      title: "Brownsville Blockchain Development Company",
+      description: "Remote blockchain development for Brownsville ship recyclers: one shared record per vessel, hazardous materials to scrap steel sale. No local office."
+    },
+    imageDir: "blockchain-development-company-brownsville",
+    og: "og-blockchain-development-company-brownsville.webp",
+    hero: {
+      file: "blockchain-development-brownsville-overview.webp",
+      alt: "Blockchain development for Brownsville-area ship recycling yards and the vessel sellers, marine chemists, surveyors, waste haulers and scrap metal buyers who work with them, delivered remotely by a US engineering firm with no local office that is not a ship recycler, marine chemist, surveyor, environmental consultant, waste hauler, scrap dealer or law firm: one shared, tamper-evident record per end-of-life vessel linking its hazardous materials inventory, each removal and waste manifest, each hot work certificate and each scrap steel lot sold; prices, contracts and worker records stay in your systems"
+    },
+    images: [
+      {
+        heading: "Where Blockchain Fits in the Brownsville Economy",
+        file: "brownsville-economy-blockchain-fit.webp",
+        alt: "Brownsville economy and where a shared ship recycling record fits, from public data checked 10 December 2026: BLS counts 159.7 thousand nonfarm jobs in the Brownsville-Harlingen metro area in October 2026 (preliminary); in 2025 Cameron County's ship and boat building had 749 jobs and a location quotient of 5.09, and recyclable material merchant wholesalers, which include scrap metal dealers, had 519 jobs and a location quotient of 5.21; the Texas Comptroller reports 22.7 billion dollars of trade through the Port of Brownsville in 2024; fits are recycling yards, vessel sellers, marine chemists and surveyors, waste haulers and scrap buyers; health care, space and defense records stay off this design; a yard system is better when vessels are few"
+      },
+      {
+        heading: "One Vessel, One Record From Arrival to Last Scrap Load",
+        file: "ship-recycling-record-hazardous-materials-to-scrap-brownsville.webp",
+        alt: "How one shared record follows an end-of-life vessel in six steps: the vessel's identity, flag, sale reference and any hazardous materials inventory and recycling plan are recorded as fingerprints; survey findings are recorded by location and type and signed by the surveyor's organization; each removal of asbestos, PCBs, fuel or oil is recorded with its weight and manifest reference, signed by the hauler and the disposal facility; each space certified Safe for Hot Work is recorded with the certificate's fingerprint before cutting; steel lots are recorded by grade and scale ticket; and each lot sold is signed by the buyer before the vessel record closes; prices and worker records stay off the ledger, and the ledger does not decide whether a space is safe"
+      },
+      {
+        heading: "Federal, International and Texas Rules That Shape the Design",
+        file: "brownsville-ship-recycling-blockchain-rules-2026.webp",
+        alt: "Federal, international and Texas rules that shape a blockchain design for ship recycling records, checked 10 December 2026: OSHA's shipyard standards in 29 CFR part 1915 cover shipbreaking and require Safe for Hot Work certificates kept at least three months, and asbestos exposure records with employee names kept at least 30 years; EPA's PCB rules bar export of PCBs for disposal without an exemption and require manifests with removal dates and weights; the Hong Kong Convention has been in force since 26 June 2025 but the United States is not listed as a Party, and EU-flagged ships use the European List, which has one US facility; Texas metal recycling, privacy and money transmission rows sit last because the record holds no personal data and moves no money; not legal advice"
+      }
+    ]
+  },
 ];

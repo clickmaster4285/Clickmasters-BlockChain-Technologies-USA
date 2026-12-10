@@ -1,0 +1,45 @@
+{
+  "key": "blockchain-development-company-savannah",
+  "source": "blockchain-development-company-savannah-seo/11-page-content.md",
+  "h1": "Blockchain Development Company for Savannah: Container Demurrage and Detention Records, From Free Time to Invoice Dispute",
+  "path": "/service/blockchain-development-company-savannah",
+  "navLabel": "Blockchain Development in Savannah",
+  "kicker": "Savannah, Georgia",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Savannah Blockchain Development Company",
+    "description": "Remote blockchain development for Savannah importers and port users: one shared record per container, free time to demurrage invoice. No local office."
+  },
+  "imageDir": "blockchain-development-company-savannah",
+  "og": "og-blockchain-development-company-savannah.webp",
+  "hero": {
+    "file": "blockchain-development-savannah-overview.webp",
+    "alt": "Blockchain development for Savannah-area importers, exporters, distribution centers and truckers whose containers move through the Port of Savannah, delivered remotely by a US engineering firm with no local office that is not an ocean carrier, terminal operator, forwarder, NVOCC, customs broker or law firm: one shared, tamper-evident record per container linking the free time and rate terms, the availability date and any holds, each gate move and refused empty return, the demurrage or detention invoice with each field federal rules require, and the dispute and outcome; contracts, rates and bank details stay in your systems"
+  },
+  "images": [
+    {
+      "heading": "Where Blockchain Fits in the Savannah Economy",
+      "file": "savannah-economy-blockchain-fit.webp",
+      "alt": "Savannah economy and where a shared container charge record fits, from public data checked 10 December 2026: BLS counts 219.2 thousand nonfarm jobs in the Savannah metro area in October 2026 (preliminary); transportation and material moving occupations were 13.1 percent of local employment in May 2025 against 8.8 percent nationally; in 2025 Chatham County's marine cargo handling had 2,386 jobs and a location quotient of 34.92; the Georgia Ports Authority reports 5.67 million TEUs in fiscal year 2026; fits are importers and exporters, distribution centers and truckers, with billing parties invited to join; aircraft, vehicle, tourism and film records stay off this design; a freight audit tool is better when charges are rare"
+    },
+    {
+      "heading": "One Container, One Record From Free Time to Invoice",
+      "file": "container-charge-record-free-time-to-invoice-savannah.webp",
+      "alt": "How one shared record follows a container in six steps: the free time and rate terms are recorded as a fingerprint of the tariff rule or contract section; the availability date or earliest return date is recorded with any customs or carrier hold and its source; each gate-out, refused empty return and gate-in is signed by the trucker; the demurrage or detention invoice is checked field by field against 46 CFR 541.6 and its date against the 30-day issuing clock; a mitigation, refund or waiver request is recorded inside the at-least-30-day window and the billing party's 30 days to respond are counted; and the outcome is recorded with its reference; contracts, rates and bank details stay off the ledger, and the ledger does not decide whether a charge is owed"
+    },
+    {
+      "heading": "Federal and Georgia Rules That Shape the Design",
+      "file": "savannah-container-charge-blockchain-rules-2026.webp",
+      "alt": "Federal and Georgia rules that shape a blockchain design for container demurrage and detention records, checked 10 December 2026: the Federal Maritime Commission's billing rule, 46 CFR part 541, in effect since 28 May 2024, lists the information every invoice must carry, says a missing item ends the obligation to pay, and sets 30-day clocks for issuing and disputing invoices; section 541.4 on who may be billed was set aside by the D.C. Circuit and removed on 29 December 2025; the interpretive rule at 46 CFR 545.5 and charge complaints under 46 U.S.C. 41310 look at availability, empty returns and inspections; Georgia's electronic transactions act, breach statute, lack of a privacy law and money transmission rules sit last because the record holds no personal data and moves no money; not legal advice"
+    }
+  ]
+}
