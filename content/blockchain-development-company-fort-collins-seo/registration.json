@@ -1,0 +1,46 @@
+{
+  "key": "blockchain-development-company-fort-collins",
+  "source": "blockchain-development-company-fort-collins-seo/11-page-content.md",
+  "h1": "Blockchain Development Company for Fort Collins: Research, Manufacturing and Agtech Records",
+  "path": "/service/blockchain-development-company-fort-collins",
+  "navLabel": "Blockchain Development in Fort Collins",
+  "kicker": "Fort Collins, Colorado",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Fort Collins Blockchain Development Company",
+    "description": "Remote blockchain development for Fort Collins research, manufacturing, agtech and clean energy teams: shared records, Colorado rules, no local office."
+  },
+  "imageDir": "blockchain-development-company-fort-collins",
+  "og": "og-blockchain-development-company-fort-collins.webp",
+  "hero": {
+    "file": "blockchain-development-fort-collins-overview.webp",
+    "alt": "Blockchain development for Fort Collins organizations, delivered remotely by a US engineering firm with no local office: shared, tamper-evident records for university research partners, manufacturers' part and test records, food lots moving between farms and buyers, and energy and environmental data that others must verify; data stays off-chain and only hashes and signatures go on the ledger"
+  },
+  "images": [
+    {
+      "heading": "The Fort Collins Economy and Where Blockchain Fits",
+      "file": "fort-collins-economy-blockchain-fit.webp",
+      "alt": "Fort Collins economy and where a shared ledger fits, from public data checked 10 December 2026: the Fort Collins-Loveland metro area had 187.7 thousand nonfarm jobs in October 2026 (BLS, preliminary), including 46.6 thousand in government and 14.5 thousand in manufacturing; Colorado State University reported 622 million dollars in research spending in fiscal 2025; fits are research data provenance, part and test records, food lot traceability and energy data that a verifier must trust; a database is better when one organization owns all the data"
+    },
+    {
+      "heading": "Research Data Provenance for University and Lab Partners",
+      "file": "research-data-provenance-ledger.webp",
+      "alt": "How a research data provenance record works in four steps: a partner registers a dataset, model or instrument file by recording its hash, signature, time and data-use terms on a permissioned ledger; the files stay in the partner's own storage so controlled or personal data is never published; each derived result records the hashes of its inputs; later a reviewer or sponsor rehashes a file and checks it against the ledger, where a match proves it is unchanged"
+    },
+    {
+      "heading": "Colorado Rules That Shape the Design",
+      "file": "colorado-blockchain-rules-2026.webp",
+      "alt": "Colorado rules that shape a blockchain design, checked 10 December 2026: the Colorado Digital Token Act was repealed by SB24-180, effective 7 August 2024, so token offers fall under the Colorado Securities Act and federal law; the Money Transmission Modernization Act, HB25-1201, took effect 6 August 2025, so custody of funds and keys decides licensing; the Colorado Privacy Act, SB21-190, effective 1 July 2023, gives rights to correct and delete, so personal data stays off-chain; the FDA Food Traceability Rule compliance date is 20 July 2028; not legal advice"
+    }
+  ],
+  "seoTitleWithSuffix": "Fort Collins Blockchain Development Company | Clickmasters"
+}

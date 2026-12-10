@@ -459,13 +459,13 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/service/blockchain-development-company-brownsville":
     "Blockchain Development in Brownsville, TX | Clickmasters",
   "/service/blockchain-development-company-chattanooga":
-    "Blockchain Development in Chattanooga, TN | Clickmasters",
+    "Chattanooga Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-columbia-sc":
     "Blockchain Development in Columbia, SC | Clickmasters",
   "/service/blockchain-development-company-corpus-christi":
-    "Blockchain Development in Corpus Christi, TX | Clickmasters",
+    "Corpus Christi Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-fort-collins":
-    "Blockchain Development in Fort Collins, CO | Clickmasters",
+    "Fort Collins Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-fort-lauderdale":
     "Blockchain Development in Fort Lauderdale, FL | Clickmasters",
   "/service/blockchain-development-company-fremont":
@@ -475,17 +475,17 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/service/blockchain-development-company-huntington-beach":
     "Blockchain Development in Huntington Beach | Clickmasters",
   "/service/blockchain-development-company-huntsville":
-    "Blockchain Development in Huntsville, AL | Clickmasters",
+    "Huntsville Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-knoxville":
-    "Blockchain Development Company in Knoxville | Clickmasters",
+    "Knoxville Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-laredo":
-    "Blockchain Development Company in Laredo | Clickmasters",
+    "Laredo Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-ontario-ca":
     "Blockchain Development in Ontario, CA | Clickmasters",
   "/service/blockchain-development-company-savannah":
     "Blockchain Development in Savannah, GA | Clickmasters",
   "/service/blockchain-development-company-shreveport":
-    "Blockchain Development in Shreveport, LA | Clickmasters",
+    "Shreveport Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-tallahassee":
     "Blockchain Development in Tallahassee, FL | Clickmasters",
   "/service/blockchain-development-company-west-palm-beach":
@@ -544,6 +544,10 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "NFT Royalties for Game Assets and Creators | Clickmasters",
   "/service/defi-stablecoin-mechanisms":
     "Stablecoin Mechanisms: Peg Design and Risks | Clickmasters",
+  "/service/social-recovery-wallet":
+    "Social Recovery Wallet Development | Clickmasters",
+  "/service/crypto-wallet-push-notifications":
+    "Crypto Wallet Push Notifications | Clickmasters",
   "/service/web3-development-company":
     "Web3 Development Company | Clickmasters",
   "/service/web3-mobile-app-development":

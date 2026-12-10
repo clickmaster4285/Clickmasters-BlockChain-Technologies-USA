@@ -112,6 +112,15 @@ import blockchainReitTokenization from "./blockchain-reit-tokenization.json";
 import nftArtPlatformDevelopment from "./nft-art-platform-development.json";
 import nftGameAssetRoyalties from "./nft-game-asset-royalties.json";
 import defiStablecoinMechanisms from "./defi-stablecoin-mechanisms.json";
+import socialRecoveryWallet from "./social-recovery-wallet.json";
+import cryptoWalletPushNotifications from "./crypto-wallet-push-notifications.json";
+import blockchainDevelopmentCompanyFortCollins from "./blockchain-development-company-fort-collins.json";
+import blockchainDevelopmentCompanyHuntsville from "./blockchain-development-company-huntsville.json";
+import blockchainDevelopmentCompanyShreveport from "./blockchain-development-company-shreveport.json";
+import blockchainDevelopmentCompanyLaredo from "./blockchain-development-company-laredo.json";
+import blockchainDevelopmentCompanyCorpusChristi from "./blockchain-development-company-corpus-christi.json";
+import blockchainDevelopmentCompanyKnoxville from "./blockchain-development-company-knoxville.json";
+import blockchainDevelopmentCompanyChattanooga from "./blockchain-development-company-chattanooga.json";
 import smartContractSecurityChecklist from "./smart-contract-security-checklist.json";
 import blogWhatIsBlockchainDevelopment from "./blog-what-is-blockchain-development.json";
 import blogHowToChooseTheRightBlockchain from "./blog-how-to-choose-the-right-blockchain.json";
@@ -276,6 +285,15 @@ const pages = [
   nftArtPlatformDevelopment,
   nftGameAssetRoyalties,
   defiStablecoinMechanisms,
+  socialRecoveryWallet,
+  cryptoWalletPushNotifications,
+  blockchainDevelopmentCompanyFortCollins,
+  blockchainDevelopmentCompanyHuntsville,
+  blockchainDevelopmentCompanyShreveport,
+  blockchainDevelopmentCompanyLaredo,
+  blockchainDevelopmentCompanyCorpusChristi,
+  blockchainDevelopmentCompanyKnoxville,
+  blockchainDevelopmentCompanyChattanooga,
   smartContractSecurityChecklist,
   blogWhatIsBlockchainDevelopment,
   blogHowToChooseTheRightBlockchain,

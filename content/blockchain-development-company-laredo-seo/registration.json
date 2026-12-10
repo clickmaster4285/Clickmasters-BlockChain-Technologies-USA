@@ -1,0 +1,46 @@
+{
+  "key": "blockchain-development-company-laredo",
+  "source": "blockchain-development-company-laredo-seo/11-page-content.md",
+  "h1": "Blockchain Development Company for Laredo: Cross-Border Shipment Records, USMCA Origin Files and Freight Settlement",
+  "path": "/service/blockchain-development-company-laredo",
+  "navLabel": "Blockchain Development in Laredo",
+  "kicker": "Laredo, Texas",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Laredo Blockchain Development Company",
+    "description": "Remote blockchain development for Laredo importers, carriers and forwarders: shared cross-border shipment records, USMCA origin files, no local office."
+  },
+  "imageDir": "blockchain-development-company-laredo",
+  "og": "og-blockchain-development-company-laredo.webp",
+  "hero": {
+    "file": "blockchain-development-laredo-overview.webp",
+    "alt": "Blockchain development for Laredo importers, exporters, carriers, freight forwarders and warehouses, delivered remotely by a US engineering firm with no local office and no customs broker license: one shared, tamper-evident record per cross-border load, USMCA origin files that link each certification to its supporting evidence, and freight settlement records that tie carrier invoices to events; customs filings stay in ACE and Mexico's own systems, and prices, supplier costs and driver details stay in your own systems"
+  },
+  "images": [
+    {
+      "heading": "Where Blockchain Fits in the Laredo Trade Economy",
+      "file": "laredo-trade-economy-blockchain-fit.webp",
+      "alt": "Laredo trade economy and where a shared ledger fits, from public data checked 10 December 2026: the Laredo metro had 117.2 thousand nonfarm jobs in October 2026, 36.9 thousand of them in trade, transportation and utilities (BLS, preliminary); BTS border crossing data record 2,945,388 inbound truck crossings at the Laredo port of entry in 2025, 38.8% of inbound trucks on the US-Mexico border; the Texas Comptroller puts 2024 trade through Port Laredo at 339.7 billion dollars, 62 percent of Texas land port trade; fits are shared shipment records, USMCA origin files, freight settlement and warehouse hand-offs; a broker portal or database is better when one company runs the lane"
+    },
+    {
+      "heading": "One Shipment, One Record Across the Border",
+      "file": "cross-border-shipment-record-ledger.webp",
+      "alt": "How one shared record follows a northbound load through Laredo in five steps: the exporter records signed fingerprints and version numbers of the commercial invoice, packing list and certification of origin; the Mexican carrier records pickup, seal number and a reference to the Carta Porte it issued; the transfer carrier records the hand-off and bridge crossing and that the advance truck manifest was sent to CBP under 19 CFR 123.92; the importer or licensed broker files the entry in ACE and the ledger records only the reference and status; and the US carrier and receiver sign proof of delivery; filings stay in ACE and Mexico's systems, and a ledger does not shorten inspection or wait times"
+    },
+    {
+      "heading": "Texas and Cross-Border Rules That Shape the Design",
+      "file": "texas-cross-border-blockchain-rules-2026.webp",
+      "alt": "Texas and cross-border rules that shape a blockchain design, checked 10 December 2026: the Texas Money Services Modernization Act, Finance Code chapter 152, effective 1 September 2023, and the Department of Banking's Supervisory Memorandum 1037, revised 28 January 2025, make custody of money or monetary value the licensing question; the Texas Data Privacy and Security Act, effective 1 July 2024, means personal data stays off-chain; USMCA certifications under 19 CFR Part 182 are valid four years and importers keep records at least five years; entries stay in ACE and the Mexican Carta Porte stays with SAT's system; not legal, tax or customs advice"
+    }
+  ],
+  "seoTitleWithSuffix": "Laredo Blockchain Development Company | Clickmasters"
+}

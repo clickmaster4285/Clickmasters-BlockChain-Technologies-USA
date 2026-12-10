@@ -5667,4 +5667,357 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "social-recovery-wallet",
+    source: "social-recovery-wallet-seo/11-page-content.md",
+    h1: "Social Recovery Wallet Development: Guardians, Recovery Delays and Smart Accounts",
+    path: "/service/social-recovery-wallet",
+    navLabel: "Social Recovery Wallet",
+    kicker: "Wallet Security",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Social Recovery Wallet Development",
+      description:
+        "Social recovery wallet development: guardians who can replace a lost key but not spend, recovery delays, Safe and ERC-7579 modules, and EIP-7702 limits.",
+    },
+    imageDir: "social-recovery-wallet",
+    og: "og-social-recovery-wallet.webp",
+    hero: {
+      file: "social-recovery-wallet-overview.webp",
+      alt: "Social recovery wallet: a smart account holds the funds and accepts transactions from one signing key; guardians, such as the owner's other device, a trusted person and a recovery service, can together approve replacing a lost key but cannot spend; after the threshold is met a recovery delay runs during which the owner is alerted and can cancel, then the new key controls the same account address",
+    },
+    images: [
+      {
+        heading: "How a Social Recovery Wallet Works",
+        file: "social-recovery-wallet-how-it-works.webp",
+        alt: "How a social recovery wallet recovers a lost key in four steps: the owner loses the phone and the new phone creates a new signing key; guardians approve replacing the old key with the new one, and when the threshold is reached the recovery delay starts; the wallet alerts the owner's other devices and email, and the owner can cancel if they did not ask for it; when the delay ends anyone can finish the recovery and the new key controls the same account, address and funds",
+      },
+      {
+        heading: "What Social Recovery Protects Against, and What It Does Not",
+        file: "social-recovery-wallet-protects-against.webp",
+        alt: "What social recovery protects against: a lost, broken or reset phone and a lost seed phrase or backup, yes; colluding or hacked guardians, partly, because the delay and alerts give the owner time to cancel; a stolen signing key, not on its own, because a thief can drain the account at once and cancel the recovery, so spending limits and a delay on large transfers are needed; a transaction the owner was tricked into approving, no; and guardians who cannot be reached, no",
+      },
+      {
+        heading: "Recovery Architectures: Custom Account, Safe, ERC-7579 or EIP-7702",
+        file: "social-recovery-wallet-architectures.webp",
+        alt: "Four places social recovery logic can live: a custom ERC-4337 account with guardians written into its own contract, for flows no module offers, where all the code is new to audit; a Safe account with a recovery module such as Candide's module or Safe's recoverer with a delay, an existing audited path; an ERC-7579 modular account with an installed recovery module such as email recovery, so recovery methods can be swapped, though ERC-7579 is still a draft; and an EIP-7702 delegated address that keeps its existing address and gains guardians, but whose original private key keeps full control",
+      },
+    ],
+  },
+  {
+    key: "crypto-wallet-push-notifications",
+    source: "crypto-wallet-push-notifications-seo/11-page-content.md",
+    h1: "Crypto Wallet Push Notifications: Transaction Alerts, Security Alerts and Privacy",
+    path: "/service/crypto-wallet-push-notifications",
+    navLabel: "Crypto Wallet Push Notifications",
+    kicker: "Wallet Infrastructure",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Crypto Wallet Push Notifications",
+      description:
+        "Crypto wallet push notifications: on-chain event monitoring, APNs and FCM delivery, reorg-safe transaction alerts, security alerts and private payloads.",
+    },
+    imageDir: "crypto-wallet-push-notifications",
+    og: "og-crypto-wallet-push-notifications.webp",
+    hero: {
+      file: "crypto-wallet-push-notifications-overview.webp",
+      alt: "Crypto wallet push notifications: a server watches the blockchain for transfers and contract events, checks each event, drops duplicates, spam and reorged transactions, matches the address to the users who watch it and sends a short alert through APNs, FCM or Web Push; the alert names no amount or address, and the app fetches the details on the device",
+    },
+    images: [
+      {
+        heading: "How Crypto Wallet Push Notifications Work",
+        file: "crypto-wallet-push-notifications-pipeline.webp",
+        alt: "How a crypto wallet push notification travels in four steps: a transaction touching a watched address is included in a block; a chain watcher, either your own node or a provider webhook, sees it and the event processor verifies it, drops duplicates, spam and reorged events and matches the address to users; the push sender sends each of their devices a short alert through APNs, FCM or Web Push and removes dead registrations; the app fetches the transaction details from your API and opens the right screen",
+      },
+      {
+        heading: "When to Alert: Pending, Confirmed and Final",
+        file: "crypto-wallet-push-notifications-confirmation-stages.webp",
+        alt: "Three stages of a wallet transaction and which alerts belong to each: pending, submitted but not yet in a block, for in-app status only and a push only if it is dropped or replaced; included in a block that a reorganization could still replace, for security alerts, outgoing confirmations and small incoming transfers; final, in a finalized block or past a chosen depth, for large incoming transfers and anything the business credits or acts on; if an event is removed by a reorg, the app shows a correction and nothing is credited",
+      },
+      {
+        heading: "Privacy: What Apple, Google and Your Server Learn",
+        file: "crypto-wallet-push-notifications-privacy.webp",
+        alt: "What each party learns from wallet push notifications: your server links addresses to devices, accounts and IP addresses, so store the minimum, encrypt it and delete it when the user removes the address; a webhook provider sees every address you ask it to watch, in effect a list of your users; Apple and Google see which app got a notification, when, on which device and account, and the text unless it is encrypted, so send alerts without amounts or addresses or encrypt the details for the device; even an empty push can be matched to a public transaction by its timing",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-company-fort-collins",
+    source: "blockchain-development-company-fort-collins-seo/11-page-content.md",
+    h1: "Blockchain Development Company for Fort Collins: Research, Manufacturing and Agtech Records",
+    path: "/service/blockchain-development-company-fort-collins",
+    navLabel: "Blockchain Development in Fort Collins",
+    kicker: "Fort Collins, Colorado",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Fort Collins Blockchain Development Company",
+      description: "Remote blockchain development for Fort Collins research, manufacturing, agtech and clean energy teams: shared records, Colorado rules, no local office.",
+    },
+    imageDir: "blockchain-development-company-fort-collins",
+    og: "og-blockchain-development-company-fort-collins.webp",
+    hero: {
+      file: "blockchain-development-fort-collins-overview.webp",
+      alt: "Blockchain development for Fort Collins organizations, delivered remotely by a US engineering firm with no local office: shared, tamper-evident records for university research partners, manufacturers' part and test records, food lots moving between farms and buyers, and energy and environmental data that others must verify; data stays off-chain and only hashes and signatures go on the ledger",
+    },
+    images: [
+      {
+        heading: "The Fort Collins Economy and Where Blockchain Fits",
+        file: "fort-collins-economy-blockchain-fit.webp",
+        alt: "Fort Collins economy and where a shared ledger fits, from public data checked 10 December 2026: the Fort Collins-Loveland metro area had 187.7 thousand nonfarm jobs in October 2026 (BLS, preliminary), including 46.6 thousand in government and 14.5 thousand in manufacturing; Colorado State University reported 622 million dollars in research spending in fiscal 2025; fits are research data provenance, part and test records, food lot traceability and energy data that a verifier must trust; a database is better when one organization owns all the data",
+      },
+      {
+        heading: "Research Data Provenance for University and Lab Partners",
+        file: "research-data-provenance-ledger.webp",
+        alt: "How a research data provenance record works in four steps: a partner registers a dataset, model or instrument file by recording its hash, signature, time and data-use terms on a permissioned ledger; the files stay in the partner's own storage so controlled or personal data is never published; each derived result records the hashes of its inputs; later a reviewer or sponsor rehashes a file and checks it against the ledger, where a match proves it is unchanged",
+      },
+      {
+        heading: "Colorado Rules That Shape the Design",
+        file: "colorado-blockchain-rules-2026.webp",
+        alt: "Colorado rules that shape a blockchain design, checked 10 December 2026: the Colorado Digital Token Act was repealed by SB24-180, effective 7 August 2024, so token offers fall under the Colorado Securities Act and federal law; the Money Transmission Modernization Act, HB25-1201, took effect 6 August 2025, so custody of funds and keys decides licensing; the Colorado Privacy Act, SB21-190, effective 1 July 2023, gives rights to correct and delete, so personal data stays off-chain; the FDA Food Traceability Rule compliance date is 20 July 2028; not legal advice",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-company-huntsville",
+    source: "blockchain-development-company-huntsville-seo/11-page-content.md",
+    h1: "Blockchain Development Company for Huntsville: Part Traceability, Test Records and Controlled-Data Design",
+    path: "/service/blockchain-development-company-huntsville",
+    navLabel: "Blockchain Development in Huntsville",
+    kicker: "Huntsville, Alabama",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Huntsville Blockchain Development Company",
+      description: "Remote blockchain development for Huntsville aerospace, defense supplier and research teams: part traceability, CUI kept off-chain, no local office.",
+    },
+    imageDir: "blockchain-development-company-huntsville",
+    og: "og-blockchain-development-company-huntsville.webp",
+    hero: {
+      file: "blockchain-development-huntsville-overview.webp",
+      alt: "Blockchain development for Huntsville organizations, delivered remotely by a US engineering firm with no local office and no clearances claimed: shared, tamper-evident records for electronic part traceability across supplier tiers, test and configuration records for aerospace hardware, and research data shared with sponsors; CUI and export-controlled technical data stay in your own environment and the ledger holds only fields your security office approves",
+    },
+    images: [
+      {
+        heading: "Where Blockchain Fits in the Huntsville Economy",
+        file: "huntsville-economy-blockchain-fit.webp",
+        alt: "Huntsville economy and where a shared ledger fits, from public data checked 10 December 2026: the Huntsville metro area had 300.0 thousand nonfarm jobs in October 2026 (BLS, preliminary), the largest group being 72.5 thousand in professional and business services, with 61.0 thousand in government and 35.7 thousand in manufacturing; the City of Huntsville reports Redstone Arsenal's workforce at about 45,500, attributed to Arsenal officials in December 2024; UAH reports 163.1 million dollars in research spending in fiscal 2025; fits are supplier part traceability, test and configuration records, research data provenance and signed release records; a prime's portal or a database is better when one party owns the record",
+      },
+      {
+        heading: "Electronic Part Traceability Across Supplier Tiers",
+        file: "electronic-part-traceability-ledger.webp",
+        alt: "How a shared electronic part traceability record works across supplier tiers in five steps: receive a part or lot from the original manufacturer or an authorized distributor and record its identifier, lot, date code and a hash of the certificate of conformance; record inspection and test results with a hash of the report; list consumed part records in each assembly so genealogy survives each hand-off; flag suspect counterfeits so every tier holding the lot sees it, while GIDEP and contracting officer reports go through their own channels; and answer a Government request for traceability documentation from each company's own files, checked against the ledger; reflects DFARS 246.870-2, 252.246-7007 and 252.246-7008",
+      },
+      {
+        heading: "Alabama Rules That Shape the Design",
+        file: "alabama-blockchain-rules-2026.webp",
+        alt: "Alabama rules that shape a blockchain design, checked 10 December 2026: the Alabama Monetary Transmission Act, effective 1 August 2017 and administered by the Alabama Securities Commission, covers virtual currency, so custody of funds and keys decides licensing; the Financial Innovation and Market Expansion Act, HB259, signed 9 April 2026 and effective 1 October 2026, requires a permitted issuer for payment stablecoins; the Alabama Personal Data Protection Act, HB351, effective 1 May 2027, gives rights to correct and delete, so personal data stays off-chain; token offers are analysed under state and federal securities law; not legal advice",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-company-shreveport",
+    source: "blockchain-development-company-shreveport-seo/11-page-content.md",
+    h1: "Blockchain Development Company for Shreveport-Bossier: Gas Royalty Records, Healthcare Credentials and Freight Custody",
+    path: "/service/blockchain-development-company-shreveport",
+    navLabel: "Blockchain Development in Shreveport",
+    kicker: "Shreveport, Louisiana",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Shreveport Blockchain Development Company",
+      description: "Remote blockchain development for Shreveport-Bossier gas, healthcare and freight teams: royalty records, PHI kept off-chain, no local office.",
+    },
+    imageDir: "blockchain-development-company-shreveport",
+    og: "og-blockchain-development-company-shreveport.webp",
+    hero: {
+      file: "blockchain-development-shreveport-overview.webp",
+      alt: "Blockchain development for Shreveport-Bossier organizations, delivered remotely by a US engineering firm with no local office, no clearances and no defense work: shared, tamper-evident records for natural gas measurement, allocation and royalty statements, healthcare credential and consent records, and equipment and freight custody; owner, patient and personal data stay in your own systems and the ledger holds only approved fields, hashes and signatures",
+    },
+    images: [
+      {
+        heading: "Where Blockchain Fits in the Shreveport-Bossier Economy",
+        file: "shreveport-bossier-economy-blockchain-fit.webp",
+        alt: "Shreveport-Bossier economy and where a shared ledger fits, from public data checked 10 December 2026: the Shreveport-Bossier City metro had 171.5 thousand nonfarm jobs in October 2026 (BLS, preliminary), with 34.4 thousand in trade, transportation and utilities and 34.1 thousand in education and health services; the Haynesville region, which spans Louisiana and Texas, averaged 14.9 billion cubic feet of gas per day in 2025 (EIA); Louisiana Economic Development reports 18 billion dollars of planned Amazon data center investment across three campuses in Caddo and Bossier parishes; fits are gas royalty records, healthcare credentials and consent, equipment hand-offs on large builds and freight custody; an owner portal or a database is better when one company issues the record",
+      },
+      {
+        heading: "Natural Gas Allocation and Royalty Records",
+        file: "natural-gas-royalty-record-ledger.webp",
+        alt: "How a shared natural gas royalty record works in five steps: the meter owner records the meter, period, volume and a hash of the measurement statement; the operator records allocation factors and the method version; the sale price and each deduction are recorded with a reference to the contract or lease clause; each owner statement is fingerprinted and linked to those inputs while payment still goes through the bank; and when an owner asks about a payment, the owner view shows how the figure was built and the dates of any written notice and response are recorded, reflecting the Louisiana Mineral Code notice rule in R.S. 31:137 and 31:138",
+      },
+      {
+        heading: "Louisiana Rules That Shape the Design",
+        file: "louisiana-blockchain-rules-2026.webp",
+        alt: "Louisiana rules that shape a blockchain design, checked 10 December 2026: under the Virtual Currency Businesses Act, a license from the Office of Financial Institutions has been required since 1 July 2023, so custody of funds and keys decides licensing; Act 923 of 2026, effective 1 August 2026, repealed the 1 July 2027 sunset; the Louisiana Data Privacy Act takes effect 1 January 2027 with rights to correct and delete, so personal data stays off-chain; the Mineral Code requires written royalty notice and gives the lessee thirty days to respond; token offers are analysed under state and federal securities law; not legal advice",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-company-laredo",
+    source: "blockchain-development-company-laredo-seo/11-page-content.md",
+    h1: "Blockchain Development Company for Laredo: Cross-Border Shipment Records, USMCA Origin Files and Freight Settlement",
+    path: "/service/blockchain-development-company-laredo",
+    navLabel: "Blockchain Development in Laredo",
+    kicker: "Laredo, Texas",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Laredo Blockchain Development Company",
+      description: "Remote blockchain development for Laredo importers, carriers and forwarders: shared cross-border shipment records, USMCA origin files, no local office.",
+    },
+    imageDir: "blockchain-development-company-laredo",
+    og: "og-blockchain-development-company-laredo.webp",
+    hero: {
+      file: "blockchain-development-laredo-overview.webp",
+      alt: "Blockchain development for Laredo importers, exporters, carriers, freight forwarders and warehouses, delivered remotely by a US engineering firm with no local office and no customs broker license: one shared, tamper-evident record per cross-border load, USMCA origin files that link each certification to its supporting evidence, and freight settlement records that tie carrier invoices to events; customs filings stay in ACE and Mexico's own systems, and prices, supplier costs and driver details stay in your own systems",
+    },
+    images: [
+      {
+        heading: "Where Blockchain Fits in the Laredo Trade Economy",
+        file: "laredo-trade-economy-blockchain-fit.webp",
+        alt: "Laredo trade economy and where a shared ledger fits, from public data checked 10 December 2026: the Laredo metro had 117.2 thousand nonfarm jobs in October 2026, 36.9 thousand of them in trade, transportation and utilities (BLS, preliminary); BTS border crossing data record 2,945,388 inbound truck crossings at the Laredo port of entry in 2025, 38.8% of inbound trucks on the US-Mexico border; the Texas Comptroller puts 2024 trade through Port Laredo at 339.7 billion dollars, 62 percent of Texas land port trade; fits are shared shipment records, USMCA origin files, freight settlement and warehouse hand-offs; a broker portal or database is better when one company runs the lane",
+      },
+      {
+        heading: "One Shipment, One Record Across the Border",
+        file: "cross-border-shipment-record-ledger.webp",
+        alt: "How one shared record follows a northbound load through Laredo in five steps: the exporter records signed fingerprints and version numbers of the commercial invoice, packing list and certification of origin; the Mexican carrier records pickup, seal number and a reference to the Carta Porte it issued; the transfer carrier records the hand-off and bridge crossing and that the advance truck manifest was sent to CBP under 19 CFR 123.92; the importer or licensed broker files the entry in ACE and the ledger records only the reference and status; and the US carrier and receiver sign proof of delivery; filings stay in ACE and Mexico's systems, and a ledger does not shorten inspection or wait times",
+      },
+      {
+        heading: "Texas and Cross-Border Rules That Shape the Design",
+        file: "texas-cross-border-blockchain-rules-2026.webp",
+        alt: "Texas and cross-border rules that shape a blockchain design, checked 10 December 2026: the Texas Money Services Modernization Act, Finance Code chapter 152, effective 1 September 2023, and the Department of Banking's Supervisory Memorandum 1037, revised 28 January 2025, make custody of money or monetary value the licensing question; the Texas Data Privacy and Security Act, effective 1 July 2024, means personal data stays off-chain; USMCA certifications under 19 CFR Part 182 are valid four years and importers keep records at least five years; entries stay in ACE and the Mexican Carta Porte stays with SAT's system; not legal, tax or customs advice",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-company-corpus-christi",
+    source: "blockchain-development-company-corpus-christi-seo/11-page-content.md",
+    h1: "Blockchain Development Company for Corpus Christi: Export Cargo Records, Inspection Evidence and LNG Methane Data",
+    path: "/service/blockchain-development-company-corpus-christi",
+    navLabel: "Blockchain Development in Corpus Christi",
+    kicker: "Corpus Christi, Texas",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Corpus Christi Blockchain Development Company",
+      description: "Remote blockchain development for Corpus Christi crude and LNG exporters and terminals: shared cargo records, inspection evidence, no local office.",
+    },
+    imageDir: "blockchain-development-company-corpus-christi",
+    og: "og-blockchain-development-company-corpus-christi.webp",
+    hero: {
+      file: "blockchain-development-corpus-christi-overview.webp",
+      alt: "Blockchain development for Corpus Christi crude oil and LNG exporters, terminals, refiners, petrochemical plants and their buyers, delivered remotely by a US engineering firm with no local office that is not a cargo inspector, laboratory or export filer: one shared, tamper-evident record per export cargo linking measurement tickets, quality certificates and document versions; LNG cargo records that link each shipment to its methane evidence; and signed custody events for refinery and plant transfers; certificates, export filings, prices and assays stay with the parties that own them",
+    },
+    images: [
+      {
+        heading: "Where Blockchain Fits in the Corpus Christi Energy Port Economy",
+        file: "corpus-christi-energy-port-blockchain-fit.webp",
+        alt: "Corpus Christi energy port economy and where a shared ledger fits, from public data checked 10 December 2026: the Port of Corpus Christi reports 203.4 million tons moved through the ship channel in 2025, of which 127.4 million tons were crude oil, and LNG exports grew 15.4 percent to 18.6 million tons; BLS counts 26.7 thousand of the metro's 203.5 thousand nonfarm jobs in mining, logging and construction in October 2026 (preliminary); fits are crude export cargo records, LNG cargo records with methane evidence, refinery and petrochemical custody transfers and buyer emissions requests; an inspection portal or database is better when one company holds every record",
+      },
+      {
+        heading: "One Cargo, One Record From Shore Tank to Tanker",
+        file: "crude-export-cargo-record-ledger.webp",
+        alt: "How one shared record follows a crude oil export cargo in five steps: seller, buyer and terminal sign each version of the nomination; the terminal records hashes of tank gauge or meter tickets and the independent inspector signs that it witnessed them; the laboratory records a hash of each certificate of analysis; the inspector records the quantity and quality certificates and the ship's figures, the bill of lading reference is linked, and only the reference of the export filing made in AES under 15 CFR 30.4 is recorded; and the buyer's discharge figures and any claim are linked to the same cargo; certificates, filings, prices and assays stay where they are, and a ledger does not make a measurement more accurate",
+      },
+      {
+        heading: "Federal, EU and Texas Rules That Shape the Design",
+        file: "corpus-christi-energy-export-blockchain-rules-2026.webp",
+        alt: "Federal, EU and Texas rules that shape a blockchain design for energy cargoes, checked 10 December 2026: export information is filed in AES 24 hours before loading vessel cargo, or up to five days after export for approved filers, and export documents are kept five years under 15 CFR part 30; the EU Methane Regulation 2024/1787 importer dates are being postponed, with the European Parliament endorsing a two-year delay on 26 November 2026 and Council endorsement pending; EPA's 2025 proposal to reconsider the Greenhouse Gas Reporting Program was not final; the Texas Money Services Modernization Act and Supervisory Memorandum 1037 matter only if payments are added, and under the Texas Data Privacy and Security Act personal data stays off-chain; not legal or export-control advice",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-company-knoxville",
+    source: "blockchain-development-company-knoxville-seo/11-page-content.md",
+    h1: "Blockchain Development Company for Knoxville: Nuclear Supplier Quality Records, Dedication Evidence and Defect Notice Trails",
+    path: "/service/blockchain-development-company-knoxville",
+    navLabel: "Blockchain Development in Knoxville",
+    kicker: "Knoxville, Tennessee",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Knoxville Blockchain Development Company",
+      description: "Remote blockchain development for Knoxville nuclear suppliers and manufacturers: shared quality records, dedication evidence, no local office.",
+    },
+    imageDir: "blockchain-development-company-knoxville",
+    og: "og-blockchain-development-company-knoxville.webp",
+    hero: {
+      file: "blockchain-development-knoxville-overview.webp",
+      alt: "Blockchain development for Knoxville-area nuclear suppliers, fabricators, dedicating entities, construction teams and manufacturers, delivered remotely by a US engineering firm with no local office that is not a nuclear quality assurance supplier or dedicating entity and takes no Department of Energy or national-security work: one shared, tamper-evident record per heat or serial number linking material test reports, inspection reports and dedication packages; and a notice trail showing which purchasers received an item and when they were told about a deviation; quality records, drawings and technical data stay in your own systems",
+    },
+    images: [
+      {
+        heading: "Where Blockchain Fits in the Knoxville Economy",
+        file: "knoxville-economy-blockchain-fit.webp",
+        alt: "Knoxville economy and where a shared ledger fits, from public data checked 10 December 2026: BLS counts 458.7 thousand nonfarm jobs in the Knoxville metro area in October 2026 (preliminary), 43.5 thousand of them in manufacturing; ORNL reports 7,427 employees in fiscal 2025, more than 92 percent living in the metro area; the NRC approved a construction permit for TVA's 300-megawatt small modular reactor at the Clinch River site in Oak Ridge on 29 September 2026; fits are material test reports for nuclear construction suppliers, commercial-grade dedication evidence, deviation and purchaser notice trails, and manufacturer evidence for customers; a supplier portal or document control system is better when one buyer holds every record",
+      },
+      {
+        heading: "One Heat Number, One Record From Mill to Installation",
+        file: "nuclear-supplier-heat-number-record-ledger.webp",
+        alt: "How one shared record follows a component for nuclear construction in five steps: the buyer records a hash and version of the purchase order's technical and quality requirements; the mill or supplier records a hash of each certified material test report against its heat number; the fabricator records hashes of inspection, examination and test reports signed under a role key; for a commercial grade item the dedicating entity records a hash of its dedication package and signs acceptance; and the constructor or owner records receipt inspection and where the item was installed; reports, drawings, prices and technical data stay where they are, and a ledger does not make an inspection better",
+      },
+      {
+        heading: "Federal and Tennessee Rules That Shape the Design",
+        file: "knoxville-nuclear-supplier-blockchain-rules-2026.webp",
+        alt: "Federal and Tennessee rules that shape a blockchain design for nuclear supplier records, checked 10 December 2026: Appendix B to 10 CFR Part 50 requires identification by heat, part or serial number and complete inspection records; 10 CFR Part 21 requires deviations to be evaluated within 60 days and records of purchasers of basic components kept 10 years; DOE's 10 CFR Part 810 means technical data stays off the ledger; Tennessee Code 47-10-202, enacted in 2018, recognizes records and signatures secured through distributed ledger technology and smart contract execution; Tennessee money transmission law matters only if payments are added, and under the Tennessee Information Protection Act, effective 1 July 2025, personal data stays off-chain; not legal or export-control advice",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-company-chattanooga",
+    source: "blockchain-development-company-chattanooga-seo/11-page-content.md",
+    h1: "Blockchain Development Company for Chattanooga: Freight Claim Records, Delivery Exceptions and Salvage Trails",
+    path: "/service/blockchain-development-company-chattanooga",
+    navLabel: "Blockchain Development in Chattanooga",
+    kicker: "Chattanooga, Tennessee",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Chattanooga Blockchain Development Company",
+      description: "Remote blockchain development for Chattanooga carriers, shippers and cargo insurers: shared freight claim records, salvage trails, no local office.",
+    },
+    imageDir: "blockchain-development-company-chattanooga",
+    og: "og-blockchain-development-company-chattanooga.webp",
+    hero: {
+      file: "blockchain-development-chattanooga-overview.webp",
+      alt: "Blockchain development for Chattanooga-area carriers, shippers, third-party logistics providers, manufacturers and cargo insurers, delivered remotely by a US engineering firm with no local office that is not a carrier, freight broker, claims adjuster or insurance producer: one shared, tamper-evident record per freight loss and damage claim linking the delivery exception, the written claim, the carrier's acknowledgment and its decision; overlapping claims and salvage of refused goods leave a trail every party can check; claim files, photos and payments stay in your own systems",
+    },
+    images: [
+      {
+        heading: "Where Blockchain Fits in the Chattanooga Economy",
+        file: "chattanooga-economy-blockchain-fit.webp",
+        alt: "Chattanooga economy and where a shared claim record fits, from public data checked 10 December 2026: BLS counts 295.3 thousand nonfarm jobs in the Chattanooga TN-GA metro area in October 2026 (preliminary), 54.3 thousand of them in trade, transportation and utilities and 38.7 thousand in manufacturing; transportation and material moving occupations were 10.4 percent of local employment in May 2025 against 8.8 percent nationally; fits are carrier claim files, shipper and 3PL OS&D evidence, refused automotive parts and salvage, and cargo insurer recovery; a claims portal is better when one company holds every claim",
+      },
+      {
+        heading: "One Claim, One Record From Delivery Exception to Decision",
+        file: "freight-claim-record-ledger-chattanooga.webp",
+        alt: "How one shared record follows a freight loss and damage claim in five steps: the receiver records a hash of the signed delivery receipt with exception notes and photos against the bill of lading number; the claimant records a hash of the written claim, the amount and the supporting documents; the carrier records its claim file number, date of receipt and acknowledgment, due within 30 days under 49 CFR 370.5; the carrier records inspection reports and status letters; and the carrier records whether it paid, declined or offered a compromise, due within 120 days under 49 CFR 370.9, with the payment reference; claim letters, photos, invoices and names stay where they are, and a ledger does not decide liability",
+      },
+      {
+        heading: "Federal and Tennessee Rules That Shape the Design",
+        file: "chattanooga-freight-claim-blockchain-rules-2026.webp",
+        alt: "Federal and Tennessee rules that shape a blockchain design for freight claim records, checked 10 December 2026: under the Carmack Amendment, 49 U.S.C. 14706, a carrier may not give less than 9 months to file a claim or 2 years to sue after written disallowance; 49 CFR Part 370 requires acknowledgment within 30 days and a decision within 120 days or status letters every 60 days; 49 CFR Part 379 lets records be kept by any technology that accurately reflects them; Tennessee money transmission law matters only if claims are paid in tokens; Tennessee Code 47-10-202, enacted in 2018, recognizes records and signatures secured through distributed ledger technology and smart contract execution; under the Tennessee Information Protection Act, effective 1 July 2025, personal data stays off-chain; not legal or insurance advice",
+      },
+    ],
+  },
 ];

@@ -365,6 +365,24 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "NFT royalties for game assets: ERC-2981 item royalties, in-game markets that enforce them, UGC creator shares, and what outside marketplaces pay in 2026.",
   "/service/defi-stablecoin-mechanisms":
     "Stablecoin mechanisms for builders: reserve-backed, CDP, delta-neutral and algorithmic designs, how each holds its peg, how each has failed, and US rules.",
+  "/service/social-recovery-wallet":
+    "Social recovery wallet development: guardians who can replace a lost key but not spend, recovery delays, Safe and ERC-7579 modules, and EIP-7702 limits.",
+  "/service/crypto-wallet-push-notifications":
+    "Crypto wallet push notifications: on-chain event monitoring, APNs and FCM delivery, reorg-safe transaction alerts, security alerts and private payloads.",
+  "/service/blockchain-development-company-fort-collins":
+    "Remote blockchain development for Fort Collins research, manufacturing, agtech and clean energy teams: shared records, Colorado rules, no local office.",
+  "/service/blockchain-development-company-huntsville":
+    "Remote blockchain development for Huntsville aerospace, defense supplier and research teams: part traceability, CUI kept off-chain, no local office.",
+  "/service/blockchain-development-company-shreveport":
+    "Remote blockchain development for Shreveport-Bossier gas, healthcare and freight teams: royalty records, PHI kept off-chain, no local office.",
+  "/service/blockchain-development-company-knoxville":
+    "Remote blockchain development for Knoxville nuclear suppliers and manufacturers: shared quality records, dedication evidence, no local office.",
+  "/service/blockchain-development-company-chattanooga":
+    "Remote blockchain development for Chattanooga carriers, shippers and cargo insurers: shared freight claim records, salvage trails, no local office.",
+  "/service/blockchain-development-company-corpus-christi":
+    "Remote blockchain development for Corpus Christi crude and LNG exporters and terminals: shared cargo records, inspection evidence, no local office.",
+  "/service/blockchain-development-company-laredo":
+    "Remote blockchain development for Laredo importers, carriers and forwarders: shared cross-border shipment records, USMCA origin files, no local office.",
   "/service/employee-stock-option-tokenization-esop":
     "ESOP tokenization for US companies: on-chain stock ledgers, option and RSU records, vesting and token grants, built around Rule 701, 409A and 83(b).",
   "/service/blockchain-development-publishing-ebooks":

@@ -1,0 +1,46 @@
+{
+  "key": "social-recovery-wallet",
+  "source": "social-recovery-wallet-seo/11-page-content.md",
+  "h1": "Social Recovery Wallet Development: Guardians, Recovery Delays and Smart Accounts",
+  "path": "/service/social-recovery-wallet",
+  "navLabel": "Social Recovery Wallet",
+  "kicker": "Wallet Security",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Social Recovery Wallet Development",
+    "description": "Social recovery wallet development: guardians who can replace a lost key but not spend, recovery delays, Safe and ERC-7579 modules, and EIP-7702 limits."
+  },
+  "seoTitleWithSuffix": "Social Recovery Wallet Development | Clickmasters",
+  "imageDir": "social-recovery-wallet",
+  "og": "og-social-recovery-wallet.webp",
+  "hero": {
+    "file": "social-recovery-wallet-overview.webp",
+    "alt": "Social recovery wallet: a smart account holds the funds and accepts transactions from one signing key; guardians, such as the owner's other device, a trusted person and a recovery service, can together approve replacing a lost key but cannot spend; after the threshold is met a recovery delay runs during which the owner is alerted and can cancel, then the new key controls the same account address"
+  },
+  "images": [
+    {
+      "heading": "How a Social Recovery Wallet Works",
+      "file": "social-recovery-wallet-how-it-works.webp",
+      "alt": "How a social recovery wallet recovers a lost key in four steps: the owner loses the phone and the new phone creates a new signing key; guardians approve replacing the old key with the new one, and when the threshold is reached the recovery delay starts; the wallet alerts the owner's other devices and email, and the owner can cancel if they did not ask for it; when the delay ends anyone can finish the recovery and the new key controls the same account, address and funds"
+    },
+    {
+      "heading": "What Social Recovery Protects Against, and What It Does Not",
+      "file": "social-recovery-wallet-protects-against.webp",
+      "alt": "What social recovery protects against: a lost, broken or reset phone and a lost seed phrase or backup, yes; colluding or hacked guardians, partly, because the delay and alerts give the owner time to cancel; a stolen signing key, not on its own, because a thief can drain the account at once and cancel the recovery, so spending limits and a delay on large transfers are needed; a transaction the owner was tricked into approving, no; and guardians who cannot be reached, no"
+    },
+    {
+      "heading": "Recovery Architectures: Custom Account, Safe, ERC-7579 or EIP-7702",
+      "file": "social-recovery-wallet-architectures.webp",
+      "alt": "Four places social recovery logic can live: a custom ERC-4337 account with guardians written into its own contract, for flows no module offers, where all the code is new to audit; a Safe account with a recovery module such as Candide's module or Safe's recoverer with a delay, an existing audited path; an ERC-7579 modular account with an installed recovery module such as email recovery, so recovery methods can be swapped, though ERC-7579 is still a draft; and an EIP-7702 delegated address that keeps its existing address and gains guardians, but whose original private key keeps full control"
+    }
+  ]
+}

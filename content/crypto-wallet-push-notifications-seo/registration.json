@@ -1,0 +1,46 @@
+{
+  "key": "crypto-wallet-push-notifications",
+  "source": "crypto-wallet-push-notifications-seo/11-page-content.md",
+  "h1": "Crypto Wallet Push Notifications: Transaction Alerts, Security Alerts and Privacy",
+  "path": "/service/crypto-wallet-push-notifications",
+  "navLabel": "Crypto Wallet Push Notifications",
+  "kicker": "Wallet Infrastructure",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Crypto Wallet Push Notifications",
+    "description": "Crypto wallet push notifications: on-chain event monitoring, APNs and FCM delivery, reorg-safe transaction alerts, security alerts and private payloads."
+  },
+  "seoTitleWithSuffix": "Crypto Wallet Push Notifications | Clickmasters",
+  "imageDir": "crypto-wallet-push-notifications",
+  "og": "og-crypto-wallet-push-notifications.webp",
+  "hero": {
+    "file": "crypto-wallet-push-notifications-overview.webp",
+    "alt": "Crypto wallet push notifications: a server watches the blockchain for transfers and contract events, checks each event, drops duplicates, spam and reorged transactions, matches the address to the users who watch it and sends a short alert through APNs, FCM or Web Push; the alert names no amount or address, and the app fetches the details on the device"
+  },
+  "images": [
+    {
+      "heading": "How Crypto Wallet Push Notifications Work",
+      "file": "crypto-wallet-push-notifications-pipeline.webp",
+      "alt": "How a crypto wallet push notification travels in four steps: a transaction touching a watched address is included in a block; a chain watcher, either your own node or a provider webhook, sees it and the event processor verifies it, drops duplicates, spam and reorged events and matches the address to users; the push sender sends each of their devices a short alert through APNs, FCM or Web Push and removes dead registrations; the app fetches the transaction details from your API and opens the right screen"
+    },
+    {
+      "heading": "When to Alert: Pending, Confirmed and Final",
+      "file": "crypto-wallet-push-notifications-confirmation-stages.webp",
+      "alt": "Three stages of a wallet transaction and which alerts belong to each: pending, submitted but not yet in a block, for in-app status only and a push only if it is dropped or replaced; included in a block that a reorganization could still replace, for security alerts, outgoing confirmations and small incoming transfers; final, in a finalized block or past a chosen depth, for large incoming transfers and anything the business credits or acts on; if an event is removed by a reorg, the app shows a correction and nothing is credited"
+    },
+    {
+      "heading": "Privacy: What Apple, Google and Your Server Learn",
+      "file": "crypto-wallet-push-notifications-privacy.webp",
+      "alt": "What each party learns from wallet push notifications: your server links addresses to devices, accounts and IP addresses, so store the minimum, encrypt it and delete it when the user removes the address; a webhook provider sees every address you ask it to watch, in effect a list of your users; Apple and Google see which app got a notification, when, on which device and account, and the text unless it is encrypted, so send alerts without amounts or addresses or encrypt the details for the device; even an empty push can be matched to a public transaction by its timing"
+    }
+  ]
+}
