@@ -1,0 +1,45 @@
+{
+  "key": "blockchain-development-company-tallahassee",
+  "source": "blockchain-development-company-tallahassee-seo/11-page-content.md",
+  "h1": "Blockchain Development Company for Tallahassee: Contractor Public Records, Request Trails and End-of-Contract Transfers",
+  "path": "/service/blockchain-development-company-tallahassee",
+  "navLabel": "Blockchain Development in Tallahassee",
+  "kicker": "Tallahassee, Florida",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Tallahassee Blockchain Development Company",
+    "description": "Remote blockchain development for Tallahassee firms that act for Florida agencies: public records request and transfer trails, no local office."
+  },
+  "imageDir": "blockchain-development-company-tallahassee",
+  "og": "og-blockchain-development-company-tallahassee.webp",
+  "hero": {
+    "file": "blockchain-development-tallahassee-overview.webp",
+    "alt": "Blockchain development for Tallahassee-area consulting, IT, engineering and professional services firms that act on behalf of Florida public agencies, delivered remotely by a US engineering firm with no local office that is not a records custodian, public records request service or law firm and claims no government contract: one shared, tamper-evident record per public records request linking the agency's notice, the contractor's search, the records produced and any exemption the custodian cites, plus a record of the transfer of records at the end of the contract; records, requesters' names and exempt material stay in your systems and the agency's"
+  },
+  "images": [
+    {
+      "heading": "Where Blockchain Fits in the Tallahassee Economy",
+      "file": "tallahassee-economy-blockchain-fit.webp",
+      "alt": "Tallahassee economy and where a shared public records request record fits, from public data checked 10 December 2026: BLS counts 206.1 thousand nonfarm jobs in the Tallahassee metro area in October 2026 (preliminary), 64.5 thousand of them in government, the largest supersector, and 47.8 thousand in state government; business and financial operations occupations were 11.3 percent of local employment in May 2025 against 6.8 percent nationally; fits are contractors acting for agencies, their subcontractors and contract-end transfers; student records and research data stay off this design; an agency's request system is better when it already covers the contractor"
+    },
+    {
+      "heading": "One Request, One Record From Agency Notice to Production",
+      "file": "public-records-request-ledger-tallahassee.webp",
+      "alt": "How one shared record follows a public records request that reaches a contractor in five steps: the agency's custodian records a request reference, the date and the contract; the agency signs a notice to the contractor, which signs its acknowledgment, as Florida Statutes section 119.0701 requires the agency to notify the contractor immediately when it does not hold the records; the contractor and any subcontractor record fingerprints of the records located; the custodian's exemption statement is recorded with its statutory citation under section 119.07(1)(e); and the contractor records a fingerprint of the set produced, the date and any charge; records, requesters' names and exempt material stay where they are, and a ledger does not decide exemptions"
+    },
+    {
+      "heading": "Florida Rules That Shape the Design",
+      "file": "tallahassee-public-records-blockchain-rules-2026.webp",
+      "alt": "Florida rules that shape a blockchain design for contractor public records, checked 10 December 2026: Article I, Section 24 of the Florida Constitution and Chapter 119 reach records of persons acting on behalf of public bodies in any form, so ledger entries are likely public records; section 119.0701 sets contractor duties for contracts entered into or amended on or after 1 July 2016 and an 8-business-day notice before a suit for enforcement costs; section 119.01(2) and section 257.36(6) keep the ledger exportable and the records off-chain so they follow retention schedules; Chapter 560 adds payment stablecoin issuer licensing from 1 October 2026 and the Florida Digital Bill of Rights took effect 1 July 2024, which matter only if a project adds token payments or personal data; not legal advice"
+    }
+  ]
+}

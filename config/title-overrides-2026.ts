@@ -455,7 +455,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/service/blockchain-data-marketplace-platform":
     "Blockchain Data Marketplace Development | Clickmasters",
   "/service/blockchain-development-company-augusta":
-    "Blockchain Development Company in Augusta | Clickmasters",
+    "Augusta Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-brownsville":
     "Blockchain Development in Brownsville, TX | Clickmasters",
   "/service/blockchain-development-company-chattanooga":
@@ -487,7 +487,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/service/blockchain-development-company-shreveport":
     "Shreveport Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-tallahassee":
-    "Blockchain Development in Tallahassee, FL | Clickmasters",
+    "Tallahassee Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-west-palm-beach":
     "Blockchain Development in West Palm Beach | Clickmasters",
   "/service/blockchain-development-company-winston-salem":

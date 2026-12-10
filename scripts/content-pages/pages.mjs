@@ -6020,4 +6020,133 @@ export const PAGES = [
       },
     ],
   },
+  {
+    key: "blockchain-development-company-tallahassee",
+    source: "blockchain-development-company-tallahassee-seo/11-page-content.md",
+    h1: "Blockchain Development Company for Tallahassee: Contractor Public Records, Request Trails and End-of-Contract Transfers",
+    path: "/service/blockchain-development-company-tallahassee",
+    navLabel: "Blockchain Development in Tallahassee",
+    kicker: "Tallahassee, Florida",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Services", path: "/service" },
+    ],
+    meta: {
+      title: "Tallahassee Blockchain Development Company",
+      description: "Remote blockchain development for Tallahassee firms that act for Florida agencies: public records request and transfer trails, no local office.",
+    },
+    imageDir: "blockchain-development-company-tallahassee",
+    og: "og-blockchain-development-company-tallahassee.webp",
+    hero: {
+      file: "blockchain-development-tallahassee-overview.webp",
+      alt: "Blockchain development for Tallahassee-area consulting, IT, engineering and professional services firms that act on behalf of Florida public agencies, delivered remotely by a US engineering firm with no local office that is not a records custodian, public records request service or law firm and claims no government contract: one shared, tamper-evident record per public records request linking the agency's notice, the contractor's search, the records produced and any exemption the custodian cites, plus a record of the transfer of records at the end of the contract; records, requesters' names and exempt material stay in your systems and the agency's",
+    },
+    images: [
+      {
+        heading: "Where Blockchain Fits in the Tallahassee Economy",
+        file: "tallahassee-economy-blockchain-fit.webp",
+        alt: "Tallahassee economy and where a shared public records request record fits, from public data checked 10 December 2026: BLS counts 206.1 thousand nonfarm jobs in the Tallahassee metro area in October 2026 (preliminary), 64.5 thousand of them in government, the largest supersector, and 47.8 thousand in state government; business and financial operations occupations were 11.3 percent of local employment in May 2025 against 6.8 percent nationally; fits are contractors acting for agencies, their subcontractors and contract-end transfers; student records and research data stay off this design; an agency's request system is better when it already covers the contractor",
+      },
+      {
+        heading: "One Request, One Record From Agency Notice to Production",
+        file: "public-records-request-ledger-tallahassee.webp",
+        alt: "How one shared record follows a public records request that reaches a contractor in five steps: the agency's custodian records a request reference, the date and the contract; the agency signs a notice to the contractor, which signs its acknowledgment, as Florida Statutes section 119.0701 requires the agency to notify the contractor immediately when it does not hold the records; the contractor and any subcontractor record fingerprints of the records located; the custodian's exemption statement is recorded with its statutory citation under section 119.07(1)(e); and the contractor records a fingerprint of the set produced, the date and any charge; records, requesters' names and exempt material stay where they are, and a ledger does not decide exemptions",
+      },
+      {
+        heading: "Florida Rules That Shape the Design",
+        file: "tallahassee-public-records-blockchain-rules-2026.webp",
+        alt: "Florida rules that shape a blockchain design for contractor public records, checked 10 December 2026: Article I, Section 24 of the Florida Constitution and Chapter 119 reach records of persons acting on behalf of public bodies in any form, so ledger entries are likely public records; section 119.0701 sets contractor duties for contracts entered into or amended on or after 1 July 2016 and an 8-business-day notice before a suit for enforcement costs; section 119.01(2) and section 257.36(6) keep the ledger exportable and the records off-chain so they follow retention schedules; Chapter 560 adds payment stablecoin issuer licensing from 1 October 2026 and the Florida Digital Bill of Rights took effect 1 July 2024, which matter only if a project adds token payments or personal data; not legal advice",
+      },
+    ],
+  },
+  {
+    key: "blockchain-development-company-fort-lauderdale",
+    source: "blockchain-development-company-fort-lauderdale-seo/11-page-content.md",
+    h1: "Blockchain Development Company for Fort Lauderdale: Vessel Records From Listing to Closing, With Liens, Surveys and Refits",
+    path: "/service/blockchain-development-company-fort-lauderdale",
+    navLabel: "Blockchain Development in Fort Lauderdale",
+    kicker: "Fort Lauderdale, Florida",
+    breadcrumb: [
+      {
+        name: "Home",
+        path: "/"
+      },
+      {
+        name: "Services",
+        path: "/service"
+      }
+    ],
+    meta: {
+      title: "Blockchain Development in Fort Lauderdale, FL",
+      description: "Remote blockchain development for Fort Lauderdale yacht brokers, yards and lenders: one shared vessel record from listing to closing, no local office."
+    },
+    imageDir: "blockchain-development-company-fort-lauderdale",
+    og: "og-blockchain-development-company-fort-lauderdale.webp",
+    hero: {
+      file: "blockchain-development-fort-lauderdale-overview.webp",
+      alt: "Blockchain development for Fort Lauderdale-area yacht brokers, boat dealers, yards, marine surveyors and marine lenders, delivered remotely by a US engineering firm with no local office that is not a yacht broker, marine surveyor, documentation agent, escrow agent or law firm: one shared, tamper-evident record per vessel linking its documentation or title status, liens, survey, refit work and closing, signed by each party; documents, prices and owners' names stay in your systems"
+    },
+    images: [
+      {
+        heading: "Where Blockchain Fits in the Fort Lauderdale Economy",
+        file: "fort-lauderdale-economy-blockchain-fit.webp",
+        alt: "Fort Lauderdale economy and where a shared vessel record fits, from public data checked 10 December 2026: BLS counts 919.3 thousand nonfarm jobs in the Fort Lauderdale metropolitan division (Broward County) in October 2026 (preliminary), 200.7 thousand of them in trade, transportation and utilities, the largest supersector; Broward County boat dealers had 1,877 jobs in 2025 with a location quotient of 8.97; Port Everglades reports 5,383,972 cruise passengers in fiscal year 2026 (preliminary); fits are brokers and dealers, surveyors, yards and lenders; port, cruise and fuel records stay off this design; a single brokerage's own file is better when it holds every document"
+      },
+      {
+        heading: "One Vessel, One Record From Listing to Closing",
+        file: "vessel-record-ledger-fort-lauderdale.webp",
+        alt: "How one shared record follows a used yacht through a sale in five steps: the listing broker opens a record with the official number or hull identification number; the party that orders the abstract of title or state title search records its fingerprint and the open liens, since only listed instruments are filed and recorded at the National Vessel Documentation Center under 46 CFR 67.200; the surveyor records a fingerprint of the report and who received it; yards sign work orders, invoices and releases; and the closing agent or broker records the bill of sale, closing statement, lien satisfactions and filing references; documents, prices and owners' names stay where they are, and a ledger does not decide whether a title is clear"
+      },
+      {
+        heading: "Federal and Florida Rules That Shape the Design",
+        file: "fort-lauderdale-vessel-blockchain-rules-2026.webp",
+        alt: "Federal and Florida rules that shape a blockchain design for vessel records, checked 10 December 2026: 46 CFR part 67 sets Coast Guard documentation from five net tons, bills of sale on change of ownership and the instruments filed at the National Vessel Documentation Center, so the record keeps filing references and never replaces the Center's record; Florida Statutes chapter 328 titles undocumented vessels within 30 days of a transfer and gives marinas a possessory lien; the Yacht and Ship Brokers' Act, chapter 326, licenses brokers for yachts over 32 feet and requires a trust account and an itemized closing statement; Chapter 560 adds payment stablecoin issuer licensing from 1 October 2026, which matters only if a project adds token payments; not legal or maritime advice"
+      }
+    ]
+  },
+  {
+    key: "blockchain-development-company-augusta",
+    source: "blockchain-development-company-augusta-seo/11-page-content.md",
+    h1: "Blockchain Development Company for Augusta: Security Incident Records From First Alert to Breach Notice",
+    path: "/service/blockchain-development-company-augusta",
+    navLabel: "Blockchain Development in Augusta",
+    kicker: "Augusta, Georgia",
+    breadcrumb: [
+      {
+        name: "Home",
+        path: "/"
+      },
+      {
+        name: "Services",
+        path: "/service"
+      }
+    ],
+    meta: {
+      title: "Augusta Blockchain Development Company",
+      description: "Remote blockchain development for Augusta hospitals, clinics and firms: shared security incident and breach notice records, no local office."
+    },
+    imageDir: "blockchain-development-company-augusta",
+    og: "og-blockchain-development-company-augusta.webp",
+    hero: {
+      file: "blockchain-development-augusta-overview.webp",
+      alt: "Blockchain development for Augusta-area hospitals, physician practices, accounting and tax firms, manufacturers and their IT and security providers, delivered remotely by a US engineering firm with no local office that is not an incident response firm, forensic examiner or breach counsel and holds no security clearances: one shared, tamper-evident record per security incident linking the first alert, each evidence hand-off, the discovery date, the risk assessment and every notice sent; logs, evidence and patient or customer data stay in your own systems"
+    },
+    images: [
+      {
+        heading: "Where Blockchain Fits in the Augusta Economy",
+        file: "augusta-economy-blockchain-fit.webp",
+        alt: "Augusta economy and where a shared incident record fits, from public data checked 10 December 2026: BLS counts 255.2 thousand nonfarm jobs in the Augusta-Richmond County GA-SC metro area in October 2026 (preliminary), 41.4 thousand of them in education and health services; healthcare practitioner and technical occupations were 7.9 percent of local employment in May 2025 against 6.3 percent nationally; privately owned hospitals in Richmond County averaged 10,622 jobs in 2025 with a location quotient of 2.85; fits are hospitals, physician practices and their vendors, accounting and tax firms, and manufacturers; write-once storage is better when one organization runs the whole response"
+      },
+      {
+        heading: "One Incident, One Record From First Alert to Notice",
+        file: "security-incident-record-ledger-augusta.webp",
+        alt: "How one shared record follows a security incident in five steps: the security provider records a hash of the first alert and its time; each evidence hand-off is recorded with the evidence fingerprint, signed by sender and receiver; the privacy officer records the discovery date and a hash of the note explaining it; counsel records that the HIPAA risk assessment was completed and when; and each notice, from a business associate, to individuals, to HHS, to the media or to a state, is recorded with its date, within 60 calendar days of discovery under 45 CFR 164.404 and 164.410; logs, images and patient data stay where they are, and a ledger does not decide whether an incident is a breach"
+      },
+      {
+        heading: "Federal, Georgia and South Carolina Rules That Shape the Design",
+        file: "augusta-incident-record-blockchain-rules-2026.webp",
+        alt: "Federal, Georgia and South Carolina rules that shape a blockchain design for security incident records, checked 10 December 2026: the HIPAA Breach Notification Rule, 45 CFR 164.400 to 164.414, sets notice within 60 calendar days of discovery; SEC Form 8-K Item 1.05 requires disclosure within four business days of a materiality determination; the FTC Safeguards Rule requires notice to the FTC within 30 days for events involving 500 or more consumers; CIRCIA reporting waits for a final rule; Georgia's breach statute, O.C.G.A. 10-1-912, covers information brokers and state and local agencies; South Carolina's, S.C. Code 39-1-90, covers persons conducting business in the state; not legal advice"
+      }
+    ]
+  },
 ];

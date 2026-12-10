@@ -121,6 +121,9 @@ import blockchainDevelopmentCompanyLaredo from "./blockchain-development-company
 import blockchainDevelopmentCompanyCorpusChristi from "./blockchain-development-company-corpus-christi.json";
 import blockchainDevelopmentCompanyKnoxville from "./blockchain-development-company-knoxville.json";
 import blockchainDevelopmentCompanyChattanooga from "./blockchain-development-company-chattanooga.json";
+import blockchainDevelopmentCompanyTallahassee from "./blockchain-development-company-tallahassee.json";
+import blockchainDevelopmentCompanyFortLauderdale from "./blockchain-development-company-fort-lauderdale.json";
+import blockchainDevelopmentCompanyAugusta from "./blockchain-development-company-augusta.json";
 import smartContractSecurityChecklist from "./smart-contract-security-checklist.json";
 import blogWhatIsBlockchainDevelopment from "./blog-what-is-blockchain-development.json";
 import blogHowToChooseTheRightBlockchain from "./blog-how-to-choose-the-right-blockchain.json";
@@ -294,6 +297,9 @@ const pages = [
   blockchainDevelopmentCompanyCorpusChristi,
   blockchainDevelopmentCompanyKnoxville,
   blockchainDevelopmentCompanyChattanooga,
+  blockchainDevelopmentCompanyTallahassee,
+  blockchainDevelopmentCompanyFortLauderdale,
+  blockchainDevelopmentCompanyAugusta,
   smartContractSecurityChecklist,
   blogWhatIsBlockchainDevelopment,
   blogHowToChooseTheRightBlockchain,
