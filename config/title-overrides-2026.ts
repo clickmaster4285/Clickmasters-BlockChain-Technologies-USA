@@ -454,6 +454,8 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Blockchain Development for Startups | Clickmasters",
   "/service/blockchain-data-marketplace-platform":
     "Blockchain Data Marketplace Development | Clickmasters",
+  "/service/blockchain-real-estate-crowdfunding":
+    "Blockchain Real Estate Crowdfunding Platform | Clickmasters",
   "/service/blockchain-development-company-augusta":
     "Augusta Blockchain Development Company | Clickmasters",
   "/service/blockchain-development-company-brownsville":
@@ -505,7 +507,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/service/blockchain-development-real-estate-agents":
     "Blockchain for Real Estate Agents & Brokers | Clickmasters",
   "/service/blockchain-private-equity-venture-capital":
-    "Blockchain for Private Equity & VC | Clickmasters",
+    "Private Equity and VC Fund Tokenization | Clickmasters",
   "/service/blockchain-regenerative-agriculture":
     "Blockchain for Regenerative Agriculture | Clickmasters",
   "/service/blockchain-p2p-lending-platform":

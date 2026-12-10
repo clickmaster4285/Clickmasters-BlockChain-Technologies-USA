@@ -1,0 +1,46 @@
+{
+  "key": "blockchain-real-estate-crowdfunding",
+  "source": "blockchain-real-estate-crowdfunding-seo/11-page-content.md",
+  "h1": "Blockchain Real Estate Crowdfunding: Reg CF and Reg A+ Platforms With On-Chain Investor Records",
+  "path": "/service/blockchain-real-estate-crowdfunding",
+  "navLabel": "Real Estate Crowdfunding on Blockchain",
+  "kicker": "Asset Tokenization",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Blockchain Real Estate Crowdfunding Platform",
+    "description": "Blockchain real estate crowdfunding for Reg CF and Reg A+ raises: investment limits, a one-year resale lock in the token and on-chain investor records."
+  },
+  "seoTitleWithSuffix": "Blockchain Real Estate Crowdfunding Platform | Clickmasters",
+  "imageDir": "blockchain-real-estate-crowdfunding",
+  "og": "og-blockchain-real-estate-crowdfunding.webp",
+  "hero": {
+    "file": "real-estate-crowdfunding-reg-cf-reg-a-records.webp",
+    "alt": "Blockchain real estate crowdfunding: a property raise from the public under Regulation Crowdfunding or Regulation A+, with four parts around the property interest token: the offering run by one registered funding portal or broker-dealer, with investor funds held by a qualified third party until the close; investment limits per investor across all Reg CF offerings in 12 months; a one-year resale restriction enforced by the token with Rule 501 exceptions recorded; and an investor register kept by the issuer or a registered transfer agent for annual reports and holder counts; the ledger records the investment, it does not replace the intermediary"
+  },
+  "images": [
+    {
+      "heading": "The Offering Flow on a Ledger: Commitments, Escrow and Closing",
+      "file": "reg-cf-offering-flow-commitments-escrow-close.webp",
+      "alt": "A Regulation Crowdfunding property offering in six steps: the issuer's Form C information is listed on the platform and starts the 21-day clock; the investor gives income, net worth and other Reg CF purchases and the platform sets their limit; the investor commits and sends funds directly to a qualified third party, a bank, credit union or registered broker-dealer, and can cancel until 48 hours before the deadline; a material change needs reconfirmation within five business days; at the close the third party releases funds to the issuer, or refunds everyone if the target is missed; only then are tokens issued to registered wallets with the date their one-year restriction ends; before the close the ledger adds little, after it the ledger holds the record"
+    },
+    {
+      "heading": "The One-Year Resale Restriction in the Token",
+      "file": "reg-cf-one-year-resale-restriction-token.webp",
+      "alt": "How a Regulation Crowdfunding interest token enforces the Rule 501 resale restriction: for one year from issuance an ordinary transfer from the holder fails; a transfer inside the year goes through the issuer's record keeper only under one of the exceptions, to the issuer, to an accredited investor, as part of a registered offering, to a family member or a trust the purchaser controls, or on death or divorce, with the evidence referenced by hash; after the year transfers between registered investors are allowed, but matching buyers and sellers still needs a registered broker-dealer or ATS, because a funding portal may not run that market"
+    },
+    {
+      "heading": "Investor Records After the Raise: Register, Annual Reports and the 12(g) Count",
+      "file": "reg-cf-investor-register-annual-reports-12g.webp",
+      "alt": "Investor records after a crowdfunding raise: a register of investor IDs, units, restriction dates and tax data kept by the issuer or a registered transfer agent, with personal data encrypted off-chain and a daily reconciliation that stops transfers on any difference; holders of record counted by investor, not wallet, for the 300-holder test that can end annual reports and for the Section 12(g) count; Form C annual report data within 120 days after year end; record-date snapshots for distributions; Rule 12g-6 leaves Reg CF holders out of the 12(g) count only if the issuer is current in annual reports, has total assets of 25 million dollars or less and uses a registered transfer agent"
+    }
+  ]
+}

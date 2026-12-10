@@ -6194,4 +6194,139 @@ export const PAGES = [
       }
     ]
   },
+  {
+    key: "blockchain-private-equity-venture-capital",
+    source: "blockchain-private-equity-venture-capital-seo/11-page-content.md",
+    h1: "Private Equity and Venture Capital Fund Tokenization: LP Interests, Feeder Vehicles and Transfer Rules",
+    path: "/service/blockchain-private-equity-venture-capital",
+    navLabel: "PE and VC Fund Tokenization",
+    kicker: "Asset Tokenization",
+    breadcrumb: [
+      {
+        name: "Home",
+        path: "/"
+      },
+      {
+        name: "Services",
+        path: "/service"
+      }
+    ],
+    meta: {
+      title: "Private Equity and VC Fund Tokenization",
+      description: "Private equity fund tokenization for PE and VC managers: feeder-fund tokens, an LP register your administrator keeps, holder caps and transfer rules."
+    },
+    imageDir: "blockchain-private-equity-venture-capital",
+    og: "og-blockchain-private-equity-venture-capital.webp",
+    hero: {
+      file: "pe-vc-fund-tokenization-lp-register.webp",
+      alt: "Private equity and venture capital fund tokenization: LP interests in a fund, or in a feeder vehicle that invests in it, issued as tokens, with four parts around the fund interest token: the administrator's LP register that maps wallets to investors and stays the official record; eligibility checks for accredited investors and qualified purchasers with expiry dates; transfer rules where the GP approves each transfer between investors, investors are counted against the holder cap and counted transfers stay within an annual budget; and record-date snapshots for distributions, consents and K-1 data; the token changes how interests are recorded, not their legal or tax position"
+    },
+    images: [
+      {
+        heading: "Fund Structures: Feeder Vehicle, Share Class or Direct Interests",
+        file: "pe-vc-fund-token-structures.webp",
+        alt: "Three ways to tokenize a private equity or venture capital fund: a tokenized feeder vehicle, where a separate feeder invests in the main fund, the main fund sees one investor and its documents and administrator stay as they are, while the feeder needs its own register, eligibility rules, holder count and tax reporting; a tokenized class of the main fund beside conventional classes, with one register for two record formats reconciled daily; and direct tokenization of every LP interest from the first close, where the ledger is part of the main record and every LP needs a wallet or a custodian; tokens work cleanly for fully funded interests, so unfunded commitments and capital calls stay with the administrator"
+      },
+      {
+        heading: "Transfer Rules in the Token: Eligibility, Holder Counts and PTP Limits",
+        file: "pe-vc-fund-token-transfer-rules.webp",
+        alt: "How a fund interest token checks a transfer between two investors in five steps: the seller requests the transfer; the GP approves it under the partnership agreement; the contract checks that the buyer's wallet is on the administrator's register with a current accredited investor or qualified purchaser check; it counts investors, not wallets, against the holder cap counsel set, 100 for a 3(c)(1) fund or 250 for a qualifying venture capital fund up to $12 million; and it counts the transfer against the annual budget for the 2% publicly traded partnership safe harbor unless it is excluded, such as a transfer at death or between family members, with the reason recorded by hash; look-through counts and the 25% plan asset test are run off-chain by the administrator and counsel"
+      },
+      {
+        heading: "LP Onboarding and the Fund Register",
+        file: "pe-vc-lp-onboarding-fund-register.webp",
+        alt: "LP onboarding and the fund register in six steps: subscription documents, questionnaire and tax forms signed by the investor; KYC, AML and sanctions screening by the administrator or compliance team; eligibility evidence, or the Rule 506(c) minimum-investment representation and digital attestation kept as a record; a wallet linked by signature or held by a qualified custodian; units issued after funds clear on the GP's closing instruction; and the register of investor IDs, classes, units and tax data with personal data encrypted off-chain, reconciled daily against the chain with transfers stopped on any difference, and record-date snapshots for distributions, consents, LPAC votes and K-1 allocations"
+      }
+    ]
+  },
+  {
+    key: "blockchain-data-marketplace-platform",
+    source: "blockchain-data-marketplace-platform-seo/11-page-content.md",
+    h1: "Blockchain Data Marketplace Development: Dataset Licences, Payments and Compute-to-Data",
+    path: "/service/blockchain-data-marketplace-platform",
+    navLabel: "Blockchain Data Marketplace",
+    kicker: "Enterprise Blockchain",
+    breadcrumb: [
+      {
+        name: "Home",
+        path: "/"
+      },
+      {
+        name: "Services",
+        path: "/service"
+      }
+    ],
+    meta: {
+      title: "Blockchain Data Marketplace Development",
+      description: "Blockchain data marketplace development: dataset licences and stablecoin payments on-chain, compute-to-data access, personal data kept off the chain."
+    },
+    imageDir: "blockchain-data-marketplace-platform",
+    og: "og-blockchain-data-marketplace-platform.webp",
+    hero: {
+      file: "blockchain-data-marketplace-licences-hub.webp",
+      alt: "Blockchain data marketplace development: a shared ledger records four things, listings with a dataset manifest hash and licence terms hash, time-limited licences paid in a stablecoin, key release or compute jobs that run only after a licence check, and revenue shares owed to each seller; the datasets stay encrypted off-chain or in the seller's environment and no personal data goes on the chain"
+    },
+    images: [
+      {
+        heading: "Architecture: Listings, Licences, Key Release and Compute-to-Data",
+        file: "data-marketplace-architecture-key-release.webp",
+        alt: "Blockchain data marketplace architecture in six parts: the seller is verified off-chain and lists a dataset with a manifest hash, licence terms hash, price and period; files are encrypted with a key per version and stored where the seller chooses, or stay with the seller for compute-only listings; the buyer pays in a stablecoin and confirms the terms hash, and the licence contract records the expiry and the amounts owed; a key service or compute gateway checks that the licence is valid, not revoked and not paused before releasing a short-lived key or running an approved job; the buyer checks the file against the manifest hash or receives only results; and an indexer builds seller reports while sellers withdraw what they are owed"
+      },
+      {
+        heading: "Three Access Models: Download, Compute-to-Data and Aggregated Results",
+        file: "data-marketplace-access-models.webp",
+        alt: "Three access models for a blockchain data marketplace: a licensed download, where the buyer gets an encrypted file and a short-lived key and checks it against the manifest hash, suited to non-personal data but unable to stop copying after decryption; compute-to-data, where an approved algorithm runs where the data sits and only checked results leave, suited to sensitive data; and aggregated or synthetic results prepared by the seller for wide distribution without record-level detail; the licence decides who may access a dataset and the access model decides what the buyer gets"
+      },
+      {
+        heading: "Personal Data, GDPR and US Privacy Laws",
+        file: "data-marketplace-personal-data-off-chain.webp",
+        alt: "How a blockchain data marketplace keeps personal data off the chain: the ledger holds only listing IDs, hashes of non-personal manifests and licence terms, prices and dates; identities, consent records and datasets live in stores that can delete; a deletion request leads the seller to remove the records, publish a new dataset version with a new manifest hash and destroy the old version's keys; rules checked on 10 December 2026 include the GDPR and EDPB Guidelines 02/2025 version 2.0, under which keyed or salted hashes of personal data are still personal data, the California Consumer Privacy Act, the California Delete Act DROP platform and the DOJ data brokerage rules at 28 CFR Part 202"
+      }
+    ]
+  },
+  {
+    key: "blockchain-real-estate-crowdfunding",
+    source: "blockchain-real-estate-crowdfunding-seo/11-page-content.md",
+    h1: "Blockchain Real Estate Crowdfunding: Reg CF and Reg A+ Platforms With On-Chain Investor Records",
+    path: "/service/blockchain-real-estate-crowdfunding",
+    navLabel: "Real Estate Crowdfunding on Blockchain",
+    kicker: "Asset Tokenization",
+    breadcrumb: [
+      {
+        name: "Home",
+        path: "/"
+      },
+      {
+        name: "Services",
+        path: "/service"
+      }
+    ],
+    meta: {
+      title: "Blockchain Real Estate Crowdfunding Platform",
+      description: "Blockchain real estate crowdfunding for Reg CF and Reg A+ raises: investment limits, a one-year resale lock in the token and on-chain investor records."
+    },
+    imageDir: "blockchain-real-estate-crowdfunding",
+    og: "og-blockchain-real-estate-crowdfunding.webp",
+    hero: {
+      file: "real-estate-crowdfunding-reg-cf-reg-a-records.webp",
+      alt: "Blockchain real estate crowdfunding: a property raise from the public under Regulation Crowdfunding or Regulation A+, with four parts around the property interest token: the offering run by one registered funding portal or broker-dealer, with investor funds held by a qualified third party until the close; investment limits per investor across all Reg CF offerings in 12 months; a one-year resale restriction enforced by the token with Rule 501 exceptions recorded; and an investor register kept by the issuer or a registered transfer agent for annual reports and holder counts; the ledger records the investment, it does not replace the intermediary"
+    },
+    images: [
+      {
+        heading: "The Offering Flow on a Ledger: Commitments, Escrow and Closing",
+        file: "reg-cf-offering-flow-commitments-escrow-close.webp",
+        alt: "A Regulation Crowdfunding property offering in six steps: the issuer's Form C information is listed on the platform and starts the 21-day clock; the investor gives income, net worth and other Reg CF purchases and the platform sets their limit; the investor commits and sends funds directly to a qualified third party, a bank, credit union or registered broker-dealer, and can cancel until 48 hours before the deadline; a material change needs reconfirmation within five business days; at the close the third party releases funds to the issuer, or refunds everyone if the target is missed; only then are tokens issued to registered wallets with the date their one-year restriction ends; before the close the ledger adds little, after it the ledger holds the record"
+      },
+      {
+        heading: "The One-Year Resale Restriction in the Token",
+        file: "reg-cf-one-year-resale-restriction-token.webp",
+        alt: "How a Regulation Crowdfunding interest token enforces the Rule 501 resale restriction: for one year from issuance an ordinary transfer from the holder fails; a transfer inside the year goes through the issuer's record keeper only under one of the exceptions, to the issuer, to an accredited investor, as part of a registered offering, to a family member or a trust the purchaser controls, or on death or divorce, with the evidence referenced by hash; after the year transfers between registered investors are allowed, but matching buyers and sellers still needs a registered broker-dealer or ATS, because a funding portal may not run that market"
+      },
+      {
+        heading: "Investor Records After the Raise: Register, Annual Reports and the 12(g) Count",
+        file: "reg-cf-investor-register-annual-reports-12g.webp",
+        alt: "Investor records after a crowdfunding raise: a register of investor IDs, units, restriction dates and tax data kept by the issuer or a registered transfer agent, with personal data encrypted off-chain and a daily reconciliation that stops transfers on any difference; holders of record counted by investor, not wallet, for the 300-holder test that can end annual reports and for the Section 12(g) count; Form C annual report data within 120 days after year end; record-date snapshots for distributions; Rule 12g-6 leaves Reg CF holders out of the 12(g) count only if the issuer is current in annual reports, has total assets of 25 million dollars or less and uses a registered transfer agent"
+      }
+    ]
+  },
 ];

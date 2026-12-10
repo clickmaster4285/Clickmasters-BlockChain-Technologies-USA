@@ -1,0 +1,38 @@
+# 02 — Competitor Research
+
+**Research date:** 10 December 2026. Results come from the WebSearch tool's index (US), not a live Google SERP; positions are indicative only. No rank-tracking or volume tool was connected.
+
+## Queries
+
+1. `blockchain data marketplace development company`
+2. `how to build a data marketplace on blockchain compute-to-data access control licence GDPR`
+3. `blockchain data marketplace platform tokenized data access datatokens AI training data`
+
+## What ranks
+
+| Query | Result types seen | Notes |
+|---|---|---|
+| 1 | Many programmatic agency pages from one vendor (Chainscore Labs: "institutional-grade", "EVM-based", "validium", "encrypted", "DePIN" data marketplace development), general agencies (10Pearls, Webkul, Toptal, ScienceSoft), a SettleMint/Databroker page (404 when fetched), academic papers | Commercial intent is served by thin, templated agency pages. No page explains key release, access models or EU/US data rules in build terms |
+| 2 | Academic papers only (arXiv 1811.11462 "Blockchain Enabled Data Marketplace — Design and Challenges"; MPC access-policy paper arXiv 2206.07507; KRAKEN; a TUM seminar paper on Ocean) | Informational intent served by research, not practitioners. **Gap:** a practitioner page with architecture, access models and privacy rules |
+| 3 | Crypto research (Messari "on-chain AI data stack", Crypto.com research), news on Itheum, Bottos; arXiv surveys | Token and market framing; little on licences, privacy or regulation |
+
+## Pages reviewed
+
+| Page | Type | Strengths | Weaknesses | Rough score /100 |
+|---|---|---|---|---|
+| Chainscore Labs, "Institutional-Grade Data Marketplace Development" (~2,000 words of copy) | Agency service page | Strong keyword coverage; FAQ; roadmap; names GDPR/CCPA | Internal contradictions (MVP $75K–$200K vs phases summing to ~$250K–$430K; 6–8 weeks vs 16+ weeks); uptime SLAs (99.9% / 99.95%); "0 critical launch bugs", "SOC 2 / ISO 27001" badges without evidence; no Data Act, compute-to-data or key management detail | 40 |
+| Other Chainscore variants (EVM, validium, encrypted, DePIN) | Programmatic pages | Cover long-tail variants | Same template; thin | 30 |
+| arXiv 1811.11462 (2018) | Academic | Design challenges, architecture | Old; no current rules; no build guidance | 45 (informational) |
+| Messari "on-chain AI data stack" | Research | Datatoken / data NFT split, compute-to-data as a training pattern | Token-market framing; no privacy law | 40 |
+| 10Pearls / Webkul / Toptal blockchain pages | General agency | Brand authority | Do not cover data marketplaces specifically | 25 |
+
+**Typical competitor ≈ 38.**
+
+## Gaps this page fills
+
+1. **On-chain / off-chain split per field** (table) and a six-part architecture where the key service and compute gateway, not the contract, deliver access.
+2. **A compiled licence contract** with expiry, terms hash, revocation, emergency stop and pull payments, replacing the non-compiling legacy sketch.
+3. **Access models compared** (download, compute-to-data, aggregates) with what each cannot do.
+4. **Dated rules no competitor covers:** EDPB Guidelines 02/2025 v2.0 (7 July 2026), Delete Act/DROP (August 2026), DOJ 28 CFR 202.301/302 data brokerage rules, EU Data Act Article 36, DGA intermediation and the November 2025 omnibus proposal status.
+5. **Ocean Protocol's real status** (ASI merger and October 2025 withdrawal) instead of naming it as a timeless default.
+6. **Honest limits:** no SLA, no "compliant" claim, "when a blockchain is the wrong tool".

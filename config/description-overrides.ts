@@ -351,6 +351,12 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "P2P lending platform development for US marketplace lenders: borrower-lender matching, loan notes, servicing and collections on a shared loan record.",
   "/service/blockchain-reit-tokenization":
     "REIT tokenization for private and non-traded REITs: share tokens with transfer agent records, 5/50 and 100-holder checks, NAV, distributions, redemptions.",
+  "/service/blockchain-private-equity-venture-capital":
+    "Private equity fund tokenization for PE and VC managers: feeder-fund tokens, an LP register your administrator keeps, holder caps and transfer rules.",
+  "/service/blockchain-data-marketplace-platform":
+    "Blockchain data marketplace development: dataset licences and stablecoin payments on-chain, compute-to-data access, personal data kept off the chain.",
+  "/service/blockchain-real-estate-crowdfunding":
+    "Blockchain real estate crowdfunding for Reg CF and Reg A+ raises: investment limits, a one-year resale lock in the token and on-chain investor records.",
   "/service/blockchain-political-campaign-finance":
     "Blockchain campaign finance systems for US campaigns, PACs and vendors: crypto contributions, contributor checks, limits, aggregation and FEC reporting.",
   "/service/sustainable-play-to-earn-design":
