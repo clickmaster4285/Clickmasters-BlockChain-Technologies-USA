@@ -132,6 +132,8 @@ import blockchainDevelopmentCompanySavannah from "./blockchain-development-compa
 import blockchainDevelopmentCompanyBrownsville from "./blockchain-development-company-brownsville.json";
 import blockchainDevelopmentCompanyHuntingtonBeach from "./blockchain-development-company-huntington-beach.json";
 import listicleBestBlockchainPlatformsEnterprise from "./listicle-best-blockchain-platforms-enterprise.json";
+import resourceTopBlockchainConferences from "./resource-top-blockchain-conferences.json";
+import comparisonHardhatVsFoundry from "./comparison-hardhat-vs-foundry.json";
 import blockchainPrivateEquityVentureCapital from "./blockchain-private-equity-venture-capital.json";
 import blockchainDataMarketplacePlatform from "./blockchain-data-marketplace-platform.json";
 import blockchainRealEstateCrowdfunding from "./blockchain-real-estate-crowdfunding.json";
@@ -321,6 +323,8 @@ const pages = [
   blockchainDevelopmentCompanyBrownsville,
   blockchainDevelopmentCompanyHuntingtonBeach,
   listicleBestBlockchainPlatformsEnterprise,
+  resourceTopBlockchainConferences,
+  comparisonHardhatVsFoundry,
   blockchainPrivateEquityVentureCapital,
   blockchainDataMarketplacePlatform,
   blockchainRealEstateCrowdfunding,

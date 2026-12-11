@@ -7840,21 +7840,22 @@ contract EquipmentMaintenanceLedger {
     id: 60,
     slug: "hardhat-vs-foundry",
     title:
-      "Hardhat vs Foundry — Solidity Development Framework Comparison",
+      "Hardhat vs Foundry: Which Solidity Development Framework Should You Choose?",
     excerpt:
-      "Foundry has become the production standard for smart contract development. Hardhat remains relevant for specific use cases. Here is the complete comparison and our recommendation.",
+      "Hardhat 3 and Foundry compared on Solidity and TypeScript testing, fuzzing, invariants, deployment, performance and team fit, with code and a decision matrix.",
     category: "Development",
     author: "ClickMasters Team",
     date: "2025-06-23",
+    dateModified: "2026-12-11",
     readTime: "6 min read",
     image: "/assets/hardhat-vs-foundry.webp",
 
     hero: {
       badge: "COMPARISON",
       title:
-        "Hardhat vs Foundry — Which Solidity Development Framework Should You Use in 2025?",
+        "Hardhat vs Foundry: Which Solidity Development Framework Should You Choose?",
       description:
-        "Foundry has become the production standard for smart contract development. Hardhat remains relevant for specific use cases. Here is the complete comparison and our recommendation.",
+        "Hardhat 3 and Foundry compared on Solidity and TypeScript testing, fuzzing, invariants, deployment, performance and team fit, with code and a decision matrix.",
     },
 
     credibility: [

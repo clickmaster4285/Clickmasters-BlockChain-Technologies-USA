@@ -668,9 +668,9 @@ const resources = [
   {
     id: 8,
     slug: "top-blockchain-conferences",
-    title: "Blockchain Conferences 2026 and 2027 for Business Leaders",
+    title: "Top Blockchain Conferences to Attend in 2027",
     excerpt:
-      "Blockchain conferences 2026 recap and 2027 dates for business leaders: Consensus, ETHDenver, TOKEN2049, Digital Asset Summit and Signal Week, with who each suits.",
+      "Top blockchain conferences in 2027 with dates and cities checked on organizer sites, grouped for developers, enterprise teams, institutions and founders.",
     category: "Resources",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -678,7 +678,7 @@ const resources = [
     image: "/assets/blockchain-conferences.webp",
     hero: {
       badge: "RESOURCE",
-      title: "Blockchain Conferences 2026 and 2027 for Business Leaders",
+      title: "Top Blockchain Conferences to Attend in 2027",
       description:
         "The blockchain conferences 2026 calendar ran from Consensus Hong Kong and ETHDenver in February to TOKEN2049 Singapore in October. This page replaces our blockchain conferences 2025 list, whose events have all taken place: below are the 2026 editions, the 2027 dates announced so far, and which event suits which team.",
     },
@@ -832,7 +832,7 @@ const resources = [
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Conference Guide",
     },
-    dateModified: "2026-12-07",
+    dateModified: "2026-12-11",
   },
   {
     id: 10,

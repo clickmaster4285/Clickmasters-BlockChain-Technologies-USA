@@ -43,6 +43,8 @@ import type {
 } from "@/lib/content-types";
 import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
 import { withSupplementFaqs } from "@/lib/keyword-supplement";
+import ContentPage from "@/components/content-page/ContentPage";
+import { getContentPage } from "@/data/content-pages";
 
 type ResourcePageProps = {
   params: Promise<{
@@ -293,6 +295,19 @@ export async function generateMetadata({
 
   if (!item) return {};
 
+  // Resources rebuilt as content pages (from /content) use the content-page
+  // metadata (same pattern as /tools, /howto and /listicles).
+  const contentPage = getContentPage(`/resources/${slug}`);
+  if (contentPage) {
+    return createPageMetadata({
+      title: contentPage.meta.title,
+      description: contentPage.meta.description,
+      path: contentPage.path,
+      image: contentPage.ogImage?.src ?? contentPage.hero.image.src,
+      type: "article",
+    });
+  }
+
   return createPageMetadata({
     title: item.title,
     description:
@@ -311,6 +326,19 @@ export default async function SingleResourcePage({
   const item = getResourceBySlug(slug);
 
   if (!item) return notFound();
+
+  // A content page registered at this path takes precedence over the legacy
+  // resource template.
+  const contentPage = getContentPage(`/resources/${slug}`);
+  if (contentPage) {
+    return (
+      <ContentPage
+        page={contentPage}
+        relatedType="resources"
+        relatedSlug={slug}
+      />
+    );
+  }
 
   const resource = item;
   const readTime = estimateResourceReadTime(resource);

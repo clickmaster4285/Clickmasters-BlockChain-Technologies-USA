@@ -4,7 +4,6 @@ import {
   ArrowRight,
   ChevronLeft,
   ChevronRight,
-  Clock,
   Coins,
   Gauge,
   Scale,
@@ -14,11 +13,14 @@ import {
 } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
-import SectionIndex from "@/components/SectionIndex";
+import { JsonLd } from "@/components/seo/JsonLd";
+import { siteConfig } from "@/config/site";
+import { ORGANIZATION_ID, WEBSITE_ID } from "@/lib/structured-data";
 import BackToTop from "@/components/ui/BackToTop";
 import { getAllComparisonArticles } from "@/lib/comparison";
 import {
   COMPARISON_TOPICS,
+  HUB_BLURBS,
   QUICK_DECISIONS,
   getComparisonTopic,
 } from "@/lib/comparison-topics";
@@ -31,8 +33,9 @@ const ITEMS_PER_PAGE = LISTING_PAGE_SIZE.comparison;
 const comparisonCards = getAllComparisonArticles().map((item) => ({
   title: item.title,
   slug: item.slug,
-  excerpt: item.excerpt || item.description || "",
-  readTime: item.readTime,
+  // Hub-specific one-liners tell similar guides apart; fall back to the
+  // article's own excerpt for guides added later.
+  excerpt: HUB_BLURBS[item.slug] || item.excerpt || item.description || "",
   hasFaqs: Array.isArray(item.faqs) && item.faqs.length > 0,
   topic: getComparisonTopic(item.slug),
 }));
@@ -46,21 +49,55 @@ const topicGroups = COMPARISON_TOPICS.map((topic) => ({
 
 const quickDecisions = QUICK_DECISIONS.filter((d) => cardBySlug.has(d.slug));
 
+/** Short display title: the part before an em-dash subtitle. */
+const shortTitle = (title: string) => title.split(" — ")[0];
+
+const HUB_URL = `${siteConfig.url}/comparison`;
+const OG_IMAGE = "/images/comparison/og-blockchain-comparisons.webp";
+
+/** CollectionPage + ItemList for the complete guide list rendered in the
+ * "Every guide by topic" index (topic order, A–Z within each topic). */
+const collectionSchema = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "@id": `${HUB_URL}#collection`,
+  name: "Blockchain Comparisons",
+  description:
+    "A library of blockchain comparison guides covering platforms, Layer 1 and Layer 2 networks, enterprise ledgers, smart contract tools, wallets, DeFi, tokens and industry use cases.",
+  url: HUB_URL,
+  isPartOf: { "@id": WEBSITE_ID },
+  publisher: { "@id": ORGANIZATION_ID },
+  mainEntity: {
+    "@type": "ItemList",
+    numberOfItems: comparisonCards.length,
+    itemListElement: topicGroups
+      .flatMap((g) =>
+        [...g.items].sort((a, b) => a.title.localeCompare(b.title)),
+      )
+      .map((item, i) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        name: shortTitle(item.title),
+        url: `${HUB_URL}/${item.slug}`,
+      })),
+  },
+};
+
 const CRITERIA = [
   {
     icon: Coins,
     title: "Total cost, not just build cost",
-    desc: "Development, audits, gas or node hosting, and the yearly cost to run and maintain the system.",
+    desc: "Development, audits, gas or node hosting, monitoring and the yearly cost to run and maintain the system, not only the first release.",
   },
   {
     icon: ShieldCheck,
     title: "Security and failure modes",
-    desc: "What breaks, who can lose funds when it does, and how mature the audit and tooling ecosystem is.",
+    desc: "What can fail (contracts, keys, operators, bridges), who carries the loss when it does, and how mature the audit and tooling ecosystem is.",
   },
   {
     icon: Gauge,
     title: "Throughput and finality",
-    desc: "Realistic transactions per second, fee behavior under load, and how long until a transaction is final.",
+    desc: "How a transaction moves from accepted to final, and what throughput and fees look like under a stated workload, rather than headline maximums.",
   },
   {
     icon: Users,
@@ -69,13 +106,13 @@ const CRITERIA = [
   },
   {
     icon: Scale,
-    title: "US compliance fit",
-    desc: "How each option interacts with SEC, FinCEN and state licensing rules for your use case.",
+    title: "Regulatory questions to raise",
+    desc: "Which rules may apply, such as US SEC, FinCEN or state licensing questions. The answer depends on your jurisdiction, structure, participants, assets and activities; no platform is compliant or non-compliant by itself. Guides flag questions for counsel, not legal advice.",
   },
   {
     icon: Unlock,
     title: "Lock-in and exit cost",
-    desc: "How hard it is to migrate later, and which decisions are effectively permanent once you launch.",
+    desc: "How hard it is to migrate later, which vendors or networks you depend on, and which decisions are effectively permanent once you launch.",
   },
 ];
 
@@ -110,7 +147,7 @@ export async function generateMetadata({ searchParams }: ComparisonPageProps) {
   );
   const metadata = withPageContext(
     "Blockchain Comparisons",
-    "Compare blockchain choices before you build with practical decision guides for chains, smart contracts, DeFi, enterprise systems, and Web3 architecture.",
+    "Compare blockchain platforms, Layer 1 and Layer 2 networks, smart contract tools, wallets and enterprise ledgers.",
     currentPage,
     totalPages,
   );
@@ -118,6 +155,7 @@ export async function generateMetadata({ searchParams }: ComparisonPageProps) {
   return createPageMetadata({
     ...metadata,
     path: getPageHref("/comparison", currentPage),
+    image: OG_IMAGE,
   });
 }
 
@@ -141,6 +179,7 @@ export default async function ComparisonPage({
   return (
     <div className="min-h-screen bg-[#fafafa] text-text-primary">
       <Navbar />
+      {isFirstPage && <JsonLd data={collectionSchema} />}
       <main>
         {/* ───────── HERO ───────── */}
         <section className="relative overflow-hidden bg-[#0a1020] pb-16 pt-32 text-white md:pb-20 md:pt-36">
@@ -179,21 +218,29 @@ export default async function ComparisonPage({
               Blockchain Comparisons
             </p>
             <h1 className="mt-5 max-w-3xl text-4xl font-extrabold leading-[1.08] tracking-tight md:text-6xl">
-              Compare Blockchain Choices Before You Build
+              Blockchain Comparisons: Choose the Right Platform, Network and
+              Tools
               {!isFirstPage && ` — Page ${safeCurrentPage} of ${totalPages}`}
             </h1>
             <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-300">
-              Side-by-side guides for chains, rollups, smart contract languages,
-              wallets, exchanges and enterprise ledgers. Each one states the
-              tradeoffs in cost, security, speed and compliance, and says when
-              neither option is the right answer.
+              Side-by-side guides for founders, CTOs, product teams and
+              developers choosing blockchain technology: public networks, Layer
+              1 and Layer 2 chains, enterprise ledgers, smart contract languages
+              and frameworks, wallets and custody, DeFi and exchanges, tokens
+              and NFTs, and industry use cases.
+            </p>
+            <p className="mt-4 max-w-2xl leading-7 text-slate-400">
+              Each guide sets out the trade-offs that decide a build, such as
+              cost to run, failure modes, finality, ecosystem and lock-in, and
+              says when neither option fits. Start with a topic, a quick answer
+              or the full list below.
             </p>
 
             <dl className="mt-8 flex flex-wrap gap-x-10 gap-y-4">
               {[
                 {
                   value: `${comparisonCards.length}`,
-                  label: "Decision guides",
+                  label: "Guides in the library",
                 },
                 { value: `${topicGroups.length}`, label: "Topics covered" },
                 { value: "1,000+", label: "Projects since 2014" },
@@ -214,7 +261,12 @@ export default async function ComparisonPage({
                     { href: "#topics", label: "Browse by topic" },
                     { href: "#quick-answers", label: "Quick answers" },
                     { href: "#comparisons", label: "All comparisons" },
-                    { href: "#how-we-compare", label: "How we compare" },
+                    {
+                      href: "#blockchain-platform-comparison-table",
+                      label: "Platform table",
+                    },
+                    { href: "#how-we-compare", label: "How we evaluate" },
+                    { href: "#all-guides", label: "Every guide by topic" },
                   ].map((l) => (
                     <li key={l.href}>
                       <a
@@ -246,10 +298,11 @@ export default async function ComparisonPage({
                 Browse Comparisons by Topic
               </h2>
               <p className="mt-3 max-w-3xl leading-7 text-text-secondary">
-                Most projects hit the same choices in the same order: which
-                chain, which scaling layer, which contract language, how to hold
-                keys and data, and how to stay compliant. Start with the topic
-                you are stuck on.
+                Most projects meet the same choices in roughly the same order:
+                which network, which scaling layer, which contract language and
+                tools, how to hold keys and data, and which financial or token
+                model to use. Each card shows three guides; the link at the
+                bottom lists every guide in that topic.
               </p>
               <ul className="mt-8 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
                 {topicGroups.map(({ topic, items }) => {
@@ -286,12 +339,21 @@ export default async function ComparisonPage({
                                 aria-hidden="true"
                               />
                               <span className="line-clamp-2">
-                                {item.title.split(" — ")[0]}
+                                {shortTitle(item.title)}
                               </span>
                             </Link>
                           </li>
                         ))}
                       </ul>
+                      {items.length > 3 && (
+                        <a
+                          href={`#topic-${topic.id}`}
+                          className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-amber-700 hover:text-amber-800"
+                        >
+                          See all {items.length} {topic.label} guides
+                          <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                        </a>
+                      )}
                     </li>
                   );
                 })}
@@ -315,9 +377,9 @@ export default async function ComparisonPage({
                 Quick Answers: What Usually Settles Each Decision
               </h2>
               <p className="mt-3 max-w-3xl leading-7 text-text-secondary">
-                The questions we are asked most often, each with the one factor
-                that decides it in most projects. The full guide covers the
-                exceptions.
+                Common build decisions, each with the factor that usually
+                settles it. These are starting points, not rules: the linked
+                guide covers the exceptions.
               </p>
               <ol className="mt-8 grid gap-4 md:grid-cols-2">
                 {quickDecisions.map((d, i) => (
@@ -391,20 +453,12 @@ export default async function ComparisonPage({
                     <p className="mt-3 line-clamp-4 flex-1 text-sm leading-6 text-text-secondary">
                       {item.excerpt}
                     </p>
-                    <span className="mt-5 flex items-center justify-between gap-3">
-                      <span className="inline-flex items-center gap-1.5 text-sm font-semibold text-text-primary">
-                        Read
-                        <ArrowRight
-                          className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
-                          aria-hidden="true"
-                        />
-                      </span>
-                      {item.readTime && (
-                        <span className="inline-flex items-center gap-1 text-xs text-text-secondary">
-                          <Clock className="h-3.5 w-3.5" aria-hidden="true" />
-                          {item.readTime}
-                        </span>
-                      )}
+                    <span className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-text-primary">
+                      Read the guide
+                      <ArrowRight
+                        className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
+                        aria-hidden="true"
+                      />
                     </span>
                   </Link>
                 </li>
@@ -481,13 +535,16 @@ export default async function ComparisonPage({
                   id="method-h"
                   className="text-2xl font-extrabold tracking-tight md:text-3xl"
                 >
-                  How We Compare: Six Questions Behind Every Guide
+                  How We Evaluate Blockchain Technologies
                 </h2>
                 <p className="mt-3 max-w-3xl leading-7 text-text-secondary">
                   Feature lists rarely decide a build. What decides it is what
-                  the option costs to run, how it fails, and how hard it is to
-                  undo. Every comparison is scored on the same six points, and
-                  where the honest answer is &quot;use a database&quot; or
+                  an option costs to run, how it fails, and how hard it is to
+                  undo. These six questions guide our comparisons. Not every
+                  guide uses all six, because a wallet, a consensus mechanism
+                  and a smart contract framework need different criteria, and
+                  the guides are not scored or ranked numerically. Where the
+                  honest answer is &quot;use a database&quot; or
                   &quot;wait&quot;, the guide says so.
                 </p>
                 <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -525,15 +582,22 @@ export default async function ComparisonPage({
             <div
               className={`flex flex-col items-start gap-4 rounded-2xl bg-[#0a1020] p-6 text-white sm:flex-row sm:items-center sm:justify-between md:p-8 ${isFirstPage ? "mt-12" : ""}`}
             >
-              <p className="text-lg font-semibold">
-                Still deciding between two options? Talk it through with an
-                architect.
-              </p>
+              <div>
+                <h2 className="text-lg font-bold md:text-xl">
+                  Not Sure Which Blockchain Architecture Fits Your Project?
+                </h2>
+                <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-300">
+                  Discuss your requirements with our blockchain team. We can
+                  help evaluate platform options, privacy requirements,
+                  integration needs, operating costs and long-term architecture
+                  trade-offs.
+                </p>
+              </div>
               <Link
                 href="/contact"
                 className="inline-flex shrink-0 items-center gap-2 rounded-full bg-amber-base px-5 py-2.5 font-semibold text-[#0a1020] transition-colors hover:bg-amber-light"
               >
-                Book a Free Strategy Call
+                Book a Blockchain Strategy Call
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
               </Link>
             </div>
@@ -541,7 +605,58 @@ export default async function ComparisonPage({
         </section>
       </main>
 
-      <SectionIndex type="comparison" noun="comparisons" />
+      {/* ───────── EVERY GUIDE BY TOPIC ─────────
+          The complete list on every listing page, grouped by topic and A–Z
+          within each topic, so every guide is one click from the hub. */}
+      <nav
+        id="all-guides"
+        aria-labelledby="all-guides-h"
+        className="site-container scroll-mt-28 px-6 pb-20 pt-14"
+      >
+        <div className="rounded-3xl border border-border bg-surface/60 p-6 md:p-8">
+          <h2
+            id="all-guides-h"
+            className="text-2xl font-bold tracking-tight text-text-primary"
+          >
+            Every Guide by Topic, A–Z
+          </h2>
+          <p className="mt-2 text-sm text-silver-base">
+            All {comparisonCards.length} guides, grouped by topic and listed
+            alphabetically within each.
+          </p>
+          <div className="mt-6 grid gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+            {topicGroups.map(({ topic, items }) => (
+              <section
+                key={topic.id}
+                id={`topic-${topic.id}`}
+                aria-labelledby={`topic-${topic.id}-h`}
+                className="min-w-0 scroll-mt-28"
+              >
+                <h3
+                  id={`topic-${topic.id}-h`}
+                  className="text-sm font-bold uppercase tracking-[0.12em] text-amber-700"
+                >
+                  {topic.label} ({items.length})
+                </h3>
+                <ul className="mt-3 space-y-1.5 text-sm">
+                  {[...items]
+                    .sort((a, b) => a.title.localeCompare(b.title))
+                    .map((item) => (
+                      <li key={item.slug}>
+                        <Link
+                          href={`/comparison/${item.slug}`}
+                          className="block leading-snug text-silver-base transition-colors hover:text-amber-base"
+                        >
+                          {shortTitle(item.title)}
+                        </Link>
+                      </li>
+                    ))}
+                </ul>
+              </section>
+            ))}
+          </div>
+        </div>
+      </nav>
       <Footer />
       <BackToTop />
     </div>

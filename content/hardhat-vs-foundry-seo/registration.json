@@ -1,0 +1,25 @@
+{
+  "key": "comparison-hardhat-vs-foundry",
+  "path": "/comparison/hardhat-vs-foundry",
+  "source": "hardhat-vs-foundry-seo/11-page-content.md",
+  "route": "app/comparison/[slug]/page.tsx (content page takes precedence over data/comparisons.js)",
+  "schema": "article",
+  "dates": {
+    "published": "2025-06-23",
+    "modified": "2026-12-11"
+  },
+  "meta": {
+    "title": "Hardhat vs Foundry: 2026 Solidity Comparison",
+    "titleOverride": "Hardhat vs Foundry: 2026 Solidity Comparison | Clickmasters",
+    "description": "Compare Hardhat 3 and Foundry for Solidity testing, fuzzing, deployment, debugging and team workflows, and find the right framework for your project."
+  },
+  "imageDir": "comparison/hardhat-vs-foundry",
+  "imageScript": "scripts/content-images/pages/comparison-hardhat-vs-foundry.mjs",
+  "og": "og-hardhat-vs-foundry.webp",
+  "faqCount": 12,
+  "versionsChecked": {
+    "hardhat": "3.25.0",
+    "foundry": "1.10.1",
+    "date": "2026-12-11"
+  }
+}

@@ -733,7 +733,7 @@ export const PAGES = [
     key: "crypto-exchange-development",
     source:
       "crypto-exchange-development-seo/07-new-crypto-exchange-development-content.md",
-    h1: "Crypto Exchange Development Company for Real-Money Platforms",
+    h1: "Crypto Exchange Development Company for Secure Trading Platforms",
     path: "/service/crypto-exchange-development",
     navLabel: "Crypto Exchange Development",
     kicker: "Crypto Exchange Development",
@@ -750,7 +750,7 @@ export const PAGES = [
     meta: {
       title: "Crypto Exchange Development Company | CEX, DEX & Hybrid",
       description:
-        "Crypto exchange development for CEX, DEX and hybrid platforms: matching engines, ledgers, wallet custody, trading APIs and apps. Book an architecture call.",
+        "Build a custom crypto exchange with matching engines, secure wallet infrastructure, trading APIs and web or mobile apps, for CEX, DEX and hybrid models.",
     },
     imageDir: "crypto-exchange-development",
     og: "crypto-exchange-development-og.webp",
@@ -6638,6 +6638,95 @@ export const PAGES = [
         heading: "Which Platform for Which Industry",
         file: "enterprise-blockchain-platform-by-industry.webp",
         alt: "Which enterprise blockchain platform for which industry: banking and financial services start with Canton or Corda; supply chain and logistics with Hyperledger Fabric; healthcare with Fabric and no patient data on-chain; insurance with Corda; digital asset tokenization with Canton, Besu or an Ethereum layer 2 depending on custody; identity and document verification with Fabric or Besu, storing only hashes and revocation status",
+      },
+    ],
+  },
+  {
+    key: "resource-top-blockchain-conferences",
+    source: "top-blockchain-conferences-seo/11-page-content.md",
+    h1: "Top Blockchain Conferences to Attend in 2027",
+    path: "/resources/top-blockchain-conferences",
+    navLabel: "Top Blockchain Conferences 2027",
+    kicker: "Resource",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Resources", path: "/resources" },
+    ],
+    meta: {
+      title: "Top Blockchain Conferences in 2027",
+      description:
+        "Top blockchain conferences in 2027 with dates and cities checked on organizer sites: Consensus, ETHDenver, EthCC, TOKEN2049, Devcon, DAS and more.",
+    },
+    dates: { published: "2025-06-23", modified: "2026-12-11" },
+    schema: "article",
+    imageDir: "resources/top-blockchain-conferences",
+    og: "og-top-blockchain-conferences.webp",
+    hero: {
+      file: "top-blockchain-conferences-2027-hero.webp",
+      alt: "Top blockchain conferences to attend in 2027: Consensus Hong Kong and Miami, ETHDenver, Digital Asset Summit New York, EthCC Cannes, TOKEN2049 Dubai and Singapore, Signal Week Paris, Solana Breakpoint San Francisco and Devcon Lisbon, with dates checked on organizer sites on 11 December 2026",
+    },
+    images: [
+      {
+        heading: "Blockchain Conferences 2027 Calendar",
+        file: "blockchain-conferences-2027-timeline.webp",
+        alt: "Blockchain conferences 2027 timeline by month, dates as published by organizers and checked 11 December 2026: January CfC St. Moritz; February Consensus Hong Kong and Digital Assets Week Dubai; March Digital Assets Week Asia, ETHDenver and Digital Asset Summit New York; April EthCC Cannes and TOKEN2049 Dubai; May Consensus Miami; June Point Zero Forum Zurich; July Signal Week Paris and Bitcoin 2027 Nashville; September Solana Breakpoint San Francisco, Sibos Singapore and European Blockchain Convention Barcelona; October TOKEN2049 Singapore and Devcon Lisbon",
+      },
+      {
+        heading: "How to Choose the Right Blockchain Conference in 2027",
+        file: "choose-blockchain-conference-by-goal-2027.webp",
+        alt: "How to choose a blockchain conference in 2027 by goal: hiring or evaluating developers, ETHDenver, EthCC, Devcon and Breakpoint; finding enterprise partners, Signal Week, European Blockchain Convention and Consensus; meeting banks and asset managers, Digital Asset Summit, Digital Assets Week, Sibos and Point Zero Forum; raising capital, TOKEN2049, Consensus and Breakpoint; regulation, Point Zero Forum, Consensus and Signal Week; regional markets, TOKEN2049 Dubai, Korea Blockchain Week, EBC and Money20/20",
+      },
+      {
+        heading: "Blockchain Conferences by Region",
+        file: "blockchain-conferences-2027-by-region.webp",
+        alt: "Blockchain conferences in 2027 by region: North America with ETHDenver, Digital Asset Summit New York, Consensus Miami, Bitcoin 2027 Nashville, Breakpoint San Francisco and Money20/20 USA; Europe with CfC St. Moritz, EthCC Cannes, Money20/20 Europe, Point Zero Forum Zurich, Signal Week Paris, European Blockchain Convention Barcelona and Devcon Lisbon; Asia-Pacific with Consensus Hong Kong, Digital Assets Week Asia, Money20/20 Asia, Sibos and TOKEN2049 Singapore; Middle East with Digital Assets Week Dubai, TOKEN2049 Dubai and Money20/20 Middle East",
+      },
+    ],
+  },
+  {
+    key: "comparison-hardhat-vs-foundry",
+    source: "hardhat-vs-foundry-seo/11-page-content.md",
+    h1: "Hardhat vs Foundry: Which Solidity Development Framework Should You Choose?",
+    path: "/comparison/hardhat-vs-foundry",
+    navLabel: "Hardhat vs Foundry",
+    kicker: "Comparison",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Comparisons", path: "/comparison" },
+    ],
+    meta: {
+      title: "Hardhat vs Foundry: 2026 Solidity Comparison",
+      description:
+        "Compare Hardhat 3 and Foundry for Solidity testing, fuzzing, deployment, debugging and team workflows, and find the right framework for your project.",
+    },
+    dates: { published: "2025-06-23", modified: "2026-12-11" },
+    schema: "article",
+    imageDir: "comparison/hardhat-vs-foundry",
+    og: "og-hardhat-vs-foundry.webp",
+    hero: {
+      file: "hardhat-vs-foundry-hero.webp",
+      alt: "Hardhat vs Foundry for Solidity development in 2026: Hardhat 3 runs Solidity and TypeScript tests with plugins and Hardhat Ignition deployments; Foundry runs Solidity tests and scripts with forge, cast, anvil and chisel; both include fuzzing, invariant testing, coverage, gas reports and forking; checked 11 December 2026 against Hardhat 3.25.0 and Foundry 1.10.1",
+    },
+    images: [
+      {
+        heading: "Hardhat vs Foundry Comparison Table",
+        file: "hardhat-vs-foundry-feature-map.webp",
+        alt: "Hardhat 3 and Foundry feature map: both have built-in Solidity tests, fuzz testing, invariant testing, mainnet forking, execution traces, gas reports, code coverage and contract verification; only Hardhat 3 has TypeScript tests, a plugin system and Hardhat Ignition declarative deployments; only Foundry has Solidity deployment scripts, the cast command-line tool, the anvil local node and the chisel Solidity REPL",
+      },
+      {
+        heading: "Fuzz Testing and Invariant Testing",
+        file: "solidity-fuzz-vs-invariant-testing.webp",
+        alt: "Fuzz testing compared with invariant testing for Solidity: a fuzz test calls one function many times with generated inputs and checks the result; an invariant test calls contracts in random sequences through a handler and checks rules such as vault solvency, token supply consistency and access control after every call; both shrink failures to a smaller counterexample and neither proves a contract is secure",
+      },
+      {
+        heading: "Deployment and Scripting",
+        file: "foundry-script-vs-hardhat-ignition.webp",
+        alt: "Foundry deployment scripts compared with Hardhat Ignition: a forge script is imperative Solidity between vm.startBroadcast and vm.stopBroadcast, simulated then broadcast, saved in the broadcast folder and resumable with --resume; an Ignition module is declarative TypeScript where Ignition plans the order from contract dependencies, journals each step in ignition/deployments and resumes after failures",
+      },
+      {
+        heading: "Hardhat vs Foundry: Which Should You Choose?",
+        file: "hardhat-vs-foundry-decision-guide.webp",
+        alt: "Hardhat vs Foundry decision guide: choose Foundry for Solidity-first teams, security-focused protocols and DAO contracts; choose Hardhat 3 for TypeScript-heavy teams, NFT marketplaces, enterprise integrations and products with heavy front-end and backend integration; either works for standard tokens; use both when the project needs Foundry's Solidity testing and Hardhat's TypeScript tests and Ignition deployments",
       },
     ],
   },

@@ -16,7 +16,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/service/defi-liquidation-bot-architecture":
     "The best infrastructure for DeFi liquidation bots: dedicated nodes vs RPC, private bundles, flash loans, simulation, latency, monitoring and keys.",
   "/resources/top-blockchain-conferences":
-    "Blockchain conferences 2026 recap and 2027 dates: Consensus, ETHDenver, TOKEN2049, Digital Asset Summit and Signal Week, and which event suits your team.",
+    "Top blockchain conferences in 2027 with dates and cities checked on organizer sites: Consensus, ETHDenver, EthCC, TOKEN2049, Devcon, DAS and more.",
   "/resources/blockchain-guides":
     "Blockchain guides grouped by task: choosing a vendor, planning a launch, preparing for an audit, hiring engineers and building your first application.",
   "/resources/blockchain-research-reports":
@@ -64,7 +64,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/comparison/hyperledger-vs-corda":
     "Corda vs Hyperledger Fabric compared on data model, privacy, notaries vs ordering, licensing, Corda 5 status and which suits finance or supply chain.",
   "/comparison":
-    "Blockchain platform comparison: Ethereum, Solana, Polygon, Arbitrum, Base, Avalanche, Fabric, Corda and Besu side by side, plus enterprise guides.",
+    "Compare blockchain platforms, Layer 1 and Layer 2 networks, smart contract tools, wallets and enterprise ledgers, with guides to choose the right one.",
   "/comparison/ethereum-vs-solana":
     "A Solana vs. Ethereum blockchain comparison for 2026: architecture, scaling roadmap, token standards, wallets, MEV, development cost and how to choose.",
   "/comparison/ethereum-vs-hyperledger-fabric-enterprise":
@@ -74,7 +74,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/comparison/chainlink-vs-band-vs-pyth":
     "Chainlink vs Band Protocol vs Pyth: how each oracle delivers data, push vs pull updates, chain coverage, integration code and which fits your protocol.",
   "/comparison/hardhat-vs-foundry":
-    "Hardhat vs Foundry compared on test speed, fuzzing, deployment scripts and team fit. When to pick Foundry vs Hardhat, and how to run both in one repo.",
+    "Compare Hardhat 3 and Foundry for Solidity testing, fuzzing, deployment, debugging and team workflows, and find the right framework for your project.",
   "/case-studies/case-study-gamefi-tokenomics-bear-market":
     "Illustrative scenario: a dual-token model with compulsory sinks and activity-gated emission for a mobile RPG, and how token stability is modeled.",
   "/case-studies/case-study-token-launch-dao-governance":
