@@ -1,0 +1,50 @@
+{
+  "key": "blog-integrate-ledger-trezor-web3-app",
+  "source": "blog-integrate-ledger-trezor-web3-app-seo/11-page-content.md",
+  "h1": "How to Integrate Ledger and Trezor Into a Web3 App: A 2026 Developer Guide",
+  "path": "/blogs/integrate-ledger-trezor-web3-app",
+  "navLabel": "Integrate Ledger and Trezor",
+  "kicker": "Guide",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Blog",
+      "path": "/blogs"
+    }
+  ],
+  "meta": {
+    "title": "How to Integrate Ledger and Trezor in a Web3 App",
+    "description": "Integrate Ledger and Trezor into a Web3 app in 2026: Ledger DMK and Wallet Provider, Trezor Connect 10, EIP-6963, typed data, errors and tests, with code."
+  },
+  "imageDir": "blogs/integrate-ledger-trezor-web3-app",
+  "og": "og-integrate-ledger-trezor-web3-app.webp",
+  "hero": {
+    "file": "integrate-ledger-trezor-web3-app-hero.webp",
+    "alt": "How to integrate Ledger and Trezor into a Web3 app in 2026: a web app connects either through the user's wallet with EIP-6963 and WalletConnect, through Ledger Wallet Provider, or directly with Ledger's Device Management Kit over WebHID and Trezor Connect 10 through Trezor Suite, and the device shows and signs the transaction"
+  },
+  "images": [
+    {
+      "heading": "Choose Your Integration Path First",
+      "file": "hardware-wallet-integration-path-chooser.webp",
+      "alt": "Choosing a hardware wallet integration path: if you are a dApp, use EIP-6963 and WalletConnect and let the wallet talk to the device; if you want Ledger's connect flow on desktop web without device code, use Ledger Wallet Provider, which needs an API key and does not support mobile browsers; if you are the wallet or the device approves withdrawals, treasury payments or admin actions, integrate directly with Ledger's Device Management Kit and Trezor Connect 10"
+    },
+    {
+      "heading": "Ledger: The Device Management Kit Step by Step",
+      "file": "ledger-dmk-device-action-states.webp",
+      "alt": "Ledger Device Management Kit flow: build one DMK instance with the WebHID transport, discover and connect to get a session ID, build the Ethereum signer, then each action such as getAddress, signTransaction or signTypedData returns an observable that moves from NotStarted to Pending, where requiredUserInteraction says unlock-device, confirm-open-app, verify-address, sign-transaction or sign-typed-data, and ends in Completed with the output, Error or Stopped"
+    },
+    {
+      "heading": "Trezor: Trezor Connect 10 Step by Step",
+      "file": "trezor-connect-10-suite-flow.webp",
+      "alt": "Trezor Connect 10 flow: your web app calls TrezorConnect with a manifest that includes appName, the call is handed to Trezor Suite desktop over a local WebSocket or to Suite Web in a popup on connect.trezor.io, Suite handles the device, PIN and passphrase, and the result returns as success with a payload or an error with code and message; the site must allow https://suite.trezor.io in its Content Security Policy frame-src and use a Cross-Origin-Opener-Policy that allows popups"
+    }
+  ],
+  "seoTitleWithSuffix": "How to Integrate Ledger & Trezor in Web3 Apps | Clickmasters (config/title-overrides-2026.ts)",
+  "author": "Clickmasters Blockchain Team",
+  "datePublished": "2026-12-11",
+  "readMinutes": 17,
+  "category": "Guides"
+}

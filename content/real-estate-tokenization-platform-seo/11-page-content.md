@@ -144,7 +144,7 @@ Tokenizing a property makes interests easier to transfer. It does not create buy
 | **Bulletin board or matching** | Buyers and sellers post interest; trades settle on-chain | Usually a registered broker-dealer; operating a market yourself may make you an exchange or an alternative trading system |
 | **Licensed venue** | The token trades on an alternative trading system | An SEC-registered broker-dealer that operates the venue and is a FINRA member |
 
-The September 2026 SEC exemptive order for tokenized trading venues does not cover private property tokens. Sponsors should also plan for the more common exit: the property is sold or refinanced, the final distribution is paid, tokens are redeemed and burned, and the entity is wound down. We build that flow from the start, because it is the one every investor will use.
+The September 2026 SEC exemptive order for tokenized trading venues does not cover private property tokens. Sponsors should also plan for the more common exit: the property is sold or refinanced, the final distribution is paid, tokens are redeemed and burned, and the entity is wound down. We build that flow from the start, because it is the one every investor will use. Our guide to [tokenized real estate liquidity](/blogs/tokenized-real-estate-liquidity) sets out the research on how often property tokens trade and how to design a capped buyback window.
 
 ## Lessons From Live Property Tokenization Projects
 

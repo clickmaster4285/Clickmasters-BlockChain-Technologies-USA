@@ -3811,6 +3811,171 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-uniswap-v3-price-range",
+    source: "blog-uniswap-v3-price-range-seo/11-page-content.md",
+    h1: "How to Choose a Uniswap v3 Price Range: Width, Volatility, Time in Range and Rebalancing Costs",
+    path: "/blogs/uniswap-v3-price-range",
+    navLabel: "Uniswap v3 Price Range",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "How to Choose a Uniswap v3 Price Range",
+      description:
+        "How to choose a Uniswap v3 price range: capital efficiency, time in range from volatility, fees vs LVR, rebalancing costs and ticks, with worked numbers.",
+    },
+    imageDir: "blogs/uniswap-v3-price-range",
+    og: "og-uniswap-v3-price-range.webp",
+    hero: {
+      file: "uniswap-v3-price-range-hero.webp",
+      alt: "How to choose a Uniswap v3 price range: a narrower range raises capital efficiency and fee share while in range, but loss-versus-rebalancing rises by the same factor, the price leaves the range sooner and rebalancing costs grow, so the width is chosen where extra fees stop covering extra costs",
+    },
+    images: [
+      {
+        heading: "Step 2: Estimate How Long the Price Stays in Range",
+        file: "uniswap-v3-time-in-range-by-width.webp",
+        alt: "Expected time in range for a pair with 60% annual volatility: a ±25% range lasts about 65 days, ±10% about 10 days, ±5% about 2.5 days and ±1% about 2.4 hours, while capital efficiency rises from 8.3x to 200.5x; halving the width cuts the expected time in range to about a quarter",
+      },
+      {
+        heading: "Step 3: Check That the Pool's Fees Beat LVR",
+        file: "uniswap-v3-fees-vs-lvr-scaling.webp",
+        alt: "Inside a Uniswap v3 range, fees per dollar and loss-versus-rebalancing per dollar are both multiplied by the range's capital efficiency, so narrowing does not change their ratio; the first test is whether the pool's full-range-equivalent fee yield beats sigma squared over eight, which is 4.5% a year at 60% volatility",
+      },
+      {
+        heading: "Step 4: Add the Cost of Moving the Range",
+        file: "uniswap-v3-rebalancing-cost-by-width.webp",
+        alt: "Rebalancing cost by range width for a pair with 60% annual volatility in a 0.05% pool, counting only the swap fee on half the position: ±25% about 6 rebalances and 0.14% a year, ±10% about 36 and 0.9%, ±5% about 144 and 3.6%, ±1% about 3,600 and about 90% of the position a year, before price impact, gas and MEV",
+      },
+    ],
+  },
+  {
+    key: "blog-tokenized-real-estate-liquidity",
+    source: "blog-tokenized-real-estate-liquidity-seo/11-page-content.md",
+    h1: "Tokenized Real Estate Liquidity: Why Property Tokens Rarely Trade, and How to Design the Exits",
+    path: "/blogs/tokenized-real-estate-liquidity",
+    navLabel: "Tokenized Real Estate Liquidity",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Tokenized Real Estate Liquidity: How Exits Work",
+      description:
+        "Tokenized real estate liquidity, with evidence: why property tokens rarely trade, US resale rules, buybacks, ATS venues and how to design investor exits.",
+    },
+    imageDir: "blogs/tokenized-real-estate-liquidity",
+    og: "og-tokenized-real-estate-liquidity.webp",
+    hero: {
+      file: "tokenized-real-estate-liquidity-hero.webp",
+      alt: "Tokenized real estate liquidity: property tokens are easier to transfer but rarely trade; research on RealT tokens found ownership changed hands about once a year, and most investors exit through a property sale or refinancing, a sponsor buyback, a transfer to an eligible investor, a broker-dealer or an alternative trading system",
+    },
+    images: [
+      {
+        heading: "The Five Exit Routes, in the Order Investors Actually Use Them",
+        file: "tokenized-real-estate-exit-routes.webp",
+        alt: "Five exit routes for tokenized real estate: property sale or refinancing, sponsor buyback windows, transfers between eligible investors, broker-dealer matching and ATS trading, with who must be involved in each",
+      },
+      {
+        heading: "A worked example (illustrative numbers)",
+        file: "real-estate-token-buyback-window.webp",
+        alt: "Buyback window for a tokenized property: 10,000 tokens, a dated valuation of $500 a token, a 2% discount, a cap of 250 tokens per quarter funded from a $125,000 reserve, and 400 tokens requested, so each request is filled at 62.5 per cent",
+      },
+      {
+        heading: "Platform Controls That Make Transfers Possible",
+        file: "property-token-transfer-checks.webp",
+        alt: "Transfer checks for a property token: lock-up date for that purchase, buyer identity and eligibility, jurisdiction and holder-count limits, right of first refusal, then the token moves and the holder register, distribution records and tax data update",
+      },
+    ],
+  },
+  {
+    key: "blog-integrate-ledger-trezor-web3-app",
+    source: "blog-integrate-ledger-trezor-web3-app-seo/11-page-content.md",
+    h1: "How to Integrate Ledger and Trezor Into a Web3 App: A 2026 Developer Guide",
+    path: "/blogs/integrate-ledger-trezor-web3-app",
+    navLabel: "Integrate Ledger and Trezor",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "How to Integrate Ledger and Trezor in a Web3 App",
+      description:
+        "Integrate Ledger and Trezor into a Web3 app in 2026: Ledger DMK and Wallet Provider, Trezor Connect 10, EIP-6963, typed data, errors and tests, with code.",
+    },
+    imageDir: "blogs/integrate-ledger-trezor-web3-app",
+    og: "og-integrate-ledger-trezor-web3-app.webp",
+    hero: {
+      file: "integrate-ledger-trezor-web3-app-hero.webp",
+      alt: "How to integrate Ledger and Trezor into a Web3 app in 2026: a web app connects either through the user's wallet with EIP-6963 and WalletConnect, through Ledger Wallet Provider, or directly with Ledger's Device Management Kit over WebHID and Trezor Connect 10 through Trezor Suite, and the device shows and signs the transaction",
+    },
+    images: [
+      {
+        heading: "Choose Your Integration Path First",
+        file: "hardware-wallet-integration-path-chooser.webp",
+        alt: "Choosing a hardware wallet integration path: if you are a dApp, use EIP-6963 and WalletConnect and let the wallet talk to the device; if you want Ledger's connect flow on desktop web without device code, use Ledger Wallet Provider, which needs an API key and does not support mobile browsers; if you are the wallet or the device approves withdrawals, treasury payments or admin actions, integrate directly with Ledger's Device Management Kit and Trezor Connect 10",
+      },
+      {
+        heading: "Ledger: The Device Management Kit Step by Step",
+        file: "ledger-dmk-device-action-states.webp",
+        alt: "Ledger Device Management Kit flow: build one DMK instance with the WebHID transport, discover and connect to get a session ID, build the Ethereum signer, then each action such as getAddress, signTransaction or signTypedData returns an observable that moves from NotStarted to Pending, where requiredUserInteraction says unlock-device, confirm-open-app, verify-address, sign-transaction or sign-typed-data, and ends in Completed with the output, Error or Stopped",
+      },
+      {
+        heading: "Trezor: Trezor Connect 10 Step by Step",
+        file: "trezor-connect-10-suite-flow.webp",
+        alt: "Trezor Connect 10 flow: your web app calls TrezorConnect with a manifest that includes appName, the call is handed to Trezor Suite desktop over a local WebSocket or to Suite Web in a popup on connect.trezor.io, Suite handles the device, PIN and passphrase, and the result returns as success with a payload or an error with code and message; the site must allow https://suite.trezor.io in its Content Security Policy frame-src and use a Cross-Origin-Opener-Policy that allows popups",
+      },
+    ],
+  },
+  {
+    key: "blog-crypto-aml-red-flags",
+    source: "blog-crypto-aml-red-flags-seo/11-page-content.md",
+    h1: "Crypto AML Red Flags: How Exchanges Turn FATF and FinCEN Indicators Into Monitoring Rules",
+    path: "/blogs/crypto-aml-red-flags",
+    navLabel: "Crypto AML Red Flags",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Crypto AML Red Flags: How Exchanges Detect Them",
+      description:
+        "Crypto AML red flags from FATF and FinCEN, mapped to the data, monitoring rule and review step an exchange needs, plus the US SAR rules for MSBs.",
+    },
+    imageDir: "blogs/crypto-aml-red-flags",
+    og: "og-crypto-aml-red-flags.webp",
+    hero: {
+      file: "crypto-aml-red-flags-hero.webp",
+      alt: "Crypto AML red flags turned into monitoring rules: a regulator red flag from FATF or FinCEN is matched to the data it needs, written as a rule with a trigger, window and threshold set by compliance, reviewed by an analyst, and decided by the compliance officer, with a SAR due within 30 days of initial detection for US money services businesses",
+    },
+    images: [
+      {
+        heading: "Crypto AML Red Flags Mapped to Monitoring Rules",
+        file: "crypto-aml-red-flag-categories.webp",
+        alt: "Six categories of crypto AML red flags from the FATF 2020 report with examples: transaction size and frequency, such as several large transfers within 24 hours or structuring under limits; transaction patterns, such as deposit and withdrawal with little trading or a new user moving the whole balance out; anonymity, such as mixers, privacy coins, chain-hopping, peel chains and Tor logins; senders and recipients, such as accounts sharing devices or inconsistent KYC; source of funds, such as exposure to darknet markets, ransomware, scams or theft; and geography, such as exchanges in high-risk jurisdictions or location mismatches",
+      },
+      {
+        heading: "How to Turn a Red Flag Into a Monitoring Rule",
+        file: "crypto-aml-monitoring-rule-anatomy.webp",
+        alt: "Anatomy of a crypto AML monitoring rule, using rapid in and out as the example: red flag and source, risk it addresses, trigger on a withdrawal request, lookback window, condition comparing withdrawal with recent deposits and trading, customer segments, exclusions with reasons, severity and action such as alert or hold, a named owner, a test set of cases that must and must not fire, and a review date; values are set and back-tested by the compliance officer",
+      },
+      {
+        heading: "The Data Each Red Flag Needs",
+        file: "crypto-aml-red-flag-data-sources.webp",
+        alt: "Five data sources behind crypto AML red flag rules, all joined to the internal ledger by customer, account and transaction: the ledger and trade history for size, frequency and rapid in and out; blockchain analytics for mixers, darknet, scams, peel chains and counterparty exchanges; KYC and customer profile for expected activity and source of wealth; device, IP and login data for linked accounts and location mismatch; and Travel Rule messages for missing originator data",
+      },
+      {
+        heading: "From Alert to SAR: What Happens After a Red Flag Fires",
+        file: "crypto-aml-alert-to-sar-process.webp",
+        alt: "From alert to SAR at a US crypto exchange: 1 a rule fires with evidence attached, 2 an analyst triages and closes with a reason or escalates, 3 the case gathers transactions, tracing, KYC and linked accounts, 4 the compliance officer decides, 5 the team files through BSA E-Filing no later than 30 calendar days after initial detection and keeps records for five years, 6 continuing activity is reviewed; sanctions matches follow OFAC rules separately, with blocked virtual currency reported within 10 business days",
+      },
+    ],
+  },
+  {
     key: "blog-how-to-build-a-blockchain-application",
     source: "blog-how-to-build-a-blockchain-application-seo/11-page-content.md",
     h1: "How to Build a Blockchain Application from Scratch",

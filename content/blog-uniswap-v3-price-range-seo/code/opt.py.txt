@@ -1,0 +1,21 @@
+import math
+def ce(w): P=1;Pa=1-w;Pb=1+w; return 2/(2-1/math.sqrt(Pb)-math.sqrt(Pa))
+def n_per_year(w,s): a=-math.log(1-w); b=math.log(1+w); return s*s/(a*b)
+def net(w,m,c,s): return ce(w)*m - n_per_year(w,s)*c
+for (m,c,s) in [(0.005,0.001,0.6),(0.005,0.003,0.6),(0.0025,0.001,0.6),(0.005,0.001,0.3)]:
+    best=max((net(w/1000,m,c,s),w/10) for w in range(2,900))
+    astar=c*s*s/m
+    print(f"m={m} c={c} s={s}: numeric best +/-{best[1]:.1f}% net={best[0]*100:.1f}%  approx a*={astar*100:.1f}% net~{m/astar*100:.1f}%")
+for s in [0.3,0.6]:
+    sd=s/math.sqrt(365)
+    for w in [0.25,0.10,0.05,0.01]:
+        a=-math.log(1-w); b=math.log(1+w); print(s,w, round(a*b/sd**2,2))
+# ticks
+def tick(p): return math.log(p)/math.log(1.0001)
+print(tick(1.0001**10), 1.0001**10-1, 1.0001**200-1, 1.0001**60-1)
+# ETH/USDC example: USDC token0 (6 dec), WETH token1 (18 dec)? use price 3000 USDC per ETH, token0=USDC,token1=WETH
+dec0,dec1=6,18; p_human=3000.0  # USDC per WETH
+raw = (1/p_human)*10**(dec1-dec0)  # token1 per token0 in raw units
+t=tick(raw); print("raw",raw,"tick",t)
+for P in [p_human*0.9,p_human*1.1]:
+    r=(1/P)*10**(dec1-dec0); tt=tick(r); print(P,tt, math.floor(tt/10)*10)

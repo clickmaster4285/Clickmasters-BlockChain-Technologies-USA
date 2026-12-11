@@ -1,0 +1,64 @@
+// unified.ts — one interface the rest of the app uses
+import { hexToBytes, serializeTransaction, type TransactionSerializableEIP1559 } from "viem";
+import TrezorConnect from "@trezor/connect-web";
+import { connectLedger, ledgerSigner, runAction } from "./ledger";
+
+export interface HardwareSigner {
+  vendor: "ledger" | "trezor";
+  getAddress(verifyOnDevice: boolean): Promise<string>;
+  signTransaction(tx: TransactionSerializableEIP1559 & { chainId: number }): Promise<`0x${string}`>;
+}
+
+export async function ledger(onPrompt: (s: string) => void): Promise<HardwareSigner> {
+  const signer = ledgerSigner(await connectLedger());
+  const path = "44'/60'/0'/0/0"; // DMK paths have no "m/" prefix
+  return {
+    vendor: "ledger",
+    async getAddress(verifyOnDevice) {
+      const out = await runAction(
+        signer.getAddress(path, { checkOnDevice: verifyOnDevice }).observable,
+        onPrompt,
+      );
+      return out.address;
+    },
+    async signTransaction(tx) {
+      const { r, s, v } = await runAction(
+        signer.signTransaction(path, hexToBytes(serializeTransaction(tx))).observable,
+        onPrompt,
+      );
+      return serializeTransaction(tx, { r, s, yParity: v === 0 || v === 27 ? 0 : 1 });
+    },
+  };
+}
+
+const hex = (n: bigint | number) => `0x${n.toString(16)}`;
+
+export function trezor(): HardwareSigner {
+  const path = "m/44'/60'/0'/0/0"; // Trezor paths include "m/"
+  return {
+    vendor: "trezor",
+    async getAddress(verifyOnDevice) {
+      const res = await TrezorConnect.ethereumGetAddress({ path, showOnTrezor: verifyOnDevice });
+      if (!res.success) throw new Error(`${res.error.code}: ${res.error.message}`);
+      return res.payload.address;
+    },
+    async signTransaction(tx) {
+      const res = await TrezorConnect.ethereumSignTransaction({
+        path,
+        transaction: {
+          to: tx.to ?? null,
+          value: hex(tx.value ?? 0n),
+          data: tx.data,
+          chainId: tx.chainId,
+          nonce: hex(tx.nonce ?? 0),
+          gasLimit: hex(tx.gas ?? 21000n),
+          maxFeePerGas: hex(tx.maxFeePerGas ?? 0n),
+          maxPriorityFeePerGas: hex(tx.maxPriorityFeePerGas ?? 0n),
+        },
+      });
+      if (!res.success) throw new Error(`${res.error.code}: ${res.error.message}`);
+      const raw = res.payload.serializedTx;
+      return (raw.startsWith("0x") ? raw : `0x${raw}`) as `0x${string}`;
+    },
+  };
+}

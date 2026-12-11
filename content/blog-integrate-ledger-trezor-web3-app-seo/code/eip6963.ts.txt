@@ -1,0 +1,13 @@
+// eip6963.ts — list every injected wallet, including hardware-backed ones
+type EIP1193Provider = { request(args: { method: string; params?: unknown[] }): Promise<unknown> };
+type ProviderDetail = {
+  info: { uuid: string; name: string; icon: string; rdns: string };
+  provider: EIP1193Provider;
+};
+
+export function discoverWallets(onFound: (w: ProviderDetail) => void) {
+  window.addEventListener("eip6963:announceProvider", (event) => {
+    onFound((event as CustomEvent<ProviderDetail>).detail);
+  });
+  window.dispatchEvent(new Event("eip6963:requestProvider"));
+}

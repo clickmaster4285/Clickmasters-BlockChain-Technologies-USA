@@ -1,0 +1,50 @@
+{
+  "key": "blog-tokenized-real-estate-liquidity",
+  "source": "blog-tokenized-real-estate-liquidity-seo/11-page-content.md",
+  "h1": "Tokenized Real Estate Liquidity: Why Property Tokens Rarely Trade, and How to Design the Exits",
+  "path": "/blogs/tokenized-real-estate-liquidity",
+  "navLabel": "Tokenized Real Estate Liquidity",
+  "kicker": "Guide",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Blog",
+      "path": "/blogs"
+    }
+  ],
+  "meta": {
+    "title": "Tokenized Real Estate Liquidity: How Exits Work",
+    "description": "Tokenized real estate liquidity, with evidence: why property tokens rarely trade, US resale rules, buybacks, ATS venues and how to design investor exits."
+  },
+  "imageDir": "blogs/tokenized-real-estate-liquidity",
+  "og": "og-tokenized-real-estate-liquidity.webp",
+  "hero": {
+    "file": "tokenized-real-estate-liquidity-hero.webp",
+    "alt": "Tokenized real estate liquidity: property tokens are easier to transfer but rarely trade; research on RealT tokens found ownership changed hands about once a year, and most investors exit through a property sale or refinancing, a sponsor buyback, a transfer to an eligible investor, a broker-dealer or an alternative trading system"
+  },
+  "images": [
+    {
+      "heading": "The Five Exit Routes, in the Order Investors Actually Use Them",
+      "file": "tokenized-real-estate-exit-routes.webp",
+      "alt": "Five exit routes for tokenized real estate: property sale or refinancing, sponsor buyback windows, transfers between eligible investors, broker-dealer matching and ATS trading, with who must be involved in each"
+    },
+    {
+      "heading": "A worked example (illustrative numbers)",
+      "file": "real-estate-token-buyback-window.webp",
+      "alt": "Buyback window for a tokenized property: 10,000 tokens, a dated valuation of $500 a token, a 2% discount, a cap of 250 tokens per quarter funded from a $125,000 reserve, and 400 tokens requested, so each request is filled at 62.5 per cent"
+    },
+    {
+      "heading": "Platform Controls That Make Transfers Possible",
+      "file": "property-token-transfer-checks.webp",
+      "alt": "Transfer checks for a property token: lock-up date for that purchase, buyer identity and eligibility, jurisdiction and holder-count limits, right of first refusal, then the token moves and the holder register, distribution records and tax data update"
+    }
+  ],
+  "seoTitleWithSuffix": "Tokenized Real Estate Liquidity & Exits | Clickmasters (config/title-overrides-2026.ts)",
+  "author": "Clickmasters Blockchain Team",
+  "datePublished": "2026-12-11",
+  "readMinutes": 18,
+  "category": "Guides"
+}

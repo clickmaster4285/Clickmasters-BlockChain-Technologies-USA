@@ -1,0 +1,3 @@
+# 07 — Content strategy
+
+Positioning: the only current guide covering Ledger DMK, Ledger Wallet Provider and Trezor Connect 10 together, starting from whether you need device code at all. Outline: answer-first → path chooser → prerequisites → Ledger DMK (5 steps) → Ledger Wallet Provider → Trezor Connect 10 (4 steps) → unified interface → dApp path (EIP-6963) → migration table → errors table → testing → security checklist → 9 FAQs → sources → related → CTA. Maintenance: re-check SDK versions quarterly; re-run the type check in `code/` when packages change; update dateModified in data/blogs.ts.

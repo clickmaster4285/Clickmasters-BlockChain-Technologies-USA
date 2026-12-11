@@ -273,6 +273,130 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "crypto-aml-red-flags",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-11",
+    readMinutes: 19,
+    excerpt:
+      "Crypto AML red flags from FATF and FinCEN mapped to the data, monitoring rule and review step an exchange needs, plus the US SAR deadline for MSBs.",
+    services: [
+      {
+        label: "Crypto Exchange AML Compliance",
+        href: "/service/crypto-exchange-aml-compliance",
+        desc: "Monitoring, screening, Travel Rule and SAR case systems.",
+      },
+      {
+        label: "Crypto Exchange KYC/AML Integration",
+        href: "/service/crypto-exchange-kyc-aml",
+        desc: "Onboarding and identity checks that feed monitoring.",
+      },
+      {
+        label: "Crypto Exchange Regulatory Strategy",
+        href: "/service/crypto-exchange-regulatory-strategy",
+        desc: "FinCEN registration and state licensing planning.",
+      },
+      {
+        label: "Crypto Exchange Development",
+        href: "/service/crypto-exchange-development",
+        desc: "The exchange ledger and wallets compliance reads from.",
+      },
+    ],
+  },
+  {
+    slug: "integrate-ledger-trezor-web3-app",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-11",
+    readMinutes: 17,
+    excerpt:
+      "Integrate Ledger and Trezor into a Web3 app: Ledger DMK, Wallet Provider and Trezor Connect 10, with type-checked code, error states and a test plan.",
+    services: [
+      {
+        label: "Hardware Wallet Integration",
+        href: "/service/hardware-wallet-integration",
+        desc: "Ledger, Trezor and QR signers, with clear signing.",
+      },
+      {
+        label: "Crypto Wallet Development",
+        href: "/service/crypto-wallet-development",
+        desc: "Full wallet builds, including device support.",
+      },
+      {
+        label: "DApp Development",
+        href: "/service/dapp-development",
+        desc: "Wallet connection stack for decentralized apps.",
+      },
+      {
+        label: "Smart Contract Development",
+        href: "/service/smart-contract-development",
+        desc: "Contracts designed for readable signing.",
+      },
+    ],
+  },
+  {
+    slug: "tokenized-real-estate-liquidity",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-11",
+    readMinutes: 18,
+    excerpt:
+      "Why property tokens rarely trade, what the research shows, US resale rules, and how to design buybacks, transfers and ATS access for investor exits.",
+    services: [
+      {
+        label: "Real Estate Tokenization Platform",
+        href: "/service/real-estate-tokenization-platform",
+        desc: "Transfer rules, registers, rent payouts and exits.",
+      },
+      {
+        label: "Asset Tokenization Platform",
+        href: "/service/asset-tokenization-platform",
+        desc: "Issuance and compliance for funds and other assets.",
+      },
+      {
+        label: "REIT Tokenization",
+        href: "/service/blockchain-reit-tokenization",
+        desc: "NAV, distributions and redemption plans.",
+      },
+      {
+        label: "Real Estate Crowdfunding",
+        href: "/service/blockchain-real-estate-crowdfunding",
+        desc: "Reg CF and Reg A+ platforms with resale locks.",
+      },
+    ],
+  },
+  {
+    slug: "uniswap-v3-price-range",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-11",
+    readMinutes: 16,
+    excerpt:
+      "Choose a Uniswap v3 price range with numbers: capital efficiency, time in range from volatility, fees vs LVR, rebalancing costs and valid ticks.",
+    services: [
+      {
+        label: "Concentrated Liquidity Market Making",
+        href: "/service/concentrated-liquidity-market-making",
+        desc: "Range strategies, LP vaults, keepers and v4 hooks.",
+      },
+      {
+        label: "DeFi Development",
+        href: "/service/defi-development-company",
+        desc: "AMMs, lending, yield and perpetuals.",
+      },
+      {
+        label: "MEV Protection",
+        href: "/service/defi-mev-protection",
+        desc: "Rebalances that cannot be sandwiched.",
+      },
+      {
+        label: "Impermanent Loss Deep Dive",
+        href: "/service/defi-impermanent-loss-deep-dive",
+        desc: "Divergence-loss maths and mitigation.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>

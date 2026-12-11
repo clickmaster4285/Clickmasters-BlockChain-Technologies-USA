@@ -117,7 +117,7 @@ That is a rule a token can enforce exactly. We build it as:
 1. **Register first.** The record keeper links every wallet to an investor ID. A wallet with no investor ID cannot hold the token.
 2. **A restriction date with the units.** Each issue records when the one-year period ends. Before that date, an ordinary transfer from the holder fails.
 3. **Exceptions through the record keeper.** A transfer inside the year goes through the issuer's record keeper, who checks the exception off-chain (accredited status of the buyer, a death certificate, a court order) and records the reason with the evidence referenced by hash.
-4. **After the year.** Transfers between registered investors are allowed by the token. Whether anyone can match buyers and sellers is a separate question: a funding portal may not run that market, and a registered broker-dealer or ATS must.
+4. **After the year.** Transfers between registered investors are allowed by the token. Whether anyone can match buyers and sellers is a separate question: a funding portal may not run that market, and a registered broker-dealer or ATS must. Our guide to [tokenized real estate liquidity](/blogs/tokenized-real-estate-liquidity) compares the exit routes investors actually use.
 
 ### A Reg CF interest token with a one-year lock and recorded exceptions
 

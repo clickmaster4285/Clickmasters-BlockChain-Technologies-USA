@@ -1,0 +1,32 @@
+// Convert a human price range to Uniswap v3 ticks.
+// price = units of token1 per 1 unit of token0 (token0 is the token with the lower address).
+const LOG_BASE = Math.log(1.0001);
+
+export function priceToTick(price: number, decimals0: number, decimals1: number): number {
+  const raw = price * 10 ** (decimals1 - decimals0); // price in the pool's raw units
+  return Math.log(raw) / LOG_BASE;
+}
+
+export function rangeToTicks(
+  lowerPrice: number,
+  upperPrice: number,
+  decimals0: number,
+  decimals1: number,
+  tickSpacing: number,
+): { tickLower: number; tickUpper: number } {
+  const a = priceToTick(lowerPrice, decimals0, decimals1);
+  const b = priceToTick(upperPrice, decimals0, decimals1);
+  const lo = Math.min(a, b);
+  const hi = Math.max(a, b);
+  // Widen, never narrow: round the lower tick down and the upper tick up.
+  return {
+    tickLower: Math.floor(lo / tickSpacing) * tickSpacing,
+    tickUpper: Math.ceil(hi / tickSpacing) * tickSpacing,
+  };
+}
+
+// Example: a USDC/WETH 0.05% pool (tick spacing 10). USDC (6 decimals) is token0,
+// WETH (18 decimals) is token1, so the pool price is WETH per USDC.
+// A range of 2,700–3,300 USDC per WETH becomes 1/3,300–1/2,700 WETH per USDC.
+const ticks = rangeToTicks(1 / 3300, 1 / 2700, 6, 18, 10);
+console.log(ticks); // { tickLower: 195300, tickUpper: 197320 }

@@ -1,0 +1,27 @@
+import { hexToBytes, serializeTransaction, type TransactionSerializableEIP1559 } from "viem";
+import { connectLedger, ledgerSigner, runAction } from "./ledger";
+
+const PATH = "44'/60'/0'/0/0";
+const show = (step: string) => console.log("Ledger:", step);
+
+export async function ledgerSendExample(tx: TransactionSerializableEIP1559) {
+  const sessionId = await connectLedger();
+  const signer = ledgerSigner(sessionId);
+
+  // 1. Read the address and ask the user to confirm it on the device screen.
+  const { address } = await runAction(
+    signer.getAddress(PATH, { checkOnDevice: true }).observable,
+    show,
+  );
+
+  // 2. Sign the unsigned, RLP-serialized transaction bytes.
+  const unsigned = serializeTransaction(tx);
+  const bytes = hexToBytes(unsigned);
+  const { r, s, v } = await runAction(signer.signTransaction(PATH, bytes).observable, show);
+
+  // 3. Attach the signature; the result is ready for eth_sendRawTransaction.
+  // v may come back as 0/1 or 27/28; typed transactions need the y-parity bit.
+  const yParity = v === 0 || v === 27 ? 0 : 1;
+  const signed = serializeTransaction(tx, { r, s, yParity });
+  return { address, signed };
+}

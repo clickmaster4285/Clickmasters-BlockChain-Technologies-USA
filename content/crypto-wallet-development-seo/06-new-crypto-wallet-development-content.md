@@ -119,7 +119,7 @@ Wallet systems for companies that need several people to approve movements of fu
 - integration with accounting and treasury systems
 
 ### Hardware Wallet Integration
-Ledger and Trezor support for high-value users and institutional signers, with on-device verification of what is being signed. Explore [hardware wallet integration](/service/hardware-wallet-integration).
+Ledger and Trezor support for high-value users and institutional signers, with on-device verification of what is being signed. Explore [hardware wallet integration](/service/hardware-wallet-integration), or read our developer guide to [integrating Ledger and Trezor with current SDKs](/blogs/integrate-ledger-trezor-web3-app).
 
 ### Wallet Maintenance and Optimization
 Ongoing work after launch:
