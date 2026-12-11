@@ -28,3 +28,11 @@ On the same 9-criterion rubric used in file 10: directories score ~35 (some inte
 3. Current Colorado rules: Digital Token Act repeal, money transmission act, privacy act.
 4. An honest remote model: no office, no local clients, how the work runs anyway.
 5. Labelled starting costs linked to our cost guide.
+
+## 11 December 2026: SERP re-check for "blockchain development company Fort Collins"
+
+Search run 11 Dec 2026 (US results). What ranks: Directories (Clutch Denver/Boulder, GoodFirms CO, The Manifest CO, DesignRush CO, UpCity Denver) plus Clever Coding's templated Larimer County page (Utah team). Clutch shows sponsored #1, many unreviewed firms and firms outside Denver; DesignRush default sort is Sponsored. No Fort Collins firm ranks.
+
+Pattern across every city page we checked: the results are directory lists (sponsored ordering, rate bands, minimum project sizes, many unreviewed or out-of-area firms) and templated location pages that do not show a local team or a blockchain portfolio. None of them answers how to choose a firm. Our page had no "how to compare" content either.
+
+Gap closed: added H2 "How to Compare Blockchain Development Companies From Fort Collins" (directory-reading checks, reviews, written scope vs hourly rate, independent audit, post-launch operations, ownership, one check specific to this page's use case) and FAQ "How do I choose a blockchain development company near Fort Collins?". No competitor is named on the page, no rates are quoted, and the ClickMasters note uses only approved claims (since 2014, 1,000+ projects, remote, no local office).

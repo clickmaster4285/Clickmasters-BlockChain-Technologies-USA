@@ -46,3 +46,14 @@ No GSC keyword file exists for this URL in `content/gsc-keywords/`.
 ## Question set (PAA-style, inferred)
 
 What is a social recovery wallet? How many guardians? Can guardians steal funds? Does it protect against a stolen key? How long should the delay be? Do I need ERC-4337? Can I add it to MetaMask with EIP-7702? Can guardians be people without crypto? Can it handle inheritance? How much does it cost?
+
+
+## Terms added after the 11 December competitor read
+
+| Wording seen in ranking pages | Where answered |
+|---|---|
+| how does social recovery work | "How a Social Recovery Wallet Works" H2 |
+| social recovery vs seed phrase; social recovery vs MPC; social recovery vs multisig; shamir backup | New comparison H2 |
+| social recovery risks; guardian social engineering; loopring guardian hack | Guardian bullets, Mistakes list |
+| bitcoin social recovery wallet; miniscript recovery; liana | New FAQ |
+| can guardians steal funds | Existing FAQ (competitors answer it inconsistently) |

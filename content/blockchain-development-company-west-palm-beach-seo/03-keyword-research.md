@@ -39,3 +39,15 @@ Every earlier lead record was checked (each package's 07 difference table; Augus
 ## Next cities to watch
 
 Later city pages must not lead with capital call, fund commitment or family trust company records. A future finance-heavy city should pick a different record (for example a bank's correspondent or loan participation record) and check this page first.
+
+## Terms added 11 December 2026
+
+No volume data (keyword tool and GSC not connected). Terms taken from the SERP and directory titles above:
+
+| Term | Where on the page |
+|---|---|
+| how to choose a blockchain development company near West Palm Beach | New FAQ |
+| compare blockchain development companies West Palm Beach | New H2 |
+| blockchain developers near West Palm Beach / hire blockchain developers West Palm Beach | New H2 intro and FAQ |
+| top blockchain development companies Florida | H2 intro (directory lists) |
+| blockchain development cost vs hourly rate | "Compare written scopes" check, links to existing Cost section |

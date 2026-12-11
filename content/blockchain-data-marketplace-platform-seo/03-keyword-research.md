@@ -64,3 +64,14 @@ Storage, oracles and identity appear only as one-line pointers with links.
 | H1 | Blockchain Data Marketplace Development: Dataset Licences, Payments and Compute-to-Data |
 | First sentence | "A blockchain data marketplace is…" |
 | FAQ 1 | What is a blockchain data marketplace? |
+
+
+## Terms added after the 11 December competitor read
+
+| Wording seen in ranking pages | Where answered |
+|---|---|
+| data marketplace pricing models; data subscription; pay per query data | Pricing-model table |
+| fair exchange data marketplace; data marketplace escrow; data dispute | "Escrow and disputes" H3, FAQ |
+| data quality before purchase; dataset preview / sample | "Previews and quality checks" H3, FAQ |
+| IoT data marketplace; real-time data stream marketplace | Pricing table (streaming), FAQ |
+| design challenges of blockchain data marketplace | New H2 introduction (arXiv paper) |

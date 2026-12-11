@@ -38,3 +38,15 @@ Every earlier lead record was checked (each package's 07 difference table). None
 ## Next cities to watch
 
 Later city pages must not lead with the security incident or breach notice record; a future medical-district city should pick a different record. Legacy city entries still in `data/services.ts` (for example West Palm Beach) keep the Eastern Time/on-site/LocalBusiness pattern until their packages are written.
+
+## Terms added 11 December 2026
+
+No volume data (keyword tool and GSC not connected). Terms taken from the SERP and directory titles above:
+
+| Term | Where on the page |
+|---|---|
+| how to choose a blockchain development company near Augusta | New FAQ |
+| compare blockchain development companies Augusta | New H2 |
+| blockchain developers near Augusta / hire blockchain developers Augusta | New H2 intro and FAQ |
+| top blockchain development companies Georgia | H2 intro (directory lists) |
+| blockchain development cost vs hourly rate | "Compare written scopes" check, links to existing Cost section |

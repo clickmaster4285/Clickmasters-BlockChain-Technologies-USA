@@ -37,3 +37,15 @@ No keyword-volume tool is connected, and the repo holds no per-query GSC export 
 | hyperledger fabric setup | /howto/how-to-set-up-hyperledger-fabric |
 
 "Enterprise blockchain solutions" appears at most once or twice, in passing, with a link to its owner. The old page used "enterprise blockchain service" about 15 times; the new page uses it 0 times.
+
+## Terms added after the 11 December competitor read
+
+| Query wording seen in ranking pages | Where answered |
+|---|---|
+| what is an enterprise blockchain (platform) | New FAQ |
+| enterprise blockchain build vs buy; in-house or vendor | New FAQ |
+| how long does enterprise blockchain deployment take | New FAQ (cost guide ranges) |
+| stellar / solana / polygon / tezos for enterprise | New "Platforms Other Lists Include" H2 |
+| stablecoin payment blockchain; Arc vs Tempo | Same H2 (row only; payments pages own the deeper topic) |
+| rollup as a service for enterprise; enterprise L2 | Same H2, Ethereum and layer 2 section |
+| blockchain platform vs protocol | Covered by "What Kind of Thing Each Option Is" |

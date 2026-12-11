@@ -5,22 +5,22 @@ Diagrams are lossless WebP rendered from vector source: a 4K UHD master (3840px 
 
 | # | Placement | File | Size | Alt text |
 |---|---|---|---|---|
-| 1 | Hero | `/images/listicles/best-crypto-payment-gateways/best-crypto-payment-gateways-hero.webp` | 3840×2160, 255 KB | Best crypto payment gateways for US businesses, checked 11 December 2026: hosted processors that settle in dollars (BitPay, Coinbase Business, Stripe stablecoin payments), a bitcoin and Lightning processor (OpenNode), self-hosted software that keeps bitcoin (BTCPay Server), and a custom gateway for high volume or B2B stablecoin flows |
-| 2 | H2 "Five Kinds of Crypto Payment Setup" | `/images/listicles/best-crypto-payment-gateways/crypto-payment-setup-models.webp` | 3840×2160, 243 KB | Five kinds of crypto payment setup: a hosted custodial processor holds funds until it pays you; a non-custodial hosted processor forwards payments to your wallet; a stablecoin payment method inside a card processor settles you in fiat; self-hosted software sends funds to your own wallet and leaves the server and keys to you; a custom gateway is built to your design and you carry its security and operations |
-| 3 | OG / social image (1200×630, not rendered on page) | `/images/listicles/best-crypto-payment-gateways/og-best-crypto-payment-gateways.webp` | 1200×630, 33 KB | Best crypto payment gateways for US businesses compared on fees, custody, settlement and integrations: BitPay, Coinbase Business, Stripe stablecoin payments, BTCPay Server, OpenNode and custom gateways |
+| 1 | Hero | `/images/listicles/best-crypto-payment-gateways/best-crypto-payment-gateways-hero.webp` | 3840×2160, 261 KB | Best crypto payment gateways for US businesses, checked 11 December 2026: hosted processors that settle in dollars (BitPay, Coinbase Business, Stripe stablecoin payments, PayPal Pay with Crypto), a bitcoin and Lightning processor (OpenNode), self-hosted software that keeps bitcoin (BTCPay Server), and a custom gateway for high volume or B2B stablecoin flows |
+| 2 | H2 "Five Kinds of Crypto Payment Setup" | `/images/listicles/best-crypto-payment-gateways/crypto-payment-setup-models.webp` | 3840×2160, 249 KB | Five kinds of crypto payment setup: a hosted custodial processor holds funds until it pays you; a non-custodial hosted processor forwards payments to your wallet; a crypto payment method inside a card or wallet processor (Stripe, PayPal) settles you in fiat; self-hosted software sends funds to your own wallet and leaves the server and keys to you; a custom gateway is built to your design and you carry its security and operations |
+| 3 | OG / social image (1200×630, not rendered on page) | `/images/listicles/best-crypto-payment-gateways/og-best-crypto-payment-gateways.webp` | 1200×630, 32 KB | Best crypto payment gateways for US businesses compared on fees, custody, settlement and integrations: BitPay, Coinbase Business, Stripe stablecoin payments, PayPal Pay with Crypto, BTCPay Server, OpenNode and custom gateways |
 
 ## Ready-to-paste markup
 
 **1. Hero**
 
 ```html
-<img src="/images/listicles/best-crypto-payment-gateways/best-crypto-payment-gateways-hero.webp" alt="Best crypto payment gateways for US businesses, checked 11 December 2026: hosted processors that settle in dollars (BitPay, Coinbase Business, Stripe stablecoin payments), a bitcoin and Lightning processor (OpenNode), self-hosted software that keeps bitcoin (BTCPay Server), and a custom gateway for high volume or B2B stablecoin flows" width="3840" height="2160" fetchpriority="high" />
+<img src="/images/listicles/best-crypto-payment-gateways/best-crypto-payment-gateways-hero.webp" alt="Best crypto payment gateways for US businesses, checked 11 December 2026: hosted processors that settle in dollars (BitPay, Coinbase Business, Stripe stablecoin payments, PayPal Pay with Crypto), a bitcoin and Lightning processor (OpenNode), self-hosted software that keeps bitcoin (BTCPay Server), and a custom gateway for high volume or B2B stablecoin flows" width="3840" height="2160" fetchpriority="high" />
 ```
 
 **2. H2 "Five Kinds of Crypto Payment Setup"**
 
 ```html
-<img src="/images/listicles/best-crypto-payment-gateways/crypto-payment-setup-models.webp" alt="Five kinds of crypto payment setup: a hosted custodial processor holds funds until it pays you; a non-custodial hosted processor forwards payments to your wallet; a stablecoin payment method inside a card processor settles you in fiat; self-hosted software sends funds to your own wallet and leaves the server and keys to you; a custom gateway is built to your design and you carry its security and operations" width="3840" height="2160" loading="lazy" decoding="async" />
+<img src="/images/listicles/best-crypto-payment-gateways/crypto-payment-setup-models.webp" alt="Five kinds of crypto payment setup: a hosted custodial processor holds funds until it pays you; a non-custodial hosted processor forwards payments to your wallet; a crypto payment method inside a card or wallet processor (Stripe, PayPal) settles you in fiat; self-hosted software sends funds to your own wallet and leaves the server and keys to you; a custom gateway is built to your design and you carry its security and operations" width="3840" height="2160" loading="lazy" decoding="async" />
 ```
 
 **3. OG / social image (1200×630, not rendered on page)**
@@ -29,5 +29,5 @@ Diagrams are lossless WebP rendered from vector source: a 4K UHD master (3840px 
 <meta property="og:image" content="https://clickmastersblockchaintechnologies.com/images/listicles/best-crypto-payment-gateways/og-best-crypto-payment-gateways.webp" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="Best crypto payment gateways for US businesses compared on fees, custody, settlement and integrations: BitPay, Coinbase Business, Stripe stablecoin payments, BTCPay Server, OpenNode and custom gateways" />
+<meta property="og:image:alt" content="Best crypto payment gateways for US businesses compared on fees, custody, settlement and integrations: BitPay, Coinbase Business, Stripe stablecoin payments, PayPal Pay with Crypto, BTCPay Server, OpenNode and custom gateways" />
 ```

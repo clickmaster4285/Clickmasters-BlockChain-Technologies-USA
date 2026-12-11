@@ -63,3 +63,14 @@ Capital calls appear only once, as the reason to tokenize funded interests; no c
 | H1 | Private Equity and Venture Capital Fund Tokenization: LP Interests, Feeder Vehicles and Transfer Rules |
 | First sentence | "Private equity fund tokenization means…" |
 | FAQ 1 | What is private equity fund tokenization? |
+
+
+## Terms added after the 11 December competitor read
+
+| Wording seen in ranking pages | Where answered |
+|---|---|
+| tokenized private equity; tokenized private funds; tokenized feeder fund | H1 area, structures H2, examples table |
+| KKR tokenized fund; Apollo ACRED; Hamilton Lane tokenized fund | Examples table |
+| tokenized fund collateral; lending against fund interests | New FAQ |
+| Regulation S tokenized fund; non-US investors | New FAQ |
+| does tokenization make private equity liquid | Existing FAQ (competitors overclaim) |

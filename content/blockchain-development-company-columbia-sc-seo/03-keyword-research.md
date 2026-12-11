@@ -28,3 +28,15 @@
 | verifiable credentials for graduates (legacy subject) | education industry page |
 | enterprise blockchain solutions / consulting / architecture / governance / cost | their service, process and cost pages (linked, not targeted) |
 | load, cargo, heat-number, freight claim, vessel, royalty, part traceability and fiber claim records | the other city pages |
+
+## Terms added 11 December 2026
+
+No volume data (keyword tool and GSC not connected). Terms taken from the SERP and directory titles above:
+
+| Term | Where on the page |
+|---|---|
+| how to choose a blockchain development company near Columbia, SC | New FAQ |
+| compare blockchain development companies Columbia, SC | New H2 |
+| blockchain developers near Columbia, SC / hire blockchain developers Columbia, SC | New H2 intro and FAQ |
+| top blockchain development companies South Carolina | H2 intro (directory lists) |
+| blockchain development cost vs hourly rate | "Compare written scopes" check, links to existing Cost section |

@@ -35,3 +35,34 @@
 3. **QVCF current figure:** $12 million (17 CFR 270.3c-7), which many pages still give as $10 million.
 4. **Fund-side register and onboarding** as the main work, with who signs each step.
 5. **Honest liquidity answer:** tokens do not make LP interests liquid.
+
+
+---
+
+## 11 December 2026: ranking pages read in full
+
+Searched "private equity fund tokenization" and "blockchain for private equity and venture capital" (US results) and read six ranking pages in full.
+
+| Page | Type, date | Strengths | Weaknesses |
+|---|---|---|---|
+| Chainlink, "Tokenized Private Equity" | Oracle vendor, updated Feb 2026 | Process (structuring, fractionalization, lifecycle); feeder as most common structure | Sells its own products throughout; claims "unprecedented liquidity" while admitting fragmentation; unsourced minimums ($1–5M down to $10,000); no US rules |
+| Skadden, "Tokenization Is Coming to a Fund Near You" | Law firm, Jan 2026 | Master-feeder; fungibility needs fully funded commitments; recycling needs a separate class; whitelisting; settlement-finality disputes | No examples, no US holder or tax rules |
+| Cleary Gottlieb, "The Private Markets Tokenization Journey" | Law firm, Jun 2026 | Obstacles list; early movers (Partners Group, Hamilton Lane, KKR, Apollo); survey data (Broadridge 2025: 73% name unclear regulation) | Survey footnotes not shown; no build detail |
+| Foley & Lardner, "Tokenization of Fund Interests" | Law firm, Nov 2025 | Business case; transfer agent and broker-dealer custody; examples with footnotes | General tokenized-securities piece; regulatory status as of Nov 2025 |
+| Bain, "…$400 Billion Opportunity…" | Consultancy with J.P. Morgan Onyx, Dec 2023 | Market sizing; pathways (share class, feeder); notes settlement alone will not create liquidity | 2023 data; estimates built on assumptions |
+| Cointelegraph Magazine, "Private equity tokens aim to bring greater liquidity…" | Media, May 2023 | Interviews; drawbacks section | Dated; overstates liquidity; 2027 forecasts unsourced |
+
+### Coverage compared
+
+All six cover liquidity, KYC and whitelisting, and efficiency. Five cover feeder or SPV structures, four capital-call automation and transfer agents, three collateral and lending. None covers PTP tax limits, holder counting under 3(c)(1), the 2025–2026 SEC record, or gives code. Our page covered those and the feeder structure. It did not have:
+- the KKR and Apollo examples (it had Hamilton Lane only);
+- using fund interests as collateral;
+- non-US investors under Regulation S.
+
+### Added on 11 December
+
+1. A table of public examples: KKR Health Care Strategic Growth Fund II feeder on Avalanche (13 Sep 2022, Rule 506(c)) and Apollo ACRED feeder (30 Jan 2025, Securitize as transfer agent and administrator), with the common pattern spelled out: the main fund is unchanged, a feeder is tokenized, and a regulated platform keeps the register.
+2. FAQ "Can tokenized fund interests be used as collateral for a loan?"
+3. FAQ "Can non-US investors hold the fund tokens?" (Regulation S alongside Regulation D)
+
+Not added: market-size forecasts ($400bn, $24tn by 2027). They are estimates or unsourced, and they do not help a GP decide anything.

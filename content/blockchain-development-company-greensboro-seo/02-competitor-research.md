@@ -29,3 +29,11 @@ Vendor and trade-press articles about tracer-plus-blockchain products for recycl
 ## Typical competitor score
 
 About 25/100 on the rubric in file 10 (directories score on intent only; the programmatic page scores on keyword only).
+
+## 11 December 2026: SERP re-check for "blockchain development company Greensboro"
+
+Search run 11 Dec 2026 (US results). What ranks: Sortlist Greensboro, Clever Coding Greensboro template (textile heritage pitch), Clutch North Carolina and Raleigh, GoodFirms NC, Built In Greensboro (0) and NC, Gartner Digital Markets Raleigh, Clutch profile of a Morrisville firm. No Greensboro blockchain firm ranks.
+
+Pattern across every city page we checked: the results are directory lists (sponsored ordering, rate bands, minimum project sizes, many unreviewed or out-of-area firms) and templated location pages that do not show a local team or a blockchain portfolio. None of them answers how to choose a firm. Our page had no "how to compare" content either.
+
+Gap closed: added H2 "How to Compare Blockchain Development Companies From Greensboro" (directory-reading checks, reviews, written scope vs hourly rate, independent audit, post-launch operations, ownership, one check specific to this page's use case) and FAQ "How do I choose a blockchain development company near Greensboro?". No competitor is named on the page, no rates are quoted, and the ClickMasters note uses only approved claims (since 2014, 1,000+ projects, remote, no local office).

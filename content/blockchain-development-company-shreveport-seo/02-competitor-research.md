@@ -26,3 +26,11 @@ We do not name or link the vendors; we checked what they cover, not their claims
 3. Healthcare credential and consent records with the HIPAA Security Rule cited (eCFR).
 4. Louisiana rules table with Act 923 of 2026 (VCBA sunset repealed) and the Louisiana Data Privacy Act (effective 1 January 2027).
 5. Honest "not worth it" cases and an explicit no-office, no-defense-work statement.
+
+## 11 December 2026: SERP re-check for "blockchain development company Shreveport"
+
+Search run 11 Dec 2026 (US results). What ranks: inven.ai Louisiana list (one Shreveport HQ entry, no blockchain detail), Hyperlink InfoSystem Louisiana, Clever Coding Louisiana and Caddo pages, Clutch New Orleans/Texas/Dallas, The Manifest Louisiana, Clutch Shreveport web development (not blockchain). No Shreveport blockchain firm ranks.
+
+Pattern across every city page we checked: the results are directory lists (sponsored ordering, rate bands, minimum project sizes, many unreviewed or out-of-area firms) and templated location pages that do not show a local team or a blockchain portfolio. None of them answers how to choose a firm. Our page had no "how to compare" content either.
+
+Gap closed: added H2 "How to Compare Blockchain Development Companies From Shreveport" (directory-reading checks, reviews, written scope vs hourly rate, independent audit, post-launch operations, ownership, one check specific to this page's use case) and FAQ "How do I choose a blockchain development company near Shreveport?". No competitor is named on the page, no rates are quoted, and the ClickMasters note uses only approved claims (since 2014, 1,000+ projects, remote, no local office).

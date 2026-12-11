@@ -20,7 +20,7 @@ This guide lists the blockchain, crypto and Web3 conferences scheduled for 2027,
 
 **[Book a Free Strategy Call](/contact)** · [Jump to the 2027 calendar](#blockchain-conferences-2027-calendar)
 
-> - **Confirmed for 2027:** 21 events below have dates published by their organizers; 8 more have not published dates yet, and we say so instead of guessing.
+> - **Confirmed for 2027:** 25 events below have dates published by their organizers; 8 more have not published dates yet, and we say so instead of guessing.
 > - **Big changes from 2026:** ETHDenver moves to late March and a new venue, TOKEN2049 Dubai returns after its 2026 postponement, Paris Blockchain Week becomes Signal Week, Breakpoint moves to San Francisco and Devcon goes to Lisbon.
 > - **Pick by audience:** developer festivals, institutional summits and large industry conferences serve different goals.
 > - **Last reviewed:** 11 December 2026. We list events; we are not the organizer of any of them.
@@ -39,11 +39,15 @@ Status key: **Confirmed** means the organizer has published dates and a city; **
 | [Digital Assets Week Asia](https://daweek.org/hong-kong-27/) | 3 March | Hong Kong | Tokenization and institutional digital assets | Banks, asset managers | Confirmed |
 | [ETHDenver](https://ethdenver.com/) | 24–25 March | Denver, USA | Ethereum builder festival and hackathon | Developers | Confirmed |
 | [Digital Asset Summit New York](https://blockworks.com/event/digital-asset-summit-nyc-2027) | 30 March–1 April | New York, USA | Institutional markets, funds, policy | Asset managers, funds, institutions | Confirmed |
+| [DC Blockchain Summit](https://dcblockchainsummit.com/) | 6–7 April | Washington, DC, USA | US digital asset policy and legislation | Policy, legal and government-affairs teams | Confirmed |
 | [EthCC](https://ethcc.io/) | 12–15 April | Cannes, France | Ethereum community conference | Developers, researchers | Confirmed |
+| [Hong Kong Web3 Festival](https://www.web3festival.org/) | 19–21 April | Hong Kong | Onchain finance, Asia Web3 market | Founders, investors, institutions entering Hong Kong | Confirmed |
 | [TOKEN2049 Dubai](https://token2049.com/dubai/) | 21–22 April | Dubai, UAE | Industry-wide crypto conference | Founders, funds, exchanges | Confirmed |
 | [Money20/20 Asia](https://asia.money2020.com/) | 27–29 April | Bangkok, Thailand | Payments and fintech | Payments and banking teams | Confirmed |
 | [Consensus Miami](https://consensus.coindesk.com/) | 4–6 May | Miami Beach, USA | Digital assets and capital markets | Executives, investors, builders | Confirmed |
+| [BTC Prague](https://btcprague.com/) | 6–8 May | Prague, Czechia | Bitcoin only | Bitcoin businesses, developers, investors | Confirmed |
 | [Money20/20 Europe](https://europe.money2020.com/) | 8–10 June | Amsterdam, Netherlands | Payments and fintech | Payments and banking teams | Confirmed |
+| [ETHConf](https://luma.com/ethconf2027) | 14–15 June | New York, USA | Ethereum for institutions and policy | Institutions, builders, policymakers | Confirmed (organizer listing; some calendars say 14–16 June) |
 | [Point Zero Forum](https://gftn.co/global-forums/point-zero-forum) | 28–30 June | Zurich, Switzerland | Policy, regulation, financial technology | Policymakers, central banks, institutions | Partly announced (no venue) |
 | [Signal Week](https://www.signalweek.com) | 6–7 July | Paris, France | Institutional digital assets | Institutions, enterprise teams | Confirmed |
 | [Bitcoin 2027](https://conference.b.tc/) | 15–17 July | Nashville, USA | Bitcoin | Bitcoin businesses, investors | Confirmed |
@@ -150,6 +154,14 @@ Blockworks' [Digital Asset Summit](https://blockworks.com/event/digital-asset-su
 
 The [Point Zero Forum](https://gftn.co/global-forums/point-zero-forum) returns to Zurich on 28–30 June 2027; the venue had not been published, and only registration of interest was open. **Best for:** policy, regulatory and public-sector teams, and institutions working with central banks.
 
+### DC Blockchain Summit: 6–7 April 2027, Washington, DC
+
+The [DC Blockchain Summit](https://dcblockchainsummit.com/), presented by the Digital Chamber, returns to Washington on 6–7 April 2027 as the centrepiece of DC Blockchain Week. It is the conference in this list most focused on US federal policy: past editions brought lawmakers, regulators and industry together on crypto legislation and regulation. The 2027 agenda had not been published. **Best for:** US policy, legal and government-affairs teams, and companies whose plans depend on how federal rules settle.
+
+### ETHConf: 14–15 June 2027, New York
+
+[ETHConf](https://luma.com/ethconf2027), presented by ETHGlobal, returns to the Javits Center in New York. The organizer's event listing gives 14–15 June 2027; several calendars still show 14–16 June, so confirm before booking travel. The 2026 edition was its first, aimed at bringing Ethereum builders together with financial institutions and policymakers. **Best for:** institutions building on Ethereum, and developers who want to meet them.
+
 ### Money20/20: five regional editions
 
 [Money20/20](https://money2020.com/) is a payments and fintech conference series with growing stablecoin and digital asset content. 2027 dates: Latin America in Miami (16–18 March), Asia in Bangkok (27–29 April), Europe in Amsterdam (8–10 June), Middle East in Riyadh (14–16 September) and USA in Las Vegas (19–21 October). **Best for:** payments companies, issuers and acquirers adding stablecoin settlement or crypto acceptance.
@@ -174,6 +186,14 @@ CoinDesk's Consensus runs in [Hong Kong](https://consensus-hongkong.coindesk.com
 
 [Bitcoin 2027](https://conference.b.tc/), organized by BTC Inc., moves to the Music City Center in Nashville on 15–17 July 2027. **Best for:** Bitcoin-focused businesses, miners, payment companies and investors.
 
+### Hong Kong Web3 Festival: 19–21 April 2027, Hong Kong
+
+The [Hong Kong Web3 Festival](https://www.web3festival.org/) takes place on 19–21 April 2027 at the Hong Kong Convention and Exhibition Centre, with "OnChain Finance" as its theme and a new invitation-only Institutional Arena, according to the organizer. **Best for:** founders, funds and exchanges entering Hong Kong and other Asian markets.
+
+### BTC Prague: 6–8 May 2027, Prague
+
+[BTC Prague](https://btcprague.com/) is a Bitcoin-only conference, held on 6–8 May 2027. **Best for:** Bitcoin businesses, developers and investors in Europe who would not travel to Nashville.
+
 ### Korea Blockchain Week: Seoul, dates not yet announced
 
 [Korea Blockchain Week](https://koreablockchainweek.com/) has confirmed only that KBW2027 will be in Seoul. **Best for:** founders and institutions entering the Korean market.
@@ -182,9 +202,9 @@ CoinDesk's Consensus runs in [Hong Kong](https://consensus-hongkong.coindesk.com
 
 | Region | 2027 events with published dates |
 |---|---|
-| North America | ETHDenver (Denver), Digital Asset Summit (New York), Consensus (Miami Beach), Bitcoin 2027 (Nashville), Breakpoint (San Francisco), Money20/20 USA (Las Vegas) and Latin America (Miami) |
-| Europe | CfC St. Moritz, EthCC (Cannes), Money20/20 Europe (Amsterdam), Point Zero Forum (Zurich), Signal Week (Paris), European Blockchain Convention (Barcelona), Devcon (Lisbon) |
-| Asia-Pacific | Consensus Hong Kong, Digital Assets Week Asia (Hong Kong), Money20/20 Asia (Bangkok), Sibos (Singapore), TOKEN2049 Singapore; Korea Blockchain Week (Seoul) dates to come |
+| North America | ETHDenver (Denver), Digital Asset Summit (New York), DC Blockchain Summit (Washington), Consensus (Miami Beach), ETHConf (New York), Bitcoin 2027 (Nashville), Breakpoint (San Francisco), Money20/20 USA (Las Vegas) and Latin America (Miami) |
+| Europe | CfC St. Moritz, EthCC (Cannes), BTC Prague, Money20/20 Europe (Amsterdam), Point Zero Forum (Zurich), Signal Week (Paris), European Blockchain Convention (Barcelona), Devcon (Lisbon) |
+| Asia-Pacific | Consensus Hong Kong, Digital Assets Week Asia (Hong Kong), Hong Kong Web3 Festival, Money20/20 Asia (Bangkok), Sibos (Singapore), TOKEN2049 Singapore; Korea Blockchain Week (Seoul) dates to come |
 | Middle East | Digital Assets Week Dubai, TOKEN2049 Dubai, Money20/20 Middle East (Riyadh) |
 
 ## How to Get Value From a Blockchain Conference
@@ -198,6 +218,16 @@ Most of the value comes from meetings you arrange before you arrive, not from th
 5. **Compare sponsorship packages on outcomes.** Ask what audience you reach, how many meetings the organizer can arrange, and whether side-event or speaking slots are included, before comparing price.
 6. **Measure the trip.** Count qualified conversations, follow-up meetings booked and opportunities opened, not badge scans.
 7. **Follow up within a week.** Send notes and next steps while the conversation is fresh, and score partners against the same criteria you would use in a request for proposals. Our guide to [choosing a blockchain development company](/howto/how-to-choose-blockchain-development-company) covers that process.
+
+### Buying tickets safely
+
+Conference weeks attract fake ticket sites and phishing, so a few habits protect your budget and your wallet:
+
+- **Buy only from the organizer's own site** or the ticketing page it links to. Reach it from the official domain, not from an ad or a direct message.
+- **Never connect a crypto wallet or sign a transaction to "claim" a ticket**, unless the organizer's own site says that is how its tickets work.
+- **Check refund and transfer rules before paying.** Many passes are non-refundable but can be transferred to a colleague; some cannot.
+- **Register for side events early.** Side events often fill up weeks ahead and sometimes require approval, so register as soon as the organizer or host publishes them.
+- **Book hotels early, with free cancellation.** Rooms near the venue sell out and prices rise during conference week; flexible bookings protect you if dates move.
 
 ### Conference planning checklist
 
@@ -239,9 +269,9 @@ All 2026 editions have taken place. Kept here for reference.
 
 ## Sources and How We Verify Dates
 
-Every 2027 date and venue on this page was read on the organizer's own website, its official announcement or the official venue page on 11 December 2026. Third-party calendars were used only to find events; where they disagreed with the organizer (EthCC, Devcon and TOKEN2049 Dubai all appear with wrong dates elsewhere), we used the organizer's text. We do not publish attendance figures, ticket prices, speakers or sponsors, because they change and are rarely verifiable. We review this page monthly and when organizers announce changes.
+Every 2027 date and venue on this page was read on the organizer's own website, its official announcement or the official venue page on 11 December 2026. Third-party calendars were used only to find events; where they disagreed with the organizer (EthCC, Devcon and TOKEN2049 Dubai all appear with wrong dates elsewhere, and ETHConf appears as 14–16 June), we used the organizer's text. We do not publish attendance figures, ticket prices, speakers or sponsors, because they change and are rarely verifiable. We review this page monthly and when organizers announce changes.
 
-Official sources: [Consensus Hong Kong](https://consensus-hongkong.coindesk.com/) · [Consensus Miami](https://consensus.coindesk.com/) · [TOKEN2049 Dubai announcement](https://token2049.com/dubai/announcement) · [TOKEN2049 Singapore](https://token2049.com/singapore/) · [ETHDenver](https://ethdenver.com/) · [EthCC](https://ethcc.io/) · [Devcon Lisbon](https://devcon.org/lisbon/) · [Korea Blockchain Week](https://koreablockchainweek.com/) · [Solana Foundation Breakpoint 2027 release](https://www.webull.com/news/15939190195209216) · [Digital Asset Summit NYC 2027](https://blockworks.com/event/digital-asset-summit-nyc-2027) · [Signal Week announcement](https://chainwire.org/2026/11/05/signal-week-formerly-paris-blockchain-week-returns-to-paris-in-july-2027/) · [European Blockchain Convention 13](https://eblockchainconvention.com/european-blockchain-convention-13/) · [LF Decentralized Trust events](https://www.lfdecentralizedtrust.org/events) · [Money20/20](https://money2020.com/) · [Digital Assets Week](https://daweek.org/) · [Point Zero Forum](https://gftn.co/global-forums/point-zero-forum) · [Sibos future dates](https://www.sibos.com/about/future-sibos) · [Bitcoin 2027](https://conference.b.tc/) · [CfC St. Moritz](https://www.cfc-stmoritz.com/)
+Official sources: [Consensus Hong Kong](https://consensus-hongkong.coindesk.com/) · [Consensus Miami](https://consensus.coindesk.com/) · [TOKEN2049 Dubai announcement](https://token2049.com/dubai/announcement) · [TOKEN2049 Singapore](https://token2049.com/singapore/) · [ETHDenver](https://ethdenver.com/) · [EthCC](https://ethcc.io/) · [Devcon Lisbon](https://devcon.org/lisbon/) · [Korea Blockchain Week](https://koreablockchainweek.com/) · [Solana Foundation Breakpoint 2027 release](https://www.webull.com/news/15939190195209216) · [Digital Asset Summit NYC 2027](https://blockworks.com/event/digital-asset-summit-nyc-2027) · [Signal Week announcement](https://chainwire.org/2026/11/05/signal-week-formerly-paris-blockchain-week-returns-to-paris-in-july-2027/) · [European Blockchain Convention 13](https://eblockchainconvention.com/european-blockchain-convention-13/) · [LF Decentralized Trust events](https://www.lfdecentralizedtrust.org/events) · [Money20/20](https://money2020.com/) · [Digital Assets Week](https://daweek.org/) · [Point Zero Forum](https://gftn.co/global-forums/point-zero-forum) · [Sibos future dates](https://www.sibos.com/about/future-sibos) · [Bitcoin 2027](https://conference.b.tc/) · [CfC St. Moritz](https://www.cfc-stmoritz.com/) · [DC Blockchain Summit](https://dcblockchainsummit.com/) · [ETHConf 2027 listing](https://luma.com/ethconf2027) · [Hong Kong Web3 Festival](https://www.web3festival.org/) · [BTC Prague](https://btcprague.com/)
 
 ## Frequently Asked Questions
 
@@ -259,7 +289,7 @@ Consensus and TOKEN2049 give the widest view of the market and many meetings in 
 
 ### Which conferences focus on institutional digital assets?
 
-The Digital Asset Summit, Digital Assets Week, Signal Week, Sibos, Point Zero Forum and the application-only CfC St. Moritz. These draw banks, asset managers, custodians and regulators rather than retail crypto audiences.
+The Digital Asset Summit, Digital Assets Week, Signal Week, Sibos, Point Zero Forum, ETHConf and the application-only CfC St. Moritz. For US policy, the DC Blockchain Summit in Washington is the most focused. These draw banks, asset managers, custodians and regulators rather than retail crypto audiences.
 
 ### Where can I find enterprise blockchain conferences?
 
@@ -267,15 +297,27 @@ Enterprise programs now sit mostly inside institutional events such as Signal We
 
 ### Are there blockchain conferences in Europe in 2027?
 
-Yes: CfC St. Moritz (January), EthCC in Cannes (April), Money20/20 Europe in Amsterdam (June), Point Zero Forum in Zurich (June), Signal Week in Paris (July), the European Blockchain Convention in Barcelona (September) and Devcon in Lisbon (October).
+Yes: CfC St. Moritz (January), EthCC in Cannes (April), BTC Prague (May), Money20/20 Europe in Amsterdam (June), Point Zero Forum in Zurich (June), Signal Week in Paris (July), the European Blockchain Convention in Barcelona (September) and Devcon in Lisbon (October).
 
 ### Which blockchain conferences are held in Asia?
 
-Consensus Hong Kong (February), Digital Assets Week Asia in Hong Kong (March), Money20/20 Asia in Bangkok (April), Sibos (September) and TOKEN2049 (October) in Singapore. Korea Blockchain Week will be in Seoul, with 2027 dates still to be announced.
+Consensus Hong Kong (February), Digital Assets Week Asia in Hong Kong (March), the Hong Kong Web3 Festival (April), Money20/20 Asia in Bangkok (April), Sibos (September) and TOKEN2049 (October) in Singapore. Korea Blockchain Week will be in Seoul, with 2027 dates still to be announced.
 
 ### How much does it cost to attend a blockchain conference?
 
 Prices vary by event, pass level and how early you buy, so check the official ticket page. Plan for more than the pass: flights, hotels during conference week and staff time often cost more than the ticket itself. Some institutional events are invitation or application only.
+
+### What is the next big crypto conference?
+
+As of December 2026, the next major events are the application-only CfC St. Moritz (13–15 January 2027) and Consensus Hong Kong (1–3 February 2027). The first large US events are ETHDenver (24–25 March) and the Digital Asset Summit in New York (30 March–1 April).
+
+### Where is the Bitcoin conference in 2027?
+
+Bitcoin 2027 takes place at the Music City Center in Nashville, Tennessee, on 15–17 July 2027. In Europe, BTC Prague runs on 6–8 May 2027.
+
+### Which crypto conferences focus on US policy and regulation?
+
+The DC Blockchain Summit in Washington (6–7 April 2027) is built around US federal policy. Consensus, the Digital Asset Summit and ETHConf also include policy sessions.
 
 ### Where can I find official blockchain conference dates?
 

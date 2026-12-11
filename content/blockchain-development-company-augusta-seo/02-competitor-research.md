@@ -26,3 +26,11 @@
 ## Not copied
 
 No competitor wording, figures or claims were reused. The "70% of US payment transactions" style superlatives seen on Atlanta pages (including our own `/locations/blockchain-development-atlanta`) were not used.
+
+## 11 December 2026: SERP re-check for "blockchain development company Augusta"
+
+Search run 11 Dec 2026 (US results). What ranks: Clever Coding Georgia and North Augusta templates, Clutch Atlanta, GoodFirms Georgia, Fusion Informatics Atlanta page (lists Augusta as a service area), Webisoft Georgia article, DesignRush Georgia, The Manifest Georgia, Outsorcy profile of a similarly named firm (location unconfirmed). No Augusta blockchain firm ranks.
+
+Pattern across every city page we checked: the results are directory lists (sponsored ordering, rate bands, minimum project sizes, many unreviewed or out-of-area firms) and templated location pages that do not show a local team or a blockchain portfolio. None of them answers how to choose a firm. Our page had no "how to compare" content either.
+
+Gap closed: added H2 "How to Compare Blockchain Development Companies From Augusta" (directory-reading checks, reviews, written scope vs hourly rate, independent audit, post-launch operations, ownership, one check specific to this page's use case) and FAQ "How do I choose a blockchain development company near Augusta?". No competitor is named on the page, no rates are quoted, and the ClickMasters note uses only approved claims (since 2014, 1,000+ projects, remote, no local office).

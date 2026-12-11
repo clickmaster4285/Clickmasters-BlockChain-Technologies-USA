@@ -215,3 +215,10 @@ Trust comes mostly from directory badges and logos. **No vendor offers verifiabl
 ## Directories and listicles observed
 
 goodfirms.co, designrush.com, sourceforge.net, g2.com, clutch.co, themanifest.com, beincrypto.com, financemagnates.com, coingape.com, morsoftware.com, merehead.com, geekvibesnation.com, ideasoft.io
+
+
+---
+
+## 11 December 2026 refresh
+
+We re-ran "crypto exchange development company" (US results). The results match the 30 Nov read: directories (GoodFirms, DesignRush, SourceForge) and the same vendor pages (Innowise, PixelPlex, instinctools, Cleveroad), plus Hashcodex on hasgeek.com, a user-generated page. No new competitor, section type or claim appeared that the 30 Nov analysis above did not already cover, so the page needed no new competitor-driven content. The 11 Dec audit changes are in file 12. Directory listings still take much of the head term, so being listed on Clutch, GoodFirms and DesignRush remains an off-page action for the owner.

@@ -29,3 +29,11 @@ Academic papers (a Malta biobank dynamic consent portal; 2025 pilots with NFTs p
 ## Typical competitor score
 
 About 25/100 on the rubric in file 10 (directories score on intent only; the programmatic pages score on keyword only; papers score on depth but not on intent or conversion).
+
+## 11 December 2026: SERP re-check for "blockchain development company Winston-Salem"
+
+Search run 11 Dec 2026 (US results). What ranks: Sortlist Winston-Salem (generic copy, no named firms), Clever Coding Winston-Salem and Forsyth templates, The Manifest Charlotte and NC, Clutch NC and Raleigh, Toptal service page; directory entries for small Winston-Salem firms with blockchain among other services. No page addresses healthcare or biobank use.
+
+Pattern across every city page we checked: the results are directory lists (sponsored ordering, rate bands, minimum project sizes, many unreviewed or out-of-area firms) and templated location pages that do not show a local team or a blockchain portfolio. None of them answers how to choose a firm. Our page had no "how to compare" content either.
+
+Gap closed: added H2 "How to Compare Blockchain Development Companies From Winston-Salem" (directory-reading checks, reviews, written scope vs hourly rate, independent audit, post-launch operations, ownership, one check specific to this page's use case) and FAQ "How do I choose a blockchain development company near Winston-Salem?". No competitor is named on the page, no rates are quoted, and the ClickMasters note uses only approved claims (since 2014, 1,000+ projects, remote, no local office).

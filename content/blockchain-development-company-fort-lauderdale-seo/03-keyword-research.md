@@ -47,3 +47,15 @@
 | Chattanooga | One record per freight claim | Frame only |
 | Tallahassee | One record per public records request | Florida rows (ch. 560, FDBR, s. 668.50, ch. 669) re-checked and reused; no ch. 119 |
 | **Fort Lauderdale** | **One record per vessel through a sale: title and liens, survey, refit work, closing** | — |
+
+## Terms added 11 December 2026
+
+No volume data (keyword tool and GSC not connected). Terms taken from the SERP and directory titles above:
+
+| Term | Where on the page |
+|---|---|
+| how to choose a blockchain development company near Fort Lauderdale | New FAQ |
+| compare blockchain development companies Fort Lauderdale | New H2 |
+| blockchain developers near Fort Lauderdale / hire blockchain developers Fort Lauderdale | New H2 intro and FAQ |
+| top blockchain development companies Florida | H2 intro (directory lists) |
+| blockchain development cost vs hourly rate | "Compare written scopes" check, links to existing Cost section |

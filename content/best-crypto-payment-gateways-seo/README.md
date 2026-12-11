@@ -1,15 +1,17 @@
 # SEO Package: /listicles/best-crypto-payment-gateways
 
-**Status:** applied 11 December 2026 (not committed). **SEO score:** 38 → 88. No ranking, CTR or click change is claimed.
+**Status:** applied 11 December 2026 (not committed). **SEO score:** 38 → 90 (after competitor review). No ranking, CTR or click change is claimed.
 
 ## Decision
 
-Keep the URL. Rebuild the listicle as a registered content page with Article schema (`schema: "article"`), like /listicles/best-blockchain-platforms-enterprise. Six options are compared: BitPay, Coinbase Business, Stripe stablecoin payments, BTCPay Server, OpenNode and a custom gateway. NOWPayments was moved to "Options we left out" because its merchant terms exclude US residents and citizens.
+Keep the URL. Rebuild the listicle as a registered content page with Article schema (`schema: "article"`), like /listicles/best-blockchain-platforms-enterprise. Seven options are compared: BitPay, Coinbase Business, Stripe stablecoin payments, PayPal Pay with Crypto, BTCPay Server, OpenNode and a custom gateway. PayPal and several other additions came from the competitor review (02). NOWPayments was moved to "Options we left out" because its merchant terms exclude US residents and citizens.
 
 ## Files
 
 | File | Purpose |
 |---|---|
+| 02-competitor-research.md | What ranks, pages read, shared topics, gaps filled |
+| 03-keyword-research.md | GSC queries, phrases from ranking pages, where each is used |
 | 06-fact-check-and-evidence.md | Every provider, compliance and tax claim with source and how it was checked; old claims removed |
 | 10-images.md | Hero, models chart and OG image (generated) |
 | 10-quality-review.md | Before state, GSC status, verification, arithmetic check, owner items |

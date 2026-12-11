@@ -22,3 +22,13 @@ ethereum vs solana, hardhat vs foundry, hyperledger fabric vs ethereum, custodia
 ## Intent
 
 Navigational and early-research: a founder, CTO or developer looking for the right comparison, or a single table of the main platforms. The page serves both with the topic grid, quick answers, the verified platform table and the A–Z index by topic.
+
+## Terms added after the 11 December competitor read (file 06)
+
+| Query wording seen in ranking pages | Where answered |
+|---|---|
+| blockchain platforms comparison; compare blockchain platforms | H1 area, platform table |
+| which blockchain is the fastest; blockchain speed comparison | New FAQ (no unsourced TPS figures) |
+| blockchain governance comparison; how blockchains upgrade | New check 6 "Who can change the rules" |
+| questions to ask when choosing a blockchain platform | "How to read" checks 1–7, decision criteria |
+| layer 1 comparison; public vs private blockchain comparison | Public-chain and enterprise sections, linked guides |

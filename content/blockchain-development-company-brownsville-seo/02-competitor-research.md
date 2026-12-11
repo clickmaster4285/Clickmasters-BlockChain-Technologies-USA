@@ -21,3 +21,11 @@
 Answer-first remote positioning with explicit "what we are not"; a verified local economy section (BLS, QCEW incl. a falling figure, Comptroller, European Commission, BCIC); a six-step vessel record; the record's contents mapped to federal and international rules quoted in their own words; an honest "when not to" section; linked cost starting points.
 
 Typical competitor on the rubric in file 10: about 22/100.
+
+## 11 December 2026: SERP re-check for "blockchain development company Brownsville"
+
+Search run 11 Dec 2026 (US results). What ranks: Clever Coding Brownsville template (border logistics pitch), Clutch Texas (pages 1–3), smart contract and Web3 Texas, San Antonio, Dallas, Austin, Houston, GoodFirms Texas, DesignRush Texas, Webisoft Texas article. No Brownsville firm ranks.
+
+Pattern across every city page we checked: the results are directory lists (sponsored ordering, rate bands, minimum project sizes, many unreviewed or out-of-area firms) and templated location pages that do not show a local team or a blockchain portfolio. None of them answers how to choose a firm. Our page had no "how to compare" content either.
+
+Gap closed: added H2 "How to Compare Blockchain Development Companies From Brownsville" (directory-reading checks, reviews, written scope vs hourly rate, independent audit, post-launch operations, ownership, one check specific to this page's use case) and FAQ "How do I choose a blockchain development company near Brownsville?". No competitor is named on the page, no rates are quoted, and the ClickMasters note uses only approved claims (since 2014, 1,000+ projects, remote, no local office).

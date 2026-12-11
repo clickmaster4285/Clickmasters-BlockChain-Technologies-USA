@@ -46,3 +46,15 @@ No GSC keyword file exists for this URL in `content/gsc-keywords/`.
 ## Question set (PAA-style, inferred)
 
 How do crypto wallet push notifications work? Can a blockchain push to a phone? Do push notifications reveal my address or balance? How fast should alerts be? Should a wallet notify on every token? What changed in FCM? Do Android users have to allow notifications? Can a web wallet push on iPhone? Push Protocol or WalletConnect Notify? How much does it cost?
+
+
+## Terms added after the 11 December competitor read
+
+| Wording seen in ranking pages | Where answered |
+|---|---|
+| wallet notification settings; manage wallet notifications | New H3 "Notification settings users expect", new FAQ |
+| wallet activity notifications; swap / bridge / staking notifications | Alert table row |
+| NFT received notification | Alert table (incoming transfers) |
+| crypto price alerts app; liquidation alerts | Existing table rows (opt-in) |
+| blockchain webhook push notifications; transaction tracking webhooks | Handler H2, delivery H2 |
+| in-app notification inbox wallet | Settings H3 |

@@ -29,3 +29,5 @@ Keep the URL and slug. Rebuild it as a registered content page led by 2027, with
 ## Owner to confirm
 
 See 10-quality-review.md §5. The page claims no attendance, sponsorship or organizer relationship.
+
+**11 Dec 2026, competitor pass:** read 5 ranking pages (file 02). Added organizer-verified DC Blockchain Summit, ETHConf (14–15 June per organizer listing), Hong Kong Web3 Festival and BTC Prague; a "Buying tickets safely" section; and 3 FAQs (13 in total). Confirmed count is now 25. Ticket prices are still not published because competitor figures conflict.

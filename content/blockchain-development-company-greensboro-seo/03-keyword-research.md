@@ -27,3 +27,15 @@
 | aircraft and electronic part traceability | Huntsville |
 | load, cargo, heat-number, freight claim, vessel, incident, public records, royalty, research provenance and fund commitment records | the other eleven city pages |
 | healthcare, research data, tobacco and banking records in the Triad | left for Winston-Salem (next city) |
+
+## Terms added 11 December 2026
+
+No volume data (keyword tool and GSC not connected). Terms taken from the SERP and directory titles above:
+
+| Term | Where on the page |
+|---|---|
+| how to choose a blockchain development company near Greensboro | New FAQ |
+| compare blockchain development companies Greensboro | New H2 |
+| blockchain developers near Greensboro / hire blockchain developers Greensboro | New H2 intro and FAQ |
+| top blockchain development companies North Carolina | H2 intro (directory lists) |
+| blockchain development cost vs hourly rate | "Compare written scopes" check, links to existing Cost section |

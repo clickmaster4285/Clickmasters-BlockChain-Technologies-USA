@@ -26,3 +26,5 @@ Keep /comparison as a hub: a CollectionPage with an ItemList, a verified platfor
 - `content/gsc-keywords/comparison-hub.md` → `data/keyword-supplements.json` (only the `/comparison` key changed)
 - `config/title-overrides-2026.ts`, `config/description-overrides.ts`: `/comparison` entries
 - `scripts/content-images/pages/comparison-hub.mjs` → `public/images/comparison/og-blockchain-comparisons.webp`
+
+**11 Dec 2026, competitor pass:** read 4 ranking pages (new file 06). Added checks 6 (governance and upgrades) and 7 (who paid for the comparison) and the FAQ "Which blockchain is the fastest?" (7 in total) in `content/gsc-keywords/comparison-hub.md`.

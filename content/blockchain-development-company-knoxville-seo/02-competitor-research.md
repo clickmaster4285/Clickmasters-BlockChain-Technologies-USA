@@ -27,3 +27,11 @@ We do not name or link the vendors; we checked what they cover, not their claims
 3. A Part 21 notice trail design with the 60-day evaluation and 5/10-year retention periods from 10 CFR 21.21 and 21.51.
 4. Rules table: Appendix B, Part 21, ASME NQA-1 (standard, not law), 10 CFR Part 810, Tenn. Code 47-10-201/202, Tennessee money transmission law and TDFI guidance, TIPA.
 5. Honest limits: not a QA supplier or dedicating entity; no DOE, NNSA or national-security work; no clearances.
+
+## 11 December 2026: SERP re-check for "blockchain development company Knoxville"
+
+Search run 11 Dec 2026 (US results). What ranks: Clever Coding Knoxville, Knox County and Tennessee templates, Clutch Tennessee (12 firms) and Nashville, Built In Tennessee, Hyperlink InfoSystem Tennessee, The Manifest Tennessee. No Knoxville blockchain firm ranks.
+
+Pattern across every city page we checked: the results are directory lists (sponsored ordering, rate bands, minimum project sizes, many unreviewed or out-of-area firms) and templated location pages that do not show a local team or a blockchain portfolio. None of them answers how to choose a firm. Our page had no "how to compare" content either.
+
+Gap closed: added H2 "How to Compare Blockchain Development Companies From Knoxville" (directory-reading checks, reviews, written scope vs hourly rate, independent audit, post-launch operations, ownership, one check specific to this page's use case) and FAQ "How do I choose a blockchain development company near Knoxville?". No competitor is named on the page, no rates are quoted, and the ClickMasters note uses only approved claims (since 2014, 1,000+ projects, remote, no local office).

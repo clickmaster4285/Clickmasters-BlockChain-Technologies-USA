@@ -44,3 +44,14 @@
 - Title: "Blockchain Real Estate Crowdfunding Platform | Clickmasters" (59 chars; passes the 561px check)
 - H1: "Blockchain Real Estate Crowdfunding: Reg CF and Reg A+ Platforms With On-Chain Investor Records"
 - Description (151): "Blockchain real estate crowdfunding for Reg CF and Reg A+ raises: investment limits, a one-year resale lock in the token and on-chain investor records."
+
+
+## Terms added after the 11 December competitor read
+
+| Wording seen in ranking pages | Where answered |
+|---|---|
+| real estate crowdfunding platform features; investor dashboard; admin panel | New "Platform Modules" H2 |
+| how to start a real estate crowdfunding platform | Process H2, modules H2 (informational intent stays secondary) |
+| white label real estate crowdfunding platform | New FAQ |
+| real estate crowdfunding tax forms; K-1 tokenized real estate | New FAQ |
+| sponsor portal real estate crowdfunding | Modules table |
