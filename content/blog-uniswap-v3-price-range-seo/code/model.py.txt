@@ -1,0 +1,37 @@
+import math, random
+# capital efficiency for symmetric (multiplicative) and +/- percentage ranges
+def ce_ratio(r):  # r = Pb/Pa, centered geometrically
+    return 1/(1 - r**-0.25)
+def ce_pct(w):  # Pa = P(1-w), Pb = P(1+w); current P inside; value per L
+    P=1; Pa=1-w; Pb=1+w
+    V = 2*math.sqrt(P) - P/math.sqrt(Pb) - math.sqrt(Pa)
+    return 2*math.sqrt(P)/V
+for w in [0.5,0.25,0.10,0.05,0.01]:
+    print(f"+/-{w*100:g}%  CE={ce_pct(w):.1f}")
+print("0.1% range CE", ce_ratio(1.001))
+# expected exit time for driftless BM in log space from 0 out of (-a,b): E = a*b/sigma^2
+sig_y=0.60; sd=sig_y/math.sqrt(365)
+print("daily sigma",sd)
+for w in [0.25,0.10,0.05,0.01]:
+    a=-math.log(1-w); b=math.log(1+w)
+    print(f"+/-{w*100:g}% a={a:.4f} b={b:.4f} E[days]={a*b/sd**2:.2f}")
+# Monte Carlo check for +/-5% with log-price BM (driftless) dt=1/1440 day
+random.seed(1)
+def mc(w,n=2000,dt=1/288):
+    a=-math.log(1-w); b=math.log(1+w); tot=0
+    s=sd*math.sqrt(dt)
+    for _ in range(n):
+        x=0;t=0
+        while -a<x<b:
+            x+=random.gauss(0,s); t+=dt
+        tot+=t
+    return tot/n
+print("MC +/-5% days", mc(0.05)); print("MC +/-10% days", mc(0.10,n=800))
+# LVR per dollar at centre = sigma^2/8 * CE (annual)
+print("full-range LVR/yr", sig_y**2/8)
+for w in [0.25,0.10,0.05]:
+    print(f"+/-{w*100:g}% in-range LVR/yr", sig_y**2/8*ce_pct(w))
+# rebalance cost: swap ~half the position through a 0.05% pool => 0.025% of value, ignoring impact & gas
+for w in [0.25,0.10,0.05,0.01]:
+    a=-math.log(1-w); b=math.log(1+w); E=a*b/sd**2
+    n=365/E; print(f"+/-{w*100:g}% rebalances/yr={n:.0f} swap-fee cost/yr={n*0.00025*100:.2f}%")

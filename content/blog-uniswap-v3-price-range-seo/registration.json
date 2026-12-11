@@ -1,0 +1,50 @@
+{
+  "key": "blog-uniswap-v3-price-range",
+  "source": "blog-uniswap-v3-price-range-seo/11-page-content.md",
+  "h1": "How to Choose a Uniswap v3 Price Range: Width, Volatility, Time in Range and Rebalancing Costs",
+  "path": "/blogs/uniswap-v3-price-range",
+  "navLabel": "Uniswap v3 Price Range",
+  "kicker": "Guide",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Blog",
+      "path": "/blogs"
+    }
+  ],
+  "meta": {
+    "title": "How to Choose a Uniswap v3 Price Range",
+    "description": "How to choose a Uniswap v3 price range: capital efficiency, time in range from volatility, fees vs LVR, rebalancing costs and ticks, with worked numbers."
+  },
+  "imageDir": "blogs/uniswap-v3-price-range",
+  "og": "og-uniswap-v3-price-range.webp",
+  "hero": {
+    "file": "uniswap-v3-price-range-hero.webp",
+    "alt": "How to choose a Uniswap v3 price range: a narrower range raises capital efficiency and fee share while in range, but loss-versus-rebalancing rises by the same factor, the price leaves the range sooner and rebalancing costs grow, so the width is chosen where extra fees stop covering extra costs"
+  },
+  "images": [
+    {
+      "heading": "Step 2: Estimate How Long the Price Stays in Range",
+      "file": "uniswap-v3-time-in-range-by-width.webp",
+      "alt": "Expected time in range for a pair with 60% annual volatility: a ±25% range lasts about 65 days, ±10% about 10 days, ±5% about 2.5 days and ±1% about 2.4 hours, while capital efficiency rises from 8.3x to 200.5x; halving the width cuts the expected time in range to about a quarter"
+    },
+    {
+      "heading": "Step 3: Check That the Pool's Fees Beat LVR",
+      "file": "uniswap-v3-fees-vs-lvr-scaling.webp",
+      "alt": "Inside a Uniswap v3 range, fees per dollar and loss-versus-rebalancing per dollar are both multiplied by the range's capital efficiency, so narrowing does not change their ratio; the first test is whether the pool's full-range-equivalent fee yield beats sigma squared over eight, which is 4.5% a year at 60% volatility"
+    },
+    {
+      "heading": "Step 4: Add the Cost of Moving the Range",
+      "file": "uniswap-v3-rebalancing-cost-by-width.webp",
+      "alt": "Rebalancing cost by range width for a pair with 60% annual volatility in a 0.05% pool, counting only the swap fee on half the position: ±25% about 6 rebalances and 0.14% a year, ±10% about 36 and 0.9%, ±5% about 144 and 3.6%, ±1% about 3,600 and about 90% of the position a year, before price impact, gas and MEV"
+    }
+  ],
+  "seoTitleWithSuffix": "How to Choose a Uniswap v3 Price Range | Clickmasters (config/title-overrides-2026.ts)",
+  "author": "Clickmasters Blockchain Team",
+  "datePublished": "2026-12-11",
+  "readMinutes": 16,
+  "category": "Guides"
+}
