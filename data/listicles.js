@@ -2931,10 +2931,9 @@ export const listicles = [
   {
     id: 18,
     slug: "best-crypto-payment-gateways",
-    title:
-      "Best Crypto Payment Gateway Solutions for US Businesses",
+    title: "Best Crypto Payment Gateways for US Businesses",
     excerpt:
-      "US businesses accepting cryptocurrency can choose from a third-party processor (fast, simple, higher ongoing cost) or a custom gateway (longer to build, lower ongoing cost, full ownership). Here is the honest comparison — and when each is the right choice.",
+      "BitPay, Coinbase Business, Stripe stablecoin payments, BTCPay Server, OpenNode and custom gateways compared on fees, custody, settlement and integrations.",
     category: "Payments",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -3093,7 +3092,7 @@ export const listicles = [
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Download the Crypto Payments Guide",
     },
-    dateModified: "2026-12-01",
+    dateModified: "2026-12-11",
   },
   {
     id: 19,

@@ -28,14 +28,25 @@ A crypto payment gateway takes a customer's cryptocurrency payment, confirms it 
 
 Verified facts in this table come from the provider sources linked in each review below. "Fit" and "Main limitation" are our editorial judgement. Fees are published list prices on 11 December 2026 and may differ for your account.
 
-| Option | Model | Custody | Customers can pay with | Settlement | Published fee | Fits | Main limitation |
-|---|---|---|---|---|---|---|---|
-| BitPay | Hosted processor | BitPay holds funds until it settles to you | Bitcoin, major altcoins and stablecoins | USD by ACH to US banks, or crypto | 2% + 25¢ below $500,000 a month, falling to 1% + 25¢ from $1M a month | Online stores that want dollars and plugins | Fee schedule is tiered and some pages disagree |
-| Coinbase Business | Hosted business account | Custodial (Coinbase holds the balance) | USDC; USDT on Ethereum | USDC balance; optional auto-convert to USD and ACH withdrawal | 1% per completed payment in Coinbase's migration table; current rate shown in the dashboard | US businesses already using Coinbase, USDC-first | US and Singapore entities only; conversion to USD has a separate fee |
-| Stripe stablecoin payments | Payment method inside Stripe | Stripe handles the stablecoin and settles fiat | USDC on several networks; USDP and USDG (US only) | USD to your Stripe balance | 1.5% of the transaction | Existing Stripe merchants | $10,000 per-transaction limit; refunds go back in stablecoin |
-| BTCPay Server | Self-hosted, open-source software | Non-custodial: funds go to your wallet | Bitcoin on-chain and Lightning; some altcoins by community plugin | You keep bitcoin; fiat only through plugins | No processing fee; you pay hosting and network fees | Businesses that want to hold bitcoin and can run a server | You run the server, the wallet, refunds and support |
-| OpenNode | Hosted bitcoin processor | OpenNode holds funds until withdrawal or settlement | Bitcoin on-chain and Lightning | Bitcoin, or USD to a US bank account | Processing fee not published; conversion free; on-chain bitcoin withdrawal 1% | Bitcoin-only merchants who want dollars | Bitcoin only; fee only available on request |
-| Custom gateway | Software you own | You choose: your wallets, a custodian or a partner | Whatever you build for (usually USDC and bitcoin) | You design it (keep stablecoins, or convert through a partner) | No processing fee, but you pay build, running and conversion costs | High volume, B2B stablecoin flows or requirements no provider meets | Costs more than a hosted service at most volumes |
+| Option | Model | Custody | Customers can pay with | Settlement |
+|---|---|---|---|---|
+| BitPay | Hosted processor | BitPay holds funds until it settles to you | Bitcoin, major altcoins and stablecoins | USD by ACH to US banks, or crypto |
+| Coinbase Business | Hosted business account | Custodial (Coinbase holds the balance) | USDC; USDT on Ethereum | USDC balance; optional auto-convert to USD and ACH withdrawal |
+| Stripe stablecoin payments | Payment method inside Stripe | Stripe handles the stablecoin and settles fiat | USDC on several networks; USDP and USDG (US only) | USD to your Stripe balance |
+| BTCPay Server | Self-hosted, open-source software | Non-custodial: funds go to your wallet | Bitcoin on-chain and Lightning; some altcoins by community plugin | You keep bitcoin; fiat only through plugins |
+| OpenNode | Hosted bitcoin processor | OpenNode holds funds until withdrawal or settlement | Bitcoin on-chain and Lightning | Bitcoin, or USD to a US bank account |
+| Custom gateway | Software you own | You choose: your wallets, a custodian or a partner | Whatever you build for (usually USDC and bitcoin) | You design it (keep stablecoins, or convert through a partner) |
+
+**Cost and fit**
+
+| Option | Published fee | Fits | Main limitation |
+|---|---|---|---|
+| BitPay | 2% + 25¢ below $500,000 a month, falling to 1% + 25¢ from $1M a month | Online stores that want dollars and plugins | Fee schedule is tiered and some pages disagree |
+| Coinbase Business | 1% per completed payment in Coinbase's migration table; current rate shown in the dashboard | US businesses already using Coinbase, USDC-first | US and Singapore entities only; conversion to USD has a separate fee |
+| Stripe stablecoin payments | 1.5% of the transaction | Existing Stripe merchants | $10,000 per-transaction limit; refunds go back in stablecoin |
+| BTCPay Server | No processing fee; you pay hosting and network fees | Businesses that want to hold bitcoin and can run a server | You run the server, the wallet, refunds and support |
+| OpenNode | Processing fee not published; conversion free; on-chain bitcoin withdrawal 1% | Bitcoin-only merchants who want dollars | Bitcoin only; fee only available on request |
+| Custom gateway | No processing fee, but you pay build, running and conversion costs | High volume, B2B stablecoin flows or requirements no provider meets | Costs more than a hosted service at most volumes |
 
 We removed **NOWPayments** from the main comparison: its merchant terms say the services are not provided to residents or citizens of the United States. See [Options we left out](#options-we-left-out).
 

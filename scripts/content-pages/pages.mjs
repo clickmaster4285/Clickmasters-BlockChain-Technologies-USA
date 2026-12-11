@@ -6642,6 +6642,38 @@ export const PAGES = [
     ],
   },
   {
+    key: "listicle-best-crypto-payment-gateways",
+    source: "best-crypto-payment-gateways-seo/11-page-content.md",
+    h1: "Best Crypto Payment Gateways for US Businesses",
+    path: "/listicles/best-crypto-payment-gateways",
+    navLabel: "Best Crypto Payment Gateways",
+    kicker: "Listicle",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Listicles", path: "/listicles" },
+    ],
+    meta: {
+      title: "Best Crypto Payment Gateway for US Business",
+      description:
+        "Compare crypto payment gateways for US businesses, including fees, supported cryptocurrencies, fiat settlement, custody, integrations and custom options.",
+    },
+    dates: { published: "2025-06-23", modified: "2026-12-11" },
+    schema: "article",
+    imageDir: "listicles/best-crypto-payment-gateways",
+    og: "og-best-crypto-payment-gateways.webp",
+    hero: {
+      file: "best-crypto-payment-gateways-hero.webp",
+      alt: "Best crypto payment gateways for US businesses, checked 11 December 2026: hosted processors that settle in dollars (BitPay, Coinbase Business, Stripe stablecoin payments), a bitcoin and Lightning processor (OpenNode), self-hosted software that keeps bitcoin (BTCPay Server), and a custom gateway for high volume or B2B stablecoin flows",
+    },
+    images: [
+      {
+        heading: "Five Kinds of Crypto Payment Setup",
+        file: "crypto-payment-setup-models.webp",
+        alt: "Five kinds of crypto payment setup: a hosted custodial processor holds funds until it pays you; a non-custodial hosted processor forwards payments to your wallet; a stablecoin payment method inside a card processor settles you in fiat; self-hosted software sends funds to your own wallet and leaves the server and keys to you; a custom gateway is built to your design and you carry its security and operations",
+      },
+    ],
+  },
+  {
     key: "resource-top-blockchain-conferences",
     source: "top-blockchain-conferences-seo/11-page-content.md",
     h1: "Top Blockchain Conferences to Attend in 2027",

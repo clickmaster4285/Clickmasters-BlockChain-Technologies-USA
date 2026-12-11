@@ -34,7 +34,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/listicles/blockchain-infrastructure-cost-calculator":
     "Blockchain infrastructure costs by component and stage: RPC vs self-hosted nodes, indexing, storage, monitoring, key management, audits and L2 gas.",
   "/listicles/best-crypto-payment-gateways":
-    "How to choose the best crypto payment gateway in 2026: USDC and bitcoin processors compared, custody and settlement, fees, and when to build your own.",
+    "Compare crypto payment gateways for US businesses, including fees, supported cryptocurrencies, fiat settlement, custody, integrations and custom options.",
   "/listicles/best-blockchain-platforms-enterprise":
     "Fabric, Besu, Corda, Canton and Ethereum L2s compared on privacy, consensus, languages, governance and operations, with sources and a fit guide.",
   "/locations/blockchain-development-new-york":
