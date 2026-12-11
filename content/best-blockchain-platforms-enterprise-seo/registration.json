@@ -1,0 +1,20 @@
+{
+  "key": "listicle-best-blockchain-platforms-enterprise",
+  "path": "/listicles/best-blockchain-platforms-enterprise",
+  "source": "best-blockchain-platforms-enterprise-seo/11-page-content.md",
+  "route": "app/listicles/[slug]/page.tsx (content page takes precedence over data/listicles.js)",
+  "schema": "article",
+  "dates": {
+    "published": "2026-11-28",
+    "modified": "2026-12-11"
+  },
+  "meta": {
+    "title": "Best Enterprise Blockchain Platforms 2026",
+    "titleOverride": "Best Enterprise Blockchain Platforms 2026 | Clickmasters",
+    "description": "Fabric, Besu, Corda, Canton and Ethereum L2s compared on privacy, consensus, languages, governance and operations, with sources and a fit guide."
+  },
+  "imageDir": "listicles/best-blockchain-platforms-enterprise",
+  "imageScript": "scripts/content-images/pages/listicle-best-blockchain-platforms-enterprise.mjs",
+  "og": "og-best-blockchain-platforms-enterprise.webp",
+  "faqCount": 10
+}

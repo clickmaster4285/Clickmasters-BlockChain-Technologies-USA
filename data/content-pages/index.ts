@@ -130,6 +130,8 @@ import blockchainDevelopmentCompanyWinstonSalem from "./blockchain-development-c
 import blockchainDevelopmentCompanyColumbiaSc from "./blockchain-development-company-columbia-sc.json";
 import blockchainDevelopmentCompanySavannah from "./blockchain-development-company-savannah.json";
 import blockchainDevelopmentCompanyBrownsville from "./blockchain-development-company-brownsville.json";
+import blockchainDevelopmentCompanyHuntingtonBeach from "./blockchain-development-company-huntington-beach.json";
+import listicleBestBlockchainPlatformsEnterprise from "./listicle-best-blockchain-platforms-enterprise.json";
 import blockchainPrivateEquityVentureCapital from "./blockchain-private-equity-venture-capital.json";
 import blockchainDataMarketplacePlatform from "./blockchain-data-marketplace-platform.json";
 import blockchainRealEstateCrowdfunding from "./blockchain-real-estate-crowdfunding.json";
@@ -182,6 +184,8 @@ export type ContentPageData = {
   ogImage?: { src: string; w: number; h: number };
   /** Article pages only: shown as Published/Updated and added as Article schema. */
   dates?: { published: string; modified?: string };
+  /** "article": editorial page (e.g. a listicle), so no Service schema is emitted. */
+  schema?: "article";
   sections: ContentSection[];
   faq: { q: string; a: Block[]; text: string }[];
 };
@@ -315,6 +319,8 @@ const pages = [
   blockchainDevelopmentCompanyColumbiaSc,
   blockchainDevelopmentCompanySavannah,
   blockchainDevelopmentCompanyBrownsville,
+  blockchainDevelopmentCompanyHuntingtonBeach,
+  listicleBestBlockchainPlatformsEnterprise,
   blockchainPrivateEquityVentureCapital,
   blockchainDataMarketplacePlatform,
   blockchainRealEstateCrowdfunding,

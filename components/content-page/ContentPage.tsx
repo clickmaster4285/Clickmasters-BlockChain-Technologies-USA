@@ -381,13 +381,15 @@ export default function ContentPage({
       <Navbar />
       <JsonLd
         data={[
-          serviceSchema({
-            name: page.titleText,
-            description: page.meta.description,
-            path: page.path,
-            serviceType: page.kicker,
-            image: page.ogImage?.src ?? page.hero.image.src,
-          }),
+          page.schema === "article"
+            ? null
+            : serviceSchema({
+                name: page.titleText,
+                description: page.meta.description,
+                path: page.path,
+                serviceType: page.kicker,
+                image: page.ogImage?.src ?? page.hero.image.src,
+              }),
           page.dates
             ? articleSchema({
                 headline: page.titleText,

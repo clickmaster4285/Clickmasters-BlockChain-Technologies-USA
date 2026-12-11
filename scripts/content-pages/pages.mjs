@@ -6554,4 +6554,91 @@ export const PAGES = [
       }
     ]
   },
+  {
+    key: "blockchain-development-company-huntington-beach",
+    source: "blockchain-development-company-huntington-beach-seo/11-page-content.md",
+    "h1": "Blockchain Development Company for Huntington Beach: Old Oil Well Records, From Plugging to Building Over the Site",
+    path: "/service/blockchain-development-company-huntington-beach",
+    navLabel: "Blockchain Development in Huntington Beach",
+    kicker: "Huntington Beach, California",
+    breadcrumb: [
+      {
+        name: "Home",
+        path: "/"
+      },
+      {
+        name: "Services",
+        path: "/service"
+      }
+    ],
+    meta: {
+      title: "Blockchain Development in Huntington Beach",
+      description: "Remote blockchain development for Huntington Beach: one shared record per old oil well, from plugging to leak tests and construction. No local office."
+    },
+    imageDir: "blockchain-development-company-huntington-beach",
+    og: "og-blockchain-development-company-huntington-beach.webp",
+    hero: {
+      file: "blockchain-development-huntington-beach-overview.webp",
+      alt: "Blockchain development for the well operators, plugging contractors, environmental consultants, methane testing firms, developers and property owners who deal with Huntington Beach's old oil wells, delivered remotely by a US engineering firm with no local office that is not a well operator, plugging contractor, petroleum engineer, environmental consultant, testing firm, title company or law firm and does no aerospace or defense work: one shared, tamper-evident record per well linking its abandonment history, any site review and re-abandonment, each leak test, the construction that followed and each change of owner; owner details, prices and reports stay in your systems"
+    },
+    images: [
+      {
+        heading: "Where Blockchain Fits in the Huntington Beach Economy",
+        file: "huntington-beach-economy-blockchain-fit.webp",
+        alt: "Huntington Beach economy and where a shared well site record fits, from public data checked 11 December 2026: BLS counts 1,708.7 thousand nonfarm jobs in the Anaheim-Santa Ana-Irvine metropolitan division, which is Orange County, in October 2026 (preliminary); in 2025 the county's private mining sector had a location quotient of 0.05, while environmental consulting services had a location quotient of 2.32 and remediation services 1.64; fits are well operators, plugging contractors, environmental consultants and testing firms, and developers and owners; aerospace, medical device and health care records stay off this design; a well file is better when one company holds everything"
+      },
+      {
+        heading: "One Well, One Record From Plugging to Building Permit",
+        file: "oil-well-plugging-to-building-record-huntington-beach.webp",
+        alt: "How one shared record follows an old oil well in six steps: the well's identifier, location, operator of record and abandonment date are recorded with fingerprints of the state's file copies; any request for the state's opinion before construction and the opinion received are recorded with dates; a re-abandonment is recorded with the contractor's work report and the operator's filing reference; each leak test or methane survey is recorded with its date and the testing firm's signature; permit references, the site plan and as-built drawings are recorded by the developer; and each sale is recorded as a handover so the buyer receives the whole record; owner details and prices stay off the ledger, and the ledger does not decide who is responsible"
+      },
+      {
+        heading: "California and City Rules That Shape the Design",
+        file: "huntington-beach-oil-well-blockchain-rules-2026.webp",
+        alt: "California and City rules that shape a blockchain design for old oil well records, checked 11 December 2026: Public Resources Code section 3208 sets when a well is properly abandoned; section 3208.1 lets the state order re-abandonment and shifts responsibility from the plugging operator to owners or developers in three cases, including construction from 1 January 1988 without the state's opinion; section 3215 requires well records filed within 60 days of abandonment; 14 CCR 1723 sets general plugging requirements; CalGEM's construction site well review and the City's oil code tie building permits to well review; privacy and digital asset licensing rows sit last because the record holds no personal data and moves no money; not legal advice"
+      }
+    ]
+  },
+  {
+    key: "listicle-best-blockchain-platforms-enterprise",
+    source: "best-blockchain-platforms-enterprise-seo/11-page-content.md",
+    h1: "Best Enterprise Blockchain Platforms in 2026, Compared",
+    path: "/listicles/best-blockchain-platforms-enterprise",
+    navLabel: "Best Enterprise Blockchain Platforms",
+    kicker: "Listicle",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Listicles", path: "/listicles" },
+    ],
+    meta: {
+      title: "Best Enterprise Blockchain Platforms 2026",
+      description:
+        "Fabric, Besu, Corda, Canton and Ethereum L2s compared on privacy, consensus, languages, governance and operations, with sources and a fit guide.",
+    },
+    dates: { published: "2026-11-28", modified: "2026-12-11" },
+    schema: "article",
+    imageDir: "listicles/best-blockchain-platforms-enterprise",
+    og: "og-best-blockchain-platforms-enterprise.webp",
+    hero: {
+      file: "best-enterprise-blockchain-platforms-hero.webp",
+      alt: "Best enterprise blockchain platforms in 2026, compared: Hyperledger Fabric, a permissioned framework; Besu, an Ethereum client for private networks; R3 Corda, a permissioned platform; the Canton Network, a privacy-focused network; and Ethereum layer 2s, public networks; compared on privacy, consensus, languages, governance and operations, checked 11 December 2026",
+    },
+    images: [
+      {
+        heading: "The Shortlist at a Glance",
+        file: "enterprise-blockchain-platforms-shortlist-2026.webp",
+        alt: "Enterprise blockchain platform shortlist for 2026: Hyperledger Fabric is best for consortiums that partition data by channel; Besu for private networks that want Ethereum tooling; R3 Corda for bilateral financial agreements; the Canton Network for institutional tokenization with sub-transaction privacy; Ethereum layer 2s for assets that must reach public wallets and liquidity; with when to look elsewhere for each",
+      },
+      {
+        heading: "Enterprise Blockchain Platforms Comparison Matrix",
+        file: "enterprise-blockchain-privacy-models-compared.webp",
+        alt: "How enterprise blockchain platforms keep data private, checked 11 December 2026: Hyperledger Fabric uses channels and private data collections; Besu uses network-level permissioning and every member sees the network's transactions since Tessera was removed; R3 Corda sends each transaction only to its parties; Canton gives sub-transaction privacy so each party sees only its part; Ethereum layer 2s are public by default with access rules in contracts such as ERC-3643",
+      },
+      {
+        heading: "Which Platform for Which Industry",
+        file: "enterprise-blockchain-platform-by-industry.webp",
+        alt: "Which enterprise blockchain platform for which industry: banking and financial services start with Canton or Corda; supply chain and logistics with Hyperledger Fabric; healthcare with Fabric and no patient data on-chain; insurance with Corda; digital asset tokenization with Canton, Besu or an Ethereum layer 2 depending on custody; identity and document verification with Fabric or Besu, storing only hashes and revocation status",
+      },
+    ],
+  },
 ];

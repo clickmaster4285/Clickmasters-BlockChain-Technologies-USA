@@ -36,7 +36,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/listicles/best-crypto-payment-gateways":
     "How to choose the best crypto payment gateway in 2026: USDC and bitcoin processors compared, custody and settlement, fees, and when to build your own.",
   "/listicles/best-blockchain-platforms-enterprise":
-    "Top enterprise blockchain platforms for 2026: Fabric, Besu, Corda, Canton and Ethereum L2s compared, plus software stack, vendor types and how to choose.",
+    "Fabric, Besu, Corda, Canton and Ethereum L2s compared on privacy, consensus, languages, governance and operations, with sources and a fit guide.",
   "/locations/blockchain-development-new-york":
     "Looking for a blockchain development company in New York? Enterprise, DeFi and tokenization builds that account for NYDFS BitLicense and SEC rules.",
   "/howto":
@@ -399,6 +399,8 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Remote blockchain development for Savannah importers and port users: one shared record per container, free time to demurrage invoice. No local office.",
   "/service/blockchain-development-company-brownsville":
     "Remote blockchain development for Brownsville ship recyclers: one shared record per vessel, hazardous materials to scrap steel sale. No local office.",
+  "/service/blockchain-development-company-huntington-beach":
+    "Remote blockchain development for Huntington Beach: one shared record per old oil well, from plugging to leak tests and construction. No local office.",
   "/service/blockchain-development-company-west-palm-beach":
     "Remote blockchain development for West Palm Beach family offices, trustees and fund managers: one shared record per fund commitment, no local office.",
   "/service/blockchain-development-company-fort-lauderdale":

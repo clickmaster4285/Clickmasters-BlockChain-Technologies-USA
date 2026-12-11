@@ -305,7 +305,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/listicles/best-blockchain-developer-resources":
     "Best Blockchain Resources & Solidity Courses | Clickmasters",
   "/listicles/best-blockchain-platforms-enterprise":
-    "Top Enterprise Blockchain Platforms 2026 | Clickmasters",
+    "Best Enterprise Blockchain Platforms 2026 | Clickmasters",
   "/listicles/best-crypto-payment-gateways":
     "Best Crypto Payment Gateway for US Business | Clickmasters",
   "/listicles/best-defi-protocols-study":

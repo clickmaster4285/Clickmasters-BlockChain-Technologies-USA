@@ -531,6 +531,7 @@ function build(page) {
       ? { src: `/images/${page.imageDir}/${page.og}`, w: 1200, h: 630 }
       : undefined,
     ...(page.dates ? { dates: page.dates } : {}),
+    ...(page.schema ? { schema: page.schema } : {}),
     sections,
     faq: faq.map((f) => ({ q: f.q, a: f.a, text: textOf(f.a) })),
   };
