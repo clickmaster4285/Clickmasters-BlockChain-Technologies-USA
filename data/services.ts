@@ -1195,10 +1195,9 @@ const rawServices: RawService[] = [
   {
     id: 6,
     slug: "crypto-exchange-development",
-    title:
-      "Crypto Exchange Development — CEX and DEX Matching Engines and Infrastructure",
+    title: "Crypto Exchange Development Company",
     excerpt:
-      "We build centralized and decentralized exchanges: matching engines, order books, wallet infrastructure, and KYC/AML integration designed to support FinCEN requirements.",
+      "We design and build CEX, DEX, hybrid and P2P exchanges: matching engines, ledgers, wallet and custody infrastructure, trading APIs and web or mobile apps.",
     category: "Services",
     author: "ClickMasters Team",
     date: "2025-06-23",

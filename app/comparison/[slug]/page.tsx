@@ -22,6 +22,8 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { faqPageSchema } from "@/lib/structured-data";
 import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
 import { withSupplementFaqs } from "@/lib/keyword-supplement";
+import ContentPage from "@/components/content-page/ContentPage";
+import { getContentPage } from "@/data/content-pages";
 
 // Every slug comes from the data file and is pre-rendered at build time;
 // unknown slugs 404 without rendering. Pages refresh in the background every
@@ -45,6 +47,19 @@ export async function generateMetadata({
 
   if (!article) return {};
 
+  // Comparisons rebuilt as content pages (from /content) use the content-page
+  // metadata (same pattern as /tools, /howto, /listicles and /resources).
+  const contentPage = getContentPage(`/comparison/${slug}`);
+  if (contentPage) {
+    return createPageMetadata({
+      title: contentPage.meta.title,
+      description: contentPage.meta.description,
+      path: contentPage.path,
+      image: contentPage.ogImage?.src ?? contentPage.hero.image.src,
+      type: "article",
+    });
+  }
+
   return createPageMetadata({
     title: article.title,
     description:
@@ -66,6 +81,19 @@ export default async function SingleComparisonPage({
   const article = getComparisonArticleBySlug(slug);
 
   if (!article) return notFound();
+
+  // A content page registered at this path takes precedence over the legacy
+  // comparison template.
+  const contentPage = getContentPage(`/comparison/${slug}`);
+  if (contentPage) {
+    return (
+      <ContentPage
+        page={contentPage}
+        relatedType="comparison"
+        relatedSlug={slug}
+      />
+    );
+  }
 
   const readTime = estimateReadTime(article.content);
   const related = getRelatedComparisons(slug, 4);

@@ -61,7 +61,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Alchemy vs Infura vs QuickNode RPC Guide | Clickmasters",
   "/comparison/hyperledger-fabric-vs-ethereum":
     "Hyperledger Fabric vs Ethereum Architecture | Clickmasters",
-  "/comparison": "Blockchain Platform Comparison Guides | Clickmasters",
+  "/comparison": "Blockchain Comparisons: Platforms and Tools | Clickmasters",
   "/comparison/custodial-vs-non-custodial-wallet":
     "Custodial vs Non-Custodial Wallet Guide | Clickmasters",
   "/case-studies/case-study-token-launch-dao-governance":
@@ -158,7 +158,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/comparison/gamefi-vs-traditional-gaming":
     "GameFi vs Traditional Gaming Economics | Clickmasters",
   "/comparison/hardhat-vs-foundry":
-    "Hardhat vs Foundry: Which Solidity Tool? | Clickmasters",
+    "Hardhat vs Foundry: 2026 Solidity Comparison | Clickmasters",
   "/comparison/hire-tokenomics-designer":
     "Hire a Tokenomics Designer | Clickmasters",
   "/comparison/how-to-launch-a-token":
@@ -305,7 +305,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/listicles/best-blockchain-developer-resources":
     "Best Blockchain Resources & Solidity Courses | Clickmasters",
   "/listicles/best-blockchain-platforms-enterprise":
-    "Top Enterprise Blockchain Platforms 2026 | Clickmasters",
+    "Best Enterprise Blockchain Platforms 2026 | Clickmasters",
   "/listicles/best-crypto-payment-gateways":
     "Best Crypto Payment Gateway for US Business | Clickmasters",
   "/listicles/best-defi-protocols-study":
@@ -377,7 +377,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/resources/smart-contract-audit-preparation":
     "Smart Contract Audit Preparation Guide | Clickmasters",
   "/resources/top-blockchain-conferences":
-    "Blockchain Conferences 2026 and 2027 | Clickmasters",
+    "Top Blockchain Conferences in 2027 | Clickmasters",
   "/service/asset-tokenization-multi-tranche-architecture":
     "Multi-Tranche Tokenization and Waterfalls | Clickmasters",
   "/service/blockchain-development-sports":

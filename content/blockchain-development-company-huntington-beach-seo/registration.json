@@ -1,0 +1,45 @@
+{
+  "key": "blockchain-development-company-huntington-beach",
+  "source": "blockchain-development-company-huntington-beach-seo/11-page-content.md",
+  "h1": "Blockchain Development Company for Huntington Beach: Old Oil Well Records, From Plugging to Building Over the Site",
+  "path": "/service/blockchain-development-company-huntington-beach",
+  "navLabel": "Blockchain Development in Huntington Beach",
+  "kicker": "Huntington Beach, California",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Services",
+      "path": "/service"
+    }
+  ],
+  "meta": {
+    "title": "Blockchain Development in Huntington Beach",
+    "description": "Remote blockchain development for Huntington Beach: one shared record per old oil well, from plugging to leak tests and construction. No local office."
+  },
+  "imageDir": "blockchain-development-company-huntington-beach",
+  "og": "og-blockchain-development-company-huntington-beach.webp",
+  "hero": {
+    "file": "blockchain-development-huntington-beach-overview.webp",
+    "alt": "Blockchain development for the well operators, plugging contractors, environmental consultants, methane testing firms, developers and property owners who deal with Huntington Beach's old oil wells, delivered remotely by a US engineering firm with no local office that is not a well operator, plugging contractor, petroleum engineer, environmental consultant, testing firm, title company or law firm and does no aerospace or defense work: one shared, tamper-evident record per well linking its abandonment history, any site review and re-abandonment, each leak test, the construction that followed and each change of owner; owner details, prices and reports stay in your systems"
+  },
+  "images": [
+    {
+      "heading": "Where Blockchain Fits in the Huntington Beach Economy",
+      "file": "huntington-beach-economy-blockchain-fit.webp",
+      "alt": "Huntington Beach economy and where a shared well site record fits, from public data checked 11 December 2026: BLS counts 1,708.7 thousand nonfarm jobs in the Anaheim-Santa Ana-Irvine metropolitan division, which is Orange County, in October 2026 (preliminary); in 2025 the county's private mining sector had a location quotient of 0.05, while environmental consulting services had a location quotient of 2.32 and remediation services 1.64; fits are well operators, plugging contractors, environmental consultants and testing firms, and developers and owners; aerospace, medical device and health care records stay off this design; a well file is better when one company holds everything"
+    },
+    {
+      "heading": "One Well, One Record From Plugging to Building Permit",
+      "file": "oil-well-plugging-to-building-record-huntington-beach.webp",
+      "alt": "How one shared record follows an old oil well in six steps: the well's identifier, location, operator of record and abandonment date are recorded with fingerprints of the state's file copies; any request for the state's opinion before construction and the opinion received are recorded with dates; a re-abandonment is recorded with the contractor's work report and the operator's filing reference; each leak test or methane survey is recorded with its date and the testing firm's signature; permit references, the site plan and as-built drawings are recorded by the developer; and each sale is recorded as a handover so the buyer receives the whole record; owner details and prices stay off the ledger, and the ledger does not decide who is responsible"
+    },
+    {
+      "heading": "California and City Rules That Shape the Design",
+      "file": "huntington-beach-oil-well-blockchain-rules-2026.webp",
+      "alt": "California and City rules that shape a blockchain design for old oil well records, checked 11 December 2026: Public Resources Code section 3208 sets when a well is properly abandoned; section 3208.1 lets the state order re-abandonment and shifts responsibility from the plugging operator to owners or developers in three cases, including construction from 1 January 1988 without the state's opinion; section 3215 requires well records filed within 60 days of abandonment; 14 CCR 1723 sets general plugging requirements; CalGEM's construction site well review and the City's oil code tie building permits to well review; privacy and digital asset licensing rows sit last because the record holds no personal data and moves no money; not legal advice"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "key": "resource-top-blockchain-conferences",
+  "path": "/resources/top-blockchain-conferences",
+  "source": "top-blockchain-conferences-seo/11-page-content.md",
+  "route": "app/resources/[slug]/page.tsx (content page takes precedence over data/resources.js)",
+  "schema": "article",
+  "dates": {
+    "published": "2025-06-23",
+    "modified": "2026-12-11"
+  },
+  "meta": {
+    "title": "Top Blockchain Conferences in 2027",
+    "titleOverride": "Top Blockchain Conferences in 2027 | Clickmasters",
+    "description": "Top blockchain conferences in 2027 with dates and cities checked on organizer sites: Consensus, ETHDenver, EthCC, TOKEN2049, Devcon, DAS and more."
+  },
+  "imageDir": "resources/top-blockchain-conferences",
+  "imageScript": "scripts/content-images/pages/resource-top-blockchain-conferences.mjs",
+  "og": "og-top-blockchain-conferences.webp",
+  "faqCount": 10,
+  "redirectIn": "/resources/top-blockchain-conferences-2025"
+}

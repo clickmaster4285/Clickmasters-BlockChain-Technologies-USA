@@ -2,7 +2,7 @@
 
 **Objective:** Research and write a completely new, technically accurate, conversion-focused service page that presents ClickMasters as a credible crypto exchange development company.
 **Target URL:** https://clickmastersblockchaintechnologies.com/service/crypto-exchange-development. The URL stays the same.
-**Prepared:** 30 Nov 2026
+**Prepared:** 30 Nov 2026. **Updated 11 Dec 2026:** audit and fixes in `12-audit-and-update-2026-12-11.md` (score 83 → 91). Its metadata and FAQ count supersede files 08 and 10.
 **Status:** Ready for editorial, company and legal review. Nothing has been published, and the live site hasn't been changed.
 
 ## Folder structure

@@ -733,7 +733,7 @@ export const PAGES = [
     key: "crypto-exchange-development",
     source:
       "crypto-exchange-development-seo/07-new-crypto-exchange-development-content.md",
-    h1: "Crypto Exchange Development Company for Real-Money Platforms",
+    h1: "Crypto Exchange Development Company for Secure Trading Platforms",
     path: "/service/crypto-exchange-development",
     navLabel: "Crypto Exchange Development",
     kicker: "Crypto Exchange Development",
@@ -750,7 +750,7 @@ export const PAGES = [
     meta: {
       title: "Crypto Exchange Development Company | CEX, DEX & Hybrid",
       description:
-        "Crypto exchange development for CEX, DEX and hybrid platforms: matching engines, ledgers, wallet custody, trading APIs and apps. Book an architecture call.",
+        "Build a custom crypto exchange with matching engines, secure wallet infrastructure, trading APIs and web or mobile apps, for CEX, DEX and hybrid models.",
     },
     imageDir: "crypto-exchange-development",
     og: "crypto-exchange-development-og.webp",
@@ -6553,5 +6553,213 @@ export const PAGES = [
         alt: "Federal, international and Texas rules that shape a blockchain design for ship recycling records, checked 10 December 2026: OSHA's shipyard standards in 29 CFR part 1915 cover shipbreaking and require Safe for Hot Work certificates kept at least three months, and asbestos exposure records with employee names kept at least 30 years; EPA's PCB rules bar export of PCBs for disposal without an exemption and require manifests with removal dates and weights; the Hong Kong Convention has been in force since 26 June 2025 but the United States is not listed as a Party, and EU-flagged ships use the European List, which has one US facility; Texas metal recycling, privacy and money transmission rows sit last because the record holds no personal data and moves no money; not legal advice"
       }
     ]
+  },
+  {
+    key: "blockchain-development-company-huntington-beach",
+    source: "blockchain-development-company-huntington-beach-seo/11-page-content.md",
+    "h1": "Blockchain Development Company for Huntington Beach: Old Oil Well Records, From Plugging to Building Over the Site",
+    path: "/service/blockchain-development-company-huntington-beach",
+    navLabel: "Blockchain Development in Huntington Beach",
+    kicker: "Huntington Beach, California",
+    breadcrumb: [
+      {
+        name: "Home",
+        path: "/"
+      },
+      {
+        name: "Services",
+        path: "/service"
+      }
+    ],
+    meta: {
+      title: "Blockchain Development in Huntington Beach",
+      description: "Remote blockchain development for Huntington Beach: one shared record per old oil well, from plugging to leak tests and construction. No local office."
+    },
+    imageDir: "blockchain-development-company-huntington-beach",
+    og: "og-blockchain-development-company-huntington-beach.webp",
+    hero: {
+      file: "blockchain-development-huntington-beach-overview.webp",
+      alt: "Blockchain development for the well operators, plugging contractors, environmental consultants, methane testing firms, developers and property owners who deal with Huntington Beach's old oil wells, delivered remotely by a US engineering firm with no local office that is not a well operator, plugging contractor, petroleum engineer, environmental consultant, testing firm, title company or law firm and does no aerospace or defense work: one shared, tamper-evident record per well linking its abandonment history, any site review and re-abandonment, each leak test, the construction that followed and each change of owner; owner details, prices and reports stay in your systems"
+    },
+    images: [
+      {
+        heading: "Where Blockchain Fits in the Huntington Beach Economy",
+        file: "huntington-beach-economy-blockchain-fit.webp",
+        alt: "Huntington Beach economy and where a shared well site record fits, from public data checked 11 December 2026: BLS counts 1,708.7 thousand nonfarm jobs in the Anaheim-Santa Ana-Irvine metropolitan division, which is Orange County, in October 2026 (preliminary); in 2025 the county's private mining sector had a location quotient of 0.05, while environmental consulting services had a location quotient of 2.32 and remediation services 1.64; fits are well operators, plugging contractors, environmental consultants and testing firms, and developers and owners; aerospace, medical device and health care records stay off this design; a well file is better when one company holds everything"
+      },
+      {
+        heading: "One Well, One Record From Plugging to Building Permit",
+        file: "oil-well-plugging-to-building-record-huntington-beach.webp",
+        alt: "How one shared record follows an old oil well in six steps: the well's identifier, location, operator of record and abandonment date are recorded with fingerprints of the state's file copies; any request for the state's opinion before construction and the opinion received are recorded with dates; a re-abandonment is recorded with the contractor's work report and the operator's filing reference; each leak test or methane survey is recorded with its date and the testing firm's signature; permit references, the site plan and as-built drawings are recorded by the developer; and each sale is recorded as a handover so the buyer receives the whole record; owner details and prices stay off the ledger, and the ledger does not decide who is responsible"
+      },
+      {
+        heading: "California and City Rules That Shape the Design",
+        file: "huntington-beach-oil-well-blockchain-rules-2026.webp",
+        alt: "California and City rules that shape a blockchain design for old oil well records, checked 11 December 2026: Public Resources Code section 3208 sets when a well is properly abandoned; section 3208.1 lets the state order re-abandonment and shifts responsibility from the plugging operator to owners or developers in three cases, including construction from 1 January 1988 without the state's opinion; section 3215 requires well records filed within 60 days of abandonment; 14 CCR 1723 sets general plugging requirements; CalGEM's construction site well review and the City's oil code tie building permits to well review; privacy and digital asset licensing rows sit last because the record holds no personal data and moves no money; not legal advice"
+      }
+    ]
+  },
+  {
+    key: "listicle-best-blockchain-platforms-enterprise",
+    source: "best-blockchain-platforms-enterprise-seo/11-page-content.md",
+    h1: "Best Enterprise Blockchain Platforms in 2026, Compared",
+    path: "/listicles/best-blockchain-platforms-enterprise",
+    navLabel: "Best Enterprise Blockchain Platforms",
+    kicker: "Listicle",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Listicles", path: "/listicles" },
+    ],
+    meta: {
+      title: "Best Enterprise Blockchain Platforms 2026",
+      description:
+        "Fabric, Besu, Corda, Canton and Ethereum L2s compared on privacy, consensus, languages, governance and operations, with sources and a fit guide.",
+    },
+    dates: { published: "2026-11-28", modified: "2026-12-11" },
+    schema: "article",
+    imageDir: "listicles/best-blockchain-platforms-enterprise",
+    og: "og-best-blockchain-platforms-enterprise.webp",
+    hero: {
+      file: "best-enterprise-blockchain-platforms-hero.webp",
+      alt: "Best enterprise blockchain platforms in 2026, compared: Hyperledger Fabric, a permissioned framework; Besu, an Ethereum client for private networks; R3 Corda, a permissioned platform; the Canton Network, a privacy-focused network; and Ethereum layer 2s, public networks; compared on privacy, consensus, languages, governance and operations, checked 11 December 2026",
+    },
+    images: [
+      {
+        heading: "The Shortlist at a Glance",
+        file: "enterprise-blockchain-platforms-shortlist-2026.webp",
+        alt: "Enterprise blockchain platform shortlist for 2026: Hyperledger Fabric is best for consortiums that partition data by channel; Besu for private networks that want Ethereum tooling; R3 Corda for bilateral financial agreements; the Canton Network for institutional tokenization with sub-transaction privacy; Ethereum layer 2s for assets that must reach public wallets and liquidity; with when to look elsewhere for each",
+      },
+      {
+        heading: "Enterprise Blockchain Platforms Comparison Matrix",
+        file: "enterprise-blockchain-privacy-models-compared.webp",
+        alt: "How enterprise blockchain platforms keep data private, checked 11 December 2026: Hyperledger Fabric uses channels and private data collections; Besu uses network-level permissioning and every member sees the network's transactions since Tessera was removed; R3 Corda sends each transaction only to its parties; Canton gives sub-transaction privacy so each party sees only its part; Ethereum layer 2s are public by default with access rules in contracts such as ERC-3643",
+      },
+      {
+        heading: "Which Platform for Which Industry",
+        file: "enterprise-blockchain-platform-by-industry.webp",
+        alt: "Which enterprise blockchain platform for which industry: banking and financial services start with Canton or Corda; supply chain and logistics with Hyperledger Fabric; healthcare with Fabric and no patient data on-chain; insurance with Corda; digital asset tokenization with Canton, Besu or an Ethereum layer 2 depending on custody; identity and document verification with Fabric or Besu, storing only hashes and revocation status",
+      },
+    ],
+  },
+  {
+    key: "listicle-best-crypto-payment-gateways",
+    source: "best-crypto-payment-gateways-seo/11-page-content.md",
+    h1: "Best Crypto Payment Gateways for US Businesses",
+    path: "/listicles/best-crypto-payment-gateways",
+    navLabel: "Best Crypto Payment Gateways",
+    kicker: "Listicle",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Listicles", path: "/listicles" },
+    ],
+    meta: {
+      title: "Best Crypto Payment Gateway for US Business",
+      description:
+        "Compare crypto payment gateways for US businesses, including fees, supported cryptocurrencies, fiat settlement, custody, integrations and custom options.",
+    },
+    dates: { published: "2025-06-23", modified: "2026-12-11" },
+    schema: "article",
+    imageDir: "listicles/best-crypto-payment-gateways",
+    og: "og-best-crypto-payment-gateways.webp",
+    hero: {
+      file: "best-crypto-payment-gateways-hero.webp",
+      alt: "Best crypto payment gateways for US businesses, checked 11 December 2026: hosted processors that settle in dollars (BitPay, Coinbase Business, Stripe stablecoin payments), a bitcoin and Lightning processor (OpenNode), self-hosted software that keeps bitcoin (BTCPay Server), and a custom gateway for high volume or B2B stablecoin flows",
+    },
+    images: [
+      {
+        heading: "Five Kinds of Crypto Payment Setup",
+        file: "crypto-payment-setup-models.webp",
+        alt: "Five kinds of crypto payment setup: a hosted custodial processor holds funds until it pays you; a non-custodial hosted processor forwards payments to your wallet; a stablecoin payment method inside a card processor settles you in fiat; self-hosted software sends funds to your own wallet and leaves the server and keys to you; a custom gateway is built to your design and you carry its security and operations",
+      },
+    ],
+  },
+  {
+    key: "resource-top-blockchain-conferences",
+    source: "top-blockchain-conferences-seo/11-page-content.md",
+    h1: "Top Blockchain Conferences to Attend in 2027",
+    path: "/resources/top-blockchain-conferences",
+    navLabel: "Top Blockchain Conferences 2027",
+    kicker: "Resource",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Resources", path: "/resources" },
+    ],
+    meta: {
+      title: "Top Blockchain Conferences in 2027",
+      description:
+        "Top blockchain conferences in 2027 with dates and cities checked on organizer sites: Consensus, ETHDenver, EthCC, TOKEN2049, Devcon, DAS and more.",
+    },
+    dates: { published: "2025-06-23", modified: "2026-12-11" },
+    schema: "article",
+    imageDir: "resources/top-blockchain-conferences",
+    og: "og-top-blockchain-conferences.webp",
+    hero: {
+      file: "top-blockchain-conferences-2027-hero.webp",
+      alt: "Top blockchain conferences to attend in 2027: Consensus Hong Kong and Miami, ETHDenver, Digital Asset Summit New York, EthCC Cannes, TOKEN2049 Dubai and Singapore, Signal Week Paris, Solana Breakpoint San Francisco and Devcon Lisbon, with dates checked on organizer sites on 11 December 2026",
+    },
+    images: [
+      {
+        heading: "Blockchain Conferences 2027 Calendar",
+        file: "blockchain-conferences-2027-timeline.webp",
+        alt: "Blockchain conferences 2027 timeline by month, dates as published by organizers and checked 11 December 2026: January CfC St. Moritz; February Consensus Hong Kong and Digital Assets Week Dubai; March Digital Assets Week Asia, ETHDenver and Digital Asset Summit New York; April EthCC Cannes and TOKEN2049 Dubai; May Consensus Miami; June Point Zero Forum Zurich; July Signal Week Paris and Bitcoin 2027 Nashville; September Solana Breakpoint San Francisco, Sibos Singapore and European Blockchain Convention Barcelona; October TOKEN2049 Singapore and Devcon Lisbon",
+      },
+      {
+        heading: "How to Choose the Right Blockchain Conference in 2027",
+        file: "choose-blockchain-conference-by-goal-2027.webp",
+        alt: "How to choose a blockchain conference in 2027 by goal: hiring or evaluating developers, ETHDenver, EthCC, Devcon and Breakpoint; finding enterprise partners, Signal Week, European Blockchain Convention and Consensus; meeting banks and asset managers, Digital Asset Summit, Digital Assets Week, Sibos and Point Zero Forum; raising capital, TOKEN2049, Consensus and Breakpoint; regulation, Point Zero Forum, Consensus and Signal Week; regional markets, TOKEN2049 Dubai, Korea Blockchain Week, EBC and Money20/20",
+      },
+      {
+        heading: "Blockchain Conferences by Region",
+        file: "blockchain-conferences-2027-by-region.webp",
+        alt: "Blockchain conferences in 2027 by region: North America with ETHDenver, Digital Asset Summit New York, Consensus Miami, Bitcoin 2027 Nashville, Breakpoint San Francisco and Money20/20 USA; Europe with CfC St. Moritz, EthCC Cannes, Money20/20 Europe, Point Zero Forum Zurich, Signal Week Paris, European Blockchain Convention Barcelona and Devcon Lisbon; Asia-Pacific with Consensus Hong Kong, Digital Assets Week Asia, Money20/20 Asia, Sibos and TOKEN2049 Singapore; Middle East with Digital Assets Week Dubai, TOKEN2049 Dubai and Money20/20 Middle East",
+      },
+    ],
+  },
+  {
+    key: "comparison-hardhat-vs-foundry",
+    source: "hardhat-vs-foundry-seo/11-page-content.md",
+    h1: "Hardhat vs Foundry: Which Solidity Development Framework Should You Choose?",
+    path: "/comparison/hardhat-vs-foundry",
+    navLabel: "Hardhat vs Foundry",
+    kicker: "Comparison",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Comparisons", path: "/comparison" },
+    ],
+    meta: {
+      title: "Hardhat vs Foundry: 2026 Solidity Comparison",
+      description:
+        "Compare Hardhat 3 and Foundry for Solidity testing, fuzzing, deployment, debugging and team workflows, and find the right framework for your project.",
+    },
+    dates: { published: "2025-06-23", modified: "2026-12-11" },
+    schema: "article",
+    imageDir: "comparison/hardhat-vs-foundry",
+    og: "og-hardhat-vs-foundry.webp",
+    hero: {
+      file: "hardhat-vs-foundry-hero.webp",
+      alt: "Hardhat vs Foundry for Solidity development in 2026: Hardhat 3 runs Solidity and TypeScript tests with plugins and Hardhat Ignition deployments; Foundry runs Solidity tests and scripts with forge, cast, anvil and chisel; both include fuzzing, invariant testing, coverage, gas reports and forking; checked 11 December 2026 against Hardhat 3.25.0 and Foundry 1.10.1",
+    },
+    images: [
+      {
+        heading: "Hardhat vs Foundry Comparison Table",
+        file: "hardhat-vs-foundry-feature-map.webp",
+        alt: "Hardhat 3 and Foundry feature map: both have built-in Solidity tests, fuzz testing, invariant testing, mainnet forking, execution traces, gas reports, code coverage and contract verification; only Hardhat 3 has TypeScript tests, a plugin system and Hardhat Ignition declarative deployments; only Foundry has Solidity deployment scripts, the cast command-line tool, the anvil local node and the chisel Solidity REPL",
+      },
+      {
+        heading: "Fuzz Testing and Invariant Testing",
+        file: "solidity-fuzz-vs-invariant-testing.webp",
+        alt: "Fuzz testing compared with invariant testing for Solidity: a fuzz test calls one function many times with generated inputs and checks the result; an invariant test calls contracts in random sequences through a handler and checks rules such as vault solvency, token supply consistency and access control after every call; both shrink failures to a smaller counterexample and neither proves a contract is secure",
+      },
+      {
+        heading: "Deployment and Scripting",
+        file: "foundry-script-vs-hardhat-ignition.webp",
+        alt: "Foundry deployment scripts compared with Hardhat Ignition: a forge script is imperative Solidity between vm.startBroadcast and vm.stopBroadcast, simulated then broadcast, saved in the broadcast folder and resumable with --resume; an Ignition module is declarative TypeScript where Ignition plans the order from contract dependencies, journals each step in ignition/deployments and resumes after failures",
+      },
+      {
+        heading: "Hardhat vs Foundry: Which Should You Choose?",
+        file: "hardhat-vs-foundry-decision-guide.webp",
+        alt: "Hardhat vs Foundry decision guide: choose Foundry for Solidity-first teams, security-focused protocols and DAO contracts; choose Hardhat 3 for TypeScript-heavy teams, NFT marketplaces, enterprise integrations and products with heavy front-end and backend integration; either works for standard tokens; use both when the project needs Foundry's Solidity testing and Hardhat's TypeScript tests and Ignition deployments",
+      },
+    ],
   },
 ];

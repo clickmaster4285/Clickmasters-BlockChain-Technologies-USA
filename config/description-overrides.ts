@@ -16,7 +16,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/service/defi-liquidation-bot-architecture":
     "The best infrastructure for DeFi liquidation bots: dedicated nodes vs RPC, private bundles, flash loans, simulation, latency, monitoring and keys.",
   "/resources/top-blockchain-conferences":
-    "Blockchain conferences 2026 recap and 2027 dates: Consensus, ETHDenver, TOKEN2049, Digital Asset Summit and Signal Week, and which event suits your team.",
+    "Top blockchain conferences in 2027 with dates and cities checked on organizer sites: Consensus, ETHDenver, EthCC, TOKEN2049, Devcon, DAS and more.",
   "/resources/blockchain-guides":
     "Blockchain guides grouped by task: choosing a vendor, planning a launch, preparing for an audit, hiring engineers and building your first application.",
   "/resources/blockchain-research-reports":
@@ -34,9 +34,9 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/listicles/blockchain-infrastructure-cost-calculator":
     "Blockchain infrastructure costs by component and stage: RPC vs self-hosted nodes, indexing, storage, monitoring, key management, audits and L2 gas.",
   "/listicles/best-crypto-payment-gateways":
-    "How to choose the best crypto payment gateway in 2026: USDC and bitcoin processors compared, custody and settlement, fees, and when to build your own.",
+    "Compare crypto payment gateways for US businesses, including fees, supported cryptocurrencies, fiat settlement, custody, integrations and custom options.",
   "/listicles/best-blockchain-platforms-enterprise":
-    "Top enterprise blockchain platforms for 2026: Fabric, Besu, Corda, Canton and Ethereum L2s compared, plus software stack, vendor types and how to choose.",
+    "Fabric, Besu, Corda, Canton and Ethereum L2s compared on privacy, consensus, languages, governance and operations, with sources and a fit guide.",
   "/locations/blockchain-development-new-york":
     "Looking for a blockchain development company in New York? Enterprise, DeFi and tokenization builds that account for NYDFS BitLicense and SEC rules.",
   "/howto":
@@ -64,7 +64,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/comparison/hyperledger-vs-corda":
     "Corda vs Hyperledger Fabric compared on data model, privacy, notaries vs ordering, licensing, Corda 5 status and which suits finance or supply chain.",
   "/comparison":
-    "Blockchain platform comparison: Ethereum, Solana, Polygon, Arbitrum, Base, Avalanche, Fabric, Corda and Besu side by side, plus enterprise guides.",
+    "Compare blockchain platforms, Layer 1 and Layer 2 networks, smart contract tools, wallets and enterprise ledgers, with guides to choose the right one.",
   "/comparison/ethereum-vs-solana":
     "A Solana vs. Ethereum blockchain comparison for 2026: architecture, scaling roadmap, token standards, wallets, MEV, development cost and how to choose.",
   "/comparison/ethereum-vs-hyperledger-fabric-enterprise":
@@ -74,7 +74,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/comparison/chainlink-vs-band-vs-pyth":
     "Chainlink vs Band Protocol vs Pyth: how each oracle delivers data, push vs pull updates, chain coverage, integration code and which fits your protocol.",
   "/comparison/hardhat-vs-foundry":
-    "Hardhat vs Foundry compared on test speed, fuzzing, deployment scripts and team fit. When to pick Foundry vs Hardhat, and how to run both in one repo.",
+    "Compare Hardhat 3 and Foundry for Solidity testing, fuzzing, deployment, debugging and team workflows, and find the right framework for your project.",
   "/case-studies/case-study-gamefi-tokenomics-bear-market":
     "Illustrative scenario: a dual-token model with compulsory sinks and activity-gated emission for a mobile RPG, and how token stability is modeled.",
   "/case-studies/case-study-token-launch-dao-governance":
@@ -399,6 +399,8 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
     "Remote blockchain development for Savannah importers and port users: one shared record per container, free time to demurrage invoice. No local office.",
   "/service/blockchain-development-company-brownsville":
     "Remote blockchain development for Brownsville ship recyclers: one shared record per vessel, hazardous materials to scrap steel sale. No local office.",
+  "/service/blockchain-development-company-huntington-beach":
+    "Remote blockchain development for Huntington Beach: one shared record per old oil well, from plugging to leak tests and construction. No local office.",
   "/service/blockchain-development-company-west-palm-beach":
     "Remote blockchain development for West Palm Beach family offices, trustees and fund managers: one shared record per fund commitment, no local office.",
   "/service/blockchain-development-company-fort-lauderdale":

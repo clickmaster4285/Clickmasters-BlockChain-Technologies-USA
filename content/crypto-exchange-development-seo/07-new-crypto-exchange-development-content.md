@@ -14,21 +14,21 @@
 
 <!-- HERO -->
 
-# Crypto Exchange Development Company for Real-Money Platforms
+# Crypto Exchange Development Company for Secure Trading Platforms
 
-**We engineer centralized, decentralized and hybrid crypto exchanges. That covers the matching engine, the ledger, wallet and withdrawal infrastructure, trading APIs, and the web, mobile and admin applications built on top of them.**
+**We design and build centralized (CEX), decentralized (DEX), hybrid and P2P crypto exchanges, plus OTC and institutional trading tools. That covers the matching engine, the ledger, wallet and withdrawal infrastructure, trading APIs, and the web, mobile and admin applications built on top of them.**
 
-An exchange is a financial system before it's a website. Every order changes balances, every withdrawal moves real assets, and one accounting error can cost more than the entire build. ClickMasters provides cryptocurrency exchange development for founders, fintech companies and trading businesses who need a cryptocurrency trading platform designed around those facts. We build and integrate the software. You keep control of the business: licences, banking, liquidity partners and operations. We'll be clear about where that line sits.
+An exchange is a financial system before it's a website. Every order changes balances, every withdrawal moves real assets, and one accounting error can cost more than the entire build. ClickMasters provides cryptocurrency exchange development for founders, fintech companies and trading businesses who need a cryptocurrency trading platform designed around those facts. We build and integrate the software. You run the business: licences, banking, liquidity partners and operations stay with you. We're clear about where that line sits.
 
-**[Book an Exchange Architecture Call](/contact)** · [See what drives exchange development cost](/cost/crypto-exchange-development-cost)
+**[Discuss Your Exchange Architecture](/contact)** · [See what drives exchange development cost](/cost/crypto-exchange-development-cost)
 
-<small>Free 30-minute call. [CONFIRM: the free call offer is still current.]</small>
+**What the first conversation covers.** Your exchange model, the trading products and assets you plan to offer, your custody approach, the integrations you need (identity, analytics, custody, liquidity, payments), your target markets and the scope of the build. You leave with a clearer view of what has to be built, what can be integrated or licensed, and which decisions belong to your legal and compliance advisers.
 
 [IMAGE: Hero. A clean architecture illustration with a trader's screen on one side and a layered stack beneath it: API gateway → risk → matching engine → ledger → wallets/blockchains.]
 
-> - **What we build:** centralized, decentralized and hybrid exchanges: the matching engine, the ledger, wallet and withdrawal infrastructure, trading APIs, and web, mobile and admin applications.
+> - **What we build:** centralized, decentralized, hybrid and P2P exchanges and OTC tools: the matching engine, the ledger, wallet and withdrawal infrastructure, trading APIs, and web, mobile and admin applications.
 > - **Who it is for:** founders, fintech companies and trading businesses building a trading platform that handles real money.
-> - **Key trade-off:** we build and integrate the software; licences, banking, liquidity partners and operations stay with you as the operator.
+> - **What we don't provide:** exchange licences, regulatory approval, banking relationships, liquidity or trading volume. No system can be guaranteed breach-proof, and we don't claim one can.
 
 ---
 
@@ -161,8 +161,7 @@ You'll see exchange vendors quote "transactions per second" or "microsecond late
 - whether persistence, risk checks and market-data fan-out were switched on
 - **latency percentiles** (median, 99th and 99.9th), not averages
 
-We don't quote a headline figure. We agree target throughput and latency with you during architecture, based on your expected trading activity, and benchmark the engine against that workload before launch. You get the results.
-[CONFIRM: that benchmark reports are a standard deliverable.]
+We don't quote a headline figure. We agree target throughput and latency with you during architecture, based on your expected trading activity, and load-test the engine against that workload before launch when performance testing is in scope.
 
 ---
 
@@ -205,8 +204,7 @@ We design how funds move between tiers, how much each tier holds, and what trigg
 
 These options are often combined. None of them makes an exchange secure on its own. Some of the largest exchange losses of recent years came from attackers manipulating *what signers saw*, not from breaking any cryptography. That's why we add **independent transaction verification**: high-value and cold-wallet transactions are decoded and simulated outside the signing interface before anyone approves them.
 
-We can build in-house signing infrastructure or integrate institutional custody and wallet providers such as Fireblocks or BitGo. These are named as examples, not partners.
-[CONFIRM: custody providers integrated to date.] For a deeper comparison, see [multisig vs MPC for exchange custody](/comparison/multisig-vs-hardware-vs-mpc-wallet).
+We can build in-house signing infrastructure or integrate institutional custody and wallet providers. [Fireblocks](/partners/blockchain-partner-fireblocks) is one of our technology partners. Other providers, such as BitGo, are integration options, not partners. For a deeper comparison, see [multisig vs MPC for exchange custody](/comparison/multisig-vs-hardware-vs-mpc-wallet).
 
 ### Deposits and Confirmations
 
@@ -290,50 +288,6 @@ What you arrange: market-maker agreements (often with retainers or performance t
 
 ---
 
-## KYC/AML and Compliance Integrations
-
-Your exchange will need tools that support customer due diligence and anti-money-laundering obligations. We integrate and configure them:
-
-- **Identity verification** (documents, selfie and liveness, business verification), with verification tiers that control what each user can do.
-- **Sanctions and PEP screening** at onboarding and on an ongoing basis.
-- **Blockchain analytics** to screen deposit and withdrawal addresses and monitor transactions.
-- **Travel Rule messaging** with other virtual asset service providers.
-- **Rules-based transaction monitoring** with configurable thresholds.
-- **Case management** for your compliance analysts, including evidence for suspicious-activity reviews.
-- **Geofencing, product restrictions and record retention** configured to your counsel's design.
-
-We can work with established providers. Examples include identity providers such as Jumio, Sumsub or Onfido, blockchain analytics such as Chainalysis, TRM Labs or Elliptic, and Travel Rule networks. These are integration options, not endorsements.
-[CONFIRM: which providers ClickMasters has integrated. The current page names Jumio and Chainalysis.]
-See [crypto exchange KYC/AML integration](/service/crypto-exchange-kyc-aml) and [AML compliance architecture](/service/crypto-exchange-aml-compliance).
-
-### Software Supports Compliance. It Doesn't Replace It.
-
-[LEGAL REVIEW]
-
-Integrating a KYC provider doesn't make an exchange compliant. Compliance is the responsibility of the business that operates the exchange.
-
-| Responsibility | ClickMasters (software developer) | You, the exchange operator (with qualified counsel) |
-|---|---|---|
-| Exchange software and infrastructure | ✔ We build it | You own and operate it |
-| KYC, analytics, Travel Rule and reporting integrations | ✔ We build and configure them to your specification | You choose providers and set rules and thresholds |
-| AML programme (policies, compliance officer, training, independent review) | We provide supporting tooling | ✔ |
-| Suspicious-activity decisions and regulatory filings | — | ✔ |
-| Registrations and licences | — | ✔ |
-| Custody authorisation and banking relationships | We integrate custody and payment providers | ✔ |
-| Liquidity agreements and capital | We build connectivity | ✔ |
-
-**What triggers licensing.** Obligations depend on your business model, the assets you list, whether you hold customer funds, the products you offer, and where your customers are. For example:
-
-- **United States.** Businesses that exchange or transmit virtual currency as a business are generally money transmitters under FinCEN rules. They must register with FinCEN as a money services business and run a Bank Secrecy Act AML programme.
-  - **FinCEN registration isn't a licence.** Most states license money transmission separately, and they treat virtual currency differently. New York requires a BitLicense or a trust charter. California's Digital Financial Assets Law licensing took effect in July 2026.
-  - Offering margin, futures or perpetual-style products to US customers generally involves CFTC registration. Listing assets that are securities can involve SEC requirements.
-- **European Union.** Crypto-asset service providers need MiCA authorisation. The transitional period ended on 1 July 2026.
-- **Elsewhere.** The UK, Singapore, Dubai and Hong Kong each run their own licensing regimes.
-
-Regulation is changing quickly. US market-structure legislation, for example, hadn't been enacted as of November 2026. ClickMasters isn't a law firm, an exchange operator or a licensed financial institution, and nothing on this page is legal advice. Get qualified legal and compliance advice for your jurisdictions before you launch. See our [crypto exchange regulatory strategy](/service/crypto-exchange-regulatory-strategy) page for planning considerations.
-
----
-
 ## Trading APIs and Third-Party Integrations
 
 Algorithmic traders, market makers and institutional clients judge an exchange by its API. We design APIs that are predictable under load:
@@ -400,38 +354,52 @@ Each of these reduces risk. None of them, separately or together, guarantees tha
 
 ---
 
-## Infrastructure, Reliability and Operations
+## KYC/AML and Compliance Integrations
 
-There's no single correct stack. The architecture depends on your expected volume, the markets you'll list, your custody model and who will operate the platform. Typical decisions include:
+Your exchange will need tools that support customer due diligence and anti-money-laundering obligations. We integrate and configure them:
 
-- **Service isolation:** the gateway, risk, matching, ledger, wallets, market data and compliance run as separate services, so a problem in one is contained.
-- **Event streaming** between services, with ordering guarantees where they matter and duplicate protection throughout.
-- **Storage:** a transactional database for the ledger, fast caches for display data and rate limits, and analytics storage for market history.
-- **Deployment:** containerised services orchestrated with Kubernetes where that suits the workload. Latency-sensitive components such as matching engines often run on dedicated nodes.
-- **High availability and disaster recovery:** replicas, automated failover where it's safe, and backups with *tested* restores against agreed recovery-point and recovery-time objectives.
-- **Infrastructure as code and CI/CD**, with staged rollouts and fast rollback.
-- **Monitoring and alerting** on what actually threatens an exchange: matching-engine lag, ledger imbalance, hot-wallet balance, blockchain node sync, withdrawal queue age and unusual login activity. See [blockchain monitoring](/howto/how-to-set-up-blockchain-monitoring).
-- **Runbooks** for chain halts and reorganisations, price anomalies, suspected wallet compromise, and provider outages.
+- **Identity verification** (documents, selfie and liveness, business verification), with verification tiers that control what each user can do.
+- **Sanctions and PEP screening** at onboarding and on an ongoing basis.
+- **Blockchain analytics** to screen deposit and withdrawal addresses and monitor transactions.
+- **Travel Rule messaging** with other virtual asset service providers.
+- **Rules-based transaction monitoring** with configurable thresholds.
+- **Case management** for your compliance analysts, including evidence for suspicious-activity reviews.
+- **Geofencing, product restrictions and record retention** configured to your counsel's design.
 
----
+We can work with established providers. Examples include identity providers such as Jumio, Sumsub or Onfido, blockchain analytics such as Chainalysis, TRM Labs or Elliptic, and Travel Rule networks. These are integration options, not endorsements.
+[CONFIRM: which providers ClickMasters has integrated. The current page names Jumio and Chainalysis.]
+See [crypto exchange KYC/AML integration](/service/crypto-exchange-kyc-aml) and [AML compliance architecture](/service/crypto-exchange-aml-compliance).
 
-## Technology Stack
+### Software Supports Compliance. It Doesn't Replace It.
 
-We choose technologies for each component's job:
+[LEGAL REVIEW]
 
-| Component | Typical technologies | Why |
+Integrating a KYC provider doesn't make an exchange compliant. Compliance is the responsibility of the business that operates the exchange.
+
+| Responsibility | ClickMasters (software developer) | You, the exchange operator (with qualified counsel) |
 |---|---|---|
-| Matching engine | Go, or another systems language suited to low-latency, deterministic processing | Predictable performance and safe concurrency. The current page cites Go engines. [CONFIRM: languages used in delivered engines] |
-| Backend services | Go, Node.js/TypeScript, or the client's preferred stack | Mature ecosystems for APIs and integrations |
-| Ledger storage | PostgreSQL (or a comparable transactional database) | Strong consistency for financial records |
-| Messaging | Kafka or a comparable event log | Durable, ordered event distribution |
-| Caching / rate limits | Redis | Speed for non-authoritative data |
-| Infrastructure | Kubernetes, Terraform, a cloud provider or dedicated hosting | Repeatable, auditable environments |
-| Web apps | React / Next.js, TypeScript | Fast, real-time trading interfaces |
-| Mobile apps | Native iOS/Android or React Native | The current page lists iOS and Android apps |
-| Smart contracts (DEX/hybrid) | Solidity, Foundry/Hardhat, OpenZeppelin Contracts | Audited building blocks and thorough testing ([Hardhat vs Foundry](/comparison/hardhat-vs-foundry)) |
-| Blockchain access | Self-hosted nodes and/or managed RPC providers, per chain | Reliable deposit detection and broadcasting |
-| Observability | Metrics, logs, tracing and alerting tools | Fast detection and diagnosis |
+| Exchange software and infrastructure | ✔ We build it | You own and operate it |
+| KYC, analytics, Travel Rule and reporting integrations | ✔ We build and configure them to your specification | You choose providers and set rules and thresholds |
+| AML programme (policies, compliance officer, training, independent review) | We provide supporting tooling | ✔ |
+| Suspicious-activity decisions and regulatory filings | — | ✔ |
+| Registrations and licences | — | ✔ |
+| Custody authorisation and banking relationships | We integrate custody and payment providers | ✔ |
+| Liquidity agreements and capital | We build connectivity | ✔ |
+
+**What triggers licensing.** Obligations depend on your business model, the assets you list, whether you hold customer funds, the products you offer, and where your customers are. For example:
+
+- **United States, federal.** FinCEN treats businesses that accept and transmit convertible virtual currency, including exchangers, as money transmitters. They must register with FinCEN as a money services business and run a Bank Secrecy Act AML programme, with recordkeeping and reporting duties ([FinCEN guidance FIN-2019-G001](https://www.fincen.gov/resources/statutes-regulations/guidance/application-fincens-regulations-certain-business-models)).
+  - **FinCEN registration isn't a licence.** States regulate money transmission separately, and they treat virtual currency differently.
+  - **New York:** virtual currency business activity involving New York or New Yorkers needs a BitLicense (23 NYCRR Part 200) or a limited purpose trust charter ([NYDFS](https://www.dfs.ny.gov/apps_and_licensing/virtual_currency_businesses)).
+  - **California:** since 1 July 2026, digital financial asset business activity with California residents needs a DFPI licence under the Digital Financial Assets Law. Firms that filed by that date may continue while their application is pending ([DFPI](https://dfpi.ca.gov/regulated-industries/digital-financial-assets/digital-financial-assets-law-frequently-asked-questions/)).
+  - **Derivatives and leverage:** futures, swaps and leveraged or margined retail crypto transactions generally fall under CFTC jurisdiction and are typically offered through CFTC-registered exchanges and intermediaries ([CFTC actual-delivery guidance](https://www.cftc.gov/PressRoom/PressReleases/8139-20)).
+  - **Securities:** listing or trading crypto assets that are securities can bring SEC requirements. Whether an asset is a security depends on the facts.
+- **European Union.** Crypto-asset service providers need authorisation under MiCA. The last national transitional periods ended on 1 July 2026, and some member states ended theirs earlier ([ESMA](https://www.esma.europa.eu/sites/default/files/2026-06/ESMA75-113276571-1710_Public_Statement_MiCA_transitional_period_ends.pdf)).
+- **Elsewhere.** The UK, Singapore, Dubai and Hong Kong each run their own licensing regimes.
+
+Regulation is changing quickly. US federal market-structure legislation (the CLARITY Act) passed the House in July 2025 but had not been enacted as of December 2026. ClickMasters isn't a law firm, an exchange operator or a licensed financial institution, and nothing on this page is legal advice. Get qualified legal and compliance advice for your jurisdictions before you launch. See our [crypto exchange regulatory strategy](/service/crypto-exchange-regulatory-strategy) page for planning considerations.
+
+**[Discuss Your Exchange Architecture](/contact)** · [Crypto exchange regulatory strategy](/service/crypto-exchange-regulatory-strategy)
 
 ---
 
@@ -474,7 +442,7 @@ A middle path is also common: use proven components or a licensed core where it 
 
 [CONFIRM: these stages match ClickMasters' delivery process. The About page describes discovery, architecture, build and review, and launch and operate.]
 
-**How long does it take?** That depends on scope. A spot exchange for a few markets with a single custody model is a very different project from a multi-product platform with derivatives, mobile apps and several jurisdictions. After discovery, you'll receive a phased plan built from your requirements.
+**How long does it take?** That depends on scope. A spot exchange for a few markets with a single custody model is a very different project from a multi-product platform with derivatives, mobile apps and several jurisdictions. We plan phases and timing with you once the scope is clear.
 
 ---
 
@@ -482,8 +450,8 @@ A middle path is also common: use proven components or a licensed core where it 
 
 Depending on scope, a crypto exchange development engagement can include:
 
-- **Source code** for all custom components, with repository history [CONFIRM: IP and source-code ownership terms]
-- Matching engine and order-book modules, with benchmark results against the agreed workload
+- **Source code** for the custom components, with repository history, under the IP terms in your contract [CONFIRM: IP and source-code ownership terms]
+- Matching engine and order-book modules, with load-test results against the agreed workload where performance testing is in scope
 - Ledger service, with reconciliation jobs and invariant checks
 - Wallet services, chain adapters and withdrawal policy configuration
 - REST and WebSocket APIs (and FIX, if in scope), with API documentation and a sandbox
@@ -516,6 +484,41 @@ Prefer to extend your own team instead? We also provide a [dedicated crypto exch
 
 ---
 
+## Infrastructure, Reliability and Operations
+
+There's no single correct stack, and no technology named here is required for every exchange. The architecture depends on your expected volume, the markets you'll list, your custody model and who will operate the platform. Typical decisions include:
+
+- **Service isolation:** the gateway, risk, matching, ledger, wallets, market data and compliance run as separate services, so a problem in one is contained.
+- **Event streaming** between services, with ordering guarantees where they matter and duplicate protection throughout.
+- **Storage:** a transactional database for the ledger, fast caches for display data and rate limits, and analytics storage for market history.
+- **Deployment:** containerised services orchestrated with Kubernetes where that suits the workload. Latency-sensitive components such as matching engines often run on dedicated nodes.
+- **High availability and disaster recovery:** replicas, automated failover where it's safe, and backups with *tested* restores against agreed recovery-point and recovery-time objectives.
+- **Infrastructure as code and CI/CD**, with staged rollouts and fast rollback.
+- **Monitoring and alerting** on what actually threatens an exchange: matching-engine lag, ledger imbalance, hot-wallet balance, blockchain node sync, withdrawal queue age and unusual login activity. See [blockchain monitoring](/howto/how-to-set-up-blockchain-monitoring).
+- **Runbooks** for chain halts and reorganisations, price anomalies, suspected wallet compromise, and provider outages.
+
+---
+
+## Technology Stack
+
+We choose technologies for each component's job:
+
+| Component | Typical technologies | Why |
+|---|---|---|
+| Matching engine | Go, or another systems language suited to low-latency, deterministic processing | Predictable performance and safe concurrency |
+| Backend services | Go, Node.js/TypeScript, or the client's preferred stack | Mature ecosystems for APIs and integrations |
+| Ledger storage | PostgreSQL (or a comparable transactional database) | Strong consistency for financial records |
+| Messaging | Kafka or a comparable event log | Durable, ordered event distribution |
+| Caching / rate limits | Redis | Speed for non-authoritative data |
+| Infrastructure | Kubernetes, Terraform, a cloud provider or dedicated hosting | Repeatable, auditable environments |
+| Web apps | React / Next.js, TypeScript | Fast, real-time trading interfaces |
+| Mobile apps | Native iOS/Android or React Native | Native for the most demanding trading screens, cross-platform to share code |
+| Smart contracts (DEX/hybrid) | Solidity, Foundry/Hardhat, OpenZeppelin Contracts | Audited building blocks and thorough testing ([Hardhat vs Foundry](/comparison/hardhat-vs-foundry)) |
+| Blockchain access | Self-hosted nodes and/or managed RPC providers, per chain | Reliable deposit detection and broadcasting |
+| Observability | Metrics, logs, tracing and alerting tools | Fast detection and diagnosis |
+
+---
+
 ## Why Choose ClickMasters as Your Crypto Exchange Development Company
 
 **We engineer the parts that lose money when they're wrong.** The ledger, the withdrawal pipeline and the matching engine's recovery behaviour get as much attention as the trading screen.
@@ -528,14 +531,9 @@ Prefer to extend your own team instead? We also provide a [dedicated crypto exch
 
 **You stay in control.** Documentation, runbooks and handover are part of every engagement, so your team can operate and extend the platform. [CONFIRM: source-code ownership terms]
 
-**One accountable team.** The same project lead from discovery through launch. [CONFIRM: homepage claim.]
+**One accountable team.** The same project lead from discovery through launch and post-launch support.
 
-**Clear scope before commitment.** Discovery ends with an architecture document and a defined scope and estimate.
-
-**Proof of work.**
-[CONFIRM: Add exchange or trading-platform projects ClickMasters can publicly stand behind, with the client's approval. Include the model, the scope delivered and what can be disclosed. Don't use the illustrative scenarios on /case-studies as client results.]
-
-[CONFIRM: Optional trust facts, only if true: team size, years building trading systems, named lead engineers, verified reviews and security partners.]
+**Building blockchain software since 2014.** ClickMasters has delivered 1,000+ projects across blockchain and software development. We don't publish exchange client names or results without permission, so ask us on the call what we can share for your type of platform.
 
 ---
 
@@ -559,15 +557,11 @@ Cost depends on:
 - security testing
 - infrastructure
 
-Development fees are only part of the budget. You'll also pay for legal and licensing work, custody and KYC provider fees, market-maker arrangements or liquidity capital, banking and payment providers, and ongoing infrastructure and support. Our [crypto exchange development cost guide](/cost/crypto-exchange-development-cost) breaks down the factors. We provide a scoped estimate after discovery.
+Development fees are only part of the budget. You'll also pay for legal and licensing work, custody and KYC provider fees, market-maker arrangements or liquidity capital, banking and payment providers, and ongoing infrastructure and support. Our [crypto exchange development cost guide](/cost/crypto-exchange-development-cost) breaks down the factors. Budget is discussed once the scope is clear.
 
 ### How long does it take to develop a crypto exchange?
 
-It depends on scope and on decisions outside the software. A focused spot exchange is much faster than a multi-product platform with derivatives, mobile apps and several jurisdictions. Third-party onboarding (custody, KYC providers, banking), security testing and audits also take time. You'll get a phased timeline after discovery.
-
-### How does a crypto exchange matching engine work?
-
-It keeps an order book for each market in memory and processes orders one at a time in a strict sequence. A new order is matched against the best opposite price. Within each price level, earlier orders fill first (price-time priority). Any remainder rests on the book or is cancelled. Every input is journaled, so the engine's state can be rebuilt exactly after a failure.
+It depends on scope and on decisions outside the software. A focused spot exchange is much faster than a multi-product platform with derivatives, mobile apps and several jurisdictions. Third-party onboarding (custody, KYC providers, banking), security testing and audits also take time. Timing is planned with you once the scope is clear.
 
 ### What is the difference between a CEX and a DEX?
 
@@ -591,10 +585,6 @@ At minimum:
 - monitoring and audit logs
 
 Many exchanges also need mobile apps, FIX connectivity, liquidity connectors and market surveillance.
-
-### How do crypto exchange wallets work?
-
-Most exchanges use tiers: a small hot wallet for automatic withdrawals, warm wallets that need approvals, and cold storage for most assets. Deposits are credited after a chain-specific confirmation threshold. Withdrawals pass through ledger holds, risk checks, approvals, signing and broadcast. Keys are protected with MPC, hardware security modules and/or multisignature, depending on the design.
 
 ### How do you secure a crypto exchange?
 
@@ -621,11 +611,11 @@ It's a prebuilt exchange platform licensed from a vendor and rebranded. It can l
 
 ### What licences are required to operate a crypto exchange?
 
-[LEGAL REVIEW] It depends on your business model, the assets and products you offer, whether you hold customer funds, and where your customers are. In the US, exchanges that transmit virtual currency are generally money transmitters. They must register with FinCEN and run an AML programme, and FinCEN registration isn't a licence. Most states require separate licensing, with requirements that vary, including New York's BitLicense and California's Digital Financial Assets Law. In the EU, MiCA authorisation is required. Derivatives and securities raise further obligations. Get qualified legal advice for your jurisdictions. ClickMasters builds the software, and doesn't provide licences or legal advice.
+It depends on your business model, the assets and products you offer, whether you hold customer funds, and where your customers are. In the US, FinCEN treats exchangers of convertible virtual currency as money transmitters. They must register with FinCEN as a money services business and run an AML programme, and FinCEN registration isn't a licence. States license separately and their rules vary: New York requires a BitLicense or a limited purpose trust charter, and California has required a DFPI licence under its Digital Financial Assets Law since 1 July 2026. In the EU, crypto-asset service providers need MiCA authorisation. Derivatives, leverage and securities bring further obligations. Get qualified legal advice for your jurisdictions. ClickMasters builds the software, and doesn't provide licences or legal advice.
 
 ### Can you build a P2P crypto exchange?
 
-Yes. A P2P exchange combines offer listings, escrow that locks crypto until the seller confirms payment, chat, dispute resolution, reputation scoring and fraud controls. [CONFIRM]
+Yes, we design and build P2P platforms. A P2P exchange combines offer listings, escrow that locks crypto until the seller confirms payment, chat, dispute resolution, reputation scoring and fraud controls. The hard part is usually fraud and dispute operations rather than speed.
 
 ### Do you provide support after launch?
 
@@ -635,8 +625,8 @@ Yes. Support can include monitoring and incident response, security updates, new
 
 ## Planning a Crypto Exchange?
 
-Tell us what you want to launch: the model, markets, products and regions. We'll come back with a recommended architecture, a view of which components you can build, integrate or license, and an honest list of the non-software pieces you'll need to arrange.
+Tell us what you want to launch: the model, markets, products and regions. On the call we'll talk through your exchange model, trading products, custody approach, integrations, target markets and project scope. We'll also tell you which components you could build, integrate or license, and which non-software pieces, such as licences, banking and liquidity, you'll need to arrange.
 
-**[Book an Exchange Architecture Call](/contact)**
+**[Plan Your Crypto Exchange](/contact)**
 
 Still exploring? Read our guide on [how to start a crypto exchange](/howto/how-to-start-crypto-exchange) or check the [crypto exchange development cost guide](/cost/crypto-exchange-development-cost).
