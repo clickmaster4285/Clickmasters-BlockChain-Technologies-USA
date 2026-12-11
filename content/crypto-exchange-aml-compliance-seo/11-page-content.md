@@ -105,7 +105,7 @@ Crypto exchange transaction monitoring (often called KYT, "know your transaction
 | Peer-to-peer and money mule patterns | Many small senders to one account, or one account fanning out | Counterparty graph |
 | Account takeover | New device, password reset and full withdrawal in a short window | Login and security events |
 
-The $2,000 SAR threshold is a filing floor, not a monitoring setting. Your compliance officer sets thresholds from your risk assessment; we build the rules so each one can be tuned, tested against historical data and explained to an examiner. False positives are measured per rule, because a queue nobody can clear is a compliance failure too.
+The $2,000 SAR threshold is a filing floor, not a monitoring setting. Your compliance officer sets thresholds from your risk assessment; we build the rules so each one can be tuned, tested against historical data and explained to an examiner. False positives are measured per rule, because a queue nobody can clear is a compliance failure too. Our guide to [crypto AML red flags](/blogs/crypto-aml-red-flags) maps each FATF and FinCEN indicator to the data and rule logic that detects it.
 
 ## Travel Rule Compliance for Crypto Exchanges
 

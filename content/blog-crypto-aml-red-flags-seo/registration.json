@@ -1,0 +1,56 @@
+{
+  "key": "blog-crypto-aml-red-flags",
+  "source": "blog-crypto-aml-red-flags-seo/11-page-content.md",
+  "h1": "Crypto AML Red Flags: How Exchanges Turn FATF and FinCEN Indicators Into Monitoring Rules",
+  "path": "/blogs/crypto-aml-red-flags",
+  "navLabel": "Crypto AML Red Flags",
+  "kicker": "Guide",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Blog",
+      "path": "/blogs"
+    }
+  ],
+  "meta": {
+    "title": "Crypto AML Red Flags: How Exchanges Detect Them",
+    "description": "Crypto AML red flags from FATF and FinCEN, mapped to the data, monitoring rule and review step an exchange needs, plus the US SAR rules for MSBs."
+  },
+  "imageDir": "blogs/crypto-aml-red-flags",
+  "og": "og-crypto-aml-red-flags.webp",
+  "hero": {
+    "file": "crypto-aml-red-flags-hero.webp",
+    "alt": "Crypto AML red flags turned into monitoring rules: a regulator red flag from FATF or FinCEN is matched to the data it needs, written as a rule with a trigger, window and threshold set by compliance, reviewed by an analyst, and decided by the compliance officer, with a SAR due within 30 days of initial detection for US money services businesses"
+  },
+  "images": [
+    {
+      "heading": "Crypto AML Red Flags Mapped to Monitoring Rules",
+      "file": "crypto-aml-red-flag-categories.webp",
+      "alt": "Six categories of crypto AML red flags from the FATF 2020 report with examples: transaction size and frequency, such as several large transfers within 24 hours or structuring under limits; transaction patterns, such as deposit and withdrawal with little trading or a new user moving the whole balance out; anonymity, such as mixers, privacy coins, chain-hopping, peel chains and Tor logins; senders and recipients, such as accounts sharing devices or inconsistent KYC; source of funds, such as exposure to darknet markets, ransomware, scams or theft; and geography, such as exchanges in high-risk jurisdictions or location mismatches"
+    },
+    {
+      "heading": "How to Turn a Red Flag Into a Monitoring Rule",
+      "file": "crypto-aml-monitoring-rule-anatomy.webp",
+      "alt": "Anatomy of a crypto AML monitoring rule, using rapid in and out as the example: red flag and source, risk it addresses, trigger on a withdrawal request, lookback window, condition comparing withdrawal with recent deposits and trading, customer segments, exclusions with reasons, severity and action such as alert or hold, a named owner, a test set of cases that must and must not fire, and a review date; values are set and back-tested by the compliance officer"
+    },
+    {
+      "heading": "The Data Each Red Flag Needs",
+      "file": "crypto-aml-red-flag-data-sources.webp",
+      "alt": "Five data sources behind crypto AML red flag rules, all joined to the internal ledger by customer, account and transaction: the ledger and trade history for size, frequency and rapid in and out; blockchain analytics for mixers, darknet, scams, peel chains and counterparty exchanges; KYC and customer profile for expected activity and source of wealth; device, IP and login data for linked accounts and location mismatch; and Travel Rule messages for missing originator data"
+    },
+    {
+      "heading": "From Alert to SAR: What Happens After a Red Flag Fires",
+      "file": "crypto-aml-alert-to-sar-process.webp",
+      "alt": "From alert to SAR at a US crypto exchange: 1 a rule fires with evidence attached, 2 an analyst triages and closes with a reason or escalates, 3 the case gathers transactions, tracing, KYC and linked accounts, 4 the compliance officer decides, 5 the team files through BSA E-Filing no later than 30 calendar days after initial detection and keeps records for five years, 6 continuing activity is reviewed; sanctions matches follow OFAC rules separately, with blocked virtual currency reported within 10 business days"
+    }
+  ],
+  "seoTitleWithSuffix": "Crypto AML Red Flags: How to Detect Them | Clickmasters (config/title-overrides-2026.ts)",
+  "author": "Clickmasters Blockchain Team",
+  "datePublished": "2026-12-11",
+  "readMinutes": 19,
+  "category": "Guides",
+  "excerpt": "Crypto AML red flags from FATF and FinCEN mapped to the data, monitoring rule and review step an exchange needs, plus the US SAR deadline for MSBs."
+}

@@ -43,7 +43,7 @@ Most hardware wallet integration guides online predate these changes. Each one a
 | 12–15 May 2026 | The Ethereum Foundation took on stewardship of clear signing as an open standard, and ERC-7730 v2 widened its scope ([Ledger, 12 May](https://www.ledger.com/blog-ledger-clear-signing-ethereum-foundation); [Ledger, 15 May](https://www.ledger.com/blog-the-evolution-of-clear-signing)). The descriptor registry now lives at [ethereum/clear-signing-erc7730-registry](https://github.com/ethereum/clear-signing-erc7730-registry) | Clear signing descriptors are no longer a single-vendor feature; write them once for any wallet that supports the format |
 | 30 June 2026 | `@ledgerhq/hw-transport-webusb` and `@ledgerhq/hw-transport-webhid` marked deprecated on npm ([npm](https://www.npmjs.com/package/@ledgerhq/hw-transport-webhid)) | Code that imports them is on an unmaintained path |
 | September 2026 | Ledger ended support for the legacy LedgerJS libraries; from mid-September they no longer work with the Ethereum app for EIP-712 signing ([Ledger](https://www.ledger.com/blog-dmk-rollout), 8 September 2026; [migration guide](https://developers.ledger.com/docs/device-interaction/dmk-ts/integration/migrations/ledgerjs-to-dmk)) | Apps still on `hw-app-eth` can fail to sign typed data (permits, orders, Safe transactions). Migrate to the DMK |
-| 22 September 2026 | Trezor Connect 10.0.0: the web popup and iframe were removed, each call now runs in Trezor Suite 26.3.1 or newer (or Suite Web), and the legacy Bridge is no longer supported ([npm: @trezor/connect-web](https://www.npmjs.com/package/@trezor/connect-web); [changelog](https://github.com/trezor/trezor-suite/blob/develop/packages/connect/CHANGELOG.md)) | Content Security Policy, manifest and user onboarding all change. The package is ESM-only |
+| 22 September 2026 | Trezor Connect 10.0.0: the web popup and iframe were removed, each call now runs in Trezor Suite or Suite Web (Trezor's [migration guide](https://connect.trezor.io/10/guides/migrating-to-connect-10) asks for Suite 26.7.2 or newer as of December 2026), and the legacy Bridge is no longer supported ([npm: @trezor/connect-web](https://www.npmjs.com/package/@trezor/connect-web); [changelog](https://github.com/trezor/trezor-suite/blob/develop/packages/connect/CHANGELOG.md)) | Content Security Policy, manifest and user onboarding all change. The package is ESM-only |
 | September 2026 | FIPS 140-2 validations moved to NIST's historical list; new validations are FIPS 140-3 ([NIST CMVP](https://csrc.nist.gov/Projects/fips-140-3-transition-effort)) | Relevant when you compare consumer hardware wallets with HSMs for custody |
 
 ## Four Ways to Connect a Hardware Wallet
@@ -74,6 +74,8 @@ Direct integration makes sense when you are the wallet, or when the device appro
 | Keystone | QR signing with the Keystone SDK ([keystone-sdk-web](https://github.com/KeystoneHQ/keystone-sdk-web)) and UR registries for Ethereum | Maintained in 2026; ERC-4527 is marked Stagnant as an EIP but remains the format QR wallets use |
 | GridPlus | `gridplus-sdk` over the GridPlus relay ([GitHub](https://github.com/GridPlus/gridplus-sdk)) | Version 4.0.0 since 9 December 2025 |
 | Through wallets | EIP-1193 provider, EIP-6963 discovery, WalletConnect ([Reown](https://reown.com/blog/walletconnect-is-now-reown), formerly WalletConnect Inc., renamed 16 September 2024) | WalletConnect v1 was shut down on 28 June 2023 ([WalletConnect](https://walletconnect.com/blog/walletconnect-v1-0-has-now-been-shut-down)); use the current Reown and WalletConnect packages |
+
+Our developer guide to [integrating Ledger and Trezor into a Web3 app](/blogs/integrate-ledger-trezor-web3-app) shows current code for both SDKs, including Ledger Wallet Provider and the Connect 10 headers.
 
 Ledger Connect Kit, which many 2023 tutorials still recommend, was the target of a supply-chain attack on 14 December 2023: versions 1.1.5 to 1.1.7 on npm contained a wallet drainer ([Ledger incident report](https://www.ledger.com/blog/security-incident-report), 20 December 2023). Its last release was in February 2024. Do not build new integrations on it, and pin and review every wallet dependency you do use.
 
@@ -194,7 +196,7 @@ No. Ledger has deprecated the LedgerJS libraries (`hw-transport-*` and `hw-app-*
 
 ### What changed in Trezor Connect 10?
 
-Released on 22 September 2026, it removed the old web popup and iframe. Each call now runs in Trezor Suite 26.3.1 or newer, or in Suite Web if Suite is not installed, the legacy Bridge is no longer supported, `manifest.appName` is required and the package is ESM-only. Integrations must update their Content Security Policy and onboarding.
+Released on 22 September 2026, it removed the old web popup and iframe. Each call now runs in Trezor Suite (26.7.2 or newer, per Trezor's migration guide in December 2026), or in Suite Web if Suite is not installed, the legacy Bridge is no longer supported, `manifest.appName` is required and the package is ESM-only. Integrations must update their Content Security Policy and onboarding.
 
 ### What is blind signing, and how do we avoid it?
 

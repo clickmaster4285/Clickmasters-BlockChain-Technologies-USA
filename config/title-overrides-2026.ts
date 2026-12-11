@@ -402,6 +402,14 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Web3 & Digital Asset Development Services | Clickmasters",
   "/service/blockchain-advisory-security":
     "Blockchain Advisory and Security Services | Clickmasters",
+  "/blogs/integrate-ledger-trezor-web3-app":
+    "How to Integrate Ledger & Trezor in Web3 Apps | Clickmasters",
+  "/blogs/tokenized-real-estate-liquidity":
+    "Tokenized Real Estate Liquidity & Exits | Clickmasters",
+  "/blogs/uniswap-v3-price-range":
+    "How to Choose a Uniswap v3 Price Range | Clickmasters",
+  "/blogs/crypto-aml-red-flags":
+    "Crypto AML Red Flags: How to Detect Them | Clickmasters",
   "/blogs/what-is-blockchain-development":
     "What Is Blockchain Development? A Guide | Clickmasters",
   "/blogs/how-to-choose-the-right-blockchain":

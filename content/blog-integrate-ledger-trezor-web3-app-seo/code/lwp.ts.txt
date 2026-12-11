@@ -1,0 +1,12 @@
+import { initializeLedgerProvider } from "@ledgerhq/ledger-wallet-provider";
+import { evmBlockchainProviderFactory } from "@ledgerhq/ledger-wallet-provider-evm";
+
+export function startLedgerProvider() {
+  const cleanup = initializeLedgerProvider({
+    dAppIdentifier: "my-dapp",
+    apiKey: "your-api-key",
+    loggerLevel: "info",
+    blockchainProviderFactories: [evmBlockchainProviderFactory],
+  });
+  return cleanup;
+}

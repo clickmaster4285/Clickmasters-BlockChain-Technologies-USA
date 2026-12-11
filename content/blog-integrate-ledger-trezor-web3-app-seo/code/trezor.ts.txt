@@ -1,0 +1,48 @@
+// trezor.ts — Trezor Connect 10 (calls are handled by Trezor Suite or Suite Web)
+import TrezorConnect from "@trezor/connect-web";
+
+export async function initTrezor() {
+  await TrezorConnect.init({
+    manifest: {
+      appName: "Example Exchange",
+      appUrl: "https://example.com",
+      email: "developers@example.com",
+    },
+    coreMode: "auto", // Suite desktop if running, otherwise Suite Web
+  });
+}
+
+const PATH = "m/44'/60'/0'/0/0";
+
+export async function trezorGetAddress() {
+  const res = await TrezorConnect.ethereumGetAddress({ path: PATH, showOnTrezor: true });
+  if (!res.success) throw new Error(`${res.error.code}: ${res.error.message}`);
+  return res.payload.address;
+}
+
+export async function trezorSignTransaction() {
+  const res = await TrezorConnect.ethereumSignTransaction({
+    path: PATH,
+    transaction: {
+      to: "0x000000000000000000000000000000000000dEaD",
+      value: "0x2386f26fc10000", // 0.01 ETH in wei
+      chainId: 11155111, // Sepolia
+      nonce: "0x0",
+      gasLimit: "0x5208",
+      maxFeePerGas: "0x77359400",
+      maxPriorityFeePerGas: "0x3b9aca00",
+    },
+  });
+  if (!res.success) throw new Error(`${res.error.code}: ${res.error.message}`);
+  return res.payload.serializedTx; // signed, ready to broadcast
+}
+
+export async function trezorSignTypedData(data: Parameters<typeof TrezorConnect.ethereumSignTypedData>[0]["data"]) {
+  const res = await TrezorConnect.ethereumSignTypedData({
+    path: PATH,
+    data,
+    metamask_v4_compat: true,
+  });
+  if (!res.success) throw new Error(`${res.error.code}: ${res.error.message}`);
+  return res.payload.signature;
+}

@@ -237,7 +237,7 @@ LVR measures what an LP loses to arbitrageurs compared with a portfolio holding 
 
 ### What range width should we use?
 
-There is no universal answer. The right width depends on the pair's volatility, its fee tier, trading volume, gas costs, protocol fees on the pool and what the liquidity is for. We backtest candidate widths on your pairs, net of all costs, and show the results against hold and rebalancing benchmarks before anything is deployed.
+There is no universal answer. The right width depends on the pair's volatility, its fee tier, trading volume, gas costs, protocol fees on the pool and what the liquidity is for. We backtest candidate widths on your pairs, net of all costs, and show the results against hold and rebalancing benchmarks before anything is deployed. Our guide on [how to choose a Uniswap v3 price range](/blogs/uniswap-v3-price-range) shows the method with worked numbers.
 
 ### Should we use an existing liquidity manager or build our own?
 

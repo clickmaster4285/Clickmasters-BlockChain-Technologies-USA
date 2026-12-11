@@ -368,7 +368,7 @@ Your exchange will need tools that support customer due diligence and anti-money
 
 We can work with established providers. Examples include identity providers such as Jumio, Sumsub or Onfido, blockchain analytics such as Chainalysis, TRM Labs or Elliptic, and Travel Rule networks. These are integration options, not endorsements.
 [CONFIRM: which providers ClickMasters has integrated. The current page names Jumio and Chainalysis.]
-See [crypto exchange KYC/AML integration](/service/crypto-exchange-kyc-aml) and [AML compliance architecture](/service/crypto-exchange-aml-compliance).
+See [crypto exchange KYC/AML integration](/service/crypto-exchange-kyc-aml) and [AML compliance architecture](/service/crypto-exchange-aml-compliance), and read [how exchanges detect suspicious activity](/blogs/crypto-aml-red-flags) for the red flags those monitoring rules are built from.
 
 ### Software Supports Compliance. It Doesn't Replace It.
 

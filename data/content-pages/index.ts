@@ -145,6 +145,10 @@ import blogHowBlockchainIsTransformingIndustries from "./blog-how-blockchain-is-
 import blogBlockchainDevelopmentCostFactors from "./blog-blockchain-development-cost-factors.json";
 import blogBlockchainVsTraditionalSoftwareDevelopment from "./blog-blockchain-vs-traditional-software-development.json";
 import blogHowToBuildABlockchainApplication from "./blog-how-to-build-a-blockchain-application.json";
+import blogCryptoAmlRedFlags from "./blog-crypto-aml-red-flags.json";
+import blogIntegrateLedgerTrezorWeb3App from "./blog-integrate-ledger-trezor-web3-app.json";
+import blogTokenizedRealEstateLiquidity from "./blog-tokenized-real-estate-liquidity.json";
+import blogUniswapV3PriceRange from "./blog-uniswap-v3-price-range.json";
 
 export type Inline =
   | { t: "text"; v: string }
@@ -337,6 +341,10 @@ const pages = [
   blogBlockchainDevelopmentCostFactors,
   blogBlockchainVsTraditionalSoftwareDevelopment,
   blogHowToBuildABlockchainApplication,
+  blogCryptoAmlRedFlags,
+  blogIntegrateLedgerTrezorWeb3App,
+  blogTokenizedRealEstateLiquidity,
+  blogUniswapV3PriceRange,
 ] as unknown as ContentPageData[];
 
 const byPath = new Map(pages.map((p) => [p.path, p]));

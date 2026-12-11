@@ -297,7 +297,7 @@ const rawServices: RawService[] = [
     title:
       "Concentrated Liquidity Market Making — Uniswap V3 LP Strategy Architecture",
     excerpt:
-      "Uniswap V3's concentrated liquidity model allows LPs to specify a price range — earning fees only within that range, achieving up to 4,000x capital efficiency compared to V2.",
+      "Uniswap V3's concentrated liquidity model allows LPs to specify a price range — earning fees only within that range, with capital efficiency versus V2 of about 20x for a ±10% range and up to 4,000x for a single 0.10% range, only while the price stays inside it.",
     category: "Technical",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -308,7 +308,7 @@ const rawServices: RawService[] = [
       title:
         "Concentrated Liquidity Market Making — Uniswap V3 LP Strategy Architecture",
       description:
-        "Uniswap V3's concentrated liquidity model allows LPs to specify a price range — earning fees only within that range, achieving up to 4,000x capital efficiency compared to V2. Building automated concentrated liquidity strategies requires sophisticated rebalancing algorithms.",
+        "Uniswap V3's concentrated liquidity model allows LPs to specify a price range — earning fees only within that range, with capital efficiency versus V2 of about 20x for a ±10% range and up to 4,000x for a single 0.10% range, only while the price stays inside it. Building automated concentrated liquidity strategies requires sophisticated rebalancing algorithms.",
     },
     credibility: [
       "V3 position mathematics",
@@ -479,7 +479,7 @@ const rawServices: RawService[] = [
     title:
       "Concentrated Liquidity Market Making — Uniswap V3 LP Strategy Architecture",
     excerpt:
-      "Uniswap V3's concentrated liquidity model allows LPs to specify a price range — earning fees only within that range, achieving up to 4,000x capital efficiency compared to V2. Building automated concentrated liquidity strategies requires sophisticated rebalancing algorithms.",
+      "Uniswap V3's concentrated liquidity model allows LPs to specify a price range — earning fees only within that range, with capital efficiency versus V2 of about 20x for a ±10% range and up to 4,000x for a single 0.10% range, only while the price stays inside it. Building automated concentrated liquidity strategies requires sophisticated rebalancing algorithms.",
     category: "Technical",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -490,7 +490,7 @@ const rawServices: RawService[] = [
       title:
         "Concentrated Liquidity Market Making — Uniswap V3 LP Strategy Architecture",
       description:
-        "Uniswap V3's concentrated liquidity model allows LPs to specify a price range — earning fees only within that range, achieving up to 4,000x capital efficiency compared to V2. Building automated concentrated liquidity strategies requires sophisticated rebalancing algorithms.",
+        "Uniswap V3's concentrated liquidity model allows LPs to specify a price range — earning fees only within that range, with capital efficiency versus V2 of about 20x for a ±10% range and up to 4,000x for a single 0.10% range, only while the price stays inside it. Building automated concentrated liquidity strategies requires sophisticated rebalancing algorithms.",
     },
     credibility: [
       "V3 position mathematics",

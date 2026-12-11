@@ -226,7 +226,7 @@ These three cycles are where tokenized REITs differ most from tokenized building
 4. **Pricing and payment:** filled shares are priced at the NAV the documents name, cancelled on-chain, and paid; the register and the 100-holder count update the same day.
 5. **Suspension:** the board can suspend or change the program; the platform records the decision and tells every holder with a pending request.
 
-A secondary market between eligible investors can sit beside the program, through a registered broker-dealer or alternative trading system. It is a separate regulatory decision, and a REIT that relies on staff relief for its repurchase program needs counsel to check how the two interact.
+A secondary market between eligible investors can sit beside the program, through a registered broker-dealer or alternative trading system. It is a separate regulatory decision, and a REIT that relies on staff relief for its repurchase program needs counsel to check how the two interact. For single-property tokens, where there is no REIT repurchase program, see [why property tokens rarely trade and how to design the exits](/blogs/tokenized-real-estate-liquidity).
 
 ## Mistakes We Correct
 
