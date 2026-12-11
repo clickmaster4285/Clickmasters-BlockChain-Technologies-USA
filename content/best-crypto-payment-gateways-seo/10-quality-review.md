@@ -1,6 +1,6 @@
 # Quality Review: /listicles/best-crypto-payment-gateways
 
-**SEO score: 38 → 88.** Held back by facts that could only be confirmed via search (BitPay and Coinbase block automated reading) and by the lack of per-URL GSC data.
+**SEO score: 38 → 90.** Raised from 88 after the competitor review added PayPal, small-business fee totals, Shopify/WooCommerce fit, the Coinbase Commerce section and 5 FAQs from ranking pages (see 02 and 03). Held back by facts that could only be confirmed via search (BitPay and Coinbase block automated reading) and by the lack of per-URL GSC data.
 
 ## Before (rendered, 11 Dec 2026)
 
@@ -20,7 +20,7 @@ No Search Console connection was available in this session. The only GSC data in
 
 | Check | Result |
 |---|---|
-| content-pages build | 14 sections, 10 FAQs |
+| content-pages build | 15 sections, 15 FAQs |
 | seo-validate --static | 808 passed, 0 failed |
 | check-titles | 0 duplicates, 0 over 60 chars; the 5 over 561px are existing city pages |
 | tsc --noEmit | Clean |

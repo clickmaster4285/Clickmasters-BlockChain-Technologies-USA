@@ -35,3 +35,15 @@ The page mentions FSMA 204, REC/energy and soil carbon only briefly and links to
 ## Future city pages
 
 Each city page owns only "blockchain development company <city>" and its local variants. Statewide terms stay with the state's `/locations` page where one exists (Colorado → Denver page).
+
+## Terms added 11 December 2026
+
+No volume data (keyword tool and GSC not connected). Terms taken from the SERP and directory titles above:
+
+| Term | Where on the page |
+|---|---|
+| how to choose a blockchain development company near Fort Collins | New FAQ |
+| compare blockchain development companies Fort Collins | New H2 |
+| blockchain developers near Fort Collins / hire blockchain developers Fort Collins | New H2 intro and FAQ |
+| top blockchain development companies Colorado | H2 intro (directory lists) |
+| blockchain development cost vs hourly rate | "Compare written scopes" check, links to existing Cost section |

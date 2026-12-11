@@ -209,6 +209,24 @@ contract RegCFInterestToken is ERC20, AccessControl {
 
 What it leaves out on purpose: the restriction date is kept per wallet, so a wallet that receives units from a later close is locked until the later date; a production build tracks dates per lot. Carrying the restriction to the receiver is a conservative choice; counsel decides how it applies to an exception buyer. A production build would also add freezes, wallet recovery and forced transfers on court orders, as the [ERC-3643](https://eips.ethereum.org/EIPS/eip-3643) permissioned token standard provides, and a holder-of-record count by investor ID. The sketch compiles with Solidity 0.8.28 and OpenZeppelin Contracts 5.4.0; it is illustrative, not tested or audited.
 
+## Platform Modules: Investor Portal, Sponsor Portal and Compliance Console
+
+The rules above have to live inside software that investors, sponsors and compliance staff use every day. A complete platform usually has these modules; which of them you build, license or leave to your intermediary depends on who runs the offering.
+
+| Module | Who uses it | What it does |
+|---|---|---|
+| Property listings | Investors | Offering pages with the Form C or offering circular, financials, risks, funding progress, deadline and minimum |
+| Onboarding | Investors | Account, identity and AML checks, accreditation where the exemption needs it, investment-limit questions, linked bank account and, if used, wallet |
+| Investment flow | Investors | Commitment, e-signature of subscription documents, payment by ACH or wire (or stablecoin where counsel approves), cancellation before the deadline |
+| Investor dashboard | Investors | Holdings, committed and settled amounts, distributions received, documents, annual reports, tax forms, transfer requests |
+| Sponsor portal | Sponsors and issuers | Offering setup, document upload, investor updates, capital and distribution schedules, progress reports |
+| Compliance console | The intermediary's or platform's compliance staff | Review queues for KYC and limits, offering status, cancellations and reconfirmations, material changes, audit trail |
+| Distributions | Sponsors and administrators | Calculates each holder's share from the register, pays by ACH or stablecoin, records every payment against the token record |
+| Register and reconciliation | Transfer agent or administrator | Keeps the official record and checks it against the token ledger every day |
+| Notifications | Everyone | Email and in-app messages for commitments, closings, material changes, distributions and reports |
+
+A mobile app is optional at launch. A responsive web dashboard with good notifications covers the investor journey, and a native app can follow once the platform has proved itself.
+
 ## Investor Records After the Raise: Register, Annual Reports and the 12(g) Count
 
 A crowdfunding raise can leave a property vehicle with hundreds of small investors for ten years. Most of the work is keeping their record right for that long.
@@ -346,6 +364,14 @@ Often not. Regulation CF excludes investment companies and companies that rely o
 ### Are Regulation A+ real estate tokens restricted for a year?
 
 No federal one-year restriction applies: Reg A securities are not restricted securities under Rule 144. State resale rules and the offering documents can still limit transfers, and trading needs a registered broker-dealer or ATS. Tier 2 investors who are not accredited are limited to 10% of the greater of income or net worth per offering.
+
+### What tax forms do investors in a tokenized real estate offering receive?
+
+It depends on the vehicle, not the token. An LLC taxed as a partnership usually sends each investor a Schedule K-1; a REIT or corporation usually sends Form 1099-DIV for dividends; a debt offering usually sends Form 1099-INT for interest. The platform has to hold the tax ID and address of every holder on the register, including anyone who acquired the interest through a permitted transfer, so the right form reaches the right person. The sponsor's tax adviser decides the structure.
+
+### Can we start with white-label crowdfunding software instead of a custom build?
+
+Often, yes. White-label portal software covers listings, onboarding and investor dashboards quickly. What to check before choosing it: whether it supports your exemption and intermediary, whether it can enforce the investment limits and cancellation rules, whether it can keep a register that reconciles with a token record, and whether you can export all investor data if you leave. We can add the token, register and distribution layer to an existing portal rather than rebuilding it.
 
 ### How much does a blockchain real estate crowdfunding platform cost?
 

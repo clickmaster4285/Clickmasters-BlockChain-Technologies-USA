@@ -27,3 +27,11 @@ We do not name or link the vendors; we checked what they cover, not their claims
 3. Overlapping claims (370.3(e)), Carmack deadlines (49 U.S.C. 14706(e)) and salvage records (370.11) with an on/off-ledger table.
 4. Rules table: Carmack, Part 370, Part 379, Tennessee money transmission, DLT statute and TIPA, with the Georgia side of the metro handled in one sentence.
 5. Honest limits: not a carrier, broker, adjuster or insurance producer; a ledger decides no liability and pays nothing.
+
+## 11 December 2026: SERP re-check for "blockchain development company Chattanooga"
+
+Search run 11 Dec 2026 (US results). What ranks: Clever Coding Tennessee templates, Clutch Tennessee, Nashville and Atlanta, The Manifest Tennessee, Built In Tennessee (Chattanooga entries include an investor and the Blockchain in Transport Alliance, an industry group), CGI listed with a Chattanooga location on Clutch (large generalist). No Chattanooga blockchain development specialist ranks with a clear portfolio.
+
+Pattern across every city page we checked: the results are directory lists (sponsored ordering, rate bands, minimum project sizes, many unreviewed or out-of-area firms) and templated location pages that do not show a local team or a blockchain portfolio. None of them answers how to choose a firm. Our page had no "how to compare" content either.
+
+Gap closed: added H2 "How to Compare Blockchain Development Companies From Chattanooga" (directory-reading checks, reviews, written scope vs hourly rate, independent audit, post-launch operations, ownership, one check specific to this page's use case) and FAQ "How do I choose a blockchain development company near Chattanooga?". No competitor is named on the page, no rates are quoted, and the ClickMasters note uses only approved claims (since 2014, 1,000+ projects, remote, no local office).

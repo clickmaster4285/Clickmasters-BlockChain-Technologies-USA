@@ -28,3 +28,11 @@ On the 9-criterion rubric in file 10: templated vendor pages ~30 (local keyword,
 3. A design section on CUI, export controls and CMMC with eCFR and Federal Register citations, and honest "we don't hold clearances" positioning.
 4. Current Alabama rules: Monetary Transmission Act, 2026 stablecoin act, 2026 Personal Data Protection Act.
 5. Labelled starting costs linked to our cost guide.
+
+## 11 December 2026: SERP re-check for "blockchain development company Huntsville"
+
+Search run 11 Dec 2026 (US results). What ranks: Clever Coding Alabama state page and a Huntsville, Texas page (wrong city), Quest GLT blog page, Hyperlink InfoSystem Alabama page, inven.ai Alabama aggregator list (one Huntsville entry, details unverified), Clutch Atlanta and US lists, Gartner Digital Markets Montgomery list. No Huntsville blockchain firm with a verifiable team ranks.
+
+Pattern across every city page we checked: the results are directory lists (sponsored ordering, rate bands, minimum project sizes, many unreviewed or out-of-area firms) and templated location pages that do not show a local team or a blockchain portfolio. None of them answers how to choose a firm. Our page had no "how to compare" content either.
+
+Gap closed: added H2 "How to Compare Blockchain Development Companies From Huntsville" (directory-reading checks, reviews, written scope vs hourly rate, independent audit, post-launch operations, ownership, one check specific to this page's use case) and FAQ "How do I choose a blockchain development company near Huntsville?". No competitor is named on the page, no rates are quoted, and the ClickMasters note uses only approved claims (since 2014, 1,000+ projects, remote, no local office).

@@ -48,3 +48,5 @@ No relationship with the City, Visit Huntington Beach, CalGEM, the CPPA, the DFP
 - Legacy Huntington Beach entry/markdown: "ITAR-compliant", Boeing claims, AS9100, Pacific hours, visits, LocalBusiness, unlinked cost, dead link.
 - Bay Area /locations page: "Digital Financial Assets Law (effective 2025)" is out of date (licensing from 1 July 2026).
 - check-titles: five older city titles over 561px (exit 1).
+
+**11 Dec 2026, search refresh:** results are still directory pages only; no content change (note appended to file 02).

@@ -77,6 +77,8 @@ A guardian is any address that can sign an approval: a wallet, a smart account, 
 - **Privacy.** Guardian addresses stored in plain form are public on chain. Buterin's post notes guardians "do not need to know each other's identities" and suggests storing a hash of the list instead; the design choice depends on your users.
 - **Upkeep.** People change phones and lose touch. The wallet reminds owners to check their guardians and shows which ones have not responded to a test.
 - **Guardian changes are delayed too.** If adding or removing guardians takes effect at once, a thief with the key can swap in their own. Changes should wait as long as a recovery would.
+- **Never let one service meet the threshold.** In June 2024 attackers defeated the two-factor check behind Loopring's Official Guardian service and took an estimated $5 million from wallets that relied on that service alone; Loopring's postmortem counts 58 affected wallets ([Halborn analysis](https://www.halborn.com/blog/post/explained-the-loopring-hack-june-2024)). Loopring's own guidance had already advised setting at least three guardians. A guardian service is useful as one approval among several, never as the only one.
+- **Guardians verify the person, not the message.** The usual attack on social recovery is social engineering: someone posing as the owner asks guardians to approve "my new phone". Guardians should confirm by calling the owner on a number they already know, not by replying through the channel the request came from, and the wallet should show each guardian which new key they are approving.
 
 ## The Recovery Delay: How Long, and Who Can Cancel
 
@@ -247,6 +249,21 @@ contract GuardianRecoveryAccount is Account, SignerECDSA, ERC7821 {
 
 The sketch compiles with Solidity 0.8.28 and OpenZeppelin Contracts 5.4.0; it is illustrative, not tested or audited. Before production, four things change. Guardian changes wait out the same delay as a recovery, so a thief with the key cannot swap guardians. Guardians approve with signatures that a relayer or paymaster submits, so they do not need gas. The account is deployed through a factory behind a proxy, so it can be upgraded under the owner's control. And large transfers get their own limit or delay, which is what actually protects against a stolen key.
 
+## Social Recovery Compared With Other Backup Methods
+
+Social recovery is one of several ways to survive a lost key. Many wallets combine two of them.
+
+| Method | How you get back in | What breaks it | Who you have to trust |
+|---|---|---|---|
+| Seed phrase | Re-import the phrase on a new device | Phrase lost, or found by someone else | Yourself and wherever the phrase is stored |
+| Encrypted cloud backup | Restore the encrypted key from your cloud account | Losing the cloud account or the backup password; a takeover of the cloud account | The cloud provider's account security |
+| Multisig you hold yourself (e.g. 2 of 3 keys) | Sign with the keys you still have | Losing more keys than the threshold allows | Yourself; every key is yours to keep safe |
+| MPC with a provider share | The provider helps rebuild your share after re-verification | Provider outage, account takeover at the provider, the provider leaving the market | The MPC provider |
+| Shamir secret sharing of a seed | Combine enough shares to rebuild the seed | Too many shares lost; shares gathered by an attacker | Share holders, who briefly rebuild the full secret |
+| Social recovery | Guardians approve a new key, then a delay passes | Unreachable guardians; colluding or tricked guardians when the owner cannot cancel | Your guardians and the recovery contract |
+
+The difference that matters for product design: with social recovery the full key is never reassembled. Guardians approve a key rotation enforced by the account contract, and the owner can cancel during the delay. A seed phrase, a cloud backup or Shamir shares all bring back the same secret, so whoever gets hold of it has the funds.
+
 ## Passkeys, Recovery Keys and Other Signers
 
 The signing key that guardians replace is increasingly a passkey. Since Ethereum's Fusaka upgrade on 3 December 2025, mainnet verifies passkey (P-256) signatures with the [EIP-7951](https://eips.ethereum.org/EIPS/eip-7951) precompile, and many rollups did so earlier. A passkey changes the recovery plan in two ways:
@@ -276,6 +293,7 @@ These come up when we review recovery designs, including the earlier version of 
 - **A delay with no alerts.** A 7-day delay nobody hears about protects no one.
 - **Unsourced statistics.** The earlier page gave a share of all Bitcoin it said was permanently lost, with no source. We do not use figures we cannot trace.
 - **Adding guardians to an EIP-7702 address and calling it secure.** The original key still controls the address.
+- **One guardian service as the whole guardian set.** The 2024 Loopring incident, described above, is what that design costs when the service is compromised.
 
 ## Who Does What
 
@@ -362,6 +380,10 @@ You can delegate the address to code that adds guardians, but the original priva
 ### Can guardians be people without a crypto wallet?
 
 Yes, with email guardians or a recovery service. ZK Email's module lets a guardian approve with a verified email, and some providers run an email or SMS guardian. Use such a guardian as one among several, not the only one.
+
+### Can Bitcoin wallets have social recovery?
+
+Not in the smart-account sense, because Bitcoin has no programmable accounts that can rotate their own keys. Bitcoin wallets reach a similar result with multisig and timelocked recovery paths written in Miniscript. The open-source [Liana](https://github.com/wizardsardine/liana) wallet, for example, has a primary spending path plus recovery keys that can spend only after a set period without activity. The owner has to move coins from time to time to keep the recovery path locked. Our page covers Ethereum-style smart accounts.
 
 ### Can social recovery be used for inheritance?
 

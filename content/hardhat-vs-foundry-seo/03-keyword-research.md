@@ -31,3 +31,18 @@ Is Hardhat or Foundry better; Hardhat 3 vs Foundry difference; is Foundry faster
 | smart contract development (service) | /service/smart-contract-development |
 | solidity vs rust / solidity vs vyper | their comparison pages |
 | smart contract development cost | /cost/smart-contract-development-cost |
+
+## Terms added after the 11 December competitor read
+
+The ranking pages use these phrasings, and the page now answers each one directly (no volumes known):
+
+| Query wording seen in ranking titles and headings | Where answered |
+|---|---|
+| hardhat vs foundry 2026; foundry vs hardhat 2026 | Answer, comparison table (versions dated) |
+| hardhat 3 vs foundry | "What is the difference between Hardhat 3 and Foundry?" FAQ, comparison table |
+| how to install foundry; install hardhat 3; foundryup | "Getting started with each framework" table |
+| anvil vs hardhat node; hardhat local node | Getting-started table, ecosystem table |
+| does foundry need rust | New FAQ "Do I need Rust to use Foundry?" |
+| foundry fuzz command; forge fuzz | "Outdated Claims You Will Still See" table |
+| hardhat foundry.toml; use foundry config in hardhat | Outdated-claims table, migration section |
+| foundry vs hardhat speed; foundry 10x faster | Performance H2, outdated-claims table |

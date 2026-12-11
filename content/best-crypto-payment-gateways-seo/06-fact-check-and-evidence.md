@@ -32,6 +32,17 @@ All facts checked on 11 December 2026. "Official, read" means the official page 
 | OpenNode: US-based businesses can connect a USD bank account | Settlement | https://help.opennode.com/en/articles/2564069-supported-currencies (dated 2 Oct 2026) | Official, read |
 | OpenNode: Shopify, BigCommerce, WooCommerce, Magento, PrestaShop, OpenCart, API | Integrations | https://www.opennode.com/integrations/ | Official, read |
 | OpenNode: KYB/KYC at sign-up | Onboarding | https://help.opennode.com/en/ | Official, read (index) |
+| Stripe: 0.8% promotional rate through 1 Jan 2027 (+0.2% after), alongside 1.5% list | % fee (promo) | https://stripe.com/pricing/local-payment-methods | Official, via search; also seen in fetched text. Shown as "if it applies to your account" |
+| PayPal Pay with Crypto: US merchants only; verified US PayPal Business account | Eligibility | https://developer.paypal.com/docs/checkout/apm/crypto/ (updated 3 Nov 2026) | Official, read |
+| PayPal: ~100 cryptocurrencies incl. BTC, ETH, USDC, USDT, PYUSD; Coinbase or MetaMask | Assets | developer docs; newsroom press release 28 Jul 2025 | Official, read |
+| PayPal: settles in local currency to PayPal balance; refunds in PYUSD; no chargebacks; no recurring, billing agreements, auth/capture, vaulting or multi-seller; Orders v2 API | Settlement, refunds, limits | developer docs | Official, read |
+| PayPal: 0.99% until 31 Jul 2026, 1.5% from 1 Aug 2026 | % fee | https://www.paypal.com/us/business/paypal-business-fees | Official, via search (paypal.com returns 403) |
+| PayPal: New York availability required NYDFS approval (Jul 2025) | Caveat | press release disclosure | Official, read. Current status unknown |
+| CoinGate: 1% standard fee; weekly settlement in EUR, GBP, USD or crypto; MiCA-authorised; US not on supported countries list | Fee, eligibility | https://coingate.com/pricing, https://coingate.com/supported-countries | Official, read. US exclusion is inferred from its absence on the list |
+| Strike: bitcoin on-chain and Lightning; settles to USDT or bitcoin; no merchant fee published | Settlement | https://strike.me/business/ | Official, read |
+| Crypto.com Pay: settlement options depend on jurisdiction; no fees published | Eligibility | https://crypto.com/en/pay-merchant | Official, read |
+| Circle: CPN Managed Payments for banks, PSPs, fintechs and enterprises; Circle Mint institutions only | Audience | https://www.circle.com/cpn/managed-payments | Official, read |
+| Fee table: BitPay 50×$2.25 = $112.50, 200× = $450, 500× = $1,125; 1.5% → $75/$300/$750; 1% → $50/$200/$500; 0.8% → $40/$160/$400; $20 order at 2% + 25¢ = $0.65 = 3.25% | Arithmetic | n/a | Checked |
 | NOWPayments: services not provided to residents or citizens of the US (and EU, UK, UAE, Russia) | Eligibility | https://nowpayments.io/doc/fd-tos.pdf?v=1.7, FD Transfers LLC Terms of Service, updated 8 Dec 2026, s.15.1 | Official PDF, text extracted with pypdf |
 | NOWPayments: 1% service fee; 300+ coins; non-custodial by default | Fees, assets | https://nowpayments.io/pricing, help FAQ | Official, read. The old page's 0.5–0.8% isn't supported |
 

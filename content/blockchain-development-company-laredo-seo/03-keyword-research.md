@@ -44,3 +44,15 @@
 ## Overlap with the logistics industry page
 
 `/industries/blockchain-development-logistics` covers customs and trade documents in one short paragraph and the de minimis change, and a domestic truckload tender-to-payment flow. This page does not repeat those: it covers the border hand-off, the 19 CFR 182 origin file and the Texas rules, and links to the logistics page for domestic truckload flows.
+
+## Terms added 11 December 2026
+
+No volume data (keyword tool and GSC not connected). Terms taken from the SERP and directory titles above:
+
+| Term | Where on the page |
+|---|---|
+| how to choose a blockchain development company near Laredo | New FAQ |
+| compare blockchain development companies Laredo | New H2 |
+| blockchain developers near Laredo / hire blockchain developers Laredo | New H2 intro and FAQ |
+| top blockchain development companies Texas | H2 intro (directory lists) |
+| blockchain development cost vs hourly rate | "Compare written scopes" check, links to existing Cost section |

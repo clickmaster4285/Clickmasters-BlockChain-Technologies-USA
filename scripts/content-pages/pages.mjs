@@ -6663,13 +6663,13 @@ export const PAGES = [
     og: "og-best-crypto-payment-gateways.webp",
     hero: {
       file: "best-crypto-payment-gateways-hero.webp",
-      alt: "Best crypto payment gateways for US businesses, checked 11 December 2026: hosted processors that settle in dollars (BitPay, Coinbase Business, Stripe stablecoin payments), a bitcoin and Lightning processor (OpenNode), self-hosted software that keeps bitcoin (BTCPay Server), and a custom gateway for high volume or B2B stablecoin flows",
+      alt: "Best crypto payment gateways for US businesses, checked 11 December 2026: hosted processors that settle in dollars (BitPay, Coinbase Business, Stripe stablecoin payments, PayPal Pay with Crypto), a bitcoin and Lightning processor (OpenNode), self-hosted software that keeps bitcoin (BTCPay Server), and a custom gateway for high volume or B2B stablecoin flows",
     },
     images: [
       {
         heading: "Five Kinds of Crypto Payment Setup",
         file: "crypto-payment-setup-models.webp",
-        alt: "Five kinds of crypto payment setup: a hosted custodial processor holds funds until it pays you; a non-custodial hosted processor forwards payments to your wallet; a stablecoin payment method inside a card processor settles you in fiat; self-hosted software sends funds to your own wallet and leaves the server and keys to you; a custom gateway is built to your design and you carry its security and operations",
+        alt: "Five kinds of crypto payment setup: a hosted custodial processor holds funds until it pays you; a non-custodial hosted processor forwards payments to your wallet; a crypto payment method inside a card or wallet processor (Stripe, PayPal) settles you in fiat; self-hosted software sends funds to your own wallet and leaves the server and keys to you; a custom gateway is built to your design and you carry its security and operations",
       },
     ],
   },

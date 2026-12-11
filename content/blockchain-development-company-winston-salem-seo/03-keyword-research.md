@@ -30,3 +30,15 @@
 | blockchain development Charlotte; North Carolina statewide terms | /locations/blockchain-development-charlotte (not linked; see 10 §6) |
 | enterprise blockchain solutions / consulting / architecture / cost | their service, process and cost pages (linked, not targeted) |
 | load, cargo, heat-number, freight claim, vessel, public records, royalty, part traceability, fund commitment and fiber claim records | the other twelve city pages |
+
+## Terms added 11 December 2026
+
+No volume data (keyword tool and GSC not connected). Terms taken from the SERP and directory titles above:
+
+| Term | Where on the page |
+|---|---|
+| how to choose a blockchain development company near Winston-Salem | New FAQ |
+| compare blockchain development companies Winston-Salem | New H2 |
+| blockchain developers near Winston-Salem / hire blockchain developers Winston-Salem | New H2 intro and FAQ |
+| top blockchain development companies North Carolina | H2 intro (directory lists) |
+| blockchain development cost vs hourly rate | "Compare written scopes" check, links to existing Cost section |

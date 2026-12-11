@@ -27,3 +27,11 @@ We do not name or link the vendors; we checked what they cover, not their claims
 3. Liens, surveys and refits with an on/off-ledger table.
 4. A federal and Florida rules table: 46 CFR part 67, ch. 328, ch. 326, s. 668.50 and ch. 669, ch. 560 including the 2026 acts, the Florida Digital Bill of Rights.
 5. Honest limits: not a broker, surveyor, documentation agent, escrow agent or law firm; a ledger does not transfer title or perfect a lien.
+
+## 11 December 2026: SERP re-check for "blockchain development company Fort Lauderdale"
+
+Search run 11 Dec 2026 (US results). What ranks: GoodFirms Florida (top entry Fort Lauderdale-listed, rate band shown), DesignRush Florida and Web3 Florida (several firms with Fort Lauderdale listings; DesignRush says sponsored placements appear above organic results), Clutch Miami, Web3 Florida, Tampa, Webisoft Florida article. Fort Lauderdale firms rank via directories only; their own pages are generic service pages.
+
+Pattern across every city page we checked: the results are directory lists (sponsored ordering, rate bands, minimum project sizes, many unreviewed or out-of-area firms) and templated location pages that do not show a local team or a blockchain portfolio. None of them answers how to choose a firm. Our page had no "how to compare" content either.
+
+Gap closed: added H2 "How to Compare Blockchain Development Companies From Fort Lauderdale" (directory-reading checks, reviews, written scope vs hourly rate, independent audit, post-launch operations, ownership, one check specific to this page's use case) and FAQ "How do I choose a blockchain development company near Fort Lauderdale?". No competitor is named on the page, no rates are quoted, and the ClickMasters note uses only approved claims (since 2014, 1,000+ projects, remote, no local office).

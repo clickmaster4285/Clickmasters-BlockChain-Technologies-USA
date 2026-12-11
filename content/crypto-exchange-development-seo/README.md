@@ -110,3 +110,5 @@ crypto-exchange-development-seo/
 5. **Off-page:** strengthen Clutch, GoodFirms and DesignRush profiles. Consider CEX, hybrid and P2P subpages.
 6. **Measure:** get real keyword volumes (authorise Ubersuggest, or use Keyword Planner, Ahrefs or Semrush), then track Search Console results for 8–12 weeks.
 7. **Maintain:** re-check regulatory statements quarterly, and technical statuses (FIX versions, FIPS, standards) every 6 months.
+
+**11 Dec 2026, search refresh:** same competitor set as the 30 Nov analysis; no new gaps (note appended to file 01).

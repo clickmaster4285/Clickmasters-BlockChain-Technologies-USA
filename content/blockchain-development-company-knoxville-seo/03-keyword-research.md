@@ -49,3 +49,15 @@ Future overlap warning: the legacy `blockchain-development-company-augusta` entr
 ## Overlap with the energy industry page
 
 `/industries/blockchain-development-energy` covers certificates, grid data and energy trading. This page mentions TVA only as an economic fact and links to the energy page for anything about electricity.
+
+## Terms added 11 December 2026
+
+No volume data (keyword tool and GSC not connected). Terms taken from the SERP and directory titles above:
+
+| Term | Where on the page |
+|---|---|
+| how to choose a blockchain development company near Knoxville | New FAQ |
+| compare blockchain development companies Knoxville | New H2 |
+| blockchain developers near Knoxville / hire blockchain developers Knoxville | New H2 intro and FAQ |
+| top blockchain development companies Tennessee | H2 intro (directory lists) |
+| blockchain development cost vs hourly rate | "Compare written scopes" check, links to existing Cost section |

@@ -26,13 +26,15 @@ Throughput and fee figures are left out on purpose. They change with network loa
 
 ## How to read a blockchain platform comparison
 
-Most comparison tables, including ours, flatten details that matter in production. Before trusting any row, check five things:
+Most comparison tables, including ours, flatten details that matter in production. Before trusting any row, check seven things:
 
 1. **Which deployment is meant.** "Ethereum" can mean mainnet, a Layer 2 or a private Besu network. "Hyperledger" can mean Fabric or the whole LF Decentralized Trust family. Many disagreements between articles come from comparing different deployments.
 2. **Which kind of finality.** A transaction can be included in a block, confirmed by a sequencer, settled on Ethereum, and economically final at different times. A rollup's fast confirmation is a promise from its sequencer; settlement on Ethereum comes later, and withdrawal periods differ by network and configuration.
 3. **Which throughput.** Lab benchmarks, theoretical limits and observed mainnet averages can differ widely. Ask for the measured number under a workload like yours.
 4. **Which costs.** Gas is only one line. Node operation, audits, monitoring and specialist salaries usually cost more over three years.
 5. **When it was written.** Fees, client software and even consensus mechanisms change. Solana's finality and Besu's privacy features both changed recently.
+6. **Who can change the rules.** Ethereum changes through network upgrades that client teams ship and validators adopt; Tezos amends its protocol through on-chain votes; a permissioned network changes when its members agree; a layer 2 can often be upgraded by a small group of key holders, which [ETHBEAT's stages](https://ethbeat.org/stages) make visible. The upgrade process tells you how stable the platform will be over the life of your system.
+7. **Who paid for it.** Some widely shared comparisons are sponsored by one of the platforms they compare, and vendor lists often rank the vendor's own product first. Check the author and any disclosure before relying on a ranking.
 
 ## Public chains: what separates them
 
@@ -87,6 +89,10 @@ There is no single best platform. Fabric suits data sharing among known organiza
 ### How do Layer 1 and Layer 2 networks differ?
 
 A Layer 1 runs its own consensus and settles its own transactions. A Layer 2 such as a rollup executes transactions separately and posts data and proofs to a Layer 1, relying on it for settlement. Layer 2s usually cost less per transaction, but depend on a sequencer and follow their own withdrawal rules.
+
+### Which blockchain is the fastest?
+
+There is no single answer, because "fast" can mean throughput (transactions per second), time to a first confirmation, or time to final settlement, and each platform defines finality differently. Permissioned networks such as Fabric and Besu with QBFT confirm transactions without forks, Avalanche describes its finality as sub-second, Solana finalizes once enough stake has voted, and layer 2s confirm in seconds but settle on Ethereum later. Published speed figures are rarely measured under a workload like yours, so test with your own transactions. The finality column in the table above shows how each platform defines it.
 
 ### Which blockchain is cheapest to build on?
 

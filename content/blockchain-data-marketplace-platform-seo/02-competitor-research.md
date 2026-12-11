@@ -36,3 +36,28 @@
 4. **Dated rules no competitor covers:** EDPB Guidelines 02/2025 v2.0 (7 July 2026), Delete Act/DROP (August 2026), DOJ 28 CFR 202.301/302 data brokerage rules, EU Data Act Article 36, DGA intermediation and the November 2025 omnibus proposal status.
 5. **Ocean Protocol's real status** (ASI merger and October 2025 withdrawal) instead of naming it as a timeless default.
 6. **Honest limits:** no SLA, no "compliant" claim, "when a blockchain is the wrong tool".
+
+
+---
+
+## 11 December 2026: ranking pages read in full
+
+Searched "blockchain data marketplace" and "decentralized data marketplace platform development" (US results). The results are almost all academic papers and patents (arXiv 1811.11462, DataMesh+, SEDIMARK/IOTA, PDS2, FAST DATA, a TU Delft thesis, USPTO patents), plus Nokia's B2B Data Marketplace, Analytics India Magazine, Cloudera and 451 Research. No agency page ranks for the head term. We tried seven pages. Two were readable: arXiv 1811.11462 (Banerjee and Ruj, 2018) and Analytics India Magazine (Jun 2020). Nokia returned 403, both PubMed Central articles served a CAPTCHA, and the TUM PDF had no extractable text.
+
+| Page | Type, date | Covers | Weaknesses |
+|---|---|---|---|
+| Banerjee and Ruj, "Blockchain Enabled Data Marketplace: Design and Challenges" | Academic idea paper, 2018 | Requirements (fairness, transparency/privacy/security, regulation, efficiency); escrow by freezing funds; key release after payment; quality predicates; proofs of misbehaviour for disputes; intermediaries and commissions; six open challenges (multi-hop fairness, encrypted checks, incentives, codifying law, duplicate purchases, discovery and analytics) | No prototype; no current law; no pricing models beyond agreed price |
+| Analytics India Magazine, "A Look At Blockchain-Powered Decentralized Data Marketplaces" | Trade media, Jun 2020 | Datum, Ocean (compute-to-data roadmap), Enigma, IOTA data marketplace; IoT data; provenance | Six years old; roadmap claims stale; no design detail |
+
+The 10 Dec file above covers the agency results (Chainscore programmatic pages and others) for the commercial query.
+
+### Coverage compared
+
+The academic page that ranks highest frames the problem as **pricing, fair exchange (escrow and disputes) and quality checks before payment**, plus discovery and IoT streams. Our page covered licences, key release, compute-to-data, privacy law and the Data Act in depth, but had **no pricing-model section** (no subscription, pay-per-query or streaming), **no previews or quality checks**, **no escrow or dispute flow**, and only passing mentions of streams.
+
+### Added on 11 December
+
+1. H2 "Pricing, Previews and Disputes", citing arXiv 1811.11462: a five-row pricing-model table (fixed-term, subscription, pay per query or job, streaming, negotiated), previews and quality checks (schema, sample, signed platform metrics, trial compute job), and an escrow and dispute flow (automatic refund on hash failure or no key release; written process for disputes over meaning; verified-purchase ratings). It says plainly that the sample contract credits sellers at once and production adds a dispute window.
+2. FAQs: "How do buyers check a dataset's quality before paying?", "What happens if the data does not match the listing?", "Can a blockchain data marketplace sell real-time data streams?"
+
+Not added: Datum, Enigma and IOTA's data marketplace as current options. They appear only in 2018–2020 sources, and we could not confirm they are active.

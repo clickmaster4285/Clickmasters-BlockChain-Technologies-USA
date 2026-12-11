@@ -195,6 +195,35 @@ What it leaves out on purpose: seller verification, refunds and disputes, licenc
 
 Licences can also be tokens. Ocean Protocol's documentation describes a datatoken as an ERC-20 token that serves as access control for a dataset or service represented by a data NFT, each one a sub-licence from the base intellectual property owner ([Ocean datatokens docs](https://docs.oceanprotocol.com/developers/contracts/datatokens)). A rental-style NFT standard such as [ERC-4907](https://eips.ethereum.org/EIPS/eip-4907) (Final) adds a user role with an expiry to an NFT. A transferable licence token is a product decision: it lets licences be resold, which most data sellers do not want.
 
+## Pricing, Previews and Disputes
+
+Design work on data marketplaces, from the widely cited paper by Banerjee and Ruj ([arXiv 1811.11462](https://arxiv.org/abs/1811.11462)) onwards, keeps returning to the same three questions: how a price is set, how a buyer knows the data is worth paying for, and what happens when it is not. Each needs an answer before the contracts are written.
+
+### Pricing models
+
+| Model | How it is charged | Fits | What the contract tracks |
+|---|---|---|---|
+| Fixed-term licence | One price for access to a dataset version for a period | Static datasets, research and training data | Licence start, expiry, terms hash |
+| Subscription | A recurring price for every new version or refresh | Datasets updated daily or weekly | Paid-through date; renewals extend the licence |
+| Pay per query or per compute job | A price per approved query or job run on the seller's side | Compute-to-data, sensitive data | Jobs purchased and consumed |
+| Streaming | A price per period or per volume of a live feed | Sensor, IoT and market data | Paid-through time or units; the gateway cuts the feed when it lapses |
+| Negotiated or bid | Buyer and seller agree a price off-chain, recorded on-chain | Large or exclusive deals | The agreed price and terms hash |
+
+Fixed prices and subscriptions are the simplest to explain to buyers and auditors, and most first releases start with them. Auctions sound attractive but rarely suit data, because the same file can be sold many times.
+
+### Previews and quality checks
+
+Buyers will not pay for data they cannot assess, and sellers will not hand over data before payment. The usual compromises:
+
+- **A published schema and data dictionary** in the manifest, with row counts, time ranges and update frequency.
+- **A sample or synthetic preview** of a few rows, released freely or under a light licence.
+- **Quality metrics computed by the platform** (missing values, duplicates, freshness) and signed into the manifest, so the seller cannot edit them later.
+- **A trial compute job** on the real data that returns only summary statistics.
+
+### Escrow and disputes
+
+If the file a buyer receives does not match its manifest hash, or a key is never released, the buyer needs a way back. The sample contract above credits the seller as soon as the buyer pays; in production we add a short dispute window before the seller can withdraw. A failed hash check, or no key released within a set time, refunds the buyer automatically. Disputes about meaning (a dataset that matches its hash but not its description) go to the platform's written dispute process, with the on-chain record of terms and delivery as evidence. Seller ratings built from completed licences and resolved disputes help buyers choose, but only if the platform verifies that the rater actually bought the data.
+
 ## Three Access Models: Download, Compute-to-Data and Aggregated Results
 
 The licence decides who may access a dataset; the access model decides what the buyer actually gets. Choose it per dataset, not per marketplace:
@@ -351,6 +380,18 @@ It may be. A service that connects data holders and data users can be a data int
 ### Do US rules restrict selling data to foreign buyers?
 
 Yes, for some data. Since 8 April 2025 the DOJ rule at 28 CFR Part 202 bars US persons from data brokerage of bulk US sensitive personal data or government-related data with countries of concern or covered persons, and requires onward-transfer contract terms with other foreign buyers. Screen buyers before issuing licences.
+
+### How do buyers check a dataset's quality before paying?
+
+Through what the listing exposes: a schema and data dictionary, a free sample or synthetic preview, quality metrics the platform computes and signs (missing values, duplicates, freshness), and for sensitive data a trial compute job that returns only summary statistics. The seller cannot change these after listing, because their hash is in the manifest recorded on-chain.
+
+### What happens if the data does not match the listing?
+
+In a production build, payment stays in the contract for a short dispute window before the seller can withdraw it. If the file fails its hash check or the key is never released, the buyer is refunded automatically. If the file matches its hash but not its description, the platform's written dispute process decides, using the on-chain record of the terms and the delivery as evidence.
+
+### Can a blockchain data marketplace sell real-time data streams?
+
+Yes. The contract records that a buyer has paid through a given time or volume, and the gateway that serves the stream (sensor, IoT or market data) checks it continuously and cuts the feed when the subscription lapses. The stream itself never goes on the chain; only the subscription and payments do.
 
 ### Should we build on Ocean Protocol or our own contracts?
 

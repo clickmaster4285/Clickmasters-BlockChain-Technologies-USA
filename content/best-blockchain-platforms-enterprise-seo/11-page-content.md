@@ -193,6 +193,21 @@ The key question is custody: if investors hold tokens in their own wallets, a pu
 
 Store credentials and documents off-chain and record only hashes, issuers and revocation status. A permissioned network suits verification between known organizations; a public network suits credentials anyone must be able to check.
 
+## Platforms Other Lists Include, and Why They Are Not on Ours
+
+Other "best enterprise blockchain" lists also name public networks, payment chains and chain-launch services. They are real options, but they solve a different problem from the five above. Most are public networks that you use to reach customers, wallets or stablecoin flows; they are not ledgers where you control who joins and who sees each record. If your project fits one of them, the Ethereum and layer 2 section above is the closest guide.
+
+| Option | What it is | Consider it when | Why it is not on our shortlist |
+|---|---|---|---|
+| [Stellar](https://developers.stellar.org/docs) | Public network built for payments and issuing assets, with "anchors" that connect it to bank rails | You issue a stablecoin or tokenized asset to the public, or move money across borders | Public data; not a private ledger for business records |
+| [Solana](https://solana.com/docs) | High-throughput public layer 1; programs are written in Rust | A consumer payment or trading product needs fast, low-cost public transactions | Public data, and non-EVM tooling and audits form a separate skill set |
+| [Polygon PoS](https://docs.polygon.technology/pos/overview/) | EVM proof-of-stake chain that checkpoints to Ethereum; not a rollup | Low-cost public tokens with Solidity tooling | Covered by the same trade-offs as Ethereum layer 2s |
+| [Tezos](https://docs.tezos.com/) | Public proof-of-stake layer 1 that upgrades its protocol through on-chain governance | Public tokens where formal verification or governed upgrades matter | Small enterprise ecosystem compared with Ethereum |
+| Payment-focused layer 1s: [Arc](https://www.arc.io/blog/arc-mainnet-goes-live-on-september-16-2026) (Circle) and [Tempo](https://tempo.xyz/blog/mainnet) (Stripe and Paradigm) | Public chains designed around stablecoin payments; fees are paid in stablecoins rather than a volatile gas token | Stablecoin settlement is the core of your product | Tempo's mainnet launched in March 2026 and Arc's public mainnet in September 2026, so both have little operating history |
+| Rollup-as-a-service: OP Enterprise, [Arbitrum chains](https://docs.arbitrum.io/launch-arbitrum-chain/a-gentle-introduction), Conduit, Caldera and others | Services that launch your own layer 2 or layer 3 settling to Ethereum | You need dedicated block space or control over fees and sequencing, but still want Ethereum settlement | You take on a chain to run (or pay to have run), plus bridge and sequencer risk; one wallet-facing layer 2 is often enough |
+
+Read vendor lists with their authors in mind: the [Optimism](https://optimism.io/blog/best-enterprise-blockchain-platforms-in-2026) and [Alchemy](https://www.alchemy.com/overviews/top-enterprise-blockchain-solutions) comparisons both rank services they sell near the top. Older lists still recommend products that have since been retired; the next section lists those changes.
+
 ## Status Changes That Make Older Comparisons Wrong
 
 Enterprise blockchain moved quickly between 2024 and 2026. Check any comparison you read, including this one, against these dates.
@@ -245,6 +260,10 @@ Our [enterprise blockchain vendor evaluation](/resources/enterprise-blockchain-v
 
 ## Frequently Asked Questions
 
+### What is an enterprise blockchain platform?
+
+It is the software or network a group of organizations uses to share a record that no single member controls, with rules on who can join, who sees each transaction and who validates. That covers permissioned frameworks such as Hyperledger Fabric and R3 Corda, Besu run as a private network, and public networks such as Ethereum layer 2s used with permissioned token controls. If one organization controls the data and the others trust it, a conventional database is usually the better choice.
+
 ### What is the best enterprise blockchain platform?
 
 There is no single best platform. Hyperledger Fabric suits consortiums that need channel-level privacy, Besu suits private networks that want Ethereum tooling, R3 Corda suits bilateral financial agreements, Canton suits institutional tokenization with sub-transaction privacy, and an Ethereum layer 2 suits assets that must reach public wallets. Choose by who must see each transaction.
@@ -272,6 +291,14 @@ For settlement and tokenized securities between institutions, Canton and R3 Cord
 ### How much does enterprise blockchain implementation cost?
 
 It depends on participants, privacy, integrations and compliance work. Our cost guide's planning ranges run from $100,000–$200,000 for a focused pilot to $430,000–$840,000+ for a multi-organization consortium, before ERP or core-system integration. These are planning estimates, not quotes; operating costs over five years often matter more than the build.
+
+### Should we build in-house or use a vendor or managed service?
+
+Most enterprise projects combine the two: an open-source platform, a development partner for the build and integration, and either your own infrastructure team or a managed host for the nodes. Build in-house only if you can staff node operations, key management and upgrades for the life of the network. If you choose a managed service, plan an exit: IBM Blockchain Platform reached end of support in 2023, and Amazon Managed Blockchain ends support in September 2027.
+
+### How long does it take to deploy an enterprise blockchain?
+
+Our cost guide plans 12–18 weeks for a focused pilot and 36–52 weeks for a multi-organization consortium. Vendor claims of a few weeks usually describe launching a chain, not integrating it with ERP systems, onboarding members and passing security and legal review. Agreeing governance between organizations is often the slowest step.
 
 ### Can enterprise blockchain integrate with existing ERP systems?
 

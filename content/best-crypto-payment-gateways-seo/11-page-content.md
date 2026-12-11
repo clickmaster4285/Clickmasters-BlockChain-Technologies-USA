@@ -11,9 +11,9 @@ Company claims: approved "since 2014" and "1,000+ projects" only. No product tes
 
 # Best Crypto Payment Gateways for US Businesses
 
-**For most US businesses the shortlist is BitPay, Coinbase Business and Stripe's stablecoin payments if you want a hosted service that pays you in dollars; BTCPay Server if you want to keep bitcoin and run the software yourself; OpenNode for bitcoin and Lightning with dollar settlement; and a custom gateway only when volume or workflow requirements justify building one. None of them is best for every business.**
+**For most US businesses the shortlist is BitPay, Coinbase Business, Stripe's stablecoin payments and PayPal's Pay with Crypto if you want a hosted service that pays you in dollars; BTCPay Server if you want to keep bitcoin and run the software yourself; OpenNode for bitcoin and Lightning with dollar settlement; and a custom gateway only when volume or workflow requirements justify building one. None of them is best for every business.**
 
-A crypto payment gateway takes a customer's cryptocurrency payment, confirms it on the blockchain and tells your store or invoicing system the order is paid. The options differ in who holds the funds, which coins and networks they accept, whether you end up with dollars or crypto, and what they charge. This guide compares six options on those points, using each provider's published documentation, pricing and terms, checked on 11 December 2026.
+A crypto payment gateway takes a customer's cryptocurrency payment, confirms it on the blockchain and tells your store or invoicing system the order is paid. The options differ in who holds the funds, which coins and networks they accept, whether you end up with dollars or crypto, and what they charge. This guide compares seven crypto payment processors and setups on those points, using each provider's published documentation, pricing and terms, checked on 11 December 2026.
 
 **[Jump to the comparison table](#crypto-payment-gateways-compared)** · [Talk through your payment setup](/contact)
 
@@ -33,6 +33,7 @@ Verified facts in this table come from the provider sources linked in each revie
 | BitPay | Hosted processor | BitPay holds funds until it settles to you | Bitcoin, major altcoins and stablecoins | USD by ACH to US banks, or crypto |
 | Coinbase Business | Hosted business account | Custodial (Coinbase holds the balance) | USDC; USDT on Ethereum | USDC balance; optional auto-convert to USD and ACH withdrawal |
 | Stripe stablecoin payments | Payment method inside Stripe | Stripe handles the stablecoin and settles fiat | USDC on several networks; USDP and USDG (US only) | USD to your Stripe balance |
+| PayPal Pay with Crypto | Payment method inside PayPal Checkout | PayPal converts the crypto and settles fiat | About 100 cryptocurrencies, from exchanges such as Coinbase or wallets such as MetaMask | USD to your PayPal balance |
 | BTCPay Server | Self-hosted, open-source software | Non-custodial: funds go to your wallet | Bitcoin on-chain and Lightning; some altcoins by community plugin | You keep bitcoin; fiat only through plugins |
 | OpenNode | Hosted bitcoin processor | OpenNode holds funds until withdrawal or settlement | Bitcoin on-chain and Lightning | Bitcoin, or USD to a US bank account |
 | Custom gateway | Software you own | You choose: your wallets, a custodian or a partner | Whatever you build for (usually USDC and bitcoin) | You design it (keep stablecoins, or convert through a partner) |
@@ -43,12 +44,13 @@ Verified facts in this table come from the provider sources linked in each revie
 |---|---|---|---|
 | BitPay | 2% + 25¢ below $500,000 a month, falling to 1% + 25¢ from $1M a month | Online stores that want dollars and plugins | Fee schedule is tiered and some pages disagree |
 | Coinbase Business | 1% per completed payment in Coinbase's migration table; current rate shown in the dashboard | US businesses already using Coinbase, USDC-first | US and Singapore entities only; conversion to USD has a separate fee |
-| Stripe stablecoin payments | 1.5% of the transaction | Existing Stripe merchants | $10,000 per-transaction limit; refunds go back in stablecoin |
+| Stripe stablecoin payments | 1.5% list price; Stripe's pricing also shows a 0.8% promotional rate through 1 January 2027 | Existing Stripe merchants | $10,000 per-transaction limit; refunds go back in stablecoin |
+| PayPal Pay with Crypto | 1.5% from 1 August 2026 (0.99% before) | US merchants already on PayPal Business | US merchants only; Orders v2 integration; no recurring payments |
 | BTCPay Server | No processing fee; you pay hosting and network fees | Businesses that want to hold bitcoin and can run a server | You run the server, the wallet, refunds and support |
 | OpenNode | Processing fee not published; conversion free; on-chain bitcoin withdrawal 1% | Bitcoin-only merchants who want dollars | Bitcoin only; fee only available on request |
 | Custom gateway | No processing fee, but you pay build, running and conversion costs | High volume, B2B stablecoin flows or requirements no provider meets | Costs more than a hosted service at most volumes |
 
-We removed **NOWPayments** from the main comparison: its merchant terms say the services are not provided to residents or citizens of the United States. See [Options we left out](#options-we-left-out).
+We removed **NOWPayments** from the main comparison: its merchant terms say the services are not provided to residents or citizens of the United States. CoinGate, Strike, Crypto.com Pay and Circle are also covered in [Options we left out](#options-we-left-out).
 
 ---
 
@@ -69,6 +71,8 @@ We considered an option if it is available to US merchants and published enough 
 
 Two official sites, BitPay and Coinbase, block automated reading, so their facts come from their own pages as returned by search on the same date. We mark where official pages disagree. Fees, supported coins and eligibility change often. We aim to review this page every quarter, and you should confirm current terms in your own account before you sign up.
 
+We also read the comparison pages that rank for these searches. Several are written by gateway vendors that rank themselves first, some still recommend Coinbase Commerce after it closed, and they quote different fees for the same provider. We used them only to check what buyers ask about, never as a source for facts.
+
 ClickMasters builds custom payment gateways, so we have an interest in that option. We've tried to show when it does not make sense. None of the providers below is on our [partners list](/partners).
 
 ---
@@ -81,7 +85,7 @@ The providers above are not interchangeable. They fall into five models:
 |---|---|---|---|
 | Hosted custodial processor | The provider, until it pays you out | Your account, settlement settings and refunds through the provider | BitPay, Coinbase Business, OpenNode |
 | Non-custodial hosted processor | Nobody: payments are forwarded to your wallet | Your wallet keys and reconciliation | NOWPayments by default (not available to US residents) |
-| Stablecoin payment method in a card processor | The processor, which settles you in fiat | The same dashboard as your card payments | Stripe stablecoin payments |
+| Crypto payment method in a card or wallet processor | The processor, which settles you in fiat | The same dashboard as your card payments | Stripe stablecoin payments, PayPal Pay with Crypto |
 | Self-hosted payment software | You | The server, wallet keys, backups, updates, refunds and support | BTCPay Server |
 | Custom-built gateway | You, a custodian or a licensed partner, by design | Everything you build, plus its security and operations | Built for you, or in-house |
 
@@ -129,6 +133,19 @@ Stripe lets eligible businesses accept stablecoins as a payment method alongside
 - **Fits:** businesses already on Stripe that want one dashboard for cards and stablecoins.
 - **Limitations:** stablecoins only; the per-transaction limit rules out large B2B invoices.
 
+### PayPal Pay with Crypto
+
+PayPal lets US merchants accept crypto at checkout and receive dollars. Customers anywhere can pay without a PayPal account ([PayPal developer docs](https://developer.paypal.com/docs/checkout/apm/crypto/)).
+
+- **Eligibility:** US merchants only, with a verified US PayPal Business account.
+- **Assets:** about 100 cryptocurrencies, including bitcoin, ether, USDC, USDT and PayPal USD (PYUSD), paid from exchanges such as Coinbase or self-custody wallets such as MetaMask.
+- **Fee:** PayPal's [merchant fee page](https://www.paypal.com/us/business/paypal-business-fees) lists 0.99% until 31 July 2026 and 1.5% from 1 August 2026. PayPal blocks automated reading, so confirm the current rate in your account.
+- **Settlement:** PayPal converts the crypto and settles to your PayPal balance in your account's primary currency.
+- **Integration:** PayPal Checkout through the Orders v2 API. Recurring payments, billing agreements, authorize-and-capture, vaulting and multi-seller setups are not supported.
+- **Refunds and disputes:** refunds are issued in PYUSD. Chargebacks are not supported, and blockchain transactions are irreversible once recorded.
+- **Fits:** US businesses already selling through PayPal that want crypto as one more checkout option.
+- **Limitations:** no subscriptions; PayPal's July 2025 launch notice said New York availability needed NYDFS approval, so check availability for New York customers.
+
 ### BTCPay Server
 
 BTCPay Server is free, open-source payment software you host yourself. Payments go straight to your own wallet, with no processing fee and no company in the middle ([BTCPay FAQ](https://docs.btcpayserver.org/FAQ/General/)).
@@ -170,7 +187,14 @@ Our [crypto payment gateway development](/service/crypto-payment-gateway-develop
 ## Options We Left Out
 
 - **NOWPayments.** It offers 300+ coins, a 1% service fee and non-custodial payouts by default. However, its [merchant terms](https://nowpayments.io/doc/fd-tos.pdf?v=1.7) (FD Transfers LLC, updated 8 December 2026) say the services are not provided to residents or citizens of the United States, among other jurisdictions. We do not recommend it to US businesses.
-- **Coinbase Commerce.** Discontinued; merchants were moved to Coinbase Business by 31 March 2026.
+- **CoinGate.** A MiCA-authorised EU processor with a 1% standard fee and weekly settlement in EUR, GBP, USD or crypto ([pricing](https://coingate.com/pricing)). The United States is not on its [supported countries list](https://coingate.com/supported-countries).
+- **Strike.** Accepts bitcoin on-chain and over Lightning for businesses, but [settles to USDT or bitcoin](https://strike.me/business/), not dollars, and doesn't publish merchant fees. Worth a look only if you want to keep bitcoin.
+- **Crypto.com Pay.** Advertises cash and crypto settlement and Shopify and WooCommerce plugins, but its [merchant page](https://crypto.com/en/pay-merchant) says settlement options depend on jurisdiction and publishes no fees, so we couldn't confirm the terms for US merchants.
+- **Circle.** Circle's payment products, such as the Circle Payments Network, are for banks, payment companies and enterprises, and Circle Mint is for institutions only ([Circle](https://www.circle.com/cpn/managed-payments)). They aren't a checkout for a typical merchant.
+
+### What Happened to Coinbase Commerce?
+
+Coinbase Commerce is closed. Coinbase told merchants to [move to Coinbase Business by 31 March 2026](https://help.coinbase.com/en/transitioning-from-coinbase-commerce-to-coinbase-business). Merchants who settled to a Coinbase Exchange account were moved automatically; others had to apply. Coinbase Business is custodial and open only to US and Singapore entities, so a former Commerce merchant looking for a Coinbase Commerce alternative should compare it with BitPay and Stripe for dollar settlement, or BTCPay Server for self-custody.
 
 ---
 
@@ -218,7 +242,38 @@ The headline processing fee is one of several costs:
 | Payout or withdrawal fee | Fees to send funds to your bank or wallet | Varies by provider and method |
 | Your own costs | Reconciliation, accounting, support for failed payments, refunds | The merchant |
 
-A worked example using published list prices: a $100 payment costs $2.25 with BitPay below $500,000 a month (2% + 25¢) and $1.50 with Stripe stablecoin payments (1.5%). Coinbase Business would be about $1.00 at the 1% shown in its migration table, before any USD conversion fee. Your account pricing may differ.
+### Crypto Payment Processor Fees at Small-Business Volumes
+
+What the published processing fee adds up to each month, assuming every order is $100. This counts only the provider's processing fee, at list price, on 11 December 2026.
+
+| Monthly crypto sales | BitPay (2% + 25¢) | Stripe stablecoins (1.5%) | PayPal Pay with Crypto (1.5%) | Coinbase Business (1%) | BTCPay Server |
+|---|---|---|---|---|---|
+| $5,000 (50 orders) | $112.50 | $75 | $75 | $50 | $0, plus hosting |
+| $20,000 (200 orders) | $450 | $300 | $300 | $200 | $0, plus hosting |
+| $50,000 (500 orders) | $1,125 | $750 | $750 | $500 | $0, plus hosting |
+
+- BitPay's fixed 25¢ matters more on small orders: on a $20 order its fee is 3.25%.
+- If Stripe's 0.8% promotional rate applies to your account, Stripe's figures fall to $40, $160 and $400 until 1 January 2027.
+- Coinbase Business charges a separate fee to convert USDC to dollars, which isn't included here.
+- OpenNode doesn't publish its processing fee, so it isn't in the table.
+- BTCPay Server has no processing fee, but you pay for hosting, network fees and the time to run it.
+
+For a direct answer on the cheapest option, see the [FAQ on lowest fees](#frequently-asked-questions).
+
+---
+
+## Which Gateways Work With Shopify and WooCommerce
+
+| Option | Shopify | WooCommerce | Other ways to take payment |
+|---|---|---|---|
+| BitPay | Check with BitPay | Check with BitPay | Invoices, API |
+| Coinbase Business | USDC on Shopify through Coinbase Payments, per Coinbase | Plugin | Payment links, invoices, Magento and WHMCS plugins |
+| Stripe stablecoin payments | Not stated in Stripe's stablecoin docs | Not stated in Stripe's stablecoin docs | Checkout, Elements, Billing, Invoicing, Payment Links |
+| PayPal Pay with Crypto | Not stated | Not stated | PayPal Checkout (Orders v2 API) |
+| BTCPay Server | Listed | Listed | Greenfield API, invoices, payment requests |
+| OpenNode | Listed | Listed | BigCommerce, Magento, PrestaShop, OpenCart, API |
+
+"Listed" means the provider names the integration on its own site. Check that the plugin is current for your store version before you rely on it.
 
 ---
 
@@ -297,7 +352,7 @@ An earlier version of this page said a $15,000 gateway "breaks even at $2.1 mill
 
 | Business | Start with | Why |
 |---|---|---|
-| Small online store, dollars only | Stripe (if already on Stripe), BitPay or Coinbase Business | No crypto handling; plugins or payment links |
+| Small online store, dollars only | Stripe or PayPal if you already use them; otherwise BitPay or Coinbase Business | No crypto handling; plugins or payment links |
 | Store whose customers pay in bitcoin | BitPay or OpenNode for dollars; BTCPay Server to keep bitcoin | Bitcoin and Lightning support |
 | SaaS or subscriptions | Stripe stablecoin payments | Recurring payments sit with your card billing |
 | B2B invoicing in USDC | Coinbase Business, or a custom gateway at volume | Large invoices; keep or convert USDC |
@@ -310,11 +365,11 @@ An earlier version of this page said a $15,000 gateway "breaks even at $2.1 mill
 
 ### Which crypto payment gateway suits a small US business?
 
-A hosted service that pays you in dollars: Stripe if you already take cards through Stripe, or BitPay or Coinbase Business. You don't need to run software or hold crypto. Compare the fee at your volume; BitPay's lowest tier is 2% + 25¢ and Stripe's stablecoin fee is 1.5%.
+A hosted service that pays you in dollars: Stripe or PayPal if you already use them, otherwise BitPay or Coinbase Business. You don't need to run software or hold crypto. Compare the fee at your volume: BitPay's entry tier is 2% + 25¢, and Stripe and PayPal list 1.5%.
 
 ### Which providers offer automatic fiat settlement?
 
-BitPay settles USD to US bank accounts by ACH. Stripe settles stablecoin payments to your Stripe balance in USD. Coinbase Business can auto-convert USDC to USD and withdraw by ACH on a schedule, for a conversion fee. OpenNode can pay USD to a US bank account. BTCPay Server doesn't convert to fiat without plugins.
+BitPay settles USD to US bank accounts by ACH. Stripe settles stablecoin payments to your Stripe balance in USD, and PayPal settles Pay with Crypto payments to your PayPal balance. Coinbase Business can auto-convert USDC to USD and withdraw by ACH on a schedule, for a conversion fee. OpenNode can pay USD to a US bank account. BTCPay Server doesn't convert to fiat without plugins.
 
 ### Can a business accept USDC?
 
@@ -339,6 +394,26 @@ Not with a hosted custodial service such as BitPay, Coinbase Business, Stripe or
 ### Do crypto payments eliminate chargebacks?
 
 Confirmed blockchain payments generally can't be reversed by the payer, so there are no card-style chargebacks. You still handle refund requests, delivery disputes and fraud attempts, and a refund is a new payment you send.
+
+### Which crypto payment gateway has the lowest fees?
+
+BTCPay Server has no processing fee, but you pay for hosting and run it yourself. Among hosted services, Coinbase Business lists 1%, Stripe and PayPal 1.5%, and BitPay 2% + 25¢ below $500,000 a month. Conversion and payout costs come on top.
+
+### Does Stripe accept crypto payments?
+
+Stripe accepts stablecoins, not bitcoin: USDC on several networks, plus USDP and USDG for US businesses. Payments settle in dollars to your Stripe balance, with a $10,000 limit per transaction.
+
+### Can a business accept crypto through PayPal?
+
+Yes, if it's a US business with a verified PayPal Business account. Pay with Crypto accepts about 100 cryptocurrencies and settles in dollars to your PayPal balance. It doesn't support recurring payments.
+
+### What happened to Coinbase Commerce?
+
+It closed. Merchants had to move to Coinbase Business by 31 March 2026. Coinbase Business is custodial and only for US and Singapore entities; BitPay, Stripe, PayPal and BTCPay Server are the main alternatives.
+
+### Which crypto payment gateways work with Shopify?
+
+BTCPay Server and OpenNode list Shopify integrations, and Coinbase says USDC payments are live on Shopify through Coinbase Payments. Check the current plugin for your store before you commit.
 
 ### Is NOWPayments available to US businesses?
 

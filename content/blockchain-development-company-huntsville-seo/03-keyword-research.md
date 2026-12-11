@@ -35,3 +35,15 @@
 ## Overlap with the Fort Collins page
 
 Fort Collins leads with research provenance and manufacturer records in Colorado. Huntsville leads with electronic part traceability (DFARS), controlled-data design (CUI, ITAR, CMMC) and Alabama rules. The research-data row is one table row here, with a link to Fort Collins in Related, not a repeated section.
+
+## Terms added 11 December 2026
+
+No volume data (keyword tool and GSC not connected). Terms taken from the SERP and directory titles above:
+
+| Term | Where on the page |
+|---|---|
+| how to choose a blockchain development company near Huntsville | New FAQ |
+| compare blockchain development companies Huntsville | New H2 |
+| blockchain developers near Huntsville / hire blockchain developers Huntsville | New H2 intro and FAQ |
+| top blockchain development companies Alabama | H2 intro (directory lists) |
+| blockchain development cost vs hourly rate | "Compare written scopes" check, links to existing Cost section |

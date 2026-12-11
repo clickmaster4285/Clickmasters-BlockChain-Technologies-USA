@@ -46,3 +46,15 @@
 | **Chattanooga** | **One record per freight loss and damage claim; overlapping claims and salvage** | — |
 
 Next cities to watch: the legacy `blockchain-development-company-augusta` entry (nuclear, defense) must avoid Knoxville; any future freight city must not lead with the claim record.
+
+## Terms added 11 December 2026
+
+No volume data (keyword tool and GSC not connected). Terms taken from the SERP and directory titles above:
+
+| Term | Where on the page |
+|---|---|
+| how to choose a blockchain development company near Chattanooga | New FAQ |
+| compare blockchain development companies Chattanooga | New H2 |
+| blockchain developers near Chattanooga / hire blockchain developers Chattanooga | New H2 intro and FAQ |
+| top blockchain development companies Tennessee | H2 intro (directory lists) |
+| blockchain development cost vs hourly rate | "Compare written scopes" check, links to existing Cost section |

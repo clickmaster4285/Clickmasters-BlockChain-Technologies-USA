@@ -58,12 +58,23 @@ Not every on-chain event deserves a buzz. We sort alerts by what the user would 
 | New device or session signed in | Your backend | At once | On |
 | Token approval or permit to a new spender | `Approval` events and signed permits your app sees | At once | On |
 | Outgoing transaction confirmed or failed | The user's own transaction | On inclusion; failures and replacements at once | On |
-| Incoming transfer | Transfers to the address | On inclusion, or at finality for large amounts | On, above a minimum the user sets |
+| Incoming transfer (tokens and NFTs) | Transfers to the address | On inclusion, or at finality for large amounts | On, above a minimum the user sets; unknown tokens and NFTs from strangers stay silent |
+| Swap, bridge or staking action completed | The user's own swap, bridge transfer, stake or unstake reaching its final step | When the last leg lands; bridges and unstaking can take minutes to days | On |
 | Lending position near liquidation | Health factor read from the protocol | When it crosses the user's threshold | Opt-in |
 | Price alerts | Price feed | When the user's target is hit | Opt-in |
 | Product news and offers | Marketing | Only with explicit consent | Off |
 
 Two rules shape this table. Security alerts come first, because a delay, a limit or a recovery is only useful if the owner hears about it in time. And promotional pushes need consent: Apple's App Store Review Guidelines (section 4.5.4) say push notifications "should not be used for promotions or direct marketing purposes unless customers have explicitly opted in," with a way to opt out ([App Store Review Guidelines](https://developer.apple.com/app-store/review/guidelines/), last updated 16 October 2026).
+
+### Notification settings users expect
+
+Users switch off a wallet's alerts the first time they feel noisy, and they usually never switch them back on. The settings screen is where you prevent that. MetaMask's help centre is a useful reference for what a large wallet offers: activity notifications for sends, receipts, staking, bridging, swaps and purchases, kept separate from product notifications, with push and per-account switches ([MetaMask Help Center](https://support.metamask.io/configure/wallet/notifications/), checked 11 December 2026; no relationship). The screen we design usually has:
+
+- **Categories, not one master switch.** Security, activity, DeFi positions, price alerts and product news each get their own switch. Security alerts warn before they can be turned off.
+- **Per-account and per-chain choices.** A user with a trading account and a savings account rarely wants the same alerts for both.
+- **Thresholds.** A minimum amount for incoming transfers, and the user's own liquidation and price levels.
+- **Quiet hours and grouping.** Non-urgent activity is grouped into one alert; security alerts are never held back.
+- **An in-app inbox.** Every alert is also stored in the app, so a push that the operating system dropped, or that arrived while notifications were off, can still be read.
 
 ### Spam and address poisoning
 
@@ -319,6 +330,10 @@ Yes, on Android 13 and later. New installs start with notifications off until th
 ### Can a web or browser wallet send push notifications on iPhone?
 
 Yes, if the wallet is a web app added to the Home Screen on iOS 16.4 or later. The user must grant permission from a tap or similar gesture. Browser extension wallets follow their browser's notification rules.
+
+### Can users choose which notifications they get?
+
+They should be able to. We give each category (security, activity, DeFi positions, price alerts, product news) its own switch, with per-account choices, amount thresholds and quiet hours. Security alerts warn before they can be turned off, and an in-app inbox keeps a copy of every alert in case a push is missed.
 
 ### Should we use Push Protocol or WalletConnect Notify?
 

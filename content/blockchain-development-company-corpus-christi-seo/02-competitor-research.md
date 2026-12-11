@@ -27,3 +27,11 @@ We do not name or link the vendors or projects; we checked what they cover, not 
 3. An LNG cargo record design for methane evidence, with the EU importer postponement as of 26 November 2026 and the EPA GHGRP status.
 4. Rules table: 15 CFR 30.4/30.5/30.10, API standards, EU Methane Regulation, EPA GHGRP, Texas MSMA/SM 1037, TDPSA.
 5. Honest limits: not an inspector, laboratory or export filer; no measurement accuracy claim; no defense work.
+
+## 11 December 2026: SERP re-check for "blockchain development company Corpus Christi"
+
+Search run 11 Dec 2026 (US results). What ranks: Clever Coding Corpus Christi and Portland TX templates (energy/port pitch), Clutch Texas, Austin, San Antonio, Dallas, Fort Worth, Houston Web3, DesignRush Texas. No Corpus Christi firm ranks.
+
+Pattern across every city page we checked: the results are directory lists (sponsored ordering, rate bands, minimum project sizes, many unreviewed or out-of-area firms) and templated location pages that do not show a local team or a blockchain portfolio. None of them answers how to choose a firm. Our page had no "how to compare" content either.
+
+Gap closed: added H2 "How to Compare Blockchain Development Companies From Corpus Christi" (directory-reading checks, reviews, written scope vs hourly rate, independent audit, post-launch operations, ownership, one check specific to this page's use case) and FAQ "How do I choose a blockchain development company near Corpus Christi?". No competitor is named on the page, no rates are quoted, and the ClickMasters note uses only approved claims (since 2014, 1,000+ projects, remote, no local office).

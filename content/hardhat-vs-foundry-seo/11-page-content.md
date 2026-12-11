@@ -86,6 +86,27 @@ The practical difference is where the code around your contracts lives:
 
 Hardhat 3 can do both in one project. Foundry does only the first, and leaves TypeScript to your application code.
 
+### Getting started with each framework
+
+Setup takes a few minutes with either tool. These are the commands the official documentation gives as of 11 December 2026.
+
+| Step | Hardhat 3 | Foundry |
+|---|---|---|
+| Prerequisite | Node.js 22.13.0 or later | None for the standard install (prebuilt binaries); Rust only if you build from source |
+| Install | Nothing global: run it through `npx` inside a project | Run the install script from getfoundry.sh (command below), restart the terminal, then run `foundryup` |
+| Create a project | `npx hardhat --init` in an empty folder, then pick a template (the viem and `node:test` template is the recommended one) | `forge init my-project` |
+| Compile and test | `npx hardhat build`, `npx hardhat test` | `forge build`, `forge test` |
+| Local node | `npx hardhat node` (JSON-RPC at `http://127.0.0.1:8545`) | `anvil` (JSON-RPC at `http://127.0.0.1:8545`) |
+
+The Foundry install command is:
+
+```bash
+curl -L https://getfoundry.sh/install | bash
+foundryup
+```
+
+Sources: [Hardhat getting started](https://hardhat.org/docs/getting-started), [Hardhat local node guide](https://hardhat.org/docs/guides/hardhat-node), [Foundry installation](https://getfoundry.sh/introduction/installation).
+
 ## Testing and Debugging
 
 Unit tests look almost the same in both frameworks, because Hardhat 3 adopted Foundry's conventions: test files ending in `.t.sol`, a `setUp()` function that runs before each test, test functions starting with `test`, and forge-std's `Test` contract for assertions and cheatcodes ([Hardhat Solidity tests](https://hardhat.org/docs/guides/testing/using-solidity), [Hardhat migration from Foundry](https://hardhat.org/docs/migrate-from-foundry)).
@@ -314,7 +335,7 @@ Productivity also comes from feedback loops beyond speed: Foundry's single binar
 | Deployment | Hardhat Ignition (official) | `forge script`, `forge create` |
 | Verification | `hardhat-verify` (official): Etherscan, Blockscout, Sourcify | `forge verify-contract`: Etherscan, Sourcify, Blockscout |
 | Coverage and gas | Built in (`--coverage`, `--gas-stats`) | Built in (`forge coverage`, `--gas-report`, `forge snapshot`) |
-| Local node | Simulated networks inside Hardhat | anvil |
+| Local node | Simulated networks inside Hardhat; `npx hardhat node` for a standalone JSON-RPC node | anvil |
 | CI/CD | Node.js on any CI; build and test profiles | `foundry-toolchain` GitHub Action; profiles in `foundry.toml` |
 
 Check plugin versions when you upgrade. Hardhat 3 plugins are not the same packages as Hardhat 2 plugins, and some third-party Hardhat 2 plugins may not have Hardhat 3 versions yet. OpenZeppelin's [documentation](https://docs.openzeppelin.com/) covers installing its contracts in both setups.
@@ -418,6 +439,20 @@ Going the other way, Hardhat publishes an official [guide to migrating from Foun
 
 If you are hiring for either stack, our guide to [hiring a Solidity developer](/hire/hire-solidity-developer) lists what to test for, and the [blockchain developer learning path](/resources/blockchain-developer-learning-path) covers both tools for people learning.
 
+## Outdated Claims You Will Still See
+
+Many Hardhat vs Foundry articles were written for Hardhat 2 or early Foundry releases, and they still rank. When we read the pages that come up for this search in December 2026, these claims came up repeatedly. Check any comparison you read against this list.
+
+| Claim | What the current documentation says |
+|---|---|
+| "Hardhat tests are JavaScript only." | Hardhat 3 runs Solidity tests as well as TypeScript tests ([Solidity tests](https://hardhat.org/docs/guides/testing/using-solidity)). |
+| "Hardhat cannot fuzz." | Hardhat 3 fuzzes Solidity test functions that take parameters and supports invariant tests, configured under `test.solidity` ([configuration reference](https://hardhat.org/docs/reference/configuration)). |
+| "Foundry is 10–100× faster than Hardhat." | Those figures mostly compare Foundry with Hardhat 2 running JavaScript tests. Neither project publishes a head-to-head benchmark against Hardhat 3 (see the performance section). |
+| "You need Rust installed to use Foundry." | `foundryup` installs prebuilt binaries. Rust is needed only to build Foundry from source ([installation](https://getfoundry.sh/introduction/installation)). |
+| "Fuzz tests run with a `forge fuzz` command." | Fuzz tests run with `forge test`: any test function that takes parameters is fuzzed ([Foundry fuzz testing](https://getfoundry.sh/forge/testing)). |
+| "Hardhat 3 reads `foundry.toml`." | Hardhat 3 reads `remappings.txt` and Foundry-style layouts; compiler and test settings from `foundry.toml` are ported into the Hardhat config by hand ([migrate from Foundry](https://hardhat.org/docs/migrate-from-foundry)). |
+| "Foundry has no real deployment tooling." | `forge script --broadcast` deploys, records each run and can resume with `--resume` ([Foundry scripting](https://getfoundry.sh/forge/scripting)). |
+
 ## Sources and How We Checked
 
 Every feature claim on this page was checked on 11 December 2026 against official documentation and release pages for Hardhat 3.25.0 and Foundry 1.10.1:
@@ -453,6 +488,10 @@ Yes. In Hardhat 3, any Solidity test function with parameters is fuzzed, and inv
 ### Does Foundry support TypeScript?
 
 Not for tests or scripts: Foundry's tests and deployment scripts are Solidity. You can still use TypeScript around a Foundry project, for example a dApp that uses viem and reads Foundry's build artifacts, but Foundry does not run TypeScript tests.
+
+### Do I need Rust to use Foundry?
+
+No. Foundry is written in Rust, but the standard install (`curl -L https://getfoundry.sh/install | bash`, then `foundryup`) downloads prebuilt binaries for forge, cast, anvil and chisel. You write tests and scripts in Solidity. Rust is needed only if you build Foundry from source.
 
 ### Can Hardhat and Foundry be used together?
 

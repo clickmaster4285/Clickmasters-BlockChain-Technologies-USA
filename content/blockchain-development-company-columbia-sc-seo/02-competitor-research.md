@@ -18,3 +18,11 @@
 ## Typical competitor score
 
 About 25/100 on the rubric in file 10 (thin, templated, no sources, no local data, no rules, no honest limits).
+
+## 11 December 2026: SERP re-check for "blockchain development company Columbia, SC"
+
+Search run 11 Dec 2026 (US results). What ranks: Clever Coding Columbia, West Columbia and SC templates, DesignRush South Carolina (8 firms, locations not shown), Clutch Columbus OH (wrong city), NC and Washington DC, Built In Charleston (0). No Columbia, SC firm ranks.
+
+Pattern across every city page we checked: the results are directory lists (sponsored ordering, rate bands, minimum project sizes, many unreviewed or out-of-area firms) and templated location pages that do not show a local team or a blockchain portfolio. None of them answers how to choose a firm. Our page had no "how to compare" content either.
+
+Gap closed: added H2 "How to Compare Blockchain Development Companies From Columbia, SC" (directory-reading checks, reviews, written scope vs hourly rate, independent audit, post-launch operations, ownership, one check specific to this page's use case) and FAQ "How do I choose a blockchain development company near Columbia, SC?". No competitor is named on the page, no rates are quoted, and the ClickMasters note uses only approved claims (since 2014, 1,000+ projects, remote, no local office).

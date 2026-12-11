@@ -2933,7 +2933,7 @@ export const listicles = [
     slug: "best-crypto-payment-gateways",
     title: "Best Crypto Payment Gateways for US Businesses",
     excerpt:
-      "BitPay, Coinbase Business, Stripe stablecoin payments, BTCPay Server, OpenNode and custom gateways compared on fees, custody, settlement and integrations.",
+      "BitPay, Coinbase Business, Stripe, PayPal, BTCPay Server, OpenNode and custom gateways compared on fees, custody, settlement and integrations.",
     category: "Payments",
     author: "ClickMasters Team",
     date: "2025-06-23",

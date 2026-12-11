@@ -31,3 +31,5 @@ Keep the URL and rebuild it as a registered content page with Article schema (`s
 - Hardhat 3 has built-in Solidity tests, fuzzing, invariant tests, coverage and gas statistics. The old page said Hardhat fuzzing was "limited" and invariants "not built-in".
 - Hardhat 2 reaches end of life at the earlier of the Hegota mainnet hardfork or 1 June 2027.
 - The "10–100× faster" and "production standard" claims, `forge fuzz`, and company-practice claims were removed.
+
+**11 Dec 2026, competitor pass:** read 6 ranking pages (file 02). Added a getting-started commands table, an "Outdated Claims You Will Still See" table (7 sourced corrections), `npx hardhat node`, and the FAQ "Do I need Rust to use Foundry?" (13 FAQs). Keyword file 03 extended.

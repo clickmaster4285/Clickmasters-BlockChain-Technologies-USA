@@ -28,3 +28,15 @@
 | security incident and breach notice records | Augusta |
 | enterprise blockchain solutions / consulting / architecture / governance / cost | their service, process and cost pages (linked, not targeted) |
 | the other city pages' lead records (research provenance, heat numbers, royalty statements, public records, fund commitments, fiber claims, research specimens, administrator records) | Fort Collins, Knoxville, Shreveport, Tallahassee, West Palm Beach, Greensboro, Winston-Salem, Columbia, SC |
+
+## Terms added 11 December 2026
+
+No volume data (keyword tool and GSC not connected). Terms taken from the SERP and directory titles above:
+
+| Term | Where on the page |
+|---|---|
+| how to choose a blockchain development company near Savannah | New FAQ |
+| compare blockchain development companies Savannah | New H2 |
+| blockchain developers near Savannah / hire blockchain developers Savannah | New H2 intro and FAQ |
+| top blockchain development companies Georgia | H2 intro (directory lists) |
+| blockchain development cost vs hourly rate | "Compare written scopes" check, links to existing Cost section |

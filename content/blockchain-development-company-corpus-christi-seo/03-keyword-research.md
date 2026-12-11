@@ -48,3 +48,15 @@ Future Texas city: Brownsville (legacy "Border Trade and Agriculture") should av
 ## Overlap with the energy industry page
 
 `/industries/blockchain-development-energy` covers RECs, carbon credits, hourly certificates and P2P trading. This page mentions certificates only as evidence linked to a cargo ("used for this cargo" event) and links to the energy page for certificate platforms.
+
+## Terms added 11 December 2026
+
+No volume data (keyword tool and GSC not connected). Terms taken from the SERP and directory titles above:
+
+| Term | Where on the page |
+|---|---|
+| how to choose a blockchain development company near Corpus Christi | New FAQ |
+| compare blockchain development companies Corpus Christi | New H2 |
+| blockchain developers near Corpus Christi / hire blockchain developers Corpus Christi | New H2 intro and FAQ |
+| top blockchain development companies Texas | H2 intro (directory lists) |
+| blockchain development cost vs hourly rate | "Compare written scopes" check, links to existing Cost section |

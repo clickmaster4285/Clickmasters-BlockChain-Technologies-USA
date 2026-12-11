@@ -29,3 +29,19 @@ No volume tool connected and no per-query GSC export in the repo (`content/gsc-k
 | enterprise blockchain FAQ | /faqs/enterprise-blockchain-faq |
 
 No other page targets conference or event keywords (checked `data/*.js|ts`, registered content pages, redirects).
+
+## Terms added after the 11 December competitor read
+
+Wording taken from ranking titles, headings and FAQs (no volumes known):
+
+| Query wording | Where answered |
+|---|---|
+| crypto conferences 2027; top crypto and web3 conferences 2027 | Answer paragraph, 2027 calendar |
+| what is the next big crypto event / conference | New FAQ |
+| where is the bitcoin conference in 2027; bitcoin conference 2027 nashville | New FAQ, Bitcoin 2027 profile |
+| crypto policy conference; DC blockchain summit 2027 | DC Blockchain Summit profile, new US-policy FAQ |
+| ETHConf 2027; Ethereum conferences New York | ETHConf profile and calendar row |
+| Hong Kong Web3 Festival 2027; crypto conferences Asia 2027 | Profile, Asia FAQ, region table |
+| BTC Prague 2027; bitcoin conferences Europe | Profile, Europe FAQ |
+| how to buy crypto conference tickets safely | "Buying tickets safely" H3 |
+| crypto conferences for institutional investors | Institutional H2 and FAQ (unchanged primary for the GSC query) |

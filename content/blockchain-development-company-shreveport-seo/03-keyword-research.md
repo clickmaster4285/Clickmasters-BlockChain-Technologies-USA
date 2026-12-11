@@ -38,3 +38,15 @@
 | Fort Collins | Research provenance, manufacturer records, food lots | Only the city-page frame ("office or staff", "only work with … organizations") |
 | Huntsville | Electronic part traceability, test records, CUI/ITAR/CMMC | No-clearance statement (one H2 line and one FAQ here, no rules table) |
 | **Shreveport** | **Gas royalty records, healthcare credentials, equipment and freight custody** | — |
+
+## Terms added 11 December 2026
+
+No volume data (keyword tool and GSC not connected). Terms taken from the SERP and directory titles above:
+
+| Term | Where on the page |
+|---|---|
+| how to choose a blockchain development company near Shreveport | New FAQ |
+| compare blockchain development companies Shreveport | New H2 |
+| blockchain developers near Shreveport / hire blockchain developers Shreveport | New H2 intro and FAQ |
+| top blockchain development companies Louisiana | H2 intro (directory lists) |
+| blockchain development cost vs hourly rate | "Compare written scopes" check, links to existing Cost section |

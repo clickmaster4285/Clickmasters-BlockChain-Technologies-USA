@@ -42,3 +42,15 @@
 | Knoxville | One record per heat number | Frame only |
 | Chattanooga | One record per freight claim | Frame and the "one X, one record" pattern only |
 | **Tallahassee** | **One record per public records request reaching a contractor, plus the contract-end transfer** | — |
+
+## Terms added 11 December 2026
+
+No volume data (keyword tool and GSC not connected). Terms taken from the SERP and directory titles above:
+
+| Term | Where on the page |
+|---|---|
+| how to choose a blockchain development company near Tallahassee | New FAQ |
+| compare blockchain development companies Tallahassee | New H2 |
+| blockchain developers near Tallahassee / hire blockchain developers Tallahassee | New H2 intro and FAQ |
+| top blockchain development companies Florida | H2 intro (directory lists) |
+| blockchain development cost vs hourly rate | "Compare written scopes" check, links to existing Cost section |

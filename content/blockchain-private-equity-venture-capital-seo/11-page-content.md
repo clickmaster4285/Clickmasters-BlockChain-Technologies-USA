@@ -43,6 +43,15 @@ Tokenizing the fund means putting that interest, or an interest in a vehicle tha
 
 A public example shows the model in use. On 5 October 2022 Hamilton Lane announced that Securitize would offer qualified US investors access to three Hamilton Lane funds through new tokenized feeder funds, with Securitize's digital transfer agency tokenizing them, Securitize Capital managing them and Securitize Markets, an SEC-registered broker-dealer, making them available ([Hamilton Lane announcement](https://www.hamiltonlane.com/en-us/news/securitize-tokenize-funds)). We have no relationship with any firm named on this page.
 
+Other widely cited launches follow the same pattern:
+
+| Date | Fund | Structure | Source |
+|---|---|---|---|
+| 13 September 2022 | KKR Health Care Strategic Growth Fund II | A Securitize-managed feeder fund on Avalanche holding an interest in the KKR fund, offered under Rule 506(c) | [Ledger Insights](https://www.ledgerinsights.com/kkr-fund-tokenized-avalanche-public-blockchain/) |
+| 30 January 2025 | Apollo Diversified Credit Fund (token: ACRED) | A tokenized feeder that invests substantially all its assets in Apollo's fund; Securitize acts as transfer agent and fund administrator; issued on several public chains | [Apollo and Securitize announcement](https://www.nasdaq.com/press-release/apollo-and-securitize-announce-partnership-and-launch-tokenized-access-credit-fund) |
+
+In all three, the manager's main fund did not change. A separate feeder vehicle was tokenized, and a regulated platform kept the register. That is the structure most first projects should start from.
+
 The SEC staff set the frame on 28 January 2026: the format in which a security is issued "does not affect application of the federal securities laws" ([SEC staff statement on tokenized securities](https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities)). A tokenized LP interest is an LP interest, with every rule that applies to one.
 
 ## Fund Structures: Feeder Vehicle, Share Class or Direct Interests
@@ -390,6 +399,14 @@ A qualifying venture capital fund may have up to 250 beneficial owners instead o
 ### Does the SEC's 2026 innovation exemption cover tokenized fund interests?
 
 No. The September 2026 order covers trading of tokenized exchange-listed stocks on qualifying venues for five years. It does not permit primary offerings, gives no Investment Company Act relief and does not reach private fund interests, which still trade only within their offering and partnership limits.
+
+### Can tokenized fund interests be used as collateral for a loan?
+
+Possibly, but the fund documents decide it, not the token. Most limited partnership agreements require GP consent to pledge an interest, the lender must itself be an eligible holder if it may end up owning the interest after a default, and a fund interest with no active secondary market is hard to value. If lending is part of the plan, the pledge, the GP consent and the lender's eligibility checks should be built into the transfer rules from the start, and the terms reviewed by fund counsel.
+
+### Can non-US investors hold the fund tokens?
+
+Yes, usually through an offering made under Regulation S, which covers offers and sales outside the United States, often alongside a Regulation D offering for US investors. The token's transfer rules then have to stop interests sold offshore from moving back to US persons in ways the offering does not allow, and the investor's local rules also apply. Fund counsel decides the structure; the contract enforces the restrictions they set.
 
 ### How much does it cost to tokenize a PE or VC fund?
 

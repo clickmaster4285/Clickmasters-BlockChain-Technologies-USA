@@ -26,3 +26,11 @@
 ## Typical competitor score
 
 About 27/100 on the file 10 rubric (directories: thin intent coverage, no sources, no boundaries).
+
+## 11 December 2026: SERP re-check for "blockchain development company West Palm Beach"
+
+Search run 11 Dec 2026 (US results). What ranks: GoodFirms Florida (top entry West Palm Beach-listed with rate band), DesignRush US/Florida (a West Palm Beach-listed firm), Sortlist Florida consulting, Clutch smart contract/Web3 Florida and Miami, The Manifest Florida. West Palm Beach firms rank via directories only; DesignRush notes paid placements.
+
+Pattern across every city page we checked: the results are directory lists (sponsored ordering, rate bands, minimum project sizes, many unreviewed or out-of-area firms) and templated location pages that do not show a local team or a blockchain portfolio. None of them answers how to choose a firm. Our page had no "how to compare" content either.
+
+Gap closed: added H2 "How to Compare Blockchain Development Companies From West Palm Beach" (directory-reading checks, reviews, written scope vs hourly rate, independent audit, post-launch operations, ownership, one check specific to this page's use case) and FAQ "How do I choose a blockchain development company near West Palm Beach?". No competitor is named on the page, no rates are quoted, and the ClickMasters note uses only approved claims (since 2014, 1,000+ projects, remote, no local office).

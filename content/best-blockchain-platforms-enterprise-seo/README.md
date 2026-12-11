@@ -37,3 +37,5 @@ Keep the URL and rebuild it as a registered content page (the site's standard fo
 ## Owner to confirm
 
 See 10-quality-review.md §5.
+
+**11 Dec 2026, competitor pass:** read 5 ranking pages (file 02, appended). Added the H2 "Platforms Other Lists Include, and Why They Are Not on Ours" (Stellar, Solana, Polygon PoS, Tezos, Arc/Tempo, rollup-as-a-service), a vendor-bias note and 3 FAQs (13 in total).

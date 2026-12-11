@@ -32,3 +32,15 @@
 | carbon credit tokenization, commodity tokenization | case study and /service/commodity-tokenization |
 | enterprise blockchain solutions, blockchain consulting, enterprise blockchain cost | their own service and cost pages (linked, not targeted) |
 | "blockchain development Texas" (statewide) | No Texas /locations page rendered; not targeted here either |
+
+## Terms added 11 December 2026
+
+No volume data (keyword tool and GSC not connected). Terms taken from the SERP and directory titles above:
+
+| Term | Where on the page |
+|---|---|
+| how to choose a blockchain development company near Brownsville | New FAQ |
+| compare blockchain development companies Brownsville | New H2 |
+| blockchain developers near Brownsville / hire blockchain developers Brownsville | New H2 intro and FAQ |
+| top blockchain development companies Texas | H2 intro (directory lists) |
+| blockchain development cost vs hourly rate | "Compare written scopes" check, links to existing Cost section |

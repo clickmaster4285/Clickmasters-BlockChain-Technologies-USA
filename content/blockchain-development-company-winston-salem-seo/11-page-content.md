@@ -138,6 +138,20 @@ These come up in blockchain plans we review and in biobank and consent pitches w
 - **Writing consent rules into deployed code.** Scope mappings change with new form versions and possibly with FDA's harmonization rule. They belong in configuration.
 - **Selling a token where a record will do.** A specimen record needs no cryptocurrency and moves no money.
 
+## How to Compare Blockchain Development Companies From Winston-Salem
+
+Searches for Winston-Salem return North Carolina-wide and Charlotte lists, a Sortlist Winston-Salem page, templated Winston-Salem and Forsyth County pages, and a few small firms that give a Winston-Salem address. Whichever list you start from, these checks separate a firm that can build your system from one that ranks well:
+
+- **Read the list before trusting its order.** Directory pages often place sponsored firms above the rest, and a city list can include firms whose staff sit in another state or country. Check where the engineers who would do your work are based, not only the listed address.
+- **Check that the reviews are for blockchain work.** Many listed firms mostly build websites, mobile apps or marketing. Ask for two or three projects like yours and a reference you can call.
+- **Compare written scopes, not hourly rates.** Rate bands and minimum project sizes on a profile do not tell you what you get. Ask each firm for a written scope covering architecture, what goes on-chain and off-chain, tests, independent audit and handover.
+- **Ask how the code is audited.** The firm should freeze the code and hand it to an independent auditor, not treat its own testing as the audit.
+- **Ask who runs the system after launch.** Node hosting, key management, upgrades and onboarding new partners each need an owner. Get it in writing.
+- **Confirm ownership.** Code in your repository, cloud resources in your accounts, admin keys with your people, and intellectual property assigned to you in the contract.
+- **Ask how patient and specimen data stay out of the ledger.** Identifiable data belongs in your biobank system or LIMS; the shared record should hold consent status and references only.
+
+How we answer the same questions: ClickMasters has built software since 2014 and delivered 1,000+ projects. We work remotely and have no office in Winston-Salem, which this page says plainly. Scope, architecture, code and test builds are delivered in writing and in your accounts, so you can compare us with any other firm on the same terms.
+
 ## Who Does What
 
 | Task | Us | You, your partners and advisers |
@@ -225,6 +239,10 @@ Under the Common Rule and FDA's IRB rule, IRB records are kept for at least thre
 ### How much does a specimen record pilot cost?
 
 Our enterprise blockchain cost guide lists a use case assessment from $15,000 (range $15,000–$30,000) and a healthcare records pilot from $110,000 (range $110,000–$180,000). A consortium network shared by many independent organizations starts from $430,000 (range $430,000–$840,000+), and custom or legacy system integrations are priced separately at $25,000–$80,000 each. These are starting points, not quotes, and validation work is not included; you get a written scope and estimate after a first call.
+
+### How do I choose a blockchain development company near Winston-Salem?
+
+Use any directory list as a starting point, then check where the engineers are based, whether the firm's reviews are for blockchain work, and whether it gives a written scope covering architecture, tests, independent audit and handover. Confirm that the code, cloud accounts and admin keys stay with you. We have no office in Winston-Salem; we work remotely and put all of this in writing so you can compare us like for like.
 
 ### Do you only work with Winston-Salem organizations?
 
