@@ -1,0 +1,40 @@
+{
+  "key": "blog-how-to-choose-a-blockchain-development-company",
+  "source": "blog-how-to-choose-a-blockchain-development-company-seo/11-page-content.md",
+  "h1": "How to Choose a Blockchain Development Company: A Technical Buyer's Checklist",
+  "path": "/blogs/how-to-choose-a-blockchain-development-company",
+  "navLabel": "How to Choose a Blockchain Development Company",
+  "kicker": "Guide",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Blog",
+      "path": "/blogs"
+    }
+  ],
+  "meta": {
+    "title": "How to Choose a Blockchain Development Company",
+    "description": "How to choose a blockchain development company: evidence to ask for, questions to ask, red flags, code and key ownership, and a weighted scorecard."
+  },
+  "imageDir": "blogs/how-to-choose-a-blockchain-development-company",
+  "og": "og-how-to-choose-a-blockchain-development-company.webp",
+  "hero": {
+    "file": "how-to-choose-a-blockchain-development-company-hero.webp",
+    "alt": "How to choose a blockchain development company: write a brief, shortlist vendors whose work you can verify, check architecture thinking, security and audit arrangements, ownership of code and keys, operations and commercial terms, score every vendor on one weighted checklist, then run a paid discovery phase"
+  },
+  "images": [
+    {
+      "heading": "Step 7: Confirm Code Ownership, Admin Keys and Handover",
+      "file": "blockchain-vendor-handover-ownership.webp",
+      "alt": "What your organization should control at the end of a blockchain development project: source code and IP, repositories and CI, deployer accounts, admin and upgrade roles in your multisig behind a timelock, cloud, RPC and monitoring accounts, domains and hosting, third-party API keys and documentation; the vendor is one signer or a revocable role, never the only key holder"
+    },
+    {
+      "heading": "A Vendor Evaluation Scorecard",
+      "file": "blockchain-vendor-evaluation-scorecard.webp",
+      "alt": "Weighted scorecard for evaluating blockchain development companies: security engineering and audit arrangements 20%, feasibility and architecture 15%, verified smart contract experience 15%, ownership and key governance 15%, full-stack and integration 10%, operations and support 10%, commercial terms 10%, communication and team 5%; score each 1 to 5, and treat a 1 or 2 in security or ownership as disqualifying"
+    }
+  ]
+}

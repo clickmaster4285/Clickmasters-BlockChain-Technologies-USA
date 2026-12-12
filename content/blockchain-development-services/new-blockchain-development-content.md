@@ -1,7 +1,8 @@
 <!--
 PAGE: https://clickmastersblockchaintechnologies.com/service/blockchain-development-services
 SEO TITLE: Blockchain Development Services for Business | ClickMasters
-META DESCRIPTION: Blockchain development services from architecture to launch: smart contracts, dApps, custom and enterprise blockchain software. Book a scoping call.
+META DESCRIPTION: End-to-end blockchain development services: feasibility, architecture, smart contracts, dApps, integrations, security testing and operations.
+REVISED: 12 December 2026 (SEO audit; see content/blockchain-development-services/12-dec-2026-audit.md)
 Notes for the web team:
 - Markdown links are the recommended internal links. See internal-linking-recommendations.md.
 - "IMAGE n" comments mark recommended image placements. Alt text is in seo-metadata-and-optimization.md.
@@ -11,7 +12,7 @@ Notes for the web team:
 
 # Blockchain Development Services
 
-ClickMasters is a blockchain development company that designs, builds and runs blockchain software for startups, fintech teams and enterprises. We write the smart contracts, the backend services that talk to the chain, the interfaces your users touch, and the integrations that connect it all to the systems you already run.
+ClickMasters provides end-to-end blockchain development services for businesses, from feasibility and architecture to smart contracts, applications, integrations, deployment and ongoing operations. As a blockchain development company working with startups, fintech teams and enterprises, we write the smart contracts, the backend services that talk to the chain, the web and mobile apps your users touch, and the integrations that connect it all to the systems you already run.
 
 Before any of that, we help you settle the question that decides whether a project succeeds: does this product actually need a blockchain, and if it does, which kind?
 
@@ -19,7 +20,7 @@ Before any of that, we help you settle the question that decides whether a proje
 
 - **Architecture before code.** Network choice, contract design and key management are decided and documented before the first sprint.
 - **Security in every phase.** Threat modelling, fuzz and invariant testing, and audit preparation are part of the build, not an add-on at the end.
-- **Built to be operated.** You get deployment scripts, monitoring and runbooks along with the product, so launch day isn't the last time anyone understands the system.
+- **Built to be operated.** You get the source code, test suites, deployment scripts, monitoring and runbooks along with the product, so launch day isn't the last time anyone understands the system. [See exactly what you receive](#what-you-receive).
 
 > - **What we build:** smart contracts, dApps, backend and indexing services, wallet experiences, and integrations for public, L2, and permissioned networks.
 > - **Who it is for:** startups, fintech teams, enterprises, and consortiums that need one team to take an on-chain product from architecture through launch and operations.
@@ -106,15 +107,15 @@ Our blockchain software development work includes:
 
 Smart contracts hold the rules and often the money, so we treat them as the highest-risk code in your system. We write contracts in **Solidity** and **Vyper** for Ethereum and EVM-compatible networks and in **Rust** for Solana, building on well-reviewed **OpenZeppelin** libraries rather than reinventing standard components.
 
-Typical work includes fungible tokens (ERC-20), NFTs and multi-token contracts (ERC-721, ERC-1155) with on-chain royalty information (EIP-2981), smart contract wallets using account abstraction (ERC-4337), token-bound accounts (ERC-6551), escrow, vesting, staking, governance and marketplace logic.
+Typical work includes fungible tokens (ERC-20), NFTs and multi-token contracts (ERC-721, ERC-1155) with on-chain royalty information (ERC-2981), smart contract wallets using account abstraction (ERC-4337), escrow, vesting, staking, governance and marketplace logic. Newer proposals such as token-bound accounts (ERC-6551, still in Review status) are used only after we have weighed the risk of a standard that may change.
 
-Every contract gets a deliberate upgrade decision: immutable, upgradeable behind a proxy, or modular with replaceable components. Each choice changes how much users must trust you, so we document it. For a deeper look, see our dedicated [smart contract development services](/service/smart-contract-development).
+Every contract gets a deliberate upgrade decision: immutable, upgradeable behind a proxy, or modular with replaceable components. Each choice changes how much users must trust you, so we document it. For a deeper look, see our dedicated [smart contract development services](/service/smart-contract-development), and use our [smart contract security checklist](/tools/smart-contract-security-checklist) to review any contract before launch.
 
 ### Decentralized Application (dApp) Development
 
 A dApp is the full product built around smart contracts: the interface, the wallet experience, the off-chain storage and the data layer. We build dApps that feel familiar to mainstream users without hiding what's happening on-chain.
 
-That includes wallet onboarding (including embedded and smart contract wallets for users who've never installed a browser extension), gas sponsorship so first-time users don't need tokens to get started, file and metadata storage on **IPFS**, and front-end protection against common Web3 threats such as malicious approval requests and spoofed contract addresses.
+That includes wallet onboarding (including embedded and smart contract wallets for users who've never installed a browser extension), gas sponsorship so first-time users don't need tokens to get started, file and metadata storage on **IPFS**, and front-end protection against common Web3 threats such as malicious approval requests and spoofed contract addresses. Our [dApp development](/service/dapp-development) page covers the product side in more depth, and our guide to [building a blockchain application](/blogs/how-to-build-a-blockchain-application) walks through one app from idea to launch.
 
 ### Web3 Product Development
 
@@ -144,6 +145,9 @@ Good integration on a blockchain has specific requirements:
 - **Make every handler idempotent,** so a retried event never creates a duplicate payment or record.
 - **Reconcile continuously** between on-chain state and your system of record, and alert someone when they diverge.
 - **Keep signing keys out of application servers,** using hardware-backed or managed key services with tight permissions.
+- **Treat oracles and bridges as part of your trust model.** An oracle feed or a cross-chain bridge can fail or be attacked independently of your contracts, so we document what each one is trusted to do, add sanity checks and limits, and plan what the system does when one misbehaves.
+
+Our guide to [integrating blockchain with existing business systems](/howto/how-to-integrate-blockchain-existing-business) walks through the integration steps in more detail.
 
 ### Specialized Blockchain Solutions
 
@@ -173,11 +177,11 @@ The network you choose sets your transaction costs, how fast transactions become
 
 | Network type | Examples we work with | Best suited to | Trade-offs to weigh |
 |---|---|---|---|
-| **Ethereum mainnet** | Ethereum | High-value assets, DeFi protocols, anything where maximum decentralization and liquidity matter | Higher and more variable fees. Full finality takes roughly 13 minutes |
-| **Ethereum Layer 2 rollups** | Arbitrum, Optimism, Base | Consumer apps, payments, marketplaces and DeFi that need low fees and Ethereum compatibility | Security leans on Ethereum but adds sequencer and bridge assumptions. Optimistic rollups have a withdrawal challenge period, typically around seven days |
+| **Ethereum mainnet** | Ethereum | High-value assets, DeFi protocols, anything where maximum decentralization and liquidity matter | Higher and more variable fees. Blocks arrive every 12 seconds; full finality takes two epochs, about 13 minutes |
+| **Ethereum Layer 2 rollups** | Arbitrum, Optimism, Base | Consumer apps, payments, marketplaces and DeFi that need low fees and Ethereum compatibility | Security leans on Ethereum but adds sequencer, upgrade-key and bridge assumptions that differ per rollup; check each one's maturity stage on L2BEAT. Optimistic rollups such as Arbitrum and OP Stack chains have a withdrawal challenge period of about seven days |
 | **Other EVM networks** | Polygon, Avalanche | Products that want EVM tooling with a specific ecosystem, fee profile or the option of dedicated blockspace (e.g. Avalanche L1s) | Different security and decentralization profiles per network. Dedicated chains mean running or incentivizing validators |
 | **Solana** | Solana | High-throughput consumer apps, trading and payments where low latency and very low fees are central | Non-EVM: programs are written in Rust with a different account model, so tooling and audit expertise differ from Ethereum |
-| **Permissioned / enterprise ledgers** | Hyperledger-based networks | Consortiums and regulated workflows with known participants and strict data privacy needs | No public network effects or liquidity. You operate the network, and trust depends on consortium governance |
+| **Permissioned / enterprise ledgers** | Hyperledger Fabric, Hyperledger Besu (LF Decentralized Trust projects) | Consortiums and regulated workflows with known participants and strict data privacy needs | No public network effects or liquidity. You operate the network, and trust depends on consortium governance |
 
 **How we make the call with you:**
 
@@ -189,6 +193,8 @@ The network you choose sets your transaction costs, how fast transactions become
 6. **Regulatory context:** where your users are and what rules apply to the assets involved.
 7. **Exit cost:** how hard it would be to migrate if the network's direction or economics change.
 
+Throughput and fees on every network change with demand and protocol upgrades, so we benchmark your actual transaction pattern on a testnet rather than quote headline TPS figures. For a step-by-step method, read [how to choose the right blockchain](/blogs/how-to-choose-the-right-blockchain).
+
 Many production systems end up **hybrid**: a public chain for settlement and asset ownership, permissioned components or conventional databases for private data, and cryptographic hashes linking the two.
 
 ---
@@ -199,10 +205,10 @@ We pick tools for reliability and auditability. Mature, widely reviewed tooling 
 
 | Layer | Technologies | Why it matters |
 |---|---|---|
-| Smart contract languages | Solidity, Vyper, Rust, Go | Solidity and Vyper for EVM networks, Rust for Solana, Go for chaincode on Hyperledger-based networks |
+| Smart contract languages | Solidity, Vyper, Rust, Go | Solidity and Vyper for EVM networks (including Hyperledger Besu), Rust for Solana, Go (or Java and JavaScript) for Hyperledger Fabric chaincode |
 | Development and testing | Hardhat, Foundry, OpenZeppelin | Fast compile-test cycles, fuzz and invariant testing, forked-mainnet tests, reviewed contract libraries |
-| Token standards | ERC-20, ERC-721, ERC-1155, ERC-4337, ERC-6551, EIP-2981 | Interoperability with existing wallets, marketplaces and tools |
-| Chain access | Ethers.js, Web3.js, Alchemy, Infura, self-hosted nodes | Reliable reads and writes, with fallback providers so one outage doesn't take your app down |
+| Token and account standards | ERC-20, ERC-721, ERC-1155, ERC-2981, ERC-4337 | Interoperability with existing wallets, marketplaces and tools |
+| Chain access | viem, Ethers.js, Alchemy, Infura, self-hosted nodes | Reliable reads and writes, with fallback providers so one outage doesn't take your app down |
 | Data and indexing | The Graph, PostgreSQL, Redis, GraphQL | Fast queries over on-chain history without hammering RPC endpoints |
 | Decentralized storage | IPFS | Content-addressed storage for metadata and documents |
 | Applications | React, Next.js, Node.js, React Native, Flutter | Web and mobile front ends and backend services |
@@ -252,7 +258,27 @@ After launch we monitor contracts, admin actions and infrastructure, respond to 
 
 **You receive:** monitoring dashboards, an incident response runbook, and a roadmap for the next release.
 
-For more detail on how projects run day to day, visit [our process](/process).
+For more detail on how projects run day to day, visit [our process](/process), including our [blockchain architecture design](/process/blockchain-architecture-design) and [smart contract audit process](/process/smart-contract-audit-process) pages.
+
+## What You Receive From a Blockchain Development Engagement {#what-you-receive}
+
+Each phase above ends with a deliverable. By handover, a full build typically leaves you with the following. The exact list for your project is written into the statement of work during scoping, so nothing depends on goodwill later.
+
+| Deliverable | What it contains | Why it matters to you |
+|---|---|---|
+| Architecture documentation | Network choice and its rationale, on-chain and off-chain data split, contract architecture, admin roles, upgrade path, key management plan | Auditors, investors and future engineers can see why the system works the way it does |
+| Threat model | Who could profit from breaking the system, how, and which control addresses each risk | Makes the security review and audit scope concrete |
+| Source code and repositories | Contracts, backend, indexers, front ends and infrastructure code, in repositories your organization owns, with full history | You can run, audit, extend or hand over the product without us |
+| Test suites | Unit, integration, fuzz and invariant tests, with instructions to run them and the latest coverage and gas reports | Any engineer can check that a change did not break a core rule |
+| Deployment scripts | Reproducible scripts for every network, with the deployed addresses and verified source on the block explorer | Deployments can be repeated and checked, not reconstructed from memory |
+| Security findings and remediation | Internal review notes, the independent audit report where one is commissioned, and how each finding was fixed or accepted | A written record of what was found and what was done about it |
+| Integration documentation | API specifications, event schemas, finality and retry rules, and reconciliation procedures for each connected system | Your team can maintain and extend the integrations |
+| Monitoring configuration | Dashboards and alert rules for contracts, admin actions, RPC health and infrastructure | Problems are noticed by your team, not by your users |
+| Operational runbooks | Deployment, upgrade, key rotation, pause and incident response procedures | The first hour of an incident is spent acting, not working out who to call |
+| Admin and key setup | Admin roles held by multisig wallets and hardware or managed keys controlled by your organization, with signer procedures documented | No single person, including anyone at ClickMasters, can control the system alone |
+| Handover and support | Walkthrough sessions with your engineers and an agreed support arrangement after launch | Responsibilities and costs after go-live are clear before you launch |
+
+Smaller engagements, such as an architecture review or a single contract, receive the subset that applies. If you are comparing vendors, our guide on [how to choose a blockchain development company](/blogs/how-to-choose-a-blockchain-development-company) explains how to check these deliverables before you sign.
 
 ---
 
@@ -290,7 +316,7 @@ No honest team can promise a contract is unhackable. What we can do is shrink th
 ### Independent Review
 
 - Internal review by a second engineer who didn't write the code.
-- **Third-party audits** for value-bearing contracts. We prepare the documentation auditors need, which makes audits faster and findings more useful.
+- **Third-party audits** for value-bearing contracts, by an audit firm independent of our engineering team. We prepare the documentation auditors need, which makes audits faster and findings more useful. Whether you or we engage the firm is agreed in writing; either way you receive the full report. An audit reduces risk; it is not a guarantee that a contract cannot be exploited.
 - A remediation cycle with re-verification of each fix.
 
 ### Operational Security
@@ -384,7 +410,7 @@ Every blockchain project is priced on its scope, so any honest estimate starts w
 | Production platform | Can it scale and operate safely? | Full feature set, integrations, independent audit, monitoring, runbooks | 4–9 months |
 | Enterprise or consortium network | Can multiple organizations run it together? | Permissioned network, governance, identity integration, multi-party onboarding | 6–12+ months |
 
-These ranges reflect common project shapes across the industry, not a quote. Your estimate comes after discovery, broken down by phase so you can see what each part costs. For more detail, explore our [blockchain cost guides](/cost) and [project calculators](/calculators).
+These ranges reflect common project shapes across the industry, not a quote. Your estimate comes after discovery, broken down by phase so you can see what each part costs. For more detail, see our [blockchain development cost guide](/cost/blockchain-development-cost), the [factors that drive blockchain development cost](/blogs/blockchain-development-cost-factors) and our [project calculators](/calculators).
 
 **[Get a scoped estimate for your project →](/contact)**
 
@@ -411,11 +437,11 @@ These ranges reflect common project shapes across the industry, not a quote. You
 
 **Security in every phase.** Threat modelling, fuzz and invariant testing, multisig administration, audit preparation and post-launch monitoring are part of how we work on every value-bearing project.
 
-**Documentation you can hand to anyone.** You leave with architecture documents, a full test suite, deployment scripts and runbooks. That makes audits faster, onboarding easier and your product less dependent on any one engineer, including ours.
+**Documentation you can hand to anyone.** The [deliverables listed above](#what-you-receive) make audits faster, onboarding easier and your product less dependent on any one engineer, including ours.
 
 **A partner after launch.** Monitoring, upgrades, network changes and new features are planned from the start, not negotiated after something breaks.
 
-**US-based development.** ClickMasters is a US-based blockchain development company, so working hours, contracts and communication suit US startups and enterprises.
+**Working with US teams.** We work with US startups and enterprises, and plan meetings, reviews and launch windows around your time zone.
 
 <!-- [PROOF SLOT: Insert verified client logos, named case studies, review-platform ratings or audit reports here once confirmed. Don't publish unverified figures. See final-quality-review.md.] -->
 
@@ -461,7 +487,7 @@ Personal and confidential data should generally stay off-chain, because on-chain
 
 ### Who owns the code and smart contracts you build?
 
-Ownership of source code, contracts and documentation is set out in the project agreement. Our aim is that you can run, audit, extend or hand over your product without depending on us. That's why we provide the repositories, deployment scripts, documentation and admin key setup as part of delivery. Ask us to walk you through the ownership terms during scoping.
+Ownership of source code, contracts and documentation is set out in the project agreement. Our aim is that you can run, audit, extend or hand over your product without depending on us. That's why repositories, deployment scripts, documentation and admin roles are set up under your organization's control as part of delivery (see [what you receive](#what-you-receive)). Ask us to walk you through the ownership terms during scoping.
 
 ### Can you take over an existing blockchain project?
 
@@ -470,6 +496,10 @@ Yes. We start with a structured review of the architecture, contracts, test cove
 ### What happens after launch?
 
 Launch is when real users, real value and real attackers arrive, so support continues. Post-launch work typically includes monitoring contracts, admin actions and infrastructure, responding to incidents, keeping up with network upgrades and dependency changes, managing RPC and indexing reliability, and shipping new features through the upgrade process agreed during design. We scope this support during planning, so costs and responsibilities are clear before you go live.
+
+### How do I choose a blockchain development company?
+
+Look for evidence rather than claims: contracts you can verify on a block explorer, a sample architecture document and test suite, a clear answer on who engages the independent auditor, admin keys that end up in your multisig, and source code in your own repositories. Our guide to [choosing a blockchain development company](/blogs/how-to-choose-a-blockchain-development-company) includes the questions to ask, red flags and a weighted scorecard you can use on every vendor, including us.
 
 ### Can your team work alongside our in-house developers?
 

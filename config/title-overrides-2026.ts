@@ -406,6 +406,8 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "How to Integrate Ledger & Trezor in Web3 Apps | Clickmasters",
   "/blogs/tokenized-real-estate-liquidity":
     "Tokenized Real Estate Liquidity & Exits | Clickmasters",
+  "/blogs/how-to-choose-a-blockchain-development-company":
+    "How to Choose a Blockchain Development Company | Clickmasters",
   "/blogs/patient-consent-management-blockchain":
     "Patient Consent Management on Blockchain | Clickmasters",
   "/blogs/uniswap-v3-price-range":

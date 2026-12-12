@@ -428,6 +428,37 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "how-to-choose-a-blockchain-development-company",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-12",
+    readMinutes: 18,
+    excerpt:
+      "A technical buyer's checklist for choosing a blockchain development company: evidence to ask for, questions, red flags, ownership and a weighted scorecard.",
+    services: [
+      {
+        label: "Blockchain Development Services",
+        href: "/service/blockchain-development-services",
+        desc: "Feasibility to launch and operations.",
+      },
+      {
+        label: "Blockchain Consulting",
+        href: "/service/blockchain-consulting",
+        desc: "Feasibility and architecture reviews.",
+      },
+      {
+        label: "Smart Contract Development",
+        href: "/service/smart-contract-development",
+        desc: "Contracts, tests and audit preparation.",
+      },
+      {
+        label: "Hire Blockchain Developers",
+        href: "/hire/hire-blockchain-developer",
+        desc: "Specialists who join your team.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>

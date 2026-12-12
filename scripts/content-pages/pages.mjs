@@ -19,18 +19,18 @@ export const PAGES = [
     meta: {
       title: "Blockchain Development Services for Business",
       description:
-        "Blockchain development services from architecture to launch: smart contracts, dApps, custom and enterprise blockchain software. Book a scoping call.",
+        "End-to-end blockchain development services: feasibility, architecture, smart contracts, dApps, integrations, security testing and post-launch operations.",
     },
     imageDir: "blockchain-development-services",
     hero: {
       file: "blockchain-application-architecture.webp",
-      alt: "Layered architecture of a blockchain application, from user app and backend to smart contracts and network",
+      alt: "Layered architecture of a blockchain application built through end-to-end blockchain development services: user app, backend and indexer, smart contracts and the network",
     },
     images: [
       {
         heading: "Our Blockchain Development Services",
         file: "blockchain-development-services-map.webp",
-        alt: "Map of ClickMasters blockchain development services grouped by on-chain, application and enterprise work",
+        alt: "Map of ClickMasters blockchain development services grouped into on-chain work, application development, and enterprise and integration work",
       },
       {
         heading: "Choosing the Right Blockchain Network",
@@ -40,7 +40,7 @@ export const PAGES = [
       {
         heading: "How We Build",
         file: "blockchain-development-process.webp",
-        alt: "Six-phase blockchain development process from discovery to post-launch operations",
+        alt: "Six-phase blockchain development process: discovery and feasibility, architecture, proof of concept, iterative build, security review and launch, operate and evolve, with a deliverable at each phase",
         w: 1600,
         h: 650,
       },
@@ -3807,6 +3807,42 @@ export const PAGES = [
         heading: "When Traditional Software Is the Better Choice",
         file: "when-traditional-software-is-better.webp",
         alt: "When to choose traditional software or blockchain: traditional software when one organisation controls the data, records must be edited or deleted, very low latency or high throughput is needed, logic changes often, or no one else needs to verify records; blockchain when several organisations that do not fully trust each other share records or assets, no neutral party can run the system, or public verifiability is part of the value",
+      },
+    ],
+  },
+  {
+    key: "blog-how-to-choose-a-blockchain-development-company",
+    source:
+      "blog-how-to-choose-a-blockchain-development-company-seo/11-page-content.md",
+    h1: "How to Choose a Blockchain Development Company: A Technical Buyer's Checklist",
+    path: "/blogs/how-to-choose-a-blockchain-development-company",
+    navLabel: "How to Choose a Blockchain Development Company",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "How to Choose a Blockchain Development Company",
+      description:
+        "How to choose a blockchain development company: evidence to ask for, questions to ask, red flags, code and key ownership, and a weighted scorecard.",
+    },
+    imageDir: "blogs/how-to-choose-a-blockchain-development-company",
+    og: "og-how-to-choose-a-blockchain-development-company.webp",
+    hero: {
+      file: "how-to-choose-a-blockchain-development-company-hero.webp",
+      alt: "How to choose a blockchain development company: write a brief, shortlist vendors whose work you can verify, check architecture thinking, security and audit arrangements, ownership of code and keys, operations and commercial terms, score every vendor on one weighted checklist, then run a paid discovery phase",
+    },
+    images: [
+      {
+        heading: "Step 7: Confirm Code Ownership, Admin Keys and Handover",
+        file: "blockchain-vendor-handover-ownership.webp",
+        alt: "What your organization should control at the end of a blockchain development project: source code and IP, repositories and CI, deployer accounts, admin and upgrade roles in your multisig behind a timelock, cloud, RPC and monitoring accounts, domains and hosting, third-party API keys and documentation; the vendor is one signer or a revocable role, never the only key holder",
+      },
+      {
+        heading: "A Vendor Evaluation Scorecard",
+        file: "blockchain-vendor-evaluation-scorecard.webp",
+        alt: "Weighted scorecard for evaluating blockchain development companies: security engineering and audit arrangements 20%, feasibility and architecture 15%, verified smart contract experience 15%, ownership and key governance 15%, full-stack and integration 10%, operations and support 10%, commercial terms 10%, communication and team 5%; score each 1 to 5, and treat a 1 or 2 in security or ownership as disqualifying",
       },
     ],
   },

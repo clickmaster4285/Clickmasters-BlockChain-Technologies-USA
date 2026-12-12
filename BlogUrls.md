@@ -14,5 +14,6 @@
 /blogs/tokenized-real-estate-liquidity
 /blogs/uniswap-v3-price-range
 /blogs/patient-consent-management-blockchain
+/blogs/how-to-choose-a-blockchain-development-company
 /service/healthcare-data-exchange-blockchain
 

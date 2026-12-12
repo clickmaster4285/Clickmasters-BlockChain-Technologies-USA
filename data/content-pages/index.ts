@@ -150,6 +150,7 @@ import blogIntegrateLedgerTrezorWeb3App from "./blog-integrate-ledger-trezor-web
 import blogTokenizedRealEstateLiquidity from "./blog-tokenized-real-estate-liquidity.json";
 import blogUniswapV3PriceRange from "./blog-uniswap-v3-price-range.json";
 import blogPatientConsentManagementBlockchain from "./blog-patient-consent-management-blockchain.json";
+import blogHowToChooseABlockchainDevelopmentCompany from "./blog-how-to-choose-a-blockchain-development-company.json";
 
 export type Inline =
   | { t: "text"; v: string }
@@ -347,6 +348,7 @@ const pages = [
   blogTokenizedRealEstateLiquidity,
   blogUniswapV3PriceRange,
   blogPatientConsentManagementBlockchain,
+  blogHowToChooseABlockchainDevelopmentCompany,
 ] as unknown as ContentPageData[];
 
 const byPath = new Map(pages.map((p) => [p.path, p]));
