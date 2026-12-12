@@ -19,18 +19,18 @@ export const PAGES = [
     meta: {
       title: "Blockchain Development Services for Business",
       description:
-        "Blockchain development services from architecture to launch: smart contracts, dApps, custom and enterprise blockchain software. Book a scoping call.",
+        "End-to-end blockchain development services: feasibility, architecture, smart contracts, dApps, integrations, security testing and post-launch operations.",
     },
     imageDir: "blockchain-development-services",
     hero: {
       file: "blockchain-application-architecture.webp",
-      alt: "Layered architecture of a blockchain application, from user app and backend to smart contracts and network",
+      alt: "Layered architecture of a blockchain application built through end-to-end blockchain development services: user app, backend and indexer, smart contracts and the network",
     },
     images: [
       {
         heading: "Our Blockchain Development Services",
         file: "blockchain-development-services-map.webp",
-        alt: "Map of ClickMasters blockchain development services grouped by on-chain, application and enterprise work",
+        alt: "Map of ClickMasters blockchain development services grouped into on-chain work, application development, and enterprise and integration work",
       },
       {
         heading: "Choosing the Right Blockchain Network",
@@ -40,7 +40,7 @@ export const PAGES = [
       {
         heading: "How We Build",
         file: "blockchain-development-process.webp",
-        alt: "Six-phase blockchain development process from discovery to post-launch operations",
+        alt: "Six-phase blockchain development process: discovery and feasibility, architecture, proof of concept, iterative build, security review and launch, operate and evolve, with a deliverable at each phase",
         w: 1600,
         h: 650,
       },
@@ -510,7 +510,7 @@ export const PAGES = [
       "nft-development-company-seo/06-new-nft-development-company-content.md",
     h1: "NFT Development Company for Tokens",
     path: "/service/nft-development-company",
-    navLabel: "NFT Marketplace Development",
+    navLabel: "NFT Development",
     kicker: "NFT Development",
     breadcrumb: [
       {
@@ -3811,6 +3811,189 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-how-to-choose-a-blockchain-development-company",
+    source:
+      "blog-how-to-choose-a-blockchain-development-company-seo/11-page-content.md",
+    h1: "How to Choose a Blockchain Development Company: A Technical Buyer's Checklist",
+    path: "/blogs/how-to-choose-a-blockchain-development-company",
+    navLabel: "How to Choose a Blockchain Development Company",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "How to Choose a Blockchain Development Company",
+      description:
+        "How to choose a blockchain development company: evidence to ask for, questions to ask, red flags, code and key ownership, and a weighted scorecard.",
+    },
+    imageDir: "blogs/how-to-choose-a-blockchain-development-company",
+    og: "og-how-to-choose-a-blockchain-development-company.webp",
+    hero: {
+      file: "how-to-choose-a-blockchain-development-company-hero.webp",
+      alt: "How to choose a blockchain development company: write a brief, shortlist vendors whose work you can verify, check architecture thinking, security and audit arrangements, ownership of code and keys, operations and commercial terms, score every vendor on one weighted checklist, then run a paid discovery phase",
+    },
+    images: [
+      {
+        heading: "Step 7: Confirm Code Ownership, Admin Keys and Handover",
+        file: "blockchain-vendor-handover-ownership.webp",
+        alt: "What your organization should control at the end of a blockchain development project: source code and IP, repositories and CI, deployer accounts, admin and upgrade roles in your multisig behind a timelock, cloud, RPC and monitoring accounts, domains and hosting, third-party API keys and documentation; the vendor is one signer or a revocable role, never the only key holder",
+      },
+      {
+        heading: "A Vendor Evaluation Scorecard",
+        file: "blockchain-vendor-evaluation-scorecard.webp",
+        alt: "Weighted scorecard for evaluating blockchain development companies: security engineering and audit arrangements 20%, feasibility and architecture 15%, verified smart contract experience 15%, ownership and key governance 15%, full-stack and integration 10%, operations and support 10%, commercial terms 10%, communication and team 5%; score each 1 to 5, and treat a 1 or 2 in security or ownership as disqualifying",
+      },
+    ],
+  },
+  {
+    key: "blog-smart-contract-admin-keys-multisig-governance",
+    source:
+      "blog-smart-contract-admin-keys-multisig-governance-seo/11-page-content.md",
+    h1: "Smart Contract Admin Keys and Multisig Governance: A Practical Security Guide",
+    path: "/blogs/smart-contract-admin-keys-multisig-governance",
+    navLabel: "Smart Contract Admin Keys and Multisig Governance",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Smart Contract Admin Keys and Multisig Governance",
+      description:
+        "Who should hold smart contract admin keys: privileged roles, multisig thresholds, timelocks, pause guardians, upgrade authority and safe handover.",
+    },
+    imageDir: "blogs/smart-contract-admin-keys-multisig-governance",
+    og: "og-smart-contract-admin-keys-multisig-governance.webp",
+    hero: {
+      file: "smart-contract-admin-keys-multisig-governance-hero.webp",
+      alt: "Smart contract admin keys and multisig governance: list every privileged power, separate roles by impact, hold high-impact roles in a multisig behind a timelock, keep a narrow fast pause role, secure and verify signers, and hand admin control from the deployer to your organisation with an on-chain-verified record",
+    },
+    images: [
+      {
+        heading: "Timelocks: Giving Users and Monitors Time to React",
+        file: "smart-contract-admin-roles-multisig-timelock.webp",
+        alt: "Example separation of smart contract admin roles: a high-threshold core multisig proposes upgrades, minting, fund movements and parameter changes through a timelock with a delay that monitors watch and a canceller can stop; a separate low-threshold guardian can pause immediately but cannot move funds, upgrade or grant roles; the deployer account ends with no roles",
+      },
+      {
+        heading:
+          "Handing Admin Keys From the Development Team to Your Organisation",
+        file: "smart-contract-admin-key-handover.webp",
+        alt: "Six steps to hand smart contract admin keys from a development team to your organisation: agree the target setup in writing, grant roles to the multisig or timelock in the deployment script, transfer remaining roles with two-step transfers, renounce every deployer role, verify every role holder on-chain, and record addresses, roles, transaction hashes and signer sign-off",
+      },
+    ],
+  },
+  {
+    key: "blog-how-to-scope-a-defi-protocol-mvp",
+    source: "blog-how-to-scope-a-defi-protocol-mvp-seo/11-page-content.md",
+    h1: "How to Scope a DeFi Protocol MVP: AMM, Lending Market or Yield Vault?",
+    path: "/blogs/how-to-scope-a-defi-protocol-mvp",
+    navLabel: "How to Scope a DeFi Protocol MVP",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "How to Scope a DeFi Protocol MVP",
+      description:
+        "How to scope a DeFi protocol MVP: choose between an AMM, lending market or yield vault, size dependencies and audit scope, and decide what ships first.",
+    },
+    imageDir: "blogs/how-to-scope-a-defi-protocol-mvp",
+    og: "og-how-to-scope-a-defi-protocol-mvp.webp",
+    hero: {
+      file: "how-to-scope-a-defi-protocol-mvp-hero.webp",
+      alt: "How to scope a DeFi protocol MVP: define the financial function, choose the simplest mechanism among an AMM, lending market or yield vault, list its dependencies such as oracles, liquidity, keepers and external protocols, set the security and testing scope, then cut everything the first users do not need",
+    },
+    images: [
+      {
+        heading: "Comparing Protocol Complexity and Infrastructure Needs",
+        file: "defi-mvp-protocol-model-comparison.webp",
+        alt: "Qualitative comparison of DeFi MVP models: a constant-product AMM needs no oracle for the pool but high launch liquidity; an isolated lending market depends heavily on oracles and liquidators; an ERC-4626 yield vault inherits the risk of every strategy's protocol and needs harvest keepers; single-asset staking is simplest technically but has emission risk; perpetuals need low-latency oracles, fast liquidations and an insurance fund",
+      },
+      {
+        heading: "Decide What Belongs in the First Release",
+        file: "defi-mvp-first-release-scope.webp",
+        alt: "What belongs in a DeFi MVP and what usually waits: in the first release one mechanism, two to five well-understood assets, one chain, conservative caps, oracles with staleness and deviation checks, multisig with timelock and pause guardian, monitoring and a bug bounty; later a second mechanism, long-tail collateral, multi-chain deployment, on-chain token governance and emission-funded incentive programmes",
+      },
+    ],
+  },
+  {
+    key: "blog-nft-marketplace-architecture",
+    source: "blog-nft-marketplace-architecture-seo/11-page-content.md",
+    h1: "NFT Marketplace Architecture Explained",
+    path: "/blogs/nft-marketplace-architecture",
+    navLabel: "NFT Marketplace Architecture",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "NFT Marketplace Architecture Explained",
+      description:
+        "How NFT marketplace architecture works: smart contracts, off-chain signed orders, on-chain settlement, indexers, reorgs, metadata caching and royalties.",
+    },
+    imageDir: "blogs/nft-marketplace-architecture",
+    og: "og-nft-marketplace-architecture.webp",
+    hero: {
+      file: "nft-marketplace-architecture-hero.webp",
+      alt: "NFT marketplace architecture explained: sellers sign orders off-chain, the order book stores them, buyers settle on-chain through a settlement contract, an indexer turns blockchain events into searchable data, and a metadata service caches names, images and traits",
+    },
+    images: [
+      {
+        heading: "The Main Components of NFT Marketplace Architecture",
+        file: "nft-marketplace-components-on-chain-off-chain.webp",
+        alt: "NFT marketplace components split between on-chain and off-chain: on-chain NFT contracts and the settlement contract; off-chain the wallet and front end, order book, indexer, metadata and media cache, search engine, admin and moderation, and monitoring; blockchain events flow into the indexer",
+      },
+      {
+        heading: "On-Chain Listings Versus Off-Chain Signed Orders",
+        file: "nft-marketplace-signed-order-lifecycle.webp",
+        alt: "Lifecycle of an off-chain NFT order: the seller approves a conduit or marketplace contract once, signs an EIP-712 order bound to the chain and contract, the order book stores and re-validates it, a buyer fulfils it through the settlement contract which pays seller, fee and royalty, and cancellation happens on-chain by cancelling the order or incrementing the counter",
+      },
+    ],
+  },
+  {
+    key: "blog-patient-consent-management-blockchain",
+    source: "blog-patient-consent-management-blockchain-seo/11-page-content.md",
+    h1: "Patient Consent Management on Blockchain: How a Shared Consent Registry Works",
+    path: "/blogs/patient-consent-management-blockchain",
+    navLabel: "Patient Consent Management on Blockchain",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Patient Consent Management on Blockchain, Explained",
+      description:
+        "Patient consent management on blockchain: the consent record, revocation, emergency access, conflicts, FHIR Consent mapping and when not to use a ledger.",
+    },
+    imageDir: "blogs/patient-consent-management-blockchain",
+    og: "og-patient-consent-management-blockchain.webp",
+    hero: {
+      file: "patient-consent-management-blockchain-hero.webp",
+      alt: "Patient consent management on blockchain: several healthcare organizations record each patient's consent decision as a coded, versioned entry in one shared registry and check it before releasing data; the ledger holds a pseudonym, scope, purpose, status, expiry, version and a form fingerprint, while signed forms and clinical records stay with each organization",
+    },
+    images: [
+      {
+        heading: "How a Shared Consent Registry Works",
+        file: "shared-consent-registry-flow.webp",
+        alt: "How a shared consent registry works: a patient gives or changes consent at any member, the member's gateway records a new coded entry version on the permissioned ledger, every member node receives it, and each member's gateway checks the current entry before releasing records over FHIR and logs the decision; signed forms and records never go on the ledger",
+      },
+      {
+        heading: "Revocation: What Happens When a Patient Withdraws Consent",
+        file: "consent-revocation-timeline.webp",
+        alt: "Consent revocation timeline: version 3 permits Part 2 records for treatment and payment; the patient revokes at a different member, which records version 4 as revoked; every gateway withholds on its next read once its cached read is older than the network's maximum read age; records released before the revocation cannot be recalled",
+      },
+      {
+        heading: "The Gateway's Release Decision, in Code",
+        file: "consent-gateway-release-decision.webp",
+        alt: "The gateway's release decision in order: a documented emergency in an allowed scope releases and is flagged for review; otherwise withhold if the ledger cannot be read or the read is stale; with no entry, the network's opt-in or opt-out rule decides; then withhold on scope mismatch, expiry, deny or revoked, or an unlisted purpose; release only on a current permit for the requested purpose",
+      },
+    ],
+  },
+  {
     key: "blog-uniswap-v3-price-range",
     source: "blog-uniswap-v3-price-range-seo/11-page-content.md",
     h1: "How to Choose a Uniswap v3 Price Range: Width, Volatility, Time in Range and Rebalancing Costs",
@@ -4715,7 +4898,7 @@ export const PAGES = [
   {
     key: "healthcare-data-exchange-blockchain",
     source: "healthcare-data-exchange-blockchain-seo/11-page-content.md",
-    h1: "Healthcare Data Exchange Blockchain: Consent, Record Locators and Audit Trails",
+    h1: "Healthcare Data Exchange Blockchain Development",
     path: "/service/healthcare-data-exchange-blockchain",
     navLabel: "Healthcare Data Exchange Blockchain",
     kicker: "Healthcare",
@@ -4724,9 +4907,9 @@ export const PAGES = [
       { name: "Services", path: "/service" },
     ],
     meta: {
-      title: "Healthcare Data Exchange Blockchain Systems",
+      title: "Healthcare Data Exchange Blockchain Solutions",
       description:
-        "Healthcare data exchange blockchain systems beside FHIR and TEFCA: consent registries, record locators and access audit trails, with PHI kept off-chain.",
+        "Healthcare data exchange blockchain development: consent registries, record locators and tamper-evident audit logs beside FHIR and TEFCA. No PHI on-chain.",
     },
     imageDir: "healthcare-data-exchange-blockchain",
     og: "og-healthcare-data-exchange-blockchain.webp",
@@ -4736,12 +4919,17 @@ export const PAGES = [
     },
     images: [
       {
-        heading: "What a Ledger Adds to Health Data Exchange, and What It Does Not",
+        heading: "How Blockchain Works Alongside FHIR, HIEs and TEFCA",
         file: "healthcare-ledger-beside-tefca-fhir.webp",
-        alt: "Where a shared ledger sits in health data exchange: health systems, HIEs, payers and digital health apps keep records in their own EHRs and FHIR servers and exchange them over TEFCA QHINs, HIEs and FHIR APIs, unchanged; beside that, a permissioned ledger holds only consent states, record locator entries and fingerprints of access logs; PHI, encrypted PHI, plain hashes of identifiers and facility types never go on the ledger",
+        alt: "Where a shared ledger sits in health data exchange: health systems keep records in their EHRs, payers in claims systems behind FHIR payer APIs, digital health apps in their own stores, and HIEs run locators and QHIN links; they exchange records over TEFCA QHINs, HIEs and FHIR APIs, unchanged; beside that, a permissioned ledger holds only consent states, record locator entries and fingerprints of access logs; PHI, encrypted PHI, plain hashes of identifiers and facility types never go on the ledger",
       },
       {
-        heading: "Three Patterns: Consent Registry, Record Locator and Audit Anchoring",
+        heading: "How a Healthcare Data Exchange Blockchain Works",
+        file: "healthcare-data-exchange-reference-architecture.webp",
+        alt: "Healthcare data exchange blockchain reference architecture: hospitals, payers, HIEs and digital health platforms keep records in their own EHR, claims and app systems behind FHIR R4 APIs and QHIN connections; a gateway at each member resolves the network pseudonym, checks consent and the member's own access policy, releases records over FHIR and writes the audit log; a permissioned ledger holds only consent states, record locator references, keyed fingerprints and audit anchors; nine steps run from request, pseudonym resolution, record discovery, consent verification and access authorization to FHIR exchange, audit event recording, anchoring and integrity verification; clinical records never pass through or onto the ledger",
+      },
+      {
+        heading: "Healthcare Blockchain Solutions We Develop",
         file: "healthcare-consent-check-audit-flow.webp",
         alt: "How a consent check and audit anchoring work in a healthcare data exchange ledger: a requesting member asks over FHIR or its QHIN; the record holder's gateway derives a keyed pseudonym and reads the current consent entry and version from the ledger; it releases records over FHIR or denies with a logged reason; access events go to the holder's own audit log; every few minutes a Merkle root of the latest batch is anchored on the ledger so any later change to the log is detectable",
       },

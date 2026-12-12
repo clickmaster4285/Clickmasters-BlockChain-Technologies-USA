@@ -187,7 +187,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "IPFS or Arweave — never your own server. If your server goes offline, the NFT points to nothing. IPFS: content-addressed, distributed, no ongoing cost after upload. Arweave: permanent storage guarantee with one-time payment. We use Arweave for maximum permanence guarantees.",
+        text: "IPFS or Arweave rather than your own server: if your server goes offline, the NFT points to nothing. IPFS is content-addressed, but files stay available only while someone keeps them pinned, so plan for redundant pinning and its ongoing cost. Arweave takes a one-time payment into an endowment designed to fund long-term storage; its permanence rests on the network's economic model, not a legal guarantee. Many projects use both.",
       },
       {
         type: "heading",
@@ -195,7 +195,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "EIP-2981 stores your royalty recipient and rate in the smart contract. Marketplaces that implement EIP-2981 (OpenSea, Foundation) pay your royalty automatically on every secondary sale. Marketplaces that do not (Blur, previously) can choose to bypass royalties. Building your own marketplace guarantees mandatory royalty enforcement.",
+        text: "ERC-2981 (EIP-2981) stores your royalty recipient and rate in the smart contract so marketplaces can read them. It does not force payment: each marketplace decides whether to pay, many major marketplaces now treat creator fees as optional, and a direct wallet-to-wallet transfer pays nothing. Your own marketplace can pay royalties on every sale it settles, and transfer-restricting designs can enforce them on compatible marketplaces at the cost of limiting where tokens can trade.",
       },
       {
         type: "heading",

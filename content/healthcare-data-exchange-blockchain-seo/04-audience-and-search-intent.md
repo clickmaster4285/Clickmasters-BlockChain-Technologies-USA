@@ -1,15 +1,33 @@
-# 04 — Audience and Search Intent
+# 04 — Audience and Search Intent (v2, 12 December 2026)
 
-| Segment | Situation | Question | Answered in |
+## Who searches, and what they need
+
+| Segment | Situation | What they need from the page | Answered in |
 |---|---|---|---|
-| HIE or regional network operator | Members want shared consent and access history; TEFCA participation via a QHIN | Does a ledger add anything to what we and our QHIN already do? Are we an information blocking actor? | "What a Ledger Adds", TEFCA H3, information blocking H3, "When a Ledger Is the Wrong Tool", FAQ 2 and 7 |
-| Health system network / ACO | Several unaffiliated organizations exchange records; consent for sensitive data (Part 2, state law) varies | How do we share one current consent state without one member owning it? | Consent registry H3, code sketch, Part 2 and state laws H3, FAQ 6 |
-| Payer (MA, Medicaid, exchange plans) | CMS-0057-F APIs due 1 Jan 2027; opt-in/opt-out records; CMS Aligned Network criteria | Where do we keep auditable opt-in and opt-out choices shared with other payers and providers? | CMS H3, 2025–2026 table, design decisions |
-| Digital health company outside HIPAA | Shares consumer health data with partners; Washington MHMDA, FTC HBNR | Can we use a ledger for consent and audit without breaking deletion rights? | "What Never Goes On-Chain", state laws H3, FAQ 8 |
-| Privacy officer / counsel | Reviewing a vendor's blockchain proposal | Will nodes hold PHI? Who needs a BAA? Is the vendor calling it "compliant"? | HIPAA H3, FAQ 3–5, "What we are not" box |
-| CTO / architect | Choosing platform and data split | Fabric or EVM? What goes on-chain? How is the pseudonym derived? | Platform decision, never-on-chain table, code sketch, FAQ 9 |
-| Sponsor of a stalled pilot | Pilot built on an earlier design (e.g. PHI or Besu privacy groups on-chain) | Can it be rescued or should it stop? | Deployments table, Besu removal note, takeover/rescue option |
+| Health information exchanges | Members want shared consent and access history; HIE already runs a locator and MPI and connects to a QHIN | Whether a ledger adds anything to what the HIE and its QHIN already do; whether the HIE becomes an information blocking actor | Problems table, layer table, TEFCA H3, information blocking H3, "When Blockchain Is Not the Right Solution", FAQs |
+| Hospital and health system networks | Unaffiliated organizations exchange records; consent for sensitive data varies (Part 2, state law) | One current consent state that no single member owns; revocation that applies everywhere | Consent registry H3, architecture 1, code sketch, Part 2 H3 |
+| Healthcare payers | CMS-0057-F APIs due 1 Jan 2027; opt-in/opt-out; CMS Aligned Network criteria | Where to keep auditable choices shared with other plans; whether they need a ledger at all | CMS H3, architecture 2 (with "often a database is enough"), change log |
+| Digital health platforms | Share consumer health data outside HIPAA; MHMDA, FTC HBNR | Consent and audit without breaking deletion rights | On-chain/off-chain tables, state-law H3, deletion FAQ |
+| Clinical research organizations | Trial data integrity, consent for research use | Fingerprinting records; consent records | Audit anchoring H3; link to the clinical trial case study |
+| Interoperability vendors | Interface engines, FHIR platforms, QHIN participants considering a shared consent or audit layer | How the ledger plugs into existing integration without translating data | Layer table, FHIR gateways H3, FAQ "How is this different from an interface engine…" |
+| Enterprise healthcare networks / consortia | Multi-party governance, cost sharing | Who runs nodes, who pays, how members leave | Network setup and governance H3, LEDGER "Design" stage, failure mode 2 |
+| Privacy officers and counsel (reviewers) | Assessing a vendor proposal | Will nodes hold PHI? Is anyone calling this "compliant"? | "What we are not" box, HIPAA H3 (law vs recommendation), on-chain tables |
 
-**Intent:** mixed. The head term is commercial-informational: searchers want to know whether blockchain belongs in health data exchange and who can build it. Academic results dominate, so the page answers the informational part first with evidence (what a ledger adds and doesn't, rules, deployments), then gives design decisions, code and the build process. People looking for a patient-held record app, a health data marketplace or a "HIPAA-compliant blockchain" product are told plainly what the page will not build or claim.
+## Concerns mapped to sections
 
-**Answer first:** the opening paragraph defines the system, says where it sits (beside TEFCA, HIEs and FHIR), lists the three jobs, states that records never go on it, and says we will tell you when existing exchange already does the job.
+| Buyer concern (brief) | Section |
+|---|---|
+| Fragmented systems; cross-organization exchange | Problems table; layer table |
+| Patient consent management | Shared consent registries; FAQ |
+| Record discovery | Record locator services; steps 2–3; FAQ |
+| Data integrity and auditability | Tamper-evident audit anchoring; steps 7–9; FAQ |
+| Multi-party governance | Network setup and governance; LEDGER "Design" |
+| FHIR interoperability | FHIR APIs and US Core; FHIR gateways |
+| Privacy and security | On-chain/off-chain tables; failure mode 1 |
+| Regulation | Regulatory H2 (law vs recommendation) |
+| Existing system integration | FHIR gateways; "Exchange over FHIR" step |
+| Cost and operational complexity | Failure mode 2; cost FAQ; "Nobody will fund the network" |
+
+## Intent
+
+Commercial with a strong informational need. The SERP is academic, so the buyer arrives unsure whether blockchain belongs in health data exchange at all. The page therefore states what we build and for whom in the first screen, then proves it understands the existing infrastructure (FHIR, HIEs, TEFCA, CMS APIs) before describing components, the request flow, the data boundary, platforms, rules, deployments, when not to build, the process and the comparison. People looking for a patient-held record app, a health data marketplace or a "HIPAA-compliant blockchain" product are told plainly what the page will not build or claim.

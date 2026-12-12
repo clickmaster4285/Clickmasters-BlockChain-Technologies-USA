@@ -78,7 +78,7 @@ Insurers apply shared records to claims recovery between carriers, parametric co
 
 ### Healthcare and Pharma
 
-The working use case is pharmaceutical verification, not patient records. The MediLedger network handles drug product verification for the US Drug Supply Chain Security Act, and the National Association of Boards of Pharmacy bought its product verification system from Chronicled on 14 June 2023 ([NABP](https://nabp.pharmacy/news/news-releases/nabp-acquires-patient-safety-tool-from-chronicled-inc/)). Patient health data must stay off-chain under privacy law, and national record exchange has grown without blockchain. **Status: production in pharma supply chains; patient records mostly pilots.** See [blockchain development for healthcare](/industries/blockchain-development-healthcare).
+The working use case is pharmaceutical verification, not patient records. The MediLedger network handles drug product verification for the US Drug Supply Chain Security Act, and the National Association of Boards of Pharmacy bought its product verification system from Chronicled on 14 June 2023 ([NABP](https://nabp.pharmacy/news/news-releases/nabp-acquires-patient-safety-tool-from-chronicled-inc/)). Patient health data must stay off-chain under privacy law, and national record exchange has grown without blockchain. **Status: production in pharma supply chains; patient records mostly pilots.** See [blockchain development for healthcare](/industries/blockchain-development-healthcare), and for the narrower job of sharing consent and access history between providers, our [consent registries and audit trails for health data exchange](/service/healthcare-data-exchange-blockchain).
 
 ### Supply Chain
 

@@ -106,6 +106,7 @@ The $17,000 a year in auditor time does not pay for a $165,000 system on its own
 ## Related Pages
 
 - [Blockchain development for healthcare](/industries/blockchain-development-healthcare): where ledgers fit in regulated health data.
+- [Healthcare data exchange ledgers](/service/healthcare-data-exchange-blockchain): consent registries, record locators and audit anchoring between organizations that share patient data.
 - [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions): permissioned networks for multi-party records.
 - [Enterprise blockchain governance](/process/enterprise-blockchain-governance): who runs nodes and approves changes.
 - [Government procurement case study](/case-studies/case-study-blockchain-government-procurement): a tamper-evident record shared with auditors.

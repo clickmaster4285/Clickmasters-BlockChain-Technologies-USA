@@ -1,51 +1,83 @@
-# 10 — Quality Review
+# 10 — Quality Review (v2, 12 December 2026)
 
-**Reviewed:** 8 December 2026, local dev server (http://192.168.88.38:3000).
-
-## 1. Verification
+## 1. Validation run
 
 | Check | Result |
 |---|---|
-| Build (`node scripts/content-pages/build.mjs`) | `healthcare-data-exchange-blockchain: 13 sections, 10 FAQs`; JSON written, `paths.json` regenerated (path present) |
-| Registry | Entry appended to `scripts/content-pages/pages.mjs`; import + array entry added by hand to `data/content-pages/index.ts` (the build does not regenerate it) |
-| `npx tsc --noEmit -p .` | Pass (exit 0, no output) |
-| Page | 200; title "Healthcare Data Exchange Blockchain Systems \| Clickmasters", description and H1 match file 09; OG image is the new file; legacy truncated overview, "Capability 2", DeFi integrations list, template timeline and "Quick estimate" gone; Solidity sketch renders; anchor `#what-changed-in-2025-and-2026` resolves. The first request after registration returned an empty client shell (dev compile); a re-request rendered fully |
-| Schema | FAQPage (10 Questions), Service, BreadcrumbList |
-| Images | 5 generated (hero, 3 in-body, OG) and reviewed visually; one fix after first render ("Digital health app" wrapped onto the arrow in the exchange diagram; label shortened to "Health app"). All 16 in-body variants (master webp, -1920.webp, AVIF 1280/1920) and the OG return 200; all 4 on-page images referenced in the HTML |
-| Internal links (19 body paths + /contact; 57 unique internal hrefs incl. site chrome) | All 200 |
-| External links (24 unique) | 19 × 200; hhs.gov ×2 403 and ftc.gov 404 to scripted clients (URLs confirmed in search results); app.leg.wa.gov and nabp.pharmacy refuse scripted connections (read via a FindLaw copy and a fetch tool) |
-| Forbidden claims on the rendered page (NDA, fixed price/scope, independent-style, 24/7, uptime, STRATA, awards, ratings, BAA signing, "HIPAA-compliant", Clickmasters prices) and style-guide forbidden words | 0 real hits. Case-insensitive "nda" matched only inside "standards"; "rating" only inside "Operating"; "HIPAA compliant" only in the FAQ question "Is a blockchain HIPAA compliant?", answered "No technology is compliant on its own"; "$" only in external facts ($1 million CMP, Avaneer's $50 million seed). The site-wide "Discuss your project" form on this page has no NDA line |
-| Title width | 58 chars, 554px (≤ 60 / 561px) |
-| 08 vs 11 | Body identical (diff clean) |
-| Line endings | `config/title-overrides-2026.ts` (551 CRLF, 0 bare LF), `config/description-overrides.ts` (485 CRLF, 0 bare LF) and `data/content-pages/index.ts` (244 CRLF, 0 bare LF) edited with Python `newline=""`; `pages.mjs` stays LF |
-| Description override | Existing entry for this path replaced (it promised content the legacy page did not have) |
-| `data/services.ts` | Not edited |
-| Repo root | No stray files |
+| `node scripts/content-pages/build.mjs` | healthcare-data-exchange-blockchain: 14 sections, 11 FAQs |
+| `npm run test:seo` (static) | 809 checks passed, 0 failed (first run caught a 156-char description; fixed to 154) |
+| `npm run build` (Next 16.2.7, production) | Passed, exit 0 (run twice; second run after the final edits) |
+| `npm run check:titles` | This page not flagged (560px). Five pre-existing city titles flagged (unchanged, known) |
+| ESLint on changed code files | No code-rule errors. Prettier: the diagram script was formatted and is clean; `pages.mjs` (231 pre-existing Prettier errors, none in this entry), `services.ts`, and the override files have no new errors |
+| Rendered page (`next start -p 3110`) | 200; title, description, canonical (self), robots index/follow, OG image correct; one H1; JSON-LD Organization, WebSite, Service, BreadcrumbList, FAQPage(11) |
+| Internal links | 62 unique internal hrefs, all 200 |
+| Images | 7 `<img>`, all with alt; 6 lazy; new diagram served as AVIF/WebP srcset |
+| Mobile (Playwright Chromium, 390 / 768 / 1440px) | No page-level horizontal overflow; tables and the code block scroll inside their containers; diagrams small at 390px but the step list and tables repeat their content |
+| CTAs and form | 5 links to /contact ("Book a Free Strategy Call"); template enquiry form present |
+| Solidity sketch | Compiles on solc 0.8.28 + OpenZeppelin Contracts 5.4.0, no warnings. Not unit-tested or audited (stated on the page) |
+| Core Web Vitals | Not measured (no field data or Lighthouse run in this session). Page weight is ~451 KB HTML; hero image eager, others lazy |
+| URL | Unchanged; no redirect added |
 
-## 2. SEO score
+## 2. Final content audit (brief Phase 13)
 
-| Criterion | Max | Before (legacy) | After | Typical competitor page | Notes |
+| # | Question | Answer |
+|---|---|---|
+| 1 | Satisfies healthcare data exchange blockchain development intent? | Yes: services, audiences and first-call agenda in the first screen; components, flow, process and comparison follow |
+| 2 | Service clear immediately? | Yes: first sentence says what we develop |
+| 3 | Original? | Yes; no competitor text used. Consent model, locator rules, "proves / does not prove", two-sided on-chain table and request flow are not on any reviewed page |
+| 4 | Technically accurate? | Yes, per file 06; contract compiled |
+| 5 | FHIR distinguished from blockchain? | Yes: layer table; "the ledger does not translate data"; gateway pattern |
+| 6 | TEFCA correctly explained? | Yes: QHINs, Part 172, six purposes; "neither uses nor requires blockchain"; "a ledger network is not a QHIN" |
+| 7 | PHI and encrypted PHI treated correctly? | Yes: neither goes on-chain; HHS cloud guidance cited; plain hashes covered |
+| 8 | Consent and locator mechanisms accurate? | Yes: state vs signed document; locator never grants access; location sensitivity |
+| 9 | Anchoring without overclaiming? | Yes: explicit "does not prove" list |
+| 10 | Regulatory statements current and sourced? | Yes, dated 12 Dec 2026; law vs recommendation separated in HIPAA; counsel review flagged (file 06) |
+| 11 | Case studies and statistics verified? | No client case studies claimed; architectures labelled illustrative; deployment statuses re-checked |
+| 12 | Repeated content? | Failure modes and the "wrong tool" list overlapped; trimmed. Pillar FAQ duplicates removed |
+| 13 | Every section adds information? | Yes; "What is…" section dropped as a duplicate of the intro |
+| 14 | Accessible to decision-makers? | Plain-language first sentence in each component; tables for comparison; code after the explanation |
+| 15 | CTAs clear? | One CTA label throughout; closing section says what you receive |
+| 16 | Distinct from generic blockchain providers? | Comparison table vs agencies and interoperability platforms; no-build recommendation; no compliance claims |
+| 17 | Internal links relevant and placed? | Yes (file 09) |
+| 18 | Avoids competing with other healthcare pages? | Yes (file 05): broad terms and three FAQs left to the pillar |
+| 19 | Stronger than competitor pages? | Yes on depth, evidence, freshness and honesty; weaker on named proof (no healthcare clients to show) |
+
+## 3. SEO score
+
+| Criterion | Max | v1 (8 Dec) | v2 | Typical competitor | Notes |
 |---|---|---|---|---|---|
-| Intent match | 15 | 5 | 14 | 8 | Legacy had the head term but a truncated overview and DeFi template blocks; competitors are academic prototypes or generic vendor pages |
-| Depth | 15 | 2 | 14 | 7 | Exchange jobs, TEFCA/FHIR/CMS placement, three patterns, never-on-chain rules, rules, deployments, decisions, build process |
-| Evidence | 15 | 0 | 13 | 7 | 24 sources, mostly primary (ASTP/ONC, CMS, Federal Register, eCFR, FDA, HL7, Hyperledger); legacy had none, a wrong TEFCA date and an unsourced QHIN claim |
-| Freshness | 10 | 1 | 10 | 2 | 18 dated changes from Jan 2025 to Jan 2027, incl. the 19 Nov 2026 Privacy Rule and Oct 2026 HTI-5 |
-| Originality | 15 | 2 | 12 | 6 | Exchange-job table, never-on-chain table, consent/audit flow, corrected contract with the legacy code critique, information blocking exposure for consortia |
-| Structure | 10 | 3 | 9 | 5 | Tables, numbered decisions, code block, 3 diagrams, 10 FAQs |
-| Internal linking | 10 | 4 | 9 | 2 | 19 body links up/across/down; exact-anchor inbound from the industry pillar; no nav (by design) |
-| E-E-A-T | 10 | 2 | 6 | 3 | Clear scope ("engineers, not a covered entity, HIE, QHIN or law firm"; no compliance claims), partners linked, dated sources; no named team or client outcomes |
-| **Total** | **100** | **19** | **87** | **~40** | Competitor median ~40 of 10 pages in file 02 (vendor pages ~30) |
+| Intent match | 15 | 14 | 15 | 8 | Commercial framing now leads; informational depth kept |
+| Depth | 15 | 14 | 15 | 7 | Consent model, locator rules, anchoring limits, 9-step flow, illustrative architectures |
+| Evidence | 15 | 13 | 13 | 7 | Same primary sources, re-checked; no new third-party statistics (none needed) |
+| Freshness | 10 | 10 | 10 | 2 | Dated to 12 Dec 2026; QHIN count and Security Rule status re-checked |
+| Originality | 15 | 12 | 14 | 6 | Gaps from file 02 filled; compiled, explained contract |
+| Structure | 10 | 9 | 10 | 5 | Services H3s, named method table, comparison table, new diagram |
+| Internal linking | 10 | 9 | 10 | 2 | +3 outbound, +4 contextual inbound, listing card fixed |
+| E-E-A-T | 10 | 6 | 6 | 3 | Clear scope and honest proof statement; still no named team, healthcare client or measured outcome |
+| **Total** | **100** | **87** | **93** | **~40** | |
 
-**Before → after: 19 → 87.**
+**Before → after: 87 → 93** (legacy entry before 8 Dec: 19).
 
-## 3. Open issues and owner confirmations
+## 4. Open items for the owner (not implemented)
 
-1. **Confirm the service line and scope statements:** the page says we design and build consent registries, record locators and audit-anchoring services for "health systems, HIEs, payers and digital health companies in the US"; that we are "software engineers, not a covered entity, an HIE, a QHIN or a law firm"; that we "do not describe any system as compliant"; and that we will not build PHI-on-chain designs. Confirm all four.
-2. **BAA position:** the page does not say we sign business associate agreements (the site does not state it). It tells readers to ask every vendor, "including us", whether its people will touch PHI. If the company does sign BAAs, the owner may want to say so; until then leave it out.
-3. **Legal review:** the HIPAA, information blocking (functional HIN definition), Part 2, MHMDA and FTC summaries should be read by healthcare counsel before publication. The node-operator business-associate reasoning is our inference from HHS's cloud guidance and is worded as such.
-4. **Partner framing:** Trail of Bits/Certora as audit firms "such as"; Cooley LLP as outside counsel "such as", with "your own healthcare counsel decides the HIPAA and state-law questions"; AWS as infrastructure. Confirm.
-5. **Re-check on publication:** Privacy Rule compliance day (17 or 19 July 2027), HTI-5 Federal Register date, Security Rule NPRM status, TEFCA QHIN count and volume, CMS Interoperability Framework criteria, CMS-0062-P (FHIR prior authorization transactions), DSCSA small-dispenser date.
-6. **Recommended 301 (file 05 §1):** `/service/blockchain-development-healthcare` → `/industries/blockchain-development-healthcare`.
-7. **Industry page fixes (file 05 §5.4):** it renders "Mutual NDA before the first call", "mutual NDA signed before the call" and "fixed-scope proposal" (×3), and carries unmarked price ranges in its source; its Akiri "closed" claim is not supported by our research (file 06).
-8. **Other pages (file 05 §5):** `blockchain-development-pharmaceutical` defined twice in `data/services.ts`; `/hire/top-blockchain-use-cases-healthcare` 404s; `/service` listing card for this URL still shows the legacy title and excerpt from `data/services.ts`.
-9. Carried over: the style guide still requires an NDA line (owner rejected it).
+**Business confirmation**
+1. Confirm the services and audiences in the opening (HIEs, health system networks, payers, digital health platforms, interoperability vendors) and the four ways to work.
+2. Confirm the LEDGER method name and stage deliverables (new in v2).
+3. Confirm the comparison-table wording about "typical" agencies and interoperability platforms (based on file 02; no names used).
+4. Confirm the honest proof line: "We do not claim healthcare client deployments we cannot show." If a real, publishable healthcare project exists, it would be the single biggest E-E-A-T improvement.
+5. BAA position: the page still does not say whether Clickmasters signs business associate agreements.
+
+**Legal review** (file 06 "Legal statements for counsel review"): node operators and PHI; HIN definition for consortia; MHMDA deletion; Part 2 summary; CMS-0057-F opt-in/opt-out.
+
+**Evidence / access**
+6. Keyword metrics unavailable: reconnect Ubersuggest or export GSC queries (file 03).
+7. Core Web Vitals not measured; run PageSpeed Insights on the live URL after deploy.
+8. Guardtime/Estonia: no status since 2016 and guardtime.com did not resolve; drop the row if a current source cannot be found by the next review.
+
+**Other pages (found, not changed)**
+9. `/comparison/on-chain-vs-off-chain-storage` says "PHI … hash on-chain for integrity" (should be a keyed hash).
+10. `/hire/top-blockchain-use-cases-healthcare` still 404s from `data/hire.js`.
+11. Legacy templates (comparisons, technology, process, services) cannot render inline links; a small template change would allow contextual links from Fabric setup, governance and Hyperledger pages.
+12. Blog cluster (file 12): five articles recommended; none written.
+
+**Recommendations not implemented:** the brief's title and 181-char description (reasons in file 09); a separate "What Is Blockchain-Based Healthcare Data Exchange?" H2 (duplicated the intro); a separate "Healthcare Data Exchange Architecture" H2 (merged).

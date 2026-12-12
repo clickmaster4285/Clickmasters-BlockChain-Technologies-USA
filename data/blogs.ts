@@ -397,6 +397,146 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "patient-consent-management-blockchain",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-12",
+    readMinutes: 22,
+    excerpt:
+      "How a shared blockchain consent registry works in US healthcare: the consent record, revocation, emergency access, conflicts and FHIR Consent mapping.",
+    services: [
+      {
+        label: "Healthcare Data Exchange Blockchain",
+        href: "/service/healthcare-data-exchange-blockchain",
+        desc: "Consent registries, record locators and audit anchoring.",
+      },
+      {
+        label: "Hyperledger Fabric Network Setup",
+        href: "/service/hyperledger-fabric-network-setup",
+        desc: "Channels, endorsement and private data collections.",
+      },
+      {
+        label: "Smart Contract Development",
+        href: "/service/smart-contract-development",
+        desc: "Tested, reviewed contracts for regulated networks.",
+      },
+      {
+        label: "Healthcare Blockchain Development",
+        href: "/industries/blockchain-development-healthcare",
+        desc: "The wider range of healthcare use cases.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-choose-a-blockchain-development-company",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-12",
+    readMinutes: 18,
+    excerpt:
+      "A technical buyer's checklist for choosing a blockchain development company: evidence to ask for, questions, red flags, ownership and a weighted scorecard.",
+    services: [
+      {
+        label: "Blockchain Development Services",
+        href: "/service/blockchain-development-services",
+        desc: "Feasibility to launch and operations.",
+      },
+      {
+        label: "Blockchain Consulting",
+        href: "/service/blockchain-consulting",
+        desc: "Feasibility and architecture reviews.",
+      },
+      {
+        label: "Smart Contract Development",
+        href: "/service/smart-contract-development",
+        desc: "Contracts, tests and audit preparation.",
+      },
+      {
+        label: "Hire Blockchain Developers",
+        href: "/hire/hire-blockchain-developer",
+        desc: "Specialists who join your team.",
+      },
+    ],
+  },
+  {
+    slug: "smart-contract-admin-keys-multisig-governance",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-12",
+    readMinutes: 17,
+    excerpt:
+      "Who should hold smart contract admin keys: privileged roles, multisig thresholds, timelocks, pause guardians, upgrade authority and a clean handover.",
+    services: [
+      {
+        label: "Smart Contract Development",
+        href: "/service/smart-contract-development",
+        desc: "Contracts, admin-role design and audit preparation.",
+      },
+      {
+        label: "Smart Contract Upgrade Patterns",
+        href: "/service/smart-contract-upgrade-patterns",
+        desc: "Proxies, storage layout and safe upgrades.",
+      },
+      {
+        label: "DAO Governance Design",
+        href: "/process/dao-governance-design",
+        desc: "When on-chain governance takes over admin powers.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-scope-a-defi-protocol-mvp",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-12",
+    readMinutes: 16,
+    excerpt:
+      "Choose between an AMM, lending market or yield vault for your first DeFi release, size its dependencies and audit scope, and decide what ships first.",
+    services: [
+      {
+        label: "DeFi Development Company",
+        href: "/service/defi-development-company",
+        desc: "Protocol design, build, audit and guarded launch.",
+      },
+      {
+        label: "DeFi Protocol Fork Analysis",
+        href: "/service/defi-protocol-fork-analysis",
+        desc: "Review a fork before you change it.",
+      },
+      {
+        label: "Flash Loan Attack Simulation",
+        href: "/service/flash-loan-attack-simulation",
+        desc: "Test economic attacks before launch.",
+      },
+    ],
+  },
+  {
+    slug: "nft-marketplace-architecture",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-12",
+    readMinutes: 15,
+    excerpt:
+      "How NFT marketplaces work: smart contracts, off-chain signed orders, on-chain settlement, indexers, reorg handling, metadata caching and royalties.",
+    services: [
+      {
+        label: "NFT Development Company",
+        href: "/service/nft-development-company",
+        desc: "Contracts, minting platforms and marketplaces.",
+      },
+      {
+        label: "NFT Marketplace Smart Contract",
+        href: "/service/nft-marketplace-smart-contract",
+        desc: "Listing, auction and settlement code.",
+      },
+      {
+        label: "NFT Royalty Enforcement",
+        href: "/service/nft-royalty-enforcement-architecture",
+        desc: "Royalty designs and their trade-offs.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>

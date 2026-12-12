@@ -1,0 +1,6 @@
+{
+  "key": "blog-smart-contract-admin-keys-multisig-governance",
+  "source": "blog-smart-contract-admin-keys-multisig-governance-seo/11-page-content.md",
+  "path": "/blogs/smart-contract-admin-keys-multisig-governance",
+  "note": "The authoritative entry is in scripts/content-pages/pages.mjs (key above). Also registered in data/content-pages/index.ts, data/blogs.ts, config/title-overrides-2026.ts and BlogUrls.md."
+}

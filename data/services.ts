@@ -414,10 +414,9 @@ const rawServices: RawService[] = [
   {
     id: 6,
     slug: "healthcare-data-exchange-blockchain",
-    title:
-      "Healthcare Data Exchange Blockchain — TEFCA and Blockchain Patient Record Sharing",
+    title: "Healthcare Data Exchange Blockchain Development",
     excerpt:
-      "TEFCA (Trusted Exchange Framework and Common Agreement) is the US federal framework for nationwide health data exchange. Blockchain-based patient consent and record sharing aligns with TEFCA's trust model.",
+      "Consent registries, record locators and tamper-evident audit trails built beside FHIR, HIEs and TEFCA. Records stay in each organization's systems; no PHI goes on-chain.",
     category: "Healthcare",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -730,7 +729,7 @@ const rawServices: RawService[] = [
     title:
       "Smart Contract Development — Solidity, Rust, and Go Smart Contracts",
     excerpt:
-      "We write secure, gas-optimized smart contracts with 95%+ test coverage and independent audit. ERC-20, ERC-721, ERC-1155, DeFi protocols, and enterprise chaincode.",
+      "Smart contracts specified, tested and deployed for production: Solidity and Rust, fuzz and invariant testing, and audit-ready handover to an independent auditor.",
     category: "Services",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -741,12 +740,12 @@ const rawServices: RawService[] = [
       title:
         "Smart Contract Development — Solidity, Rust, and Go Smart Contracts",
       description:
-        "We write secure, gas-optimized smart contracts with 95%+ test coverage and independent audit. ERC-20, ERC-721, ERC-1155, DeFi protocols, and enterprise chaincode.",
+        "Smart contracts specified, tested and deployed for production: Solidity and Rust, fuzz and invariant testing, and audit-ready handover to an independent auditor.",
     },
     credibility: [
-      "1,000+ contracts delivered",
-      "95%+ test coverage",
-      "Independent audit",
+      "Written specification first",
+      "Fuzz and invariant testing",
+      "Audit-ready delivery",
       "OpenZeppelin-based",
     ],
     content: [
@@ -860,7 +859,7 @@ const rawServices: RawService[] = [
     slug: "defi-development-company",
     title: "DeFi Development — AMM, Lending, Yield, and Perpetuals Protocols",
     excerpt:
-      "We build production DeFi protocols with economics modeling, security audit, and post-launch monitoring. AMM DEXs, lending, yield aggregators, staking, and perpetuals.",
+      "We build production DeFi protocols with economic modeling, an independent third-party audit and post-launch monitoring: AMM DEXs, lending, vaults, staking and perps.",
     category: "Services",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -870,7 +869,7 @@ const rawServices: RawService[] = [
       badge: "SERVICES",
       title: "DeFi Development — AMM, Lending, Yield, and Perpetuals Protocols",
       description:
-        "We build production DeFi protocols with economics modeling, security audit, and post-launch monitoring. AMM DEXs, lending, yield aggregators, staking, and perpetuals.",
+        "We build production DeFi protocols with economic modeling, an independent third-party audit and post-launch monitoring: AMM DEXs, lending, vaults, staking and perps.",
     },
     credibility: [
       "Economics modeling",

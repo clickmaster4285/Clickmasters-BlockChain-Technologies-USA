@@ -51,3 +51,34 @@
 4. **Industry page (`/industries/blockchain-development-healthcare`) renders NDA and fixed-scope claims** (checked 8 Dec 2026): the trust bullet "Mutual NDA before the first call", the CTA "with a mutual NDA signed before the call", and "fixed-scope proposal" three times. The owner rejected NDA claims and fixed-price scoping, so these should be removed from `content/blockchain-development-healthcare-seo/11-page-content.md` and rebuilt. Its source also contains Clickmasters price ranges (assessment, pilot, implementation, network, running costs) that are not marked as coming from a `/cost` page; confirm them against the owner's pricing rule. Not actioned (out of scope).
 5. **Related-card pools** on this URL (legacy template) included unrelated guides (crypto exchange how-to, supply chain ROI calculator, government procurement case study); the content-page template replaces them here, but the same pools may appear on other legacy healthcare pages.
 6. **Style guide conflict (carried over):** `CLICKMASTERS_CONTENT_STYLE_GUIDE.md` still requires an NDA line; the owner rejected it. This page has none.
+
+---
+
+## v2 update (12 December 2026)
+
+### Keyword split with the healthcare pillar (re-checked)
+
+| Intent | Owner | This page |
+|---|---|---|
+| blockchain development for healthcare; healthcare blockchain development company / services / solutions (broad); healthcare blockchain cost | `/industries/blockchain-development-healthcare` | Uses "healthcare blockchain" only inside exchange-scoped phrases (title "Healthcare Data Exchange Blockchain Solutions", H2 "Healthcare Blockchain Solutions We Develop" listing exchange components only) |
+| Is blockchain HIPAA compliant? Can PHI be stored on a blockchain? Do node operators need BAAs? | Pillar FAQs | Removed from this page's FAQ in v2 to stop duplicate FAQ answers; body still covers the design facts |
+| healthcare data exchange blockchain; consent registry; record locator; audit anchoring; FHIR/TEFCA/CMS API interplay | This page | Primary |
+
+The brief's suggested title ("Healthcare Blockchain Development for Data Exchange") was not used: it leads with the pillar's head term and is 624px wide.
+
+### Status of the 8 December issues
+
+| # | Issue | Status 12 Dec |
+|---|---|---|
+| 1 | 301 `/service/blockchain-development-healthcare` → pillar | **Done** (config/content-redirects.json) |
+| 2 | `blockchain-development-pharmaceutical` defined twice in services.ts | **Done** (one entry remains) |
+| 3 | `/hire/top-blockchain-use-cases-healthcare` 404 | **Open**: entry still in `data/hire.js` (line ~1203). Not linked from this page |
+| 4 | Pillar renders NDA / fixed-scope claims | **Done** (no NDA or fixed-scope text in its source) |
+| 5 | Related-card pools | Automatic (lib/related-links.ts topic scoring); not changed |
+| 6 | Style guide NDA line | Done (style guide now forbids NDA) |
+| new | `/service` listing card for this URL showed "…aligns with TEFCA's trust model" from `data/services.ts` | **Fixed in v2**: card title and excerpt updated |
+| new | `/comparison/on-chain-vs-off-chain-storage` (legacy `data/comparisons.js`) lists "PHI in healthcare applications (encrypted off-chain, hash on-chain for integrity)" | **Open**: a plain hash of PHI can be guessable; should say "keyed hash". Legacy template renders plain text only, so no contextual link to this page could be added there either |
+
+### Future blog cluster
+
+See file 12. None of the proposed articles exists yet; `data/blogs.ts` and `BlogUrls.md` have no healthcare posts, so there is no current overlap. Each article's primary keyword was chosen so it does not collide with this page or the pillar.

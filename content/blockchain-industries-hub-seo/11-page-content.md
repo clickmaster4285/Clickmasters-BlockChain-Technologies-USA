@@ -63,7 +63,7 @@ Property is where tokenization has moved from talk to regulated pilots. Dubai La
 
 ### Healthcare
 
-Healthcare has more pilots than production networks. The systems that lasted, such as MediLedger in the pharmaceutical supply chain, attached to costs companies already carry, and the National Association of Boards of Pharmacy acquired MediLedger's product verification system for drug-supply-chain compliance ([NABP](https://nabp.pharmacy/news/news-releases/nabp-acquires-patient-safety-tool-from-chronicled-inc/), June 2023). Patient data stays off-chain; the ledger holds consent and access records. See [blockchain development for healthcare](/industries/blockchain-development-healthcare) for consent registries, trial data integrity and HIPAA design.
+Healthcare has more pilots than production networks. The systems that lasted, such as MediLedger in the pharmaceutical supply chain, attached to costs companies already carry, and the National Association of Boards of Pharmacy acquired MediLedger's product verification system for drug-supply-chain compliance ([NABP](https://nabp.pharmacy/news/news-releases/nabp-acquires-patient-safety-tool-from-chronicled-inc/), June 2023). Patient data stays off-chain; the ledger holds consent and access records. See [blockchain development for healthcare](/industries/blockchain-development-healthcare) for consent registries, trial data integrity and HIPAA design, and our page on [blockchain for healthcare data exchange](/service/healthcare-data-exchange-blockchain) for how a consent and audit layer sits beside FHIR and TEFCA.
 
 ### Gaming
 

@@ -2030,7 +2030,7 @@ export const resources = [
       },
       {
         type: "paragraph",
-        text: "Minting contract (ERC-721/1155), royalty enforcement (EIP-2981), whitelist management (Merkle tree), reveal mechanics, access control. Rate: $130–$350/hr.",
+        text: "Minting contract (ERC-721/1155), royalty information (ERC-2981) and royalty payout logic, whitelist management (Merkle tree), reveal mechanics, access control. Rate: $130–$350/hr.",
       },
       {
         type: "heading",

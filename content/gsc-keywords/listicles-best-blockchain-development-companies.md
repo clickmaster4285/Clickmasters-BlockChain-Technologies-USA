@@ -9,7 +9,7 @@ label: DeFi protocol vendor scorecard
 
 To compare top blockchain engineering firms for custom DeFi protocol development, score each firm on evidence of shipped and audited DeFi code, testing depth (fuzz and invariant tests), economic modeling, MEV awareness and post-launch monitoring, and weight security evidence above price. The general criteria above apply to any blockchain project; DeFi protocols need a stricter version, because a single logic or economic flaw can drain the protocol within minutes of launch.
 
-This framework is deliberately vendor-neutral. Use it on every firm you shortlist, including us.
+This framework is deliberately vendor-neutral. Use it on every firm you shortlist, including us. For the full, general version (the evidence to request, questions to ask, code and key ownership, contract terms and a weighted scorecard for any blockchain project), read our guide on [how to choose a blockchain development company](/blogs/how-to-choose-a-blockchain-development-company).
 
 ## The five areas that separate DeFi specialists
 

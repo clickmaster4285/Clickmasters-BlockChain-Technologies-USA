@@ -1261,12 +1261,12 @@ export const costs = [
       {
         heading: "ABOVE THE FOLD",
         content:
-          "### H1: NFT Development Cost — What a Marketplace, Minting Platform, or Custom Contract Actually Costs\n\n**H2: We have built NFT infrastructure since 2014 across 1,000+ blockchain projects. Here is what US businesses pay for NFT marketplace development, smart contracts, and minting platforms — broken down by scope, chain, and delivery model.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
+          "### H1: NFT Development Cost — What a Marketplace, Minting Platform, or Custom Contract Actually Costs\n\n**H2: Here is what US businesses typically budget for NFT smart contracts, minting platforms and marketplaces, broken down by scope, chain and delivery model.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
         bullets: [
-          "NFT development cost varies as widely as the NFT market itself. A single audited minting contract for an existing brand's collection costs $14,000–$32,000. A fully custom NFT marketplace with secondary trading, royalty enforcement, and a creator dashboard costs $90,000–$250,000. A regulated real estate fractional ownership platform built on NFT infrastructure costs significantly more. The difference is architecture, compliance, and what the platform is actually supposed to do.",
-          "- ✦ NFT development since 2014",
-          "✦ 1,000+ blockchain projects including real estate and finance NFT applications",
-          "✦ Every contract independently audited before deployment",
+          "NFT development cost varies as widely as the NFT market itself. A single audited minting contract for an existing brand's collection costs $14,000–$32,000. A fully custom NFT marketplace with secondary trading, royalty payouts on its own sales, and a creator dashboard costs $90,000–$250,000. A regulated real estate fractional ownership platform built on NFT infrastructure costs significantly more. The difference is architecture, compliance, and what the platform is actually supposed to do.",
+          "- ✦ Indicative ranges by project type",
+          "✦ Audit costs shown separately from development",
+          "✦ Independent third-party audit recommended for contracts handling significant value",
           "✦ Written scope and estimate before development begins",
           "*Pricing note: all figures are indicative ranges from ClickMasters project scoping, last reviewed December 2026. They are not a quote; final cost depends on scope, chains, integrations and audit requirements.*",
           "*Get a scoped NFT platform estimate in 30 minutes.*",
@@ -1283,9 +1283,9 @@ export const costs = [
           "### H2: The 5 Variables That Determine Your NFT Platform Price\n\n**1. Platform model: standalone contract vs. full marketplace*\n**2. Royalty architecture*\n**3. Regulated vs. consumer use case*\n**4. Chain and gas cost architecture*\n**5. Creator onboarding and verification*\n---",
         bullets: [
           "A minting contract alone — the smart contract that creates and distributes NFTs — is the smallest discrete unit of NFT development. It is the appropriate scope for a brand launching a single collection on an existing marketplace like OpenSea. A full marketplace adds: listing contracts, bidding contracts, escrow, royalty distribution, creator dashboard, buyer portfolio, admin panel, and search and discovery infrastructure. A full marketplace costs 6–15× more than a standalone minting contract.",
-          "EIP-2981 royalty enforcement — where secondary sale royalties are paid to the creator automatically by any compliant marketplace — adds cost to contract development but produces a revenue stream without any additional operational involvement from the creator. Off-chain royalty enforcement (relying on the marketplace to honor royalties) costs less to develop but produces no guarantee. For any NFT platform where creator monetization from secondary sales is a value proposition, EIP-2981 implementation is non-negotiable.",
-          "A consumer NFT marketplace for art or collectibles operates in a largely unregulated environment. An NFT platform representing fractional property interests, fund shares, or revenue streams is a securities offering under US federal law. The SEC's position on digital assets — and the Howey Test application to NFTs — means that regulated NFT platforms require legal counsel alignment before development begins, compliance architecture built into the platform (KYC/AML for investors, transfer restrictions for eligible investors only), and documentation that satisfies SEC Regulation D or Regulation A+ requirements. This adds $30,000–$80,000 to platform cost over and above the technical development.",
-          "Ethereum mainnet: highest security, highest gas costs per user interaction. A 10,000-item NFT collection minted on Ethereum mainnet can cost $5–$50+ per mint in gas fees (variable). This is appropriate for high-value, low-volume NFTs where gas is a small fraction of the sale price. Polygon: Ethereum-compatible NFTs at gas costs of $0.01–$0.20 per mint. Appropriate for high-volume, lower-priced collections. Solana: $0.001–$0.01 per mint. Appropriate for gaming items and high-frequency minting use cases. Chain selection affects both user economics and development cost.",
+          "ERC-2981 is a royalty information standard: the contract reports a royalty rate and recipient, and marketplaces can read it. It does not force payment. Whether a royalty is paid depends on each marketplace's policy and settlement code, and a direct wallet-to-wallet transfer involves no sale, so it pays nothing. ERC-2981 adds little cost and should be included in most collections. Stronger options cost more: a marketplace you control can pay royalties in its own settlement contract on every sale it handles, and transfer-restricting designs (such as Limit Break's ERC721-C) let only compatible marketplaces move tokens, which supports enforcement there but can block legitimate wallets, apps and marketplaces. Choose the model before deployment, because an immutable contract cannot change its transfer rules later.",
+          "A consumer NFT marketplace for art or collectibles raises fewer securities questions, but still has consumer-protection, sanctions, tax and platform-policy obligations. An NFT platform representing fractional property interests, fund shares or revenue streams may be offering securities under US federal law: the SEC applies the Howey test to the facts of each offering. Platforms in this category need securities counsel before development begins, compliance architecture built into the platform (KYC/AML for investors and transfer restrictions to eligible investors), and an offering structure, such as a Regulation D or Regulation A exemption, chosen with counsel. Budget $30,000–$80,000 for this compliance work on top of the technical development. This is not legal advice.",
+          "Ethereum mainnet has the highest fee per transaction of the common NFT networks, so it suits high-value, lower-volume NFTs where the fee is a small part of the price. Ethereum layer 2s such as Base and Arbitrum, and Polygon PoS, run the same contracts at much lower fees and suit high-volume or lower-priced collections, loyalty and ticketing. Solana uses different standards and tooling, and its compressed NFTs make very large distributions cheap. Fees on every network change with demand, so check a live gas tracker for the network you choose rather than relying on a fixed figure. Chain selection affects both user economics and development cost.",
           "A permissionless marketplace where any wallet can list NFTs has minimal creator onboarding cost. A curated or regulated marketplace with creator application, KYC verification, legal agreement signing, and content moderation workflows adds $20,000–$50,000 to the platform build. The correct model depends on whether curation is a value proposition of the platform (luxury goods, regulated assets) or a barrier to growth (consumer creator platforms).",
         ],
       },
@@ -1294,8 +1294,8 @@ export const costs = [
         content:
           "### H2: White-Label NFT Marketplace vs. Custom Build — What You Get for the Price Difference\n\nThe most common cost decision in NFT development is white-label vs. custom. Here is what the difference actually delivers:\n\n**White-label NFT marketplace ($50,000–$100,000, 8–14 weeks)*\n**Custom NFT marketplace ($110,000–$220,000, 18–28 weeks)*\n**The honest mid-path:*\n---",
         bullets: [
-          "A pre-built marketplace with configurable branding, fee structures, supported chains, and creator verification level. The smart contracts are pre-written and pre-audited. Development time goes into customization, UI branding, integration of your specific business requirements, and deployment. You do not own the underlying platform code — you own the deployment and the configuration. Appropriate for: businesses that need to launch quickly, do not have unique technical requirements, and do not intend to build the marketplace into a proprietary platform asset.",
-          "Every component built to your specification. Custom smart contracts, custom business logic, custom UI, full IP ownership. The development cost is higher, but the output is a platform asset you own entirely, can modify freely, and can use as the technical foundation for fundraising or acquisition conversations. Appropriate for: businesses with unique platform requirements, regulated use cases that a white-label cannot accommodate, and platforms where the technology is a competitive differentiator.",
+          "A pre-built marketplace with configurable branding, fee structures, supported chains, and creator verification level. The smart contracts are pre-written; if they have been audited, check that the report covers the exact version you will deploy. Development time goes into customization, UI branding, integration of your specific business requirements, and deployment. Whether you own or only license the underlying platform code depends on the vendor's licence, so read it before signing; many white-label licences cover the deployment and configuration, not the source. Appropriate for: businesses that need to launch quickly, do not have unique technical requirements, and do not intend to build the marketplace into a proprietary platform asset.",
+          "Every component built to your specification. Custom smart contracts, custom business logic and custom UI, with IP ownership set out in your development agreement. The development cost is higher, but the output is a platform asset you can own, can modify freely, and can use as the technical foundation for fundraising or acquisition conversations. Appropriate for: businesses with unique platform requirements, regulated use cases that a white-label cannot accommodate, and platforms where the technology is a competitive differentiator.",
           "For most businesses, a white-label marketplace configured for their specific use case, launched quickly to validate market demand, and then replaced by a custom build once the business model is proven — is more capital-efficient than building custom from day one.",
         ],
       },
@@ -1305,7 +1305,7 @@ export const costs = [
           "### H2: What Goes Into a Complete NFT Minting Platform — and What Each Component Costs\n\nFor brands and creators launching a collection, the minting platform is typically a simpler scope than a full marketplace. Here is the component breakdown:\n\n**Smart contracts*\n**Minting website*\n**Infrastructure*\n**Total minting platform: $48,000–$104,000*\n---",
         bullets: [
           "- ERC-721 or ERC-1155 minting contract with reveal mechanism and whitelist: $15,000–$28,000",
-          "Royalty enforcement contract (EIP-2981): included in minting contract or $3,000–$8,000 standalone",
+          "Royalty information (ERC-2981): included in the minting contract; a separate royalty-split or payout contract, if needed, $3,000–$8,000",
           "Contract audit: $8,000–$15,000",
           "**Smart contract subtotal: $23,000–$51,000**",
           "- Landing page with collection information, countdown, and whitelist signup: $8,000–$15,000",
@@ -1321,10 +1321,10 @@ export const costs = [
       {
         heading: "SECTION 5: CASE STUDY",
         content:
-          "### H2: Consumer Brand NFT Launch — 10,000-Item Collection, Fully Subscribed in 6 Hours\n\n**The challenge:*\n**What we built:*\n**Cost breakdown:*\n**Timeline:*\n**Results:*\n**What the $18,000 quote would have cost:*\n---",
+          "### H2: Illustrative Scope Example — 10,000-Item Brand Collection\n\n**The scenario:*\n**What the scope includes:*\n**Illustrative cost breakdown:*\n**Timeline:*\n**What this example does not show:*\n**Why the cheapest quote can cost more:*\n---",
         bullets: [
-          "A US consumer brand wanted to launch a 10,000-item NFT collection as a loyalty and access program for their most engaged customers. Previous vendor quotes ranged from $18,000 (smart contract only, no audit, no load testing) to $280,000 (over-engineered custom marketplace for what was effectively a one-time minting event).",
-          "A correctly scoped minting platform: ERC-721 minting contract with phased whitelist release and public mint, EIP-2981 royalty enforcement at 7.5%, Merkle tree-based whitelist verification (gas-efficient), IPFS metadata storage, minting site with wallet connection and quantity selector, and load testing for a 15,000-simultaneous-user scenario. Deployed on Ethereum mainnet.",
+          "This is an illustrative example of how a minting platform is scoped, not a reported client project. A consumer brand wants to launch a 10,000-item NFT collection as a loyalty and access program for its most engaged customers. Quotes for this kind of brief can range from a contract alone with no audit or load testing to a full custom marketplace that the brand does not need for a one-time minting event.",
+          "A correctly scoped minting platform: ERC-721 minting contract with phased whitelist release and public mint, ERC-2981 royalty information at 7.5%, Merkle tree-based whitelist verification (gas-efficient), IPFS metadata storage, minting site with wallet connection and quantity selector, and load testing for a 15,000-simultaneous-user scenario. Deployed on Ethereum mainnet.",
           "- Specification and architecture: $6,000",
           "Smart contract development: $19,000",
           "Contract audit: $12,000",
@@ -1332,9 +1332,9 @@ export const costs = [
           "Load testing: $5,500",
           "IPFS setup and deployment: $3,500",
           "**Total: $68,000**",
-          "10 weeks from contract signing to public mint.",
-          "10,000 NFTs minted in 6 hours. Zero downtime during the mint event. Royalty payments to the brand totaling $47,000 in the first 90 days from secondary trading on OpenSea and Blur.",
-          "The low-cost option had no load testing. The mint would have run on shared infrastructure that failed under 2,000 simultaneous users in a comparable event for another project that month. The reputational cost of a failed mint launch — refunds, community backlash, media coverage — is not quantifiable but is consistently more expensive than the $50,000 difference between a properly built and an improperly built minting platform.",
+          "About 10 weeks from contract signing to public mint for this scope.",
+          "Sales, royalty income and mint performance depend on demand and marketplace policies, so this example includes none. Royalties on secondary sales are paid only where a marketplace chooses to honour ERC-2981 or where sales settle on a platform the brand controls.",
+          "A contract-only quote without load testing or an audit leaves the riskiest moment, the public mint, untested. A mint that fails under demand leads to refunds, support costs and lost trust, which usually cost more than the testing would have.",
         ],
       },
       {
@@ -1343,7 +1343,7 @@ export const costs = [
           "### H2: What Does an NFT Platform Cost to Operate After Launch?\n\n**Blockchain node infrastructure:*\n**IPFS/Arweave storage:*\n**Platform hosting:*\n**Smart contract upgrades:*\n**Support SLA:*\n**Gas subsidy (optional):*\n---",
         bullets: [
           "$500–$3,000/month depending on query volume and provider. Alchemy and Infura offer tiered pricing; high-traffic platforms typically need a growth or business tier.",
-          "$50–$500/month for metadata and image storage, depending on collection size and retrieval frequency. Arweave is a one-time payment model; IPFS requires ongoing pinning service subscription.",
+          "$50–$500/month for IPFS pinning and media delivery, depending on collection size and traffic. Arweave uses a one-time upfront payment instead of a monthly bill; IPFS files stay available only while someone keeps them pinned.",
           "$500–$3,000/month for a Next.js or React marketplace on AWS/GCP/Vercel depending on traffic.",
           "If the platform uses an upgradeable proxy pattern, each logic upgrade requires an audit of the changed contracts: $5,000–$20,000 per upgrade cycle.",
           "$3,000–$10,000/month for a structured support contract covering bug fixes, security patches, and feature development.",
@@ -1356,30 +1356,30 @@ export const costs = [
         question:
           "How much does it cost to build an NFT marketplace like OpenSea?",
         answer:
-          "OpenSea is a fully custom, multi-chain marketplace with hundreds of engineers and years of development. Building a functionally equivalent platform from scratch would cost $2M–$10M+ and take 2–4 years. That is not the correct framing for most businesses. A focused NFT marketplace for a specific use case — a particular asset class, industry, or creator community — with the features that matter for that audience costs $110,000–$220,000 and delivers in 18–28 weeks.",
+          "OpenSea is a general, multi-chain marketplace built and run by a large team over many years, and replicating it is not the right framing for most businesses. A focused NFT marketplace for a specific use case, such as a particular asset class, industry or creator community, with the features that audience needs, costs $110,000–$220,000 and delivers in 18–28 weeks.",
       },
       {
         question:
           "How much does NFT smart contract development cost without the marketplace?",
         answer:
-          "A standard ERC-721 contract with audited: $14,000–$30,000. An ERC-721 with reveal mechanics, whitelist, and royalty enforcement: $23,000–$43,000. An ERC-1155 for gaming or multi-token applications: $20,000–$40,000. These are contract-only costs — no minting site, no marketplace front-end.",
+          "A standard ERC-721 contract with audited: $14,000–$30,000. An ERC-721 with reveal mechanics, allowlist and ERC-2981 royalty information: $23,000–$43,000. An ERC-1155 for gaming or multi-token applications: $20,000–$40,000. These are contract-only costs — no minting site, no marketplace front-end.",
       },
       {
         question: "What is the cheapest way to launch an NFT collection?",
         answer:
-          "Mint directly on OpenSea using their Polygon-based no-code minting tool. Cost: $0 (gas-free on Polygon). Appropriate for: individual creators testing the market with no technical requirements, brand budget, or custom business logic. Not appropriate for: brands or businesses for whom the NFT infrastructure is a business asset, regulatory use cases, or any deployment requiring royalty enforcement beyond what OpenSea voluntarily honors.",
+          "Use a marketplace's no-code creation tool, such as OpenSea's, rather than a custom contract. Supported chains, fees and contract options change, so check the tool's current terms. Appropriate for: individual creators testing the market with no custom business logic. Not appropriate for: brands or businesses for whom the NFT infrastructure is a business asset, regulated use cases, or projects that need contract features the tool does not offer.",
       },
       {
         question:
           "Do NFT development costs include the gas fees users pay to mint?",
         answer:
-          "No. Gas fees are paid by users (or the business, if gas-subsidized) at the time of the transaction. They are not part of the development cost. Gas costs per mint range from $0.001 (Solana) to $5–$50+ (Ethereum mainnet, variable). Development cost covers building the system — not the operational transaction costs of running it.",
+          "No. Gas fees are paid by users (or by the business, if it sponsors gas) when each transaction happens. They are not part of the development cost and vary by network and demand, from fractions of a cent on low-fee networks to much more on Ethereum mainnet at busy times. Development cost covers building the system, not the transaction costs of running it.",
       },
       {
         question:
-          "What is the cost of adding royalty enforcement to an existing NFT contract?",
+          "What does it cost to add royalties to an existing NFT contract?",
         answer:
-          "If the existing contract was not built with EIP-2981, royalty enforcement cannot be added to an immutable contract post-deployment. You would need to deploy a new contract. If the contract uses an upgradeable proxy pattern, royalty enforcement can be added via a logic upgrade — cost: $10,000–$25,000 for development and re-audit of the changes. This is a strong argument for building royalty enforcement in from the start.",
+          "If an immutable contract was deployed without ERC-2981, it cannot be added later; some marketplaces let the collection owner set creator fees in their own settings, but each marketplace decides whether to honour them. If the contract is upgradeable, ERC-2981 can be added through a logic upgrade, at $10,000–$25,000 for development and re-audit of the change. Remember that ERC-2981 only reports the royalty: it does not force payment. Enforcement on every resale needs your own marketplace or a transfer-restricting design, which costs more and limits where tokens can trade, so decide before deployment.",
       },
       {
         question:
