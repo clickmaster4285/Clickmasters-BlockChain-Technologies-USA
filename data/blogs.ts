@@ -459,6 +459,58 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "smart-contract-admin-keys-multisig-governance",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-12",
+    readMinutes: 17,
+    excerpt:
+      "Who should hold smart contract admin keys: privileged roles, multisig thresholds, timelocks, pause guardians, upgrade authority and a clean handover.",
+    services: [
+      {
+        label: "Smart Contract Development",
+        href: "/service/smart-contract-development",
+        desc: "Contracts, admin-role design and audit preparation.",
+      },
+      {
+        label: "Smart Contract Upgrade Patterns",
+        href: "/service/smart-contract-upgrade-patterns",
+        desc: "Proxies, storage layout and safe upgrades.",
+      },
+      {
+        label: "DAO Governance Design",
+        href: "/process/dao-governance-design",
+        desc: "When on-chain governance takes over admin powers.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-scope-a-defi-protocol-mvp",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-12",
+    readMinutes: 16,
+    excerpt:
+      "Choose between an AMM, lending market or yield vault for your first DeFi release, size its dependencies and audit scope, and decide what ships first.",
+    services: [
+      {
+        label: "DeFi Development Company",
+        href: "/service/defi-development-company",
+        desc: "Protocol design, build, audit and guarded launch.",
+      },
+      {
+        label: "DeFi Protocol Fork Analysis",
+        href: "/service/defi-protocol-fork-analysis",
+        desc: "Review a fork before you change it.",
+      },
+      {
+        label: "Flash Loan Attack Simulation",
+        href: "/service/flash-loan-attack-simulation",
+        desc: "Test economic attacks before launch.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>

@@ -15,5 +15,6 @@
 /blogs/uniswap-v3-price-range
 /blogs/patient-consent-management-blockchain
 /blogs/how-to-choose-a-blockchain-development-company
-/service/healthcare-data-exchange-blockchain
+/blogs/smart-contract-admin-keys-multisig-governance
+/blogs/how-to-scope-a-defi-protocol-mvp
 

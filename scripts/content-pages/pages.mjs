@@ -510,7 +510,7 @@ export const PAGES = [
       "nft-development-company-seo/06-new-nft-development-company-content.md",
     h1: "NFT Development Company for Tokens",
     path: "/service/nft-development-company",
-    navLabel: "NFT Marketplace Development",
+    navLabel: "NFT Development",
     kicker: "NFT Development",
     breadcrumb: [
       {
@@ -3843,6 +3843,78 @@ export const PAGES = [
         heading: "A Vendor Evaluation Scorecard",
         file: "blockchain-vendor-evaluation-scorecard.webp",
         alt: "Weighted scorecard for evaluating blockchain development companies: security engineering and audit arrangements 20%, feasibility and architecture 15%, verified smart contract experience 15%, ownership and key governance 15%, full-stack and integration 10%, operations and support 10%, commercial terms 10%, communication and team 5%; score each 1 to 5, and treat a 1 or 2 in security or ownership as disqualifying",
+      },
+    ],
+  },
+  {
+    key: "blog-smart-contract-admin-keys-multisig-governance",
+    source:
+      "blog-smart-contract-admin-keys-multisig-governance-seo/11-page-content.md",
+    h1: "Smart Contract Admin Keys and Multisig Governance: A Practical Security Guide",
+    path: "/blogs/smart-contract-admin-keys-multisig-governance",
+    navLabel: "Smart Contract Admin Keys and Multisig Governance",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Smart Contract Admin Keys and Multisig Governance",
+      description:
+        "Who should hold smart contract admin keys: privileged roles, multisig thresholds, timelocks, pause guardians, upgrade authority and safe handover.",
+    },
+    imageDir: "blogs/smart-contract-admin-keys-multisig-governance",
+    og: "og-smart-contract-admin-keys-multisig-governance.webp",
+    hero: {
+      file: "smart-contract-admin-keys-multisig-governance-hero.webp",
+      alt: "Smart contract admin keys and multisig governance: list every privileged power, separate roles by impact, hold high-impact roles in a multisig behind a timelock, keep a narrow fast pause role, secure and verify signers, and hand admin control from the deployer to your organisation with an on-chain-verified record",
+    },
+    images: [
+      {
+        heading: "Timelocks: Giving Users and Monitors Time to React",
+        file: "smart-contract-admin-roles-multisig-timelock.webp",
+        alt: "Example separation of smart contract admin roles: a high-threshold core multisig proposes upgrades, minting, fund movements and parameter changes through a timelock with a delay that monitors watch and a canceller can stop; a separate low-threshold guardian can pause immediately but cannot move funds, upgrade or grant roles; the deployer account ends with no roles",
+      },
+      {
+        heading:
+          "Handing Admin Keys From the Development Team to Your Organisation",
+        file: "smart-contract-admin-key-handover.webp",
+        alt: "Six steps to hand smart contract admin keys from a development team to your organisation: agree the target setup in writing, grant roles to the multisig or timelock in the deployment script, transfer remaining roles with two-step transfers, renounce every deployer role, verify every role holder on-chain, and record addresses, roles, transaction hashes and signer sign-off",
+      },
+    ],
+  },
+  {
+    key: "blog-how-to-scope-a-defi-protocol-mvp",
+    source: "blog-how-to-scope-a-defi-protocol-mvp-seo/11-page-content.md",
+    h1: "How to Scope a DeFi Protocol MVP: AMM, Lending Market or Yield Vault?",
+    path: "/blogs/how-to-scope-a-defi-protocol-mvp",
+    navLabel: "How to Scope a DeFi Protocol MVP",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "How to Scope a DeFi Protocol MVP",
+      description:
+        "How to scope a DeFi protocol MVP: choose between an AMM, lending market or yield vault, size dependencies and audit scope, and decide what ships first.",
+    },
+    imageDir: "blogs/how-to-scope-a-defi-protocol-mvp",
+    og: "og-how-to-scope-a-defi-protocol-mvp.webp",
+    hero: {
+      file: "how-to-scope-a-defi-protocol-mvp-hero.webp",
+      alt: "How to scope a DeFi protocol MVP: define the financial function, choose the simplest mechanism among an AMM, lending market or yield vault, list its dependencies such as oracles, liquidity, keepers and external protocols, set the security and testing scope, then cut everything the first users do not need",
+    },
+    images: [
+      {
+        heading: "Comparing Protocol Complexity and Infrastructure Needs",
+        file: "defi-mvp-protocol-model-comparison.webp",
+        alt: "Qualitative comparison of DeFi MVP models: a constant-product AMM needs no oracle for the pool but high launch liquidity; an isolated lending market depends heavily on oracles and liquidators; an ERC-4626 yield vault inherits the risk of every strategy's protocol and needs harvest keepers; single-asset staking is simplest technically but has emission risk; perpetuals need low-latency oracles, fast liquidations and an insurance fund",
+      },
+      {
+        heading: "Decide What Belongs in the First Release",
+        file: "defi-mvp-first-release-scope.webp",
+        alt: "What belongs in a DeFi MVP and what usually waits: in the first release one mechanism, two to five well-understood assets, one chain, conservative caps, oracles with staleness and deviation checks, multisig with timelock and pause guardian, monitoring and a bug bounty; later a second mechanism, long-tail collateral, multi-chain deployment, on-chain token governance and emission-funded incentive programmes",
       },
     ],
   },

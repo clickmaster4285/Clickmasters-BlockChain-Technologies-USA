@@ -11,14 +11,14 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 # DeFi Development Company: DEXs, Lending, Vaults and Perps
 
-**We design, build and launch DeFi protocols that hold real money: AMM exchanges and Uniswap v4 hooks, lending markets, ERC-4626 yield vaults, liquid staking, perpetuals and stablecoin mechanisms.** Every build starts with the economics and the admin-key design, goes through an independent audit, and launches with caps that rise as the protocol proves itself.
+**We design, build and launch DeFi protocols that hold real money: AMM exchanges and Uniswap v4 hooks, lending markets, ERC-4626 yield vaults, liquid staking, perpetuals and stablecoin mechanisms.** Every build starts with the economics and the admin-key design, is reviewed by an independent third-party audit firm before mainnet, and launches with caps that rise as the protocol proves itself. [See what you receive](#what-you-receive).
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-capital-delivery-method)
 
 - Building blockchain systems since 2014 [CONFIRM]
 - Risk parameters simulated before code
-- Independent audit before mainnet
-- You own the code, keys and accounts
+- Independent third-party audit before mainnet
+- Code, admin keys and accounts handed to your team
 
 > - **What it is:** DeFi development is the design, smart contract engineering, testing, audit and launch of financial protocols such as exchanges, lending markets, vaults and derivatives that run on public blockchains without a company holding users' funds.
 > - **Who it is for:** DeFi founders and protocol teams, fintechs adding on-chain yield or trading, and DAOs extending or migrating a live protocol.
@@ -30,11 +30,11 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 This page is for founders, CTOs and protocol leads deciding how to build or extend a DeFi protocol, and for the risk, legal and investment teams who review those plans. It also explains our custom liquidity protocol development services for teams building their own AMM or vault. It covers what to build, fork or integrate, how protocols failed in 2025 and 2026, how we model and secure them, current US rules, and what a build costs.
 
-The previous version of this page listed protocol types and two FAQs with prices that disagreed with each other ($80,000–$180,000 in one place and $120,000–$260,000 in another for a single protocol). Prices now match our [DeFi development cost guide](/cost/defi-development-cost). Three references were out of date. "Chainlink TWAP" mixed up two kinds of oracle. GMX's GLP pool model has been retired, and its v1 contracts were exploited in July 2025. Chainlink Automation, named for vault harvesting, was deprecated in mid-2026 in favor of Chainlink's CRE workflows ([Chainlink](https://docs.chain.link/cre/reference/cla-migration-ts)).
+DeFi development is more than writing Solidity. A protocol that holds deposits also needs a mechanism specification, price oracles, keepers for liquidations and harvests, an indexer and front end, admin and upgrade controls, monitoring and an incident plan. We scope and build all of it, and say clearly which parts an independent firm audits.
 
 For depth on a single protocol type, see our pages on [perpetuals architecture](/service/defi-perpetuals-architecture), [stablecoin mechanisms](/service/defi-stablecoin-mechanisms), [staking reward distribution](/service/defi-staking-distribution-architecture) and [concentrated liquidity market making](/service/concentrated-liquidity-market-making). For early-stage budgets, see [blockchain development for startups](/service/blockchain-development-startups).
 
-Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a DeFi project the first deliverable is a written mechanism and risk specification: what the protocol does, which parameters can change and who can change them, which oracles it trusts, and how it behaves when prices drop fast. [CONFIRM: since 2014 and 1,000+ projects are approved positioning; no named DeFi client appears on the site]
+Clickmasters has built blockchain systems since 2014. On a DeFi project the first deliverable is a written mechanism and risk specification: what the protocol does, which parameters can change and who can change them, which oracles it trusts, and how it behaves when prices drop fast. [CONFIRM: since 2014 is approved positioning; no named DeFi client appears on the site]
 
 ## The DeFi Market in December 2026
 
@@ -89,27 +89,43 @@ Collateral factors, liquidation bonuses, supply caps and interest-rate curves de
 
 ### AMM DEXs and Uniswap v4 hooks
 
-Constant-product and concentrated-liquidity AMMs, stable-swap pools in clean-room code, and Uniswap v4 hooks for dynamic fees, limit orders or custom liquidity logic. Hooks get their own audit scope because they have their own failure history. See [concentrated liquidity market making](/service/concentrated-liquidity-market-making) and [MEV protection](/service/defi-mev-protection).
+**Constant-product pools** (x·y=k) are the simplest to build, audit and reason about, and suit long-tail token pairs, but they spread liquidity across every possible price, so large trades move the price a lot. **Concentrated liquidity**, as in Uniswap v3, lets liquidity providers allocate capital "within a custom price range" ([Uniswap](https://developers.uniswap.org/concepts/protocol/concentrated-liquidity)), which cuts price impact for the same capital but makes LP positions active: they stop earning when the price leaves the range and need rebalancing. **Stable-swap curves** keep slippage low between assets that should trade near a fixed ratio, such as stablecoins or a liquid staking token and its underlying, but behave badly if the peg breaks.
+
+The design work covers fee tiers or dynamic fees, how LP positions are represented (fungible shares or position NFTs), swap routing across pools, slippage limits and minimum-output checks, and MEV exposure: every swap is visible before it executes, so sandwich attacks and arbitrage take value from users and LPs. No single model suits every market; we pick the curve from the assets, expected trade sizes and who will provide liquidity. Uniswap v4 hooks add dynamic fees, limit orders or custom liquidity logic to the live v4 deployment, and get their own audit scope because hook code has its own failure history. See [concentrated liquidity market making](/service/concentrated-liquidity-market-making), [impermanent loss](/service/defi-impermanent-loss-deep-dive) and [MEV protection](/service/defi-mev-protection).
 
 ### Lending and borrowing markets
 
-Over-collateralized markets with isolated or pooled risk, kinked interest-rate curves, liquidation engines and keepers, supply and borrow caps, and bad-debt handling. Built from scratch or as permitted forks. See [liquidation bot architecture](/service/defi-liquidation-bot-architecture).
+A lending market stays solvent only if every loan can be liquidated before the collateral is worth less than the debt. The design choices are:
+
+- **Market structure.** Isolated markets confine a bad asset's damage to its own market; pooled (cross-collateral) markets are more capital-efficient but let one asset's failure reach every lender.
+- **Collateral parameters.** Maximum loan-to-value, the liquidation threshold above it, and supply and borrow caps per asset. Aave, for example, allows liquidation when a position's health factor falls below 1 ([Aave](https://aave.com/help/borrowing/liquidations)).
+- **Interest-rate model.** Usually a kinked curve that keeps rates low below a target utilization and raises them steeply above it, so lenders can always withdraw.
+- **Liquidations.** The liquidation bonus must pay liquidators enough to act in a crash, including gas, without taking so much that borrowers are wiped out; partial liquidation limits how much debt is closed per call.
+- **Oracles and bad debt.** Every collateral price comes from an oracle with staleness and deviation checks; when liquidations fail anyway, a reserve, insurance module or socialisation rule decides who absorbs the loss.
+
+Solvency depends on these economic assumptions and on the code enforcing them exactly. See [liquidation bot architecture](/service/defi-liquidation-bot-architecture) and [blockchain P2P lending platforms](/service/blockchain-p2p-lending-platform).
 
 ### ERC-4626 vaults and yield strategies
 
-Vaults with pluggable strategies, harvest and rebalance jobs, withdrawal queues and inflation-attack protection. Harvests run through Chainlink CRE workflows, Gelato or keepers we operate. See [yield strategy optimization](/service/defi-yield-strategy-optimization).
+ERC-4626 is the final Ethereum standard for tokenized vaults, and it advises rounding calculations in the vault's favour ([EIP-4626](https://eips.ethereum.org/EIPS/eip-4626)). Depositors receive shares; the share price rises as strategies earn. We design the deposit and withdrawal flows, share accounting, strategy adapters for each external protocol, allocation limits per strategy, harvest and auto-compounding jobs, rebalancing, and withdrawal queues for when funds are deployed and not instantly available. New vaults use OpenZeppelin's virtual shares and assets, or an initial seed deposit, against the inflation attack on empty vaults ([OpenZeppelin](https://docs.openzeppelin.com/contracts/5.x/erc4626)).
+
+Strategy failure is planned for: if an underlying protocol is paused or exploited, the vault caps its exposure, stops new allocations and lets users exit with what remains. Yield is never guaranteed; it comes from external markets that change. Harvests run through Chainlink CRE workflows, Gelato or keepers we operate. See [yield strategy optimization](/service/defi-yield-strategy-optimization) and [cross-chain yield aggregation](/service/cross-chain-yield-aggregation).
 
 ### Staking and liquid staking
 
-Single-asset and LP staking, reward distribution that stays accurate at scale, and liquid staking receipt tokens. See [staking reward distribution](/service/defi-staking-distribution-architecture).
+Single-asset staking, LP-token staking and liquid staking receipt tokens, with reward accounting that stays accurate at any number of stakers (reward-per-share accumulators rather than loops), reward schedules, lock periods and vesting, and clear withdrawal conditions. Parameters that governance may change, such as emission rates, are bounded in the contract.
+
+The common failure is economic, not technical: rewards paid in a newly minted token attract deposits that leave as soon as emissions fall, and the selling pressure lowers the token price that funded the rewards. We model emissions against the protocol's real fee revenue before launch. See [staking reward distribution](/service/defi-staking-distribution-architecture), [veToken governance economics](/service/vetoken-governance-economics) and [DeFi vesting attack vectors](/service/defi-vesting-attack-vectors).
 
 ### Perpetuals and derivatives
 
-Pool-based perps in the style of GMX v2's isolated GM pools, or order-book designs, with low-latency pull oracles, funding rates, open-interest caps and liquidation engines. Perps for US users raise CFTC questions covered below. See [perpetuals architecture](/service/defi-perpetuals-architecture).
+Perpetual futures have no expiry, so a **funding rate** paid between longs and shorts keeps the contract price near the **index price** from spot markets. The system tracks positions, margin and a **mark price** for liquidations, enforces initial and maintenance margin, caps open interest per market, and runs a liquidation engine fast enough for leveraged positions. An **insurance fund** absorbs losses when a liquidation cannot close a position in time. Designs range from pool-based perps in the style of GMX v2's isolated GM pools to order books. All of them depend on low-latency pull oracles and on risk controls such as price-impact fees and position limits. Perps for US users raise CFTC questions covered below. See [perpetuals architecture](/service/defi-perpetuals-architecture) and [options protocol architecture](/service/defi-options-protocol-architecture).
 
 ### Stablecoin mechanisms
 
 Over-collateralized and delta-neutral designs, redemption and peg-defense logic, and stress testing of collateral. Payment stablecoins issued to the public fall under the GENIUS Act. See [stablecoin mechanisms](/service/defi-stablecoin-mechanisms).
+
+Not sure which of these your first release should be? Our guide on [how to scope a DeFi protocol MVP](/blogs/how-to-scope-a-defi-protocol-mvp) compares AMMs, lending markets and vaults by complexity, dependencies and audit scope.
 
 ## Custom Liquidity Protocol Development Services
 
@@ -121,7 +137,7 @@ What custom liquidity protocol development services include with us:
 - **Liquidity management.** Range-rebalancing vaults, keeper jobs and withdrawal queues, with limits on how far a manager can move funds.
 - **Incentives that do not buy mercenary liquidity.** Emission schedules modeled against fee revenue, so rewards stop before they cost more than the liquidity earns.
 - **Oracles and MEV protection.** Manipulation-resistant pricing and transaction-ordering defenses for every pool that other protocols will read.
-- **Audit and launch.** Independent review of the curve maths and rounding, then deposit caps that rise as the pools prove themselves.
+- **Audit and launch.** An independent audit firm reviews the curve maths and rounding, then deposit caps rise as the pools prove themselves.
 
 Teams usually buy custom liquidity protocol development services for one of three reasons: the code they want to fork is under a restrictive license, their asset (a stablecoin, a liquid staking token or a real-world asset) needs a curve that generic pools price badly, or they want liquidity they control rather than rent. If none of those apply, integrating an existing DEX is often cheaper, and we will say so.
 
@@ -129,7 +145,9 @@ Teams usually buy custom liquidity protocol development services for one of thre
 
 ### Economic modeling before code
 
-We write the mechanism as a specification first, then simulate it: borrowers, lenders, liquidators, arbitrageurs and price feeds acting under sharp drawdowns, liquidity withdrawals and oracle delays. Gauntlet describes the same agent-based approach for tuning lending parameters against severe shocks ([Gauntlet](https://medium.com/gauntlet-networks/gauntlets-model-methodology-ea150ff0bafd)). The output is a set of starting parameters, caps and the conditions that should trigger a change. Our [flash loan attack simulation](/service/flash-loan-attack-simulation) page covers one part of this work.
+We write the mechanism as a specification first, then simulate it: borrowers, lenders, liquidators, arbitrageurs and price feeds acting under sharp drawdowns, liquidity withdrawals and oracle delays. Gauntlet describes the same agent-based approach for tuning lending parameters against severe shocks ([Gauntlet](https://medium.com/gauntlet-networks/gauntlets-model-methodology-ea150ff0bafd)). The model covers token supply and emissions, fee structure, liquidity incentives, collateral parameters, interest-rate curves, liquidation incentives, reward distribution, which parameters governance can change and within what bounds, and withdrawal limits when liquidity is short. The output is a set of starting parameters, caps and the conditions that should trigger a change. Our [flash loan attack simulation](/service/flash-loan-attack-simulation) page covers one part of this work, and our [DeFi protocol revenue models](/service/defi-protocol-revenue-models) page covers fee design.
+
+**Illustrative example (not a client result):** a market lets users borrow up to 80% of their collateral's value and liquidates at 85%. A borrower at the 80% limit becomes liquidatable after a price drop of about 6% (0.80 ÷ 0.85). If the price falls 20% or more before anyone liquidates, for example in a single oracle update during a crash or while the chain is congested, the collateral is worth less than the debt and the shortfall becomes bad debt. Simulation tests how often that happens under historical and synthetic crashes, and sets caps and parameters so that it is rare and small. A model reduces this risk; it cannot rule out losses or attacks.
 
 ### Oracle design
 
@@ -172,6 +190,21 @@ Admin roles sit in a multisig whose signers use separate hardware devices, with 
 
 New markets open with low caps, isolated collateral and rate limits on withdrawals or minting. New ERC-4626 vaults are seeded so an attacker cannot manipulate an empty vault's share price, which is how Resupply lost $9.6 million an hour and a half after launch.
 
+## Infrastructure and Integrations Around the Contracts
+
+| Layer | What it does | Typical options (chosen per chain and protocol) |
+|---|---|---|
+| Front end and wallets | Deposit, trade and manage positions; simulate transactions before signing | Web app with injected wallets and WalletConnect through Reown AppKit; smart accounts where gas sponsorship helps |
+| Indexing | Turns contract events into queryable data for the app and analytics | Subgraphs on [The Graph](https://thegraph.com/docs/en/) or a self-hosted indexer |
+| Node and RPC access | Reads chain state and submits transactions | Alchemy, Infura or self-run nodes, with more than one provider for failover |
+| Oracles | Prices for collateral, swaps and liquidations | Chainlink Data Feeds or Data Streams, Pyth, on-chain TWAP as a sanity check |
+| Keepers | Liquidations, harvests, rebalancing, funding updates | Chainlink CRE workflows, Gelato or self-run bots |
+| Monitoring and alerting | Watches positions, oracle health, admin actions and outflows | The open-source OpenZeppelin Monitor (OpenZeppelin retired its hosted Defender service on 1 July 2026), Tenderly or custom alerts |
+| Admin tooling | Multisig signing, timelock queues, parameter changes | Safe multisig, TimelockController, internal dashboards |
+| Deployment | Repeatable, reviewed releases | Version-controlled Foundry or Hardhat scripts, verified source on block explorers |
+
+Not every provider supports every chain, so the stack is settled during architecture. Where you already run infrastructure, we integrate with it rather than replace it.
+
 ## Choosing a Chain for a DeFi Protocol
 
 | Option | Good for | Watch for |
@@ -181,7 +214,29 @@ New markets open with low caps, isolated collateral and rate limits on withdrawa
 | Solana | High-frequency trading, perps and payments | Rust programs; audits typically cost 25%–40% more ([Sherlock](https://sherlock.xyz/post/smart-contract-audit-pricing-a-market-reference-for-2026)) |
 | Your own app-chain | Order-book exchanges that need their own matching and fee rules, as dYdX v4 does | Validators, bridges and liquidity are yours to bootstrap |
 
-## Security: Audits, Contests and Bounties
+## How We Test and Secure a DeFi Protocol
+
+Security work starts with the [Ethereum smart contract security](https://ethereum.org/en/developers/docs/smart-contracts/security/) basics and adds the economic attacks specific to DeFi. Our [DeFi protocol security](/process/defi-protocol-security) process page covers the method in more depth.
+
+**Smart contract risks we design and test against:** access control and authorization on every privileged function; re-entrancy, including across contracts; precision, rounding and integer handling; upgradeability and storage layout; external calls and untrusted tokens (fee-on-transfer, rebasing, missing return values) handled with safe transfer wrappers; pause and emergency controls that cannot move funds; and state invariants that must always hold.
+
+**Economic and protocol attacks we simulate:** flash-loan-funded manipulation, oracle manipulation and stale prices, liquidity withdrawal and thin-market collateral, liquidation failure and cascades, bad-debt scenarios, governance takeovers, reward and emission gaming, MEV extraction, and unexpected interactions with the external protocols yours depends on.
+
+| Method | What it catches | When we use it |
+|---|---|---|
+| Unit tests | Each function's expected behaviour, reverts and events | Every contract, from the first commit |
+| Integration tests | Contracts working together: deposits through strategies, liquidations through oracles | Every protocol |
+| Fork tests | Behaviour against real deployed tokens, oracles and protocols on a copy of mainnet | Any protocol that integrates external DeFi |
+| Fuzz tests | Edge cases from random inputs: extreme amounts, rounding, ordering | All maths and accounting paths |
+| Invariant tests | Properties that must always hold across sequences of actions, such as "total shares never exceed total assets" | All value-holding contracts |
+| Economic simulation | Parameter safety under crashes, liquidity loss and oracle delays | Lending, perps, stablecoins, incentive programmes |
+| Stress tests | Gas, liquidation throughput and keeper load at peak volume | Protocols with liquidations or keepers |
+| Regression tests | Every past bug and audit finding stays fixed | After each finding and release |
+| Deployment validation | Deployed bytecode, parameters, roles and oracle addresses match the specification | Every testnet and mainnet deployment |
+
+No test suite, audit or simulation guarantees that a protocol cannot be exploited. Layering them reduces the risk and makes what remains visible.
+
+## Independent Audit, Contests and Bounties
 
 | Layer | When | Typical 2026 cost |
 |---|---|---|
@@ -191,7 +246,9 @@ New markets open with low caps, isolated collateral and rate limits on withdrawa
 | Public audit contest | Larger protocols, before or after the firm audit | Prize pools set by scope |
 | Bug bounty | From launch | Immunefi programs commonly pay 10% of funds at risk for a critical bug, with a cap and a minimum ([Immunefi](https://immunefi.com/bug-bounty/immunefi/information/)) |
 
-The audit market changed in 2026: Code4rena announced its wind-down in May, while Sherlock and Cantina continue to run contests, and Certora's prover has been open source since February 2025. Some protocols also adopt the Security Alliance's Safe Harbor, which sets terms for white-hat rescues during an active exploit. Our [smart contract audit process](/process/smart-contract-audit-process) page explains how to prepare. We do not audit our own code for launch.
+The audit market changed in 2026: Code4rena announced its wind-down in May, while Sherlock and Cantina continue to run contests, and Certora's prover has been open source since February 2025. Some protocols also adopt the Security Alliance's Safe Harbor, which sets terms for white-hat rescues during an active exploit. Our [smart contract audit process](/process/smart-contract-audit-process) page explains how to prepare.
+
+**How the audit works with us.** We run internal reviews throughout the build, but an internal review is not an audit, and we do not audit our own code for launch. An independent audit firm, with no part in writing the code, reviews a frozen commit against an agreed scope. We prepare the audit package (specification, threat model, invariants, admin powers table and known limitations), help you choose and schedule the firm, and answer its questions. The firm classifies findings by severity; we fix them, and the firm reviews the fixes and issues its final report, which is its document, not ours. Formal verification of critical maths is done with specialist tools or firms where the risk justifies it. Whatever remains after the audit is residual risk, and we document it so you can decide on caps, bounties and insurance. [CONFIRM: whether the client or Clickmasters contracts the audit firm]
 
 ## US Regulatory and Legal Requirements
 
@@ -226,10 +283,34 @@ We deliver DeFi protocols in seven stages. Each ends with a document or release 
 | 1. Concept validation | Users, mechanism, build-fork-integrate decision, licenses | Mechanism brief | 1–2 weeks |
 | 2. Architecture | Contracts, oracles, keepers, admin and upgrade design | Architecture and threat model | 2–3 weeks |
 | 3. Protocol economics | Simulation of parameters under stress | Parameter set, caps and change triggers | 2–4 weeks |
-| 4. Implementation | Contracts with invariant and fuzz tests, front end, indexer | Feature-complete code | 8–16 weeks |
+| 4. Implementation | Contracts with invariant and fuzz tests; front end and indexer where in scope | Feature-complete code | 8–16 weeks |
 | 5. Testing and audit | Internal review, independent audit, fixes and re-review | Audit report | 4–8 weeks |
 | 6. Assurance and launch | Testnet and mainnet-fork rehearsal, guarded mainnet launch | Live protocol with caps, runbook | 1–3 weeks |
 | 7. Long-term operation | Monitoring, bounty, parameter updates, re-audits | Monthly risk and security summary | Ongoing |
+
+Stage lengths overlap in practice, and small protocols compress them, which is why the single-protocol timelines below are shorter than the sum of the longest stages.
+
+## What You Receive and What You Own {#what-you-receive}
+
+**From Clickmasters (development deliverables):**
+
+| Deliverable | What it contains |
+|---|---|
+| Mechanism and protocol specification | Flows, parameters, invariants, oracles, admin roles and failure behaviour |
+| Technical architecture and threat model | Contracts, off-chain services, dependencies, attack paths and mitigations |
+| Economic model and parameter set | Simulation inputs and results, starting parameters, caps and change triggers |
+| Smart contract source code | In your repository with full history |
+| Test suites | Unit, integration, fork, fuzz and invariant tests that any engineer can run |
+| Deployment scripts and infrastructure configuration | Version-controlled scripts, verified addresses, RPC, indexer and keeper configuration |
+| Oracle and keeper integrations | Price adapters with staleness and deviation checks; liquidation, harvest and rebalance jobs |
+| Front end and wallet integration, where in scope | Web app, transaction simulation, indexer queries |
+| Monitoring and runbooks | Alert rules, dashboards, incident and pause procedures, signer contact plan |
+| Audit package and remediation record | Audit-ready documentation, each finding and how it was fixed |
+| Handover documentation | Admin role holders, multisig and timelock setup, operating and upgrade procedures |
+
+**From the independent audit firm:** the audit report with classified findings, and its review of the fixes.
+
+**Ownership.** Code ownership is set out in the project agreement; code, scripts and documentation are delivered to your repository. Third-party code keeps its own licence: a fork of GPL code, for example, must stay GPL. Admin and upgrade roles are moved from our deployer account to your multisig and timelock at launch, and the deployer ends with no powers. Node, indexer, oracle and monitoring accounts are opened in your name where providers allow it. Maintenance after launch is a separate, optional agreement. Our guide to [smart contract admin keys and multisig governance](/blogs/smart-contract-admin-keys-multisig-governance) explains the handover.
 
 ## Cost and Timeline Ranges
 
@@ -248,7 +329,7 @@ Figures are from our [DeFi development cost guide](/cost/defi-development-cost),
 | Stablecoin protocol (collateral-backed) | $220,000–$420,000 | 26–38 weeks |
 | Full DeFi suite (DEX, lending and staking) | $400,000–$680,000+ | 36–52 weeks |
 
-Running costs are separate: oracle and keeper fees, node and indexing providers, monitoring, bug bounty rewards, re-audits, risk management and legal review.
+**What the ranges include:** the mechanism specification and economic modelling, smart contracts, test suites, internal review, deployment, and an independent audit with economic attack review. **Priced separately:** a web front end (typically $40,000–$100,000) and indexer setup (typically $10,000–$25,000), per our cost guide. **Not included:** legal and compliance advice, running costs (oracle and keeper fees, node and indexing providers, monitoring, bug bounty rewards, re-audits and risk management) and post-launch maintenance. A permitted fork of audited code with small changes usually sits toward the lower end of a range; new mechanisms and custom maths toward the upper end. A paid discovery stage turns these ranges into a fixed estimate for your scope. [CONFIRM: inclusions and ranges against current quotes]
 
 - Build from scratch, permitted fork or integration
 - Amount of new maths and custom logic
@@ -284,6 +365,12 @@ Running costs are separate: oracle and keeper fees, node and indexing providers,
 - [Illustrative DeFi lending protocol case study](/case-studies/case-study-defi-lending-protocol) for how pre-launch modeling can change parameters.
 - [DeFi tokenomics model template](/templates/defi-tokenomics-modeling-template) for emission and incentive planning.
 - [Blockchain development for startups](/service/blockchain-development-startups) for stage-based budgets.
+- [Blockchain development services](/service/blockchain-development-services) and [blockchain consulting](/service/blockchain-consulting) for wider products and feasibility work.
+- [Web3 development](/service/web3-development-company), [crypto wallet development](/service/crypto-wallet-development) and [crypto payment gateways](/service/crypto-payment-gateway) for the apps and payments around a protocol.
+- [Asset tokenization](/service/asset-tokenization-platform) for real-world assets that a protocol may lend against or trade.
+- [DeFi bridge security](/service/defi-bridge-security-advanced) for protocols that move assets across chains.
+- [DeFi stablecoin mechanisms](/service/defi-stablecoin-mechanisms) and [DeFi options protocol architecture](/service/defi-options-protocol-architecture) for specialised mechanisms.
+- [How to scope a DeFi protocol MVP](/blogs/how-to-scope-a-defi-protocol-mvp) for choosing what the first release should be.
 
 ## Frequently Asked Questions
 
@@ -335,6 +422,18 @@ Custom liquidity protocol development services follow the same ranges as a singl
 
 Yes. Stable-swap curves for pegged assets and pools for liquid staking tokens are common requests, because generic constant-product pools price them badly. We build these in clean-room code or under a valid license, never by copying unlicensed code.
 
+### Do you perform the independent audit yourselves?
+
+No. We run internal reviews, testing and economic simulation during the build and prepare the audit package, but the independent audit is done by a separate audit firm with no part in writing the code. We fix its findings and it reviews the fixes before launch. An audit reduces risk; it does not guarantee that a protocol cannot be exploited.
+
+### Who owns the code and the admin keys?
+
+Ownership terms are set in the project agreement, and the code, tests, scripts and documentation are delivered to your repository. At launch, admin and upgrade roles move to your multisig and timelock and our deployer account is left with no powers. Third-party code you build on keeps its own licence.
+
+### What should a DeFi MVP include?
+
+One mechanism, a small set of assets, conservative caps and the controls needed to run it safely: oracles with checks, a pause role, a timelock on upgrades, monitoring and an independent audit. Features such as extra chains, governance tokens and incentive programmes usually wait. Our guide on [how to scope a DeFi protocol MVP](/blogs/how-to-scope-a-defi-protocol-mvp) walks through the choice.
+
 ### What does a DeFi protocol cost to run after launch?
 
 Budget for oracle and keeper fees, node and indexing providers, monitoring and on-call response, a bug bounty, re-audits for each major change, risk parameter management and legal review. These costs continue for as long as the protocol holds funds.
@@ -355,4 +454,4 @@ Book a 30-minute call with a protocol architect. Here is what happens next:
 
 **[Book a Free Strategy Call](/contact)** · [Request a DeFi architecture review](/contact)
 
-*This page is general information, current to 4 December 2026. It is not legal, tax or investment advice.*
+*This page is general information, current to 12 December 2026. It is not legal, tax or investment advice.*

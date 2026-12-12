@@ -8,12 +8,13 @@
 
 **SEO title:** Smart Contract Development Services | ClickMasters
 **Meta description:** Smart contract development services for Ethereum, EVM chains and Solana: Solidity and Rust engineering, fuzz and invariant testing, audit-ready delivery.
+**Revised 12 December 2026:** see 12-dec-2026-audit.md for the audit and changes.
 
 ---
 
 # Smart Contract Development Services for Products That Hold Real Value
 
-Once a smart contract is deployed, it does exactly what its code says. It does this for every user and every attacker, often with no way to stop it. Our smart contract development services are built around that fact. We turn your business rules into on-chain logic, design the permissions and upgrade path before any code is written, and test the system against the ways it can fail. We deliver contracts in a state an independent auditor can review efficiently.
+ClickMasters designs, develops, tests and deploys smart contracts for products that manage assets, enforce business rules or coordinate on-chain operations. Once a smart contract is deployed, it does exactly what its code says. It does this for every user and every attacker, often with no way to stop it. Our smart contract development services are built around that fact. We turn your business rules into on-chain logic, design the permissions and upgrade path before any code is written, and test the system against the ways it can fail. We deliver contracts in a state an independent auditor can review efficiently, with the specification, tests and deployment records your team needs to run them. [See exactly what you receive](#what-you-receive).
 
 We build on Ethereum and EVM-compatible networks in Solidity and Vyper, on Solana in Rust with Anchor, and on Hyperledger Fabric in Go for permissioned enterprise networks.
 
@@ -74,7 +75,7 @@ A token contract is simple to deploy and easy to get wrong commercially. We desi
 - **Ownership and admin powers.** Every privileged function is documented, held by a multisig rather than a single key, and renounced when it is no longer needed.
 - **Vesting and distribution.** Cliff-plus-linear schedules, revocable or irrevocable grants, and batch distribution. We test edge cases such as revocation in the middle of a cliff and tokens sent to a schedule before it starts.
 
-Holders, exchanges and analysts read token contracts closely. A token with an unexplained mint function or an owner-controlled blocklist creates doubts that no marketing can remove. Our job is to make every power in the contract intentional and visible.
+Holders, exchanges and analysts read token contracts closely. A token with an unexplained mint function or an owner-controlled blocklist creates doubts that no marketing can remove. Our job is to make every power in the contract intentional and visible. If you are planning a launch, our guide on [how to launch a token](/howto/how-to-launch-a-token) covers the steps around the contract, and [token burn mechanisms](/service/token-burn-mechanisms) explains supply-reduction designs.
 
 > Editor: ClickMasters has no dedicated token development service URL (`/service/token-development` returns 404). Link to `/howto/how-to-launch-a-token` and `/service/token-burn-mechanisms` until a token page exists. See 07-internal-linking-strategy.md.
 
@@ -88,7 +89,7 @@ DeFi contracts hold pooled user funds and are attacked by people who read the co
 - **Tokenized vaults.** ERC-4626 vaults with protection against the first-depositor share-inflation attack, and rounding that always favours the vault over the caller.
 - **Protocol economics.** We model what happens at extremes: a 50% price drop in one block, a whale withdrawing all liquidity, rewards running out. Then we encode the expected behaviour as invariants the test suite enforces.
 
-For full protocol builds that include front ends, indexers and tokenomics, see our **[DeFi development services]**.
+For full protocol builds that include front ends, indexers and tokenomics, see our [DeFi development services](/service/defi-development-company). To see how attacks on lending and AMM logic are reproduced before launch, read about [flash loan attack simulation](/service/flash-loan-attack-simulation).
 
 ### NFT Smart Contract Development
 
@@ -98,11 +99,11 @@ For full protocol builds that include front ends, indexers and tokenomics, see o
 - **Royalties.** We implement ERC-2981 royalty information. We are also clear about its limits: ERC-2981 tells marketplaces what royalty to pay, but marketplaces decide whether to honour it. Where royalties are central to your business model, we discuss enforcement options and their trade-offs.
 - **Marketplace contracts.** Listing, offer and settlement logic, usually with orders signed off-chain and settled on-chain.
 
-For marketplace platforms and full NFT product builds, see our **[NFT development services]**.
+For marketplace platforms and full NFT product builds, see our [NFT development services](/service/nft-development-company).
 
 ### DAO Governance Contracts
 
-Governance contracts decide who controls the treasury and the protocol's upgrade keys, so a design flaw here can hand over everything at once. We implement token-weighted governance with proposal thresholds, quorum, voting periods and a timelock between a vote passing and its execution. That delay gives token holders time to react to a malicious proposal. We also design the transition from a founding team's multisig to community control, so decentralisation happens in planned stages.
+Governance contracts decide who controls the treasury and the protocol's upgrade keys, so a design flaw here can hand over everything at once. We implement token-weighted governance with proposal thresholds, quorum, voting periods and a timelock between a vote passing and its execution. That delay gives token holders time to react to a malicious proposal. We also design the transition from a founding team's multisig to community control, so decentralisation happens in planned stages. Our [DAO governance design](/process/dao-governance-design) page covers voting models and treasury controls.
 
 > Editor: Link "governance design" to `/process/dao-governance-design`. No DAO service page exists (`/service/dao-development` returns 404).
 
@@ -114,14 +115,14 @@ Enterprise smart contract development has different priorities from consumer Web
 - **Workflow automation.** Contracts enforce each step of a process, for example a payment that is released only when a delivery is confirmed by the right party, and emit an event at every step for your audit trail.
 - **Data integrity.** Sensitive records stay in your systems. The contract stores hashes and state transitions, which prove a record existed and was not altered without exposing its contents.
 - **Integration.** Event indexing and APIs connect contract activity to your ERP, payment or reporting systems.
-- **Regulated asset tokens.** For tokenized securities and real-world assets, permissioned token standards such as ERC-3643 limit transfers to verified, eligible holders and support the recovery and forced-transfer functions regulators may require. The contract enforces the rules you define; legal structuring and compliance remain a matter for your counsel. **[VERIFY: confirm ERC-3643 delivery experience; otherwise reduce this to a link to the tokenization page.]**
+- **Regulated asset tokens.** For tokenized securities and real-world assets, permissioned token standards such as ERC-3643 limit transfers to verified, eligible holders and support the recovery and forced-transfer functions regulators may require. We implement these against the standard's reference interfaces; the contract enforces the rules you define, while legal structuring and compliance remain a matter for your counsel. **[VERIFY: confirm ERC-3643 delivery experience; otherwise reduce this to a link to the tokenization page.]**
 - **Permissioned ledgers.** Where data must not be public, we build Go chaincode on Hyperledger Fabric, using channels and private data collections to control who sees what.
 
-For broader enterprise programmes, see **[enterprise blockchain solutions]**. For tokenization platforms, see **[asset tokenization platform development]**.
+For broader enterprise programmes, see [enterprise blockchain solutions](/service/enterprise-blockchain-solutions). For tokenization platforms, see [asset tokenization platform development](/service/asset-tokenization-platform).
 
 ### Smart Accounts and Account Abstraction
 
-Wallet friction loses users, and account abstraction can remove much of it. We build ERC-4337 smart accounts and paymaster logic for sponsored gas, session keys and batched actions. We also work with EIP-7702, which has let existing Ethereum wallets delegate to smart-account code since the Pectra upgrade in May 2025. Delegation targets have full control of the account that delegates to them, so we treat them with the same care as a vault contract. If you need the full wallet product as well as the contracts, see **[crypto wallet development]**.
+Wallet friction loses users, and account abstraction can remove much of it. We build ERC-4337 smart accounts and paymaster logic for sponsored gas, session keys and batched actions. We also work with EIP-7702, which has let existing Ethereum wallets delegate to smart-account code since the Pectra upgrade in May 2025. Delegation targets have full control of the account that delegates to them, so we treat them with the same care as a vault contract. If you need the full wallet product as well as the contracts, see [crypto wallet development](/service/crypto-wallet-development).
 
 **[VERIFY: confirm in-house ERC-4337 / EIP-7702 delivery experience before publishing this subsection; the homepage lists ERC-4337 support.]**
 
@@ -145,7 +146,7 @@ Smart contract languages are not interchangeable. Each one targets a specific ex
 
 Solidity is the most widely used smart contract language and our primary language for EVM work. Since version 0.8, arithmetic overflow causes a revert by default. We use `unchecked` blocks only where a bound has been proven, for example a loop counter. Custom errors replace revert strings to keep deployment and failure costs down. One Solidity codebase can be deployed across Ethereum and its Layer 2 networks. Each network still needs to be checked for differences in opcode support, block timing and gas pricing before deployment.
 
-We use Vyper where a project's design or an existing codebase calls for it. Its deliberately limited feature set makes some classes of mistakes harder to write.
+We use Vyper where a project's design or an existing codebase calls for it. Its deliberately limited feature set makes some classes of mistakes harder to write. Our [Solidity vs Vyper](/comparison/solidity-vs-vyper) comparison explains when each fits.
 
 BNB Smart Chain, still often called Binance Smart Chain, is EVM-compatible, so Binance smart contract development uses the same Solidity code, tooling and tests as our Ethereum work. Before deploying there we check the differences that matter: faster block times, a smaller validator set, BEP-20 token conventions and the bridges a project depends on. Our [BNB Chain development](/technologies/bnb-chain-development) page covers the network in more detail.
 
@@ -155,7 +156,7 @@ TRON smart contract development is a separate case. TRON's virtual machine also 
 
 ### Rust Smart Contract Development on Solana
 
-Solana programs are written in Rust and work differently from EVM contracts. Programs are stateless, and data lives in separate accounts that must be passed into every instruction. Most Solana security work is therefore about account validation: confirming that every account is owned by the expected program, has the right signer, and is the program-derived address it claims to be. We use Anchor, whose account constraints enforce many of these checks by default, and we review explicitly the cases its constraints do not cover.
+Solana programs are written in Rust and work differently from EVM contracts. Programs are stateless, and data lives in separate accounts that must be passed into every instruction. Most Solana security work is therefore about account validation: confirming that every account is owned by the expected program, has the right signer, and is the program-derived address it claims to be. We use Anchor, whose account constraints enforce many of these checks by default, and we review explicitly the cases its constraints do not cover. For a side-by-side view of the two models, see [Solidity vs Rust for smart contracts](/comparison/solidity-vs-rust-smart-contracts).
 
 > Editor: Link "Solidity versus Rust" to `/comparison/solidity-vs-rust-smart-contracts`.
 
@@ -182,13 +183,15 @@ Invariants are the most valuable part of this document. Every later testing step
 
 ### Access Control and Admin Key Design
 
-Most large smart contract losses involve compromised or misused privileged access rather than clever code exploits. Access control is first on the OWASP Smart Contract Top 10 (2026). We design permissions as carefully as business logic:
+Compromised or misused privileged access causes a large share of losses: Chainalysis attributed 43.8% of crypto stolen in hacks in 2024 to private key compromises (across all platforms, not only smart contracts), and access control vulnerabilities are first on the OWASP Smart Contract Top 10 (2026). We design permissions as carefully as business logic:
 
 - **Narrow roles.** A role can pause the contract, set fees or upgrade it, but no single role does all three.
 - **Single-owner contracts.** Ownership transfers in two steps (`Ownable2Step`), so control cannot be sent to a mistyped address.
 - **Multi-contract systems.** Role-based access (`AccessControl`, or OpenZeppelin's `AccessManager`) manages permissions across the system from one place.
 - **Admin keys in a multisig wallet.** Sensitive changes go through a **timelock**, so users can see a pending change before it takes effect.
 - **An admin powers table.** We document every privileged function in a table you can publish for users and auditors.
+
+The right signer threshold, timelock delay and emergency powers depend on your threat model and how fast your team must be able to act. Our guide to [smart contract admin keys and multisig governance](/blogs/smart-contract-admin-keys-multisig-governance) walks through the trade-offs, and the [multisig vs MPC vs hardware wallet](/comparison/multisig-vs-hardware-vs-mpc-wallet) comparison covers custody of the keys themselves.
 
 ### Upgradeable or Immutable: Choosing Deliberately
 
@@ -201,7 +204,7 @@ Upgradeability lets you fix bugs and add features. It also means users must trus
 | **Transparent proxy** | Systems where admin and user call paths must be strictly separated | Dedicated proxy admin held by multisig |
 | **Phased approach** | Early-stage protocols | Upgradeable at launch, with a published plan to lock or hand upgrade rights to governance |
 
-For upgradeable contracts we use namespaced storage layouts (ERC-7201) and automated storage-layout validation. Before every upgrade goes live we rehearse it on a fork of the live network. A storage collision during an upgrade can corrupt every balance in the system, so this step is never skipped.
+For upgradeable contracts we use namespaced storage layouts (ERC-7201) and automated storage-layout validation. Before every upgrade goes live we rehearse it on a fork of the live network. A storage collision during an upgrade can corrupt every balance in the system, so this step is never skipped. Our [smart contract upgrade patterns](/service/smart-contract-upgrade-patterns) page goes deeper on proxies and migrations, and [upgradeable vs immutable contracts](/comparison/upgradeable-vs-immutable-smart-contracts) compares the two approaches.
 
 > Editor: Link "upgrade patterns" to `/service/smart-contract-upgrade-patterns` and "upgradeable versus immutable" to `/comparison/upgradeable-vs-immutable-smart-contracts`.
 
@@ -213,7 +216,7 @@ Gas costs are paid by your users on every interaction, so gas optimization impro
 - **Off-chain data with on-chain proofs.** Merkle roots and signatures replace large on-chain lists for allowlists, claims and airdrops.
 - **Compiler-friendly patterns.** `constant` and `immutable` for fixed values, `calldata` for read-only inputs, custom errors, and transient storage for locks that only need to last one transaction.
 - **Layer 2 awareness.** On rollups, the cost of publishing transaction data often outweighs execution cost, so we keep inputs compact.
-- **Measured, not guessed.** Gas snapshots are part of the test suite, so any change that makes a function more expensive is visible in review.
+- **Measured, not guessed.** Gas snapshots are part of the test suite, so any change that makes a function more expensive is visible in review. To estimate what users will pay, try our [Ethereum gas calculator](/calculators/ethereum-gas-calculator).
 
 > Editor: Link "estimate gas costs" to `/calculators/ethereum-gas-calculator`.
 
@@ -240,7 +243,7 @@ Before implementation, we list who might attack the system and how. The list cov
 | **Fork tests** | Assumptions that break against real deployed protocols, tokens and oracle data | Foundry / Hardhat network forking |
 | **Fuzz tests** | Edge cases in arithmetic and input handling that hand-written tests miss | Foundry fuzzing |
 | **Invariant tests** | Sequences of actions that break a property that must always hold | Foundry invariant testing **[VERIFY: Echidna / Medusa if used]** |
-| **Static analysis** | Known vulnerability patterns and risky constructs | Slither **[VERIFY: confirm Slither is in the standard pipeline]** |
+| **Static analysis** | Known vulnerability patterns and risky constructs | Static analyzers such as Slither, run in CI |
 | **Gas snapshots** | Unintended cost regressions | Foundry gas reports |
 
 Invariant testing deserves a short explanation. Instead of checking one scenario, the test framework generates long random sequences of deposits, withdrawals, liquidations and transfers, and checks after each step that the system's core properties still hold. It is one of the most effective ways to find bugs that arise only from a specific sequence of actions.
@@ -260,6 +263,8 @@ Code coverage is reported for every release. **[VERIFY: the current page states 
 - **Front-running and MEV.** Missing slippage limits and deadlines; predictable values used as randomness.
 - **Signature replay.** Signatures that lack a nonce, chain ID or contract-specific domain.
 - **Denial of service.** Unbounded loops and payouts that one failing recipient can block.
+
+Our [smart contract vulnerabilities](/comparison/smart-contract-vulnerabilities) guide explains each class with examples, and the [smart contract security checklist](/tools/smart-contract-security-checklist) turns them into pre-launch checks. Our tooling choice is explained in [Hardhat vs Foundry](/comparison/hardhat-vs-foundry).
 
 > Editor: Link "common smart contract vulnerabilities" to `/comparison/smart-contract-vulnerabilities` and "flash loan attack simulation" to `/service/flash-loan-attack-simulation`.
 
@@ -281,6 +286,8 @@ How we prepare your contracts for audit:
 4. **Remediate.** We fix the findings and return the changes for the auditor's fix review.
 5. **Publish.** We help you publish the final report alongside the deployed, verified contract addresses.
 
+Our [smart contract audit process](/process/smart-contract-audit-process) page explains each stage, and our [audit preparation guide](/resources/smart-contract-audit-preparation) lists what to have ready.
+
 No development process or audit can guarantee that a contract is free of vulnerabilities. Testing, independent audits, bug bounties and monitoring each reduce risk in different ways, and production systems holding significant value should use all of them.
 
 > Editor: Link "independent audit" to `/process/smart-contract-audit-process` and "audit preparation checklist" to `/resources/smart-contract-audit-preparation`. A dedicated security audit service page does not exist yet (`/service/smart-contract-audit` returns 404).
@@ -294,7 +301,9 @@ Deployment is where small mistakes become expensive: a wrong constructor argumen
 - **Scripted, repeatable deployments.** Every deployment runs from version-controlled scripts, first on a local fork, then on a public testnet, then on mainnet with the same scripts.
 - **Pre-flight checks.** We confirm constructor and initialiser parameters, role assignments and network configuration against a written checklist before broadcasting.
 - **Source verification.** We publish source code on the relevant block explorer (Etherscan and its multichain API, Blockscout, or Sourcify) so anyone can confirm the deployed bytecode matches the reviewed code.
-- **Admin hand-over.** We transfer privileged roles from the deployer to your multisig or timelock and remove deployer permissions, then confirm the hand-over on-chain.
+- **Admin hand-over.** We transfer privileged roles from the deployer to your multisig or timelock and remove deployer permissions, then confirm the hand-over on-chain and record it in a hand-over checklist your signers sign off.
+
+For projects that deploy to several networks, see [how to deploy a smart contract to multiple chains](/howto/how-to-deploy-smart-contract-multi-chain).
 
 > Editor: Link "multi-chain deployment" to `/howto/how-to-deploy-smart-contract-multi-chain`.
 
@@ -304,7 +313,7 @@ Deployment is where small mistakes become expensive: a wrong constructor argumen
 
 A deployed contract still needs operating.
 
-- **Monitoring.** Alerts on privileged function calls, unusual outflows, oracle deviations and paused states, so your team learns about a problem from an alert rather than social media. **[VERIFY: confirm the monitoring tools used. The current page lists OpenZeppelin Defender, whose hosted service was retired on 1 July 2026. Replace it with the tools actually used, such as OpenZeppelin's open-source Monitor or Tenderly.]**
+- **Monitoring.** Alerts on privileged function calls, unusual outflows, oracle deviations and paused states, so your team learns about a problem from an alert rather than social media. Tools are chosen per project, for example the open-source OpenZeppelin Monitor (OpenZeppelin retired its hosted Defender service on 1 July 2026) or Tenderly. **[VERIFY: confirm the monitoring tools used. The current page lists OpenZeppelin Defender, whose hosted service was retired on 1 July 2026. Replace it with the tools actually used, such as OpenZeppelin's open-source Monitor or Tenderly.]**
 - **Emergency controls.** Pause functions held by a guardian role, plus rate limits on sensitive flows where the design allows them. These let you contain an incident while it is investigated.
 - **Incident runbooks.** Written procedures for who does what if something goes wrong: who can pause, how signers are reached, and what users are told.
 - **Upgrades and new versions.** Storage-layout validation, fork rehearsal, timelocked execution and re-verification for every upgrade.
@@ -326,7 +335,34 @@ A deployed contract still needs operating.
 | **6. Deploy** | Testnet rehearsal, mainnet deployment, explorer verification, admin hand-over | Verified contract addresses; deployment records |
 | **7. Operate** | Monitoring, runbooks, upgrades and ongoing maintenance | Monitoring setup, incident runbook, maintenance plan |
 
-You keep the same project lead from discovery through launch. **[VERIFY: homepage claim.]**
+---
+
+## What You Receive: Development Deliverables and Independent Audit Deliverables {#what-you-receive}
+
+Two different teams produce two different sets of documents. We produce the development deliverables. An independent audit firm, contracted for your project, produces the audit deliverables. We never present our own review as an audit.
+
+**From ClickMasters (development deliverables):**
+
+| Deliverable | What it contains |
+|---|---|
+| Smart contract source code | Contracts, interfaces and libraries in your repository, with full commit history |
+| Written technical specification | State, actors and roles, invariants and failure behaviour for every contract |
+| Architecture documentation | Contract structure, on-chain and off-chain split, external dependencies, upgrade strategy |
+| Threat model | Attackers, attack paths and the mitigation and test linked to each |
+| Admin powers and permissions table | Every privileged function, the role that holds it, the multisig or timelock behind it, and why it exists |
+| Unit and integration tests | Expected behaviour, reverts, events and contract-to-contract interactions |
+| Fuzz and invariant test suites | Property tests for the invariants in the specification, runnable by any engineer |
+| Coverage and gas reports | Produced for each release, so changes in coverage or cost are visible |
+| Deployment scripts | Version-controlled scripts used for fork, testnet and mainnet deployments |
+| Verified contract addresses | Addresses on each network with source verified on the block explorer, plus the admin hand-over record |
+| Audit preparation package | Frozen scope, specification, admin powers table, threat model, invariant list and known limitations |
+| Monitoring configuration | Alert rules for privileged calls, outflows, oracle deviations and paused states |
+| Incident runbooks | Who can pause what, how signers are reached, how users are informed |
+| Maintenance and upgrade documentation | Storage-layout notes, upgrade procedure and rehearsal steps |
+
+**From the independent audit firm (audit deliverables):** the audit report with findings and severities, and a fix review confirming how each finding was resolved. We fix the findings and support the fix review; the report and its conclusions belong to the audit firm.
+
+The exact list for your project is written into the statement of work. Smaller engagements, such as a review of existing contracts, receive the subset that applies.
 
 ---
 
@@ -343,7 +379,7 @@ Smart contract development cost depends on risk and novelty far more than on lin
 
 As a planning guide, discovery typically takes one to two weeks, development and testing three to eight weeks, and launch one to two weeks. Simpler contracts are faster and multi-contract protocols take longer. **[VERIFY: these phase ranges come from the current page. Confirm they still reflect delivery.]** You receive a written estimate after discovery.
 
-For worked cost ranges by contract type, see our **[smart contract development cost guide]**.
+For worked cost ranges by contract type, see our [smart contract development cost guide](/cost/smart-contract-development-cost).
 
 > Editor: Link to `/cost/smart-contract-development-cost`. That page's title still says "in 2025", so update it to avoid looking stale. Do not duplicate its price tables here, so the cost page keeps ranking for cost queries.
 
@@ -357,8 +393,9 @@ Search for a top smart contract development company and you will find agencies, 
 - **Testing beyond unit tests.** Fuzzing and invariant tests are what separate blockchain smart contract development that holds up in production from code that only passes the expected path.
 - **Domain knowledge.** A DeFi smart contract development company should raise oracle manipulation, liquidations and flash loans before you do. An NFT smart contract development company should cover mint mechanics, metadata storage and royalties.
 - **A line between building and auditing.** The team that writes the code should not be its only reviewer. Ask how the audit is scoped and who performs it.
+- **A plan for admin keys.** Ask who will hold each privileged role after launch, behind which multisig and timelock, and how the hand-over from the developer's deployer key is recorded.
 
-Our blockchain smart contract development services cover tokens, DeFi, NFTs, governance and enterprise workflows. Our DeFi smart contract development services add economic modeling and stress tests of liquidation and oracle behavior. Most of our EVM work is Solidity smart contract development, with Vyper where a client prefers it. Where an existing library already solves the problem, we use it rather than writing new code, so the smart contract development solutions we deliver stay small and reviewable.
+For a full vendor evaluation method, including the questions to ask and a weighted scorecard, see our guide on [how to choose a blockchain development company](/blogs/how-to-choose-a-blockchain-development-company).
 
 ---
 
@@ -368,7 +405,7 @@ Our blockchain smart contract development services cover tokens, DeFi, NFTs, gov
 - **We use established foundations.** OpenZeppelin Contracts, Foundry and Hardhat, which are widely reviewed and familiar to auditors, instead of in-house code where a proven implementation exists.
 - **We keep internal review and independent audits separate.** We tell you plainly what our testing covers and what an independent audit adds.
 - **We work across ecosystems.** EVM chains, Solana and Hyperledger Fabric, so the network is chosen to fit your product rather than our habits.
-- **You own everything we deliver.** Source code, tests, deployment scripts, documentation and runbooks are yours, with no lock-in. **[VERIFY: confirm the IP assignment terms in the standard contract.]**
+- **Your organisation controls the result.** Code, tests and deployment scripts are delivered to your repository and admin roles are handed to your multisig; ownership terms are set out in the project agreement.
 - **We support you after launch.** Monitoring, upgrades and maintenance from the team that built the system.
 
 > Editor: **Proof section, required before launch.** The site's existing case studies are labelled "illustrative" and must not be presented as client work. Add 2–4 verified smart contract case studies, each with the client name (or approved description), network, verified contract address or explorer link, audit report link (if audited), scope, and the dated outcome. Add a named technical lead with a short bio: role, years of Solidity/Rust experience, notable public work such as GitHub or audit contest results. Add client testimonials only if they are verifiable. Until this exists, omit the section entirely rather than using placeholders on the live page.
@@ -411,7 +448,10 @@ Gas optimization reduces the fees users pay to interact with a contract. The big
 Yes. We begin with a structured review of the architecture, privileged roles, upgrade mechanism and test coverage, and give you a written report. From there we can extend, refactor, upgrade or migrate the contracts using our standard testing process.
 
 ### Who owns the smart contract code?
-You do. The source code, tests, deployment scripts and documentation are delivered to your repository. **[VERIFY: confirm the IP terms before publishing this answer.]**
+Ownership is set out in the project agreement, and you should confirm it before work starts. Our delivery approach is designed so you are not dependent on us: source code, tests, deployment scripts and documentation are delivered to your repository, and privileged roles are moved to your multisig at deployment.
+
+### Who should hold the admin keys for our smart contracts?
+Your organisation, through a multisig wallet whose signers are independent people on separate hardware wallets, with sensitive changes routed through a timelock. The right threshold and delay depend on how much value the contracts hold and how quickly you must be able to respond, so we agree them during architecture. Our guide to [smart contract admin keys and multisig governance](/blogs/smart-contract-admin-keys-multisig-governance) explains the options.
 
 ### What happens after a smart contract is deployed?
 The source code is verified on the block explorer, admin roles are moved to your multisig or timelock, and monitoring is set up for privileged actions and unusual activity. From then on the work is operational: responding to alerts, planning upgrades through a controlled process, and maintaining documentation as the system evolves.

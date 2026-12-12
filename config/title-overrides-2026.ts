@@ -407,7 +407,11 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/blogs/tokenized-real-estate-liquidity":
     "Tokenized Real Estate Liquidity & Exits | Clickmasters",
   "/blogs/how-to-choose-a-blockchain-development-company":
-    "How to Choose a Blockchain Development Company | Clickmasters",
+    "Blockchain Vendor Due Diligence Checklist | Clickmasters",
+  "/blogs/smart-contract-admin-keys-multisig-governance":
+    "Smart Contract Admin Keys & Multisig Guide | Clickmasters",
+  "/blogs/how-to-scope-a-defi-protocol-mvp":
+    "How to Scope a DeFi Protocol MVP | Clickmasters",
   "/blogs/patient-consent-management-blockchain":
     "Patient Consent Management on Blockchain | Clickmasters",
   "/blogs/uniswap-v3-price-range":

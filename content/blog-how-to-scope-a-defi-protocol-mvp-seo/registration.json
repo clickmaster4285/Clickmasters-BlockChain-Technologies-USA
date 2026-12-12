@@ -1,0 +1,6 @@
+{
+  "key": "blog-how-to-scope-a-defi-protocol-mvp",
+  "source": "blog-how-to-scope-a-defi-protocol-mvp-seo/11-page-content.md",
+  "path": "/blogs/how-to-scope-a-defi-protocol-mvp",
+  "note": "The authoritative entry is in scripts/content-pages/pages.mjs. Also registered in data/content-pages/index.ts, data/blogs.ts, config/title-overrides-2026.ts and BlogUrls.md."
+}

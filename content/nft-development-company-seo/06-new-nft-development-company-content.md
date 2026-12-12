@@ -101,6 +101,24 @@ We build in-game items, characters and resources as ERC-1155 or ERC-721 tokens, 
 
 Already have NFTs? We add token gating, wallet login or NFT rewards to an existing app. We also migrate metadata to durable storage, reduce minting gas, fix marketplace display issues, and maintain contracts and infrastructure after launch.
 
+## Which NFT Engagement Fits Your Project
+
+Use this table to find the scope closest to what you want to build. Each row is something you can commission on its own or combine with others.
+
+| Engagement | What you receive | Makes sense when | Main dependencies | Ongoing costs to plan for |
+|---|---|---|---|---|
+| **Smart contracts only** | Tested, verified ERC-721, ERC-721A or ERC-1155 contracts, deployment scripts, admin handover | Your team builds the app, or you mint through an existing marketplace | Final token rules, royalty model, admin signers | Gas for admin actions; audit if value is significant |
+| **Collection and generative launch** | Art pipeline, metadata, storage upload, verifiable reveal, mint contract | You are launching a numbered collection or drop | Finished artwork layers, rarity weights, reveal plan | Storage pinning or a one-time Arweave fee |
+| **Minting website or platform** | Branded mint site, wallet connection, phases, supply counter, load-tested | You run your own primary sale or claim flow | Contract, hosting, RPC provider, expected traffic | Hosting, RPC, any gas you sponsor |
+| **Launchpad** | Factory contracts, creator dashboard, allowlist and payout tools | Many creators or partners launch collections on your platform | Creator onboarding and verification rules | Hosting, indexing, moderation, support |
+| **Custom marketplace** | Listing, auction and offer contracts or a proven order protocol, indexer, search, admin | Trading is part of your product and you need your own rules or fees | Order protocol choice, indexer, moderation policy | Hosting, indexing, search, storage, moderation, monitoring |
+| **Gaming assets** | ERC-1155 or ERC-721 items, game-server sync, in-game trading | Players should own or trade items | Game backend, economy design, platform store rules | Indexing, gas for game actions |
+| **Utility NFTs (tickets, membership, loyalty)** | Claim or purchase flows, email login, gasless claims, verification at the door or in the app | Customers need provable access or rewards without learning crypto | Embedded wallet provider, ticketing or CRM integration | Embedded wallet fees, sponsored gas, hosting |
+| **Enterprise integrations** | Certificates, credentials or product passports linked to CRM, ERP or e-commerce | Records must be verifiable outside your organisation | Existing systems, identity, data-protection rules | Integration upkeep, gas, hosting |
+| **Migration, maintenance and optimisation** | Storage migration, gas reduction, token gating, marketplace fixes, upgrades | You already have NFTs that need to work better | Access to current contracts, keys and infrastructure | Retainer or per-change work |
+
+Development, independent audits, blockchain gas, hosting, indexing, storage pinning and third-party provider fees can be quoted separately, depending on the agreement. Our [NFT development cost guide](/cost/nft-development-cost) gives indicative ranges by project type, and you receive a scoped estimate after discovery.
+
 **Not sure which you need?** [Tell us what the NFT should do](/contact) and we'll suggest a starting scope.
 
 ---
@@ -215,7 +233,7 @@ Royalty amounts are capped so a malicious NFT contract can't take the buyer's pa
 
 **Admin and moderation.** Collection verification, delisting and hiding, reports from users, fee configuration, featured collections, and analytics on sales volume, users and fees.
 
-For the contract-level detail, including auction and fixed-price logic, see our [NFT marketplace smart contract](/service/nft-marketplace-smart-contract) page.
+For the contract-level detail, including auction and fixed-price logic, see our [NFT marketplace smart contract](/service/nft-marketplace-smart-contract) page. For how all of these parts fit together, from signed orders to indexing and chain reorganisations, read our guide to [NFT marketplace architecture](/blogs/nft-marketplace-architecture).
 
 ---
 
@@ -387,6 +405,18 @@ NFT contracts handle money at mint time and assets for as long as tokens exist. 
 
 **Timelines depend on scope.** A single collection contract with a minting page is a much smaller project than a custom marketplace with auctions, an indexer and moderation tools. Independent audits add review and scheduling time. You'll get a schedule built from your requirements after discovery.
 
+### What You Receive
+
+- **Architecture document**: on-chain and off-chain split, token standard, network, royalty and transfer model, storage plan.
+- **Smart contract source code** in your repository, with unit, fuzz and invariant tests and deployment scripts.
+- **Verified contract addresses** on the block explorer, and a record of admin roles handed to your multisig.
+- **Application code** for the minting site, marketplace, dashboards, indexer and APIs that are in scope.
+- **Metadata and storage records**: content identifiers, pinning or Arweave arrangements, and the freeze or update rules.
+- **Audit preparation package** where an independent audit is commissioned, and a record of how its findings were fixed.
+- **Runbooks** for launch day, monitoring alerts and incident response.
+
+An independent audit, where you commission one, is performed by a separate audit firm. Its report is its own deliverable, not ours.
+
 ---
 
 ## Why Choose ClickMasters as Your NFT Development Company
@@ -403,13 +433,7 @@ NFT contracts handle money at mint time and assets for as long as tokens exist. 
 
 **Clear scope before commitment.** Discovery ends with an architecture document and a defined scope and estimate.
 
-**One accountable team.** The same project lead from discovery through launch and support.
-[CONFIRM: homepage claim.]
-
-**Proof of work.**
-[CONFIRM: Add 2–3 NFT projects ClickMasters can publicly stand behind. For each, give the problem, the network, what was built and a client-approved outcome. Add contract addresses or explorer links where the client permits. Until then, link the illustrative scenarios already on the site: [ticketing](/case-studies/case-study-nft-ticketing-music-festival), [loyalty](/case-studies/case-study-nft-loyalty-program-retail) and [product authentication](/case-studies/case-study-luxury-goods-authentication-blockchain). Don't quote their figures as results, because the site marks them as illustrative.]
-
-[CONFIRM: Optional trust elements, only if they exist: team size, years building NFT products, named lead engineers, verified client reviews (e.g. Clutch) and security partners. Leave this out rather than estimating.]
+**What we can show you.** We don't publish NFT client results we cannot verify. The case studies on this site are labelled illustrative: they show how we would approach [NFT ticketing](/case-studies/case-study-nft-ticketing-music-festival), [NFT loyalty](/case-studies/case-study-nft-loyalty-program-retail) and [product authentication](/case-studies/case-study-luxury-goods-authentication-blockchain), not reported outcomes. On a discovery call we walk through sample architecture documents, test suites and deployment runbooks so you can judge the engineering directly. [CONFIRM: add 2–3 verified NFT projects with client permission, explorer links and approved outcomes when available.]
 
 Need extra hands on your own team instead? You can [hire dedicated NFT developers](/hire/hire-nft-developer).
 
