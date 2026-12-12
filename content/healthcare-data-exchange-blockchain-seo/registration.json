@@ -1,7 +1,7 @@
 {
   "key": "healthcare-data-exchange-blockchain",
   "source": "healthcare-data-exchange-blockchain-seo/11-page-content.md",
-  "h1": "Healthcare Data Exchange Blockchain: Consent, Record Locators and Audit Trails",
+  "h1": "Healthcare Data Exchange Blockchain Development",
   "path": "/service/healthcare-data-exchange-blockchain",
   "navLabel": "Healthcare Data Exchange Blockchain",
   "kicker": "Healthcare",
@@ -16,10 +16,9 @@
     }
   ],
   "meta": {
-    "title": "Healthcare Data Exchange Blockchain Systems",
-    "description": "Healthcare data exchange blockchain systems beside FHIR and TEFCA: consent registries, record locators and access audit trails, with PHI kept off-chain."
+    "title": "Healthcare Data Exchange Blockchain Solutions",
+    "description": "Healthcare data exchange blockchain development: consent registries, record locators and tamper-evident audit logs beside FHIR and TEFCA. No PHI on-chain."
   },
-  "seoTitleWithSuffix": "Healthcare Data Exchange Blockchain Systems | Clickmasters",
   "imageDir": "healthcare-data-exchange-blockchain",
   "og": "og-healthcare-data-exchange-blockchain.webp",
   "hero": {
@@ -28,12 +27,17 @@
   },
   "images": [
     {
-      "heading": "What a Ledger Adds to Health Data Exchange, and What It Does Not",
+      "heading": "How Blockchain Works Alongside FHIR, HIEs and TEFCA",
       "file": "healthcare-ledger-beside-tefca-fhir.webp",
-      "alt": "Where a shared ledger sits in health data exchange: health systems, HIEs, payers and digital health apps keep records in their own EHRs and FHIR servers and exchange them over TEFCA QHINs, HIEs and FHIR APIs, unchanged; beside that, a permissioned ledger holds only consent states, record locator entries and fingerprints of access logs; PHI, encrypted PHI, plain hashes of identifiers and facility types never go on the ledger"
+      "alt": "Where a shared ledger sits in health data exchange: health systems keep records in their EHRs, payers in claims systems behind FHIR payer APIs, digital health apps in their own stores, and HIEs run locators and QHIN links; they exchange records over TEFCA QHINs, HIEs and FHIR APIs, unchanged; beside that, a permissioned ledger holds only consent states, record locator entries and fingerprints of access logs; PHI, encrypted PHI, plain hashes of identifiers and facility types never go on the ledger"
     },
     {
-      "heading": "Three Patterns: Consent Registry, Record Locator and Audit Anchoring",
+      "heading": "How a Healthcare Data Exchange Blockchain Works",
+      "file": "healthcare-data-exchange-reference-architecture.webp",
+      "alt": "Healthcare data exchange blockchain reference architecture: hospitals, payers, HIEs and digital health platforms keep records in their own EHR, claims and app systems behind FHIR R4 APIs and QHIN connections; a gateway at each member resolves the network pseudonym, checks consent and the member's own access policy, releases records over FHIR and writes the audit log; a permissioned ledger holds only consent states, record locator references, keyed fingerprints and audit anchors; nine steps run from request, pseudonym resolution, record discovery, consent verification and access authorization to FHIR exchange, audit event recording, anchoring and integrity verification; clinical records never pass through or onto the ledger"
+    },
+    {
+      "heading": "Healthcare Blockchain Solutions We Develop",
       "file": "healthcare-consent-check-audit-flow.webp",
       "alt": "How a consent check and audit anchoring work in a healthcare data exchange ledger: a requesting member asks over FHIR or its QHIN; the record holder's gateway derives a keyed pseudonym and reads the current consent entry and version from the ledger; it releases records over FHIR or denies with a logged reason; access events go to the holder's own audit log; every few minutes a Merkle root of the latest batch is anchored on the ledger so any later change to the log is detectable"
     },

@@ -28,7 +28,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 ## What Our DeFi Development Services Cover
 
-This page is for founders, CTOs and protocol leads deciding how to build or extend a DeFi protocol, and for the risk, legal and investment teams who review those plans. It covers what to build, fork or integrate, how protocols failed in 2025 and 2026, how we model and secure them, current US rules, and what a build costs.
+This page is for founders, CTOs and protocol leads deciding how to build or extend a DeFi protocol, and for the risk, legal and investment teams who review those plans. It also explains our custom liquidity protocol development services for teams building their own AMM or vault. It covers what to build, fork or integrate, how protocols failed in 2025 and 2026, how we model and secure them, current US rules, and what a build costs.
 
 The previous version of this page listed protocol types and two FAQs with prices that disagreed with each other ($80,000–$180,000 in one place and $120,000–$260,000 in another for a single protocol). Prices now match our [DeFi development cost guide](/cost/defi-development-cost). Three references were out of date. "Chainlink TWAP" mixed up two kinds of oracle. GMX's GLP pool model has been retired, and its v1 contracts were exploited in July 2025. Chainlink Automation, named for vault harvesting, was deprecated in mid-2026 in favor of Chainlink's CRE workflows ([Chainlink](https://docs.chain.link/cre/reference/cla-migration-ts)).
 
@@ -110,6 +110,20 @@ Pool-based perps in the style of GMX v2's isolated GM pools, or order-book desig
 ### Stablecoin mechanisms
 
 Over-collateralized and delta-neutral designs, redemption and peg-defense logic, and stress testing of collateral. Payment stablecoins issued to the public fall under the GENIUS Act. See [stablecoin mechanisms](/service/defi-stablecoin-mechanisms).
+
+## Custom Liquidity Protocol Development Services
+
+A liquidity protocol is the part of DeFi that holds pooled deposits and prices trades or loans against them: AMM pools, concentrated-liquidity managers, stable-swap pools, lending pools and ERC-4626 vaults that route deposits between them. Our custom liquidity protocol development services cover the full build of that layer, not just the contracts.
+
+What custom liquidity protocol development services include with us:
+
+- **Pool and curve design.** Constant-product, concentrated-liquidity or stable-swap curves, fee tiers, and dynamic fees through Uniswap v4 hooks where a fork is not allowed.
+- **Liquidity management.** Range-rebalancing vaults, keeper jobs and withdrawal queues, with limits on how far a manager can move funds.
+- **Incentives that do not buy mercenary liquidity.** Emission schedules modeled against fee revenue, so rewards stop before they cost more than the liquidity earns.
+- **Oracles and MEV protection.** Manipulation-resistant pricing and transaction-ordering defenses for every pool that other protocols will read.
+- **Audit and launch.** Independent review of the curve maths and rounding, then deposit caps that rise as the pools prove themselves.
+
+Teams usually buy custom liquidity protocol development services for one of three reasons: the code they want to fork is under a restrictive license, their asset (a stablecoin, a liquid staking token or a real-world asset) needs a curve that generic pools price badly, or they want liquidity they control rather than rent. If none of those apply, integrating an existing DEX is often cheaper, and we will say so.
 
 ## Mechanism Design, Oracles and Simulation
 
@@ -313,6 +327,14 @@ It depends on the activity. Since April 2026, SEC staff have said certain non-cu
 
 Yes. Hooks let you add dynamic fees, custom curves or order types to pools on the live v4 deployment without forking the core. Hook code needs its own audit: the Cork and Bunni losses in 2025 came from hook code, not from Uniswap v4 itself.
 
+### What do custom liquidity protocol development services cost?
+
+Custom liquidity protocol development services follow the same ranges as a single protocol: most builds cost $90,000–$290,000 including audit and take 16–28 weeks, depending on the curve, the number of pool types and the audit scope. A Uniswap v4 hook on existing pools sits at the lower end; a new AMM with its own liquidity manager sits at the upper end.
+
+### Do you build liquidity protocols for stablecoins and LSTs?
+
+Yes. Stable-swap curves for pegged assets and pools for liquid staking tokens are common requests, because generic constant-product pools price them badly. We build these in clean-room code or under a valid license, never by copying unlicensed code.
+
 ### What does a DeFi protocol cost to run after launch?
 
 Budget for oracle and keeper fees, node and indexing providers, monitoring and on-call response, a bug bounty, re-audits for each major change, risk parameter management and legal review. These costs continue for as long as the protocol holds funds.
@@ -327,7 +349,7 @@ Yes. We monitor positions, oracles and admin actions, propose parameter and cap 
 
 Book a 30-minute call with a protocol architect. Here is what happens next:
 
-1. We review your mechanism, target chain and whether to build, fork or integrate.
+1. We review your mechanism, target chain and whether to build, fork or integrate, including whether you need a custom liquidity protocol or an existing DEX will do.
 2. We outline the oracle, admin-key, simulation and audit plan, with the legal questions for counsel.
 3. You receive a written scope and estimate by stage, with audit costs shown separately.
 

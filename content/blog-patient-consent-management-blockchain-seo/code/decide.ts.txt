@@ -1,0 +1,81 @@
+// Gateway release decision for a shared consent registry (teaching example).
+// The gateway calls decide() before it releases any record over FHIR.
+
+export type ConsentStatus = "permit" | "deny" | "revoked";
+
+export interface ConsentEntry {
+  status: ConsentStatus;
+  version: number;
+  scope: string; // e.g. "part2-sud", "general"
+  purposes: string[]; // HL7 PurposeOfUse codes, e.g. ["TREAT", "HPAYMT"]
+  expiresAt: number | null; // ms since epoch; null = no expiry
+}
+
+export type LedgerRead =
+  | { ok: true; entry: ConsentEntry | null; readAt: number }
+  | { ok: false; error: string };
+
+export interface ReleaseRequest {
+  scope: string;
+  purpose: string;
+  now: number;
+  emergency?: { clinicianId: string; reason: string };
+}
+
+export interface NetworkPolicy {
+  /** What to do when no entry exists for this scope: set by the rulebook. */
+  noEntry: "release" | "withhold";
+  /** Oldest ledger read the gateway may rely on, in ms. */
+  maxReadAgeMs: number;
+  /** Scopes where a documented emergency may override (rulebook and counsel decide). */
+  emergencyScopes: string[];
+}
+
+export interface Decision {
+  release: boolean;
+  reason: string;
+  consentVersion: number | null;
+  emergencyOverride: boolean;
+}
+
+const result = (
+  release: boolean,
+  reason: string,
+  consentVersion: number | null = null,
+  emergencyOverride = false,
+): Decision => ({ release, reason, consentVersion, emergencyOverride });
+
+export function decide(read: LedgerRead, req: ReleaseRequest, policy: NetworkPolicy): Decision {
+  const version = read.ok && read.entry ? read.entry.version : null;
+
+  // 1. A documented emergency, in a scope the rulebook allows, releases and is flagged for review.
+  if (req.emergency && policy.emergencyScopes.includes(req.scope)) {
+    return result(true, "emergency-override", version, true);
+  }
+
+  // 2. Fail closed if the ledger cannot be read or the read is too old to trust.
+  if (!read.ok) return result(false, "ledger-unavailable");
+  if (req.now - read.readAt > policy.maxReadAgeMs) return result(false, "stale-read", version);
+
+  const entry = read.entry;
+
+  // 3. No entry: the network's opt-in or opt-out rule decides.
+  if (entry === null) {
+    return result(policy.noEntry === "release", "no-entry-" + policy.noEntry);
+  }
+
+  // 4. The entry must be about the same scope as the request.
+  if (entry.scope !== req.scope) return result(false, "scope-mismatch", entry.version);
+
+  // 5. Expired consent never releases, whatever it said.
+  if (entry.expiresAt !== null && req.now >= entry.expiresAt) {
+    return result(false, "expired", entry.version);
+  }
+
+  // 6. Deny and revoked withhold; permit releases only for a listed purpose.
+  if (entry.status !== "permit") return result(false, entry.status, entry.version);
+  if (!entry.purposes.includes(req.purpose)) {
+    return result(false, "purpose-not-permitted", entry.version);
+  }
+  return result(true, "permit", entry.version);
+}

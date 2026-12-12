@@ -414,10 +414,9 @@ const rawServices: RawService[] = [
   {
     id: 6,
     slug: "healthcare-data-exchange-blockchain",
-    title:
-      "Healthcare Data Exchange Blockchain — TEFCA and Blockchain Patient Record Sharing",
+    title: "Healthcare Data Exchange Blockchain Development",
     excerpt:
-      "TEFCA (Trusted Exchange Framework and Common Agreement) is the US federal framework for nationwide health data exchange. Blockchain-based patient consent and record sharing aligns with TEFCA's trust model.",
+      "Consent registries, record locators and tamper-evident audit trails built beside FHIR, HIEs and TEFCA. Records stay in each organization's systems; no PHI goes on-chain.",
     category: "Healthcare",
     author: "ClickMasters Team",
     date: "2025-06-23",

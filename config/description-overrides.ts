@@ -11,6 +11,8 @@
  * Checked by scripts/seo-validate.cjs.
  */
 export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
+  "/howto/how-to-tokenize-real-estate":
+    "How to tokenize real estate legally in the US: SPV formation, Reg D, Reg A+ and Reg CF exemptions, KYC and AML, transfer restrictions, and lawful resale.",
   "/templates":
     "Blockchain RFP template guidance, vendor email templates and project documents: what an RFP must include, how to score responses, which template to use.",
   "/service/defi-liquidation-bot-architecture":
@@ -314,7 +316,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
   "/process/enterprise-blockchain-governance":
     "Consortium blockchain governance design: membership, voting, onboarding, upgrades and dispute rules that keep multi-organization networks working.",
   "/service/healthcare-data-exchange-blockchain":
-    "Healthcare data exchange blockchain systems beside FHIR and TEFCA: consent registries, record locators and access audit trails, with PHI kept off-chain.",
+    "Healthcare data exchange blockchain development: consent registries, record locators and tamper-evident audit logs beside FHIR and TEFCA. No PHI on-chain.",
   "/service/gamefi-development-company":
     "GameFi development company building game economies, NFT item and token contracts, embedded player wallets and store-ready builds, audited before launch.",
   "/service/crypto-payment-gateway-development":

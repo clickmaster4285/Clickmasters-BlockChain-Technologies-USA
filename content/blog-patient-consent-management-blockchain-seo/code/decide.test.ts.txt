@@ -1,0 +1,37 @@
+import assert from "node:assert/strict";
+import { decide, type ConsentEntry, type NetworkPolicy, type LedgerRead } from "./decide.ts";
+
+const now = 1_800_000_000_000;
+const policy: NetworkPolicy = { noEntry: "withhold", maxReadAgeMs: 30_000, emergencyScopes: ["part2-sud"] };
+const entry = (e: Partial<ConsentEntry> = {}): ConsentEntry => ({
+  status: "permit",
+  version: 3,
+  scope: "part2-sud",
+  purposes: ["TREAT", "HPAYMT", "HOPERAT"],
+  expiresAt: null,
+  ...e,
+});
+const fresh = (e: ConsentEntry | null): LedgerRead => ({ ok: true, entry: e, readAt: now - 1_000 });
+const req = { scope: "part2-sud", purpose: "TREAT", now };
+
+let n = 0;
+const t = (name: string, fn: () => void) => { fn(); n++; console.log("ok -", name); };
+
+t("permit + listed purpose releases", () => assert.deepEqual(decide(fresh(entry()), req, policy), { release: true, reason: "permit", consentVersion: 3, emergencyOverride: false }));
+t("purpose not listed withholds", () => assert.equal(decide(fresh(entry()), { ...req, purpose: "HRESCH" }, policy).reason, "purpose-not-permitted"));
+t("revoked withholds", () => assert.equal(decide(fresh(entry({ status: "revoked", version: 4 })), req, policy).release, false));
+t("deny withholds", () => assert.equal(decide(fresh(entry({ status: "deny" })), req, policy).reason, "deny"));
+t("expired permit withholds", () => assert.equal(decide(fresh(entry({ expiresAt: now })), req, policy).reason, "expired"));
+t("not yet expired releases", () => assert.equal(decide(fresh(entry({ expiresAt: now + 1 })), req, policy).release, true));
+t("scope mismatch withholds", () => assert.equal(decide(fresh(entry({ scope: "general" })), req, policy).reason, "scope-mismatch"));
+t("no entry, opt-in network withholds", () => assert.equal(decide(fresh(null), req, policy).reason, "no-entry-withhold"));
+t("no entry, opt-out network releases", () => assert.equal(decide(fresh(null), req, { ...policy, noEntry: "release" }).release, true));
+t("ledger down withholds", () => assert.equal(decide({ ok: false, error: "timeout" }, req, policy).reason, "ledger-unavailable"));
+t("stale read withholds", () => assert.equal(decide({ ok: true, entry: entry(), readAt: now - 31_000 }, req, policy).reason, "stale-read"));
+t("emergency in allowed scope releases, flagged", () => {
+  const d = decide(fresh(entry({ status: "deny" })), { ...req, emergency: { clinicianId: "c1", reason: "unconscious, ED" } }, policy);
+  assert.equal(d.release, true); assert.equal(d.emergencyOverride, true); assert.equal(d.consentVersion, 3);
+});
+t("emergency works when ledger is down", () => assert.equal(decide({ ok: false, error: "x" }, { ...req, emergency: { clinicianId: "c1", reason: "r" } }, policy).release, true));
+t("emergency outside allowed scope follows consent", () => assert.equal(decide(fresh(entry({ scope: "general", status: "deny" })), { ...req, scope: "general", emergency: { clinicianId: "c1", reason: "r" } }, policy).release, false));
+console.log(`${n} tests passed`);

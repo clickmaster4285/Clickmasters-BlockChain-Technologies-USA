@@ -1,21 +1,48 @@
-# 07 — Content Strategy
+# 07 — Content Strategy (v2, 12 December 2026)
 
-**Positioning:** the engineer's page for the exchange layer. The healthcare industry page covers every healthcare use case, platform choice and cost; this page covers one job: where a shared ledger fits beside TEFCA, HIEs, FHIR and CMS payer APIs, what it may hold (consent states, record locator entries, audit roots) and what it must never hold, the rules that shape it (HIPAA, information blocking, Part 2, state law), what changed in 2025–2026, and how to build it. It says plainly that a ledger does not move, map or match records and that existing exchange often does the job.
+## Positioning
 
-**Structure (11 content sections + Related, FAQ, CTA):**
-1. Answer first (definition, where it sits, three jobs, no records on it, "we tell you when existing exchange does the job"), trust bullets, key-points box with "what we are not".
-2. What a Ledger Adds to Health Data Exchange, and What It Does Not: seven exchange jobs × handled today by × what a ledger adds + diagram.
-3. Where the Ledger Sits Beside TEFCA, FHIR APIs and CMS Payer APIs: TEFCA facts and the removed legacy claim; FHIR versions and Consent/Provenance/AuditEvent; CMS-0057-F and the CMS Interoperability Framework criteria.
-4. Three Patterns: consent registry, record locator, audit anchoring (H3 each) + flow diagram; corrected contract sketch with the legacy code critique.
-5. What Never Goes On-Chain: six-row table; Fabric purge and Besu privacy removal; right to amend.
-6. What Changed in 2025 and 2026: 18 dated rows with design consequences + diagram.
-7. US Rules That Shape the Design: HIPAA (BA position of nodes), information blocking (functional HIN definition), Part 2 and state laws.
-8. What Healthcare Blockchain Deployments Show: six-row status table, 2024 review quote, DSCSA dates with link to supply chain page.
-9. When a Ledger Is the Wrong Tool.
-10. Designing a Health Data Exchange Ledger: ten decisions.
-11. How We Build It: four ways to work, six steps, partners, ownership, cost link.
-12. Related, FAQ (10), CTA.
+A service page for building the **shared consent, record-location and audit layer** that sits beside existing US health data exchange. Not a "blockchain in healthcare" overview (the pillar does that), not a patient-wallet or data-marketplace product, and not an interoperability platform. The page sells engineering judgment: what to put on a ledger, what never to put there, and when not to build.
 
-**Linking:** up to `/industries/blockchain-development-healthcare`; across to enterprise blockchain solutions, Fabric network setup, Fabric vs Ethereum, on-chain vs off-chain storage, the illustrative clinical trial case study, vendor evaluation, consulting; down to governance process, key management, audit process, due diligence, post-launch support, cost guide; partner pages for Trail of Bits, Certora, Cooley LLP and AWS. External links go to ASTP/ONC, HHS, CMS, govinfo/Federal Register, Cornell LII (45 CFR), HL7, FDA, FTC, the Washington RCW, Hyperledger docs, LF Decentralized Trust, PMC, and trade sources only where no primary source exists (Managed Healthcare Executive, PR Newswire, Holland & Knight).
+## Why this beats the ranking pages (file 02)
 
-**Tone:** plain US English, CTO/privacy-officer reading level, no hype words, numbers with dates and sources, no compliance promises, no legal advice, and an explicit scope statement (engineers, not a covered entity, HIE, QHIN or law firm).
+| Gap in the market | How the page fills it |
+|---|---|
+| No agency page explains FHIR, TEFCA, HIEs or CMS APIs | Layer table plus TEFCA, FHIR and CMS H3s with dated, official sources |
+| Consent never defined | Consent model (key, scope, purpose, status/expiry/version, form fingerprint), state vs document, governance questions, compiled contract |
+| Locator and anchoring overclaimed or absent | "A locator never grants access"; "proves / does not prove" list |
+| On-chain/off-chain muddled; blanket compliance claims | Two tables; node visibility; HIPAA split into law vs recommendation; no compliance claims |
+| Deployments presented without status | Stage column; Guardtime and Avaneer caveats |
+| Nobody says when not to build | Prominent "When Blockchain Is Not the Right Solution" + fit check in the method |
+| Interoperability vendors explain the request path clearly; we did not | Nine-step flow + new reference-architecture diagram |
+
+## Final structure (rationale for deviations from the brief's outline)
+
+| Brief outline | Final | Why |
+|---|---|---|
+| H1 Healthcare Data Exchange Blockchain Development | Same | Validated |
+| H2 Challenges We Help Solve | "Healthcare Data Exchange Problems We Help Solve" (+ H3 three failure modes) | Style guide requires named failure modes |
+| H2 What Is Blockchain-Based Healthcare Data Exchange? | Folded into the opening and FAQ 1 | A separate definition section repeated the intro |
+| H2 How Blockchain Works Alongside FHIR, HIEs and TEFCA | Same, with layer table + 3 H3s | Kept v1 sourced content |
+| H2 Healthcare Blockchain Solutions We Develop + 5 H3s | Same | |
+| H2 How a Healthcare Data Exchange Blockchain Works | Same, 9 steps + H3 three illustrative architectures | Brief's 10-point use-case spec as a table |
+| H2 What Belongs On-Chain… | Same, + H3 contract sketch | Code sits where its privacy limits are explained |
+| H2 Healthcare Data Exchange Architecture | Merged into "Blockchain Platforms for Healthcare Data Exchange" (platform table + decisions) and the request-flow diagram | Avoid a third architecture section |
+| H2 Standards, Privacy and Regulatory | "Healthcare Privacy, Standards and Regulatory Considerations" + change log H3 | |
+| H2 Blockchain Platforms | Same | |
+| — | H2 "What Healthcare Blockchain Deployments Show" | Brief item I; buyers ask "is anyone doing this?" |
+| H2 When Blockchain Is Not the Right Solution | Same | |
+| H2 Development Process | "Our Healthcare Blockchain Development Process" (LEDGER) | Style guide named method |
+| H2 Why Choose Clickmasters? | "Why Choose Clickmasters for Healthcare Data Exchange" + comparison table | Style guide comparison table |
+| H2 FAQ / CTA | Same; + "Related Services and Guides" | |
+
+## Word count
+
+v1 ≈ 5,200 words; v2 ≈ 8,000 words in file 11 (raw count including the Solidity sketch and tables; about 7,400 words of prose). The increase comes from the consent/locator/anchoring definitions, the request flow, the illustrative architectures table, the LEDGER table and the comparison table, each of which answers a brief requirement or a competitor gap. Three FAQs were removed to avoid duplicating the pillar.
+
+## Linking strategy
+
+- **Up:** pillar `/industries/blockchain-development-healthcare` (related list), enterprise blockchain solutions.
+- **Sideways:** Fabric setup, Hyperledger development, Fabric vs Ethereum, governance process, smart contract development, audit process, post-launch support, key management, due diligence tool, cost guide, on-chain vs off-chain comparison, clinical trial case study, pharma and medical device pages, vendor evaluation, consulting, partner pages.
+- **In:** four new contextual links from content pages (file 09 §5).
+- **Future:** each article in file 12 links back with a descriptive anchor; this page links out to them only once they exist.

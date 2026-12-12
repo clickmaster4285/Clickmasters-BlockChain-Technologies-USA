@@ -263,7 +263,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/howto/how-to-set-up-blockchain-monitoring":
     "Blockchain Monitoring and Alerting Setup | Clickmasters",
   "/howto/how-to-tokenize-real-estate":
-    "How to Tokenize Real Estate | Clickmasters",
+    "How to Tokenize Real Estate Legally in the US | Clickmasters",
   "/howto/how-to-write-blockchain-technical-specification":
     "Writing a Blockchain Technical Spec | Clickmasters",
   "/industries/blockchain-development-agriculture":
@@ -406,6 +406,8 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "How to Integrate Ledger & Trezor in Web3 Apps | Clickmasters",
   "/blogs/tokenized-real-estate-liquidity":
     "Tokenized Real Estate Liquidity & Exits | Clickmasters",
+  "/blogs/patient-consent-management-blockchain":
+    "Patient Consent Management on Blockchain | Clickmasters",
   "/blogs/uniswap-v3-price-range":
     "How to Choose a Uniswap v3 Price Range | Clickmasters",
   "/blogs/crypto-aml-red-flags":
@@ -451,7 +453,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/service/token-burn-mechanisms":
     "Token Burn Mechanisms: Design and Contracts | Clickmasters",
   "/service/healthcare-data-exchange-blockchain":
-    "Healthcare Data Exchange Blockchain Systems | Clickmasters",
+    "Healthcare Data Exchange Blockchain Solutions | Clickmasters",
   "/service/gamefi-development-company":
     "GameFi Development Company and Services | Clickmasters",
   "/service/crypto-payment-gateway-development":

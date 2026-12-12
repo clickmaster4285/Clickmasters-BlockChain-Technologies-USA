@@ -86,3 +86,29 @@
 | "We are software engineers, not a covered entity, an HIE, a QHIN or a law firm"; "we do not describe any system as compliant" | Scope statements; owner to confirm |
 | "We will not build that" (PHI on-chain) | Policy statement; owner to confirm |
 | Not used: BAA signing by us, prices, timelines, client names, NDA, fixed price, 24/7, uptime, awards, ratings, team size | — |
+
+---
+
+## v2 additions and re-checks (12 December 2026)
+
+| Claim on the page | Status | Source / method |
+|---|---|---|
+| ASTP/ONC lists 11 QHINs | Re-checked: RCE info-call deck (July 2026) shows 11 designated; Zus Health is a candidate (Aug 2026), not designated | healthit.gov TEFCA history page; rce.sequoiaproject.org decks |
+| HIPAA Security Rule update is still a proposal, projected July 2027 | Re-checked: HHS Security Rule pages still describe the January 2025 NPRM as proposed; no final rule found | hhs.gov Security Rule NPRM page (12 Dec) |
+| HHS treats a cloud provider storing only encrypted ePHI as a business associate | Verified (unchanged) | HHS FAQ 2076 |
+| Estonia / Guardtime KSI fingerprints health record updates and access logs | Verified for 2016 (announcements; eHealth Foundation integration with the record database). **No 2017–2026 status found**; guardtime.com did not resolve on 12 Dec 2026. Page now says "announced 2016 … we found no public status update since" | Coindesk, GlobeNewswire (Mar 2016), Zenodo 2016 presentation |
+| Avaneer no longer describes itself as blockchain-based | Verified: home and security pages fetched 12 Dec contain no "blockchain", "ledger" or "DLT"; they describe "decentralized architecture" and a "peer-to-peer model" | avaneerhealth.com, avaneerhealth.com/security |
+| MediLedger is active, for contract pricing/eligibility/chargebacks | Verified (vendor site © 2026, product description) | chronicled.com |
+| Typical agency pages claim blanket compliance and on-chain storage | Verified on QArea ("All solutions align with HIPAA, GDPR, and MDR requirements"; IPFS/Filecoin for medical data), PixelPlex (architecture "meets all local and international medical regulations"; notes "stamped onto the chain"), Abto ("permanent storage of device generated health data") | File 02 §3 |
+| Consent registry sketch compiles | Verified: solc 0.8.28 with @openzeppelin/contracts 5.4.0, no errors or warnings (scratch compile, 12 Dec). **Not unit-tested or audited**; the page says so | Local compile |
+| Solidity `private` does not hide storage from node operators | Standard EVM behaviour (all state is readable via storage slots and transaction data) | Solidity docs (visibility) |
+| "Three illustrative architectures" | Labelled illustrative; no client, outcome or metric claimed | — |
+| Comparison table rows on "typical" agencies and interoperability platforms | Based on the pages reviewed in file 02; worded as "typical", no named competitor | File 02 |
+
+### Legal statements for counsel review
+
+1. Node operators do not hold PHI "through the ledger" if no PHI is written (inference from HHS cloud guidance; page defers BAA questions to counsel).
+2. A consortium running a shared consent registry "can meet" the health information network definition in 45 CFR 171.102.
+3. Washington MHMDA deletion right reaching backups, and the "immutable store is a legal risk" conclusion.
+4. Part 2 compliance date and consent/redisclosure summary.
+5. CMS-0057-F opt-in (Payer-to-Payer) and opt-out (Provider Access) description.

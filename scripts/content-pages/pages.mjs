@@ -3811,6 +3811,46 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-patient-consent-management-blockchain",
+    source: "blog-patient-consent-management-blockchain-seo/11-page-content.md",
+    h1: "Patient Consent Management on Blockchain: How a Shared Consent Registry Works",
+    path: "/blogs/patient-consent-management-blockchain",
+    navLabel: "Patient Consent Management on Blockchain",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Patient Consent Management on Blockchain, Explained",
+      description:
+        "Patient consent management on blockchain: the consent record, revocation, emergency access, conflicts, FHIR Consent mapping and when not to use a ledger.",
+    },
+    imageDir: "blogs/patient-consent-management-blockchain",
+    og: "og-patient-consent-management-blockchain.webp",
+    hero: {
+      file: "patient-consent-management-blockchain-hero.webp",
+      alt: "Patient consent management on blockchain: several healthcare organizations record each patient's consent decision as a coded, versioned entry in one shared registry and check it before releasing data; the ledger holds a pseudonym, scope, purpose, status, expiry, version and a form fingerprint, while signed forms and clinical records stay with each organization",
+    },
+    images: [
+      {
+        heading: "How a Shared Consent Registry Works",
+        file: "shared-consent-registry-flow.webp",
+        alt: "How a shared consent registry works: a patient gives or changes consent at any member, the member's gateway records a new coded entry version on the permissioned ledger, every member node receives it, and each member's gateway checks the current entry before releasing records over FHIR and logs the decision; signed forms and records never go on the ledger",
+      },
+      {
+        heading: "Revocation: What Happens When a Patient Withdraws Consent",
+        file: "consent-revocation-timeline.webp",
+        alt: "Consent revocation timeline: version 3 permits Part 2 records for treatment and payment; the patient revokes at a different member, which records version 4 as revoked; every gateway withholds on its next read once its cached read is older than the network's maximum read age; records released before the revocation cannot be recalled",
+      },
+      {
+        heading: "The Gateway's Release Decision, in Code",
+        file: "consent-gateway-release-decision.webp",
+        alt: "The gateway's release decision in order: a documented emergency in an allowed scope releases and is flagged for review; otherwise withhold if the ledger cannot be read or the read is stale; with no entry, the network's opt-in or opt-out rule decides; then withhold on scope mismatch, expiry, deny or revoked, or an unlisted purpose; release only on a current permit for the requested purpose",
+      },
+    ],
+  },
+  {
     key: "blog-uniswap-v3-price-range",
     source: "blog-uniswap-v3-price-range-seo/11-page-content.md",
     h1: "How to Choose a Uniswap v3 Price Range: Width, Volatility, Time in Range and Rebalancing Costs",
@@ -4715,7 +4755,7 @@ export const PAGES = [
   {
     key: "healthcare-data-exchange-blockchain",
     source: "healthcare-data-exchange-blockchain-seo/11-page-content.md",
-    h1: "Healthcare Data Exchange Blockchain: Consent, Record Locators and Audit Trails",
+    h1: "Healthcare Data Exchange Blockchain Development",
     path: "/service/healthcare-data-exchange-blockchain",
     navLabel: "Healthcare Data Exchange Blockchain",
     kicker: "Healthcare",
@@ -4724,9 +4764,9 @@ export const PAGES = [
       { name: "Services", path: "/service" },
     ],
     meta: {
-      title: "Healthcare Data Exchange Blockchain Systems",
+      title: "Healthcare Data Exchange Blockchain Solutions",
       description:
-        "Healthcare data exchange blockchain systems beside FHIR and TEFCA: consent registries, record locators and access audit trails, with PHI kept off-chain.",
+        "Healthcare data exchange blockchain development: consent registries, record locators and tamper-evident audit logs beside FHIR and TEFCA. No PHI on-chain.",
     },
     imageDir: "healthcare-data-exchange-blockchain",
     og: "og-healthcare-data-exchange-blockchain.webp",
@@ -4736,12 +4776,17 @@ export const PAGES = [
     },
     images: [
       {
-        heading: "What a Ledger Adds to Health Data Exchange, and What It Does Not",
+        heading: "How Blockchain Works Alongside FHIR, HIEs and TEFCA",
         file: "healthcare-ledger-beside-tefca-fhir.webp",
-        alt: "Where a shared ledger sits in health data exchange: health systems, HIEs, payers and digital health apps keep records in their own EHRs and FHIR servers and exchange them over TEFCA QHINs, HIEs and FHIR APIs, unchanged; beside that, a permissioned ledger holds only consent states, record locator entries and fingerprints of access logs; PHI, encrypted PHI, plain hashes of identifiers and facility types never go on the ledger",
+        alt: "Where a shared ledger sits in health data exchange: health systems keep records in their EHRs, payers in claims systems behind FHIR payer APIs, digital health apps in their own stores, and HIEs run locators and QHIN links; they exchange records over TEFCA QHINs, HIEs and FHIR APIs, unchanged; beside that, a permissioned ledger holds only consent states, record locator entries and fingerprints of access logs; PHI, encrypted PHI, plain hashes of identifiers and facility types never go on the ledger",
       },
       {
-        heading: "Three Patterns: Consent Registry, Record Locator and Audit Anchoring",
+        heading: "How a Healthcare Data Exchange Blockchain Works",
+        file: "healthcare-data-exchange-reference-architecture.webp",
+        alt: "Healthcare data exchange blockchain reference architecture: hospitals, payers, HIEs and digital health platforms keep records in their own EHR, claims and app systems behind FHIR R4 APIs and QHIN connections; a gateway at each member resolves the network pseudonym, checks consent and the member's own access policy, releases records over FHIR and writes the audit log; a permissioned ledger holds only consent states, record locator references, keyed fingerprints and audit anchors; nine steps run from request, pseudonym resolution, record discovery, consent verification and access authorization to FHIR exchange, audit event recording, anchoring and integrity verification; clinical records never pass through or onto the ledger",
+      },
+      {
+        heading: "Healthcare Blockchain Solutions We Develop",
         file: "healthcare-consent-check-audit-flow.webp",
         alt: "How a consent check and audit anchoring work in a healthcare data exchange ledger: a requesting member asks over FHIR or its QHIN; the record holder's gateway derives a keyed pseudonym and reads the current consent entry and version from the ledger; it releases records over FHIR or denies with a logged reason; access events go to the holder's own audit log; every few minutes a Merkle root of the latest batch is anchored on the ledger so any later change to the log is detectable",
       },

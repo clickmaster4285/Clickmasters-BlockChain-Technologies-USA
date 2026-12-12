@@ -13,4 +13,6 @@
 /blogs/integrate-ledger-trezor-web3-app
 /blogs/tokenized-real-estate-liquidity
 /blogs/uniswap-v3-price-range
+/blogs/patient-consent-management-blockchain
+/service/healthcare-data-exchange-blockchain
 

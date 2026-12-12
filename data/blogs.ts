@@ -397,6 +397,37 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "patient-consent-management-blockchain",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-12",
+    readMinutes: 22,
+    excerpt:
+      "How a shared blockchain consent registry works in US healthcare: the consent record, revocation, emergency access, conflicts and FHIR Consent mapping.",
+    services: [
+      {
+        label: "Healthcare Data Exchange Blockchain",
+        href: "/service/healthcare-data-exchange-blockchain",
+        desc: "Consent registries, record locators and audit anchoring.",
+      },
+      {
+        label: "Hyperledger Fabric Network Setup",
+        href: "/service/hyperledger-fabric-network-setup",
+        desc: "Channels, endorsement and private data collections.",
+      },
+      {
+        label: "Smart Contract Development",
+        href: "/service/smart-contract-development",
+        desc: "Tested, reviewed contracts for regulated networks.",
+      },
+      {
+        label: "Healthcare Blockchain Development",
+        href: "/industries/blockchain-development-healthcare",
+        desc: "The wider range of healthcare use cases.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>

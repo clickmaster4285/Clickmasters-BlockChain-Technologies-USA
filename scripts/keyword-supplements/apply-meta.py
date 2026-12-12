@@ -1,5 +1,5 @@
 # Applies `title:` / `description:` front matter from content/gsc-keywords/*.md
-# to config/title-overrides-2026.ts and config/description-overrides.ts (CRLF).
+# to config/title-overrides-2026.ts and config/description-overrides.ts (keeps each file's line endings).
 # Usage: python scripts/keyword-supplements/apply-meta.py
 import glob, json, re
 
@@ -15,7 +15,9 @@ def wr(p, s):
 
 
 def upsert(p, path, value):
-    ls = rd(p).split(NL)
+    src = rd(p)
+    nl = NL if NL in src else "\n"
+    ls = src.split(nl)
     key = f"  {json.dumps(path)}:"
     new = [key, "    " + json.dumps(value, ensure_ascii=False) + ","]
     for k, l in enumerate(ls):
@@ -27,7 +29,7 @@ def upsert(p, path, value):
     else:
         k = next(k for k, l in enumerate(ls) if l.rstrip().endswith("= {")) + 1
         ls[k:k] = new
-    wr(p, NL.join(ls))
+    wr(p, nl.join(ls))
 
 
 for f in sorted(glob.glob("content/gsc-keywords/*.md")):

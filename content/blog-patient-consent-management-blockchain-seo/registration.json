@@ -1,0 +1,45 @@
+{
+  "key": "blog-patient-consent-management-blockchain",
+  "source": "blog-patient-consent-management-blockchain-seo/11-page-content.md",
+  "h1": "Patient Consent Management on Blockchain: How a Shared Consent Registry Works",
+  "path": "/blogs/patient-consent-management-blockchain",
+  "navLabel": "Patient Consent Management on Blockchain",
+  "kicker": "Guide",
+  "breadcrumb": [
+    {
+      "name": "Home",
+      "path": "/"
+    },
+    {
+      "name": "Blog",
+      "path": "/blogs"
+    }
+  ],
+  "meta": {
+    "title": "Patient Consent Management on Blockchain, Explained",
+    "description": "Patient consent management on blockchain: the consent record, revocation, emergency access, conflicts, FHIR Consent mapping and when not to use a ledger."
+  },
+  "imageDir": "blogs/patient-consent-management-blockchain",
+  "og": "og-patient-consent-management-blockchain.webp",
+  "hero": {
+    "file": "patient-consent-management-blockchain-hero.webp",
+    "alt": "Patient consent management on blockchain: several healthcare organizations record each patient's consent decision as a coded, versioned entry in one shared registry and check it before releasing data; the ledger holds a pseudonym, scope, purpose, status, expiry, version and a form fingerprint, while signed forms and clinical records stay with each organization"
+  },
+  "images": [
+    {
+      "heading": "How a Shared Consent Registry Works",
+      "file": "shared-consent-registry-flow.webp",
+      "alt": "How a shared consent registry works: a patient gives or changes consent at any member, the member's gateway records a new coded entry version on the permissioned ledger, every member node receives it, and each member's gateway checks the current entry before releasing records over FHIR and logs the decision; signed forms and records never go on the ledger"
+    },
+    {
+      "heading": "Revocation: What Happens When a Patient Withdraws Consent",
+      "file": "consent-revocation-timeline.webp",
+      "alt": "Consent revocation timeline: version 3 permits Part 2 records for treatment and payment; the patient revokes at a different member, which records version 4 as revoked; every gateway withholds on its next read once its cached read is older than the network's maximum read age; records released before the revocation cannot be recalled"
+    },
+    {
+      "heading": "The Gateway's Release Decision, in Code",
+      "file": "consent-gateway-release-decision.webp",
+      "alt": "The gateway's release decision in order: a documented emergency in an allowed scope releases and is flagged for review; otherwise withhold if the ledger cannot be read or the read is stale; with no entry, the network's opt-in or opt-out rule decides; then withhold on scope mismatch, expiry, deny or revoked, or an unlisted purpose; release only on a current permit for the requested purpose"
+    }
+  ]
+}
