@@ -85,7 +85,7 @@ A wallet that cannot talk to dApps has limited use. Implement EIP-1193 (the prov
 
 The code above holds the mnemonic in a JavaScript variable. That is acceptable in a crypto wallet tutorial and unacceptable in a product. Where keys should live:
 
-- **Mobile:** generate and store the seed inside the Secure Enclave or Android Keystore path described in the architecture section above, gated by biometrics.
+- **Mobile:** generate the seed on the device and store it encrypted under a Secure Enclave or Android Keystore key, as described in the architecture section above, gated by biometrics.
 - **Browser extension:** encrypt the vault with a key derived from the user's password using a memory-hard KDF (scrypt or Argon2), store only ciphertext, and lock the vault after a period of inactivity.
 - **Server-side signing:** use an HSM or an MPC provider, never an environment variable.
 

@@ -2,7 +2,7 @@
 EDITOR NOTES (remove before publishing)
 URL: https://clickmastersblockchaintechnologies.com/service/asset-tokenization-platform (unchanged)
 SEO title: Asset Tokenization Platform Development Company | ClickMasters
-Meta description: Asset tokenization platform development for real estate, funds, private credit and commodities: ERC-3643 tokens, KYC, registers, distributions and APIs.
+Meta description: Asset tokenization platform development for real estate, funds, private credit and other RWAs: ERC-3643 tokens, investor onboarding, registers and payouts.
 Primary keyword: asset tokenization platform development
 Markers: [CONFIRM] comments = company must confirm; [LEGAL REVIEW] comments = securities counsel must review before publishing. Strip all HTML comments before publishing.
 Regulatory statements are current as of 1 December 2026. See 05 and 12.
@@ -24,6 +24,8 @@ ClickMasters provides **asset tokenization platform development** and asset toke
 We're software engineers. We build what your securities counsel and licensed partners require, and we don't take on their roles. We aren't a broker-dealer, transfer agent, trading venue, custodian or law firm. That clear division is how regulated tokenization projects get built properly.
 
 **[Book a tokenization architecture call](/contact)** · [See what drives tokenization cost](/cost/asset-tokenization-cost)
+
+Comparing vendors before you decide? Our guide on [how to evaluate an RWA tokenization platform provider](/blogs/how-to-evaluate-rwa-tokenization-platform-provider) lists 12 questions to ask any provider, including us.
 
 > - **What we build:** permissioned token contracts and identity, investor onboarding and KYC, the ownership register, distributions and redemptions, custody connections, portals and APIs.
 > - **Who it is for:** issuers and platforms tokenizing real estate, fund interests, private credit, commodities and infrastructure.
@@ -295,7 +297,7 @@ Someone has to keep the **authoritative record** of who owns the security. A tok
 
 **The two models:**
 1. **The official register stays off-chain.** It's usually kept by a transfer agent or registrar, and the chain mirrors it. Tokenized fund share classes commonly work this way. In one published fund prospectus, for example, the transfer agent maintains the official record of ownership through a blockchain-integrated system.
-2. **The ledger is the register, or part of it.** Some jurisdictions recognise ledger-based securities in law (Switzerland's DLT legislation, for example). In the US, SEC staff have said an issuer or its agent may integrate a distributed ledger into the master securityholder file. A 2026 SEC proposal to modernise transfer-agent rules would address on-chain recordkeeping more directly, but **it was a proposal, not final, as of December 2026**. <!-- [LEGAL REVIEW] -->
+2. **The ledger is the register, or part of it.** Some jurisdictions recognise ledger-based securities in law (Switzerland's DLT legislation, for example). In the US, the SEC staff statement of 28 January 2026 describes both options for issuer-sponsored tokens. The issuer or its agent can integrate a distributed ledger into the master securityholder file, so an on-chain transfer is a transfer of the security. Or the master file stays off-chain and the token only tells the issuer to update its records. On 1 September 2026 the SEC proposed modernised transfer-agent rules that would let a registered transfer agent use a blockchain as all or part of its master securityholder file. The comment period closed on 3 November 2026, and **the rules were still a proposal, not final, as of December 2026**. <!-- [LEGAL REVIEW] -->
 
 **What we build in either model:**
 - An **event indexer** that reads every mint, transfer, burn, freeze and forced transfer.
@@ -510,7 +512,13 @@ Our core delivery stack is Ethereum and EVM networks, Solana and enterprise ledg
 
 ## Regulation: What Software Can and Cannot Do
 
-**Tokenized securities are still securities.** SEC staff said so in a January 2026 statement on tokenized securities: putting a security on a blockchain, or recording holders on-chain, doesn't change how the federal securities laws apply. Regulators in other jurisdictions take a similarly technology-neutral approach. The platform has to enforce rules that come from the law and from the offering documents. It can't make an offering compliant by itself. <!-- [LEGAL REVIEW] -->
+**Tokenized securities are still securities.** On 28 January 2026, staff of three SEC divisions (Corporation Finance, Investment Management, and Trading and Markets) published a [statement on tokenized securities](https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities). It says the format of a security, and whether its ownership record is kept on-chain or off-chain, doesn't affect how the federal securities laws apply. Regulators in other jurisdictions take a similarly technology-neutral approach. The platform has to enforce rules that come from the law and from the offering documents. It can't make an offering compliant by itself. <!-- [LEGAL REVIEW] -->
+
+The statement also separates two kinds of tokenization, and the platform design differs for each:
+- **Issued by or for the issuer.** The token is the security, or the issuer's records follow it.
+- **Issued by an unaffiliated third party.** Either a *custodial* token that represents an entitlement to a security held in custody, or a *synthetic* product, such as a linked security or security-based swap, that gives exposure without rights against the issuer.
+
+Most of the platforms we build are issuer-sponsored. If yours is a third-party model, counsel needs to settle which category applies before the token is designed. The statement is staff guidance with no legal force, but it's a useful map of how regulators read these structures.
 
 ### Who does what
 
@@ -531,11 +539,17 @@ The offering type, chosen by your counsel, determines the rules the platform enf
 
 | Offering type | Who can invest | What the platform typically enforces |
 |---|---|---|
-| **Regulation D 506(b)** | Accredited investors plus up to 35 sophisticated non-accredited investors; no general solicitation | Investor-type claims, non-accredited count limits, restricted-security lock-ups |
+| **Regulation D 506(b)** | Accredited investors plus up to 35 sophisticated non-accredited purchasers; no general solicitation | Investor-type claims, non-accredited count limits, restricted-security lock-ups |
 | **Regulation D 506(c)** | Accredited investors only, with reasonable steps taken to verify status; general solicitation allowed | Accreditation-verification evidence, accredited-only transfer rule, restricted-security lock-ups |
-| **Regulation A+** | Tier 1 up to $20M and Tier 2 up to $75M in 12 months; Tier 2 investment limits for non-accredited investors | Investment-limit checks, ongoing reporting workflows |
+| **Regulation A** | Tier 1 up to $20M and Tier 2 up to $75M in 12 months, after the SEC qualifies the offering statement. In Tier 2, non-accredited investors can invest no more than 10% of the greater of annual income or net worth, unless the securities are listed on a national exchange | Investment-limit checks, ongoing reporting workflows |
 | **Regulation Crowdfunding** | Up to $5M in 12 months via a registered funding portal or broker-dealer; investor limits | Investment-limit checks, one-year transfer restriction with permitted exceptions |
 | **Regulation S** | Offshore offers and sales | Jurisdiction rules, distribution-compliance periods |
+
+Two details change what the platform records:
+- **Verification under 506(c).** In a March 2025 no-action letter, SEC staff accepted a high minimum investment, $200,000 for individuals and $1 million for entities, plus written representations, as one way to take reasonable steps. Third-party verification letters are another. Either way, the platform should store the evidence against the investor's record.
+- **Resale of Regulation D securities.** These are restricted securities, so a holder needs an exemption to resell. A common one is Rule 144: the holding period is six months for an issuer that reports to the SEC and one year for one that doesn't. The token's lock-up and transfer rules should mirror what counsel allows.
+
+For a side-by-side of the US exemptions, see [Reg D vs Reg A+ vs Reg CF](/comparison/regulation-d-vs-regulation-a-plus-vs-cf). The SPV and exemption groundwork is covered in [asset tokenization legal structure](/process/asset-tokenization-legal-structure), and our [asset tokenization FAQ](/faqs/asset-tokenization-faq) answers common questions about ownership, investors and costs.
 
 ### Other jurisdictions (orientation only)
 
@@ -574,13 +588,15 @@ Our asset tokenization services cover all three options, and there's no single r
 
 When a custom platform is justified, we build on open standards. You're not tied to ClickMasters, and you can move to another developer or vendor later.
 
+Whichever route you take, ask every provider the same questions: who holds the licences, who controls the admin keys, what happens to your data and contracts if you leave, and which parts are really built versus resold. Our guide to [evaluating an RWA tokenization platform provider](/blogs/how-to-evaluate-rwa-tokenization-platform-provider) turns these into 12 questions with the evidence to ask for.
+
 **[Not sure which route fits? Ask our engineers for a straight answer →](/contact)**
 
 ---
 
 ## How We Develop Your Tokenization Platform
 
-Our asset tokenization services run in phases. Each phase produces something you can review and use, even if you stop there.
+Our asset tokenization services run in phases. Each phase produces something you can review and use, even if you stop there. Our [process library](/process) covers individual steps, such as audits and key management, in more detail.
 
 | Phase | What happens | What you receive |
 |---|---|---|
@@ -627,7 +643,7 @@ Our asset tokenization services run in phases. Each phase produces something you
 
   <!-- [CONFIRM] all five terms are current (homepage, 30 Nov 2026). -->
 
-We also provide [blockchain consulting](/service/blockchain-consulting) for teams that need an architecture and feasibility assessment before committing to a build. If you already have a platform team and need specialists to join it, you can [hire security token developers](/hire/hire-security-token-developer).
+We also provide [blockchain consulting](/service/blockchain-consulting) for teams that need an architecture and feasibility assessment before committing to a build. To compare tokenization approaches with other options, see our [comparison guides](/comparison). If you already have a platform team and need specialists to join it, you can [hire security token developers](/hire/hire-security-token-developer).
 
 ---
 

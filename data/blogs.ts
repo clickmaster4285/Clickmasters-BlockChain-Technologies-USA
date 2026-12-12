@@ -537,6 +537,84 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "crypto-wallet-security-testing-checklist",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-12",
+    readMinutes: 16,
+    excerpt:
+      "What to test before a crypto wallet goes live: key generation, derivation, storage, signing previews, replay, nonces, recovery, MPC, multisig and smart accounts.",
+    services: [
+      {
+        label: "Crypto Wallet Development",
+        href: "/service/crypto-wallet-development",
+        desc: "Custody models, key management and multi-chain wallets.",
+      },
+      {
+        label: "Hardware Wallet Integration",
+        href: "/service/hardware-wallet-integration",
+        desc: "Ledger and Trezor with on-device verification.",
+      },
+      {
+        label: "Social Recovery Wallet",
+        href: "/service/social-recovery-wallet",
+        desc: "Guardian-based recovery without a seed phrase.",
+      },
+    ],
+  },
+  {
+    slug: "enterprise-blockchain-proof-of-concept",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-12",
+    readMinutes: 15,
+    excerpt:
+      "How to plan an enterprise blockchain proof of concept: what it should prove, participants, platform, privacy and integration tests, success criteria and the go/no-go call.",
+    services: [
+      {
+        label: "Enterprise Blockchain Solutions",
+        href: "/service/enterprise-blockchain-solutions",
+        desc: "Permissioned networks, integration and operations.",
+      },
+      {
+        label: "Enterprise Blockchain Governance",
+        href: "/service/enterprise-blockchain-governance",
+        desc: "Consortium rules, membership and upgrades.",
+      },
+      {
+        label: "Blockchain Consulting",
+        href: "/service/blockchain-consulting",
+        desc: "Feasibility, platform and vendor decisions.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-evaluate-rwa-tokenization-platform-provider",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-12",
+    readMinutes: 18,
+    excerpt:
+      "How to evaluate an RWA tokenization platform provider: software vendors vs licensed operators, token standards, registers, custody, servicing, audits, lock-in, pricing and 12 due-diligence questions.",
+    services: [
+      {
+        label: "Asset Tokenization Platform",
+        href: "/service/asset-tokenization-platform",
+        desc: "Custom, white-label or hybrid tokenization platforms.",
+      },
+      {
+        label: "Real Estate Tokenization",
+        href: "/service/real-estate-tokenization-platform",
+        desc: "Property SPVs, distributions and investor portals.",
+      },
+      {
+        label: "Private Credit Tokenization",
+        href: "/service/private-credit-tokenization",
+        desc: "Debt tokens, coupons and payment waterfalls.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>

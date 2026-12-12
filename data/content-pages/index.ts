@@ -153,6 +153,9 @@ import blogPatientConsentManagementBlockchain from "./blog-patient-consent-manag
 import blogHowToChooseABlockchainDevelopmentCompany from "./blog-how-to-choose-a-blockchain-development-company.json";
 import blogSmartContractAdminKeysMultisigGovernance from "./blog-smart-contract-admin-keys-multisig-governance.json";
 import blogHowToScopeADefiProtocolMvp from "./blog-how-to-scope-a-defi-protocol-mvp.json";
+import blogHowToEvaluateRwaTokenizationPlatformProvider from "./blog-how-to-evaluate-rwa-tokenization-platform-provider.json";
+import blogEnterpriseBlockchainProofOfConcept from "./blog-enterprise-blockchain-proof-of-concept.json";
+import blogCryptoWalletSecurityTestingChecklist from "./blog-crypto-wallet-security-testing-checklist.json";
 import blogNftMarketplaceArchitecture from "./blog-nft-marketplace-architecture.json";
 
 export type Inline =
@@ -354,6 +357,9 @@ const pages = [
   blogHowToChooseABlockchainDevelopmentCompany,
   blogSmartContractAdminKeysMultisigGovernance,
   blogHowToScopeADefiProtocolMvp,
+  blogHowToEvaluateRwaTokenizationPlatformProvider,
+  blogEnterpriseBlockchainProofOfConcept,
+  blogCryptoWalletSecurityTestingChecklist,
   blogNftMarketplaceArchitecture,
 ] as unknown as ContentPageData[];
 

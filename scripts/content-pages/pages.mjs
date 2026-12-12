@@ -824,7 +824,7 @@ export const PAGES = [
     meta: {
       title: "Asset Tokenization Platform Development Company",
       description:
-        "Asset tokenization platform development for real estate, funds, private credit and commodities: ERC-3643 tokens, KYC, registers, distributions and APIs.",
+        "Asset tokenization platform development for real estate, funds, private credit and other RWAs: ERC-3643 tokens, investor onboarding, registers and payouts.",
     },
     imageDir: "asset-tokenization-platform",
     og: "og-asset-tokenization-platform-development.webp",
@@ -3915,6 +3915,114 @@ export const PAGES = [
         heading: "Decide What Belongs in the First Release",
         file: "defi-mvp-first-release-scope.webp",
         alt: "What belongs in a DeFi MVP and what usually waits: in the first release one mechanism, two to five well-understood assets, one chain, conservative caps, oracles with staleness and deviation checks, multisig with timelock and pause guardian, monitoring and a bug bounty; later a second mechanism, long-tail collateral, multi-chain deployment, on-chain token governance and emission-funded incentive programmes",
+      },
+    ],
+  },
+  {
+    key: "blog-how-to-evaluate-rwa-tokenization-platform-provider",
+    source:
+      "blog-how-to-evaluate-rwa-tokenization-platform-provider-seo/11-page-content.md",
+    h1: "How to Evaluate an RWA Tokenization Platform Provider",
+    path: "/blogs/how-to-evaluate-rwa-tokenization-platform-provider",
+    navLabel: "How to Evaluate an RWA Tokenization Provider",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "How to Evaluate an RWA Tokenization Provider",
+      description:
+        "How to evaluate an RWA tokenization platform provider: licences vs software, token standards, registers, custody, audits, lock-in, costs and 12 questions.",
+    },
+    imageDir: "blogs/how-to-evaluate-rwa-tokenization-platform-provider",
+    og: "og-how-to-evaluate-rwa-tokenization-platform-provider.webp",
+    hero: {
+      file: "rwa-tokenization-provider-evaluation-hero.webp",
+      alt: "How to evaluate an RWA tokenization platform provider: separate software from licensed roles, check the token standard, register of record, admin keys, servicing, audits and exit terms, then score 12 due-diligence questions",
+    },
+    images: [
+      {
+        heading: "Technology Vendor or Regulated Service Provider?",
+        file: "rwa-tokenization-provider-types-responsibilities.webp",
+        alt: "Four kinds of RWA tokenization provider (software vendor, custom development firm, regulated full-stack provider and infrastructure specialist) and which responsibilities each usually takes on versus the issuer and its counsel",
+      },
+      {
+        heading: "The 12-Question Provider Due-Diligence Checklist",
+        file: "rwa-tokenization-provider-12-question-checklist.webp",
+        alt: "Twelve due-diligence questions for an RWA tokenization platform provider grouped into roles and licences, token and rules, records and keys, servicing and markets, security, and exit and cost",
+      },
+    ],
+  },
+  {
+    key: "blog-enterprise-blockchain-proof-of-concept",
+    source:
+      "blog-enterprise-blockchain-proof-of-concept-seo/11-page-content.md",
+    h1: "Enterprise Blockchain Proof of Concept",
+    path: "/blogs/enterprise-blockchain-proof-of-concept",
+    navLabel: "Enterprise Blockchain Proof of Concept",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Enterprise Blockchain Proof of Concept Guide",
+      description:
+        "How to plan an enterprise blockchain proof of concept: scope, participants, platform, privacy, ERP integration, success criteria and a go/no-go checklist.",
+    },
+    imageDir: "blogs/enterprise-blockchain-proof-of-concept",
+    og: "og-enterprise-blockchain-proof-of-concept.webp",
+    hero: {
+      file: "enterprise-blockchain-proof-of-concept-hero.webp",
+      alt: "Enterprise blockchain proof of concept: settle feasibility, choose participants and platform, test privacy and ERP integration, measure agreed success criteria, then decide to proceed, redesign or stop",
+    },
+    images: [
+      {
+        heading: "What an Enterprise Blockchain PoC Should Prove",
+        file: "enterprise-blockchain-poc-vs-pilot-vs-production.webp",
+        alt: "How a blockchain proof of concept differs from a pilot and production: purpose, data, participants, infrastructure and the decision each one ends with",
+      },
+      {
+        heading: "The Go/No-Go Decision",
+        file: "enterprise-blockchain-poc-go-no-go.webp",
+        alt: "Go/no-go decision after an enterprise blockchain PoC: proceed to a pilot when criteria are met and partners commit, redesign when a key assumption failed, stop when there is no multi-party trust problem or the business case fails",
+      },
+    ],
+  },
+  {
+    key: "blog-crypto-wallet-security-testing-checklist",
+    source:
+      "blog-crypto-wallet-security-testing-checklist-seo/11-page-content.md",
+    h1: "Crypto Wallet Security Testing Checklist",
+    path: "/blogs/crypto-wallet-security-testing-checklist",
+    navLabel: "Crypto Wallet Security Testing Checklist",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Crypto Wallet Security Testing Checklist",
+      description:
+        "A crypto wallet security testing checklist: key generation, derivation, storage, signing previews, replay, recovery, MPC, multisig and release gates.",
+    },
+    imageDir: "blogs/crypto-wallet-security-testing-checklist",
+    og: "og-crypto-wallet-security-testing-checklist.webp",
+    hero: {
+      file: "crypto-wallet-security-testing-checklist-hero.webp",
+      alt: "Crypto wallet security testing checklist: define the custody and threat model, then test key generation, derivation, key storage, signing previews, replay and nonces, recovery, MPC and multisig, smart accounts, network failures, the mobile app and the backend before release",
+    },
+    images: [
+      {
+        heading: "Define the Custody Model and Threat Model First",
+        file: "wallet-security-tests-by-custody-model.webp",
+        alt: "Where wallet security testing effort goes for each custody model: non-custodial, custodial HSM, MPC, multisig, ERC-4337 smart account and embedded provider wallets",
+      },
+      {
+        heading: "Validate Transaction Previews and Signing",
+        file: "wallet-signing-preview-verification.webp",
+        alt: "What the user sees must be what they sign: the wallet builds the transaction, decodes the payload, shows the preview, checks network and chain ID, signs only the decoded payload, then verifies the signed bytes match the preview in automated tests",
       },
     ],
   },
