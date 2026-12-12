@@ -3078,7 +3078,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
     content: [
       {
         type: "featuredAnswer",
-        text: "Non-custodial wallets generate keys on-device using BIP-39 (12/24 word mnemonic), BIP-32 (HD wallets), and BIP-44 (derivation paths). Keys are stored in iOS Keychain with Secure Enclave or Android Keystore. Cost: $47,000–$120,000 for mobile. Custodial wallets use HSM or MPC infrastructure, hot/cold wallet splits (2-5% hot, 95-98% cold), and multi-sig for withdrawals. Cost: $120,000–$250,000+.",
+        text: "Non-custodial wallets generate keys on-device using BIP-39 (12/24 word mnemonic), BIP-32 (HD wallets), and BIP-44 (derivation paths). The seed is stored encrypted under a hardware-protected key (Secure Enclave on iOS, Android Keystore). Indicative cost: $47,000–$165,000 for single- or multi-chain mobile. Custodial wallets use HSM or MPC infrastructure, hot/cold wallet splits (2-5% hot, 95-98% cold), and multi-sig for withdrawals. Indicative cost: $70,000–$360,000 depending on key management. See the crypto wallet development cost guide for the breakdown.",
       },
       {
         type: "heading",
@@ -3105,8 +3105,8 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       {
         type: "list",
         items: [
-          "iOS: iOS Keychain with `.secureEnclave` protection flag (keys stored in Secure Enclave — hardware-backed, never accessible to the operating system or applications even with physical access)",
-          "Android: Android Keystore with `setUserAuthenticationRequired(true)` (biometric-protected, hardware-backed on devices with StrongBox)",
+          "iOS: the Secure Enclave only supports NIST P-256 keys, so it cannot hold secp256k1 or Ed25519 wallet keys. Encrypt the seed with a Secure Enclave-protected P-256 key and store the ciphertext in the Keychain",
+          "Android: Android Keystore with `setUserAuthenticationRequired(true)` (biometric-protected; hardware-backed in the TEE or StrongBox where the device has it). Keystore does not support secp256k1, so it also protects an encryption key, not the wallet key itself",
           "Never store keys in: SharedPreferences, UserDefaults, plain database, or application storage",
         ],
       },
@@ -3130,7 +3130,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
         type: "list",
         items: [
           "User initiates send → app constructs unsigned transaction",
-          "Decrypt private key from Secure Enclave using biometric authentication",
+          "Decrypt the seed with the hardware-protected key after biometric authentication",
           "Sign transaction with decrypted key",
           "Broadcast signed transaction to RPC node",
           "Immediately clear key from memory",

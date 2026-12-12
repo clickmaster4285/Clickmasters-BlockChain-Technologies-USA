@@ -412,6 +412,12 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Smart Contract Admin Keys & Multisig Guide | Clickmasters",
   "/blogs/how-to-scope-a-defi-protocol-mvp":
     "How to Scope a DeFi Protocol MVP | Clickmasters",
+  "/blogs/how-to-evaluate-rwa-tokenization-platform-provider":
+    "How to Evaluate an RWA Tokenization Provider | Clickmasters",
+  "/blogs/enterprise-blockchain-proof-of-concept":
+    "Enterprise Blockchain Proof of Concept Guide | Clickmasters",
+  "/blogs/crypto-wallet-security-testing-checklist":
+    "Crypto Wallet Security Testing Checklist | Clickmasters",
   "/blogs/nft-marketplace-architecture":
     "NFT Marketplace Architecture Explained | Clickmasters",
   "/blogs/patient-consent-management-blockchain":

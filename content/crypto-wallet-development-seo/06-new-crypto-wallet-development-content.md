@@ -23,9 +23,9 @@ Every wallet we build gets the same core treatment:
 
 **[Discuss Your Wallet Architecture](/contact)** · [Compare custody models](#custodial-vs-non-custodial-wallet-development)
 
-- You own the code, keys and accounts
+- Source code ownership set in your contract
+- Custody model decided before any code
 - Written scope and estimate
-- One accountable project lead
 - Support after launch
 
 > - **What we build:** self-custody mobile and embedded wallets, custodial infrastructure for exchanges and payment platforms, MPC and multi-signature approval systems, and ERC-4337 smart account wallets.
@@ -48,11 +48,13 @@ A cryptocurrency wallet does not hold coins. Bitcoin, ether, tokens and NFTs liv
 
 ### How a crypto wallet works
 
-1. **Keys are created.** A private key is generated with a cryptographically secure random number generator. Most wallets start from a 12- or 24-word recovery phrase (BIP-39) and derive many keys from it in a structured hierarchy (BIP-32). Each blockchain has its own derivation path.
+1. **Keys are created.** A private key is generated with a cryptographically secure random number generator. Most wallets start from a 12- or 24-word recovery phrase (BIP-39) and derive many keys from it in a structured hierarchy (BIP-32). Each blockchain has its own derivation path, and wallets don't all use the same one. Ed25519 chains such as Solana derive keys under SLIP-0010, which allows only hardened derivation. That's why a phrase that works in one wallet can show an empty account in another.
 2. **Addresses are derived.** The public key is converted into an address in the format each network expects. Examples: a `0x…` address on Ethereum, a `bc1…` address on Bitcoin, a base58 address on Solana.
 3. **Balances are read.** The wallet queries the blockchain, usually through RPC providers and indexers, to show what each address holds.
 4. **Transactions are signed.** When the user sends funds or approves a smart contract call, the wallet builds the transaction, shows a preview and signs it with the private key. Ethereum and Bitcoin wallets sign with secp256k1-based signatures. Solana wallets sign with Ed25519.
 5. **Transactions are broadcast and confirmed.** The signed transaction goes to the network. The wallet then tracks it until it is confirmed or finalized, or until it fails and needs attention.
+
+For the step-by-step build, see our guide on [how to build a crypto wallet](/howto/how-to-build-crypto-wallet).
 
 ### Why businesses build custom wallets
 
@@ -132,6 +134,27 @@ Ongoing work after launch:
 
 ---
 
+## Which Wallet Engagement Fits Your Project
+
+| Engagement | Typical buyer | Custody model | What you receive | Main third-party dependencies |
+|---|---|---|---|---|
+| Single-chain non-custodial mobile wallet | Consumer app or token project | User holds keys | iOS and Android apps, on-device key generation, backup and recovery flows | App stores, RPC provider |
+| Multi-chain consumer wallet | Wallet brand, DeFi or portfolio app | User holds keys | Per-chain engines for EVM, Bitcoin and Solana, indexing, dApp connectivity | RPC and indexing providers, WalletConnect |
+| Custodial exchange wallet infrastructure | Exchange, broker, payment platform | Your business signs | Deposit addressing, internal ledger, hot/warm/cold tiers, withdrawal engine, reconciliation | HSM or MPC platform, screening and KYC providers |
+| MPC custody wallet | Fintech, custodian, treasury product | Signing split between parties | Signing topology, policy engine integration, share backup and recovery ceremonies | MPC provider or library |
+| Multisig treasury wallet | Company treasury, DAO | Independent signers on-chain | Multisig deployment or scripts, signer onboarding, approval workflow, runbooks | Multisig contracts, hardware wallets |
+| ERC-4337 smart account wallet | Consumer or DeFi app on EVM networks | Account rules decide | Account and module contracts, bundler and paymaster setup, recovery flows | Bundler, paymaster, independent audit |
+| Embedded wallet integration | App, game or fintech onboarding new users | Shared with the provider | Provider integration, sign-in flows, gas sponsorship, export to self-custody | Embedded wallet provider |
+| Hardware wallet integration | Wallet or dApp serving high-value users | User holds keys on a device | Ledger and Trezor connectivity, clear-signing support, device-loss guidance | Hardware wallet SDKs and firmware |
+| Enterprise treasury wallet | Corporate finance team | Multisig or MPC under company policy | Roles, approval queues, spending policies, accounting exports | Custody provider, ERP or accounting system |
+| Wallet maintenance and optimization | Teams with a live wallet | Unchanged | Upgrades, new chains, SDK updates, performance and security fixes | Whatever the wallet already uses |
+
+Every row also carries operating duties after launch. Custodial, MPC and treasury wallets need key ceremonies, monitoring and incident response. Non-custodial wallets need app updates, recovery support and chain upgrades.
+
+**Build or integrate?** An embedded wallet provider is often enough when you want fast onboarding, you're comfortable with the provider's key infrastructure and recovery model, and you can accept its pricing and export options. A custom key-management system makes sense when you must control signing policy, hold assets under your own custody obligations, avoid depending on one provider, or support chains and approval flows the provider doesn't offer. We'll tell you which one your requirements point to.
+
+---
+
 ## Custodial vs Non-Custodial Wallet Development
 
 Choosing a custody model is the first architectural decision, and the hardest to change later. It determines who is responsible when keys are lost or stolen, what infrastructure you operate, and what regulatory questions you need to answer.
@@ -173,6 +196,21 @@ Self-custody removes your liability for user funds, but moves responsibility to 
 
 Many products combine models. For example, an embedded wallet based on MPC shares can give users self-custody while your service holds one share. We help you choose during discovery, and we recommend reviewing the decision with your legal counsel.
 
+### Who owns what in each model
+
+Owning the code is not the same as controlling the keys. Your contract sets code ownership. The custody model decides who can sign and who can recover.
+
+| Model | Who can sign | Who runs the key infrastructure | Who controls recovery | If you change provider |
+|---|---|---|---|---|
+| Non-custodial | Only the user | The user's device | The user (phrase or backup); nobody else can restore it | Users keep their keys; you ship a new app version |
+| Custodial | Your business, under your approval policies | You, or a custody or HSM provider you contract | Your support and identity-verification process | Plan a key ceremony and an on-chain migration of funds |
+| MPC | A threshold of share holders (for example user, your service and a backup) | The MPC provider or your own signing nodes | Share backups and re-sharing, as the design allows | Depends on whether shares can be exported; check before you sign |
+| Multisig | M of N named signers, enforced on-chain | Each signer manages their own key | The signers, by an on-chain signer change | Nothing to migrate; signers can change keys |
+| Smart account (EVM) | Whatever the account's validation logic allows | Contracts on-chain, plus bundler and paymaster services | Guardians or recovery modules you configure | Accounts keep working; switch bundler or paymaster |
+| Embedded (provider-based) | The user, through the provider's key infrastructure | The embedded wallet provider | The provider's recovery flow | Depends on the provider's export and migration options |
+
+Neither ClickMasters nor your business holds user keys in a non-custodial design. Users don't always have unilateral recovery rights: in MPC, embedded and smart account designs, recovery follows the rules of the system you choose.
+
 ---
 
 ## MPC and Multi-Signature Wallet Development
@@ -184,9 +222,12 @@ MPC, multisig and smart accounts all spread control across more than one party. 
 In a **multi-party computation (MPC)** wallet, a distributed key generation process gives each participant a **key share**. To sign, a threshold of participants (for example 2 of 3) run a cryptographic protocol together and produce one ordinary signature. **The complete private key is never created, stored or reassembled anywhere.**
 
 - **Threshold ECDSA** protocols produce the secp256k1 signatures used by Bitcoin and EVM chains. Modern protocols support pre-signing for speed, periodic share refresh, and identifying a party that misbehaves.
-- **Threshold Schnorr and EdDSA** protocols, such as FROST (published as RFC 9591), cover Ed25519 chains like Solana. Variants adapted to Bitcoin's Taproot (BIP-340) signatures exist, but are less standardized.
+- **Threshold Schnorr** protocols such as FROST (RFC 9591) define ciphersuites for specific curves. Its Ed25519 ciphersuite produces signatures that standard Ed25519 verifiers accept, which is what Solana checks. EdDSA is a Schnorr-type scheme, but its deterministic nonce can't be used by several signers, so threshold Ed25519 needs a protocol like FROST, not ordinary EdDSA split across parties.
+- **Bitcoin Taproot** uses BIP-340 Schnorr signatures with x-only public keys and tagged hashes. RFC 9591's secp256k1 ciphersuite uses its own encodings, so Taproot needs a BIP-340-specific threshold variant.
+- **Before committing to a chain,** we confirm the exact signature scheme, ciphersuite and library a provider supports for it. "MPC support" on a vendor's chain list isn't enough.
 - **Share refresh** rotates shares without changing the wallet address, limiting the damage if one share is exposed.
 - **Policies** such as approval rules, limits and allowlists are enforced by the MPC platform before any party agrees to sign.
+- **HSMs are a different control.** An HSM generates and uses a whole key inside certified hardware. MPC makes sure no whole key exists anywhere. They protect against different failures, and some platforms combine them by keeping each share in secure hardware.
 
 **What happens if a share is lost?** If enough shares remain to meet the threshold, the remaining parties can generate a replacement share. If too many are lost, the key cannot be recovered. That's why share backups and recovery ceremonies are part of every MPC design we deliver.
 
@@ -238,9 +279,9 @@ On Ethereum and other EVM networks, a standard account is controlled by exactly 
 
 ### How ERC-4337 works
 
-- **UserOperations.** Instead of sending a normal transaction, the wallet creates a UserOperation describing what the account should do. The account itself defines which signatures are valid.
-- **Bundlers.** Specialized nodes collect UserOperations, simulate them and submit them to the chain in batches.
-- **The EntryPoint contract.** A single audited contract on each network verifies each UserOperation with the account, then executes it.
+- **UserOperations.** Instead of sending a normal transaction, the wallet creates a UserOperation describing what the account should do. The account's `validateUserOp` function decides which signatures are valid.
+- **Bundlers.** Specialized nodes collect UserOperations, simulate them and submit them in batches through the EntryPoint's `handleOps` call.
+- **The EntryPoint contract.** A shared singleton contract that verifies each UserOperation with the account, then executes it. Several versions are deployed (v0.6 through v0.9). Your account, bundler and paymaster must target the same version, and we check that version's deployed address and audit scope instead of assuming it.
 - **Paymasters.** Contracts that pay gas on the user's behalf, so your application can sponsor fees or let users pay in a token such as USDC.
 - **Account factories.** Deploy the user's smart account automatically on first use, so onboarding needs no separate setup transaction.
 
@@ -248,7 +289,7 @@ On Ethereum and other EVM networks, a standard account is controlled by exactly 
 
 - **Gasless transactions.** Users can act before they own any of the network's native token.
 - **Batched actions.** Approve and swap, or mint and list, in one confirmation.
-- **Passkey sign-in.** A Face ID or fingerprint passkey can authorize transactions. Many networks now support efficient on-chain verification of passkey signatures. See [biometric wallet authentication](/service/biometric-wallet-authentication).
+- **Passkey sign-in.** A Face ID or fingerprint passkey can authorize transactions. Ethereum mainnet added a P-256 verification precompile (EIP-7951) in the Fusaka upgrade, and many rollups offer the equivalent (RIP-7212). Elsewhere, verification runs in contract code at a higher gas cost. See [biometric wallet authentication](/service/biometric-wallet-authentication).
 - **Session keys.** Temporary, limited keys for games and trading apps. Example: "this app may make up to 20 small transactions in the next hour", with no pop-up for each one.
 - **Social recovery.** Trusted guardians can approve replacing a lost key after a waiting period, but cannot move funds themselves.
 - **Spending policies.** Daily limits, allowlisted recipients, or extra approval above a threshold.
@@ -261,7 +302,7 @@ On Ethereum and other EVM networks, a standard account is controlled by exactly 
 - Account contracts and modules hold user funds, so they need rigorous testing and independent review.
 - Apps must support contract-based signature validation (ERC-1271) for sign-in and approvals to work.
 
-For existing standard accounts, EIP-7702 now allows an EOA to delegate to smart account logic. This brings batching and sponsorship to users without moving to a new address.
+For existing standard accounts, EIP-7702, live on Ethereum since the Pectra upgrade in May 2025, lets an EOA delegate to smart account logic. This brings batching and sponsorship to users without moving to a new address. The original private key still has full control of the account, so recovery modules don't protect against that key leaking.
 
 ---
 
@@ -275,7 +316,7 @@ A multi-chain wallet shows one portfolio, but underneath, every network is diffe
 | Signatures | ECDSA on secp256k1 | ECDSA, or Schnorr for Taproot, on secp256k1 | Ed25519 |
 | Typical derivation path | `m/44'/60'/0'/0/n` | `m/84'/0'/0'/0/n` (SegWit) or `m/86'/0'/0'/0/n` (Taproot) | `m/44'/501'/n'/0'`, with variations between wallets |
 | Fees | Base fee plus priority fee (EIP-1559) | Fee rate per virtual byte | Per-signature base fee plus an optional priority fee |
-| Stuck or expired transactions | Replace with the same nonce and a higher fee | Fee bumping (RBF or CPFP) | Transactions expire after roughly 150 slots, about a minute; re-sign with a fresh blockhash |
+| Stuck or expired transactions | Replace with the same nonce and a higher fee | Fee bumping (RBF or CPFP) | Transactions expire once their recent blockhash is about 150 blocks old, typically around a minute; re-sign with a fresh blockhash |
 | Tokens | ERC-20, ERC-721, ERC-1155 | Native BTC | SPL tokens |
 
 ### The engineering behind a multi-chain wallet
@@ -298,12 +339,12 @@ A multi-chain wallet shows one portfolio, but underneath, every network is diffe
 | **Web wallets** | Account dashboards, desktop users, custodial platforms | React and Next.js with TypeScript; strict content security policies; no long-lived key material in the browser for custodial designs |
 | **Embedded wallets** | Apps, games and fintechs that want users to start without a separate wallet app | Integration with embedded wallet providers (such as Privy, Dynamic, Turnkey, MetaMask Embedded Wallets or Coinbase Developer Platform), optionally combined with smart accounts and gas sponsorship |
 | **Enterprise dashboards** | Treasury, custody operations, approvals | Web consoles with roles, approval queues, policy management and audit trails, connected to HSM, MPC or multisig signing |
-| **Browser extension wallets** | Desktop dApp users | **[CONFIRM: whether ClickMasters offers browser extension wallet development; omit this row if not]** |
 
 ### A note on mobile key protection
 
 Phone security chips are excellent, but they have a limitation most wallet pages don't mention:
-- Apple's Secure Enclave and Android's StrongBox support the **P-256** curve, not the secp256k1 curve used by Bitcoin and Ethereum, nor Ed25519 used by Solana.
+- Apple's Secure Enclave supports only **P-256** keys. Android's StrongBox supports P-256 among a small set of algorithms. Neither supports the secp256k1 curve used by Bitcoin and Ethereum.
+- Android 13 and later can hold Curve25519 signing keys in the Keystore's trusted environment on devices with KeyMint 2, but not in StrongBox, and support varies by device. A wallet can't assume every phone signs Ed25519 in hardware.
 - Production mobile wallets therefore keep the signing seed **encrypted under a hardware-protected key**. They unlock it with biometrics only at the moment of signing, then clear it from memory.
 - Passkeys, which also use P-256, can authorize transactions directly only through smart accounts that verify P-256 signatures on-chain.
 
@@ -313,7 +354,7 @@ We design around these constraints, rather than claiming keys "live in the Secur
 
 ## Wallet Security and Private Key Management
 
-Wallet security can't be added at the end. Every decision shapes what an attacker can reach: where keys are generated, who can request a signature, how approvals work, how recovery is verified. So we start each project with a **threat model**: what you're protecting, from whom, and what happens if each control fails.
+Wallet security can't be added at the end. Every decision shapes what an attacker can reach: where keys are generated, who can request a signature, how approvals work, how recovery is verified. So we start each project with a **threat model**: what you're protecting, from whom, and what happens if each control fails. Our [crypto wallet key management guide](/process/crypto-wallet-key-management) covers the custodial side in more depth.
 
 ### Matching controls to risks
 
@@ -326,7 +367,7 @@ No single technology secures a wallet. Each control protects against specific th
 | **MPC threshold signing** | A single compromised server or device exposing the whole key | Replace approval policies, share protection or monitoring |
 | **Multisig** | One compromised or rogue signer moving funds | Hide your signer set, or work on chains without multisig support |
 | **Hardware wallets** | Malware on the user's computer or phone stealing keys | Protect a user who approves a transaction they can't read |
-| **Secure Enclave / Android Keystore** | Theft of the encrypted seed from a lost or compromised phone | Store secp256k1 or Ed25519 keys natively (see above) |
+| **Secure Enclave / Android Keystore** | Theft of the encrypted seed from a lost or compromised phone | Hold secp256k1 keys natively; Ed25519 support varies by device (see above) |
 | **Encryption at rest and in transit** | Database, backup and network exposure | Protect keys while they're being used |
 | **Authentication and access control** (biometrics, passkeys, MFA, role-based permissions) | Unauthorized use of an unlocked device or admin console | Prevent social engineering of staff without process controls |
 | **Transaction policies** (limits, allowlists, time delays, multi-approver rules) | Large or unusual transfers by a compromised account | Detect fraud the policy didn't anticipate |
@@ -341,7 +382,8 @@ No single technology secures a wallet. Each control protects against specific th
 - Phishing, fake dApps and malicious token approvals.
 - Compromised third-party dependencies and SDKs.
 - Recovery flows that let an attacker take over an account.
-- Insider misuse in custodial operations.
+- Insider misuse in custodial operations, countered with role separation, multi-person approvals, address allowlists and velocity limits.
+- Lost or unavailable signers and share holders, covered by tested backups, key ceremonies and disaster-recovery runbooks.
 
 ### How we validate wallet security
 
@@ -351,8 +393,23 @@ No single technology secures a wallet. Each control protects against specific th
 - **Smart contract testing** for smart accounts and multisig modules: unit, fuzz and invariant tests. See [smart contract development](/service/smart-contract-development).
 - **Mobile application security testing** against the OWASP MASVS standard.
 - **Dependency scanning,** pinned versions and review of wallet SDK updates.
-- **Internal security review,** plus coordination with independent auditors and penetration testers where the risk warrants it. **[CONFIRM: named audit partners, if any]**
-- **Monitoring after launch:** alerts for unusual withdrawals, policy changes, failed signing attempts and infrastructure health.
+- **Monitoring after launch:** alerts for unusual withdrawals, policy changes, failed signing attempts and infrastructure health, tied to a written incident response procedure.
+
+Our [crypto wallet security testing checklist](/blogs/crypto-wallet-security-testing-checklist) lays out how to test each of these before release.
+
+### Internal review is not an independent audit
+
+| Review type | Who performs it | When you need it |
+|---|---|---|
+| Internal code review | Our engineers | Every change, throughout the build |
+| Smart contract audit | An independent audit firm | Before mainnet, for smart accounts, multisig modules and paymasters |
+| Mobile application security assessment | An independent security firm, against OWASP MASVS | Before launch of any wallet app holding real funds |
+| Penetration testing | An independent security firm | Custodial backends, admin consoles and exposed APIs |
+| Infrastructure security assessment | An independent firm or your security team | Signing infrastructure, cloud accounts, HSM access |
+| MPC protocol and provider review | The provider's published audits, plus your own due diligence | Before choosing an MPC provider or library |
+| Operational key-management review | An independent reviewer or your security team | Key ceremonies, backups and recovery procedures, before funds arrive |
+
+Independent audits and penetration tests are carried out by third-party firms and quoted separately in your scope. We prepare for them, coordinate them and fix what they find. **[CONFIRM: named audit partners, if any]**
 
 These measures significantly reduce risk, but no wallet is immune to attack. Anyone who promises otherwise is overselling.
 
@@ -386,6 +443,13 @@ These measures significantly reduce risk, but no wallet is immune to attack. Any
 7. **Track.** Follow the transaction until confirmation or finality, and watch for chain reorganizations.
 8. **Recover.** Speed up or cancel stuck EVM transactions, bump Bitcoin fees, and re-sign expired Solana transactions.
 9. **Reconcile.** Match on-chain results against the internal ledger (custodial) or the indexed history (non-custodial).
+
+Chain-specific details matter at each step:
+- **Bitcoin:** coin selection across UTXOs, change outputs, fee bumping with RBF or CPFP, and PSBT for multi-party and hardware signing.
+- **EVM networks:** one nonce sequence per account, replacement transactions with a higher fee, and EIP-1559 fee caps.
+- **Solana:** a recent blockhash that expires, so a delayed transaction is rebuilt and re-signed, not retried as-is.
+
+Custodial systems also need **idempotent withdrawal requests**, so a retry after a timeout never pays twice, and **reorg-aware crediting**, so deposits are only credited after your confirmation policy is met.
 
 ---
 
@@ -487,6 +551,17 @@ We build the technical side:
 | 10. Deployment and infrastructure setup | Production infrastructure, app-store releases, key ceremonies where applicable | Infrastructure as code, release builds, runbooks |
 | 11. Monitoring and ongoing maintenance | Keep the wallet secure and current | Monitoring dashboards, alerting, maintenance plan |
 
+### What You Receive
+
+- **Source code and infrastructure as code** in your repositories, under the ownership terms in your contract.
+- **Architecture decision record and key-management design** explaining the custody model and why it was chosen.
+- **Threat model** with the controls mapped to each risk.
+- **Signing policy documentation**: approval rules, limits and allowlists, where the custody model has them.
+- **Key ceremony and recovery runbooks** for custodial, MPC and multisig designs, rehearsed before launch.
+- **Test reports**: derivation test vectors, recovery drills, failure and network tests.
+- **Security findings and remediation record**, including the independent firm's report when one is engaged.
+- **Incident response procedure and monitoring configuration.**
+
 ---
 
 ## Crypto Wallet Development Cost
@@ -501,7 +576,7 @@ The cost of crypto wallet development depends far more on the custody model and 
 - **Security assurance:** depth of testing, independent audits and penetration testing.
 - **Third-party services:** custody platforms, embedded wallet providers, RPC and indexing, with their own usage fees.
 
-After discovery, you receive a written scope and estimate for the agreed work. For indicative ranges by wallet type, see our [crypto wallet development cost guide](/cost/crypto-wallet-development-cost). **[CONFIRM: reconcile the figures in the cost guide with any figures shown on this page before publishing ranges]**
+After discovery, you receive a written scope and estimate for the agreed work. Our [crypto wallet development cost guide](/cost/crypto-wallet-development-cost) shows indicative ranges by wallet type, from a wallet integration into an existing app to custodial HSM and MPC systems. It lists independent audit fees and third-party running costs separately.
 
 ---
 
@@ -510,9 +585,9 @@ After discovery, you receive a written scope and estimate for the agreed work. F
 - **Custody-first architecture.** We start with who controls the keys and why, and build the wallet around that decision, not the other way round.
 - **Chain-correct engineering.** Derivation paths, signature schemes, fee models and failure handling are implemented per network and tested against official test vectors.
 - **Experience across the wallet stack.** Our related work spans [hardware wallet integration](/service/hardware-wallet-integration), [biometric and passkey authentication](/service/biometric-wallet-authentication), [social recovery](/service/social-recovery-wallet), [institutional MPC custody integration](/partners/blockchain-partner-fireblocks), [cold storage operations](/service/crypto-exchange-cold-storage) and [push notifications](/service/crypto-wallet-push-notifications).
-- **Your keys, your code.** You own the source code and the key infrastructure. We document key ceremonies, recovery procedures and vendor dependencies, so you can change providers or take operations in-house without migrating user funds under pressure.
+- **Clear ownership.** Source code ownership is set in your contract, and signing authority follows the custody model you choose. We document key ceremonies, recovery procedures and vendor dependencies, so you can change providers or take operations in-house without migrating user funds under pressure.
 - **Honest security.** We explain what each control does and doesn't protect, separate internal review from independent audits, and never promise invulnerability.
-- **Clear engagement terms.** A written scope and estimate after discovery, one accountable project lead, and support after launch.
+- **Clear engagement terms.** A written scope and estimate after discovery, and support after launch.
 
 **[CONFIRM: add verifiable proof if available, such as wallet case studies, client testimonials, review-platform profiles, or the nature of the Fireblocks relationship. Do not publish unverified counts or claims.]**
 

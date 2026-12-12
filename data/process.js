@@ -570,11 +570,11 @@ const processData = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Private key management has a risk hierarchy: Software key storage (highest risk) — keys in application memory or encrypted database. HSM-based (professional standard) — keys in tamper-resistant hardware, never leaving the device. MPC signing (institutional standard) — key material mathematically split across multiple parties, no single party holds the complete key. Multi-signature — transaction authorization requires M-of-N signatures. Hot wallet holds 1–5% of assets; cold wallet holds 95–99%. Cost: HSM integration adds $40,000–$80,000; CloudHSM ~$1,050/month per HSM; MPC providers $3,000–$10,000/month.",
+        text: "Private key management options: Software key storage (highest risk) — keys in application memory or encrypted database. HSM-based — keys in tamper-resistant hardware, never leaving the device. MPC signing — key material split across multiple parties, no single party holds the complete key. Multi-signature — transaction authorization requires M-of-N signatures on-chain. HSM, MPC and multisig address different failure modes and are often combined. Hot wallet holds 1–5% of assets; cold wallet holds 95–99%. Cost: HSM-based custodial builds run about $50,000–$120,000 more in development than software key storage (see our crypto wallet development cost guide); CloudHSM ~$1,050/month per HSM; MPC providers $3,000–$10,000/month.",
       },
       {
         type: "heading",
-        text: "The Key Management Risk Hierarchy",
+        text: "Key Management Options and Their Risks",
       },
       {
         type: "heading",
@@ -586,19 +586,19 @@ const processData = [
       },
       {
         type: "heading",
-        text: "HSM-based key management (professional standard):",
+        text: "HSM-based key management (whole key in certified hardware):",
       },
       {
         type: "paragraph",
-        text: "Private keys stored inside a Hardware Security Module — a tamper-resistant hardware device where keys never leave the hardware boundary. Signing operations are performed inside the HSM. Appropriate for exchange hot wallets and institutional custody above $1M.",
+        text: "Private keys stored inside a Hardware Security Module — a tamper-resistant hardware device where keys never leave the hardware boundary. Signing operations are performed inside the HSM. Common for exchange hot wallets and institutional custody. An HSM does not stop a legitimate-looking but malicious signing request, so it needs approval policies around it.",
       },
       {
         type: "heading",
-        text: "MPC signing (institutional standard):",
+        text: "MPC signing (no complete key in one place):",
       },
       {
         type: "paragraph",
-        text: "Key material is mathematically split across multiple parties using Multi-Party Computation. No single party holds the complete key. Signing requires computation across multiple key shares without any party ever assembling the full key. This is the model used by Fireblocks, Anchorage, and other institutional custodians.",
+        text: "Key material is mathematically split across multiple parties using Multi-Party Computation. No single party holds the complete key. Signing requires computation across multiple key shares without any party ever assembling the full key. Security depends on the protocol implementation, how each share is protected and the policy engine, so MPC is not automatically safer than an HSM; the two protect against different failures and can be combined.",
       },
       {
         type: "heading",
@@ -635,7 +635,7 @@ const processData = [
         question:
           "How much does HSM integration add to wallet development cost?",
         answer:
-          "HSM integration adds $40,000–$80,000 to development cost versus software key storage. This is the cost of not having your exchange on the hack catalog.",
+          "In our crypto wallet cost guide, HSM-based custodial builds run about $50,000–$120,000 more in development than software key storage. This is the cost of not having your exchange on the hack catalog.",
       },
       {
         question:
@@ -680,7 +680,7 @@ const processData = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Asset tokenization in the US requires a Special Purpose Vehicle (SPV) — typically a Delaware LLC — to hold the asset and issue tokenized membership interests. SEC exemptions: Regulation D (506(b) or 506(c)) for accredited investors; Regulation A+ for retail investors (up to $75M); Regulation CF for crowdfunding. Token transfer restrictions must be enforced on-chain via whitelist or ERC-1400. Legal costs: SPV formation $1,500–$5,000; securities counsel $20,000–$60,000; ongoing compliance $5,000–$15,000/month.",
+        text: "Asset tokenization in the US usually uses a Special Purpose Vehicle (SPV), typically a Delaware LLC, to hold the asset and issue tokenized membership interests. SEC exemptions: Regulation D (506(b) or 506(c)) mainly for accredited investors; Regulation A for retail investors (Tier 1 up to $20M, Tier 2 up to $75M in 12 months); Regulation CF for crowdfunding (up to $5M). Token transfer restrictions are usually enforced on-chain through an investor allow-list or a permissioned token standard such as ERC-3643. Legal costs: SPV formation $1,500–$5,000; securities counsel $20,000–$60,000; ongoing compliance $5,000–$15,000/month.",
       },
       {
         type: "heading",
@@ -688,7 +688,7 @@ const processData = [
       },
       {
         type: "paragraph",
-        text: "Token offerings representing asset ownership interests are securities under US federal law. The consequences of issuing an unregistered security are not civil regulatory violations — they are criminal prosecution of the issuers, mandatory rescission to investors, and disgorgement of all proceeds. Getting the legal structure wrong is not a recoverable mistake.",
+        text: "Token offerings representing asset ownership interests are generally securities under US federal law, and SEC staff confirmed in January 2026 that tokenizing a security doesn't change how the securities laws apply. An unregistered, non-exempt offering can lead to SEC enforcement, rescission claims from investors and disgorgement, and serious cases can be referred for criminal prosecution. Getting the legal structure wrong is expensive to fix.",
       },
       {
         type: "heading",
@@ -708,7 +708,7 @@ const processData = [
       },
       {
         type: "paragraph",
-        text: "506(b): No general solicitation, up to 35 non-accredited investors, unlimited accredited. 506(c): General solicitation permitted, accredited investors only, must verify accreditation. File Form D within 15 days.",
+        text: "506(b): No general solicitation, up to 35 sophisticated non-accredited purchasers, unlimited accredited. 506(c): General solicitation permitted, accredited investors only, issuer must take reasonable steps to verify accreditation. File Form D within 15 days after the first sale.",
       },
       {
         type: "heading",
@@ -716,7 +716,7 @@ const processData = [
       },
       {
         type: "paragraph",
-        text: "Allows public offerings to all US investors up to $75M per 12-month period. Requires SEC review and qualification. Ongoing reporting requirements.",
+        text: "Allows offerings to all US investors: up to $20M per 12-month period under Tier 1 and up to $75M under Tier 2. Requires SEC review and qualification of the offering statement. Tier 2 limits non-accredited investors to 10% of the greater of annual income or net worth and has ongoing reporting requirements.",
       },
       {
         type: "heading",
@@ -724,7 +724,7 @@ const processData = [
       },
       {
         type: "paragraph",
-        text: "Up to $5M from all investors per 12 months through a registered crowdfunding portal. Lower individual investment limits for non-accredited investors.",
+        text: "Up to $5M from all investors per 12 months through a registered funding portal or broker-dealer. Investment limits for non-accredited investors, and securities generally can't be resold for one year.",
       },
       {
         type: "heading",
@@ -732,7 +732,7 @@ const processData = [
       },
       {
         type: "paragraph",
-        text: "Smart contract whitelist: Token transfers only permitted between addresses verified by the issuer. ERC-1400 standard: A security token standard that encodes transfer restrictions, forced transfers, and issuance controls.",
+        text: "Smart contract allow-list: token transfers are only permitted between addresses verified by the issuer. ERC-3643: a final Ethereum standard for permissioned tokens that checks investor identity and compliance rules on every transfer, with freezing, forced transfers and wallet recovery. ERC-1400: an earlier proposal that was never finalized; its partition model is still used for tranches and share classes. The rules themselves come from the offering documents and counsel.",
       },
       {
         type: "heading",

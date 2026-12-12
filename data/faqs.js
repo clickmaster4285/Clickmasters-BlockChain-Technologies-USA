@@ -424,7 +424,7 @@ const faqHubs = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Asset tokenization converts ownership rights in real-world assets into blockchain tokens. Costs: $90,000–$200,000 for a complete real estate tokenization platform. Legal structure requires an LLC SPV, securities compliance, and investor verification. Retail investors can participate via Regulation A+ ($75M cap) or Regulation CF ($5M cap) — not just accredited investors.",
+        text: "Asset tokenization converts ownership rights in real-world assets into blockchain tokens. Costs: $90,000–$200,000 for a complete real estate tokenization platform. Legal structure requires an LLC SPV, securities compliance, and investor verification. Retail investors can participate via Regulation A (Tier 1 up to $20M, Tier 2 up to $75M in 12 months) or Regulation CF (up to $5M in 12 months), not just accredited investors.",
       },
       {
         type: "heading",
@@ -432,7 +432,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "Converting ownership rights in a real-world asset (real estate, bonds, art, commodities) into digital tokens on a blockchain. The tokens represent fractional or full ownership and can be traded with blockchain efficiency.",
+        text: "Converting ownership rights in a real-world asset (real estate, bonds, art, commodities) into digital tokens on a blockchain. The tokens usually represent shares, units or notes of a legal entity that holds the asset, and they can be transferred on-chain within the offering's transfer restrictions.",
       },
       {
         type: "heading",
@@ -440,7 +440,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "Related but different. NFTs (typically ERC-721) represent unique, non-divisible assets. Tokenized securities (typically ERC-1400 or ERC-20 with compliance) often represent fractional, divisible ownership shares. Real estate tokenization usually uses fungible tokens representing equal shares, not unique NFTs.",
+        text: "Related but different. NFTs (typically ERC-721) represent unique, non-divisible assets. Tokenized securities (typically a permissioned token such as ERC-3643, a final Ethereum standard, or an ERC-1400-style partitioned token) often represent fractional, divisible ownership shares. Real estate tokenization usually uses fungible tokens representing equal shares, not unique NFTs.",
       },
       {
         type: "heading",
@@ -472,7 +472,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "Depends on the exemption used. Reg D 506(c): accredited investors only. Reg A+: open to all investors (with investment limits for non-accredited), up to $75M raised. Reg CF (crowdfunding): open to all, up to $5M raised.",
+        text: "Depends on the exemption used. Reg D 506(c): accredited investors only. Reg D 506(b): up to 35 sophisticated non-accredited purchasers, with no general solicitation. Reg A: open to all investors, up to $20M (Tier 1) or $75M (Tier 2) in 12 months; in Tier 2, non-accredited investors can invest no more than 10% of the greater of annual income or net worth. Reg CF (crowdfunding): open to all, up to $5M in 12 months, with investment limits.",
       },
       {
         type: "heading",
@@ -480,7 +480,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "A token sale compliant with securities regulations (vs an unregistered ICO). STOs use Reg D, Reg A+, Reg S, or full SEC registration. The token represents a security interest (equity, debt, revenue share) in the underlying asset or entity.",
+        text: "A token sale structured under securities law, through registration or an exemption (vs an unregistered ICO). STOs use Reg D, Reg A+, Reg S, or full SEC registration. The token represents a security interest (equity, debt, revenue share) in the underlying asset or entity.",
       },
     ],
     faqs: [],

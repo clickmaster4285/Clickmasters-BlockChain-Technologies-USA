@@ -672,7 +672,7 @@ const rawServices: RawService[] = [
       },
       {
         type: "paragraph",
-        text: "We deploy Hyperledger Fabric networks with channel architecture, private data collections, and ERP integration. FedRAMP-ready and FinCEN-aligned.",
+        text: "We deploy Hyperledger Fabric and Besu networks with channels, private data collections and ERP integration, governed by the participating organizations.",
       },
       {
         type: "heading",
@@ -1306,15 +1306,15 @@ const rawServices: RawService[] = [
         "We build enterprise-grade blockchain networks: Hyperledger Fabric with channel architecture, private Ethereum with Besu, and multi-organization consortium networks.",
     },
     credibility: [
-      "Enterprise since 2014",
-      "Hyperledger Fabric expertise",
-      "ERP integration",
-      "FedRAMP-ready",
+      "Feasibility assessed before any build",
+      "Hyperledger Fabric and Besu networks",
+      "ERP and legacy integration",
+      "Operations handover with runbooks",
     ],
     content: [
       {
         type: "featuredAnswer",
-        text: "Enterprise blockchain solutions: Hyperledger Fabric networks with channel architecture and private data collections, private Ethereum networks (Besu) with IBFT consensus, and multi-organization consortium network design. Includes: infrastructure setup (AWS, Azure, GCP), certificate authority and MSP management, chaincode development (Go/Java/JavaScript), ERP integration (SAP, Oracle, Dynamics), participant onboarding web portals, and governance framework design. Project cost: $100,000–$180,000 for pilot; $250,000–$600,000 for full multi-org network. Timeline: 12–18 weeks for pilot; 28–44 weeks for full deployment.",
+        text: "Enterprise blockchain solutions: Hyperledger Fabric networks with channels and private data collections, permissioned Hyperledger Besu networks using QBFT consensus, and multi-organization consortium network design. Includes: infrastructure setup (AWS, Azure, GCP or on-premises), certificate authority and MSP management, chaincode and Solidity development, ERP integration (SAP, Oracle, Dynamics), partner portals and APIs, and governance framework design. Cost and timeline are estimated after discovery; see the enterprise blockchain cost guide for indicative ranges.",
       },
       {
         type: "heading",
@@ -1342,7 +1342,7 @@ const rawServices: RawService[] = [
       {
         type: "list",
         items: [
-          "IBFT 2.0 consensus (immediate finality)",
+          "QBFT consensus for new networks (IBFT 2.0 remains supported for existing networks)",
           "EVM-compatible Solidity contracts",
           "Permissioned network with validator access control",
           "Compatible with Ethereum tooling (Hardhat, Foundry)",
@@ -1363,9 +1363,9 @@ const rawServices: RawService[] = [
           "ERP integration (SAP Integration Suite, Oracle Integration Cloud)",
           "Participant web portal (for non-API organizations)",
           "Governance framework documentation",
-          "Security audit (smart contracts + infrastructure)",
+          "Independent security review coordination (contracts + infrastructure)",
           "Deployment and operational runbook",
-          "Post-launch support SLA",
+          "Post-launch support on agreed terms",
         ],
       },
       {
@@ -1395,7 +1395,7 @@ const rawServices: RawService[] = [
       {
         question: "How long does an enterprise blockchain deployment take?",
         answer:
-          "Focused pilot (1 channel, 2–3 organizations, 1 business process): 12–18 weeks. Full multi-organization network (5+ organizations, multiple channels, ERP integration): 28–44 weeks. The critical path is usually ERP integration and participant onboarding, not blockchain development.",
+          "A focused proof of concept is much faster than a multi-organization production rollout. Partner onboarding, governance agreements, security reviews and ERP integration usually set the pace, not blockchain development. We give you a timeline after discovery, based on your actual scope.",
       },
     ],
     cta: {
@@ -1411,7 +1411,7 @@ const rawServices: RawService[] = [
     title:
       "Asset Tokenization Platform — Real Estate, Private Equity, and RWA Tokenization",
     excerpt:
-      "We build asset tokenization platforms designed to support SEC requirements for real estate, private equity, debt, and real-world assets. Reg D 506(c), Reg A+, and Reg CF structures.",
+      "We build asset tokenization platforms for real estate, funds, private credit and other real-world assets: permissioned tokens, investor onboarding, registers and distributions.",
     category: "Services",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1425,15 +1425,15 @@ const rawServices: RawService[] = [
         "We build asset tokenization platforms designed to support SEC requirements for real estate, private equity, debt, and real-world assets. Reg D 506(c), Reg A+, and Reg CF structures.",
     },
     credibility: [
-      "Architecture designed to support SEC requirements",
-      "ERC-1400 security tokens",
+      "Built to the rules your counsel defines",
+      "ERC-3643 permissioned tokens",
       "KYC/AML integration",
       "Automated distributions",
     ],
     content: [
       {
         type: "featuredAnswer",
-        text: "Asset tokenization platforms convert real-world assets into digital securities — enabling fractional ownership, automated distributions, and secondary market liquidity. We build tokenization platforms designed to support SEC requirements for real estate, private equity, debt instruments, and infrastructure assets. Key components: Security token contracts (ERC-20 with transfer restrictions or ERC-1400), KYC/AML integration (Parallel Markets, Jumio, Persona), investor onboarding (DocuSign subscription agreements), automated USDC distributions, cap table management, and ATS integration for secondary trading. Costs: $80,000–$180,000 for single-asset platform; $180,000–$350,000 for multi-asset platform with ATS integration. Timeline: 18–28 weeks.",
+        text: "Asset tokenization platforms issue digital securities that represent interests in real-world assets, then verify investors, enforce transfer rules, keep the ownership register and pay distributions. We build them for real estate, fund interests, private credit, commodities and infrastructure. Key components: permissioned token contracts (ERC-3643, with ERC-7540 for fund dealing), KYC/AML and accreditation integrations, subscription and e-signature flows, stablecoin or fiat distributions, register reconciliation and venue connectivity for secondary transfers. Your counsel and licensed partners keep their roles.",
       },
       {
         type: "heading",
@@ -1459,14 +1459,14 @@ const rawServices: RawService[] = [
       {
         type: "list",
         items: [
-          "Security token contract (ERC-20 with whitelist or ERC-1400 / ERC-3643)",
-          "Investor KYC/AML integration (Parallel Markets, Jumio, Persona)",
+          "Permissioned token contract (ERC-3643, or ERC-1400-style partitions for share classes)",
+          "Investor KYC/AML integration with the providers you or your partners choose",
           "Accredited investor verification (Reg D 506(c) requirement)",
-          "Subscription agreement e-signing (DocuSign)",
+          "Subscription agreement e-signing",
           "Investor dashboard (token balance, distribution history, documents)",
           "Automated income distribution (USDC to token holders)",
           "Cap table management (synchronized with on-chain state)",
-          "ATS integration for secondary trading (tZERO, INX, Texture Capital)",
+          "Connectivity to a licensed alternative trading system for secondary trading",
           "Tax document generation (K-1 for LLC-structured offerings)",
         ],
       },
@@ -1491,12 +1491,12 @@ const rawServices: RawService[] = [
       {
         question: "What is the minimum investment for a tokenized asset?",
         answer:
-          "Under Regulation D 506(c): no minimum required by law, but most platforms set $5,000–$25,000 to manage operational overhead per investor. Under Regulation A+: as low as $100–$1,000 is legally permissible. We recommend $5,000 as a practical minimum — balances accessibility with operational efficiency.",
+          "There is no legal minimum under Regulation D or Regulation A; the issuer sets it with counsel. Minimums affect operating cost per investor and, under Rule 506(c), verification: SEC staff accepted a minimum investment of $200,000 for individuals ($1 million for entities), plus written representations, as one way to verify accredited status (March 2025 no-action letter). Reg A Tier 2 and Reg CF also cap how much non-accredited investors can put in.",
       },
       {
         question: "Can tokenized securities trade on Uniswap?",
         answer:
-          "No — security tokens cannot trade on permissionless DEXs because that would violate SEC rules requiring securities to trade on registered exchanges or ATSs. Security tokens must trade on a FINRA-registered ATS (tZERO, INX, Texture Capital) or an SEC-registered exchange.",
+          "Generally not. A permissionless DEX can't enforce investor eligibility or resale restrictions, and organised trading of securities generally has to happen on a registered exchange or an alternative trading system operated by a registered broker-dealer. Permissioned pools restricted to verified investors are emerging but need case-by-case legal analysis.",
       },
     ],
     cta: {

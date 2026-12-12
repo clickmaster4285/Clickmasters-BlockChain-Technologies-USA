@@ -26,13 +26,13 @@ export const costs = [
       {
         heading: "ABOVE THE FOLD",
         content:
-          "### H1: Asset Tokenization Cost — What US Businesses Pay to Tokenize Real Estate, Securities, and Revenue Streams\n\n**H2: We have been building tokenization infrastructure since 2014 across 1,000+ blockchain projects. Here is what a production-ready tokenization platform, designed to support the offering structure your securities counsel sets, costs in the US market — and why legal architecture is the largest single cost variable, not the blockchain development.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
+          "### H1: Asset Tokenization Cost — What US Businesses Pay to Tokenize Real Estate, Securities, and Revenue Streams\n\n**H2: Here is what a production-ready tokenization platform, designed to support the offering structure your securities counsel sets, costs in the US market — and why legal architecture is the largest single cost variable, not the blockchain development.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
         bullets: [
-          "Asset tokenization is one of the few blockchain use cases where legal costs consistently equal or exceed development costs. An asset tokenization platform for a US audience that has not been reviewed by securities counsel and structured for SEC compliance is not an asset tokenization platform — it is an unregistered securities offering with criminal liability attached. This guide separates legal from technical costs and explains both.",
-          "- ✦ Asset tokenization since 2014",
-          "✦ 1,000+ blockchain projects across real estate and finance",
-          "✦ Platform architectures designed to support Regulation D and Regulation A+ offerings",
-          "✦ Every smart contract independently audited before deployment",
+          "Asset tokenization is one of the few blockchain use cases where legal costs consistently equal or exceed development costs. An offering to US investors that has no valid registration or exemption, set up with securities counsel, risks being an unregistered securities offering, whatever software it runs on. This guide separates legal from technical costs and explains both.",
+          "- ✦ Indicative ranges by project scope",
+          "✦ Legal, audit and development costs shown separately",
+          "✦ Platforms built to enforce the Regulation D, A and CF rules your counsel defines",
+          "✦ Independent smart contract audit recommended before mainnet, quoted by the audit firm",
           "*Pricing note: all figures are indicative ranges from ClickMasters project scoping, last reviewed December 2026. They are not a quote; final cost depends on scope, chains, integrations and audit requirements.*",
           "*Get a scoped tokenization platform estimate in 30 minutes.*",
         ],
@@ -49,11 +49,11 @@ export const costs = [
         heading:
           "SECTION 2: THE LEGAL COST COMPONENT — WHY IT CANNOT BE IGNORED",
         content:
-          "### H2: What the SEC Requires for Asset Tokenization in the US Market — and What That Costs\n\nAny token that represents an ownership interest in an asset, entitles holders to income distributions, or is offered as an investment in the US market is a security under the Securities Act of 1933 — regardless of what the issuer calls it. The Howey Test applies. The consequences of issuing an unregistered security are not civil penalties — they are criminal prosecution of the founders, mandatory rescission to investors, and disgorgement of all proceeds.\n\n**SEC Regulation D (Reg D) — Private Placement*\nLegal cost: $30,000–$80,000 for securities counsel to structure the offering, draft the Private Placement Memorandum (PPM), draft subscription agreements, and file Form D. Ongoing: $5,000–$15,000/quarter for compliance counsel.\n\nTechnical implications: KYC/AML verification of accredited investor status, transfer restrictions enforced by smart contract (whitelisted investor addresses only), counsel-prepared offering disclosures integrated into the investor onboarding flow.\n\n**SEC Regulation A+ — Mini IPO*\nLegal cost: $100,000–$300,000+ for the offering circular preparation, SEC review process, and ongoing reporting. This is the correct structure for tokenized assets targeting retail investors at scale.\n\nTechnical implications: more complex investor verification (income limits rather than net worth), ongoing SEC reporting integration, potentially an ATS (Alternative Trading System) for secondary market compliance.\n\n**JOBS Act Regulation CF (Crowdfunding)*\nLegal cost: $15,000–$40,000 for offering document preparation. Requires use of a registered crowdfunding portal.\n\n---",
+          "### H2: What the SEC Requires for Asset Tokenization in the US Market — and What That Costs\n\nAny token that represents an ownership interest in an asset, entitles holders to income distributions, or is offered as an investment in the US market is likely to be a security under the Securities Act of 1933, whatever the issuer calls it: the statutory definition of a security and the Howey test apply. SEC staff confirmed in January 2026 that tokenizing a security doesn't change how the securities laws apply. An unregistered, non-exempt offering can lead to SEC enforcement, rescission claims from investors and disgorgement, and serious cases can be referred for criminal prosecution.\n\n**SEC Regulation D (Reg D) — Private Placement*\nLegal cost: $30,000–$80,000 for securities counsel to structure the offering, draft the Private Placement Memorandum (PPM), draft subscription agreements, and file Form D. Ongoing: $5,000–$15,000/quarter for compliance counsel.\n\nTechnical implications: KYC/AML verification of accredited investor status, transfer restrictions enforced by smart contract (whitelisted investor addresses only), counsel-prepared offering disclosures integrated into the investor onboarding flow.\n\n**SEC Regulation A+ — Mini IPO*\nLegal cost: $100,000–$300,000+ for the offering circular preparation, SEC review process, and ongoing reporting. It is often considered for tokenized assets aimed at non-accredited investors.\n\nTechnical implications: investment-limit checks (in Tier 2, non-accredited investors can invest no more than 10% of the greater of annual income or net worth), ongoing SEC reporting integration, potentially an ATS (Alternative Trading System) for secondary market compliance.\n\n**JOBS Act Regulation CF (Crowdfunding)*\nLegal cost: $15,000–$40,000 for offering document preparation. Requires a registered funding portal or broker-dealer.\n\n---",
         bullets: [
-          "The most common structure for US tokenized asset offerings. Allows issuance to accredited investors without SEC registration, subject to Form D filing and restrictions on general solicitation (under Rule 506(b)) or limited general solicitation (under Rule 506(c)).",
-          "Allows issuance to the general public (non-accredited investors) up to $75 million per 12-month period, subject to SEC review and qualification of the offering circular.",
-          "Allows issuance to the general public up to $5 million per 12-month period through a registered funding portal.",
+          "The most common structure for US tokenized asset offerings. Rule 506(b) allows sales to accredited investors plus up to 35 sophisticated non-accredited purchasers, with no general solicitation. Rule 506(c) allows general solicitation, but every purchaser must be accredited and the issuer must take reasonable steps to verify it. A Form D notice is filed after the first sale.",
+          "Allows offerings open to non-accredited investors: up to $20 million in 12 months under Tier 1 and up to $75 million under Tier 2, after the SEC qualifies the offering statement.",
+          "Allows issuance to the general public up to $5 million per 12-month period through a registered funding portal or broker-dealer, with investment limits for non-accredited investors.",
         ],
       },
       {
@@ -61,8 +61,8 @@ export const costs = [
         content:
           "### H2: What the Technical Development Covers — Component by Component\n\n**Asset smart contracts ($20,000–$60,000)*\n**Investor onboarding platform ($25,000–$60,000)*\n**Secondary market module ($40,000–$100,000 if included)*\n**Distribution system ($15,000–$35,000)*\n**Admin and compliance dashboard ($20,000–$40,000)*\n**Security audit ($20,000–$65,000)*\n---",
         bullets: [
-          "The token contract representing the asset: ERC-20 (fungible shares) or ERC-1155 (multi-class shares). Transfer restriction mechanisms (investor whitelist). Distribution contract for automated income payments. Oracle integration for real-world asset data (NAV, occupancy, yield rate).",
-          "KYC verification flow (accredited investor verification for Reg D, or income verification for Reg CF). SEC subscription agreement e-signing integration. Investor dashboard (portfolio view, distribution history, document access). Mobile-responsive design.",
+          "The token contract representing the asset: a permissioned ERC-20 token such as ERC-3643 (fungible shares) or ERC-1155 (multi-class shares). Transfer restriction mechanisms (identity registry or investor allow-list). Distribution contract for automated income payments. Oracle integration for real-world asset data (NAV, occupancy, yield rate).",
+          "KYC verification flow (accredited-investor verification for Rule 506(c), investor-type records for 506(b), investment-limit checks for Reg CF and Reg A Tier 2). Subscription agreement e-signing integration. Investor dashboard (portfolio view, distribution history, document access). Mobile-responsive design.",
           "P2P trading with transfer restriction enforcement (trades only between whitelisted investors). Order book or request-for-quote model. Trade reporting designed to support SEC and ATS requirements. ATS integration if required. This is the largest single technical cost variable — platforms without secondary market capability cost significantly less but provide no liquidity to investors.",
           "Automated income distribution to token holders: stablecoin (USDC/USDT) payment to each holder's wallet proportional to their token balance at the distribution snapshot. Scheduled quarterly or monthly. Distribution record on-chain for tax reporting and audit purposes.",
           "Asset manager view: upload asset data, trigger distributions, manage investor whitelist, view cap table. Compliance view: investor verification status, transaction monitoring, SEC reporting workflow.",
@@ -72,7 +72,7 @@ export const costs = [
       {
         heading: "SECTION 4: REAL ESTATE TOKENIZATION COST",
         content:
-          "### H2: What Does It Cost to Tokenize a Real Estate Asset for US Investors?\n\nReal estate is the largest tokenization use case in the US market, driven by the SEC's relatively clear guidance on real estate security token offerings and the obvious liquidity value of fractionalizing illiquid property assets.\n\n**The SPV structure cost:*\n**Full real estate tokenization cost model (single property, Reg D):*|---|---|\n| SPV formation (Delaware LLC) | $5,000–$15,000 |\n| Securities counsel (Reg D offering) | $30,000–$80,000 |\n| Offering documents (PPM, subscription agreement) | included in securities counsel |\n| Smart contract development (token + distribution) | $25,000–$50,000 |\n| Smart contract audit | $12,000–$25,000 |\n| Investor platform (onboarding + dashboard) | $30,000–$60,000 |\n| Secondary market module | $40,000–$100,000 (optional) |\n| **Total (without secondary market)*| **Total (with secondary market)*\n**Timeline:*\n---",
+          "### H2: What Does It Cost to Tokenize a Real Estate Asset for US Investors?\n\nReal estate is one of the most common tokenization use cases. The cost model below assumes a single property offered under Regulation D; transfers stay subject to resale restrictions, so fractional ownership doesn't by itself create liquidity.\n\n**The SPV structure cost:*\n**Full real estate tokenization cost model (single property, Reg D):*|---|---|\n| SPV formation (Delaware LLC) | $5,000–$15,000 |\n| Securities counsel (Reg D offering) | $30,000–$80,000 |\n| Offering documents (PPM, subscription agreement) | included in securities counsel |\n| Smart contract development (token + distribution) | $25,000–$50,000 |\n| Smart contract audit | $12,000–$25,000 |\n| Investor platform (onboarding + dashboard) | $30,000–$60,000 |\n| Secondary market module | $40,000–$100,000 (optional) |\n| **Total (without secondary market)*| **Total (with secondary market)*\n**Timeline:*\n---",
         bullets: [
           "US real estate tokenization typically uses a Delaware LLC or Series LLC as the Special Purpose Vehicle (SPV) that holds the property. Investors purchase token-represented LLC membership interests. The SPV structure cost: $5,000–$15,000 in legal fees for LLC formation and operating agreement drafting — before securities counsel fees.",
           "| Component | Cost Range |",
@@ -87,7 +87,7 @@ export const costs = [
           "### H2: Illustrative Example — Commercial Real Estate Tokenization Platform: $12M in Assets, 470 Investors, 20 Weeks\n\n**The challenge:*\n**What the build includes:*\n**Cost breakdown:*\n**Timeline:*\n**Illustrative results at 6 months:*\n---",
         bullets: [
           "Illustrative example: a composite scenario built from typical scoping figures, not a named client engagement or a verified result. A US commercial real estate investment firm wanted to open their institutional-grade property portfolio to accredited retail investors. Their minimum ticket size of $250,000 excluded the majority of accredited investors. They needed a platform designed to support a Regulation D offering that would allow fractional investment at $5,000 minimum, with automated quarterly distributions and a secondary trading mechanism.",
-          "A tokenization platform designed for a Reg D offering: Delaware LLC SPV structure for each property; ERC-20 property share tokens with transfer restrictions enforced by smart contract whitelist (transfers only between verified accredited investors); Jumio-powered accredited investor verification; DocuSign subscription agreement integration; USDC quarterly distribution contract; P2P secondary trading with 0.75% platform fee; admin dashboard for the asset management team.",
+          "A tokenization platform designed for a Reg D offering: Delaware LLC SPV structure for each property; ERC-20 property share tokens with transfer restrictions enforced by smart contract whitelist (transfers only between verified accredited investors); third-party accredited investor verification; e-signature subscription agreement integration; USDC quarterly distribution contract; secondary transfers routed through a partner alternative trading system; admin dashboard for the asset management team.",
           "- SPV legal structure (3 properties): $28,000",
           "Securities counsel (Reg D PPM + subscription agreement × 3): $68,000",
           "Smart contracts (token + distribution + secondary trading): $52,000",
@@ -101,7 +101,7 @@ export const costs = [
           "Capital raised: $12M (all three properties fully subscribed)",
           "Average investment size: $25,500 (vs. $250,000 old minimum)",
           "Quarterly distribution (most recent): $312,000 distributed to 470 investors in 6 minutes",
-          "Secondary market trades: 83 trades, $1.8M volume, $13,500 platform fee revenue",
+          "Secondary transfers: 83 trades through the partner venue, $1.8M volume",
         ],
       },
     ],
@@ -114,7 +114,7 @@ export const costs = [
       {
         question: "Is asset tokenization legal in the US?",
         answer:
-          "Tokenized asset offerings to US investors are legal when properly structured under the SEC's Regulation D, Regulation A+, or Regulation CF exemptions. Operating without a valid exemption constitutes an unregistered securities offering — a federal crime under the Securities Act of 1933. Securities counsel is not optional for any US tokenization project targeting US investors.",
+          "Tokenized asset offerings to US investors are legal when properly structured under the SEC's Regulation D, Regulation A+, or Regulation CF exemptions. Offering securities without registration or a valid exemption violates Section 5 of the Securities Act of 1933 and can lead to SEC enforcement and rescission claims from investors. Securities counsel is not optional for any US tokenization project targeting US investors.",
       },
       {
         question:
@@ -131,24 +131,24 @@ export const costs = [
         question:
           "What is the difference between Reg D, Reg A+, and Reg CF for tokenized assets?",
         answer:
-          "Reg D: available to accredited investors only; no dollar cap; fastest and cheapest to execute ($30,000–$80,000 legal cost). Reg A+: available to all US investors; capped at $75M per year; requires SEC review of offering circular ($100,000–$300,000 legal cost). Reg CF: available to all US investors; capped at $5M per year; requires a registered crowdfunding portal; lowest legal cost ($15,000–$40,000). The right choice depends on the target investor audience, the capital amount to be raised, and the timeline.",
+          "Reg D (Rule 506): no dollar cap; 506(c) is accredited-only with verification and allows general solicitation, while 506(b) allows up to 35 sophisticated non-accredited purchasers but no general solicitation; usually fastest and cheapest to execute ($30,000–$80,000 legal cost). Reg A: open to all US investors; Tier 1 up to $20M and Tier 2 up to $75M in 12 months; requires SEC qualification of the offering statement ($100,000–$300,000 legal cost). Reg CF: open to all US investors; up to $5M in 12 months; requires a registered funding portal or broker-dealer; lowest legal cost ($15,000–$40,000). The right choice depends on the target investor audience, the capital amount to be raised, and the timeline.",
       },
       {
         question: "Can tokenized assets trade on secondary markets?",
         answer:
-          "Yes, subject to transfer restrictions required by the underlying securities exemption. Under Reg D, securities are restricted and can only be resold to other accredited investors. Secondary market trading must occur on a platform that enforces these restrictions — either the issuer's own platform (with whitelist-based transfer restriction smart contracts) or a registered Alternative Trading System (ATS). Several US-registered ATSs now support security token trading: tZERO, INX, and Texture Capital.",
+          "Yes, subject to the transfer restrictions of the underlying exemption. Reg D securities are restricted securities: a holder needs a resale exemption, such as Rule 144 after its holding period (six months for SEC-reporting issuers, one year for others), and the token's transfer rules should mirror what counsel allows. Organised secondary trading generally takes place on an alternative trading system (ATS) operated by a registered broker-dealer. Whether an issuer's own transfer feature needs a licence depends on its design, so counsel should review it. Check any venue's current registration on FINRA BrokerCheck and the SEC's ATS list before relying on it.",
       },
       {
         question:
           "Do we need our own blockchain, or can we use an existing one?",
         answer:
-          "An existing chain. The vast majority of tokenization projects deploy on Ethereum or Polygon. There is no regulatory requirement for a private chain — the SEC's guidance does not reference the specific blockchain used. A private chain adds complexity and cost without regulatory benefit for most tokenization use cases.",
+          "Usually an existing chain. Most tokenization projects use a public network such as Ethereum or one of its layer-2 networks, or a permissioned network where privacy requires it. There is no regulatory requirement for a private chain: the SEC staff's January 2026 statement says the format of a security doesn't change how the securities laws apply. A private chain adds complexity and cost without regulatory benefit for most tokenization use cases.",
       },
       {
         question:
           "What are the ongoing compliance costs after a tokenized offering is live?",
         answer:
-          "Securities counsel retainer for ongoing compliance: $5,000–$15,000/month. Cap table management (tracking investor transfers and ensuring all transfers are between eligible investors): $2,000–$5,000/month (or automated via smart contract, eliminating this cost). Quarterly investor reporting and SEC filing obligations (for Reg A+ issuers): $5,000–$15,000/quarter.\n---",
+          "Securities counsel retainer for ongoing compliance: $5,000–$15,000/month. Cap table management (tracking investor transfers and ensuring all transfers are between eligible investors): $2,000–$5,000/month (reduced, not removed, by the platform's register and reconciliation; a transfer agent or registrar may still be needed). Investor reporting and SEC filings (annual and semiannual reports for Reg A Tier 2 issuers; an annual report for Reg CF issuers): $5,000–$15,000 per reporting period, depending on counsel and auditors.\n---",
       },
     ],
     ctas: [
@@ -572,13 +572,13 @@ export const costs = [
       {
         heading: "ABOVE THE FOLD",
         content:
-          "### H1: Crypto Wallet Development Cost — Custodial, Non-Custodial, and Multi-Chain Wallet Pricing\n\n**H2: Based on 1,000+ blockchain projects delivered since 2014, here is what US businesses pay to build crypto wallet infrastructure — and why the key management architecture decision, made in week one, determines more of your final cost than any other single variable.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
+          "### H1: Crypto Wallet Development Cost — Custodial, Non-Custodial, and Multi-Chain Wallet Pricing\n\n**H2: Indicative ranges from ClickMasters project scoping for crypto wallet infrastructure — and why the key management architecture decision, made in week one, determines more of your final cost than any other single variable.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
         bullets: [
-          "Crypto wallet development cost ranges from $15,000 for a Web3 wallet integration into an existing app to $300,000+ for a custodial wallet system with HSM key management, institutional-grade security, and AML monitoring designed to support FinCEN obligations. The spread is explained almost entirely by two variables: custody model and multi-chain scope.",
-          "- ✦ Crypto wallet development since 2014",
-          "✦ 1,000+ blockchain projects across finance, exchange infrastructure, and fintech",
-          "✦ HSM, MPC, and multi-sig architectures delivered for institutional clients",
-          "✦ Every wallet independently security audited before deployment",
+          "Indicative crypto wallet development cost ranges from about $17,000 for a Web3 wallet integration into an existing app to $300,000+ for a custodial wallet system with HSM or MPC key management, approval workflows and the compliance integrations your obligations require. The spread is explained mostly by two variables: custody model and multi-chain scope.",
+          "- ✦ Indicative ranges by wallet type and custody model",
+          "✦ Security audit costs shown in their own column",
+          "✦ HSM, MPC and multisig compared by the failures each one addresses",
+          "✦ Independent security audit and penetration testing recommended before launch, quoted by the audit firm",
           "*Pricing note: all figures are indicative ranges from ClickMasters project scoping, last reviewed December 2026. They are not a quote; final cost depends on scope, chains, integrations and audit requirements.*",
           "*Get a scoped wallet architecture estimate in 30 minutes.*",
         ],
@@ -586,7 +586,7 @@ export const costs = [
       {
         heading: "SECTION 1: CRYPTO WALLET DEVELOPMENT COST — THE NUMBERS",
         content:
-          "### H2: Wallet Cost by Type and Scope\n\n| Wallet Type | Development Cost | Security Audit | Total Range | Timeline |\n|---|---|---|---|---|\n| Web3 wallet integration (WalletConnect) | $12,000–$30,000 | $5,000–$10,000 | $17,000–$40,000 | 4–8 weeks |\n| Non-custodial mobile wallet (single chain) | $35,000–$70,000 | $12,000–$22,000 | $47,000–$92,000 | 10–16 weeks |\n| Non-custodial mobile wallet (multi-chain) | $60,000–$130,000 | $18,000–$35,000 | $78,000–$165,000 | 14–22 weeks |\n| Custodial wallet (software key storage) | $50,000–$100,000 | $20,000–$40,000 | $70,000–$140,000 | 14–20 weeks |\n| Custodial wallet (HSM key management) | $100,000–$220,000 | $35,000–$70,000 | $135,000–$290,000 | 18–30 weeks |\n| Custodial wallet (MPC signing) | $130,000–$280,000 | $40,000–$80,000 | $170,000–$360,000 | 22–34 weeks |\n| Multi-signature treasury wallet | $20,000–$55,000 | $12,000–$22,000 | $32,000–$77,000 | 8–14 weeks |\n| Exchange hot + cold wallet infrastructure | $60,000–$130,000 | $30,000–$60,000 | $90,000–$190,000 | 14–22 weeks |\n| DeFi wallet (with protocol integrations) | $80,000–$160,000 | $25,000–$50,000 | $105,000–$210,000 | 16–24 weeks |\n\n**Add-ons:*\n---",
+          "### H2: Wallet Cost by Type and Scope\n\n| Wallet Type | Development Cost | Security Audit | Total Range | Timeline |\n|---|---|---|---|---|\n| Web3 wallet integration (WalletConnect) | $12,000–$30,000 | $5,000–$10,000 | $17,000–$40,000 | 4–8 weeks |\n| Non-custodial mobile wallet (single chain) | $35,000–$70,000 | $12,000–$22,000 | $47,000–$92,000 | 10–16 weeks |\n| Non-custodial mobile wallet (multi-chain) | $60,000–$130,000 | $18,000–$35,000 | $78,000–$165,000 | 14–22 weeks |\n| Custodial wallet (software key storage) | $50,000–$100,000 | $20,000–$40,000 | $70,000–$140,000 | 14–20 weeks |\n| Custodial wallet (HSM key management) | $100,000–$220,000 | $35,000–$70,000 | $135,000–$290,000 | 18–30 weeks |\n| Custodial wallet (MPC signing) | $130,000–$280,000 | $40,000–$80,000 | $170,000–$360,000 | 22–34 weeks |\n| Multi-signature treasury wallet | $20,000–$55,000 | $12,000–$22,000 | $32,000–$77,000 | 8–14 weeks |\n| Exchange hot + cold wallet infrastructure | $60,000–$130,000 | $30,000–$60,000 | $90,000–$190,000 | 14–22 weeks |\n| DeFi wallet (with protocol integrations) | $80,000–$160,000 | $25,000–$50,000 | $105,000–$210,000 | 16–24 weeks |\n\nAll USD. The audit column is an estimate of an independent firm's fee; the firm quotes it directly. Totals exclude third-party running costs: custody or MPC platform fees, HSM rental, RPC and indexing services, KYC and screening providers, app-store developer accounts, and legal or licensing work.\n\n**Add-ons:*\n---",
         bullets: [
           "- Android app (if only iOS was in scope, or vice versa): +$25,000–$55,000",
           "Hardware wallet integration (Ledger/Trezor): +$10,000–$25,000",
@@ -599,11 +599,11 @@ export const costs = [
         heading:
           "SECTION 2: THE CUSTODY MODEL DECISION — AND HOW IT DRIVES COST",
         content:
-          '### H2: Custodial vs. Non-Custodial — The Decision That Determines Your Wallet\'s Cost, Risk, and Regulatory Status\n\nThe single most important cost driver in wallet development is the custody model. It determines the security architecture, the audit scope, and the regulatory treatment of the wallet in the US market.\n\n**Non-custodial wallet (user holds keys)*\nDevelopment cost: lower (no HSM or MPC infrastructure required). Security audit: focused on the key generation flow, the backup and recovery process, and the transaction signing interface. Regulatory classification: not a custodial service under FinCEN guidance — the business is not "receiving and transmitting" funds on behalf of users.\n\nAppropriate for: wallets serving crypto-native users who are comfortable with seed phrase responsibility, DeFi wallets, and consumer applications where user key ownership is a value proposition.\n\n**Custodial wallet (business holds keys)*\nDevelopment cost: significantly higher — HSM key storage infrastructure, MPC signing for large withdrawals, real-time transaction monitoring, compliance reporting. Regulatory classification: a Money Services Business under FinCEN; potentially a Trust Company or qualified custodian under state law for institutional clients. Legal costs are significant.\n\nAppropriate for: exchange wallets, institutional asset custody, retail fintech products targeting non-crypto-native users who will not manage seed phrases.\n\n**The US regulatory cost of getting this wrong:*\n---',
+          "### H2: Custodial vs. Non-Custodial — The Decision That Determines Your Wallet's Cost, Risk, and Regulatory Status\n\nThe single most important cost driver in wallet development is the custody model. It determines the security architecture, the audit scope, and the regulatory treatment of the wallet in the US market.\n\n**Non-custodial wallet (user holds keys)*\nDevelopment cost: lower (no HSM or MPC infrastructure required). Security audit: focused on the key generation flow, the backup and recovery process, and the transaction signing interface. Regulatory position: FinCEN's 2019 guidance (FIN-2019-G001) generally treats providers of unhosted wallet software, who never control user funds, differently from hosted wallet providers. How much control your business keeps, for example holding a recovery or co-signing key, changes that analysis, so confirm it with counsel.\n\nAppropriate for: wallets serving crypto-native users who are comfortable with seed phrase responsibility, DeFi wallets, and consumer applications where user key ownership is a value proposition.\n\n**Custodial wallet (business holds keys)*\nDevelopment cost: significantly higher — HSM key storage infrastructure, MPC signing for large withdrawals, real-time transaction monitoring, compliance reporting. Regulatory position: FinCEN's 2019 guidance generally treats hosted (custodial) wallet providers as money transmitters, which brings MSB registration and a Bank Secrecy Act AML program. State money transmission licences, a New York BitLicense, or trust-company and qualified-custodian questions may also apply, depending on the activities and the customers. Legal costs are significant.\n\nAppropriate for: exchange wallets, institutional asset custody, retail fintech products targeting non-crypto-native users who will not manage seed phrases.\n\n**The US regulatory cost of getting this wrong:*\n---",
         bullets: [
-          "The business builds the software; users control their private keys. Keys are generated on the user's device and stored in the device's secure enclave or encrypted local storage. The business has no access to user keys and cannot recover them if lost.",
+          "The business builds the software; users control their private keys. Keys are generated on the user's device, and the seed is stored encrypted under a key protected by the device's secure hardware (Secure Enclave or Android Keystore). The business has no access to user keys and cannot recover them if lost.",
           "The business generates and stores private keys on behalf of users. Users can recover access through identity verification. The business can freeze, reverse (on-chain transactions cannot be reversed, but the business can decline to sign), or restrict withdrawals.",
-          "A business operating a custodial wallet without FinCEN MSB registration and the required AML program is operating illegally under the Bank Secrecy Act. Enforcement penalties include civil money penalties of up to $1 million per violation day and criminal prosecution. The cost of custodial wallet infrastructure built for these obligations is not optional — it is the cost of legal operation.",
+          "FinCEN states that it is unlawful for a money services business to operate without complying with the registration requirements, and money transmitters must also maintain an AML program under the Bank Secrecy Act. Whether your wallet product is a money services business depends on what it actually does, so get a written analysis from qualified counsel before you build. This guide is not legal advice. Where the obligations apply, the compliance architecture is part of the cost of operating legally, not an optional extra.",
         ],
       },
       {
@@ -612,15 +612,15 @@ export const costs = [
         content:
           "### H2: Software Keys vs. HSM vs. MPC — The Security and Cost Tradeoffs\n\n**Software key storage ($50,000–$100,000 development, $20,000–$40,000 audit)*\n**HSM (Hardware Security Module) key management ($100,000–$220,000 development, $35,000–$70,000 audit)*\n**MPC (Multi-Party Computation) signing ($130,000–$280,000 development, $40,000–$80,000 audit)*\n---",
         bullets: [
-          "Private keys stored in encrypted form in a database or application server. Access controlled by application-layer authentication. This is the lowest-cost custodial key management architecture and the least secure. Software key storage is appropriate only for low-value custodial wallets (under $500K total custody value) with strict withdrawal limits. For institutional custody, it is not appropriate.",
-          "Private keys stored in a tamper-resistant hardware device that never exposes key material to software — even to the operating system of the server it is attached to. Key operations (signing transactions) are performed inside the HSM. An attacker who compromises the application server cannot extract the private keys. HSM infrastructure from AWS (CloudHSM) or dedicated providers costs $15,000–$50,000/year in ongoing fees. This is the minimum appropriate security model for institutional custody or exchange wallets holding significant value.",
-          "Private key material is mathematically split across multiple parties — typically the business, the user, and a backup custodian. No single party holds the complete key. Transactions are signed through a distributed computation that combines key shares without any party ever having access to the full key. MPC is the highest-security custodial model currently available, used by institutional custodians (Fireblocks, Anchorage) for assets under management. Appropriate for: institutional custody, exchange cold wallet infrastructure, and any custody product targeting regulated financial institutions as clients.",
+          "Private keys stored in encrypted form in a database or application server. Access controlled by application-layer authentication. This is the lowest-cost custodial key management architecture and the least secure. Software key storage is appropriate, if at all, only for low-value hot wallets with strict withdrawal limits. For institutional custody, it is not appropriate.",
+          "Private keys stored in a tamper-resistant hardware device that never exposes key material to software — even to the operating system of the server it is attached to. Key operations (signing transactions) are performed inside the HSM. An attacker who compromises the application server cannot extract the private keys. HSM infrastructure from AWS (CloudHSM) or dedicated providers costs $15,000–$50,000/year in ongoing fees. HSMs protect a complete key inside certified hardware; they do not stop a legitimate-looking but malicious signing request, which needs policy controls and approvals around the HSM.",
+          "Private key material is mathematically split across multiple parties — typically the business, the user, and a backup custodian. No single party holds the complete key. Transactions are signed through a distributed computation that combines key shares without any party ever having access to the full key. MPC removes the single place where a whole key could be stolen, but its security depends on the protocol implementation, how each share is protected, and the policy engine. HSM and MPC address different failure modes and can be combined (for example, MPC shares held in secure hardware); neither is categorically more secure than the other. Appropriate for: institutional custody, exchange hot and warm wallets, and products where signing authority must be split between parties.",
         ],
       },
       {
         heading: "SECTION 4: MULTI-CHAIN WALLET COST",
         content:
-          "### H2: How Supporting Multiple Blockchains Affects Wallet Development Cost\n\nA single-chain wallet is the baseline. Each additional blockchain adds cost in three areas:\n\n**1. Blockchain integration development*\n**2. Testing scope*\n**3. Audit scope*\n**Common multi-chain configurations:*|---|---|---|\n| EVM only (Ethereum, Polygon, BNB, Avalanche) | 4 chains | +$20,000–$40,000 over single-chain |\n| EVM + Bitcoin | 5 chains | +$35,000–$65,000 (Bitcoin has unique UTXO model) |\n| EVM + Solana | 5 chains | +$30,000–$60,000 (Solana requires Rust SDK integration) |\n| Full multichain (8–12 chains) | 8–12 chains | +$80,000–$160,000 over single-chain |\n\n---",
+          "### H2: How Supporting Multiple Blockchains Affects Wallet Development Cost\n\nA single-chain wallet is the baseline. Each additional blockchain adds cost in three areas:\n\n**1. Blockchain integration development*\n**2. Testing scope*\n**3. Audit scope*\n**Common multi-chain configurations:*|---|---|---|\n| EVM only (Ethereum, Polygon, BNB, Avalanche) | 4 chains | +$20,000–$40,000 over single-chain |\n| EVM + Bitcoin | 5 chains | +$35,000–$65,000 (Bitcoin has unique UTXO model) |\n| EVM + Solana | 5 chains | +$30,000–$60,000 (Solana needs Ed25519 signing, its own transaction format and blockhash handling) |\n| Full multichain (8–12 chains) | 8–12 chains | +$80,000–$160,000 over single-chain |\n\n---",
         bullets: [
           "Each chain requires: a node connection or provider API (Alchemy, Infura, QuickNode), an address derivation scheme, a transaction construction and signing library, a fee estimation mechanism, and a balance indexer. Estimated additional development cost per chain: $8,000–$20,000 depending on the chain's tooling maturity and whether an SDK exists for the target language.",
           "Each additional chain adds testing surface — every feature (send, receive, swap, staking) must be tested on each supported chain in both testnet and mainnet conditions. Estimated additional testing cost per chain: $2,000–$6,000.",
@@ -629,23 +629,23 @@ export const costs = [
         ],
       },
       {
-        heading: "SECTION 5: CASE STUDY",
+        heading: "SECTION 5: ILLUSTRATIVE SCOPE EXAMPLE",
         content:
-          "### H2: Institutional Custodial Wallet — HSM Key Management for a US Fintech Business\n\n**The challenge:*\n**What we built:*\n**Cost breakdown:*\n**Timeline:*\n**Security audit findings:*\n**Outcome:*\n---",
+          "### H2: Illustrative Scope Example — HSM Custodial Wallet for a Fintech Platform\n\n**The scenario:*\n**What the scope includes:*\n**Illustrative cost breakdown:*\n**Timeline:*\n**What the security review covers:*\n**What this example does not show:*\n---",
         bullets: [
-          "A US-registered fintech business wanted to offer regulated cryptocurrency custody to accredited investors as part of a digital asset investment platform. The platform needed to comply with FinCEN's custodial wallet guidance, use HSM key management for assets above $50,000 per user, and provide a full audit trail for each transaction for SEC compliance purposes.",
-          "A custodial wallet system with: AWS CloudHSM key management for all wallets above the $50,000 threshold; software key storage (AES-256 encrypted) for smaller wallets with automatic promotion to HSM storage at the threshold; multi-signature authorization for withdrawals above $10,000 (two-of-three approval from compliance officer, operations, and the customer); Chainalysis transaction monitoring with FinCEN SAR workflow; full on-chain and off-chain audit trail accessible to the compliance team and, in read-only format, to the SEC on examination.",
+          "A hypothetical fintech platform wants to hold digital assets for its customers. It needs HSM-backed signing keys, multi-approver withdrawals and a complete audit trail for its compliance team. This example is built from typical scoping to show how the cost is structured. It is not a client project.",
+          "A custodial wallet system with: HSM-backed signing keys (for example, a cloud HSM service); a hot and cold split with withdrawal limits and velocity checks; two-of-three internal approval for withdrawals above a threshold the client sets; transaction screening and a suspicious-activity case workflow through a third-party provider; and an append-only audit trail of every approval and signing event.",
           "- Key management architecture design: $12,000",
           "HSM integration and key lifecycle management: $58,000",
           "Wallet API (deposit, withdrawal, balance): $32,000",
-          "FinCEN AML integration (Chainalysis + SAR workflow): $34,000",
+          "AML screening integration (provider + case workflow): $34,000",
           "Investor-facing web interface: $28,000",
           "Admin and compliance dashboard: $22,000",
-          "Security audit (key management + API + web): $52,000",
+          "Independent security audit (key management + API + web), quoted by the audit firm: $52,000",
           "**Total: $238,000**",
-          "24 weeks.",
-          "1 medium severity (HSM key rotation timing — remediated), 0 critical or high.",
-          "Platform cleared FinCEN examination at 6 months post-launch. Zero unauthorized access incidents in 18 months of operation. The audit trail documentation was cited by the client's legal counsel as the most complete they had seen from a crypto custodian in the US market.",
+          "About 24 weeks in this example, including the audit window.",
+          "Key generation and ceremony procedures, HSM access controls, the signing and approval workflow, API authentication, the web application, and a penetration test of exposed services. Findings and remediation are reported by the audit firm.",
+          "Audit findings, regulatory examination results or incident history. Those would only exist for a real deployment, and this is an illustrative scope.",
         ],
       },
     ],
@@ -663,12 +663,12 @@ export const costs = [
       {
         question: "Is a custodial wallet regulated in the US?",
         answer:
-          "Yes. A business that holds private keys on behalf of customers is a Money Services Business under FinCEN's Bank Secrecy Act rules. MSB registration is required. A written AML program is required. Transaction monitoring and SAR filing obligations apply. Depending on the state, money transmitter licenses may also be required. The compliance architecture for a custodial wallet in the US market is a real cost that must be designed into the project from the start.",
+          "Usually, but it depends on what the product does. FinCEN's 2019 guidance generally treats hosted wallet providers, which hold and transmit value for customers, as money transmitters. That brings MSB registration, a written AML program, and monitoring and reporting duties under the Bank Secrecy Act. State money transmission licences, or a New York BitLicense, may also apply. Get a written analysis from qualified counsel before you build; this is not legal advice. Where the obligations apply, the compliance architecture has to be designed in from the start.",
       },
       {
         question: "What is the difference between HSM and MPC key management?",
         answer:
-          "HSM (Hardware Security Module) stores the complete private key in tamper-resistant hardware that never exposes key material. MPC (Multi-Party Computation) splits the key across multiple parties so no single party ever has the complete key. MPC is more secure than HSM (eliminates the single-device failure mode) but more complex and expensive to implement. For wallets holding significant value, MPC is the current institutional standard.",
+          "HSM (Hardware Security Module) stores the complete private key in tamper-resistant hardware that never exposes key material. MPC (Multi-Party Computation) splits the key across multiple parties so no single party ever has the complete key. They address different failure modes. An HSM protects a whole key against extraction; MPC removes the single place where a whole key exists. Neither is categorically more secure: the result depends on the protocol or device, how shares or HSMs are accessed, the approval policies and the operating procedures. MPC is usually more complex and expensive to implement, and the two can be combined.",
       },
       {
         question:
@@ -679,7 +679,7 @@ export const costs = [
       {
         question: "What does a wallet security audit cover?",
         answer:
-          "Key generation security (is randomness truly random?), key storage security (is key material encrypted correctly at rest?), backup and recovery security (can the seed phrase be extracted by an attacker?), transaction signing flow (can a transaction be signed without the user's explicit confirmation?), API authentication (can a wallet balance be accessed or a transaction initiated without proper authentication?), and mobile application security (OWASP MASVS compliance — reverse engineering resistance, certificate pinning, screenshot prevention).",
+          "Key generation security (is randomness truly random?), key storage security (is key material encrypted correctly at rest?), backup and recovery security (can the seed phrase be extracted by an attacker?), transaction signing flow (can a transaction be signed without the user's explicit confirmation?), API authentication (can a wallet balance be accessed or a transaction initiated without proper authentication?), and mobile application security (testing against OWASP MASVS — reverse engineering resistance, certificate pinning, screenshot prevention). An internal code review is not a substitute for an independent audit or penetration test.",
       },
       {
         question:
@@ -917,13 +917,13 @@ export const costs = [
       {
         heading: "ABOVE THE FOLD",
         content:
-          "### H1: Enterprise Blockchain Development Cost — What Organizations Pay for Private Blockchain, Hyperledger, and ERP Integration\n\n**H2: Based on 1,000+ blockchain projects since 2014, here is what US enterprise organizations pay for private blockchain development — from a focused pilot to a full multi-organization consortium network. And why the integration layer is the component that most consistently breaks enterprise blockchain budgets.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
+          "### H1: Enterprise Blockchain Development Cost — What Organizations Pay for Private Blockchain, Hyperledger, and ERP Integration\n\n**H2: Indicative ranges from ClickMasters project scoping for private blockchain development — from a focused pilot to a full multi-organization consortium network. And why the integration layer is the component that most consistently breaks enterprise blockchain budgets.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
         bullets: [
-          "Enterprise blockchain projects fail budgets for a consistent reason: integration with existing enterprise systems (ERP, CRM, banking core, supply chain platforms) is scoped as a footnote and delivered as a budget overrun. Integration work accounts for 30–50% of total enterprise blockchain cost — a fact that most enterprise blockchain vendors do not disclose in their initial estimates.",
-          "- ✦ Enterprise blockchain delivery since 2014",
-          "✦ 1,000+ projects across finance, real estate, and enterprise operations",
-          "✦ Hyperledger Fabric, private Ethereum, Quorum — all enterprise platforms",
-          "✦ SAP, Oracle, and custom ERP integration delivered",
+          "Enterprise blockchain projects fail budgets for a consistent reason: integration with existing enterprise systems (ERP, CRM, banking core, supply chain platforms) is scoped as a footnote and delivered as a budget overrun. In our scoping, integration is often one of the largest cost components, so ask any vendor to price it explicitly.",
+          "- ✦ Indicative ranges by project scope",
+          "✦ Integration costs shown separately",
+          "✦ Hyperledger Fabric, Besu and Corda cost differences compared",
+          "✦ Pilot-first approach with agreed success criteria",
           "*Pricing note: all figures are indicative ranges from ClickMasters project scoping, last reviewed December 2026. They are not a quote; final cost depends on scope, chains, integrations and audit requirements.*",
           "*Get a scoped enterprise blockchain estimate, including integration, in 30 minutes.*",
         ],
@@ -944,11 +944,11 @@ export const costs = [
         heading:
           "SECTION 2: ENTERPRISE BLOCKCHAIN PLATFORM COST — HYPERLEDGER VS. PRIVATE ETHEREUM VS. QUORUM",
         content:
-          "### H2: How Platform Selection Affects Enterprise Blockchain Development Cost\n\n**Hyperledger Fabric*\nDevelopment cost premium: 15–25% above a private Ethereum deployment of equivalent functionality. The premium is justified by Fabric's enterprise-grade privacy mechanisms and the maturity of its enterprise tooling. Developer rates: $150–$300/hour for experienced Hyperledger engineers.\n\nBest for: supply chain traceability with multiple competing organizations, financial settlement between institutions, healthcare data sharing across providers.\n\n**Private Ethereum (Besu / Geth with permissioning)*\nDevelopment cost: baseline reference. Lower developer rates available due to larger developer pool ($120–$250/hour for experienced Solidity engineers on enterprise deployments).\n\nBest for: organizations with existing Ethereum development expertise, use cases that may eventually bridge to public Ethereum, applications requiring high transaction throughput.\n\n**Quorum (J.P. Morgan's enterprise Ethereum)*\nDevelopment cost: comparable to private Ethereum; ZK-proof privacy features add 20–40% to development cost for use cases requiring them. Developer rates: comparable to Ethereum.\n\nBest for: financial institutions requiring transaction privacy between counterparties on a shared network, trade finance, interbank settlement.\n\n**Platform cost comparison:*|---|---|---|---|---|\n| Hyperledger Fabric | +15–25% | Channel-based | High | Strong |\n| Private Ethereum (Besu) | Baseline | Limited | Very high | Moderate |\n| Quorum | +5–15% | Tessera (optional) | High | Strong (ConsenSys) |\n| Corda (R3) | +20–35% | Native | Moderate | Strong (financial) |\n\n---",
+          "### H2: How Platform Selection Affects Enterprise Blockchain Development Cost\n\n**Hyperledger Fabric*\nDevelopment cost premium: 15–25% above a private Ethereum deployment of equivalent functionality. The premium is justified by Fabric's enterprise-grade privacy mechanisms and the maturity of its enterprise tooling. Developer rates: $150–$300/hour for experienced Hyperledger engineers.\n\nBest for: supply chain traceability with multiple competing organizations, financial settlement between institutions, healthcare data sharing across providers.\n\n**Private Ethereum (Besu / Geth with permissioning)*\nDevelopment cost: baseline reference. Lower developer rates available due to larger developer pool ($120–$250/hour for experienced Solidity engineers on enterprise deployments).\n\nBest for: organizations with existing Ethereum development expertise, use cases that may eventually bridge to public Ethereum, applications requiring high transaction throughput.\n\n**GoQuorum (existing networks)*\nConsenSys no longer develops GoQuorum actively, and its Tessera privacy manager has been sunset. Most new private-Ethereum networks use Besu, and existing Quorum networks often migrate to it. Budget a migration project rather than new development.\n\nBest for: maintaining or migrating an existing Quorum network.\n\n**Platform cost comparison:*|---|---|---|---|---|\n| Hyperledger Fabric | +15–25% | Channel-based | High | Strong |\n| Private Ethereum (Besu) | Baseline | Limited | Very high | Moderate |\n| GoQuorum (migration) | Migration project | Tessera sunset | High | Limited; migrate to Besu |\n| Corda (R3) | +20–35% | Native | Moderate | Strong (financial) |\n\n---",
         bullets: [
-          "The most widely deployed enterprise blockchain platform. Permissioned, private, and designed specifically for enterprise use cases with complex access control requirements. Channel architecture allows different subsets of participants to share different data on the same network.",
+          "A widely used permissioned platform, designed specifically for enterprise use cases with complex access control requirements. Channel architecture allows different subsets of participants to share different data on the same network.",
           "Ethereum's execution environment running in a permissioned configuration. Solidity contracts — the same language as Ethereum mainnet. Advantage: the largest developer pool, most mature tooling, and EVM compatibility with the public Ethereum ecosystem.",
-          "Ethereum-compatible with additional privacy features (Tessera for private transaction data). Now maintained by ConsenSys. Offers zero-knowledge proof privacy for sensitive transaction data.",
+          "Ethereum-compatible client originally built by J.P. Morgan and later taken over by ConsenSys, which no longer develops it actively. Its Tessera private transactions have been sunset, so confidentiality on new networks needs a different design.",
           "| Platform | Relative Development Cost | Privacy | Throughput | Enterprise Support |",
         ],
       },
@@ -967,30 +967,30 @@ export const costs = [
         content:
           "### H2: Why a $100,000–$200,000 Pilot Is the Correct Entry Point for Enterprise Blockchain\n\nA blockchain pilot is not a proof of concept. It is a production-quality implementation of a single, bounded process — with a defined participant set, a measurable outcome, and a pre-agreed success criterion. The pilot is live, with real data, producing real business value. It is not a demo.\n\n**Why pilots outperform direct full-scale deployment:*\nA pilot that runs for 12 weeks and validates one process provides the data to make the scale decision with evidence rather than with enthusiasm. It also surfaces the integration complications that were not visible in the architecture phase — before they become cost overruns in the full-scale deployment.\n\n**Pilot cost vs. full deployment cost:*|---|---|---|---|\n| Financial settlement | $100,000–$160,000 | $300,000–$500,000 | 25–40% |\n| Supply chain traceability | $120,000–$200,000 | $350,000–$600,000 | 25–40% |\n| Healthcare records | $110,000–$180,000 | $280,000–$480,000 | 30–45% |\n| Trade finance | $130,000–$220,000 | $380,000–$650,000 | 30–40% |\n\n**The argument for pilot-first:*\n---",
         bullets: [
-          "Enterprise blockchain projects that go directly to full-scale deployment have a higher failure rate than those that use a pilot model. The reasons are consistent: integration complexity, change management resistance, and regulatory requirements that are easier to address incrementally than all at once.",
+          "Going directly to full-scale deployment concentrates the main risks — integration complexity, partner adoption and regulatory requirements — into one large commitment. A pilot lets you address them incrementally.",
           "| Scope | Pilot Cost | Full Deployment Cost | Pilot as % of Full |",
-          "A $160,000 pilot that validates a $400,000 full deployment is a 40% capital efficiency improvement over attempting to validate during development of the full system. A pilot that reveals the full deployment is not viable saves the full deployment cost entirely.",
+          "A pilot that confirms the full deployment is worth doing gives you evidence before the larger spend. A pilot that shows it is not viable saves the full deployment cost entirely.",
         ],
       },
       {
-        heading: "SECTION 5: CASE STUDY",
+        heading: "SECTION 5: ILLUSTRATIVE SCOPE EXAMPLE",
         content:
-          "### H2: Financial Services Settlement Pilot — $1.4M Annual Saving Validated in 16 Weeks\n\n**The challenge:*\n**The pilot scope:*\n**Pilot cost:*\n**Pilot results (16 weeks):*\n**Extrapolated annual saving at full scale:*\n**Scale decision:*\n---",
+          "### H2: Illustrative Scope Example — Financial Settlement Pilot on Hyperledger Fabric\n\n**The scenario:*\n**The pilot scope:*\n**Illustrative pilot cost:*\n**What the pilot measures:*\n**How the business case is tested:*\n**What this example does not show:*\n---",
         bullets: [
-          "A US financial services firm ran its inter-company settlement process through a manual reconciliation cycle: 3–5 business days, 6 FTE operations staff, 2.3% error rate requiring average 4-hour remediation. Total annual cost of the process: $2.1M including FTE cost, error remediation, and working capital cost of funds in transit.",
-          "One settlement type (equity trade settlement), three counterparty entities, Hyperledger Fabric network, integration with the firm's existing trade management system via REST API (not SAP — this firm ran a custom TMS). Pilot duration: 16 weeks. Success criterion: settlement time under 4 hours for 95% of transactions.",
+          "A hypothetical financial services firm settles one type of transaction between its entities through a manual reconciliation cycle that takes several days and needs a dedicated operations team. It wants to test whether a shared ledger between three of its entities can shorten settlement and reduce exceptions. This is an illustrative scope, not a client engagement.",
+          "One settlement type (equity trade settlement), three counterparty entities, Hyperledger Fabric network, integration with the firm's existing trade management system via REST API (not SAP — this firm ran a custom TMS). Pilot duration: about 16 weeks. Example success criterion: an agreed share of settlements completed within an agreed time window.",
           "- Use case assessment: $18,000",
           "Network architecture and specification: $22,000",
           "Smart contract development (settlement logic): $38,000",
           "Integration (custom TMS API): $32,000",
-          "Security audit: $22,000",
+          "Independent security review: $22,000",
           "Deployment and monitoring: $14,000",
           "**Total pilot: $146,000**",
-          "- Settlement time: reduced from 3–5 business days to 47 minutes average",
-          "Error rate requiring manual remediation: 0.04% (vs. 2.3% baseline)",
-          "FTE requirement: pilot process operated by 1 FTE for oversight (vs. 3 FTE for same volume manually)",
-          "$1.4M.",
-          "The firm approved full deployment across all settlement types at a total cost of $380,000. Total investment (pilot + full deployment): $526,000. Annual saving: $1.4M. Payback period: 4.5 months.",
+          "- Settlement time against the agreed target, measured on real transactions",
+          "Exceptions needing manual remediation, compared with the documented baseline",
+          "Operations effort to run the pilot process, compared with the manual process",
+          "The measured results replace the assumptions in the business case before anyone approves full deployment, and the integration issues found in the pilot are priced into the full-deployment estimate.",
+          "Actual savings, error rates or payback. This example is built from typical pilot structures, not a real engagement, so it reports no results.",
         ],
       },
     ],
@@ -1004,7 +1004,7 @@ export const costs = [
         question:
           "What is the most cost-effective enterprise blockchain platform?",
         answer:
-          "Private Ethereum (Hyperledger Besu) has the largest available developer pool and lowest average hourly rates. Hyperledger Fabric costs 15–25% more but provides superior privacy mechanisms for multi-organization use cases where participant data segregation is a requirement. For most financial services use cases, Fabric's channel architecture is worth the premium.",
+          "Private Ethereum (Hyperledger Besu) has the largest available developer pool and lowest average hourly rates. Hyperledger Fabric costs 15–25% more in our estimates but provides built-in data segregation (channels and private data collections) for multi-organization use cases where that is a requirement. For most financial services use cases, Fabric's channel architecture is worth the premium.",
       },
       {
         question: "Why is integration with our ERP so expensive?",
@@ -1020,7 +1020,7 @@ export const costs = [
         question:
           "Do we need to build our own blockchain network, or can we use an existing one?",
         answer:
-          "For most enterprise use cases: build on an existing framework (Hyperledger Fabric, Besu, Quorum) rather than building a chain from scratch. Building a new network protocol is a multi-year, multi-million-dollar undertaking appropriate only for very large-scale consortium initiatives. A private deployment on an existing enterprise framework takes 12–20 weeks.",
+          "For most enterprise use cases: build on an existing framework (Hyperledger Fabric, Besu or Corda) rather than building a chain from scratch. Building a new network protocol is a multi-year, multi-million-dollar undertaking appropriate only for very large-scale consortium initiatives. A private deployment on an existing enterprise framework takes 12–20 weeks.",
       },
       {
         question: "How do we justify the blockchain investment to our CFO?",
