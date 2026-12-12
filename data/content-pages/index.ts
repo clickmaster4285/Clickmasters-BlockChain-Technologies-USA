@@ -153,6 +153,7 @@ import blogPatientConsentManagementBlockchain from "./blog-patient-consent-manag
 import blogHowToChooseABlockchainDevelopmentCompany from "./blog-how-to-choose-a-blockchain-development-company.json";
 import blogSmartContractAdminKeysMultisigGovernance from "./blog-smart-contract-admin-keys-multisig-governance.json";
 import blogHowToScopeADefiProtocolMvp from "./blog-how-to-scope-a-defi-protocol-mvp.json";
+import blogNftMarketplaceArchitecture from "./blog-nft-marketplace-architecture.json";
 
 export type Inline =
   | { t: "text"; v: string }
@@ -353,6 +354,7 @@ const pages = [
   blogHowToChooseABlockchainDevelopmentCompany,
   blogSmartContractAdminKeysMultisigGovernance,
   blogHowToScopeADefiProtocolMvp,
+  blogNftMarketplaceArchitecture,
 ] as unknown as ContentPageData[];
 
 const byPath = new Map(pages.map((p) => [p.path, p]));

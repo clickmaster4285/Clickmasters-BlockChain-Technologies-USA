@@ -3919,6 +3919,41 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-nft-marketplace-architecture",
+    source: "blog-nft-marketplace-architecture-seo/11-page-content.md",
+    h1: "NFT Marketplace Architecture Explained",
+    path: "/blogs/nft-marketplace-architecture",
+    navLabel: "NFT Marketplace Architecture",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "NFT Marketplace Architecture Explained",
+      description:
+        "How NFT marketplace architecture works: smart contracts, off-chain signed orders, on-chain settlement, indexers, reorgs, metadata caching and royalties.",
+    },
+    imageDir: "blogs/nft-marketplace-architecture",
+    og: "og-nft-marketplace-architecture.webp",
+    hero: {
+      file: "nft-marketplace-architecture-hero.webp",
+      alt: "NFT marketplace architecture explained: sellers sign orders off-chain, the order book stores them, buyers settle on-chain through a settlement contract, an indexer turns blockchain events into searchable data, and a metadata service caches names, images and traits",
+    },
+    images: [
+      {
+        heading: "The Main Components of NFT Marketplace Architecture",
+        file: "nft-marketplace-components-on-chain-off-chain.webp",
+        alt: "NFT marketplace components split between on-chain and off-chain: on-chain NFT contracts and the settlement contract; off-chain the wallet and front end, order book, indexer, metadata and media cache, search engine, admin and moderation, and monitoring; blockchain events flow into the indexer",
+      },
+      {
+        heading: "On-Chain Listings Versus Off-Chain Signed Orders",
+        file: "nft-marketplace-signed-order-lifecycle.webp",
+        alt: "Lifecycle of an off-chain NFT order: the seller approves a conduit or marketplace contract once, signs an EIP-712 order bound to the chain and contract, the order book stores and re-validates it, a buyer fulfils it through the settlement contract which pays seller, fee and royalty, and cancellation happens on-chain by cancelling the order or incrementing the counter",
+      },
+    ],
+  },
+  {
     key: "blog-patient-consent-management-blockchain",
     source: "blog-patient-consent-management-blockchain-seo/11-page-content.md",
     h1: "Patient Consent Management on Blockchain: How a Shared Consent Registry Works",

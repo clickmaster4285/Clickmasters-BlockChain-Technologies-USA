@@ -511,6 +511,32 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "nft-marketplace-architecture",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-12",
+    readMinutes: 15,
+    excerpt:
+      "How NFT marketplaces work: smart contracts, off-chain signed orders, on-chain settlement, indexers, reorg handling, metadata caching and royalties.",
+    services: [
+      {
+        label: "NFT Development Company",
+        href: "/service/nft-development-company",
+        desc: "Contracts, minting platforms and marketplaces.",
+      },
+      {
+        label: "NFT Marketplace Smart Contract",
+        href: "/service/nft-marketplace-smart-contract",
+        desc: "Listing, auction and settlement code.",
+      },
+      {
+        label: "NFT Royalty Enforcement",
+        href: "/service/nft-royalty-enforcement-architecture",
+        desc: "Royalty designs and their trade-offs.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>

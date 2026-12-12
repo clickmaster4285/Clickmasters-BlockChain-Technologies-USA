@@ -412,6 +412,8 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Smart Contract Admin Keys & Multisig Guide | Clickmasters",
   "/blogs/how-to-scope-a-defi-protocol-mvp":
     "How to Scope a DeFi Protocol MVP | Clickmasters",
+  "/blogs/nft-marketplace-architecture":
+    "NFT Marketplace Architecture Explained | Clickmasters",
   "/blogs/patient-consent-management-blockchain":
     "Patient Consent Management on Blockchain | Clickmasters",
   "/blogs/uniswap-v3-price-range":
