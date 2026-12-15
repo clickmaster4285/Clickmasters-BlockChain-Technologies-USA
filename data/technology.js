@@ -18,10 +18,9 @@ export const technologies = [
         "Blockchain is a distributed database that records transactions permanently, transparently, and without requiring a central authority to verify them. For businesses, this means automating trust — removing the intermediaries, delays, and costs associated with verifying that agreements have been honoured.",
     },
     credibility: [
-      "11 years of enterprise blockchain",
+      "Founded 2014",
       "1,000+ projects",
       "Finance, real estate, enterprise",
-      "Global client base",
     ],
     content: [
       {
@@ -148,10 +147,10 @@ export const technologies = [
       title:
         "Ethereum Blockchain Development — Smart Contracts, DeFi, NFT, and Enterprise Applications",
       description:
-        "Ethereum is the world's largest programmable blockchain — $50B+ in DeFi TVL, the largest developer ecosystem, and the most audited smart contract environment. We have been building on Ethereum since 2014. 1,000+ projects.",
+        "Ethereum is the world's largest programmable blockchain — $50B+ in DeFi TVL, the largest developer ecosystem, and the most audited smart contract environment. 1,000+ blockchain projects since 2014.",
     },
     credibility: [
-      "Ethereum since 2014",
+      "Ethereum mainnet and L2s",
       "1,000+ projects",
       "Solana vs Ethereum expertise",
       "L2 deployment",
@@ -330,7 +329,7 @@ export const technologies = [
       title:
         "Solana Blockchain Development — High-Throughput dApps, DeFi, and NFT Infrastructure",
       description:
-        "Solana processes 50,000+ transactions per second at $0.00025 per transaction. We have been delivering Solana applications since its mainnet launch. 1,000+ blockchain projects. Here is what Solana is designed for and what we build on it.",
+        "Solana processes 50,000+ transactions per second at $0.00025 per transaction. 1,000+ blockchain projects. Here is what Solana is designed for and what we build on it.",
     },
     credibility: [
       "Solana since launch",
@@ -407,7 +406,7 @@ export const technologies = [
       title:
         "Polygon Blockchain Development — Ethereum-Compatible Applications at Fraction of Gas Cost",
       description:
-        "Polygon processes 65,000 TPS at $0.001–$0.10 per transaction with full Ethereum compatibility. We have been building on Polygon since its launch. 1,000+ blockchain projects. It is our recommended chain for consumer NFT platforms, gaming applications, and high-frequency DeFi.",
+        "Polygon processes 65,000 TPS at $0.001–$0.10 per transaction with full Ethereum compatibility. 1,000+ blockchain projects. It is our recommended chain for consumer NFT platforms, gaming applications, and high-frequency DeFi.",
     },
     credibility: [
       "Polygon since launch",
@@ -485,7 +484,7 @@ export const technologies = [
       title:
         "Arbitrum Development — Ethereum L2 DeFi and dApp Development at 90–99% Lower Cost",
       description:
-        "Arbitrum One is the largest Ethereum L2 by TVL ($20B+). It inherits Ethereum's security through optimistic rollup settlement while reducing gas costs by 90–99%. We have been building on Arbitrum since its launch.",
+        "Arbitrum One is the largest Ethereum L2 by TVL ($20B+). It inherits Ethereum's security through optimistic rollup settlement while reducing gas costs by 90–99%.",
     },
     credibility: [
       "Arbitrum since launch",
@@ -693,7 +692,7 @@ export const technologies = [
       title:
         "Avalanche Blockchain Development — Subnets, DeFi, and Enterprise Applications",
       description:
-        "Avalanche's subnet architecture allows enterprises and protocols to deploy custom blockchain networks with application-specific gas tokens, transaction rules, and validator sets. We have been building on Avalanche since its mainnet launch. 1,000+ blockchain projects.",
+        "Avalanche's subnet architecture allows enterprises and protocols to deploy custom blockchain networks with application-specific gas tokens, transaction rules, and validator sets. 1,000+ blockchain projects.",
     },
     credibility: [
       "Avalanche since launch",

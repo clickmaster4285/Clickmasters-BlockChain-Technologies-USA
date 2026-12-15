@@ -1,6 +1,7 @@
 // app/hire/page.tsx
 
 import { createPageMetadata } from "@/lib/cms/page-metadata";
+import { notFound } from "next/navigation";
 import ContentPage from "@/components/content-page/ContentPage";
 import HireLibrary from "@/components/hire/HireLibrary";
 import { getContentPage } from "@/data/content-pages";
@@ -225,6 +226,9 @@ export default async function HirePage({ searchParams }: HirePageProps) {
 
   const totalPages = Math.max(Math.ceil(hireCards.length / ITEMS_PER_PAGE), 1);
 
+  // A page past the last one does not exist: answer 404, not a copy of the
+  // last page (Dec 2026 404 audit).
+  if (requestedPage > totalPages) notFound();
   const safeCurrentPage = Math.min(requestedPage, totalPages);
 
   const paginatedCards = hireCards.slice(

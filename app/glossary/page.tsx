@@ -1,4 +1,5 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
+import { notFound } from "next/navigation";
 import Link from "next/link";
 import { ArrowRight, BookOpen, ChevronLeft, ChevronRight } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
@@ -104,6 +105,9 @@ export default async function GlossaryPage({
 
   const totalPages = Math.max(Math.ceil(filteredTerms.length / PER_PAGE), 1);
 
+  // A page past the last one does not exist: answer 404, not a copy of the
+  // last page (Dec 2026 404 audit).
+  if (requestedPage > totalPages) notFound();
   const safeCurrentPage = Math.min(Math.max(requestedPage, 1), totalPages);
 
   const start = (safeCurrentPage - 1) * PER_PAGE;

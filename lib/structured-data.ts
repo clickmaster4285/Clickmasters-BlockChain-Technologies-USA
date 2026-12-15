@@ -1,4 +1,5 @@
 import { siteConfig } from "@/config/site";
+import { company } from "@/config/company";
 import {
   absoluteUrl,
   toPlainText,
@@ -51,6 +52,8 @@ const organizationReference = {
  * The telephone is the sales line shared with the ClickMasters sister sites.
  * Address, founder and official profile URLs (`siteConfig.sameAs`) are not
  * in the repo yet; add them only once the business confirms them.
+ * Company facts come from config/company.ts and are emitted only once their
+ * status is "verified" (the founding year is owner-stated, not verified).
  */
 export function organizationSchema(): JsonLdObject {
   return {
@@ -75,6 +78,9 @@ export function organizationSchema(): JsonLdObject {
         availableLanguage: ["English"],
       },
     ],
+    ...(company.foundingYear.status === "verified"
+      ? { foundingDate: String(company.foundingYear.value) }
+      : {}),
     ...(sameAs.length > 0 ? { sameAs } : {}),
   };
 }

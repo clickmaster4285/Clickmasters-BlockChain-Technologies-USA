@@ -1,5 +1,5 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
-import { permanentRedirect } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 import ContentPage from "@/components/content-page/ContentPage";
 import CaseStudyLibrary from "@/components/case-studies/CaseStudyLibrary";
 import { getContentPage } from "@/data/content-pages";
@@ -118,6 +118,9 @@ export default async function CaseStudiesPage({
     1,
     Math.ceil(remainingCaseStudies.length / cardsPerPage),
   );
+  // A page past the last one does not exist: answer 404, not a copy of the
+  // last page (Dec 2026 404 audit).
+  if (requestedPage > totalPages) notFound();
   const currentPage = Math.min(requestedPage, totalPages);
   const firstCardIndex = (currentPage - 1) * cardsPerPage;
   const paginatedCaseStudies = remainingCaseStudies.slice(

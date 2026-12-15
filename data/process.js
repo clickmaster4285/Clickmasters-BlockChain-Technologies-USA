@@ -192,7 +192,7 @@ const processData = [
       title:
         "DeFi Protocol Security — The Attack Vectors That Have Stolen $6B and How to Design Against Them",
       description:
-        "The DeFi exploit catalog is detailed, publicly documented, and largely preventable. We have built DeFi protocols since 2014 and audited dozens more. Here is the systematic security architecture that prevents the attack patterns responsible for the majority of DeFi losses.",
+        "The DeFi exploit catalog is detailed, publicly documented, and largely preventable. We have delivered blockchain projects since 2014. Here is the systematic security architecture that prevents the attack patterns responsible for the majority of DeFi losses.",
     },
     credibility: [
       "$6B+ in exploits",

@@ -581,7 +581,7 @@ export const news = [
     title:
       "Case Study — Web3 Login Integration: 84% Reduction in Onboarding Abandonment",
     excerpt:
-      "A consumer dApp had 89% onboarding abandonment — users quitting when asked to install MetaMask. After implementing Magic Link social login, abandonment dropped to 14%. Here is exactly what changed.",
+      "Illustrative example: a consumer dApp had 89% onboarding abandonment — users quitting when asked to install MetaMask. After implementing Magic Link social login, abandonment dropped to 14%. Here is exactly what changed.",
     category: "Case Study",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -593,12 +593,12 @@ export const news = [
       title:
         "Case Study — Web3 Login Integration: 84% Reduction in Onboarding Abandonment",
       description:
-        "A consumer dApp had 89% onboarding abandonment — users quitting when asked to install MetaMask. After implementing Magic Link social login, abandonment dropped to 14%. Here is exactly what changed.",
+        "Illustrative example: a consumer dApp had 89% onboarding abandonment — users quitting when asked to install MetaMask. After implementing Magic Link social login, abandonment dropped to 14%. Here is exactly what changed.",
     },
 
     credibility: [
-      "Documented results",
-      "Before/after metrics",
+      "Illustrative example",
+      "Before/after flow",
       "Development cost included",
       "Revenue impact calculated",
     ],
@@ -2636,7 +2636,7 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       },
       {
         type: "paragraph",
-        text: "Our typical accuracy: within 2 weeks of quoted timeline for 80% of projects. Delays occur primarily in participant onboarding (enterprise consortiums) and ERP integration (typically 15–25% longer than estimated due to client system access delays). We document all schedule dependencies in the TSD.",
+        text: "We do not publish a timeline-accuracy statistic. The most common sources of delay are participant onboarding (enterprise consortiums) and ERP integration, where access to client systems often takes longer than planned. We document all schedule dependencies in the TSD.",
       },
       {
         type: "heading",
@@ -2652,7 +2652,7 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       },
       {
         type: "paragraph",
-        text: "Both. Our minimum engagement size is $40,000. We have delivered for funded Web3 startups, pre-revenue protocols, Fortune 500 enterprises, and government agencies.",
+        text: "Both. Our minimum engagement size is $40,000. We work with funded Web3 startups, pre-revenue protocols and enterprise teams.",
       },
       {
         type: "heading",

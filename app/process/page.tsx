@@ -2,7 +2,7 @@
 
 import { createPageMetadata } from "@/lib/cms/page-metadata";
 import Link from "next/link";
-import { permanentRedirect } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
 
 import ContentPage from "@/components/content-page/ContentPage";
 import ProcessLibrary from "@/components/process/ProcessLibrary";
@@ -159,6 +159,9 @@ export default async function ProcessPage({ searchParams }: ProcessPageProps) {
 
   const totalPages = Math.max(1, Math.ceil(processCount / PROCESSES_PER_PAGE));
 
+  // A page past the last one does not exist: answer 404, not a copy of the
+  // last page (Dec 2026 404 audit).
+  if (requestedPage > totalPages) notFound();
   const currentPage = Math.min(requestedPage, totalPages);
 
   const startIndex = (currentPage - 1) * PROCESSES_PER_PAGE;

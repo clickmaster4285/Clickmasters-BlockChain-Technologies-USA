@@ -1,4 +1,5 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
+import { notFound } from "next/navigation";
 import Link from "next/link";
 import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
 import {
@@ -176,6 +177,9 @@ export default async function TemplatesPage({
     1,
   );
 
+  // A page past the last one does not exist: answer 404, not a copy of the
+  // last page (Dec 2026 404 audit).
+  if (requestedPage > totalPages) notFound();
   const safeCurrentPage = Math.min(requestedPage, totalPages);
 
   const start = (safeCurrentPage - 1) * PER_PAGE;

@@ -3,10 +3,16 @@ import type { NextRequest } from "next/server";
 
 import { slugifyCategory } from "@/lib/pagination";
 import contentRedirects from "@/config/content-redirects.json";
+import goneUrls from "@/config/gone-urls.json";
 import { INDEXABLE_LISTING_CATEGORIES } from "@/config/listing-categories";
 
 /** Consolidated / moved content (see config/content-redirects.json). */
 const CONTENT_REDIRECTS: Record<string, string> = contentRedirects.redirects;
+
+/** Retired URLs with no replacement page (see config/gone-urls.json). */
+const GONE_URLS = new Set<string>(goneUrls.urls);
+
+const GONE_HTML = `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page removed | Clickmasters</title><meta name="robots" content="noindex"></head><body style="font-family:system-ui,sans-serif;max-width:40rem;margin:4rem auto;padding:0 1rem;line-height:1.6"><h1>This page has been removed</h1><p>The page you requested no longer exists and has no replacement.</p><p><a href="/">Home</a> · <a href="/service">Blockchain development services</a> · <a href="/contact">Contact us</a></p></body></html>`;
 
 const FILTER_KEYS = new Set(["category", "letter", "search", "page"]);
 const QUERY_KEYS = ["page", "category", "letter", "search"] as const;
@@ -34,10 +40,22 @@ export function middleware(request: NextRequest) {
   // Resolve case and moved-content redirects in a single hop, so an
   // upper-case variant of a moved URL never chains through two redirects.
   const lowerPath = pathname.toLowerCase();
-  const movedTo =
-    CONTENT_REDIRECTS[
-      lowerPath.length > 1 ? lowerPath.replace(/\/+$/, "") : lowerPath
-    ];
+  const normalizedPath =
+    lowerPath.length > 1 ? lowerPath.replace(/\/+$/, "") : lowerPath;
+
+  // Permanently removed with no replacement: 410 tells crawlers to drop the
+  // URL faster than a 404 does.
+  if (GONE_URLS.has(normalizedPath)) {
+    return new NextResponse(GONE_HTML, {
+      status: 410,
+      headers: {
+        "content-type": "text/html; charset=utf-8",
+        "x-robots-tag": "noindex",
+      },
+    });
+  }
+
+  const movedTo = CONTENT_REDIRECTS[normalizedPath];
 
   if (movedTo || pathname !== lowerPath) {
     const url = request.nextUrl.clone();
@@ -58,7 +76,9 @@ export function middleware(request: NextRequest) {
         key === "category" ? slugifyCategory(value) : encodeURIComponent(value);
       if (!segment) continue;
       const allowed = INDEXABLE_LISTING_CATEGORIES[pathname.replace(/\/$/, "")];
-      if (key === "category" && allowed && !allowed.includes(segment)) continue;
+      // Only allow-listed categories are landing pages; a hub without an
+      // entry has no category pages at all.
+      if (key === "category" && !allowed?.includes(segment)) continue;
       parts.push(key, segment);
     }
 
@@ -99,10 +119,12 @@ export function middleware(request: NextRequest) {
           valid = false;
           break;
         }
-        // Thin or retired categories are not landing pages: send them to
-        // the hub in one hop (see config/listing-categories.ts).
+        // Thin, retired or unknown categories are not landing pages: send
+        // them to the hub in one hop (see config/listing-categories.ts). A
+        // hub without an entry has no category pages, so before Dec 2026 any
+        // made-up value there answered 200 with a copy of the hub.
         const allowed = INDEXABLE_LISTING_CATEGORIES[`/${segments[0]}`];
-        if (allowed && !allowed.includes(slug)) {
+        if (!allowed?.includes(slug)) {
           const url = request.nextUrl.clone();
           url.pathname = `/${segments[0]}`;
           url.search = "";
@@ -148,5 +170,12 @@ export function middleware(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/((?!_next/static|_next/image|favicon.ico|.*\\..*).*)"],
+  matcher: [
+    "/((?!_next/static|_next/image|favicon.ico|.*\\..*).*)",
+    // Retired build-time sitemaps (config/gone-urls.json): paths with a dot
+    // are otherwise skipped above.
+    "/sitemap-blockchain-services.xml",
+    "/sitemap-md-services.xml",
+    "/sitemap-schemas.xml",
+  ],
 };

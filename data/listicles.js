@@ -1290,7 +1290,7 @@ export const listicles = [
     title:
       "Blockchain Development Company Evaluation — Criteria, Tiers and Red Flags",
     excerpt:
-      "After 1,000+ blockchain projects and having inherited dozens of failed builds from other vendors, we know what separates credible blockchain development firms from expensive mistakes. This is not a paid ranking — it is a framework for evaluating any vendor, including us.",
+      "After 1,000+ blockchain projects, we know what separates credible blockchain development firms from expensive mistakes. This is not a paid ranking — it is a framework for evaluating any vendor, including us.",
     category: "Business",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1301,7 +1301,7 @@ export const listicles = [
       title:
         "Evaluating Blockchain Development Companies — Criteria, Vendor Tiers and Red Flags",
       description:
-        "After 1,000+ blockchain projects and having inherited dozens of failed builds from other vendors, we know what separates credible blockchain development firms from expensive mistakes. This is not a paid ranking — it is a framework for evaluating any vendor, including us.",
+        "After 1,000+ blockchain projects, we know what separates credible blockchain development firms from expensive mistakes. This is not a paid ranking — it is a framework for evaluating any vendor, including us.",
     },
     credibility: [
       "1,000+ projects since 2014",
@@ -1480,7 +1480,7 @@ export const listicles = [
     slug: "top-smart-contract-auditors",
     title: "Top Smart Contract Auditors — How to Choose",
     excerpt:
-      "Smart contract audit quality varies dramatically — not just in price, but in the depth of review and the categories of vulnerabilities covered. After managing audit engagements for 1,000+ projects since 2014, here is the honest guide to audit firm selection.",
+      "Smart contract audit quality varies dramatically — not just in price, but in the depth of review and the categories of vulnerabilities covered. After 1,000+ blockchain projects since 2014, here is the honest guide to audit firm selection.",
     category: "Security",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1491,7 +1491,7 @@ export const listicles = [
       title:
         "Top Smart Contract Auditors — How to Choose the Right Audit Firm for Your Protocol",
       description:
-        "Smart contract audit quality varies dramatically — not just in price, but in the depth of review and the categories of vulnerabilities covered. After managing audit engagements for 1,000+ projects since 2014, here is the honest guide to audit firm selection.",
+        "Smart contract audit quality varies dramatically — not just in price, but in the depth of review and the categories of vulnerabilities covered. After 1,000+ blockchain projects since 2014, here is the honest guide to audit firm selection.",
     },
     credibility: [
       "1,000+ audit engagements managed",

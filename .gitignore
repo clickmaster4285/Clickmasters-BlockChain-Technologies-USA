@@ -22,3 +22,6 @@ data/*.js
 *.njsproj
 *.sln
 *.sw?
+
+# Sitemaps are served by app/sitemaps/[name]/route.ts; never commit generated copies.
+public/sitemap*.xml

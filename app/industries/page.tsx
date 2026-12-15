@@ -1,6 +1,6 @@
 // app/industries/page.tsx
 import { createPageMetadata } from "@/lib/cms/page-metadata";
-import { redirect } from "next/navigation";
+import { notFound } from "next/navigation";
 
 import IndustryPagination from "@/components/industries/IndustryPagination";
 import IndustryLibrary, { INDUSTRY_ITEMS_PER_PAGE } from "@/components/industries/IndustryLibrary";
@@ -272,11 +272,9 @@ export default async function IndustriesPage({
     Math.ceil(industryCards.length / cardsPerPage),
   );
 
-  if (currentPage > totalPages) {
-    redirect(
-      totalPages === 1 ? "/industries" : getPageHref("/industries", totalPages),
-    );
-  }
+  // A page past the last one does not exist: answer 404 instead of a
+  // temporary redirect to the last page (Dec 2026 404 audit).
+  if (currentPage > totalPages) notFound();
 
   // Content-driven /industries: the pillar copy, with the industry guide
   // library and its pagination filling the "Browse All Industry Guides" section.

@@ -1,4 +1,5 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
+import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 
 import FAQCTA from "@/components/faqs/FAQCTA";
@@ -56,6 +57,9 @@ export default async function FAQsPage({ searchParams }: FAQsPageProps) {
   const faqs = getAllFAQs();
   const requestedPage = getCurrentPage(resolvedSearchParams?.page);
   const totalPages = Math.max(1, Math.ceil(faqs.length / CARDS_PER_PAGE));
+  // A page past the last one does not exist: answer 404, not a copy of the
+  // last page (Dec 2026 404 audit).
+  if (requestedPage > totalPages) notFound();
   const currentPage = Math.min(requestedPage, totalPages);
   const startIndex = (currentPage - 1) * CARDS_PER_PAGE;
   const paginatedFAQs = faqs.slice(startIndex, startIndex + CARDS_PER_PAGE);

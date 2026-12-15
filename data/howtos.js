@@ -2466,7 +2466,7 @@ myth analyze src/MyToken.sol`,
       },
       {
         type: "paragraph",
-        text: "Matching engine: Custom Go-based matching engine (our standard — 500–2,400 TPS tested). Critical: no off-the-shelf matching engine can be repurposed from open source with adequate performance and correctness for production. This is a custom build.",
+        text: "Matching engine: Custom matching engine, typically written in Go. Set the throughput target in the specification and load-test against it before launch. Critical: no off-the-shelf matching engine can be repurposed from open source with adequate performance and correctness for production. This is a custom build.",
       },
       {
         type: "paragraph",
@@ -3608,7 +3608,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       title:
         "How to Choose a Blockchain Development Company — The 7 Verification Steps",
       description:
-        "After 1,000+ blockchain projects and inheriting dozens of failed builds from vendors who did not deliver, we know exactly what separates credible blockchain development firms from expensive mistakes. Here are the 7 verification steps.",
+        "After 1,000+ blockchain projects, we know exactly what separates credible blockchain development firms from expensive mistakes. Here are the 7 verification steps.",
     },
 
     credibility: [
@@ -4521,7 +4521,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       title:
         "How to Build a DeFi Protocol — The Process That Produces Protocols That Survive Their First Market Stress Test",
       description:
-        "We have built DeFi protocols since 2014. Here is the correct process — starting with the economic model that most teams skip, through to the staged launch that all serious protocols use.",
+        "We have delivered blockchain projects since 2014. Here is the correct process — starting with the economic model that most teams skip, through to the staged launch that all serious protocols use.",
     },
 
     credibility: [
@@ -5491,7 +5491,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       title:
         "How to Choose a Blockchain Development Company — 8 Questions That Separate Credible Vendors From Expensive Mistakes",
       description:
-        "The blockchain development vendor market includes some of the world's most experienced specialists and some of the most capable resume-fabricators in tech. After 1,000+ projects since 2014 and having inherited dozens of failed projects from other vendors, here is how to tell the difference.",
+        "The blockchain development vendor market includes some of the world's most experienced specialists and some of the most capable resume-fabricators in tech. After 1,000+ projects since 2014, here is how to tell the difference.",
     },
 
     credibility: [
@@ -5589,7 +5589,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
           ["NDA", "Mutual NDA signed before discovery call"],
           [
             "Failure experience",
-            "11 years of real projects, documented learnings",
+            "Real projects since 2014, documented learnings",
           ],
         ],
       },

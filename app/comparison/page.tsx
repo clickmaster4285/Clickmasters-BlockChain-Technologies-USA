@@ -1,4 +1,5 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
+import { notFound } from "next/navigation";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -164,10 +165,11 @@ export default async function ComparisonPage({
 }: ComparisonPageProps) {
   const resolvedSearchParams = await searchParams;
   const totalPages = getTotalPages();
-  const safeCurrentPage = Math.min(
-    getRequestedPage(resolvedSearchParams?.page),
-    totalPages,
-  );
+  const requestedPage = getRequestedPage(resolvedSearchParams?.page);
+  // A page past the last one does not exist: answer 404, not a copy of the
+  // last page (Dec 2026 404 audit).
+  if (requestedPage > totalPages) notFound();
+  const safeCurrentPage = Math.min(requestedPage, totalPages);
   const isFirstPage = safeCurrentPage === 1;
 
   const startIndex = (safeCurrentPage - 1) * ITEMS_PER_PAGE;

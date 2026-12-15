@@ -1,4 +1,5 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
+import { notFound } from "next/navigation";
 import Link from "next/link";
 import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
@@ -57,6 +58,9 @@ export default async function ListiclesPage({
 
   const allLists = getListicleCards();
   const totalPages = Math.max(Math.ceil(allLists.length / PER_PAGE), 1);
+  // A page past the last one does not exist: answer 404, not a copy of the
+  // last page (Dec 2026 404 audit).
+  if (currentPage > totalPages) notFound();
   const safeCurrentPage = Math.min(currentPage, totalPages);
 
   const start = (safeCurrentPage - 1) * PER_PAGE;

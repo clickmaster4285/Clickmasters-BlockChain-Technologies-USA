@@ -19,6 +19,7 @@ import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import BackToTop from "@/components/ui/BackToTop";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { company } from "@/config/company";
 import { absoluteUrl, faqPageSchema } from "@/lib/schema-primitives";
 import HubHero, {
   HUB_CARD_CLASS,
@@ -235,8 +236,11 @@ export default function AboutPage() {
           title="About ClickMasters: Blockchain Engineers Since 2014"
           lead="We design, build and support blockchain software for companies that need it to work with real money and real users. Most of our clients are in the United States, in finance, real estate and enterprise operations."
           stats={[
-            { value: "2014", label: "Building blockchain systems since" },
-            { value: "1,000+", label: "Projects delivered" },
+            { value: String(company.foundingYear.value), label: "Founded" },
+            {
+              value: company.projectsDelivered.value,
+              label: "Projects delivered",
+            },
             { value: "100%", label: "Code and keys owned by the client" },
           ]}
           sections={[
@@ -273,8 +277,9 @@ export default function AboutPage() {
                 <div className="mt-4 space-y-4 leading-7 text-text-secondary">
                   <p>
                     ClickMasters is a team of blockchain engineers and
-                    architects. We started building on public chains in 2014 and
-                    have since delivered more than 1,000 projects, from single
+                    architects. The company was founded in{" "}
+                    {company.foundingYear.value} and has since delivered{" "}
+                    {company.projectsDelivered.value} projects, from single
                     smart contracts to tokenization platforms and permissioned
                     networks shared by several companies.
                   </p>

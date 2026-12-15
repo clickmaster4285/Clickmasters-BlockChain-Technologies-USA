@@ -3,7 +3,7 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
 import Link from "next/link";
 
-import { redirect } from "next/navigation";
+import { notFound } from "next/navigation";
 
 import {
   ArrowRight,
@@ -230,11 +230,9 @@ export default async function PartnersPage({
 
   const totalPages = Math.max(1, Math.ceil(partners.length / cardsPerPage));
 
-  if (currentPage > totalPages) {
-    redirect(
-      totalPages === 1 ? "/partners" : getPageHref("/partners", totalPages),
-    );
-  }
+  // A page past the last one does not exist: answer 404 instead of a
+  // temporary redirect to the last page (Dec 2026 404 audit).
+  if (currentPage > totalPages) notFound();
 
   const startIndex = (currentPage - 1) * cardsPerPage;
 
