@@ -476,6 +476,29 @@ export default async function ServicePage({
                 <ServiceSection key={sec.heading} section={sec} index={idx} />
               ))}
 
+              {/* Related guides (optional, set per service in data/services.ts) */}
+              {service.relatedGuides && service.relatedGuides.length > 0 && (
+                <div className="rounded-2xl border border-border bg-surface p-6">
+                  <h2 className="text-lg font-semibold">Related guides</h2>
+                  <ul className="mt-3 space-y-3 text-sm text-silver-base">
+                    {service.relatedGuides.map((guide) => (
+                      <li key={guide.href} className="flex items-start gap-2">
+                        <span className="text-amber-base mt-0.5">›</span>
+                        <span>
+                          <Link
+                            href={guide.href}
+                            className="font-semibold text-foreground hover:text-amber-base transition-colors"
+                          >
+                            {guide.label}
+                          </Link>
+                          {guide.desc ? <>: {guide.desc}</> : null}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
               {/* Technical deliverables */}
               <div className="rounded-2xl border border-border bg-surface p-6">
                 <h2 className="text-lg font-semibold">

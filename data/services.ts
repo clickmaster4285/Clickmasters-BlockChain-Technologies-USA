@@ -57,6 +57,7 @@ type RawService = {
   testimonials?: Array<{ quote: string; by: string }>;
   timeline?: Array<{ phase: string; duration: string; description: string }>;
   sidebar?: Array<{ title: string; items: string[] }>;
+  relatedGuides?: Array<{ label: string; href: string; desc?: string }>;
 };
 
 export type Service = {
@@ -99,6 +100,11 @@ export type Service = {
   testimonials?: Array<{
     quote: string;
     by: string;
+  }>;
+  relatedGuides?: Array<{
+    label: string;
+    href: string;
+    desc?: string;
   }>;
 };
 
@@ -7598,6 +7604,13 @@ const rawServices: RawService[] = [
           "R3 Corda's financial services consortium has the most sophisticated governance documentation. The Baseline Protocol (EY-led) has published governance frameworks. We recommend engaging an experienced consortium legal advisor — not just a blockchain technology firm — when designing governance from scratch.",
       },
     ],
+    relatedGuides: [
+      {
+        label: "Blockchain consortium governance for banks",
+        href: "/blogs/blockchain-consortium-governance-for-banks",
+        desc: "How banks govern shared networks: operating models, validators, upgrades, confidentiality, incidents and exit.",
+      },
+    ],
     cta: {
       text: "Book a Free Strategy Call →",
       type: "primary",
@@ -9073,6 +9086,7 @@ const normalizeService = (raw: RawService): Service => {
     sidebar: normalizeSidebar(raw, sections),
     caseStudy: raw.caseStudy,
     testimonials: raw.testimonials,
+    relatedGuides: raw.relatedGuides,
   };
 };
 

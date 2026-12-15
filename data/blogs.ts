@@ -719,6 +719,32 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "blockchain-consortium-governance-for-banks",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-15",
+    readMinutes: 13,
+    excerpt:
+      "How banks govern a shared blockchain network: operating models, responsibilities, validators, upgrades, confidentiality between banks, incidents and exit.",
+    services: [
+      {
+        label: "Blockchain Consulting for Banks",
+        href: "/service/blockchain-consulting-banks",
+        desc: "Network choice, vendor selection and third-party risk.",
+      },
+      {
+        label: "Enterprise Blockchain Governance",
+        href: "/service/enterprise-blockchain-governance",
+        desc: "Consortium governance documents and structures.",
+      },
+      {
+        label: "Blockchain Consulting",
+        href: "/service/blockchain-consulting",
+        desc: "Feasibility, platform selection and roadmaps.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>

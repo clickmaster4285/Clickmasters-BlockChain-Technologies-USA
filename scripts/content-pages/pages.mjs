@@ -4079,6 +4079,46 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-blockchain-consortium-governance-for-banks",
+    source: "blog-blockchain-consortium-governance-for-banks-seo/11-page-content.md",
+    h1: "Blockchain Consortium Governance for Banks: Operating Models and Risk Controls",
+    path: "/blogs/blockchain-consortium-governance-for-banks",
+    navLabel: "Blockchain Consortium Governance for Banks",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain Governance Framework for Banks",
+      description:
+        "How banks govern shared blockchain networks: operating models, decision rights, validators, upgrades, privacy between banks, incidents and exit planning.",
+    },
+    imageDir: "blogs/blockchain-consortium-governance-for-banks",
+    og: "og-blockchain-consortium-governance-for-banks.webp",
+    hero: {
+      file: "blockchain-consortium-governance-for-banks-hero.webp",
+      alt: "Blockchain consortium governance for banks: several member banks share one network through a governing body that sets decision rights, membership, validator, upgrade, privacy, incident and exit rules, while each bank stays accountable to its own supervisor",
+    },
+    images: [
+      {
+        heading: "Common Operating Models for Bank Blockchain Networks",
+        file: "bank-blockchain-network-operating-models.webp",
+        alt: "Five operating models for bank blockchain networks: a single-bank network with clear accountability, a jointly governed consortium with shared control, a third-party operated network with specialist operations but vendor concentration risk, an industry utility with a neutral regulated operator, and hybrid models that combine elements and need precise role definitions",
+      },
+      {
+        heading: "Who Owns and Operates the Network: Allocating Responsibilities",
+        file: "bank-consortium-responsibility-allocation.webp",
+        alt: "Allocating responsibilities in a bank blockchain consortium across seven roles: the governing body, participating banks, the network operator, validator node operators, infrastructure providers, smart contract administrators, and security and audit, each with named duties written into the rulebook",
+      },
+      {
+        heading: "Smart Contract and Protocol Upgrade Governance",
+        file: "consortium-blockchain-upgrade-governance.webp",
+        alt: "Consortium blockchain upgrade governance in six steps: proposal, technical and security review, approval at an agreed threshold, authorized deployment, version compatibility, and post-change review with supervisory notification where required; a separate emergency path lets a small group pause or patch, followed by mandatory review by the full governing body",
+      },
+    ],
+  },
+  {
     key: "blog-how-to-evaluate-rwa-tokenization-platform-provider",
     source:
       "blog-how-to-evaluate-rwa-tokenization-platform-provider-seo/11-page-content.md",
