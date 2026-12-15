@@ -87,7 +87,7 @@ Sustainable designs start from a budget, not from a reward table:
 
 An illustrative example, not data: a game with $100,000 of net revenue in a month that sets 20% aside for rewards has a $20,000 budget for the next month. If 10,000 players qualify, the average reward is $2; if 40,000 qualify, it is $0.50. Nothing is minted to make up the difference. That is the point: the numbers are smaller than first-generation promises, and they do not need new buyers to hold.
 
-One test from the older version of this page is still useful: run a cohort with rewards switched off. If most of that cohort stops playing, you have built a farm, not a game, and no tokenomics will save it.
+One simple test is still useful: run a cohort with rewards switched off. If most of that cohort stops playing, you have built a farm, not a game, and no tokenomics will save it.
 
 ## Choosing a Currency Model: No Token, Dual Token or Single Token
 
@@ -167,7 +167,7 @@ If players can cash out, money transmission and sanctions rules also apply to wh
 
 ## Mistakes We Correct
 
-These come up when we review play-to-earn designs, including the earlier versions of this page and the page it absorbed:
+These come up when we review play-to-earn designs:
 
 - **Rewards on a fixed emission curve.** Emission set at launch and never tied to revenue is the Axie and STEPN pattern. Rewards come from a budget.
 - **"Revenue-backed" with no mechanism.** Saying rewards are funded by revenue is not enough; the contract has to cap payouts at the funded amount.
@@ -175,7 +175,7 @@ These come up when we review play-to-earn designs, including the earlier version
 - **Sinks that raise earnings.** Breeding, minting and upgrades that increase future income add supply later.
 - **Pay to start.** An NFT purchase before the first session filters for investors, not players.
 - **Earnings in the marketing.** Google Play bars it, it attracts players who leave first, and it is the kind of profit promise that turns an item sale into a securities question.
-- **Unsourced benchmarks.** The older pages quoted retention thresholds and player-mix percentages with no source. We set targets from your own test cohorts, not from borrowed numbers.
+- **Unsourced benchmarks.** Retention thresholds and player-mix percentages are often quoted with no source. We set targets from your own test cohorts, not from borrowed numbers.
 
 ## Who Does What
 

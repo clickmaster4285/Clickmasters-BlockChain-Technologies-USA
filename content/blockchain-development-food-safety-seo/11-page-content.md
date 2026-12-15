@@ -153,7 +153,7 @@ The hard part of food traceability is rarely the software. It is getting lot dat
 
 ## Consumer QR Codes and Premium Claims
 
-The live version of this page promised a "10–20% price premium" for "blockchain-verified" food and named grocers said to be exploring blockchain requirements for suppliers. We found no evidence for either, and removed them. A QR code on a pack can show origin information from the same lot record, and a GS1 Digital Link QR code can carry the GTIN and lot. Whether shoppers pay more is a question for your own market testing. Any origin or sustainability claim you make to consumers must be backed by the underlying records, not by the fact that they sit on a ledger. Product authentication and consumer-facing product passports are covered on our [retail](/industries/blockchain-development-retail) page.
+Claims of a "10–20% price premium" for "blockchain-verified" food, or of named grocers requiring blockchain from suppliers, are common. We found no evidence for either. A QR code on a pack can show origin information from the same lot record, and a GS1 Digital Link QR code can carry the GTIN and lot. Whether shoppers pay more is a question for your own market testing. Any origin or sustainability claim you make to consumers must be backed by the underlying records, not by the fact that they sit on a ledger. Product authentication and consumer-facing product passports are covered on our [retail](/industries/blockchain-development-retail) page.
 
 ## Reference Architecture: What Goes On-Chain and What Stays Off-Chain
 

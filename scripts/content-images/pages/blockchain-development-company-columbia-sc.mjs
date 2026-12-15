@@ -10,7 +10,7 @@ export default {
     {
       file: "blockchain-development-columbia-sc-overview.webp",
       placement: "Hero",
-      alt: "Blockchain development for Columbia, South Carolina-area insurers, third-party administrators and self-funded plan sponsors, delivered remotely by a US engineering firm with no local office that is not an insurer, administrator, producer or law firm: one shared, tamper-evident record per administration account linking the written agreement, each premium received, each fiduciary account deposit and withdrawal with its permitted purpose, each claim batch the insurer or plan authorized, and the payment and remittance that settled it; member, claim and bank data stay in your systems",
+      alt: "Blockchain development for Columbia, South Carolina-area insurers, third-party administrators and self-funded plan sponsors, delivered remotely by an engineering firm with no local office that is not an insurer, administrator, producer or law firm: one shared, tamper-evident record per administration account linking the written agreement, each premium received, each fiduciary account deposit and withdrawal with its permitted purpose, each claim batch the insurer or plan authorized, and the payment and remittance that settled it; member, claim and bank data stay in your systems",
       svg: () => {
         let body = "";
         body += text(80, 226, "One record per administrator", { size: 37, weight: 700 });

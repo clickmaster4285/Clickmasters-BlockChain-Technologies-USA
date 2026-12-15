@@ -85,7 +85,7 @@ Auditors query their own node instead of asking the procurement office for files
 | Successful challenges to award decisions | 4 per year | 0 per year | −4 |
 | Vendor confidence in procurement fairness | 42% | 81% | +39 points |
 
-Figures as reported by the client over the 24 months after launch. Investigation cost is the complaint count times the $85,000 average cost per investigation. The agency also reports 100% compliance in the audits held over the period.
+Modeled figures for this illustrative scenario, covering the 24 months after launch. Investigation cost is the complaint count times the $85,000 average cost per investigation. The scenario also assumes 100% compliance in the audits held over the period.
 
 **Development cost:** $318,000. **Payback:** 1.7 months.
 

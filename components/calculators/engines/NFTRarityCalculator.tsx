@@ -550,7 +550,8 @@ function NFTRarityResults({
         </span>
 
         <p className="mt-3 text-sm leading-7 text-white/45">
-          Trait rarity is estimated using the statistical rarity-score method.
+          Trait rarity is estimated using the inverse-frequency rarity-score
+          method.
         </p>
 
         {hasValidInputs ? (

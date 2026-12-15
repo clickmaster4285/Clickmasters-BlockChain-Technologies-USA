@@ -161,7 +161,7 @@ Software supports your compliance program; it does not replace it. The exchange 
 
 ## Onboarding Mistakes We Correct
 
-These come up when we review existing exchange onboarding, including the earlier version of this page:
+These come up when we review existing exchange onboarding:
 
 - **Filing a SAR automatically on a sanctions match.** A confirmed match to a blocked person generally means blocking or rejecting and reporting to OFAC, with reports of blocked property due within 10 business days ([31 CFR 501.603](https://www.ecfr.gov/current/title-31/section-501.603)). Whether a SAR is also filed is your compliance officer's decision. Code raises the case; people decide.
 - **Using $10,000 as a SAR trigger.** $10,000 is the currency transaction report threshold for cash. The MSB SAR threshold is $2,000 ([31 CFR 1022.320](https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1022/subpart-C/section-1022.320)); SAR detection belongs to [transaction monitoring](/service/crypto-exchange-aml-compliance#sar-case-management-from-alert-to-filing).

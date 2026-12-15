@@ -102,7 +102,7 @@ The token, vesting, airdrop and governance contracts were audited before launch 
 | Proposals that reached quorum | 7 of 8 |
 | Private round raised before the token | $12M (client's own raise) |
 
-Figures as reported by the client. Holders at 90 days were fewer than airdrop recipients, which is common: many recipients sell or consolidate. Seven of the eight proposals in the first six months still reached quorum.
+Modeled figures for this illustrative scenario. Holders at 90 days were fewer than airdrop recipients, which is common: many recipients sell or consolidate. Seven of the eight proposals in the first six months still reached quorum.
 
 **Development cost:** $78,000 for tokenomics, smart contracts, audit, DAO interface and airdrop tooling. **Timeline:** 14 weeks.
 

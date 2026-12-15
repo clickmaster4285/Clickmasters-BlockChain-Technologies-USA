@@ -10,7 +10,7 @@ export default {
     {
       file: "blockchain-development-corpus-christi-overview.webp",
       placement: "Hero",
-      alt: "Blockchain development for Corpus Christi crude oil and LNG exporters, terminals, refiners, petrochemical plants and their buyers, delivered remotely by a US engineering firm with no local office that is not a cargo inspector, laboratory or export filer: one shared, tamper-evident record per export cargo linking measurement tickets, quality certificates and document versions; LNG cargo records that link each shipment to its methane evidence; and signed custody events for refinery and plant transfers; certificates, export filings, prices and assays stay with the parties that own them",
+      alt: "Blockchain development for Corpus Christi crude oil and LNG exporters, terminals, refiners, petrochemical plants and their buyers, delivered remotely by an engineering firm with no local office that is not a cargo inspector, laboratory or export filer: one shared, tamper-evident record per export cargo linking measurement tickets, quality certificates and document versions; LNG cargo records that link each shipment to its methane evidence; and signed custody events for refinery and plant transfers; certificates, export filings, prices and assays stay with the parties that own them",
       svg: () => {
         let body = "";
         body += text(80, 226, "One record per cargo", { size: 46, weight: 700 });

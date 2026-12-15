@@ -81,7 +81,7 @@ The 100-holder test runs the other way: the REIT needs at least 100 holders for 
 
 ### An ownership limit counted per investor
 
-The contract on the earlier version of this page did not compile, had no transfer restrictions, and let any holder claim the same dividend again and again, or move shares to a second wallet and claim twice. This sketch shows the ownership limit enforced per investor across wallets:
+Tokenized REIT contracts we review often fail to compile, have no transfer restrictions, and let any holder claim the same dividend again and again, or move shares to a second wallet and claim twice. This sketch shows the ownership limit enforced per investor across wallets:
 
 ```solidity
 // SPDX-License-Identifier: MIT
@@ -230,7 +230,7 @@ A secondary market between eligible investors can sit beside the program, throug
 
 ## Mistakes We Correct
 
-These come up when we review tokenized REIT designs, including the earlier version of this page:
+These come up when we review tokenized REIT designs:
 
 - **Dividends claimed from live balances.** A holder claims, moves the shares to another wallet and claims again. Pay from a record-date snapshot and mark each payment as made.
 - **Ownership counted per wallet.** One investor with several wallets can pass the 9.8% limit. Count per investor ID, with attribution reviewed off-chain.

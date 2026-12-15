@@ -1232,7 +1232,7 @@ const processData = [
       },
       {
         type: "code",
-        text: '// OpenZeppelin ERC2981 implementation\nimport "@openzeppelin/contracts/token/common/ERC2981.sol";\n\ncontract MyNFT is ERC721, ERC2981 {\n    constructor() ERC721("MyNFT", "MNFT") {\n        // Set 5% royalty to creator on all tokens\n        _setDefaultRoyalty(msg.sender, 500); // 500 = 5% (out of 10000)\n    }\n}',
+        text: '// OpenZeppelin ERC2981 implementation\nimport "@openzeppelin/contracts/token/ERC721/ERC721.sol";\nimport "@openzeppelin/contracts/token/common/ERC2981.sol";\n\ncontract MyNFT is ERC721, ERC2981 {\n    constructor() ERC721("MyNFT", "MNFT") {\n        // Set 5% royalty to creator on all tokens\n        _setDefaultRoyalty(msg.sender, 500); // 500 = 5% (out of 10000)\n    }\n\n    // Required: both parents implement supportsInterface (ERC-165)\n    function supportsInterface(bytes4 interfaceId)\n        public view override(ERC721, ERC2981) returns (bool) {\n        return super.supportsInterface(interfaceId);\n    }\n}',
       },
       {
         type: "heading",
@@ -1311,7 +1311,7 @@ const processData = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Consensus mechanisms make trade-offs between security, throughput, decentralization, and energy cost. Proof of Work (Bitcoin): highest security, low throughput (3–7 TPS), high energy. Proof of Stake (Ethereum, Polygon): 15–100 TPS base, negligible energy, finality 2–30 seconds. BFT consensus (Hyperledger Fabric, Tendermint): 1,000–10,000 TPS, immediate finality, known validator set. Proof of History (Solana): 50,000+ TPS, sub-second finality. Proof of Authority (private networks): 100–5,000 TPS, low decentralization. Selection guide depends on use case: public DeFi → PoS; high-throughput consumer → PoS+PoH; multi-org enterprise → BFT; single-org private → PoA.",
+        text: "Consensus mechanisms make trade-offs between security, throughput, decentralization, and energy cost. Proof of Work (Bitcoin): highest security, low throughput (3–7 TPS), high energy. Proof of Stake (Ethereum, Polygon): 15–100 TPS base, negligible energy, finality about 13 minutes on Ethereum (two epochs) and seconds on chains with BFT-style finality. BFT consensus (Hyperledger Fabric, Tendermint): 1,000–10,000 TPS, immediate finality, known validator set. Proof of History (Solana): 50,000+ TPS, sub-second finality. Proof of Authority (private networks): 100–5,000 TPS, low decentralization. Selection guide depends on use case: public DeFi → PoS; high-throughput consumer → PoS+PoH; multi-org enterprise → BFT; single-org private → PoA.",
       },
       {
         type: "heading",
@@ -1335,7 +1335,7 @@ const processData = [
       },
       {
         type: "paragraph",
-        text: "Validators lock (stake) cryptocurrency as economic collateral. Selected to propose blocks proportionally to their stake. Throughput: 15–100 TPS (base); thousands with L2. Energy: negligible. Finality: 2–30 seconds. Variants: Delegated PoS (DPoS), Nominated PoS (NPoS).",
+        text: "Validators lock (stake) cryptocurrency as economic collateral. Selected to propose blocks proportionally to their stake. Throughput: 15–100 TPS (base); thousands with L2. Energy: negligible. Finality: about 13 minutes on Ethereum (two 32-slot epochs of 12-second slots); seconds on chains that use BFT-style finality. Variants: Delegated PoS (DPoS), Nominated PoS (NPoS).",
       },
       {
         type: "heading",
@@ -1376,8 +1376,8 @@ const processData = [
           ],
           [
             "High-throughput consumer (gaming, social)",
-            "PoS + PoH (Solana), PoS + sharding (Polygon)",
-            "Sub-second finality, sub-cent cost",
+            "PoS + PoH (Solana), PoS sidechain (Polygon PoS)",
+            "Fast confirmation, sub-cent cost",
           ],
           [
             "Multi-org enterprise consortium",

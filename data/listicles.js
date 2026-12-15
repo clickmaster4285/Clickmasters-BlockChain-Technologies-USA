@@ -288,7 +288,7 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "Lesson: Do not use your own protocol's internal spot price as a collateral oracle. Chainlink TWAP for any collateral price.",
+        text: "Lesson: Do not use your own protocol's internal spot price as a collateral oracle. Use an aggregated external feed such as Chainlink Data Feeds (or a long-window DEX TWAP) for any collateral price.",
       },
       {
         type: "heading",
@@ -595,7 +595,7 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "Expected: Chainlink TWAP with staleness check and deviation circuit breaker.",
+        text: "Expected: Chainlink Data Feeds (or another aggregated oracle, optionally cross-checked against a DEX TWAP) with staleness check and deviation circuit breaker.",
       },
       {
         type: "paragraph",
@@ -768,10 +768,10 @@ export const listicles = [
         type: "table",
         columns: ["Component", "Unit Cost", "Monthly Total"],
         rows: [
-          ["Alchemy (Growth plan)", "$199/mo", "$199"],
+          ["Alchemy (Pay As You Go; Growth plan no longer offered)", "Usage-based: $0.50 per 1M CU for the first 300M, then $0.45 (Dec 2026)", "~$199 (estimate)"],
           ["Infura (fallback RPC)", "$50/mo", "$50"],
           ["Tenderly monitoring", "$99/mo", "$99"],
-          ["The Graph (hosted subgraph)", "$49/mo", "$49"],
+          ["The Graph (Subgraph Studio; the hosted service closed in June 2024)", "100K queries/month free, then $2 per 100K (Dec 2026)", "~$49 (estimate)"],
           ["Immunefi bug bounty (platform fee)", "$416/mo ($5K/yr)", "$416"],
           ["Vercel (frontend)", "$20/mo", "$20"],
           ["TOTAL", "", "$833/mo"],
@@ -1368,11 +1368,11 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "Tier 1 — Specialized blockchain-native firms (founded in 2022–2018):",
+        text: "Tier 1 — Specialized blockchain-native firms:",
       },
       {
         type: "paragraph",
-        text: "Firms that have been building blockchain systems since before the 2017 ICO boom. Credentialed track records in DeFi, enterprise, and tokenization. Independent audit relationships with established audit firms. US regulatory experience. Price range: $200–$400/hr equivalent for US-market work.",
+        text: "Firms built around blockchain from the start. Credentialed track records in DeFi, enterprise, and tokenization. Independent audit relationships with established audit firms. US regulatory experience. Price range: $200–$400/hr equivalent for US-market work.",
       },
       {
         type: "paragraph",
@@ -1404,7 +1404,7 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "Founded in 2022. 1,000+ projects delivered across finance, real estate, and enterprise. US market focus (FinCEN/SEC compliance architecture on every regulated build). Mandatory independent audit on every smart contract deployment. Written scope and estimate — specification before development.",
+        text: "Founded in 2022. 1,000+ projects delivered. US market focus (FinCEN/SEC compliance architecture on every regulated build). Mandatory independent audit on every smart contract deployment. Written scope and estimate — specification before development.",
       },
       {
         type: "paragraph",
@@ -1421,7 +1421,6 @@ export const listicles = [
           "Quotes a fixed price without completing a discovery engagement",
           "Does not include a security audit in their standard scope",
           'Describes compliance as "handled by a third-party integration" without details',
-          "Offshore team with no US-based senior architect involvement",
           "Time-and-materials with no cap on a complex project",
           "No formal specification document in their process",
         ],
@@ -1463,7 +1462,7 @@ export const listicles = [
         question:
           "What is the right price range for a blockchain development firm?",
         answer:
-          "For US-market, security-critical blockchain work: $150–$400/hr equivalent for the development team. Below $80/hr for a US-project team is a sign that either the quality is lower than you need or the firm is offshore with no US-based oversight. Above $500/hr: typically an advisory/strategy engagement, not development execution.",
+          "For US-market, security-critical blockchain work: $150–$400/hr equivalent for the development team. Below $80/hr for a US-project team can be a sign that the quality is lower than you need. Above $500/hr: typically an advisory/strategy engagement, not development execution.",
       },
     ],
     cta: {
@@ -1494,7 +1493,6 @@ export const listicles = [
         "Smart contract audit quality varies dramatically — not just in price, but in the depth of review and the categories of vulnerabilities covered. After 1,000+ projects since 2022, here is the honest guide to audit firm selection.",
     },
     credibility: [
-      "1,000+ audit engagements managed",
       "Firm tier comparison",
       "Cost reference included",
       "Finding severity guidance",
@@ -2172,7 +2170,7 @@ export const listicles = [
     slug: "best-blockchain-use-cases-real-estate",
     title: "Best Blockchain Use Cases for Real Estate",
     excerpt:
-      "Not every blockchain real estate application delivers equal ROI. After 1,000+ projects including real estate tokenization, escrow automation, and title management, here is the honest ranking by deployment readiness and documented return.",
+      "Not every blockchain real estate application delivers equal ROI. Here is the honest ranking by deployment readiness and documented return.",
     category: "Real Estate",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -2183,7 +2181,7 @@ export const listicles = [
       title:
         "Best Blockchain Use Cases for Real Estate — Ranked by ROI Potential",
       description:
-        "Not every blockchain real estate application delivers equal ROI. After 1,000+ projects including real estate tokenization, escrow automation, and title management, here is the honest ranking by deployment readiness and documented return.",
+        "Not every blockchain real estate application delivers equal ROI. Here is the honest ranking by deployment readiness and documented return.",
     },
     credibility: [
       "5 use cases ranked",
@@ -2363,7 +2361,7 @@ export const listicles = [
         rows: [
           [
             "Ethereum L1",
-            "$5–$50",
+            "Varies with demand (check a live gas tracker)",
             "OpenSea, Blur",
             "Largest",
             "Baseline",
@@ -2493,7 +2491,7 @@ export const listicles = [
     slug: "best-blockchain-for-finance",
     title: "Best Blockchain Solutions for Finance",
     excerpt:
-      "Financial services is where blockchain has the deepest ROI track record. After 1,000+ projects including settlement networks, tokenization platforms, and permissioned DeFi, here are the use cases producing the strongest documented returns.",
+      "Financial services is where blockchain has the deepest ROI track record. Here are the use cases producing the strongest documented returns.",
     category: "Finance",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -2504,18 +2502,18 @@ export const listicles = [
       title:
         "Best Blockchain Solutions for Financial Services — Ranked by Adoption and ROI",
       description:
-        "Financial services is where blockchain has the deepest ROI track record. After 1,000+ projects including settlement networks, tokenization platforms, and permissioned DeFi, here are the use cases producing the strongest documented returns.",
+        "Financial services is where blockchain has the deepest ROI track record. Here are the use cases producing the strongest documented returns.",
     },
     credibility: [
       "5 use cases ranked",
-      "Documented ROI included",
+      "Illustrative ROI included",
       "Regulatory risk assessed",
       "Industry adoption data",
     ],
     content: [
       {
         type: "featuredAnswer",
-        text: "Financial services blockchain use cases ranked by ROI: 1. Cross-Border Payment Settlement (10-day settlement → 4 minutes, $45/payment → $0.08), 2. Asset Tokenization (minimum investment from $250,000 to $1,000, 22-day raise vs 60-90 days), 3. Trade Finance Automation (24-hour letter of credit vs 5-10 days), 4. Interbank Settlement and Reconciliation, and 5. Regulatory Compliance and Audit Automation. According to Deloitte's 2024 survey, 83% of financial services executives see blockchain as broadly scalable.",
+        text: "Financial services blockchain use cases ranked by ROI: 1. Cross-Border Payment Settlement (10-day settlement → 4 minutes, $45/payment → $0.08), 2. Asset Tokenization (minimum investment from $250,000 to $1,000, 22-day raise vs 60-90 days), 3. Trade Finance Automation (24-hour letter of credit vs 5-10 days), 4. Interbank Settlement and Reconciliation, and 5. Regulatory Compliance and Audit Automation.",
       },
       {
         type: "heading",
@@ -2542,7 +2540,7 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "Documented ROI: 10-day settlement → 4 minutes. $45/payment → $0.08. 80% reduction in reconciliation FTE. Annual savings of $1M+ documented at mid-market transaction volumes.",
+        text: "Illustrative ROI: 10-day settlement → 4 minutes. $45/payment → $0.08. 80% reduction in reconciliation FTE. Annual savings of $1M+ modeled at mid-market transaction volumes.",
       },
       {
         type: "paragraph",
@@ -2558,7 +2556,7 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "Documented ROI: Minimum investment reduction (from $250,000 to $1,000 in documented cases). Investor pool expansion (8 to 340+ per asset). 22-day raise vs 60–90 days. Automated distributions at 0.015% of distribution value vs 0.6% for ACH.",
+        text: "Illustrative ROI: Minimum investment reduction (from $250,000 to $1,000 in our illustrative scenarios). Investor pool expansion (8 to 340+ per asset). 22-day raise vs 60–90 days. Automated distributions at 0.015% of distribution value vs 0.6% for ACH.",
       },
       {
         type: "paragraph",
@@ -2803,14 +2801,14 @@ export const listicles = [
     },
     credibility: [
       "5 use cases ranked",
-      "Documented ROI included",
+      "Illustrative ROI included",
       "Deployment status assessed",
       "Regulatory drivers identified",
     ],
     content: [
       {
         type: "featuredAnswer",
-        text: "Supply chain blockchain use cases ranked: 1. Product Authentication/Anti-Counterfeiting (Aura Blockchain Consortium: 80M+ products from 50+ brands, 15-35% counterfeit return reduction), 2. Pharmaceutical Track-and-Trace (DSCSA — 40% audit cost reduction), 3. Food Safety Traceability (IBM Food Trust — 7-day trace to 2.2 seconds), 4. Supplier Compliance Documentation (consortium model), and 5. Payment Automation (same-day settlement via smart contracts). Production deployments include Walmart, LVMH, Boeing, and Everledger.",
+        text: "Supply chain blockchain use cases ranked: 1. Product Authentication/Anti-Counterfeiting (Aura Blockchain Consortium: 80M+ products from 50+ brands), 2. Pharmaceutical Track-and-Trace (DSCSA), 3. Food Safety Traceability (IBM Food Trust — 7-day trace to 2.2 seconds), 4. Supplier Compliance Documentation (consortium model), and 5. Payment Automation (same-day settlement via smart contracts). Production deployments include Walmart, LVMH and Boeing.",
       },
       {
         type: "heading",
@@ -2838,7 +2836,7 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "Documented scale: the Aura Blockchain Consortium (founded by LVMH, Prada Group and Cartier) reported 80M+ products from 50+ brands in 2026. US luxury and pharmaceutical manufacturers report 15–35% reduction in counterfeit returns.",
+        text: "Documented scale: the Aura Blockchain Consortium (founded by LVMH, Prada Group and Cartier) reported 80M+ products from 50+ brands in 2026. Illustrative estimate: a 15–35% reduction in counterfeit returns for luxury and pharmaceutical manufacturers.",
       },
       {
         type: "paragraph",
@@ -2858,7 +2856,7 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "Documented ROI: 40% audit cost reduction (documented in our pharma case study), 3–5 day verification → 200ms, supply chain partner onboarding via web portal (4 hours vs weeks for EDI setup).",
+        text: "Illustrative ROI (modeled in our illustrative pharma case study, not a client result): 3–5 day verification → 200ms, supply chain partner onboarding via web portal (4 hours vs weeks for EDI setup).",
       },
       {
         type: "paragraph",
@@ -3099,7 +3097,7 @@ export const listicles = [
     slug: "best-blockchain-use-cases-enterprise",
     title: "Best Blockchain Use Cases for Enterprise",
     excerpt:
-      "Enterprise blockchain adoption has shifted from pilots to production. Here are the use cases with documented ROI and production deployments across multiple industries.",
+      "Enterprise blockchain adoption has shifted from pilots to production. Here are the use cases with public production deployments and illustrative ROI estimates across multiple industries.",
     category: "Enterprise",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -3110,18 +3108,18 @@ export const listicles = [
       title:
         "Best Blockchain Use Cases for Enterprise — Ranked by ROI and Deployment Readiness",
       description:
-        "Enterprise blockchain adoption has shifted from pilots to production. Here are the use cases with documented ROI and production deployments across multiple industries.",
+        "Enterprise blockchain adoption has shifted from pilots to production. Here are the use cases with public and illustrative ROI figures and production deployments across multiple industries.",
     },
     credibility: [
       "5 enterprise use cases",
-      "Documented ROI included",
+      "Public and illustrative ROI figures",
       "Production deployments",
       "Cross-industry examples",
     ],
     content: [
       {
         type: "featuredAnswer",
-        text: "Enterprise blockchain use cases ranked by ROI: 1. Supply Chain Traceability (Walmart: 7-day trace to 2.2 seconds, Aura consortium: 80M+ products), 2. Financial Settlement (J.P. Morgan Kinexys: $2B+ daily on average, 24-hour settlement vs days), 3. Tokenization (real estate, securities, fund interests — minimum investment from $250K to $1K), 4. Digital Identity (employee credentials, supplier verification, KYC), and 5. Asset Management and Provenance (Boeing parts, De Beers diamonds, pharmaceutical cold chain). Production deployments confirmed across 83% of financial services executives (Deloitte 2024).",
+        text: "Enterprise blockchain use cases ranked by ROI: 1. Supply Chain Traceability (Walmart: 7-day trace to 2.2 seconds, Aura consortium: 80M+ products), 2. Financial Settlement (J.P. Morgan Kinexys: $2B+ daily on average, 24-hour settlement vs days), 3. Tokenization (real estate, securities, fund interests — minimum investment from $250K to $1K), 4. Digital Identity (employee credentials, supplier verification, KYC), and 5. Asset Management and Provenance (Boeing parts, De Beers diamonds, pharmaceutical cold chain).",
       },
       {
         type: "heading",
@@ -3148,7 +3146,7 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "Documented ROI: Walmart Food Trust: mango traceability from 7 days to 2.2 seconds. Aura Blockchain Consortium: 80M+ products from 50+ brands. 15–35% counterfeit return reduction for luxury and pharma.",
+        text: "Public examples: Walmart Food Trust: mango traceability from 7 days to 2.2 seconds. Aura Blockchain Consortium: 80M+ products from 50+ brands. Illustrative estimate: 15–35% counterfeit return reduction for luxury and pharma.",
       },
       {
         type: "paragraph",
@@ -3172,7 +3170,7 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "Documented ROI: Minimum investment reduction from $250,000 to $1,000. Investor pool expansion from 8 to 340+ per asset. 22-day raise vs 60–90 days. Automated distributions at 0.015% of distribution value vs 0.6% for ACH.",
+        text: "Illustrative ROI (from our illustrative scenarios): Minimum investment reduction from $250,000 to $1,000. Investor pool expansion from 8 to 340+ per asset. 22-day raise vs 60–90 days. Automated distributions at 0.015% of distribution value vs 0.6% for ACH.",
       },
       {
         type: "paragraph",
@@ -3184,7 +3182,7 @@ export const listicles = [
       },
       {
         type: "paragraph",
-        text: "Documented ROI: Verifiable credentials reduce KYC/AML onboarding costs by 30–50% across financial services (documented in multiple studies).",
+        text: "Illustrative estimate: verifiable credentials can reduce KYC/AML onboarding costs by 30–50% in financial services; actual savings depend on the existing onboarding process.",
       },
       {
         type: "paragraph",

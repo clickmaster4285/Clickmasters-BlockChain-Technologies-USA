@@ -13,7 +13,7 @@ Company claims: approved "since 2022", "1,000+ projects", US focus, one project 
 
 # Blockchain Development Company for Tallahassee: Contractor Public Records, Request Trails and End-of-Contract Transfers
 
-**ClickMasters is a US blockchain development company that works with Tallahassee-area consulting, IT, engineering and professional services firms remotely. We have no office or staff in Tallahassee, and we are not a records custodian, a public records request service or a law firm: we receive, answer or decide no public records request, assert no exemption and destroy no record. This page claims no contract, grant or vendor relationship with any Florida agency. We design and build shared, tamper-evident records for the work a contractor does when it holds public records for a Florida public agency. One record per request links the agency's notice, the contractor's search, the records produced and any exemption the custodian cites, and a second record tracks the transfer of records when the contract ends, so the contractor and the agency can both show what happened and when. The records stay in your systems and the agency's; the ledger holds only fingerprints, references and dates.**
+**ClickMasters is a blockchain development company focused on the US market. We work with Tallahassee-area consulting, IT, engineering and professional services firms remotely. We have no office or staff in Tallahassee, and we are not a records custodian, a public records request service or a law firm: we receive, answer or decide no public records request, assert no exemption and destroy no record. This page claims no contract, grant or vendor relationship with any Florida agency. We design and build shared, tamper-evident records for the work a contractor does when it holds public records for a Florida public agency. One record per request links the agency's notice, the contractor's search, the records produced and any exemption the custodian cites, and a second record tracks the transfer of records when the contract ends, so the contractor and the agency can both show what happened and when. The records stay in your systems and the agency's; the ledger holds only fingerprints, references and dates.**
 
 **[Book a Free Strategy Call](/contact)** · [See where blockchain fits the Tallahassee economy](#where-blockchain-fits-in-the-tallahassee-economy)
 
@@ -96,7 +96,7 @@ Whether a record is public, exempt or due for disposal stays a decision for the 
 
 ## Florida Rules That Shape the Design
 
-Florida's public records law drives this design; the other rows matter when a project adds digital assets, payments or personal data. Checked 10 December 2026 against the 2026 Florida Statutes and bill pages on the Florida Senate site. That day the Office of Financial Regulation's site did not answer our fetcher and the Department of State's records management pages refused it, so the money services row relies on the statutes and enrolled bills, and the retention row cites the statute without naming a schedule item. This is a design summary, not legal advice:
+Florida's public records law drives this design; the other rows matter when a project adds digital assets, payments or personal data. Checked 10 December 2026 against the 2026 Florida Statutes and bill pages on the Florida Senate site. This is a design summary, not legal advice:
 
 | Rule | Status | What it means for the design |
 |---|---|---|

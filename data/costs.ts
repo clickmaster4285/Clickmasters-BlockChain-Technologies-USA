@@ -204,7 +204,7 @@ export const costs = [
         bullets: [
           "Blockchain development is one of the most difficult categories of software to price accurately. Vendor quotes for the same project can range from $15,000 to $500,000 — not because of dishonesty, but because scope assumptions, architecture decisions, and security requirements drive cost more than any other variable. This guide breaks down every cost driver so you can evaluate proposals accurately.",
           "- ✦ Founded in 2022",
-          "✦ 1,000+ projects across finance, real estate, and enterprise",
+          "✦ 1,000+ projects delivered company-wide",
           "✦ US clients across fintech, CRE, supply chain, and gaming",
           "✦ Written scope and estimate before development begins",
           "*Pricing note: all figures are indicative ranges from ClickMasters project scoping, last reviewed December 2026. They are not a quote; final cost depends on scope, chains, integrations and audit requirements.*",
@@ -215,7 +215,7 @@ export const costs = [
         heading:
           "SECTION 1: THE SHORT ANSWER — BLOCKCHAIN DEVELOPMENT COST RANGES",
         content:
-          "Before the detail: here are the ranges US businesses actually pay, based on our project delivery experience across 1,000+ projects.\n\n| Project Type | Entry-Level | Mid-Range | Enterprise |\n|---|---|---|---|\n| Smart contract (single, audited) | $8,000 | $20,000–$60,000 | $100,000+ |\n| DeFi protocol (full stack) | $150,000 | $250,000–$400,000 | $500,000+ |\n| NFT marketplace (white-label) | $40,000 | $60,000–$90,000 | $120,000+ |\n| NFT marketplace (custom) | $90,000 | $150,000–$200,000 | $250,000+ |\n| Crypto exchange (white-label) | $60,000 | $90,000–$120,000 | $180,000+ |\n| Crypto exchange (custom CEX) | $180,000 | $300,000–$400,000 | $500,000+ |\n| Crypto wallet (non-custodial mobile) | $60,000 | $100,000–$150,000 | $200,000+ |\n| Asset tokenization platform | $60,000 | $150,000–$250,000 | $400,000+ |\n| Enterprise blockchain integration | $80,000 | $150,000–$200,000 | $300,000+ |\n| Web3 dApp (full stack) | $80,000 | $150,000–$250,000 | $400,000+ |\n| Crypto payment gateway | $15,000 | $40,000–$80,000 | $150,000+ |\n| GameFi platform (full) | $150,000 | $300,000–$400,000 | $600,000+ |\n\nThese ranges assume a complete project delivery including discovery, architecture, development, audit, and launch. They do not include legal or regulatory costs, which are separate and vary by use case.\n\n---",
+          "Before the detail: here are the ranges US businesses actually pay, based on our project delivery experience.\n\n| Project Type | Entry-Level | Mid-Range | Enterprise |\n|---|---|---|---|\n| Smart contract (single, audited) | $8,000 | $20,000–$60,000 | $100,000+ |\n| DeFi protocol (full stack) | $150,000 | $250,000–$400,000 | $500,000+ |\n| NFT marketplace (white-label) | $40,000 | $60,000–$90,000 | $120,000+ |\n| NFT marketplace (custom) | $90,000 | $150,000–$200,000 | $250,000+ |\n| Crypto exchange (white-label) | $60,000 | $90,000–$120,000 | $180,000+ |\n| Crypto exchange (custom CEX) | $180,000 | $300,000–$400,000 | $500,000+ |\n| Crypto wallet (non-custodial mobile) | $60,000 | $100,000–$150,000 | $200,000+ |\n| Asset tokenization platform | $60,000 | $150,000–$250,000 | $400,000+ |\n| Enterprise blockchain integration | $80,000 | $150,000–$200,000 | $300,000+ |\n| Web3 dApp (full stack) | $80,000 | $150,000–$250,000 | $400,000+ |\n| Crypto payment gateway | $15,000 | $40,000–$80,000 | $150,000+ |\n| GameFi platform (full) | $150,000 | $300,000–$400,000 | $600,000+ |\n\nThese ranges assume a complete project delivery including discovery, architecture, development, audit, and launch. They do not include legal or regulatory costs, which are separate and vary by use case.\n\n---",
       },
       {
         heading: "SECTION 2: WHAT ACTUALLY DRIVES BLOCKCHAIN DEVELOPMENT COST",
@@ -392,11 +392,11 @@ export const costs = [
       {
         heading: "ABOVE THE FOLD",
         content:
-          "### H1: Crypto Exchange Development Cost — CEX, DEX, and White-Label Platform Pricing\n\n**H2: We have built crypto exchange infrastructure since 2022 across 1,000+ projects. Here is what US businesses actually pay to build a cryptocurrency exchange — broken down by exchange type, required components, and compliance architecture.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
+          "### H1: Crypto Exchange Development Cost — CEX, DEX, and White-Label Platform Pricing\n\n**H2: Founded in 2022, we have delivered 1,000+ projects. Here is what US businesses actually pay to build a cryptocurrency exchange — broken down by exchange type, required components, and compliance architecture.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
         bullets: [
           "The range of crypto exchange development quotes in the market is wide: $40,000 at the low end to $600,000+ for a full enterprise CEX. The variance is not arbitrary. A $40,000 exchange quote is almost always missing either the matching engine, the compliance architecture, the security audit, or the mobile application — or some combination of all four. This guide breaks down what a production-ready exchange actually requires and what each component costs.",
           "- ✦ Crypto exchange development since 2022",
-          "✦ 1,000+ projects across finance and fintech",
+          "✦ 1,000+ projects delivered company-wide",
           "✦ CEX, DEX, P2P, hybrid — every exchange model delivered",
           "✦ FinCEN-aligned AML and KYC architecture on every regulated build",
           "*Pricing note: all figures are indicative ranges from ClickMasters project scoping, last reviewed December 2026. They are not a quote; final cost depends on scope, chains, integrations and audit requirements.*",
@@ -743,11 +743,11 @@ export const costs = [
       {
         heading: "ABOVE THE FOLD",
         content:
-          "### H1: DeFi Protocol Development Cost — What You Pay for a DEX, Lending Protocol, or Yield Aggregator\n\n**H2: Based on 1,000+ projects delivered since 2022, here is what US businesses pay to build a DeFi protocol — from a single staking contract to a full multi-protocol DeFi system — and why the economic modeling phase determines more about your final cost than the development itself.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
+          "### H1: DeFi Protocol Development Cost — What You Pay for a DEX, Lending Protocol, or Yield Aggregator\n\n**H2: Founded in 2022, we have delivered 1,000+ projects. Here is what US businesses pay to build a DeFi protocol — from a single staking contract to a full multi-protocol DeFi system — and why the economic modeling phase determines more about your final cost than the development itself.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
         bullets: [
           "DeFi development is not a category where cost differences between vendors reflect price variation. They reflect scope variation — in what is included, whether economic modeling precedes contract development, and whether the audit scope covers economic attack vectors or only code-level vulnerabilities. A DeFi protocol that is cheap to build is almost always expensive to run.",
           "- ✦ DeFi protocol development since 2022",
-          "✦ 1,000+ projects across finance and enterprise",
+          "✦ 1,000+ projects delivered company-wide",
           "✦ Every protocol independently audited with economic attack modeling",
           "✦ Written scope and estimate before development begins",
           "*Pricing note: all figures are indicative ranges from ClickMasters project scoping, last reviewed December 2026. They are not a quote; final cost depends on scope, chains, integrations and audit requirements.*",
@@ -1091,11 +1091,11 @@ export const costs = [
       {
         heading: "ABOVE THE FOLD",
         content:
-          "### H1: GameFi Development Cost — What You Pay for a Blockchain Game, P2E Mechanic, or NFT Gaming Platform\n\n**H2: We have built blockchain game infrastructure since 2022 across 1,000+ projects. Here is what GameFi development actually costs — and why the tokenomics design phase, which typically costs $15,000–$40,000, determines whether your $400,000 game generates revenue for three years or collapses in three months.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
+          "### H1: GameFi Development Cost — What You Pay for a Blockchain Game, P2E Mechanic, or NFT Gaming Platform\n\n**H2: Founded in 2022, we have delivered 1,000+ projects. Here is what GameFi development actually costs — and why the tokenomics design phase, which typically costs $15,000–$40,000, determines whether your $400,000 game generates revenue for three years or collapses in three months.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
         bullets: [
           "GameFi cost is not primarily a development cost question. It is an economics design question. A technically well-built game with broken tokenomics will fail. The cost of that failure — refunds, community implosion, token price collapse — is not recoverable. The cost of doing the tokenomics correctly upfront is $15,000–$40,000. The ratio is important.",
           "- ✦ Blockchain game infrastructure since 2022",
-          "✦ 1,000+ projects across gaming, NFT, and DeFi",
+          "✦ 1,000+ projects delivered company-wide",
           "✦ Tokenomics stress-tested against market cycle scenarios before development",
           "✦ Every game contract independently audited before mainnet",
           "*Pricing note: all figures are indicative ranges from ClickMasters project scoping, last reviewed December 2026. They are not a quote; final cost depends on scope, chains, integrations and audit requirements.*",
@@ -1449,11 +1449,11 @@ export const costs = [
       {
         heading: "ABOVE THE FOLD",
         content:
-          "### H1: Smart Contract Development Cost — What You Pay, What Drives the Price, and What a Security Audit Actually Costs\n\n**H2: Based on 1,000+ projects delivered since 2022, here is what smart contract development realistically costs across every use case — and why the security audit is the line item you should never compress.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
+          "### H1: Smart Contract Development Cost — What You Pay, What Drives the Price, and What a Security Audit Actually Costs\n\n**H2: Founded in 2022, we have delivered 1,000+ projects. Here is what smart contract development realistically costs across every use case — and why the security audit is the line item you should never compress.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
         bullets: [
           "Smart contract cost is more variable than almost any other software category. A standard ERC-20 token contract can cost $8,000. A multi-protocol DeFi system with complex interaction patterns can cost $250,000 or more — for contracts alone, before any front-end or infrastructure. Understanding what drives that range is essential before you accept or reject any vendor quote.",
           "- ✦ Smart contract development since 2022",
-          "✦ 1,000+ projects across finance, real estate, and enterprise",
+          "✦ 1,000+ projects delivered company-wide",
           "✦ Every contract independently audited before deployment",
           "✦ Written scope and estimate before development begins",
           "*Pricing note: all figures are indicative ranges from ClickMasters project scoping, last reviewed December 2026. They are not a quote; final cost depends on scope, chains, integrations and audit requirements.*",
@@ -1501,7 +1501,7 @@ export const costs = [
       {
         heading: "SECTION 4: COST OF NOT AUDITING",
         content:
-          "### H2: The Financial Case for Mandatory Auditing — What Unaudited Contracts Have Cost\n\nThe argument against auditing is always cost. The argument for auditing is the alternative.\n\nIn 2022, the Ronin Network bridge (Axie Infinity) was exploited for $625 million. The Wormhole bridge was exploited for $320 million. The Nomad bridge lost $190 million. The Beanstalk protocol lost $182 million. In each case, the vulnerability was in the smart contract code. In each case, an audit could have identified it. In most cases, the exploit was technically unsophisticated — the kind of attack that competent contract auditors catch routinely.\n\nThe math is unambiguous: a $30,000–$80,000 DeFi protocol audit is not optional for a protocol handling $1M+ in TVL. The audit cost is less than 1% of the potential loss from a standard exploit.\n\nFor US businesses operating in regulated markets: the legal and reputational costs of a smart contract exploit — FinCEN suspicious activity reports, SEC enforcement interest, class action exposure — compound the direct financial loss significantly.\n\n---",
+          "### H2: The Financial Case for Mandatory Auditing — What Unaudited Contracts Have Cost\n\nThe argument against auditing is always cost. The argument for auditing is the alternative.\n\nIn 2022, the Ronin Network bridge (Axie Infinity) was exploited for $625 million. The Wormhole bridge was exploited for $320 million. The Nomad bridge lost $190 million. The Beanstalk protocol lost $182 million. The causes differed. Ronin was not a code bug: attackers used social engineering to obtain enough validator private keys to approve withdrawals, so key management and validator decentralization were the failure. Wormhole and Nomad were smart contract flaws (a signature-verification bypass and a faulty initialization in an upgrade). Beanstalk was a governance attack: a flash loan bought enough voting power to pass a malicious proposal in one transaction. Code and design review targets the last three kinds of flaw — and an audit only covers the code it reviewed, so later changes need review too — while Ronin shows that operational key security matters as much as the code.\n\nThe math is unambiguous: a $30,000–$80,000 DeFi protocol audit is not optional for a protocol handling $1M+ in TVL. The audit cost is less than 1% of the potential loss from a standard exploit.\n\nFor US businesses operating in regulated markets: the legal and reputational costs of a smart contract exploit — FinCEN suspicious activity reports, SEC enforcement interest, class action exposure — compound the direct financial loss significantly.\n\n---",
       },
       {
         heading: "SECTION 5: SMART CONTRACT COST BY DEPLOYMENT CHAIN",
@@ -1532,7 +1532,7 @@ export const costs = [
           "**Total: $68,000**",
           "11 weeks from contract signing to mainnet deployment.",
           "1 medium severity (dispute window timing calculation — fixed before deployment), 0 critical or high. The medium finding was identified in the external audit; the fix took 4 hours to implement and re-test.",
-          "The client reported elimination of 8–12 days of settlement delay per transaction, and removal of $1,200–$2,800 in escrow agent fees per transaction across their portfolio.",
+          "In this modeled scenario, automated release would remove an estimated 8–12 days of settlement delay per transaction and $1,200–$2,800 in escrow agent fees per transaction across the portfolio.",
         ],
       },
       {
@@ -1647,11 +1647,11 @@ export const costs = [
       {
         heading: "ABOVE THE FOLD",
         content:
-          "### H1: Web3 Development Cost — dApp, Platform, and Web3 Integration Pricing for US Businesses\n\n**H2: Based on 1,000+ projects delivered since 2022, here is what US businesses pay to build Web3 applications — from a $15,000 Web3 wallet integration into an existing app to a $500,000+ full Web3 platform with tokenomics, governance, and multi-chain support.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
+          "### H1: Web3 Development Cost — dApp, Platform, and Web3 Integration Pricing for US Businesses\n\n**H2: Founded in 2022, we have delivered 1,000+ projects. Here is what US businesses pay to build Web3 applications — from a $15,000 Web3 wallet integration into an existing app to a $500,000+ full Web3 platform with tokenomics, governance, and multi-chain support.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
         bullets: [
           "Web3 development cost is frequently quoted without the indexing layer, the wallet onboarding UX, or the compliance architecture — three components that together account for 30–45% of a production Web3 application's total cost. This guide breaks down every component so you can evaluate proposals accurately.",
           "- ✦ Web3 development since 2022",
-          "✦ 1,000+ projects across finance, real estate, gaming, and enterprise",
+          "✦ 1,000+ projects delivered company-wide",
           "✦ Full-stack delivery: smart contracts, indexing, API, front-end, wallet integration",
           "✦ US regulatory compliance architecture on every regulated build",
           "*Pricing note: all figures are indicative ranges from ClickMasters project scoping, last reviewed December 2026. They are not a quote; final cost depends on scope, chains, integrations and audit requirements.*",

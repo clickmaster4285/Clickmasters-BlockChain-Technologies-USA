@@ -113,7 +113,7 @@ Not by themselves, and we will not tell you they will. A burn changes one input,
 - **Net supply is what counts.** Burns are offset by emissions, unlocks and staking rewards. Ethereum burned about 4.65 million ETH and its supply still grew. Model net supply (minted plus unlocked minus burned) month by month; our [token economics simulator](/calculators/token-economics-simulator) is a starting point.
 - **Burning tokens nobody could sell changes little.** Burning unallocated treasury or locked tokens lowers total supply but not the float.
 - **A buyback spends real money.** Revenue used to buy tokens is not used for development, reserves or distributions; Aave chose to hold what it buys. That is a business decision for your board or DAO.
-- **Execution can leak value.** A large buyback with loose slippage limits can be sandwiched, so part of the budget goes to traders rather than the burn. The previous version of this page showed buyback code with a minimum output of zero, which allows exactly that.
+- **Execution can leak value.** A large buyback with loose slippage limits can be sandwiched, so part of the budget goes to traders rather than the burn. Buyback code with a minimum output of zero allows exactly that.
 - **Announcements carry legal weight.** Describing a burn as a return for holders can change how US regulators read the token (see [US legal, tax and accounting points](#us-legal-tax-and-accounting-points)).
 
 ## Designing a Burn Mechanism: The Decisions

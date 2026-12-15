@@ -246,9 +246,9 @@ Which rules apply to you is a question for your lawyers. We are an engineering f
 
 ## Mistakes We Correct
 
-These come up when we review recovery plans, including the earlier version of this page:
+These come up when we review recovery plans:
 
-- **One recovery time for "the blockchain".** Recovery targets belong to components. The earlier version of this page suggested blanket figures; real targets come from your own impact analysis.
+- **One recovery time for "the blockchain".** Recovery targets belong to components. Blanket figures are a guess; real targets come from your own impact analysis.
 - **Backing up what can be rebuilt and missing what cannot.** Copying node databases on a schedule while identities, certificate authority data, key shares and off-chain records go unprotected.
 - **Treating snapshots as backups.** A Fabric ledger snapshot, or a node snapshot, speeds up a rebuild; it is not a backup of configuration, identities or private data.
 - **One person, one laptop or one cloud account.** If recovery needs someone who may be unreachable, it is not a plan.

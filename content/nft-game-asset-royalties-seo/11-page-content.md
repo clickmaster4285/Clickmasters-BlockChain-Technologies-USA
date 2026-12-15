@@ -67,7 +67,7 @@ The Creator Token Standards are an open-source library from Limit Break, publish
 
 ### An item contract that trades only through the game's market
 
-The Unity sample on the earlier version of this page did not compile: it wrote to two text fields it never declared, and it used a call pattern from an older thirdweb Unity SDK generation that the SDK's [v4 to v5 migration guide](https://portal.thirdweb.com/unity/v5/migration-guide) replaces. Reading the royalty in the client was also the wrong place to start. The royalty has to be paid by the contract that settles the trade. This sketch shows the third design: ERC-1155 items, a royalty fixed per item type when it is first minted (to the studio or a player creator), and a market that pays the seller, the creator and the studio fee in one transaction:
+Unity samples for this often fail to compile: they write to text fields they never declare, or use a call pattern from an older thirdweb Unity SDK generation that the SDK's [v4 to v5 migration guide](https://portal.thirdweb.com/unity/v5/migration-guide) replaces. Reading the royalty in the client is also the wrong place to start. The royalty has to be paid by the contract that settles the trade. This sketch shows the third design: ERC-1155 items, a royalty fixed per item type when it is first minted (to the studio or a player creator), and a market that pays the seller, the creator and the studio fee in one transaction:
 
 ```solidity
 // SPDX-License-Identifier: MIT
@@ -249,7 +249,7 @@ Other details we build in:
 
 ## Mistakes We Correct
 
-These come up when we review game item royalty plans, including the earlier version of this page:
+These come up when we review game item royalty plans:
 
 - **"Royalties on every secondary sale."** Only on sales your market or an enforcing marketplace settles. ERC-2981 alone is a request.
 - **Royalty logic in the game client.** The client can display a royalty; only the settling contract can pay it.

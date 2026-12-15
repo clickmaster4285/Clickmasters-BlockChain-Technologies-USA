@@ -65,7 +65,7 @@ Social recovery is often sold as the answer to every way a wallet can go wrong. 
 | Guardians unreachable | No | Recovery needs the threshold. A guardian set nobody maintains fails when it is needed |
 | Owner dies or is incapacitated | Only if planned | Guardians can move control to an heir, but only if that is agreed and the heir's legal right is clear. That is a matter for counsel |
 
-The row that matters most is the third. The earlier version of this page said guardians "cannot directly access funds" and that recovery protects against compromise. A thief with the signing key does not need the guardians, and a majority of guardians who replace the key can spend the funds once the delay passes. We design the limits, delays and alerts around both cases.
+The row that matters most is the third. Recovery wallets are often described as if guardians "cannot directly access funds" and recovery protects against compromise. Neither holds. A thief with the signing key does not need the guardians, and a majority of guardians who replace the key can spend the funds once the delay passes. We design the limits, delays and alerts around both cases.
 
 ## Choosing Guardians and the Threshold
 
@@ -109,7 +109,7 @@ Where the recovery logic lives decides what it can do and who has audited it:
 
 ## A Guardian Recovery Account in Solidity
 
-The contract on the earlier version of this page did not compile: it inherited `ReentrancyGuard` without importing it. With the import added, it compiled but did not work. It had no constructor, so the owner and threshold were never set and no guardian could be added; `delete` on a struct containing a mapping left every old approval in place, so a guardian who had approved once could never approve again; any one guardian could wipe the others' approvals by starting a new request; and once one recovery had run, no later recovery could start.
+Recovery contracts we review often fail to compile, for example by inheriting `ReentrancyGuard` without importing it. Others compile but do not work: with no constructor, the owner and threshold are never set and no guardian can be added; `delete` on a struct containing a mapping leaves every old approval in place, so a guardian who has approved once can never approve again; any one guardian can wipe the others' approvals by starting a new request; and once one recovery has run, no later recovery can start.
 
 This sketch builds on OpenZeppelin Contracts 5.4.0's ERC-4337 `Account`, an ECDSA signer and ERC-7821 batch execution. Approvals are counted per proposed key, so one guardian cannot reset the others, and every change to guardians, the threshold or the key starts a new epoch that voids older approvals:
 
@@ -284,14 +284,14 @@ A few account abstraction details decide whether recovery works in practice:
 
 ## Mistakes We Correct
 
-These come up when we review recovery designs, including the earlier version of this page:
+These come up when we review recovery designs:
 
 - **"Guardians cannot steal funds."** A majority of guardians can replace the key and, after the delay, spend. The delay and alerts are what stop them.
 - **Treating recovery as theft protection.** A stolen key drains the account at once. Spending limits and a delay on large transfers protect against theft; recovery does not.
-- **Recovery code that cannot run.** Missing imports, no constructor, approvals that are never cleared and a recovery that can run only once, as in the earlier sample here.
+- **Recovery code that cannot run.** Missing imports, no constructor, approvals that are never cleared and a recovery that can run only once.
 - **Guardian changes with no delay.** A thief adds their own guardians, then recovers to their own key.
 - **A delay with no alerts.** A 7-day delay nobody hears about protects no one.
-- **Unsourced statistics.** The earlier page gave a share of all Bitcoin it said was permanently lost, with no source. We do not use figures we cannot trace.
+- **Unsourced statistics.** Recovery pitches often quote a share of all Bitcoin said to be permanently lost, with no source. We do not use figures we cannot trace.
 - **Adding guardians to an EIP-7702 address and calling it secure.** The original key still controls the address.
 - **One guardian service as the whole guardian set.** The 2024 Loopring incident, described above, is what that design costs when the service is compromised.
 

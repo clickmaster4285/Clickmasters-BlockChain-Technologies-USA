@@ -78,7 +78,7 @@ Paying contractors in a stablecoin changes the payment method, not the tax treat
 | Contractor satisfaction | 54% satisfied | 91% satisfied | +37 points |
 | Monthly payment processing cost | $35,000 average | $180 (gas + infrastructure) | $34,820 |
 
-Figures as reported by the client 12 months after the first USDC pay run.
+Modeled figures for this illustrative scenario, 12 months after the first USDC pay run.
 
 **Development cost:** $38,000 for the payroll contract, Magic Link onboarding and the pay-run workflow. **Timeline:** 8 weeks. **Payback:** 33 days.
 

@@ -45,12 +45,12 @@ Verified facts in this table come from the provider sources linked in each revie
 | BitPay | 2% + 25¢ below $500,000 a month, falling to 1% + 25¢ from $1M a month | Online stores that want dollars and plugins | Fee schedule is tiered and some pages disagree |
 | Coinbase Business | 1% per completed payment in Coinbase's migration table; current rate shown in the dashboard | US businesses already using Coinbase, USDC-first | US and Singapore entities only; conversion to USD has a separate fee |
 | Stripe stablecoin payments | 1.5% list price; Stripe's pricing also shows a 0.8% promotional rate through 1 January 2027 | Existing Stripe merchants | $10,000 per-transaction limit; refunds go back in stablecoin |
-| PayPal Pay with Crypto | 1.5% from 1 August 2026 (0.99% before) | US merchants already on PayPal Business | US merchants only; Orders v2 integration; no recurring payments |
+| PayPal Pay with Crypto | 0.99% until 31 July 2027, then 1.5% | US merchants already on PayPal Business | US merchants only; Orders v2 integration; no recurring payments |
 | BTCPay Server | No processing fee; you pay hosting and network fees | Businesses that want to hold bitcoin and can run a server | You run the server, the wallet, refunds and support |
 | OpenNode | Processing fee not published; conversion free; on-chain bitcoin withdrawal 1% | Bitcoin-only merchants who want dollars | Bitcoin only; fee only available on request |
 | Custom gateway | No processing fee, but you pay build, running and conversion costs | High volume, B2B stablecoin flows or requirements no provider meets | Costs more than a hosted service at most volumes |
 
-We removed **NOWPayments** from the main comparison: its merchant terms say the services are not provided to residents or citizens of the United States. CoinGate, Strike, Crypto.com Pay and Circle are also covered in [Options we left out](#options-we-left-out).
+**NOWPayments** is not in the main comparison: its merchant terms say the services are not provided to residents or citizens of the United States. CoinGate, Strike, Crypto.com Pay and Circle are also covered in [Options we left out](#options-we-left-out).
 
 ---
 
@@ -139,7 +139,7 @@ PayPal lets US merchants accept crypto at checkout and receive dollars. Customer
 
 - **Eligibility:** US merchants only, with a verified US PayPal Business account.
 - **Assets:** about 100 cryptocurrencies, including bitcoin, ether, USDC, USDT and PayPal USD (PYUSD), paid from exchanges such as Coinbase or self-custody wallets such as MetaMask.
-- **Fee:** PayPal's [merchant fee page](https://www.paypal.com/us/business/paypal-business-fees) lists 0.99% until 31 July 2026 and 1.5% from 1 August 2026. PayPal blocks automated reading, so confirm the current rate in your account.
+- **Fee:** PayPal's [Pay with Crypto page](https://www.paypal.com/us/campaign/pay-with-crypto) lists a 0.99% promotional rate until 31 July 2027 and 1.5% after that. PayPal blocks automated reading, so confirm the current rate in your account.
 - **Settlement:** PayPal converts the crypto and settles to your PayPal balance in your account's primary currency.
 - **Integration:** PayPal Checkout through the Orders v2 API. Recurring payments, billing agreements, authorize-and-capture, vaulting and multi-seller setups are not supported.
 - **Refunds and disputes:** refunds are issued in PYUSD. Chargebacks are not supported, and blockchain transactions are irreversible once recorded.
@@ -254,6 +254,7 @@ What the published processing fee adds up to each month, assuming every order is
 
 - BitPay's fixed 25¢ matters more on small orders: on a $20 order its fee is 3.25%.
 - If Stripe's 0.8% promotional rate applies to your account, Stripe's figures fall to $40, $160 and $400 until 1 January 2027.
+- At PayPal's 0.99% promotional rate, which runs until 31 July 2027, PayPal's figures are $49.50, $198 and $495.
 - Coinbase Business charges a separate fee to convert USDC to dollars, which isn't included here.
 - OpenNode doesn't publish its processing fee, so it isn't in the table.
 - BTCPay Server has no processing fee, but you pay for hosting, network fees and the time to run it.
@@ -340,7 +341,7 @@ What the examples show:
 - **At $20 million a year, custom pays back in about 17 months**, but only because the fee difference is large enough to cover $84,000 of fixed running costs. With these assumptions, volume has to reach about $12 million a year just to cover running costs, and about $15.8 million to repay the build within three years.
 - **B2B stablecoin invoicing is often the strongest case**, because there's no conversion cost if you keep USDC, invoices are large and few, and Stripe's $10,000 per-transaction limit rules out larger invoices.
 
-An earlier version of this page said a $15,000 gateway "breaks even at $2.1 million" a year. That figure only covers the build cost over one year at a 0.7% fee saving and leaves out running costs entirely, so we've replaced it.
+You may see a claim that a $15,000 gateway "breaks even at $2.1 million" a year. That figure only covers the build cost over one year at a 0.7% fee saving and leaves out running costs entirely, which is why the examples above include them.
 
 **A hosted provider is usually better when** you want to launch in days, have no engineering team for payments, process modest volume, or want dollars in the bank with no crypto on your books.
 

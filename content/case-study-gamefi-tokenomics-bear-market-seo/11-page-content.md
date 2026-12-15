@@ -87,7 +87,7 @@ The key is that both sides of the market shrink together. When players leave, th
 | LOOT burned monthly from tournament entry fees | 892,000 LOOT |
 | Average daily play time | 47 minutes |
 
-Figures as reported by the client six months after launch. Over the same period, most GameFi tokens lost the large majority of their value.
+Modeled figures for this illustrative scenario, six months after launch. Over the same period, most GameFi tokens lost the large majority of their value.
 
 **Development cost:** $187,000 for tokenomics design, smart contracts and game integration.
 

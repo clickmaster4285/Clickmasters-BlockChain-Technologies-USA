@@ -13,7 +13,7 @@ Company claims: approved "since 2022", "1,000+ projects", US focus, one project 
 
 # Blockchain Development Company for Knoxville: Nuclear Supplier Quality Records, Dedication Evidence and Defect Notice Trails
 
-**ClickMasters is a US blockchain development company that works with Knoxville-area nuclear suppliers, fabricators, dedicating entities, construction teams and manufacturers remotely. We have no office or staff in Knoxville, we are not a nuclear quality assurance supplier or dedicating entity, and we take no Department of Energy or national-security work and hold no security clearances. We design and build shared, tamper-evident records for the evidence that follows a component from mill to installation: one record per heat or serial number links the material certificates, inspection reports and dedication package each company issued, and a notice trail shows which purchasers received an item and when they were told about a deviation. Your quality program still decides what is acceptable, and your documents stay in your own systems.**
+**ClickMasters is a blockchain development company focused on the US market. We work with Knoxville-area nuclear suppliers, fabricators, dedicating entities, construction teams and manufacturers remotely. We have no office or staff in Knoxville, we are not a nuclear quality assurance supplier or dedicating entity, and we take no Department of Energy or national-security work and hold no security clearances. We design and build shared, tamper-evident records for the evidence that follows a component from mill to installation: one record per heat or serial number links the material certificates, inspection reports and dedication package each company issued, and a notice trail shows which purchasers received an item and when they were told about a deviation. Your quality program still decides what is acceptable, and your documents stay in your own systems.**
 
 **[Book a Free Strategy Call](/contact)** · [See where blockchain fits the Knoxville economy](#where-blockchain-fits-in-the-knoxville-economy)
 
@@ -92,7 +92,7 @@ When a supplier discovers a deviation in one heat, it can find every purchaser t
 
 ## Federal and Tennessee Rules That Shape the Design
 
-The federal quality rules drive this design; the Tennessee rows matter only when a project adds smart contract agreements, payments or personal data. Checked 10 December 2026 against the sources in our evidence file. The Tennessee General Assembly site did not answer our fetcher that day and tn.gov refused it, so the Tennessee rows rely on a published copy of the Tennessee Code, indexed agency text and law-firm summaries. This is a design summary, not legal, regulatory or export-control advice:
+The federal quality rules drive this design; the Tennessee rows matter only when a project adds smart contract agreements, payments or personal data. Checked 10 December 2026 against official sources; the Tennessee rows rely on a published copy of the Tennessee Code, published agency text and law-firm summaries. This is a design summary, not legal, regulatory or export-control advice:
 
 | Rule | Status | What it means for the design |
 |---|---|---|

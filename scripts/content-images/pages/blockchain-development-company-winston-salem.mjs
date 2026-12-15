@@ -10,7 +10,7 @@ export default {
     {
       file: "blockchain-development-winston-salem-overview.webp",
       placement: "Hero",
-      alt: "Blockchain development for Winston-Salem-area hospitals, biorepositories, research labs and life sciences companies, delivered remotely by a US engineering firm with no local office that is not a CRO, IRB, biorepository or validation firm: one shared, tamper-evident record per research specimen linking the consent form version and choices the participant signed, the collection, every aliquot and derivative, each hand-off, each use checked against consent and any withdrawal; names, medical records and results stay in your systems",
+      alt: "Blockchain development for Winston-Salem-area hospitals, biorepositories, research labs and life sciences companies, delivered remotely by an engineering firm with no local office that is not a CRO, IRB, biorepository or validation firm: one shared, tamper-evident record per research specimen linking the consent form version and choices the participant signed, the collection, every aliquot and derivative, each hand-off, each use checked against consent and any withdrawal; names, medical records and results stay in your systems",
       svg: () => {
         let body = "";
         body += text(80, 226, "One record per research specimen", { size: 37, weight: 700 });

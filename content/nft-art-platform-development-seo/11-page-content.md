@@ -82,7 +82,7 @@ For physical works, a resale share can also be a clause in the sale contract, en
 
 ### A record for each artwork
 
-The marketplace contract on the earlier version of this page did not compile and would have reverted on any work without a royalty setting. The core of a sound art platform is simpler: one token per work, minted to the artist, with a hash of the master file, an optional hash of a physical work's tag, the artist's royalty signal, and metadata that can be fixed until it is frozen:
+Marketplace contracts we review often fail to compile, or revert on any work without a royalty setting. The core of a sound art platform is simpler: one token per work, minted to the artist, with a hash of the master file, an optional hash of a physical work's tag, the artist's royalty signal, and metadata that can be fixed until it is frozen:
 
 ```solidity
 // SPDX-License-Identifier: MIT
@@ -209,7 +209,7 @@ Christie's 3.0 is a public example of building these checks into the sale itself
 
 ## Mistakes We Correct
 
-These come up when we review NFT art platforms, including the earlier version of this page:
+These come up when we review NFT art platforms:
 
 - **"Reliable royalty enforcement."** On open marketplaces royalties are optional. Enforce them where you settle the sale and be honest about the rest.
 - **The platform owns the contract.** When the platform closes, artists lose control of their own works. Deploy per artist or hand over admin keys.
@@ -217,7 +217,7 @@ These come up when we review NFT art platforms, including the earlier version of
 - **"Buy the NFT, own the art."** A token does not carry copyright. Write the collector's rights down.
 - **Fractional shares of a work.** These may be securities. Sell whole works unless you are running a regulated offering.
 - **Certificates with no physical link.** A token for a painting needs a tag, a witness and photographs.
-- **Payments that fail for some recipients.** The legacy sketch paid artists with a fixed-gas transfer, which can fail for multisig wallets, and reverted for any token without a royalty setting.
+- **Payments that fail for some recipients.** Paying artists with a fixed-gas transfer can fail for multisig wallets, and a contract that reverts for any token without a royalty setting blocks those sales.
 
 ## Who Does What
 

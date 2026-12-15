@@ -37,7 +37,7 @@ Campaign finance systems already do three jobs: take contributions in, check eac
 | Checking the rules | Wallet addresses can be screened, and one-time deposit addresses tie a transaction to one contributor | Limits, aggregation and prohibited sources are checked against the person, in dollars, not against the wallet |
 | Reporting | A hash-anchored record proves the contribution file has not changed since it was signed | The report you file with the FEC or your state is still the official disclosure |
 
-The earlier version of this page promised "real-time transparency beyond the current quarterly filing model". Federal reporting is not only quarterly (there are monthly schedules, pre-election reports and 48-hour notices), and a public ledger does not replace the filed report. What a ledger can do is make your own records provable to your treasurer, auditors and, if a complaint arrives, the regulator.
+Blockchain campaign finance tools are often pitched as "real-time transparency beyond the current quarterly filing model". Federal reporting is not only quarterly (there are monthly schedules, pre-election reports and 48-hour notices), and a public ledger does not replace the filed report. What a ledger can do is make your own records provable to your treasurer, auditors and, if a complaint arrives, the regulator.
 
 ## The Federal Rules a Contribution System Has to Apply
 
@@ -125,7 +125,7 @@ One record of each contribution feeds everything that has to be reported:
 - **Corrections, not edits.** A wrong entry is reversed by a new, signed entry with a reason; refunds and redesignations are entries too.
 - **Retention.** Records are kept for 3 years after the report they relate to is filed, and longer if your counsel says so.
 
-Itemized contributors already become public when the FEC publishes your reports. Contributors under the itemization threshold do not, which is why the earlier version of this page, which wrote occupation and employer for every contributor into public contract storage, published more than the law requires.
+Itemized contributors already become public when the FEC publishes your reports. Contributors under the itemization threshold do not, which is why a design that writes occupation and employer for every contributor into public contract storage publishes more than the law requires.
 
 ## State Rules Differ
 
@@ -149,13 +149,13 @@ Other states have taken different positions, and some have restricted crypto con
 
 ## Mistakes We Correct
 
-These come up when we review contribution systems that take crypto, including the earlier version of this page:
+These come up when we review contribution systems that take crypto:
 
-- **Limits hard-coded.** The legacy contract fixed the limit at the 2024-cycle figure of $3,300, in token units, per campaign rather than per election. Limits change every cycle and belong in dated data.
+- **Limits hard-coded.** Some contracts fix the limit at one cycle's figure (such as the 2024-cycle $3,300), in token units, per campaign rather than per election. Limits change every cycle and belong in dated data.
 - **Wallet treated as identity.** A wallet shows where funds came from, not who gave them. The person is identified before the address is issued.
 - **Valued at sale, not at receipt.** Limits and reports use the value when the contribution arrived. The sale is a separate receipt, linked to the contribution by a memo.
 - **Spending crypto directly.** The FEC's guidance says committees cannot use bitcoins to buy goods or services. Sell, deposit, then spend.
-- **Contributor data on-chain.** The legacy design wrote occupation and employer for every contributor into public storage. A hash of a name is not private either: it can be matched by anyone who guesses the name.
+- **Contributor data on-chain.** Some designs write occupation and employer for every contributor into public storage. A hash of a name is not private either: it can be matched by anyone who guesses the name.
 - **"Immutable" taken to mean "correct".** A ledger proves an entry has not changed since it was made, not that the contribution was legal. Review decisions still need a person and a date.
 
 ## Who Does What

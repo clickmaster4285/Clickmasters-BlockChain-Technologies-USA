@@ -10,7 +10,7 @@ export default {
     {
       file: "blockchain-development-brownsville-overview.webp",
       placement: "Hero",
-      alt: "Blockchain development for Brownsville-area ship recycling yards and the vessel sellers, marine chemists, surveyors, waste haulers and scrap metal buyers who work with them, delivered remotely by a US engineering firm with no local office that is not a ship recycler, marine chemist, surveyor, environmental consultant, waste hauler, scrap dealer or law firm: one shared, tamper-evident record per end-of-life vessel linking its hazardous materials inventory, each removal and waste manifest, each hot work certificate and each scrap steel lot sold; prices, contracts and worker records stay in your systems",
+      alt: "Blockchain development for Brownsville-area ship recycling yards and the vessel sellers, marine chemists, surveyors, waste haulers and scrap metal buyers who work with them, delivered remotely by an engineering firm with no local office that is not a ship recycler, marine chemist, surveyor, environmental consultant, waste hauler, scrap dealer or law firm: one shared, tamper-evident record per end-of-life vessel linking its hazardous materials inventory, each removal and waste manifest, each hot work certificate and each scrap steel lot sold; prices, contracts and worker records stay in your systems",
       svg: () => {
         let body = "";
         body += text(80, 226, "One record per vessel", { size: 37, weight: 700 });

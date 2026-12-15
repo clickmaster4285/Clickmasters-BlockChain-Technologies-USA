@@ -23,7 +23,7 @@ export default {
           if (i < 3) body += arrow(80 + i * 370 + 336, 395, 80 + (i + 1) * 370 - 6, 395);
         });
         body += pill(80, 600, "WHO CHECKS IT", { size: 15, w: 1440, ls: 2 });
-        body += box(80, 660, 700, 120, { title: "Coffee drinkers", sub: "4,200 scans in 3 months · 52% scan rate", titleSize: 22, subSize: 18, stroke: C.green });
+        body += box(80, 660, 700, 120, { title: "Coffee drinkers", sub: "4,200 scans in 3 months", titleSize: 22, subSize: 18, stroke: C.green });
         body += box(820, 660, 700, 120, { title: "Wholesale buyers", sub: "Same link on spec sheets and invoices · 7 new accounts", titleSize: 22, subSize: 18, stroke: C.green });
         return frame({ kicker: K, title: "From farm to bag: the origin record", body });
       },
@@ -31,7 +31,7 @@ export default {
     {
       file: "coffee-origin-premium-economics.webp",
       placement: 'H3 "The premium"',
-      alt: "Coffee origin premium economics reported by the client: an average wholesale premium of $3.50 per pound across 50,000 pounds a year gives about $175,000 of additional annual revenue, 3.9 times the $45,000 build cost in the first year",
+      alt: "Coffee origin premium economics modeled for this illustrative scenario: an average wholesale premium of $3.50 per pound across 50,000 pounds a year gives about $175,000 of additional annual revenue, 3.9 times the $45,000 build cost in the first year",
       svg: () => {
         let body = box(80, 280, 380, 260, { title: "$3.50 / lb", sub: "Average wholesale premium (range $3–5/lb)", titleSize: 54, subSize: 19 });
         body += text(520, 425, "×", { size: 64, weight: 700, anchor: "middle", fill: C.amber });

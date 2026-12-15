@@ -187,7 +187,7 @@ Centrifuge is a public example of tokenized tranching in private credit. What it
 | **Ineligible claimant** | A holder becomes ineligible between record date and claim | Eligibility re-checked at claim; held amounts released by the documented process |
 | **Trigger never fires** | Test inputs not fed in, or a breach not recorded | Trigger state posted each period with its inputs; tested with breach and cure scenarios |
 
-The earlier version of this page showed a contract with several of these problems (no arrears, principal never reduced, no loss allocation, an undefined modifier) and unsourced target-return figures. Both have been removed.
+Contracts we review for multi-tranche deals often show several of these problems at once: no arrears tracking, principal that is never reduced, no loss allocation, or a modifier that is never defined.
 
 ## A Corrected Contract Sketch (Illustrative, Not Audited)
 

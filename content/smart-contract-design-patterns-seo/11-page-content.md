@@ -8,7 +8,7 @@ URL: /service/smart-contract-design-patterns
 Breadcrumb: Home › Services › Smart Contract Design Patterns
 Primary keyword: smart contract design patterns (secondary: solidity design patterns, solidity security patterns, checks-effects-interactions pattern, pull over push payments, access control pattern solidity, minimal proxy clone factory, oracle design pattern, smart contract anti-patterns, commit-reveal scheme)
 Not targeted (owned elsewhere): "smart contract upgrade patterns" / UUPS vs transparent vs diamond decision (/service/smart-contract-upgrade-patterns; legacy /service/smart-contract-upgrade-patterns), "upgradeable vs immutable smart contracts" (/comparison/upgradeable-vs-immutable-smart-contracts), "smart contract security checklist" / OWASP Smart Contract Top 10 mapping (/tools/smart-contract-security-checklist), "smart contract audit process" (/process/smart-contract-audit-process), "smart contract development services/company" (/service/smart-contract-development), "smart contract development cost" (/cost/smart-contract-development-cost), "DeFi protocol security" (/process/defi-protocol-security), "smart contract vulnerabilities" list (/comparison/smart-contract-vulnerabilities), "hire Solidity developer" (/hire/hire-solidity-developer).
-Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No clients or past projects claimed. Named products (OpenZeppelin, Chainlink, Uniswap Permit2, Harvest, Parity) are public examples only, no relationship. Price: labelled starting points copied from /cost/smart-contract-development-cost. Code samples compiled with solc 0.8.28 and OpenZeppelin Contracts 5.4.0; labelled illustrative, not tested or audited. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No clients or past projects claimed. Named products (Uniswap Permit2, Harvest, Parity) are public examples only; OpenZeppelin and Chainlink are listed partners (/partners). Price: labelled starting points copied from /cost/smart-contract-development-cost. Code samples compiled with solc 0.8.28 and OpenZeppelin Contracts 5.4.0; labelled illustrative, not tested or audited. External facts are dated and sourced (file 06).
 -->
 
 # Smart Contract Design Patterns: Access Control, Reentrancy, Upgrades and Oracles
@@ -304,7 +304,7 @@ contract PriceReader {
 }
 ```
 
-When the reader reverts, the protocol should fall into a safe mode (pause new borrowing, allow repayments) rather than fail every function. Illustrative, not tested or audited; compiles with Solidity 0.8.28. We name Chainlink as a common example; we have no relationship with it.
+When the reader reverts, the protocol should fall into a safe mode (pause new borrowing, allow repayments) rather than fail every function. Illustrative, not tested or audited; compiles with Solidity 0.8.28. Chainlink is our default oracle network and one of the partners listed on our partners page.
 
 ## Commit-Reveal for Sealed Bids and Fair Choices
 
@@ -391,12 +391,12 @@ The vault sketch compiles with Solidity 0.8.28 and OpenZeppelin Contracts 5.4.0;
 
 ## Mistakes We Correct
 
-The earlier version of this page had several of the problems we are asked to fix:
+These are problems we are often asked to fix:
 
-- **Examples that do not compile.** Its access control sample called `_pause()` without inheriting `Pausable`, and its pause sample used `AccessControl` without importing it. Every sample on this page is compiled against a pinned compiler and library.
-- **A pause nobody could use.** The old pause sample never granted the pauser or admin role, so no one could pause or unpause. Role grants belong in the constructor or initialiser, and tests should prove each role can act.
-- **Promises a contract cannot keep.** Its reward distributor could credit more than the contract held. Credits now check solvency.
-- **Upgradeable contracts without a locked implementation.** The old UUPS sample had no `_disableInitializers()` and called its sequential storage a "fixed slot". It now uses ERC-7201 namespaced storage.
+- **Examples that do not compile.** Access control samples call `_pause()` without inheriting `Pausable`, and pause samples use `AccessControl` without importing it. Every sample on this page is compiled against a pinned compiler and library.
+- **A pause nobody could use.** Pause code that never grants the pauser or admin role leaves no one able to pause or unpause. Role grants belong in the constructor or initialiser, and tests should prove each role can act.
+- **Promises a contract cannot keep.** A reward distributor that can credit more than the contract holds will eventually fail to pay. Credits should check solvency.
+- **Upgradeable contracts without a locked implementation.** UUPS implementations without `_disableInitializers()` can be initialised by anyone, and sequential storage is sometimes mislabelled a "fixed slot". Use ERC-7201 namespaced storage.
 - **Patterns copied without the reason.** A guard added to one function but not the function it can be re-entered through; a pause added with no plan for who holds it. We write down why each pattern is there.
 
 ## Who Does What

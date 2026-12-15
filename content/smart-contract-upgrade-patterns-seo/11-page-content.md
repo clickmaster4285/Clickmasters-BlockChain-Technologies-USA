@@ -334,11 +334,11 @@ An upgradeable contract can also be made permanent later, but not by destroying 
 
 ## Mistakes We Correct
 
-The earlier version of this page, and the decision guide it replaced, had problems we also find in inherited code:
+These are problems we often find in inherited code and published guides:
 
-- **Upgrade samples that do not compile.** The old UUPS sample used `Initializable` without importing it, emitted an undeclared event and overrode a function that was not `virtual`; the old timelock sample used an array literal that cannot be passed as `address[]`. Every sample here is compiled against pinned versions.
-- **No locked implementation.** The old sample had no `_disableInitializers()`, the exact gap behind the 2021 UUPS advisory and the Wormhole report.
-- **Storage gaps described wrongly.** It said a `__gap` in V1 "absorbs" variables declared in a child V2. It does not: the child's variables go after the gap, and a gap only helps when you shrink it in the same base contract. OpenZeppelin 5.x uses ERC-7201 namespaces instead.
+- **Upgrade samples that do not compile.** UUPS samples we see use `Initializable` without importing it, emit an undeclared event or override a function that is not `virtual`; timelock samples use an array literal that cannot be passed as `address[]`. Every sample here is compiled against pinned versions.
+- **No locked implementation.** An implementation without `_disableInitializers()` has the exact gap behind the 2021 UUPS advisory and the Wormhole report.
+- **Storage gaps described wrongly.** A common claim is that a `__gap` in V1 "absorbs" variables declared in a child V2. It does not: the child's variables go after the gap, and a gap only helps when you shrink it in the same base contract. OpenZeppelin 5.x uses ERC-7201 namespaces instead.
 - **"Self-destruct the implementation to make it immutable."** Wrong before 2024 (it bricks the proxy) and impossible since EIP-6780. Freeze by removing the upgrade right.
 - **Calling UUPS "EIP-1822, recommended".** ERC-1822 is Stagnant; OpenZeppelin's UUPS uses ERC-1967 slots, and its documentation says its recommendation is "shifting towards" UUPS.
 - **A 48-hour minimum presented as a rule, and `address(0)` as an executor without explanation.** Both are choices; see the governance section.

@@ -99,7 +99,7 @@ Crypto-native companies often pay part of compensation in the network's own toke
 
 ### A token grant contract that can end a grant cleanly
 
-The contract on the earlier version of this page did not compile: it referred to an `IERC20` type it never imported and an `onlyHRAdmin` modifier it never defined. It also counted months as 30 days, put strike prices on a public chain and had no way to end a grant. This sketch covers the token grant case: nothing vests before the cliff, vesting is linear to the end date, and ending a grant keeps what has vested and returns the rest to the treasury.
+Grant contracts we review often fail to compile: they refer to an `IERC20` type they never import or an `onlyHRAdmin` modifier they never define. Many also count months as 30 days, put strike prices on a public chain and have no way to end a grant. This sketch covers the token grant case: nothing vests before the cliff, vesting is linear to the end date, and ending a grant keeps what has vested and returns the rest to the treasury.
 
 ```solidity
 // SPDX-License-Identifier: MIT
@@ -207,7 +207,7 @@ Where a company wants regular liquidity for employees, the usual route is a comp
 
 ## Mistakes We Correct
 
-These come up when we review tokenized equity and token grant systems, including the earlier version of this page:
+These come up when we review tokenized equity and token grant systems:
 
 - **Calling it "ESOP" without saying which one.** Investors, employees and auditors may read it as an ERISA retirement plan. Name the plan as the documents do.
 - **Strike prices and grant sizes on a public chain.** Compensation data becomes public and permanent. Keep it permissioned or hashed.

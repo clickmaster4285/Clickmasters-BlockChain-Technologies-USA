@@ -51,7 +51,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "Your protocol does not use spot prices from a liquidity pool as an oracle (because flash loans can manipulate spot price in a single block). Instead: Chainlink TWAP oracle for all collateral prices. Circuit breaker if oracle price moves >15% in 1 hour.",
+        text: "Your protocol does not use spot prices from a liquidity pool as an oracle (because flash loans can manipulate spot price in a single block). Instead: Chainlink Data Feeds (prices aggregated across many independent node operators and exchanges) for all collateral prices, optionally cross-checked against an on-chain TWAP. Circuit breaker if oracle price moves >15% in 1 hour.",
       },
       {
         type: "heading",
@@ -652,7 +652,7 @@ const faqHubs = [
       },
       {
         type: "paragraph",
-        text: "Polygon for mobile and browser games (low gas, Ethereum compatibility, large existing gaming ecosystem). Immutable X for NFT-heavy games (zero gas on NFT minting and trading). Solana for high-throughput games requiring sub-second transaction confirmation.",
+        text: "Polygon for mobile and browser games (low gas, Ethereum compatibility, large existing gaming ecosystem). Immutable zkEVM for NFT-heavy games (Immutable X was sunset on 11 February 2026 and remaining assets moved to Immutable zkEVM in March 2026). Solana for high-throughput games requiring sub-second transaction confirmation.",
       },
     ],
     faqs: [],
@@ -904,7 +904,7 @@ const faqHubs = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Top RPC providers in 2025: Alchemy (best NFT APIs, enhanced APIs), Infura (Ethereum foundation relationships), QuickNode (widest chain coverage, 60+ chains). Free tiers: Alchemy 300M CU/month, Infura 100K req/day, QuickNode 10M req/month. Production configuration: use fallback transport with multiple providers for resilience. Optimize costs with caching, Multicall3 batching, and webhooks instead of polling.",
+        text: "Top RPC providers in 2025: Alchemy (best NFT APIs, enhanced APIs), Infura (Ethereum foundation relationships), QuickNode (widest chain coverage, 60+ chains). Free tiers (checked December 2026): Alchemy 30M CU/month, Infura 3M credits/day, QuickNode a one-month free trial with 10M API credits. Production configuration: use fallback transport with multiple providers for resilience. Optimize costs with caching, Multicall3 batching, and webhooks instead of polling.",
       },
       {
         type: "heading",
@@ -914,18 +914,18 @@ const faqHubs = [
         type: "table",
         headers: ["Factor", "Alchemy", "Infura", "QuickNode"],
         rows: [
-          ["Free tier", "300M CU/month", "100K req/day", "10M req/month"],
+          ["Free tier (Dec 2026)", "30M CU/month", "3M credits/day", "10M API credits (1-month trial)"],
           ["Chains (EVM)", "30+", "20+", "60+"],
           ["Solana support", "Yes", "Limited", "Yes"],
           ["Enhanced APIs", "Best (NFT, Token, Trace)", "Limited", "Good"],
           ["Webhooks", "Yes (Notify)", "Yes", "Yes"],
           [
             "Uptime SLA",
-            "99.9% (Growth+)",
-            "99.9% (Growth+)",
+            "See current plan terms",
+            "See current plan terms",
             "99.9% (Build+)",
           ],
-          ["Pricing (Growth)", "$49/month", "$50/month", "$49/month"],
+          ["Entry paid plan (Dec 2026)", "Pay as you go: $0.50 per 1M CU (first 300M CU), then $0.45", "Developer: $50/month", "Build: $49/month"],
         ],
       },
       {

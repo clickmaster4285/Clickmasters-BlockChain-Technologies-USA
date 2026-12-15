@@ -188,7 +188,8 @@ sudo curl -L "https://github.com/docker/compose/releases/download/v2.20.0/docker
 sudo chmod +x /usr/local/bin/docker-compose
 
 # Install Fabric binaries
-curl -sSL https://bit.ly/2ysbOFE | bash -s -- 2.5.0 1.5.7
+curl -sSLO https://raw.githubusercontent.com/hyperledger/fabric/main/scripts/install-fabric.sh && chmod +x install-fabric.sh
+./install-fabric.sh --fabric-version 2.5.16 docker samples binary
 export PATH=$PATH:$(pwd)/fabric-samples/bin`,
       },
       {
@@ -251,12 +252,10 @@ cryptogen generate --config=./crypto-config.yaml`,
       {
         type: "codeBlock",
         language: "bash",
-        code: `# configtx.yaml: defines organizations, policies, and genesis block
-# Create channel transaction
-configtxgen -profile TwoOrgsChannel -outputCreateChannelTx ./channel-artifacts/mychannel.tx -channelID mychannel
-
-# Create genesis block for the ordering service
-configtxgen -profile TwoOrgsOrdererGenesis -outputBlock ./channel-artifacts/genesis.block`,
+        code: `# configtx.yaml: defines organizations, policies and the application channel profile
+# Fabric 3.x has no system channel (it is deprecated in 2.5), so there is no
+# orderer system genesis block. Create the application channel's genesis block:
+configtxgen -profile TwoOrgsApplicationGenesis -outputBlock ./channel-artifacts/mychannel.block -channelID mychannel`,
       },
       {
         type: "heading",
@@ -280,19 +279,22 @@ docker ps
       {
         type: "codeBlock",
         language: "bash",
-        code: `# Create channel (only once)
-peer channel create -o orderer.fabric.test:7050 \
-  -c mychannel \
-  -f ./channel-artifacts/mychannel.tx \
-  --tls --cafile $ORDERER_CA
+        code: `# Create the channel by joining each orderer to it with the channel participation API
+# (run once per orderer, against its admin endpoint)
+osnadmin channel join --channelID mychannel \
+  --config-block ./channel-artifacts/mychannel.block \
+  -o orderer.fabric.test:7053 \
+  --ca-file $ORDERER_CA \
+  --client-cert $ORDERER_ADMIN_TLS_SIGN_CERT \
+  --client-key $ORDERER_ADMIN_TLS_PRIVATE_KEY
 
-# Join Org1 peer to channel
-peer channel join -b mychannel.block
+# Join Org1 peer to channel (with the same genesis block, or one fetched with peer channel fetch 0)
+peer channel join -b ./channel-artifacts/mychannel.block
 
 # Switch to Org2 and join
 export CORE_PEER_MSPCONFIGPATH=/etc/hyperledger/fabric/crypto-config/peerOrganizations/org2.fabric.test/users/Admin@org2.fabric.test/msp
 export CORE_PEER_ADDRESS=peer0.org2.fabric.test:9051
-peer channel join -b mychannel.block`,
+peer channel join -b ./channel-artifacts/mychannel.block`,
       },
       {
         type: "heading",
@@ -422,7 +424,7 @@ peer chaincode query \
       {
         type: "list",
         items: [
-          "Gas price and limits (check `forge gas-price`)",
+          "Gas price and limits (check `cast gas-price --rpc-url <chain>`)",
           "Block time (important for timelock calculations)",
           "Chain ID (for EIP-712 signatures)",
           "External contract addresses (oracles, routers, tokens)",
@@ -435,7 +437,6 @@ peer chaincode query \
       {
         type: "codeBlock",
         code: `[rpc_endpoints]
-[rpc_endpoints]
 mainnet = "https://eth-mainnet.g.alchemy.com/v2/\${ALCHEMY_KEY}"
 arbitrum = "https://arb-mainnet.g.alchemy.com/v2/\${ALCHEMY_KEY}"
 optimism = "https://opt-mainnet.g.alchemy.com/v2/\${ALCHEMY_KEY}"
@@ -443,10 +444,12 @@ base = "https://base-mainnet.g.alchemy.com/v2/\${ALCHEMY_KEY}"
 polygon = "https://polygon-mainnet.g.alchemy.com/v2/\${ALCHEMY_KEY}"
 
 [etherscan]
-mainnet = { key = "\${ETHERSCAN_KEY}" }
-arbitrum = { key = "\${ARBISCAN_KEY}", url = "https://api.arbiscan.io/api" }
-base = { key = "\${BASESCAN_KEY}", url = "https://api.basescan.org/api" }
-polygon = { key = "\${POLYGONSCAN_KEY}", url = "https://api.polygonscan.com/api" }`,
+# Etherscan API V2: one key and one endpoint for all supported chains (V1 per-chain URLs were deprecated 15 Aug 2025)
+mainnet = { key = "\${ETHERSCAN_KEY}", url = "https://api.etherscan.io/v2/api?chainid=1" }
+arbitrum = { key = "\${ETHERSCAN_KEY}", url = "https://api.etherscan.io/v2/api?chainid=42161" }
+optimism = { key = "\${ETHERSCAN_KEY}", url = "https://api.etherscan.io/v2/api?chainid=10" }
+base = { key = "\${ETHERSCAN_KEY}", url = "https://api.etherscan.io/v2/api?chainid=8453" }
+polygon = { key = "\${ETHERSCAN_KEY}", url = "https://api.etherscan.io/v2/api?chainid=137" }`,
       },
       {
         type: "heading",
@@ -810,8 +813,10 @@ import {VRFV2PlusClient} from "@chainlink/contracts/src/v0.8/vrf/dev/libraries/V
 contract NFTReveal is VRFConsumerBaseV2Plus, ERC721 {
     
     // Chainlink VRF configuration
-    address constant VRF_COORDINATOR = 0x9DdfaCa8183c41ad55329BdeeD9F6A8d53168B1B; // Mainnet
-    bytes32 constant KEY_HASH = 0x8af398995b04c28e9951adb9721ef74c74f93e6a478f39e7e0777be13527e7ef;
+    // Ethereum Sepolia testnet (VRF v2.5). For Ethereum mainnet use coordinator
+    // 0xD7f86b4b8Cae7D942340FF628F82735b7a20893a and a mainnet key hash from docs.chain.link
+    address constant VRF_COORDINATOR = 0x9DdfaCa8183c41ad55329BdeeD9F6A8d53168B1B; // Sepolia
+    bytes32 constant KEY_HASH = 0x787d74caea10b2b357790d5b5247c2f63d1d91572a9846f780606e4d953677ae; // Sepolia 500 gwei lane
     uint32 constant CALLBACK_GAS_LIMIT = 100_000;
     uint16 constant REQUEST_CONFIRMATIONS = 3;
     
@@ -967,7 +972,7 @@ contract SubscriptionVRF is VRFConsumerBaseV2Plus {
     content: [
       {
         type: "featuredAnswer",
-        text: "Chainlink Automation enables time-based (every X seconds/minutes/hours) and conditional (checkUpkeep returns true) execution. Cost: 0.01–0.05 LINK per performUpkeep call (~$0.10–$0.50) + gas. Daily automation: ~$40–$180/year. Frequent (every 5 min): ~$3,000–$15,000/year. Pre-fund your upkeep with sufficient LINK to avoid lapses.",
+        text: "Chainlink Automation enables time-based (every X seconds/minutes/hours) and conditional (checkUpkeep returns true) execution. Cost: there is no flat per-call fee — each performUpkeep is billed from your upkeep balance as the gas it uses plus a network-specific percentage premium and a small fixed gas overhead, so a daily job costs far less than one running every 5 minutes, and both cost more on Ethereum mainnet than on L2s. Pre-fund your upkeep with sufficient LINK to avoid lapses.",
       },
       {
         type: "heading",
@@ -1034,15 +1039,18 @@ contract AutoLiquidator is AutomationCompatibleInterface {
         // Decode which positions to check
         address[] memory positions = abi.decode(checkData, (address[]));
         
-        address[] memory liquidatable;
-        
+        // Memory arrays cannot grow: allocate the maximum size, then trim
+        address[] memory liquidatable = new address[](positions.length);
+        uint256 count = 0;
+
         for (uint256 i = 0; i < positions.length; i++) {
             if (lendingProtocol.isLiquidatable(positions[i])) {
-                liquidatable[liquidatable.length] = positions[i];
+                liquidatable[count++] = positions[i];
             }
         }
-        
-        upkeepNeeded = liquidatable.length > 0;
+        assembly { mstore(liquidatable, count) } // set length to the number found
+
+        upkeepNeeded = count > 0;
         performData = abi.encode(liquidatable);
     }
     
@@ -1099,7 +1107,7 @@ contract EventTriggeredAction is ILogAutomation {
       {
         question: "What is the cost of Chainlink Automation?",
         answer:
-          "Automation uses LINK tokens from a registered upkeep balance. Cost per performUpkeep call: approximately 0.01–0.05 LINK (at $10/LINK: $0.10–$0.50) plus the actual gas cost. For a daily automation (365 calls/year): ~$40–$180/year in LINK + gas. For frequent automations (every 5 minutes): ~$3,000–$15,000/year in LINK + gas. Pre-fund your upkeep with sufficient LINK to avoid lapses.",
+          "Automation uses LINK tokens from a registered upkeep balance. There is no flat per-call fee: each performUpkeep is charged as the gas it actually uses, multiplied by (1 + the network's premium percentage), plus a small fixed gas overhead, converted to LINK at the current LINK/native rate (checkUpkeep simulations are free). Annual cost therefore scales with how often the upkeep runs, the gas each run uses, and the chain's gas price — a daily job on an L2 is cheap, while a job every 5 minutes on Ethereum mainnet can be expensive. Pre-fund your upkeep with sufficient LINK to avoid lapses.",
       },
     ],
 
@@ -2049,7 +2057,7 @@ myth analyze src/MyToken.sol`,
         type: "list",
         items: [
           "What external data does the protocol need? (Token prices, index rates)",
-          "Chainlink TWAP for collateral price (not spot — flash loan resistant)",
+          "Chainlink Data Feeds (aggregated, off-chain-sourced prices) for collateral price, optionally cross-checked against a DEX TWAP (not spot — flash loan resistant)",
           "Circuit breakers (if oracle price deviates more than 15% in 1 hour: pause protocol)",
         ],
       },
@@ -2780,7 +2788,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       },
       {
         type: "paragraph",
-        text: "A processor plugin rarely needs outside help. API integrations and custom gateways do, because the hard parts are the edge cases, key management and reconciliation rather than the checkout button. ClickMasters has been building blockchain systems since 2022 and has delivered 1,000+ projects. On a custom gateway, you own the code, keys and accounts, and the system gets an independent security audit before launch.",
+        text: "A processor plugin rarely needs outside help. API integrations and custom gateways do, because the hard parts are the edge cases, key management and reconciliation rather than the checkout button. ClickMasters, founded in 2022, has delivered 1,000+ projects. On a custom gateway, you own the code, keys and accounts, and the system gets an independent security audit before launch.",
       },
     ],
 
@@ -3807,7 +3815,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       },
       {
         type: "paragraph",
-        text: '"After: Payment instruction triggers USDC transfer on Hyperledger Fabric network. Payment confirmed in 4 minutes. Cost: $0.08."',
+        text: '"After: Payment instruction triggers a USDC transfer on a public blockchain where Circle issues USDC (for example Ethereum or Solana). Payment confirmed in 4 minutes. Cost: $0.08."',
       },
       {
         type: "paragraph",
@@ -3825,9 +3833,9 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
           ["Annual infrastructure cost", "$84,000", "Ongoing"],
           ["Annual AML licensing", "$48,000", "Ongoing"],
           ["Annual savings", "$1,794,000", "Beginning Year 1"],
-          ["Year 1 net benefit", "$1,510,000", ""],
-          ["Payback period", "1.9 months", ""],
-          ["5-year NPV", "$7,800,000", "At 8% discount rate"],
+          ["Year 1 net benefit", "$1,378,000", ""],
+          ["Payback period", "2.1 months", ""],
+          ["5-year NPV", "$6,350,000", "At 8% discount rate"],
         ],
       },
       {
@@ -5578,7 +5586,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
         type: "table",
         columns: ["Criterion", "Our Position"],
         rows: [
-          ["Production projects", "1,000+ delivered since 2022"],
+          ["Production projects", "1,000+ projects delivered company-wide since 2022 (all project types, not only blockchain)"],
           ["Audit inclusion", "Mandatory — never optional"],
           [
             "Specification process",
@@ -6522,8 +6530,8 @@ contract CircuitBreaker is Ownable {
             "Automated threat detection",
           ],
           [
-            "The Graph (hosted)",
-            "$0–$49/month",
+            "The Graph (Subgraph Studio on the decentralized network; the hosted service closed in June 2024)",
+            "$0–$49/month (first 100K queries a month free, then $2 per 100K, Dec 2026)",
             "Historical query anomaly detection",
           ],
           [

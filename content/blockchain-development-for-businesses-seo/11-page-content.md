@@ -135,7 +135,7 @@ Our [blockchain development process](/process) page sets out each phase and its 
 
 ## Why Businesses Work With Clickmasters
 
-Clickmasters has built blockchain systems since 2022 and delivered more than 1,000 projects for startups, enterprises, financial firms, fintechs, DeFi teams and small businesses. We start with whether you need a blockchain at all, put the business rules and compliance constraints in writing before code, have value-holding contracts independently audited, and leave you owning the code, contracts and admin keys.
+Clickmasters, founded in 2022, has delivered more than 1,000 projects. We start with whether you need a blockchain at all, put the business rules and compliance constraints in writing before code, have value-holding contracts independently audited, and leave you owning the code, contracts and admin keys.
 
 ## Related Services and Guides
 

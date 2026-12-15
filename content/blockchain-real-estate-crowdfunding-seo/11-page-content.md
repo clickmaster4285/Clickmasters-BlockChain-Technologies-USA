@@ -121,7 +121,7 @@ That is a rule a token can enforce exactly. We build it as:
 
 ### A Reg CF interest token with a one-year lock and recorded exceptions
 
-The earlier version of this page had no code and said transfers "can only be traded on registered ATSs or between qualifying investors". This sketch shows the actual Rule 501 restriction in one contract:
+Reg CF interests are often described as tradable "only on registered ATSs or between qualifying investors". That is not the rule. This sketch shows the actual Rule 501 restriction in one contract:
 
 ```solidity
 // SPDX-License-Identifier: MIT
@@ -268,7 +268,7 @@ Checked on 10 December 2026:
 
 ## Mistakes We Correct
 
-These are the errors we look for in any crowdfunding platform design, and several were in the earlier version of this page:
+These are the errors we look for in any crowdfunding platform design:
 
 - **Funding portal registration described wrongly.** A funding portal registers with the SEC and becomes a FINRA member; it does not register with FINRA. The difference matters when you check who you are dealing with.
 - **"Compliance" as a product feature.** Software can record and enforce rules; it cannot make an offering compliant. Counsel, the intermediary and the issuer own that.

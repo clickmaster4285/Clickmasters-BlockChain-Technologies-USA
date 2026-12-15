@@ -491,10 +491,10 @@ const resources = [
       title:
         "Blockchain ROI Calculator — Input Your Numbers, Get Your Business Case",
       description:
-        "The blockchain ROI calculation is not complicated — it is current-state cost minus post-blockchain cost, compared to implementation investment. Here is the framework with real numbers from our documented deployments.",
+        "The blockchain ROI calculation is not complicated — it is current-state cost minus post-blockchain cost, compared to implementation investment. Here is the framework with worked numbers from our illustrative scenarios.",
     },
     credibility: [
-      "Real case study numbers",
+      "Illustrative scenario numbers",
       "Supply chain traceability",
       "Cross-border payments",
       "Asset tokenization",
@@ -550,7 +550,7 @@ const resources = [
       },
       {
         type: "paragraph",
-        text: "Current-state annual cost: Wire fees: $45 × 26,400 annual payments = $1,188,000 | Reconciliation FTE: 4.5 FTE × $105,800 fully-loaded = $476,100 | Working capital float: $8.2M in transit × 10 days × 4.8% = $394,000 | TOTAL: $2,058,100",
+        text: "Current-state annual cost: Wire fees: $45 × 26,400 annual payments = $1,188,000 | Reconciliation FTE: 4.5 FTE × $105,800 fully-loaded = $476,100 | Working capital float: $8.2M average balance in transit (10-day settlement) × 4.8% annual cost of capital = $394,000 | TOTAL: $2,058,100",
       },
       {
         type: "paragraph",
@@ -558,7 +558,7 @@ const resources = [
       },
       {
         type: "paragraph",
-        text: "Annual saving: $2,058,100 - $187,012 = $1,871,088 | Development investment: $284,000 | Payback: $284,000 / ($1,871,088 / 12) = 1.8 months | 5-year NPV (at 8% discount rate): $7.9M",
+        text: "Annual saving: $2,058,100 - $187,012 = $1,871,088 | Development investment: $284,000 | Payback: $284,000 / ($1,871,088 / 12) = 1.8 months | 5-year NPV (at 8% discount rate): $1,871,088 × 3.993 − $284,000 ≈ $7.2M",
       },
       {
         type: "heading",
@@ -570,7 +570,7 @@ const resources = [
       },
       {
         type: "paragraph",
-        text: "Tokenized raise for same $5M property: Time to close: 22 days (our documented case) | Marketing cost: $10,000–$30,000 (direct digital) | Legal + technical cost: $148,000 (one-time) | Minimum investor: $1,000 → 5,000 investors possible | Distribution cost (quarterly, to 340 investors): $12/year (smart contract)",
+        text: "Tokenized raise for same $5M property: Time to close: 22 days (our illustrative scenario) | Marketing cost: $10,000–$30,000 (direct digital) | Legal + technical cost: $148,000 (one-time) | Minimum investor: $1,000 → 5,000 investors possible | Distribution cost (quarterly, to 340 investors): $12/year (smart contract)",
       },
     ],
     faqs: [
@@ -1022,7 +1022,7 @@ const resources = [
         items: [
           "Ethernaut (18 levels, OpenZeppelin's security challenges) — complete every level",
           "Damn Vulnerable DeFi (16 challenges) — flash loan, oracle manipulation, governance attacks",
-          "Code4rena: read the top findings reports from the last 6 months (public)",
+          "Code4rena: read top findings reports from its public archive (the platform closed in 2026, but past reports remain available)",
         ],
       },
       {

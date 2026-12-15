@@ -10,7 +10,7 @@ export default {
     {
       file: "blockchain-development-savannah-overview.webp",
       placement: "Hero",
-      alt: "Blockchain development for Savannah-area importers, exporters, distribution centers and truckers whose containers move through the Port of Savannah, delivered remotely by a US engineering firm with no local office that is not an ocean carrier, terminal operator, forwarder, NVOCC, customs broker or law firm: one shared, tamper-evident record per container linking the free time and rate terms, the availability date and any holds, each gate move and refused empty return, the demurrage or detention invoice with each field federal rules require, and the dispute and outcome; contracts, rates and bank details stay in your systems",
+      alt: "Blockchain development for Savannah-area importers, exporters, distribution centers and truckers whose containers move through the Port of Savannah, delivered remotely by an engineering firm with no local office that is not an ocean carrier, terminal operator, forwarder, NVOCC, customs broker or law firm: one shared, tamper-evident record per container linking the free time and rate terms, the availability date and any holds, each gate move and refused empty return, the demurrage or detention invoice with each field federal rules require, and the dispute and outcome; contracts, rates and bank details stay in your systems",
       svg: () => {
         let body = "";
         body += text(80, 226, "One record per container", { size: 37, weight: 700 });

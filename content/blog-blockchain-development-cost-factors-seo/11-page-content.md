@@ -205,7 +205,7 @@ Use these steps before you ask for quotes, and again when you compare them.
 
 ## Where a Development Partner Fits
 
-A partner should help you spend less in total, not just quote less. In practice that means scoping before pricing, saying when blockchain is the wrong tool, and showing every line of the budget. Clickmasters has built blockchain systems since 2022 and delivered more than 1,000 projects. Depending on the project, our teams cover:
+A partner should help you spend less in total, not just quote less. In practice that means scoping before pricing, saying when blockchain is the wrong tool, and showing every line of the budget. Clickmasters, founded in 2022, has delivered more than 1,000 projects. Depending on the project, our teams cover:
 
 - end-to-end [blockchain development](/service/blockchain-development-services), from discovery to launch;
 - [smart contract development](/service/smart-contract-development) with audit preparation;

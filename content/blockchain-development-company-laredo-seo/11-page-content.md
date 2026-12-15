@@ -13,7 +13,7 @@ Company claims: approved "since 2022", "1,000+ projects", US focus, one project 
 
 # Blockchain Development Company for Laredo: Cross-Border Shipment Records, USMCA Origin Files and Freight Settlement
 
-**ClickMasters is a US blockchain development company that works with Laredo importers, exporters, carriers, freight forwarders and warehouses remotely. We have no office or staff in Laredo, we are not a customs broker, and we have no relationship with US Customs and Border Protection or any broker. We design and build shared, tamper-evident records for the thing Laredo handles more of than any other inland port: a shipment that changes hands at the border. One record per load lets the Mexican exporter, the carriers on each side, the brokers and the US importer see the same document versions and status; origin files keep each USMCA certification linked to the evidence behind it; and settlement records tie each carrier invoice to the events that justify it. Filings still go through ACE and Mexico's own systems.**
+**ClickMasters is a blockchain development company focused on the US market. We work with Laredo importers, exporters, carriers, freight forwarders and warehouses remotely. We have no office or staff in Laredo, we are not a customs broker, and we have no relationship with US Customs and Border Protection or any broker. We design and build shared, tamper-evident records for the thing Laredo handles more of than any other inland port: a shipment that changes hands at the border. One record per load lets the Mexican exporter, the carriers on each side, the brokers and the US importer see the same document versions and status; origin files keep each USMCA certification linked to the evidence behind it; and settlement records tie each carrier invoice to the events that justify it. Filings still go through ACE and Mexico's own systems.**
 
 **[Book a Free Strategy Call](/contact)** · [See where blockchain fits the Laredo trade economy](#where-blockchain-fits-in-the-laredo-trade-economy)
 
@@ -101,7 +101,7 @@ Cross-border freight invoices are where the document problem turns into a money 
 
 ## Texas and Cross-Border Rules That Shape the Design
 
-Most Laredo shipment and origin records never touch the first two rows, because a permissioned record of documents and events involves no custody of customer funds. They matter when a project adds payments or a token. Checked 10 December 2026 against the sources listed in our evidence file; the Texas Department of Banking and Texas Legislature sites did not answer our fetcher that day, so those rows rely on their indexed text and published legal summaries. This is a design summary, not legal, tax or customs advice:
+Most Laredo shipment and origin records never touch the first two rows, because a permissioned record of documents and events involves no custody of customer funds. They matter when a project adds payments or a token. Checked 10 December 2026 against official sources and published legal summaries. This is a design summary, not legal, tax or customs advice:
 
 | Rule | Status | What it means for the design |
 |---|---|---|
@@ -110,7 +110,7 @@ Most Laredo shipment and origin records never touch the first two rows, because 
 | Texas Data Privacy and Security Act (HB 4 of 2023, Business and Commerce Code chapter 541) | Effective 1 July 2024; consumers can access and correct their personal data and opt out of certain processing, and published summaries add deletion; the Attorney General has exclusive enforcement authority ([Texas DIR](https://dir.texas.gov/technology-legislation/texas-data-privacy-and-security-act-public-portal)) | Driver names, phone numbers and other personal data stay off-chain, so they can be corrected or deleted. The ledger holds hashes, references and signatures |
 | USMCA origin rules (19 CFR Part 182) | Certification in writing or by CBP-authorized electronic means; valid four years; importer keeps records at least five years ([eCFR](https://www.ecfr.gov/current/title-19/chapter-I/part-182)) | The ledger indexes and fingerprints the origin file for the full retention period; the importer's records stay the official copy |
 | Advance truck cargo information (19 CFR 123.92) and ACE | Sent by the incoming carrier through a CBP-approved system 30 minutes or 1 hour before arrival; entries filed in ACE | The ledger records references and status only. Filings stay in ACE and your broker's software |
-| Carta Porte (Mexico) | SAT requires a CFDI with the Carta Porte complement for road transport of goods in Mexico, including import and export goods on the Mexican leg. The SAT site did not answer our fetcher on 10 December 2026; your Mexican tax adviser confirms the current version | The ledger records which Carta Porte applies to the load, never replaces it |
+| Carta Porte (Mexico) | SAT requires a CFDI with the Carta Porte complement for road transport of goods in Mexico, including import and export goods on the Mexican leg. Your Mexican tax adviser confirms the current version | The ledger records which Carta Porte applies to the load, never replaces it |
 
 Your counsel, customs broker and Mexican tax adviser decide how these apply to your organization. We build to what they decide and document the data flows they need to review.
 

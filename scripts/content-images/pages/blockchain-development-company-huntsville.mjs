@@ -10,7 +10,7 @@ export default {
     {
       file: "blockchain-development-huntsville-overview.webp",
       placement: "Hero",
-      alt: "Blockchain development for Huntsville organizations, delivered remotely by a US engineering firm with no local office and no clearances claimed: shared, tamper-evident records for electronic part traceability across supplier tiers, test and configuration records for aerospace hardware, and research data shared with sponsors; CUI and export-controlled technical data stay in your own environment and the ledger holds only fields your security office approves",
+      alt: "Blockchain development for Huntsville organizations, delivered remotely by an engineering firm with no local office and no clearances claimed: shared, tamper-evident records for electronic part traceability across supplier tiers, test and configuration records for aerospace hardware, and research data shared with sponsors; CUI and export-controlled technical data stay in your own environment and the ledger holds only fields your security office approves",
       svg: () => {
         let body = "";
         body += text(80, 226, "Shared records for", { size: 46, weight: 700 });

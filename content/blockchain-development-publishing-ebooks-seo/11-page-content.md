@@ -70,7 +70,7 @@ An ebook sold this way is a licence with a ledger record, not a copy the reader 
 
 ### An ebook licence contract that keeps resale under the rights holder's control
 
-The contract on the earlier version of this page did not compile: it inherited from an `ERC1155` type it never imported and, once that was fixed, never passed the URI that OpenZeppelin's `ERC1155` constructor requires. It also stored a royalty rate it never used, kept access in a separate mapping so a resold token gave the buyer nothing, ignored the edition limit on purchases, and "protected" a content hash that anyone can read from public contract storage. This sketch takes a different approach: one token ID per edition, a licence per token, transfers between readers blocked unless the publisher switches resale on, an edition cap, and EIP-2981 royalty information for marketplaces.
+Ebook licence contracts we review often fail to compile: they inherit from an `ERC1155` type they never import or never pass the URI that OpenZeppelin's `ERC1155` constructor requires. Many also store a royalty rate they never use, keep access in a separate mapping so a resold token gives the buyer nothing, ignore the edition limit on purchases, or "protect" a content hash that anyone can read from public contract storage. This sketch takes a different approach: one token ID per edition, a licence per token, transfers between readers blocked unless the publisher switches resale on, an edition cap, and EIP-2981 royalty information for marketplaces.
 
 ```solidity
 // SPDX-License-Identifier: MIT
@@ -209,7 +209,7 @@ For academic and scholarly publishers, the useful records are versions and right
 
 ## Mistakes We Correct
 
-These come up when we review ebook and publishing platforms, including the earlier version of this page:
+These come up when we review ebook and publishing platforms:
 
 - **"Own your ebook" marketing.** A token records a licence; it does not give the reader the copyright or first-sale rights. Say what the reader actually gets, in the terms they accept.
 - **Resale without revoking the seller's copy.** If the seller can still read after selling, the platform is distributing copies, which is the problem the ReDigi court ruled on.

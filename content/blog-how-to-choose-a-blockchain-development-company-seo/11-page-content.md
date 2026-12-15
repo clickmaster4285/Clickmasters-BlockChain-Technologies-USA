@@ -125,7 +125,7 @@ Two dependencies deserve their own questions:
 
 Ask the vendor to explain the trade-offs of the network they propose in your terms: cost per transaction at your expected volume, time to finality, who can see the data, and how hard it would be to move later.
 
-Check that the facts are current. On Ethereum, blocks arrive every 12 seconds and full finality takes two epochs, about 13 minutes ([ethereum.org](https://ethereum.org/en/developers/docs/consensus-mechanisms/pos/)). Layer 2 rollups inherit part of Ethereum's security but add their own assumptions about sequencers, upgrade keys and bridges, which differ from one rollup to the next; [L2BEAT's stages framework](https://l2beat.com/stages) rates how mature each one is. Optimistic rollups also have a withdrawal challenge period of about seven days.
+Check that the facts are current. On Ethereum, blocks arrive every 12 seconds and full finality takes two epochs, about 13 minutes ([ethereum.org](https://ethereum.org/en/developers/docs/consensus-mechanisms/pos/)). Layer 2 rollups inherit part of Ethereum's security but add their own assumptions about sequencers, upgrade keys and bridges, which differ from one rollup to the next; [the stages framework from ETHBEAT (formerly L2BEAT)](https://ethbeat.org/stages) rates how mature each one is. Optimistic rollups also have a withdrawal challenge period of about seven days.
 
 Be wary of headline throughput figures. Real throughput depends on what your transactions do and on network conditions. A good vendor will offer to benchmark your actual transaction pattern on a testnet instead of quoting a number from a marketing page.
 
@@ -274,7 +274,7 @@ For most projects, a few weeks: one to two weeks to prepare the brief and shortl
 
 - Etherscan, [Types of contract verification](https://info.etherscan.com/types-of-contract-verification/) (Exact Match and Similar Match).
 - ethereum.org, [Proof-of-stake](https://ethereum.org/en/developers/docs/consensus-mechanisms/pos/) (slots, epochs and finality).
-- L2BEAT, [Stages framework](https://l2beat.com/stages).
+- ETHBEAT (formerly L2BEAT), [Stages framework](https://ethbeat.org/stages).
 - Foundry Book, [Invariant testing](https://book.getfoundry.sh/forge/invariant-testing).
 - Safe, [What is Safe](https://docs.safe.global/home/what-is-safe); OpenZeppelin, [TimelockController](https://docs.openzeppelin.com/contracts/5.x/api/governance#TimelockController) and [Access control](https://docs.openzeppelin.com/contracts/5.x/access-control).
 

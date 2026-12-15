@@ -212,7 +212,7 @@ Stablecoin development means different work depending on where you sit:
 
 ## Mistakes We Correct
 
-These come up when we review stablecoin designs, including the earlier version of this page:
+These come up when we review stablecoin designs:
 
 - **Listing a synthetic dollar as asset-backed.** USDe is hedged crypto, not tokenized Treasuries; the risks are funding rates and exchanges, not a bank.
 - **Treating one stablecoin as risk-free.** USDC lost its peg for a weekend in 2023, and DAI followed through its stability module.

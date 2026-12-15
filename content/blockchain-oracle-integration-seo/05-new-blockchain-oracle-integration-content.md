@@ -138,7 +138,7 @@ No oracle provider is best for everything. The right choice depends on the answe
 
 For side-by-side detail, see our [blockchain oracle comparison](/comparison/blockchain-oracle-comparison).
 
-*We are not an oracle network, and we don't sell data. ClickMasters has no official partnership with the providers named on this page unless stated.* **[CONFIRM wording with the team.]**
+*We are not an oracle network, and we don't sell data. Chainlink is our default oracle network and one of the partners listed on our partners page; we have no official partnership with the other providers named here.* **[CONFIRM wording with the team.]**
 
 ---
 

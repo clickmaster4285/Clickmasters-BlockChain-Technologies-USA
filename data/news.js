@@ -132,7 +132,7 @@ export const news = [
     content: [
       {
         type: "featuredAnswer",
-        text: "EigenLayer restaking allows Ethereum validators to stake ETH again for additional protocols (Actively Validated Services or AVSs) — providing security without the protocol needing its own validator set or token. AVS protocols get Ethereum-level security at 3-10% of revenue cost. Restakers earn additional yield but accept additional slashing risk. Concerns: slashing cascades and systemic risk if multiple AVSs fail simultaneously. $15B+ TVL makes it the largest staking protocol launched in 2024.",
+        text: "EigenLayer restaking allows Ethereum validators to stake ETH again for additional protocols (Actively Validated Services or AVSs) — providing security without the protocol needing its own validator set or token. AVS protocols pay restakers for security instead of bootstrapping their own. Restakers earn additional yield but accept additional slashing risk. Concerns: slashing cascades and systemic risk if multiple AVSs fail simultaneously. With $15B+ TVL in 2024, it became one of the largest restaking protocols.",
       },
       {
         type: "heading",
@@ -140,11 +140,11 @@ export const news = [
       },
       {
         type: "paragraph",
-        text: "Ethereum validators stake 32 ETH to secure the Ethereum network. EigenLayer's insight: the same ETH could simultaneously secure additional protocols ('Actively Validated Services' or AVSs). Validators opt-in to EigenLayer, which can slash their ETH if they misbehave on AVS networks — creating an economic security commitment for the AVS.",
+        text: "Ethereum validators stake ETH (at least 32 ETH per validator; since the Pectra upgrade in May 2025 a single validator can hold up to 2,048 ETH) to secure the Ethereum network. EigenLayer's insight: the same ETH could simultaneously secure additional protocols ('Actively Validated Services' or AVSs). Validators opt-in to EigenLayer, which can slash their ETH if they misbehave on AVS networks — creating an economic security commitment for the AVS.",
       },
       {
         type: "paragraph",
-        text: "For AVS protocols: They get Ethereum-level security without bootstrapping their own validator set or inflation-based security. Cost: typically 3–10% of AVS revenue paid to EigenLayer restakers.",
+        text: "For AVS protocols: They get Ethereum-level security without bootstrapping their own validator set or inflation-based security. Cost: rewards the AVS pays to the operators and restakers who secure it, set by each AVS.",
       },
       {
         type: "paragraph",
@@ -220,7 +220,7 @@ export const news = [
     content: [
       {
         type: "featuredAnswer",
-        text: "More than 60% of Ethereum DeFi activity by transaction count has moved to Layer 2 networks. Arbitrum ($18B+ TVL) dominates for DeFi protocols needing liquidity. Base leads in consumer-focused applications (3M+ daily transactions). Optimism powers the Superchain ecosystem. Polygon PoS serves gaming and payment use cases. The bifurcation: L1 for high-value long-duration positions ($5–$50 gas), L2s for frequent smaller transactions ($0.01–$0.50 gas). For launch: pick one L2 and focus.",
+        text: "More than 60% of Ethereum DeFi activity by transaction count has moved to Layer 2 networks. Arbitrum ($18B+ TVL in 2025) dominates for DeFi protocols needing liquidity. Base leads in consumer-focused applications (3M+ daily transactions). Optimism powers the Superchain ecosystem. Polygon PoS serves gaming and payment use cases. The bifurcation: L1 for high-value long-duration positions ($5–$50 gas), L2s for frequent smaller transactions ($0.01–$0.50 gas). For launch: pick one L2 and focus.",
       },
       {
         type: "heading",
@@ -237,7 +237,7 @@ export const news = [
       {
         type: "list",
         items: [
-          "L1: High-value, long-duration positions where security premium justifies $5–$50 gas costs",
+          "L1: High-value, long-duration positions where the security premium justifies higher gas costs (L1 fees vary with demand; Etherscan's gas tracker estimated a swap at about $0.09 on 15 December 2026)",
           "L2s: Frequent, smaller transactions where $0.01–$0.50 gas is acceptable",
         ],
       },
@@ -247,7 +247,7 @@ export const news = [
       },
       {
         type: "paragraph",
-        text: "Arbitrum One: Largest TVL among L2s ($18B+). Strongest DeFi ecosystem (GMX, Camelot, Radiant Capital). Best for: DeFi protocols needing existing liquidity and user base.",
+        text: "Arbitrum One: Largest TVL among L2s in 2025 ($18B+; 2025 figure, check ETHBEAT or DeFiLlama for current values). Strongest DeFi ecosystem (GMX, Camelot, Radiant Capital). Best for: DeFi protocols needing existing liquidity and user base.",
       },
       {
         type: "paragraph",
@@ -395,7 +395,7 @@ export const news = [
       },
       {
         type: "paragraph",
-        text: "Boston Consulting Group with ADDX (September 2022) estimated tokenized illiquid assets could reach $16.1 trillion by 2030. McKinsey (June 2024) estimated tokenized market capitalization of about $2 trillion by 2030 in its base case, with a range of roughly $1–4 trillion. Earlier versions of this article attributed a '$10 trillion central case' to McKinsey; that was incorrect and has been removed.",
+        text: "Boston Consulting Group with ADDX (September 2022) estimated tokenized illiquid assets could reach $16.1 trillion by 2030. McKinsey (June 2024) estimated tokenized market capitalization of about $2 trillion by 2030 in its base case, with a range of roughly $1–4 trillion.",
       },
       {
         type: "update",
@@ -526,7 +526,7 @@ export const news = [
       },
       {
         type: "paragraph",
-        text: "MiCA (Markets in Crypto-Assets Regulation) took full effect December 30, 2024. It covers:",
+        text: "MiCA (Markets in Crypto-Assets Regulation) took full effect December 30, 2024. Service providers already operating under national rules could continue during a transitional period that ended on 1 July 2026 at the latest (some member states set shorter periods), so serving EU users now requires a MiCA CASP authorization. It covers:",
       },
       {
         type: "list",
@@ -1132,12 +1132,12 @@ export const news = [
       "Three protocols compared",
       "Security models explained",
       "Builder recommendations included",
-      "Technical accuracy verified",
+      "Sources listed",
     ],
     content: [
       {
         type: "featuredAnswer",
-        text: "Cross-chain interoperability leaders in 2025: Chainlink CCIP (oracle consensus model, 5-of-9 node attestation, institutional-grade), LayerZero v2 (Decentralized Verification Networks with modular security providers, highest cross-chain message volume), and Wormhole (post-exploit recovery with 19 guardians, Solana integration). Recommendation: CCIP for institutional/enterprise, LayerZero for consumer DeFi, Wormhole for Solana integration.",
+        text: "Cross-chain interoperability leaders in 2025: Chainlink CCIP (decentralized oracle networks commit and execute messages, checked by a separate Risk Management Network; institutional-grade), LayerZero v2 (Decentralized Verification Networks with modular security providers, highest cross-chain message volume), and Wormhole (post-exploit recovery with 19 guardians, Solana integration). Recommendation: CCIP for institutional/enterprise, LayerZero for consumer DeFi, Wormhole for Solana integration.",
       },
       {
         type: "update",
@@ -1154,7 +1154,7 @@ export const news = [
       },
       {
         type: "paragraph",
-        text: "Security model: 5-of-9 Chainlink node operators must attest to a cross-chain message. These are the same operators providing $7B+ in price feed data — institutional-grade with established track records.",
+        text: "Security model: a Committing DON posts each batch of messages to the destination chain, and a separate Risk Management Network — different software, run by a non-overlapping set of node operators — must approve ('bless') it before an Executing DON delivers it (Chainlink CCIP documentation, checked December 2026).",
       },
       {
         type: "paragraph",
@@ -1170,7 +1170,7 @@ export const news = [
       },
       {
         type: "paragraph",
-        text: "LayerZero v2 (2024) revised the security model from V1's decentralized verification network. V2 uses 'Decentralized Verification Networks' (DVNs) — modular security providers that application developers can choose and combine. Applications can require 2-of-3 DVN attestations, where DVNs include Google Cloud, Polyhedra (ZK proofs), and others.",
+        text: "LayerZero v2 (2024) revised the security model from V1's oracle-and-relayer design. V2 uses 'Decentralized Verification Networks' (DVNs) — modular security providers that application developers can choose and combine. Applications can require 2-of-3 DVN attestations, where DVNs include Google Cloud, Polyhedra (ZK proofs), and others.",
       },
       {
         type: "paragraph",
@@ -2014,7 +2014,7 @@ export const news = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Hyperledger Fabric 3.0 introduces: BFT Ordering Service (SmartBFT algorithm — protects against malicious ordering nodes, previously only crash-tolerant), Simplified channel management (system channel concept removed), Gateway SDK consolidation (older SDKs deprecated). For enterprise consortiums: CFT (Raft) remains practical default for trusted participants. BFT relevant for consortiums with competitors. Migration: existing Fabric 2.x deployments plan migration in 2025. New deployments: start with Fabric 3.0 + Gateway SDK.",
+        text: "Hyperledger Fabric 3.0 introduces: BFT Ordering Service (SmartBFT algorithm — protects against malicious ordering nodes, previously only crash-tolerant), Simplified channel management (system channel concept removed), Gateway SDK consolidation (older SDKs deprecated). For enterprise consortiums: CFT (Raft) remains practical default for trusted participants. BFT relevant for consortiums with competitors. Migration: existing Fabric 2.x networks should move to 2.5 and remove the system channel before upgrading to 3.x (v3.1.5 and v2.5.16 were the latest releases as of December 2026). New deployments: start with the current Fabric 3.x release + Gateway SDK.",
       },
       {
         type: "heading",
@@ -2065,11 +2065,11 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       },
       {
         type: "paragraph",
-        text: "For existing Fabric 2.x deployments: plan Fabric 3.0 migration in 2025. The Gateway SDK migration is manageable but requires regression testing. No chaincode changes required if chaincode logic is unchanged.",
+        text: "For existing Fabric 2.x deployments: plan the move to Fabric 3.x — upgrade to 2.5 first and remove the system channel, which 3.x no longer supports. The Gateway SDK migration is manageable but requires regression testing. No chaincode changes required if chaincode logic is unchanged.",
       },
       {
         type: "paragraph",
-        text: "For new deployments: start with Fabric 3.0 + Gateway SDK.",
+        text: "For new deployments: start with the current Fabric 3.x release (v3.1.5 as of December 2026) + Gateway SDK.",
       },
     ],
 
@@ -2113,7 +2113,7 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
     content: [
       {
         type: "featuredAnswer",
-        text: "Layer 3 networks are rollups built on Layer 2 rollups. Platforms: Arbitrum Orbit (custom rollup settling to Arbitrum One — used by Xai Games), OP Stack Superchain (Base, Zora, Mode — sharing upgrades), Polygon CDK (custom ZK-rollups with AggLayer). Strong case for L3: Gaming applications (sub-cent gas, custom gas token), Enterprise applications (permissioned access), High-frequency DeFi, Branded chains. Weak case: Standard DeFi (stay on L2 with existing liquidity), <$10M TVL (operational overhead not justified). Operational costs: $5,000–$15,000/month.",
+        text: "Layer 3 networks are rollups built on Layer 2 rollups. Platforms: Arbitrum Orbit (custom rollup settling to Arbitrum One — used by Xai Games), OP Stack (the framework behind L2s such as Base, Zora and Mode; configured to settle to an L2 such as Base, it produces an L3), Polygon CDK (custom ZK-rollups with AggLayer). Strong case for L3: Gaming applications (sub-cent gas, custom gas token), Enterprise applications (permissioned access), High-frequency DeFi, Branded chains. Weak case: Standard DeFi (stay on L2 with existing liquidity), <$10M TVL (operational overhead not justified). Operational costs: $5,000–$15,000/month.",
       },
       {
         type: "heading",
@@ -2121,15 +2121,15 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       },
       {
         type: "paragraph",
-        text: "Arbitrum Orbit: Deploy a custom rollup chain that settles to Arbitrum One (L2) rather than Ethereum (L1). Benefits: Arbitrum's security, custom gas token, dedicated blockspace, configurable block time. Used by: Xai Games (gaming-focused L3), Proof of Play (GameFi).",
+        text: "Arbitrum Orbit: Deploy a custom rollup chain that settles to Arbitrum One (L2) rather than Ethereum (L1). Benefits: Arbitrum's security, custom gas token, dedicated blockspace, configurable block time. Used by: Xai Games (gaming-focused L3) and, until its studio shut down in August 2026, Proof of Play (GameFi).",
       },
       {
         type: "paragraph",
-        text: "OP Stack (Superchain): Base, OP Mainnet, Zora, Mode, and others form the OP Superchain — all built on the OP Stack framework, sharing upgrades and eventually cross-chain messaging. New Superchain members can deploy in weeks. Used by: Zora (NFT-focused), Mode (DeFi-focused).",
+        text: "OP Stack (Superchain): Base, OP Mainnet, Zora, Mode, and others are Layer 2s built on the OP Stack framework and settling to Ethereum — they are not L3s, though Superchain members share upgrades and eventually cross-chain messaging. The L3 route is an OP Stack chain configured to settle to one of these L2s instead of Ethereum (for example, app-specific L3s settling to Base). New chains can deploy in weeks.",
       },
       {
         type: "paragraph",
-        text: "Polygon CDK: Deploy a custom ZK-rollup chain using Polygon's Chain Development Kit. Settles to Ethereum via Polygon's AggLayer (shared ZK proof aggregation). Used by: Immutable zkEVM, OKX X1, Astar zkEVM.",
+        text: "Polygon CDK: Deploy a custom ZK-rollup chain using Polygon's Chain Development Kit. Settles to Ethereum via Polygon's AggLayer (shared ZK proof aggregation). Early adopters included OKX's X1 (later renamed X Layer) and Astar zkEVM, which was shut down in March 2025; check a chain's current stack before using it as a reference.",
       },
       {
         type: "heading",
@@ -2447,7 +2447,7 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       },
       {
         type: "paragraph",
-        text: "Yes. Many successful NFT loyalty programs — Starbucks Odyssey, Nike .SWOOSH — brand their blockchain features as digital collectibles or membership tokens without leading with 'NFT' or 'blockchain' in consumer-facing messaging.",
+        text: "Yes. Brand NFT programs such as Starbucks Odyssey and Nike's .SWOOSH presented their blockchain features as digital collectibles or membership tokens without leading with 'NFT' or 'blockchain' in consumer-facing messaging. Note that Starbucks closed Odyssey on 31 March 2024, so treat it as a lesson in packaging rather than proof of lasting success.",
       },
       {
         type: "heading",
@@ -2900,7 +2900,7 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
     content: [
       {
         type: "featuredAnswer",
-        text: "Ethereum staking yields: Consensus layer rewards (2-3% APY — decreases as more ETH is staked) + MEV (1-2% APY — variable). Total validator yield: 3-5% APY. Liquid staking protocols: Lido stETH (~3.5-4.0%), Rocket Pool rETH (~3.2-3.8%), Frax Ether sfrxETH (~4.0-4.5%), Coinbase cbETH (~3.0-3.5%). Restaking (EigenLayer): additional yield from AVSs (2-5% in early days) but adds slashing risk from AVSs beyond standard validator penalties.",
+        text: "Ethereum staking yields (mid-2025 estimates, not current; check a live source such as the CoinDesk Composite Ether Staking Rate or beaconcha.in): Consensus layer rewards (2-3% APY — decreases as more ETH is staked) + MEV (1-2% APY — variable). Total validator yield: 3-5% APY. Liquid staking protocols: Lido stETH (~3.5-4.0%), Rocket Pool rETH (~3.2-3.8%), Frax Ether sfrxETH (~4.0-4.5%), Coinbase cbETH (~3.0-3.5%). Restaking (EigenLayer): additional yield from AVSs (2-5% in early days) but adds slashing risk from AVSs beyond standard validator penalties.",
       },
       {
         type: "update",
@@ -2929,7 +2929,7 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       },
       {
         type: "table",
-        columns: ["Protocol", "Symbol", "APY (approx.)", "Notes"],
+        columns: ["Protocol", "Symbol", "APY (mid-2025 estimate)", "Notes"],
         rows: [
           ["Lido", "stETH", "~3.5–4.0%", "Largest LST by TVL"],
           ["Rocket Pool", "rETH", "~3.2–3.8%", "More decentralized"],
@@ -3444,7 +3444,7 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
     content: [
       {
         type: "featuredAnswer",
-        text: "SEC enforcement in 2025 focuses on: Token issuance (most tokens meet Howey Test and are securities), Exchange registration (crypto exchanges trading securities must register), and Staking products (retail staking-as-a-service constitutes unregistered securities). For US builders: engage securities counsel before token announcement, file Regulation D within 15 days of first sale, implement KYC/AML from day one, register FinCEN MSB if applicable, and document all legal opinions.",
+        text: "Until early 2025, SEC enforcement focused on: Token issuance (the SEC's view that most tokens meet the Howey Test and are securities), Exchange registration (crypto exchanges trading securities must register), and Staking products (the SEC alleged retail staking-as-a-service was an unregistered securities offering). The SEC changed course in 2025–2026 (see the update below), but the same safeguards still apply. For US builders: engage securities counsel before token announcement, file Regulation D within 15 days of first sale, implement KYC/AML from day one, register FinCEN MSB if applicable, and document all legal opinions.",
       },
       {
         type: "update",
@@ -3457,13 +3457,13 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       },
       {
         type: "paragraph",
-        text: "The SEC under current leadership has taken an aggressive posture on crypto securities enforcement. Key enforcement threads:",
+        text: "Under its previous leadership (through January 2025), the SEC took an aggressive posture on crypto securities enforcement. Key enforcement threads of that period:",
       },
       {
         type: "list",
         items: [
-          "Token issuance: The SEC has consistently taken the position that most tokens issued to the public meet the Howey Test and are securities. Projects relying on the 'utility token' label without fundamental substantive difference in the offering have faced enforcement.",
-          "Exchange registration: The SEC has taken the position that crypto exchanges trading securities must be registered as national securities exchanges. Several crypto exchange enforcement actions are in various stages of litigation.",
+          "Token issuance: The SEC took the position that most tokens issued to the public meet the Howey Test and are securities. Projects relying on the 'utility token' label without fundamental substantive difference in the offering have faced enforcement.",
+          "Exchange registration: The SEC has taken the position that crypto exchanges trading securities must be registered as national securities exchanges. The SEC dismissed several of these exchange cases in 2025, including its case against Coinbase.",
           "Staking products: The SEC pursued enforcement against retail staking-as-a-service offerings from major exchanges, taking the position that these constitute unregistered securities.",
         ],
       },
@@ -3477,11 +3477,11 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       },
       {
         type: "paragraph",
-        text: "DeFi protocols: The SEC has subpoenaed DeFi developers and explored whether protocol developers are operating unregistered broker-dealers or securities exchanges. If your DeFi protocol facilitates trading of tokens that may be securities: legal counsel is required.",
+        text: "DeFi protocols: Under its previous leadership, the SEC subpoenaed DeFi developers and explored whether protocol developers are operating unregistered broker-dealers or securities exchanges. If your DeFi protocol facilitates trading of tokens that may be securities: legal counsel is required.",
       },
       {
         type: "paragraph",
-        text: "Tokenization: tokenized offerings under SEC exemptions (Regulation D, A+, CF) remain available. The enforcement emphasis has increased focus on unregistered offerings — properly registered tokenization is less affected.",
+        text: "Tokenization: tokenized offerings under SEC exemptions (Regulation D, A+, CF) remain available. The earlier enforcement emphasis was on unregistered offerings — properly registered tokenization was less affected.",
       },
       {
         type: "heading",
@@ -3561,7 +3561,7 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       title:
         "Ethereum Pectra Upgrade — EIP-7702 and What It Means for Wallet Developers",
       description:
-        "Ethereum's Pectra upgrade introduces EIP-7702, which allows EOA wallets to temporarily behave like smart contract wallets — without migration. Here is what the upgrade changes and what builders should do.",
+        "Ethereum's Pectra upgrade introduces EIP-7702, which lets EOA wallets delegate to smart contract code and behave like smart contract wallets — without migration. Here is what the upgrade changes and what builders should do.",
     },
     credibility: [
       "EIP-7702 explained",
@@ -3572,7 +3572,7 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
     content: [
       {
         type: "featuredAnswer",
-        text: "EIP-7702 allows an EOA (standard MetaMask wallet) to point to a smart contract implementation for a single transaction, enabling batch transactions, gas sponsorship, and other ERC-4337 features without permanent migration. Impact: 500M+ existing Ethereum EOA wallets can access account abstraction features without migration friction. Wallet developers should support EIP-7702 delegation for existing users. The distinction between 'regular wallet' and 'smart wallet' becomes less meaningful.",
+        text: "EIP-7702 allows an EOA (standard MetaMask wallet) to delegate its code to a smart contract implementation — the delegation persists until the owner changes or clears it — enabling batch transactions, gas sponsorship, and other ERC-4337 features without permanent migration. Impact: 500M+ existing Ethereum EOA wallets can access account abstraction features without migration friction. Wallet developers should support EIP-7702 delegation for existing users. The distinction between 'regular wallet' and 'smart wallet' becomes less meaningful.",
       },
       {
         type: "update",
@@ -3585,7 +3585,7 @@ evaluateResult, err := contract.EvaluateTransaction("QueryCar", "CAR10")`,
       },
       {
         type: "paragraph",
-        text: "What it does: EIP-7702 allows an externally-owned account (EOA — standard MetaMask wallet) to point to a smart contract implementation for a single transaction. The EOA can temporarily 'become' a smart contract wallet, execute batch transactions, sponsor gas, and other ERC-4337-like features — without permanently migrating to a new account.",
+        text: "What it does: EIP-7702 allows an externally-owned account (EOA — standard MetaMask wallet) to point to a smart contract implementation. A signed authorization sets a delegation indicator on the account that persists across transactions until the owner signs a new delegation or clears it by delegating to the zero address. While delegated, the EOA behaves like a smart contract wallet — batch transactions, sponsored gas and other ERC-4337-like features — without migrating to a new address. Because the delegate code can act for the account, only delegate to audited contracts and treat delegation signature requests like key-level approvals.",
       },
       {
         type: "paragraph",

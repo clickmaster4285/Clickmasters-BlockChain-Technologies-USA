@@ -97,7 +97,7 @@ Custom code is new attack surface. Standard components have been reviewed by mor
 A blockchain stack keeps changing after launch, and support has to keep up:
 
 - **Network upgrades:** Ethereum's Pectra upgrade went live on 7 May 2025 and brought smart-account features to ordinary wallets through EIP-7702 ([Ethereum Foundation](https://blog.ethereum.org/2025/04/23/pectra-mainnet)); Fusaka followed on 3 December 2025 ([Ethereum Foundation](https://blog.ethereum.org/2025/11/06/fusaka-mainnet-announcement)). Each upgrade is a reason to re-check fees, client software and assumptions.
-- **Tools retiring:** OpenZeppelin closed sign-ups to its Defender operations platform on 30 June 2025 and planned to shut it down on 1 July 2026 ([OpenZeppelin](https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender)). Teams using it for monitoring had to move.
+- **Tools retiring:** OpenZeppelin closed sign-ups to its Defender operations platform on 30 June 2025 and shut it down on 1 July 2026 ([OpenZeppelin](https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender)). Teams using it for monitoring had to move.
 - **Library updates:** contract libraries and Web3 packages release security fixes that need reviewing before they are adopted.
 
 Upgrades and migrations are part of our [blockchain maintenance and support](/service/blockchain-post-launch-support).

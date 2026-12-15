@@ -35,7 +35,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2022 and has delivered 1,000+ projects across finance, real estate and enterprise. For a financial client the deliverable is rarely a single smart contract. It is a ledger design, the controls around it, and the integrations that let treasury, operations and compliance teams use it without changing how they report.",
+        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. For a financial client the deliverable is rarely a single smart contract. It is a ledger design, the controls around it, and the integrations that let treasury, operations and compliance teams use it without changing how they report.",
       },
       {
         type: "paragraph",
@@ -1304,7 +1304,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2022 and has delivered 1,000+ projects across industries. On a healthcare project the first deliverable is a data boundary, not a smart contract: a written map of which data is protected health information (PHI), which systems hold it, and which small set of non-identifying facts the participants will share on a ledger. Everything else on this page follows from that boundary.",
+        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On a healthcare project the first deliverable is a data boundary, not a smart contract: a written map of which data is protected health information (PHI), which systems hold it, and which small set of non-identifying facts the participants will share on a ledger. Everything else on this page follows from that boundary.",
       },
       {
         type: "paragraph",
@@ -1949,7 +1949,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2022 and has delivered 1,000+ projects across industries. On an insurance project the first deliverable is not a smart contract. It is a coverage and obligations map: which product is in scope, which state's law and which filed policy form govern it, which personal data stays in your systems, and which small set of facts the participants will share. The code then executes the terms of the filed policy. It does not replace them."
+        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On an insurance project the first deliverable is not a smart contract. It is a coverage and obligations map: which product is in scope, which state's law and which filed policy form govern it, which personal data stays in your systems, and which small set of facts the participants will share. The code then executes the terms of the filed policy. It does not replace them."
       },
       {
         type: "paragraph",
@@ -2625,7 +2625,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a game project the first deliverable is not a token contract. It is a loop, platform and regulatory map: which part of the game loop the chain touches, which stores the game ships on and what they allow, whether any token can be exchanged for money, and whether children play the game."
+        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On a game project the first deliverable is not a token contract. It is a loop, platform and regulatory map: which part of the game loop the chain touches, which stores the game ships on and what they allow, whether any token can be exchanged for money, and whether children play the game."
       },
       {
         type: "paragraph",
@@ -3405,7 +3405,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On an energy project the first deliverable is not a token contract. It is a market and obligations map: which registry issues the attribute, what its terms allow, who must be able to verify each transfer, which meters and data sources feed the record, and which federal and state rules apply to the transaction."
+        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On an energy project the first deliverable is not a token contract. It is a market and obligations map: which registry issues the attribute, what its terms allow, who must be able to verify each transfer, which meters and data sources feed the record, and which federal and state rules apply to the transaction."
       },
       {
         type: "heading",
@@ -4132,7 +4132,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a real estate project the first deliverable is not a token contract. It is a transaction and obligations map: which entity holds title, which county records it, which securities exemption the offering will use, who acts as transfer agent and escrow holder, which payment rails move the money, and which reporting duties apply."
+        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On a real estate project the first deliverable is not a token contract. It is a transaction and obligations map: which entity holds title, which county records it, which securities exemption the offering will use, who acts as transfer agent and escrow holder, which payment rails move the money, and which reporting duties apply."
       },
       {
         type: "heading",
@@ -4881,7 +4881,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a retail project the first deliverable is not a token contract. It is a program and obligations map: which items and channels are in scope, which tag or code each item carries, which systems hold customer, inventory and payment data, which processors and marketplaces are involved, and which consumer protection, payment and data rules apply.",
+        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On a retail project the first deliverable is not a token contract. It is a program and obligations map: which items and channels are in scope, which tag or code each item carries, which systems hold customer, inventory and payment data, which processors and marketplaces are involved, and which consumer protection, payment and data rules apply.",
       },
       {
         type: "heading",
@@ -5531,7 +5531,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On an agriculture project the first deliverable is not a smart contract. It is a farm-to-buyer data map: which lots, fields and animals are in scope, who records each event and on what device, which certificates and contracts each record depends on, and which food safety, organic, export, insurance and payment rules apply."
+        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On an agriculture project the first deliverable is not a smart contract. It is a farm-to-buyer data map: which lots, fields and animals are in scope, who records each event and on what device, which certificates and contracts each record depends on, and which food safety, organic, export, insurance and payment rules apply."
       },
       {
         type: "heading",
@@ -6220,7 +6220,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On an education project the first deliverable is not a smart contract. It is a credential and obligations map: which credentials are in scope, who signs each one and with which key, which systems hold the source record, who will verify them and how, and which student privacy, accessibility and regulator rules apply."
+        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On an education project the first deliverable is not a smart contract. It is a credential and obligations map: which credentials are in scope, who signs each one and with which key, which systems hold the source record, who will verify them and how, and which student privacy, accessibility and regulator rules apply."
       },
       {
         type: "heading",
@@ -6695,7 +6695,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a media project the first deliverable is not a smart contract. It is a rights and revenue map: which works, recordings and titles are in scope, which identifiers and agreements define who owns what, where revenue arrives and on what schedule, who must be paid and reported to, and which copyright, securities, ticketing, payment and tax rules apply."
+        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On a media project the first deliverable is not a smart contract. It is a rights and revenue map: which works, recordings and titles are in scope, which identifiers and agreements define who owns what, where revenue arrives and on what schedule, who must be paid and reported to, and which copyright, securities, ticketing, payment and tax rules apply."
       },
       {
         type: "heading",
@@ -7180,7 +7180,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a logistics project the first deliverable is not a smart contract. It is a lane and document map: which lanes, modes and partners are in scope, which documents and data each handover produces, who must trust them, where money changes hands, and which transport, customs, ocean shipping and payment rules apply."
+        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On a logistics project the first deliverable is not a smart contract. It is a lane and document map: which lanes, modes and partners are in scope, which documents and data each handover produces, who must trust them, where money changes hands, and which transport, customs, ocean shipping and payment rules apply."
       },
       {
         type: "heading",
@@ -7662,7 +7662,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a government project the first deliverable is not a smart contract. It is a records and obligations map: which records and decisions are in scope, who creates and signs each one, which must stay confidential and for how long, who needs to verify them, and which security, records, procurement, privacy, accessibility and election rules apply."
+        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On a government project the first deliverable is not a smart contract. It is a records and obligations map: which records and decisions are in scope, who creates and signs each one, which must stay confidential and for how long, who needs to verify them, and which security, records, procurement, privacy, accessibility and election rules apply."
       },
       {
         type: "heading",
@@ -8153,7 +8153,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On an HR project the first deliverable is not a smart contract. It is a hiring and payment map: which checks are made, by whom and with what consent, which records come from which issuers, how workers are classified and paid in each country, and which background-check, anti-discrimination, immigration, wage, tax, privacy and sanctions rules apply."
+        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On an HR project the first deliverable is not a smart contract. It is a hiring and payment map: which checks are made, by whom and with what consent, which records come from which issuers, how workers are classified and paid in each country, and which background-check, anti-discrimination, immigration, wage, tax, privacy and sanctions rules apply."
       },
       {
         type: "heading",
@@ -8636,7 +8636,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a proptech project the first deliverable is not a smart contract. It is a property data and obligations map: which properties, units and parties are in scope, which records each party creates and relies on, which payments flow and when, and which landlord-tenant, consumer reporting, fair housing, payment, building performance and privacy rules apply in each state and city."
+        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On a proptech project the first deliverable is not a smart contract. It is a property data and obligations map: which properties, units and parties are in scope, which records each party creates and relies on, which payments flow and when, and which landlord-tenant, consumer reporting, fair housing, payment, building performance and privacy rules apply in each state and city."
       },
       {
         type: "heading",
@@ -9133,7 +9133,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a fintech project the first deliverable is not a smart contract. It is a money flow and licence map: where customer funds sit at each step, which entity holds which licence, which partner bank, stablecoin issuer and on- and off-ramp providers are involved, and which state, federal and card-network rules apply."
+        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On a fintech project the first deliverable is not a smart contract. It is a money flow and licence map: where customer funds sit at each step, which entity holds which licence, which partner bank, stablecoin issuer and on- and off-ramp providers are involved, and which state, federal and card-network rules apply."
       },
       {
         type: "heading",
@@ -9618,7 +9618,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a legal project the first deliverable is not a smart contract. It is a matter and rules map: which documents, parties and funds are involved, who holds keys and money, what must stay confidential, which evidence and ethics rules apply, and which outside counsel signs off."
+        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On a legal project the first deliverable is not a smart contract. It is a matter and rules map: which documents, parties and funds are involved, who holds keys and money, what must stay confidential, which evidence and ethics rules apply, and which outside counsel signs off."
       },
       {
         type: "heading",
@@ -10103,7 +10103,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a small business project the first deliverable is not a smart contract. It is a short fit and cost review: which customers or partners actually want to pay or be paid this way, which processor already offers it, what it costs per month, and the one or two places a small build might pay for itself."
+        text: "Clickmasters, founded in 2022, has delivered 1,000+ projects. On a small business project the first deliverable is not a smart contract. It is a short fit and cost review: which customers or partners actually want to pay or be paid this way, which processor already offers it, what it costs per month, and the one or two places a small build might pay for itself."
       },
       {
         type: "heading",

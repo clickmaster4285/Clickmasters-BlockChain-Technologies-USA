@@ -10,7 +10,7 @@ export default {
     {
       file: "blockchain-development-fort-collins-overview.webp",
       placement: "Hero",
-      alt: "Blockchain development for Fort Collins organizations, delivered remotely by a US engineering firm with no local office: shared, tamper-evident records for university research partners, manufacturers' part and test records, food lots moving between farms and buyers, and energy and environmental data that others must verify; data stays off-chain and only hashes and signatures go on the ledger",
+      alt: "Blockchain development for Fort Collins organizations, delivered remotely by an engineering firm with no local office: shared, tamper-evident records for university research partners, manufacturers' part and test records, food lots moving between farms and buyers, and energy and environmental data that others must verify; data stays off-chain and only hashes and signatures go on the ledger",
       svg: () => {
         let body = "";
         body += text(80, 226, "Shared records for", { size: 46, weight: 700 });

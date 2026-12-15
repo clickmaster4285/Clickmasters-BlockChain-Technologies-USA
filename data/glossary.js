@@ -59,7 +59,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "A protocol allowing smart contracts to act as user accounts — enabling batch transactions, sponsored gas, session keys, and social recovery without a protocol fork. The EntryPoint contract singleton at 0x5FF1...0C7D coordinates user operation execution.",
+        text: "A protocol allowing smart contracts to act as user accounts — enabling batch transactions, sponsored gas, session keys, and social recovery without a protocol fork. A versioned EntryPoint singleton contract (e.g. v0.6 at 0x5FF137D4b0FDCD49DcA30c7CF57E578a026d2789, v0.7 at 0x0000000071727De22E5E9d8BAf0edAc6f37da032) coordinates user operation execution.",
       },
       {
         type: "heading",
@@ -195,7 +195,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "The singleton smart contract at `0x5FF1...0C7D` on all EVM chains that coordinates UserOperation validation and execution. All ERC-4337 smart accounts interact through this single entrypoint.",
+        text: "The singleton smart contract that coordinates UserOperation validation and execution. Each EntryPoint version is deployed at the same address on most EVM chains: v0.6 at `0x5FF137D4b0FDCD49DcA30c7CF57E578a026d2789`, v0.7 at `0x0000000071727De22E5E9d8BAf0edAc6f37da032`, v0.8 at `0x4337084d9e255ff0702461cf8895ce9e3b5ff108` and v0.9 at `0x433709009B8330FDa32311DF1C2AFA402eD8D009`. A smart account works with the EntryPoint version it was built for.",
       },
       {
         type: "heading",
@@ -535,7 +535,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "The intergovernmental body that sets international AML/CFT standards. FATF Recommendation 16 (the 'Travel Rule') requires virtual asset service providers (VASPs) to share originator and beneficiary information for transfers above $3,000.",
+        text: "The intergovernmental body that sets international AML/CFT standards. FATF Recommendation 16 (the 'Travel Rule') requires virtual asset service providers (VASPs) to share originator and beneficiary information for virtual asset transfers; countries may apply a de minimis threshold of USD/EUR 1,000 (the US Travel Rule threshold is $3,000).",
       },
       {
         type: "heading",
@@ -1784,7 +1784,7 @@ export const glossary = [
       },
       {
         type: "paragraph",
-        text: "Treasury bureau administering US economic sanctions. All crypto businesses must screen against OFAC's SDN (Specially Designated Nationals) list. Tornado Cash was sanctioned by OFAC in August 2022.",
+        text: "Treasury bureau administering US economic sanctions. All crypto businesses must screen against OFAC's SDN (Specially Designated Nationals) list. Tornado Cash was sanctioned by OFAC in August 2022 and removed from the SDN list on 21 March 2025.",
       },
       {
         type: "heading",

@@ -54,7 +54,7 @@ The contracts are the smallest part of a working marketplace. A typical build ha
 
 ### A dataset licence contract with expiry, revocation and an emergency stop
 
-The earlier version of this page showed a `DataMarketplace` contract that would not compile as published (no compiler version, an undeclared `IERC20` import and an unchecked token transfer) and granted access forever with no terms, expiry or revocation. This sketch shows the licence record described above. It assumes a business-to-business marketplace where accounts belong to companies:
+Marketplace contracts we review often fail to compile (no compiler version, an undeclared `IERC20` import and an unchecked token transfer) and grant access forever with no terms, expiry or revocation. This sketch shows the licence record described above. It assumes a business-to-business marketplace where accounts belong to companies:
 
 ```solidity
 // SPDX-License-Identifier: MIT
@@ -289,7 +289,7 @@ A ledger earns its place when several independent parties, such as consortium me
 
 ## Mistakes We Correct
 
-These are the errors we look for in any data marketplace design, and several were in the earlier version of this page:
+These are the errors we look for in any data marketplace design:
 
 - **Access granted forever.** A `hasAccess` flag with no expiry, terms or revocation turns a licence into a perpetual right. Licences need a period, a terms hash and a revocation path.
 - **"The blockchain enforces the licence."** It records the licence. Once a file is decrypted, only contracts, watermarking and audits limit reuse. Use compute-to-data where that is not enough.

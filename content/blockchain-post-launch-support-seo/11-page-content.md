@@ -72,7 +72,7 @@ The best containment options are decided at design time: a pause function, rate 
 The platform under a blockchain product keeps moving:
 
 - **Network upgrades:** Ethereum's Pectra upgrade went live on 7 May 2025 ([Ethereum Foundation](https://blog.ethereum.org/2025/04/23/pectra-mainnet)) and Fusaka on 3 December 2025 ([Ethereum Foundation](https://blog.ethereum.org/2025/11/06/fusaka-mainnet-announcement)). On 3 December 2026, core developers set a tentative 26 January 2027 mainnet target for Glamsterdam, depending on a clean fork on the Hoodi testnet first ([Bankless](https://www.bankless.com/read/news/ethereum-devs-pencil-in-jan-26th-for-glamsterdam-mainnet)). Each upgrade is a reason to re-test fees, client software and assumptions.
-- **Tools retiring:** OpenZeppelin closed sign-ups to its Defender operations platform on 30 June 2025 and planned to shut it down on 1 July 2026 ([OpenZeppelin](https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender)). Teams using it for monitoring and admin actions had to move.
+- **Tools retiring:** OpenZeppelin closed sign-ups to its Defender operations platform on 30 June 2025 and shut it down on 1 July 2026 ([OpenZeppelin](https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender)). Teams using it for monitoring and admin actions had to move.
 - **Library fixes:** contract libraries and Web3 packages release security fixes that need reviewing before adoption.
 
 How a contract changes depends on how it was built:

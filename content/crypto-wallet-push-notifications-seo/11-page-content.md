@@ -156,7 +156,7 @@ For transaction and security alerts, we build on APNs, FCM and Web Push directly
 
 ## A Webhook-to-Push Handler in TypeScript
 
-The code on the earlier version of this page would not have run. Its monitor class called `this.verifySignature`, `this.db` and `this.notificationService`, none of which it defined. Its FCM call passed a number (`amount`) in the `data` field, which the Firebase Admin SDK rejects because "data must only contain string values." Its dead-token check looked for `InvalidRegistration`, an error name from the retired legacy API, so dead FCM registrations were never removed; and its APNs check read an `error` field that the `apn` library sets only for connection errors, not for rejections such as `Unregistered`. It also put amounts in the notification text, alerted on reorged and zero-value transfers, and used the `apn` npm package, last released in December 2017.
+Notification code we review often would not run. Monitor classes call helpers such as `this.verifySignature`, `this.db` and `this.notificationService` that they never define. FCM calls pass a number (such as `amount`) in the `data` field, which the Firebase Admin SDK rejects because "data must only contain string values." Dead-token checks look for `InvalidRegistration`, an error name from the retired legacy API, so dead FCM registrations are never removed; and APNs checks read an `error` field that the `apn` library sets only for connection errors, not for rejections such as `Unregistered`. Many also put amounts in the notification text, alert on reorged and zero-value transfers, and use the `apn` npm package, last released in December 2017.
 
 This sketch uses Firebase Admin SDK 14.6.0, which reaches iOS devices through APNs as well. It verifies the webhook, drops reorged, duplicate and zero-value events, and sends an alert that names no amounts or addresses:
 
@@ -234,7 +234,7 @@ The sketch type-checks under TypeScript strict mode with firebase-admin 14.6.0 a
 
 ## Mistakes We Correct
 
-These come up when we review wallet notification systems, including the earlier version of this page:
+These come up when we review wallet notification systems:
 
 - **Amounts and addresses in the notification text.** They pass through Apple or Google and appear on a locked screen. Send a short alert and fill in details on the device.
 - **Alerting on every incoming transfer.** Zero-value and fake-token transfers are how address poisoning works; alerts make them look legitimate.
@@ -244,7 +244,7 @@ These come up when we review wallet notification systems, including the earlier 
 - **Code on retired APIs.** Legacy FCM server keys, device groups and unmaintained libraries.
 - **Asking for permission on first launch.** On Android 13 and later notifications start off; a prompt with no context is easy to refuse.
 - **Relying on a notification protocol that is no longer maintained.** Check before you build on it.
-- **Unsourced claims.** The earlier page described a scale and gave default alert thresholds with no basis. We do not use figures we cannot trace.
+- **Unsourced claims.** Notification guides often quote scale figures and default alert thresholds with no basis. We do not use figures we cannot trace.
 
 ## Who Does What
 

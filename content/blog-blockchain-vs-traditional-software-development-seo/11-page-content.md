@@ -168,7 +168,7 @@ Consider blockchain when several organisations that do not fully trust each othe
 
 ## Where a Development Partner Fits
 
-A good partner treats the on-chain part as the high-risk core and builds everything around it with ordinary engineering discipline. Clickmasters has built blockchain systems since 2022 and delivered more than 1,000 projects. Depending on the project, our teams cover:
+A good partner treats the on-chain part as the high-risk core and builds everything around it with ordinary engineering discipline. Clickmasters, founded in 2022, has delivered more than 1,000 projects. Depending on the project, our teams cover:
 
 - end-to-end [blockchain development](/service/blockchain-development-services), from architecture to launch;
 - [smart contracts with audit preparation](/service/smart-contract-development);

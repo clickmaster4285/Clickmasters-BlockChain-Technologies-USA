@@ -535,4 +535,4 @@ Get technical guidance on selecting, integrating and testing the right Solidity 
 
 **[Book a Free Strategy Call](/contact)** · [See our smart contract development service](/service/smart-contract-development)
 
-*This comparison is general information, current to 11 December 2026 (Hardhat 3.25.0, Foundry 1.10.1). Both frameworks release often; check the linked documentation before you decide. ClickMasters has no commercial relationship with Nomic Foundation, the Foundry maintainers or OpenZeppelin. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*
+*This comparison is general information, current to 11 December 2026 (Hardhat 3.25.0, Foundry 1.10.1). Both frameworks release often; check the linked documentation before you decide. ClickMasters has no commercial relationship with Nomic Foundation or the Foundry maintainers; OpenZeppelin is one of the partners listed on our partners page. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*

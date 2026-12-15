@@ -3,6 +3,8 @@ https://clickmastersblockchaintechnologies.com/blogs/how-to-choose-the-right-blo
 https://clickmastersblockchaintechnologies.com/blogs/how-blockchain-is-transforming-industries
 https://clickmastersblockchaintechnologies.com/blogs/blockchain-development-cost-factors
 https://clickmastersblockchaintechnologies.com/blogs/blockchain-vs-traditional-software-development
+
+
 https://clickmastersblockchaintechnologies.com/blogs/how-to-build-a-blockchain-application
 
 

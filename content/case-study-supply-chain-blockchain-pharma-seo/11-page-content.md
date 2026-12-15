@@ -83,7 +83,7 @@ The 45-minute recall scope figure in the results covers the full process: the qu
 | DSCSA non-compliance incidents | 2 near-misses | 0 | Eliminated |
 | Recall scope determination time | 3 business days | 45 minutes | −99% |
 
-Figures as reported by the client 18 months after deployment.
+Modeled figures for this illustrative scenario, 18 months after deployment.
 
 **Development cost:** $246,000 for the Fabric network, data model, integrations with the distributor's systems and onboarding of 7 partner nodes. **Payback:** 10.7 months.
 
