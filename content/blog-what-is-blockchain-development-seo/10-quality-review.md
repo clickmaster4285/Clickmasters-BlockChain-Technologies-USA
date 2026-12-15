@@ -25,7 +25,7 @@ Not edited: `scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, `c
 | Six required anchors | 3 links each; exact lowercase anchor present for all six; first link in hero/H2 1 (file 09 §4) |
 | External citations | 12; 11 return 200 to curl, The Block 403 (bot block; re-used verified claim) |
 | Prices / phases | Every figure traced to a live page (file 05 §4); phases identical to /process |
-| Rejected claims | NDA, STRATA, "$5,000 a month": 0. Only "since 2014" and "1,000+ projects" |
+| Rejected claims | NDA, STRATA, "$5,000 a month": 0. Only "since 2022" and "1,000+ projects" |
 | Forbidden words / British spellings | 0 in page copy and the diagram module |
 | Images | 8 generated; all 8 opened. Fixes: cost-chart label overlapped the time column (axis shortened), step-flow connector added, footnote wording aligned with body |
 

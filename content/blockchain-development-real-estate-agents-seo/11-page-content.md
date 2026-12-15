@@ -8,7 +8,7 @@ URL: /service/blockchain-development-real-estate-agents
 Breadcrumb: Home › Services › Blockchain for Real Estate Agents
 Primary keyword: blockchain for real estate agents (secondary: blockchain for real estate brokerages, smart contract earnest money, real estate wire fraud prevention blockchain, blockchain transaction management real estate, buyer agreement records after the NAR settlement, commission split records, MLS listing data blockchain)
 Not targeted (owned elsewhere): "blockchain development for real estate" / "real estate blockchain" / deed and title records / closing settlement for title and escrow companies (/industries/blockchain-development-real-estate), "real estate tokenization platform" (/service/real-estate-tokenization-platform), "REIT tokenization" (/service/blockchain-reit-tokenization), "real estate crowdfunding" (/service/blockchain-real-estate-crowdfunding), "proptech blockchain" / leases / rent / building data (/industries/blockchain-development-proptech), "how to tokenize real estate" (/howto/how-to-tokenize-real-estate), "smart contract development cost" (/cost/smart-contract-development-cost), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost).
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; partners Trail of Bits, Certora, OpenZeppelin, Chainlink, Magic & Privy, Fireblocks, Alchemy, AWS, Cooley LLP (real, /partners). Owner to confirm: brokerage and brokerage-software engagements as an offered service, transaction-management integration experience (Dotloop, SkySlope and DocuSign named only as systems a brokerage already uses), cost-guide rows (file 10 §5). Not used: client names, prices beyond the published cost guides, team size, NDA or fixed-price promises. We are engineers, not a brokerage, escrow holder, title agent, broker-dealer or law firm. Not legal advice. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; partners Trail of Bits, Certora, OpenZeppelin, Chainlink, Magic & Privy, Fireblocks, Alchemy, AWS, Cooley LLP (real, /partners). Owner to confirm: brokerage and brokerage-software engagements as an offered service, transaction-management integration experience (Dotloop, SkySlope and DocuSign named only as systems a brokerage already uses), cost-guide rows (file 10 §5). Not used: client names, prices beyond the published cost guides, team size, NDA or fixed-price promises. We are engineers, not a brokerage, escrow holder, title agent, broker-dealer or law firm. Not legal advice. External facts are dated and sourced (file 06).
 -->
 
 # Blockchain for Real Estate Agents and Brokerages: Earnest Money, Wire Safety and Deal Records
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See the brokerage rules that shape the design](#brokerage-rules-that-shape-the-design)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys and accounts from the start
 

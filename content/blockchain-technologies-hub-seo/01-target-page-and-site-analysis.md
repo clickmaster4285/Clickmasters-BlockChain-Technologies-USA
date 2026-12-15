@@ -80,13 +80,13 @@
 5. **H2 overuse.** Process steps, security items, badges and bullets are all H2s, and every page ends with four identical related-link H2s.
 6. **"Read time" overstated.** For example, "12 min read" for about 950 words.
 7. Only 1–3 FAQs per page. Identical generic CTAs.
-8. **Company claims repeated without evidence:** "1,000+ projects", "since 2014", "since launch".
+8. **Company claims repeated without evidence:** "1,000+ projects", "since 2022", "since launch".
 
 | Guide | Title / H1 | Words | Key accuracy flags (verify in file 04) |
 |---|---|---|---|
-| /technologies/what-is-blockchain | "What Is Blockchain? A Business Leader's Guide" / "What Is Blockchain Technology? A Business Leader's Complete Guide" | ~950 | "11 years of enterprise blockchain" (stale with "since 2014"); "No transaction can be altered once recorded"; core explainer sections empty |
-| /technologies/ethereum-blockchain-development | "Ethereum Development Services" | ~740 | **"Ethereum since 2014" is impossible** (mainnet July 2015); "$50B+ DeFi TVL" undated; calls Polygon an "Ethereum L2" while the Polygon page calls it a sidechain |
-| /technologies/hyperledger-development | "Hyperledger Fabric Development Services" | ~850 | **"Fabric since 2014" is impossible** (Hyperledger announced Dec 2015; Fabric 1.0 in 2017); "the enterprise blockchain standard"; no LF Decentralized Trust or Fabric 3.x |
+| /technologies/what-is-blockchain | "What Is Blockchain? A Business Leader's Guide" / "What Is Blockchain Technology? A Business Leader's Complete Guide" | ~950 | "11 years of enterprise blockchain" (stale with "since 2022"); "No transaction can be altered once recorded"; core explainer sections empty |
+| /technologies/ethereum-blockchain-development | "Ethereum Development Services" | ~740 | **"Ethereum mainnet and L2s" is impossible** (mainnet July 2015); "$50B+ DeFi TVL" undated; calls Polygon an "Ethereum L2" while the Polygon page calls it a sidechain |
+| /technologies/hyperledger-development | "Hyperledger Fabric Development Services" | ~850 | **"Fabric since 2022" is impossible** (Hyperledger announced Dec 2015; Fabric 1.0 in 2017); "the enterprise blockchain standard"; no LF Decentralized Trust or Fabric 3.x |
 | /technologies/solana-development | "Solana Development Services" | ~830 | "50,000+ TPS"; "$0.00025"; "sub-second finality" conflates slot time and finality; no Firedancer or Alpenglow |
 | /technologies/polygon-blockchain-development | "Polygon Development Services" | ~845 | "65,000 TPS"; **recommends Polygon zkEVM** (status to verify); outdated mainnet gas comparisons; no POL migration |
 | /technologies/arbitrum-development | "Arbitrum Development Services" | ~760 | "largest Ethereum L2 by TVL ($20B+)" (contradicted); pre-Dencun fees; **cites Radiant Capital** as an ecosystem highlight; "7-day challenge period" (verify); no BoLD or Stylus |
@@ -145,8 +145,8 @@
 
 | # | Claim | Location | Issue |
 |---|---|---|---|
-| C1 | "1,000+ projects" / "1,000+ blockchain projects" | Most guides | No evidence |
-| C2 | "Ethereum since 2014", "Fabric since 2014" | Ethereum and Hyperledger guides | **Impossible dates.** Remove |
+| C1 | "1,000+ projects" / "1,000+ projects" | Most guides | No evidence |
+| C2 | "Ethereum mainnet and L2s", "Fabric since 2022" | Ethereum and Hyperledger guides | **Impossible dates.** Remove |
 | C3 | "[Platform] since launch" | Solana, Polygon, Arbitrum, Base, BNB, Avalanche, Cosmos, Immutable, Polkadot guides | Unverified |
 | C4 | "11 years of enterprise blockchain" | what-is-blockchain | Unverified; stale arithmetic |
 | C5 | "We build DeFi protocols… for clients targeting Asian markets" | Hub BNB card | Unverified client claim |

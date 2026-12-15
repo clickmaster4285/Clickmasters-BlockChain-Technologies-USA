@@ -23,7 +23,7 @@ ClickMasters designs, builds and integrates permissioned blockchain networks tha
 
 *A first conversation is about your process, not our pitch. If a shared database or a standard integration would solve the problem better, we'll tell you.*
 
-[CONFIRM: Trust strip goes here, e.g. years in enterprise delivery, number of production networks, named certifications. The current site shows "Enterprise since 2014" and "1,000+ projects", but neither is substantiated anywhere on the site. Publish only figures the company can evidence. Otherwise leave the strip out.]
+[CONFIRM: Trust strip goes here, e.g. years in enterprise delivery, number of production networks, named certifications. The current site shows "Enterprise since 2022" and "1,000+ projects", but neither is substantiated anywhere on the site. Publish only figures the company can evidence. Otherwise leave the strip out.]
 
 > - **What we build:** permissioned networks, participant governance, private data controls, smart contracts, ERP and system integrations, and production operating procedures.
 > - **Who it is for:** enterprises and consortiums where several organizations need a shared record, controlled participation, and a cryptographic audit trail.
@@ -392,7 +392,7 @@ A focused proof of concept costs a fraction of a production consortium network. 
 2. Named lead architects or engineers, with short bios and relevant experience
 3. Certifications held by the company (e.g. ISO 27001, SOC 2) or by staff (e.g. Linux Foundation certifications)
 4. Verified client reviews (e.g. a Clutch profile link)
-Do not publish "1,000+ projects", "since 2014", "FedRAMP-ready" or "24/7 monitoring" without documentary evidence.]
+Do not publish "1,000+ projects", "since 2022", "FedRAMP-ready" or "24/7 monitoring" without documentary evidence.]
 
 ---
 

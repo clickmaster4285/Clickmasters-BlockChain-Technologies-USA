@@ -76,7 +76,7 @@ Not changed: template, route and lib files; any other slug's entry; other packag
 
 ## 5. `[CONFIRM]` items for the company
 
-1. "Clickmasters has built blockchain systems since 2014 across 1,000+ projects" — no agriculture client or project is named on the site.
+1. "Clickmasters has built blockchain systems since 2022 across 1,000+ projects" — no agriculture client or project is named on the site.
 2. "Mutual NDA before the first call."
 3. FIELD method name, stage outputs and week ranges.
 4. Timelines not on the site's cost pages: single smart contract 4–10 weeks; app integration 6–12 weeks; receipt or commodity token platform 16–30 weeks. (Cost figures themselves come from the style guide and `/cost/enterprise-blockchain-cost`.)
@@ -86,7 +86,7 @@ Not changed: template, route and lib files; any other slug's entry; other packag
 
 ## 6. Removed or corrected claims (from the live page)
 
-"US food fraud costs the industry $40 billion annually (USDA, 2023)" (wrong source and scope: FDA cites global expert estimates of $10–15bn, some up to $40bn); "2022 romaine… 10 days… $276M destroyed" (no record found; the documented outbreak is 2018); "trace contamination in minutes" (qualified); "16 high-risk food categories" (19 foods / 25 entries) and "now requires" (compliance moved to July 2028); "No claims adjudication. Payment in hours" (licensed insurer and filed policy still govern); "eliminates the 30–60 day payment cycle" (unsourced; federal prompt-pay rules already apply to produce and livestock); "not materially changed in 50 years" (electronic receipts and digital trade platforms exist); "fastest and most reliable compliance path" (unsupported superlative); chips "Agriculture since 2014" and "FDA FSMA compliance" (unverified; software is not "compliant"). Details in file 06 §1.
+"US food fraud costs the industry $40 billion annually (USDA, 2023)" (wrong source and scope: FDA cites global expert estimates of $10–15bn, some up to $40bn); "2022 romaine… 10 days… $276M destroyed" (no record found; the documented outbreak is 2018); "trace contamination in minutes" (qualified); "16 high-risk food categories" (19 foods / 25 entries) and "now requires" (compliance moved to July 2028); "No claims adjudication. Payment in hours" (licensed insurer and filed policy still govern); "eliminates the 30–60 day payment cycle" (unsourced; federal prompt-pay rules already apply to produce and livestock); "not materially changed in 50 years" (electronic receipts and digital trade platforms exist); "fastest and most reliable compliance path" (unsupported superlative); chips "Agriculture since 2022" and "FDA FSMA compliance" (unverified; software is not "compliant"). Details in file 06 §1.
 
 ## 7. Unresolved issues
 

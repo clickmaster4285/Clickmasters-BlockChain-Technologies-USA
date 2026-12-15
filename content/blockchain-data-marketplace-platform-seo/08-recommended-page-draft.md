@@ -29,7 +29,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See how personal data stays off the chain](#personal-data-gdpr-and-us-privacy-laws)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, contracts, keys and marketplace data
 

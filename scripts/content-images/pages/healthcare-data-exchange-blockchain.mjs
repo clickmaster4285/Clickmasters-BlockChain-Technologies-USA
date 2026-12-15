@@ -25,7 +25,7 @@ export default {
           "Consent, record location and access\nhistory on a shared ledger. Records\nstay in your systems and move over FHIR.",
           { size: 20, fill: C.muted, lh: 29 },
         );
-        ["Since 2014", "1,000+ projects", "You own code + keys"].forEach(
+        ["Since 2022", "1,000+ projects", "You own code + keys"].forEach(
           (l, i) => {
             body += pill(80, 480 + i * 56, l, { size: 15, w: 280 });
           },

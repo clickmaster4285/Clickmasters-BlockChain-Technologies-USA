@@ -31,7 +31,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See the US rules that shape the build](#us-rules-that-shape-the-build)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, contracts, keys and vendor accounts
 

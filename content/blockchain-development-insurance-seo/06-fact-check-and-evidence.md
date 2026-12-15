@@ -9,8 +9,8 @@ The 19 claims on the live page, with status and action, are in file 01 §4. Summ
 | Outcome | Claims |
 |---|---|
 | Retained, corrected | $308B fraud figure (C5), trigger examples (C8), claims automation idea (C12), parametric FAQ (C18), oracle FAQ (C19) |
-| Retained as company claims [CONFIRM] | "since 2014" (company-wide only), "1,000+ projects" (C1, C2) |
-| Removed | 25–40% (C6), 40–60% (C13), 30–90 days (C14), 90–120 days (C16), crop case study results (C17), "No fraud / Payment in minutes" (C9), "most cost-efficient" and derivatives/cat bonds as claims (C11), "eliminate reconciliation" (C15), "Insurance since 2014", "Reinsurance settlement experience" (C1, C3) |
+| Retained as company claims [CONFIRM] | "since 2022" (company-wide only), "1,000+ projects" (C1, C2) |
+| Removed | 25–40% (C6), 40–60% (C13), 30–90 days (C14), 90–120 days (C16), crop case study results (C17), "No fraud / Payment in minutes" (C9), "most cost-efficient" and derivatives/cat bonds as claims (C11), "eliminate reconciliation" (C15), "Insurance since 2022", "Reinsurance settlement experience" (C1, C3) |
 
 ## 2. Claims in the new draft
 
@@ -59,7 +59,7 @@ The 19 claims on the live page, with status and action, are in file 01 §4. Summ
 | D41 | Oracle networks such as Chainlink were used in Etherisc's flight-delay product and the Lemonade coalition | Insurance Edge (Jan 2022, snippet); Lemonade/Artemis (2022) | 2022 | VS | Retain; provider availability "checked per product" |
 | D42 | GLBA privacy applies to insurers through state insurance privacy laws | Statutory structure (GLBA §505 functional regulation) | — | Not separately fetched | Retain as general statement |
 | D43 | Cost and timeline ranges | `CLICKMASTERS_CONTENT_STYLE_GUIDE.md` §5; `/cost/enterprise-blockchain-cost` | Dec 2026 | CO | [CONFIRM] |
-| D44 | "Since 2014", "1,000+ projects", mutual NDA, independent review, COVER method | Style guide positioning | — | CO | [CONFIRM] |
+| D44 | "Since 2022", "1,000+ projects", mutual NDA, independent review, COVER method | Style guide positioning | — | CO | [CONFIRM] |
 
 ## 3. Claims deliberately not used
 

@@ -15,7 +15,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-rails-delivery-method)
 
-- Building blockchain systems since 2014 [CONFIRM]
+- Building blockchain systems since 2022 [CONFIRM]
 - Licensing, BSA and GENIUS Act mapped
 - Ledgers reconciled to bank records
 - You own the code, keys and accounts
@@ -34,7 +34,7 @@ The live version of this page described three uses: cross-border payment rails, 
 
 Banks, asset managers, tokenized funds and wholesale settlement are covered on our page on [blockchain development for finance](/industries/blockchain-development-finance). Build detail for specific products is on our pages for [crypto wallet development](/service/crypto-wallet-development), [crypto payment gateway development](/service/crypto-payment-gateway-development) and [crypto exchange development](/service/crypto-exchange-development). This page covers the fintech product: what to build, with which partners, under which rules.
 
-Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a fintech project the first deliverable is not a smart contract. It is a money flow and licence map: where customer funds sit at each step, which entity holds which licence, which partner bank, stablecoin issuer and on- and off-ramp providers are involved, and which state, federal and card-network rules apply. [CONFIRM: since 2014 and 1,000+ projects are approved positioning; no named fintech client appears on the site]
+Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a fintech project the first deliverable is not a smart contract. It is a money flow and licence map: where customer funds sit at each step, which entity holds which licence, which partner bank, stablecoin issuer and on- and off-ramp providers are involved, and which state, federal and card-network rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named fintech client appears on the site]
 
 ## The FinTech Problems Stablecoins Can Help With
 

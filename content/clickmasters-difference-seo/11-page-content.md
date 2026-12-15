@@ -8,7 +8,7 @@ URL: /service/clickmasters-difference
 Breadcrumb: Home › Services › The ClickMasters Difference
 Primary keyword: blockchain development partner
 Reserved for the inner pages (not targeted here): "why choose ClickMasters" (Why Choose ClickMasters), "blockchain development expertise" (Our Expertise), "blockchain technology stack" (Technology Advantage). See file 05.
-No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2014" and "1,000+ projects" plus the homepage's published delivery commitments. "Fixed-price scoping" is NOT used (unconfirmed; file 10 §3). No Clickmasters prices are quoted.
+No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2022" and "1,000+ projects" plus the homepage's published delivery commitments. "Fixed-price scoping" is NOT used (unconfirmed; file 10 §3). No Clickmasters prices are quoted.
 -->
 
 # The ClickMasters Difference: What to Expect From a Blockchain Partner
@@ -17,7 +17,7 @@ No [CONFIRM] items are in this file. Company claims are limited to the approved 
 
 **[Book a Free Strategy Call](/contact)** · [See what sets partners apart](#what-separates-blockchain-development-partners)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - One project lead from discovery to post-launch support
 
@@ -132,7 +132,7 @@ Named engineers with blockchain work you can review, security that starts at des
 
 ### How is ClickMasters different from other blockchain development companies?
 
-Engineers and architects own the work from the first call, security review is part of every build, tools are chosen per project, and one project lead stays with you from discovery through post-launch support. We have built blockchain systems since 2014, across 1,000+ projects.
+Engineers and architects own the work from the first call, security review is part of every build, tools are chosen per project, and one project lead stays with you from discovery through post-launch support. We have built blockchain systems since 2022, across 1,000+ projects.
 
 ### Does ClickMasters audit its own smart contracts?
 

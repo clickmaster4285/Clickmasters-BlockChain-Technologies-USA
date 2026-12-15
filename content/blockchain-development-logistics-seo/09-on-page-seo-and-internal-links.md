@@ -121,7 +121,7 @@ All eight images have descriptive alt text in `scripts/content-images/pages/bloc
 ## 8. Pre-publish checks
 
 - [x] Title ≤60; description 152 chars, equals excerpt; H1 ≤70 with keyword
-- [x] Definition in the first 150 words; "since 2014" and "1,000+ projects" once each ([CONFIRM])
+- [x] Definition in the first 150 words; "since 2022" and "1,000+ projects" once each ([CONFIRM])
 - [x] Named method (LANES) with outputs; comparison (8 rows), cost table, fit list
 - [x] 12 FAQs: pricing, timeline, technical decision first
 - [x] CTA, NDA line, three next steps

@@ -85,7 +85,7 @@
 3. The approach section: independent review and handoff package (CONFIRM-2).
 4. Case-study status (verified vs illustrative). Kept off the hub until resolved.
 5. Site-wide claims kept out of the hub:
-   - "1,000+ projects since 2014";
+   - "1,000+ projects since 2022";
    - industry compliance badges ("SEC Reg D compliant", "FDA FSMA compliance", etc.);
    - "95%+ coverage and independently audited";
    - "18+ industries", "24/7 support";

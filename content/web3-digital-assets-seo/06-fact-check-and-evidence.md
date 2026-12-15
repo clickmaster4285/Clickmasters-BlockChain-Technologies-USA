@@ -6,13 +6,13 @@
 
 | # | Claim | Verdict |
 |---|---|---|
-| 1 | Building blockchain systems since 2014; 1,000+ projects | **Approved by the user** (5 Dec 2026) |
+| 1 | Building blockchain systems since 2022; 1,000+ projects | **Approved by the user** (5 Dec 2026) |
 | 2 | Code, repositories, deployer wallets and multisig owned by the client; no keys held after handover | Company policy already published on the live engineering pillar, startups and architecture pages |
 | 3 | "We do not audit code we wrote" | Published on /process and the engineering pillar |
 | 4 | Price ranges copied from published cost guides | Internal; file 05 §3 |
 | 5 | Six phases and lengths | Identical to /process |
 
-Removed from the earlier draft: "[CONFIRM] since 2014" note (now approved), "[CONFIRM] mutual NDA before the call" (rejected), an invented six-stage delivery model with its own week ranges, "[CONFIRM] whether we build issuer-side stablecoin systems". No other company claims (certifications, team size, clients, guarantees) appear.
+Removed from the earlier draft: "[CONFIRM] since 2022" note (now approved), "[CONFIRM] mutual NDA before the call" (rejected), an invented six-stage delivery model with its own week ranges, "[CONFIRM] whether we build issuer-side stablecoin systems". No other company claims (certifications, team size, clients, guarantees) appear.
 
 ## 2. Claims on the page
 

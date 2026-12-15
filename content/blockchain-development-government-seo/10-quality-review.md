@@ -71,7 +71,7 @@ File 02 used this rubric. Best commercial competitor: **Chainlink, "Strengthenin
 
 ## 5. `[CONFIRM]` items for the company
 
-1. "Since 2014 across 1,000+ projects" — no government client named.
+1. "Since 2022 across 1,000+ projects" — no government client named.
 2. "Mutual NDA before the first call."
 3. CIVIC method name, outputs and week ranges.
 4. Timelines not on the cost pages: single contract 4–10 weeks; records anchoring 6–12 weeks.

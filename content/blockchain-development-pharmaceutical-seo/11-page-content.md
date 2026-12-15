@@ -8,7 +8,7 @@ URL: /service/blockchain-development-pharmaceutical
 Breadcrumb: Home › Services › Pharmaceutical Blockchain
 Primary keyword: pharmaceutical blockchain (secondary: blockchain for pharmaceutical companies, DSCSA blockchain, blockchain DSCSA verification, EPCIS blockchain, saleable returns verification blockchain, suspect product investigation records, GMP data integrity blockchain, clinical trial supply blockchain, pharmaceutical cold chain records)
 Not targeted (owned elsewhere): "blockchain development for supply chain" / "supply chain blockchain" / FSMA 204 / UFLPA (/industries/blockchain-development-supply-chain), "blockchain development for healthcare" / "healthcare blockchain" / clinical trial data integrity / pharmaceutical chargebacks (/industries/blockchain-development-healthcare), healthcare data exchange / TEFCA / FHIR (/service/healthcare-data-exchange-blockchain), "DSCSA blockchain case study" (/case-studies/case-study-supply-chain-blockchain-pharma), "clinical trial blockchain" (/case-studies/case-study-clinical-trial-blockchain), medical device UDI (/service/blockchain-medical-device-manufacturer), food traceability (/service/blockchain-development-food-safety), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost).
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; partners Trail of Bits, Certora, AWS, Cooley LLP (real, /partners). Owner to confirm: DSCSA and pharmaceutical engagements as an offered service, EPCIS / serialization-system and VRS integration experience, GMP computerized-system validation support (file 10 §5). Not used: client names, prices beyond the published cost guide, team size, NDA or fixed-price promises. We are engineers, not a regulatory consultancy, a VRS or EPCIS provider, a 3PL or a law firm. Not legal or regulatory advice. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; partners Trail of Bits, Certora, AWS, Cooley LLP (real, /partners). Owner to confirm: DSCSA and pharmaceutical engagements as an offered service, EPCIS / serialization-system and VRS integration experience, GMP computerized-system validation support (file 10 §5). Not used: client names, prices beyond the published cost guide, team size, NDA or fixed-price promises. We are engineers, not a regulatory consultancy, a VRS or EPCIS provider, a 3PL or a law firm. Not legal or regulatory advice. External facts are dated and sourced (file 06).
 -->
 
 # Pharmaceutical Blockchain Development: DSCSA Tracing, Product Verification and GMP Records
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See the DSCSA dates and who they apply to](#dscsa-dates-and-who-they-apply-to)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys and accounts from the start
 

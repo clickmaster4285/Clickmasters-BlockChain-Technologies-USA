@@ -30,7 +30,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See where the FSMA 204 compliance date stands](#where-the-food-traceability-rule-stands-in-december-2026)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys and accounts from the start
 

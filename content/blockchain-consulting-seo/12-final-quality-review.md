@@ -47,7 +47,7 @@
 1. **No keyword metrics.** Volume and difficulty are unavailable. The primary keyword choice rests on intent and SERP evidence.
 2. **The duplicate FAQ page** repeats the sample assessment and uses conflicting deliverable names.
 3. **Site-wide unsupported figures**, which must not be imported into this page:
-   - "1,000+ projects since 2014";
+   - "1,000+ projects since 2022";
    - throughput tables;
    - cost ranges on comparison pages;
    - ROI paybacks on the banks page;

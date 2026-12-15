@@ -16,7 +16,7 @@ export default {
         body += text(80, 226, "One record per container", { size: 37, weight: 700 });
         body += text(80, 282, "from free time to invoice dispute", { size: 37, weight: 700, fill: C.amber });
         body += text(80, 340, "Each move signed by the trucker,\neach invoice field checked on arrival,\nevery dispute dated.", { size: 20, fill: C.muted, lh: 29 });
-        ["Since 2014", "1,000+ projects", "Remote, US-wide, no local office"].forEach((l, i) => {
+        ["Since 2022", "1,000+ projects", "Remote, US-wide, no local office"].forEach((l, i) => {
           body += pill(80, 470 + i * 56, l, { size: 15, w: 360 });
         });
         const rows = [

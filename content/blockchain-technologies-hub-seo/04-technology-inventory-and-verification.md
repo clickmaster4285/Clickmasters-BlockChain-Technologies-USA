@@ -29,7 +29,7 @@ The hub draft (file 08) uses **qualitative** statements from this file and links
 | Category | Education topic |
 | Authoritative definition | NIST IR 8202: "tamper evident and tamper resistant digital ledgers implemented in a distributed fashion (i.e., without a central repository) and usually without a central authority" — https://csrc.nist.gov/pubs/ir/8202/final (High) |
 | Correction | Hub says "records transactions permanently". Replace with tamper-evident/tamper-resistant wording: changes become increasingly impractical, not literally impossible. The guide's "No transaction can be altered once recorded" needs the same qualification ("under normal operation") |
-| Company claims | "11 years of enterprise blockchain", "1,000+ projects": **Needs client confirmation** |
+| Company claims | "Founded in 2022", "1,000+ projects": **Needs client confirmation** |
 | Hub treatment | Move to the "New to blockchain?" section; not a platform card |
 
 ## 2. Ethereum
@@ -49,7 +49,7 @@ The hub draft (file 08) uses **qualitative** statements from this file and links
 | Incidents | Dec 2025 Prysm client bug reduced participation to ~75% without loss of finality | High |
 | Strengths | The most established smart-contract ecosystem and tooling; deep audit market; settlement layer for L2s; the largest active developer base (Electric Capital data: Ethereum ~31.9k vs Solana ~17.7k monthly active developers, interim 2025) | Med-High |
 | Limitations | L1 throughput is limited; fees rise under congestion; public data by default | High |
-| **Site claims to correct** | "$50B+ in DeFi TVL" → outdated (~$36B on 2 Dec 2026). "The most audited smart contract environment" → unverifiable; remove or recast. **"Ethereum since 2014"** → impossible (mainnet July 2015). The guide calls Polygon an "Ethereum L2" → Polygon PoS is not a rollup | |
+| **Site claims to correct** | "$50B+ in DeFi TVL" → outdated (~$36B on 2 Dec 2026). "The most audited smart contract environment" → unverifiable; remove or recast. **"Ethereum mainnet and L2s"** → impossible (mainnet July 2015). The guide calls Polygon an "Ethereum L2" → Polygon PoS is not a rollup | |
 
 ## 3. Hyperledger Fabric
 
@@ -65,7 +65,7 @@ The hub draft (file 08) uses **qualitative** statements from this file and links
 | Throughput | Deployment-dependent. The commonly cited ~3,500 TPS is a 2018 research benchmark (EuroSys/arXiv 1801.10228), not a production guarantee | High |
 | Use cases | Multi-organisation records with identified members, private channels and private data | — |
 | Limitations | Consortium governance, onboarding and operations; a shared database may suffice when one operator is trusted | — |
-| **Site claims to correct** | "The enterprise blockchain standard" → no formal standard; say "a widely used permissioned DLT framework". **"Fabric since 2014"** → impossible (Hyperledger announced Dec 2015; Fabric 1.0 in 2017). No mention of LF Decentralized Trust or Fabric 3.x | |
+| **Site claims to correct** | "The enterprise blockchain standard" → no formal standard; say "a widely used permissioned DLT framework". **"Fabric since 2022"** → impossible (Hyperledger announced Dec 2015; Fabric 1.0 in 2017). No mention of LF Decentralized Trust or Fabric 3.x | |
 | Related | /service/hyperledger-fabric-network-setup; /comparison/hyperledger-vs-corda; /comparison/hyperledger-fabric-vs-ethereum; /hire/hire-hyperledger-fabric-developer | |
 
 ## 4. Solana

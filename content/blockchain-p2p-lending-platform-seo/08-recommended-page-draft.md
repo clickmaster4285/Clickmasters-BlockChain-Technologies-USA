@@ -29,7 +29,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See the US rules a P2P lending platform must meet](#us-rules-that-shape-a-p2p-lending-platform)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, the loan data and the accounts
 

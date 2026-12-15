@@ -139,7 +139,7 @@
 - **Title (inferred):** "Blockchain Development Company | Aetsoft" · **H1:** "Blockchain development services"
 - **Services (16 numbered cards):** consulting, custom development, DeFi, DAO, dApp, STO, RWA, NFT, loyalty tokenisation, custody and trading, **risk and compliance (KYC/AML/KYT)**, crypto/fiat on-ramps, wallet integration, exchanges, DePIN, decentralised identity.
 - **FAQ (8):** business value, applicability, timeline, **building on top of existing ERPs**, security, **progress visibility**, hiring developers, smart contract integration.
-- **Trust:** "since 2014", Clutch 5.0 from 16 reviews, named case studies (e.g. a Fireblocks custody integration), offices in WY, Gdańsk and Munich.
+- **Trust:** "since 2022", Clutch 5.0 from 16 reviews, named case studies (e.g. a Fireblocks custody integration), offices in WY, Gdańsk and Munich.
 - **Pricing:** none. MVP in 1–4 months, releases every 2–4 weeks.
 - **Weaknesses:** a 9.9/10 audit score with no source, keyword-stuffed FAQ answers, a broken nav link, a jumbled tech list.
 

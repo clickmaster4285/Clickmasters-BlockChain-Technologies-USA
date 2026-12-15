@@ -17,13 +17,13 @@
 
 ### H1: Smart Contract Development Cost in 2025 — What You Pay, What Drives the Price, and What a Security Audit Actually Costs
 
-**H2: Based on 1,000+ blockchain projects delivered since 2014, here is what smart contract development realistically costs across every use case — and why the security audit is the line item you should never compress.**
+**H2: Based on 1,000+ projects delivered since 2022, here is what smart contract development realistically costs across every use case — and why the security audit is the line item you should never compress.**
 
 Smart contract cost is more variable than almost any other software category. A standard ERC-20 token contract can cost $8,000. A multi-protocol DeFi system with complex interaction patterns can cost $250,000 or more — for contracts alone, before any front-end or infrastructure. Understanding what drives that range is essential before you accept or reject any vendor quote.
 
 **Trust indicators:**
-- ✦ Smart contract development since 2014 — 11+ years
-- ✦ 1,000+ blockchain projects across finance, real estate, and enterprise
+- ✦ Smart contract development since 2022
+- ✦ 1,000+ projects across finance, real estate, and enterprise
 - ✦ Every contract independently audited before deployment
 - ✦ Fixed-scope proposals — development cost locked before work begins
 

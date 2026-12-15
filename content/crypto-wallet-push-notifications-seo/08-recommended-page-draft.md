@@ -31,7 +31,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See what Apple, Google and your server learn from each alert](#privacy-what-apple-google-and-your-server-learn)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the notification service, the push credentials and the data
 

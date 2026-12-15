@@ -15,7 +15,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-brief-delivery-method)
 
-- Building blockchain systems since 2014 [CONFIRM]
+- Building blockchain systems since 2022 [CONFIRM]
 - Evidence rules and bar opinions mapped
 - Hashes on-chain, client documents off-chain
 - You own the code, keys and accounts
@@ -34,7 +34,7 @@ The live version of this page described three uses: smart contract escrow, digit
 
 Courts, clerks and public records are covered on our page on [blockchain development for government](/industries/blockchain-development-government), and deed recording and real estate closings on our page on [blockchain development for real estate](/industries/blockchain-development-real-estate). Contract engineering is covered on our [smart contract development](/service/smart-contract-development) page page. This page covers the legal use: what to build, for whom, under which rules.
 
-Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a legal project the first deliverable is not a smart contract. It is a matter and rules map: which documents, parties and funds are involved, who holds keys and money, what must stay confidential, which evidence and ethics rules apply, and which outside counsel signs off. [CONFIRM: since 2014 and 1,000+ projects are approved positioning; no named legal client appears on the site]
+Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a legal project the first deliverable is not a smart contract. It is a matter and rules map: which documents, parties and funds are involved, who holds keys and money, what must stay confidential, which evidence and ethics rules apply, and which outside counsel signs off. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named legal client appears on the site]
 
 ## The Legal Problems Blockchain Can Help With
 

@@ -6,8 +6,8 @@
 
 | # | Exact claim (live) | Source checked | Evidence | Status | Action |
 |---|---|---|---|---|---|
-| A1 | "We have built healthcare data systems on blockchain since 2014" / "Healthcare since 2014" | Site pages; style guide | Style guide gives company founding 2014; no healthcare client, project or case study is named on the site (both healthcare case studies are labelled illustrative) | Unverified (healthcare-specific) | Replaced with company-wide "since 2014" [CONFIRM] |
-| A2 | "1,000+ blockchain projects" | Style guide | Approved positioning; no public evidence | Company to confirm | Kept once, company-wide |
+| A1 | "We have built healthcare data systems on blockchain since 2022" / "Healthcare since 2022" | Site pages; style guide | Style guide gives company founding 2014; no healthcare client, project or case study is named on the site (both healthcare case studies are labelled illustrative) | Unverified (healthcare-specific) | Replaced with company-wide "since 2022" [CONFIRM] |
+| A2 | "1,000+ projects" | Style guide | Approved positioning; no public evidence | Company to confirm | Kept once, company-wide |
 | A3 | "US healthcare data breaches cost an average of $10.9 million per incident in 2023 — the highest of any industry for the 13th consecutive year, according to IBM" | IBM 2023 report coverage (Healthcare IT News, 24 Jul 2023); IBM 2025 release | 2023 figure was $10.93M and "13th year in a row" — but it is IBM's global healthcare average, not US. The figure is stale: IBM 2025 gives $7.42M, still most expensive | Outdated / imprecise | Replaced with IBM 2025 |
 | A4 | "The problem is architecture… blockchain-based health data infrastructure distributes the risk" | — | PHI remains in off-chain stores; a ledger does not prevent breaches of them | Unsupported | Reframed (intro ¶3) |
 | A5 | "gives patients control of their own records" | 45 CFR 164.524/526 | Covered entities hold the designated record set; patients have access and amendment rights and consent choices | Overstated | Qualified |

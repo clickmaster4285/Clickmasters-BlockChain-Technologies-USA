@@ -90,7 +90,7 @@ Expected from the content-page template (as on the startups page): Service, Brea
 ## 8. Pre-publish checks
 
 - [x] Title ≤60 (58); description 140; H1 64 with the primary keyword
-- [x] Definition in the first sentence; "since 2014" and "1,000+ projects" once each ([CONFIRM])
+- [x] Definition in the first sentence; "since 2022" and "1,000+ projects" once each ([CONFIRM])
 - [x] Router table, layers, platform table, lifecycle list, security, operations, failure modes, cost table, fit list, comparison (8 rows), 12 FAQs, CTA with NDA line
 - [x] 27 internal destinations + /contact, all 200
 - [x] Every price matches an existing site page (file 05 §3)

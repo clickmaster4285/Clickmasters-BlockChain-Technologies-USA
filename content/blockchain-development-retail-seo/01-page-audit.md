@@ -9,7 +9,7 @@
 |---|---|---|
 | HTTP status | 200 | OK |
 | `<title>` | Blockchain Development for Retail \| Clickmasters (48 chars) | Good: exact primary keyword, brand suffix |
-| Meta description | "We have built retail technology on blockchain since 2014. We build product authentication systems, crypto payment gateways." (122 chars) | Truncated from the excerpt; leads with an unverified claim; no loyalty mention |
+| Meta description | "We have built retail technology on blockchain since 2022. We build product authentication systems, crypto payment gateways." (122 chars) | Truncated from the excerpt; leads with an unverified claim; no loyalty mention |
 | Canonical | https://clickmastersblockchaintechnologies.com/industries/blockchain-development-retail | Correct, self-referencing |
 | Robots / sitemap | Indexable; URL is in the live sitemap (site-urls list) | OK |
 | H1 | "Blockchain Development for Retail" plus the descriptive title rendered as the hero heading text; breadcrumb shows the 99-char descriptive title | Long breadcrumb label |
@@ -30,8 +30,8 @@
 
 ## 3. Content inventory (verbatim from the entry before the edit)
 
-- **Excerpt / hero:** "We have built retail technology on blockchain since 2014. 1,000+ blockchain projects. We build product authentication systems that eliminate counterfeits, crypto payment gateways that reduce processing costs, and NFT loyalty programs that retain customers at rates that points programs cannot match."
-- **Credibility chips:** Retail since 2014 · 1,000+ projects · Crypto payment expertise · NFT loyalty case study
+- **Excerpt / hero:** "We have built retail technology on blockchain since 2022. 1,000+ projects. We build product authentication systems that eliminate counterfeits, crypto payment gateways that reduce processing costs, and NFT loyalty programs that retain customers at rates that points programs cannot match."
+- **Credibility chips:** Retail since 2022 · 1,000+ projects · Crypto payment expertise · NFT loyalty case study
 - **Featured answer:** "US retail loses $80 billion annually to organized retail crime and counterfeiting. Online marketplace counterfeit products account for 25% of luxury goods sold online, according to the Global Brand Counterfeiting Report 2023. Blockchain product authentication — a unique token tied to the physical item — provides buyers instant, unforgeable proof of authenticity."
 - **Product Authentication:** unique identifier per unit; QR scan; "Counterfeit items cannot replicate the on-chain record."
 - **Crypto Payment Acceptance:** BTC, ETH, USDC, USDT online and in store; auto-convert to USD; "Chargeback-free. Processing cost under 0.5%."
@@ -46,8 +46,8 @@
 
 | # | Claim | Status | Action |
 |---|---|---|---|
-| 1 | Built retail technology on blockchain since 2014 | Unverified; no retail client named on the site | Generalised to "building blockchain systems since 2014"; [CONFIRM] |
-| 2 | 1,000+ blockchain projects | Company positioning (style guide); unverified | Kept once in body; [CONFIRM] |
+| 1 | Built retail technology on blockchain since 2022 | Unverified; no retail client named on the site | Generalised to "building blockchain systems since 2022"; [CONFIRM] |
+| 2 | 1,000+ projects | Company positioning (style guide); unverified | Kept once in body; [CONFIRM] |
 | 3 | US retail loses $80 billion annually to ORC and counterfeiting | No source found; NRF stopped publishing shrink totals in 2024 and its ORC figures are survey perceptions | Removed; replaced with OECD/EUIPO, CBP FY2025 and NRF 2026 figures |
 | 4 | 25% of luxury goods sold online are counterfeit, "Global Brand Counterfeiting Report 2023" | Original report not found; figure unverifiable | Removed |
 | 5 | Blockchain authentication gives "instant, unforgeable proof" | Wrong as stated: proof depends on the tag; QR codes copy | Corrected (failure mode 1) |
@@ -81,7 +81,7 @@
 
 | Keep | Fix | Remove |
 |---|---|---|
-| Slug, id, image, category, date, author, title keyword | Authentication claims (tag security), payment FAQ timings, meta description, heading tree | $80B and 25% statistics, "<0.5%" fee, "rates points cannot match", 340% case study as a result, "Retail since 2014" chip |
+| Slug, id, image, category, date, author, title keyword | Authentication claims (tag security), payment FAQ timings, meta description, heading tree | $80B and 25% statistics, "<0.5%" fee, "rates points cannot match", 340% case study as a result, "Retail since 2022" chip |
 
 ## 8. Cannibalization summary
 

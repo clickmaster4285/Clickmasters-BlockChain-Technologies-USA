@@ -49,6 +49,6 @@ No hits in `app`, `components`, `lib`, `content/gsc-keywords`, other `config` fi
 
 ## 5. Issues on the industry page (not actioned)
 
-- `[CONFIRM]` markers at ~18, ~37, ~50, ~194, ~204, ~213, ~239, ~246 (stripped on build; claims render). "Since 2014" and "1,000+ projects" are approved; the "$3,000–$8,000" fit review, "START" method and "you pay nothing more" after a no-build outcome need owner confirmation.
+- `[CONFIRM]` markers at ~18, ~37, ~50, ~194, ~204, ~213, ~239, ~246 (stripped on build; claims render). "Since 2022" and "1,000+ projects" are approved; the "$3,000–$8,000" fit review, "START" method and "you pay nothing more" after a no-build outcome need owner confirmation.
 - No NDA or fixed-scope wording: the CTA already says "a written scope and estimate". No "compliant"-as-property claims.
 - Line 33 ("The live version of this page described three uses...") refers to the old industry copy, not this service page; fine as is.

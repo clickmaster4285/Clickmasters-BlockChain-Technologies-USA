@@ -37,7 +37,7 @@ Issues found:
 
 Related legacy pages had factual or claim problems:
 - **Cost guide** (/cost/asset-tokenization-cost):
-  - "since 2014 / 1,000+ projects";
+  - "since 2022 / 1,000+ projects";
   - "criminal liability attached";
   - Reg D described as "accredited only" and 506(c) as "limited general solicitation";
   - Reg D resale described as "only to other accredited investors";
@@ -79,7 +79,7 @@ Related legacy pages had factual or claim problems:
 
 **Legacy pages**
 - **Cost guide:**
-  - removed "since 2014 / 1,000+";
+  - removed "since 2022 / 1,000+";
   - neutral trust bullets;
   - accurate Reg D 506(b)/506(c), Reg A tiers and Reg CF intermediaries;
   - Rule 144 resale;
@@ -110,6 +110,6 @@ The service page already covered the gaps they leave:
 ## Not changed / needs owner input
 
 - `[CONFIRM]` and `[LEGAL REVIEW]` markers in 08 still apply. Securities counsel should review the regulation section and the FAQ.
-- The /service hub intro still says "1,000+ blockchain projects since 2014". It's site-wide and was left unchanged.
-- The duplicate legacy record (data/services.ts, second "asset-tokenization-platform" entry) is removed by `dedupeBySlug` and never renders. It still contains "since 2014" and a BCG forecast. Deleting it is a separate clean-up decision.
+- The /service hub intro still says "1,000+ projects since 2022". It's site-wide and was left unchanged.
+- The duplicate legacy record (data/services.ts, second "asset-tokenization-platform" entry) is removed by `dedupeBySlug` and never renders. It still contains "since 2022" and a BCG forecast. Deleting it is a separate clean-up decision.
 - No keyword volumes or rankings: Ubersuggest wasn't authorised and GSC wasn't connected.

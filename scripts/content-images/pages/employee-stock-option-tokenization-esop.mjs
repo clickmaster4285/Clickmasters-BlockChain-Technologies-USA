@@ -16,7 +16,7 @@ export default {
         body += text(80, 236, "Same equity,", { size: 50, weight: 700 });
         body += text(80, 296, "a better record", { size: 50, weight: 700, fill: C.amber });
         body += text(80, 352, "Stock ledger, option and RSU grants, vesting,\nexercise and token grants, kept in step with the\nplan, the board and the rules behind them.", { size: 20, fill: C.muted, lh: 29 });
-        ["Since 2014", "1,000+ projects", "You own code, keys + data"].forEach((l, i) => {
+        ["Since 2022", "1,000+ projects", "You own code, keys + data"].forEach((l, i) => {
           body += pill(80, 480 + i * 56, l, { size: 15, w: 280 });
         });
         const b = [

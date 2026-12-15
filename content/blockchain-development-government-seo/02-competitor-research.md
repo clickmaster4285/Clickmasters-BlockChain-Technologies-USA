@@ -106,7 +106,7 @@ Word counts are estimates of body copy made by the fetch tool. Schema markup was
 - **Type:** Consultancy thought leadership.
 - **Length:** about 2,800 words; dated 11 September 2017; authors named (White, Killmeyer, Chew).
 - **H2 outline:** value creation · what is blockchain · why the excitement · how it would work in government (customs example) · where it could be adopted (identity, land registration, voting) · moving forward.
-- **Notable claims (sourced via endnotes):** pilots in more than 12 countries (Deloitte analysis); $1.4B VC since 2014 (CB Insights); one-fifth of the world lacks legal ID (World Bank); US title insurance and Goldman Sachs savings of $2–4B (2016 projection).
+- **Notable claims (sourced via endnotes):** pilots in more than 12 countries (Deloitte analysis); $1.4B VC since 2022 (CB Insights); one-fifth of the world lacks legal ID (World Bank); US title insurance and Goldman Sachs savings of $2–4B (2016 projection).
 - **FAQs:** none.
 - **Strengths:** named expert authors and endnoted sources. Explicitly says it is "not a silver bullet" and sets criteria for when to use it. Covers Delaware and Illinois pilots.
 - **Weaknesses:** nine years old. Market projections are stale, and it predates GAO 2022, mDL, and the failure or outcomes of Cook County and Voatz. No implementation or procurement detail.

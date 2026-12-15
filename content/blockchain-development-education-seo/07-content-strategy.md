@@ -52,7 +52,7 @@ Upgrade the live education page from ~400 words with two unsourced statistics an
 
 - Every figure dated and linked to a primary or named source (file 06); 28 external citations.
 - No invented case study. No education client is named on the site, so none is implied; company claims carry [CONFIRM].
-- "Since 2014" and "1,000+ projects" appear once, in the intro paragraph.
+- "Since 2022" and "1,000+ projects" appear once, in the intro paragraph.
 - Limits stated in the at-a-glance card, failure modes, FAQs 3, 9 and 11, and the not-the-right-fit list.
 
 ## 7. Conversion plan

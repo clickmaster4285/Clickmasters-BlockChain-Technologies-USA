@@ -100,7 +100,7 @@ Tesla's primary US manufacturing plant in Fremont makes it a hub for EV supply c
 **Schema:** Service, BreadcrumbList
 **Internal Links:** /blockchain-development-services/, /enterprise-blockchain-solutions/, /hire-blockchain-developers/
 
-Clickmasters Blockchain Technologies has delivered 1,000+ blockchain projects since 2014. Our full service portfolio spans smart contract development, DeFi protocol engineering, NFT platforms, crypto exchanges, enterprise consortium networks, crypto wallets, and tokenization platforms — across Ethereum, Solana, Cosmos, Hyperledger Fabric, and all major public blockchains.
+Clickmasters Blockchain Technologies has delivered 1,000+ projects since 2022. Our full service portfolio spans smart contract development, DeFi protocol engineering, NFT platforms, crypto exchanges, enterprise consortium networks, crypto wallets, and tokenization platforms — across Ethereum, Solana, Cosmos, Hyperledger Fabric, and all major public blockchains.
 
 **Development Services:** Smart contracts, DeFi protocols, NFT collections and marketplaces, crypto exchanges (CEX and DEX), crypto wallets (non-custodial and MPC), enterprise blockchain (Fabric, Corda), blockchain integrations (oracles, bridges, Layer 2).
 

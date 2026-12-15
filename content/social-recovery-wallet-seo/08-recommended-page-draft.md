@@ -30,7 +30,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See what social recovery protects against, and what it does not](#what-social-recovery-protects-against-and-what-it-does-not)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the account contracts, keys and recovery services
 

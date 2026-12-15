@@ -57,7 +57,7 @@ Non-rendered `md/` and planning-doc mentions: file 05 §3 (note only).
 
 ## If revisited
 
-Only if the owner wants a code-level page. A full package should target a **new** URL (for example under `/process/`), aimed at developers building REC or certificate marketplaces, with a reviewed, tested example: ERC-1155 tokens keyed to registry serial ranges, mint only after the registry confirms a lock, burn-and-retire written back to the registry, role-based access, and a pause control; P2P shown as certificate or bill-credit trading, not electricity sales. Positioning limited to approved claims: since 2014, 1,000+ projects, US primary market, client owns code, keys and accounts, independent audit before launch, one project lead, four ways to work. No "compliant" systems, no unsourced market figures.
+Only if the owner wants a code-level page. A full package should target a **new** URL (for example under `/process/`), aimed at developers building REC or certificate marketplaces, with a reviewed, tested example: ERC-1155 tokens keyed to registry serial ranges, mint only after the registry confirms a lock, burn-and-retire written back to the registry, role-based access, and a pause control; P2P shown as certificate or bill-credit trading, not electricity sales. Positioning limited to approved claims: since 2022, 1,000+ projects, US primary market, client owns code, keys and accounts, independent audit before launch, one project lead, four ways to work. No "compliant" systems, no unsourced market figures.
 
 ## Owner notes
 

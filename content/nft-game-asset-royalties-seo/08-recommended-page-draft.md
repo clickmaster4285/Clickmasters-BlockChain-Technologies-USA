@@ -30,7 +30,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See where a royalty is paid and where it is not](#where-a-game-item-royalty-is-paid-and-where-it-is-not)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the contracts, admin keys and the market
 

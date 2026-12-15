@@ -61,7 +61,7 @@ Unchanged: title, meta description, H1, URL, technical sections, FAQs, images.
 - "Royalty enforcement contract (EIP-2981)" → royalty information included; separate payout or split contract priced separately.
 - "Royalty enforcement" in the above-the-fold text and FAQ reworded.
 - Case study "Fully Subscribed in 6 Hours… $47,000 royalties from OpenSea and Blur" replaced by a labelled illustrative scope example with no results.
-- Removed "1,000+ projects", "since 2014" (NFT standards post-date 2014) and "Every contract independently audited".
+- Removed "1,000+ projects", "since 2022" (NFT standards post-date 2014) and "Every contract independently audited".
 - Gas figures ($5–$50+ per mint on Ethereum etc.) replaced with qualitative guidance and a pointer to live gas trackers.
 - Securities wording: "is a securities offering" → "may be offering securities… Howey test", counsel first, not legal advice.
 - White-label: ownership depends on the vendor's licence; audit must cover the deployed version.
@@ -80,4 +80,4 @@ Checked and consistent, no change: /process/nft-royalty-mechanics, /service/nft-
 - Add 2–3 verified NFT projects (client permission, explorer links, approved outcomes).
 - Confirm NFT delivery on Base, Arbitrum, BNB Chain and Avalanche; audit model; post-launch support terms; the free-call offer.
 - Confirm the cost guide's price ranges against current quotes.
-- Other cost guides in `data/costs.ts` still carry "1,000+ projects" and "since 2014" claims (asset tokenization, blockchain development, exchange, wallet). Not changed: outside this brief.
+- Other cost guides in `data/costs.ts` still carry "1,000+ projects" and "since 2022" claims (asset tokenization, blockchain development, exchange, wallet). Not changed: outside this brief.

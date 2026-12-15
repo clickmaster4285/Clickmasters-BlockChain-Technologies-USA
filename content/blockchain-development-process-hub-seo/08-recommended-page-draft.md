@@ -13,7 +13,7 @@
 
 ## `[CONFIRM]` items
 
-1. "Building blockchain systems since 2014"
+1. "Founded in 2022"
 2. "Mutual NDA before the first call"
 3. Phase prices (architecture sprint $8K–$20K, full architecture $25K–$60K, testing sprint $12K–$35K, support from $5K a month)
 4. FAQ 10 support price
@@ -29,7 +29,7 @@ The published source is `11-page-content.md`; the body below is a copy of it.
 
 **[Book a Free Strategy Call](/contact)** · [See the six phases](#the-six-phases-at-a-glance)
 
-- Building blockchain systems since 2014 [CONFIRM]
+- Building blockchain systems since 2022 [CONFIRM]
 - Written exit gate at the end of every phase
 - Security work in every phase, not only the audit
 - You own the code, keys and accounts

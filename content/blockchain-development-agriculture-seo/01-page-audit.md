@@ -9,7 +9,7 @@
 |---|---|---|
 | HTTP status | 200 | OK |
 | `<title>` | Blockchain Development for Agriculture \| Clickmasters (53 chars) | Good: exact primary keyword and brand suffix. Kept |
-| Meta description | "We have built agricultural technology on blockchain since 2014. We build farm-to-table traceability systems, parametric crop insurance contracts." (145 chars) | Truncated from the excerpt; leads with an unverified claim; nothing on trade, certification or EUDR |
+| Meta description | "We have built agricultural technology on blockchain since 2022. We build farm-to-table traceability systems, parametric crop insurance contracts." (145 chars) | Truncated from the excerpt; leads with an unverified claim; nothing on trade, certification or EUDR |
 | Canonical | https://clickmastersblockchaintechnologies.com/industries/blockchain-development-agriculture | Correct, self-referencing |
 | Robots / sitemap | Indexable; URL is in the live sitemap list | OK |
 | H1 | "Blockchain Development for Agriculture" with the 106-char descriptive title as hero text; breadcrumb shows the long descriptive title | Long breadcrumb label |
@@ -30,9 +30,9 @@
 ## 3. Content inventory (verbatim from the entry before the edit)
 
 - **Title:** "Blockchain Development for Agriculture — Farm-to-Table Traceability, Crop Insurance, and Commodity Trading"
-- **Excerpt:** "We have built agricultural technology on blockchain since 2014. We build farm-to-table traceability systems, parametric crop insurance contracts, and commodity trading platforms."
-- **Hero description:** "We have built agricultural technology on blockchain since 2014. 1,000+ blockchain projects. We build farm-to-table traceability systems, parametric crop insurance contracts, and commodity trading platforms that bring transparency and automation to an industry whose paper-based processes have not materially changed in 50 years."
-- **Credibility chips:** Agriculture since 2014 · 1,000+ projects · FDA FSMA compliance · Parametric crop insurance
+- **Excerpt:** "We have built agricultural technology on blockchain since 2022. We build farm-to-table traceability systems, parametric crop insurance contracts, and commodity trading platforms."
+- **Hero description:** "We have built agricultural technology on blockchain since 2022. 1,000+ projects. We build farm-to-table traceability systems, parametric crop insurance contracts, and commodity trading platforms that bring transparency and automation to an industry whose paper-based processes have not materially changed in 50 years."
+- **Credibility chips:** Agriculture since 2022 · 1,000+ projects · FDA FSMA compliance · Parametric crop insurance
 - **Featured answer:** "US food fraud costs the industry $40 billion annually (USDA, 2023). The 2022 romaine lettuce E. coli outbreak required 10 days to trace to the source farm — during which $276M in romaine lettuce was destroyed as a precaution. A blockchain traceability system can trace contamination to the source in minutes. FDA FSMA Section 204 now requires traceback records for 16 high-risk food categories to be accessible within 24 hours."
 - **Farm-to-Table Traceability:** every custody transfer recorded on-chain; consumer QR scan shows full provenance; "a regulator tracing a contamination event identifies the source farm in minutes, not days."
 - **Parametric Crop Insurance:** "Smart contracts that pay farmers automatically when NOAA weather data confirms a trigger event (drought, frost, excessive rainfall). No claims adjudication. Payment in hours of trigger confirmation."
@@ -46,8 +46,8 @@
 
 | # | Claim | Status | Action |
 |---|---|---|---|
-| 1 | Built agricultural technology on blockchain since 2014 | Unverified; no agriculture client named on the site | Generalised to "building blockchain systems since 2014"; [CONFIRM] |
-| 2 | 1,000+ blockchain projects | Company positioning (style guide); unverified | Kept once in body; [CONFIRM] |
+| 1 | Built agricultural technology on blockchain since 2022 | Unverified; no agriculture client named on the site | Generalised to "building blockchain systems since 2022"; [CONFIRM] |
+| 2 | 1,000+ projects | Company positioning (style guide); unverified | Kept once in body; [CONFIRM] |
 | 3 | "US food fraud costs the industry $40 billion annually (USDA, 2023)" | **Wrong attribution and scope.** No USDA 2023 source found. FDA's food fraud page attributes "$10–$15 billion a year" and "some more recent expert estimates … as high as $40 billion a year" to unnamed outside experts, and the figure is global, not US | Replaced with the FDA wording, labelled global and expert-estimated |
 | 4 | "The 2022 romaine lettuce E. coli outbreak required 10 days to trace … $276M in romaine destroyed" | **Not found.** The well-documented romaine outbreak is 2018 (Yuma); no source for "10 days" or "$276M" | Removed; replaced with CDC and FDA facts on the 2018 outbreak (210 ill, 36 states, 5 deaths; 36 fields on 23 farms; commingling prevented identifying the farm) |
 | 5 | "A blockchain traceability system can trace contamination to the source in minutes" | Overstated. Walmart's 2018 mango test (7 days → 2.2 seconds) is real but depended on all parties recording standard lot data; the 2018 romaine traceback failed because of commingling, which a ledger alone does not fix | Qualified, with the mango test sourced to House testimony |

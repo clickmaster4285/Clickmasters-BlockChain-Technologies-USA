@@ -77,7 +77,7 @@
 
 | Claim | Status |
 |---|---|
-| Since 2014; 1,000+ projects; one project lead; client owns code, contracts, keys and accounts; independent audit of a frozen commit before launch; four ways to work | Approved list |
+| Since 2022; 1,000+ projects; one project lead; client owns code, contracts, keys and accounts; independent audit of a frozen commit before launch; four ways to work | Approved list |
 | Partnerships: Trail of Bits, Certora ("the kind of review we plan for"), OpenZeppelin (audited libraries, incl. its Uniswap v4 hooks library), Chainlink (reference prices), Fireblocks (admin keys), Alchemy (node/RPC), Cooley LLP ("how we work with lawyers") | Real partnerships, approved; not phrased as a promise that a named firm is engaged on every project |
 | "We are engineers, not a registered market maker, dealer, broker-dealer or investment adviser"; "we do not trade, manage funds or provide liquidity for clients"; "we do not build volume bots, wash trading or self-trading features" | Required scope statements. **Owner to confirm** the company never operates strategies or provides liquidity with its own or client funds |
 | "We build them for token issuers, DeFi protocols, DEX teams and treasuries in the US" | Capability statement; no past client implied. **Owner to confirm** LP systems / v4 hooks are an active service line |

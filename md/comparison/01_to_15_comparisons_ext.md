@@ -1094,7 +1094,7 @@ ERC-721A if your collection allows minting multiple tokens in a single transacti
 
 ## H1: Blockchain Oracle Comparison — Chainlink, Band Protocol, Pyth, and Chronicle
 
-**H2: An oracle brings off-chain data (prices, events, randomness) into smart contracts. The oracle you choose determines the attack surface for your protocol. After building oracle integrations since 2014, here is the production comparison.**
+**H2: An oracle brings off-chain data (prices, events, randomness) into smart contracts. The oracle you choose determines the attack surface for your protocol. After building oracle integrations since 2022, here is the production comparison.**
 
 ---
 

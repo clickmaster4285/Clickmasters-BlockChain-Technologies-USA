@@ -7,7 +7,7 @@
 | Element | Before | After | Check |
 |---|---|---|---|
 | Title | Blockchain Development for Energy \| Clickmasters (generated) | Same text, now pinned in `config/title-overrides-2026.ts` | 48 chars (~400px), unique in the file, keyword first |
-| Meta description | 157-char truncation of a 199-char excerpt led by "since 2014" | Blockchain development for energy: REC and carbon credit platforms, hourly certificates and peer-to-peer trading, built around registry, FERC and state rules. | 158 chars, unique, no unverifiable numbers, equals `excerpt` and `pages.mjs` meta |
+| Meta description | 157-char truncation of a 199-char excerpt led by "since 2022" | Blockchain development for energy: REC and carbon credit platforms, hourly certificates and peer-to-peer trading, built around registry, FERC and state rules. | 158 chars, unique, no unverifiable numbers, equals `excerpt` and `pages.mjs` meta |
 | H1 | Blockchain Development for Energy (template short form) | Blockchain Development for Energy: RECs, Carbon Credits, P2P Trading | 68 chars, primary keyword first |
 | URL | /industries/blockchain-development-energy | Unchanged | — |
 | Canonical | Self | Self (template) | Verified on local render |

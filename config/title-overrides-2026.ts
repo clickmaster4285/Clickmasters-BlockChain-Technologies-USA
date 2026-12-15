@@ -11,7 +11,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/technologies/immutable-x-development":
     "Immutable X Migration & Immutable zkEVM | Clickmasters",
   "/about":
-    "About Us: Blockchain Engineers Since 2014 | Clickmasters",
+    "About Us: Blockchain Engineers Since 2022 | Clickmasters",
   "/partners/blockchain-partner-alchemy":
     "Alchemy Partnership: RPC Infrastructure | Clickmasters",
   "/partners/blockchain-partner-chainlink":

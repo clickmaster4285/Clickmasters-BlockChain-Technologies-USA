@@ -16,7 +16,7 @@
 
 ## `[CONFIRM]` items
 
-1. "Building blockchain systems since 2014" and "1,000+ projects".
+1. "Founded in 2022" and "1,000+ projects".
 2. "Mutual NDA before the first call."
 3. The PROVE method: name, stages, outputs and durations.
 4. Prices: test strategy review $4,000–$10,000 (1–2 weeks); audit-readiness testing sprint $12,000–$35,000 (2–5 weeks); dApp release QA $8,000–$20,000 to set up (2–4 weeks), then per release; ongoing retainer from $6,000 a month.
@@ -31,7 +31,7 @@ Items marked `[CONFIRM]` are stripped from the published page by `scripts/conten
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-prove-testing-method)
 
-- Building blockchain systems since 2014 [CONFIRM]
+- Building blockchain systems since 2022 [CONFIRM]
 - Invariants written before campaigns run
 - Mutation score reported, not only coverage
 - You own the code, keys and accounts
@@ -59,7 +59,7 @@ We test Solidity and Vyper on Ethereum and its layer 2 networks, and Rust progra
 
 The previous version of this page listed five test types in about 400 words, and the template showed only four. It called 95% line coverage an "industry standard minimum", which no standard sets. It also named OpenZeppelin Defender, which shut down on 1 July 2026 ([OpenZeppelin](https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender)).
 
-Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a testing engagement, the first thing you receive is a written list of the properties your system must keep and how each one will be tested. [CONFIRM: since 2014 and 1,000+ projects are approved positioning]
+Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a testing engagement, the first thing you receive is a written list of the properties your system must keep and how each one will be tested. [CONFIRM: since 2022 and 1,000+ projects are approved positioning]
 
 ## Why Testing Still Matters When Most Losses Are Not Code Bugs
 

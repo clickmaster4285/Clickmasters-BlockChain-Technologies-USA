@@ -31,7 +31,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See what has been tried in grant tracking](#what-has-been-tried-in-grant-tracking)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, the keys and the grant data
 

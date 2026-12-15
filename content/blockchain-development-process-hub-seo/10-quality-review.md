@@ -72,7 +72,7 @@ TekRevol keeps the edge on a worked budget example; the new page leads on gates,
 
 ## 5. `[CONFIRM]` items for the company
 
-1. "Building blockchain systems since 2014".
+1. "Founded in 2022".
 2. "Mutual NDA before the first call".
 3. Phase prices: architecture sprint $8,000–$20,000; full architecture $25,000–$60,000; testing sprint $12,000–$35,000; support from $5,000 a month (same figures as the architecture, QA and startups pages).
 

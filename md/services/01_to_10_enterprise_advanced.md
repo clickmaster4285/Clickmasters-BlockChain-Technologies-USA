@@ -401,7 +401,7 @@ Not directly during transaction execution (which is deterministic). For off-chai
 
 ## H1: Enterprise Blockchain Governance — Consortium Design, Voting Rights, and Conflict Resolution
 
-**H2: Technical architecture is 40% of an enterprise blockchain project. Governance design is the other 60% — and it is what most implementations get wrong. Here is the governance framework that has enabled multi-competitor consortia to operate since 2014.**
+**H2: Technical architecture is 40% of an enterprise blockchain project. Governance design is the other 60% — and it is what most implementations get wrong. Here is the governance framework we use for multi-competitor consortia.**
 
 ---
 

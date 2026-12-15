@@ -401,7 +401,7 @@ All fixes applied and build passes. 19 of 20 scripts regenerate cleanly; 1 scrip
 
 All `.md` files in this directory follow a consistent content style defined in `CLICKMASTERS_CONTENT_STYLE_GUIDE.md` at the project root:
 
-- **Direct, authoritative voice** — avoids marketing fluff, speaks from 11+ years and 1,000+ projects of experience
+- **Direct, authoritative voice** — avoids marketing fluff, speaks from 1,000+ projects of experience
 - **Quantified claims** — cost ranges, timeline estimates, ROI figures are specific, not vague
 - **Honest limitations** — each page acknowledges when blockchain is not the right solution
 - **Security-first framing** — audit requirements, compliance obligations, and common failure modes are explicitly addressed

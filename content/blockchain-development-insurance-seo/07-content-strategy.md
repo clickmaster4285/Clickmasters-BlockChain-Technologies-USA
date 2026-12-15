@@ -44,7 +44,7 @@
 
 - **Keep and expand:** parametric contracts, trigger examples, claims automation ("not every claim can be parametric"), reinsurance settlement, fraud (title topic, now its own H3), both FAQs, CTA intent.
 - **Change:** fraud statistic (attributed and caveated), oracle claims, heading hierarchy, credibility strip, excerpt and meta, H1 (66 chars, keeps "Parametric, Claims and Fraud").
-- **Remove:** unsourced percentages and day counts, the unverifiable crop case study, "no fraud / payment in minutes", derivatives and cat bonds described as claims mechanisms, insurance-specific "since 2014" and "reinsurance settlement experience".
+- **Remove:** unsourced percentages and day counts, the unverifiable crop case study, "no fraud / payment in minutes", derivatives and cat bonds described as claims mechanisms, insurance-specific "since 2022" and "reinsurance settlement experience".
 
 ## 5. Trust and evidence plan
 

@@ -73,7 +73,7 @@
 | Embedded-wallet providers shipped in production | The page names Privy, Dynamic, Turnkey, MetaMask Embedded Wallets and Coinbase CDP | 05: embedded wallets, stack table |
 | "Independent audit on every production deployment; we don't audit our own code" | Only stated on /templates/about-clickmasters-blockchain | 05: security section |
 | Cost ranges and timelines | Taken from ClickMasters' own cost guides labelled "Updated for 2025"; the WalletConnect timeline of 3–6 weeks is an estimate | 05: cost section, FAQs |
-| "Founded 2014" / "1,000+ projects" | Conflicts with the site's own "illustrative" disclaimers; not on /about or in the schema | **Not used** |
+| "Founded in 2022" / "1,000+ projects" | Conflicts with the site's own "illustrative" disclaimers; not on /about or in the schema | **Not used** |
 | Portfolio and case studies | The site labels them illustrative | **Not used** |
 | Reviews, ratings, testimonials, awards, certifications | None found (no Clutch or GoodFirms profile was located) | Proof placeholder only |
 | Team bios and a technical reviewer | None published | Placeholder (06 §5) |

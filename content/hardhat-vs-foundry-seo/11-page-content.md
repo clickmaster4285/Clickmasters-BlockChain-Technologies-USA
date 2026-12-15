@@ -9,7 +9,7 @@ Breadcrumb: Home › Comparisons › Hardhat vs Foundry
 Primary keyword: hardhat vs foundry (secondary: foundry vs hardhat, hardhat 3 vs foundry, solidity development frameworks, foundry testing framework, hardhat smart contract testing, solidity fuzz testing, hardhat vs foundry performance, foundry vs hardhat deployment, solidity development tools, smart contract testing frameworks)
 Not targeted (owned elsewhere): blockchain QA / testing strategy (/service/blockchain-qa-testing-strategy), smart contract development (/service/smart-contract-development), best blockchain development tools (/listicles/best-blockchain-development-tools), Solidity vs Rust, Solidity vs Vyper (their comparison pages)
 Author: Clickmasters Blockchain Team · Published 23 June 2025 · Updated 11 December 2026
-Company claims: approved "since 2014" and "1,000+ projects" only. No benchmark was run; no performance numbers are given. No client work or team practice is claimed. Every framework fact is sourced in file 06 and was checked on 11 December 2026 against Hardhat 3.25.0 and Foundry 1.10.1.
+Company claims: approved "since 2022" and "1,000+ projects" only. No benchmark was run; no performance numbers are given. No client work or team practice is claimed. Every framework fact is sourced in file 06 and was checked on 11 December 2026 against Hardhat 3.25.0 and Foundry 1.10.1.
 -->
 
 # Hardhat vs Foundry: Which Solidity Development Framework Should You Choose?
@@ -535,4 +535,4 @@ Get technical guidance on selecting, integrating and testing the right Solidity 
 
 **[Book a Free Strategy Call](/contact)** · [See our smart contract development service](/service/smart-contract-development)
 
-*This comparison is general information, current to 11 December 2026 (Hardhat 3.25.0, Foundry 1.10.1). Both frameworks release often; check the linked documentation before you decide. ClickMasters has no commercial relationship with Nomic Foundation, the Foundry maintainers or OpenZeppelin. Clickmasters Blockchain Technologies, building blockchain systems since 2014.*
+*This comparison is general information, current to 11 December 2026 (Hardhat 3.25.0, Foundry 1.10.1). Both frameworks release often; check the linked documentation before you decide. ClickMasters has no commercial relationship with Nomic Foundation, the Foundry maintainers or OpenZeppelin. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*

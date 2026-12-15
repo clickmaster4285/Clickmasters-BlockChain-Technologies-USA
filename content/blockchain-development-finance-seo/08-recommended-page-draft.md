@@ -26,7 +26,7 @@ Written to fit the existing industry template (`data/industries.js` block types:
 - **Badge:** FINANCIAL SERVICES
 - **H1:** Blockchain Development for Financial Services and Capital Markets
 - **Description:** We design and build tokenization, settlement and shared-ledger systems for banks, asset managers and market infrastructure firms. Regulatory mapping, audited contracts and core-system integration are planned together from the first week.
-- **Credibility strip:** Building blockchain systems since 2014 · Permissioned and public-chain delivery · US regulatory mapping in discovery · Independent audit before go-live
+- **Credibility strip:** Building blockchain systems since 2022 · Permissioned and public-chain delivery · US regulatory mapping in discovery · Independent audit before go-live
 
 ---
 
@@ -36,7 +36,7 @@ Written to fit the existing industry template (`data/industries.js` block types:
 
 This page is for regulated institutions: commercial and custody banks, asset and fund managers, broker-dealers, transfer agents, and the firms that run payment and settlement infrastructure. The work is wholesale. It moves cash, securities and collateral between institutions, and every design decision has to survive a supervisory exam, an external audit and an operational risk review. If you are building a consumer app, wallet or neobank feature, our page on [blockchain development for fintech companies](/industries/blockchain-development-fintech) covers that work.
 
-Clickmasters has built blockchain systems since 2014 and has delivered 1,000+ projects across finance, real estate and enterprise [CONFIRM: both figures appear on site templates but not on the homepage or About page]. For a financial client the deliverable is rarely a single smart contract. It is a ledger design, the controls around it, and the integrations that let treasury, operations and compliance teams use it without changing how they report.
+Clickmasters has built blockchain systems since 2022 and has delivered 1,000+ projects across finance, real estate and enterprise [CONFIRM: both figures appear on site templates but not on the homepage or About page]. For a financial client the deliverable is rarely a single smart contract. It is a ledger design, the controls around it, and the integrations that let treasury, operations and compliance teams use it without changing how they report.
 
 The market has moved past proofs of concept. J.P. Morgan reports more than $4 trillion in transaction volume across its [Kinexys platform](https://www.jpmorgan.com/kinexys/index) since inception and more than $7 billion in average daily volume. Broadridge's Distributed Ledger Repo platform settled about [$7.6 trillion of repo in October 2026](https://fxnewsgroup.com/forex-news/platforms/broadridges-dlr-platform-processes-345bn-in-daily-repo-transactions-in-october-2026/). For most institutions the open question is no longer whether the technology works. It is which workflow justifies the integration, audit and compliance cost.
 
@@ -297,7 +297,7 @@ Yes, on a separate track. This page covers banks, asset managers, broker-dealers
 - **Primary button:** Book a Free Strategy Call → /contact
 - **Secondary button:** Request a Financial Services Blockchain Proposal
 
-Footer credential line (site-wide footer, not part of this entry): Clickmasters Blockchain Technologies. Founded 2014. 1,000+ projects. `[CONFIRM]`
+Footer credential line (site-wide footer, not part of this entry): Clickmasters Blockchain Technologies. Founded in 2022. 1,000+ projects. `[CONFIRM]`
 
 ---
 

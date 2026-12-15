@@ -222,7 +222,7 @@ The games thriving in 2025 share one characteristic: they are genuinely fun to p
       "provider": {
         "@type": "Organization",
         "name": "Clickmasters Blockchain Technologies",
-        "foundingDate": "2014",
+        "foundingDate": "2022",
         "url": "https://clickmastersblockchaintechnologies.com"
       },
       "areaServed": {

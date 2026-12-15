@@ -74,7 +74,7 @@ Emitted (local check, port 3000, 4 Dec 2026): Service, BreadcrumbList ×2, FAQPa
 ## 8. Pre-publish checks
 
 - [x] Title ≤60; description 141 = excerpt; H1 ≤70 with keyword
-- [x] Definition first; "since 2014" and "1,000+ projects" once each ([CONFIRM])
+- [x] Definition first; "since 2022" and "1,000+ projects" once each ([CONFIRM])
 - [x] BRIEF method; comparison (8 rows); costs; fit list; 12 FAQs; CTA and NDA line; "not legal advice" footer
 - [x] 16 internal destinations + /contact, all 200 and in the sitemap
 - [x] No forbidden words ("innovation" in an audience description replaced during review)

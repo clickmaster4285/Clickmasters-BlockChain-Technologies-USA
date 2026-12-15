@@ -4,7 +4,7 @@
 
 ## 1. Company claims
 
-Approved only: "since 2014", "1,000+ projects". No NDA, support-retainer or client-result claims.
+Approved only: "since 2022", "1,000+ projects". No NDA, support-retainer or client-result claims.
 
 ## 2. External claims on the page
 

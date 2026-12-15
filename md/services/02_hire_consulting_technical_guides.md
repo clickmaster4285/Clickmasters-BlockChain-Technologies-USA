@@ -528,7 +528,7 @@ Anonymous teams can succeed but face a significant trust disadvantage. Documente
 **Schema:** Article, BreadcrumbList
 **Internal Links:** /blockchain-consulting/, /blockchain-development-services/, /resources/enterprise-blockchain-implementation-guide/
 
-After 1,000+ blockchain projects since 2014, these are the mistakes we see repeatedly.
+After 1,000+ projects since 2022, these are the mistakes we see repeatedly.
 
 **Mistake 1: Building before specifying.** The #1 cause of blockchain project cost overruns is undefined scope. A 40-page Technical Specification Document approved before development prevents $50,000+ in rework.
 

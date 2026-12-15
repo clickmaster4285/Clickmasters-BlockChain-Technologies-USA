@@ -309,4 +309,4 @@ Going to a conference with a scoped idea gets better conversations. Book a 30-mi
 
 **[Book a Free Strategy Call](/contact)** · [See our blockchain development services](/service/blockchain-development-services)
 
-*This guide is general information, last reviewed 11 December 2026. Event dates, venues and formats are set by the organizers and can change; always confirm on the official site before booking. ClickMasters is not affiliated with, and does not organize, any event listed. Clickmasters Blockchain Technologies, building blockchain systems since 2014.*
+*This guide is general information, last reviewed 11 December 2026. Event dates, venues and formats are set by the organizers and can change; always confirm on the official site before booking. ClickMasters is not affiliated with, and does not organize, any event listed. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*

@@ -80,7 +80,7 @@ ScienceSoft has stronger visible credentials (ISO 13485, named experts, a long h
 
 | # | Claim | Where | Why |
 |---|---|---|---|
-| 1 | "Building blockchain systems since 2014" / "since 2014" | Credibility strip, intro | Approved positioning; not evidenced on the site |
+| 1 | "Founded in 2022" / "since 2022" | Credibility strip, intro | Approved positioning; not evidenced on the site |
 | 2 | "1,000+ projects" | Intro (once) | Approved positioning; no public evidence. No healthcare client is named anywhere on the site |
 | 3 | Independent smart contract review, penetration testing and on-chain privacy review before go-live | Credibility strip, PULSE stage E, comparison table | Process commitment |
 | 4 | Part 11 validation documentation | PULSE stage S, FAQ 7 | Requires a computer-system-validation capability or partner |
@@ -93,7 +93,7 @@ ScienceSoft has stronger visible credentials (ISO 13485, named experts, a long h
 
 | Removed | Reason |
 |---|---|
-| "Healthcare since 2014" / "built healthcare data systems on blockchain since 2014" | No evidence of healthcare work since 2014 |
+| "Healthcare since 2022" / "built healthcare data systems on blockchain since 2022" | No evidence of healthcare work since 2022 |
 | IBM "$10.9 million… 13th consecutive year" (as US 2023) | Stale and mislabelled (global, 2023); replaced by IBM 2025 |
 | "distributes the risk", "reducing the breach surface area dramatically" | Unsupported; PHI stores remain targets |
 | "eliminates the possibility of post-hoc data manipulation" | Wrong; a ledger makes changes detectable |

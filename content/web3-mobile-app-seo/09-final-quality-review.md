@@ -67,7 +67,7 @@ These are marked inline in 05 as `[VERIFY]`:
 
 ## 5. Things deliberately left out
 
-- **"Founded 2014 / 1,000+ projects".** This appears on some ClickMasters pages but conflicts with the site's own "illustrative examples" disclaimers. It isn't on /about or in the schema.
+- **"Founded in 2022 / 1,000+ projects".** This appears on some ClickMasters pages but conflicts with the site's own "illustrative examples" disclaimers. It isn't on /about or in the schema.
 - **Homepage portfolio items** (Aurora, Stratos, Nexus Wallet, Quorum DAO) and **/case-studies metrics**. The site labels these illustrative.
 - **Any rating, award, certification, client name, download count or testimonial.**
 - **Partner claims** (Trail of Bits, Certora, Fireblocks and others). Partner pages exist, but formal partnership status wasn't verified.

@@ -4,7 +4,7 @@
 **Schema:** Article, BreadcrumbList
 **Internal Links:** /blockchain-development-cost/, /smart-contract-development-cost/, /defi-development-cost/
 
-Use this interactive cost model to estimate your blockchain development budget. All estimates based on Clickmasters Blockchain Technologies' delivered projects since 2014.
+Use this interactive cost model to estimate your blockchain development budget. All estimates based on Clickmasters Blockchain Technologies' delivered projects since 2022.
 
 ### How to Use This Calculator
 

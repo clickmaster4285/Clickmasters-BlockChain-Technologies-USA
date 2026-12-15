@@ -6,7 +6,7 @@ Primary sources re-read directly for this package: the SEC/CFTC interpretation P
 
 ## 1. Current-page claims
 
-Outcome for all 19 live claims is in file 01 §4. Summary: 6 kept (standards, P2E design challenge, Unity SDK pattern, site-sourced Unity price, economy-before-code principle, Solana sub-second blocks); 6 qualified (ownership vs licence, cross-game use, Polygon fees, "since 2014", "1,000+", "stress-tested"); 5 corrected (market size, royalties, Immutable X, credibility chain list, read time); 2 removed (Newzoo $300B attribution, case study as client result).
+Outcome for all 19 live claims is in file 01 §4. Summary: 6 kept (standards, P2E design challenge, Unity SDK pattern, site-sourced Unity price, economy-before-code principle, Solana sub-second blocks); 6 qualified (ownership vs licence, cross-game use, Polygon fees, "since 2022", "1,000+", "stress-tested"); 5 corrected (market size, royalties, Immutable X, credibility chain list, read time); 2 removed (Newzoo $300B attribution, case study as client result).
 
 ## 2. Claims in the new draft
 
@@ -68,7 +68,7 @@ Outcome for all 19 live claims is in file 01 §4. Summary: 6 kept (standards, P2
 | 54 | Cost ranges: tokenomics $15k–$40k; NFT asset system from $70k; P2E layer for existing game from $85k; running costs $500–$3,000/month blockchain infrastructure | `/cost/gamefi-development-cost` | Reviewed Dec 2026 | SITE, CO |
 | 55 | Full GameFi platform from $150k, mid $300k–$400k; 20 / 28–36 / 48 weeks | Style guide §5–6 | — | SITE (style guide), CO |
 | 56 | Wallet sign-in and NFT inventory from $15k | Style guide "Web3 integration (into existing app)" entry point | — | SITE, CO (6–10 week timeline is new) |
-| 57 | Since 2014; 1,000+ projects; mutual NDA before first call | Style guide approved positioning | — | CO |
+| 57 | Since 2022; 1,000+ projects; mutual NDA before first call | Style guide approved positioning | — | CO |
 | 58 | LEVEL method, outputs and week ranges | New for this page | — | CO |
 
 ## 3. Claims deliberately not used

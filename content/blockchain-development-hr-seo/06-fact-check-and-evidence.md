@@ -13,7 +13,7 @@
 | 5 | "$0.10–$2.00 per payment" | Partly verified (network fee only) | Removed |
 | 6 | Case study (340 contractors, 94%, $41/mo vs $42k–$63k/mo, etc.) | Not verified; internally inconsistent; labelled illustrative on its own page | Removed figures; linked as illustrative |
 | 7 | FAQ: USDC payroll legality | Partly verified | Expanded |
-| 8 | "Since 2014", "1,000+ projects" | Company positioning | [CONFIRM] |
+| 8 | "Since 2022", "1,000+ projects" | Company positioning | [CONFIRM] |
 
 ## 2. Claims used in the new page
 
@@ -55,7 +55,7 @@
 
 | Claim | Status |
 |---|---|
-| Since 2014; 1,000+ projects | [CONFIRM] |
+| Since 2022; 1,000+ projects | [CONFIRM] |
 | Mutual NDA before the first call | [CONFIRM] |
 | HIRED method, outputs and week ranges | [CONFIRM] |
 | Timelines not on the cost pages (ATS integration 6–12 weeks; single contract 4–10 weeks) | [CONFIRM] |
@@ -124,7 +124,7 @@ Status key: Verified / Partly verified / Not verified / Wrong.
 | Visa stablecoin settlement | 16 Dec 2025: Visa launched USDC settlement for US issuers/acquirers (Cross River Bank, Lead Bank; Solana); monthly stablecoin settlement >$3.5B annualized run rate (as of 30 Nov 2025); broader availability through 2026. Later ">$25B run rate" claim is secondary only. | https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.21951.html | 16 Dec 2025 | Verified ($3.5B); Not verified ($25B) |
 | Deel | Stablecoin salary payouts via MoonPay partnership (announced Feb 2026; employee payouts live ~20 May 2026, US + Eurozone first); USDC/EURC. "10,000+ contractors paid in stablecoins" = vendor-reported. | https://www.deel.com/blog/introducing-stablecoin-salary-payouts/ ; https://www.cpapracticeadvisor.com/2026/05/26/deel-announces-stablecoin-salary-payouts-new-head-of-crypto/183971/ | Feb–May 2026 | Verified (vendor-reported) |
 | Rise | Vendor-reported: passed $1B total payroll volume (Nov 2025); USDC/USDT. | https://www.riseworks.io | Nov 2025 | Partly verified (vendor-reported) |
-| Bitwage | Operating since 2014; contractor-focused crypto/stablecoin payouts; "$400M+ processed" (vendor/secondary). | https://www.bitwage.com | n.d. | Partly verified (vendor-reported) |
+| Bitwage | Operating since 2022; contractor-focused crypto/stablecoin payouts; "$400M+ processed" (vendor/secondary). | https://www.bitwage.com | n.d. | Partly verified (vendor-reported) |
 | Toku | 13 Jan 2026: global stablecoin payroll on Polygon; claims integration with ADP/Workday/UKG/Gusto; "$1B annual token payroll volume" (vendor-reported). | https://www.toku.com | 13 Jan 2026 | Partly verified (vendor-reported) |
 | IRS wages in crypto | FMV of virtual currency paid as wages (USD on date paid) is subject to income tax withholding, FICA, FUTA; reported on W-2. Contractor payments = self-employment income; 1099-NEC. (Notice 2014-21; IRS digital asset FAQ.) | https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-virtual-currency-transactions ; https://www.irs.gov/irb/2014-16_IRB#NOT-2014-21 | 2014; FAQ current | Verified |
 | Form 1099-DA | Brokers report gross proceeds for digital-asset sales effected on/after 1 Jan 2025; basis for covered securities from 1 Jan 2026 (T.D. 10000). Affects contractors cashing out stablecoins via custodial brokers. | https://www.irs.gov/instructions/i1099da ; https://www.irs.gov/newsroom/final-regulations-and-related-IRS-guidance-for-reporting-by-brokers-on-sales-and-exchanges-of-digital-assets | Jul 2024; 2025–2026 | Verified |

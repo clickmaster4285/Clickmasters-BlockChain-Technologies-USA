@@ -10,7 +10,7 @@
 | HTTP status | 200 | — |
 | `<title>` | Blockchain Development for Insurance \| Clickmasters | 51 chars. Generated from the slug pattern; the path had no entry in `config/title-overrides-2026.ts` |
 | Meta description | Blockchain for insurance: parametric policies that pay on verified trigger events, and fraud detection backed by tamper-evident claim records. | 143 chars, set in `config/description-overrides.ts`. Overrides the entry's `excerpt` |
-| Entry `excerpt` (not shown as meta) | "We have built insurance technology on blockchain since 2014. We build parametric insurance contracts that pay automatically on verified trigger events and fraud detection systems with immutable claim history." | Unverified insurance-specific claim |
+| Entry `excerpt` (not shown as meta) | "We have built insurance technology on blockchain since 2022. We build parametric insurance contracts that pay automatically on verified trigger events and fraud detection systems with immutable claim history." | Unverified insurance-specific claim |
 | Canonical | https://clickmastersblockchaintechnologies.com/industries/blockchain-development-insurance | Self-referencing |
 | Robots | index, follow | — |
 | Open Graph | og:type article; og:image `/assets/insurance-industry.svg` | SVG OG images are not rendered by most social platforms |
@@ -42,8 +42,8 @@ The use-case sub-topics are all H2s, so "Insurance Blockchain Use Cases" is an e
 
 | Block | Live content (verbatim) | Words |
 |---|---|---|
-| Hero description | "We have built insurance technology on blockchain since 2014. 1,000+ blockchain projects. We build parametric insurance contracts that pay automatically on verified trigger events, fraud detection systems with immutable claim history, and reinsurance settlement networks that eliminate manual reconciliation." | 39 |
-| Credibility strip | Insurance since 2014 · 1,000+ projects · Oracle integration for real-world trigger data · Reinsurance settlement experience | — |
+| Hero description | "We have built insurance technology on blockchain since 2022. 1,000+ projects. We build parametric insurance contracts that pay automatically on verified trigger events, fraud detection systems with immutable claim history, and reinsurance settlement networks that eliminate manual reconciliation." | 39 |
+| Credibility strip | Insurance since 2022 · 1,000+ projects · Oracle integration for real-world trigger data · Reinsurance settlement experience | — |
 | Featured answer | "US insurance fraud costs the industry $308 billion annually, according to the Coalition Against Insurance Fraud. Claims processing consumes 25–40% of insurance operating expense. Smart contract insurance addresses both: automating claims for verifiable events eliminates adjudication cost, and immutable claim history eliminates the duplicate claims and inflated losses that drive fraud." | 52 |
 | Parametric Insurance Smart Contracts | "A parametric insurance contract pays automatically when a predefined, measurable trigger event occurs — flight delayed more than 2 hours, rainfall below threshold in a defined geographic area, earthquake above magnitude 5.0. No claims adjudication. No fraud. Payment in minutes. We build parametric insurance contracts with Chainlink oracle integration for trigger verification. For crop insurance, flight delay insurance, weather derivatives, and catastrophe bonds — parametric blockchain contracts are the most cost-efficient claims mechanism available." | 76 |
 | Claims Processing Automation | "Not all claims can be parametric — but a significant portion of routine claims (auto glass replacement, standard medical procedure billing, property damage below threshold) can be automated with smart contract verification against approved provider records and coverage parameters. Automating 40–60% of claims volume by count reduces adjudication staff by a proportional amount." | 54 |
@@ -63,8 +63,8 @@ The use-case sub-topics are all H2s, so "Insurance Blockchain Use Cases" is an e
 
 | # | Claim (live) | Status | Action |
 |---|---|---|---|
-| C1 | "We have built insurance technology on blockchain since 2014" / "Insurance since 2014" | **Unverified.** "Since 2014" is approved company-wide positioning (style guide), but nothing on the site names an insurance client or project | Replace with company-wide "Building blockchain systems since 2014" [CONFIRM] |
-| C2 | "1,000+ blockchain projects" | Unverified company claim (style guide positioning) | Keep once, company-wide, [CONFIRM] |
+| C1 | "We have built insurance technology on blockchain since 2022" / "Insurance since 2022" | **Unverified.** "Since 2022" is approved company-wide positioning (style guide), but nothing on the site names an insurance client or project | Replace with company-wide "Founded in 2022" [CONFIRM] |
+| C2 | "1,000+ projects" | Unverified company claim (style guide positioning) | Keep once, company-wide, [CONFIRM] |
 | C3 | "Reinsurance settlement experience" | **Unverified.** No reinsurance project on the site | Remove from credibility strip |
 | C4 | "Oracle integration for real-world trigger data" | Capability statement; the site has oracle integration process and comparison pages but no insurance delivery | Replaced by a described oracle design approach; not presented as delivered work |
 | C5 | "$308 billion annually" (Coalition Against Insurance Fraud) | **Partly right, mislabelled.** The 2022 Coalition study (CSU task force) estimates **$308.6 billion a year across all lines**, including $68.7B Medicare/Medicaid, $74.7B life and $36.3B healthcare; property and casualty is $45B. It is not a cost "to the industry" only, and Rutgers researchers (Nov 2024) question its method | Keep, corrected and attributed with the line breakdown and the caveat |
@@ -120,7 +120,7 @@ See file 05. Main overlaps: `/service/blockchain-development-insurance` (same in
 | Parametric smart contracts (expanded, corrected) | $308B statistic (attributed, broken down, caveated) | 25–40%, 40–60%, 30–90 days, 90–120 days figures |
 | Trigger examples (flight > 2 h, rainfall, earthquake) | Fraud claims (limited to duplicate detection among participants) | Crop case study and its results |
 | Claims processing automation (reframed) | Oracle claims (no unverified provider list) | "Most cost-efficient claims mechanism" |
-| Reinsurance settlement (sourced to B3i history) | Weather derivatives / cat bonds (moved to regulation) | "Insurance since 2014", "Reinsurance settlement experience" |
+| Reinsurance settlement (sourced to B3i history) | Weather derivatives / cat bonds (moved to regulation) | "Insurance since 2022", "Reinsurance settlement experience" |
 | Fraud reduction (now its own H3) | Heading hierarchy (use cases as H3) | "Eliminate manual reconciliation" |
 | Both FAQs (rewritten as FAQ 4 and 5) | Credibility strip and CTA | — |
 

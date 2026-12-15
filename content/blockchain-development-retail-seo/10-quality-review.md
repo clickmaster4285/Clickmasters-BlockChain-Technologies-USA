@@ -77,7 +77,7 @@ Not changed: template, route and lib files; any other slug's entry; other packag
 
 ## 5. `[CONFIRM]` items for the company
 
-1. "Clickmasters has built blockchain systems since 2014 across 1,000+ projects" — no retail client or project is named on the site.
+1. "Clickmasters has built blockchain systems since 2022 across 1,000+ projects" — no retail client or project is named on the site.
 2. "Mutual NDA before the first call."
 3. CART method name, stage outputs and week ranges.
 4. Fit and architecture assessment from $15,000 (3–7 weeks); tokenized loyalty build timeline 8–16 weeks. Other cost rows come from the style guide and `/cost/nft-development-cost`.
@@ -87,7 +87,7 @@ Not changed: template, route and lib files; any other slug's entry; other packag
 
 ## 6. Removed or corrected claims (from the live page)
 
-"$80 billion lost to ORC and counterfeiting" (no source); "25% of luxury goods sold online are counterfeit, Global Brand Counterfeiting Report 2023" (report not found); "instant, unforgeable proof" and "counterfeits cannot replicate the on-chain record" (wrong without secure tags); "processing cost under 0.5%" (contradicted by the site's gateway page and current processor pricing); "retain customers at rates points programs cannot match" (unsupported); the 340% / $4,800 / 180 trades / $28,000 vs $57,600 case study as a result (the site's version is labelled illustrative and describes a different business with different numbers); "Retail since 2014" and "NFT loyalty case study" chips; USDC "final in under 60 seconds" (qualified as network-dependent). Details in file 06 §1.
+"$80 billion lost to ORC and counterfeiting" (no source); "25% of luxury goods sold online are counterfeit, Global Brand Counterfeiting Report 2023" (report not found); "instant, unforgeable proof" and "counterfeits cannot replicate the on-chain record" (wrong without secure tags); "processing cost under 0.5%" (contradicted by the site's gateway page and current processor pricing); "retain customers at rates points programs cannot match" (unsupported); the 340% / $4,800 / 180 trades / $28,000 vs $57,600 case study as a result (the site's version is labelled illustrative and describes a different business with different numbers); "Retail since 2022" and "NFT loyalty case study" chips; USDC "final in under 60 seconds" (qualified as network-dependent). Details in file 06 §1.
 
 ## 7. Unresolved issues
 

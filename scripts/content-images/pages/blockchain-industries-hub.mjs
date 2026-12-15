@@ -37,7 +37,7 @@ export default {
         body += text(80, 236, "Blockchain", { size: 50, weight: 700 });
         body += text(80, 296, "by industry", { size: 50, weight: 700, fill: C.amber });
         body += text(80, 352, "18 industries compared by what is\nactually live, the rules that apply\nand what a first project costs.", { size: 20, fill: C.muted, lh: 29 });
-        ["Since 2014", "1,000+ projects", "18 guides"].forEach((l, i) => {
+        ["Since 2022", "1,000+ projects", "18 guides"].forEach((l, i) => {
           body += pill(80, 480 + i * 56, l, { size: 15, w: 260 });
         });
         STATUS.forEach(([label, col, fill, items], i) => {

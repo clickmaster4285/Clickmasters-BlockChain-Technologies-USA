@@ -136,7 +136,7 @@ Valid structured data does not guarantee enhanced results.
 - [x] Title ≤60 and unique; description 144 chars, equals excerpt
 - [x] H1 ≤70 with primary keyword
 - [x] Definition in the first 150 words (at-a-glance card)
-- [x] "Since 2014" and "1,000+ projects" once each in the intro ([CONFIRM])
+- [x] "Since 2022" and "1,000+ projects" once each in the intro ([CONFIRM])
 - [x] Named methodology (ISSUE) with stage outputs
 - [x] Comparison table (8 rows), cost table, not-the-right-fit list
 - [x] 12 FAQs: pricing, timeline, key technical decision first

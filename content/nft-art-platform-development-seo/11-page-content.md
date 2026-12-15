@@ -8,7 +8,7 @@ URL: /service/nft-art-platform-development
 Breadcrumb: Home › Services › NFT Art Platform Development
 Primary keyword: NFT art platform development (secondary: NFT art platform, NFT art marketplace for artists and galleries, curated NFT art platform, generative art platform, on-chain art, digital certificate of authenticity for artwork, NFT artist royalties, NFT art provenance)
 Not targeted (owned elsewhere): "NFT development company" / "NFT marketplace development" / white-label NFT marketplace (/service/nft-development-company), NFT marketplace smart contract code (/service/nft-marketplace-smart-contract), "NFT royalties" / EIP-2981 mechanics (/process/nft-royalty-mechanics), "NFT development cost" (/cost/nft-development-cost), "IPFS vs Arweave" (/comparison/ipfs-vs-arweave-vs-on-chain-nft), "best blockchain for NFTs" (/listicles/best-blockchain-for-nfts), "how to launch an NFT collection" (/howto/how-to-launch-nft-collection), "hire NFT developer" (/hire/hire-nft-developer), NFT development FAQ (/faqs/nft-development-faq), media and music rights (/industries/blockchain-development-media), NFT rarity tools (/calculators/nft-rarity-calculator).
-Company claims: approved "since 2014", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work. No art clients, galleries, artists or platforms claimed; every named platform, sale or institution is a public example with no relationship stated or implied. Price: labelled starting points copied from /cost/nft-development-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal or tax advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work. No art clients, galleries, artists or platforms claimed; every named platform, sale or institution is a public example with no relationship stated or implied. Price: labelled starting points copied from /cost/nft-development-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal or tax advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # NFT Art Platform Development for Artists, Galleries and Museums
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", one project lead, clie
 
 **[Book a Free Strategy Call](/contact)** · [See what has happened to NFT art platforms](#what-has-happened-to-nft-art-platforms)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, contracts, keys and collector data
 

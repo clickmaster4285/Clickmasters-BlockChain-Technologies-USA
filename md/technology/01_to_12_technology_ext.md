@@ -11,7 +11,7 @@
 
 ## H1: Arbitrum Development Services — Ethereum L2 Smart Contracts and DeFi Protocols
 
-**H2: Arbitrum is the largest Ethereum Layer 2 by TVL ($10B+) — providing Ethereum-equivalent security at 90–99% lower cost. We have built on Arbitrum since its mainnet launch in 2021. Here is what Arbitrum development includes and when it is the right choice.**
+**H2: Arbitrum is the largest Ethereum Layer 2 by TVL ($10B+) — providing Ethereum-equivalent security at 90–99% lower cost. Here is what Arbitrum development includes and when it is the right choice.**
 
 ---
 

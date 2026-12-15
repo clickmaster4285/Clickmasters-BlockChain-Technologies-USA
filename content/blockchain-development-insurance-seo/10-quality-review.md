@@ -80,7 +80,7 @@ Rapid Innovation matches US commercial intent closely and publishes a fixed star
 
 | # | Claim | Where | Why |
 |---|---|---|---|
-| 1 | "Building blockchain systems since 2014" / "since 2014" | Credibility strip, intro | Approved positioning; not evidenced on the site |
+| 1 | "Founded in 2022" / "since 2022" | Credibility strip, intro | Approved positioning; not evidenced on the site |
 | 2 | "1,000+ projects" | Intro (once) | Approved positioning; no public evidence. No insurance client is named anywhere on the site |
 | 3 | Independent smart contract review, penetration testing, privacy review and parallel run before go-live | Credibility strip, COVER stage R, comparison table | Process commitment |
 | 4 | "We will not build" unlicensed parametric cover or personal data on-chain; "not an insurer, broker or licensed ILS platform"; no ready-made policy administration system | Fit list, comparison table | Policy statements |
@@ -93,7 +93,7 @@ Rapid Innovation matches US commercial intent closely and publishes a fixed star
 
 | Removed | Reason |
 |---|---|
-| "We have built insurance technology on blockchain since 2014" / "Insurance since 2014" | No evidence of insurance work since 2014; replaced by company-wide claim [CONFIRM] |
+| "We have built insurance technology on blockchain since 2022" / "Insurance since 2022" | No evidence of insurance work since 2022; replaced by company-wide claim [CONFIRM] |
 | "Reinsurance settlement experience" | No reinsurance project on the site |
 | "Claims processing consumes 25–40% of insurance operating expense" | No source; NAIC 2025 LAE ≈ 9% of earned premium used instead |
 | "eliminates adjudication cost"; immutable history "eliminates the duplicate claims and inflated losses" | Wrong: a registry detects duplicates among participants only |

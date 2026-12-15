@@ -1805,7 +1805,7 @@ export const comparisons = [
     title:
       "Blockchain vs Traditional Database — When Each Is the Right Choice",
     excerpt:
-      "After 1,000+ blockchain projects since 2014, we have told as many clients that a database is the right choice as we have told them blockchain is. Here is the technical and business case for each.",
+      "After 1,000+ projects since 2022, we have told as many clients that a database is the right choice as we have told them blockchain is. Here is the technical and business case for each.",
     category: "Blockchain Comparison",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1817,11 +1817,11 @@ export const comparisons = [
       title:
         "Blockchain vs Traditional Database: What CTOs Should Compare",
       description:
-        "After 1,000+ blockchain projects since 2014, we have told as many clients that a database is the right choice as we have told them blockchain is. Here is the technical and business case for each — and the specific conditions that make blockchain the better decision.",
+        "After 1,000+ projects since 2022, we have told as many clients that a database is the right choice as we have told them blockchain is. Here is the technical and business case for each — and the specific conditions that make blockchain the better decision.",
     },
 
     credibility: [
-      "1,000+ blockchain projects since 2014",
+      "1,000+ projects since 2022",
       "Honest technical comparison",
       "Decision framework included",
       "Performance benchmarks",
@@ -2267,7 +2267,7 @@ export const comparisons = [
         "Hyperledger vs Ethereum for enterprise: a comparison of the two main permissioned stacks — private Ethereum (Besu) and Hyperledger Fabric — on privacy, development effort, operations and integration.",
     },
     credibility: [
-      "Delivered on both platforms since 2014",
+      "Delivered on both platforms since 2022",
       "Unbiased technical comparison",
       "Enterprise-ready insights",
       "Production deployments",
@@ -2769,11 +2769,11 @@ export const comparisons = [
       title:
         "DeFi vs Traditional Finance: A Business Comparison for Institutions",
       description:
-        "DeFi is not a replacement for traditional finance — it is a parallel infrastructure with specific properties that traditional finance cannot replicate, and specific limitations that traditional finance does not have. After 1,000+ blockchain projects since 2014, here is an honest comparison for institutional and enterprise decision-makers.",
+        "DeFi is not a replacement for traditional finance — it is a parallel infrastructure with specific properties that traditional finance cannot replicate, and specific limitations that traditional finance does not have. After 1,000+ projects since 2022, here is an honest comparison for institutional and enterprise decision-makers.",
     },
 
     credibility: [
-      "1,000+ blockchain projects since 2014",
+      "1,000+ projects since 2022",
       "Institutional-grade insights",
       "Side-by-side comparison",
       "Permissioned DeFi expertise",
@@ -2908,7 +2908,7 @@ export const comparisons = [
     title:
       "CEX vs DEX — Centralized vs Decentralized Exchange Comparison",
     excerpt:
-      "We have built both centralized exchanges and decentralized protocols since 2014. Here is the technical, regulatory, and economic comparison that determines which exchange model fits your business.",
+      "We have built both centralized exchanges and decentralized protocols since 2022. Here is the technical, regulatory, and economic comparison that determines which exchange model fits your business.",
     category: "Exchange Development",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -2919,11 +2919,11 @@ export const comparisons = [
       badge: "COMPARISON",
       title: "CEX vs DEX — Which Exchange Model Is Right for Your Business?",
       description:
-        "We have built both centralized exchanges and decentralized protocols since 2014. Here is the technical, regulatory, and economic comparison that determines which exchange model fits your business — without the ecosystem tribalism.",
+        "We have built both centralized exchanges and decentralized protocols since 2022. Here is the technical, regulatory, and economic comparison that determines which exchange model fits your business — without the ecosystem tribalism.",
     },
 
     credibility: [
-      "Built both since 2014",
+      "Built both since 2022",
       "Technical comparison",
       "Regulatory insights",
       "Cost analysis",
@@ -3040,7 +3040,7 @@ export const comparisons = [
     slug: "nft-vs-traditional-ownership",
     title: "NFT vs Traditional Digital Ownership",
     excerpt:
-      "After delivering NFT infrastructure across 1,000+ blockchain projects since 2014, we can tell you precisely what NFTs change about digital ownership — and where the 'NFT means ownership' narrative overstates what blockchain actually delivers.",
+      "After delivering NFT infrastructure across 1,000+ projects since 2022, we can tell you precisely what NFTs change about digital ownership — and where the 'NFT means ownership' narrative overstates what blockchain actually delivers.",
     category: "NFT Development",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -3052,7 +3052,7 @@ export const comparisons = [
       title:
         "NFT vs Traditional Digital Ownership — What NFTs Actually Change and What They Don't",
       description:
-        'After delivering NFT infrastructure across 1,000+ blockchain projects since 2014, we can tell you precisely what NFTs change about digital ownership — and where the "NFT means ownership" narrative overstates what blockchain actually delivers.',
+        'After delivering NFT infrastructure across 1,000+ projects since 2022, we can tell you precisely what NFTs change about digital ownership — and where the "NFT means ownership" narrative overstates what blockchain actually delivers.',
     },
 
     credibility: [
@@ -3966,7 +3966,7 @@ export const comparisons = [
     },
 
     credibility: [
-      "Built both since 2014",
+      "Built both since 2022",
       "Regulatory insights",
       "Cost comparison",
       "Hybrid exchange option",
@@ -5097,11 +5097,11 @@ export const comparisons = [
       title:
         "Blockchain Oracle Comparison — Chainlink, Band Protocol, Pyth, and Chronicle",
       description:
-        "An oracle brings off-chain data (prices, events, randomness) into smart contracts. The oracle you choose determines the attack surface for your protocol. After building oracle integrations since 2014, here is the production comparison.",
+        "An oracle brings off-chain data (prices, events, randomness) into smart contracts. The oracle you choose determines the attack surface for your protocol. After building oracle integrations since 2022, here is the production comparison.",
     },
 
     credibility: [
-      "Built oracle integrations since 2014",
+      "Built oracle integrations since 2022",
       "Security analysis",
       "Latency comparison",
       "Recommendation included",
@@ -6863,7 +6863,7 @@ contract EquipmentMaintenanceLedger {
     title:
       "GameFi vs Traditional Gaming — What Blockchain Adds to Games",
     excerpt:
-      "We have delivered GameFi infrastructure since 2014. Here is what blockchain genuinely changes about game economics, what it does not change, and why the tokenomics model — not the technology — is what determines whether a blockchain game succeeds.",
+      "We have delivered GameFi infrastructure since 2022. Here is what blockchain genuinely changes about game economics, what it does not change, and why the tokenomics model — not the technology — is what determines whether a blockchain game succeeds.",
     category: "Blockchain Comparison",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -6875,11 +6875,11 @@ contract EquipmentMaintenanceLedger {
       title:
         "GameFi vs Traditional Gaming — What Blockchain Actually Adds to Games, and Where It Falls Short",
       description:
-        "We have delivered GameFi infrastructure since 2014. Here is what blockchain genuinely changes about game economics, what it does not change, and why the tokenomics model — not the technology — is what determines whether a blockchain game succeeds.",
+        "We have delivered GameFi infrastructure since 2022. Here is what blockchain genuinely changes about game economics, what it does not change, and why the tokenomics model — not the technology — is what determines whether a blockchain game succeeds.",
     },
 
     credibility: [
-      "GameFi infrastructure since 2014",
+      "GameFi infrastructure since 2022",
       "Asset ownership analysis",
       "Play-to-earn economics",
       "Tokenomics insights",
@@ -7614,7 +7614,7 @@ contract EquipmentMaintenanceLedger {
     },
 
     credibility: [
-      "Built both since 2014",
+      "Built both since 2022",
       "Regulatory insights",
       "Cost comparison",
       "Business-focused analysis",
@@ -7737,7 +7737,7 @@ contract EquipmentMaintenanceLedger {
     },
 
     credibility: [
-      "Built oracle integrations since 2014",
+      "Built oracle integrations since 2022",
       "Security analysis",
       "Latency comparison",
       "Recommendation included",

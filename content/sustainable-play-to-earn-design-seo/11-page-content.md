@@ -8,7 +8,7 @@ URL: /service/sustainable-play-to-earn-design
 Breadcrumb: Home › Services › Sustainable Play-to-Earn Design
 Primary keyword: sustainable play-to-earn game design (secondary: play-to-earn game design, P2E tokenomics, sustainable P2E tokenomics, play-to-earn economy design, blockchain gaming economy design, game token sinks and faucets, dual-token model games, token emission schedule game, P2E death spiral, play-and-earn, play-and-own)
 Not targeted (owned elsewhere): "GameFi development company" / GameFi development services (/service/gamefi-development-company), "blockchain development for gaming" / blockchain gaming use cases / US gaming law in depth (/industries/blockchain-development-gaming), "GameFi vs traditional gaming" (/comparison/gamefi-vs-traditional-gaming), "GameFi development cost" (/cost/gamefi-development-cost), "GameFi smart contracts" (/service/gamefi-smart-contract-suite), "token burn mechanisms" (/service/token-burn-mechanisms), "token economics simulator" (/calculators/token-economics-simulator), "hire GameFi developer" (/hire/hire-gamefi-developer), "what is GameFi" (/faqs/gamefi-development-faq), "NFT game royalties" (/service/nft-game-asset-royalties).
-Company claims: approved "since 2014", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No studios, games or vendors claimed as clients. Price: labelled starting points copied from /cost/gamefi-development-cost. Not legal, tax or financial advice. External facts are dated and sourced (file 06). No code sample (legacy Python model replaced by an illustrative worked example table).
+Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No studios, games or vendors claimed as clients. Price: labelled starting points copied from /cost/gamefi-development-cost. Not legal, tax or financial advice. External facts are dated and sourced (file 06). No code sample (legacy Python model replaced by an illustrative worked example table).
 -->
 
 # Sustainable Play-to-Earn Game Design: Reward Budgets, Sinks and Tokenomics That Last
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", one project lead, clie
 
 **[Book a Free Strategy Call](/contact)** · [See how the reward budget works](#faucets-sinks-and-the-reward-budget)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the economy model, the code and the keys
 

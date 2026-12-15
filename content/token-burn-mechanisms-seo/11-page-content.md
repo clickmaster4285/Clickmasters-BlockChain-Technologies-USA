@@ -8,7 +8,7 @@ URL: /service/token-burn-mechanisms
 Breadcrumb: Home › Services › Token Burn Mechanisms
 Primary keyword: token burn mechanisms (secondary: token burn mechanism design, buyback and burn smart contract, fee burn, burn function ERC-20 / ERC20Burnable, burn address vs burn, deflationary token design, burn-and-mint equilibrium, supply reporting for burns)
 Not targeted (owned elsewhere): "how to launch a token" (/howto/how-to-launch-a-token), "tokenomics designer" / "hire tokenomics designer" (/comparison/hire-tokenomics-designer), "token economics simulator" / "tokenomics calculator" (/calculators/token-economics-simulator), "tokenomics audit" (/templates/tokenomics-audit-template), "DeFi tokenomics model" (/templates/defi-tokenomics-modeling-template), "token economics whitepaper template" (/templates/token-economics-whitepaper-template), "ERC-20 token template" (/templates/erc20-token-template), "ERC-20 vs ERC-721 vs ERC-1155" (/comparison/erc20-vs-erc721-vs-erc1155), "smart contract development" (/service/smart-contract-development), "smart contract development cost" (/cost/smart-contract-development-cost), "veToken" / vote-escrow (/service/vetoken-governance-economics), "token vesting" (/service/defi-vesting-attack-vectors), "concentrated liquidity" (/service/concentrated-liquidity-market-making), "MEV protection" (/service/defi-mev-protection), "token launch checklist" (/tools/token-launch-checklist), ETH / BNB / UNI / HYPE price or "is X deflationary" investment queries (not served: no price views).
-No [CONFIRM] items are in this file. Company claims: approved "since 2014", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; OpenZeppelin, Trail of Bits, Certora, Chainlink, Fireblocks and Cooley LLP partnerships (real, /partners). Not used: client names, prices, timelines, SLAs, 24/7, uptime, awards, NDA, fixed price, price or return figures. Not legal, tax, accounting or investment advice. External facts are dated and sourced (file 06).
+No [CONFIRM] items are in this file. Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; OpenZeppelin, Trail of Bits, Certora, Chainlink, Fireblocks and Cooley LLP partnerships (real, /partners). Not used: client names, prices, timelines, SLAs, 24/7, uptime, awards, NDA, fixed price, price or return figures. Not legal, tax, accounting or investment advice. External facts are dated and sourced (file 06).
 -->
 
 # Token Burn Mechanisms: Fee Burns, Buyback-and-Burn and Burn Contracts
@@ -17,7 +17,7 @@ No [CONFIRM] items are in this file. Company claims: approved "since 2014", "1,0
 
 **[Book a Free Strategy Call](/contact)** · [See what changed in 2025 and 2026](#what-changed-in-2025-and-2026)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys and vendor accounts
 

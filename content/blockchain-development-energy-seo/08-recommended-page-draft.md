@@ -16,13 +16,13 @@
 | Hero badge | ENERGY | — |
 | Read time | 22 min read (≈5,100 body words incl. tables and FAQs, ÷230) | — |
 
-**Credibility strip (data entry):** Building blockchain systems since 2014 · Registry stays the source of truth · FERC and state rules mapped first · Independent contract review before launch
+**Credibility strip (data entry):** Building blockchain systems since 2022 · Registry stays the source of truth · FERC and state rules mapped first · Independent contract review before launch
 
 ## `[CONFIRM]` markers
 
 The markers below appear in this draft and file 11 only; they are stripped from the published page and the data entry. Full list in file 10 §5:
 
-- "Clickmasters has built blockchain systems since 2014 across 1,000+ projects" (intro, trust chip). No energy client or project is named anywhere on the site.
+- "Clickmasters has built blockchain systems since 2022 across 1,000+ projects" (intro, trust chip). No energy client or project is named anywhere on the site.
 - "Mutual NDA before the first call" (trust chip, CTA).
 - METER method name, stage outputs and week ranges.
 - Cost and timeline ranges (style-guide entry points: Web3 integration $15,000; asset tokenization $60,000; enterprise pilot $80,000; $150,000–$250,000 mid-range tokenization platform).
@@ -41,7 +41,7 @@ The markers below appear in this draft and file 11 only; they are stripped from 
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-meter-delivery-method)
 
-- Building blockchain systems since 2014 [CONFIRM]
+- Building blockchain systems since 2022 [CONFIRM]
 - Registry stays the source of truth
 - FERC and state rules mapped first
 - You own the code, keys and accounts
@@ -58,7 +58,7 @@ This page is for organizations that issue, trade, buy or account for energy attr
 
 The live version of this page named three uses: renewable energy certificate (REC) tokenization, carbon credit tokenization and peer-to-peer energy trading. All three stay. What has changed since 2022 is how they have to be built. Carbon registries restrict tokens made without their consent, US REC tracking systems now issue hourly certificates, and most US states still do not let a household sell electricity to a neighbour. A ledger that ignores those facts creates a second record that nobody recognizes.
 
-Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On an energy project the first deliverable is not a token contract. It is a market and obligations map: which registry issues the attribute, what its terms allow, who must be able to verify each transfer, which meters and data sources feed the record, and which federal and state rules apply to the transaction. [CONFIRM: since 2014 and 1,000+ projects are approved positioning; no named energy client appears on the site]
+Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On an energy project the first deliverable is not a token contract. It is a market and obligations map: which registry issues the attribute, what its terms allow, who must be able to verify each transfer, which meters and data sources feed the record, and which federal and state rules apply to the transaction. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named energy client appears on the site]
 
 ## How US Energy Attribute Markets Work Today
 

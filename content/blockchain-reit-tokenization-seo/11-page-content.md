@@ -8,7 +8,7 @@ URL: /service/blockchain-reit-tokenization
 Breadcrumb: Home › Services › REIT Tokenization
 Primary keyword: REIT tokenization (secondary: tokenized REIT, tokenized REIT shares, blockchain REIT, private REIT tokenization, non-traded REIT tokenization, tokenized real estate fund shares, REIT transfer agent blockchain, REIT ownership limit smart contract)
 Not targeted (owned elsewhere): "real estate tokenization platform" / "property tokenization" (/service/real-estate-tokenization-platform), "asset tokenization platform" (/service/asset-tokenization-platform, pillar), "blockchain for real estate" / "real estate tokenization" what-is (/industries/blockchain-development-real-estate), "how to tokenize real estate" (/howto/how-to-tokenize-real-estate), "multi-tranche tokenization" (/service/asset-tokenization-multi-tranche-architecture), "asset tokenization cost" / "real estate tokenization cost" (/cost/asset-tokenization-cost), "Reg D vs Reg A+ vs Reg CF" (/comparison/regulation-d-vs-regulation-a-plus-vs-cf), "asset tokenization legal structure" (/process/asset-tokenization-legal-structure), "real estate crowdfunding" (/service/blockchain-real-estate-crowdfunding), "blockchain for real estate agents" (/service/blockchain-development-real-estate-agents), "hire security token developer" (/hire/hire-security-token-developer).
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No REIT clients claimed; Aspen Digital and BREIT are dated public examples with no relationship. Price: labelled starting points copied from /cost/asset-tokenization-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, partnerships, "compliant". Not legal, tax or investment advice; we are not a transfer agent, broker-dealer, fund administrator, valuation firm or law firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No REIT clients claimed; Aspen Digital and BREIT are dated public examples with no relationship. Price: labelled starting points copied from /cost/asset-tokenization-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, partnerships, "compliant". Not legal, tax or investment advice; we are not a transfer agent, broker-dealer, fund administrator, valuation firm or law firm. External facts are dated and sourced (file 06).
 -->
 
 # REIT Tokenization: Tokenized Shares for Private and Non-Traded REITs
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See the REIT rules the token has to respect](#reit-rules-the-token-has-to-respect)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, contracts, keys and investor data
 

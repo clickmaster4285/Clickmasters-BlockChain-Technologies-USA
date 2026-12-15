@@ -311,4 +311,4 @@ Book a 30-minute call with a solution architect. Tell us who needs to share the 
 
 **[Book a Free Strategy Call](/contact)** · [See how our process works](/process)
 
-*This comparison is general information, current to 11 December 2026. Platform versions and statuses change often; check the linked sources before you decide. It is not legal, financial or investment advice. ClickMasters has no commercial relationship with the platform stewards named. Clickmasters Blockchain Technologies, building blockchain systems since 2014.*
+*This comparison is general information, current to 11 December 2026. Platform versions and statuses change often; check the linked sources before you decide. It is not legal, financial or investment advice. ClickMasters has no commercial relationship with the platform stewards named. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*

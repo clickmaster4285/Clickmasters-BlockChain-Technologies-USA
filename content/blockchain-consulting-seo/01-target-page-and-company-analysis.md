@@ -98,12 +98,12 @@ No links to platform comparisons, architecture, technical specification, enterpr
 | URL | Title / H1 | Focus | Relationship to target |
 |---|---|---|---|
 | /service/blockchain-consulting-banks | "Blockchain Consulting for Banks — Digital Asset Strategy and Implementation" | Phased bank programme (strategy Weeks 1–6, pilot Weeks 7–16, production Weeks 17–40+), digital assets, regulation, ROI payback claims | **Owns banking intent.** Target should route banks there. Note: the banks page *includes* implementation, unlike the target page. |
-| /service/complete-blockchain-services-overview | "Blockchain Consulting and Development — Complete Service Overview" | Thin overview; claims "delivered 1,000+ blockchain projects since 2014"; generic timeline boilerplate | Overlaps "blockchain consulting and development"; should be hub for combined intent, not compete for "blockchain consulting". |
+| /service/complete-blockchain-services-overview | "Blockchain Consulting and Development — Complete Service Overview" | Thin overview; claims "delivered 1,000+ projects since 2022"; generic timeline boilerplate | Overlaps "blockchain consulting and development"; should be hub for combined intent, not compete for "blockchain consulting". |
 | /faqs/blockchain-development-consulting-enterprise | "What Does Enterprise Blockchain Consulting Include?" | **Repeats the target page's fictional sample assessment and form**, plus five deliverables named differently (feasibility recommendation, platform decision matrix, build/buy comparison, vendor evaluation, executive decision brief) | **High cannibalization** — same topic, duplicated sample. Deliverable names are inconsistent with the target page. |
 | /comparison/blockchain-vs-traditional-database (+ /comparison/…-comprehensive, /service/blockchain-vs-traditional-database) | Blockchain vs database decision guides | Three near-duplicates; conflicting PostgreSQL throughput claims ("hundreds of thousands" vs "millions" TPS); TPS table; FAQ price "$30,000–$100,000" | Owns "blockchain vs database". Target should summarise and link to **one** canonical version. |
 | /service/blockchain-development-services | "Blockchain Development Services" | Development pillar | Owns implementation intent. |
 | /service/enterprise-blockchain-solutions | "Enterprise Blockchain Solutions for Business Processes That Cross Company Lines" | Permissioned/consortium networks, ERP integration | Owns enterprise implementation; link from architecture/platform sections. |
-| /process/blockchain-architecture-design | Architecture design process | Four-layer architecture; "1,000+ production systems since 2014" | Link for architecture depth. |
+| /process/blockchain-architecture-design | Architecture design process | Four-layer architecture; "1,000+ projects since 2022" | Link for architecture depth. |
 | /comparison/public-vs-private-blockchain, /comparison/public-vs-private-vs-consortium-blockchain | Network-type comparisons | Cost claims ("$80,000–$200,000", "$250,000–$700,000") | Link one for network-type depth. |
 | /comparison/hyperledger-fabric-vs-ethereum, /comparison/ethereum-vs-solana | Platform comparisons | Platform specifics (some figures dated "2025") | Link for platform depth. |
 | /resources/enterprise-blockchain-vendor-evaluation | "Enterprise Blockchain Vendor Evaluation Framework" | 10-criterion weighted matrix; red flags; E&O insurance "Yes for engagements over $500,000" | Owns vendor-evaluation framework; target links to it. |
@@ -155,7 +155,7 @@ Elsewhere on the site (do **not** import into the target page):
 
 | # | Claim | Location | Issue |
 |---|---|---|---|
-| S1 | "delivered 1,000+ blockchain projects since 2014" | Overview page, comparison page, architecture page | No evidence presented — needs client confirmation |
+| S1 | "delivered 1,000+ projects since 2022" | Overview page, comparison page, architecture page | No evidence presented — needs client confirmation |
 | S2 | PostgreSQL "millions" vs "hundreds of thousands" TPS | Database pages | Internally inconsistent; workload-dependent; avoid fixed numbers |
 | S3 | Ethereum "15–30" TPS; Polygon "65,000"; Solana "50,000+" | Comparison pages | Dated/theoretical figures; avoid on consulting page |
 | S4 | Hybrid architecture cost "$30,000–$100,000"; private network "$80,000–$200,000"; consortium "$250,000–$700,000" | Comparison pages | Unsourced; do not import |

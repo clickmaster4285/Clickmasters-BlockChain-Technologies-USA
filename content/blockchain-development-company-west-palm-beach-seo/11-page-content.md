@@ -8,7 +8,7 @@ URL: /service/blockchain-development-company-west-palm-beach (no /faqs redirect 
 Breadcrumb: Home › Services › Blockchain Development in West Palm Beach
 Primary keyword: blockchain development company West Palm Beach (secondary: blockchain developers West Palm Beach FL, blockchain development West Palm Beach Florida, Palm Beach County blockchain company, capital call record blockchain, capital call notice verification, family office capital call records, fund commitment ledger for investors, family trust company records Florida)
 Not targeted (owned elsewhere): "blockchain development Miami", "South Florida crypto" (/locations/blockchain-development-miami, not linked), "asset tokenization", tokenized fund interests, Reg D token offerings (/service/asset-tokenization-platform), "LP distribution automation", tokenized carry, DAO funds (/service/blockchain-private-equity-venture-capital, legacy, not linked), "blockchain development for finance" (/industries/blockchain-development-finance), fintech payments (/industries/blockchain-development-fintech), "enterprise blockchain solutions" (/service/enterprise-blockchain-solutions), "blockchain consulting" (/service/blockchain-consulting), "blockchain architecture design" (/process/blockchain-architecture-design), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost), vessel and yacht sale records (Fort Lauderdale), research provenance, part traceability, royalty statements, load records, cargo records, heat-number records, freight claims, contractor public records requests and security incident records (other city pages).
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in West Palm Beach or Florida; every named organization is a public source with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, superlatives, unsourced BDB figures, named local firms, any "-compliant" claim. Not legal, tax or investment advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in West Palm Beach or Florida; every named organization is a public source with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, superlatives, unsourced BDB figures, named local firms, any "-compliant" claim. Not legal, tax or investment advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # Blockchain Development Company for West Palm Beach: One Record per Fund Commitment, From Capital Call to Distribution
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See where blockchain fits the West Palm Beach economy](#where-blockchain-fits-in-the-west-palm-beach-economy)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys, data and cloud accounts
 
@@ -143,7 +143,7 @@ Searches for West Palm Beach return Florida-wide lists and Miami directory pages
 - **Confirm ownership.** Code in your repository, cloud resources in your accounts, admin keys with your people, and intellectual property assigned to you in the contract.
 - **Ask how the record fits your fund administrator's books.** The administrator keeps the official books and investor data; the shared record should reconcile against them, not become a second set.
 
-How we answer the same questions: ClickMasters has built software since 2014 and delivered 1,000+ projects. We work remotely and have no office in West Palm Beach, which this page says plainly. Scope, architecture, code and test builds are delivered in writing and in your accounts, so you can compare us with any other firm on the same terms.
+How we answer the same questions: ClickMasters has built software since 2022 and delivered 1,000+ projects. We work remotely and have no office in West Palm Beach, which this page says plainly. Scope, architecture, code and test builds are delivered in writing and in your accounts, so you can compare us with any other firm on the same terms.
 
 ## Who Does What
 

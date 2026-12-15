@@ -190,10 +190,10 @@ const mdServices = [
       {
         heading: "ABOVE THE FOLD",
         content:
-          "### H1: Asset Tokenization Platform — Convert Real-World Assets Into Digital Tokens That Trade, Yield, and Scale\n\n**H2: We have been building asset tokenization infrastructure since 2014. 1,000+ blockchain projects delivered. Real estate, securities, commodities, and revenue streams — we build the legal-aligned, audited tokenization platforms that institutional and retail investors can trust.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n**[BUTTON] Download Asset Tokenization Capability Deck →*",
+          "### H1: Asset Tokenization Platform — Convert Real-World Assets Into Digital Tokens That Trade, Yield, and Scale\n\n**H2: We have been building asset tokenization infrastructure since 2022. 1,000+ projects delivered. Real estate, securities, commodities, and revenue streams — we build the legal-aligned, audited tokenization platforms that institutional and retail investors can trust.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n**[BUTTON] Download Asset Tokenization Capability Deck →*",
         bullets: [
-          "✦ Asset tokenization development since 2014",
-          "✦ 1,000+ blockchain projects across real estate and finance",
+          "✦ Asset tokenization development since 2022",
+          "✦ 1,000+ projects across real estate and finance",
           "✦ Real estate, gold, securities, revenue streams, carbon credits",
           "✦ Legal counsel alignment included in every regulated tokenization project",
           "✦ Every smart contract independently audited before deployment",
@@ -207,7 +207,7 @@ const mdServices = [
       {
         heading: "SECTION 2: THE CLICKMASTERS METHODOLOGY",
         content:
-          "### H2: How We Build Asset Tokenization Platforms — The ASSET Framework\n\nOur tokenization methodology was developed from real estate and finance tokenization projects delivered since 2014.\n\n**A — Asset Classification and Legal Alignment*\n**S — Structure Design*\n**S — Smart Contract Architecture*\n**E — Engineering and Platform Development*\n**T — Testing, Audit, and Legal Review*\n---",
+          "### H2: How We Build Asset Tokenization Platforms — The ASSET Framework\n\nOur tokenization methodology was developed from real estate and finance tokenization projects delivered since 2022.\n\n**A — Asset Classification and Legal Alignment*\n**S — Structure Design*\n**S — Smart Contract Architecture*\n**E — Engineering and Platform Development*\n**T — Testing, Audit, and Legal Review*\n---",
       },
       {
         heading: "SECTION 3: WHAT WE BUILD",
@@ -313,8 +313,8 @@ const mdServices = [
     ],
     category: "service",
     trustIndicators: [
-      "Asset tokenization development since 2014",
-      "1,000+ blockchain projects across real estate and finance",
+      "Asset tokenization development since 2022",
+      "1,000+ projects across real estate and finance",
       "Real estate, gold, securities, revenue streams, carbon credits",
       "Legal counsel alignment included in every regulated tokenization project",
       "Every smart contract independently audited before deployment",
@@ -642,10 +642,10 @@ const mdServices = [
       {
         heading: "ABOVE THE FOLD",
         content:
-          "### H1: Blockchain Development Services That Deliver Business Outcomes — Not Just Code\n\n**H2: Since 2014, we have delivered 1,000+ blockchain projects across finance, real estate, and enterprise. We build systems that reduce cost, eliminate intermediaries, and create defensible competitive advantage.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n**[BUTTON] Download Our Capability Deck →*",
+          "### H1: Blockchain Development Services That Deliver Business Outcomes — Not Just Code\n\n**H2: Since 2022, we have delivered 1,000+ projects across finance, real estate, and enterprise. We build systems that reduce cost, eliminate intermediaries, and create defensible competitive advantage.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n**[BUTTON] Download Our Capability Deck →*",
         bullets: [
-          "✦ Founded 2014 — 11+ years of blockchain delivery",
-          "✦ 1,000+ projects completed since 2014",
+          "✦ Founded in 2022",
+          "✦ 1,000+ projects completed since 2022",
           "✦ Clients in real estate, finance, supply chain, and enterprise",
           "✦ End-to-end delivery: strategy → architecture → development → launch → support",
         ],
@@ -668,7 +668,7 @@ const mdServices = [
       {
         heading: "SECTION 4: WHY ENTERPRISES CHOOSE CLICKMASTERS",
         content:
-          "### H2: What Separates Us From Every Other Blockchain Development Company\n\n**1. We have been doing this since 2014 — before most competitors knew what a smart contract was.*\n**2. We deliver production systems, not prototypes.*\n**3. Our architecture team leads every engagement.*\n**4. You own the code, keys and accounts.*\n**5. We price transparently and scope honestly.*\n| Criteria | Clickmasters | Typical Blockchain Agency |\n|---|---|---|\n| Years in blockchain | 11+ (since 2014) | 3–5 average |\n| Projects delivered | 1,000+ | 50–200 |\n| Architecture-first process | Yes — dedicated architects | Developers do both |\n| Written scope and estimate | Yes | Varies |\n| Post-launch support | Structured SLA | Ad hoc |\n| Industries with deep experience | Finance, Real Estate, Enterprise | Generalist |\n\n---",
+          "### H2: What Separates Us From Every Other Blockchain Development Company\n\n**1. We have been doing this since 2022 — before most competitors knew what a smart contract was.*\n**2. We deliver production systems, not prototypes.*\n**3. Our architecture team leads every engagement.*\n**4. You own the code, keys and accounts.*\n**5. We price transparently and scope honestly.*\n| Criteria | Clickmasters | Typical Blockchain Agency |\n|---|---|---|\n| Projects delivered | 1,000+ | 50–200 |\n| Architecture-first process | Yes — dedicated architects | Developers do both |\n| Written scope and estimate | Yes | Varies |\n| Post-launch support | Structured SLA | Ad hoc |\n| Industries with deep experience | Finance, Real Estate, Enterprise | Generalist |\n\n---",
       },
       {
         heading: "SECTION 5: OUR DELIVERY PROCESS",
@@ -760,8 +760,8 @@ const mdServices = [
     ],
     category: "service",
     trustIndicators: [
-      "Founded 2014 — 11+ years of blockchain delivery",
-      "1,000+ projects completed since 2014",
+      "Founded in 2022",
+      "1,000+ projects completed since 2022",
       "Clients in real estate, finance, supply chain, and enterprise",
       "End-to-end delivery: strategy → architecture → development → launch → support",
     ],
@@ -1038,10 +1038,10 @@ const mdServices = [
       {
         heading: "ABOVE THE FOLD",
         content:
-          "### H1: Crypto Exchange Development — Build a Regulated, High-Performance Trading Platform That Operates at Scale\n\n**H2: We have been building cryptocurrency trading infrastructure since 2014. 1,000+ blockchain projects delivered. We build centralized, decentralized, and hybrid exchanges with matching engines, KYC/AML compliance, and multi-currency support — ready for regulatory approval and real trading volume.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n**[BUTTON] Download Exchange Development Capability Deck →*",
+          "### H1: Crypto Exchange Development — Build a Regulated, High-Performance Trading Platform That Operates at Scale\n\n**H2: We have been building cryptocurrency trading infrastructure since 2022. 1,000+ projects delivered. We build centralized, decentralized, and hybrid exchanges with matching engines, KYC/AML compliance, and multi-currency support — ready for regulatory approval and real trading volume.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n**[BUTTON] Download Exchange Development Capability Deck →*",
         bullets: [
-          "✦ Crypto exchange development since 2014 — 11+ years",
-          "✦ 1,000+ blockchain projects delivered",
+          "✦ Crypto exchange development since 2022",
+          "✦ 1,000+ projects delivered",
           "✦ CEX, DEX, P2P, hybrid — every exchange model",
           "✦ Built-in KYC/AML, matching engine, multi-currency wallet integration",
           "✦ Regulatory compliance architecture for UK, UAE, Singapore, Pakistan, and US markets",
@@ -1055,7 +1055,7 @@ const mdServices = [
       {
         heading: "SECTION 2: THE CLICKMASTERS METHODOLOGY",
         content:
-          "### H2: How We Build Crypto Exchanges — The TRADE Framework\n\nOur exchange development methodology was built from eleven years of delivering financial infrastructure on blockchain. We call it the TRADE Framework:\n\n**T — Technical and Regulatory Blueprint*\n**R — Real-Time Architecture*\n**A — Asset and Wallet Security*\n**D — Development and Integration*\n**E — Evaluation and Hardening*\n---",
+          "### H2: How We Build Crypto Exchanges — The TRADE Framework\n\nOur exchange development methodology was built from delivering financial infrastructure on blockchain. We call it the TRADE Framework:\n\n**T — Technical and Regulatory Blueprint*\n**R — Real-Time Architecture*\n**A — Asset and Wallet Security*\n**D — Development and Integration*\n**E — Evaluation and Hardening*\n---",
       },
       {
         heading: "SECTION 3: WHAT WE BUILD",
@@ -1158,8 +1158,8 @@ const mdServices = [
     ],
     category: "service",
     trustIndicators: [
-      "Crypto exchange development since 2014 — 11+ years",
-      "1,000+ blockchain projects delivered",
+      "Crypto exchange development since 2022",
+      "1,000+ projects delivered",
       "CEX, DEX, P2P, hybrid — every exchange model",
       "Built-in KYC/AML, matching engine, multi-currency wallet integration",
       "Regulatory compliance architecture for UK, UAE, Singapore, Pakistan, and US markets",
@@ -1186,10 +1186,10 @@ const mdServices = [
       {
         heading: "ABOVE THE FOLD",
         content:
-          "### H1: Crypto Payment Gateway Development — Accept Cryptocurrency Payments Without Custody Risk or Regulatory Uncertainty\n\n**H2: We have built crypto payment infrastructure since 2014. 1,000+ blockchain projects delivered. We build payment gateways that integrate with your existing checkout, auto-convert to your settlement currency, and satisfy the AML/KYC obligations of your jurisdiction.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n**[BUTTON] Download Payment Gateway Capability Deck →*",
+          "### H1: Crypto Payment Gateway Development — Accept Cryptocurrency Payments Without Custody Risk or Regulatory Uncertainty\n\n**H2: We have built crypto payment infrastructure since 2022. 1,000+ projects delivered. We build payment gateways that integrate with your existing checkout, auto-convert to your settlement currency, and satisfy the AML/KYC obligations of your jurisdiction.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n**[BUTTON] Download Payment Gateway Capability Deck →*",
         bullets: [
-          "✦ Crypto payment infrastructure since 2014",
-          "✦ 1,000+ blockchain projects across finance and enterprise",
+          "✦ Crypto payment infrastructure since 2022",
+          "✦ 1,000+ projects across finance and enterprise",
           "✦ E-commerce, SaaS, marketplace, B2B, subscription — all business models",
           "✦ Auto-conversion, multi-coin, stablecoin settlement options",
           "✦ AML/KYC compliance architecture for regulated markets",
@@ -1303,8 +1303,8 @@ const mdServices = [
     tags: ["crypto payment gateway development", "Blockchain", "Development"],
     category: "service",
     trustIndicators: [
-      "Crypto payment infrastructure since 2014",
-      "1,000+ blockchain projects across finance and enterprise",
+      "Crypto payment infrastructure since 2022",
+      "1,000+ projects across finance and enterprise",
       "E-commerce, SaaS, marketplace, B2B, subscription — all business models",
       "Auto-conversion, multi-coin, stablecoin settlement options",
       "AML/KYC compliance architecture for regulated markets",
@@ -1331,10 +1331,10 @@ const mdServices = [
       {
         heading: "ABOVE THE FOLD",
         content:
-          "### H1: Crypto Wallet Development — Secure, Scalable, and Compliant Wallet Infrastructure for Your Business\n\n**H2: We have been building cryptocurrency wallet infrastructure since 2014. 1,000+ blockchain projects delivered. Custodial, non-custodial, multi-signature, multi-chain — we build the wallet architecture that your business and your users can trust.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n**[BUTTON] Download Wallet Development Capability Deck →*",
+          "### H1: Crypto Wallet Development — Secure, Scalable, and Compliant Wallet Infrastructure for Your Business\n\n**H2: We have been building cryptocurrency wallet infrastructure since 2022. 1,000+ projects delivered. Custodial, non-custodial, multi-signature, multi-chain — we build the wallet architecture that your business and your users can trust.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n**[BUTTON] Download Wallet Development Capability Deck →*",
         bullets: [
-          "✦ Crypto wallet development since 2014 — 11+ years",
-          "✦ 1,000+ blockchain projects across finance, real estate, and enterprise",
+          "✦ Crypto wallet development since 2022",
+          "✦ 1,000+ projects across finance, real estate, and enterprise",
           "✦ Custodial, non-custodial, multi-sig, HD, multi-chain — all wallet types",
           "✦ Mobile (iOS + Android), web, desktop, and hardware wallet integration",
           "✦ Every wallet independently security audited before deployment",
@@ -1447,8 +1447,8 @@ const mdServices = [
     tags: ["crypto wallet development", "Blockchain", "Wallet", "Development"],
     category: "service",
     trustIndicators: [
-      "Crypto wallet development since 2014 — 11+ years",
-      "1,000+ blockchain projects across finance, real estate, and enterprise",
+      "Crypto wallet development since 2022",
+      "1,000+ projects across finance, real estate, and enterprise",
       "Custodial, non-custodial, multi-sig, HD, multi-chain — all wallet types",
       "Mobile (iOS + Android), web, desktop, and hardware wallet integration",
       "Every wallet independently security audited before deployment",
@@ -1854,10 +1854,10 @@ const mdServices = [
       {
         heading: "ABOVE THE FOLD",
         content:
-          "### H1: DeFi Development Company — Protocols, Exchanges, and Lending Systems Built to Production Standard\n\n**H2: We build DeFi protocols that handle real capital — not proof-of-concept demos. Since 2014, 1,000+ blockchain projects delivered. Every protocol is independently audited. Every tokenomics model is stress-tested before a single line of code is written.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n**[BUTTON] Download DeFi Development Capability Deck →*",
+          "### H1: DeFi Development Company — Protocols, Exchanges, and Lending Systems Built to Production Standard\n\n**H2: We build DeFi protocols that handle real capital — not proof-of-concept demos. Since 2022, 1,000+ projects delivered. Every protocol is independently audited. Every tokenomics model is stress-tested before a single line of code is written.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n**[BUTTON] Download DeFi Development Capability Deck →*",
         bullets: [
-          "✦ DeFi protocol development since 2014",
-          "✦ 1,000+ blockchain projects delivered",
+          "✦ DeFi protocol development since 2022",
+          "✦ 1,000+ projects delivered",
           "✦ Every protocol independently audited before mainnet deployment",
           "✦ Ethereum, Polygon, Avalanche, BNB Chain, Solana, Arbitrum, Optimism",
           "✦ Finance and real estate clients in regulated markets",
@@ -1969,8 +1969,8 @@ const mdServices = [
     tags: ["defi development company", "Blockchain", "DeFi", "Development"],
     category: "service",
     trustIndicators: [
-      "DeFi protocol development since 2014",
-      "1,000+ blockchain projects delivered",
+      "DeFi protocol development since 2022",
+      "1,000+ projects delivered",
       "Every protocol independently audited before mainnet deployment",
       "Ethereum, Polygon, Avalanche, BNB Chain, Solana, Arbitrum, Optimism",
       "Finance and real estate clients in regulated markets",
@@ -2462,9 +2462,9 @@ const mdServices = [
       {
         heading: "ABOVE THE FOLD",
         content:
-          "### H1: Enterprise Blockchain Solutions — Reduce Operational Cost, Eliminate Process Friction, and Create Audit-Ready Infrastructure\n\n**H2: Since 2014, we have delivered enterprise blockchain systems for finance, real estate, and large-scale operations. 1,000+ projects. We build private, permissioned, and consortium blockchain infrastructure that integrates with your existing enterprise systems — without replacing them.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n**[BUTTON] Download Enterprise Blockchain Capability Deck →*",
+          "### H1: Enterprise Blockchain Solutions — Reduce Operational Cost, Eliminate Process Friction, and Create Audit-Ready Infrastructure\n\n**H2: Since 2022, we have delivered enterprise blockchain systems for finance, real estate, and large-scale operations. 1,000+ projects. We build private, permissioned, and consortium blockchain infrastructure that integrates with your existing enterprise systems — without replacing them.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n**[BUTTON] Download Enterprise Blockchain Capability Deck →*",
         bullets: [
-          "✦ Enterprise blockchain delivery since 2014 — 11+ years",
+          "✦ Enterprise blockchain delivery since 2022",
           "✦ 1,000+ projects across finance, real estate, and enterprise operations",
           "✦ Hyperledger Fabric, private Ethereum, Polygon, Quorum — all enterprise platforms",
           "✦ ERP, CRM, and supply chain integration — API-first architecture",
@@ -2479,7 +2479,7 @@ const mdServices = [
       {
         heading: "SECTION 2: THE CLICKMASTERS METHODOLOGY",
         content:
-          "### H2: How We Deliver Enterprise Blockchain — The ENTERPRISE Framework\n\nWe developed our enterprise delivery methodology from eleven years of experience delivering blockchain systems to organizations with complex existing infrastructure.\n\n**E — Evaluate the Use Case Honestly*\n**N — Network Architecture*\n**T — Technical Integration Design*\n**E — Engineering in Sprints*\n**R — Regulatory and Compliance Alignment*\n**P — Pilot Before Scale*\n**R — Review and Scale*\n**I — Iterate*\n**S — Support*\n**E — Expansion*\n---",
+          "### H2: How We Deliver Enterprise Blockchain — The ENTERPRISE Framework\n\nWe developed our enterprise delivery methodology from our experience delivering blockchain systems to organizations with complex existing infrastructure.\n\n**E — Evaluate the Use Case Honestly*\n**N — Network Architecture*\n**T — Technical Integration Design*\n**E — Engineering in Sprints*\n**R — Regulatory and Compliance Alignment*\n**P — Pilot Before Scale*\n**R — Review and Scale*\n**I — Iterate*\n**S — Support*\n**E — Expansion*\n---",
       },
       {
         heading: "SECTION 3: WHAT WE BUILD",
@@ -2580,7 +2580,7 @@ const mdServices = [
     tags: ["enterprise blockchain solutions", "Blockchain", "Enterprise"],
     category: "service",
     trustIndicators: [
-      "Enterprise blockchain delivery since 2014 — 11+ years",
+      "Enterprise blockchain delivery since 2022",
       "1,000+ projects across finance, real estate, and enterprise operations",
       "Hyperledger Fabric, private Ethereum, Polygon, Quorum — all enterprise platforms",
       "ERP, CRM, and supply chain integration — API-first architecture",
@@ -2865,7 +2865,7 @@ const mdServices = [
         heading:
           "H1: Blockchain Consulting and Development — Complete Service Overview",
         content:
-          "URL:*Schema:***Internal Links:*\nClickmasters Blockchain Technologies has delivered 1,000+ blockchain projects since 2014. Our full service portfolio spans smart contract development, DeFi protocol engineering, NFT platforms, crypto exchanges, enterprise consortium networks, crypto wallets, and tokenization platforms — across Ethereum, Solana, Cosmos, Hyperledger Fabric, and all major public blockchains.\n\n**Development Services:*\n**Consulting Services:*\n**Security Services:*\n**Engagement Models:*\nTechnical Specification Documents are approved before any code is written. 90-day post-launch support is included in all development engagements.\n\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*",
+          "URL:*Schema:***Internal Links:*\nClickmasters Blockchain Technologies has delivered 1,000+ projects since 2022. Our full service portfolio spans smart contract development, DeFi protocol engineering, NFT platforms, crypto exchanges, enterprise consortium networks, crypto wallets, and tokenization platforms — across Ethereum, Solana, Cosmos, Hyperledger Fabric, and all major public blockchains.\n\n**Development Services:*\n**Consulting Services:*\n**Security Services:*\n**Engagement Models:*\nTechnical Specification Documents are approved before any code is written. 90-day post-launch support is included in all development engagements.\n\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*",
       },
     ],
     faq: [],
@@ -4478,10 +4478,10 @@ const mdServices = [
       {
         heading: "ABOVE THE FOLD",
         content:
-          "### H1: GameFi Development Company — Blockchain Games That Generate Revenue, Retain Players, and Survive Their Own Token Launch\n\n**H2: We have been building blockchain game infrastructure since 2014. 1,000+ blockchain projects delivered. We build GameFi ecosystems with tokenomics models that sustain player economies — not just launch them.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n**[BUTTON] Download GameFi Development Capability Deck →*",
+          "### H1: GameFi Development Company — Blockchain Games That Generate Revenue, Retain Players, and Survive Their Own Token Launch\n\n**H2: We have been building blockchain game infrastructure since 2022. 1,000+ projects delivered. We build GameFi ecosystems with tokenomics models that sustain player economies — not just launch them.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n**[BUTTON] Download GameFi Development Capability Deck →*",
         bullets: [
-          "✦ Blockchain gaming infrastructure since 2014",
-          "✦ 1,000+ blockchain projects across gaming, finance, and digital assets",
+          "✦ Blockchain gaming infrastructure since 2022",
+          "✦ 1,000+ projects across gaming, finance, and digital assets",
           "✦ Smart contracts, NFT in-game assets, P2E mechanics, tokenomics design",
           "✦ Ethereum, Polygon, Solana, BNB Chain, Avalanche, Immutable X",
           "✦ Every game contract independently audited before mainnet deployment",
@@ -4591,8 +4591,8 @@ const mdServices = [
     tags: ["gamefi development company", "Blockchain", "Development", "GameFi"],
     category: "service",
     trustIndicators: [
-      "Blockchain gaming infrastructure since 2014",
-      "1,000+ blockchain projects across gaming, finance, and digital assets",
+      "Blockchain gaming infrastructure since 2022",
+      "1,000+ projects across gaming, finance, and digital assets",
       "Smart contracts, NFT in-game assets, P2E mechanics, tokenomics design",
       "Ethereum, Polygon, Solana, BNB Chain, Avalanche, Immutable X",
       "Every game contract independently audited before mainnet deployment",
@@ -5776,7 +5776,7 @@ const mdServices = [
         heading:
           "H1: 15 Blockchain Project Mistakes to Avoid — Lessons From 1,000+ Delivered Projects",
         content:
-          "URL:*Schema:***Internal Links:*\nAfter 1,000+ blockchain projects since 2014, these are the mistakes we see repeatedly.\n\n**Mistake 1: Building before specifying.*\n**Mistake 2: Choosing blockchain for the wrong reason.*\n**Mistake 3: Skipping the security audit.*\n**Mistake 4: Single-EOA admin keys.*\n**Mistake 5: Token before product-market fit.*\n**Mistake 6: Underestimating ERP integration complexity.*\n**Mistake 7: Assuming chain selection doesn't matter.*\n**Mistake 8: Building custom bridges.*\n**Mistake 9: Storing PII on-chain.*\n**Mistake 10: Not having an emergency response plan.*\n**Mistake 11: Circular tokenomics.*\n**Mistake 12: Ignoring oracle design.*\n**Mistake 13: Launching on mainnet without testnet validation.*\n**Mistake 14: Over-engineering the MVP.*\n**Mistake 15: Skipping the legal review.*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*",
+          "URL:*Schema:***Internal Links:*\nAfter 1,000+ projects since 2022, these are the mistakes we see repeatedly.\n\n**Mistake 1: Building before specifying.*\n**Mistake 2: Choosing blockchain for the wrong reason.*\n**Mistake 3: Skipping the security audit.*\n**Mistake 4: Single-EOA admin keys.*\n**Mistake 5: Token before product-market fit.*\n**Mistake 6: Underestimating ERP integration complexity.*\n**Mistake 7: Assuming chain selection doesn't matter.*\n**Mistake 8: Building custom bridges.*\n**Mistake 9: Storing PII on-chain.*\n**Mistake 10: Not having an emergency response plan.*\n**Mistake 11: Circular tokenomics.*\n**Mistake 12: Ignoring oracle design.*\n**Mistake 13: Launching on mainnet without testnet validation.*\n**Mistake 14: Over-engineering the MVP.*\n**Mistake 15: Skipping the legal review.*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*",
       },
       {
         heading:
@@ -7086,10 +7086,10 @@ const mdServices = [
       {
         heading: "ABOVE THE FOLD",
         content:
-          "### H1: NFT Development Company — Platforms, Marketplaces, and Smart Contracts That Generate Revenue\n\n**H2: We have been building NFT infrastructure since before the term entered the mainstream. 1,000+ blockchain projects delivered since 2014. We build NFT platforms for businesses — not collectors.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n**[BUTTON] Download NFT Platform Capability Deck →*",
+          "### H1: NFT Development Company — Platforms, Marketplaces, and Smart Contracts That Generate Revenue\n\n**H2: We have been building NFT infrastructure since before the term entered the mainstream. 1,000+ projects delivered since 2022. We build NFT platforms for businesses — not collectors.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n**[BUTTON] Download NFT Platform Capability Deck →*",
         bullets: [
-          "✦ NFT smart contract development since 2014",
-          "✦ 1,000+ blockchain projects across real estate, finance, gaming, and enterprise",
+          "✦ NFT smart contract development since 2022",
+          "✦ 1,000+ projects across real estate, finance, gaming, and enterprise",
           "✦ Full-stack delivery: smart contracts, marketplace, wallet, admin panel",
           "✦ Ethereum, Polygon, Solana, BNB Chain, Avalanche — your choice of chain",
           "✦ Every NFT contract independently audited before deployment",
@@ -7103,7 +7103,7 @@ const mdServices = [
       {
         heading: "SECTION 2: THE CLICKMASTERS METHODOLOGY",
         content:
-          "### H2: How We Build NFT Platforms — The MINT Framework\n\nEleven years and 1,000+ blockchain projects produced our NFT delivery methodology. We call it the MINT Framework:\n\n**M — Map the Business Model*\n**I — Incentive Design*\n**N — Network Selection and Architecture*\n**T — Test, Audit, and Scale*\n---",
+          "### H2: How We Build NFT Platforms — The MINT Framework\n\nEleven years and 1,000+ projects produced our NFT delivery methodology. We call it the MINT Framework:\n\n**M — Map the Business Model*\n**I — Incentive Design*\n**N — Network Selection and Architecture*\n**T — Test, Audit, and Scale*\n---",
       },
       {
         heading: "SECTION 3: WHAT WE BUILD",
@@ -7204,8 +7204,8 @@ const mdServices = [
     tags: ["nft development company", "Blockchain", "NFT", "Development"],
     category: "service",
     trustIndicators: [
-      "NFT smart contract development since 2014",
-      "1,000+ blockchain projects across real estate, finance, gaming, and enterprise",
+      "NFT smart contract development since 2022",
+      "1,000+ projects across real estate, finance, gaming, and enterprise",
       "Full-stack delivery: smart contracts, marketplace, wallet, admin panel",
       "Ethereum, Polygon, Solana, BNB Chain, Avalanche — your choice of chain",
       "Every NFT contract independently audited before deployment",
@@ -8376,10 +8376,10 @@ const mdServices = [
       {
         heading: "ABOVE THE FOLD",
         content:
-          "### H1: Smart Contract Development — Automated Business Logic That Executes Without Intermediaries\n\n**H2: We have been writing, auditing, and deploying smart contracts since 2014. 1,000+ blockchain projects. Finance, real estate, DeFi, and enterprise — we build contracts that work in production, not just in demos.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n**[BUTTON] Download Smart Contract Capability Deck →*",
+          "### H1: Smart Contract Development — Automated Business Logic That Executes Without Intermediaries\n\n**H2: We have been writing, auditing, and deploying smart contracts since 2022. 1,000+ projects. Finance, real estate, DeFi, and enterprise — we build contracts that work in production, not just in demos.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n**[BUTTON] Download Smart Contract Capability Deck →*",
         bullets: [
-          "✦ Smart contract development since 2014",
-          "✦ 1,000+ blockchain projects delivered",
+          "✦ Smart contract development since 2022",
+          "✦ 1,000+ projects delivered",
           "✦ Every contract independently audited before deployment",
           "✦ Solidity, Rust, Go — Ethereum, Polygon, Solana, Hyperledger, Avalanche",
           "✦ Finance and real estate clients across four continents",
@@ -8393,7 +8393,7 @@ const mdServices = [
       {
         heading: "SECTION 2: THE CLICKMASTERS METHODOLOGY",
         content:
-          "### H2: How We Develop Smart Contracts — The SPEC-BUILD-HARDEN Process\n\nOver eleven years and 1,000+ projects, we have refined smart contract delivery into a process that catches problems at the stage where they cost the least to fix.\n\n**SPEC — Specification Before Code*\nThe specification becomes the contract's test suite. If it is not in the spec, it is not in the contract. If it is in the spec but cannot be implemented securely, we flag it before development begins.\n\n**BUILD — Architecture-Led Development*\nDevelopment proceeds in Solidity, Rust, or Go depending on the target chain. We write contracts to the current version of the relevant language standard. We do not use deprecated patterns. We document every non-obvious decision inline.\n\n**HARDEN — Independent Audit and Penetration Testing*\nFirst: Internal code review by a senior engineer who did not write the contract.\n\nSecond: Automated analysis using Slither, Mythril, and Echidna to identify known vulnerability patterns.\n\nThird: Manual audit by a dedicated security engineer conducting economic attack modelling — testing not just the code, but whether the contract's incentive structure can be gamed under adversarial conditions.\n\n---",
+          "### H2: How We Develop Smart Contracts — The SPEC-BUILD-HARDEN Process\n\nAcross 1,000+ projects, we have refined smart contract delivery into a process that catches problems at the stage where they cost the least to fix.\n\n**SPEC — Specification Before Code*\nThe specification becomes the contract's test suite. If it is not in the spec, it is not in the contract. If it is in the spec but cannot be implemented securely, we flag it before development begins.\n\n**BUILD — Architecture-Led Development*\nDevelopment proceeds in Solidity, Rust, or Go depending on the target chain. We write contracts to the current version of the relevant language standard. We do not use deprecated patterns. We document every non-obvious decision inline.\n\n**HARDEN — Independent Audit and Penetration Testing*\nFirst: Internal code review by a senior engineer who did not write the contract.\n\nSecond: Automated analysis using Slither, Mythril, and Echidna to identify known vulnerability patterns.\n\nThird: Manual audit by a dedicated security engineer conducting economic attack modelling — testing not just the code, but whether the contract's incentive structure can be gamed under adversarial conditions.\n\n---",
       },
       {
         heading: "SECTION 3: WHAT WE BUILD",
@@ -8494,8 +8494,8 @@ const mdServices = [
     ],
     category: "service",
     trustIndicators: [
-      "Smart contract development since 2014",
-      "1,000+ blockchain projects delivered",
+      "Smart contract development since 2022",
+      "1,000+ projects delivered",
       "Every contract independently audited before deployment",
       "Solidity, Rust, Go — Ethereum, Polygon, Solana, Hyperledger, Avalanche",
       "Finance and real estate clients across four continents",
@@ -11719,7 +11719,7 @@ const mdServices = [
         heading:
           "H1: Enterprise Blockchain Governance — Consortium Design, Voting Rights, and Conflict Resolution",
         content:
-          "**H2: Technical architecture is 40% of an enterprise blockchain project. Governance design is the other 60% — and it is what most implementations get wrong. Here is the governance framework that has enabled multi-competitor consortia to operate since 2014.*",
+          "**H2: Technical architecture is 40% of an enterprise blockchain project. Governance design is the other 60% — and it is what most implementations get wrong. Here is the governance framework we use for multi-competitor consortia.*",
       },
       {
         heading: "Why Governance Determines Success",
@@ -13880,7 +13880,7 @@ const mdServices = [
         heading:
           "H1: ERC-20 Token Development — Standard, Vesting, Governance, and Custom Token Contracts",
         content:
-          "**H2: ERC-20 is the Ethereum token standard for fungible tokens — USDC, DAI, LINK, UNI are all ERC-20 tokens. We have built ERC-20 token contracts since 2014 — from simple utility tokens to complex multi-vesting governance token suites with on-chain voting. Here is what we deliver.*",
+          "**H2: ERC-20 is the Ethereum token standard for fungible tokens — USDC, DAI, LINK, UNI are all ERC-20 tokens. We have built ERC-20 token contracts since 2022 — from simple utility tokens to complex multi-vesting governance token suites with on-chain voting. Here is what we deliver.*",
       },
       {
         heading: "ERC-20 Contract Types and Costs",
@@ -13975,7 +13975,7 @@ const mdServices = [
         heading:
           "H1: DeFi Lending Protocol Development — Collateralized Borrowing, Interest Rate Models, and Liquidation Engines",
         content:
-          "**H2: A lending protocol is the most complex DeFi system to build correctly — because an error in the Interest Rate Model, collateralization ratio, or liquidation engine can produce irreversible protocol insolvency. We have built lending protocols since 2014 with zero bad debt events in production.*",
+          "**H2: A lending protocol is the most complex DeFi system to build correctly — because an error in the Interest Rate Model, collateralization ratio, or liquidation engine can produce irreversible protocol insolvency. We have built lending protocols since 2022.*",
       },
       {
         heading: "Core Lending Protocol Components",
@@ -13996,7 +13996,7 @@ const mdServices = [
         heading:
           "H1: Yield Aggregator Development — Auto-Compounding, Strategy Vaults, and Multi-Protocol Yield Optimization",
         content:
-          "**H2: A yield aggregator automatically moves capital between DeFi protocols to maximize yield — and auto-compounds rewards to earn yield on yield. We have built yield aggregator protocols since 2014, including vault systems inspired by Yearn Finance's architecture.*",
+          "**H2: A yield aggregator automatically moves capital between DeFi protocols to maximize yield — and auto-compounds rewards to earn yield on yield. We have built yield aggregator protocols since 2022, including vault systems inspired by Yearn Finance's architecture.*",
       },
       {
         heading: "Yield Aggregator Architecture",
@@ -14012,7 +14012,7 @@ const mdServices = [
         heading:
           "H1: NFT Marketplace Development — White-Label and Custom Marketplace Platforms",
         content:
-          "**H2: An NFT marketplace includes smart contracts (listing, bidding, escrow, royalty), a front-end interface, metadata indexing, and wallet integration. We have built NFT marketplaces since 2014 — from white-label deployments in 10 weeks to full custom platforms with secondary market analytics.*",
+          "**H2: An NFT marketplace includes smart contracts (listing, bidding, escrow, royalty), a front-end interface, metadata indexing, and wallet integration. We have built NFT marketplaces since 2022 — from white-label deployments in 10 weeks to full custom platforms with secondary market analytics.*",
       },
       {
         heading: "Marketplace Components",
@@ -14028,7 +14028,7 @@ const mdServices = [
         heading:
           "H1: DAO Governance Contract Development — Governor, Timelock, and Treasury Management",
         content:
-          "**H2: DAO governance requires a token with voting capability, a Governor contract to manage proposals and voting, a TimelockController with mandatory delay, and a treasury. We have built DAO governance infrastructure for DeFi protocols, NFT communities, and investment clubs since 2014.*",
+          "**H2: DAO governance requires a token with voting capability, a Governor contract to manage proposals and voting, a TimelockController with mandatory delay, and a treasury. We have built DAO governance infrastructure for DeFi protocols, NFT communities, and investment clubs.*",
       },
       {
         heading: "DAO Contract Suite",
@@ -14100,7 +14100,7 @@ const mdServices = [
         heading:
           "H1: Blockchain ERP Integration — SAP, Oracle, Microsoft Dynamics, and Custom ERP",
         content:
-          "**H2: Enterprise blockchain systems do not replace ERP — they extend it. The integration layer between your ERP and the blockchain network is the most complex and most commonly underestimated component of an enterprise blockchain project. We have delivered SAP, Oracle, and Dynamics integrations for enterprise blockchain clients since 2014.*",
+          "**H2: Enterprise blockchain systems do not replace ERP — they extend it. The integration layer between your ERP and the blockchain network is the most complex and most commonly underestimated component of an enterprise blockchain project. We have delivered SAP, Oracle, and Dynamics integrations for enterprise blockchain clients.*",
       },
       {
         heading: "Integration Approaches by ERP System",
@@ -14209,7 +14209,7 @@ const mdServices = [
         heading:
           "H1: Blockchain Tokenomics Design — Quantitative Economic Modeling for Protocols That Survive Market Cycles",
         content:
-          "**H2: Tokenomics is not a whitepaper. It is a mathematical model of your token economy — with quantitative emission schedules, sink mechanism analysis, and bear market stress testing. After catching and correcting broken tokenomics models across 1,000+ projects since 2014, here is what a rigorous tokenomics engagement produces.*",
+          "**H2: Tokenomics is not a whitepaper. It is a mathematical model of your token economy — with quantitative emission schedules, sink mechanism analysis, and bear market stress testing. After catching and correcting broken tokenomics models across 1,000+ projects since 2022, here is what a rigorous tokenomics engagement produces.*",
       },
       {
         heading: "What a Tokenomics Engagement Produces",
@@ -14299,7 +14299,7 @@ const mdServices = [
         heading:
           "H1: Decentralized Exchange Development — AMM, Order Book DEX, and Hybrid Exchange Protocols",
         content:
-          "**H2: A decentralized exchange (DEX) uses smart contracts instead of a company to facilitate trading — users retain custody throughout. We have built DEX protocols since 2014 across constant product AMMs, StableSwap pools, and hybrid off-chain matching with on-chain settlement.*",
+          "**H2: A decentralized exchange (DEX) uses smart contracts instead of a company to facilitate trading — users retain custody throughout. We have built DEX protocols since 2022 across constant product AMMs, StableSwap pools, and hybrid off-chain matching with on-chain settlement.*",
       },
       {
         heading: "DEX Protocol Types",
@@ -14315,19 +14315,19 @@ const mdServices = [
         heading:
           "H1: Centralized Exchange Development — Matching Engine, Wallet Infrastructure, and Regulatory Compliance",
         content:
-          "**H2: A centralized exchange is one of the most technically complex products in software — matching engine correctness, cryptographic key management, and real-time compliance are not areas where errors are recoverable. We have built CEX infrastructure since 2014.*[→ CEX vs DEX comparison](/crypto-exchange-cex-vs-dex/)\n[→ Exchange cost guide](/crypto-exchange-development-cost/)\n\n**Key components:*\n**Regulatory requirement:*\n**Timeline:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*--\n--Primary KW:*Secondary KWs:*Schema:*Internal Links:*\n---",
+          "**H2: A centralized exchange is one of the most technically complex products in software — matching engine correctness, cryptographic key management, and real-time compliance are not areas where errors are recoverable. We have built CEX infrastructure since 2022.*[→ CEX vs DEX comparison](/crypto-exchange-cex-vs-dex/)\n[→ Exchange cost guide](/crypto-exchange-development-cost/)\n\n**Key components:*\n**Regulatory requirement:*\n**Timeline:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*--\n--Primary KW:*Secondary KWs:*Schema:*Internal Links:*\n---",
       },
       {
         heading:
           "H1: Crypto Wallet App Development — iOS, Android, and Web Wallets for Production Deployment",
         content:
-          "**H2: Mobile crypto wallet apps require: secure key generation, device secure enclave integration, multi-chain support, WalletConnect for dApp connectivity, and a seamless UX that non-crypto-native users can navigate. We have built wallet apps since 2014.*[→ Wallet cost guide](/crypto-wallet-development-cost/)\n[→ Custodial vs non-custodial decision guide](/custodial-vs-non-custodial-wallet/)\n\n**Key features:*\n**Cost:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*--\n--Primary KW:*Secondary KWs:*Schema:*Internal Links:*\n---",
+          "**H2: Mobile crypto wallet apps require: secure key generation, device secure enclave integration, multi-chain support, WalletConnect for dApp connectivity, and a seamless UX that non-crypto-native users can navigate. We have built wallet apps since 2022.*[→ Wallet cost guide](/crypto-wallet-development-cost/)\n[→ Custodial vs non-custodial decision guide](/custodial-vs-non-custodial-wallet/)\n\n**Key features:*\n**Cost:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*--\n--Primary KW:*Secondary KWs:*Schema:*Internal Links:*\n---",
       },
       {
         heading:
           "H1: Blockchain Consulting — Use Case Assessment, Platform Selection, and Vendor Evaluation",
         content:
-          "**H2: Before you build, you need to know whether to build, what to build, and whether your vendor can deliver it. After 1,000+ blockchain projects since 2014, we provide strategy, assessment, and technical due diligence for executives who need honest answers.*",
+          "**H2: Before you build, you need to know whether to build, what to build, and whether your vendor can deliver it. After 1,000+ projects since 2022, we provide strategy, assessment, and technical due diligence for executives who need honest answers.*",
       },
       {
         heading: "Consulting Engagement Types",
@@ -15533,10 +15533,10 @@ const mdServices = [
       {
         heading: "ABOVE THE FOLD",
         content:
-          "### H1: Web3 Development Company — Decentralized Applications Built for Business, Not Demos\n\n**H2: We have been building on the decentralized web since 2014 — before it was called Web3. 1,000+ blockchain projects delivered. We build dApps, Web3 platforms, and DAO infrastructure that generates revenue, retains users, and operates at scale.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n**[BUTTON] Download Web3 Capability Deck →*",
+          "### H1: Web3 Development Company — Decentralized Applications Built for Business, Not Demos\n\n**H2: Founded in 2022, we build on the decentralized web. 1,000+ projects delivered. We build dApps, Web3 platforms, and DAO infrastructure that generates revenue, retains users, and operates at scale.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n**[BUTTON] Download Web3 Capability Deck →*",
         bullets: [
-          "✦ Web3 and dApp development since 2014",
-          "✦ 1,000+ blockchain projects across finance, real estate, gaming, and enterprise",
+          "✦ Web3 and dApp development since 2022",
+          "✦ 1,000+ projects across finance, real estate, gaming, and enterprise",
           "✦ Full-stack delivery: smart contracts, back-end, front-end, wallet integration",
           "✦ Ethereum, Polygon, Solana, Avalanche, BNB Chain, Arbitrum, Near",
           "✦ Finance and real estate clients in regulated markets",
@@ -15648,8 +15648,8 @@ const mdServices = [
     tags: ["web3 development company", "Blockchain", "Development", "Web3"],
     category: "service",
     trustIndicators: [
-      "Web3 and dApp development since 2014",
-      "1,000+ blockchain projects across finance, real estate, gaming, and enterprise",
+      "Web3 and dApp development since 2022",
+      "1,000+ projects across finance, real estate, gaming, and enterprise",
       "Full-stack delivery: smart contracts, back-end, front-end, wallet integration",
       "Ethereum, Polygon, Solana, Avalanche, BNB Chain, Arbitrum, Near",
       "Finance and real estate clients in regulated markets",

@@ -20,14 +20,14 @@
 
 ### H1: Crypto Wallet Development — Secure, Scalable, and Compliant Wallet Infrastructure for Your Business
 
-**H2: We have been building cryptocurrency wallet infrastructure since 2014. 1,000+ blockchain projects delivered. Custodial, non-custodial, multi-signature, multi-chain — we build the wallet architecture that your business and your users can trust.**
+**H2: We have been building cryptocurrency wallet infrastructure since 2022. 1,000+ projects delivered. Custodial, non-custodial, multi-signature, multi-chain — we build the wallet architecture that your business and your users can trust.**
 
 **Proof stat:** Wallet vulnerabilities accounted for over $1.2 billion in cryptocurrency theft in 2023 alone. — Chainalysis, 2024. The security of your users' funds is not a product feature — it is the product. Every wallet architecture decision either protects capital or exposes it.
 
 **Trust indicators:**
 
-- ✦ Crypto wallet development since 2014 — 11+ years
-- ✦ 1,000+ blockchain projects across finance, real estate, and enterprise
+- ✦ Crypto wallet development since 2022
+- ✦ 1,000+ projects across finance, real estate, and enterprise
 - ✦ Custodial, non-custodial, multi-sig, HD, multi-chain — all wallet types
 - ✦ Mobile (iOS + Android), web, desktop, and hardware wallet integration
 - ✦ Every wallet independently security audited before deployment
@@ -252,7 +252,7 @@ Step 3: Fixed-scope proposal delivered within 48 hours.
 
 ---
 
-*Clickmasters Blockchain Technologies — Crypto Wallet Development Since 2014. 1,000+ Projects. Finance, Fintech, Exchange Infrastructure.*
+*Clickmasters Blockchain Technologies — Crypto Wallet Development Since 2022. 1,000+ Projects. Finance, Fintech, Exchange Infrastructure.*
 
 ---
 
@@ -265,7 +265,7 @@ Step 3: Fixed-scope proposal delivered within 48 hours.
   "provider": {
     "@type": "Organization",
     "name": "Clickmasters Blockchain Technologies",
-    "foundingDate": "2014"
+    "foundingDate": "2022"
   },
   "serviceType": "Cryptocurrency Wallet Development"
 }

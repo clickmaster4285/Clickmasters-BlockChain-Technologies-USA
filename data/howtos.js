@@ -2780,7 +2780,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       },
       {
         type: "paragraph",
-        text: "A processor plugin rarely needs outside help. API integrations and custom gateways do, because the hard parts are the edge cases, key management and reconciliation rather than the checkout button. ClickMasters has been building blockchain systems since 2014 and has delivered 1,000+ projects. On a custom gateway, you own the code, keys and accounts, and the system gets an independent security audit before launch.",
+        text: "A processor plugin rarely needs outside help. API integrations and custom gateways do, because the hard parts are the edge cases, key management and reconciliation rather than the checkout button. ClickMasters has been building blockchain systems since 2022 and has delivered 1,000+ projects. On a custom gateway, you own the code, keys and accounts, and the system gets an independent security audit before launch.",
       },
     ],
 
@@ -3608,7 +3608,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       title:
         "How to Choose a Blockchain Development Company — The 7 Verification Steps",
       description:
-        "After 1,000+ blockchain projects, we know exactly what separates credible blockchain development firms from expensive mistakes. Here are the 7 verification steps.",
+        "After 1,000+ projects, we know exactly what separates credible blockchain development firms from expensive mistakes. Here are the 7 verification steps.",
     },
 
     credibility: [
@@ -4380,7 +4380,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       title:
         "How to Launch an NFT Collection — 10 Steps From Concept to Sold-Out Mint",
       description:
-        "We have built NFT launch infrastructure for dozens of collections since 2014. Here is the complete professional process — from artwork to audited smart contract to a mint event that doesn't crash under 50,000 simultaneous users.",
+        "We have built NFT launch infrastructure for dozens of collections since 2022. Here is the complete professional process — from artwork to audited smart contract to a mint event that doesn't crash under 50,000 simultaneous users.",
     },
 
     credibility: [
@@ -4521,7 +4521,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       title:
         "How to Build a DeFi Protocol — The Process That Produces Protocols That Survive Their First Market Stress Test",
       description:
-        "We have delivered blockchain projects since 2014. Here is the correct process — starting with the economic model that most teams skip, through to the staged launch that all serious protocols use.",
+        "We have delivered blockchain projects since 2022. Here is the correct process — starting with the economic model that most teams skip, through to the staged launch that all serious protocols use.",
     },
 
     credibility: [
@@ -4830,7 +4830,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       title:
         "How to Start a Crypto Exchange in the US — Licensing, Technology, and Launch Sequence",
       description:
-        "Starting a US crypto exchange involves three parallel workstreams: legal entity formation and regulatory licensing, technology development, and liquidity strategy. We have delivered exchange infrastructure for US-facing platforms since 2014. Here is the complete process — in the correct order.",
+        "Starting a US crypto exchange involves three parallel workstreams: legal entity formation and regulatory licensing, technology development, and liquidity strategy. We have delivered exchange infrastructure for US-facing platforms since 2022. Here is the complete process — in the correct order.",
     },
 
     credibility: [
@@ -5230,7 +5230,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       title:
         "How to Launch a Token in 2025 — Legal Classification, Technical Development, and Distribution",
       description:
-        "The first question in any token launch is not 'which chain?' or 'what supply?' — it is 'is this token a security under US law?' The answer determines everything that follows. After 1,000+ blockchain projects since 2014, here is the correct sequence.",
+        "The first question in any token launch is not 'which chain?' or 'what supply?' — it is 'is this token a security under US law?' The answer determines everything that follows. After 1,000+ projects since 2022, here is the correct sequence.",
     },
 
     credibility: [
@@ -5363,7 +5363,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       badge: "HOW-TO",
       title: "How to Build a Web3 App — The Production Development Process",
       description:
-        "Building a Web3 app is not significantly harder than building a Web2 app — but the differences that do exist have expensive failure modes if ignored. After 1,000+ blockchain projects since 2014, here is the complete production development process.",
+        "Building a Web3 app is not significantly harder than building a Web2 app — but the differences that do exist have expensive failure modes if ignored. After 1,000+ projects since 2022, here is the complete production development process.",
     },
 
     credibility: [
@@ -5491,7 +5491,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
       title:
         "How to Choose a Blockchain Development Company — 8 Questions That Separate Credible Vendors From Expensive Mistakes",
       description:
-        "The blockchain development vendor market includes some of the world's most experienced specialists and some of the most capable resume-fabricators in tech. After 1,000+ projects since 2014, here is how to tell the difference.",
+        "The blockchain development vendor market includes some of the world's most experienced specialists and some of the most capable resume-fabricators in tech. After 1,000+ projects since 2022, here is how to tell the difference.",
     },
 
     credibility: [
@@ -5578,7 +5578,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
         type: "table",
         columns: ["Criterion", "Our Position"],
         rows: [
-          ["Production projects", "1,000+ delivered since 2014"],
+          ["Production projects", "1,000+ delivered since 2022"],
           ["Audit inclusion", "Mandatory — never optional"],
           [
             "Specification process",
@@ -5589,7 +5589,7 @@ app.post("/webhooks/payments", express.raw({ type: "application/json" }), async 
           ["NDA", "Mutual NDA signed before discovery call"],
           [
             "Failure experience",
-            "Real projects since 2014, documented learnings",
+            "Real projects since 2022, documented learnings",
           ],
         ],
       },

@@ -73,7 +73,7 @@ File 02 used its own rubric. Best agency competitor: **Idea Usher, 60/100**. Bes
 
 ## 5. `[CONFIRM]` items for the company
 
-1. "Since 2014 across 1,000+ projects" — no legal client named.
+1. "Since 2022 across 1,000+ projects" — no legal client named.
 2. "Mutual NDA before the first call."
 3. BRIEF method name, outputs and week ranges.
 4. Attestation integration timeline 6–12 weeks.
@@ -84,7 +84,7 @@ File 02 used its own rubric. Best agency competitor: **Idea Usher, 60/100**. Bes
 
 ## 6. Removed or corrected claims
 
-"21-day closing to 48 hours — documented" (twice); escrow "proven, in production" for M&A and litigation settlements; "members are the token holders"; "the operating agreement references the smart contracts as governing documents"; "Legal since 2014" chip; generic CTA.
+"21-day closing to 48 hours — documented" (twice); escrow "proven, in production" for M&A and litigation settlements; "members are the token holders"; "the operating agreement references the smart contracts as governing documents"; "Legal since 2022" chip; generic CTA.
 
 ## 7. Unresolved issues
 

@@ -63,7 +63,7 @@ PixelPlex keeps the edge on named case studies, Clutch ratings and client logos;
 
 ## 4. Fixes applied to the earlier (unverified) draft
 
-1. Removed `[CONFIRM]` notes and the unapproved "mutual NDA" claim; "since 2014" kept (approved) and "1,000+ projects" added (approved).
+1. Removed `[CONFIRM]` notes and the unapproved "mutual NDA" claim; "since 2022" kept (approved) and "1,000+ projects" added (approved).
 2. Replaced the invented six-stage delivery model (own week ranges, `[CONFIRM]`) with the /process phases and lengths; new diagram `web3-digital-asset-project-phases.webp`.
 3. RWA: dropped unverified "Treasuries are the largest distributed category"; added RWA.xyz Treasury total ($14.3B).
 4. NFT: added the February 2026 figure (below $1.5B).

@@ -18,7 +18,7 @@ Meta description: Blockchain development for businesses of every type: startups,
 URL: /service/blockchain-development-for-businesses
 Breadcrumb: Home › Services › Blockchain for Businesses
 Primary keyword: blockchain development for businesses
-No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2014" and "1,000+ projects". Every Clickmasters price and timeline is copied from the child page or cost guide named in file 05 §3. External facts are dated and sourced (file 06).
+No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2022" and "1,000+ projects". Every Clickmasters price and timeline is copied from the child page or cost guide named in file 05 §3. External facts are dated and sourced (file 06).
 -->
 
 # Blockchain Development for Businesses: From Startups to Enterprises
@@ -27,7 +27,7 @@ No [CONFIRM] items are in this file. Company claims are limited to the approved 
 
 **[Book a Free Strategy Call](/contact)** · [Find your business type](#find-your-business-type)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - Six business types, each with its own guide
 
@@ -146,7 +146,7 @@ Our [blockchain development process](/process) page sets out each phase and its 
 
 ## Why Businesses Work With Clickmasters
 
-Clickmasters has built blockchain systems since 2014 and delivered more than 1,000 projects for startups, enterprises, financial firms, fintechs, DeFi teams and small businesses. We start with whether you need a blockchain at all, put the business rules and compliance constraints in writing before code, have value-holding contracts independently audited, and leave you owning the code, contracts and admin keys.
+Clickmasters has built blockchain systems since 2022 and delivered more than 1,000 projects for startups, enterprises, financial firms, fintechs, DeFi teams and small businesses. We start with whether you need a blockchain at all, put the business rules and compliance constraints in writing before code, have value-holding contracts independently audited, and leave you owning the code, contracts and admin keys.
 
 ## Related Services and Guides
 
@@ -209,4 +209,4 @@ Book a 30-minute call with a solution architect. Tell us what kind of business y
 
 **[Book a Free Strategy Call](/contact)** · [Estimate your project](/calculators/blockchain-development-cost-estimator)
 
-*Figures and regulatory status are current to 5 December 2026. Market data changes daily, and nothing on this page is legal or investment advice. Clickmasters Blockchain Technologies, building blockchain systems since 2014.*
+*Figures and regulatory status are current to 5 December 2026. Market data changes daily, and nothing on this page is legal or investment advice. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*

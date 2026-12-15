@@ -29,7 +29,7 @@
 ## Deviations from the brief
 
 - No consolidation or redirects. The brief requires per-URL GSC, backlink and traffic data first, and only query lists exist. See 02-url-inventory-and-overlaps.md.
-- "1,000+ projects since 2014" kept. It is an approved claim on record with the owner.
+- "1,000+ projects since 2022" kept. It is an approved claim on record with the owner.
 - Gap topics recommended, not created: interoperability and bridges, data availability, key management and recovery, tokenization architectures.
 
 ## Owner items

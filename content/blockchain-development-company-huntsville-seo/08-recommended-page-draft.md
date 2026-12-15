@@ -31,7 +31,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See where blockchain fits the Huntsville economy](#where-blockchain-fits-in-the-huntsville-economy)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys, data and cloud accounts
 

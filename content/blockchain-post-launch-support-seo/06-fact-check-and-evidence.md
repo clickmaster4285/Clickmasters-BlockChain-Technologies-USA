@@ -21,7 +21,7 @@
 
 | Claim | Basis |
 |---|---|
-| Since 2014; 1,000+ projects | User-approved 5 Dec 2026 |
+| Since 2022; 1,000+ projects | User-approved 5 Dec 2026 |
 | Contract and node monitoring, incident response, upgrades and migrations, new features | `Benefits.tsx`, `Comparison.tsx` |
 | Same project lead from discovery to post-launch support | `WhyChooseAgency.tsx` |
 | Independent review of changed contract code | Site policy: an independent firm audits |

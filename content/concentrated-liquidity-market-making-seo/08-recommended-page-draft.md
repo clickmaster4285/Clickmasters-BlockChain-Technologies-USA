@@ -19,7 +19,7 @@ URL: /service/concentrated-liquidity-market-making
 Breadcrumb: Home › Services › Concentrated Liquidity Market Making
 Primary keyword: concentrated liquidity market making (secondary: concentrated liquidity management, automated liquidity manager / LP vault development, Uniswap v3 LP strategy, Uniswap v4 liquidity hooks, range rebalancing strategy, CLMM liquidity strategy, loss-versus-rebalancing (LVR) monitoring)
 Not targeted (owned elsewhere): "DeFi development company/services" (/service/defi-development-company, pillar), "DEX development" / "AMM development" (pillar and /service/crypto-exchange-development), "impermanent loss" as a what-is / formula query (/service/defi-impermanent-loss-deep-dive), "MEV protection" (/service/defi-mev-protection), "DeFi yield optimization" / "yield aggregator" (/service/defi-yield-strategy-optimization, /service/cross-chain-yield-aggregation), "DeFi yield calculator" (/calculators/defi-yield-calculator), "how to launch a token" / launch liquidity steps (/howto/how-to-launch-a-token), "DeFi development cost" (/cost/defi-development-cost), "hire DeFi developer" (/hire/hire-defi-developer), "flash loan attack simulation" (/service/flash-loan-attack-simulation), "crypto market making services" for centralized order books (not served: we do not trade).
-No [CONFIRM] items are in this file. Company claims: approved "since 2014", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; Trail of Bits, Certora, OpenZeppelin, Chainlink, Fireblocks, Alchemy and Cooley LLP partnerships (real, /partners). Not used: client names, prices, timelines, SLAs, 24/7, uptime, awards, NDA, fixed price, APY or return figures. Not legal, tax or investment advice; we are engineers, not a registered market maker, dealer, broker-dealer or investment adviser. External facts are dated and sourced (file 06).
+No [CONFIRM] items are in this file. Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; Trail of Bits, Certora, OpenZeppelin, Chainlink, Fireblocks, Alchemy and Cooley LLP partnerships (real, /partners). Not used: client names, prices, timelines, SLAs, 24/7, uptime, awards, NDA, fixed price, APY or return figures. Not legal, tax or investment advice; we are engineers, not a registered market maker, dealer, broker-dealer or investment adviser. External facts are dated and sourced (file 06).
 -->
 
 # Concentrated Liquidity Market Making: Range Strategies, LP Vaults and v4 Hooks
@@ -28,7 +28,7 @@ No [CONFIRM] items are in this file. Company claims: approved "since 2014", "1,0
 
 **[Book a Free Strategy Call](/contact)** · [See what changed in 2025 and 2026](#what-changed-in-2025-and-2026)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys and vendor accounts
 

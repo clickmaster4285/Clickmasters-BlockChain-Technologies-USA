@@ -30,7 +30,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See what changed for Form 1099-DA](#what-changed-form-1099-da-from-2025-to-2027)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, the pipelines and the tax data
 

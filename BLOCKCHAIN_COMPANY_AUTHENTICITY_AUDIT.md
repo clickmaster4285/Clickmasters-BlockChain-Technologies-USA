@@ -6,6 +6,36 @@
 
 ---
 
+## Update — 15 December 2026: founding year confirmed as 2022
+
+The company has confirmed **Founded in 2022** and **1,000+ projects delivered**. The 2014 founding year used below (from the brand guide) is outdated. Sections 1–8 describe the site as it was before this update.
+
+**Changes in this repo:**
+- `config/company.ts`: `foundingYear` is 2022 and `projectsDelivered` is "1,000+", both `status: "verified"`. The Organization schema now emits `foundingDate: "2022"`.
+- Stat tiles and copy now read from the config: About (title, description, hero stats, "Who We Are"), locations and partners hubs, comparison and industries hubs, location and partner detail pages, and the blog author box.
+- 703 source files rewritten in `data/` (including `data/content-pages/*.json`), `md/`, `content/`, `scripts/`, `app/`, `components/` and `config/`:
+  - "since 2014" → "since 2022" (1,350)
+  - "Founded 2014" / "founded in 2014" → "Founded in 2022" (40)
+  - credibility bullet "Building blockchain systems since 2014" → "Founded in 2022" (162)
+  - `foundingDate` "2014" → "2022" (23, in the example and unused schema data)
+  - "1,000+ blockchain projects" → "1,000+ projects" (204)
+  - "1,000+ production systems" → "1,000+ projects" (10)
+  - "11+ years" and "eleven years" claims removed (31)
+- Sentences that "since 2022" would have made false were rewritten: "since 2014 — before Ethereum launched its mainnet", "before it was called Web3", "Years in blockchain 11+" table rows, "for over 10 years". The unsupported "zero bad debt events in production" was removed.
+- The fixes from sections 1–4 were also applied to the `md/` generation sources, so re-running the converters cannot bring the old claims back.
+- `CLICKMASTERS_CONTENT_STYLE_GUIDE.md` §1 now says Founded 2022 and gives the wording rules. The `SERVICE_PAGE_SEO_PROMPT.md` example now reads "Founded in 2022", "1,000+ projects delivered".
+- Left unchanged because they are not about the company: regulatory and historical dates (FEC Advisory Opinion 2014-02, FIN-2014, FDA-2014, IRS Notice 2014-21, EU 909/2014 and 2014/65, a 2014 Fortune citation, "tooling has matured significantly since 2014"); competitor figures in `content/*/02-competitor-research.md`; audit notes in `docs/` and the root reports.
+
+**Validation:**
+- tsc passes and `npm run build` exits 0.
+- ESLint: none of the 23 changed TS/JS files has more errors than at HEAD (2,796 both before and after, all of them already in those files).
+- seo-validate: 1,114/0 static, 2,588/0 live.
+- JSON-LD on 534 pages: 0 parse errors; Organization `foundingDate` is "2022".
+- Rendered crawl: 0 company "2014" claims and 0 "1,000+ blockchain projects". "Since/Founded in 2022" appears on 203 pages and "1,000+" on 206.
+
+
+---
+
 ## 1. Conflicts found
 
 | # | Conflict | Where | Old value | What it conflicts with |

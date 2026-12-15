@@ -8,7 +8,7 @@ URL: /service/blockchain-nonprofit-donor-engagement
 Breadcrumb: Home › Services › Blockchain Donor Engagement
 Primary keyword: blockchain for nonprofit donor engagement (secondary: nonprofit donor engagement blockchain, accept crypto donations nonprofit, crypto donation receipt, crypto donation Form 8283, crypto donation qualified appraisal, Form 8282 crypto, impact NFTs for donors, donor giving badges, soulbound donor badge, donor impact updates, donor privacy blockchain, crypto fundraising for nonprofits)
 Not targeted (owned elsewhere): "blockchain grant management", "restricted funds tracking", "milestone-based grant payments", "grant audit trail" (/service/blockchain-nonprofit-grant-management), "blockchain for nonprofits" / donation tracking overview (/comparison/blockchain-nonprofit-solutions), "crypto campaign contributions" (/service/blockchain-political-campaign-finance), "accept crypto payments" for businesses (/howto/how-to-accept-crypto-payments), "crypto payment gateway development" (/service/crypto-payment-gateway-development), "crypto tax reporting" / Form 1099-DA (/service/crypto-tax-reporting-integration), "NFT development company" (/service/nft-development-company), "blockchain loyalty program" (/howto/how-to-build-blockchain-loyalty-program), wallet key management (/process/crypto-wallet-key-management), "crypto AML compliance" (/service/crypto-exchange-aml-compliance), cost head terms (/cost/...).
-Company claims: approved "since 2014", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code only), four ways to work, written scope and estimate after a first call. No nonprofits, processors or platforms claimed as clients or partners; every named organization is a public example with no relationship. Price: labelled starting points copied from /cost/blockchain-development-cost, /cost/nft-development-cost and /cost/enterprise-blockchain-cost. Not tax, legal or accounting advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code only), four ways to work, written scope and estimate after a first call. No nonprofits, processors or platforms claimed as clients or partners; every named organization is a public example with no relationship. Price: labelled starting points copied from /cost/blockchain-development-cost, /cost/nft-development-cost and /cost/enterprise-blockchain-cost. Not tax, legal or accounting advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # Blockchain for Nonprofit Donor Engagement: Crypto Donations, Receipts and Impact Updates
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", one project lead, clie
 
 **[Book a Free Strategy Call](/contact)** · [See the US tax rules for crypto donations](#us-tax-rules-for-crypto-donations)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, the keys and the donor data
 

@@ -30,7 +30,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See the brokerage rules that shape the design](#brokerage-rules-that-shape-the-design)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys and accounts from the start
 

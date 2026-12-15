@@ -8,7 +8,7 @@ URL: /service/smart-contract-design-patterns
 Breadcrumb: Home › Services › Smart Contract Design Patterns
 Primary keyword: smart contract design patterns (secondary: solidity design patterns, solidity security patterns, checks-effects-interactions pattern, pull over push payments, access control pattern solidity, minimal proxy clone factory, oracle design pattern, smart contract anti-patterns, commit-reveal scheme)
 Not targeted (owned elsewhere): "smart contract upgrade patterns" / UUPS vs transparent vs diamond decision (/service/smart-contract-upgrade-patterns; legacy /service/smart-contract-upgrade-patterns), "upgradeable vs immutable smart contracts" (/comparison/upgradeable-vs-immutable-smart-contracts), "smart contract security checklist" / OWASP Smart Contract Top 10 mapping (/tools/smart-contract-security-checklist), "smart contract audit process" (/process/smart-contract-audit-process), "smart contract development services/company" (/service/smart-contract-development), "smart contract development cost" (/cost/smart-contract-development-cost), "DeFi protocol security" (/process/defi-protocol-security), "smart contract vulnerabilities" list (/comparison/smart-contract-vulnerabilities), "hire Solidity developer" (/hire/hire-solidity-developer).
-Company claims: approved "since 2014", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No clients or past projects claimed. Named products (OpenZeppelin, Chainlink, Uniswap Permit2, Harvest, Parity) are public examples only, no relationship. Price: labelled starting points copied from /cost/smart-contract-development-cost. Code samples compiled with solc 0.8.28 and OpenZeppelin Contracts 5.4.0; labelled illustrative, not tested or audited. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No clients or past projects claimed. Named products (OpenZeppelin, Chainlink, Uniswap Permit2, Harvest, Parity) are public examples only, no relationship. Price: labelled starting points copied from /cost/smart-contract-development-cost. Code samples compiled with solc 0.8.28 and OpenZeppelin Contracts 5.4.0; labelled illustrative, not tested or audited. External facts are dated and sourced (file 06).
 -->
 
 # Smart Contract Design Patterns: Access Control, Reentrancy, Upgrades and Oracles
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", one project lead, clie
 
 **[Book a Free Strategy Call](/contact)** · [See all the patterns at a glance](#the-patterns-at-a-glance)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - Independent audit of a frozen commit before launch
 

@@ -19,7 +19,7 @@ URL: /tools/smart-contract-security-checklist
 Breadcrumb: Home › Tools › Smart Contract Security Checklist
 Primary keyword: smart contract security checklist (secondary: smart contract audit checklist, pre-audit checklist)
 Not targeted (owned elsewhere): "smart contract audit process" (/process/smart-contract-audit-process), "blockchain testing services" (/service/blockchain-qa-testing-strategy), "DeFi protocol security" (/process/defi-protocol-security), "blockchain development quality" (pillar), "blockchain maintenance and support" (/service/blockchain-post-launch-support).
-No [CONFIRM] items are in this file. Company claims: approved "since 2014" and "1,000+ projects"; site policy that an independent firm audits code for launch. External facts are dated and sourced (file 06). No Clickmasters prices are quoted.
+No [CONFIRM] items are in this file. Company claims: approved "since 2022" and "1,000+ projects"; site policy that an independent firm audits code for launch. External facts are dated and sourced (file 06). No Clickmasters prices are quoted.
 -->
 
 # Smart Contract Security Checklist: 60 Checks Before Your Audit
@@ -28,7 +28,7 @@ No [CONFIRM] items are in this file. Company claims: approved "since 2014" and "
 
 **[Book a Free Strategy Call](/contact)** · [Jump to the 60 checks](#the-60-checks)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - The same checks we run before every independent audit
 

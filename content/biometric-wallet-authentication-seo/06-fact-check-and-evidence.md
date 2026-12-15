@@ -42,7 +42,7 @@ External URLs on the page: 23 unique. 20 returned 200 to curl on 8 Dec 2026. fid
 | 32 | BIPA (740 ILCS 14) "biometric identifier" = retina or iris scan, fingerprint, voiceprint, or scan of hand or face geometry; private right of action | ILGA statute page (not reachable); definition via Baker Donelson Global Biometrics Laws Chart | — | VS |
 | 33 | Washington RCW 19.375.010 defines biometric identifiers; Texas Bus. & Com. Code § 503.001 (CUBI) | RCW page via search; Texas statute not fetched | — | VS (WA) / **named only** (TX; no detail stated) |
 | 34 | Cost rows: Web3 wallet integration $17,000–$40,000 (4–8 weeks); non-custodial mobile wallet single chain $47,000–$92,000 (10–16 weeks); account abstraction $15,000–$40,000 | `data/costs.ts` (`crypto-wallet-development-cost` table; `web3-development-cost` FAQ "What is account abstraction…") | 8 Dec 2026 | SITE |
-| 35 | Since 2014; 1,000+ projects; one project lead; client owns code, keys, accounts; independent audit of a frozen commit; four ways to work; Trail of Bits and Certora partners | Approved claims list; `data/partners.js` | — | CO |
+| 35 | Since 2022; 1,000+ projects; one project lead; client owns code, keys, accounts; independent audit of a frozen commit; four ways to work; Trail of Bits and Certora partners | Approved claims list; `data/partners.js` | — | CO |
 
 ## 2. Claims not used (and why)
 

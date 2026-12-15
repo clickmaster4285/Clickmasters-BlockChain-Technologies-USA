@@ -19,13 +19,13 @@
 
 ### H1: Asset Tokenization Platform — Convert Real-World Assets Into Digital Tokens That Trade, Yield, and Scale
 
-**H2: We have been building asset tokenization infrastructure since 2014. 1,000+ blockchain projects delivered. Real estate, securities, commodities, and revenue streams — we build the legal-aligned, audited tokenization platforms that institutional and retail investors can trust.**
+**H2: We have been building asset tokenization infrastructure since 2022. 1,000+ projects delivered. Real estate, securities, commodities, and revenue streams — we build the legal-aligned, audited tokenization platforms that institutional and retail investors can trust.**
 
 **Proof stat:** The tokenized asset market is projected to reach $16 trillion by 2030. — Boston Consulting Group, 2022. The businesses building tokenization infrastructure today are positioning themselves at the centre of the next generation of capital markets.
 
 **Trust indicators:**
-- ✦ Asset tokenization development since 2014
-- ✦ 1,000+ blockchain projects across real estate and finance
+- ✦ Asset tokenization development since 2022
+- ✦ 1,000+ projects across real estate and finance
 - ✦ Real estate, gold, securities, revenue streams, carbon credits
 - ✦ Legal counsel alignment included in every regulated tokenization project
 - ✦ Every smart contract independently audited before deployment
@@ -57,7 +57,7 @@ The three most expensive asset tokenization failures:
 
 ### H2: How We Build Asset Tokenization Platforms — The ASSET Framework
 
-Our tokenization methodology was developed from real estate and finance tokenization projects delivered since 2014.
+Our tokenization methodology was developed from real estate and finance tokenization projects delivered since 2022.
 
 **A — Asset Classification and Legal Alignment**
 Before technical work begins, we classify the asset type and the expected regulatory treatment of the token in the target jurisdiction. We work alongside specialist tokenization legal counsel to ensure the token structure, investor documentation, and trading restrictions are aligned with applicable law. This is the most critical phase — and the one most commonly skipped.
@@ -249,7 +249,7 @@ Step 4: Fixed-scope proposal delivered within 48 hours of the assessment.
 *NDA signed before the first call. Every smart contract independently audited before deployment.*
 
 ---
-*Clickmasters Blockchain Technologies — Asset Tokenization Since 2014. 1,000+ Projects. Real Estate, Finance, Securities, Enterprise.*
+*Clickmasters Blockchain Technologies — Asset Tokenization Since 2022. 1,000+ Projects. Real Estate, Finance, Securities, Enterprise.*
 
 ---
 
@@ -261,7 +261,7 @@ Step 4: Fixed-scope proposal delivered within 48 hours of the assessment.
   "provider": {
     "@type": "Organization",
     "name": "Clickmasters Blockchain Technologies",
-    "foundingDate": "2014"
+    "foundingDate": "2022"
   },
   "serviceType": "Asset Tokenization and RWA Platform Development"
 }

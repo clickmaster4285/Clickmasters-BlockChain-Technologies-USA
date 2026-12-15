@@ -11,7 +11,7 @@
 
 ## H1: Blockchain vs Traditional Database — The Honest Comparison Every CTO Needs Before Deciding
 
-**H2: After 1,000+ blockchain projects since 2014, we have told as many clients that a database is the right choice as we have told them blockchain is. Here is the technical and business case for each — and the specific conditions that make blockchain the better decision.**
+**H2: After 1,000+ projects since 2022, we have told as many clients that a database is the right choice as we have told them blockchain is. Here is the technical and business case for each — and the specific conditions that make blockchain the better decision.**
 
 This is the question we get asked most often by technical leaders who are evaluating blockchain for a genuine business problem. The answer is almost never "blockchain is always better" — and any vendor who tells you otherwise is optimizing for your budget, not your outcome.
 
@@ -182,7 +182,7 @@ A private blockchain network for a single enterprise: $80,000–$200,000. A cons
 
 ## H1: Ethereum vs Hyperledger Fabric — The Enterprise Blockchain Decision Guide
 
-**H2: We have delivered enterprise blockchain systems on both Ethereum (public and private) and Hyperledger Fabric since 2014. Here is an unbiased technical comparison — with the specific conditions that make each the correct choice for your use case.**
+**H2: We have delivered enterprise blockchain systems on both Ethereum (public and private) and Hyperledger Fabric since 2022. Here is an unbiased technical comparison — with the specific conditions that make each the correct choice for your use case.**
 
 ---
 
@@ -343,7 +343,7 @@ Development cost: Solana is typically 20–40% more expensive due to the smaller
 
 ## H1: Custodial vs Non-Custodial Wallet — The Business Decision That Determines Your Security Model, Regulatory Status, and User Experience
 
-**H2: The custody model is the most consequential technical and legal decision in crypto wallet development. After building wallet infrastructure across 1,000+ blockchain projects since 2014, here is what each model means for your business — technically, legally, and operationally.**
+**H2: The custody model is the most consequential technical and legal decision in crypto wallet development. After building wallet infrastructure across 1,000+ projects since 2022, here is what each model means for your business — technically, legally, and operationally.**
 
 ---
 
@@ -423,7 +423,7 @@ Non-custodial (mobile, single chain): $47,000–$92,000. Custodial with HSM key 
 
 ## H1: DeFi vs Traditional Finance — A Business-Level Comparison for Institutions Considering On-Chain Finance
 
-**H2: DeFi is not a replacement for traditional finance — it is a parallel infrastructure with specific properties that traditional finance cannot replicate, and specific limitations that traditional finance does not have. After 1,000+ blockchain projects since 2014, here is an honest comparison for institutional and enterprise decision-makers.**
+**H2: DeFi is not a replacement for traditional finance — it is a parallel infrastructure with specific properties that traditional finance cannot replicate, and specific limitations that traditional finance does not have. After 1,000+ projects since 2022, here is an honest comparison for institutional and enterprise decision-makers.**
 
 ---
 
@@ -503,7 +503,7 @@ $25,000 for a simple staking contract to $680,000+ for a full DeFi suite. [→ S
 
 ## H1: CEX vs DEX — Which Exchange Model Is Right for Your Business?
 
-**H2: We have built both centralized exchanges and decentralized protocols since 2014. Here is the technical, regulatory, and economic comparison that determines which exchange model fits your business — without the ecosystem tribalism.**
+**H2: We have built both centralized exchanges and decentralized protocols since 2022. Here is the technical, regulatory, and economic comparison that determines which exchange model fits your business — without the ecosystem tribalism.**
 
 ---
 
@@ -572,7 +572,7 @@ Yes. Hybrid exchanges use off-chain order matching (CEX performance) with on-cha
 
 ## H1: NFT vs Traditional Digital Ownership — What NFTs Actually Change and What They Don't
 
-**H2: After delivering NFT infrastructure across 1,000+ blockchain projects since 2014, we can tell you precisely what NFTs change about digital ownership — and where the "NFT means ownership" narrative overstates what blockchain actually delivers.**
+**H2: After delivering NFT infrastructure across 1,000+ projects since 2022, we can tell you precisely what NFTs change about digital ownership — and where the "NFT means ownership" narrative overstates what blockchain actually delivers.**
 
 ---
 

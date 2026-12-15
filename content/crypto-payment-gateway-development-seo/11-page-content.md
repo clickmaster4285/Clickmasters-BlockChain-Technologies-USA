@@ -8,7 +8,7 @@ URL: /service/crypto-payment-gateway-development
 Breadcrumb: Home › Services › Crypto Payment Gateway Development
 Primary keyword: crypto payment gateway development (secondary: crypto payment gateway development company, custom crypto payment gateway, stablecoin payment gateway development, USDC payment gateway, build a crypto payment gateway, crypto checkout API, crypto invoicing)
 Not targeted (owned elsewhere): "how to accept crypto payments" (/howto/how-to-accept-crypto-payments), "best crypto payment gateways" (/listicles/best-crypto-payment-gateways), crypto payment definitions (/faqs/crypto-payment-gateway-faq), "blockchain for small business" / accept crypto as a small business (/industries/blockchain-for-small-business), "blockchain development for fintech" / stablecoin payouts and remittances (/industries/blockchain-development-fintech), "crypto exchange AML compliance" / transaction monitoring (/service/crypto-exchange-aml-compliance), "crypto wallet development" (/service/crypto-wallet-development), "crypto tax reporting integration" (/service/crypto-tax-reporting-integration), "GENIUS Act explained" (/news/us-stablecoin-legislation), "CBDC vs stablecoin" (/comparison/cbdc-vs-stablecoin), "blockchain development cost" (/cost/blockchain-development-cost), stablecoin payroll and cross-border rail case studies.
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; partners Trail of Bits, Certora, OpenZeppelin, Chainlink, Magic & Privy, Fireblocks, Alchemy, AWS, Cooley LLP (real, /partners). Owner to confirm: accounting-system integrations (QuickBooks, Xero, NetSuite) and Bitcoin UTXO watching (file 10 §5). Not used: client names, prices beyond the published cost pages, team size, or any claim on the excluded list in file 06 §4. We are engineers, not a payment processor, money services business or law firm. Not legal or tax advice. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; partners Trail of Bits, Certora, OpenZeppelin, Chainlink, Magic & Privy, Fireblocks, Alchemy, AWS, Cooley LLP (real, /partners). Owner to confirm: accounting-system integrations (QuickBooks, Xero, NetSuite) and Bitcoin UTXO watching (file 10 §5). Not used: client names, prices beyond the published cost pages, team size, or any claim on the excluded list in file 06 §4. We are engineers, not a payment processor, money services business or law firm. Not legal or tax advice. External facts are dated and sourced (file 06).
 -->
 
 # Crypto Payment Gateway Development: Stablecoin Checkout, Settlement and Reconciliation
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See the US rules that shape the build](#us-rules-that-shape-the-build)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, contracts, keys and vendor accounts
 

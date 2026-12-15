@@ -139,7 +139,7 @@ We maintain relationships with multiple tier-1 audit firms. For our clients, we 
 
 ## H1: DeFi Protocol Security — The Attack Vectors That Have Stolen $6B and How to Design Against Them
 
-**H2: The DeFi exploit catalog is detailed, publicly documented, and largely preventable. We have built DeFi protocols since 2014 and audited dozens more. Here is the systematic security architecture that prevents the attack patterns responsible for the majority of DeFi losses.**
+**H2: The DeFi exploit catalog is detailed, publicly documented, and largely preventable. We have delivered projects since 2022. Here is the systematic security architecture that prevents the attack patterns responsible for the majority of DeFi losses.**
 
 ---
 
@@ -246,7 +246,7 @@ Pre-launch: independent audit with economic attack modeling ($30,000–$80,000 f
 
 ## H1: Blockchain Architecture Design — The System Design Decisions That Determine Production Performance
 
-**H2: Blockchain architecture is not just smart contracts. It is the complete system design: contract architecture, indexing strategy, API design, wallet infrastructure, oracle integration, and upgrade path. After 1,000+ production systems since 2014, here are the architectural decisions that separate reliable production systems from systems that fail under load.**
+**H2: Blockchain architecture is not just smart contracts. It is the complete system design: contract architecture, indexing strategy, API design, wallet infrastructure, oracle integration, and upgrade path. After 1,000+ projects since 2022, here are the architectural decisions that separate reliable production systems from systems that fail under load.**
 
 ---
 
@@ -336,7 +336,7 @@ Smart contracts: 40–55% of budget. Indexing layer (The Graph or custom): 8–1
 
 ## H1: Crypto Exchange Matching Engine — Architecture, Performance Requirements, and Development Cost
 
-**H2: The matching engine is the core of a centralized crypto exchange. A race condition or priority queue error produces incorrect fills and financial liability. After building exchange infrastructure since 2014, here is what a production matching engine requires.**
+**H2: The matching engine is the core of a centralized crypto exchange. A race condition or priority queue error produces incorrect fills and financial liability. After building exchange infrastructure since 2022, here is what a production matching engine requires.**
 
 ---
 
@@ -706,7 +706,7 @@ The governance agreement should define: whether the bankrupt member's node remai
 
 ## H1: Cross-Chain Bridge Architecture — How Blockchain Bridges Work, Why They Get Hacked, and How to Build Them Securely
 
-**H2: Cross-chain bridges have been the single largest source of blockchain losses: the Ronin bridge ($625M), Wormhole ($320M), Nomad ($190M), and Harmony Horizon ($100M) were all bridge exploits. After building bridge infrastructure since 2014, here is the architecture that works — and the patterns that produce disasters.**
+**H2: Cross-chain bridges have been the single largest source of blockchain losses: the Ronin bridge ($625M), Wormhole ($320M), Nomad ($190M), and Harmony Horizon ($100M) were all bridge exploits. After building bridge infrastructure since 2022, here is the architecture that works — and the patterns that produce disasters.**
 
 ---
 

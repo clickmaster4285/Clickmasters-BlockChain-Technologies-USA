@@ -8,7 +8,7 @@ URL: /service/blockchain-p2p-lending-platform
 Breadcrumb: Home › Services › P2P Lending Platform Development
 Primary keyword: P2P lending platform development (secondary: blockchain P2P lending platform, peer-to-peer lending platform development, marketplace lending platform, P2P lending software, loan notes for P2P lending, loan servicing and collections platform, P2P lending regulations US)
 Not targeted (owned elsewhere): "DeFi lending protocol development" / "DeFi lending platform development company" / lending markets and money markets (/service/defi-development-company), "DeFi lending case study" (/case-studies/case-study-defi-lending-protocol, not linked), crypto-backed loans and stablecoin features for fintechs (/industries/blockchain-development-fintech), bank tokenized deposits and repo (/industries/blockchain-development-finance), private credit fund tokenization (/service/private-credit-tokenization), tranche waterfalls (/service/asset-tokenization-multi-tranche-architecture), "DeFi development cost" (/cost/defi-development-cost).
-Company claims: approved "since 2014", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No lending clients, banks or platforms claimed; Prosper, LendingClub and WebBank are public examples with no relationship stated. No price: no /cost page covers P2P lending platforms. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No lending clients, banks or platforms claimed; Prosper, LendingClub and WebBank are public examples with no relationship stated. No price: no /cost page covers P2P lending platforms. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # Blockchain P2P Lending Platform Development: Matching, Loan Notes, Servicing and Collections
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", one project lead, clie
 
 **[Book a Free Strategy Call](/contact)** · [See the US rules a P2P lending platform must meet](#us-rules-that-shape-a-p2p-lending-platform)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, the loan data and the accounts
 

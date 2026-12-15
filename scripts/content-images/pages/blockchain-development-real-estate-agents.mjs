@@ -16,7 +16,7 @@ export default {
         body += text(80, 236, "One record every firm", { size: 46, weight: 700 });
         body += text(80, 296, "on the deal can trust.", { size: 46, weight: 700, fill: C.amber });
         body += text(80, 352, "For US brokerages, teams and agent software:\nshared deal records within state license law,\nRESPA and your MLS rules.", { size: 20, fill: C.muted, lh: 29 });
-        ["Since 2014", "1,000+ projects", "You own code, keys, accounts"].forEach((l, i) => {
+        ["Since 2022", "1,000+ projects", "You own code, keys, accounts"].forEach((l, i) => {
           body += pill(80, 480 + i * 56, l, { size: 15, w: 320 });
         });
         const b = [

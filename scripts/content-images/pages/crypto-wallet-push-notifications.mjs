@@ -16,7 +16,7 @@ export default {
         body += text(80, 236, "Alerts that arrive,", { size: 46, weight: 700 });
         body += text(80, 292, "and leak nothing", { size: 46, weight: 700, fill: C.amber });
         body += text(80, 350, "Watch the chain on a server, confirm\nbefore you alert, and keep amounts and\naddresses out of the push itself.", { size: 20, fill: C.muted, lh: 29 });
-        ["Since 2014", "1,000+ projects", "You own service + keys"].forEach((l, i) => {
+        ["Since 2022", "1,000+ projects", "You own service + keys"].forEach((l, i) => {
           body += pill(80, 480 + i * 56, l, { size: 15, w: 300 });
         });
         body += box(820, 150, 480, 96, { title: "Blockchain", sub: "Transfers and contract events", titleSize: 23, subSize: 17 });

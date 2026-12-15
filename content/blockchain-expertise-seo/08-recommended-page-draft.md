@@ -19,7 +19,7 @@ URL: /service/blockchain-expertise
 Breadcrumb: Home › Services › Blockchain Development Expertise
 Primary keyword: blockchain development expertise
 Not targeted (owned elsewhere): "blockchain engineering services" (/service/blockchain-engineering), "blockchain technology stack" (Technology Advantage, planned /service/blockchain-technology-stack), "blockchain development partner" (pillar), "why choose ClickMasters".
-No [CONFIRM] items are in this file. Company claims: approved "since 2014" and "1,000+ projects"; homepage capability copy (Dominate.tsx, Benefits.tsx, Audience.tsx); engineering pillar policies. External facts are dated and sourced (file 06). No Clickmasters prices are quoted.
+No [CONFIRM] items are in this file. Company claims: approved "since 2022" and "1,000+ projects"; homepage capability copy (Dominate.tsx, Benefits.tsx, Audience.tsx); engineering pillar policies. External facts are dated and sourced (file 06). No Clickmasters prices are quoted.
 -->
 
 # Our Blockchain Development Expertise: Hard Problems We Know How to Solve
@@ -28,7 +28,7 @@ No [CONFIRM] items are in this file. Company claims: approved "since 2014" and "
 
 **[Book a Free Strategy Call](/contact)** · [See the hard problems](#hard-problems-we-know-how-to-solve)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - Planning, contracts, security and Web3 apps
 
@@ -142,7 +142,7 @@ Knowing the limits is part of expertise. We are not the right team for:
 
 ### What blockchain development expertise does ClickMasters have?
 
-Four connected areas: product planning and architecture, smart contract engineering, security and audit readiness, and Web3 applications and infrastructure. We have built blockchain systems since 2014, across 1,000+ projects.
+Four connected areas: product planning and architecture, smart contract engineering, security and audit readiness, and Web3 applications and infrastructure. We have built blockchain systems since 2022, across 1,000+ projects.
 
 ### Which hard problems should I ask a blockchain team about?
 

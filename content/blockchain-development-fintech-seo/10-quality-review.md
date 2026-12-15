@@ -71,7 +71,7 @@ File 02 used this rubric. Best agency competitor: **PixelPlex, 69/100**; closest
 
 ## 5. `[CONFIRM]` items for the company
 
-1. "Since 2014 across 1,000+ projects" — no fintech client named.
+1. "Since 2022 across 1,000+ projects" — no fintech client named.
 2. "Mutual NDA before the first call."
 3. RAILS method name, outputs and week ranges.
 4. Provider integration timeline 6–12 weeks.

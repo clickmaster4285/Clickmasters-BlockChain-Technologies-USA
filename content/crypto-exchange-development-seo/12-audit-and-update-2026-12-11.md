@@ -16,7 +16,7 @@ The live page and the local production build rendered identically before the cha
 | # | Issue | Fix |
 |---|---|---|
 | 1 | Hero rendered the literal text `<small>Free 30-minute call.</small>` (raw HTML in markdown), promising an unconfirmed free call | Replaced with "What the first conversation covers" |
-| 2 | Orphan "Proof of work." line (its [CONFIRM] body was stripped) | Removed. Replaced with the approved claims (since 2014, 1,000+ projects) and a plain statement that exchange client names aren't published without permission |
+| 2 | Orphan "Proof of work." line (its [CONFIRM] body was stripped) | Removed. Replaced with the approved claims (since 2022, 1,000+ projects) and a plain statement that exchange client names aren't published without permission |
 | 3 | Unconfirmed deliverables: "Discovery ends with an architecture document and a defined scope and estimate", "We provide a scoped estimate after discovery", "you'll receive a phased plan", "You get the [benchmark] results" | Reworded as planning with the client; load-test results only "where performance testing is in scope" |
 | 4 | "Fireblocks or BitGo … named as examples, not partners", which contradicts /partners (Fireblocks is a confirmed partner) | Fireblocks linked as a technology partner; BitGo stated as an integration option, not a partner |
 | 5 | Editor text leaking into the stack table ("The current page cites Go engines", "The current page lists iOS and Android apps") | Replaced with real reasons |

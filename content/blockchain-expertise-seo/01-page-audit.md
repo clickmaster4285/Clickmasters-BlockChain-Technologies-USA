@@ -15,7 +15,7 @@
 
 ## 3. Constraints applied
 
-- Approved claims only ("since 2014", "1,000+ projects").
+- Approved claims only ("since 2022", "1,000+ projects").
 - Capability copy from the live homepage (`Dominate.tsx`, `Benefits.tsx`, `Audience.tsx`).
 - Negative-scope statements reused from the engineering and advisory pillars (no core-protocol work, no audits of others' code, no legal advice, not a custodian).
 - No client names, team bios, certifications or awards (none verified).

@@ -8,7 +8,7 @@ There is no existing page, so §1 of the usual format (live claims) is replaced 
 
 | # | Claim | Where it comes from | Verdict |
 |---|---|---|---|
-| 1 | Building blockchain systems since 2014; 1,000+ projects | Style guide §1; used across the site | Approved positioning, not independently verified; **[CONFIRM]** |
+| 1 | Building blockchain systems since 2022; 1,000+ projects | Style guide §1; used across the site | Approved positioning, not independently verified; **[CONFIRM]** |
 | 2 | Mutual NDA before the first call | Style guide §1 | Company policy; **[CONFIRM]** |
 | 3 | Code, repositories and admin keys owned by the client; no keys held after handover | Startups and architecture pages; services hub FAQ "Who owns the code" | Company policy, consistent across pages |
 | 4 | "We do not audit our own code for launch" | Startups page | Company policy, consistent |

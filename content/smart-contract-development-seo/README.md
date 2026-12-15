@@ -63,7 +63,7 @@ The current site contains claims that **this package deliberately does not repea
 
 | Claim found on the site | Where | Problem |
 |---|---|---|
-| "1,000+ contracts delivered" / "1,000+ projects", "since 2014", "US-based and regulated" | Target page, template and hire pages | The figures are inconsistent and nothing supports them |
+| "1,000+ contracts delivered" / "1,000+ projects", "since 2022", "US-based and regulated" | Target page, template and hire pages | The figures are inconsistent and nothing supports them |
 | "Every production contract is audited by an independent external firm (Trail of Bits, OpenZeppelin, Certik, Halborn, Spearbit)" | Target page FAQ | Contradicts the homepage ("internal security review"). Names audit firms without evidence. |
 | Partnerships with Trail of Bits, Certora, OpenZeppelin, Chainlink, Fireblocks, Alchemy; an Immunefi bounty on "every protocol" | /partners/, /templates/ | Unverified. Presenting a partnership that doesn't exist creates legal and reputational risk. |
 | "95% line / 88% branch coverage minimum" | Target page | Publish only if CI enforces it |

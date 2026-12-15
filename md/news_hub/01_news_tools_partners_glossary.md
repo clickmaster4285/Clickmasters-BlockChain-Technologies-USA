@@ -280,7 +280,7 @@ INVARIANTS:
 
 ## H1: Blockchain Chain Comparison — Interactive Matrix for Selecting Your Deployment Chain
 
-**H2: Enter your requirements and see which blockchain matches best. Based on our experience deploying on 12+ chains since 2014.**
+**H2: Enter your requirements and see which blockchain matches best. Based on our experience deploying on 12+ chains since 2022.**
 
 ---
 

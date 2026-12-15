@@ -56,5 +56,5 @@ Copy `registration.json` into `PAGES` in `scripts/content-pages/pages.mjs` (drop
 
 ## Confirmation decisions (5 December 2026)
 
-- **Approved:** "Since 2014" and "1,000+ projects" (shown on the page).
+- **Approved:** "Since 2022" and "1,000+ projects" (shown on the page).
 - **Removed from the page until confirmed:** mutual NDA before the first call; the "STRATA" method name; post-launch support "from $5,000 a month" (the cost table now says "Scoped to the system after launch").

@@ -36,7 +36,7 @@ Supporting pages used by the pillar (all 200): /process/blockchain-architecture-
 | Item in the draft | Verdict | Action |
 |---|---|---|
 | Hero bullet "Mutual NDA before the first call [CONFIRM]" and CTA "with a mutual NDA signed before the call" | **Rejected claim.** `build.mjs` strips only the note, so the bullet would have published | Removed |
-| "Building blockchain systems since 2014 [CONFIRM]" | Approved claim | Kept without note; "1,000+ projects" added (approved) |
+| "Building blockchain systems since 2022 [CONFIRM]" | Approved claim | Kept without note; "1,000+ projects" added (approved) |
 | "We never audit code we wrote" | Wording drifts from the approved site phrasing | Replaced with "We do not audit our own code for launch" |
 | Q3 2026 "$1.26 billion across 247 incidents" (Cointelegraph) | Outdated: CertiK dashboard now shows **$1.28B / 255** | Updated |
 | "CertiK counted a record $9.2 billion by end of October" (ForkLog) | Secondary source; gross figure before frozen/returned funds; not on the dashboard | Replaced with the dashboard's October adjusted figure ($3.72B, 96 incidents) |

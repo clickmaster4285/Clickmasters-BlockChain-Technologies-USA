@@ -8,7 +8,7 @@ URL: /service/hardware-wallet-integration
 Breadcrumb: Home › Services › Hardware Wallet Integration
 Primary keyword: hardware wallet integration (secondary: Ledger integration / Ledger Device Management Kit, Trezor Connect integration, clear signing / ERC-7730, air-gapped QR signing, PSBT hardware wallet signing, hardware wallet support for exchanges)
 Not targeted (owned elsewhere): "crypto wallet development" (/service/crypto-wallet-development), "multisig vs MPC vs hardware wallet" / "multisig hardware wallet" (/comparison/multisig-vs-hardware-vs-mpc-wallet), "crypto wallet key management" / HSM key ceremonies (/process/crypto-wallet-key-management), "exchange cold storage" (/service/crypto-exchange-cold-storage), "custodial vs non-custodial wallet" (/comparison/custodial-vs-non-custodial-wallet), "crypto wallet development cost" (/cost/crypto-wallet-development-cost), "how to build a crypto wallet" (/howto/how-to-build-crypto-wallet), "dApp development" (/service/dapp-development), "hardware wallet integration for dApps" (legacy /service/hardware-wallet-dapp-integration; consolidation recommended in file 05), "best hardware wallet" (consumer review intent, not served).
-No [CONFIRM] items are in this file. Company claims: approved "since 2014", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; Fireblocks partnership (real, /partners). Devices are phrased as "devices such as…", not as named past integrations. Not used: client names, prices, SLAs, 24/7, uptime, awards. External facts are dated and sourced (file 06).
+No [CONFIRM] items are in this file. Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; Fireblocks partnership (real, /partners). Devices are phrased as "devices such as…", not as named past integrations. Not used: client names, prices, SLAs, 24/7, uptime, awards. External facts are dated and sourced (file 06).
 -->
 
 # Hardware Wallet Integration: Ledger, Trezor and QR Signers, With Clear Signing
@@ -17,7 +17,7 @@ No [CONFIRM] items are in this file. Company claims: approved "since 2014", "1,0
 
 **[Book a Free Strategy Call](/contact)** · [See what changed in 2025 and 2026](#what-changed-in-2025-and-2026)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys and vendor accounts
 

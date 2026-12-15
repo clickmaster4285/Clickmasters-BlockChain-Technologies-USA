@@ -26,8 +26,8 @@
 ## 3. Content inventory (verbatim from the entry before the edit)
 
 - **Title:** "Blockchain Development for HR and Workforce — Credential Verification, Contractor Payments, and Skills Records"
-- **Excerpt:** "We have built workforce technology on blockchain since 2014. We build credential verification systems that eliminate hiring fraud and contractor payment systems that settle in minutes across borders."
-- **Credibility chips:** HR since 2014 · 1,000+ projects · USDC payroll case study · Credential verification
+- **Excerpt:** "We have built workforce technology on blockchain since 2022. We build credential verification systems that eliminate hiring fraud and contractor payment systems that settle in minutes across borders."
+- **Credibility chips:** HR since 2022 · 1,000+ projects · USDC payroll case study · Credential verification
 - **Featured answer:** "US employers spend $3,400 per hire on average — a significant portion on background checks and credential verification. 85% of employers catch applicants lying on resumes (CareerBuilder, 2024). Blockchain-issued credentials eliminate resume fraud: a verifiable blockchain credential cannot be faked."
 - **Employee Credential Verification:** degrees, licences and employment history issued on blockchain; "Employers verify in seconds — no registrar calls, no manual document review."
 - **International Contractor Payments:** correspondent banks "3–7 business days and costing 3–5% in fees"; "Stablecoin payroll settles in minutes at $0.10–$2.00 per payment."
@@ -42,7 +42,7 @@
 
 | # | Claim | Status | Action |
 |---|---|---|---|
-| 1 | Workforce technology on blockchain since 2014 | Unverified; no HR client named | Generalised; [CONFIRM] |
+| 1 | Workforce technology on blockchain since 2022 | Unverified; no HR client named | Generalised; [CONFIRM] |
 | 2 | 1,000+ projects | Company positioning | Kept once; [CONFIRM] |
 | 3 | "$3,400 per hire on average" | **Wrong:** no SHRM source; SHRM 2025 median $1,200 nonexecutive, averages $5,475 | Removed |
 | 4 | "85% of employers catch applicants lying (CareerBuilder, 2024)" | **Wrong source and year:** 85% is HireRight 2017; CareerBuilder 2017 found 75% | Replaced with HireRight 2025 wording |

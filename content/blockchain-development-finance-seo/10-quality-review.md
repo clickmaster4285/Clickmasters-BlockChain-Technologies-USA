@@ -72,7 +72,7 @@ Where LimeChain is still stronger: named, verifiable clients and a testimonial. 
 
 | # | Item | Where | Risk if wrong |
 |---|---|---|---|
-| 1 | "Since 2014" and "1,000+ projects" | Intro paragraph; credibility strip ("since 2014") | High: not on homepage/About/Organization schema |
+| 1 | "Since 2022" and "1,000+ projects" | Intro paragraph; credibility strip ("since 2022") | High: not on homepage/About/Organization schema |
 | 2 | Independent audit before production for value-bearing contracts | Comparison table; LEDGER stage R; FAQ 11 | Medium |
 | 3 | HSM/MPC key custody design with documented key ceremonies | Comparison table; FAQ 11 | Medium |
 | 4 | Clickmasters does not operate its own chain or custody product | Comparison table | Low |

@@ -26,7 +26,7 @@ Each format on this page answers a different kind of question. Picking the right
 
 ## Who writes these pages
 
-Everything in this section is written by engineers and architects who work on client projects at Clickmasters, which has delivered 1,000+ blockchain projects since 2014. Pages state the date they were last reviewed, and figures cite their source so you can check them yourself.
+Everything in this section is written by engineers and architects who work on client projects at Clickmasters, which has delivered 1,000+ projects since 2022. Pages state the date they were last reviewed, and figures cite their source so you can check them yourself.
 
 ## FAQ
 

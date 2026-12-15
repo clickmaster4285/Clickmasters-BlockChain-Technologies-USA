@@ -125,7 +125,7 @@ The only change from the template is the short name on position 3. The visible b
 ## 5. Organization and WebSite (site-wide, not this page)
 No change on this page. For the site-wide Organization block, ClickMasters should consider adding these, **only with real values**:
 - `sameAs`: LinkedIn, GitHub, X and Clutch profile URLs, once they exist
-- `foundingDate`: only if verified, and consistent across all pages (pages currently conflict: "since 2014" vs "11 years" vs none)
+- `foundingDate`: only if verified, and consistent across all pages (pages currently conflict: "since 2022" vs "11 years" vs none)
 - `contactPoint` with `contactType: "sales"` and the public sales email already shown on the site
 
 `WebSite` could add a `SearchAction` if the site has on-site search. It currently has none, so do nothing.

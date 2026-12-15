@@ -6,7 +6,7 @@
 
 | Claim | Source | Status |
 |---|---|---|
-| Since 2014; 1,000+ projects | User approval, 5 Dec 2026 | Approved |
+| Since 2022; 1,000+ projects | User approval, 5 Dec 2026 | Approved |
 | Engineers and architects, not generalists; same project lead from discovery through post-launch support | Homepage `WhyChooseAgency.tsx` | Published |
 | Gas costs, wallet edge cases, indexing and upgrade patterns already solved; faster than a generalist team | Homepage `Benefits.tsx` | Published |
 | Threat modelling, known vulnerability review, fuzz and invariant tests | Homepage `Benefits.tsx`, `Dominate.tsx` | Published |

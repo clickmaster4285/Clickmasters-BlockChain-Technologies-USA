@@ -22,7 +22,7 @@ Research, sources and the fact-check behind every claim are in files 01–07 and
 
 Stripped from the published page by the build script; the claims next to them stay until the company confirms or removes them.
 
-1. "Building blockchain systems since 2014" (chip) and "since 2014 across 1,000+ projects" (intro) — no logistics client named on the site.
+1. "Founded in 2022" (chip) and "since 2022 across 1,000+ projects" (intro) — no logistics client named on the site.
 2. "Mutual NDA before the first call" (chip).
 3. LANES method name, outputs and week ranges.
 4. Timelines not on the site's cost pages: single smart contract 4–10 weeks; eBL or TMS integration 6–12 weeks.
@@ -39,7 +39,7 @@ Stripped from the published page by the build script; the claims next to them st
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-lanes-delivery-method)
 
-- Building blockchain systems since 2014 [CONFIRM]
+- Building blockchain systems since 2022 [CONFIRM]
 - DCSA, UCC Article 7 and FMCSA rules mapped
 - TMS and freight audit integration
 - You own the code, keys and accounts
@@ -58,7 +58,7 @@ The live version of this page described three uses: bill of lading automation, c
 
 Product traceability across suppliers and plants, including FSMA 204, DSCSA and pharmaceutical cold chain, is covered on our page on [blockchain development for supply chain](/industries/blockchain-development-supply-chain), along with the history of TradeLens. Payments and lending products are covered on [blockchain development for fintech](/industries/blockchain-development-fintech). This page covers the movement of freight: documents, carriers, events, charges and payment.
 
-Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a logistics project the first deliverable is not a smart contract. It is a lane and document map: which lanes, modes and partners are in scope, which documents and data each handover produces, who must trust them, where money changes hands, and which transport, customs, ocean shipping and payment rules apply. [CONFIRM: since 2014 and 1,000+ projects are approved positioning; no named logistics client appears on the site]
+Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a logistics project the first deliverable is not a smart contract. It is a lane and document map: which lanes, modes and partners are in scope, which documents and data each handover produces, who must trust them, where money changes hands, and which transport, customs, ocean shipping and payment rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named logistics client appears on the site]
 
 ## The Logistics Problems a Shared Ledger Can Help With
 

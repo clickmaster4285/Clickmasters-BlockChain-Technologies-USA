@@ -46,5 +46,5 @@ No clearances/CMMC/ITAR registration and the no-controlled-data way of working; 
 ## Problems found elsewhere
 
 - Legacy Huntsville markdown sources and `data/md-services.js` still say "ITAR-compliant".
-- `md/locations/` drafts name unverified Huntsville companies and say "We serve Alabama businesses since 2014".
+- `md/locations/` drafts name unverified Huntsville companies and say "We serve Alabama businesses since 2022".
 - Legacy `services.ts` entry links the non-existent `/blockchain-aerospace-defense-manufacturing/`; other city entries still request LocalBusiness.

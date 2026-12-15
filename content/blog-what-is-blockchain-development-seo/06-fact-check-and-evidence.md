@@ -6,7 +6,7 @@
 
 | Claim | Verdict |
 |---|---|
-| Building blockchain systems since 2014 | Approved; used in the partner section and the footer line |
+| Building blockchain systems since 2022 | Approved; used in the partner section and the footer line |
 | 1,000+ projects | Approved (partner section) |
 | Mutual NDA before first call | **Rejected — not used** |
 | Named proprietary method (e.g. STRATA) | **Rejected — not used** |

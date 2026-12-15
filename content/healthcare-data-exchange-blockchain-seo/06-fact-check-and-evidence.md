@@ -80,7 +80,7 @@
 
 | Claim | Status |
 |---|---|
-| "Building blockchain systems since 2014", "1,000+ projects delivered" | Approved positioning |
+| "Founded in 2022", "1,000+ projects delivered" | Approved positioning |
 | You own code, keys and vendor accounts; one project lead; independent audit of a frozen commit; four ways to work | Approved |
 | Trail of Bits, Certora (audit firms "such as"), Cooley LLP (outside counsel "such as"), AWS (infrastructure) | Real partnerships on /partners |
 | "We are software engineers, not a covered entity, an HIE, a QHIN or a law firm"; "we do not describe any system as compliant" | Scope statements; owner to confirm |

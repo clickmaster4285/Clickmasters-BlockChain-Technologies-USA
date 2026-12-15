@@ -16,7 +16,7 @@ export default {
         body += text(80, 236, "Patterns that", { size: 50, weight: 700 });
         body += text(80, 296, "hold real value", { size: 50, weight: 700, fill: C.amber });
         body += text(80, 352, "Access control, safe payouts, upgrades,\noracles and token patterns in Solidity,\nwith the anti-patterns removed.", { size: 20, fill: C.muted, lh: 29 });
-        ["Since 2014", "1,000+ projects", "Audited before launch"].forEach((l, i) => {
+        ["Since 2022", "1,000+ projects", "Audited before launch"].forEach((l, i) => {
           body += pill(80, 480 + i * 56, l, { size: 15, w: 280 });
         });
         const b = [

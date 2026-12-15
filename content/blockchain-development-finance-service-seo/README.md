@@ -78,7 +78,7 @@ Not worth merging: settlement/cost figures (unsourced, and they disagree with th
 3. **Prices:** both pages label figures "Starting from" / "starting points, not quotes" — acceptable. Two to confirm: finance ~189 "Core banking integration $50,000–$120,000 as an add-on" sits in a "Starting from" column but is a range; fintech ~210 timeline still carries `[CONFIRM]`. Both cost tables should match `/cost/*` pages.
 4. **Settlement case study framing.** The finance page (~102) links `/case-studies/case-study-blockchain-settlement-financial-services` as an "illustrative cross-border settlement scenario", but that page carries no illustrative label and is titled "Blockchain Settlement Case Study: $1.86M Saved a Year, 10 Business Days to 4 Minutes" — reads as a client result. Its $1.86M also disagrees with the legacy page's $1.2M. Label the case study illustrative on its own page or change the anchor.
 5. **"Compliant" wording:** no "compliant" as a software property found on either industry page. The finance meta description (`config/description-overrides.ts` ~196) says "built to US compliance rules" — acceptable, but "designed around US regulatory requirements" is safer.
-6. Approved-claim check: finance ~18 "Building blockchain systems since 2014 [CONFIRM]" — approved claim; the marker can be removed.
+6. Approved-claim check: finance ~18 "Building blockchain systems since 2022 [CONFIRM]" — approved claim; the marker can be removed.
 
 ## Research limitations
 

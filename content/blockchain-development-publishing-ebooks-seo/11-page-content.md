@@ -8,7 +8,7 @@ URL: /service/blockchain-development-publishing-ebooks
 Breadcrumb: Home › Services › Blockchain for Book Publishing
 Primary keyword: blockchain book publishing (secondary: blockchain for publishing, blockchain ebook platform, tokenized ebooks, NFT ebooks / NFT books, ebook resale blockchain, author royalty smart contract, book rights management blockchain, ebook licence token, blockchain library lending)
 Not targeted (owned elsewhere): "blockchain for media and entertainment" / music, film and TV royalties and rights (/industries/blockchain-development-media), "NFT art platform" (/service/nft-art-platform-development), "NFT development company" / NFT marketplace development (/service/nft-development-company), "NFT royalties" / EIP-2981 mechanics (/process/nft-royalty-mechanics), "NFT development cost" (/cost/nft-development-cost), "blockchain in education" / academic credentials and research timestamps (/industries/blockchain-development-education), "NFT royalty enforcement architecture" (/service/nft-royalty-enforcement-architecture, legacy).
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No publishers, authors, stores, libraries or DRM vendors claimed; Book.io, Ingram, Internet Archive, EDRLab and Readium are public examples with no relationship stated or implied. Price: labelled starting points copied from /cost/nft-development-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No publishers, authors, stores, libraries or DRM vendors claimed; Book.io, Ingram, Internet Archive, EDRLab and Readium are public examples with no relationship stated or implied. Price: labelled starting points copied from /cost/nft-development-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # Blockchain Development for Book Publishing: eBook Licences, Author Royalties and Rights Records
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See why ebook resale is a licensing question](#why-ebook-resale-is-a-licensing-question)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, the keys and the catalogue and reader data
 

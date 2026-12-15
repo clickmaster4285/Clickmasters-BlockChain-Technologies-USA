@@ -8,7 +8,7 @@ URL: /service/blockchain-development-food-safety
 Breadcrumb: Home › Services › Food Safety Blockchain
 Primary keyword: food safety blockchain (secondary: blockchain for food companies, FSMA 204 blockchain, Food Traceability Rule blockchain, traceability lot code, Key Data Elements and Critical Tracking Events, FDA sortable spreadsheet, food recall blockchain, EPCIS FSMA 204)
 Not targeted (owned elsewhere): "blockchain development for supply chain" / "supply chain blockchain" / cross-industry traceability / DSCSA / UFLPA (/industries/blockchain-development-supply-chain), "blockchain development for agriculture" / farm traceability / farm-level KDEs / farm map (/industries/blockchain-development-agriculture), "blockchain development for retail" / product passports / retail QR authentication (/industries/blockchain-development-retail), freight and transport cold chain (/industries/blockchain-development-logistics), "pharmaceutical blockchain" (/service/blockchain-development-pharmaceutical), coffee origin case study (/case-studies/case-study-supply-chain-transparency-coffee), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost).
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; partners Trail of Bits, Certora, Cooley LLP (real, /partners). Owner to confirm: FSMA 204 / food traceability work as an offered service, GS1 EPCIS and EDI 856 integration experience, food ERP / WMS integration experience (file 10 §5). Not used: client names, prices beyond the published cost guide, team size, NDA or fixed-price promises, IBM Food Trust (current status not confirmed on IBM's site, file 06). We are engineers, not a food safety consultancy, a traceability platform vendor, a laboratory or a law firm. Not legal or regulatory advice. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; partners Trail of Bits, Certora, Cooley LLP (real, /partners). Owner to confirm: FSMA 204 / food traceability work as an offered service, GS1 EPCIS and EDI 856 integration experience, food ERP / WMS integration experience (file 10 §5). Not used: client names, prices beyond the published cost guide, team size, NDA or fixed-price promises, IBM Food Trust (current status not confirmed on IBM's site, file 06). We are engineers, not a food safety consultancy, a traceability platform vendor, a laboratory or a law firm. Not legal or regulatory advice. External facts are dated and sourced (file 06).
 -->
 
 # Food Safety Blockchain Development: FSMA 204 Traceability Records for Food Companies
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See where the FSMA 204 compliance date stands](#where-the-food-traceability-rule-stands-in-december-2026)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys and accounts from the start
 

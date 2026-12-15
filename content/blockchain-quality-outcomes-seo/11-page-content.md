@@ -8,7 +8,7 @@ URL: /service/blockchain-quality-outcomes
 Breadcrumb: Home › Services › Blockchain Quality and Outcomes
 Primary keyword: blockchain development quality
 Reserved for the inner pages (not targeted here): "smart contract security checklist" / "pre-audit checklist" (Security & Quality Standards, /tools/smart-contract-security-checklist), "benefits of blockchain development" (Client Benefits), "blockchain maintenance and support" / "post-launch blockchain support" (Post-Launch Support). See file 05.
-No [CONFIRM] items are in this file. Company claims: approved "since 2014" and "1,000+ projects"; the homepage's published testing and post-launch support lists; the site policy that an independent firm audits code for launch. Not used: "fixed-price scoping", "independent-style", response-time SLAs, uptime guarantees. No Clickmasters prices are quoted.
+No [CONFIRM] items are in this file. Company claims: approved "since 2022" and "1,000+ projects"; the homepage's published testing and post-launch support lists; the site policy that an independent firm audits code for launch. Not used: "fixed-price scoping", "independent-style", response-time SLAs, uptime guarantees. No Clickmasters prices are quoted.
 -->
 
 # Blockchain Development Quality and Outcomes: How to Measure Them
@@ -17,7 +17,7 @@ No [CONFIRM] items are in this file. Company claims: approved "since 2014" and "
 
 **[Book a Free Strategy Call](/contact)** · [See the quality gates](#quality-gates-from-design-to-launch)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - Independent audit before launch, not self-review
 

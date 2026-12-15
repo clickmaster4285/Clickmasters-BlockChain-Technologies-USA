@@ -29,7 +29,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See how the one-year resale restriction works in the token](#the-one-year-resale-restriction-in-the-token)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, contracts, keys and investor data
 

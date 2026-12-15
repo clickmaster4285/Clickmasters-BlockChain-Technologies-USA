@@ -8,7 +8,7 @@ URL: /service/defi-stablecoin-mechanisms
 Breadcrumb: Home › Services › Stablecoin Mechanisms
 Primary keyword: stablecoin mechanisms (secondary: how stablecoins maintain their peg, stablecoin peg mechanism, types of stablecoins by design, collateralized vs algorithmic stablecoins, CDP stablecoin design, delta-neutral stablecoin, stablecoin depeg risk, stablecoin development)
 Not targeted (owned elsewhere): "DeFi development company", "stablecoin protocol development", "overcollateralized stablecoin development" (/service/defi-development-company); "DeFi development cost" (/cost/defi-development-cost); "stablecoin payments for business" (/service/web3-digital-assets); "stablecoin payment gateway development" / USDC checkout (/service/crypto-payment-gateway-development); stablecoin payouts for fintechs (/industries/blockchain-development-fintech); "GENIUS Act readiness for banks" / bank stablecoin subsidiary (/service/blockchain-consulting-banks); "GENIUS Act" / "US stablecoin legislation" (/news/us-stablecoin-legislation); "CBDC vs stablecoin" (/comparison/cbdc-vs-stablecoin); oracle integration (/process/blockchain-oracle-integration).
-Company claims: approved "since 2014", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No clients, issuers or protocols claimed; every named stablecoin is a public example with no relationship stated or implied. Price: labelled starting point copied from /cost/defi-development-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No clients, issuers or protocols claimed; every named stablecoin is a public example with no relationship stated or implied. Price: labelled starting point copied from /cost/defi-development-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # Stablecoin Mechanisms: How Each Design Holds Its Peg, and How We Build One
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", one project lead, clie
 
 **[Book a Free Strategy Call](/contact)** · [Compare the five designs](#the-five-stablecoin-designs-compared)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - Independent audit of a frozen commit before launch
 

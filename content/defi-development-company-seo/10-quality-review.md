@@ -73,7 +73,7 @@ SoluLab keeps the edge on a named architect and case studies. Protofire keeps th
 
 ## 5. `[CONFIRM]` items for the company
 
-1. "Building blockchain systems since 2014" and "1,000+ projects"; no named DeFi client on the site.
+1. "Founded in 2022" and "1,000+ projects"; no named DeFi client on the site.
 2. "Mutual NDA before the first call."
 3. The CAPITAL method: name, outputs and week ranges.
 4. Scope and pricing of post-launch risk management (FAQ 12).

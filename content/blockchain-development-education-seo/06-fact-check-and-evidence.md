@@ -15,7 +15,7 @@
 | 7 | "The hash cannot be reverse-engineered to reveal personal data" | Wrong as stated (EDPB 02/2025 v2.0, July 2026) | Removed; no student data on-chain |
 | 8 | "Timestamped research records that establish priority" | Wrong for US patents (AIA, MPEP 2151) | Corrected |
 | 9 | "Tamper-proof issuance records" for CPE/CLE/CME | Overstated; no regulator requires or accepts blockchain records specifically | Reframed |
-| 10 | "Since 2014", "1,000+ projects" | Company positioning; not independently verifiable | Kept once each with [CONFIRM] |
+| 10 | "Since 2022", "1,000+ projects" | Company positioning; not independently verifiable | Kept once each with [CONFIRM] |
 
 ## 2. Claims used in the new page
 
@@ -67,7 +67,7 @@
 
 | Claim | Status |
 |---|---|
-| Since 2014; 1,000+ projects | Style guide positioning; [CONFIRM] |
+| Since 2022; 1,000+ projects | Style guide positioning; [CONFIRM] |
 | Mutual NDA before the first call | Style guide policy; [CONFIRM] |
 | ISSUE method, outputs and week ranges | New for this page; [CONFIRM] |
 | Timelines not on the site's cost pages (integration 6–12 weeks; single contract 4–10 weeks) | [CONFIRM] |

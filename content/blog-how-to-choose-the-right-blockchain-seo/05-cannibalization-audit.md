@@ -65,5 +65,5 @@
 3. **Enterprise pilot timeline:** 12–18 weeks (/cost/enterprise-blockchain-cost; first blog) vs 12–20 weeks (/service/blockchain-engineering). Not used in this post.
 4. **Quorum:** /cost/enterprise-blockchain-cost lists Quorum as a current option with a "+5–15%" premium; Consensys stopped active GoQuorum development (2023). The post mentions this and recommends no Quorum build.
 5. **Rejected claims still live elsewhere** (unchanged from the first blog's audit): "Mutual NDA before the first call" (/process, QA page), "NDA available" (mobile, smart contract, oracle pages), "Post-launch support from $5,000 a month" (/process, startups). None appears in the post.
-6. **Unsourced cost-guide claims not used:** "Fixed-scope proposals — no surprise invoices", "Founded 2014 — 11+ years", "US clients across fintech, CRE…", the "$1.4M annual saving" pilot case study and the "34% saving" case study.
+6. **Unsourced cost-guide claims not used:** "Fixed-scope proposals — no surprise invoices", "Founded in 2022", "US clients across fintech, CRE…", the "$1.4M annual saving" pilot case study and the "34% saving" case study.
 7. **Stale figures on linked comparison pages** (Arbitrum "$15B+ TVL", Ethereum "$1–$50 per transaction", Solana "$0.00025", "2025" in titles): the post links them but uses its own dated figures. Refreshing them would keep the cluster consistent.

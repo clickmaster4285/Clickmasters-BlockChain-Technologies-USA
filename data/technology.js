@@ -18,7 +18,7 @@ export const technologies = [
         "Blockchain is a distributed database that records transactions permanently, transparently, and without requiring a central authority to verify them. For businesses, this means automating trust — removing the intermediaries, delays, and costs associated with verifying that agreements have been honoured.",
     },
     credibility: [
-      "Founded 2014",
+      "Founded in 2022",
       "1,000+ projects",
       "Finance, real estate, enterprise",
     ],
@@ -147,7 +147,7 @@ export const technologies = [
       title:
         "Ethereum Blockchain Development — Smart Contracts, DeFi, NFT, and Enterprise Applications",
       description:
-        "Ethereum is the world's largest programmable blockchain — $50B+ in DeFi TVL, the largest developer ecosystem, and the most audited smart contract environment. 1,000+ blockchain projects since 2014.",
+        "Ethereum is the world's largest programmable blockchain — $50B+ in DeFi TVL, the largest developer ecosystem, and the most audited smart contract environment. 1,000+ projects since 2022.",
     },
     credibility: [
       "Ethereum mainnet and L2s",
@@ -241,10 +241,10 @@ export const technologies = [
       title:
         "Hyperledger Fabric Development — Enterprise Permissioned Blockchain for Finance, Supply Chain, and Healthcare",
       description:
-        "Hyperledger Fabric is the enterprise blockchain standard: permissioned, private, channel-based data segregation, and designed for multi-organization networks. We have been delivering Hyperledger Fabric implementations since 2014. 1,000+ blockchain projects.",
+        "Hyperledger Fabric is the enterprise blockchain standard: permissioned, private, channel-based data segregation, and designed for multi-organization networks. We have been delivering Hyperledger Fabric implementations since 2022. 1,000+ projects.",
     },
     credibility: [
-      "Fabric since 2014",
+      "Fabric since 2022",
       "1,000+ projects",
       "Multi-org networks",
       "ERP integration",
@@ -329,7 +329,7 @@ export const technologies = [
       title:
         "Solana Blockchain Development — High-Throughput dApps, DeFi, and NFT Infrastructure",
       description:
-        "Solana processes 50,000+ transactions per second at $0.00025 per transaction. 1,000+ blockchain projects. Here is what Solana is designed for and what we build on it.",
+        "Solana processes 50,000+ transactions per second at $0.00025 per transaction. 1,000+ projects. Here is what Solana is designed for and what we build on it.",
     },
     credibility: [
       "Solana since launch",
@@ -406,7 +406,7 @@ export const technologies = [
       title:
         "Polygon Blockchain Development — Ethereum-Compatible Applications at Fraction of Gas Cost",
       description:
-        "Polygon processes 65,000 TPS at $0.001–$0.10 per transaction with full Ethereum compatibility. 1,000+ blockchain projects. It is our recommended chain for consumer NFT platforms, gaming applications, and high-frequency DeFi.",
+        "Polygon processes 65,000 TPS at $0.001–$0.10 per transaction with full Ethereum compatibility. 1,000+ projects. It is our recommended chain for consumer NFT platforms, gaming applications, and high-frequency DeFi.",
     },
     credibility: [
       "Polygon since launch",
@@ -692,7 +692,7 @@ export const technologies = [
       title:
         "Avalanche Blockchain Development — Subnets, DeFi, and Enterprise Applications",
       description:
-        "Avalanche's subnet architecture allows enterprises and protocols to deploy custom blockchain networks with application-specific gas tokens, transaction rules, and validator sets. 1,000+ blockchain projects.",
+        "Avalanche's subnet architecture allows enterprises and protocols to deploy custom blockchain networks with application-specific gas tokens, transaction rules, and validator sets. 1,000+ projects.",
     },
     credibility: [
       "Avalanche since launch",
@@ -854,7 +854,7 @@ export const technologies = [
     credibility: [
       "Immutable X migration review",
       "Immutable zkEVM contracts",
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "1,000+ projects",
     ],
     content: [

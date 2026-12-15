@@ -39,7 +39,7 @@ URL: /service/blockchain-development-company-brownsville (no /faqs redirect exis
 Breadcrumb: Home › Services › Blockchain Development in Brownsville
 Primary keyword: blockchain development company Brownsville (secondary: blockchain developers Brownsville TX, blockchain development Brownsville Texas, Cameron County blockchain company, Rio Grande Valley blockchain development, ship recycling record, shipbreaking chain of custody, hazardous materials inventory record, scrap steel lot record, hot work certificate record)
 Not targeted (owned elsewhere): "supply chain blockchain" and traceability (/industries/blockchain-development-supply-chain), "blockchain logistics", container tracking and freight payment (/industries/blockchain-development-logistics), produce traceability and FSMA 204 (/industries/blockchain-development-agriculture), cross-border truck loads and USMCA origin files (Laredo), crude and LNG export cargo and export filings (Corpus Christi), container demurrage and detention (Savannah), freight loss and damage claims (Chattanooga), vessel sales and documentation (Fort Lauderdale), supplier quality records keyed by heat number and mill certificates (Knoxville), aircraft part traceability (Huntsville), research specimens and healthcare records (Winston-Salem and the healthcare pages), "carbon credit tokenization", "commodity tokenization", "enterprise blockchain solutions", "blockchain consulting", "enterprise blockchain cost" and the other city pages' lead records.
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Brownsville or Texas; every named organization is a public source with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Nothing is called compliant, certified or approved by us. Not legal or environmental advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Brownsville or Texas; every named organization is a public source with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Nothing is called compliant, certified or approved by us. Not legal or environmental advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # Blockchain Development Company for Brownsville: Ship Recycling Records, From Hazardous Materials to Scrap Steel Sale
@@ -48,7 +48,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See where blockchain fits the Brownsville economy](#where-blockchain-fits-in-the-brownsville-economy)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys, data and cloud accounts
 

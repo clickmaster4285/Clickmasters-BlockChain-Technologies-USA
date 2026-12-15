@@ -41,6 +41,7 @@ import { createMetadata } from "@/config/metadata";
 import { getPageHref, withPageContext } from "@/lib/pagination";
 import { getIndustryCards } from "@/lib/industry";
 import { titleAlt } from "@/lib/alt-text";
+import { company } from "@/config/company";
 
 /* =========================================================
    Metadata
@@ -102,8 +103,8 @@ const heroStats = [
     label: "Product delivery",
   },
   {
-    value: "1,000+",
-    label: "Projects since 2014",
+    value: company.projectsDelivered.value,
+    label: "Projects delivered",
   },
 ];
 

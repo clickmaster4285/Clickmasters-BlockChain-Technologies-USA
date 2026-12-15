@@ -38,6 +38,7 @@ import { getPageHref, withPageContext } from "@/lib/pagination";
 import { faqPageSchema } from "@/lib/schema-primitives";
 
 import { getPartnerCards, getPartnersCount } from "@/lib/partner";
+import { company } from "@/config/company";
 
 /* =========================================================
    Metadata
@@ -262,8 +263,11 @@ export default async function PartnersPage({
           lead="Our technology partners: the audit firms, infrastructure platforms, custody systems, oracle networks, wallet tools and legal counsel we build blockchain products with. Each guide covers what the partner does, when we use it, and how we integrate it."
           stats={[
             { value: `${totalPartners}`, label: "Technology partners" },
-            { value: "2014", label: "Building blockchain systems since" },
-            { value: "1,000+", label: "Projects delivered" },
+            { value: String(company.foundingYear.value), label: "Founded" },
+            {
+              value: company.projectsDelivered.value,
+              label: "Projects delivered",
+            },
           ]}
           sections={
             isFirstPage

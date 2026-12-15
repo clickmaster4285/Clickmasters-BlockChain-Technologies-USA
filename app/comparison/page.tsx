@@ -28,6 +28,7 @@ import {
 import { getPageHref, withPageContext } from "@/lib/pagination";
 import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
 import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
+import { company } from "@/config/company";
 
 const ITEMS_PER_PAGE = LISTING_PAGE_SIZE.comparison;
 
@@ -245,7 +246,10 @@ export default async function ComparisonPage({
                   label: "Guides in the library",
                 },
                 { value: `${topicGroups.length}`, label: "Topics covered" },
-                { value: "1,000+", label: "Projects since 2014" },
+                {
+                  value: company.projectsDelivered.value,
+                  label: "Projects delivered",
+                },
               ].map((s) => (
                 <div key={s.label} className="flex flex-col-reverse">
                   <dt className="text-sm text-slate-400">{s.label}</dt>

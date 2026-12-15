@@ -73,7 +73,7 @@ See `10-images.md`; all eight images have descriptive alt text.
 ## 8. Pre-publish checks
 
 - [x] Title ≤60; description 154 chars = excerpt; H1 ≤70 with keyword
-- [x] Definition first; "since 2014" and "1,000+ projects" once each ([CONFIRM])
+- [x] Definition first; "since 2022" and "1,000+ projects" once each ([CONFIRM])
 - [x] CIVIC method; comparison (8 rows); costs; fit list; 12 FAQs; CTA and NDA line
 - [x] 16 internal destinations + /contact, all 200 and in the sitemap
 - [x] No forbidden words (the program names "Silicon Valley Innovation Program" and "Revolutionary FAR Overhaul" were reworded)

@@ -22,7 +22,7 @@ Research, sources and the fact-check behind every claim are in files 01–07 and
 
 Stripped from the published page by the build script; the claims next to them stay until the company confirms or removes them.
 
-1. "Building blockchain systems since 2014" (chip) and "since 2014 across 1,000+ projects" (intro) — no education client named on the site.
+1. "Founded in 2022" (chip) and "since 2022 across 1,000+ projects" (intro) — no education client named on the site.
 2. "Mutual NDA before the first call" (chip).
 3. ISSUE method name, outputs and week ranges.
 4. Timelines not on the site's cost pages: integration 6–12 weeks; single smart contract 4–10 weeks.
@@ -39,7 +39,7 @@ Stripped from the published page by the build script; the claims next to them st
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-issue-delivery-method)
 
-- Building blockchain systems since 2014 [CONFIRM]
+- Building blockchain systems since 2022 [CONFIRM]
 - Student records stay off-chain
 - W3C VC 2.0 and Open Badges 3.0
 - You own the code, keys and accounts
@@ -58,7 +58,7 @@ The live version of this page described three uses: digital credential issuance,
 
 Employer-side checks, such as background screening and applicant consent, are covered on our page on [blockchain development for HR](/industries/blockchain-development-hr). Government-issued credentials such as licences and IDs are covered on [blockchain development for government](/industries/blockchain-development-government), and general self-sovereign identity on our [blockchain customer identity management](/comparison/blockchain-customer-identity-management) comparison. This page covers the issuer: what an institution signs, how it is checked and how it is withdrawn.
 
-Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On an education project the first deliverable is not a smart contract. It is a credential and obligations map: which credentials are in scope, who signs each one and with which key, which systems hold the source record, who will verify them and how, and which student privacy, accessibility and regulator rules apply. [CONFIRM: since 2014 and 1,000+ projects are approved positioning; no named education client appears on the site]
+Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On an education project the first deliverable is not a smart contract. It is a credential and obligations map: which credentials are in scope, who signs each one and with which key, which systems hold the source record, who will verify them and how, and which student privacy, accessibility and regulator rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named education client appears on the site]
 
 ## The Credential Problems a Shared Ledger Can Help With
 

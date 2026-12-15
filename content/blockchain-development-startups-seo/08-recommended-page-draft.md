@@ -18,7 +18,7 @@ This is the full page draft. Its body is identical to `11-page-content.md`, whic
 
 ## `[CONFIRM]` markers
 
-1. "Building blockchain systems since 2014" and "1,000+ projects"; no named startup client on the site.
+1. "Founded in 2022" and "1,000+ projects"; no named startup client on the site.
 2. "Mutual NDA before the first call."
 3. "In our experience about a third of startup enquiries end with a smaller on-chain scope… and some with none."
 4. PROVE method name, outputs and week ranges.
@@ -36,7 +36,7 @@ This is the full page draft. Its body is identical to `11-page-content.md`, whic
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-prove-delivery-method)
 
-- Building blockchain systems since 2014 [CONFIRM]
+- Building blockchain systems since 2022 [CONFIRM]
 - Budgets by stage, audit included
 - Code, repositories and admin keys owned by you
 
@@ -54,7 +54,7 @@ The earlier version of this page gave stage prices, an MVP target of 10–12 wee
 
 Our [blockchain development services](/service/blockchain-development-services) page covers every engagement type. This page covers what changes when the client is a startup: smaller first scope, stage-based budgets, security sized to the money at risk, and decisions about tokens and fundraising. For hiring your own team by funding stage, see our guide to [hiring a blockchain developer for a startup](/hire/hire-blockchain-developer-startup).
 
-Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a startup project the first deliverable is not code. It is a short architecture note: what must be on-chain and why, which chain, who holds which keys, what an audit will cost, and which legal questions to take to counsel before launch. [CONFIRM: since 2014 and 1,000+ projects are approved positioning; no named startup client appears on the site]
+Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a startup project the first deliverable is not code. It is a short architecture note: what must be on-chain and why, which chain, who holds which keys, what an audit will cost, and which legal questions to take to counsel before launch. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named startup client appears on the site]
 
 ## Should Your Startup Build On-Chain at All?
 

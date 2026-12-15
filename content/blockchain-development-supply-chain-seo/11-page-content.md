@@ -15,7 +15,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-trace-delivery-method)
 
-- Building blockchain systems since 2014 [CONFIRM]
+- Building blockchain systems since 2022 [CONFIRM]
 - GS1 EPCIS-based event design [CONFIRM]
 - FSMA 204, DSCSA and UFLPA mapped
 - You own the code, keys and accounts
@@ -32,7 +32,7 @@ This page is for companies that need several independent organizations to agree 
 
 Shipment tracking, freight documents and carrier compliance are covered on our page on [blockchain development for logistics](/industries/blockchain-development-logistics). Farm records and crop programs sit under [blockchain development for agriculture](/industries/blockchain-development-agriculture), and consumer loyalty and payments under [blockchain development for retail](/industries/blockchain-development-retail). This page covers the multi-party traceability and provenance layer that runs across all three.
 
-Clickmasters has built blockchain systems since 2014. On a supply chain project the main deliverable is less a smart contract than a data agreement: which events each partner records, in which standard format, who can see them, and how the shared record answers a regulator's request on time. [CONFIRM: since 2014 is the approved positioning but is not stated on the homepage or About page]
+Clickmasters has built blockchain systems since 2022. On a supply chain project the main deliverable is less a smart contract than a data agreement: which events each partner records, in which standard format, who can see them, and how the shared record answers a regulator's request on time. [CONFIRM: since 2022 is the approved positioning but is not stated on the homepage or About page]
 
 The pressure to prove provenance is commercial as well as regulatory. The OECD and EUIPO estimate that counterfeit and pirated goods made up as much as 2.3% of world trade in 2021, about $467 billion ([OECD, May 2025](https://www.oecd.org/en/about/news/press-releases/2025/05/global-trade-in-fake-goods-reached-USD-467-billion-posing-risks-to-consumer-safety-and-compromising-intellectual-property.html)). US rules now ask for records that cross company boundaries: lot-level food traceability, package-level drug tracing, and evidence that inputs were not made with forced labor. A shared ledger is one way to hold those records. It is not the only way, and the fit section below says when another approach is better.
 

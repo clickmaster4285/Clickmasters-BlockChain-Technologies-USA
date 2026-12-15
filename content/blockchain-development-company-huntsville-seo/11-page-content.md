@@ -8,7 +8,7 @@ URL: /service/blockchain-development-company-huntsville (/faqs/blockchain-develo
 Breadcrumb: Home › Services › Blockchain Development in Huntsville
 Primary keyword: blockchain development company Huntsville (secondary: blockchain developers Huntsville AL, blockchain development Huntsville Alabama, counterfeit electronic part traceability blockchain, DFARS 252.246-7008 traceability records, blockchain CUI off-chain design, CMMC and blockchain, ITAR technical data blockchain, Alabama blockchain rules, Alabama Monetary Transmission Act virtual currency, Alabama Personal Data Protection Act blockchain)
 Not targeted (owned elsewhere): "blockchain development for supply chain" (/industries/blockchain-development-supply-chain), "blockchain development for government" (/industries/blockchain-development-government), "enterprise blockchain solutions" (/service/enterprise-blockchain-solutions), "Hyperledger Fabric network setup" (/service/hyperledger-fabric-network-setup), "blockchain architecture design" (/process/blockchain-architecture-design), "blockchain security advisory" (/service/blockchain-advisory-security), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost), "blockchain consulting" (/service/blockchain-consulting), "blockchain development company Fort Collins" (/service/blockchain-development-company-fort-collins).
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Huntsville or Alabama; no clearances, CMMC status or ITAR registration claimed; every named organization is a public example with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, any "-compliant" claim. Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Huntsville or Alabama; no clearances, CMMC status or ITAR registration claimed; every named organization is a public example with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, any "-compliant" claim. Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # Blockchain Development Company for Huntsville: Part Traceability, Test Records and Controlled-Data Design
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See where blockchain fits the Huntsville economy](#where-blockchain-fits-in-the-huntsville-economy)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys, data and cloud accounts
 
@@ -151,7 +151,7 @@ Searches for Huntsville return Alabama-wide lists, Atlanta directory pages and t
 - **Confirm ownership.** Code in your repository, cloud resources in your accounts, admin keys with your people, and intellectual property assigned to you in the contract.
 - **Ask whether the firm needs controlled data.** A good design keeps CUI and export-controlled technical data off the ledger, so the developer often never needs to see it. If a firm says it does, ask how it meets your CMMC and ITAR obligations before it gets access.
 
-How we answer the same questions: ClickMasters has built software since 2014 and delivered 1,000+ projects. We work remotely and have no office in Huntsville, which this page says plainly. Scope, architecture, code and test builds are delivered in writing and in your accounts, so you can compare us with any other firm on the same terms.
+How we answer the same questions: ClickMasters has built software since 2022 and delivered 1,000+ projects. We work remotely and have no office in Huntsville, which this page says plainly. Scope, architecture, code and test builds are delivered in writing and in your accounts, so you can compare us with any other firm on the same terms.
 
 ## Who Does What
 

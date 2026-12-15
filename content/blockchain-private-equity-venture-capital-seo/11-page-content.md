@@ -8,7 +8,7 @@ URL: /service/blockchain-private-equity-venture-capital
 Breadcrumb: Home › Services › PE and VC Fund Tokenization
 Primary keyword: private equity fund tokenization (secondary: tokenized LP interests, blockchain for private equity, blockchain for venture capital funds, venture capital fund tokenization, tokenized feeder fund, tokenized private equity fund, LP register blockchain, fund interest transfer restrictions)
 Not targeted (owned elsewhere): "asset tokenization platform" / "tokenized fund platform" / "fund tokenization platform" (/service/asset-tokenization-platform, pillar), "tokenized funds" / tokenized money market funds and treasuries for asset managers (/industries/blockchain-development-finance), "multi-tranche tokenization" / "waterfall distribution smart contract" (/service/asset-tokenization-multi-tranche-architecture), "REIT tokenization" (/service/blockchain-reit-tokenization), "real estate tokenization platform" (/service/real-estate-tokenization-platform), "ESOP tokenization" / "on-chain cap table" (/service/employee-stock-option-tokenization-esop), capital call records and family office commitment records (/service/blockchain-development-company-west-palm-beach), "private credit tokenization" (/service/private-credit-tokenization, legacy, not linked), "asset tokenization cost" (/cost/asset-tokenization-cost), "Reg D vs Reg A+ vs Reg CF" (/comparison/regulation-d-vs-regulation-a-plus-vs-cf), "asset tokenization legal structure" (/process/asset-tokenization-legal-structure), "hire security token developer" (/hire/hire-security-token-developer).
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No fund, GP, administrator or platform clients claimed; Hamilton Lane and Securitize are a dated public example with no relationship. Price: labelled starting points copied from /cost/asset-tokenization-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, partnerships, "compliant". Not legal, tax or investment advice; we are not an investment adviser, broker-dealer, transfer agent, fund administrator, custodian or law firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No fund, GP, administrator or platform clients claimed; Hamilton Lane and Securitize are a dated public example with no relationship. Price: labelled starting points copied from /cost/asset-tokenization-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, partnerships, "compliant". Not legal, tax or investment advice; we are not an investment adviser, broker-dealer, transfer agent, fund administrator, custodian or law firm. External facts are dated and sourced (file 06).
 -->
 
 # Private Equity and Venture Capital Fund Tokenization: LP Interests, Feeder Vehicles and Transfer Rules
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See the US rules the fund token has to respect](#us-rules-the-fund-token-has-to-respect)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, contracts, keys and investor data
 

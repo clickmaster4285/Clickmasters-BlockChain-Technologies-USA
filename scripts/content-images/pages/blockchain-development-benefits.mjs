@@ -16,7 +16,7 @@ export default {
         body += text(80, 236, "Benefits you", { size: 50, weight: 700 });
         body += text(80, 296, "can measure", { size: 50, weight: 700, fill: C.amber });
         body += text(80, 352, "What a specialist blockchain team\nchanges for your business, and how\nto check it was delivered.", { size: 20, fill: C.muted, lh: 29 });
-        ["Since 2014", "1,000+ projects", "6 benefits, 6 measures"].forEach((l, i) => {
+        ["Since 2022", "1,000+ projects", "6 benefits, 6 measures"].forEach((l, i) => {
           body += pill(80, 480 + i * 56, l, { size: 15, w: 260 });
         });
         const b = [

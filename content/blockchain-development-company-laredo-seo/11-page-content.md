@@ -8,7 +8,7 @@ URL: /service/blockchain-development-company-laredo (no /faqs redirect exists fo
 Breadcrumb: Home › Services › Blockchain Development in Laredo
 Primary keyword: blockchain development company Laredo (secondary: blockchain developers Laredo TX, blockchain development Laredo Texas, cross-border shipment record blockchain, USMCA certification of origin blockchain, USMCA origin records ledger, Carta Porte blockchain, US-Mexico freight document ledger, Texas Money Services Modernization Act blockchain, Texas Data Privacy and Security Act blockchain)
 Not targeted (owned elsewhere): "blockchain development for logistics" (/industries/blockchain-development-logistics), "blockchain development for supply chain" (/industries/blockchain-development-supply-chain), "crypto payment gateway development" (/service/crypto-payment-gateway-development), "enterprise blockchain solutions" (/service/enterprise-blockchain-solutions), "blockchain architecture design" (/process/blockchain-architecture-design), "blockchain consulting" (/service/blockchain-consulting), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost), "blockchain development Texas", Austin, Dallas, Houston (/locations pages), "blockchain development company Fort Collins", "... Huntsville", "... Shreveport" (their city pages).
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Laredo or Texas; no customs broker license; no relationship with CBP, SAT, any broker, carrier or bridge operator; every named organization is a public example with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, crossing-time promises, any "-compliant" claim. Not legal, tax or customs advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Laredo or Texas; no customs broker license; no relationship with CBP, SAT, any broker, carrier or bridge operator; every named organization is a public example with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, crossing-time promises, any "-compliant" claim. Not legal, tax or customs advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # Blockchain Development Company for Laredo: Cross-Border Shipment Records, USMCA Origin Files and Freight Settlement
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See where blockchain fits the Laredo trade economy](#where-blockchain-fits-in-the-laredo-trade-economy)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys, data and cloud accounts
 
@@ -148,7 +148,7 @@ Searches for Laredo return Texas-wide lists, San Antonio, Austin, Dallas and Hou
 - **Confirm ownership.** Code in your repository, cloud resources in your accounts, admin keys with your people, and intellectual property assigned to you in the contract.
 - **Ask whether they know the documents your brokers and Mexican partners already file.** ACE entries, the Carta Porte and USMCA origin files stay with their owners; the shared record should reference them, not replace them.
 
-How we answer the same questions: ClickMasters has built software since 2014 and delivered 1,000+ projects. We work remotely and have no office in Laredo, which this page says plainly. Scope, architecture, code and test builds are delivered in writing and in your accounts, so you can compare us with any other firm on the same terms.
+How we answer the same questions: ClickMasters has built software since 2022 and delivered 1,000+ projects. We work remotely and have no office in Laredo, which this page says plainly. Scope, architecture, code and test builds are delivered in writing and in your accounts, so you can compare us with any other firm on the same terms.
 
 ## Who Does What
 

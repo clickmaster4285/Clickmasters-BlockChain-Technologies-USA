@@ -61,7 +61,7 @@ Critical findings must be remediated before deployment. We manage the remediatio
 
 ## H1: ERC-20 Token Development — Standard, Vesting, Governance, and Custom Token Contracts
 
-**H2: ERC-20 is the Ethereum token standard for fungible tokens — USDC, DAI, LINK, UNI are all ERC-20 tokens. We have built ERC-20 token contracts since 2014 — from simple utility tokens to complex multi-vesting governance token suites with on-chain voting. Here is what we deliver.**
+**H2: ERC-20 is the Ethereum token standard for fungible tokens — USDC, DAI, LINK, UNI are all ERC-20 tokens. We have built ERC-20 token contracts since 2022 — from simple utility tokens to complex multi-vesting governance token suites with on-chain voting. Here is what we deliver.**
 
 ---
 
@@ -302,7 +302,7 @@ Yes, with appropriate modification. Uniswap V2 is open source and its license (B
 
 ## H1: DeFi Lending Protocol Development — Collateralized Borrowing, Interest Rate Models, and Liquidation Engines
 
-**H2: A lending protocol is the most complex DeFi system to build correctly — because an error in the Interest Rate Model, collateralization ratio, or liquidation engine can produce irreversible protocol insolvency. We have built lending protocols since 2014 with zero bad debt events in production.**
+**H2: A lending protocol is the most complex DeFi system to build correctly — because an error in the Interest Rate Model, collateralization ratio, or liquidation engine can produce irreversible protocol insolvency. We have built lending protocols since 2022.**
 
 ---
 
@@ -361,7 +361,7 @@ When a borrower's collateral value falls below their debt value before the liqui
 
 ## H1: Yield Aggregator Development — Auto-Compounding, Strategy Vaults, and Multi-Protocol Yield Optimization
 
-**H2: A yield aggregator automatically moves capital between DeFi protocols to maximize yield — and auto-compounds rewards to earn yield on yield. We have built yield aggregator protocols since 2014, including vault systems inspired by Yearn Finance's architecture.**
+**H2: A yield aggregator automatically moves capital between DeFi protocols to maximize yield — and auto-compounds rewards to earn yield on yield. We have built yield aggregator protocols since 2022, including vault systems inspired by Yearn Finance's architecture.**
 
 ---
 
@@ -409,7 +409,7 @@ Aave, Compound, Curve, Convex, Balancer, Yearn vaults themselves, and any protoc
 
 ## H1: NFT Marketplace Development — White-Label and Custom Marketplace Platforms
 
-**H2: An NFT marketplace includes smart contracts (listing, bidding, escrow, royalty), a front-end interface, metadata indexing, and wallet integration. We have built NFT marketplaces since 2014 — from white-label deployments in 10 weeks to full custom platforms with secondary market analytics.**
+**H2: An NFT marketplace includes smart contracts (listing, bidding, escrow, royalty), a front-end interface, metadata indexing, and wallet integration. We have built NFT marketplaces since 2022 — from white-label deployments in 10 weeks to full custom platforms with secondary market analytics.**
 
 ---
 
@@ -459,7 +459,7 @@ Primary sales: 0–5% platform fee on initial sales. Secondary sales: 0.5–2.5%
 
 ## H1: DAO Governance Contract Development — Governor, Timelock, and Treasury Management
 
-**H2: DAO governance requires a token with voting capability, a Governor contract to manage proposals and voting, a TimelockController with mandatory delay, and a treasury. We have built DAO governance infrastructure for DeFi protocols, NFT communities, and investment clubs since 2014.**
+**H2: DAO governance requires a token with voting capability, a Governor contract to manage proposals and voting, a TimelockController with mandatory delay, and a treasury. We have built DAO governance infrastructure for DeFi protocols, NFT communities, and investment clubs.**
 
 ---
 
@@ -658,7 +658,7 @@ You configure which currencies to accept. We recommend starting with USDC (no vo
 
 ## H1: Blockchain ERP Integration — SAP, Oracle, Microsoft Dynamics, and Custom ERP
 
-**H2: Enterprise blockchain systems do not replace ERP — they extend it. The integration layer between your ERP and the blockchain network is the most complex and most commonly underestimated component of an enterprise blockchain project. We have delivered SAP, Oracle, and Dynamics integrations for enterprise blockchain clients since 2014.**
+**H2: Enterprise blockchain systems do not replace ERP — they extend it. The integration layer between your ERP and the blockchain network is the most complex and most commonly underestimated component of an enterprise blockchain project. We have delivered SAP, Oracle, and Dynamics integrations for enterprise blockchain clients.**
 
 ---
 
@@ -935,7 +935,7 @@ For a contract deployed at genesis: varies from hours (low event volume) to days
 
 ## H1: Blockchain Tokenomics Design — Quantitative Economic Modeling for Protocols That Survive Market Cycles
 
-**H2: Tokenomics is not a whitepaper. It is a mathematical model of your token economy — with quantitative emission schedules, sink mechanism analysis, and bear market stress testing. After catching and correcting broken tokenomics models across 1,000+ projects since 2014, here is what a rigorous tokenomics engagement produces.**
+**H2: Tokenomics is not a whitepaper. It is a mathematical model of your token economy — with quantitative emission schedules, sink mechanism analysis, and bear market stress testing. After catching and correcting broken tokenomics models across 1,000+ projects since 2022, here is what a rigorous tokenomics engagement produces.**
 
 ---
 
@@ -1189,7 +1189,7 @@ Under Regulation D: tokens are restricted for 12 months, then transferable betwe
 
 ## H1: Decentralized Exchange Development — AMM, Order Book DEX, and Hybrid Exchange Protocols
 
-**H2: A decentralized exchange (DEX) uses smart contracts instead of a company to facilitate trading — users retain custody throughout. We have built DEX protocols since 2014 across constant product AMMs, StableSwap pools, and hybrid off-chain matching with on-chain settlement.**
+**H2: A decentralized exchange (DEX) uses smart contracts instead of a company to facilitate trading — users retain custody throughout. We have built DEX protocols since 2022 across constant product AMMs, StableSwap pools, and hybrid off-chain matching with on-chain settlement.**
 
 ---
 
@@ -1232,7 +1232,7 @@ The SEC and FinCEN have both taken positions that DEX protocols may have regulat
 
 ## H1: Centralized Exchange Development — Matching Engine, Wallet Infrastructure, and Regulatory Compliance
 
-**H2: A centralized exchange is one of the most technically complex products in software — matching engine correctness, cryptographic key management, and real-time compliance are not areas where errors are recoverable. We have built CEX infrastructure since 2014.**
+**H2: A centralized exchange is one of the most technically complex products in software — matching engine correctness, cryptographic key management, and real-time compliance are not areas where errors are recoverable. We have built CEX infrastructure since 2022.**
 
 [→ Full exchange development services](/crypto-exchange-development/)
 [→ CEX vs DEX comparison](/crypto-exchange-cex-vs-dex/)
@@ -1262,7 +1262,7 @@ The SEC and FinCEN have both taken positions that DEX protocols may have regulat
 
 ## H1: Crypto Wallet App Development — iOS, Android, and Web Wallets for Production Deployment
 
-**H2: Mobile crypto wallet apps require: secure key generation, device secure enclave integration, multi-chain support, WalletConnect for dApp connectivity, and a seamless UX that non-crypto-native users can navigate. We have built wallet apps since 2014.**
+**H2: Mobile crypto wallet apps require: secure key generation, device secure enclave integration, multi-chain support, WalletConnect for dApp connectivity, and a seamless UX that non-crypto-native users can navigate. We have built wallet apps since 2022.**
 
 [→ Full wallet development services](/crypto-wallet-development/)
 [→ Wallet cost guide](/crypto-wallet-development-cost/)
@@ -1290,7 +1290,7 @@ The SEC and FinCEN have both taken positions that DEX protocols may have regulat
 
 ## H1: Blockchain Consulting — Use Case Assessment, Platform Selection, and Vendor Evaluation
 
-**H2: Before you build, you need to know whether to build, what to build, and whether your vendor can deliver it. After 1,000+ blockchain projects since 2014, we provide strategy, assessment, and technical due diligence for executives who need honest answers.**
+**H2: Before you build, you need to know whether to build, what to build, and whether your vendor can deliver it. After 1,000+ projects since 2022, we provide strategy, assessment, and technical due diligence for executives who need honest answers.**
 
 ---
 

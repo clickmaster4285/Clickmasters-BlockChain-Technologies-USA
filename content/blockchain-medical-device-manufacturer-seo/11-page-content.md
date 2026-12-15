@@ -8,7 +8,7 @@ URL: /service/blockchain-medical-device-manufacturer
 Breadcrumb: Home › Services › Blockchain for Medical Device Manufacturers
 Primary keyword: blockchain for medical device manufacturers (secondary: medical device blockchain, UDI blockchain, medical device traceability blockchain, medical device recall traceability, medical device supplier traceability, component provenance for medical devices, SBOM records for cyber devices, QMSR records integrity)
 Not targeted (owned elsewhere): "blockchain development for healthcare" / "healthcare blockchain" / clinical trial records (/industries/blockchain-development-healthcare), "pharmaceutical blockchain" / DSCSA / EPCIS drug tracing (/service/blockchain-development-pharmaceutical), "supply chain blockchain" / FSMA 204 / UFLPA (/industries/blockchain-development-supply-chain), healthcare data exchange / FHIR / TEFCA (/service/healthcare-data-exchange-blockchain), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost), "Hyperledger Fabric network setup" (/service/hyperledger-fabric-network-setup), medical device regulatory consulting (not offered).
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code only), four ways to work, written scope and estimate after a first call. No device clients, manufacturers or hospitals claimed; named programs are public examples with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not regulatory, legal or medical advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code only), four ways to work, written scope and estimate after a first call. No device clients, manufacturers or hospitals claimed; named programs are public examples with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not regulatory, legal or medical advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # Blockchain for Medical Device Manufacturers: UDI, Quality Records and Recall Traceability
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See the US rules a device record has to follow](#us-rules-a-device-record-has-to-follow)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, the keys and the quality data
 

@@ -227,9 +227,9 @@ export const templates = [
     id: 4,
     slug: "about-clickmasters-blockchain",
     title:
-      "Clickmasters Blockchain Technologies — Blockchain Development Since 2014",
+      "Clickmasters Blockchain Technologies — Blockchain Development Since 2022",
     excerpt:
-      "Founded in 2014, Clickmasters Blockchain Technologies has delivered 1,000+ blockchain projects across financial services, real estate, enterprise, and consumer Web3.",
+      "Founded in 2022, Clickmasters Blockchain Technologies has delivered 1,000+ projects across financial services, real estate, enterprise, and consumer Web3.",
     category: "About",
     author: "ClickMasters Team",
     date: "2026-07-16",
@@ -239,13 +239,13 @@ export const templates = [
     hero: {
       badge: "ABOUT US",
       title:
-        "Clickmasters Blockchain Technologies — Blockchain Development Since 2014",
+        "Clickmasters Blockchain Technologies — Blockchain Development Since 2022",
       description:
-        "Founded in 2014, Clickmasters Blockchain Technologies has delivered 1,000+ blockchain projects across financial services, real estate, enterprise, and consumer Web3. Here is what that experience looks like in practice.",
+        "Founded in 2022, Clickmasters Blockchain Technologies has delivered 1,000+ projects across financial services, real estate, enterprise, and consumer Web3. Here is what that experience looks like in practice.",
     },
 
     credibility: [
-      "Founded 2014",
+      "Founded in 2022",
       "1,000+ projects delivered",
       "US-based and regulated",
       "End-to-end development",
@@ -258,7 +258,7 @@ export const templates = [
       },
       {
         type: "paragraph",
-        text: "Since 2014 we have delivered blockchain systems across every major category:",
+        text: "Since 2022 we have delivered blockchain systems across every major category:",
       },
       {
         type: "paragraph",

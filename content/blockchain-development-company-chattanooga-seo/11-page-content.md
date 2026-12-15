@@ -8,7 +8,7 @@ URL: /service/blockchain-development-company-chattanooga (no /faqs redirect exis
 Breadcrumb: Home › Services › Blockchain Development in Chattanooga
 Primary keyword: blockchain development company Chattanooga (secondary: blockchain developers Chattanooga TN, blockchain development Chattanooga Tennessee, freight claim records blockchain, cargo loss and damage claim ledger, 49 CFR 370 claim file, OS&D records blockchain, freight salvage records, Tennessee smart contract law blockchain)
 Not targeted (owned elsewhere): "blockchain development for logistics", tender-to-payment, proof of delivery, carrier vetting, freight invoice audit (/industries/blockchain-development-logistics), "blockchain development for insurance", insurance claims processing (/industries/blockchain-development-insurance), "blockchain development for supply chain" (/industries/blockchain-development-supply-chain), grid, energy trading, smart grid (/industries/blockchain-development-energy), "enterprise blockchain solutions" (/service/enterprise-blockchain-solutions), "blockchain consulting" (/service/blockchain-consulting), "blockchain architecture design" (/process/blockchain-architecture-design), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost), "blockchain development Nashville" and statewide "blockchain development Tennessee" (/locations/blockchain-development-nashville, not linked), nuclear supplier quality records ("... Knoxville"), cross-border load records and freight settlement ("... Laredo"), research provenance, part traceability, royalty statements and export cargo records (Fort Collins, Huntsville, Shreveport, Corpus Christi city pages).
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Chattanooga, Tennessee or Georgia; not a carrier, broker, adjuster or insurance producer; every named organization is a public example with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, superlatives about EPB or any company, any "-compliant" claim. Not legal or insurance advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Chattanooga, Tennessee or Georgia; not a carrier, broker, adjuster or insurance producer; every named organization is a public example with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, superlatives about EPB or any company, any "-compliant" claim. Not legal or insurance advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # Blockchain Development Company for Chattanooga: Freight Claim Records, Delivery Exceptions and Salvage Trails
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See where blockchain fits the Chattanooga economy](#where-blockchain-fits-in-the-chattanooga-economy)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys, data and cloud accounts
 
@@ -143,7 +143,7 @@ Searches for Chattanooga return Tennessee-wide, Nashville and Atlanta directory 
 - **Confirm ownership.** Code in your repository, cloud resources in your accounts, admin keys with your people, and intellectual property assigned to you in the contract.
 - **Ask how the record works with your TMS and claims filings.** Carriers, shippers and brokers keep their own systems; the shared record should take events from them, not ask everyone to re-key claims.
 
-How we answer the same questions: ClickMasters has built software since 2014 and delivered 1,000+ projects. We work remotely and have no office in Chattanooga, which this page says plainly. Scope, architecture, code and test builds are delivered in writing and in your accounts, so you can compare us with any other firm on the same terms.
+How we answer the same questions: ClickMasters has built software since 2022 and delivered 1,000+ projects. We work remotely and have no office in Chattanooga, which this page says plainly. Scope, architecture, code and test builds are delivered in writing and in your accounts, so you can compare us with any other firm on the same terms.
 
 ## Who Does What
 

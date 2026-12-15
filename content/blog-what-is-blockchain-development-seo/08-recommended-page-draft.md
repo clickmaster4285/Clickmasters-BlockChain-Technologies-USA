@@ -24,7 +24,7 @@ URL: /blogs/what-is-blockchain-development
 Breadcrumb: Home › Blog › What Is Blockchain Development
 Primary keyword: what is blockchain development
 Author: Clickmasters Blockchain Team · Published 5 December 2026
-No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2014" and "1,000+ projects". Every price is copied from a live site page (file 05 §4).
+No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2022" and "1,000+ projects". Every price is copied from a live site page (file 05 §4).
 -->
 
 # What Is Blockchain Development? A Complete Guide to Building Blockchain Solutions
@@ -253,7 +253,7 @@ When you are ready to build, the questions below separate teams that ship safe s
 - **What happens after launch?** Monitoring, upgrades and incident response need an owner and a price.
 - **Have they shipped on your chain and stack?** EVM, Solana, Cosmos and Fabric work need different skills.
 
-Clickmasters has been building blockchain systems since 2014, across 1,000+ projects. To see how we scope, price and deliver this work, read our [blockchain development services](/service/blockchain-development-services) page, or start from the [blockchain engineering](/service/blockchain-engineering) overview if you are still deciding which kind of build you need.
+Clickmasters has been building blockchain systems since 2022, across 1,000+ projects. To see how we scope, price and deliver this work, read our [blockchain development services](/service/blockchain-development-services) page, or start from the [blockchain engineering](/service/blockchain-engineering) overview if you are still deciding which kind of build you need.
 
 ## Frequently Asked Questions
 
@@ -323,4 +323,4 @@ Book a 30-minute call with a solution architect. We will look at what you want t
 
 **[Book a Free Strategy Call](/contact)** · [See how our process works](/process)
 
-*This guide is general information, current to 5 December 2026. It is not legal, tax or investment advice. Clickmasters Blockchain Technologies, building blockchain systems since 2014.*
+*This guide is general information, current to 5 December 2026. It is not legal, tax or investment advice. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*

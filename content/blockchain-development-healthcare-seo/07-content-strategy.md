@@ -41,14 +41,14 @@
 
 | Keep (from live) | Change | Remove |
 |---|---|---|
-| All five live topics, both FAQs, PHI-off-chain principle, HIPAA-aware design, consent-controlled multi-hospital architecture | Featured answer, IBM statistic, Part 11 claim, "eliminates manipulation", FAQ 1 reasoning, claims framing, credibility strip, H2/H3 hierarchy, CTA | 40% figure; case-study results; "Healthcare since 2014"; "distributes the risk"; "reduces breach surface dramatically" |
+| All five live topics, both FAQs, PHI-off-chain principle, HIPAA-aware design, consent-controlled multi-hospital architecture | Featured answer, IBM statistic, Part 11 claim, "eliminates manipulation", FAQ 1 reasoning, claims framing, credibility strip, H2/H3 hierarchy, CTA | 40% figure; case-study results; "Healthcare since 2022"; "distributes the risk"; "reduces breach surface dramatically" |
 
 ## 5. Trust and evidence plan
 
 - Every statistic dated and linked to its original publisher (file 04 table).
 - Regulatory statements linked to eCFR/LII text, HHS, ASTP/ONC, FDA or the Washington AG.
 - Named deployments with status, including stalls and a closure.
-- Company claims limited to "since 2014" and "1,000+ projects" (once each), flagged [CONFIRM].
+- Company claims limited to "since 2022" and "1,000+ projects" (once each), flagged [CONFIRM].
 - The only case study linked is labelled illustrative in the sentence that links to it.
 - "Not legal advice" line in the regulatory section and the closing CTA.
 

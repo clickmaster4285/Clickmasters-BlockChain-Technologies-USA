@@ -788,7 +788,7 @@ Yes — donconst comparisons=[
     "sections": [
       {
         "heading": "H1: Blockchain vs Traditional Database — The Honest Comparison Every CTO Needs Before Deciding",
-        "content": "**H2: After 1,000+ blockchain projects since 2014, we have told as many clients that a database is the right choice as we have told them blockchain is. Here is the technical and business case for each — and the specific conditions that make blockchain the better decision.*\n---"
+        "content": "**H2: After 1,000+ projects since 2022, we have told as many clients that a database is the right choice as we have told them blockchain is. Here is the technical and business case for each — and the specific conditions that make blockchain the better decision.*\n---"
       },
       {
         "heading": "The Core Difference in One Paragraph",
@@ -847,7 +847,7 @@ Yes — donconst comparisons=[
       },
       {
         "heading": "H1: Ethereum vs Hyperledger Fabric — The Enterprise Blockchain Decision Guide",
-        "content": "**H2: We have delivered enterprise blockchain systems on both Ethereum (public and private) and Hyperledger Fabric since 2014. Here is an unbiased technical comparison — with the specific conditions that make each the correct choice for your use case.*"
+        "content": "**H2: We have delivered enterprise blockchain systems on both Ethereum (public and private) and Hyperledger Fabric since 2022. Here is an unbiased technical comparison — with the specific conditions that make each the correct choice for your use case.*"
       },
       {
         "heading": "Key Differences",
@@ -916,7 +916,7 @@ Yes — donconst comparisons=[
       },
       {
         "heading": "H1: Custodial vs Non-Custodial Wallet — The Business Decision That Determines Your Security Model, Regulatory Status, and User Experience",
-        "content": "**H2: The custody model is the most consequential technical and legal decision in crypto wallet development. After building wallet infrastructure across 1,000+ blockchain projects since 2014, here is what each model means for your business — technically, legally, and operationally.*"
+        "content": "**H2: The custody model is the most consequential technical and legal decision in crypto wallet development. After building wallet infrastructure across 1,000+ projects since 2022, here is what each model means for your business — technically, legally, and operationally.*"
       },
       {
         "heading": "Definitions",
@@ -943,7 +943,7 @@ Yes — donconst comparisons=[
       },
       {
         "heading": "H1: DeFi vs Traditional Finance — A Business-Level Comparison for Institutions Considering On-Chain Finance",
-        "content": "**H2: DeFi is not a replacement for traditional finance — it is a parallel infrastructure with specific properties that traditional finance cannot replicate, and specific limitations that traditional finance does not have. After 1,000+ blockchain projects since 2014, here is an honest comparison for institutional and enterprise decision-makers.*"
+        "content": "**H2: DeFi is not a replacement for traditional finance — it is a parallel infrastructure with specific properties that traditional finance cannot replicate, and specific limitations that traditional finance does not have. After 1,000+ projects since 2022, here is an honest comparison for institutional and enterprise decision-makers.*"
       },
       {
         "heading": "Side-by-Side Comparison",
@@ -963,7 +963,7 @@ Yes — donconst comparisons=[
       },
       {
         "heading": "H1: CEX vs DEX — Which Exchange Model Is Right for Your Business?",
-        "content": "**H2: We have built both centralized exchanges and decentralized protocols since 2014. Here is the technical, regulatory, and economic comparison that determines which exchange model fits your business — without the ecosystem tribalism.*"
+        "content": "**H2: We have built both centralized exchanges and decentralized protocols since 2022. Here is the technical, regulatory, and economic comparison that determines which exchange model fits your business — without the ecosystem tribalism.*"
       },
       {
         "heading": "Core Architecture Difference",
@@ -983,7 +983,7 @@ Yes — donconst comparisons=[
       },
       {
         "heading": "H1: NFT vs Traditional Digital Ownership — What NFTs Actually Change and What They Don't",
-        "content": "**H2: After delivering NFT infrastructure across 1,000+ blockchain projects since 2014, we can tell you precisely what NFTs change about digital ownership — and where the \"NFT means ownership\" narrative overstates what blockchain actually delivers.*"
+        "content": "**H2: After delivering NFT infrastructure across 1,000+ projects since 2022, we can tell you precisely what NFTs change about digital ownership — and where the \"NFT means ownership\" narrative overstates what blockchain actually delivers.*"
       },
       {
         "heading": "What Traditional Digital Ownership Actually Is",
@@ -1161,7 +1161,7 @@ Yes — donconst comparisons=[
     "sections": [
       {
         "heading": "H1: GameFi vs Traditional Gaming — What Blockchain Actually Adds to Games, and Where It Falls Short",
-        "content": "**H2: We have delivered GameFi infrastructure since 2014. Here is what blockchain genuinely changes about game economics, what it does not change, and why the tokenomics model — not the technology — is what determines whether a blockchain game succeeds.*"
+        "content": "**H2: We have delivered GameFi infrastructure since 2022. Here is what blockchain genuinely changes about game economics, what it does not change, and why the tokenomics model — not the technology — is what determines whether a blockchain game succeeds.*"
       },
       {
         "heading": "What Traditional Gaming Offers That Blockchain Cannot (Yet)",
@@ -1751,7 +1751,7 @@ Yes — donconst comparisons=[
       },
       {
         "heading": "H1: Blockchain Oracle Comparison — Chainlink, Band Protocol, Pyth, and Chronicle",
-        "content": "**H2: An oracle brings off-chain data (prices, events, randomness) into smart contracts. The oracle you choose determines the attack surface for your protocol. After building oracle integrations since 2014, here is the production comparison.*"
+        "content": "**H2: An oracle brings off-chain data (prices, events, randomness) into smart contracts. The oracle you choose determines the attack surface for your protocol. After building oracle integrations since 2022, here is the production comparison.*"
       },
       {
         "heading": "Oracle Comparison Table",

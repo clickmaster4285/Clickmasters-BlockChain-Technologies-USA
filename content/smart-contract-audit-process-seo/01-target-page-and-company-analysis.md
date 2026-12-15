@@ -126,7 +126,7 @@ Even the SEAL Frameworks page, which uses LoC bands for timeline estimates, call
 ### 6.1 Positioning (as stated by the company)
 
 - "full-service blockchain solutions company in the USA" (homepage); "US-based blockchain development company".
-- "We have delivered 1,000+ blockchain projects since 2014" — no evidence shown.
+- "We have delivered 1,000+ projects since 2022" — no evidence shown.
 - "Every engineer on your project has 5+ years of production blockchain experience" — no evidence shown.
 - Homepage "selected work" is labelled by the company itself as "illustrative examples, not verified client case studies".
 - Homepage table claims "Formal verification + 3rd party" for security audits — no evidence shown.

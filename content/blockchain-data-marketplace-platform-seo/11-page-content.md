@@ -8,7 +8,7 @@ URL: /service/blockchain-data-marketplace-platform
 Breadcrumb: Home › Services › Blockchain Data Marketplace
 Primary keyword: blockchain data marketplace (secondary: blockchain data marketplace development, decentralized data marketplace, data marketplace platform development, data licensing on blockchain, compute-to-data, tokenized data access, datatokens, data monetization platform, AI training data marketplace, EU Data Act smart contracts, data intermediation service)
 Not targeted (owned elsewhere): "healthcare data exchange blockchain" / health data sharing (/service/healthcare-data-exchange-blockchain), "blockchain oracle integration" (/process/blockchain-oracle-integration), "on-chain vs off-chain storage" (/comparison/on-chain-vs-off-chain-storage), "blockchain vs traditional database" (/comparison/blockchain-vs-traditional-database), "enterprise blockchain solutions" / "enterprise blockchain development" (/service/enterprise-blockchain-solutions), "Hyperledger Fabric network setup" (/service/hyperledger-fabric-network-setup), "enterprise blockchain governance" (/process/enterprise-blockchain-governance), "blockchain customer identity management" / self-sovereign identity (/comparison/blockchain-customer-identity-management), "web3 development cost" (/cost/web3-development-cost), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost), "NFT marketplace development" (/service/nft-development-company), "hire smart contract developer" (/hire/hire-smart-contract-developer).
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No marketplace, data seller or buyer clients claimed; Ocean Protocol is named as a public example with no relationship. Prices: labelled starting points copied from /cost/web3-development-cost and /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, partnerships, "compliant". Not legal advice; we are an engineering firm, not a law firm, data protection officer or data intermediation service. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No marketplace, data seller or buyer clients claimed; Ocean Protocol is named as a public example with no relationship. Prices: labelled starting points copied from /cost/web3-development-cost and /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, partnerships, "compliant". Not legal advice; we are an engineering firm, not a law firm, data protection officer or data intermediation service. External facts are dated and sourced (file 06).
 -->
 
 # Blockchain Data Marketplace Development: Dataset Licences, Payments and Compute-to-Data
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See how personal data stays off the chain](#personal-data-gdpr-and-us-privacy-laws)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, contracts, keys and marketplace data
 

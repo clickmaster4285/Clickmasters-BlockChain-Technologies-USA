@@ -18,7 +18,7 @@ URL: /blogs/how-to-build-a-blockchain-application
 Breadcrumb: Home › Blog › Build a Blockchain Application
 Primary keyword: how to build a blockchain application
 Author: Clickmasters Blockchain Team · Published 5 December 2026
-No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2014" and "1,000+ projects". Every Clickmasters price and timeline is copied from a live cost page (file 05 §3). External facts are dated and sourced (file 06). The Solidity code compiles with solc 0.8.28 and both tests pass (Hardhat 3 Solidity test runner, 256 fuzz runs), 5 December 2026.
+No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2022" and "1,000+ projects". Every Clickmasters price and timeline is copied from a live cost page (file 05 §3). External facts are dated and sourced (file 06). The Solidity code compiles with solc 0.8.28 and both tests pass (Hardhat 3 Solidity test runner, 256 fuzz runs), 5 December 2026.
 -->
 
 # How to Build a Blockchain Application from Scratch
@@ -330,7 +330,7 @@ A small team for the escrow app is a product lead, one or two smart contract eng
 
 ## Where a Development Partner Fits
 
-You can build a blockchain application in-house if you have experienced smart contract engineers and security discipline. Many teams bring in a partner for the parts with the most risk. Clickmasters has built blockchain systems since 2014 and delivered more than 1,000 projects. Depending on the project, our teams cover:
+You can build a blockchain application in-house if you have experienced smart contract engineers and security discipline. Many teams bring in a partner for the parts with the most risk. Clickmasters has built blockchain systems since 2022 and delivered more than 1,000 projects. Depending on the project, our teams cover:
 
 - the whole build through our [blockchain development](/service/blockchain-development-services) and [dApp development](/service/dapp-development) services;
 - [smart contracts and audit preparation](/service/smart-contract-development);
@@ -396,4 +396,4 @@ Book a 30-minute call with a solution architect. Tell us what your application s
 
 **[Book a Free Strategy Call](/contact)** · [Estimate your project](/calculators/blockchain-development-cost-estimator)
 
-*This guide is general information, current to 5 December 2026. The escrow code is an illustration that has not been audited; do not deploy it to hold real funds. Tool versions, network data and prices change often. Clickmasters Blockchain Technologies, building blockchain systems since 2014.*
+*This guide is general information, current to 5 December 2026. The escrow code is an illustration that has not been audited; do not deploy it to hold real funds. Tool versions, network data and prices change often. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*

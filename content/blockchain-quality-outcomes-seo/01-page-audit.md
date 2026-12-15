@@ -23,7 +23,7 @@
 
 ## 3. Constraints applied
 
-- Approved company claims only ("since 2014", "1,000+ projects").
+- Approved company claims only ("since 2022", "1,000+ projects").
 - Homepage commitments reused as published: vulnerability classes tested (reentrancy, access control, oracle manipulation, signature replay, upgrade and admin keys); fuzz and invariant tests; post-launch support list (contract and node monitoring, incident response, upgrades and migrations, new features).
 - Site policy reused: an independent firm audits code for launch; the client owns every document, test and configuration.
 - **Not used:** "fixed-price scoping", "independent-style", response-time SLAs, uptime guarantees, support prices.

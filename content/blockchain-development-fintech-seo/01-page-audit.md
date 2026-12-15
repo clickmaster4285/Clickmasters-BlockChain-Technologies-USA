@@ -27,7 +27,7 @@
 
 - **Title:** "Blockchain Development for FinTech Companies — Payment Rails, Compliance Automation, and DeFi Integration"
 - **Excerpt:** "FinTech companies are uniquely positioned to capture blockchain value: existing regulatory licenses, user bases, and payment infrastructure combine with blockchain's programmability."
-- **Credibility chips:** FinTech since 2014 · 1,000+ projects · Regulatory license awareness · DeFi integration
+- **Credibility chips:** FinTech since 2022 · 1,000+ projects · Regulatory license awareness · DeFi integration
 - **Featured answer:** "High-Value FinTech Blockchain Applications: Cross-border payment rails reduce cost to 0.1–0.5% with 4-minute settlement. A FinTech processing $50M/month in cross-border payments saves $750,000–$2,000,000 annually. DeFi yield on idle capital: a neobank holding $500M in user deposits can earn 4–7% yield on permissioned DeFi protocols. Crypto-collateralized lending extends credit using crypto holdings as collateral."
 - **Cross-border payment rails:** "The correspondent banking system charges 2–5% of transaction value for international transfers with 3–10 day settlement. Stablecoin rails reduce cost to 0.1–0.5% with 4-minute settlement. A FinTech processing $50M/month … saves $750,000–$2,000,000 annually. Case study: $1.2M annual saving documented."
 - **Lending protocol integration:** "A neobank holding $500M in user deposits can deploy a portion to permissioned DeFi protocols (Aave Arc, Compound Treasury) earning 4–7% yield — a new revenue source without new origination."
@@ -41,7 +41,7 @@
 
 | # | Claim | Status | Action |
 |---|---|---|---|
-| 1 | FinTech since 2014; 1,000+ projects | Company positioning | Generalised; [CONFIRM] |
+| 1 | FinTech since 2022; 1,000+ projects | Company positioning | Generalised; [CONFIRM] |
 | 2 | "Correspondent banking charges 2–5% … 3–10 day settlement" | Partly verified (cost) / Wrong (speed): Swift 90% to beneficiary bank within 1 hour | Replaced with Swift and World Bank figures |
 | 3 | "0.1–0.5% with 4-minute settlement" | Partly (on-chain leg only) / no source for 4 minutes | Removed; ramps and FX explained |
 | 4 | "$50M/month … saves $750,000–$2,000,000 annually" | **Wrong maths:** the page's own inputs give $9.0m–$29.4m | Removed |

@@ -19,13 +19,13 @@
 
 ### H1: Web3 Development Company — Decentralized Applications Built for Business, Not Demos
 
-**H2: We have been building on the decentralized web since 2014 — before it was called Web3. 1,000+ blockchain projects delivered. We build dApps, Web3 platforms, and DAO infrastructure that generates revenue, retains users, and operates at scale.**
+**H2: Founded in 2022, we build on the decentralized web. 1,000+ projects delivered. We build dApps, Web3 platforms, and DAO infrastructure that generates revenue, retains users, and operates at scale.**
 
 **Proof stat:** The global Web3 market is projected to reach $81.5 billion by 2030, growing at 43.7% CAGR. — Grand View Research, 2024. Businesses that establish their Web3 infrastructure now will define the user experience and market position that later entrants will have to compete against.
 
 **Trust indicators:**
-- ✦ Web3 and dApp development since 2014
-- ✦ 1,000+ blockchain projects across finance, real estate, gaming, and enterprise
+- ✦ Web3 and dApp development since 2022
+- ✦ 1,000+ projects across finance, real estate, gaming, and enterprise
 - ✦ Full-stack delivery: smart contracts, back-end, front-end, wallet integration
 - ✦ Ethereum, Polygon, Solana, Avalanche, BNB Chain, Arbitrum, Near
 - ✦ Finance and real estate clients in regulated markets
@@ -258,7 +258,7 @@ Step 3: Fixed-scope proposal delivered within 48 hours.
 *NDA signed before the first call. Every smart contract independently audited before deployment.*
 
 ---
-*Clickmasters Blockchain Technologies — Web3 Development Since 2014. 1,000+ Projects. Finance, Real Estate, Gaming, Enterprise.*
+*Clickmasters Blockchain Technologies — Web3 Development Since 2022. 1,000+ Projects. Finance, Real Estate, Gaming, Enterprise.*
 
 ---
 
@@ -270,7 +270,7 @@ Step 3: Fixed-scope proposal delivered within 48 hours.
   "provider": {
     "@type": "Organization",
     "name": "Clickmasters Blockchain Technologies",
-    "foundingDate": "2014"
+    "foundingDate": "2022"
   },
   "serviceType": "Web3 and dApp Development"
 }

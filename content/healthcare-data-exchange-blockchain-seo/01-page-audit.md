@@ -38,7 +38,7 @@ Inspected: `content/healthcare-data-exchange-blockchain-seo/11-page-content.md` 
 | I. Deployments | Status table | Accurate | No stage labels; Guardtime/Estonia stated as ongoing | "Stage" column (production, pilot, prototype, historical, vendor-reported); Guardtime caveat; Avaneer re-checked (site no longer mentions blockchain) |
 | J. Wrong tool | 6 bullets | Accurate | Patient matching, data quality and "no governance need" were not separate | 8 bullets matching the brief |
 | K. Delivery process | 6 steps + 4 engagement types | Accurate | No deliverables per stage; services not separated | Five solution H3s + LEDGER method table with deliverables |
-| L. Proof and trust | Since 2014, 1,000+ projects, partners | Accurate | Did not say plainly that no healthcare deployment is claimed | Comparison table row and closing sentence state it |
+| L. Proof and trust | Since 2022, 1,000+ projects, partners | Accurate | Did not say plainly that no healthcare deployment is claimed | Comparison table row and closing sentence state it |
 
 ### Content removed or consolidated in v2
 

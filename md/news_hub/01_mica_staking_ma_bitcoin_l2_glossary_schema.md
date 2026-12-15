@@ -250,8 +250,8 @@ BRC-20 tokens (fungible tokens inscribed on Bitcoin via Ordinals) created a new 
         "width": 400,
         "height": 100
       },
-      "description": "Blockchain development company founded in 2014. 1,000+ delivered projects across DeFi, NFT, enterprise blockchain, crypto exchange, wallet, and asset tokenization.",
-      "foundingDate": "2014",
+      "description": "Blockchain development company founded in 2022. 1,000+ delivered projects across DeFi, NFT, enterprise blockchain, crypto exchange, wallet, and asset tokenization.",
+      "foundingDate": "2022",
       "numberOfEmployees": {
         "@type": "QuantitativeValue",
         "value": 50

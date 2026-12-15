@@ -108,7 +108,7 @@ Use OpenZeppelin for standard implementations (ERC-20, ERC-721, AccessControl, R
 
 ## H1: How to Launch an NFT Collection — 10 Steps From Concept to Sold-Out Mint
 
-**H2: We have built NFT launch infrastructure for dozens of collections since 2014. Here is the complete professional process — from artwork to audited smart contract to a mint event that doesn't crash under 50,000 simultaneous users.**
+**H2: We have built NFT launch infrastructure for dozens of collections since 2022. Here is the complete professional process — from artwork to audited smart contract to a mint event that doesn't crash under 50,000 simultaneous users.**
 
 ---
 
@@ -173,7 +173,7 @@ Delayed reveal (mint blind, reveal traits after mint closes) prevents sniping of
 
 ## H1: How to Build a DeFi Protocol — The Process That Produces Protocols That Survive Their First Market Stress Test
 
-**H2: We have built DeFi protocols since 2014. Here is the correct process — starting with the economic model that most teams skip, through to the staged launch that all serious protocols use.**
+**H2: We have delivered projects since 2022. Here is the correct process — starting with the economic model that most teams skip, through to the staged launch that all serious protocols use.**
 
 ---
 
@@ -342,7 +342,7 @@ The fixed costs of tokenization (legal: $40,000–$80,000, technology: $80,000�
 
 ## H1: How to Start a Crypto Exchange in the US — Licensing, Technology, and Launch Sequence
 
-**H2: Starting a US crypto exchange involves three parallel workstreams: legal entity formation and regulatory licensing, technology development, and liquidity strategy. We have delivered exchange infrastructure for US-facing platforms since 2014. Here is the complete process — in the correct order.**
+**H2: Starting a US crypto exchange involves three parallel workstreams: legal entity formation and regulatory licensing, technology development, and liquidity strategy. We have delivered exchange infrastructure for US-facing platforms since 2022. Here is the complete process — in the correct order.**
 
 ---
 
@@ -740,7 +740,7 @@ The ROI depends entirely on the process. For settlement reconciliation with docu
 
 ## H1: How to Launch a Token in 2025 — Legal Classification, Technical Development, and Distribution
 
-**H2: The first question in any token launch is not "which chain?" or "what supply?" — it is "is this token a security under US law?" The answer determines everything that follows. After 1,000+ blockchain projects since 2014, here is the correct sequence.**
+**H2: The first question in any token launch is not "which chain?" or "what supply?" — it is "is this token a security under US law?" The answer determines everything that follows. After 1,000+ projects since 2022, here is the correct sequence.**
 
 ---
 
@@ -819,7 +819,7 @@ The SEC can pursue: disgorgement of funds raised, civil penalties, registration 
 
 ## H1: How to Build a Web3 App — The Production Development Process
 
-**H2: Building a Web3 app is not significantly harder than building a Web2 app — but the differences that do exist have expensive failure modes if ignored. After 1,000+ blockchain projects since 2014, here is the complete production development process.**
+**H2: Building a Web3 app is not significantly harder than building a Web2 app — but the differences that do exist have expensive failure modes if ignored. After 1,000+ projects since 2022, here is the complete production development process.**
 
 ---
 
@@ -892,7 +892,7 @@ $52,000–$430,000 depending on complexity. [→ Web3 Development Cost Guide](/w
 
 ## H1: How to Choose a Blockchain Development Company — 8 Questions That Separate Credible Vendors From Expensive Mistakes
 
-**H2: The blockchain development vendor market includes some of the world's most experienced specialists and some of the most capable resume-fabricators in tech. After 1,000+ projects since 2014 and having inherited dozens of failed projects from other vendors, here is how to tell the difference.**
+**H2: The blockchain development vendor market includes some of the world's most experienced specialists and some of the most capable resume-fabricators in tech. After 1,000+ projects since 2022, here is how to tell the difference.**
 
 ---
 
@@ -934,13 +934,13 @@ This is the most revealing question. Experienced vendors have had projects that 
 
 | Criterion | Our Position |
 |---|---|
-| Production projects | 1,000+ delivered since 2014 |
+| Production projects | 1,000+ delivered since 2022 |
 | Audit inclusion | Mandatory — never optional |
 | Specification process | Formal Spec Document before development begins |
 | Pricing | Fixed-scope with documented change request process |
 | Post-launch | Structured SLA — defined in project scoping |
 | NDA | Mutual NDA signed before discovery call |
-| Failure experience | 11 years of real projects, documented learnings |
+| Failure experience | Real projects since 2022, documented learnings |
 
 ---
 

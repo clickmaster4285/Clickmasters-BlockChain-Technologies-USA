@@ -90,7 +90,7 @@ H2  Plan Your Web3 Mobile App with Engineers Who Build Both Sides  [CTA]
 | "Benefits of Web3" section (transparency, immutability…) | Dropped. It's generic evangelism, and buyers searching this term already believe in Web3. Replaced with "how it differs" (practical implications) |
 | Service card grid as the core | Kept, but short. The weight moves to wallet, signing and security decisions, where buyers' real risk is |
 | Logo-wall tech stack | Kept as one compact table, after the explanations that justify each choice |
-| Stats band (500+ projects…) | Not used. ClickMasters' "1,000+ projects since 2014" claim conflicts with its own "illustrative" disclaimers, so it can't be used until verified |
+| Stats band (500+ projects…) | Not used. ClickMasters' "1,000+ projects since 2022" claim conflicts with its own "illustrative" disclaimers, so it can't be used until verified |
 | Generic security ("2FA, biometrics, military-grade") | Replaced with platform-accurate key protection, OWASP MASVS and independent audits |
 | No store policy (most competitors) | New dedicated section |
 

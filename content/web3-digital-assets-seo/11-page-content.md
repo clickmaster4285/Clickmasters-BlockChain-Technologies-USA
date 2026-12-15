@@ -6,7 +6,7 @@ Meta description: Web3 and digital asset development: tokens, stablecoin payment
 URL: /service/web3-digital-assets (new pillar; the "Web3 & Digital Assets" heading in the What We Do menu links here)
 Breadcrumb: Home › Services › Web3 & Digital Assets
 Primary keyword: web3 and digital asset development (+ digital asset development services)
-No [CONFIRM] items are left in this file: company claims are limited to the approved "since 2014" and "1,000+ projects", and policies already published on live pages.
+No [CONFIRM] items are left in this file: company claims are limited to the approved "since 2022" and "1,000+ projects", and policies already published on live pages.
 -->
 
 # Web3 Digital Asset Development: Tokens, Wallets, NFTs and Tokenization
@@ -15,7 +15,7 @@ No [CONFIRM] items are left in this file: company claims are limited to the appr
 
 **[Book a Free Strategy Call](/contact)** · [Find the right service](#find-the-right-web3-or-digital-asset-service)
 
-- Building blockchain systems since 2014, across 1,000+ projects
+- Founded in 2022, 1,000+ projects delivered
 - Price ranges copied from our published cost guides
 - Code, repositories and admin keys owned by you
 
@@ -346,4 +346,4 @@ Book a 30-minute call with a solution architect. Here is what happens next:
 
 **[Book a Free Strategy Call](/contact)** · [Request a digital asset architecture review](/contact)
 
-*This page is general information, current to 5 December 2026. It is not legal, tax or investment advice. Clickmasters Blockchain Technologies, building blockchain systems since 2014.*
+*This page is general information, current to 5 December 2026. It is not legal, tax or investment advice. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*

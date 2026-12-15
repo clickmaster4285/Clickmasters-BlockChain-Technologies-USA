@@ -12,7 +12,7 @@
 | 4 | FMCSA records and driver certifications stored on-chain | Partly verified / wrong approach (authoritative FMCSA data; driver privacy) | Replaced with recorded checks |
 | 5 | "Eliminating the 30–45 day broker payment cycle"; "payment within hours" | Partly verified (indicative; quick pay and factoring exist) | Reframed |
 | 6 | "85%+ adoption within the first 60 days" | Not verified (company claim) | Removed |
-| 7 | "Since 2014", "1,000+ projects" | Company positioning | Kept once each with [CONFIRM] |
+| 7 | "Since 2022", "1,000+ projects" | Company positioning | Kept once each with [CONFIRM] |
 
 ## 2. Claims used in the new page
 
@@ -59,7 +59,7 @@
 
 | Claim | Status |
 |---|---|
-| Since 2014; 1,000+ projects | [CONFIRM] |
+| Since 2022; 1,000+ projects | [CONFIRM] |
 | Mutual NDA before the first call | [CONFIRM] |
 | LANES method, outputs and week ranges | [CONFIRM] |
 | Timelines not on the site's cost pages (single contract 4–10 weeks; integration 6–12 weeks) | [CONFIRM] |

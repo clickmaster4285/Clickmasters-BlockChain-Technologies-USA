@@ -29,7 +29,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See what the rules require at onboarding](#what-us-rules-require-at-onboarding)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, data and provider accounts
 

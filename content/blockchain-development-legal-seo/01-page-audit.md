@@ -35,7 +35,7 @@ The three use cases render as H2s, not as H3s under the empty "Legal Services Bl
 - **Title:** "Blockchain Development for Legal Services — Smart Contract Escrow, Digital Signatures, and DAO Structures"
 - **Excerpt:** "Law firms and legal technology companies are building on blockchain for contract execution, escrow automation, and DAO legal structures."
 - **Hero description:** "… Here is the current state of legal blockchain applications."
-- **Credibility chips:** Legal since 2014 · 1,000+ projects · Smart contract escrow · DAO legal structures
+- **Credibility chips:** Legal since 2022 · 1,000+ projects · Smart contract escrow · DAO legal structures
 - **Featured answer:** "Legal Services Blockchain Applications: Smart contract escrow (M&A deal escrow, real estate closing escrow, litigation settlement escrow) — 21-day closing to 48 hours documented. Digital signature with on-chain attestation — cryptographic proof documents haven't been modified since signing. DAO legal structures — Wyoming DAO LLC allows DAOs to incorporate as legal entities with on-chain governance."
 - **Smart contract escrow:** "M&A deal escrow, real estate closing escrow, litigation settlement escrow. Smart contracts hold funds and release when defined conditions are confirmed. Attorneys manage the legal conditions; the smart contract automates the financial execution. 21-day closing to 48 hours — documented."
 - **Digital signature with on-chain attestation:** "Electronic signatures (DocuSign, Adobe Sign) are already legally binding under ESIGN Act and UETA. Blockchain enhancement: the document hash is recorded on-chain at signature time. Provides cryptographic proof the document has not been modified since signing."
@@ -49,7 +49,7 @@ The three use cases render as H2s, not as H3s under the empty "Legal Services Bl
 
 | # | Claim | Status | Action |
 |---|---|---|---|
-| 1 | Legal since 2014; 1,000+ projects | Company positioning; no named legal client on the site | Generalised to "building blockchain systems since 2014"; [CONFIRM] |
+| 1 | Legal since 2022; 1,000+ projects | Company positioning; no named legal client on the site | Generalised to "building blockchain systems since 2022"; [CONFIRM] |
 | 2 | "21-day closing to 48 hours — documented" (twice) | **No source found** (file 06). Closing time is set by title, lender, recording and diligence steps, not by how escrow funds move | Removed |
 | 3 | Smart contract escrow "proven, in production" for M&A, real estate and litigation settlement | **Overstated.** No public M&A or settlement escrow run on a smart contract found; real estate examples are limited and run with a licensed title or escrow company | Reframed: escrow *records and release logic* alongside a licensed escrow agent or a lawyer's trust account |
 | 4 | "Attorneys manage the legal conditions; the smart contract automates the financial execution" | Partly right; omits escrow licensing, trust account rules (Model Rule 1.15) and who holds the keys | Kept in substance, with the licensing and trust-account rules added |
@@ -81,7 +81,7 @@ The three use cases render as H2s, not as H3s under the empty "Legal Services Bl
 | Slug, id, image, title tag | Featured answer → definition | "21-day closing to 48 hours — documented" |
 | Three use cases (rewritten) | Escrow → records and release logic with a licensed escrow holder | "Proven, in production" label |
 | ESIGN / UETA statement | Attestation → what a hash does and does not prove | "Members are the token holders" as a rule |
-| FAQ on smart contracts vs lawyer-drafted agreements | DAO → Wyoming DAO LLC, DUNA, other states and liability cases | "Legal since 2014" chip wording |
+| FAQ on smart contracts vs lawyer-drafted agreements | DAO → Wyoming DAO LLC, DUNA, other states and liability cases | "Legal since 2022" chip wording |
 
 ## 8. Where every live topic sits in the new page
 

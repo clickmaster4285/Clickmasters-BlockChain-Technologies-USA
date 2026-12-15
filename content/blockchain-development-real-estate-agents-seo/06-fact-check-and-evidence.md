@@ -36,7 +36,7 @@ External URLs on the page: 22 unique. 19 returned 200 to curl on 8 Dec 2026; 3 r
 | 26 | Dotloop, SkySlope, DocuSign are transaction-management / e-signature systems brokerages use | Common knowledge; legacy page named them | — | AN (named as examples only) |
 | 27 | Cost rows: use case assessment $15,000–$30,000, 2–4 weeks; focused pilot $100,000–$200,000 incl. audit, 12–18 weeks | `data/costs.ts` ~934 (`/cost/enterprise-blockchain-cost`) | Dec 2026 | SITE |
 | 28 | Cost row: escrow / conditional payment contract, development $12,000–$30,000 + audit $8,000–$18,000 = $20,000–$48,000; simple contracts 4–8 weeks | `data/costs.ts` ~1466 (`/cost/smart-contract-development-cost`) | Dec 2026 | SITE |
-| 29 | Since 2014; 1,000+ projects; client owns code, keys and accounts; independent audit of a frozen commit; one project lead; four ways to work | Owner-approved claims | — | CO |
+| 29 | Since 2022; 1,000+ projects; client owns code, keys and accounts; independent audit of a frozen commit; one project lead; four ways to work | Owner-approved claims | — | CO |
 | 30 | Trail of Bits, Certora, Cooley LLP are partners | /partners (owner confirmed the nine partnerships, 8 Dec 2026) | — | CO |
 
 ## 2. Claims considered and not used

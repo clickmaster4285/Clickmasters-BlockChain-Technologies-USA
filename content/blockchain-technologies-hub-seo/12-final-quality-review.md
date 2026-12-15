@@ -71,7 +71,7 @@
 | A1 | CONFIRM-1: CTA wording and whether any free consultation is offered | Client |
 | A2 | CONFIRM-2: platforms actively offered | Client |
 | A3 | CONFIRM-3: Immutable zkEVM support; guide retarget or retirement | Client |
-| A4 | Removal of company claims from the guides ("1,000+ projects", "since 2014/launch", "11 years", client claims) or evidence for them | Client |
+| A4 | Removal of company claims from the guides ("1,000+ projects", "since 2022/launch", "11 years", client claims) or evidence for them | Client |
 | A5 | Commitment to a review cadence for the "Last reviewed" date | Client / editor |
 | A6 | Outbound links to ETHBEAT and DefiLlama | Client |
 | A7 | Guide corrections (file 04 "Site claims to correct") | Client / editor |

@@ -19,13 +19,13 @@
 
 ### H1: GameFi Development Company — Blockchain Games That Generate Revenue, Retain Players, and Survive Their Own Token Launch
 
-**H2: We have been building blockchain game infrastructure since 2014. 1,000+ blockchain projects delivered. We build GameFi ecosystems with tokenomics models that sustain player economies — not just launch them.**
+**H2: We have been building blockchain game infrastructure since 2022. 1,000+ projects delivered. We build GameFi ecosystems with tokenomics models that sustain player economies — not just launch them.**
 
 **Proof stat:** The global GameFi market is projected to reach $301 billion by 2030. — Allied Market Research, 2024. The difference between a GameFi project that becomes a platform and one that inflates and collapses is almost entirely the quality of the economic design produced before the first line of code is written.
 
 **Trust indicators:**
-- ✦ Blockchain gaming infrastructure since 2014
-- ✦ 1,000+ blockchain projects across gaming, finance, and digital assets
+- ✦ Blockchain gaming infrastructure since 2022
+- ✦ 1,000+ projects across gaming, finance, and digital assets
 - ✦ Smart contracts, NFT in-game assets, P2E mechanics, tokenomics design
 - ✦ Ethereum, Polygon, Solana, BNB Chain, Avalanche, Immutable X
 - ✦ Every game contract independently audited before mainnet deployment
@@ -250,7 +250,7 @@ Step 3: Fixed-scope proposal for the full engagement — economic model, smart c
 *NDA signed before the first call. Every smart contract independently audited before mainnet deployment.*
 
 ---
-*Clickmasters Blockchain Technologies — Blockchain Gaming Since 2014. 1,000+ Projects. NFT, DeFi, P2E, GameFi.*
+*Clickmasters Blockchain Technologies — Blockchain Gaming Since 2022. 1,000+ Projects. NFT, DeFi, P2E, GameFi.*
 
 ---
 
@@ -262,7 +262,7 @@ Step 3: Fixed-scope proposal for the full engagement — economic model, smart c
   "provider": {
     "@type": "Organization",
     "name": "Clickmasters Blockchain Technologies",
-    "foundingDate": "2014"
+    "foundingDate": "2022"
   },
   "serviceType": "GameFi and Play-to-Earn Game Development"
 }

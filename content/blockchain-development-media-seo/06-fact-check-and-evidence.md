@@ -15,7 +15,7 @@
 | 7 | Sampling: timestamp priority; automatic micro-royalty replaces negotiation | Wrong (two licences, no compulsory licence; no priority system in copyright) | Corrected |
 | 8 | Splits "can only be modified with multi-signature consent" | Partly verified (design choice) | Reworded |
 | 9 | "On-chain royalty-sharing with early supporters" | Securities risk (SEC 2023 settlements; royalty shares are securities) | Removed |
-| 10 | "Since 2014", "1,000+ projects" | Company positioning | Kept once each with [CONFIRM] |
+| 10 | "Since 2022", "1,000+ projects" | Company positioning | Kept once each with [CONFIRM] |
 
 ## 2. Claims used in the new page
 
@@ -65,7 +65,7 @@
 
 | Claim | Status |
 |---|---|
-| Since 2014; 1,000+ projects | Style guide positioning; [CONFIRM] |
+| Since 2022; 1,000+ projects | Style guide positioning; [CONFIRM] |
 | Mutual NDA before the first call | Style guide policy; [CONFIRM] |
 | SCORE method, outputs and week ranges | New for this page; [CONFIRM] |
 | Timelines not on the site's cost pages (single contract 4–10 weeks; app add-on 6–12 weeks) | [CONFIRM] |

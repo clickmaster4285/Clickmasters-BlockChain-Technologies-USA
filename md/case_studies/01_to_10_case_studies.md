@@ -884,4 +884,4 @@ An NFT loyalty program on Polygon. Purchases above $50 generated 1 loyalty NFT p
 
 **[BUTTON — PRIMARY] Book a Free Strategy Call →**
 
-*NDA signed before the first call. Founded 2014. 1,000+ Projects.*
+*NDA signed before the first call. Founded in 2022. 1,000+ Projects.*

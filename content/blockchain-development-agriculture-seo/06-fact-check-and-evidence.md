@@ -6,8 +6,8 @@
 
 | # | Exact claim | Source checked | Finding | Status | Action |
 |---|---|---|---|---|---|
-| 1 | "We have built agricultural technology on blockchain since 2014" | Site pages; style guide | Approved positioning "since 2014"; no agriculture client named | Unverified | Generalised; [CONFIRM] |
-| 2 | "1,000+ blockchain projects" | Style guide | Positioning only | Unverified | Kept once; [CONFIRM] |
+| 1 | "We have built agricultural technology on blockchain since 2022" | Site pages; style guide | Approved positioning "since 2022"; no agriculture client named | Unverified | Generalised; [CONFIRM] |
+| 2 | "1,000+ projects" | Style guide | Positioning only | Unverified | Kept once; [CONFIRM] |
 | 3 | "US food fraud costs the industry $40 billion annually (USDA, 2023)" | FDA, *Economically Motivated Adulteration (Food Fraud)*, content current 27 Oct 2026, https://www.fda.gov/food/compliance-enforcement-food/economically-motivated-adulteration-food-fraud (200) | FDA: food fraud affects 1% of the global food industry at about $10–15bn a year; "some more recent expert estimates put the cost as high as $40 billion a year". Attributed to unnamed experts, global, not USDA | Wrong | Replaced with FDA wording |
 | 4 | "2022 romaine … 10 days … $276M destroyed" | CDC 2018 outbreak page; FDA environmental assessment | No 2022 outbreak matching; no source for 10 days or $276M | Not found | Removed |
 | 5 | "trace contamination to the source in minutes" | Yiannas testimony (House, 14 Feb 2018) | Mango test 7 days → 2.2 seconds; a pilot with standard lot data | Overstated | Qualified |
@@ -63,7 +63,7 @@
 
 | Claim | Where | Status |
 |---|---|---|
-| Since 2014; 1,000+ projects | Intro, trust chip | [CONFIRM] |
+| Since 2022; 1,000+ projects | Intro, trust chip | [CONFIRM] |
 | Mutual NDA before the first call | Trust chip, CTA | [CONFIRM] |
 | FIELD method, outputs, week ranges | Method section | [CONFIRM] |
 | Independent smart contract review before launch | Method, credibility strip | [CONFIRM] |

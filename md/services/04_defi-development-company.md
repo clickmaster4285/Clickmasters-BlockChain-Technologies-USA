@@ -19,13 +19,13 @@
 
 ### H1: DeFi Development Company — Protocols, Exchanges, and Lending Systems Built to Production Standard
 
-**H2: We build DeFi protocols that handle real capital — not proof-of-concept demos. Since 2014, 1,000+ blockchain projects delivered. Every protocol is independently audited. Every tokenomics model is stress-tested before a single line of code is written.**
+**H2: We build DeFi protocols that handle real capital — not proof-of-concept demos. Since 2022, 1,000+ projects delivered. Every protocol is independently audited. Every tokenomics model is stress-tested before a single line of code is written.**
 
 **Proof stat:** DeFi protocols lost $3.8 billion to exploits in 2022. In almost every case, the vulnerability was identifiable during the architecture phase. — Chainalysis, 2023. Security is not a feature you add to a DeFi protocol. It is the foundation everything else is built on.
 
 **Trust indicators:**
-- ✦ DeFi protocol development since 2014
-- ✦ 1,000+ blockchain projects delivered
+- ✦ DeFi protocol development since 2022
+- ✦ 1,000+ projects delivered
 - ✦ Every protocol independently audited before mainnet deployment
 - ✦ Ethereum, Polygon, Avalanche, BNB Chain, Solana, Arbitrum, Optimism
 - ✦ Finance and real estate clients in regulated markets
@@ -117,7 +117,7 @@ Security audit for existing or inherited DeFi protocol code. Independent assessm
 ### H2: What Eleven Years of Blockchain Delivery Means for Your DeFi Protocol
 
 **We have been building financial systems on blockchain since before "DeFi" was a term.**
-The financial system design principles that underpin every DeFi protocol — liquidity management, interest rate models, collateralization, liquidation cascades — are disciplines we have applied to blockchain infrastructure since 2014. We do not learn these on your project.
+The financial system design principles that underpin every DeFi protocol — liquidity management, interest rate models, collateralization, liquidation cascades — are disciplines we have applied to blockchain infrastructure since 2022. We do not learn these on your project.
 
 **We audit our own work before any external audit.**
 Every DeFi protocol we deliver goes through a three-stage security process. By the time an external auditor sees our code, we have already found and fixed the majority of standard vulnerability patterns. This means external audits are faster, cheaper, and produce fewer critical findings.
@@ -259,7 +259,7 @@ Step 3: Fixed-scope proposal with architecture recommendation delivered within 4
 *NDA signed before the first call. Every protocol independently audited before mainnet deployment.*
 
 ---
-*Clickmasters Blockchain Technologies — DeFi Protocol Development Since 2014. 1,000+ Projects. Finance, Real Estate, Enterprise.*
+*Clickmasters Blockchain Technologies — DeFi Protocol Development Since 2022. 1,000+ Projects. Finance, Real Estate, Enterprise.*
 
 ---
 
@@ -271,7 +271,7 @@ Step 3: Fixed-scope proposal with architecture recommendation delivered within 4
   "provider": {
     "@type": "Organization",
     "name": "Clickmasters Blockchain Technologies",
-    "foundingDate": "2014"
+    "foundingDate": "2022"
   },
   "serviceType": "Decentralized Finance Development"
 }

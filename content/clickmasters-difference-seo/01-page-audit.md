@@ -23,7 +23,7 @@
 
 ## 3. Constraints applied
 
-- Approved company claims only ("since 2014", "1,000+ projects").
+- Approved company claims only ("since 2022", "1,000+ projects").
 - Homepage delivery commitments reused as published: engineers and architects, review and testing in every build, one project lead from discovery through post-launch support.
 - **Not used:** "fixed-price scoping" (flagged unconfirmed in the Plan pillar's file 10) and "built for U.S. business needs" (no evidence on the site).
 - No Clickmasters prices are quoted. The only price is Sherlock's external audit range.

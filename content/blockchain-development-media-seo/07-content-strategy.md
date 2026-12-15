@@ -52,7 +52,7 @@ Upgrade the live media page from ~400 words led by three wrong or unsourced figu
 
 - Every figure dated and linked (file 06); 28 external citations.
 - No invented case study; the site's ticketing case study is linked with "illustrative" in the anchor.
-- "Since 2014" and "1,000+ projects" once each, in the intro, with [CONFIRM].
+- "Since 2022" and "1,000+ projects" once each, in the intro, with [CONFIRM].
 - Limits stated in the at-a-glance card, failure modes, FAQs 5–9 and the not-the-right-fit list.
 
 ## 7. Conversion plan

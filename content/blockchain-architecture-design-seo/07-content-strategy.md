@@ -41,7 +41,7 @@ H1 → hero, CTA, trust bullets, At a glance → What Our Blockchain Architectur
 | RPC 100,000 calls/day threshold, Alchemy Growth tier | Removed | Misleading and outdated |
 | Anti-patterns (4) | Kept, expanded to 8 | Tied to incidents |
 | PII on-chain | Kept, sourced | EDPB 2026, US state laws |
-| "1,000+ production systems since 2014" | `[CONFIRM]` | Unverified |
+| "1,000+ projects since 2022" | `[CONFIRM]` | Unverified |
 | Template summary, empty H2, June 2025 date | Removed | Content page template |
 
 ## 6. Trust and evidence plan

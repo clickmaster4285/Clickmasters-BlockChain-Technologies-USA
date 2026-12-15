@@ -37,7 +37,7 @@ H1 Blockchain Architecture Design
 
 ## 3. Content inventory (verbatim summary)
 
-- **Hero:** "After 1,000+ production systems since 2014, here are the architectural decisions that separate reliable production systems from systems that fail under load."
+- **Hero:** "After 1,000+ projects since 2022, here are the architectural decisions that separate reliable production systems from systems that fail under load."
 - **Featured answer:** four layers (contract, indexing, off-chain application, client) and four anti-patterns.
 - **Contract layer:** interaction graph, minimal on-chain state, immutable vs proxy-upgradeable trade-off.
 - **Indexing layer:** The Graph subgraphs; a custom indexer for volumes that "exceed The Graph's capacity".
@@ -51,7 +51,7 @@ H1 Blockchain Architecture Design
 
 | # | Claim | Status (verified in file 06) |
 |---|---|---|
-| 1 | "1,000+ production systems since 2014" | Company claim; unverifiable; `[CONFIRM]` |
+| 1 | "1,000+ projects since 2022" | Company claim; unverifiable; `[CONFIRM]` |
 | 2 | WalletConnect 2.0 | Naming/status to check (WalletConnect SDKs rebranded) |
 | 3 | "Gnosis Safe" | Renamed Safe in 2022; Bybit's Feb 2025 loss came through a compromised Safe front end, so "use a multisig" is not sufficient advice on its own |
 | 4 | Alchemy/Infura tiers; 100,000+ calls/day threshold | Plan names and limits change; threshold arbitrary |
@@ -86,7 +86,7 @@ H1 Blockchain Architecture Design
 | Node infrastructure FAQ | **Fix**: remove the arbitrary threshold; multi-provider pattern |
 | "Gnosis Safe", "WalletConnect 2.0" | **Update** names |
 | Empty H2, template summary H2 | **Remove** (content page template) |
-| "1,000+ production systems since 2014" | `[CONFIRM]` |
+| "1,000+ projects since 2022" | `[CONFIRM]` |
 
 ## 8. Where every live topic sits in the new page
 

@@ -92,8 +92,8 @@ These describe *how ClickMasters works*. They were written as the target methodo
 
 | Site claim | Why excluded | To include it |
 |---|---|---|
-| "Founded 2014" | Not independently verifiable | Provide incorporation record or equivalent |
-| "1,000+ blockchain projects delivered since 2014" | Not verifiable, and an unusually high figure. The site itself labels its portfolio entries "illustrative examples, not verified client case studies" | Provide a project list or an auditable count |
+| "Founded in 2022" | Not independently verifiable | Provide incorporation record or equivalent |
+| "1,000+ projects delivered since 2022" | Not verifiable, and an unusually high figure. The site itself labels its portfolio entries "illustrative examples, not verified client case studies" | Provide a project list or an auditable count |
 | "Every contract audited" | Unclear whether this means internal review or third-party audits | Define it and name audit partners, with client permission |
 | Case study headline metrics (e.g. "340% repeat visit increase") | The site's own disclaimer marks examples as illustrative | Only use metrics from real, consenting clients |
 | "10+ chains" | Fine as a capability, but kept qualitative ("EVM and non-EVM experience") | Can be added if the team confirms production deployments on 10+ networks |

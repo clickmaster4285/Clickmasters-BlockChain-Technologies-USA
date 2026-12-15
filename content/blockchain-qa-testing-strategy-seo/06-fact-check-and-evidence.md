@@ -55,7 +55,7 @@
 
 | Claim | Status |
 |---|---|
-| Building blockchain systems since 2014; 1,000+ projects | Unverified company positioning |
+| Building blockchain systems since 2022; 1,000+ projects | Unverified company positioning |
 | Mutual NDA before the first call | Unverified policy |
 | PROVE method name, stages and durations | New; company to approve |
 | Prices: review $4,000–$10,000; sprint $12,000–$35,000; release QA setup $8,000–$20,000; retainer from $6,000 a month | New; company to approve. Reasoning: sprint sits below the cheapest DeFi audits ($25,000+) and around 2–6 engineer-weeks; retainer comparable to one QA engineer plus campaign compute |

@@ -15,7 +15,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-capital-delivery-method)
 
-- Building blockchain systems since 2014 [CONFIRM]
+- Building blockchain systems since 2022 [CONFIRM]
 - Risk parameters simulated before code
 - Independent third-party audit before mainnet
 - Code, admin keys and accounts handed to your team
@@ -34,7 +34,7 @@ DeFi development is more than writing Solidity. A protocol that holds deposits a
 
 For depth on a single protocol type, see our pages on [perpetuals architecture](/service/defi-perpetuals-architecture), [stablecoin mechanisms](/service/defi-stablecoin-mechanisms), [staking reward distribution](/service/defi-staking-distribution-architecture) and [concentrated liquidity market making](/service/concentrated-liquidity-market-making). For early-stage budgets, see [blockchain development for startups](/service/blockchain-development-startups).
 
-Clickmasters has built blockchain systems since 2014. On a DeFi project the first deliverable is a written mechanism and risk specification: what the protocol does, which parameters can change and who can change them, which oracles it trusts, and how it behaves when prices drop fast. [CONFIRM: since 2014 is approved positioning; no named DeFi client appears on the site]
+Clickmasters has built blockchain systems since 2022. On a DeFi project the first deliverable is a written mechanism and risk specification: what the protocol does, which parameters can change and who can change them, which oracles it trusts, and how it behaves when prices drop fast. [CONFIRM: since 2022 is approved positioning; no named DeFi client appears on the site]
 
 ## The DeFi Market in December 2026
 

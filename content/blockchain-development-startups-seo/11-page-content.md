@@ -15,7 +15,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-prove-delivery-method)
 
-- Building blockchain systems since 2014 [CONFIRM]
+- Building blockchain systems since 2022 [CONFIRM]
 - Budgets by stage, audit included
 - Code, repositories and admin keys owned by you
 
@@ -33,7 +33,7 @@ The earlier version of this page gave stage prices, an MVP target of 10–12 wee
 
 Our [blockchain development services](/service/blockchain-development-services) page covers every engagement type. This page covers what changes when the client is a startup: smaller first scope, stage-based budgets, security sized to the money at risk, and decisions about tokens and fundraising. For hiring your own team by funding stage, see our guide to [hiring a blockchain developer for a startup](/hire/hire-blockchain-developer-startup).
 
-Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a startup project the first deliverable is not code. It is a short architecture note: what must be on-chain and why, which chain, who holds which keys, what an audit will cost, and which legal questions to take to counsel before launch. [CONFIRM: since 2014 and 1,000+ projects are approved positioning; no named startup client appears on the site]
+Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a startup project the first deliverable is not code. It is a short architecture note: what must be on-chain and why, which chain, who holds which keys, what an audit will cost, and which legal questions to take to counsel before launch. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named startup client appears on the site]
 
 ## Should Your Startup Build On-Chain at All?
 

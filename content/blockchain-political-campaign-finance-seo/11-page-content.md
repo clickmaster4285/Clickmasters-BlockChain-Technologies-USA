@@ -8,7 +8,7 @@ URL: /service/blockchain-political-campaign-finance
 Breadcrumb: Home › Services › Blockchain Campaign Finance
 Primary keyword: blockchain campaign finance (secondary: crypto campaign contributions, cryptocurrency political contributions, bitcoin campaign contributions FEC, crypto PAC contributions, campaign contribution limits aggregation, contributor identification, FEC in-kind crypto reporting, campaign finance compliance system)
 Not targeted (owned elsewhere): "blockchain for government", election records and "blockchain voting" (/industries/blockchain-development-government; we do not build voting systems), "accept crypto payments" for businesses (/howto/how-to-accept-crypto-payments), "crypto payment gateway development" (/service/crypto-payment-gateway-development), "crypto KYC" (/service/crypto-exchange-kyc-aml), "crypto AML compliance" (/service/crypto-exchange-aml-compliance), crypto donations to charities and nonprofit donor engagement (/service/blockchain-nonprofit-donor-engagement), "crypto tax reporting" (/service/crypto-tax-reporting-integration), wallet key management (/process/crypto-wallet-key-management), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost).
-Company claims: approved "since 2014", "1,000+ projects", one project lead, client owns code/keys/data/accounts, four ways to work, written scope and estimate after a first call. No campaigns, committees, parties or vendors claimed as clients; no vendor named. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not legal advice; the committee's treasurer and counsel decide. External facts are dated and sourced (file 06). No code sample (the legacy contract did not compile and is not replaced).
+Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/data/accounts, four ways to work, written scope and estimate after a first call. No campaigns, committees, parties or vendors claimed as clients; no vendor named. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not legal advice; the committee's treasurer and counsel decide. External facts are dated and sourced (file 06). No code sample (the legacy contract did not compile and is not replaced).
 -->
 
 # Blockchain for Political Campaign Finance: Crypto Contributions, Limits and Reporting
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", one project lead, clie
 
 **[Book a Free Strategy Call](/contact)** · [See the federal rules a contribution system has to apply](#the-federal-rules-a-contribution-system-has-to-apply)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, the keys and the contributor data
 

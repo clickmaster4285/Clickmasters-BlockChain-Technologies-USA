@@ -18,13 +18,13 @@
 
 **Hero description:** We design and build permissioned ledgers for health systems, payers, research sponsors and pharmaceutical companies. Protected health information stays in your own systems; the ledger records consent, access and record-integrity events that several organizations need to agree on. HIPAA, FDA and state privacy rules are mapped before any code is written.
 
-**Credibility strip:** Building blockchain systems since 2014 · PHI kept off-chain by design · HIPAA, Part 11 and TEFCA mapping · Independent review before go-live
+**Credibility strip:** Building blockchain systems since 2022 · PHI kept off-chain by design · HIPAA, Part 11 and TEFCA mapping · Independent review before go-live
 
 ## `[CONFIRM]` markers
 
 The live entry carries no `[CONFIRM]` markers. These sentences depend on company confirmation (full list in file 10 §5):
 
-- "Clickmasters has built blockchain systems since 2014 and has delivered 1,000+ projects across industries" (intro paragraph, credibility strip). No healthcare client or project is named anywhere on the site.
+- "Clickmasters has built blockchain systems since 2022 and has delivered 1,000+ projects across industries" (intro paragraph, credibility strip). No healthcare client or project is named anywhere on the site.
 - "Independent smart contract review, penetration testing and an on-chain privacy review before go-live" (PULSE stage E, comparison table, credibility strip).
 - "We do not sell a ready-made EHR, HIE or credentialing product" and "We will not build that" (comparison table, fit list).
 - Validation documentation for Part 11 work (PULSE stage S, FAQ 7): confirm the company has a computer-system-validation capability or a partner.
@@ -43,7 +43,7 @@ The live entry carries no `[CONFIRM]` markers. These sentences depend on company
 
 This page is for organizations that exchange health data or regulated records with other organizations they do not control: health systems and hospital networks, health information exchanges, payers, contract research organizations and trial sponsors, pharmaceutical manufacturers and distributors, and digital health companies that hold consumer health data. Inside one organization, a well-run database with an audit log is usually enough. The problem a ledger can address is narrower: several independent parties need the same answer to questions such as who consented to what, who accessed which record, and whether a trial record has changed since it was signed.
 
-Clickmasters has built blockchain systems since 2014 and has delivered 1,000+ projects across industries. On a healthcare project the first deliverable is a data boundary, not a smart contract: a written map of which data is protected health information (PHI), which systems hold it, and which small set of non-identifying facts the participants will share on a ledger. Everything else on this page follows from that boundary.
+Clickmasters has built blockchain systems since 2022 and has delivered 1,000+ projects across industries. On a healthcare project the first deliverable is a data boundary, not a smart contract: a written map of which data is protected health information (PHI), which systems hold it, and which small set of non-identifying facts the participants will share on a ledger. Everything else on this page follows from that boundary.
 
 The pressure behind these projects is real. The February 2024 ransomware attack on Change Healthcare affected about 192.7 million people, the largest health data breach reported to HHS ([TechTarget, August 2025](https://www.techtarget.com/healthtechsecurity/news/366628716/Change-Healthcare-data-breach-victim-count-rises-to-193-million)). IBM's 2025 Cost of a Data Breach study found that healthcare breaches averaged $7.42 million and remained the most expensive of any industry it studied ([IBM, July 2025](https://newsroom.ibm.com/2025-07-30-ibm-report-13-of-organizations-reported-breaches-of-ai-models-or-applications,-97-of-which-reported-lacking-proper-ai-access-controls)). A ledger does not prevent breaches of the systems that hold PHI. What it can do is remove the need for one organization to hold everyone's consent and access records, and make tampering with shared records detectable.
 

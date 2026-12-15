@@ -32,7 +32,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See how the reward budget works](#faucets-sinks-and-the-reward-budget)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the economy model, the code and the keys
 

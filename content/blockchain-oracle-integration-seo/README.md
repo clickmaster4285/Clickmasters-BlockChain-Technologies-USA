@@ -39,7 +39,7 @@
 9. Wording on **"no official partnership with providers named"**
 
 ### Trust signals (not used anywhere in the new content; supply evidence before adding)
-10. Founding year ("Founded 2014" appears on some pages but not on /about)
+10. Founding year ("Founded in 2022" appears on some pages but not on /about)
 11. Project count ("1,000+ projects" appears on some pages)
 12. Any **oracle-specific case study**. The /case-studies figures aren't labelled illustrative, while the homepage's are. Confirm which are real
 13. Whether a formal **Trail of Bits / Certora / Cooley / AWS** relationship exists behind the "Partnership" page titles

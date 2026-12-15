@@ -16,7 +16,7 @@ export default {
         body += text(80, 236, "P2P lending platforms", { size: 50, weight: 700 });
         body += text(80, 296, "on a shared loan record", { size: 50, weight: 700, fill: C.amber });
         body += text(80, 352, "Matching, loan notes, servicing and collections.\nMoney moves through bank accounts; credit data\nstays off-chain. Not legal advice.", { size: 20, fill: C.muted, lh: 29 });
-        ["Since 2014", "1,000+ projects", "You own code + loan data"].forEach((l, i) => {
+        ["Since 2022", "1,000+ projects", "You own code + loan data"].forEach((l, i) => {
           body += pill(80, 480 + i * 56, l, { size: 15, w: 280 });
         });
         const b = [

@@ -8,7 +8,7 @@ URL: /service/biometric-wallet-authentication
 Breadcrumb: Home › Services › Biometric Wallet Authentication
 Primary keyword: biometric wallet authentication (secondary: passkey wallet, passkey smart account, WebAuthn wallet signer, P-256 / secp256r1 signature verification, RIP-7212, EIP-7951, Face ID crypto wallet, Secure Enclave / Android Keystore wallet keys, EIP-7702 passkey, passkey wallet recovery)
 Not targeted (owned elsewhere): "crypto wallet development" / "smart account wallet development" (/service/crypto-wallet-development), "Web3 mobile app development" / embedded wallets in general (/service/web3-mobile-app-development), "hardware wallet integration" (/service/hardware-wallet-integration), "social recovery wallet" / guardian recovery (/service/social-recovery-wallet), "crypto wallet push notifications" (/service/crypto-wallet-push-notifications), "Magic and Privy" partner intent (/partners/blockchain-partner-magic-privy), "crypto wallet key management" (/process/crypto-wallet-key-management), "multisig vs MPC vs hardware wallet" (/comparison/multisig-vs-hardware-vs-mpc-wallet), "custodial vs non-custodial wallet" (/comparison/custodial-vs-non-custodial-wallet), "crypto wallet development cost" (/cost/crypto-wallet-development-cost), "crypto exchange KYC" (/service/crypto-exchange-kyc-aml).
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; Magic and Privy partnership (real, /partners); Trail of Bits and Certora (real, /partners). Owner to confirm: passkey and WebAuthn smart account work as an offered service, smart account stacks shipped, Magic/Privy passkey flows delivered (file 10 §5). No smart account vendor is named as a past integration. Not used: client names, prices beyond the published cost guides, team size, NDA or fixed-price promises. Not legal advice. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; Magic and Privy partnership (real, /partners); Trail of Bits and Certora (real, /partners). Owner to confirm: passkey and WebAuthn smart account work as an offered service, smart account stacks shipped, Magic/Privy passkey flows delivered (file 10 §5). No smart account vendor is named as a past integration. Not used: client names, prices beyond the published cost guides, team size, NDA or fixed-price promises. Not legal advice. External facts are dated and sourced (file 06).
 -->
 
 # Biometric Wallet Authentication: Passkeys, Face ID and P-256 Smart Account Signers
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See which chains verify passkey signatures](#p-256-verification-by-chain-december-2026)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys and accounts from the start
 

@@ -8,9 +8,14 @@
  *
  * Rules:
  * - Never add a number here that the company has not supplied in writing.
+ * - `status: "verified"` = confirmed by the company in writing. Visible copy
+ *   and structured data may use it.
  * - `status: "owner-stated"` = supplied by the company (brand guide) but not
- *   independently verified. Visible copy may repeat it; structured data only
- *   emits facts whose status is "verified".
+ *   confirmed. Visible copy may repeat it; structured data only emits facts
+ *   whose status is "verified".
+ * - Wording: "Founded in 2022" and "1,000+ projects delivered". Never
+ *   "1,000+ blockchain projects" (the count is company-wide) and never an
+ *   "N years of experience" figure. 2014 is outdated and must not be used.
  * - `null` = the company has not stated this. Do not publish a figure for it.
  *
  * See BLOCKCHAIN_COMPANY_AUTHENTICITY_AUDIT.md for the evidence and the open
@@ -26,6 +31,8 @@ export interface CompanyFact<T> {
 }
 
 const BRAND_GUIDE = "CLICKMASTERS_CONTENT_STYLE_GUIDE.md §1 Brand Foundation";
+const CONFIRMED_2026_12_15 =
+  "Company confirmation, 15 Dec 2026 (replaces the outdated 2014 brand-guide year)";
 
 export const company = {
   /** Brand name used in the header, schema and titles. */
@@ -35,16 +42,16 @@ export const company = {
   legalName: null,
 
   foundingYear: {
-    value: 2014,
-    status: "owner-stated",
-    source: BRAND_GUIDE,
+    value: 2022,
+    status: "verified",
+    source: CONFIRMED_2026_12_15,
   } as CompanyFact<number>,
 
-  /** Display form used in copy ("1,000+ projects"). */
+  /** Display form used in copy ("1,000+ projects delivered"). */
   projectsDelivered: {
     value: "1,000+",
-    status: "owner-stated",
-    source: BRAND_GUIDE,
+    status: "verified",
+    source: CONFIRMED_2026_12_15,
   } as CompanyFact<string>,
 
   coreIndustries: {
@@ -91,9 +98,9 @@ export const company = {
   } as CompanyFact<string[]>,
 } as const;
 
-/** "Since 2014" — for copy that needs the founding year. */
+/** "Since 2022" — for copy that needs the founding year. */
 export const SINCE_FOUNDING = `Since ${company.foundingYear.value}`;
-/** "Founded 2014" */
-export const FOUNDED_LABEL = `Founded ${company.foundingYear.value}`;
-/** "1,000+ projects" */
-export const PROJECTS_LABEL = `${company.projectsDelivered.value} projects`;
+/** "Founded in 2022" */
+export const FOUNDED_LABEL = `Founded in ${company.foundingYear.value}`;
+/** "1,000+ projects delivered" */
+export const PROJECTS_LABEL = `${company.projectsDelivered.value} projects delivered`;

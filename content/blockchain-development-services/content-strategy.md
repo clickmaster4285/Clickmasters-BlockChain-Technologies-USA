@@ -118,7 +118,7 @@ H1 and 13 H2s. Each H2 has one job. Service pages that already exist get a summa
 | Claim type | Rule |
 |---|---|
 | Services, chains, languages, tools, token standards | Only those named on the ClickMasters site (verified 26 Nov 2026) |
-| "Founded 2014", "1,000+ projects", "every contract audited" | **Kept out of the body copy.** They appear on the current site but couldn't be independently verified, and the site labels its own case examples "illustrative". Add them back only with evidence (see final-quality-review.md) |
+| "Founded in 2022", "1,000+ projects", "every contract audited" | **Kept out of the body copy.** They appear on the current site but couldn't be independently verified, and the site labels its own case examples "illustrative". Add them back only with evidence (see final-quality-review.md) |
 | Prices | No ClickMasters prices invented. The page explains cost drivers and scope tiers and links to the site's /cost section |
 | Timelines | Given as typical industry ranges for scope types, framed as planning guidance, not commitments |
 | Regulation | Described at the design level, with a clear "we work alongside your legal counsel" line |

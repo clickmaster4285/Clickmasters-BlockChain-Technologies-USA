@@ -16,7 +16,7 @@ export default {
         body += text(80, 236, "Crypto gifts donors", { size: 50, weight: 700 });
         body += text(80, 296, "can trust", { size: 50, weight: 700, fill: C.amber });
         body += text(80, 352, "Crypto donations with the right receipts,\nimpact updates donors can check and giving\nbadges, connected to your CRM.", { size: 20, fill: C.muted, lh: 29 });
-        ["Since 2014", "1,000+ projects", "You own code, keys + data"].forEach((l, i) => {
+        ["Since 2022", "1,000+ projects", "You own code, keys + data"].forEach((l, i) => {
           body += pill(80, 480 + i * 56, l, { size: 15, w: 280 });
         });
         const b = [

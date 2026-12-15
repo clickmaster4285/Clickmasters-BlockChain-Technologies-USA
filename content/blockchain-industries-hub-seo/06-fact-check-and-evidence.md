@@ -29,4 +29,4 @@ Bhutan national ID on Ethereum (figure not confirmed at final check); Georgia/Sw
 
 ## 4. Company claims
 
-"Since 2014" and "1,000+ projects" only. The old hub's "24/7 Technical support" and "360°" stats are no longer rendered. Rendered page: 0 matches for "NDA", "CONFIRM", "24/7", "fixed-scope".
+"Since 2022" and "1,000+ projects" only. The old hub's "24/7 Technical support" and "360°" stats are no longer rendered. Rendered page: 0 matches for "NDA", "CONFIRM", "24/7", "fixed-scope".

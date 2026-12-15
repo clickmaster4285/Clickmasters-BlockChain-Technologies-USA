@@ -16,7 +16,7 @@ export default {
         body += text(80, 236, "Rewards paid from", { size: 48, weight: 700 });
         body += text(80, 300, "what the game earns", { size: 48, weight: 700, fill: C.amber });
         body += text(80, 356, "Reward budgets, sinks, currency models\nand emission caps for game studios\nand publishers.", { size: 20, fill: C.muted, lh: 29 });
-        ["Since 2014", "1,000+ projects", "You own model, code + keys"].forEach((l, i) => {
+        ["Since 2022", "1,000+ projects", "You own model, code + keys"].forEach((l, i) => {
           body += pill(80, 480 + i * 56, l, { size: 15, w: 280 });
         });
         const b = [

@@ -109,7 +109,7 @@ Large consultancies (Accenture, IBM) no longer seem to keep dedicated enterprise
   - Thin on business explanation, use cases, buyer decision support and security
   - The "Integrations" section lists public Web3 tools (The Graph, Alchemy/Infura, OpenZeppelin Defender, wallets), which don't speak to enterprise buyers
   - Recommends Besu with IBFT (QBFT is now recommended)
-  - "FedRAMP-ready" and "Enterprise since 2014" are unsupported claims
+  - "FedRAMP-ready" and "Enterprise since 2022" are unsupported claims
   - Timeline figures contradict each other (5–12 weeks vs 12–18 weeks pilot)
   - No industry sections, no "is blockchain right for you" guidance
   - Long blocks of related links unrelated to the topic (e.g. political campaign finance, cross-chain yield aggregation)

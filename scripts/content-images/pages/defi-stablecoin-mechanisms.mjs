@@ -16,7 +16,7 @@ export default {
         body += text(80, 236, "What keeps a", { size: 50, weight: 700 });
         body += text(80, 296, "token at $1", { size: 50, weight: 700, fill: C.amber });
         body += text(80, 352, "Five stablecoin designs, what backs each one,\nand how each has lost its peg. Built, simulated\nand audited before launch.", { size: 20, fill: C.muted, lh: 29 });
-        ["Since 2014", "1,000+ projects", "Audit before launch"].forEach((l, i) => {
+        ["Since 2022", "1,000+ projects", "Audit before launch"].forEach((l, i) => {
           body += pill(80, 480 + i * 56, l, { size: 15, w: 280 });
         });
         const b = [

@@ -221,13 +221,13 @@ Any scope change outside the approved TSD generates a written Change Order with 
 We coordinate the audit (scope definition, auditor selection, communication, remediation tracking) as part of our engagement. The auditor's fee is a separate direct invoice from the audit firm to the client. We do not mark up audit fees.
 
 **Q7: How accurate are your timeline estimates?**
-Our typical accuracy: within 2 weeks of quoted timeline for 80% of projects. Delays occur primarily in participant onboarding (enterprise consortiums) and ERP integration (typically 15–25% longer than estimated due to client system access delays). We document all schedule dependencies in the TSD.
+We do not publish a timeline-accuracy statistic. The most common sources of delay are participant onboarding (enterprise consortiums) and ERP integration, where access to client systems often takes longer than planned. We document all schedule dependencies in the TSD.
 
 **Q8: Can we pay in cryptocurrency?**
 Yes — we accept USDC and ETH payment for all engagements. Milestone-based payment applies regardless of payment currency.
 
 **Q9: Do you work with startups or only enterprises?**
-Both. Our minimum engagement size is $40,000. We have delivered for funded Web3 startups, pre-revenue protocols, Fortune 500 enterprises, and government agencies.
+Both. Our minimum engagement size is $40,000. We work with funded Web3 startups, pre-revenue protocols and enterprise teams.
 
 **Q10: What is your hourly rate?**
 We quote fixed-price by deliverable, not hourly. For consulting-only engagements (no development): $250–$400/hour depending on scope and consultant seniority.

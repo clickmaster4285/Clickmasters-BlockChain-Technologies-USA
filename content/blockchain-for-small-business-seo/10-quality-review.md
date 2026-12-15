@@ -72,7 +72,7 @@ File 02 used its own rubric. Best agency page: **PixelPlex cost guide, 78/100** 
 
 ## 5. `[CONFIRM]` items for the company
 
-1. "Since 2014 across 1,000+ projects" — no small-business client named.
+1. "Since 2022 across 1,000+ projects" — no small-business client named.
 2. "Mutual NDA before the first call."
 3. "In our experience most small businesses stop at the first two columns."
 4. START method name, outputs and week ranges.

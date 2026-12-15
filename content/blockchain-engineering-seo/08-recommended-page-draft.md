@@ -19,7 +19,7 @@ This is the full page draft. Its body is identical to `11-page-content.md`, whic
 
 ## `[CONFIRM]` markers
 
-1. "Building blockchain systems since 2014" and "1,000+ projects" (hero bullet and "What Blockchain Engineering Covers"); no named client on the site.
+1. "Founded in 2022" and "1,000+ projects" (hero bullet and "What Blockchain Engineering Covers"); no named client on the site.
 2. "Mutual NDA before the first call" (hero bullet; CTA says "NDA signed before the first call").
 3. STRATA method name (lifecycle section). Phases and lengths are copied from `/process`.
 4. Post-launch support from $5,000 a month (cost table and FAQ 11).
@@ -34,7 +34,7 @@ This is the full page draft. Its body is identical to `11-page-content.md`, whic
 
 **[Book a Free Strategy Call](/contact)** · [See the engineering lifecycle](#the-blockchain-engineering-lifecycle)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - Six engineering tracks, one accountable team
 - Code, repositories and admin keys owned by you
 
@@ -50,7 +50,7 @@ This page is for buyers who know they need blockchain work but not yet which kin
 
 Researchers treat building blockchain-based systems as its own branch of software engineering. A survey led by Mahdi Fahmideh found that the characteristics of these systems raise new challenges across the development lifecycle and require "an extensive improvement of conventional software engineering" ([arXiv](https://arxiv.org/abs/2105.01881)). The reasons are practical. Deployed contracts are hard to change. Every transaction is public. Several organizations or thousands of strangers may run the same software. And the system holds value that attackers can take in a single transaction.
 
-Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On an engineering engagement, the first deliverable is a written architecture: which network, what goes on-chain, who holds which keys, how upgrades happen, how the system connects to your existing software, and what will be monitored after launch.
+Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On an engineering engagement, the first deliverable is a written architecture: which network, what goes on-chain, who holds which keys, how upgrades happen, how the system connects to your existing software, and what will be monitored after launch.
 
 ### Engineering, development and core protocol work
 
@@ -327,4 +327,4 @@ Book a 30-minute call with a solution architect. Here is what happens next:
 
 **[Book a Free Strategy Call](/contact)** · [Request an architecture review](/contact)
 
-*This page is general information, current to 5 December 2026. Clickmasters Blockchain Technologies, building blockchain systems since 2014.*
+*This page is general information, current to 5 December 2026. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*

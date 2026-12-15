@@ -8,7 +8,7 @@ URL: /service/blockchain-development-company-savannah (no /faqs redirect exists 
 Breadcrumb: Home › Services › Blockchain Development in Savannah
 Primary keyword: blockchain development company Savannah (secondary: blockchain developers Savannah GA, blockchain development Savannah Georgia, Chatham County blockchain company, demurrage and detention invoice record, container free time record, D&D invoice dispute trail, 46 CFR 541 invoice check, container charge ledger for importers)
 Not targeted (owned elsewhere): "blockchain development for logistics", "blockchain logistics", "detention and demurrage blockchain" as a head term, container tracking, electronic bills of lading, freight payment, carrier vetting (/industries/blockchain-development-logistics), "supply chain blockchain" and traceability (/industries/blockchain-development-supply-chain), cross-border truck loads and USMCA origin files (Laredo), export crude and LNG cargo (Corpus Christi), freight loss and damage claims (Chattanooga), vessel sales (Fort Lauderdale), aircraft part traceability (Huntsville), security incident records (Augusta), "enterprise blockchain solutions", "blockchain consulting", "blockchain architecture design", "enterprise blockchain cost" and the other city pages' lead records.
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Savannah or Georgia; every named organization is a public source with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Nothing is called compliant, certified or approved. Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Savannah or Georgia; every named organization is a public source with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Nothing is called compliant, certified or approved. Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # Blockchain Development Company for Savannah: Container Demurrage and Detention Records, From Free Time to Invoice Dispute
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See where blockchain fits the Savannah economy](#where-blockchain-fits-in-the-savannah-economy)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys, data and cloud accounts
 
@@ -151,7 +151,7 @@ Searches for Savannah return Georgia-wide and Atlanta directory pages and templa
 - **Confirm ownership.** Code in your repository, cloud resources in your accounts, admin keys with your people, and intellectual property assigned to you in the contract.
 - **Ask how the record reads carrier and terminal events.** Container moves, free-time clocks and invoices come from carriers, terminals and your freight audit tool; the shared record should check invoices against those events, not ask anyone to re-enter them.
 
-How we answer the same questions: ClickMasters has built software since 2014 and delivered 1,000+ projects. We work remotely and have no office in Savannah, which this page says plainly. Scope, architecture, code and test builds are delivered in writing and in your accounts, so you can compare us with any other firm on the same terms.
+How we answer the same questions: ClickMasters has built software since 2022 and delivered 1,000+ projects. We work remotely and have no office in Savannah, which this page says plainly. Scope, architecture, code and test builds are delivered in writing and in your accounts, so you can compare us with any other firm on the same terms.
 
 ## Who Does What
 

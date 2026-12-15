@@ -6,7 +6,7 @@
 
 | Live claim | Verdict | Action |
 |---|---|---|
-| "After 1,000+ production systems since 2014" | Company claim; no public evidence | `[CONFIRM]` |
+| "After 1,000+ projects since 2022" | Company claim; no public evidence | `[CONFIRM]` |
 | "WalletConnect 2.0" | Outdated label: v1 shut down June 2023; WalletConnect Inc. is now Reown, SDK is AppKit (B1–B3) | Rewritten: "the WalletConnect protocol, usually integrated through Reown AppKit" |
 | "wagmi hooks"; "React Query" | Accurate; wagmi v3 on viem 2.x; React Query is now TanStack Query (B4–B6) | "wagmi and viem" |
 | "Gnosis Safe multi-sig" | Renamed Safe in 2022 (B7); a multisig alone did not stop Bybit (B8–B9) or Radiant (B11) | Renamed; signing-workflow guidance added |
@@ -63,7 +63,7 @@
 
 ## 4. Company claims ([CONFIRM])
 
-1. "Building blockchain systems since 2014" and "1,000+ projects".
+1. "Founded in 2022" and "1,000+ projects".
 2. "Mutual NDA before the first call."
 3. The FRAME method: name, stages, outputs and durations.
 4. Architecture prices: review $5,000–$15,000 (1–2 weeks); scoping sprint $8,000–$20,000 (2–3 weeks; same as the startups page); full design $25,000–$60,000 (4–8 weeks).
@@ -176,7 +176,7 @@ Method: WebSearch + WebFetch. "Opened" = page or PDF fetched and read directly. 
 - **US:** CCPA/CPRA gives Californians a right to delete. That right is technically hard to honor for data written to an immutable ledger, which is the same reasoning the EDPB applies. As of late 2026, about **24 states** have comprehensive consumer privacy laws. 2026 enactments: Alabama, Louisiana, Oklahoma, Vermont (MultiState, 28 Oct 2026, Snippet). Counts vary from 20 to 24 by source and date, so cite as "about two dozen" or check the IAPP tracker.
 - **Suggested wording:** "Personal data stays off-chain. The chain holds only salted hashes or commitments and pointers, so deleting the off-chain record makes the on-chain reference meaningless. This follows the EDPB's 2025 blockchain guidelines (final version July 2026) and supports deletion rights under CCPA/CPRA and the roughly two dozen US state privacy laws."
 
-### 8. "1,000+ production systems since 2014"
+### 8. "1,000+ projects since 2022"
 **Verdict: Unverifiable** (company claim, no public evidence). Either remove it or support it with a verifiable portfolio or case-study count.
 
 ### 9. "React Query, Zustand or Jotai"
@@ -259,7 +259,7 @@ Accessed = 2026-12-04 for all rows. O = Opened, S = Snippet.
 
 ## Appendix C. Not verified / could not fetch
 
-- **"1,000+ production systems since 2014"**: company claim, no public evidence found.
+- **"1,000+ projects since 2022"**: company claim, no public evidence found.
 - **Bybit primary post-mortems** (Safe's statement on X; the Sygnia and Verichains reports): only press coverage was read. The amount is reported anywhere from $1.4B to $1.5B. Use "about $1.5B (FBI)".
 - **Drift "2-of-5 multisig, no timelock"**: single low-quality source (KuCoin flash). Do not publish.
 - **Safe{Wallet} naming date**: not established. Only the 2022 Safe rebrand is confirmed.

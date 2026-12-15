@@ -57,6 +57,7 @@ import type { LocationContentBlock, LocationEntry } from "@/lib/location";
 import { splitHeading } from "@/lib/seo";
 
 import { titleAlt } from "@/lib/alt-text";
+import { company } from "@/config/company";
 
 /* =========================================================
    Types
@@ -354,8 +355,8 @@ export default function LocationDetailPage({
         label: "Product development",
       },
       {
-        value: "1,000+",
-        label: "Projects since 2014",
+        value: company.projectsDelivered.value,
+        label: "Projects delivered",
       },
     ],
     [location.city, location.country, locationName],

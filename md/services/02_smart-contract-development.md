@@ -19,13 +19,13 @@
 
 ### H1: Smart Contract Development — Automated Business Logic That Executes Without Intermediaries
 
-**H2: We have been writing, auditing, and deploying smart contracts since 2014. 1,000+ blockchain projects. Finance, real estate, DeFi, and enterprise — we build contracts that work in production, not just in demos.**
+**H2: We have been writing, auditing, and deploying smart contracts since 2022. 1,000+ projects. Finance, real estate, DeFi, and enterprise — we build contracts that work in production, not just in demos.**
 
 **Proof stat:** Smart contract vulnerabilities cost $3.8 billion in 2022 alone. — Chainalysis, 2023. The difference between a secure and an exploited contract is almost always the quality of the architecture and audit process — not the blockchain it runs on.
 
 **Trust indicators:**
-- ✦ Smart contract development since 2014
-- ✦ 1,000+ blockchain projects delivered
+- ✦ Smart contract development since 2022
+- ✦ 1,000+ projects delivered
 - ✦ Every contract independently audited before deployment
 - ✦ Solidity, Rust, Go — Ethereum, Polygon, Solana, Hyperledger, Avalanche
 - ✦ Finance and real estate clients across four continents
@@ -63,7 +63,7 @@ The cost of getting this wrong is not a bug report. It is funds lost, reputation
 
 ### H2: How We Develop Smart Contracts — The SPEC-BUILD-HARDEN Process
 
-Over eleven years and 1,000+ projects, we have refined smart contract delivery into a process that catches problems at the stage where they cost the least to fix.
+Across 1,000+ projects, we have refined smart contract delivery into a process that catches problems at the stage where they cost the least to fix.
 
 **SPEC — Specification Before Code**
 
@@ -261,7 +261,7 @@ Step 3: Fixed-scope proposal delivered within 48 hours of the workshop.
 *NDA signed before the first call. Every contract independently audited before deployment.*
 
 ---
-*Clickmasters Blockchain Technologies — Smart Contract Development Since 2014. 1,000+ Projects. Finance, Real Estate, Enterprise.*
+*Clickmasters Blockchain Technologies — Smart Contract Development Since 2022. 1,000+ Projects. Finance, Real Estate, Enterprise.*
 
 ---
 
@@ -273,7 +273,7 @@ Step 3: Fixed-scope proposal delivered within 48 hours of the workshop.
   "provider": {
     "@type": "Organization",
     "name": "Clickmasters Blockchain Technologies",
-    "foundingDate": "2014"
+    "foundingDate": "2022"
   },
   "serviceType": "Smart Contract Development and Audit"
 }

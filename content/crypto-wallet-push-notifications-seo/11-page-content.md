@@ -8,7 +8,7 @@ URL: /service/crypto-wallet-push-notifications
 Breadcrumb: Home › Services › Crypto Wallet Push Notifications
 Primary keyword: crypto wallet push notifications (secondary: crypto wallet notifications, wallet transaction alerts, blockchain push notifications, web3 push notifications, crypto transaction notifications, wallet security alerts, APNs and FCM for crypto wallets, address activity webhook, push notification privacy for wallets, Push Protocol / WalletConnect Notify alternatives)
 Not targeted (owned elsewhere): "crypto wallet development" (/service/crypto-wallet-development), "Web3 mobile app development" (/service/web3-mobile-app-development), "social recovery wallet" (/service/social-recovery-wallet), "biometric wallet authentication" / "passkey wallet" (/service/biometric-wallet-authentication), "hardware wallet integration" (/service/hardware-wallet-integration), "blockchain monitoring and alerting" for protocol operators (/howto/how-to-set-up-blockchain-monitoring), "blockchain maintenance and support" / "smart contract monitoring" (/service/blockchain-post-launch-support), "crypto wallet key management" (/process/crypto-wallet-key-management), "crypto wallet development cost" (/cost/crypto-wallet-development-cost).
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch (smart contract code only), four ways to work, written scope and estimate after a first call. No wallet clients or past projects claimed; every named vendor, protocol and wallet is a public example with no relationship. Price: one labelled starting point copied from /cost/crypto-wallet-development-cost; no published figure exists for a notification service alone, so none is given. Not used: client names, NDA, fixed price, 24/7, uptime, SLA, awards, "compliant". Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch (smart contract code only), four ways to work, written scope and estimate after a first call. No wallet clients or past projects claimed; every named vendor, protocol and wallet is a public example with no relationship. Price: one labelled starting point copied from /cost/crypto-wallet-development-cost; no published figure exists for a notification service alone, so none is given. Not used: client names, NDA, fixed price, 24/7, uptime, SLA, awards, "compliant". Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # Crypto Wallet Push Notifications: Transaction Alerts, Security Alerts and Privacy
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See what Apple, Google and your server learn from each alert](#privacy-what-apple-google-and-your-server-learn)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the notification service, the push credentials and the data
 

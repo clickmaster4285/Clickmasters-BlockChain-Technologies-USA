@@ -79,14 +79,14 @@ No raw TPS, fee or TVL figures appear on the hub.
 - **Polkadot:** Agile Coretime replaced parachain auctions, and Substrate now lives in the Polkadot SDK.
 - **Hyperledger Fabric:** an LF Decentralized Trust project. v2.5 is the long-term-support release and 3.x the newest line.
 - **L2BEAT:** now ETHBEAT.
-- **"Since 2014":** impossible for both Ethereum (mainnet 2015) and Fabric (2017).
+- **"Since 2022":** impossible for both Ethereum (mainnet 2015) and Fabric (2017).
 
 ## Claims requiring confirmation
 
 1. Which platforms are active offerings (CONFIRM-2).
 2. Immutable zkEVM support, and whether to retarget or retire the guide (CONFIRM-3).
 3. The CTA and any free consultation offer (CONFIRM-1).
-4. Company claims on the guides: "1,000+ projects", "since 2014/launch", "11 years", and the Asian-market clients on BNB Chain. Remove them or provide evidence.
+4. Company claims on the guides: "1,000+ projects", "since 2022/launch", "11 years", and the Asian-market clients on BNB Chain. Remove them or provide evidence.
 5. Cosmos pricing ranges on the guide.
 
 ## Recommended next steps

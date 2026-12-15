@@ -44,7 +44,7 @@
 2. **`/industries` competes for "blockchain solutions"** because of its title.
 3. **Duplicate industry pages** exist under `/industries/` and `/service/`, all self-canonical, with conflicting figures (for example, the pharma case-study outcome is stated three different ways).
 4. **Case-study status conflict.** The homepage calls its examples illustrative and "not verified client case studies", while `/case-studies` presents specific metrics with no disclaimer, and some result fields render broken values.
-5. **Unverified site-wide claims** ("1,000+ projects since 2014", industry compliance badges, "95%+ coverage and independently audited", platform throughput figures) are excluded from the hub but remain elsewhere.
+5. **Unverified site-wide claims** ("1,000+ projects since 2022", industry compliance badges, "95%+ coverage and independently audited", platform throughput figures) are excluded from the hub but remain elsewhere.
 6. **No security audit service page,** although the homepage lists the service.
 7. **Main-navigation targets** could not be confirmed from the extracted HTML.
 8. **Label mismatch on /service:** "Concentrated Liquidity Healthcare Tokenomics" links to /service/healthcare-token-burn-mechanisms.

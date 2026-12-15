@@ -8,7 +8,7 @@ URL: /service/blockchain-development-company-tallahassee (no /faqs redirect exis
 Breadcrumb: Home › Services › Blockchain Development in Tallahassee
 Primary keyword: blockchain development company Tallahassee (secondary: blockchain developers Tallahassee FL, blockchain development Tallahassee Florida, Florida public records contractor blockchain, section 119.0701 records request trail, public records request ledger, end-of-contract records transfer, Florida public records retention blockchain, Florida blockchain law)
 Not targeted (owned elsewhere): "blockchain development for government", public records integrity in general, procurement and benefits audit trails, credential trust lists, election custody (/industries/blockchain-development-government), "blockchain development for education", digital diplomas, transcripts, learner records, badges, continuing education credits and research records (/industries/blockchain-development-education), grant and subaward tracking (/service/blockchain-nonprofit-grant-management), "enterprise blockchain solutions" (/service/enterprise-blockchain-solutions), "blockchain consulting" (/service/blockchain-consulting), "blockchain architecture design" (/process/blockchain-architecture-design), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost), "blockchain development Miami" and statewide "blockchain development Florida" (/locations/blockchain-development-miami, not linked), research provenance, part traceability, royalty statements, load and cargo records, heat-number records and freight claims (Fort Collins, Huntsville, Shreveport, Laredo, Corpus Christi, Knoxville, Chattanooga city pages).
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Tallahassee or Florida; no government contract, grant or vendor registration claimed; every named organization is a public example with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, superlatives, any "-compliant" claim. Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Tallahassee or Florida; no government contract, grant or vendor registration claimed; every named organization is a public example with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, superlatives, any "-compliant" claim. Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # Blockchain Development Company for Tallahassee: Contractor Public Records, Request Trails and End-of-Contract Transfers
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See where blockchain fits the Tallahassee economy](#where-blockchain-fits-in-the-tallahassee-economy)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys, data and cloud accounts
 
@@ -145,7 +145,7 @@ Searches for Tallahassee return Florida-wide lists and Miami, Tampa and Sarasota
 - **Confirm ownership.** Code in your repository, cloud resources in your accounts, admin keys with your people, and intellectual property assigned to you in the contract.
 - **Ask how Florida public records exemptions and retention schedules are handled.** Anything written to a shared ledger is hard to remove, so exempt content and personal data should stay in your records system, with only references on the ledger.
 
-How we answer the same questions: ClickMasters has built software since 2014 and delivered 1,000+ projects. We work remotely and have no office in Tallahassee, which this page says plainly. Scope, architecture, code and test builds are delivered in writing and in your accounts, so you can compare us with any other firm on the same terms.
+How we answer the same questions: ClickMasters has built software since 2022 and delivered 1,000+ projects. We work remotely and have no office in Tallahassee, which this page says plainly. Scope, architecture, code and test builds are delivered in writing and in your accounts, so you can compare us with any other firm on the same terms.
 
 ## Who Does What
 

@@ -21,6 +21,6 @@
 
 ## 3. Constraints applied
 
-- Approved company claims only ("since 2014", "1,000+ projects").
+- Approved company claims only ("since 2022", "1,000+ projects").
 - No [CONFIRM]-marked price: the architecture sprint ($8,000–$20,000) and full design ($25,000–$60,000) prices are [CONFIRM]-marked on their source pages, so the pillar does not quote them.
 - The consulting page's "no obligation to build with us" wording is CONFIRM-7, so the pillar does not make that promise.

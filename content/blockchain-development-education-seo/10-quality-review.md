@@ -74,7 +74,7 @@ File 02 scored competitors on a different rubric (best vendor: PixelPlex 46/100;
 
 ## 5. `[CONFIRM]` items for the company
 
-1. "Clickmasters has built blockchain systems since 2014 across 1,000+ projects" — no education client or project is named on the site.
+1. "Clickmasters has built blockchain systems since 2022 across 1,000+ projects" — no education client or project is named on the site.
 2. "Mutual NDA before the first call."
 3. ISSUE method name, stage outputs and week ranges.
 4. Timelines not on the site's cost pages: integration into an existing system 6–12 weeks; single smart contract 4–10 weeks. (Cost figures come from the style guide and `/cost/enterprise-blockchain-cost`.)

@@ -75,4 +75,4 @@
 
 ## Company claims used
 
-Approved only: "since 2014", "1,000+ projects", client owns code/keys/vendor accounts, independent audit of a frozen commit, one project lead, four ways to work. Partner pages linked: OpenZeppelin, Trail of Bits, Certora, Chainlink, Fireblocks, Cooley LLP (all real, `/partners`). Not used: NDA, fixed price, awards, ratings, client names, team size, address, 24/7, uptime, STRATA, prices, timelines, price or return figures.
+Approved only: "since 2022", "1,000+ projects", client owns code/keys/vendor accounts, independent audit of a frozen commit, one project lead, four ways to work. Partner pages linked: OpenZeppelin, Trail of Bits, Certora, Chainlink, Fireblocks, Cooley LLP (all real, `/partners`). Not used: NDA, fixed price, awards, ratings, client names, team size, address, 24/7, uptime, STRATA, prices, timelines, price or return figures.

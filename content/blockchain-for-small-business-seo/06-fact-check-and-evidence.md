@@ -17,7 +17,7 @@
 | L9 | FAQ: accepting crypto for goods generally needs no FinCEN MSB registration | **Verified for a merchant's own sales.** FinCEN: a user who obtains virtual currency to purchase goods or services is not an MSB (FIN-2013-G001); consolidated in FIN-2019-G001 (9 May 2019). Does not cover exchanging, transmitting for others or holding customer crypto | fincen.gov | Kept, with limits |
 | L10 | FAQ: email-claimed custodial loyalty tokens | Sound concept; no federal rule found specific to tokenized loyalty | — | Kept |
 | L11 | Price ranges ($15k–$40k payments; $25k–$60k loyalty; $8k–$25k invoices) | **Inconsistent** with the site's service page and with processor-based options that need no build | file 05 | Replaced with style-guide ranges and a "no build" row |
-| L12 | "Since 2014"; "1,000+ projects" | Company positioning | — | [CONFIRM] |
+| L12 | "Since 2022"; "1,000+ projects" | Company positioning | — | [CONFIRM] |
 
 ## 2. Claims used in the new page
 
@@ -61,7 +61,7 @@
 
 | Claim | Status |
 |---|---|
-| Building blockchain systems since 2014; 1,000+ projects | [CONFIRM]; no small-business client named |
+| Building blockchain systems since 2022; 1,000+ projects | [CONFIRM]; no small-business client named |
 | Mutual NDA before the first call | [CONFIRM] |
 | START method name, outputs and week ranges | [CONFIRM] |
 | Fit and cost review priced $3,000–$8,000 | [CONFIRM]; not a style guide row |
