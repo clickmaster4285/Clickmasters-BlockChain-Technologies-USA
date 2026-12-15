@@ -84,7 +84,7 @@ Large brands have tried NFT loyalty with mixed results. Starbucks closed its Ody
 | Token-to-friend transfers | 0 | 847 | — |
 | Wallet setup on first visit | N/A | 78% of new loyalty signups | — |
 
-Figures as reported by the client 90 days after launch, compared with the last period on the old points platform.
+Modeled figures for this illustrative scenario, 90 days after launch, compared with the last period on the old points platform.
 
 **Development cost:** $28,000 for the smart contract, Magic login integration, POS API and admin dashboard. Monthly infrastructure is $420 for a Polygon node and API hosting. **Payback:** 6.4 months.
 
@@ -122,7 +122,7 @@ ERC-1155 holds all three tiers in one contract, which keeps minting and manageme
 
 ### What did it cost and how fast did it pay back?
 
-$28,000 to build, covering the contract, login integration, POS API and admin dashboard. Running costs fell from $4,800 to $420 a month, and the client reports payback in 6.4 months.
+$28,000 to build, covering the contract, login integration, POS API and admin dashboard. Running costs fell from $4,800 to $420 a month, and the modeled payback is 6.4 months.
 
 ### What happens when a customer gives a token away?
 

@@ -94,7 +94,7 @@ Contracts were tested before audit with unit tests and tests run against forked 
 | Harvest frequency | Every 4 hours (automated) |
 | Strategies active | 4 (Aave USDC, Convex FRAX, Curve 2pool (USDC/USDT), Compound USDC) |
 
-Figures as reported by the client six months after launch. APY is the average net yield paid to depositors over the period.
+Modeled figures for this illustrative scenario, six months after launch. APY is the average net yield paid to depositors over the period.
 
 **Development cost:** $148,000. **Timeline:** 18 weeks.
 

@@ -74,7 +74,7 @@ The legal structure is chosen by your counsel, usually with your tax adviser. Ea
 | **Delaware statutory trust (DST)** | Beneficial interests in a trust, often bought with proceeds from a Section 1031 exchange | IRS [Revenue Ruling 2004-86](https://home.treasury.gov/system/files/136/archive-documents/rr0486.pdf) limits what the trustee can do, including taking new capital after the offering closes. Supply must be fixed at closing, and the admin panel must not offer actions the trust cannot take |
 | **REIT or fund** | Shares or units in a vehicle that holds many properties | Fund-level NAV, dealing cycles and redemptions rather than one property's cash flow. See [REIT tokenization](/service/blockchain-reit-tokenization) and [multi-tranche tokenization contracts](/service/asset-tokenization-multi-tranche-architecture) |
 
-Two holder-count limits come up in almost every property platform, and the previous version of this page mixed them up:
+Two holder-count limits come up in almost every property platform, and they are often mixed up:
 
 - **Partnership tax treatment.** An LLC taxed as a partnership can lose that treatment if its interests are publicly traded. One IRS safe harbor applies when the interests were sold in an unregistered offering and the partnership has no more than 100 partners during the year ([26 CFR 1.7704-1(h)](https://www.law.cornell.edu/cfr/text/26/1.7704-1)). Other safe harbors exist; your tax counsel picks the one the platform must enforce.
 - **SEC registration.** An issuer with more than $10 million in total assets must register a class of equity held of record by 2,000 persons, or by 500 persons who are not accredited investors ([Exchange Act Section 12(g)](https://www.law.cornell.edu/uscode/text/15/78l)).

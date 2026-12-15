@@ -101,7 +101,7 @@ Mainnet launch was staged, with deposit caps raised over the first weeks as moni
 | Liquidation success rate | 100% |
 | Protocol revenue (12 months) | $0.36M |
 
-Figures as reported by the client at 12 months after launch. Protocol revenue is the 10% reserve share of borrow interest, so it is a small fraction of TVL.
+Modeled figures for this illustrative scenario, 12 months after launch. Protocol revenue is the 10% reserve share of borrow interest, so it is a small fraction of TVL.
 
 **Development cost:** $278,000 for economic modeling, smart contracts, frontend and the independent audit. **Timeline:** 22 weeks.
 

@@ -39,7 +39,7 @@ No [CONFIRM] items are in this file. Company claims: approved "since 2022" and "
 | 6 | We will tell you if you don't need a blockchain | Read how we plan projects; ask what a "stop" outcome looks like |
 | 7 | Our information is sourced and dated; illustrative examples are labelled | Check the sources on any of our guides |
 
-We have built blockchain systems since 2022, across 1,000+ projects. The reasons below explain what each one means in practice.
+We were founded in 2022 and have delivered 1,000+ projects. The reasons below explain what each one means in practice.
 
 ### 1. Engineers and architects do the work
 
@@ -131,7 +131,7 @@ Because engineers do the work from the first call, security is built into every 
 
 ### How long has ClickMasters been building blockchain systems?
 
-Since 2022, across 1,000+ projects.
+Since our founding in 2022. Across all our work, we have delivered 1,000+ projects.
 
 ### Who owns the code and keys?
 

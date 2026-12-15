@@ -746,7 +746,7 @@ export default async function CaseStudyPage({ params }: CaseStudyPageProps) {
               )}
 
               <p className="mt-12 border-t border-border-default pt-5 text-xs leading-6 text-text-muted">
-                Illustrative case study: this scenario and its reported metrics
+                Illustrative case study: this scenario and its modeled metrics
                 are examples only and are not verified client results.
               </p>
             </article>

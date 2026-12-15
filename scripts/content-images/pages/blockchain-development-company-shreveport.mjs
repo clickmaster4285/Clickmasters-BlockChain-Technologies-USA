@@ -10,7 +10,7 @@ export default {
     {
       file: "blockchain-development-shreveport-overview.webp",
       placement: "Hero",
-      alt: "Blockchain development for Shreveport-Bossier organizations, delivered remotely by a US engineering firm with no local office, no clearances and no defense work: shared, tamper-evident records for natural gas measurement, allocation and royalty statements, healthcare credential and consent records, and equipment and freight custody; owner, patient and personal data stay in your own systems and the ledger holds only approved fields, hashes and signatures",
+      alt: "Blockchain development for Shreveport-Bossier organizations, delivered remotely by an engineering firm with no local office, no clearances and no defense work: shared, tamper-evident records for natural gas measurement, allocation and royalty statements, healthcare credential and consent records, and equipment and freight custody; owner, patient and personal data stay in your own systems and the ledger holds only approved fields, hashes and signatures",
       svg: () => {
         let body = "";
         body += text(80, 226, "Shared records for", { size: 46, weight: 700 });

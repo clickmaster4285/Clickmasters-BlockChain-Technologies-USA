@@ -31,7 +31,7 @@ This page is for buyers who know they need blockchain work but not yet which kin
 
 Researchers treat building blockchain-based systems as its own branch of software engineering. A survey led by Mahdi Fahmideh found that the characteristics of these systems raise new challenges across the development lifecycle and require "an extensive improvement of conventional software engineering" ([arXiv](https://arxiv.org/abs/2105.01881)). The reasons are practical. Deployed contracts are hard to change. Every transaction is public. Several organizations or thousands of strangers may run the same software. And the system holds value that attackers can take in a single transaction.
 
-Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On an engineering engagement, the first deliverable is a written architecture: which network, what goes on-chain, who holds which keys, how upgrades happen, how the system connects to your existing software, and what will be monitored after launch.
+Clickmasters, founded in 2022, has delivered 1,000+ projects. On an engineering engagement, the first deliverable is a written architecture: which network, what goes on-chain, who holds which keys, how upgrades happen, how the system connects to your existing software, and what will be monitored after launch.
 
 ### Engineering, development and core protocol work
 
@@ -152,7 +152,7 @@ A blockchain system keeps changing after launch, even if your code does not. The
 
 - **Network upgrades.** Ethereum's Pectra upgrade went live on 7 May 2025 and added EIP-7702 smart account features to ordinary wallets ([Ethereum Foundation](https://blog.ethereum.org/2025/04/23/pectra-mainnet)). Fusaka followed on 3 December 2025 ([Ethereum Foundation](https://blog.ethereum.org/2025/11/06/fusaka-mainnet-announcement)). The next upgrade, Glamsterdam, has run on the Sepolia testnet since 6 October 2026, and its mainnet date was not set as of December 2026 ([ethereum.org](https://ethereum.org/roadmap/glamsterdam/)). Each one needs a compatibility check.
 - **Test networks.** Holesky has been shut down; Sepolia is the application testnet and Hoodi is for validator testing ([Ethereum Foundation](https://blog.ethereum.org/2025/09/01/holesky-shutdown-announcement)).
-- **Tooling.** OpenZeppelin closed new sign-ups to its Defender monitoring service on 30 June 2025 and planned the shutdown for 1 July 2026 ([OpenZeppelin](https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender)). Monitoring built on it had to move.
+- **Tooling.** OpenZeppelin closed new sign-ups to its Defender monitoring service on 30 June 2025 and shut it down on 1 July 2026 ([OpenZeppelin](https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender)). Monitoring built on it had to move.
 - **Your own upgrades.** Every contract upgrade repeats phases 4 and 5 at a smaller scale: tests, review, often a re-audit, then a timelocked release.
 - **Recovery.** Node, RPC and indexer outages need a written plan. See [blockchain disaster recovery planning](/service/blockchain-disaster-recovery-planning).
 

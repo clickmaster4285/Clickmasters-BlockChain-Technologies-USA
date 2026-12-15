@@ -32,7 +32,7 @@ This page is for game companies weighing blockchain game development, meaning on
 
 The case for ownership is real but limited. In a conventional game, an item is a licence under the publisher's terms of service, recorded in the publisher's database. An NFT moves the ownership record to a ledger the player can read and transfer without asking the studio. That lets players resell items, carry them to compatible games and keep them if a marketplace closes. It does not make the item useful outside your game unless another game chooses to support it, and the art and game logic still run on servers someone has to pay for.
 
-Clickmasters has built blockchain systems since 2022 across 1,000+ projects. In blockchain game development, the first deliverable is not a token contract. It is a loop, platform and regulatory map: which part of the game loop the chain touches, which stores the game ships on and what they allow, whether any token can be exchanged for money, and whether children play the game. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named game client appears on the site]
+Clickmasters, founded in 2022, has delivered 1,000+ projects. In blockchain game development, the first deliverable is not a token contract. It is a loop, platform and regulatory map: which part of the game loop the chain touches, which stores the game ships on and what they allow, whether any token can be exchanged for money, and whether children play the game. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named game client appears on the site]
 
 The market is large and mostly not on-chain. Newzoo estimated global games revenue at $196.7 billion in 2025, including about $108 billion from mobile ([GamesBeat on Newzoo, December 2025](https://gamesbeat.com/global-game-revenues-hit-196-7b-in-2025-up-7-4-newzoo/)). Blockchain games are a small, volatile slice of that, and forecasts for their size disagree by hundreds of billions of dollars, so we do not plan projects around them.
 
@@ -90,7 +90,7 @@ A marketplace lets players trade items with each other for in-game currency, tok
 
 ### Reward and play-to-earn mechanics, rebuilt
 
-Reward systems can still pay players for competitive performance, content creation and time played. The design challenge the live page named remains the central one: rewards must not inflate token supply faster than demand grows. Current designs separate a non-tradeable soft currency for everyday play from a capped, tradeable token or item earned through competition or seasons, cap emission by active players, and fund prizes from revenue. We model this before writing code, using a tool such as our [token economics simulator](/calculators/token-economics-simulator) as a starting point.
+Reward systems can still pay players for competitive performance, content creation and time played. The central design challenge is unchanged: rewards must not inflate token supply faster than demand grows. Current designs separate a non-tradeable soft currency for everyday play from a capped, tradeable token or item earned through competition or seasons, cap emission by active players, and fund prizes from revenue. We model this before writing code, using a tool such as our [token economics simulator](/calculators/token-economics-simulator) as a starting point.
 
 ### Item rentals and guilds
 
@@ -156,7 +156,7 @@ The tokenomics model is the part of a blockchain game that most often decides wh
 - Stress tests: a large token price fall, a halving of new players, a whale exit and bot farming, with the model's response to each.
 - Controls: who can change emission parameters, how players are told, and which limits are fixed in the contract.
 
-The live version of this page described a mobile strategy game case study with a token up 34% after six months. That example appears on our site only as an [illustrative tokenomics case study](/case-studies/case-study-gamefi-tokenomics-bear-market), not a verified client result, so we do not rely on it here. The method is what matters: model first, stress-test, and change the design before the build. For a detailed design engagement, see [sustainable play-to-earn design](/service/sustainable-play-to-earn-design) and [token burn mechanisms](/service/token-burn-mechanisms).
+Our [illustrative tokenomics case study](/case-studies/case-study-gamefi-tokenomics-bear-market) walks through this for a mobile strategy game; it is an illustration, not a verified client result. The method is what matters: model first, stress-test, and change the design before the build. For a detailed design engagement, see [sustainable play-to-earn design](/service/sustainable-play-to-earn-design) and [token burn mechanisms](/service/token-burn-mechanisms).
 
 ## Choosing a Chain for a Game in 2026
 

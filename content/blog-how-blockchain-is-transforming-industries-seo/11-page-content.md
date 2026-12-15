@@ -202,7 +202,7 @@ These are starting ranges from our published cost pages, not quotes. Browse all 
 
 ## How a Blockchain Development Partner Helps
 
-A good partner should tell you when an industry idea does not need a blockchain, and should be able to show working, audited systems in the model you are considering. Clickmasters has been building blockchain systems since 2022, across 1,000+ projects. We publish [illustrative case studies](/case-studies) that show how typical industry engagements are structured; they are examples of scope and approach, not independently verified results.
+A good partner should tell you when an industry idea does not need a blockchain, and should be able to show working, audited systems in the model you are considering. Clickmasters, founded in 2022, has delivered 1,000+ projects. We publish [illustrative case studies](/case-studies) that show how typical industry engagements are structured; they are examples of scope and approach, not independently verified results.
 
 For industry work we usually combine three pieces: [blockchain application development](/service/web3-mobile-app-development) for the people who use the system, [blockchain development](/service/blockchain-development-services) of the contracts and network, and [permissioned ledger work](/service/enterprise-blockchain-solutions) when known companies share the record.
 

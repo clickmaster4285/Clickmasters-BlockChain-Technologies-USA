@@ -36,7 +36,7 @@ const reasons = [
   {
     icon: BadgeCheck,
     title: "Built for U.S. business needs",
-    text: "As a blockchain development company in the USA, we're familiar with the operational and reporting expectations U.S. clients work under.",
+    text: "As a blockchain development company focused on the US market, we're familiar with the operational and reporting expectations U.S. clients work under.",
   },
 ];
 

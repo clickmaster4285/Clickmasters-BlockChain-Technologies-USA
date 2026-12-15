@@ -131,7 +131,7 @@ Knowing the limits is part of expertise. We are not the right team for:
 
 ### What blockchain development expertise does ClickMasters have?
 
-Four connected areas: product planning and architecture, smart contract engineering, security and audit readiness, and Web3 applications and infrastructure. We have built blockchain systems since 2022, across 1,000+ projects.
+Four connected areas: product planning and architecture, smart contract engineering, security and audit readiness, and Web3 applications and infrastructure. We were founded in 2022 and have delivered 1,000+ projects.
 
 ### Which hard problems should I ask a blockchain team about?
 

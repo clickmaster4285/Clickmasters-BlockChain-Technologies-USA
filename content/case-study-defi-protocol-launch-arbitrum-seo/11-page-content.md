@@ -27,7 +27,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 ## The Client and the Goal
 
-The client was an early-stage DeFi startup. The protocol is live, so we keep its name confidential. The product idea was simple for users: deposit once, and the vault moves the funds between lending markets and compounds the yield, so nobody has to claim and redeposit rewards by hand.
+The client was an early-stage DeFi startup. This is an illustrative scenario, so the client is not named. The product idea was simple for users: deposit once, and the vault moves the funds between lending markets and compounds the yield, so nobody has to claim and redeposit rewards by hand.
 
 The brief had four requirements:
 
@@ -83,7 +83,7 @@ Chainlink Automation keepers trigger harvests, so compounding does not depend on
 | Protocol revenue (cumulative) | $600 | $3,200 | $9,300 |
 | APY delivered to users | 5.8% | 6.2% | 5.9% |
 
-Figures as reported by the client for the first 90 days after launch. TVL grew about 7× between day 30 and day 90, and depositors about 4.5×, while the yield paid to users stayed close to 6%. Protocol revenue is the vault's 10% performance fee on yield earned, so it grows with TVL.
+Modeled figures for this illustrative scenario, covering the first 90 days after launch. TVL grew about 7× between day 30 and day 90, and depositors about 4.5×, while the yield paid to users stayed close to 6%. Protocol revenue is the vault's 10% performance fee on yield earned, so it grows with TVL.
 
 **Development cost:** $240,000 ($195,000 development plus $45,000 for the independent security audit). **Timeline:** 22 weeks.
 

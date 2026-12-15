@@ -189,7 +189,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "Network figures on this page (fees, throughput, TVL) are indicative values from 2025 and change with market conditions — check live sources before making a decision.",
+        text: "Network figures on this page (fees, throughput, TVL) are indicative values from 2025 and change with market conditions — check live sources before making a decision. Ethereum L1 fees in particular are now far lower than the swap range in the table: Etherscan's gas tracker estimated a swap at about $0.09 on 15 December 2026.",
       },
       {
         type: "paragraph",
@@ -428,7 +428,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "Arbitrum: Strongest DeFi ecosystem. GMX (perpetuals), Camelot (DEX), Radiant (lending), Pendle (yield), Dopex (options). Most institutional DeFi volume. Best for DeFi protocols targeting sophisticated users.",
+        text: "Arbitrum: Strongest DeFi ecosystem. GMX (perpetuals), Camelot (DEX), Radiant (lending), Pendle (yield), Stryke (options, formerly Dopex). Most institutional DeFi volume. Best for DeFi protocols targeting sophisticated users.",
       },
       {
         type: "paragraph",
@@ -894,7 +894,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "TVL, transaction counts and dApp counts are indicative 2025 values; check L2BEAT or each network's explorer for current figures.",
+        text: "TVL, transaction counts and dApp counts are indicative 2025 values; check ETHBEAT (formerly L2BEAT) or each network's explorer for current figures.",
       },
       {
         type: "paragraph",
@@ -2033,7 +2033,7 @@ export const comparisons = [
     },
 
     credibility: [
-      "1,000+ projects analyzed",
+      "1,000+ projects delivered since 2022",
       "Decision framework included",
       "Three models compared",
       "Enterprise-ready insights",
@@ -2392,7 +2392,7 @@ export const comparisons = [
     slug: "ethereum-vs-solana",
     title: "Ethereum vs Solana — Which Should You Build On?",
     excerpt:
-      "We have built production applications on both Ethereum and Solana since their respective launches. Here is a direct technical comparison — no ecosystem tribalism.",
+      "We build production applications on both Ethereum and Solana. Here is a direct technical comparison — no ecosystem tribalism.",
     category: "Blockchain Comparison",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -2404,11 +2404,11 @@ export const comparisons = [
       title:
         "Ethereum vs Solana — The Technical Comparison That Determines Which Chain Is Right for Your Project",
       description:
-        "We have built production applications on both Ethereum and Solana since their respective launches. Here is a direct technical comparison — no ecosystem tribalism, just the factors that determine which chain is the correct choice for your specific use case.",
+        "We build production applications on both Ethereum and Solana. Here is a direct technical comparison — no ecosystem tribalism, just the factors that determine which chain is the correct choice for your specific use case.",
     },
 
     credibility: [
-      "Built on both since launch",
+      "Built on both platforms",
       "Direct technical comparison",
       "No ecosystem tribalism",
       "Production-ready insights",
@@ -2563,7 +2563,7 @@ export const comparisons = [
         "Who holds the private keys decides your wallet's security model, user experience, regulatory obligations and build cost. Here is how custodial and non-custodial wallets compare, and how to choose.",
     },
     credibility: [
-      "1,000+ wallet infrastructure projects",
+      "1,000+ projects delivered since 2022",
       "Regulatory insights",
       "Security model comparison",
       "User experience analysis",
@@ -3040,7 +3040,7 @@ export const comparisons = [
     slug: "nft-vs-traditional-ownership",
     title: "NFT vs Traditional Digital Ownership",
     excerpt:
-      "After delivering NFT infrastructure across 1,000+ projects since 2022, we can tell you precisely what NFTs change about digital ownership — and where the 'NFT means ownership' narrative overstates what blockchain actually delivers.",
+      "Here is precisely what NFTs change about digital ownership — and where the 'NFT means ownership' narrative overstates what blockchain actually delivers.",
     category: "NFT Development",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -3052,11 +3052,11 @@ export const comparisons = [
       title:
         "NFT vs Traditional Digital Ownership — What NFTs Actually Change and What They Don't",
       description:
-        'After delivering NFT infrastructure across 1,000+ projects since 2022, we can tell you precisely what NFTs change about digital ownership — and where the "NFT means ownership" narrative overstates what blockchain actually delivers.',
+        'Here is precisely what NFTs change about digital ownership — and where the "NFT means ownership" narrative overstates what blockchain actually delivers.',
     },
 
     credibility: [
-      "1,000+ NFT infrastructure projects",
+      "1,000+ projects delivered since 2022",
       "Clear distinction explained",
       "Transferability and royalties",
       "IP rights clarification",
@@ -3093,7 +3093,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "On-chain royalties. EIP-2981 enforcement means creators receive a percentage of every secondary sale automatically, forever, on any EIP-2981-compliant marketplace. This does not exist in traditional digital licensing.",
+        text: "On-chain royalty information. EIP-2981 lets the token itself state the royalty recipient and percentage for secondary sales, so any marketplace can read it and pay the creator. Payment is voluntary under the standard — the marketplace chooses whether to honor it — but this machine-readable royalty signal does not exist in traditional digital licensing.",
       },
       {
         type: "paragraph",
@@ -3133,7 +3133,7 @@ export const comparisons = [
         question:
           "What makes NFT royalties different from traditional royalty agreements?",
         answer:
-          "Traditional royalty agreements require enforcement — a rights holder must discover infringement and pursue legal remedies. EIP-2981 royalties are enforced by code on every EIP-2981-compliant marketplace — no enforcement action required. The limitation: not all marketplaces honor EIP-2981; Blur modified royalty enforcement in 2023. Building your own marketplace with mandatory royalties eliminates this dependency.",
+          "Traditional royalty agreements require enforcement — a rights holder must discover infringement and pursue legal remedies. EIP-2981 royalties are signalled in code: the token reports who should be paid and how much, and marketplaces that honor the standard pay it automatically. The standard itself does not force payment — EIP-2981 states that royalty payments are voluntary — and not all marketplaces honor it; Blur modified royalty enforcement in 2023. Building your own marketplace with mandatory royalties eliminates this dependency.",
       },
     ],
 
@@ -3440,7 +3440,7 @@ export const comparisons = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Ethereum is a permissionless, public blockchain with Proof of Stake consensus, Solidity smart contracts, and pseudonymous identity — ideal for public-facing applications and token issuance. Hyperledger Fabric is a permissioned, private blockchain with BFT consensus, chaincode in Go/Java, and formal identity — ideal for enterprise, multi-org, high-privacy use cases.",
+        text: "Ethereum is a permissionless, public blockchain with Proof of Stake consensus, Solidity smart contracts, and pseudonymous identity — ideal for public-facing applications and token issuance. Hyperledger Fabric is a permissioned, private blockchain with Raft or BFT ordering, chaincode in Go/Java, and formal identity — ideal for enterprise, multi-org, high-privacy use cases.",
       },
       {
         type: "heading",
@@ -3460,7 +3460,7 @@ export const comparisons = [
           ],
           ["Transaction cost", "Gas fees ($0.01–$50+)", "Near zero"],
           ["Throughput (real-world)", "12–30 TPS (L1)", "1,000–5,000 TPS"],
-          ["Finality", "~12 seconds (probabilistic)", "Immediate (BFT)"],
+          ["Finality", "~13 minutes (two epochs; new block every 12 s)", "Immediate once committed (deterministic)"],
           [
             "Identity model",
             "Pseudonymous (wallet address)",
@@ -3545,7 +3545,7 @@ export const comparisons = [
     title:
       "Ethereum vs Solana — Which Blockchain for Your dApp?",
     excerpt:
-      "Ethereum is the most secure and composable smart contract platform. Solana is the fastest L1. After building on both since their respective launches, here is the honest comparison.",
+      "Ethereum is the most secure and composable smart contract platform. Solana is the fastest L1. Here is the honest comparison.",
     category: "Blockchain Comparison",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -3556,10 +3556,10 @@ export const comparisons = [
       title:
         "Ethereum vs Solana — Developer and Business Comparison for dApp Teams",
       description:
-        "Ethereum is the most secure and composable smart contract platform. Solana is the fastest L1. After building on both since their respective launches, here is the honest comparison.",
+        "Ethereum is the most secure and composable smart contract platform. Solana is the fastest L1. Here is the honest comparison.",
     },
     credibility: [
-      "Built on both since launch",
+      "Built on both platforms",
       "Honest comparison",
       "Side-by-side metrics",
       "Migration considerations",
@@ -3598,10 +3598,10 @@ export const comparisons = [
           ["Real-world TPS", "12–30 (L1) / 1,000–4,000 (L2)", "2,000–5,000"],
           [
             "Transaction finality",
-            "12s soft / 2–3min hard",
+            "~13 min (two epochs; new block every 12 s)",
             "~150 ms target (Alpenglow)",
           ],
-          ["Average tx cost", "$1–$50 (L1), $0.01–$0.50 (L2)", "$0.00025"],
+          ["Average tx cost", "Varies with demand (L1; about $0.09 per swap on 15 Dec 2026), $0.01–$0.50 (L2)", "$0.00025"],
           ["Programming language", "Solidity", "Rust (Anchor)"],
           ["Developer pool", "Very large", "Large but smaller"],
           [
@@ -4267,7 +4267,7 @@ export const comparisons = [
     content: [
       {
         type: "featuredAnswer",
-        text: "L1 is the base blockchain with fixed throughput — Ethereum: 12–30 TPS, $1–$50 per transaction. L2 processes transactions off-chain and settles proofs on-chain — Arbitrum: $0.01–$0.50, 40,000 TPS. Use L1 for maximum security and high-value settlement. Use L2 for high transaction volume, consumer apps, and cost-sensitive users.",
+        text: "L1 is the base blockchain with fixed throughput — Ethereum: 12–30 TPS, with fees that rise and fall with demand (Etherscan's gas tracker estimated a swap at about $0.09 on 15 December 2026; past demand peaks cost far more). L2 processes transactions off-chain and settles proofs on-chain — Arbitrum: $0.01–$0.50, 40,000 TPS. Use L1 for maximum security and high-value settlement. Use L2 for high transaction volume, consumer apps, and cost-sensitive users.",
       },
       {
         type: "heading",
@@ -4284,8 +4284,8 @@ export const comparisons = [
       {
         type: "list",
         items: [
-          "Ethereum L1: 12–30 TPS, $1–$50 per transaction, highest security and composability, 12-second soft finality",
-          "Bitcoin: 3–7 TPS, $1–$50, most secure chain, only basic scripting (not Turing-complete)",
+          "Ethereum L1: 12–30 TPS, fees that vary with demand (about $0.09 for a swap on 15 December 2026, per Etherscan), highest security and composability, 12-second soft finality",
+          "Bitcoin: 3–7 TPS, fees that vary with demand, most secure chain, only basic scripting (not Turing-complete)",
           "Solana: 2,000–5,000 TPS, $0.00025 per transaction, fastest major L1, minor security trade-offs",
           "Avalanche: 1,000–4,500 TPS, sub-2-second finality, EVM-compatible",
         ],
@@ -4684,11 +4684,11 @@ export const comparisons = [
       title:
         "Hyperledger Fabric vs Corda — Enterprise Blockchain Platform Comparison",
       description:
-        "Hyperledger Fabric and Corda are the two most widely deployed enterprise blockchain platforms for financial services and supply chain. After building on both since their launches, here is the honest comparison.",
+        "Hyperledger Fabric and Corda are the two most widely deployed enterprise blockchain platforms for financial services and supply chain. Here is the honest comparison.",
     },
 
     credibility: [
-      "Built on both since launch",
+      "Built on both platforms",
       "Enterprise-ready insights",
       "Privacy model comparison",
       "Decision guide included",
@@ -4710,7 +4710,7 @@ export const comparisons = [
           "Language: Chaincode in Go, JavaScript, or Java.",
           "Use cases: Multi-organization supply chain, cross-industry consortia, general-purpose enterprise blockchain.",
           "Privacy model: Channel architecture — each channel is a private sub-ledger shared only by participating organizations.",
-          "Production deployments: Walmart Food Trust, Maersk (TradeLens), pharmaceutical DSCSA networks, IBM Food Safety, multiple healthcare consortia.",
+          "Production deployments: Walmart Food Trust, pharmaceutical DSCSA networks, IBM Food Safety, multiple healthcare consortia. Maersk and IBM's TradeLens also ran on Fabric until it was discontinued in early 2023.",
           "Developer availability: Larger pool than Corda.",
           "Development cost: Medium-high.",
         ],
@@ -5009,7 +5009,7 @@ export const comparisons = [
             "ERC-20",
             "Fungible",
             "No (all identical)",
-            "Yes (via ERC-20 transfer)",
+            "No (one recipient per transfer; batching needs a multicall or helper contract)",
             "Currencies, governance tokens, LP tokens",
             "~50,000 gas",
           ],
@@ -5017,7 +5017,7 @@ export const comparisons = [
             "ERC-721",
             "Non-fungible",
             "Yes (each unique)",
-            "No (one at a time, unless ERC-721A)",
+            "No (one token per transfer; ERC-721A batches minting, not transfers)",
             "1/1 art, unique collectibles, certificates",
             "~100,000–200,000 gas each",
           ],
@@ -5143,7 +5143,7 @@ export const comparisons = [
           ],
           [
             "Pyth Network",
-            "Publisher-based, push",
+            "Publisher-based, pull (apps post signed updates on demand)",
             "Solana, EVM",
             "Latency <400ms",
             "High-frequency trading",
@@ -5510,7 +5510,7 @@ export const comparisons = [
           ["Developer talent", "Largest pool", "Very limited"],
           [
             "Features",
-            "Full-featured (inheritance, generics)",
+            "Full-featured (inheritance, libraries, modifiers, inline assembly)",
             "Intentionally limited",
           ],
           ["Audit tooling", "Mature (Slither, Foundry, Hardhat)", "Limited"],
@@ -5574,7 +5574,7 @@ export const comparisons = [
     slug: "crypto-exchange-white-label-vs-custom",
     title: "Crypto Exchange White Label vs Custom Build — Complete Comparison",
     excerpt:
-      "Should you buy a white-label crypto exchange or build one from scratch? Here is the complete decision framework based on 50+ exchange deployments.",
+      "Should you buy a white-label crypto exchange or build one from scratch? Here is a decision framework covering cost, time to market, control and compliance.",
     category: "Exchange Development",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -5586,11 +5586,11 @@ export const comparisons = [
       title:
         "Crypto Exchange White Label vs Custom Build — Complete Comparison",
       description:
-        "Should you buy a white-label crypto exchange or build one from scratch? Here is the complete decision framework based on 50+ exchange deployments.",
+        "Should you buy a white-label crypto exchange or build one from scratch? Here is the complete decision framework.",
     },
 
     credibility: [
-      "50+ exchange deployments",
+      "Decision framework",
       "Cost analysis",
       "Timeline comparison",
       "Vendor lock-in analysis",
@@ -5782,7 +5782,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "Ecosystem: $45B+ in DeFi TVL, millions of deployed contracts, the largest developer ecosystem in crypto.",
+        text: "Ecosystem: $45B+ in DeFi TVL (a 2025 figure; check DeFiLlama for current values), millions of deployed contracts, the largest developer ecosystem in crypto.",
       },
       {
         type: "paragraph",
@@ -6492,7 +6492,7 @@ op-deployer init --l1-chain-id 42161 --l2-chain-id 900002
         type: "list",
         items: [
           "XAI (gaming L3 on Arbitrum): Dedicated gaming chain with custom gas economics for player transactions.",
-          "Degen Chain (social/meme L3 on Arbitrum): Built for the Degen ecosystem, processing tipping and social interactions cheaply.",
+          "Degen Chain (social/meme L3 built with Arbitrum Orbit, settling to Base): Built for the Degen ecosystem, processing tipping and social interactions cheaply.",
           "Various Coinbase Base ecosystem L3s: Multiple projects building app-specific chains on top of Base using the OP Stack.",
         ],
       },
@@ -7572,7 +7572,7 @@ contract EquipmentMaintenanceLedger {
       },
       {
         type: "paragraph",
-        text: "Finality: PoW has probabilistic finality (60 confirmations = ~1 hour for strong confidence on Bitcoin). PoS has economic finality after ~12.8 minutes on Ethereum — faster and more absolute.",
+        text: "Finality: PoW has probabilistic finality (6 confirmations ≈ 1 hour for strong confidence on Bitcoin). PoS has economic finality after ~12.8 minutes on Ethereum — faster and more absolute.",
       },
     ],
 
@@ -7772,7 +7772,7 @@ contract EquipmentMaintenanceLedger {
             "Update model",
             "Heartbeat + deviation",
             "Similar",
-            "Push model (high-frequency)",
+            "Pull model (app posts a signed update when it needs a price; optional scheduled pushes via Pyth's price pusher)",
           ],
           [
             "Latency",
@@ -8043,7 +8043,7 @@ contract EquipmentMaintenanceLedger {
             "Secondary market",
             "Restricted",
             "Restricted (ATS only)",
-            "Freely tradeable after 12 months",
+            "Not restricted securities: resale possible without a holding period, subject to state resale rules",
             "Restricted 12 months",
           ],
           [

@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research and checks in 01–07, 10)
 SEO title: Coffee Blockchain Traceability: $3–5/lb Premium | Clickmasters
-Meta description: How a specialty coffee roaster put farm-to-roast origin records on Polygon with QR codes: a 52% scan rate, 7 new wholesale accounts and a $3–5/lb premium.
+Meta description: How a specialty coffee roaster put farm-to-roast origin records on Polygon with QR codes: 4,200 consumer scans, 7 new wholesale accounts and a $3–5/lb premium.
 URL: /case-studies/case-study-supply-chain-transparency-coffee
 Breadcrumb: Home › Case Studies › Specialty Coffee Traceability
 Primary keyword: coffee blockchain traceability case study
@@ -11,12 +11,12 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 # Specialty Coffee Supply Chain Transparency: Single-Origin Traceability on Polygon and a $3–5/lb Wholesale Premium
 
-**A Pacific Northwest specialty coffee roaster sold single-origin coffees at $25–$40 a pound, but could not prove where any of them came from. We built an origin registry on Polygon PoS: each coffee lot gets a batch token with its farm, GPS location, elevation, process and harvest date, and every bag carries a QR code that opens that record.** All origin claims became verifiable, wholesale buyers stopped raising counterfeit concerns, and the roaster reports a wholesale premium of $3–5 per pound.
+**A Pacific Northwest specialty coffee roaster sold single-origin coffees at $25–$40 a pound, but could not prove where any of them came from. We built an origin registry on Polygon PoS: each coffee lot gets a batch token with its farm, GPS location, elevation, process and harvest date, and every bag carries a QR code that opens that record.** All origin claims became verifiable, wholesale buyers stopped raising counterfeit concerns, and the scenario models a wholesale premium of $3–5 per pound.
 
 **[Book a Free Strategy Call](/contact)** · [See the results](#results)
 
 - 14 weeks and $45,000 from design to launch
-- 4,200 consumer scans in the first 3 months, a 52% scan rate
+- 4,200 consumer scans in the first 3 months, about one scan for every two pounds of retail coffee sold
 - 7 new wholesale accounts that cited the origin records
 
 > - **What it is:** a case study of a farm-to-roast origin registry for specialty coffee, using batch tokens on a public blockchain and QR codes on retail bags.
@@ -67,13 +67,13 @@ A consumer scans the QR code on the bag and lands on a page showing the farm, th
 | Counterfeit concerns from wholesale buyers | "High concern" | "Resolved" |
 | New wholesale accounts citing blockchain | — | 7 |
 
-Figures as reported by the client.
+Modeled figures for this illustrative scenario.
 
 **Development cost:** $45,000 for the origin registry, batch token contracts, QR pages and lot registration tooling. **Timeline:** 14 weeks.
 
 ### Scan rate
 
-The 4,200 scans in the first three months came from about 8,000 pounds of retail coffee sold, a 52% scan rate. The client compares this with the 5–15% engagement it sees as typical for packaging QR codes. The transparency itself became a marketing feature.
+The 4,200 scans in the first three months came from about 8,000 pounds of retail coffee sold, roughly 0.5 scans per pound. That counts scans per pound sold, not the share of bags scanned, so it is not directly comparable with the 5–15% engagement the client sees as typical for packaging QR codes. The transparency itself became a marketing feature.
 
 ### The premium
 
@@ -112,11 +112,11 @@ Each coffee lot gets an on-chain record with its farm, GPS location, elevation, 
 
 ### Did consumers actually scan the QR codes?
 
-Yes. There were 4,200 scans in the first three months across about 8,000 pounds of retail coffee sold, a 52% scan rate. The client compares this with typical packaging QR engagement of 5–15%.
+Yes. There were 4,200 scans in the first three months across about 8,000 pounds of retail coffee sold, roughly one scan for every two pounds. That is scans per pound, not the share of bags scanned, so it is not directly comparable with the 5–15% QR engagement the client sees as typical for packaging.
 
 ### What wholesale premium did the roaster get?
 
-The roaster reports a wholesale premium of $3–5 per pound for coffee with verifiable origin. At an average of $3.50 per pound on 50,000 pounds a year, that is about $175,000 in additional annual revenue.
+The scenario models a wholesale premium of $3–5 per pound for coffee with verifiable origin. At an average of $3.50 per pound on 50,000 pounds a year, that is about $175,000 in additional annual revenue.
 
 ### Why Polygon instead of a private blockchain?
 

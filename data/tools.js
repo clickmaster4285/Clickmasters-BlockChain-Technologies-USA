@@ -161,7 +161,7 @@ export const tools = [
     title:
       "NFT Project Launch Checklist — 45-Point Verification Before Your Mint",
     excerpt:
-      "The most common NFT project failures are preventable. This checklist covers every failure mode documented across 1,000+ NFT project post-mortems.",
+      "The most common NFT project failures are preventable. This checklist covers the most common failure modes, step by step.",
     category: "Checklist",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -173,7 +173,7 @@ export const tools = [
       title:
         "NFT Project Launch Checklist — 45-Point Verification Before Your Mint",
       description:
-        "The most common NFT project failures are preventable. This checklist covers every failure mode documented across 1,000+ NFT project post-mortems.",
+        "The most common NFT project failures are preventable. This checklist covers the failure modes that most often derail an NFT launch, from contract and metadata errors to storage and mint-day problems.",
     },
 
     credibility: [

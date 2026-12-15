@@ -49,7 +49,7 @@ Capital efficiency compares the capital a range position needs with the capital 
 | ±1% | about 200x |
 | One 0.10% range (Pb/Pa = 1.001) | about 4,000x |
 
-Uniswap's own "4,000x" figure is the last row: the maximum, for liquidity "within a single 0.10% price range" ([Uniswap, 23 March 2021](https://blog.uniswap.org/uniswap-v3)). It applies only while the price stays inside that range. The previous version of this page said a ±10% range gives "50–100x"; the figure is about 20x.
+Uniswap's own "4,000x" figure is the last row: the maximum, for liquidity "within a single 0.10% price range" ([Uniswap, 23 March 2021](https://blog.uniswap.org/uniswap-v3)). It applies only while the price stays inside that range. A ±10% range is sometimes quoted at "50–100x"; the figure is about 20x.
 
 ## What We Build
 
@@ -116,7 +116,7 @@ Newer designs try to return arbitrage value to LPs: an auction-managed AMM in wh
 
 ## Strategy Patterns We Implement
 
-There is no single best range width. The previous version of this page recommended ±10–15% for ETH/USDC; the right width depends on the pair's volatility, its fee tier and volume, gas costs, and what the LP is trying to achieve. These are the patterns we build, and what each needs:
+There is no single best range width, even for a common pair such as ETH/USDC; the right width depends on the pair's volatility, its fee tier and volume, gas costs, and what the LP is trying to achieve. These are the patterns we build, and what each needs:
 
 | Pattern | Typical user | What the system needs | Main risk |
 |---|---|---|---|

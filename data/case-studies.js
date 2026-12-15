@@ -693,7 +693,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "DeFi protocol startup (confidential — active protocol)",
+        text: "DeFi protocol startup (illustrative scenario)",
       },
       {
         type: "heading",
@@ -825,7 +825,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "Commercial real estate fund manager (Texas, confidential)",
+        text: "Commercial real estate fund manager, Texas (illustrative scenario)",
       },
       {
         type: "heading",
@@ -894,7 +894,7 @@ export const comparisons = [
           ["KYC completion rate", "91% of started"],
           ["Time to first distribution", "31 days post-close"],
           ["Distribution processing time", "4 minutes"],
-          ["First year yield (actual)", "6.8%"],
+          ["First year yield (modeled)", "6.8%"],
         ],
       },
       {
@@ -1459,7 +1459,7 @@ export const comparisons = [
       },
       {
         type: "heading",
-        text: "Actual Results at 6 Months",
+        text: "Modeled Results at 6 Months",
       },
       {
         type: "table",
@@ -1805,13 +1805,13 @@ export const comparisons = [
     credibility: [
       "Polygon PoS",
       "QR-code verification",
-      "52% consumer scan rate",
+      "4,200 consumer scans in 3 months",
       "3.9× ROI",
     ],
     content: [
       {
         type: "featuredAnswer",
-        text: "A specialty coffee roaster implemented QR-code + blockchain origin registry on Polygon PoS. Each coffee lot receives a unique batch NFT: GPS coordinates, farm name, elevation, process method, harvest date. 52% consumer scan rate. Wholesale price premium: +$3-5/lb. Annual additional revenue: $175,000. Development cost: $45,000. 3.9× ROI in first year.",
+        text: "A specialty coffee roaster implemented QR-code + blockchain origin registry on Polygon PoS. Each coffee lot receives a unique batch NFT: GPS coordinates, farm name, elevation, process method, harvest date. 4,200 consumer scans in 3 months (about one per two pounds sold). Wholesale price premium: +$3-5/lb. Annual additional revenue: $175,000. Development cost: $45,000. 3.9× ROI in first year.",
       },
       {
         type: "heading",
@@ -1819,7 +1819,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "Specialty coffee roaster, Pacific Northwest (confidential)",
+        text: "Specialty coffee roaster, Pacific Northwest (illustrative scenario)",
       },
       {
         type: "heading",
@@ -1881,7 +1881,7 @@ export const comparisons = [
       {
         question: "Did consumers actually scan the QR codes?",
         answer:
-          "4,200 scans in the first 3 months across 8,000 pounds of retail coffee sold. 52% scan rate is extremely high for packaging QR codes (typical QR engagement: 5–15%). The transparency itself became a marketing feature.",
+          "4,200 scans in the first 3 months across 8,000 pounds of retail coffee sold, about one scan per two pounds. That is scans per pound, not the share of bags scanned, so it is not directly comparable with typical packaging QR engagement (5–15%). The transparency itself became a marketing feature.",
       },
     ],
     cta: {
@@ -2025,7 +2025,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "Staffing company, US (confidential), paying remote workers in Philippines",
+        text: "Staffing company, US (illustrative scenario), paying remote workers in Philippines",
       },
       {
         type: "heading",
@@ -2124,7 +2124,7 @@ export const comparisons = [
       },
       {
         type: "paragraph",
-        text: "Premium leather goods brand, US (confidential, ~$25M revenue)",
+        text: "Premium leather goods brand, US (illustrative scenario, ~$25M revenue)",
       },
       {
         type: "heading",
@@ -2818,7 +2818,7 @@ export const caseStudies = comparisons
       client:
         paragraphAfterHeading(item.content, "Client:") ||
         paragraphAfterHeading(item.content, "Client") ||
-        "Confidential Client",
+        "Illustrative scenario",
       industry: detectIndustry(item),
       service: detectService(item),
       duration: detectDuration(item),

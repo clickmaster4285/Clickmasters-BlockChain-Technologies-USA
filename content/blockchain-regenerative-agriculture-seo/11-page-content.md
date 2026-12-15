@@ -82,7 +82,7 @@ What we keep on the record for each field and monitoring period:
 4. **Practice data and model runs.** Farm management records, remote sensing inputs, the model and version used, and the outputs, all by hash.
 5. **Verifier review.** The validation and verification body (VVB) accepts or rejects each evidence bundle and signs its report. Corrections add a new entry that points to the one it replaces; nothing is deleted.
 
-The earlier version of this page described a certification contract that did not compile and stored farm details in the token. A smaller pattern is enough for the evidence log:
+A full certification contract that stores farm details in the token is not needed. A smaller pattern is enough for the evidence log:
 
 ```solidity
 // SPDX-License-Identifier: MIT
@@ -189,7 +189,7 @@ Data feeds from labs, sensors and satellite providers come in through oracles; s
 
 ## Mistakes We Correct
 
-These come up when we review regenerative and soil carbon systems, including the earlier version of this page:
+These come up when we review regenerative and soil carbon systems:
 
 - **A token treated as proof of carbon.** A token proves a record exists. Carbon is proven by sampling, models and verification under a methodology.
 - **Sampling points chosen after the fact.** Commit the sampling plan before fieldwork, or the evidence can be cherry-picked.
@@ -197,7 +197,7 @@ These come up when we review regenerative and soil carbon systems, including the
 - **The same tonne sold twice.** A credit sold to one buyer and claimed as an inset by another is double counting.
 - **"Regenerative" with no scheme behind it.** Say which scheme, which version and which level, and show the credential was valid on the sale date.
 - **Farm data on a public chain.** Names, field boundaries and yields stay in the program's systems; the ledger keeps salted hashes.
-- **Code that does not compile.** The earlier version of this page showed a certification contract that referenced functions it never defined.
+- **Code that does not compile.** Certification contracts that reference functions they never define.
 
 ## Who Does What
 

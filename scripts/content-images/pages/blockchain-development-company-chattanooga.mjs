@@ -10,7 +10,7 @@ export default {
     {
       file: "blockchain-development-chattanooga-overview.webp",
       placement: "Hero",
-      alt: "Blockchain development for Chattanooga-area carriers, shippers, third-party logistics providers, manufacturers and cargo insurers, delivered remotely by a US engineering firm with no local office that is not a carrier, freight broker, claims adjuster or insurance producer: one shared, tamper-evident record per freight loss and damage claim linking the delivery exception, the written claim, the carrier's acknowledgment and its decision; overlapping claims and salvage of refused goods leave a trail every party can check; claim files, photos and payments stay in your own systems",
+      alt: "Blockchain development for Chattanooga-area carriers, shippers, third-party logistics providers, manufacturers and cargo insurers, delivered remotely by an engineering firm with no local office that is not a carrier, freight broker, claims adjuster or insurance producer: one shared, tamper-evident record per freight loss and damage claim linking the delivery exception, the written claim, the carrier's acknowledgment and its decision; overlapping claims and salvage of refused goods leave a trail every party can check; claim files, photos and payments stay in your own systems",
       svg: () => {
         let body = "";
         body += text(80, 226, "One record per claim", { size: 46, weight: 700 });

@@ -17,7 +17,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 - ERC-1400 security token on Polygon PoS, with Securitize as transfer agent
 - 18 weeks from kickoff to close; $85,000 development plus $35,000 legal
-- 6.8% actual first-year yield, first distribution 31 days after close
+- 6.8% modeled first-year yield, first distribution 31 days after close
 
 > - **What it is:** a case study of a single-property tokenized real estate fund: legal structure, token design, investor onboarding, rent distributions and first-year results.
 > - **Who it is for:** real estate sponsors and fund managers who want smaller tickets and more investors without giving up securities compliance.
@@ -93,9 +93,9 @@ Contracts were tested against the rules the fund must always keep: only allowlis
 | KYC completion rate | 91% of those who started |
 | Time to first distribution | 31 days after close |
 | Distribution processing time | 4 minutes |
-| First-year yield (actual) | 6.8% |
+| First-year yield (modeled) | 6.8% |
 
-Figures as reported by the client after the first year of operation.
+Modeled figures for this illustrative scenario, after the first year of operation.
 
 **Development cost:** $85,000 for the token contract, distribution contract and integrations, plus $35,000 in legal fees. **Timeline:** 18 weeks.
 

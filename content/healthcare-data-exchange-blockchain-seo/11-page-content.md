@@ -180,7 +180,7 @@ HIPAA's right to amend does not conflict with this design. A covered entity make
 
 ### A consent registry contract, written to fail safely
 
-An earlier version of this page showed a consent contract that stored the patient's wallet address, the provider's address and a free-text purpose in public storage, built each consent ID from those values so a second grant silently overwrote the first, had no way to revoke consent, and emitted an event it never declared, so it would not compile. Here is a safer sketch for a permissioned EVM network. It compiles on Solidity 0.8.28 with OpenZeppelin Contracts 5.4; it is a teaching example, not audited production code.
+Consent contracts we review often store the patient's wallet address, the provider's address and a free-text purpose in public storage, build each consent ID from those values so a second grant silently overwrites the first, have no way to revoke consent, and emit an event they never declare, so they do not compile. Here is a safer sketch for a permissioned EVM network. It compiles on Solidity 0.8.28 with OpenZeppelin Contracts 5.4; it is a teaching example, not audited production code.
 
 ```solidity
 // SPDX-License-Identifier: MIT
@@ -408,7 +408,7 @@ Buyers usually compare us with two other kinds of provider: interoperability pla
 | Code and keys | You own the code, contracts, keys and vendor accounts | Varies | Platform-owned |
 | Healthcare proof | We do not claim healthcare client deployments we cannot show; our healthcare examples on this site are illustrative | Varies; often unnamed or non-healthcare | Named customers |
 
-Clickmasters has built blockchain systems since 2022 across 1,000+ projects. That experience is in blockchain engineering, governance and security reviews generally; for healthcare we show architectures and illustrative case studies, and we say plainly which is which.
+Clickmasters, founded in 2022, has delivered 1,000+ projects. Our blockchain experience is in engineering, governance and security reviews generally; for healthcare we show architectures and illustrative case studies, and we say plainly which is which.
 
 ## Related Services and Guides
 

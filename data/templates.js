@@ -178,7 +178,7 @@ export const templates = [
       },
       {
         type: "paragraph",
-        text: "Code4rena — competitive audit (crowdsourced) as a complement to a structured firm audit. We recommend Code4rena for post-structured-audit additional coverage.",
+        text: "Competitive audit (crowdsourced) as a complement to a structured firm audit, for additional coverage after the structured audit. Code4rena, previously listed here, closed in 2026 (its past reports remain public); contest platforms such as Sherlock still run competitive audits. Check a platform's current status before planning around it.",
       },
       {
         type: "heading",
@@ -229,7 +229,7 @@ export const templates = [
     title:
       "Clickmasters Blockchain Technologies — Blockchain Development Since 2022",
     excerpt:
-      "Founded in 2022, Clickmasters Blockchain Technologies has delivered 1,000+ projects across financial services, real estate, enterprise, and consumer Web3.",
+      "Founded in 2022, Clickmasters Blockchain Technologies has delivered 1,000+ projects.",
     category: "About",
     author: "ClickMasters Team",
     date: "2026-07-16",
@@ -241,13 +241,13 @@ export const templates = [
       title:
         "Clickmasters Blockchain Technologies — Blockchain Development Since 2022",
       description:
-        "Founded in 2022, Clickmasters Blockchain Technologies has delivered 1,000+ projects across financial services, real estate, enterprise, and consumer Web3. Here is what that experience looks like in practice.",
+        "Founded in 2022, Clickmasters Blockchain Technologies has delivered 1,000+ projects. Here is what our blockchain work looks like in practice.",
     },
 
     credibility: [
       "Founded in 2022",
       "1,000+ projects delivered",
-      "US-based and regulated",
+      "US market focus",
       "End-to-end development",
     ],
 
@@ -382,7 +382,7 @@ export const templates = [
       },
       {
         type: "code",
-        text: '// SPDX-License-Identifier: MIT\npragma solidity ^0.8.20;\n\nimport "erc721a/contracts/ERC721A.sol";\nimport "@openzeppelin/contracts/access/Ownable.sol";\nimport "@openzeppelin/contracts/utils/cryptography/MerkleProof.sol";\n\ncontract NFTCollection is ERC721A, Ownable {\n    uint256 public constant MAX_SUPPLY = 10000;\n    uint256 public constant ALLOWLIST_PRICE = 0.06 ether;\n    uint256 public constant PUBLIC_PRICE = 0.08 ether;\n    uint256 public constant MAX_PER_WALLET = 5;\n    \n    bytes32 public merkleRoot;\n    string private baseURI;\n    bool public revealed;\n    string private hiddenURI;\n    \n    enum Phase { CLOSED, ALLOWLIST, PUBLIC }\n    Phase public currentPhase;\n    \n    constructor(address initialOwner) ERC721A("Collection", "COL") Ownable(initialOwner) {}\n    \n    function allowlistMint(\n        uint256 quantity,\n        bytes32[] calldata proof\n    ) external payable {\n        require(currentPhase == Phase.ALLOWLIST, "Allowlist not active");\n        require(msg.value >= ALLOWLIST_PRICE * quantity, "Insufficient payment");\n        require(totalSupply() + quantity <= MAX_SUPPLY, "Exceeds max supply");\n        require(_numberMinted(msg.sender) + quantity <= MAX_PER_WALLET, "Exceeds per-wallet limit");\n        \n        bytes32 leaf = keccak256(abi.encodePacked(msg.sender));\n        require(MerkleProof.verify(proof, merkleRoot, leaf), "Not on allowlist");\n        \n        _mint(msg.sender, quantity);\n    }\n    \n    function publicMint(uint256 quantity) external payable {\n        require(currentPhase == Phase.PUBLIC, "Public mint not active");\n        require(msg.value >= PUBLIC_PRICE * quantity, "Insufficient payment");\n        require(totalSupply() + quantity <= MAX_SUPPLY, "Exceeds max supply");\n        require(_numberMinted(msg.sender) + quantity <= MAX_PER_WALLET, "Exceeds per-wallet limit");\n        \n        _mint(msg.sender, quantity);\n    }\n    \n    function setPhase(Phase phase) external onlyOwner { currentPhase = phase; }\n    function setMerkleRoot(bytes32 root) external onlyOwner { merkleRoot = root; }\n    function reveal(string calldata uri) external onlyOwner {\n        revealed = true;\n        baseURI = uri;\n    }\n    \n    function _baseURI() internal view override returns (string memory) {\n        return revealed ? baseURI : hiddenURI;\n    }\n    \n    function withdraw() external onlyOwner {\n        (bool success, ) = payable(owner()).call{value: address(this).balance}("");\n        require(success, "Withdrawal failed");\n    }\n}',
+        text: '// SPDX-License-Identifier: MIT\npragma solidity ^0.8.20;\n\nimport "erc721a/contracts/ERC721A.sol";\nimport "@openzeppelin/contracts/access/Ownable.sol";\nimport "@openzeppelin/contracts/utils/cryptography/MerkleProof.sol";\n\ncontract NFTCollection is ERC721A, Ownable {\n    uint256 public constant MAX_SUPPLY = 10000;\n    uint256 public constant ALLOWLIST_PRICE = 0.06 ether;\n    uint256 public constant PUBLIC_PRICE = 0.08 ether;\n    uint256 public constant MAX_PER_WALLET = 5;\n    \n    bytes32 public merkleRoot;\n    string private baseURI;\n    bool public revealed;\n    string private hiddenURI;\n    \n    enum Phase { CLOSED, ALLOWLIST, PUBLIC }\n    Phase public currentPhase;\n    \n    constructor(address initialOwner) ERC721A("Collection", "COL") Ownable(initialOwner) {}\n    \n    function allowlistMint(\n        uint256 quantity,\n        bytes32[] calldata proof\n    ) external payable {\n        require(currentPhase == Phase.ALLOWLIST, "Allowlist not active");\n        require(msg.value >= ALLOWLIST_PRICE * quantity, "Insufficient payment");\n        require(totalSupply() + quantity <= MAX_SUPPLY, "Exceeds max supply");\n        require(_numberMinted(msg.sender) + quantity <= MAX_PER_WALLET, "Exceeds per-wallet limit");\n        \n        bytes32 leaf = keccak256(abi.encodePacked(msg.sender));\n        require(MerkleProof.verify(proof, merkleRoot, leaf), "Not on allowlist");\n        \n        _mint(msg.sender, quantity);\n    }\n    \n    function publicMint(uint256 quantity) external payable {\n        require(currentPhase == Phase.PUBLIC, "Public mint not active");\n        require(msg.value >= PUBLIC_PRICE * quantity, "Insufficient payment");\n        require(totalSupply() + quantity <= MAX_SUPPLY, "Exceeds max supply");\n        require(_numberMinted(msg.sender) + quantity <= MAX_PER_WALLET, "Exceeds per-wallet limit");\n        \n        _mint(msg.sender, quantity);\n    }\n    \n    function setPhase(Phase phase) external onlyOwner { currentPhase = phase; }\n    function setMerkleRoot(bytes32 root) external onlyOwner { merkleRoot = root; }\n    function setHiddenURI(string calldata uri) external onlyOwner { hiddenURI = uri; }\n    function reveal(string calldata uri) external onlyOwner {\n        revealed = true;\n        baseURI = uri;\n    }\n    \n    function _baseURI() internal view override returns (string memory) {\n        return revealed ? baseURI : hiddenURI;\n    }\n    \n    function withdraw() external onlyOwner {\n        (bool success, ) = payable(owner()).call{value: address(this).balance}("");\n        require(success, "Withdrawal failed");\n    }\n}',
       },
     ],
 
@@ -2084,15 +2084,15 @@ contract VestingVault is Ownable {
 
 WITH daily_balances AS (
     SELECT 
-        DATE_TRUNC('day', block_time) AS day,
-        SUM(CASE WHEN to = 0xYOUR_CONTRACT_ADDRESS 
-            THEN value ELSE -value END) 
+        DATE_TRUNC('day', evt_block_time) AS day,
+        SUM(CASE WHEN "to" = 0xYOUR_CONTRACT_ADDRESS
+            THEN CAST(value AS DOUBLE) ELSE -CAST(value AS DOUBLE) END)
             / 1e6 AS usdc_delta  -- USDC has 6 decimals
     FROM erc20_ethereum.evt_Transfer
-    WHERE (to = 0xYOUR_CONTRACT_ADDRESS 
+    WHERE ("to" = 0xYOUR_CONTRACT_ADDRESS
            OR "from" = 0xYOUR_CONTRACT_ADDRESS)
       AND contract_address = 0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48  -- USDC
-      AND block_time >= DATE '2024-01-01'
+      AND evt_block_time >= TIMESTAMP '2024-01-01 00:00:00'
     GROUP BY 1
 ),
 cumulative AS (
@@ -2104,11 +2104,12 @@ cumulative AS (
 SELECT 
     day,
     tvl_usdc,
-    tvl_usdc * eth_price.price AS tvl_usd
+    tvl_usdc * usdc_price.price AS tvl_usd
 FROM cumulative
-LEFT JOIN prices.usd eth_price 
-    ON eth_price.symbol = 'USDC'
-    AND eth_price.minute = DATE_TRUNC('minute', cumulative.day)
+LEFT JOIN prices.usd usdc_price
+    ON usdc_price.blockchain = 'ethereum'
+    AND usdc_price.contract_address = 0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48  -- USDC
+    AND usdc_price.minute = cumulative.day
 ORDER BY day DESC`,
       },
       {
@@ -2118,17 +2119,37 @@ ORDER BY day DESC`,
       {
         type: "codeBlock",
         language: "sql",
-        code: `-- Count unique depositors per week
-SELECT 
-    DATE_TRUNC('week', block_time) AS week,
-    COUNT(DISTINCT "from") AS new_depositors,
-    COUNT(DISTINCT "from") OVER (ORDER BY DATE_TRUNC('week', block_time)) AS cumulative_users
-FROM erc20_ethereum.evt_Transfer
-WHERE to = 0xYOUR_CONTRACT_ADDRESS
-  AND contract_address = 0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48
-  AND block_time >= DATE '2024-01-01'
-GROUP BY 1
-ORDER BY 1 DESC`,
+        code: `-- Count unique, new and cumulative depositors per week
+WITH deposits AS (
+    SELECT
+        "from" AS depositor,
+        DATE_TRUNC('week', evt_block_time) AS week
+    FROM erc20_ethereum.evt_Transfer
+    WHERE "to" = 0xYOUR_CONTRACT_ADDRESS
+      AND contract_address = 0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48
+      AND evt_block_time >= TIMESTAMP '2024-01-01 00:00:00'
+),
+first_deposit AS (
+    SELECT depositor, MIN(week) AS first_week
+    FROM deposits
+    GROUP BY 1
+),
+weekly AS (
+    SELECT
+        d.week,
+        COUNT(DISTINCT d.depositor) AS unique_depositors,
+        COUNT(DISTINCT CASE WHEN f.first_week = d.week THEN d.depositor END) AS new_depositors
+    FROM deposits d
+    JOIN first_deposit f ON f.depositor = d.depositor
+    GROUP BY 1
+)
+SELECT
+    week,
+    unique_depositors,
+    new_depositors,
+    SUM(new_depositors) OVER (ORDER BY week) AS cumulative_users
+FROM weekly
+ORDER BY week DESC`,
       },
       {
         type: "heading",
@@ -2141,7 +2162,8 @@ ORDER BY 1 DESC`,
 WITH fee_events AS (
     SELECT 
         DATE_TRUNC('day', block_time) AS day,
-        SUM(CAST(data AS DOUBLE) / 1e6) AS daily_fees_usdc
+        -- Assumes the fee amount (6-decimal USDC) is the first 32-byte word of the event data
+        SUM(CAST(varbinary_to_uint256(varbinary_substring(data, 1, 32)) AS DOUBLE) / 1e6) AS daily_fees_usdc
     FROM ethereum.logs
     WHERE contract_address = 0xYOUR_CONTRACT
       AND topic0 = 0xFEE_COLLECTED_EVENT_SIGNATURE

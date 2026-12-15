@@ -57,7 +57,7 @@ Checked 9 December 2026 against the statute, eCFR text (via Cornell LII) and FDA
 | Electronic records, [21 CFR 11.10](https://www.law.cornell.edu/cfr/text/21/11.10) | Validated systems, accurate copies, access limits, and secure time-stamped audit trails in which changes do not obscure earlier entries | The ledger is one control inside a validated system, not a substitute for validation |
 | DSCSA, [21 U.S.C. 360eee](https://www.law.cornell.edu/uscode/text/21/360eee) | Applies to "product", defined as a prescription drug in finished dosage form | Not a device rule. Device-only products are outside it; drug-device combinations need their own analysis |
 
-Two points the older version of this page got wrong. DSCSA is a drug law, so it does not belong in a device manufacturer's requirements list. And the FDA does not issue recalls on a manufacturer's ledger: a [recall is an action taken by the firm](https://www.fda.gov/safety/industry-guidance-recalls/recalls-background-and-definitions), on its own initiative, at FDA's request or under an FDA order, and the firm reports it.
+Two points are often misunderstood. DSCSA is a drug law, so it does not belong in a device manufacturer's requirements list. And the FDA does not issue recalls on a manufacturer's ledger: a [recall is an action taken by the firm](https://www.fda.gov/safety/industry-guidance-recalls/recalls-background-and-definitions), on its own initiative, at FDA's request or under an FDA order, and the firm reports it.
 
 ## UDI, GUDID and Where a Ledger Fits
 
@@ -230,13 +230,13 @@ For a shared ledger this means one device record may have to line up with both G
 
 ## Mistakes We Correct
 
-These come up in device traceability builds, including the earlier version of this page:
+These come up in device traceability builds:
 
-- **Code that cannot compile.** The contract on the earlier version of this page used access modifiers it never defined and had no license or compiler version line.
-- **Records that can be overwritten.** It replaced a device record whenever a new one used the same key, which is the opposite of an audit trail.
-- **A regulator role on the ledger.** It gave an "FDA authorized" account the power to mark recalls. The FDA does not operate on a manufacturer's ledger; the firm carries out a recall, whether it starts the recall itself or FDA requests or orders it.
+- **Code that cannot compile.** Contracts that use access modifiers they never define, with no license or compiler version line.
+- **Records that can be overwritten.** A contract that replaces a device record whenever a new one uses the same key is the opposite of an audit trail.
+- **A regulator role on the ledger.** Some designs give an "FDA authorized" account the power to mark recalls. The FDA does not operate on a manufacturer's ledger; the firm carries out a recall, whether it starts the recall itself or FDA requests or orders it.
 - **One string for the whole UDI.** Keying records by a text UDI mixes the device identifier and production identifier and breaks on format differences between issuing agencies.
-- **A drug law in a device project.** The earlier title named DSCSA, which covers prescription drugs, not devices.
+- **A drug law in a device project.** Device requirements lists that name DSCSA, which covers prescription drugs, not devices.
 - **"The blockchain takes care of Part 11."** Validation, access control and copies still have to be designed and proven.
 - **Names and certificate links in plain text on a shared chain.** Anything readable by every member is readable by your competitors in the network.
 

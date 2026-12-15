@@ -24,6 +24,8 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "OpenZeppelin Partnership: Contract Libraries | Clickmasters",
   "/partners/partners-aws-blockchain":
     "AWS Blockchain Partnership: Fabric and KMS | Clickmasters",
+  "/partners/partners-certora":
+    "Certora Partnership: Formal Verification | Clickmasters",
   "/partners/partners-blockchain-legal-counsel":
     "Cooley LLP Partnership: Blockchain Legal | Clickmasters",
   "/partners/partners-trail-of-bits":
@@ -171,6 +173,14 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Layer 1 vs Layer 2 Blockchain Architecture | Clickmasters",
   "/hire/hire-hyperledger-developer":
     "Hire Hyperledger Developers | Clickmasters",
+  "/hire/hire-blockchain-developer":
+    "Hire a Blockchain Developer by Project Role | Clickmasters",
+  "/hire/hire-defi-protocol-developer":
+    "Hire a DeFi Protocol Development Team | Clickmasters",
+  "/hire/hire-smart-contract-auditor":
+    "Hire a Smart Contract Auditor | Clickmasters",
+  "/hire/hire-solidity-developer":
+    "Hire Solidity Developers: EVM Skills | Clickmasters",
   "/listicles/best-blockchain-for-nfts":
     "Best NFT Networks by Use Case | Clickmasters",
   "/comparison/multisig-vs-hardware-vs-mpc-wallet":

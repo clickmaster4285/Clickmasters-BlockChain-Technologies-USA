@@ -2714,13 +2714,13 @@ export const PAGES = [
     meta: {
       title: "Coffee Blockchain Traceability: $3–5/lb Premium",
       description:
-        "How a specialty coffee roaster put farm-to-roast origin records on Polygon with QR codes: a 52% scan rate, 7 new wholesale accounts and a $3–5/lb premium.",
+        "How a specialty coffee roaster put farm-to-roast origin records on Polygon with QR codes: 4,200 consumer scans, 7 new wholesale accounts and a $3–5/lb premium.",
     },
     imageDir: "case-studies",
     og: "og-case-study-supply-chain-transparency-coffee.webp",
     hero: {
       file: "case-study-supply-chain-transparency-coffee.webp",
-      alt: "Specialty coffee origin traceability: farm GPS, elevation, process and harvest date recorded per lot on Polygon PoS and opened by a QR code on each bag; 52% scan rate and a $3–5/lb wholesale premium reported by the roaster",
+      alt: "Specialty coffee origin traceability: farm GPS, elevation, process and harvest date recorded per lot on Polygon PoS and opened by a QR code on each bag; 4,200 consumer scans and a $3–5/lb wholesale premium modeled for the scenario",
     },
     images: [
       {
@@ -2731,7 +2731,7 @@ export const PAGES = [
       {
         heading: "The premium",
         file: "coffee-origin-premium-economics.webp",
-        alt: "Coffee origin premium economics reported by the client: an average wholesale premium of $3.50 per pound across 50,000 pounds a year gives about $175,000 of additional annual revenue, 3.9 times the $45,000 build cost in the first year",
+        alt: "Coffee origin premium economics modeled for this illustrative scenario: an average wholesale premium of $3.50 per pound across 50,000 pounds a year gives about $175,000 of additional annual revenue, 3.9 times the $45,000 build cost in the first year",
       },
     ],
   },
@@ -3915,6 +3915,206 @@ export const PAGES = [
         heading: "Decide What Belongs in the First Release",
         file: "defi-mvp-first-release-scope.webp",
         alt: "What belongs in a DeFi MVP and what usually waits: in the first release one mechanism, two to five well-understood assets, one chain, conservative caps, oracles with staleness and deviation checks, multisig with timelock and pause guardian, monitoring and a bug bounty; later a second mechanism, long-tail collateral, multi-chain deployment, on-chain token governance and emission-funded incentive programmes",
+      },
+    ],
+  },
+  {
+    key: "blog-web3-app-development-timeline",
+    source: "blog-web3-app-development-timeline-seo/11-page-content.md",
+    h1: "How Long Does It Take to Build a Web3 App? Timeline by Phase and Scope",
+    path: "/blogs/web3-app-development-timeline",
+    navLabel: "How Long Does It Take to Build a Web3 App?",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "How Long Does It Take to Build a Web3 App?",
+      description:
+        "How long it takes to build a Web3 app: timelines by scope, phase-by-phase durations, audit booking and fixes, testnet, app store review and common delays.",
+    },
+    imageDir: "blogs/web3-app-development-timeline",
+    og: "og-web3-app-development-timeline.webp",
+    hero: {
+      file: "web3-app-development-timeline-hero.webp",
+      alt: "How long it takes to build a Web3 app: a few weeks for a Web3 feature in an existing app, 4 to 10 weeks for a proof of concept, 2 to 4 months for an MVP, 4 to 9 months for a production launch with an independent audit, and 6 to 12 months or more for DeFi, regulated or multi-chain platforms",
+    },
+    images: [
+      {
+        heading: "Web3 App Timelines by Project Scope",
+        file: "web3-app-timeline-by-project-scope.webp",
+        alt: "Web3 app timelines by project scope on a scale of months: Web3 feature in an existing app about half a month to one and a half months, proof of concept 1 to 2.5 months, MVP 2 to 4 months, mobile Web3 app 2.5 to 4 months, production platform with an independent audit 4 to 9 months, DeFi, regulated or multi-chain platform 6 to 12 months or more",
+      },
+      {
+        heading: "An Illustrative 16-Week MVP Schedule",
+        file: "web3-mvp-16-week-schedule.webp",
+        alt: "Illustrative 16-week Web3 MVP schedule with overlapping phases: discovery in weeks 1 to 2, architecture and UX in weeks 2 to 4, smart contracts in weeks 3 to 8, frontend, backend and indexer in weeks 4 to 11, internal testing and code freeze in weeks 9 to 10, independent audit in weeks 11 to 13, testnet beta in weeks 11 to 15, fixes and re-check in weeks 14 to 15, and mainnet launch in week 16; the audit slot is requested in week 1",
+      },
+      {
+        heading: "How Long Does a Smart Contract Audit Take?",
+        file: "smart-contract-audit-timeline-stages.webp",
+        alt: "The four parts of a smart contract audit timeline: booking lead time of weeks to a couple of months, so contact auditors during design; the review, from days for a small contract to weeks or more for a large protocol; the fix window, usually about two weeks; and the auditor's re-check of the fixes, with a second review if findings require redesign",
+      },
+    ],
+  },
+  {
+    key: "blog-gamefi-security",
+    source: "blog-gamefi-security-seo/11-page-content.md",
+    h1: "GameFi Security: Common Risks, Real Exploits and How to Protect Blockchain Games",
+    path: "/blogs/gamefi-security",
+    navLabel: "GameFi Security: Risks and Protection",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "GameFi Security: Risks and Best Practices",
+      description:
+        "GameFi security risks across contracts, game servers, keys, wallets, bridges and bots, with verified incident lessons and a pre-launch security checklist.",
+    },
+    imageDir: "blogs/gamefi-security",
+    og: "og-gamefi-security.webp",
+    hero: {
+      file: "gamefi-security-hero.webp",
+      alt: "GameFi security covers five layers of a blockchain game: the player client and wallet, the game server and APIs, keys and admin roles, smart contracts, and bridges, marketplaces and oracles; the largest losses came from keys and roles",
+    },
+    images: [
+      {
+        heading: "The GameFi Threat Surface: On-Chain and Off-Chain",
+        file: "gamefi-threat-surface-layers.webp",
+        alt: "The GameFi threat surface in five layers: off-chain, the player client and wallet (trusted client scores, phishing, malicious approvals) and the game server and APIs (replayable reward requests, keys in app config); in between, keys and admin roles (one party holding a threshold, dormant roles); on-chain, smart contracts (access control, upgrades, logic, randomness) and bridges, marketplaces and oracles (small validator sets, unchecked inputs). The most damaging failures happen where one layer trusts another",
+      },
+      {
+        heading: "What Went Wrong: Verified GameFi Incident Lessons",
+        file: "gamefi-incidents-by-root-cause.webp",
+        alt: "Verified GameFi incidents grouped by root cause: keys, roles and access (Ronin bridge 2022, PlayDapp 2024, Gala Games 2024, GAMEE 2024); upgrades and privileged developers (Ronin bridge 2024, Munchables 2024); contract logic (TreasureDAO marketplace 2022, Super Sushi Samurai 2024); and predictable randomness (Meebits 2021). Limits such as withdrawal caps and blocklists reduced the damage where they existed",
+      },
+      {
+        heading: "GameFi Security Checklist Before Launch",
+        file: "gamefi-pre-launch-security-checklist.webp",
+        alt: "GameFi pre-launch security checklist in four groups: contracts (roles listed and held by a multisig, mint caps per epoch and player, vouchers with nonce, expiry and chain ID, verifiable randomness, fuzz and invariant tests, independent audit); keys and upgrades (separate keys, none in repositories, timelocked upgrades tested on a fork, unused roles revoked); game backend and players (server-calculated results, authenticated and rate-limited reward APIs, scoped session keys, bot detection before payouts); operations (alerts on mints and outflows, rehearsed pause and recovery, published bug bounty)",
+      },
+    ],
+  },
+  {
+    key: "blog-does-my-business-need-blockchain",
+    source: "blog-does-my-business-need-blockchain-seo/11-page-content.md",
+    h1: "Does Your Business Need Blockchain? A Practical Feasibility Checklist",
+    path: "/blogs/does-my-business-need-blockchain",
+    navLabel: "Does Your Business Need Blockchain?",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Does Your Business Need Blockchain?",
+      description:
+        "Does your business need blockchain? A practical feasibility checklist: when blockchain fits, when a database is better, costs, governance and a no-go test.",
+    },
+    imageDir: "blogs/does-my-business-need-blockchain",
+    og: "og-does-my-business-need-blockchain.webp",
+    hero: {
+      file: "does-my-business-need-blockchain-hero.webp",
+      alt: "Does your business need blockchain? Blockchain fits when several independent organizations must share and update the same record, no trusted operator is acceptable to all, and each needs to verify it; otherwise a conventional database is usually cheaper and simpler. A feasibility assessment ends in go, pilot or no-go",
+    },
+    images: [
+      {
+        heading: "A Quick Blockchain Decision Framework: Six Questions",
+        file: "blockchain-decision-framework-six-questions.webp",
+        alt: "Blockchain decision framework in six questions, each with the alternative if the answer is no: 1 need a shared record, otherwise use application logic or messaging; 2 several independent writers, otherwise use a database; 3 no trusted operator acceptable to all, otherwise let that operator run a database; 4 writers lack full trust in each other, otherwise a shared database with access control; 5 independent verification needed, otherwise signed audit logs may be enough; 6 data can live with hard-to-delete records, otherwise keep that data off-chain or redesign. Six yes answers mean blockchain is worth a detailed assessment",
+      },
+      {
+        heading: "Blockchain vs a Traditional Database",
+        file: "blockchain-vs-database-for-business.webp",
+        alt: "Blockchain vs traditional database for business: governance, one owner decides versus participants agree rules; data control, owner can edit and delete versus append-only records; performance, high throughput versus consensus adds delay and cost; privacy, access control in one place versus data replicated unless kept off-chain; cost, mature hosting versus nodes, fees, integration and governance; auditability, owner-controlled logs versus shared tamper-evident history",
+      },
+      {
+        heading: "How to Run a Blockchain Feasibility Assessment",
+        file: "blockchain-feasibility-assessment-steps.webp",
+        alt: "Blockchain feasibility assessment in eleven steps across three stages: fit (define the business problem, identify participants, map data ownership and trust, test whether a shared record is necessary), feasibility (compare alternatives, check technical feasibility, assess security and privacy, review legal and regulatory constraints) and decision (estimate total cost of ownership, define measurable outcomes, recommend go, pilot or no-go)",
+      },
+    ],
+  },
+  {
+    key: "blog-crypto-payment-reconciliation",
+    source: "blog-crypto-payment-reconciliation-seo/11-page-content.md",
+    h1: "Crypto Payment Reconciliation: How to Match Blockchain Transactions to Orders and Accounting Records",
+    path: "/blogs/crypto-payment-reconciliation",
+    navLabel: "Crypto Payment Reconciliation",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Crypto Payment Reconciliation Guide",
+      description:
+        "Crypto payment reconciliation explained: match on-chain payments to orders, verify webhooks, handle payment exceptions and keep audit-ready records.",
+    },
+    imageDir: "blogs/crypto-payment-reconciliation",
+    og: "og-crypto-payment-reconciliation.webp",
+    hero: {
+      file: "crypto-payment-reconciliation-hero.webp",
+      alt: "Crypto payment reconciliation connects five records that must agree: the customer order, the payment invoice, the blockchain transaction, the wallet or settlement record, and the accounting entry",
+    },
+    images: [
+      {
+        heading: "How to Match Blockchain Payments to Customer Orders",
+        file: "crypto-payment-reconciliation-workflow.webp",
+        alt: "Ten-step crypto payment reconciliation workflow: create the order, create the payment invoice, assign a unique address or reference, watch the right network, detect incoming transactions, verify network, token, destination and amount, apply the confirmation policy, link the transaction to the invoice and order, notify the merchant backend with a signed webhook, and record the receipt in the ledger. Detection, confirmation, settlement and reconciliation are separate states",
+      },
+      {
+        heading: "How Webhooks Automate Crypto Payment Reconciliation",
+        file: "crypto-payment-webhook-to-ledger.webp",
+        alt: "Safe webhook handling for crypto payment reconciliation: receive the event, verify the signature on the raw body, re-fetch the payment status from the gateway API, skip duplicate event IDs, apply only forward status changes, update the order, then post to the ledger in a separate retryable job; a scheduled comparison catches webhooks that never arrived. A 2xx response means the event was received, not that it was booked",
+      },
+      {
+        heading: "How to Automate Crypto Payment Reconciliation",
+        file: "crypto-payment-reconciliation-architecture.webp",
+        alt: "Automated crypto payment reconciliation architecture with six parts: payment gateway, blockchain monitoring, wallet infrastructure, webhook and event system, merchant backend, and accounting or ERP connector, with a reconciliation job across all six that compares records on a schedule, assigns exceptions and produces audit evidence",
+      },
+    ],
+  },
+  {
+    key: "blog-blockchain-consortium-governance-for-banks",
+    source: "blog-blockchain-consortium-governance-for-banks-seo/11-page-content.md",
+    h1: "Blockchain Consortium Governance for Banks: Operating Models and Risk Controls",
+    path: "/blogs/blockchain-consortium-governance-for-banks",
+    navLabel: "Blockchain Consortium Governance for Banks",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain Governance Framework for Banks",
+      description:
+        "How banks govern shared blockchain networks: operating models, decision rights, validators, upgrades, privacy between banks, incidents and exit planning.",
+    },
+    imageDir: "blogs/blockchain-consortium-governance-for-banks",
+    og: "og-blockchain-consortium-governance-for-banks.webp",
+    hero: {
+      file: "blockchain-consortium-governance-for-banks-hero.webp",
+      alt: "Blockchain consortium governance for banks: several member banks share one network through a governing body that sets decision rights, membership, validator, upgrade, privacy, incident and exit rules, while each bank stays accountable to its own supervisor",
+    },
+    images: [
+      {
+        heading: "Common Operating Models for Bank Blockchain Networks",
+        file: "bank-blockchain-network-operating-models.webp",
+        alt: "Five operating models for bank blockchain networks: a single-bank network with clear accountability, a jointly governed consortium with shared control, a third-party operated network with specialist operations but vendor concentration risk, an industry utility with a neutral regulated operator, and hybrid models that combine elements and need precise role definitions",
+      },
+      {
+        heading: "Who Owns and Operates the Network: Allocating Responsibilities",
+        file: "bank-consortium-responsibility-allocation.webp",
+        alt: "Allocating responsibilities in a bank blockchain consortium across seven roles: the governing body, participating banks, the network operator, validator node operators, infrastructure providers, smart contract administrators, and security and audit, each with named duties written into the rulebook",
+      },
+      {
+        heading: "Smart Contract and Protocol Upgrade Governance",
+        file: "consortium-blockchain-upgrade-governance.webp",
+        alt: "Consortium blockchain upgrade governance in six steps: proposal, technical and security review, approval at an agreed threshold, authorized deployment, version compatibility, and post-change review with supervisory notification where required; a separate emergency path lets a small group pause or patch, followed by mandatory review by the full governing body",
       },
     ],
   },
@@ -6227,7 +6427,7 @@ export const PAGES = [
     og: "og-blockchain-development-company-fort-collins.webp",
     hero: {
       file: "blockchain-development-fort-collins-overview.webp",
-      alt: "Blockchain development for Fort Collins organizations, delivered remotely by a US engineering firm with no local office: shared, tamper-evident records for university research partners, manufacturers' part and test records, food lots moving between farms and buyers, and energy and environmental data that others must verify; data stays off-chain and only hashes and signatures go on the ledger",
+      alt: "Blockchain development for Fort Collins organizations, delivered remotely by an engineering firm with no local office: shared, tamper-evident records for university research partners, manufacturers' part and test records, food lots moving between farms and buyers, and energy and environmental data that others must verify; data stays off-chain and only hashes and signatures go on the ledger",
     },
     images: [
       {
@@ -6266,7 +6466,7 @@ export const PAGES = [
     og: "og-blockchain-development-company-huntsville.webp",
     hero: {
       file: "blockchain-development-huntsville-overview.webp",
-      alt: "Blockchain development for Huntsville organizations, delivered remotely by a US engineering firm with no local office and no clearances claimed: shared, tamper-evident records for electronic part traceability across supplier tiers, test and configuration records for aerospace hardware, and research data shared with sponsors; CUI and export-controlled technical data stay in your own environment and the ledger holds only fields your security office approves",
+      alt: "Blockchain development for Huntsville organizations, delivered remotely by an engineering firm with no local office and no clearances claimed: shared, tamper-evident records for electronic part traceability across supplier tiers, test and configuration records for aerospace hardware, and research data shared with sponsors; CUI and export-controlled technical data stay in your own environment and the ledger holds only fields your security office approves",
     },
     images: [
       {
@@ -6305,7 +6505,7 @@ export const PAGES = [
     og: "og-blockchain-development-company-shreveport.webp",
     hero: {
       file: "blockchain-development-shreveport-overview.webp",
-      alt: "Blockchain development for Shreveport-Bossier organizations, delivered remotely by a US engineering firm with no local office, no clearances and no defense work: shared, tamper-evident records for natural gas measurement, allocation and royalty statements, healthcare credential and consent records, and equipment and freight custody; owner, patient and personal data stay in your own systems and the ledger holds only approved fields, hashes and signatures",
+      alt: "Blockchain development for Shreveport-Bossier organizations, delivered remotely by an engineering firm with no local office, no clearances and no defense work: shared, tamper-evident records for natural gas measurement, allocation and royalty statements, healthcare credential and consent records, and equipment and freight custody; owner, patient and personal data stay in your own systems and the ledger holds only approved fields, hashes and signatures",
     },
     images: [
       {
@@ -6344,7 +6544,7 @@ export const PAGES = [
     og: "og-blockchain-development-company-laredo.webp",
     hero: {
       file: "blockchain-development-laredo-overview.webp",
-      alt: "Blockchain development for Laredo importers, exporters, carriers, freight forwarders and warehouses, delivered remotely by a US engineering firm with no local office and no customs broker license: one shared, tamper-evident record per cross-border load, USMCA origin files that link each certification to its supporting evidence, and freight settlement records that tie carrier invoices to events; customs filings stay in ACE and Mexico's own systems, and prices, supplier costs and driver details stay in your own systems",
+      alt: "Blockchain development for Laredo importers, exporters, carriers, freight forwarders and warehouses, delivered remotely by an engineering firm with no local office and no customs broker license: one shared, tamper-evident record per cross-border load, USMCA origin files that link each certification to its supporting evidence, and freight settlement records that tie carrier invoices to events; customs filings stay in ACE and Mexico's own systems, and prices, supplier costs and driver details stay in your own systems",
     },
     images: [
       {
@@ -6383,7 +6583,7 @@ export const PAGES = [
     og: "og-blockchain-development-company-corpus-christi.webp",
     hero: {
       file: "blockchain-development-corpus-christi-overview.webp",
-      alt: "Blockchain development for Corpus Christi crude oil and LNG exporters, terminals, refiners, petrochemical plants and their buyers, delivered remotely by a US engineering firm with no local office that is not a cargo inspector, laboratory or export filer: one shared, tamper-evident record per export cargo linking measurement tickets, quality certificates and document versions; LNG cargo records that link each shipment to its methane evidence; and signed custody events for refinery and plant transfers; certificates, export filings, prices and assays stay with the parties that own them",
+      alt: "Blockchain development for Corpus Christi crude oil and LNG exporters, terminals, refiners, petrochemical plants and their buyers, delivered remotely by an engineering firm with no local office that is not a cargo inspector, laboratory or export filer: one shared, tamper-evident record per export cargo linking measurement tickets, quality certificates and document versions; LNG cargo records that link each shipment to its methane evidence; and signed custody events for refinery and plant transfers; certificates, export filings, prices and assays stay with the parties that own them",
     },
     images: [
       {
@@ -6422,7 +6622,7 @@ export const PAGES = [
     og: "og-blockchain-development-company-knoxville.webp",
     hero: {
       file: "blockchain-development-knoxville-overview.webp",
-      alt: "Blockchain development for Knoxville-area nuclear suppliers, fabricators, dedicating entities, construction teams and manufacturers, delivered remotely by a US engineering firm with no local office that is not a nuclear quality assurance supplier or dedicating entity and takes no Department of Energy or national-security work: one shared, tamper-evident record per heat or serial number linking material test reports, inspection reports and dedication packages; and a notice trail showing which purchasers received an item and when they were told about a deviation; quality records, drawings and technical data stay in your own systems",
+      alt: "Blockchain development for Knoxville-area nuclear suppliers, fabricators, dedicating entities, construction teams and manufacturers, delivered remotely by an engineering firm with no local office that is not a nuclear quality assurance supplier or dedicating entity and takes no Department of Energy or national-security work: one shared, tamper-evident record per heat or serial number linking material test reports, inspection reports and dedication packages; and a notice trail showing which purchasers received an item and when they were told about a deviation; quality records, drawings and technical data stay in your own systems",
     },
     images: [
       {
@@ -6461,7 +6661,7 @@ export const PAGES = [
     og: "og-blockchain-development-company-chattanooga.webp",
     hero: {
       file: "blockchain-development-chattanooga-overview.webp",
-      alt: "Blockchain development for Chattanooga-area carriers, shippers, third-party logistics providers, manufacturers and cargo insurers, delivered remotely by a US engineering firm with no local office that is not a carrier, freight broker, claims adjuster or insurance producer: one shared, tamper-evident record per freight loss and damage claim linking the delivery exception, the written claim, the carrier's acknowledgment and its decision; overlapping claims and salvage of refused goods leave a trail every party can check; claim files, photos and payments stay in your own systems",
+      alt: "Blockchain development for Chattanooga-area carriers, shippers, third-party logistics providers, manufacturers and cargo insurers, delivered remotely by an engineering firm with no local office that is not a carrier, freight broker, claims adjuster or insurance producer: one shared, tamper-evident record per freight loss and damage claim linking the delivery exception, the written claim, the carrier's acknowledgment and its decision; overlapping claims and salvage of refused goods leave a trail every party can check; claim files, photos and payments stay in your own systems",
     },
     images: [
       {
@@ -6500,7 +6700,7 @@ export const PAGES = [
     og: "og-blockchain-development-company-tallahassee.webp",
     hero: {
       file: "blockchain-development-tallahassee-overview.webp",
-      alt: "Blockchain development for Tallahassee-area consulting, IT, engineering and professional services firms that act on behalf of Florida public agencies, delivered remotely by a US engineering firm with no local office that is not a records custodian, public records request service or law firm and claims no government contract: one shared, tamper-evident record per public records request linking the agency's notice, the contractor's search, the records produced and any exemption the custodian cites, plus a record of the transfer of records at the end of the contract; records, requesters' names and exempt material stay in your systems and the agency's",
+      alt: "Blockchain development for Tallahassee-area consulting, IT, engineering and professional services firms that act on behalf of Florida public agencies, delivered remotely by an engineering firm with no local office that is not a records custodian, public records request service or law firm and claims no government contract: one shared, tamper-evident record per public records request linking the agency's notice, the contractor's search, the records produced and any exemption the custodian cites, plus a record of the transfer of records at the end of the contract; records, requesters' names and exempt material stay in your systems and the agency's",
     },
     images: [
       {
@@ -6545,7 +6745,7 @@ export const PAGES = [
     og: "og-blockchain-development-company-fort-lauderdale.webp",
     hero: {
       file: "blockchain-development-fort-lauderdale-overview.webp",
-      alt: "Blockchain development for Fort Lauderdale-area yacht brokers, boat dealers, yards, marine surveyors and marine lenders, delivered remotely by a US engineering firm with no local office that is not a yacht broker, marine surveyor, documentation agent, escrow agent or law firm: one shared, tamper-evident record per vessel linking its documentation or title status, liens, survey, refit work and closing, signed by each party; documents, prices and owners' names stay in your systems"
+      alt: "Blockchain development for Fort Lauderdale-area yacht brokers, boat dealers, yards, marine surveyors and marine lenders, delivered remotely by an engineering firm with no local office that is not a yacht broker, marine surveyor, documentation agent, escrow agent or law firm: one shared, tamper-evident record per vessel linking its documentation or title status, liens, survey, refit work and closing, signed by each party; documents, prices and owners' names stay in your systems"
     },
     images: [
       {
@@ -6590,7 +6790,7 @@ export const PAGES = [
     og: "og-blockchain-development-company-augusta.webp",
     hero: {
       file: "blockchain-development-augusta-overview.webp",
-      alt: "Blockchain development for Augusta-area hospitals, physician practices, accounting and tax firms, manufacturers and their IT and security providers, delivered remotely by a US engineering firm with no local office that is not an incident response firm, forensic examiner or breach counsel and holds no security clearances: one shared, tamper-evident record per security incident linking the first alert, each evidence hand-off, the discovery date, the risk assessment and every notice sent; logs, evidence and patient or customer data stay in your own systems"
+      alt: "Blockchain development for Augusta-area hospitals, physician practices, accounting and tax firms, manufacturers and their IT and security providers, delivered remotely by an engineering firm with no local office that is not an incident response firm, forensic examiner or breach counsel and holds no security clearances: one shared, tamper-evident record per security incident linking the first alert, each evidence hand-off, the discovery date, the risk assessment and every notice sent; logs, evidence and patient or customer data stay in your own systems"
     },
     images: [
       {
@@ -6635,7 +6835,7 @@ export const PAGES = [
     og: "og-blockchain-development-company-west-palm-beach.webp",
     hero: {
       file: "blockchain-development-west-palm-beach-overview.webp",
-      alt: "Blockchain development for West Palm Beach-area family offices, wealth managers, trustees and the fund managers they invest with, delivered remotely by a US engineering firm with no local office that is not an investment adviser, fund administrator, trust company or custodian: one shared, tamper-evident record per fund commitment linking each capital call notice as sent and as received, the wire instruction check, the trustee's approval, the funding and the distributions and statements that follow; amounts, names and account details stay in your systems"
+      alt: "Blockchain development for West Palm Beach-area family offices, wealth managers, trustees and the fund managers they invest with, delivered remotely by an engineering firm with no local office that is not an investment adviser, fund administrator, trust company or custodian: one shared, tamper-evident record per fund commitment linking each capital call notice as sent and as received, the wire instruction check, the trustee's approval, the funding and the distributions and statements that follow; amounts, names and account details stay in your systems"
     },
     images: [
       {
@@ -6815,7 +7015,7 @@ export const PAGES = [
     og: "og-blockchain-development-company-greensboro.webp",
     hero: {
       file: "blockchain-development-greensboro-overview.webp",
-      alt: "Blockchain development for Greensboro-area yarn spinners, textile mills, finishers and apparel brands, delivered remotely by a US engineering firm with no local office that is not a testing lab, certification body or customs broker: one shared, tamper-evident record per fiber claim linking the yarn lot's fiber content declaration and recycled content evidence, the supplier's guaranty, the fabric and cut lots built from it and the label and marketing wording; documents, test reports and prices stay in your systems"
+      alt: "Blockchain development for Greensboro-area yarn spinners, textile mills, finishers and apparel brands, delivered remotely by an engineering firm with no local office that is not a testing lab, certification body or customs broker: one shared, tamper-evident record per fiber claim linking the yarn lot's fiber content declaration and recycled content evidence, the supplier's guaranty, the fabric and cut lots built from it and the label and marketing wording; documents, test reports and prices stay in your systems"
     },
     images: [
       {
@@ -6860,7 +7060,7 @@ export const PAGES = [
     og: "og-blockchain-development-company-winston-salem.webp",
     hero: {
       file: "blockchain-development-winston-salem-overview.webp",
-      alt: "Blockchain development for Winston-Salem-area hospitals, biorepositories, research labs and life sciences companies, delivered remotely by a US engineering firm with no local office that is not a CRO, IRB, biorepository or validation firm: one shared, tamper-evident record per research specimen linking the consent form version and choices the participant signed, the collection, every aliquot and derivative, each hand-off, each use checked against consent and any withdrawal; names, medical records and results stay in your systems"
+      alt: "Blockchain development for Winston-Salem-area hospitals, biorepositories, research labs and life sciences companies, delivered remotely by an engineering firm with no local office that is not a CRO, IRB, biorepository or validation firm: one shared, tamper-evident record per research specimen linking the consent form version and choices the participant signed, the collection, every aliquot and derivative, each hand-off, each use checked against consent and any withdrawal; names, medical records and results stay in your systems"
     },
     images: [
       {
@@ -6905,7 +7105,7 @@ export const PAGES = [
     og: "og-blockchain-development-company-columbia-sc.webp",
     hero: {
       file: "blockchain-development-columbia-sc-overview.webp",
-      alt: "Blockchain development for Columbia, South Carolina-area insurers, third-party administrators and self-funded plan sponsors, delivered remotely by a US engineering firm with no local office that is not an insurer, administrator, producer or law firm: one shared, tamper-evident record per administration account linking the written agreement, each premium received, each fiduciary account deposit and withdrawal with its permitted purpose, each claim batch the insurer or plan authorized, and the payment and remittance that settled it; member, claim and bank data stay in your systems"
+      alt: "Blockchain development for Columbia, South Carolina-area insurers, third-party administrators and self-funded plan sponsors, delivered remotely by an engineering firm with no local office that is not an insurer, administrator, producer or law firm: one shared, tamper-evident record per administration account linking the written agreement, each premium received, each fiduciary account deposit and withdrawal with its permitted purpose, each claim batch the insurer or plan authorized, and the payment and remittance that settled it; member, claim and bank data stay in your systems"
     },
     images: [
       {
@@ -6950,7 +7150,7 @@ export const PAGES = [
     og: "og-blockchain-development-company-savannah.webp",
     hero: {
       file: "blockchain-development-savannah-overview.webp",
-      alt: "Blockchain development for Savannah-area importers, exporters, distribution centers and truckers whose containers move through the Port of Savannah, delivered remotely by a US engineering firm with no local office that is not an ocean carrier, terminal operator, forwarder, NVOCC, customs broker or law firm: one shared, tamper-evident record per container linking the free time and rate terms, the availability date and any holds, each gate move and refused empty return, the demurrage or detention invoice with each field federal rules require, and the dispute and outcome; contracts, rates and bank details stay in your systems"
+      alt: "Blockchain development for Savannah-area importers, exporters, distribution centers and truckers whose containers move through the Port of Savannah, delivered remotely by an engineering firm with no local office that is not an ocean carrier, terminal operator, forwarder, NVOCC, customs broker or law firm: one shared, tamper-evident record per container linking the free time and rate terms, the availability date and any holds, each gate move and refused empty return, the demurrage or detention invoice with each field federal rules require, and the dispute and outcome; contracts, rates and bank details stay in your systems"
     },
     images: [
       {
@@ -6995,7 +7195,7 @@ export const PAGES = [
     og: "og-blockchain-development-company-brownsville.webp",
     hero: {
       file: "blockchain-development-brownsville-overview.webp",
-      alt: "Blockchain development for Brownsville-area ship recycling yards and the vessel sellers, marine chemists, surveyors, waste haulers and scrap metal buyers who work with them, delivered remotely by a US engineering firm with no local office that is not a ship recycler, marine chemist, surveyor, environmental consultant, waste hauler, scrap dealer or law firm: one shared, tamper-evident record per end-of-life vessel linking its hazardous materials inventory, each removal and waste manifest, each hot work certificate and each scrap steel lot sold; prices, contracts and worker records stay in your systems"
+      alt: "Blockchain development for Brownsville-area ship recycling yards and the vessel sellers, marine chemists, surveyors, waste haulers and scrap metal buyers who work with them, delivered remotely by an engineering firm with no local office that is not a ship recycler, marine chemist, surveyor, environmental consultant, waste hauler, scrap dealer or law firm: one shared, tamper-evident record per end-of-life vessel linking its hazardous materials inventory, each removal and waste manifest, each hot work certificate and each scrap steel lot sold; prices, contracts and worker records stay in your systems"
     },
     images: [
       {
@@ -7040,7 +7240,7 @@ export const PAGES = [
     og: "og-blockchain-development-company-huntington-beach.webp",
     hero: {
       file: "blockchain-development-huntington-beach-overview.webp",
-      alt: "Blockchain development for the well operators, plugging contractors, environmental consultants, methane testing firms, developers and property owners who deal with Huntington Beach's old oil wells, delivered remotely by a US engineering firm with no local office that is not a well operator, plugging contractor, petroleum engineer, environmental consultant, testing firm, title company or law firm and does no aerospace or defense work: one shared, tamper-evident record per well linking its abandonment history, any site review and re-abandonment, each leak test, the construction that followed and each change of owner; owner details, prices and reports stay in your systems"
+      alt: "Blockchain development for the well operators, plugging contractors, environmental consultants, methane testing firms, developers and property owners who deal with Huntington Beach's old oil wells, delivered remotely by an engineering firm with no local office that is not a well operator, plugging contractor, petroleum engineer, environmental consultant, testing firm, title company or law firm and does no aerospace or defense work: one shared, tamper-evident record per well linking its abandonment history, any site review and re-abandonment, each leak test, the construction that followed and each change of owner; owner details, prices and reports stay in your systems"
     },
     images: [
       {

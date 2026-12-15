@@ -10,7 +10,7 @@ export default {
     {
       file: "blockchain-development-augusta-overview.webp",
       placement: "Hero",
-      alt: "Blockchain development for Augusta-area hospitals, physician practices, accounting and tax firms, manufacturers and their IT and security providers, delivered remotely by a US engineering firm with no local office that is not an incident response firm, forensic examiner or breach counsel and holds no security clearances: one shared, tamper-evident record per security incident linking the first alert, each evidence hand-off, the discovery date, the risk assessment and every notice sent; logs, evidence and patient or customer data stay in your own systems",
+      alt: "Blockchain development for Augusta-area hospitals, physician practices, accounting and tax firms, manufacturers and their IT and security providers, delivered remotely by an engineering firm with no local office that is not an incident response firm, forensic examiner or breach counsel and holds no security clearances: one shared, tamper-evident record per security incident linking the first alert, each evidence hand-off, the discovery date, the risk assessment and every notice sent; logs, evidence and patient or customer data stay in your own systems",
       svg: () => {
         let body = "";
         body += text(80, 226, "One record per incident", { size: 46, weight: 700 });

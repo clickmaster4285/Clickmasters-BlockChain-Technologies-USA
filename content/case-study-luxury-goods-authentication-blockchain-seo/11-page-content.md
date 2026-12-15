@@ -17,7 +17,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 - NFC chip in every product, each linked to its own ERC-721 passport on Ethereum mainnet
 - 18-week build, $78,000 investment
-- 31% of customers verified their product; the brand reports an 8% average price premium
+- 31% of customers verified their product; the scenario models an 8% average price premium
 
 > - **What it is:** a case study of a physical-to-digital authentication system for a mid-market leather goods brand, from chip and token design to the customer scan, counterfeit reporting and 12 months of results.
 > - **Who it is for:** fashion, leather goods, watch and accessories brands facing counterfeits or wholesale demands for authentication, and teams preparing for digital product passports.
@@ -76,7 +76,7 @@ Regulation is following. The EU's Ecodesign for Sustainable Products Regulation 
 | Premium pricing achieved | +8% average |
 | Estimated counterfeit market reduction | ~35% |
 
-Figures as reported by the brand 12 months after launch. The counterfeit reduction is the brand's own estimate; the study does not record how it was measured.
+Modeled figures for this illustrative scenario, 12 months after launch. The counterfeit reduction is an assumed estimate, not a measured result.
 
 **Development cost:** $78,000. **Timeline:** 18 weeks.
 

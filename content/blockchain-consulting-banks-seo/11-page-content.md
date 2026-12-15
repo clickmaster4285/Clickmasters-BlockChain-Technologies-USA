@@ -123,7 +123,7 @@ Banks still choose between a permissioned ledger they or a consortium control, a
 | How do other banks or customers join? | Network value depends on participants; failed consortiums usually had no one paying for the network |
 | How do you leave? | Exit and data migration are part of third-party risk; vendor-run networks have closed before |
 
-The finance industry page covers platform trade-offs in depth; see [choosing a platform for financial services](/industries/blockchain-development-finance#choosing-a-platform-permissioned-public-or-hybrid). On a consulting engagement we apply them to your use case and write down why the alternatives were rejected.
+The finance industry page covers platform trade-offs in depth; see [choosing a platform for financial services](/industries/blockchain-development-finance#choosing-a-platform-permissioned-public-or-hybrid). On a consulting engagement we apply them to your use case and write down why the alternatives were rejected. If the network will be shared with other banks, our guide to [blockchain consortium governance for banks](/blogs/blockchain-consortium-governance-for-banks) covers operating models, validator control, upgrade approval, confidentiality between members and exit planning.
 
 ## Vendor Selection and Third-Party Risk
 

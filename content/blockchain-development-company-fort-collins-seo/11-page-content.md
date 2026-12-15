@@ -13,7 +13,7 @@ Company claims: approved "since 2022", "1,000+ projects", US focus, one project 
 
 # Blockchain Development Company for Fort Collins: Research, Manufacturing and Agtech Records
 
-**ClickMasters is a US blockchain development company that works with Fort Collins organizations remotely. We have no office or staff in Fort Collins. We design and build shared, tamper-evident records for the work that drives the local economy: university research with many partners, parts and test records for manufacturers, food lots moving between farms and buyers, and energy and environmental data that someone else has to verify. Where one organization holds all the data, we tell you a normal database is the better choice.**
+**ClickMasters is a blockchain development company focused on the US market. We work with Fort Collins organizations remotely. We have no office or staff in Fort Collins. We design and build shared, tamper-evident records for the work that drives the local economy: university research with many partners, parts and test records for manufacturers, food lots moving between farms and buyers, and energy and environmental data that someone else has to verify. Where one organization holds all the data, we tell you a normal database is the better choice.**
 
 **[Book a Free Strategy Call](/contact)** · [See where blockchain fits the Fort Collins economy](#the-fort-collins-economy-and-where-blockchain-fits)
 

@@ -57,6 +57,7 @@ type RawService = {
   testimonials?: Array<{ quote: string; by: string }>;
   timeline?: Array<{ phase: string; duration: string; description: string }>;
   sidebar?: Array<{ title: string; items: string[] }>;
+  relatedGuides?: Array<{ label: string; href: string; desc?: string }>;
 };
 
 export type Service = {
@@ -100,6 +101,11 @@ export type Service = {
     quote: string;
     by: string;
   }>;
+  relatedGuides?: Array<{
+    label: string;
+    href: string;
+    desc?: string;
+  }>;
 };
 
 const rawServices: RawService[] = [
@@ -131,7 +137,7 @@ const rawServices: RawService[] = [
     content: [
       {
         type: "featuredAnswer",
-        text: "FinCEN's BSA/AML requirements for crypto exchanges include: MSB registration (Form 107), written AML program with designated compliance officer, CTR filing for transactions over $10,000, SAR filing for suspicious transactions over $5,000 within 30 days, and Travel Rule (FinCEN 1073) for transfers over $3,000. Production transaction monitoring rules include large single transactions (CTR threshold), structuring detection (multiple transactions just under $10K), high-risk address screening (OFAC sanctions), and rapid movement patterns (deposits withdrawn immediately).",
+        text: "FinCEN's BSA/AML requirements for crypto exchanges include: MSB registration (Form 107), written AML program with designated compliance officer, CTR filing for transactions over $10,000, SAR filing for suspicious transactions of $2,000 or more within 30 days of initial detection, and Travel Rule (FinCEN 1073) for transfers over $3,000. Production transaction monitoring rules include large single transactions (CTR threshold), structuring detection (multiple transactions just under $10K), high-risk address screening (OFAC sanctions), and rapid movement patterns (deposits withdrawn immediately).",
       },
       {
         type: "heading",
@@ -265,7 +271,7 @@ const rawServices: RawService[] = [
       },
       {
         type: "paragraph",
-        text: "Structure 1 — LLC with Operating Agreement (Most Common): LLC holds property, LLC membership interests tokenized as ERC-1400 security tokens, Regulation D 506(c) offering — accredited investors only, up to 2,000 members (§ 7704 avoidance). Structure 2 — Delaware Statutory Trust (DST): DST holds property, beneficial interests tokenized, eligible for 1031 exchange treatment, up to 499 beneficial interests (SEC Section 4(a)(2) exemption). Structure 3 — Reg A+ Public Offering: Any US investor (not just accredited), up to $75M per offering, SEC qualification required (3–6 months, $100K–$300K cost).",
+        text: "Structure 1 — LLC with Operating Agreement (Most Common): LLC holds property, LLC membership interests tokenized as ERC-1400 security tokens, Regulation D 506(c) offering — accredited investors only, no more than 100 members to stay within the private placement safe harbor from publicly traded partnership status (Treas. Reg. § 1.7704-1(h)). Structure 2 — Delaware Statutory Trust (DST): DST holds property, beneficial interests tokenized, eligible for 1031 exchange treatment, up to 499 beneficial interests (SEC Section 4(a)(2) exemption). Structure 3 — Reg A+ Public Offering: Any US investor (not just accredited), up to $75M per offering, SEC qualification required (3–6 months, $100K–$300K cost).",
       },
       {
         type: "heading",
@@ -614,7 +620,7 @@ const rawServices: RawService[] = [
     credibility: [
       "Founded in 2022",
       "1,000+ projects delivered",
-      "US-based development",
+      "US market focus",
       "Every contract audited",
     ],
     content: [
@@ -910,7 +916,7 @@ const rawServices: RawService[] = [
           "Collateralized lending (over-collateralized positions)",
           "Interest rate models (kinked curve, variable rate)",
           "Liquidation engines (tiered bonuses, partial liquidation)",
-          "Oracle integration (Chainlink TWAP with circuit breakers)",
+          "Oracle integration (Chainlink Data Feeds with circuit breakers)",
         ],
       },
       {
@@ -1700,7 +1706,7 @@ const rawServices: RawService[] = [
       {
         question: "What is a GameFi death spiral and how do you prevent it?",
         answer:
-          "A death spiral occurs when token price falls → earning value falls → players exit → token demand falls → price falls further. We prevent it with: activity-gated emission (emission falls as players exit), compulsory sinks (players must spend tokens to participate), and bear market stress testing before development. Our documented case study: +34% token price at 6 months vs. industry median -91%.",
+          "A death spiral occurs when token price falls → earning value falls → players exit → token demand falls → price falls further. We prevent it with: activity-gated emission (emission falls as players exit), compulsory sinks (players must spend tokens to participate), and bear market stress testing before development. Our illustrative case study models +34% token price at 6 months vs. industry median -91%.",
       },
       {
         question: "What blockchain is best for GameFi?",
@@ -2124,7 +2130,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "FSMA Section 204 Requirements",
         content:
-          "FDA's Food Safety Modernization Act (FSMA) Section 204 requires enhanced traceability records for high-risk foods by January 2026. Blockchain is the most defensible compliance architecture.",
+          "FDA's Food Safety Modernization Act (FSMA) Section 204 requires enhanced traceability records for foods on the Food Traceability List. The original January 2026 compliance date has been pushed back: FDA will not enforce the rule before 20 July 2028. Blockchain is the most defensible compliance architecture.",
       },
       {
         type: "text",
@@ -2903,13 +2909,13 @@ const rawServices: RawService[] = [
         heading:
           "Crypto Exchange Development — Build a Regulated, High-Performance Trading Platform That Operates at Scale",
         content:
-          "We have been building cryptocurrency trading infrastructure since 2022. 1,000+ projects delivered. We build centralized, decentralized, and hybrid exchanges with matching engines, KYC/AML compliance, and multi-currency support — ready for regulatory approval and real trading volume. The global cryptocurrency exchange market is projected to reach $265 billion by 2028 — growing at 30.5% CAGR. — MarketsandMarkets, 2024. Every day your exchange is not live is a day your competitors are capturing the users, the liquidity, and the market position you will need to compete for later at a higher cost.",
+          "We have been building cryptocurrency trading infrastructure since 2022. 1,000+ projects delivered company-wide. We build centralized, decentralized, and hybrid exchanges with matching engines, KYC/AML compliance, and multi-currency support — ready for regulatory approval and real trading volume. The global cryptocurrency exchange market is projected to reach $265 billion by 2028 — growing at 30.5% CAGR. — MarketsandMarkets, 2024. Every day your exchange is not live is a day your competitors are capturing the users, the liquidity, and the market position you will need to compete for later at a higher cost.",
       },
       {
         type: "text",
         heading: "Trust indicators",
         content:
-          "✦ Crypto exchange development since 2022\n✦ 1,000+ projects delivered\n✦ CEX, DEX, P2P, hybrid — every exchange model\n✦ Built-in KYC/AML, matching engine, multi-currency wallet integration\n✦ Regulatory compliance architecture for UK, UAE, Singapore, Pakistan, and US markets",
+          "✦ Crypto exchange development since 2022\n✦ 1,000+ projects delivered company-wide\n✦ CEX, DEX, P2P, hybrid — every exchange model\n✦ Built-in KYC/AML, matching engine, multi-currency wallet integration\n✦ Regulatory compliance architecture for UK, UAE, Singapore, Pakistan, and US markets",
       },
       {
         type: "text",
@@ -3586,13 +3592,13 @@ const rawServices: RawService[] = [
         heading:
           "Crypto Wallet Development — Secure and Scalable Wallet Infrastructure for Your Business",
         content:
-          "We have been building cryptocurrency wallet infrastructure since 2022. 1,000+ projects delivered. Custodial, non-custodial, multi-signature, multi-chain — we build the wallet architecture that your business and your users can trust. Wallet vulnerabilities accounted for over $1.2 billion in cryptocurrency theft in 2023 alone. — Chainalysis, 2024. The security of your users' funds is not a product feature — it is the product. Every wallet architecture decision either protects capital or exposes it.",
+          "We have been building cryptocurrency wallet infrastructure since 2022. 1,000+ projects delivered company-wide. Custodial, non-custodial, multi-signature, multi-chain — we build the wallet architecture that your business and your users can trust. Wallet vulnerabilities accounted for over $1.2 billion in cryptocurrency theft in 2023 alone. — Chainalysis, 2024. The security of your users' funds is not a product feature — it is the product. Every wallet architecture decision either protects capital or exposes it.",
       },
       {
         type: "text",
         heading: "Trust indicators",
         content:
-          "✦ Crypto wallet development since 2022\n✦ 1,000+ projects across finance, real estate, and enterprise\n✦ Custodial, non-custodial, multi-sig, HD, multi-chain — all wallet types\n✦ Mobile (iOS + Android), web, desktop, and hardware wallet integration\n✦ Every wallet independently security audited before deployment",
+          "✦ Crypto wallet development since 2022\n✦ 1,000+ projects delivered company-wide\n✦ Custodial, non-custodial, multi-sig, HD, multi-chain — all wallet types\n✦ Mobile (iOS + Android), web, desktop, and hardware wallet integration\n✦ Every wallet independently security audited before deployment",
       },
       {
         type: "text",
@@ -5771,13 +5777,13 @@ const rawServices: RawService[] = [
         heading:
           "Web3 Development Company — Decentralized Applications Built for Business, Not Demos",
         content:
-          "Founded in 2022, we build on the decentralized web. 1,000+ projects delivered. We build dApps, Web3 platforms, and DAO infrastructure that generates revenue, retains users, and operates at scale. The global Web3 market is projected to reach $81.5 billion by 2030, growing at 43.7% CAGR. — Grand View Research, 2024. Businesses that establish their Web3 infrastructure now will define the user experience and market position that later entrants will have to compete against.",
+          "Founded in 2022, we build on the decentralized web. 1,000+ projects delivered company-wide. We build dApps, Web3 platforms, and DAO infrastructure that generates revenue, retains users, and operates at scale. The global Web3 market is projected to reach $81.5 billion by 2030, growing at 43.7% CAGR. — Grand View Research, 2024. Businesses that establish their Web3 infrastructure now will define the user experience and market position that later entrants will have to compete against.",
       },
       {
         type: "text",
         heading: "Trust indicators",
         content:
-          "✦ Web3 and dApp development since 2022\n✦ 1,000+ projects across finance, real estate, gaming, and enterprise\n✦ Full-stack delivery: smart contracts, back-end, front-end, wallet integration\n✦ Ethereum, Polygon, Solana, Avalanche, BNB Chain, Arbitrum, Near\n✦ Finance and real estate clients in regulated markets",
+          "✦ Web3 and dApp development since 2022\n✦ 1,000+ projects delivered company-wide\n✦ Full-stack delivery: smart contracts, back-end, front-end, wallet integration\n✦ Ethereum, Polygon, Solana, Avalanche, BNB Chain, Arbitrum, Near\n✦ Finance and real estate clients in regulated markets",
       },
       {
         type: "text",
@@ -5938,13 +5944,13 @@ const rawServices: RawService[] = [
         heading:
           "Asset Tokenization Platform Development — Convert Real-World Assets Into Digital Tokens That Trade, Yield, and Scale",
         content:
-          "We have been building asset tokenization infrastructure since 2022. 1,000+ projects delivered. Real estate, securities, commodities, and revenue streams — we build the legal-aligned, audited tokenization platforms that institutional and retail investors can trust. The tokenized asset market is projected to reach $16 trillion by 2030. — Boston Consulting Group, 2022. The businesses building tokenization infrastructure today are positioning themselves at the centre of the next generation of capital markets.",
+          "We have been building asset tokenization infrastructure since 2022. 1,000+ projects delivered company-wide. Real estate, securities, commodities, and revenue streams — we build the legal-aligned, audited tokenization platforms that institutional and retail investors can trust. The tokenized asset market is projected to reach $16 trillion by 2030. — Boston Consulting Group, 2022. The businesses building tokenization infrastructure today are positioning themselves at the centre of the next generation of capital markets.",
       },
       {
         type: "text",
         heading: "Trust indicators",
         content:
-          "✦ Asset tokenization development since 2022\n✦ 1,000+ projects across real estate and finance\n✦ Real estate, gold, securities, revenue streams, carbon credits\n✦ Legal counsel alignment included in every regulated tokenization project\n✦ Every smart contract independently audited before deployment",
+          "✦ Asset tokenization development since 2022\n✦ 1,000+ projects delivered company-wide\n✦ Real estate, gold, securities, revenue streams, carbon credits\n✦ Legal counsel alignment included in every regulated tokenization project\n✦ Every smart contract independently audited before deployment",
       },
       {
         type: "text",
@@ -6650,13 +6656,13 @@ const rawServices: RawService[] = [
         heading:
           "Enterprise Blockchain Solutions — Reduce Operational Cost, Eliminate Process Friction, and Create Audit-Ready Infrastructure",
         content:
-          "Since 2022, we have delivered enterprise blockchain systems for finance, real estate, and large-scale operations. 1,000+ projects. We build private, permissioned, and consortium blockchain infrastructure that integrates with your existing enterprise systems — without replacing them. Enterprise blockchain adoption in financial services alone is expected to generate $22.5 billion in business value by 2026. — Gartner, 2024. Businesses that implement blockchain in their core operations this year are building structural efficiency advantages that will compound over the next decade.",
+          "Since 2022, we have delivered enterprise blockchain systems for finance, real estate, and large-scale operations. 1,000+ projects delivered company-wide. We build private, permissioned, and consortium blockchain infrastructure that integrates with your existing enterprise systems — without replacing them. Enterprise blockchain adoption in financial services alone is expected to generate $22.5 billion in business value by 2026. — Gartner, 2024. Businesses that implement blockchain in their core operations this year are building structural efficiency advantages that will compound over the next decade.",
       },
       {
         type: "text",
         heading: "Trust indicators",
         content:
-          "✦ Enterprise blockchain delivery since 2022\n✦ 1,000+ projects across finance, real estate, and enterprise operations\n✦ Hyperledger Fabric, private Ethereum, Polygon, Quorum — all enterprise platforms\n✦ ERP, CRM, and supply chain integration — API-first architecture\n✦ Regulatory compliance architecture for finance, real estate, and healthcare",
+          "✦ Enterprise blockchain delivery since 2022\n✦ 1,000+ projects delivered company-wide\n✦ Hyperledger Fabric, private Ethereum, Polygon, Quorum — all enterprise platforms\n✦ ERP, CRM, and supply chain integration — API-first architecture\n✦ Regulatory compliance architecture for finance, real estate, and healthcare",
       },
       {
         type: "text",
@@ -6813,13 +6819,13 @@ const rawServices: RawService[] = [
         heading:
           "Enterprise Blockchain Solutions — Reduce Operational Cost, Eliminate Process Friction, and Create Audit-Ready Infrastructure",
         content:
-          "Since 2022, we have delivered enterprise blockchain systems for finance, real estate, and large-scale operations. 1,000+ projects. We build private, permissioned, and consortium blockchain infrastructure that integrates with your existing enterprise systems — without replacing them. Enterprise blockchain adoption in financial services alone is expected to generate $22.5 billion in business value by 2026. — Gartner, 2024. Businesses that implement blockchain in their core operations this year are building structural efficiency advantages that will compound over the next decade.",
+          "Since 2022, we have delivered enterprise blockchain systems for finance, real estate, and large-scale operations. 1,000+ projects delivered company-wide. We build private, permissioned, and consortium blockchain infrastructure that integrates with your existing enterprise systems — without replacing them. Enterprise blockchain adoption in financial services alone is expected to generate $22.5 billion in business value by 2026. — Gartner, 2024. Businesses that implement blockchain in their core operations this year are building structural efficiency advantages that will compound over the next decade.",
       },
       {
         type: "text",
         heading: "Trust indicators",
         content:
-          "✦ Enterprise blockchain delivery since 2022\n✦ 1,000+ projects across finance, real estate, and enterprise operations\n✦ Hyperledger Fabric, private Ethereum, Polygon, Quorum — all enterprise platforms\n✦ ERP, CRM, and supply chain integration — API-first architecture\n✦ Regulatory compliance architecture for finance, real estate, and healthcare",
+          "✦ Enterprise blockchain delivery since 2022\n✦ 1,000+ projects delivered company-wide\n✦ Hyperledger Fabric, private Ethereum, Polygon, Quorum — all enterprise platforms\n✦ ERP, CRM, and supply chain integration — API-first architecture\n✦ Regulatory compliance architecture for finance, real estate, and healthcare",
       },
       {
         type: "text",
@@ -6975,13 +6981,13 @@ const rawServices: RawService[] = [
         heading:
           "Crypto Payment Gateway Development — Accept Cryptocurrency Payments Without Custody Risk or Regulatory Uncertainty",
         content:
-          "We have built crypto payment infrastructure since 2022. 1,000+ projects delivered. We build payment gateways that integrate with your existing checkout, auto-convert to your settlement currency, and satisfy the AML/KYC obligations of your jurisdiction. Global crypto payment transaction volume reached $14 trillion in 2023. — Chainalysis, 2024. Businesses that accept crypto payments today capture a rapidly growing segment of digital-native customers who actively choose merchants that support their preferred payment method.",
+          "We have built crypto payment infrastructure since 2022. 1,000+ projects delivered company-wide. We build payment gateways that integrate with your existing checkout, auto-convert to your settlement currency, and satisfy the AML/KYC obligations of your jurisdiction. Global crypto payment transaction volume reached $14 trillion in 2023. — Chainalysis, 2024. Businesses that accept crypto payments today capture a rapidly growing segment of digital-native customers who actively choose merchants that support their preferred payment method.",
       },
       {
         type: "text",
         heading: "Trust indicators",
         content:
-          "✦ Crypto payment infrastructure since 2022\n✦ 1,000+ projects across finance and enterprise\n✦ E-commerce, SaaS, marketplace, B2B, subscription — all business models\n✦ Auto-conversion, multi-coin, stablecoin settlement options\n✦ AML/KYC compliance architecture for regulated markets",
+          "✦ Crypto payment infrastructure since 2022\n✦ 1,000+ projects delivered company-wide\n✦ E-commerce, SaaS, marketplace, B2B, subscription — all business models\n✦ Auto-conversion, multi-coin, stablecoin settlement options\n✦ AML/KYC compliance architecture for regulated markets",
       },
       {
         type: "text",
@@ -7249,7 +7255,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "The Optimization Problem",
         content:
-          "A yield optimizer routes capital between DeFi protocols to maximize return. The routing algorithm, rebalancing trigger, and emergency withdrawal path are the three components that determine performance and safety.\n\nAt any point in time, USDC can earn:\n- Aave V3 (Arbitrum): 4.2% APY\n- Compound V3 (Arbitrum): 4.8% APY\n- Radiant Capital (Arbitrum): 5.1% APY\n- GMX GLP (Arbitrum): 12.4% APY (higher yield, higher risk)\n\nA naive optimizer routes 100% to the highest yield. A production optimizer: weights by risk-adjusted yield, sets maximum position limits per protocol, and monitors for yield changes and protocol health.",
+          "A yield optimizer routes capital between DeFi protocols to maximize return. The routing algorithm, rebalancing trigger, and emergency withdrawal path are the three components that determine performance and safety.\n\nAt any point in time, USDC might earn (illustrative rates, not current quotes):\n- Aave V3 (Arbitrum): 4.2% APY\n- Compound V3 (Arbitrum): 4.8% APY\n- Radiant Capital (Arbitrum): 5.1% APY\n- GMX GLP (Arbitrum): 12.4% APY (higher yield, higher risk; GLP minting was disabled after the July 2025 GMX V1 exploit)\n\nA naive optimizer routes 100% to the highest yield. A production optimizer: weights by risk-adjusted yield, sets maximum position limits per protocol, and monitors for yield changes and protocol health.",
       },
       {
         type: "code",
@@ -7294,7 +7300,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Architecture 1: GLP Pool Model (GMX)",
         content:
-          "Perpetual futures allow traders to maintain leveraged positions indefinitely. DeFi perpetuals handle $10B+ in daily volume. Here is the two dominant architectures: GLP pool model (GMX) and off-chain order book with on-chain settlement (dYdX).\n\n**Concept:** A single multi-asset liquidity pool (GLP) acts as the counterparty to all traders. LPs provide assets to GLP and earn fees; traders take positions against GLP.\n\n**GLP composition:** A basket of assets (ETH, BTC, USDC, stablecoins) in defined ratios. When traders profit, GLP loses. When traders lose, GLP gains. Long-term: traders statistically lose (edge goes to house over time), so GLP historically profits.",
+          "Perpetual futures allow traders to maintain leveraged positions indefinitely. DeFi perpetuals handle $10B+ in daily volume. Here are the two dominant architectures: the pooled-liquidity model GMX introduced with GLP, and off-chain order book with on-chain settlement (dYdX). Status as of December 2026: GMX V1 and its GLP pool were exploited in July 2025, after which V1 trading and GLP minting and redemption were disabled; GMX V2 uses GM pools instead. The GLP design below is described for reference.\n\n**Concept:** A single multi-asset liquidity pool (GLP) acts as the counterparty to all traders. LPs provide assets to GLP and earn fees; traders take positions against GLP.\n\n**GLP composition:** A basket of assets (ETH, BTC, USDC, stablecoins) in defined ratios. When traders profit, GLP loses. When traders lose, GLP gains. Long-term: traders statistically lose (edge goes to house over time), so GLP historically profits.",
       },
       {
         type: "text",
@@ -7305,9 +7311,9 @@ const rawServices: RawService[] = [
       {
         type: "text",
         heading:
-          "Architecture 2: Off-Chain Order Book + On-Chain Settlement (dYdX v3/v4)",
+          "Architecture 2: Off-Chain Order Book + On-Chain Settlement (dYdX v4)",
         content:
-          "**Concept:** Order matching happens off-chain (low latency, high frequency). Settlement and custody happen on-chain. Users retain self-custody between trades.\n\n**dYdX v4 (Cosmos appchain):**\n- Custom Cosmos appchain with validators who run the order book\n- Sub-second order matching\n- On-chain settlement of matched orders\n- User assets in non-custodial smart contracts\n- No gas cost for order placement/cancellation (only for settlement)\n\n**Implementation complexity:** Significantly higher than GLP model. Requires: custom blockchain or ZK rollup for order matching, complex LP mechanism (no single pool — discrete order book liquidity), market maker program to bootstrap liquidity.",
+          "**Concept:** Order matching happens off-chain (low latency, high frequency). Settlement and custody happen on-chain. Users retain self-custody between trades. (dYdX v3, the earlier StarkEx-based version, shut down on 28 October 2024.)\n\n**dYdX v4 (Cosmos appchain):**\n- Custom Cosmos appchain with validators who run the order book\n- Sub-second order matching\n- On-chain settlement of matched orders\n- User assets held non-custodially on the dYdX Chain\n- No gas cost for order placement/cancellation (only for settlement)\n\n**Implementation complexity:** Significantly higher than GLP model. Requires: custom blockchain or ZK rollup for order matching, complex LP mechanism (no single pool — discrete order book liquidity), market maker program to bootstrap liquidity.",
       },
       {
         type: "text",
@@ -7345,7 +7351,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "The Options Liquidity Problem",
         content:
-          "On-chain options require liquidity vaults to act as option sellers and pricing models that can be computed in the EVM. Here is how the leading DeFi options protocols — Lyra, Dopex, Hegic — approach this problem.\n\nIn traditional options markets, market makers provide bid and ask prices for every strike and expiry. They hedge their exposure dynamically across thousands of positions. Implementing this in a smart contract is computationally prohibitive (Black-Scholes with delta hedging requires continuous recalculation).\n\nDeFi options protocols solve this three ways:\n\n**Approach 1: Liquidity vaults (Lyra, Dopex)**\nLPs deposit to a vault. The vault automatically sells options (acts as the options seller). Options buyers pay premiums; LPs earn premiums. LPs bear the risk of large directional moves.\n\n**Approach 2: Binary options (Premia, Hegic)**\nOptions priced by utilization of the pool rather than Black-Scholes. When more buyers than sellers: premiums rise automatically. Simpler to compute on-chain.\n\n**Approach 3: Structured products (Ribbon Finance, Opyn)**\nDOVs (DeFi Options Vaults) execute specific strategies automatically — e.g., covered call vault that sells OTM weekly calls and keeps premiums. User deposits ETH; vault sells covered calls; user earns yield.",
+          "On-chain options require liquidity vaults to act as option sellers and pricing models that can be computed in the EVM. Here is how DeFi options protocols such as Lyra, Dopex and Hegic approached this problem. Several early leaders have since changed: Lyra is now Derive, Dopex rebranded as Stryke in 2024, and Ribbon Finance was merged into Aevo, so check each protocol's current product before using it as a reference.\n\nIn traditional options markets, market makers provide bid and ask prices for every strike and expiry. They hedge their exposure dynamically across thousands of positions. Implementing this in a smart contract is computationally prohibitive (Black-Scholes with delta hedging requires continuous recalculation).\n\nDeFi options protocols solve this three ways:\n\n**Approach 1: Liquidity vaults (historically Lyra and Dopex)**\nLPs deposit to a vault. The vault automatically sells options (acts as the options seller). Options buyers pay premiums; LPs earn premiums. LPs bear the risk of large directional moves.\n\n**Approach 2: Binary options (Premia, Hegic)**\nOptions priced by utilization of the pool rather than Black-Scholes. When more buyers than sellers: premiums rise automatically. Simpler to compute on-chain.\n\n**Approach 3: Structured products (historically Ribbon Finance, now part of Aevo; Opyn)**\nDOVs (DeFi Options Vaults) execute specific strategies automatically — e.g., covered call vault that sells OTM weekly calls and keeps premiums. User deposits ETH; vault sells covered calls; user earns yield.",
       },
       {
         type: "code",
@@ -7384,7 +7390,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Exploit Analysis",
         content:
-          "Bridges have lost more than any other DeFi category — Ronin ($625M), Wormhole ($320M), Nomad ($190M), Harmony ($100M). All had different technical vulnerabilities. Here is the attack anatomy and the defense architecture.\n\n**Ronin Bridge ($625M, March 2022):**\nThe Ronin bridge required 5-of-9 validator signatures. An attacker compromised 5 validators — including 4 controlled by Axie Infinity's parent company (Sky Mavis) that had been given access 'temporarily' and never had access revoked.\n\n*Root cause:* Excessive trust concentration (4 of 9 validators in one company) + process failure (temporary access made permanent).\n\n*Defense:* Geographic and institutional validator diversity. Formal review process for any validator permission change. Automated revocation of temporary access grants.\n\n---\n\n**Wormhole Bridge ($320M, February 2022):**\nWormhole's guardian signature verification function had a bug where it accepted 'unchecked' program accounts on Solana. The attacker created a fake 'Sysvar' account that passed signature verification — allowing them to mint 120,000 wETH without depositing any ETH as backing.\n\n*Root cause:* Insufficient validation of account ownership in Solana's account-based architecture (very different from Ethereum's model — Solana programs must verify account ownership explicitly).\n\n*Defense:* Solana-specific: verify every account's owner matches the expected program. Full audit by engineers experienced with Solana's account model (not just EVM engineers).\n\n---\n\n**Nomad Bridge ($190M, August 2022):**\nAn upgrade to Nomad's smart contract introduced a bug: the 'trusted root' for message verification was initialized to `0x0` (the zero bytes). This meant ANY message could be considered valid — no actual proof required. One user discovered this by accident; then hundreds of others copied the exploit transaction, draining the bridge.\n\n*Root cause:* Upgrade introduced a critical bug; the zero-value root passed the validity check.\n\n*Defense:* Upgrade testing must verify all invariants still hold post-upgrade. Zero-value inputs must be explicitly rejected. Post-upgrade invariant tests are mandatory.\n\n---\n\n**Harmony Horizon Bridge ($100M, June 2022):**\nHarmony's bridge used a 2-of-5 multisig. Attacker compromised 2 signing keys (stored as hot keys on cloud infrastructure). 2-of-5 threshold was met → bridge drained.\n\n*Root cause:* Hot key storage of critical signing keys. 2-of-5 threshold too low (one insider or two compromised machines = total loss).\n\n*Defense:* HSM-backed keys. Minimum 5-of-9 threshold. Keys in geographically distributed, institutionally diverse custody.",
+          "Bridges have lost more than any other DeFi category — Ronin ($625M), Wormhole ($320M), Nomad ($190M), Harmony ($100M) — about $1.24B across these four incidents alone. All had different technical vulnerabilities. Here is the attack anatomy and the defense architecture.\n\n**Ronin Bridge ($625M, March 2022):**\nThe Ronin bridge required 5-of-9 validator signatures. An attacker compromised 5 validators — including 4 controlled by Axie Infinity's parent company (Sky Mavis) that had been given access 'temporarily' and never had access revoked.\n\n*Root cause:* Excessive trust concentration (4 of 9 validators in one company) + process failure (temporary access made permanent).\n\n*Defense:* Geographic and institutional validator diversity. Formal review process for any validator permission change. Automated revocation of temporary access grants.\n\n---\n\n**Wormhole Bridge ($320M, February 2022):**\nWormhole's guardian signature verification function had a bug where it accepted 'unchecked' program accounts on Solana. The attacker created a fake 'Sysvar' account that passed signature verification — allowing them to mint 120,000 wETH without depositing any ETH as backing.\n\n*Root cause:* Insufficient validation of account ownership in Solana's account-based architecture (very different from Ethereum's model — Solana programs must verify account ownership explicitly).\n\n*Defense:* Solana-specific: verify every account's owner matches the expected program. Full audit by engineers experienced with Solana's account model (not just EVM engineers).\n\n---\n\n**Nomad Bridge ($190M, August 2022):**\nAn upgrade to Nomad's smart contract introduced a bug: the 'trusted root' for message verification was initialized to `0x0` (the zero bytes). This meant ANY message could be considered valid — no actual proof required. One user discovered this by accident; then hundreds of others copied the exploit transaction, draining the bridge.\n\n*Root cause:* Upgrade introduced a critical bug; the zero-value root passed the validity check.\n\n*Defense:* Upgrade testing must verify all invariants still hold post-upgrade. Zero-value inputs must be explicitly rejected. Post-upgrade invariant tests are mandatory.\n\n---\n\n**Harmony Horizon Bridge ($100M, June 2022):**\nHarmony's bridge used a 2-of-5 multisig. Attacker compromised 2 signing keys (stored as hot keys on cloud infrastructure). 2-of-5 threshold was met → bridge drained.\n\n*Root cause:* Hot key storage of critical signing keys. 2-of-5 threshold too low (one insider or two compromised machines = total loss).\n\n*Defense:* HSM-backed keys. Minimum 5-of-9 threshold. Keys in geographically distributed, institutionally diverse custody.",
       },
       {
         type: "text",
@@ -7598,6 +7604,13 @@ const rawServices: RawService[] = [
           "R3 Corda's financial services consortium has the most sophisticated governance documentation. The Baseline Protocol (EY-led) has published governance frameworks. We recommend engaging an experienced consortium legal advisor — not just a blockchain technology firm — when designing governance from scratch.",
       },
     ],
+    relatedGuides: [
+      {
+        label: "Blockchain consortium governance for banks",
+        href: "/blogs/blockchain-consortium-governance-for-banks",
+        desc: "How banks govern shared networks: operating models, validators, upgrades, confidentiality, incidents and exit.",
+      },
+    ],
     cta: {
       text: "Book a Free Strategy Call →",
       type: "primary",
@@ -7697,7 +7710,7 @@ const rawServices: RawService[] = [
         heading: "Channel Creation and Chaincode Deployment",
         language: "bash",
         content:
-          "# Create channel\npeer channel create \\\n  -o orderer1.orderer.example.com:7050 \\\n  -c mychannel \\\n  -f ./channel-artifacts/mychannel.tx \\\n  --tls \\\n  --cafile /opt/gopath/src/github.com/hyperledger/fabric/peer/crypto/ordererOrganizations/example.com/orderers/orderer1.example.com/msp/tlscacerts/tlsca.example.com-cert.pem\n\n# Join peers to channel\npeer channel join -b mychannel.block\n\n# Package and install chaincode\npeer lifecycle chaincode package supplychain.tar.gz \\\n  --path ./chaincode/supplychain \\\n  --lang golang \\\n  --label supplychain_1.0\n\npeer lifecycle chaincode install supplychain.tar.gz\n\n# Approve chaincode definition (each org must approve)\npeer lifecycle chaincode approveformyorg \\\n  -o orderer1.orderer.example.com:7050 \\\n  --channelID mychannel \\\n  --name supplychain \\\n  --version 1.0 \\\n  --package-id $PACKAGE_ID \\\n  --sequence 1 \\\n  --tls \\\n  --cafile $ORDERER_CA\n\n# Commit chaincode (requires endorsement policy threshold of approvals)\npeer lifecycle chaincode commit \\\n  -o orderer1.orderer.example.com:7050 \\\n  --channelID mychannel \\\n  --name supplychain \\\n  --version 1.0 \\\n  --sequence 1 \\\n  --tls \\\n  --cafile $ORDERER_CA \\\n  --peerAddresses peer0.org1.example.com:7051 \\\n  --tlsRootCertFiles $PEER0_ORG1_CA \\\n  --peerAddresses peer0.org2.example.com:7051 \\\n  --tlsRootCertFiles $PEER0_ORG2_CA",
+          "# Create channel (Fabric 2.5+/3.x: no system channel; use the channel participation API)\nconfigtxgen -profile TwoOrgsApplicationGenesis \\\n  -outputBlock ./channel-artifacts/mychannel.block \\\n  -channelID mychannel\n\n# Join each orderer to the channel through its admin endpoint\nosnadmin channel join --channelID mychannel \\\n  --config-block ./channel-artifacts/mychannel.block \\\n  -o orderer1.orderer.example.com:7053 \\\n  --ca-file $ORDERER_CA \\\n  --client-cert $ORDERER_ADMIN_TLS_SIGN_CERT \\\n  --client-key $ORDERER_ADMIN_TLS_PRIVATE_KEY\n\n# Join peers to channel\npeer channel join -b ./channel-artifacts/mychannel.block\n\n# Package and install chaincode\npeer lifecycle chaincode package supplychain.tar.gz \\\n  --path ./chaincode/supplychain \\\n  --lang golang \\\n  --label supplychain_1.0\n\npeer lifecycle chaincode install supplychain.tar.gz\n\n# Approve chaincode definition (each org must approve)\npeer lifecycle chaincode approveformyorg \\\n  -o orderer1.orderer.example.com:7050 \\\n  --channelID mychannel \\\n  --name supplychain \\\n  --version 1.0 \\\n  --package-id $PACKAGE_ID \\\n  --sequence 1 \\\n  --tls \\\n  --cafile $ORDERER_CA\n\n# Commit chaincode (requires endorsement policy threshold of approvals)\npeer lifecycle chaincode commit \\\n  -o orderer1.orderer.example.com:7050 \\\n  --channelID mychannel \\\n  --name supplychain \\\n  --version 1.0 \\\n  --sequence 1 \\\n  --tls \\\n  --cafile $ORDERER_CA \\\n  --peerAddresses peer0.org1.example.com:7051 \\\n  --tlsRootCertFiles $PEER0_ORG1_CA \\\n  --peerAddresses peer0.org2.example.com:7051 \\\n  --tlsRootCertFiles $PEER0_ORG2_CA",
       },
     ],
     faqs: [
@@ -7829,7 +7842,7 @@ const rawServices: RawService[] = [
         heading: "Gold Token Architecture",
         language: "solidity",
         content:
-          'contract GoldToken is ERC20, Ownable {\n    // 1 token = 1/100 troy ounce of gold (0.01 oz)\n    // Allows smaller denominations for retail\n    uint256 public constant GRAMS_PER_TOKEN = 311; // 1/10 oz = 3.11 grams\n  \n    address public custodian;    // Vault operator authorized to mint/burn\n    string public vaultLocation; // LBMA vault ID\n  \n    // Mint tokens when physical gold is deposited to vault\n    function mint(address to, uint256 ounces) external onlyCustodian {\n        _mint(to, ounces * 100); // Each "ounce" = 100 tokens (1/100 oz each)\n    }\n  \n    // Burn tokens when holder redeems for physical gold\n    function redeem(uint256 tokenAmount, string calldata shippingAddress) external {\n        require(tokenAmount >= 100, "Minimum 1 oz redemption");\n      \n        _burn(msg.sender, tokenAmount);\n      \n        emit RedemptionRequested(msg.sender, tokenAmount, shippingAddress, block.timestamp);\n        // Custodian fulfills off-chain delivery\n    }\n  \n    // Storage fee deduction (gold custody has annual cost)\n    function deductStorageFee() external onlyCustodian {\n        // 0.15% annual fee, deducted from all holders proportionally\n        // Implementation: reduce totalSupply by 0.15%/365 per day\n        // (Requires periodic on-chain storage fee deduction mechanism)\n    }\n}',
+          'contract GoldToken is ERC20, Ownable {\n    // 1 token = 1/100 troy ounce of gold (0.01 oz)\n    // Allows smaller denominations for retail\n    uint256 public constant MILLIGRAMS_PER_TOKEN = 311; // 0.01 troy oz ≈ 311 mg (0.311 g)\n  \n    address public custodian;    // Vault operator authorized to mint/burn\n    string public vaultLocation; // LBMA vault ID\n  \n    // Mint tokens when physical gold is deposited to vault\n    function mint(address to, uint256 ounces) external onlyCustodian {\n        _mint(to, ounces * 100); // Each "ounce" = 100 tokens (1/100 oz each)\n    }\n  \n    // Burn tokens when holder redeems for physical gold\n    function redeem(uint256 tokenAmount, string calldata shippingAddress) external {\n        require(tokenAmount >= 100, "Minimum 1 oz redemption");\n      \n        _burn(msg.sender, tokenAmount);\n      \n        emit RedemptionRequested(msg.sender, tokenAmount, shippingAddress, block.timestamp);\n        // Custodian fulfills off-chain delivery\n    }\n  \n    // Storage fee deduction (gold custody has annual cost)\n    function deductStorageFee() external onlyCustodian {\n        // 0.15% annual fee, deducted from all holders proportionally\n        // Implementation: reduce totalSupply by 0.15%/365 per day\n        // (Requires periodic on-chain storage fee deduction mechanism)\n    }\n}',
       },
       {
         type: "code",
@@ -7883,13 +7896,13 @@ const rawServices: RawService[] = [
         heading:
           "GameFi Development Company — Blockchain Games That Generate Revenue, Retain Players, and Survive Their Own Token Launch",
         content:
-          "We have been building blockchain game infrastructure since 2022. 1,000+ projects delivered. We build GameFi ecosystems with tokenomics models that sustain player economies — not just launch them. The global GameFi market is projected to reach $301 billion by 2030. — Allied Market Research, 2024. The difference between a GameFi project that becomes a platform and one that inflates and collapses is almost entirely the quality of the economic design produced before the first line of code is written.",
+          "We have been building blockchain game infrastructure since 2022. 1,000+ projects delivered company-wide. We build GameFi ecosystems with tokenomics models that sustain player economies — not just launch them. The global GameFi market is projected to reach $301 billion by 2030. — Allied Market Research, 2024. The difference between a GameFi project that becomes a platform and one that inflates and collapses is almost entirely the quality of the economic design produced before the first line of code is written.",
       },
       {
         type: "text",
         heading: "Trust indicators",
         content:
-          "✦ Blockchain gaming infrastructure since 2022\n✦ 1,000+ projects across gaming, finance, and digital assets\n✦ Smart contracts, NFT in-game assets, P2E mechanics, tokenomics design\n✦ Ethereum, Polygon, Solana, BNB Chain, Avalanche\n✦ Every game contract independently audited before mainnet deployment",
+          "✦ Blockchain gaming infrastructure since 2022\n✦ 1,000+ projects delivered company-wide\n✦ Smart contracts, NFT in-game assets, P2E mechanics, tokenomics design\n✦ Ethereum, Polygon, Solana, BNB Chain, Avalanche\n✦ Every game contract independently audited before mainnet deployment",
       },
       {
         type: "text",
@@ -8042,13 +8055,13 @@ const rawServices: RawService[] = [
         heading:
           "GameFi Development Company — Blockchain Games That Generate Revenue, Retain Players, and Survive Their Own Token Launch",
         content:
-          "We have been building blockchain game infrastructure since 2022. 1,000+ projects delivered. We build GameFi ecosystems with tokenomics models that sustain player economies — not just launch them. The global GameFi market is projected to reach $301 billion by 2030. — Allied Market Research, 2024. The difference between a GameFi project that becomes a platform and one that inflates and collapses is almost entirely the quality of the economic design produced before the first line of code is written.",
+          "We have been building blockchain game infrastructure since 2022. 1,000+ projects delivered company-wide. We build GameFi ecosystems with tokenomics models that sustain player economies — not just launch them. The global GameFi market is projected to reach $301 billion by 2030. — Allied Market Research, 2024. The difference between a GameFi project that becomes a platform and one that inflates and collapses is almost entirely the quality of the economic design produced before the first line of code is written.",
       },
       {
         type: "text",
         heading: "Trust indicators",
         content:
-          "✦ Blockchain gaming infrastructure since 2022\n✦ 1,000+ projects across gaming, finance, and digital assets\n✦ Smart contracts, NFT in-game assets, P2E mechanics, tokenomics design\n✦ Ethereum, Polygon, Solana, BNB Chain, Avalanche\n✦ Every game contract independently audited before mainnet deployment",
+          "✦ Blockchain gaming infrastructure since 2022\n✦ 1,000+ projects delivered company-wide\n✦ Smart contracts, NFT in-game assets, P2E mechanics, tokenomics design\n✦ Ethereum, Polygon, Solana, BNB Chain, Avalanche\n✦ Every game contract independently audited before mainnet deployment",
       },
       {
         type: "text",
@@ -8520,7 +8533,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "The Flash Loan Attack Framework",
         content:
-          "Before your auditor does, simulate flash loan attacks against every public function in your protocol. Here is the framework we use for all DeFi protocol security reviews.\n\nA flash loan gives an attacker $1B+ for one transaction at near-zero cost. The question for every DeFi protocol function: **If an attacker could borrow $1B and do anything in a single transaction, what could they do to this protocol?**",
+          "Before your auditor does, simulate flash loan attacks against every public function in your protocol. Here is the framework we use for all DeFi protocol security reviews.\n\nA flash loan gives an attacker $1B+ for one transaction with no collateral — only a small fee (Aave V3 charges 0.05% by default, about $500,000 on $1B), which a profitable exploit easily covers. The question for every DeFi protocol function: **If an attacker could borrow $1B and do anything in a single transaction, what could they do to this protocol?**",
       },
       {
         type: "code",
@@ -8675,7 +8688,7 @@ const rawServices: RawService[] = [
         type: "text",
         heading: "Startup-Specific Development Approach",
         content:
-          "We have helped 200+ blockchain startups go from whitepaper to production. Startups need speed and capital efficiency. Here is how we structure engagements for pre-seed through Series A companies.\n\n**Speed over perfection (at MVP stage):** A startup's primary goal is proving product-market fit before the money runs out. We scope MVPs aggressively — minimum viable smart contracts, minimum viable UI, testnet deployment — to get to real user feedback within 10–12 weeks.\n\n**Audit timing:** For startups, full security audits are expensive and slow. Our recommendation: build with security-first code practices (CEI, no unsafe patterns, documented invariants), conduct an internal security review, then get a formal audit before mainnet launch when user funds are at risk. Testnet does not require the same audit investment as mainnet.\n\n**Modular codebase:** Build for iteration. Smart contract architecture that allows parameter adjustment via governance (fee rates, collateral factors) without redeployment reduces iteration cost dramatically.",
+          "We help blockchain startups go from whitepaper to production. Startups need speed and capital efficiency. Here is how we structure engagements for pre-seed through Series A companies.\n\n**Speed over perfection (at MVP stage):** A startup's primary goal is proving product-market fit before the money runs out. We scope MVPs aggressively — minimum viable smart contracts, minimum viable UI, testnet deployment — to get to real user feedback within 10–12 weeks.\n\n**Audit timing:** For startups, full security audits are expensive and slow. Our recommendation: build with security-first code practices (CEI, no unsafe patterns, documented invariants), conduct an internal security review, then get a formal audit before mainnet launch when user funds are at risk. Testnet does not require the same audit investment as mainnet.\n\n**Modular codebase:** Build for iteration. Smart contract architecture that allows parameter adjustment via governance (fee rates, collateral factors) without redeployment reduces iteration cost dramatically.",
       },
       {
         type: "table",
@@ -9073,6 +9086,7 @@ const normalizeService = (raw: RawService): Service => {
     sidebar: normalizeSidebar(raw, sections),
     caseStudy: raw.caseStudy,
     testimonials: raw.testimonials,
+    relatedGuides: raw.relatedGuides,
   };
 };
 

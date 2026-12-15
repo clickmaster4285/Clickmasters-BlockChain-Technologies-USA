@@ -79,7 +79,7 @@ Each supplier needed a node, a set of credentials and a way to create records wi
 | Supplier compliance (records current) | 79% | 98.4% | +19.4 points |
 | Automaker SLA compliance | 1 violation/year | 0 violations | Eliminated |
 
-Figures as reported by the client 12 months after go-live.
+Modeled figures for this illustrative scenario, 12 months after go-live.
 
 **Development cost:** $238,000 for the Fabric network, data model, supplier onboarding and automaker access. **Payback:** 11.3 months.
 
@@ -122,7 +122,7 @@ They are read-only nodes with auditor access. Automakers can check any component
 
 ### What did the project cost and how fast did it pay back?
 
-$238,000. The client reports a $252,000 annual saving and a payback of 11.3 months. See [example engagements](/example-engagements) for typical enterprise budgets.
+$238,000. The scenario models a $252,000 annual saving and a payback of 11.3 months. See [example engagements](/example-engagements) for typical enterprise budgets.
 
 ### How many suppliers do you need before a shared ledger makes sense?
 

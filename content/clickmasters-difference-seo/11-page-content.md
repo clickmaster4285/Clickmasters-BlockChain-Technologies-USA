@@ -132,7 +132,7 @@ Named engineers with blockchain work you can review, security that starts at des
 
 ### How is ClickMasters different from other blockchain development companies?
 
-Engineers and architects own the work from the first call, security review is part of every build, tools are chosen per project, and one project lead stays with you from discovery through post-launch support. We have built blockchain systems since 2022, across 1,000+ projects.
+Engineers and architects own the work from the first call, security review is part of every build, tools are chosen per project, and one project lead stays with you from discovery through post-launch support. We were founded in 2022 and have delivered 1,000+ projects.
 
 ### Does ClickMasters audit its own smart contracts?
 

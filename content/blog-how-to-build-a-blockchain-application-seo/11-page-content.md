@@ -320,7 +320,7 @@ A small team for the escrow app is a product lead, one or two smart contract eng
 
 ## Where a Development Partner Fits
 
-You can build a blockchain application in-house if you have experienced smart contract engineers and security discipline. Many teams bring in a partner for the parts with the most risk. Clickmasters has built blockchain systems since 2022 and delivered more than 1,000 projects. Depending on the project, our teams cover:
+You can build a blockchain application in-house if you have experienced smart contract engineers and security discipline. Many teams bring in a partner for the parts with the most risk. Clickmasters, founded in 2022, has delivered more than 1,000 projects. Depending on the project, our teams cover:
 
 - the whole build through our [blockchain development](/service/blockchain-development-services) and [dApp development](/service/dapp-development) services;
 - [smart contracts and audit preparation](/service/smart-contract-development);

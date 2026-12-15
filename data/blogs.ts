@@ -615,6 +615,136 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "web3-app-development-timeline",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-15",
+    readMinutes: 13,
+    excerpt:
+      "How long it takes to build a Web3 app, by scope and phase: discovery, contracts, frontend, audit booking and fixes, testnet beta, launch and the delays to plan for.",
+    services: [
+      {
+        label: "Web3 Development Company",
+        href: "/service/web3-development-company",
+        desc: "Full-stack Web3 apps from contracts to launch.",
+      },
+      {
+        label: "Smart Contract Development",
+        href: "/service/smart-contract-development",
+        desc: "Tested, audit-ready contracts.",
+      },
+      {
+        label: "Web3 Mobile App Development",
+        href: "/service/web3-mobile-app-development",
+        desc: "iOS and Android apps with wallet support.",
+      },
+    ],
+  },
+  {
+    slug: "gamefi-security",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-15",
+    readMinutes: 13,
+    excerpt:
+      "GameFi security risks across contracts, game servers, keys, wallets, bridges and bots, what verified incidents teach, and a pre-launch checklist for studios.",
+    services: [
+      {
+        label: "GameFi Development Company",
+        href: "/service/gamefi-development-company",
+        desc: "Game economies, item contracts and player wallets.",
+      },
+      {
+        label: "GameFi Smart Contract Suite",
+        href: "/service/gamefi-smart-contract-suite",
+        desc: "Token, item, staking and tournament contracts.",
+      },
+      {
+        label: "Blockchain Advisory and Security",
+        href: "/service/blockchain-advisory-security",
+        desc: "Threat models, key management and incident response.",
+      },
+    ],
+  },
+  {
+    slug: "does-my-business-need-blockchain",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-15",
+    readMinutes: 13,
+    excerpt:
+      "A practical feasibility checklist: six questions to test a use case, blockchain vs database, cost of ownership, lessons from closed networks and a no-go test.",
+    services: [
+      {
+        label: "Blockchain Consulting",
+        href: "/service/blockchain-consulting",
+        desc: "Feasibility, platform selection and vendor review.",
+      },
+      {
+        label: "Blockchain Project Planning",
+        href: "/service/blockchain-project-planning",
+        desc: "Scope, architecture and roadmap before you build.",
+      },
+      {
+        label: "Enterprise Blockchain Solutions",
+        href: "/service/enterprise-blockchain-solutions",
+        desc: "Permissioned and hybrid systems for organisations.",
+      },
+    ],
+  },
+  {
+    slug: "crypto-payment-reconciliation",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-15",
+    readMinutes: 13,
+    excerpt:
+      "How to match on-chain payments to orders and invoices, make webhooks safe to automate, classify payment exceptions and keep audit-ready accounting records.",
+    services: [
+      {
+        label: "Crypto Payment Gateway Development",
+        href: "/service/crypto-payment-gateway-development",
+        desc: "Stablecoin checkout, settlement and reconciliation.",
+      },
+      {
+        label: "Crypto Tax Reporting Integration",
+        href: "/service/crypto-tax-reporting-integration",
+        desc: "Tax data pipelines and Form 1099-DA exports.",
+      },
+      {
+        label: "Crypto Wallet Development",
+        href: "/service/crypto-wallet-development",
+        desc: "Custody, addresses, sweeps and refunds.",
+      },
+    ],
+  },
+  {
+    slug: "blockchain-consortium-governance-for-banks",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-15",
+    readMinutes: 13,
+    excerpt:
+      "How banks govern a shared blockchain network: operating models, responsibilities, validators, upgrades, confidentiality between banks, incidents and exit.",
+    services: [
+      {
+        label: "Blockchain Consulting for Banks",
+        href: "/service/blockchain-consulting-banks",
+        desc: "Network choice, vendor selection and third-party risk.",
+      },
+      {
+        label: "Enterprise Blockchain Governance",
+        href: "/service/enterprise-blockchain-governance",
+        desc: "Consortium governance documents and structures.",
+      },
+      {
+        label: "Blockchain Consulting",
+        href: "/service/blockchain-consulting",
+        desc: "Feasibility, platform selection and roadmaps.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>

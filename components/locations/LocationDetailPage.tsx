@@ -20,33 +20,24 @@ import {
   ArrowRight,
   ArrowUpRight,
   BadgeCheck,
-  Blocks,
   BriefcaseBusiness,
-  Building2,
   Check,
   ChevronRight,
   ChevronDown,
   CircleCheckBig,
   Clock3,
   Code2,
-  Cpu,
-  Database,
   FileText,
   Globe2,
   Home,
-  Landmark,
-  Layers3,
   Map,
   MapPin,
-  Network,
   Orbit,
   Rocket,
   Search,
   ShieldCheck,
   Sparkles,
-  Users2,
   Workflow,
-  Zap,
 } from "lucide-react";
 
 import { Navbar } from "@/components/landing/Navbar";
@@ -168,95 +159,16 @@ const navigationItems: Array<{
   },
 ];
 
-const serviceCards = [
-  {
-    icon: Blocks,
-    number: "01",
-    title: "Custom Blockchain Platforms",
-    shortDescription:
-      "Scalable blockchain products built around your business model and operational workflows.",
-    details: [
-      "Private and public blockchain platforms",
-      "Custom permissions and participant roles",
-      "Enterprise dashboards and workflows",
-    ],
-  },
-  {
-    icon: Code2,
-    number: "02",
-    title: "Smart Contract Development",
-    shortDescription:
-      "Secure smart contracts designed for automation, transactions, assets, and agreements.",
-    details: [
-      "Contract architecture and development",
-      "Testing and vulnerability reviews",
-      "Deployment and upgrade planning",
-    ],
-  },
-  {
-    icon: Layers3,
-    number: "03",
-    title: "Web3 Product Engineering",
-    shortDescription:
-      "Modern Web3 applications with intuitive interfaces and production-ready infrastructure.",
-    details: [
-      "Web and mobile application development",
-      "Wallet and protocol integrations",
-      "User onboarding and transaction flows",
-    ],
-  },
-  {
-    icon: Database,
-    number: "04",
-    title: "Tokenization Solutions",
-    shortDescription:
-      "Digital asset and tokenization systems for ownership, investment, access, and utility.",
-    details: [
-      "Asset and real-world asset tokenization",
-      "Investor and ownership management",
-      "Compliance-ready product architecture",
-    ],
-  },
-  {
-    icon: Network,
-    number: "05",
-    title: "Enterprise Integrations",
-    shortDescription:
-      "Connect blockchain products with existing software, data, payments, and operations.",
-    details: [
-      "API and ERP integrations",
-      "Payment and identity systems",
-      "Off-chain and on-chain data flows",
-    ],
-  },
-  {
-    icon: ShieldCheck,
-    number: "06",
-    title: "Security and Optimization",
-    shortDescription:
-      "Improve smart-contract security, infrastructure reliability, and product performance.",
-    details: [
-      "Architecture and security reviews",
-      "Monitoring and incident planning",
-      "Performance and infrastructure scaling",
-    ],
-  },
-];
-
 const processSteps = [
   {
     number: "01",
     icon: Search,
     title: "Discovery",
-    description:
-      "We study your business, users, location, industry, competitors, integrations, and expected product outcomes.",
   },
   {
     number: "02",
     icon: Map,
     title: "Architecture",
-    description:
-      "We define the blockchain network, product scope, workflows, permissions, integrations, and technical roadmap.",
   },
   {
     number: "03",
@@ -269,35 +181,6 @@ const processSteps = [
     number: "04",
     icon: Rocket,
     title: "Launch and Scale",
-    description:
-      "We test, deploy, monitor, improve, and scale the platform as users and transaction volumes increase.",
-  },
-];
-
-const expertiseCards = [
-  {
-    icon: Landmark,
-    title: "Regional Understanding",
-    description:
-      "Product decisions are aligned with local industries, customer expectations, regulations, and business operations.",
-  },
-  {
-    icon: Cpu,
-    title: "Technical Architecture",
-    description:
-      "Every solution is planned around security, scalability, integrations, data flows, and long-term maintainability.",
-  },
-  {
-    icon: Users2,
-    title: "User-Centred Products",
-    description:
-      "Complex blockchain functionality is converted into clear and intuitive experiences for real users.",
-  },
-  {
-    icon: Zap,
-    title: "Continuous Optimization",
-    description:
-      "We improve performance, infrastructure, functionality, and usability after the initial product launch.",
   },
 ];
 
@@ -340,6 +223,10 @@ export default function LocationDetailPage({
 
   const faqItems = location.faqs || [];
 
+  const cityServices = location.services || [];
+
+  const cityLinks = location.links || [];
+
   const stats = useMemo(
     () => [
       {
@@ -347,8 +234,8 @@ export default function LocationDetailPage({
         label: "Primary market",
       },
       {
-        value: location.country || "Global",
-        label: "Delivery coverage",
+        value: "Remote",
+        label: "Delivery model",
       },
       {
         value: "360°",
@@ -359,7 +246,7 @@ export default function LocationDetailPage({
         label: "Projects delivered",
       },
     ],
-    [location.city, location.country, locationName],
+    [location.city, locationName],
   );
 
   useEffect(() => {
@@ -573,6 +460,7 @@ export default function LocationDetailPage({
                   heroImage={heroImage}
                   heroTitle={heroTitle}
                   locationName={locationName}
+                  locationLabel={location.state || locationName}
                 />
               </div>
 
@@ -616,7 +504,9 @@ export default function LocationDetailPage({
               {navigationItems.map((item) => {
                 const isActive = activeSection === item.id;
 
-                const sectionExists = item.id !== "faq" || faqItems.length > 0;
+                const sectionExists =
+                  (item.id !== "faq" || faqItems.length > 0) &&
+                  (item.id !== "services" || cityServices.length > 0);
 
                 if (!sectionExists) {
                   return null;
@@ -642,129 +532,48 @@ export default function LocationDetailPage({
           </div>
 
           {/* =====================================================
-              Expertise Cards
-          ====================================================== */}
-
-          <section className="pt-24">
-            <SectionHeading
-              eyebrow="Why ClickMasters"
-              title={`Built for the Business Environment in ${locationName}`}
-              description="We combine local business understanding with global blockchain engineering standards, helping organisations move from product idea to secure and scalable implementation."
-            />
-
-            <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
-              {expertiseCards.map((card) => {
-                const Icon = card.icon;
-
-                return (
-                  <SpotlightCard
-                    key={card.title}
-                    className="group min-h-[310px] p-7"
-                  >
-                    <div className="relative z-10 flex h-full flex-col">
-                      <span className="grid h-14 w-14 place-items-center rounded-2xl border border-amber-base/20 bg-amber-base/[0.08] text-amber-base transition-all duration-300 group-hover:scale-110 group-hover:bg-amber-base group-hover:text-bg-base">
-                        <Icon className="h-6 w-6" />
-                      </span>
-
-                      <h2 className="mt-8 text-xl font-black text-text-primary">
-                        {card.title}
-                      </h2>
-
-                      <p className="mt-4 text-sm leading-7 text-silver">
-                        {card.description}
-                      </p>
-
-                      <div className="mt-auto pt-7">
-                        <span className="inline-flex items-center gap-2 text-xs font-black text-amber-base opacity-70 transition-opacity group-hover:opacity-100">
-                          Learn through delivery
-                          <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-                        </span>
-                      </div>
-                    </div>
-                  </SpotlightCard>
-                );
-              })}
-            </div>
-          </section>
-
-          {/* =====================================================
               Services
           ====================================================== */}
 
-          <section id="services" className="scroll-mt-32 pt-24">
-            <SectionHeading
-              eyebrow="Core Capabilities"
-              title={`Blockchain Services Available in ${locationName}`}
-              description="Each product is planned around real business requirements, user workflows, technical integrations, security considerations, and future growth."
-            />
+          {cityServices.length > 0 && (
+            <section id="services" className="scroll-mt-32 pt-24">
+              <SectionHeading
+                eyebrow="Relevant Services"
+                title={`Services That Fit ${locationName} Projects`}
+              />
 
-            <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
-              {serviceCards.map((service) => {
-                const Icon = service.icon;
-
-                return (
-                  <article
-                    key={service.title}
-                    className="group relative min-h-[390px] overflow-hidden rounded-[2rem] border border-white/[0.09] bg-surface p-7 transition-all duration-500 hover:-translate-y-2 hover:border-amber-base/35 hover:shadow-[0_30px_90px_rgba(0,0,0,0.26)]"
+              <div className="mt-12 grid gap-5 md:grid-cols-2">
+                {cityServices.map((service, index) => (
+                  <Link
+                    key={service.href}
+                    href={service.href}
+                    className="group relative flex flex-col overflow-hidden rounded-[2rem] border border-white/[0.09] bg-surface p-7 transition-all duration-500 hover:-translate-y-2 hover:border-amber-base/35 hover:shadow-[0_30px_90px_rgba(0,0,0,0.26)]"
                   >
-                    <div className="absolute -right-20 -top-20 h-52 w-52 rounded-full bg-amber-base/[0.04] blur-[60px] transition-all duration-500 group-hover:bg-amber-base/[0.11]" />
-
                     <div className="absolute inset-x-7 top-0 h-px origin-left scale-x-0 bg-gradient-to-r from-amber-base to-transparent transition-transform duration-500 group-hover:scale-x-100" />
 
-                    <div className="relative z-10 flex h-full flex-col">
-                      <div className="flex items-start justify-between gap-5">
-                        <span className="grid h-14 w-14 place-items-center rounded-2xl border border-white/[0.09] bg-bg-base text-amber-base transition-all duration-500 group-hover:rotate-3 group-hover:scale-110 group-hover:border-amber-base/30 group-hover:bg-amber-base group-hover:text-bg-base">
-                          <Icon className="h-6 w-6" />
-                        </span>
+                    <div className="flex items-start justify-between gap-5">
+                      <h3 className="text-xl font-black leading-tight tracking-[-0.02em] text-text-primary transition-colors duration-300 group-hover:text-amber-base">
+                        {service.label}
+                      </h3>
 
-                        <span className="font-mono text-xs font-bold text-amber-base/40">
-                          {service.number}
-                        </span>
-                      </div>
-
-                      <h2 className="mt-8 text-2xl font-black leading-tight tracking-[-0.025em] text-text-primary transition-colors duration-300 group-hover:text-amber-base">
-                        {service.title}
-                      </h2>
-
-                      <p className="mt-4 text-sm leading-7 text-silver">
-                        {service.shortDescription}
-                      </p>
-
-                      <div className="mt-6 grid gap-3 overflow-hidden">
-                        {service.details.map((detail, index) => (
-                          <div
-                            key={detail}
-                            className="flex translate-y-4 items-start gap-3 opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100"
-                            style={{
-                              transitionDelay: `${index * 70}ms`,
-                            }}
-                          >
-                            <span className="mt-1 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-amber-base/10 text-amber-base">
-                              <Check className="h-3 w-3" />
-                            </span>
-
-                            <span className="text-xs leading-6 text-silver">
-                              {detail}
-                            </span>
-                          </div>
-                        ))}
-                      </div>
-
-                      <div className="mt-auto flex items-center justify-between border-t border-white/[0.08] pt-5">
-                        <span className="text-xs font-black text-text-primary transition-colors group-hover:text-amber-base">
-                          Explore capability
-                        </span>
-
-                        <span className="grid h-9 w-9 place-items-center rounded-full border border-white/[0.09] text-amber-base transition-all duration-300 group-hover:border-amber-base group-hover:bg-amber-base group-hover:text-bg-base">
-                          <ArrowUpRight className="h-4 w-4" />
-                        </span>
-                      </div>
+                      <span className="font-mono text-xs font-bold text-amber-base/40">
+                        {String(index + 1).padStart(2, "0")}
+                      </span>
                     </div>
-                  </article>
-                );
-              })}
-            </div>
-          </section>
+
+                    <p className="mt-4 text-sm leading-7 text-silver">
+                      {service.reason}
+                    </p>
+
+                    <span className="mt-auto inline-flex items-center gap-2 pt-6 text-xs font-black text-amber-base">
+                      View service
+                      <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                    </span>
+                  </Link>
+                ))}
+              </div>
+            </section>
+          )}
 
           {/* =====================================================
               Dynamic Location Content
@@ -781,12 +590,6 @@ export default function LocationDetailPage({
                 <h2 className="mt-6 text-3xl font-black tracking-[-0.04em] text-text-primary md:text-5xl">
                   Blockchain Development in {locationName}
                 </h2>
-
-                <p className="mt-6 max-w-xl text-sm leading-7 text-silver md:text-base">
-                  Explore the market opportunities, technical capabilities, use
-                  cases, and delivery considerations relevant to businesses in
-                  this location.
-                </p>
 
                 <div className="mt-8 rounded-[1.7rem] border border-white/[0.09] bg-surface p-6">
                   <div className="flex items-center gap-3">
@@ -825,6 +628,35 @@ export default function LocationDetailPage({
                         index={index}
                       />
                     ))}
+
+                    {cityLinks.length > 0 && (
+                      <div className="pt-4">
+                        <h3 className="text-xl font-black text-text-primary">
+                          Further reading for {locationName}
+                        </h3>
+
+                        <ul className="mt-5 grid gap-3 md:grid-cols-2">
+                          {cityLinks.map((link) => (
+                            <li key={link.href}>
+                              <Link
+                                href={link.href}
+                                className="group flex items-start justify-between gap-4 rounded-2xl border border-white/[0.08] bg-surface p-5 transition-all duration-300 hover:-translate-y-1 hover:border-amber-base/25"
+                              >
+                                <span>
+                                  <span className="block text-[10px] font-black uppercase tracking-[0.18em] text-amber-base">
+                                    {link.kind}
+                                  </span>
+                                  <span className="mt-2 block text-sm font-bold leading-6 text-text-primary group-hover:text-amber-base">
+                                    {link.label}
+                                  </span>
+                                </span>
+                                <ArrowUpRight className="mt-1 h-4 w-4 shrink-0 text-amber-base" />
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
                   </div>
                 ) : (
                   <SpotlightCard className="p-8 md:p-10">
@@ -865,7 +697,6 @@ export default function LocationDetailPage({
                 centered
                 eyebrow="Delivery Process"
                 title="From Initial Idea to Production-Ready Product"
-                description="A clear delivery process reduces technical risk, keeps business priorities visible, and makes future scaling easier."
               />
 
               <div className="relative mt-14 grid gap-5 lg:grid-cols-4">
@@ -889,16 +720,22 @@ export default function LocationDetailPage({
                         </span>
                       </div>
 
-                      <h2 className="mt-7 text-xl font-black text-text-primary">
+                      <h3 className="mt-7 text-xl font-black text-text-primary">
                         {step.title}
-                      </h2>
-
-                      <p className="mt-4 text-sm leading-7 text-silver">
-                        {step.description}
-                      </p>
+                      </h3>
                     </article>
                   );
                 })}
+              </div>
+
+              <div className="relative mt-10 text-center">
+                <Link
+                  href="/process"
+                  className="group inline-flex items-center gap-2 text-sm font-black text-amber-base"
+                >
+                  How each delivery phase works
+                  <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                </Link>
               </div>
             </div>
           </section>
@@ -919,12 +756,6 @@ export default function LocationDetailPage({
                   <h2 className="mt-6 text-3xl font-black tracking-[-0.04em] text-text-primary md:text-5xl">
                     Blockchain Development FAQs for {locationName}
                   </h2>
-
-                  <p className="mt-6 max-w-xl text-sm leading-7 text-silver md:text-base">
-                    Important information about product development,
-                    architecture, security, integrations, project timelines, and
-                    engagement.
-                  </p>
                 </div>
 
                 <div className="space-y-3">
@@ -949,9 +780,8 @@ export default function LocationDetailPage({
             <section id="related" className="scroll-mt-32 pt-24">
               <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
                 <SectionHeading
-                  eyebrow="Global Coverage"
+                  eyebrow="Nearby Markets"
                   title="Explore More Locations"
-                  description="Discover blockchain development capabilities across other major technology and business markets."
                 />
 
                 <Link
@@ -1045,10 +875,12 @@ function HeroVisual({
   heroImage,
   heroTitle,
   locationName,
+  locationLabel,
 }: {
   heroImage?: string;
   heroTitle: string;
   locationName: string;
+  locationLabel: string;
 }) {
   return (
     <div className="relative min-h-[520px] overflow-hidden border-t border-white/[0.08] lg:min-h-full lg:border-l lg:border-t-0">
@@ -1138,7 +970,7 @@ function HeroVisual({
             <span className="absolute h-full w-full animate-ping rounded-full bg-amber-base opacity-50" />
             <span className="relative h-2.5 w-2.5 rounded-full bg-amber-base" />
           </span>
-          Active delivery market
+          {locationLabel}
         </span>
       </div>
 
@@ -1245,7 +1077,7 @@ function SectionHeading({
 }: {
   eyebrow: string;
   title: string;
-  description: string;
+  description?: string;
   centered?: boolean;
 }) {
   return (
@@ -1262,14 +1094,16 @@ function SectionHeading({
         {title}
       </h2>
 
-      <p
-        className={[
-          "mt-6 max-w-2xl text-sm leading-7 text-silver md:text-base",
-          centered ? "mx-auto" : "",
-        ].join(" ")}
-      >
-        {description}
-      </p>
+      {description && (
+        <p
+          className={[
+            "mt-6 max-w-2xl text-sm leading-7 text-silver md:text-base",
+            centered ? "mx-auto" : "",
+          ].join(" ")}
+        >
+          {description}
+        </p>
+      )}
     </div>
   );
 }
@@ -1312,17 +1146,17 @@ function ContentBlockRenderer({
   if (block.type === "heading") {
     if (block.level === 4) {
       return (
-        <h2 className="pt-3 text-xl font-black text-text-primary">
+        <h4 className="pt-3 text-xl font-black text-text-primary">
           {block.text}
-        </h2>
+        </h4>
       );
     }
 
     if (block.level === 3) {
       return (
-        <h2 className="pt-5 text-2xl font-black tracking-[-0.025em] text-text-primary md:text-3xl">
+        <h3 className="pt-5 text-2xl font-black tracking-[-0.025em] text-text-primary md:text-3xl">
           {block.text}
-        </h2>
+        </h3>
       );
     }
 
@@ -1530,9 +1364,9 @@ function RelatedLocationCard({ location }: { location: LocationEntry }) {
           Blockchain Development
         </p>
 
-        <h2 className="mt-4 text-xl font-black leading-snug text-text-primary transition-colors duration-300 group-hover:text-amber-base">
+        <h3 className="mt-4 text-xl font-black leading-snug text-text-primary transition-colors duration-300 group-hover:text-amber-base">
           {location.title}
-        </h2>
+        </h3>
 
         <p className="mt-4 line-clamp-3 text-sm leading-7 text-silver">
           {location.excerpt}

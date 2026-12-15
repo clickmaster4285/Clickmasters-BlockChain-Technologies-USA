@@ -20,7 +20,6 @@ import {
   ArrowRight,
   ArrowUpRight,
   BadgeCheck,
-  Blocks,
   BriefcaseBusiness,
   Check,
   ChevronDown,
@@ -28,22 +27,17 @@ import {
   CircleCheckBig,
   Clock3,
   Code2,
-  Cpu,
-  Database,
   FileText,
   Globe2,
   Handshake,
   Home,
-  Layers3,
   Network,
   Orbit,
   Rocket,
   Search,
   ShieldCheck,
   Sparkles,
-  Users2,
   Workflow,
-  Zap,
 } from "lucide-react";
 
 import { Navbar } from "@/components/landing/Navbar";
@@ -168,7 +162,7 @@ const navigationItems: Array<{
   },
   {
     id: "capabilities",
-    label: "Capabilities",
+    label: "Services",
   },
   {
     id: "partner-content",
@@ -184,142 +178,28 @@ const navigationItems: Array<{
   },
 ];
 
-const capabilityCards = [
-  {
-    icon: Blocks,
-    number: "01",
-    title: "Technical Integration",
-    shortDescription:
-      "Secure implementation of partner technologies inside production blockchain products.",
-    details: [
-      "Architecture and integration planning",
-      "SDK, API, and smart contract integration",
-      "Testing and production validation",
-    ],
-  },
-  {
-    icon: ShieldCheck,
-    number: "02",
-    title: "Security Review",
-    shortDescription:
-      "Security requirements are evaluated before partner tools enter the production environment.",
-    details: [
-      "Threat and dependency analysis",
-      "Access-control planning",
-      "Failure and recovery scenarios",
-    ],
-  },
-  {
-    icon: Layers3,
-    number: "03",
-    title: "Product Architecture",
-    shortDescription:
-      "Each integration is selected according to the product workflow, users, and expected scale.",
-    details: [
-      "On-chain and off-chain workflows",
-      "Infrastructure dependencies",
-      "Long-term scalability planning",
-    ],
-  },
-  {
-    icon: Database,
-    number: "04",
-    title: "Data and Infrastructure",
-    shortDescription:
-      "Partner platforms are connected with backend systems, databases, APIs, and monitoring.",
-    details: [
-      "Backend and API integrations",
-      "Event and transaction processing",
-      "Monitoring and observability",
-    ],
-  },
-  {
-    icon: Network,
-    number: "05",
-    title: "Multi-System Connectivity",
-    shortDescription:
-      "Connect blockchain infrastructure with payments, identity, analytics, and enterprise software.",
-    details: [
-      "Third-party system integration",
-      "Cross-chain and multi-chain support",
-      "Enterprise application connectivity",
-    ],
-  },
-  {
-    icon: Rocket,
-    number: "06",
-    title: "Deployment and Scaling",
-    shortDescription:
-      "Move from development to production with reliability, monitoring, and scaling support.",
-    details: [
-      "Production deployment planning",
-      "Performance optimization",
-      "Upgrades and ongoing maintenance",
-    ],
-  },
-];
-
 const processSteps = [
   {
     number: "01",
     icon: Search,
     title: "Requirement Analysis",
-    description:
-      "We evaluate your business model, product architecture, users, transaction volume, compliance needs, and technical constraints.",
   },
   {
     number: "02",
     icon: Workflow,
     title: "Integration Design",
-    description:
-      "We define how the partner technology connects with smart contracts, backend systems, wallets, APIs, and user workflows.",
   },
   {
     number: "03",
     icon: Code2,
     title: "Implementation",
-    description:
-      "Our engineers configure and integrate the technology with secure error handling, access control, monitoring, and testing.",
   },
   {
     number: "04",
     icon: Rocket,
     title: "Launch and Support",
-    description:
-      "We deploy, monitor, optimize, maintain, and upgrade the integration as the blockchain product grows.",
   },
 ];
-
-const expertiseCards = [
-  {
-    icon: Cpu,
-    title: "Technical Evaluation",
-    description:
-      "We assess whether the technology fits your architecture, scale, security requirements, and long-term product roadmap.",
-  },
-  {
-    icon: ShieldCheck,
-    title: "Security-First Integration",
-    description:
-      "Access control, key management, data protection, failure handling, and infrastructure security are considered from the beginning.",
-  },
-  {
-    icon: Users2,
-    title: "User Experience",
-    description:
-      "Partner technology is integrated without creating unnecessary friction for end users or internal teams.",
-  },
-  {
-    icon: Zap,
-    title: "Ongoing Optimization",
-    description:
-      "We monitor reliability, performance, pricing, vendor changes, and product requirements after launch.",
-  },
-];
-
-/* =========================================================
-   Main Component
-========================================================= */
 
 export default function PartnerDetailPage({
   partner,
@@ -357,11 +237,17 @@ export default function PartnerDetailPage({
 
   const faqItems = partner.faqs;
 
+  const relationship = partner.relationship;
+
+  const partnerServices = partner.services || [];
+
+  const partnerLinks = partner.links || [];
+
   const stats = useMemo(
     () => [
       {
         value: partnerName,
-        label: "Technology partner",
+        label: partner.relationship?.label || "Partner",
       },
       {
         value: partnerType,
@@ -376,7 +262,7 @@ export default function PartnerDetailPage({
         label: "Projects delivered",
       },
     ],
-    [partnerName, partnerType],
+    [partnerName, partnerType, partner.relationship?.label],
   );
 
   useEffect(() => {
@@ -638,7 +524,9 @@ export default function PartnerDetailPage({
               {navigationItems.map((item) => {
                 const isActive = activeSection === item.id;
 
-                const sectionExists = item.id !== "faq" || faqItems.length > 0;
+                const sectionExists =
+                  (item.id !== "faq" || faqItems.length > 0) &&
+                  (item.id !== "capabilities" || partnerServices.length > 0);
 
                 if (!sectionExists) {
                   return null;
@@ -664,129 +552,78 @@ export default function PartnerDetailPage({
           </div>
 
           {/* =====================================================
-              Expertise Cards
+              Relationship
           ====================================================== */}
 
-          <section className="pt-24">
-            <SectionHeading
-              eyebrow="Why This Integration"
-              title={`Production-Ready ${partnerName}`}
-              description="We evaluate each partner technology according to security, technical fit, user experience, infrastructure requirements, cost, reliability, and long-term product scalability."
-            />
+          {relationship && (
+            <section className="pt-24">
+              <SectionHeading
+                eyebrow="Relationship"
+                title={`How ClickMasters Works With ${partnerName}`}
+              />
 
-            <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
-              {expertiseCards.map((card) => {
-                const Icon = card.icon;
-
-                return (
-                  <SpotlightCard
-                    key={card.title}
-                    className="group min-h-[310px] p-7"
-                  >
-                    <div className="relative z-10 flex h-full flex-col">
-                      <span className="grid h-14 w-14 place-items-center rounded-2xl border border-amber-base/20 bg-amber-base/[0.08] text-amber-base transition-all duration-300 group-hover:scale-110 group-hover:bg-amber-base group-hover:text-bg-base">
-                        <Icon className="h-6 w-6" />
-                      </span>
-
-                      <h2 className="mt-8 text-xl font-black text-text-primary">
-                        {card.title}
-                      </h2>
-
-                      <p className="mt-4 text-sm leading-7 text-silver">
-                        {card.description}
-                      </p>
-
-                      <div className="mt-auto pt-7">
-                        <span className="inline-flex items-center gap-2 text-xs font-black text-amber-base opacity-70 transition-opacity group-hover:opacity-100">
-                          Integration expertise
-                          <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
-                        </span>
-                      </div>
+              <dl className="mt-12 grid gap-5 md:grid-cols-3">
+                {[
+                  { term: "Relationship", value: relationship.label },
+                  { term: "How you get access", value: relationship.access },
+                  { term: "What we do", value: relationship.role },
+                ].map((row) => (
+                  <SpotlightCard key={row.term} className="group p-7">
+                    <div className="relative z-10">
+                      <dt className="text-[10px] font-black uppercase tracking-[0.2em] text-amber-base">
+                        {row.term}
+                      </dt>
+                      <dd className="mt-4 text-sm leading-7 text-silver">
+                        {row.value}
+                      </dd>
                     </div>
                   </SpotlightCard>
-                );
-              })}
-            </div>
-          </section>
+                ))}
+              </dl>
+            </section>
+          )}
 
           {/* =====================================================
-              Capabilities
+              Services
           ====================================================== */}
 
-          <section id="capabilities" className="scroll-mt-32 pt-24">
-            <SectionHeading
-              eyebrow="Integration Capabilities"
-              title={`${partnerName} Integration Services`}
-              description="Each implementation is planned around real business requirements, security constraints, technical dependencies, user workflows, and future scaling."
-            />
+          {partnerServices.length > 0 && (
+            <section id="capabilities" className="scroll-mt-32 pt-24">
+              <SectionHeading
+                eyebrow="Related Services"
+                title={`Where ${partnerName} Fits in Our Work`}
+              />
 
-            <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
-              {capabilityCards.map((capability) => {
-                const Icon = capability.icon;
-
-                return (
-                  <article
-                    key={capability.title}
-                    className="group relative min-h-[390px] overflow-hidden rounded-[2rem] border border-white/[0.09] bg-surface p-7 transition-all duration-500 hover:-translate-y-2 hover:border-amber-base/35 hover:shadow-[0_30px_90px_rgba(0,0,0,0.26)]"
+              <div className="mt-12 grid gap-5 md:grid-cols-2">
+                {partnerServices.map((service, index) => (
+                  <Link
+                    key={service.href}
+                    href={service.href}
+                    className="group relative flex flex-col overflow-hidden rounded-[2rem] border border-white/[0.09] bg-surface p-7 transition-all duration-500 hover:-translate-y-2 hover:border-amber-base/35 hover:shadow-[0_30px_90px_rgba(0,0,0,0.26)]"
                   >
-                    <div className="absolute -right-20 -top-20 h-52 w-52 rounded-full bg-amber-base/[0.04] blur-[60px] transition-all duration-500 group-hover:bg-amber-base/[0.11]" />
+                    <div className="flex items-start justify-between gap-5">
+                      <h3 className="text-xl font-black leading-tight tracking-[-0.02em] text-text-primary transition-colors duration-300 group-hover:text-amber-base">
+                        {service.label}
+                      </h3>
 
-                    <div className="absolute inset-x-7 top-0 h-px origin-left scale-x-0 bg-gradient-to-r from-amber-base to-transparent transition-transform duration-500 group-hover:scale-x-100" />
-
-                    <div className="relative z-10 flex h-full flex-col">
-                      <div className="flex items-start justify-between gap-5">
-                        <span className="grid h-14 w-14 place-items-center rounded-2xl border border-white/[0.09] bg-bg-base text-amber-base transition-all duration-500 group-hover:rotate-3 group-hover:scale-110 group-hover:border-amber-base/30 group-hover:bg-amber-base group-hover:text-bg-base">
-                          <Icon className="h-6 w-6" />
-                        </span>
-
-                        <span className="font-mono text-xs font-bold text-amber-base/40">
-                          {capability.number}
-                        </span>
-                      </div>
-
-                      <h2 className="mt-8 text-2xl font-black leading-tight tracking-[-0.025em] text-text-primary transition-colors duration-300 group-hover:text-amber-base">
-                        {capability.title}
-                      </h2>
-
-                      <p className="mt-4 text-sm leading-7 text-silver">
-                        {capability.shortDescription}
-                      </p>
-
-                      <div className="mt-6 grid gap-3 overflow-hidden">
-                        {capability.details.map((detail, index) => (
-                          <div
-                            key={detail}
-                            className="flex translate-y-4 items-start gap-3 opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100"
-                            style={{
-                              transitionDelay: `${index * 70}ms`,
-                            }}
-                          >
-                            <span className="mt-1 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-amber-base/10 text-amber-base">
-                              <Check className="h-3 w-3" />
-                            </span>
-
-                            <span className="text-xs leading-6 text-silver">
-                              {detail}
-                            </span>
-                          </div>
-                        ))}
-                      </div>
-
-                      <div className="mt-auto flex items-center justify-between border-t border-white/[0.08] pt-5">
-                        <span className="text-xs font-black text-text-primary transition-colors group-hover:text-amber-base">
-                          Explore capability
-                        </span>
-
-                        <span className="grid h-9 w-9 place-items-center rounded-full border border-white/[0.09] text-amber-base transition-all duration-300 group-hover:border-amber-base group-hover:bg-amber-base group-hover:text-bg-base">
-                          <ArrowUpRight className="h-4 w-4" />
-                        </span>
-                      </div>
+                      <span className="font-mono text-xs font-bold text-amber-base/40">
+                        {String(index + 1).padStart(2, "0")}
+                      </span>
                     </div>
-                  </article>
-                );
-              })}
-            </div>
-          </section>
+
+                    <p className="mt-4 text-sm leading-7 text-silver">
+                      {service.reason}
+                    </p>
+
+                    <span className="mt-auto inline-flex items-center gap-2 pt-6 text-xs font-black text-amber-base">
+                      View service
+                      <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+                    </span>
+                  </Link>
+                ))}
+              </div>
+            </section>
+          )}
 
           {/* =====================================================
               Dynamic Partner Content
@@ -803,12 +640,6 @@ export default function PartnerDetailPage({
                 <h2 className="mt-6 text-3xl font-black tracking-[-0.04em] text-text-primary md:text-5xl">
                   Working With {partnerName}
                 </h2>
-
-                <p className="mt-6 max-w-xl text-sm leading-7 text-silver md:text-base">
-                  Explore the technology, use cases, architecture, costs,
-                  security considerations, and implementation details relevant
-                  to this integration.
-                </p>
 
                 <div className="mt-8 rounded-[1.7rem] border border-white/[0.09] bg-surface p-6">
                   <div className="flex items-center gap-3">
@@ -847,6 +678,35 @@ export default function PartnerDetailPage({
                         index={index}
                       />
                     ))}
+
+                    {partnerLinks.length > 0 && (
+                      <div className="pt-4">
+                        <h3 className="text-xl font-black text-text-primary">
+                          Further reading
+                        </h3>
+
+                        <ul className="mt-5 grid gap-3 md:grid-cols-2">
+                          {partnerLinks.map((link) => (
+                            <li key={link.href}>
+                              <Link
+                                href={link.href}
+                                className="group flex items-start justify-between gap-4 rounded-2xl border border-white/[0.08] bg-surface p-5 transition-all duration-300 hover:-translate-y-1 hover:border-amber-base/25"
+                              >
+                                <span>
+                                  <span className="block text-[10px] font-black uppercase tracking-[0.18em] text-amber-base">
+                                    {link.kind}
+                                  </span>
+                                  <span className="mt-2 block text-sm font-bold leading-6 text-text-primary group-hover:text-amber-base">
+                                    {link.label}
+                                  </span>
+                                </span>
+                                <ArrowUpRight className="mt-1 h-4 w-4 shrink-0 text-amber-base" />
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                    )}
                   </div>
                 ) : (
                   <SpotlightCard className="p-8 md:p-10">
@@ -887,7 +747,6 @@ export default function PartnerDetailPage({
                 centered
                 eyebrow="Integration Process"
                 title={`From Evaluation to Production With ${partnerName}`}
-                description="A structured integration process reduces technical risk, improves security, and keeps business requirements visible throughout delivery."
               />
 
               <div className="relative mt-14 grid gap-5 lg:grid-cols-4">
@@ -911,13 +770,9 @@ export default function PartnerDetailPage({
                         </span>
                       </div>
 
-                      <h2 className="mt-7 text-xl font-black text-text-primary">
+                      <h3 className="mt-7 text-xl font-black text-text-primary">
                         {step.title}
-                      </h2>
-
-                      <p className="mt-4 text-sm leading-7 text-silver">
-                        {step.description}
-                      </p>
+                      </h3>
                     </article>
                   );
                 })}
@@ -941,11 +796,6 @@ export default function PartnerDetailPage({
                   <h2 className="mt-6 text-3xl font-black tracking-[-0.04em] text-text-primary md:text-5xl">
                     {partnerName} Integration FAQs
                   </h2>
-
-                  <p className="mt-6 max-w-xl text-sm leading-7 text-silver md:text-base">
-                    Important information about implementation, security,
-                    architecture, costs, user experience, and ongoing support.
-                  </p>
                 </div>
 
                 <div className="space-y-3">
@@ -970,9 +820,8 @@ export default function PartnerDetailPage({
             <section id="related" className="scroll-mt-32 pt-24">
               <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
                 <SectionHeading
-                  eyebrow="Technology Ecosystem"
+                  eyebrow="Related Partners"
                   title="Explore More Integrations"
-                  description="Discover more blockchain security, infrastructure, custody, wallet, oracle, legal, and development technologies."
                 />
 
                 <Link
@@ -1270,7 +1119,7 @@ function SectionHeading({
 }: {
   eyebrow: string;
   title: string;
-  description: string;
+  description?: string;
   centered?: boolean;
 }) {
   return (
@@ -1287,14 +1136,16 @@ function SectionHeading({
         {title}
       </h2>
 
-      <p
-        className={[
-          "mt-6 max-w-2xl text-sm leading-7 text-silver md:text-base",
-          centered ? "mx-auto" : "",
-        ].join(" ")}
-      >
-        {description}
-      </p>
+      {description && (
+        <p
+          className={[
+            "mt-6 max-w-2xl text-sm leading-7 text-silver md:text-base",
+            centered ? "mx-auto" : "",
+          ].join(" ")}
+        >
+          {description}
+        </p>
+      )}
     </div>
   );
 }
@@ -1337,17 +1188,17 @@ function ContentBlockRenderer({
   if (block.type === "heading") {
     if (block.level === 4) {
       return (
-        <h2 className="pt-3 text-xl font-black text-text-primary">
+        <h4 className="pt-3 text-xl font-black text-text-primary">
           {block.text}
-        </h2>
+        </h4>
       );
     }
 
     if (block.level === 3) {
       return (
-        <h2 className="pt-5 text-2xl font-black tracking-[-0.025em] text-text-primary md:text-3xl">
+        <h3 className="pt-5 text-2xl font-black tracking-[-0.025em] text-text-primary md:text-3xl">
           {block.text}
-        </h2>
+        </h3>
       );
     }
 
@@ -1557,9 +1408,9 @@ function RelatedPartnerCard({ partner }: { partner: NormalizedPartnerEntry }) {
           Technology Integration
         </p>
 
-        <h2 className="mt-4 text-xl font-black leading-snug text-text-primary transition-colors duration-300 group-hover:text-amber-base">
+        <h3 className="mt-4 text-xl font-black leading-snug text-text-primary transition-colors duration-300 group-hover:text-amber-base">
           {partner.title}
-        </h2>
+        </h3>
 
         <p className="mt-4 line-clamp-3 text-sm leading-7 text-silver">
           {partner.excerpt}

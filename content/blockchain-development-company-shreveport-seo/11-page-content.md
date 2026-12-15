@@ -13,7 +13,7 @@ Company claims: approved "since 2022", "1,000+ projects", US focus, one project 
 
 # Blockchain Development Company for Shreveport-Bossier: Gas Royalty Records, Healthcare Credentials and Freight Custody
 
-**ClickMasters is a US blockchain development company that works with Shreveport and Bossier City organizations remotely. We have no office or staff in Shreveport-Bossier, and we do not hold security clearances or take on defense work. We design and build shared, tamper-evident records for the work the local economy runs on: natural gas measurement, allocation and royalty records that operators, purchasers and royalty owners can all check; healthcare credential and consent records that keep patient data off the ledger; and equipment and freight custody records for large builds and distribution. Personal and patient data stay in your systems; the ledger holds only fields your team approves.**
+**ClickMasters is a blockchain development company focused on the US market. We work with Shreveport and Bossier City organizations remotely. We have no office or staff in Shreveport-Bossier, and we do not hold security clearances or take on defense work. We design and build shared, tamper-evident records for the work the local economy runs on: natural gas measurement, allocation and royalty records that operators, purchasers and royalty owners can all check; healthcare credential and consent records that keep patient data off the ledger; and equipment and freight custody records for large builds and distribution. Personal and patient data stay in your systems; the ledger holds only fields your team approves.**
 
 **[Book a Free Strategy Call](/contact)** · [See where blockchain fits the Shreveport-Bossier economy](#where-blockchain-fits-in-the-shreveport-bossier-economy)
 
@@ -100,7 +100,7 @@ The honest limit: most single-contractor projects and most single-carrier moves 
 
 ## Louisiana Rules That Shape the Design
 
-Most Shreveport-Bossier shared-record projects never touch the first three rows, because a permissioned record of volumes, credentials or freight involves no token, custody of customer funds or consumer data sales. They matter when a project adds payments, a token or consumer-facing features. Checked 10 December 2026 against the Office of Financial Institutions (OFI) and other sources listed in our evidence file; this is a design summary, not legal advice:
+Most Shreveport-Bossier shared-record projects never touch the first three rows, because a permissioned record of volumes, credentials or freight involves no token, custody of customer funds or consumer data sales. They matter when a project adds payments, a token or consumer-facing features. Checked 10 December 2026 against the Office of Financial Institutions (OFI), other official sources and published legal summaries; this is a design summary, not legal advice:
 
 | Rule | Status | What it means for the design |
 |---|---|---|

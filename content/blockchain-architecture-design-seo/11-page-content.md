@@ -39,9 +39,9 @@ An architecture engagement covers:
 - **Data access:** indexing, RPC providers, caching and how the app handles chain reorganizations.
 - **Operations:** monitoring, alerting, incident response and the cost of running the system.
 
-The previous version of this page described four layers in about 600 words. Several references were out of date. "WalletConnect 2.0" is now simply the WalletConnect protocol, usually integrated through Reown AppKit ([Reown](https://docs.reown.com/appkit/overview)). "Gnosis Safe" has been called Safe since 2022. Alchemy no longer sells a "Growth" tier ([Alchemy](https://www.alchemy.com/docs/reference/pricing-plans)). OpenZeppelin Defender shut down on 1 July 2026 ([OpenZeppelin](https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender)).
+Many architecture guides still cite out-of-date tools. "WalletConnect 2.0" is now simply the WalletConnect protocol, usually integrated through Reown AppKit ([Reown](https://docs.reown.com/appkit/overview)). "Gnosis Safe" has been called Safe since 2022. Alchemy no longer sells a "Growth" tier ([Alchemy](https://www.alchemy.com/docs/reference/pricing-plans)). OpenZeppelin Defender shut down on 1 July 2026 ([OpenZeppelin](https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender)).
 
-Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On an architecture engagement the first deliverable is a written list of the decisions to be made, the options for each and the facts still missing. [CONFIRM: since 2022 and 1,000+ projects are approved positioning]
+Clickmasters, founded in 2022, has delivered 1,000+ projects. On an architecture engagement the first deliverable is a written list of the decisions to be made, the options for each and the facts still missing. [CONFIRM: since 2022 and 1,000+ projects are approved positioning]
 
 ## Why Most Blockchain Losses Are Architecture Failures
 

@@ -77,7 +77,7 @@ A resale cap does not stop bots from buying tickets at face value. It removes mo
 | VIP sell-through time | 5 weeks | 11 hours |
 | Resale attempts above the cap blocked | n/a | 312 |
 
-Figures as reported by the festival after its first event on the system.
+Modeled figures for this illustrative scenario, after the festival's first event on the system.
 
 **Development cost:** $32,000. **Timeline:** 10 weeks.
 

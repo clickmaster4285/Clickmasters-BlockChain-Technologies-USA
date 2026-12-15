@@ -19,7 +19,6 @@ export const technologies = [
     },
     credibility: [
       "Founded in 2022",
-      "1,000+ projects",
       "Finance, real estate, enterprise",
     ],
     content: [
@@ -147,11 +146,10 @@ export const technologies = [
       title:
         "Ethereum Blockchain Development — Smart Contracts, DeFi, NFT, and Enterprise Applications",
       description:
-        "Ethereum is the world's largest programmable blockchain — $50B+ in DeFi TVL, the largest developer ecosystem, and the most audited smart contract environment. 1,000+ projects since 2022.",
+        "Ethereum is the world's largest programmable blockchain — $50B+ in DeFi TVL, the largest developer ecosystem, and the most audited smart contract environment.",
     },
     credibility: [
       "Ethereum mainnet and L2s",
-      "1,000+ projects",
       "Solana vs Ethereum expertise",
       "L2 deployment",
     ],
@@ -241,11 +239,10 @@ export const technologies = [
       title:
         "Hyperledger Fabric Development — Enterprise Permissioned Blockchain for Finance, Supply Chain, and Healthcare",
       description:
-        "Hyperledger Fabric is the enterprise blockchain standard: permissioned, private, channel-based data segregation, and designed for multi-organization networks. We have been delivering Hyperledger Fabric implementations since 2022. 1,000+ projects.",
+        "Hyperledger Fabric is the enterprise blockchain standard: permissioned, private, channel-based data segregation, and designed for multi-organization networks. We have been delivering Hyperledger Fabric implementations since 2022.",
     },
     credibility: [
       "Fabric since 2022",
-      "1,000+ projects",
       "Multi-org networks",
       "ERP integration",
     ],
@@ -329,11 +326,10 @@ export const technologies = [
       title:
         "Solana Blockchain Development — High-Throughput dApps, DeFi, and NFT Infrastructure",
       description:
-        "Solana processes 50,000+ transactions per second at $0.00025 per transaction. 1,000+ projects. Here is what Solana is designed for and what we build on it.",
+        "Solana processes 50,000+ transactions per second at $0.00025 per transaction. Here is what Solana is designed for and what we build on it.",
     },
     credibility: [
-      "Solana since launch",
-      "1,000+ projects",
+      "Solana mainnet",
       "Anchor framework",
       "Metaplex standard",
     ],
@@ -406,11 +402,10 @@ export const technologies = [
       title:
         "Polygon Blockchain Development — Ethereum-Compatible Applications at Fraction of Gas Cost",
       description:
-        "Polygon processes 65,000 TPS at $0.001–$0.10 per transaction with full Ethereum compatibility. 1,000+ projects. It is our recommended chain for consumer NFT platforms, gaming applications, and high-frequency DeFi.",
+        "Polygon processes 65,000 TPS at $0.001–$0.10 per transaction with full Ethereum compatibility. It is our recommended chain for consumer NFT platforms, gaming applications, and high-frequency DeFi.",
     },
     credibility: [
-      "Polygon since launch",
-      "1,000+ projects",
+      "Polygon mainnet",
       "EVM compatibility",
       "Consumer applications",
     ],
@@ -452,12 +447,12 @@ export const technologies = [
       {
         question: "Is Polygon as secure as Ethereum?",
         answer:
-          "Polygon PoS is a sidechain — it checkpoints to Ethereum but is not secured by Ethereum's consensus in the same way a rollup is. It has its own validator set (105 validators as of 2025). For most consumer applications, this security model is adequate. For applications securing very high asset values, consider a rollup-based L2 (Arbitrum, Optimism) or Polygon zkEVM.",
+          "Polygon PoS is a sidechain — it checkpoints to Ethereum but is not secured by Ethereum's consensus in the same way a rollup is. It has its own validator set (105 validators as of 2025). For most consumer applications, this security model is adequate. For applications securing very high asset values, consider a rollup-based L2 (Arbitrum, Optimism). Polygon zkEVM is no longer an option: its Mainnet Beta was shut down in July 2026.",
       },
       {
         question: "What does it cost to build an NFT marketplace on Polygon?",
         answer:
-          "The development cost is the same as an Ethereum NFT marketplace — the contracts are identical. The difference is user gas costs: minting on Polygon costs $0.001–$0.10 vs $5–$50 on Ethereum mainnet.",
+          "The development cost is the same as an Ethereum NFT marketplace — the contracts are identical. The difference is user gas costs: minting on Polygon costs $0.001–$0.10, while Ethereum mainnet fees vary with demand (dollars or more at busy times in past years; about $0.09 for a swap on 15 December 2026, per Etherscan's gas tracker).",
       },
     ],
     cta: {
@@ -487,8 +482,7 @@ export const technologies = [
         "Arbitrum One is the largest Ethereum L2 by TVL ($20B+). It inherits Ethereum's security through optimistic rollup settlement while reducing gas costs by 90–99%.",
     },
     credibility: [
-      "Arbitrum since launch",
-      "1,000+ projects",
+      "Arbitrum mainnet",
       "Largest L2 TVL",
       "DeFi ecosystem",
     ],
@@ -534,7 +528,7 @@ export const technologies = [
       {
         question: "Is Arbitrum as secure as Ethereum mainnet?",
         answer:
-          "Arbitrum inherits Ethereum's security with one additional assumption: the sequencer is trusted for ordering (though users can bypass the sequencer if it goes offline). In practice: Arbitrum's security model is considered very secure. The bridge to Ethereum L1 has a 7-day challenge period for withdrawal of assets.",
+          "Arbitrum inherits Ethereum's security with one additional assumption: the sequencer is trusted for ordering (though users can bypass the sequencer if it goes offline). In practice: Arbitrum's security model is considered very secure. Withdrawals through the canonical bridge to Ethereum L1 wait for a challenge period of about 6.4 days (a window the Arbitrum DAO can change).",
       },
     ],
     cta: {
@@ -564,8 +558,7 @@ export const technologies = [
         "Base is Coinbase's Layer 2 blockchain, launched in 2023. It is the fastest-growing Ethereum L2 by user count and has become the primary home for consumer-facing crypto applications. We build production dApps on Base.",
     },
     credibility: [
-      "Base since launch",
-      "1,000+ projects",
+      "Base mainnet",
       "Coinbase ecosystem",
       "Consumer applications",
     ],
@@ -629,8 +622,7 @@ export const technologies = [
         "BNB Chain (formerly Binance Smart Chain) has the second-largest DeFi TVL after Ethereum. We build DeFi protocols, NFT platforms, and token contracts on BNB Chain for clients targeting Asian markets and users already in the Binance ecosystem.",
     },
     credibility: [
-      "BNB Chain since launch",
-      "1,000+ projects",
+      "BNB Chain mainnet",
       "EVM compatibility",
       "Binance ecosystem",
     ],
@@ -692,18 +684,17 @@ export const technologies = [
       title:
         "Avalanche Blockchain Development — Subnets, DeFi, and Enterprise Applications",
       description:
-        "Avalanche's subnet architecture allows enterprises and protocols to deploy custom blockchain networks with application-specific gas tokens, transaction rules, and validator sets. 1,000+ projects.",
+        "Avalanche's subnet architecture allows enterprises and protocols to deploy custom blockchain networks with application-specific gas tokens, transaction rules, and validator sets.",
     },
     credibility: [
-      "Avalanche since launch",
-      "1,000+ projects",
-      "Subnet deployment",
+      "Avalanche mainnet",
+      "Avalanche L1 (subnet) deployment",
       "Enterprise architecture",
     ],
     content: [
       {
         type: "featuredAnswer",
-        text: "Avalanche's most distinctive feature for enterprise and protocol builders is the subnet: a custom blockchain network that inherits Avalanche's consensus mechanism but has configurable gas tokens, transaction rules, and permissioned validator sets. For gaming studios that want a custom gas token, for enterprises that need a permissioned network with Avalanche security, or for DeFi protocols that need guaranteed throughput — subnets are the value proposition.",
+        text: "Avalanche's most distinctive feature for enterprise and protocol builders is the Avalanche L1 (formerly called a subnet): a custom blockchain network that runs Avalanche's consensus software with its own validator set, configurable gas tokens, transaction rules, and optionally permissioned validators. Each Avalanche L1 is secured by its own validators and does not inherit the Primary Network's security. For gaming studios that want a custom gas token, for enterprises that need a permissioned network on Avalanche's technology, or for DeFi protocols that need guaranteed throughput — Avalanche L1s are the value proposition.",
       },
       {
         type: "heading",
@@ -715,15 +706,15 @@ export const technologies = [
       },
       {
         type: "paragraph",
-        text: "EVM-compatible. Solidity contracts, MetaMask, Hardhat. This is where most Avalanche DeFi (Trader Joe, Benqi, Aave v3) operates.",
+        text: "EVM-compatible. Solidity contracts, MetaMask, Hardhat. This is where most Avalanche DeFi (LFJ, formerly Trader Joe; Benqi; Aave v3) operates.",
       },
       {
         type: "heading",
-        text: "Subnets:",
+        text: "Avalanche L1s (formerly subnets):",
       },
       {
         type: "paragraph",
-        text: "Custom blockchains that operate as independent networks with their own validators, rules, and gas tokens — while being secured by Avalanche's consensus and able to bridge assets to the C-Chain.",
+        text: "Custom blockchains that operate as independent networks with their own validators, rules, and gas tokens. They run Avalanche's consensus protocol but are secured by their own validator set, not the Primary Network, and can bridge assets to the C-Chain.",
       },
       {
         type: "heading",
@@ -733,23 +724,23 @@ export const technologies = [
         type: "list",
         items: [
           "C-Chain DeFi protocols, NFT platforms, and token contracts",
-          "Custom subnet design, deployment, and validator setup",
-          "Bridge contracts for C-Chain to subnet asset transfer",
-          "Enterprise permissioned subnets",
+          "Custom Avalanche L1 (subnet) design, deployment, and validator setup",
+          "Bridge contracts for C-Chain to Avalanche L1 asset transfer",
+          "Enterprise permissioned Avalanche L1s",
         ],
       },
     ],
     faqs: [
       {
         question:
-          "What is the difference between an Avalanche subnet and a private Ethereum network?",
+          "What is the difference between an Avalanche L1 (formerly a subnet) and a private Ethereum network?",
         answer:
-          "Both allow deploying a custom EVM-compatible blockchain. Avalanche subnets use Avalanche's consensus mechanism (faster, proven in production). Private Ethereum networks use Ethereum's consensus (IBFT, QBFT, Raft). Subnets have the advantage of native interoperability with the Avalanche ecosystem; private Ethereum networks have the advantage of the larger Ethereum tooling ecosystem.",
+          "Both allow deploying a custom EVM-compatible blockchain. Avalanche L1s (formerly subnets) use Avalanche's consensus mechanism, run by each L1's own validators. Private Ethereum networks use permissioned consensus protocols supported by Ethereum clients such as Hyperledger Besu (QBFT, IBFT 2.0). Avalanche L1s have the advantage of native interoperability with the Avalanche ecosystem; private Ethereum networks have the advantage of the larger Ethereum tooling ecosystem.",
       },
     ],
     cta: {
       title: "Ready to Build on Avalanche?",
-      description: "Let's build your custom subnet or dApp on Avalanche.",
+      description: "Let's build your custom Avalanche L1 or dApp on Avalanche.",
       primaryText: "Book a Free Strategy Call",
       secondaryText: "Explore Our Avalanche Services",
     },
@@ -774,8 +765,7 @@ export const technologies = [
         "The Cosmos SDK enables building custom application-specific blockchains with the Inter-Blockchain Communication (IBC) protocol for cross-chain interoperability. We build Cosmos appchains, IBC integrations, and CosmWasm smart contract systems.",
     },
     credibility: [
-      "Cosmos since launch",
-      "1,000+ projects",
+      "Cosmos SDK chains",
       "IBC integration",
       "Appchain deployment",
     ],
@@ -855,7 +845,6 @@ export const technologies = [
       "Immutable X migration review",
       "Immutable zkEVM contracts",
       "Founded in 2022",
-      "1,000+ projects",
     ],
     content: [
       {
@@ -930,7 +919,7 @@ export const technologies = [
         "Polkadot allows building parachains (parallel blockchains) that share Polkadot's validator security through shared security. Substrate is the framework for building any Polkadot-compatible blockchain. We build Substrate-based parachains for clients requiring custom blockchain infrastructure.",
     },
     credibility: [
-      "Polkadot since launch",
+      "Polkadot mainnet",
       "Substrate expertise",
       "Parachain development",
       "XCM integration",
@@ -938,7 +927,7 @@ export const technologies = [
     content: [
       {
         type: "featuredAnswer",
-        text: "Polkadot's parachain auction model and cross-chain message passing (XCM) have matured significantly since 2022. Agile Coretime (Polkadot 2.0) sells compute time as a commodity, dramatically reducing capital requirements for building on Polkadot. XCM v3 adds conditional execution, asset fees in non-native tokens, error handling, and bridging to external chains.",
+        text: "Polkadot's model for adding chains and its cross-chain message format (XCM) have changed significantly since 2022. Parachain slot auctions ended in September 2024, when Agile Coretime replaced them: teams now buy blockspace as coretime (bulk or on-demand) instead of locking DOT in auctions, which reduces the capital needed to build on Polkadot. XCM v3 added conditional execution, asset fees in non-native tokens, error handling, and bridging to external chains, and later XCM versions have extended it further.",
       },
       {
         type: "heading",

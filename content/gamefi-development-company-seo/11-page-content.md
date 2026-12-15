@@ -139,7 +139,7 @@ The largest losses in blockchain gaming came from keys and bridges, not gameplay
 
 ### A reward contract that limits the damage
 
-The previous version of this page offered "verifiable game outcomes (server-signed results)" without saying what stops a stolen server key from minting without limit. A safer sketch: the server signs a single-use voucher for each player, and the contract refuses to mint more than a fixed budget per epoch, so a stolen key can do bounded harm before the team pauses it.
+Many GameFi builds offer "verifiable game outcomes (server-signed results)" without saying what stops a stolen server key from minting without limit. A safer sketch: the server signs a single-use voucher for each player, and the contract refuses to mint more than a fixed budget per epoch, so a stolen key can do bounded harm before the team pauses it.
 
 ```solidity
 // SPDX-License-Identifier: MIT
@@ -226,7 +226,7 @@ Two store rules did not change and still decide most designs. Steam does not acc
 
 ## How We Work
 
-Clickmasters has built blockchain systems since 2022 and has delivered 1,000+ projects. One project lead runs your engagement from the fit check to launch. Choose one of four ways to work:
+Clickmasters, founded in 2022, has delivered 1,000+ projects. One project lead runs your engagement from the fit check to launch. Choose one of four ways to work:
 
 - **Full build:** we design and build the economy model, contracts, wallet integration, backend and marketplace, and work with your game team or art studio on the client.
 - **Team extension:** our blockchain engineers join your game team for contracts, wallet and backend work.

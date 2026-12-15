@@ -134,7 +134,7 @@ The two steps stay the same, but the emphasis changes:
 
 ## How We Plan Projects
 
-We have built blockchain systems since 2022, across 1,000+ projects. Planning is the first two phases of our [blockchain development process](/process): discovery, then architecture. Each ends with documents you can review, and nothing moves to build until the open questions are closed.
+We were founded in 2022 and have delivered 1,000+ projects. Planning is the first two phases of our [blockchain development process](/process): discovery, then architecture. Each ends with documents you can review, and nothing moves to build until the open questions are closed.
 
 - **We start with the problem, not the chain.** The first question is whether a blockchain is needed at all.
 - **Decisions are written down.** You get the options, the choice and the reason, so another team can check or continue the work.

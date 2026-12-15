@@ -107,7 +107,7 @@ The standard we usually start from is [ERC-3643](https://eips.ethereum.org/EIPS/
 
 ### A fund interest token with GP approval, a holder cap and a transfer budget
 
-The earlier version of this page had no code, but it described "DAO" fund structures with Regulation D as the whole regulatory answer. This sketch shows the transfer rules above in one contract:
+"DAO" fund structures are often described with Regulation D as the whole regulatory answer. This sketch shows the transfer rules above in one contract:
 
 ```solidity
 // SPDX-License-Identifier: MIT
@@ -304,7 +304,7 @@ Keys matter as much as code. The GP's approval role, the administrator's registe
 
 ## Mistakes We Correct
 
-These are the errors we look for in any tokenized fund design, and several were in the earlier version of this page:
+These are the errors we look for in any tokenized fund design:
 
 - **"Blockchain-native funds" with Regulation D as the only rule.** An offering exemption is one of at least four questions: the Investment Company Act exception, the adviser's status, partnership tax and ERISA all apply too.
 - **Holder counts per wallet.** A 3(c)(1) fund that counts wallets can pass 100 investors without anyone noticing. Count investor IDs, with look-through reviewed by counsel.

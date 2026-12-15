@@ -25,3 +25,5 @@ data/*.js
 
 # Sitemaps are served by app/sitemaps/[name]/route.ts; never commit generated copies.
 public/sitemap*.xml
+# Per-URL sitemap <lastmod> dates, generated from git history by scripts/sitemap-lastmod.cjs at prebuild.
+data/sitemap-lastmod.generated.json

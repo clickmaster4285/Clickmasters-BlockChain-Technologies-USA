@@ -82,7 +82,7 @@ Approval and release need different people. That separation is the control audit
 
 ### A tranche contract with two signers
 
-The contract on the earlier version of this page did not compile (it used `IERC20` without importing it), never set the token address, let any caller overwrite an existing grant and take over its funds, never checked that tranches added up to the grant, and had no way to return unspent money. The sketch below keeps one contract per grant, requires the program officer to approve and the finance signer to release, and returns unreleased funds if the grant ends:
+Grant contracts we review often fail to compile (using `IERC20` without importing it), never set the token address, let any caller overwrite an existing grant and take over its funds, never check that tranches add up to the grant, and have no way to return unspent money. The sketch below keeps one contract per grant, requires the program officer to approve and the finance signer to release, and returns unreleased funds if the grant ends:
 
 ```solidity
 // SPDX-License-Identifier: MIT
@@ -230,9 +230,9 @@ Your counsel decides what counts as a match and how to act on it; the system mak
 
 ## Mistakes We Correct
 
-These come up when we review grant systems that use blockchain, including the earlier version of this page:
+These come up when we review grant systems that use blockchain:
 
-- **Anyone can create or overwrite a grant.** The legacy contract keyed grants by an ID any caller could reuse, which let a stranger take over funds already deposited.
+- **Anyone can create or overwrite a grant.** Contracts that key grants by an ID any caller can reuse let a stranger take over funds already deposited.
 - **One key approves and pays.** Approval and release need different people, and neither should be a single private key.
 - **Federal money pre-funded into a contract.** Advances have to be timed to immediate needs; fund tranches as they are approved.
 - **Grant purposes and names on-chain.** Purposes, grantee details and beneficiary data belong in your systems, with hashes on the ledger.

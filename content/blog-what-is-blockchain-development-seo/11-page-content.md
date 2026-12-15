@@ -131,7 +131,7 @@ A production blockchain product is a stack of layers, most of them off-chain. Th
 | Applications | What users see | React or Next.js with viem and wagmi; React Native, Swift, Kotlin |
 | Operations | Keeps it safe after launch | Monitoring and alerts, incident runbooks, governed upgrades |
 
-The stack keeps moving after launch. Ethereum's Pectra upgrade went live on 7 May 2025 and brought smart account features to ordinary wallets through EIP-7702 ([Ethereum Foundation](https://blog.ethereum.org/2025/04/23/pectra-mainnet)), and Fusaka followed on 3 December 2025 ([Ethereum Foundation](https://blog.ethereum.org/2025/11/06/fusaka-mainnet-announcement)). OpenZeppelin closed sign-ups to its Defender operations platform in June 2025 and planned to shut it down on 1 July 2026 ([OpenZeppelin](https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender)), so teams that used it for monitoring had to move. Budget for that kind of change; it is part of owning a blockchain product.
+The stack keeps moving after launch. Ethereum's Pectra upgrade went live on 7 May 2025 and brought smart account features to ordinary wallets through EIP-7702 ([Ethereum Foundation](https://blog.ethereum.org/2025/04/23/pectra-mainnet)), and Fusaka followed on 3 December 2025 ([Ethereum Foundation](https://blog.ethereum.org/2025/11/06/fusaka-mainnet-announcement)). OpenZeppelin closed sign-ups to its Defender operations platform in June 2025 and shut it down on 1 July 2026 ([OpenZeppelin](https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender)), so teams that used it for monitoring had to move. Budget for that kind of change; it is part of owning a blockchain product.
 
 ## The Blockchain Development Process, Step by Step
 
@@ -237,7 +237,7 @@ When you are ready to build, the questions below separate teams that ship safe s
 - **What happens after launch?** Monitoring, upgrades and incident response need an owner and a price.
 - **Have they shipped on your chain and stack?** EVM, Solana, Cosmos and Fabric work need different skills.
 
-Clickmasters has been building blockchain systems since 2022, across 1,000+ projects. To see how we scope, price and deliver this work, read our [blockchain development services](/service/blockchain-development-services) page, or start from the [blockchain engineering](/service/blockchain-engineering) overview if you are still deciding which kind of build you need.
+Clickmasters, founded in 2022, has delivered 1,000+ projects. To see how we scope, price and deliver this work, read our [blockchain development services](/service/blockchain-development-services) page, or start from the [blockchain engineering](/service/blockchain-engineering) overview if you are still deciding which kind of build you need.
 
 ## Frequently Asked Questions
 

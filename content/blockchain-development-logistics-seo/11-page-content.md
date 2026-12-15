@@ -30,11 +30,11 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 This page is for organizations that move freight or pay for it: shippers, freight brokers and third-party logistics providers, motor carriers, ocean carriers, freight forwarders and NVOCCs, terminals, freight audit and payment providers, factoring companies and the banks that finance trade. The common problem is a shipment that passes through several companies, each holding its own copy of the documents, the events and the bill.
 
-The live version of this page described three uses: bill of lading automation, carrier compliance records and freight payment automation. All three stay and are expanded below, with corrections. Electronic bills of lading are described with the laws and platform rulebooks that make them valid documents of title. Carrier compliance is described as recorded checks against FMCSA's own data, which stays the authoritative source. And freight payment is described alongside the quick pay and factoring options carriers already use.
+This page covers three uses: bill of lading automation, carrier compliance records and freight payment automation. Electronic bills of lading are described with the laws and platform rulebooks that make them valid documents of title. Carrier compliance is described as recorded checks against FMCSA's own data, which stays the authoritative source. And freight payment is described alongside the quick pay and factoring options carriers already use.
 
 Product traceability across suppliers and plants, including FSMA 204, DSCSA and pharmaceutical cold chain, is covered on our page on [blockchain development for supply chain](/industries/blockchain-development-supply-chain), along with the history of TradeLens. Payments and lending products are covered on [blockchain development for fintech](/industries/blockchain-development-fintech). This page covers the movement of freight: documents, carriers, events, charges and payment.
 
-Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a logistics project the first deliverable is not a smart contract. It is a lane and document map: which lanes, modes and partners are in scope, which documents and data each handover produces, who must trust them, where money changes hands, and which transport, customs, ocean shipping and payment rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named logistics client appears on the site]
+Clickmasters, founded in 2022, has delivered 1,000+ projects. On a logistics project the first deliverable is not a smart contract. It is a lane and document map: which lanes, modes and partners are in scope, which documents and data each handover produces, who must trust them, where money changes hands, and which transport, customs, ocean shipping and payment rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named logistics client appears on the site]
 
 ## The Logistics Problems a Shared Ledger Can Help With
 
@@ -73,7 +73,7 @@ A bill of lading for ocean freight is a document of title: whoever controls it c
 
 ### 2. Copying carrier data instead of checking it
 
-The live version of this page proposed storing FMCSA compliance records on-chain. FMCSA's own systems, including the Motus registration system launched in May 2026, are the authoritative source, and a copy goes stale the day a carrier's authority or insurance lapses. Driver records are also protected: drug and alcohol Clearinghouse queries need the driver's consent, and motor vehicle and background reports fall under the Driver's Privacy Protection Act and the Fair Credit Reporting Act. We record the result of each check, when it was made and against which source, never the driver's personal data, and we re-check at tender.
+A common proposal is to store FMCSA compliance records on-chain. FMCSA's own systems, including the Motus registration system launched in May 2026, are the authoritative source, and a copy goes stale the day a carrier's authority or insurance lapses. Driver records are also protected: drug and alcohol Clearinghouse queries need the driver's consent, and motor vehicle and background reports fall under the Driver's Privacy Protection Act and the Fair Credit Reporting Act. We record the result of each check, when it was made and against which source, never the driver's personal data, and we re-check at tender.
 
 ### 3. A network nobody else joins
 

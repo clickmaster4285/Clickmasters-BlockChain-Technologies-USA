@@ -92,7 +92,7 @@ An admin dashboard shows every open transaction, which conditions are confirmed 
 | Average cost per closing (non-legal) | $4,200 | $380 | 91% lower |
 | Transactions completed | 11 (12 months) | 14 (6 months) | +3 in half the time |
 
-Figures as reported by the client. The prior-year figures cover 12 months of conventional closings; the smart contract figures cover the first six months of operation.
+Modeled figures for this illustrative scenario. The prior-year figures cover 12 months of conventional closings; the smart contract figures cover the first six months of operation.
 
 **Development cost:** $92,000 for the smart contract, the multi-party confirmation interface, wallet setup for each professional category and the admin dashboard.
 

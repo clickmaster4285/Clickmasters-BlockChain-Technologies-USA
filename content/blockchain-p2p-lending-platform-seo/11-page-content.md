@@ -198,9 +198,9 @@ A production version would also stop a reversal from being reversed twice, use a
 
 ## Credit Data, Scoring and Adverse Action
 
-The earlier version of this page proposed an on-chain credit score: a public profile per borrower wallet, raised for on-time payments and cut for late ones. It did not compile, and the design had deeper problems:
+A common proposal is an on-chain credit score: a public profile per borrower wallet, raised for on-time payments and cut for late ones. The design has deep problems:
 
-- **Wrong numbers:** new profiles started at 0, a late payment on a low score reset it to 300 (raising it), and a default on a low score did the same.
+- **Wrong numbers:** fixed-point schemes are easy to get backwards, for example a floor that resets a low score to 300 after a late payment or a default, raising it.
 - **No reasons:** a score that moves by fixed points cannot give the specific reasons Regulation B requires when credit is denied.
 - **No corrections:** credit reporting has to handle disputes and fix errors. A public chain keeps the wrong entry forever and shows it to anyone.
 - **No identity:** a wallet is not a person. A borrower with a bad history opens a new wallet.
@@ -209,7 +209,7 @@ What works instead: underwriting runs in the platform under the bank's credit po
 
 ## Mistakes We Correct
 
-These come up when we review lending platforms, including the earlier version of this page:
+These come up when we review lending platforms:
 
 - **Credit scores on a public chain.** They cannot be corrected or kept private. Keep credit data in your systems and record only hashes and events.
 - **Notes treated as "just a marketplace feature".** Notes that pay lenders from borrower payments have been treated as securities since 2008. Decide the offering model with counsel before building investor onboarding.

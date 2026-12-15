@@ -82,7 +82,7 @@ The build was small on purpose: one corridor, one stablecoin, one chain and one 
 | Annual savings | — | $271,200 |
 | Return on the build | — | 15× in year one |
 
-Figures as reported by the client.
+Modeled figures for this illustrative scenario.
 
 The $1,400 is about $1,200 of conversion spread (0.2% of $600,000) plus about $200 of peso withdrawal fees. The saving of $22,600 a month repaid the $18,000 build within the first month. When asked, 89% of contractors said they preferred the new system. Their main reason was faster access to their money.
 

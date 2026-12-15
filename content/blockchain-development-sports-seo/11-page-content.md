@@ -80,7 +80,7 @@ Sports team equity is different: tokenized shares in a team are securities and n
 
 ### Fan polls that count each vote once
 
-The contract on the earlier version of this page counted a holder's current token balance at the moment of voting. A fan could vote, send the tokens to a second wallet and vote again, and the poll options it stored overwrote each other. The fix is to weight votes by each holder's balance at a snapshot taken before the poll opens:
+Poll contracts that count a holder's current token balance at the moment of voting let a fan vote, send the tokens to a second wallet and vote again, and poorly structured ones let stored poll options overwrite each other. The fix is to weight votes by each holder's balance at a snapshot taken before the poll opens:
 
 ```solidity
 // SPDX-License-Identifier: MIT
@@ -167,7 +167,7 @@ What it cannot do is prove the physical item. The record only means something if
 - the record holds the game, date, item type and the authenticator, with photos stored off-chain and linked by hash;
 - transfers of the record follow sales of the item, and a lost or stolen item can be flagged.
 
-The earlier version of this page stored a player's wallet address and the game details in the token itself. Personal data and player identities do not belong on a public chain; the record points to them.
+Some designs store a player's wallet address and the game details in the token itself. Personal data and player identities do not belong on a public chain; the record points to them.
 
 ## Choosing a Blockchain for a Sports Product
 
@@ -183,7 +183,7 @@ The chain matters less to fans than the app does. Public examples are spread out
 
 ## Mistakes We Correct
 
-These come up when we review sports blockchain products, including the earlier version of this page:
+These come up when we review sports blockchain products:
 
 - **Votes counted on the current balance.** Fans can vote, move tokens and vote again. Use a snapshot, or one vote per verified member.
 - **"Anti-scalping royalties" that nothing enforces.** A royalty field in the contract is a request. Resale rules hold only when transfers run through the club's marketplace or a transfer check.

@@ -30,11 +30,11 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 This page is for non-bank financial technology companies and the banks that partner with them: payment processors and facilitators, neobanks and banking-as-a-service platforms, remittance and cross-border payout companies, wallet apps, consumer and business lenders, marketplaces and payroll platforms. The common question is how to add stablecoins or crypto features to a regulated product without breaking the licences, bank agreements and controls it already depends on.
 
-The live version of this page described three uses: cross-border payment rails, lending protocol integration and compliance automation, plus a licensing FAQ. All stay and are rewritten below, with corrections. The cost-saving example on the old page did not add up and has been removed. The suggestion that a neobank could place customer deposits in DeFi protocols has been withdrawn: customer funds sit at partner banks, and the named protocols are no longer operating. And compliance is described as tooling inside an anti-money-laundering program, not code that replaces one.
+Three uses come up most often: cross-border payment rails, lending protocol integration and compliance automation, along with the licensing questions they raise. Each is covered below. Customer deposits are not something a neobank can place in DeFi protocols: customer funds sit at partner banks, and the permissioned DeFi products once marketed for this are no longer operating. And compliance is described as tooling inside an anti-money-laundering program, not code that replaces one.
 
 Banks, asset managers, tokenized funds and wholesale settlement are covered on our page on [blockchain development for finance](/industries/blockchain-development-finance). Build detail for specific products is on our pages for [crypto wallet development](/service/crypto-wallet-development), [crypto payment gateway development](/service/crypto-payment-gateway-development) and [crypto exchange development](/service/crypto-exchange-development). This page covers the fintech product: what to build, with which partners, under which rules.
 
-Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a fintech project the first deliverable is not a smart contract. It is a money flow and licence map: where customer funds sit at each step, which entity holds which licence, which partner bank, stablecoin issuer and on- and off-ramp providers are involved, and which state, federal and card-network rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named fintech client appears on the site]
+Clickmasters, founded in 2022, has delivered 1,000+ projects. On a fintech project the first deliverable is not a smart contract. It is a money flow and licence map: where customer funds sit at each step, which entity holds which licence, which partner bank, stablecoin issuer and on- and off-ramp providers are involved, and which state, federal and card-network rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named fintech client appears on the site]
 
 ## The FinTech Problems Stablecoins Can Help With
 
@@ -69,7 +69,7 @@ The pattern: stablecoin features that lasted were built into regulated payment c
 
 ### 1. Putting customer money where it does not belong
 
-The live version of this page suggested a neobank could deploy user deposits to permissioned DeFi protocols for 4–7% yield. A neobank does not hold deposits: customer funds sit at partner banks, usually in accounts that rely on FDIC pass-through insurance, under program agreements that set how they may be used. The FDIC's rules also prohibit implying that crypto products are insured ([12 CFR 328 subpart B](https://www.ecfr.gov/current/title-12/chapter-III/subchapter-B/part-328/subpart-B)). And under the GENIUS Act, payment stablecoin issuers may not pay interest to holders. We design products around where funds are legally held and never route customer money into yield strategies without a licensed structure and clear disclosure.
+A common pitch is that a neobank could deploy user deposits to permissioned DeFi protocols for 4–7% yield. A neobank does not hold deposits: customer funds sit at partner banks, usually in accounts that rely on FDIC pass-through insurance, under program agreements that set how they may be used. The FDIC's rules also prohibit implying that crypto products are insured ([12 CFR 328 subpart B](https://www.ecfr.gov/current/title-12/chapter-III/subchapter-B/part-328/subpart-B)). And under the GENIUS Act, payment stablecoin issuers may not pay interest to holders. We design products around where funds are legally held and never route customer money into yield strategies without a licensed structure and clear disclosure.
 
 ### 2. Compliance written into code instead of a program
 
@@ -278,7 +278,7 @@ It depends on the state and the licence wording. Some states' money transmitter 
 
 ### Can a neobank earn yield on customer deposits in DeFi?
 
-No, not as the old version of this page suggested. A neobank's customer funds sit at partner banks under program agreements and deposit insurance rules, not with the fintech. The permissioned DeFi products once marketed for this are no longer operating, and payment stablecoin issuers may not pay interest to holders under the GENIUS Act. Any yield product needs a licensed structure and clear disclosure.
+Not in the way it is often pitched. A neobank's customer funds sit at partner banks under program agreements and deposit insurance rules, not with the fintech. The permissioned DeFi products once marketed for this are no longer operating, and payment stablecoin issuers may not pay interest to holders under the GENIUS Act. Any yield product needs a licensed structure and clear disclosure.
 
 ### Can smart contracts automate KYC, AML and sanctions compliance?
 

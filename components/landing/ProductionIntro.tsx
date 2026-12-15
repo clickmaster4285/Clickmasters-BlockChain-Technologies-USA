@@ -69,7 +69,7 @@ export function ProductionIntro() {
             id="about-intro-title"
             className="mt-5 text-3xl font-extrabold leading-[1.1] tracking-tight text-slate-900 md:text-[2.75rem]"
           >
-            A Blockchain Development Company in the USA, Built for{" "}
+            A Blockchain Development Company Serving the USA, Built for{" "}
             <span className="relative whitespace-nowrap text-amber-600">
               Production
               <svg
@@ -98,10 +98,11 @@ export function ProductionIntro() {
               Solana, and enterprise ledger frameworks.
             </p>
             <p>
-              As a full-service blockchain solutions company in the USA, we
-              combine clear architecture, tested code, security reviews, and
-              reliable communication to deliver blockchain technology solutions
-              built for real business needs, not short-term demos.
+              As a full-service blockchain solutions company serving US
+              organizations, we combine clear architecture, tested code,
+              security reviews, and reliable communication to deliver blockchain
+              technology solutions built for real business needs, not short-term
+              demos.
             </p>
           </div>
 

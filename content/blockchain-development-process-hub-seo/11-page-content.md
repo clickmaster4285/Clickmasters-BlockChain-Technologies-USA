@@ -174,7 +174,7 @@ Legal and governance work runs alongside the engineering phases, not after them.
 
 ## All Process Guides
 
-Each guide covers one part of the process in depth. Three were rewritten in December 2026 (audit process, architecture design and oracle integration); the rest are being updated.
+Each guide covers one part of the process in depth.
 
 Process guide library grid
 

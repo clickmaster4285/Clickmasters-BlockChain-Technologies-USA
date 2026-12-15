@@ -1,0 +1,850 @@
+{
+  "blockchain-development-dallas": {
+    "city": "Dallas",
+    "state": "Texas",
+    "coordinates": { "lat": 32.7767, "lng": -96.797 },
+    "credibility": [
+      "Founded in 2022",
+      "1,000+ projects delivered",
+      "Texas virtual currency UCC rules considered in collateral designs"
+    ],
+    "content": [
+      {
+        "type": "featuredAnswer",
+        "text": "Dallas–Fort Worth's blockchain questions mostly come from regulated finance: banks, insurers and lenders asking how digital assets fit their existing controls. The region hosts the Federal Reserve Bank of Dallas and an FDIC regional office, and the Dallas Regional Chamber reports that most major insurers have national or regional headquarters in the area."
+      },
+      { "type": "heading", "text": "Financial Services Use Cases in DFW" },
+      {
+        "type": "paragraph",
+        "text": "According to the Dallas Fed, the DFW financial-services cluster grew 22% between 2016 and 2023. The projects that fit this base are about records, collateral and claims rather than consumer tokens. They need to work beside core banking and policy administration systems, not replace them."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Digital asset collateral for loans, with control and perfection handled under Texas's UCC rules",
+          "Parametric insurance that pays out automatically when an agreed data feed crosses a threshold",
+          "Reinsurance and claims records shared between carriers, brokers and reinsurers",
+          "Core banking integration for stablecoin deposits and payouts"
+        ]
+      },
+      { "type": "heading", "text": "Texas Law for Lenders and Insurers" },
+      {
+        "type": "paragraph",
+        "text": "Texas added virtual currency to its Uniform Commercial Code in 2021 (HB 4474, Business and Commerce Code chapter 12). The law covers purchaser rights, control, and how a lender perfects a security interest in virtual currency. For a lending product, control is a technical question: who holds the keys, and can the lender move the collateral without the borrower's signature."
+      },
+      {
+        "type": "paragraph",
+        "text": "Money transmission is governed by the Money Services Modernization Act (Finance Code chapter 152, from 1 September 2023). Under Department of Banking Supervisory Memorandum 1037, revised in January 2025, sovereign-backed stablecoins are treated as money, so moving them for customers is licensable. These notes summarise Texas sources as of December 2026 and are not legal advice."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can a Texas lender take crypto as loan collateral?",
+        "answer": "Texas's UCC chapter 12 (HB 4474, 2021) sets rules for control of virtual currency and perfection of security interests in it. In practice the lender needs a custody design, usually multi-signature or a qualified custodian, that gives it legal control. Confirm the structure with Texas counsel."
+      },
+      {
+        "question": "How do parametric insurance smart contracts work?",
+        "answer": "The policy defines a measurable trigger, such as a wind speed, a flight delay or a rainfall total, from a named data source. When an oracle reports that the trigger was met, the contract pays automatically. The hard parts are choosing a trustworthy data source and filing the product with insurance regulators."
+      },
+      {
+        "question": "Do stablecoin payouts from a Texas bank need a separate licence?",
+        "answer": "Banks operate under their own charters. Non-bank companies that move sovereign-backed stablecoins for customers are generally doing money transmission under chapter 152, according to Supervisory Memorandum 1037. Which rule applies depends on your entity type, so confirm with counsel."
+      }
+    ],
+    "services": [
+      {
+        "label": "Blockchain Consulting for Banks",
+        "href": "/service/blockchain-consulting-banks",
+        "reason": "Digital-asset pilots designed to fit existing bank controls and examiners' expectations."
+      },
+      {
+        "label": "Blockchain P2P Lending Platform",
+        "href": "/service/blockchain-p2p-lending-platform",
+        "reason": "Collateral control designed around Texas's UCC rules for virtual currency."
+      },
+      {
+        "label": "Enterprise Blockchain Solutions",
+        "href": "/service/enterprise-blockchain-solutions",
+        "reason": "Claims and reinsurance records shared between carriers."
+      },
+      {
+        "label": "Smart Contract Development",
+        "href": "/service/smart-contract-development",
+        "reason": "Parametric payout contracts with audited oracle integrations."
+      }
+    ],
+    "links": [
+      { "kind": "Industry", "label": "Blockchain for insurance", "href": "/industries/blockchain-development-insurance" },
+      { "kind": "Industry", "label": "Blockchain for financial services", "href": "/industries/blockchain-development-finance" },
+      { "kind": "Illustrative case study", "label": "Blockchain settlement for financial services", "href": "/case-studies/case-study-blockchain-settlement-financial-services" }
+    ],
+    "cta": {
+      "title": "Adding Digital Assets to a Lending or Insurance Product?",
+      "description": "Tell us which systems of record are involved. We'll scope the integration and the controls that need to hold."
+    }
+  },
+
+  "blockchain-development-atlanta": {
+    "city": "Atlanta",
+    "state": "Georgia",
+    "coordinates": { "lat": 33.749, "lng": -84.388 },
+    "credibility": [
+      "Founded in 2022",
+      "1,000+ projects delivered",
+      "Georgia DBF virtual currency guidance mapped to product flows"
+    ],
+    "content": [
+      {
+        "type": "featuredAnswer",
+        "text": "Georgia's Department of Banking and Finance treats transmitting bitcoin and other virtual currencies as money transmission, so it needs a state licence unless an exemption applies. In a metro area that the Metro Atlanta Chamber says processes more than two-thirds of US card transactions, most blockchain projects are payments projects. That ruling decides what they can do."
+      },
+      { "type": "heading", "text": "Payments, Logistics and Atlanta's Headquarters Base" },
+      {
+        "type": "paragraph",
+        "text": "Global Payments is headquartered in Atlanta and completed its Worldpay acquisition in January 2026. The combined company reports more than six million merchant locations. NCR Voyix, the successor to NCR after its 2023 split, is also based in the city. The Chamber's key industries add supply chain and advanced manufacturing, healthcare, cleantech and creative industries, with Home Depot, Coca-Cola and UPS headquartered in the metro area."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Stablecoin settlement between acquirers, processors and merchants, reconciled with card settlement files",
+          "Crypto acceptance at checkout that settles to dollars for the merchant",
+          "Shipment and custody records shared between shippers, carriers and warehouses",
+          "Kiosk and wallet products designed around Georgia's licensing position"
+        ]
+      },
+      { "type": "heading", "text": "Georgia's Money Transmission Rules" },
+      {
+        "type": "paragraph",
+        "text": "Georgia licenses money transmitters under O.C.G.A. section 7-1-680 and following. The Department states that virtual currency transmission falls within section 7-1-680(30), and section 7-1-681(b) requires a licence for transmitting money or monetary value, including virtual currency, unless section 7-1-682 exempts it. Its kiosk guidance treats depositing crypto into a wallet the operator does not control as money transmission, and it has issued cease-and-desist orders, including one that became final in January 2026."
+      },
+      {
+        "type": "paragraph",
+        "text": "Georgia's Electronic Transactions Act covers electronic records and signatures in general but has no blockchain-specific provision. These points reflect Department guidance as of December 2026 and are not legal advice."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Georgia require a licence to transmit cryptocurrency?",
+        "answer": "Yes, unless an exemption applies. The Department of Banking and Finance says transmitting bitcoin and other virtual currencies is money transmission under O.C.G.A. 7-1-680(30), and section 7-1-681(b) requires a licence for it. Exemptions are listed in section 7-1-682."
+      },
+      {
+        "question": "Is the \"70% of US card transactions\" claim about Atlanta accurate?",
+        "answer": "It is an industry estimate rather than a measured statistic. The Technology Association of Georgia reported in 2016 that Georgia-based companies process about 70% of US payment card transactions, and the Metro Atlanta Chamber says more than two-thirds. It refers to card transactions handled by Georgia companies, not all US payments."
+      },
+      {
+        "question": "How would stablecoin settlement fit beside card settlement?",
+        "answer": "As a parallel rail for specific flows, such as cross-border merchants or faster payouts, not a replacement. The engineering work is in reconciliation: matching on-chain transfers to settlement files, handling reversals, and reporting both in the same finance systems."
+      }
+    ],
+    "services": [
+      {
+        "label": "Crypto Payment Gateway Development",
+        "href": "/service/crypto-payment-gateway-development",
+        "reason": "Checkout and merchant settlement flows that work alongside card processing."
+      },
+      {
+        "label": "Crypto Exchange AML Compliance",
+        "href": "/service/crypto-exchange-aml-compliance",
+        "reason": "Controls a Georgia money transmitter application will be asked about."
+      },
+      {
+        "label": "Enterprise Blockchain Solutions",
+        "href": "/service/enterprise-blockchain-solutions",
+        "reason": "Custody records shared across shippers, carriers and warehouses."
+      },
+      {
+        "label": "Crypto Tax Reporting Integration",
+        "href": "/service/crypto-tax-reporting-integration",
+        "reason": "Reporting for merchants and platforms that handle digital assets."
+      }
+    ],
+    "links": [
+      { "kind": "Illustrative case study", "label": "Stablecoin payroll protocol", "href": "/case-studies/case-study-stablecoin-payroll-protocol" },
+      { "kind": "Industry", "label": "Blockchain for fintech", "href": "/industries/blockchain-development-fintech" },
+      { "kind": "Industry", "label": "Blockchain for logistics", "href": "/industries/blockchain-development-logistics" }
+    ],
+    "cta": {
+      "title": "Adding a Stablecoin or Crypto Rail to Payments?",
+      "description": "Share the flow, from who pays to who settles. We'll map it against Georgia's rules and scope the integration."
+    }
+  },
+
+  "blockchain-development-houston": {
+    "city": "Houston",
+    "state": "Texas",
+    "coordinates": { "lat": 29.7604, "lng": -95.3698 },
+    "credibility": [
+      "Founded in 2022",
+      "1,000+ projects delivered",
+      "Registry rules, not just tokens, built into carbon designs"
+    ],
+    "content": [
+      {
+        "type": "featuredAnswer",
+        "text": "Houston's energy companies are getting bigger, not leaving: ExxonMobil moved its headquarters to Spring, in the Houston area, and Chevron announced in August 2024 that its headquarters would move to Houston. Their blockchain use cases are about shared records: emissions data, commodity contracts and equipment histories across joint ventures."
+      },
+      { "type": "heading", "text": "Energy Records That Several Companies Need to Trust" },
+      {
+        "type": "paragraph",
+        "text": "The 2026 Fortune 500 includes 27 Houston-area companies, many of them in energy, and the Greater Houston Partnership runs an energy-transition initiative. Energy work involves partners, operators, regulators and buyers who each keep their own records. A shared ledger helps where those parties need to agree on the same numbers."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Emissions and environmental attribute records that buyers and auditors can verify",
+          "Joint-venture production and cost allocation records shared between partners",
+          "Equipment and parts histories for offshore and pipeline assets",
+          "Confirmation and settlement workflows for physical commodity contracts"
+        ]
+      },
+      { "type": "heading", "text": "Carbon Credits: What a Ledger Can and Cannot Fix" },
+      {
+        "type": "paragraph",
+        "text": "Tokenizing a carbon credit does not stop double counting by itself. That depends on the registry's rules, and on whether the token is linked to a registry serial number that is retired or locked when the token is created. A credible design mirrors registry status on-chain, burns or locks tokens on retirement, and publishes the link so buyers can check both records."
+      },
+      {
+        "type": "paragraph",
+        "text": "Texas licensing rules matter only if a product moves money or sovereign-backed stablecoins for customers. Under the Money Services Modernization Act and Department of Banking Supervisory Memorandum 1037, that is licensable money transmission. Most enterprise record-keeping ledgers never touch customer funds. This is a summary as of December 2026, not legal advice."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can blockchain prevent double counting of carbon credits?",
+        "answer": "Only if it is tied to the registry. The token has to reference a specific registry serial, the registry entry has to be locked or retired when the token is issued, and retirement has to burn the token. Without that link, a token is a second record that can drift from the first."
+      },
+      {
+        "question": "Which Houston energy workflows suit a shared ledger?",
+        "answer": "Workflows where several companies keep their own copy of the same numbers and spend time reconciling them, such as joint-venture cost allocation, emissions reporting to buyers, and equipment histories passed between operators and service companies. Single-company processes are usually better served by a conventional database."
+      },
+      {
+        "question": "Does an energy-industry blockchain need a Texas money transmitter licence?",
+        "answer": "Not if it only records data. Licensing becomes relevant when the system moves money or sovereign-backed stablecoins for others, which Texas treats as money transmission under chapter 152 and Supervisory Memorandum 1037. Confirm with counsel if payments are part of the scope."
+      }
+    ],
+    "services": [
+      {
+        "label": "Commodity Tokenization",
+        "href": "/service/commodity-tokenization",
+        "reason": "Physical commodity interests with custody and delivery records."
+      },
+      {
+        "label": "Enterprise Blockchain Governance",
+        "href": "/service/enterprise-blockchain-governance",
+        "reason": "Rules for who runs nodes and approves changes in a joint-venture network."
+      },
+      {
+        "label": "Hyperledger Fabric Network Setup",
+        "href": "/service/hyperledger-fabric-network-setup",
+        "reason": "Private channels so partners share only the data they're supposed to."
+      },
+      {
+        "label": "Blockchain Regenerative Agriculture",
+        "href": "/service/blockchain-regenerative-agriculture",
+        "reason": "Environmental attribute tracking with registry-linked retirement."
+      }
+    ],
+    "links": [
+      { "kind": "Illustrative case study", "label": "Carbon credit tokenization", "href": "/case-studies/case-study-carbon-credit-tokenization" },
+      { "kind": "Industry", "label": "Blockchain for energy", "href": "/industries/blockchain-development-energy" },
+      { "kind": "Industry", "label": "Blockchain for supply chain", "href": "/industries/blockchain-development-supply-chain" }
+    ],
+    "cta": {
+      "title": "Sharing Energy Records Across Partners?",
+      "description": "Tell us who keeps which records today and where they disagree. We'll show where a ledger reduces reconciliation."
+    }
+  },
+
+  "blockchain-development-las-vegas": {
+    "city": "Las Vegas",
+    "state": "Nevada",
+    "coordinates": { "lat": 36.1699, "lng": -115.1398 },
+    "credibility": [
+      "Founded in 2022",
+      "1,000+ projects delivered",
+      "Nevada SB 398 and gaming-approval questions raised at scoping"
+    ],
+    "content": [
+      {
+        "type": "featuredAnswer",
+        "text": "Nevada recognised blockchain records in 2017: SB 398 treats them as electronic records under the state's electronic transactions law (NRS 719) and bars cities and counties from taxing or licensing blockchain use. For Las Vegas hospitality and events businesses, the bigger question is usually whether a system touches regulated gaming."
+      },
+      { "type": "heading", "text": "Hospitality, Events and Loyalty" },
+      {
+        "type": "paragraph",
+        "text": "The Las Vegas Convention and Visitors Authority reported 38.5 million visitors in 2025, down 7.5% on 2024, and about 6 million convention attendees. Caesars Rewards reports more than 65 million members, and MGM's programme was renamed MGM Rewards in 2022. At that scale, blockchain projects are about portability and fraud: points that move between partners, and tickets that can't be faked."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Loyalty points or status that can be redeemed across partner properties and brands",
+          "Event tickets whose transfers follow the organiser's resale rules",
+          "Convention credentials and attendance records issued by organisers",
+          "Back-office supplier payments and reconciliation between properties"
+        ]
+      },
+      { "type": "heading", "text": "Nevada Rules: Gaming First, Then Money Transmission" },
+      {
+        "type": "paragraph",
+        "text": "Nevada regulates gaming through two tiers, the Gaming Control Board and the Nevada Gaming Commission. A system that counts as gaming equipment or an associated system may need regulatory approval, so loyalty programmes linked to play should be scoped with gaming counsel first. Moving value is the second test: the Financial Institutions Division licenses money transmitters under NRS chapter 671, which was updated to the Money Transmission Modernization Act from 1 July 2023. A 2019 Division statement said businesses that transmit or hold fiat or digital currency need a licence."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nevada levies no personal or corporate income tax, though it does have other business taxes. The state's 2019 fintech sandbox stopped accepting new applications at the end of 2022. These notes are current as of December 2026 and are not legal advice."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a blockchain loyalty programme need Nevada gaming approval?",
+        "answer": "It depends on whether the system connects to gaming. Programmes that earn or redeem value through play, or integrate with casino management systems, may need Gaming Control Board or Gaming Commission approval. Hotel, dining and event rewards that are kept separate from gaming usually raise fewer issues. Ask gaming counsel early."
+      },
+      {
+        "question": "Is a blockchain record legally valid in Nevada?",
+        "answer": "Yes. SB 398 (2017) treats blockchain records as electronic records under Nevada's electronic transactions law, NRS 719, and SB 162 (2019) clarified that public blockchains are included. The underlying agreement still needs to meet ordinary legal requirements."
+      },
+      {
+        "question": "Can NFT tickets stop resale fraud for Las Vegas events?",
+        "answer": "They make duplicate tickets detectable and let the organiser enforce resale rules, such as price caps or approved marketplaces, in the ticket contract. Door scanning, wallet onboarding for fans, and customer support still need careful design."
+      }
+    ],
+    "services": [
+      {
+        "label": "Social Recovery Wallet",
+        "href": "/service/social-recovery-wallet",
+        "reason": "Guest wallets that can be recovered without seed phrases."
+      },
+      {
+        "label": "NFT Development",
+        "href": "/service/nft-development-company",
+        "reason": "Tickets and credentials with organiser-defined transfer rules."
+      },
+      {
+        "label": "Crypto Wallet Push Notifications",
+        "href": "/service/crypto-wallet-push-notifications",
+        "reason": "Event and reward alerts for guests' wallets."
+      },
+      {
+        "label": "Blockchain Consulting",
+        "href": "/service/blockchain-consulting",
+        "reason": "Separating gaming-linked features from hospitality features before build."
+      }
+    ],
+    "links": [
+      { "kind": "Illustrative case study", "label": "NFT loyalty program for retail", "href": "/case-studies/case-study-nft-loyalty-program-retail" },
+      { "kind": "Illustrative case study", "label": "NFT ticketing for a music festival", "href": "/case-studies/case-study-nft-ticketing-music-festival" },
+      { "kind": "Industry", "label": "Blockchain for gaming", "href": "/industries/blockchain-development-gaming" }
+    ],
+    "cta": {
+      "title": "Designing Loyalty or Ticketing for Las Vegas?",
+      "description": "Tell us which properties, partners and gaming systems are involved. We'll scope what can be built without crossing into gaming approval."
+    }
+  },
+
+  "blockchain-development-charlotte": {
+    "title": "Blockchain Development Company in Charlotte — Bank Settlement, Tokenized Deposits, and Compliance",
+    "hero": {
+      "title": "Blockchain Development Company in Charlotte — Bank Settlement, Tokenized Deposits, and Compliance"
+    },
+    "city": "Charlotte",
+    "state": "North Carolina",
+    "coordinates": { "lat": 35.2271, "lng": -80.8431 },
+    "credibility": [
+      "Founded in 2022",
+      "1,000+ projects delivered",
+      "OCC Interpretive Letter 1183 reflected in bank pilot plans"
+    ],
+    "content": [
+      {
+        "type": "featuredAnswer",
+        "text": "Charlotte is home to Bank of America and Truist, and the Charlotte Regional Business Alliance reported more than 91,000 financial-services jobs in 2022. Blockchain projects here are bank projects: they run inside a supervised institution, and the OCC's March 2025 Interpretive Letter 1183 sets the starting point."
+      },
+      { "type": "heading", "text": "What the OCC Allows National Banks to Do" },
+      {
+        "type": "paragraph",
+        "text": "OCC Interpretive Letter 1170 (2020) addressed crypto custody, and Letter 1174 (2021) addressed stablecoin payment activity and running nodes on distributed ledgers. Letter 1179 (late 2021) then required banks to get supervisory non-objection before starting these activities. In March 2025, Letter 1183 rescinded that requirement and reaffirmed that the activities are permissible. It is not a blanket approval: the OCC still expects them to be run with sound risk management."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Tokenized deposits and intrabank transfers on a permissioned ledger",
+          "Interbank and correspondent settlement pilots with defined participants",
+          "Custody platforms for digital assets, with key management and segregation built for examination",
+          "Trade-finance and collateral records shared with corporate clients"
+        ]
+      },
+      { "type": "heading", "text": "Non-Bank Firms: North Carolina Licensing" },
+      {
+        "type": "paragraph",
+        "text": "Fintechs that are not banks fall under the North Carolina Money Transmitters Act (N.C.G.S. 53-208.41 and following). It defines virtual currency and includes maintaining control of virtual currency on behalf of others within money transmission. The Commissioner of Banks licenses through NMLS, lists virtual currency exchange or holding as a licensable activity, and can require licensees to verify their virtual-currency obligations. North Carolina licences do not expire and need no renewal. This is a summary as of December 2026, not legal advice."
+      },
+      {
+        "type": "paragraph",
+        "text": "Bank of America holds more US patents than any other financial-services company, and blockchain is one of the areas it patents in. That is a sign of research interest, not of any particular product, and it says nothing about which vendors a bank uses."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can a national bank run a blockchain node or hold crypto for customers?",
+        "answer": "OCC Interpretive Letters 1170 and 1174 found custody, certain stablecoin activities and node participation permissible. Interpretive Letter 1183 (March 2025) removed the earlier requirement to obtain supervisory non-objection first. Banks are still expected to manage the risks, so the controls around a pilot matter as much as the technology."
+      },
+      {
+        "question": "Does a North Carolina fintech need a licence to hold crypto for customers?",
+        "answer": "Generally yes. The North Carolina Money Transmitters Act treats maintaining control of virtual currency on behalf of others as money transmission, and the Commissioner of Banks licenses it through NMLS. Licences are perpetual, but licensees can be asked to verify their virtual-currency obligations."
+      },
+      {
+        "question": "What should a bank blockchain pilot include?",
+        "answer": "A narrow use case with a measurable outcome, a permissioned network with known participants, key management that meets the bank's security standards, monitoring that feeds existing risk systems, and an exit plan. Examiners will want to see the risk assessment and the controls as well as the code."
+      }
+    ],
+    "services": [
+      {
+        "label": "Enterprise Blockchain for Banking",
+        "href": "/service/enterprise-blockchain-banking",
+        "reason": "Permissioned settlement and tokenized deposit pilots inside bank controls."
+      },
+      {
+        "label": "Blockchain Consulting for Banks",
+        "href": "/service/blockchain-consulting-banks",
+        "reason": "Risk assessments and pilot scoping in line with IL 1183."
+      },
+      {
+        "label": "Crypto Exchange Cold Storage",
+        "href": "/service/crypto-exchange-cold-storage",
+        "reason": "Custody key management designed for examination."
+      },
+      {
+        "label": "Enterprise Blockchain Governance",
+        "href": "/service/enterprise-blockchain-governance",
+        "reason": "Participant rules and change control for interbank networks."
+      }
+    ],
+    "links": [
+      { "kind": "Illustrative case study", "label": "Blockchain settlement for financial services", "href": "/case-studies/case-study-blockchain-settlement-financial-services" },
+      { "kind": "Industry", "label": "Blockchain for financial services", "href": "/industries/blockchain-development-finance" },
+      { "kind": "Illustrative case study", "label": "Cross-border payment blockchain", "href": "/case-studies/case-study-cross-border-payment-blockchain" }
+    ],
+    "cta": {
+      "title": "Scoping a Bank Blockchain Pilot?",
+      "description": "Tell us the use case, the participants and your risk team's concerns. We'll design a pilot examiners can follow."
+    }
+  },
+
+  "blockchain-development-nashville": {
+    "city": "Nashville",
+    "state": "Tennessee",
+    "coordinates": { "lat": 36.1627, "lng": -86.7816 },
+    "credibility": [
+      "Founded in 2022",
+      "1,000+ projects delivered",
+      "Patient data kept off-chain by design"
+    ],
+    "content": [
+      {
+        "type": "featuredAnswer",
+        "text": "Nashville's two big industries put different demands on a blockchain. The Nashville Health Care Council counts about 900 healthcare companies in the city, including 17 publicly traded ones, where the priority is keeping protected data off the chain. Music, the other big industry, is about payment: splitting income between many rights holders."
+      },
+      { "type": "heading", "text": "Healthcare Operations" },
+      {
+        "type": "paragraph",
+        "text": "HCA Healthcare, headquartered in Nashville, reported 190 hospitals at the end of 2025. Health systems of that size coordinate supply chains, credentialing, claims and data sharing across many facilities and partners. Blockchain fits where several organisations need the same audit trail, with protected health information stored in compliant systems and only references or hashes on the ledger."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Clinician credential verification shared between hospitals and staffing partners",
+          "Medical supply and pharmaceutical chain-of-custody records",
+          "Consent and data-access logs for health information exchange",
+          "Claims and payment reconciliation between providers and payers"
+        ]
+      },
+      { "type": "heading", "text": "Music Rights and Royalties" },
+      {
+        "type": "paragraph",
+        "text": "The Nashville Area Chamber's 2020 music industry report put the industry's total impact on the area at $15.6 billion and 80,757 jobs, and major publishers keep offices on Music Row. One song can have several writers, publishers and performers with different splits. Smart contracts can record agreed splits and distribute income automatically, but they only work if the split data is correct to begin with."
+      },
+      { "type": "heading", "text": "Tennessee Law" },
+      {
+        "type": "paragraph",
+        "text": "Tennessee's 2018 law (Tenn. Code Ann. 47-10-201 and 47-10-202) recognises signatures and records secured by distributed ledger technology, and says a contract cannot be denied legal effect solely because it contains a smart contract term. The Department of Financial Institutions administers the Money Transmission Modernization Act, in force since 1 January 2024, and states that it does not regulate virtual currency. Transactions involving sovereign currency may still be money transmission, and a 2026 law added rules for crypto kiosks. These points are current as of December 2026 and are not legal advice."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Tennessee license cryptocurrency businesses?",
+        "answer": "The Tennessee Department of Financial Institutions states that it does not regulate virtual currency and that its money transmitter licence does not cover virtual-currency transmission. Products that also move dollars may still need a licence, and crypto kiosks are covered by a separate 2026 law. Check with Tennessee counsel."
+      },
+      {
+        "question": "Can patient data be stored on a blockchain under HIPAA?",
+        "answer": "Protected health information should not be written to a shared ledger, because it cannot be deleted and copies sit with every participant. Designs keep PHI in HIPAA-compliant systems and record only hashes, pointers, consent events and access logs on-chain."
+      },
+      {
+        "question": "How do smart contracts split music royalties?",
+        "answer": "The contract stores each rights holder's agreed percentage and pays out incoming revenue in those proportions. It needs reliable inputs: verified split sheets, a way to fix disputes, and income data from distributors and collection societies, which still arrives off-chain."
+      }
+    ],
+    "services": [
+      {
+        "label": "Healthcare Data Exchange Blockchain",
+        "href": "/service/healthcare-data-exchange-blockchain",
+        "reason": "Consent and access logs with protected data kept in compliant systems."
+      },
+      {
+        "label": "Blockchain for Medical Device Manufacturers",
+        "href": "/service/blockchain-medical-device-manufacturer",
+        "reason": "Device and supply chain-of-custody records across facilities."
+      },
+      {
+        "label": "NFT Royalty Enforcement Architecture",
+        "href": "/service/nft-royalty-enforcement-architecture",
+        "reason": "Split logic for multi-party music income."
+      },
+      {
+        "label": "Smart Contract Development",
+        "href": "/service/smart-contract-development",
+        "reason": "Contract terms drafted with Tennessee's smart-contract statute in mind."
+      }
+    ],
+    "links": [
+      { "kind": "Industry", "label": "Blockchain for healthcare", "href": "/industries/blockchain-development-healthcare" },
+      { "kind": "Illustrative case study", "label": "Clinical trial blockchain", "href": "/case-studies/case-study-clinical-trial-blockchain" },
+      { "kind": "Industry", "label": "Blockchain for media", "href": "/industries/blockchain-development-media" }
+    ],
+    "cta": {
+      "title": "Building for Healthcare or Music in Nashville?",
+      "description": "Tell us which records or payments need a shared trail. We'll keep protected data off-chain and scope the rest."
+    }
+  },
+
+  "blockchain-development-portland": {
+    "city": "Portland",
+    "state": "Oregon",
+    "coordinates": { "lat": 45.5152, "lng": -122.6784 },
+    "credibility": [
+      "Founded in 2022",
+      "1,000+ projects delivered",
+      "Oregon controllable electronic records rules considered"
+    ],
+    "content": [
+      {
+        "type": "featuredAnswer",
+        "text": "In 2025 Oregon adopted UCC Article 12 on controllable electronic records (ORS chapter 80), which sets rules for control and transfer of many digital assets. The state already required a money transmitter licence for selling or issuing virtual currency. Portland products that create transferable digital records now sit under both."
+      },
+      { "type": "heading", "text": "Greater Portland's Clusters" },
+      {
+        "type": "paragraph",
+        "text": "Greater Portland Inc lists computers and electronics, including semiconductors, among the region's key clusters, alongside apparel and outdoor (about 23,000 jobs) and metals and machinery (about 22,700 jobs). Intel employs about 18,000 people in Oregon after 2025 layoffs. Nike, in Beaverton, filed a blockchain-linked sneaker patent in 2019 and later acquired the digital-collectibles studio RTFKT, which it closed in January 2025. Interest in product authentication is real; the consumer NFT model it was tried with has not lasted."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Product authentication for apparel and footwear, linked to physical tags rather than speculative NFTs",
+          "Materials and component provenance across electronics and machinery suppliers",
+          "Verifiable sustainability and sourcing records shared with retailers and auditors",
+          "Digital product records that transfer with resale"
+        ]
+      },
+      { "type": "heading", "text": "Oregon Licensing and Digital Asset Law" },
+      {
+        "type": "paragraph",
+        "text": "Oregon's Division of Financial Regulation requires a money transmitter licence under ORS chapter 717 for anyone selling or issuing virtual currency or running a virtual-currency exchange, and it has fined unlicensed operators. Since March 2025 the licence fee and annual renewal fee are each $1,000. ORS chapter 80 adds rules on control of controllable electronic records, which affects how tokens are transferred and used as collateral. Electronic contracts are recognised under Oregon's UETA (ORS chapter 84). This is a summary as of December 2026, not legal advice."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Oregon require a licence for a crypto business?",
+        "answer": "Oregon's Division of Financial Regulation requires a money transmitter licence for anyone selling or issuing virtual currency or operating a virtual-currency exchange, and it has fined unlicensed operators. The application fee and annual renewal fee are each $1,000 as of March 2025."
+      },
+      {
+        "question": "What did Oregon's 2025 UCC Article 12 change?",
+        "answer": "ORS chapter 80 sets rules for controllable electronic records, a category that includes many crypto tokens. It defines when a person has control of such a record and how rights transfer. That matters for marketplaces, custody and lending against digital assets."
+      },
+      {
+        "question": "Is product authentication still worth doing after the NFT downturn?",
+        "answer": "Yes, when it is built for buyers and resellers rather than collectors. A tag on the product links to a record of origin and ownership history, and the record moves with resale. Customers don't need to know a blockchain is involved."
+      }
+    ],
+    "services": [
+      {
+        "label": "Enterprise Blockchain Solutions",
+        "href": "/service/enterprise-blockchain-solutions",
+        "reason": "Provenance records shared across manufacturing suppliers."
+      },
+      {
+        "label": "Blockchain for Food Safety",
+        "href": "/service/blockchain-development-food-safety",
+        "reason": "Sourcing and handling records that retailers and auditors can check."
+      },
+      {
+        "label": "NFT Development",
+        "href": "/service/nft-development-company",
+        "reason": "Digital product records linked to physical tags."
+      },
+      {
+        "label": "Crypto Exchange Regulatory Strategy",
+        "href": "/service/crypto-exchange-regulatory-strategy",
+        "reason": "Checking whether a product needs an Oregon money transmitter licence."
+      }
+    ],
+    "links": [
+      { "kind": "Illustrative case study", "label": "Luxury goods authentication", "href": "/case-studies/case-study-luxury-goods-authentication-blockchain" },
+      { "kind": "Industry", "label": "Blockchain for retail", "href": "/industries/blockchain-development-retail" },
+      { "kind": "Industry", "label": "Blockchain for supply chain", "href": "/industries/blockchain-development-supply-chain" }
+    ],
+    "cta": {
+      "title": "Proving Where a Product Came From?",
+      "description": "Tell us which parties touch the product and what buyers want to verify. We'll design the record and the tag."
+    }
+  },
+
+  "blockchain-development-detroit": {
+    "city": "Detroit",
+    "state": "Michigan",
+    "coordinates": { "lat": 42.3314, "lng": -83.0458 },
+    "credibility": [
+      "Founded in 2022",
+      "1,000+ projects delivered",
+      "EU battery passport timeline built into supplier plans"
+    ],
+    "content": [
+      {
+        "type": "featuredAnswer",
+        "text": "From 18 February 2027, EV and large industrial batteries sold in the EU need a digital battery passport under Regulation (EU) 2023/1542. Michigan suppliers that ship into those supply chains need traceable data from many tiers of suppliers. The regulation does not require blockchain; a shared ledger is one way to collect and verify that data across companies."
+      },
+      { "type": "heading", "text": "Detroit's Automotive Supplier Base" },
+      {
+        "type": "paragraph",
+        "text": "The Detroit Regional Partnership counts 26 vehicle manufacturers in Michigan and 96 of the top 100 automotive suppliers, with about 290,000 jobs in the region's advanced-manufacturing cluster. A vehicle has roughly 30,000 parts. When a defect is found, the question is which batches went into which vehicles, and that answer is spread across several companies' systems."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Battery passport data collection: materials, origin and carbon footprint from cell to pack",
+          "Batch and lot traceability across supplier tiers for faster recall scoping",
+          "Quality documentation supporting IATF 16949 traceability requirements",
+          "Vehicle identity and history records based on industry standards"
+        ]
+      },
+      { "type": "heading", "text": "Industry Standards and Shared Ledgers" },
+      {
+        "type": "paragraph",
+        "text": "BMW, Ford, General Motors and Renault were among more than 30 founding members of the Mobility Open Blockchain Initiative (MOBI) in May 2018, and its first project was a vehicle identity standard. A ledger does not make records tamper-proof. It makes changes to shared records detectable, so its value comes from who participates and what they agree to record. Integration with existing ERP and MES systems is usually most of the work."
+      },
+      { "type": "heading", "text": "Michigan Money Transmission" },
+      {
+        "type": "paragraph",
+        "text": "Supply-chain ledgers rarely move money. If a product does, Michigan's Department of Insurance and Financial Services licenses money transmitters under the Money Transmission Services Act, and says holding funds for others, such as in an e-wallet, requires a licence. A bill to replace the Act with the Money Transmission Modernization Act (HB 5544) was introduced in February 2026 but had not been enacted as of August 2026. This is a summary as of December 2026, not legal advice."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does the EU battery passport require blockchain?",
+        "answer": "No. Regulation (EU) 2023/1542 makes the battery passport mandatory from 18 February 2027 for EV, light-means-of-transport and industrial batteries over 2 kWh, but it is technology-neutral. Blockchain is one option for collecting and verifying supplier data across companies."
+      },
+      {
+        "question": "How does a shared ledger speed up a recall investigation?",
+        "answer": "Each supplier records which lots went into which assemblies as it ships them. When a defect is traced to a lot, the affected assemblies and vehicles can be queried across all participants at once, instead of through requests to each company."
+      },
+      {
+        "question": "Do Michigan suppliers need to run their own blockchain nodes?",
+        "answer": "Not necessarily. Larger suppliers may run nodes so they can verify what others write, while smaller tiers submit records through an API or portal connected to their ERP. The network's governance rules decide who can write and who can see what."
+      }
+    ],
+    "services": [
+      {
+        "label": "Enterprise Blockchain Solutions",
+        "href": "/service/enterprise-blockchain-solutions",
+        "reason": "Multi-tier traceability ledgers that connect to supplier ERP systems."
+      },
+      {
+        "label": "Hyperledger Fabric Network Setup",
+        "href": "/service/hyperledger-fabric-network-setup",
+        "reason": "Private data between OEMs and suppliers with different visibility rights."
+      },
+      {
+        "label": "Enterprise Blockchain Governance",
+        "href": "/service/enterprise-blockchain-governance",
+        "reason": "Rules for who writes, who verifies and how disputes are handled."
+      },
+      {
+        "label": "Blockchain Consulting",
+        "href": "/service/blockchain-consulting",
+        "reason": "Deciding whether battery passport data needs a ledger or a shared database."
+      }
+    ],
+    "links": [
+      { "kind": "Illustrative case study", "label": "Manufacturing supply chain blockchain", "href": "/case-studies/case-study-manufacturing-supply-chain-blockchain" },
+      { "kind": "Industry", "label": "Blockchain for supply chain", "href": "/industries/blockchain-development-supply-chain" },
+      { "kind": "Industry", "label": "Blockchain for logistics", "href": "/industries/blockchain-development-logistics" }
+    ],
+    "cta": {
+      "title": "Preparing Supplier Data for the Battery Passport?",
+      "description": "Tell us your tier, your customers and what data you hold today. We'll scope how to collect and share the rest."
+    }
+  },
+
+  "blockchain-development-indianapolis": {
+    "city": "Indianapolis",
+    "state": "Indiana",
+    "coordinates": { "lat": 39.7684, "lng": -86.1581 },
+    "credibility": [
+      "Founded in 2022",
+      "1,000+ projects delivered",
+      "DSCSA data exchange requirements built into scope"
+    ],
+    "content": [
+      {
+        "type": "featuredAnswer",
+        "text": "Indianapolis combines pharmaceutical manufacturing (Eli Lilly is headquartered here) with air logistics: the airport hosts FedEx's second-largest hub. Pharmaceuticals moving through that logistics network are subject to the federal Drug Supply Chain Security Act. Blockchain fits there as a way for trading partners to share and verify product histories."
+      },
+      { "type": "heading", "text": "Life Sciences and Logistics in the Region" },
+      {
+        "type": "paragraph",
+        "text": "The Indy Partnership lists advanced manufacturing, agribusiness, IT, life sciences, logistics and sports as target sectors, with about 110,000 logistics jobs and more than 20,000 in life sciences. FedEx opened its Indianapolis National Hub in 1988 and committed $1.5 billion in 2018 to expand it. The US filled about 7 billion prescriptions in 2024, and each one depends on a supply chain whose records are currently split between manufacturers, distributors and dispensers."
+      },
+      {
+        "type": "list",
+        "items": [
+          "DSCSA product tracing and verification between manufacturers, wholesalers and pharmacies",
+          "Cold-chain custody and temperature records for shipments moving through air hubs",
+          "Chain-of-custody handoffs between carriers, warehouses and customers",
+          "Agricultural input and commodity records for the region's agribusiness sector"
+        ]
+      },
+      { "type": "heading", "text": "Indiana's Position on Virtual Currency" },
+      {
+        "type": "paragraph",
+        "text": "The Indiana Department of Financial Institutions administers the state's Money Transmission Modernization Act (SEA 458, 2023). Indiana did not adopt the model law's virtual-currency article, and the Department says a money transmitter licence does not cover virtual-currency transactions, although moving fiat may still require one. HEA 1116, signed on 9 March 2026, bans virtual-currency kiosks in Indiana. These points are current as of December 2026 and are not legal advice."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can blockchain be used for DSCSA compliance?",
+        "answer": "It can be one way to exchange and verify product tracing data between trading partners. DSCSA sets data and interoperability requirements, not a technology. A ledger only helps if manufacturers, wholesalers and dispensers agree to use it alongside the standard data formats they already exchange."
+      },
+      {
+        "question": "Does Indiana license cryptocurrency businesses?",
+        "answer": "Indiana's Department of Financial Institutions says its money transmitter licence does not cover virtual-currency transactions, because Indiana did not adopt that part of the model law. Businesses that move fiat may still need a licence, and crypto kiosks have been banned since March 2026."
+      },
+      {
+        "question": "How are temperature records kept trustworthy in a cold chain?",
+        "answer": "Sensors sign their readings, gateways upload them at each handoff, and the ledger records a hash of each batch with the custody change. A reading can't be altered later without the change being detected, although the sensor and its calibration still have to be trusted."
+      }
+    ],
+    "services": [
+      {
+        "label": "Blockchain for Pharmaceutical Companies",
+        "href": "/service/blockchain-development-pharmaceutical",
+        "reason": "Product tracing and verification between DSCSA trading partners."
+      },
+      {
+        "label": "Enterprise Blockchain Solutions",
+        "href": "/service/enterprise-blockchain-solutions",
+        "reason": "Custody handoffs between carriers, hubs and warehouses."
+      },
+      {
+        "label": "Blockchain for Medical Device Manufacturers",
+        "href": "/service/blockchain-medical-device-manufacturer",
+        "reason": "Device traceability for life-sciences manufacturers."
+      },
+      {
+        "label": "Blockchain Data Marketplace Platform",
+        "href": "/service/blockchain-data-marketplace-platform",
+        "reason": "Controlled sharing of logistics and sensor data between partners."
+      }
+    ],
+    "links": [
+      { "kind": "Illustrative case study", "label": "Pharma supply chain blockchain", "href": "/case-studies/case-study-supply-chain-blockchain-pharma" },
+      { "kind": "Industry", "label": "Blockchain for logistics", "href": "/industries/blockchain-development-logistics" },
+      { "kind": "Industry", "label": "Blockchain for agriculture", "href": "/industries/blockchain-development-agriculture" }
+    ],
+    "cta": {
+      "title": "Sharing Product or Custody Data With Trading Partners?",
+      "description": "Tell us which partners and handoffs are involved. We'll scope the data exchange and where a ledger adds verification."
+    }
+  },
+
+  "blockchain-development-san-diego": {
+    "city": "San Diego",
+    "state": "California",
+    "coordinates": { "lat": 32.7157, "lng": -117.1611 },
+    "credibility": [
+      "Founded in 2022",
+      "1,000+ projects delivered",
+      "Research data integrity without on-chain personal data"
+    ],
+    "content": [
+      {
+        "type": "featuredAnswer",
+        "text": "San Diego's Regional EDC lists life sciences, defense, cybersecurity and software among the region's key industries, and puts defense-related spending at about a fifth of regional output. Blockchain work here is mostly about proving data integrity: that research results, device records or component histories have not been altered."
+      },
+      { "type": "heading", "text": "Life Sciences: Research and Clinical Data Integrity" },
+      {
+        "type": "paragraph",
+        "text": "The region hosts research sites for Pfizer (including its La Jolla Centers for Therapeutic Innovation), Johnson & Johnson Innovative Medicine and Vertex, alongside many smaller biotechs. Research organisations need to show when data was created and that it hasn't changed since. A ledger can timestamp hashes of datasets, protocols and instrument outputs without exposing the data itself."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Timestamped hashes of research datasets and analysis code for audits and publication",
+          "Clinical supply chain-of-custody records between sponsors, depots and sites",
+          "Sample and specimen provenance between labs and contract research organisations",
+          "Data-sharing agreements recorded with access logs for research partners"
+        ]
+      },
+      { "type": "heading", "text": "Defense and Cybersecurity Suppliers" },
+      {
+        "type": "paragraph",
+        "text": "Naval Base San Diego is the principal homeport of the Pacific Fleet, and General Dynamics NASSCO builds ships in the city. Defense suppliers already work under DFARS rules on counterfeit electronic parts. Blockchain is not required by those rules, but tamper-evident component histories shared between suppliers can support the documentation they already have to produce."
+      },
+      { "type": "heading", "text": "California Licensing for Consumer Products" },
+      {
+        "type": "paragraph",
+        "text": "Research and supply-chain ledgers rarely need a financial licence. Products that hold or exchange digital assets for California residents have required a DFPI licence under the Digital Financial Assets Law since 1 July 2026, unless a complete application was pending on that date. A conditional licence pathway exists for some applicants. This is a summary as of December 2026, not legal advice."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How can blockchain prove research data hasn't been altered?",
+        "answer": "When data is produced, a cryptographic hash of it is written to a ledger with a timestamp. Later, anyone can hash the same file and compare the result. If it matches, the data is unchanged. The data itself stays in your systems and is never placed on the chain."
+      },
+      {
+        "question": "Do DFARS rules require blockchain for defense suppliers?",
+        "answer": "No. DFARS includes requirements for detecting and avoiding counterfeit electronic parts, but it does not mandate a technology. A shared ledger is one way to keep component histories that several suppliers can verify."
+      },
+      {
+        "question": "Does a San Diego biotech need a California DFAL licence for a data ledger?",
+        "answer": "Generally not, if the system only records data and never holds or exchanges digital assets for California residents. DFAL applies to digital financial asset business activity. If tokens or payments are part of the design, check with counsel."
+      }
+    ],
+    "services": [
+      {
+        "label": "Healthcare Data Exchange Blockchain",
+        "href": "/service/healthcare-data-exchange-blockchain",
+        "reason": "Integrity and access records for clinical and research data."
+      },
+      {
+        "label": "Blockchain for Pharmaceutical Companies",
+        "href": "/service/blockchain-development-pharmaceutical",
+        "reason": "Clinical supply chain-of-custody between sponsors and sites."
+      },
+      {
+        "label": "Blockchain for Medical Device Manufacturers",
+        "href": "/service/blockchain-medical-device-manufacturer",
+        "reason": "Device and component histories for regulated manufacturers."
+      },
+      {
+        "label": "Blockchain Advisory and Security",
+        "href": "/service/blockchain-advisory-security",
+        "reason": "Security review of ledgers handling sensitive research or defense data."
+      }
+    ],
+    "links": [
+      { "kind": "Illustrative case study", "label": "Clinical trial blockchain", "href": "/case-studies/case-study-clinical-trial-blockchain" },
+      { "kind": "Industry", "label": "Blockchain for healthcare", "href": "/industries/blockchain-development-healthcare" },
+      { "kind": "Industry", "label": "Blockchain for government", "href": "/industries/blockchain-development-government" }
+    ],
+    "cta": {
+      "title": "Proving Data or Component Integrity?",
+      "description": "Tell us what needs to be provable, and to whom. We'll design what goes on-chain and what stays in your systems."
+    }
+  }
+}

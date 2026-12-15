@@ -145,23 +145,8 @@ export default function ToolHero({
             </h2>
 
             <p className="mt-4 text-center text-sm leading-7 text-silver">
-              Interactive planning, estimation, calculations and
-              enterprise-grade blockchain utilities.
+              Planning guides and checklists for blockchain projects.
             </p>
-
-            <div className="mt-8 grid grid-cols-2 gap-3">
-              <div className="rounded-2xl bg-white/[0.03] p-4 text-center">
-                <p className="text-2xl font-black text-amber-base">AI</p>
-
-                <p className="mt-1 text-xs text-silver">Assisted</p>
-              </div>
-
-              <div className="rounded-2xl bg-white/[0.03] p-4 text-center">
-                <p className="text-2xl font-black text-amber-base">24/7</p>
-
-                <p className="mt-1 text-xs text-silver">Available</p>
-              </div>
-            </div>
           </div>
         </div>
       </div>

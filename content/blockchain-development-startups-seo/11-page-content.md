@@ -29,11 +29,11 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 This page is for founders, CTOs and early product leads at US startups who are deciding whether, what and how to build on a blockchain, and for the investors and advisers who review those plans. Most founders arrive with one of four questions: do we need a blockchain at all, what is the smallest version worth building, what will it cost to launch safely, and do we need a token.
 
-The earlier version of this page gave stage prices, an MVP target of 10–12 weeks, advice to audit before mainnet and an equity option, with no sources. The core advice stays and is rewritten below with evidence. Prices are now tied to a defined scope for each stage, so they can be compared with our [blockchain development cost guide](/cost/blockchain-development-cost). The equity option now states its tax and securities consequences. A monitoring tool named in the old template, OpenZeppelin Defender, is no longer offered: OpenZeppelin closed new sign-ups on 30 June 2025 and planned the shutdown for 1 July 2026 ([OpenZeppelin](https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender)).
+Below we cover stage prices, MVP timing, auditing before mainnet and an equity option. Prices are tied to a defined scope for each stage, so they can be compared with our [blockchain development cost guide](/cost/blockchain-development-cost). The equity option states its tax and securities consequences. One monitoring tool still named in many startup guides, OpenZeppelin Defender, is no longer offered: OpenZeppelin closed new sign-ups on 30 June 2025 and shut it down on 1 July 2026 ([OpenZeppelin](https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender)).
 
 Our [blockchain development services](/service/blockchain-development-services) page covers every engagement type. This page covers what changes when the client is a startup: smaller first scope, stage-based budgets, security sized to the money at risk, and decisions about tokens and fundraising. For hiring your own team by funding stage, see our guide to [hiring a blockchain developer for a startup](/hire/hire-blockchain-developer-startup).
 
-Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a startup project the first deliverable is not code. It is a short architecture note: what must be on-chain and why, which chain, who holds which keys, what an audit will cost, and which legal questions to take to counsel before launch. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named startup client appears on the site]
+Clickmasters, founded in 2022, has delivered 1,000+ projects. On a startup project the first deliverable is not code. It is a short architecture note: what must be on-chain and why, which chain, who holds which keys, what an audit will cost, and which legal questions to take to counsel before launch. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named startup client appears on the site]
 
 ## Should Your Startup Build On-Chain at All?
 
@@ -117,7 +117,7 @@ The order matters more than the dates: no real funds before an audit, no second 
 7. **Monitor, respond and reward reports.** On-chain alerts, an incident runbook, and a bug bounty once real value is at stake.
 8. **Raise the limits as evidence grows.** Lift caps step by step, with a re-audit for each major change.
 
-The old version of this page advised at least 4–6 weeks on testnet. That is a sensible rule of thumb, not a standard. Stay on testnet until real users have completed the main flows and the code has stopped changing.
+A common recommendation is at least 4–6 weeks on testnet. That is a sensible rule of thumb, not a standard. Stay on testnet until real users have completed the main flows and the code has stopped changing.
 
 ## Reference Architecture: What Goes On-Chain and What Stays Off-Chain
 

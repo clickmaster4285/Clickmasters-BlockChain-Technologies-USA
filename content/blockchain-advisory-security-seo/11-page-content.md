@@ -36,7 +36,7 @@ Most teams come to this page with one of three questions. Should we build this o
 | Independent audit | Does this exact code, at this commit, contain flaws an expert can find? | A separate firm that did not write the code |
 | Incident response | What do we do in the first hour of an attack? | Your team, following a runbook written and rehearsed in advance |
 
-Clickmasters is a [blockchain development company](https://clickmastersblockchaintechnologies.com/). We have built blockchain systems since 2022 across 1,000+ projects. We do the advisory and security engineering work, and we prepare code for its audit. We do not audit our own code for launch: when your contracts need an audit, an independent firm does it, and we get the code ready, answer the auditors' questions, fix what they find and check the deployment.
+Clickmasters is a [blockchain development company](https://clickmastersblockchaintechnologies.com/). We were founded in 2022 and have delivered 1,000+ projects. We do the advisory and security engineering work, and we prepare code for its audit. We do not audit our own code for launch: when your contracts need an audit, an independent firm does it, and we get the code ready, answer the auditors' questions, fix what they find and check the deployment.
 
 This page is about deciding, reviewing and protecting. For the build itself, see our [blockchain engineering services](/service/blockchain-engineering); for tokens, wallets, exchanges and tokenized assets, see [Web3 and digital asset development](/service/web3-digital-assets).
 
@@ -186,7 +186,7 @@ For custodians and exchanges, the CryptoCurrency Security Standard (CCSS) publis
 
 Speed decides how much an attacker takes. Monitoring only helps if alerts reach people who can act, and those people need a plan they have practiced.
 
-- **Monitoring rules:** alerts for unusual outflows, role and ownership changes, upgrades, oracle price jumps, paused states and large approvals, sent to on-call responders. Our guide to [blockchain monitoring and alerting](/howto/how-to-set-up-blockchain-monitoring) covers tools and thresholds. If you used OpenZeppelin Defender, check your setup: OpenZeppelin closed new sign-ups on 30 June 2025 and planned to shut the service down on 1 July 2026 ([OpenZeppelin](https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender)).
+- **Monitoring rules:** alerts for unusual outflows, role and ownership changes, upgrades, oracle price jumps, paused states and large approvals, sent to on-call responders. Our guide to [blockchain monitoring and alerting](/howto/how-to-set-up-blockchain-monitoring) covers tools and thresholds. If you used OpenZeppelin Defender, check your setup: OpenZeppelin closed new sign-ups on 30 June 2025 and shut the service down on 1 July 2026 ([OpenZeppelin](https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender)).
 - **An incident runbook:** detect, verify, contain, communicate, recover and review, with named decision-makers, pause procedures, contacts at exchanges and stablecoin issuers, and user notices written in advance.
 - **A tabletop exercise:** a rehearsal of a key theft or contract exploit with the people who would respond, so that the first real incident is not the first practice.
 - **A recovery plan:** how contracts, keys, infrastructure and data are restored. See [blockchain disaster recovery planning](/service/blockchain-disaster-recovery-planning).

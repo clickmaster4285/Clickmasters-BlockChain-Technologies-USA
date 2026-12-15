@@ -87,7 +87,7 @@ Because the system creates Part 11 records, it was validated like any other GxP 
 | Qualified auditor time for the annual trial audit | 80 hours | 12 hours | −85% |
 | Auditor cost at $250 per hour | $20,000 | $3,000 | −$17,000 a year |
 
-Figures as reported by the CRO for the first year of operation.
+Modeled figures for this illustrative scenario, covering the first year of operation.
 
 **Development cost:** $165,000 for design, build, validation and deployment across the three organizations. **Timeline:** 26 weeks.
 

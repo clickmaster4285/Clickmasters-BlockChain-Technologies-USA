@@ -213,9 +213,9 @@ Three items that are easy to leave until late:
 
 ## Mistakes We Correct
 
-These come up when we review crypto tax reporting builds, including the earlier version of this page:
+These come up when we review crypto tax reporting builds:
 
-- **Code that cannot run.** The export example on the earlier version of this page called functions that were never defined, never filled in the asset given up in a swap, and multiplied amounts as floating-point numbers. Money and units belong in integers.
+- **Code that cannot run.** Export scripts that call functions that were never defined, never fill in the asset given up in a swap, and multiply amounts as floating-point numbers. Money and units belong in integers.
 - **Tax treatment hard-coded by engineers.** A table of "how each DeFi action is taxed" inside the code is a tax position. It belongs to your advisers, written down, versioned and applied by the system.
 - **Pooled basis.** Lots drawn from all of a customer's wallets at once have not matched the rules since 1 January 2025.
 - **Customer data used as reported basis.** Customer-provided acquisition information can pick lots; it cannot set the basis you report.

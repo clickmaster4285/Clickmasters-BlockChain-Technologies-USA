@@ -348,7 +348,7 @@ export const calculators = [
       },
       {
         type: "paragraph",
-        text: "Multiply trait frequencies: P(NFT) = 0.30 × 0.02 × 0.05 × 0.25 = 0.0000075 (0.00075%). Lower probability = rarer. Does not handle 'none' traits well but is statistically rigorous.",
+        text: "Multiply trait frequencies: P(NFT) = 0.30 × 0.02 × 0.05 × 0.25 = 0.000075 (0.0075%). Lower probability = rarer. Does not handle 'none' traits well but is statistically rigorous.",
       },
       {
         type: "heading",
@@ -693,7 +693,7 @@ export const calculators = [
     title:
       "Supply Chain Blockchain ROI Calculator — Quantify Your Business Case",
     excerpt:
-      "Input your current process costs and get a projected payback period. Based on actual results from our 12 documented supply chain deployments.",
+      "Input your current process costs and get a projected payback period and five-year NPV for a supply chain blockchain project.",
     category: "Tools",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -704,18 +704,18 @@ export const calculators = [
       title:
         "Supply Chain Blockchain ROI Calculator — Quantify Your Business Case",
       description:
-        "Input your current process costs and get a projected payback period. Based on actual results from our 12 documented supply chain deployments.",
+        "Input your current process costs and get a projected payback period. Benchmarks are illustrative estimates, not results from named client deployments.",
     },
     credibility: [
-      "Documented benchmarks",
+      "Illustrative benchmarks",
       "Payback calculation",
       "NPV analysis",
-      "Real deployment data",
+      "Modeled planning ranges",
     ],
     content: [
       {
         type: "featuredAnswer",
-        text: "Supply chain blockchain ROI benchmarks from 12 deployments: Audit preparation time reduced 75-90%, reconciliation disputes 85-95%, regulatory query time 97-99%, ERP reconciliation errors 80-90%. Payback period: 8-18 months (average 11.2 months). Example: $450,000 current annual cost, 85% reduction, $320,000 investment, $72,000 annual infrastructure → net annual benefit $310,500, payback 10.3 months, 5-year NPV $1.08M.",
+        text: "Illustrative supply chain blockchain ROI benchmarks: Audit preparation time reduced 75-90%, reconciliation disputes 85-95%, regulatory query time 97-99%, ERP reconciliation errors 80-90%. Payback period: 8-18 months (average 11.2 months). Example: $450,000 current annual cost, 85% reduction, $320,000 investment, $72,000 annual infrastructure → net annual benefit $310,500, payback about 12.4 months, 5-year NPV about $0.92M.",
       },
       {
         type: "heading",
@@ -731,7 +731,7 @@ export const calculators = [
       },
       {
         type: "heading",
-        text: "Documented Reduction Benchmarks",
+        text: "Illustrative Reduction Benchmarks",
       },
       {
         type: "table",
@@ -742,7 +742,7 @@ export const calculators = [
             "75–90%",
             "Pharmaceutical (DSCSA), food safety",
           ],
-          ["Reconciliation disputes", "85–95%", "All supply chain deployments"],
+          ["Reconciliation disputes", "85–95%", "Supply chain (general)"],
           ["Regulatory query time", "97–99%", "Pharmaceutical, food safety"],
           [
             "ERP reconciliation errors",
@@ -757,7 +757,7 @@ export const calculators = [
       },
       {
         type: "paragraph",
-        text: "Annual savings = Total current cost × weighted average reduction. Example: Current annual cost: $450,000, Weighted average reduction: 85%, Annual savings: $382,500. Development investment: $320,000, Annual infrastructure cost: $72,000, Net annual benefit: $382,500 - $72,000 = $310,500. Payback period: $320,000 / $310,500 = 10.3 months. 5-year NPV (at 8% discount rate): $1.08M.",
+        text: "Annual savings = Total current cost × weighted average reduction. Example: Current annual cost: $450,000, Weighted average reduction: 85%, Annual savings: $382,500. Development investment: $320,000, Annual infrastructure cost: $72,000, Net annual benefit: $382,500 - $72,000 = $310,500. Payback period: $320,000 / $310,500 = 1.03 years, about 12.4 months. 5-year NPV (at 8% discount rate): $310,500 × 3.993 − $320,000 ≈ $0.92M.",
       },
     ],
     faqs: [
@@ -886,7 +886,7 @@ export const calculators = [
     title:
       "Blockchain Development Cost Estimator — Get a Ballpark in 5 Minutes",
     excerpt:
-      "Answer 8 questions about your project and get a realistic cost range. Based on 200+ actual project quotes from our engagements.",
+      "Answer 8 questions on what you are building, which chain, regulatory needs and budget to prepare the inputs for a blockchain development cost estimate.",
     category: "Tools",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -897,7 +897,7 @@ export const calculators = [
       title:
         "Blockchain Development Cost Estimator — Get a Ballpark in 5 Minutes",
       description:
-        "Answer 8 questions about your project and get a realistic cost range. Based on 200+ actual project quotes from our engagements.",
+        "Answer 8 questions about your project and get a realistic cost range. Ranges are planning estimates, not a quote.",
     },
     credibility: [
       "Project type selection",
@@ -995,7 +995,7 @@ export const calculators = [
     title:
       "DeFi Protocol Launch Checklist — 35 Steps From Deployment to $10M TVL",
     excerpt:
-      "This checklist covers technical, security, community, and business steps for a DeFi protocol launch. Used across 50+ DeFi engagements.",
+      "This checklist covers technical, security, community, and business steps for a DeFi protocol launch.",
     category: "Tools",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1006,7 +1006,7 @@ export const calculators = [
       title:
         "DeFi Protocol Launch Checklist — 35 Steps From Deployment to $10M TVL",
       description:
-        "This checklist covers technical, security, community, and business steps for a DeFi protocol launch. Used by Clickmasters Blockchain Technologies across 50+ DeFi engagements.",
+        "This checklist covers technical, security, community, and business steps for a DeFi protocol launch.",
     },
     credibility: [
       "Pre-development",
@@ -1167,7 +1167,7 @@ export const calculators = [
         rows: [
           ["IPFS storage (10,000 images, 100KB avg)", "~$50/month (Pinata)"],
           ["IPFS metadata (10,000 JSON files)", "~$5/month"],
-          ["RPC provider (Alchemy Growth)", "$49–$499/month"],
+          ["RPC provider (e.g. Alchemy Pay As You Go, usage-based)", "$49–$499/month (estimate)"],
           ["Domain + hosting", "$20–$100/month"],
         ],
       },

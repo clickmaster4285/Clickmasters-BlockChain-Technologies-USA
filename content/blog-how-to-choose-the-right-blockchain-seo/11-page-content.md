@@ -221,7 +221,7 @@ A good partner shortens the selection, but it should not have a favorite platfor
 
 For a fuller checklist, see [how to choose a blockchain development company](/howto/how-to-choose-blockchain-development-company). If you want an independent recommendation before committing to any build, our [blockchain consulting](/service/blockchain-consulting) service covers feasibility, platform and vendor decisions.
 
-Clickmasters has been building blockchain systems since 2022, across 1,000+ projects. Once a platform is chosen, the work moves to building on it: [smart contract development](/service/smart-contract-development) for the on-chain rules, [mobile blockchain app development](/service/web3-mobile-app-development) for the customer-facing side, and [integration work](/process/blockchain-oracle-integration) that connects the chain to your data and systems.
+Clickmasters, founded in 2022, has delivered 1,000+ projects. Once a platform is chosen, the work moves to building on it: [smart contract development](/service/smart-contract-development) for the on-chain rules, [mobile blockchain app development](/service/web3-mobile-app-development) for the customer-facing side, and [integration work](/process/blockchain-oracle-integration) that connects the chain to your data and systems.
 
 ## Frequently Asked Questions
 

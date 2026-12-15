@@ -129,7 +129,7 @@ A giving badge is a token that marks taking part: a giving day, a monthly gift, 
 
 ### A giving badge that cannot be traded
 
-The earlier version of this page showed an impact contract that did not compile (it used an access modifier it never defined), and its tokens could be transferred and sold. The sketch below follows ERC-5192, a final Ethereum standard for soulbound tokens: badges are minted to a donor once per campaign, cannot move between wallets, and can be deleted by the holder. No amount or name is stored.
+Impact contracts we review often fail to compile (for example, using an access modifier that is never defined), and their tokens can be transferred and sold. The sketch below follows ERC-5192, a final Ethereum standard for soulbound tokens: badges are minted to a donor once per campaign, cannot move between wallets, and can be deleted by the holder. No amount or name is stored.
 
 ```solidity
 // SPDX-License-Identifier: MIT
@@ -236,15 +236,15 @@ A public blockchain shows every address and amount to anyone, forever. Donor dat
 
 ## Mistakes We Correct
 
-These come up when we review nonprofit crypto and donor token systems, including the earlier version of this page:
+These come up when we review nonprofit crypto and donor token systems:
 
-- **Code that does not compile.** The legacy impact contract used an access modifier it never defined and had no constructor for its token standard.
+- **Code that does not compile.** Impact contracts that use an access modifier they never define, or have no constructor for their token standard.
 - **Impact tokens anyone can trade.** Transferable impact NFTs turn a thank-you into a collectible with a price. Bind badges to the donor.
 - **Dollar values on crypto receipts.** Noncash acknowledgments describe the gift; the value is for the donor and their appraiser.
 - **"The exchange price is enough."** Above $5,000 it is not; the IRS said so in January 2023.
 - **Forgetting Form 8282 after an instant sale.** Selling the same day is still a disposition within three years.
 - **Donor names and amounts on-chain.** They stay in the CRM; the chain stores references and totals.
-- **Unproven claims about retention.** An earlier draft credited impact NFTs with higher donor retention without a source. There is no strong independent evidence yet; test with a donor segment and a control group.
+- **Unproven claims about retention.** Impact NFTs are often credited with higher donor retention without a source. There is no strong independent evidence yet; test with a donor segment and a control group.
 
 ## Who Does What
 

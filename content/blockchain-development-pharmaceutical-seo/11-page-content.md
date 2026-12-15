@@ -114,7 +114,7 @@ The case documents and the regulatory filing stay in each company's quality syst
 
 ## GMP Batch Records and Data Integrity
 
-The live version of this page claimed a blockchain satisfies FDA's data integrity principles on its own. It does not. FDA's data integrity guidance asks that data be "attributable, legible, contemporaneously recorded, original or a true copy, and accurate (ALCOA)" ([FDA guidance, December 2018](https://www.fda.gov/media/119267/download)). A ledger helps with part of that and none of the rest:
+A common assumption is that a blockchain satisfies FDA's data integrity principles on its own. It does not. FDA's data integrity guidance asks that data be "attributable, legible, contemporaneously recorded, original or a true copy, and accurate (ALCOA)" ([FDA guidance, December 2018](https://www.fda.gov/media/119267/download)). A ledger helps with part of that and none of the rest:
 
 | ALCOA attribute | What a ledger contributes | What it cannot do |
 |---|---|---|

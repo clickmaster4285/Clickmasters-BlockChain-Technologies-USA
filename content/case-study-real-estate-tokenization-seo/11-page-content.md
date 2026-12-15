@@ -90,7 +90,7 @@ We tested the contracts against the rules the offering depends on: unverified wa
 | Quarterly distribution time | 3 business days | 4 minutes | 1,080× faster |
 | Distribution cost (340 holders) | $8,500 | $12 | 99.9% lower |
 
-"Traditional" is the developer's estimate for a conventional raise; "Tokenized" is the result of this offering. The $8,500 is the developer's estimate of paying 340 holders by bank transfer each quarter (about $25 a payment); the $12 is the network fee actually paid.
+"Traditional" is the developer's estimate for a conventional raise; "Tokenized" is the modeled result of this illustrative offering. The $8,500 is the developer's estimate of paying 340 holders by bank transfer each quarter (about $25 a payment); the $12 is the modeled network fee.
 
 **Development cost:** $148,000.
 

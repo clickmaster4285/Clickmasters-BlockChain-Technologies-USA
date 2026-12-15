@@ -78,7 +78,7 @@ The client built a full BSA/AML program around the USDC flows before the first l
 - **Transaction monitoring** on all USDC flows, with alerts reviewed by the compliance team.
 - **Quarterly compliance review** of the program and its exceptions.
 
-The client reports that FinCEN was consulted during design, and its counsel concluded that money services business (MSB) registration was not required. The structure pays the client's own business obligations to known counterparties. It does not transmit money for others or serve consumers. FinCEN's 2019 guidance on convertible virtual currency explains how its money transmission rules apply to different business models ([FIN-2019-G001](https://www.fincen.gov/resources/statutes-regulations/guidance/application-fincens-regulations-certain-business-models)), and the definitions are in [31 CFR 1010.100](https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1010/subpart-A/section-1010.100). Any business copying this design needs its own legal review.
+In this scenario, FinCEN was consulted during design, and the client's counsel concluded that money services business (MSB) registration was not required. The structure pays the client's own business obligations to known counterparties. It does not transmit money for others or serve consumers. FinCEN's 2019 guidance on convertible virtual currency explains how its money transmission rules apply to different business models ([FIN-2019-G001](https://www.fincen.gov/resources/statutes-regulations/guidance/application-fincens-regulations-certain-business-models)), and the definitions are in [31 CFR 1010.100](https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1010/subpart-A/section-1010.100). Any business copying this design needs its own legal review.
 
 Stablecoin rules have also changed since the project began. The GENIUS Act, signed on 18 July 2025, sets federal rules for payment stablecoin issuers and takes effect on the earlier of 18 months after enactment (18 January 2027) or 120 days after final regulations ([12 U.S.C. 5901, effective date note](https://www.law.cornell.edu/uscode/text/12/5901)). Treasury teams that settle in USDC should track how their stablecoin's issuer is treated under it.
 
@@ -93,7 +93,7 @@ Stablecoin rules have also changed since the project began. The GENIUS Act, sign
 | AML and compliance tooling | $0 | $48,000 | −$48,000 |
 | Network infrastructure | $0 | $84,000 | −$84,000 |
 
-Figures as reported by the client 12 months after go-live.
+Modeled figures for this illustrative scenario, 12 months after go-live.
 
 **Development cost:** $284,000 for architecture, the Fabric network, chaincode, the oracle service, ERP integration and compliance tooling setup. **Timeline:** 18 weeks. **Payback:** 1.8 months.
 
@@ -128,7 +128,7 @@ Fabric keeps payment instructions, invoices and vendor data private among known 
 
 ### Is this approach compliant with FinCEN requirements?
 
-The client ran a full BSA/AML program for the USDC flows, including Chainalysis address screening, transaction monitoring and quarterly reviews. It reports that FinCEN was consulted and that MSB registration was not required, because the structure pays the client's own business obligations to known counterparties. Other businesses need their own legal review.
+The client ran a full BSA/AML program for the USDC flows, including Chainalysis address screening, transaction monitoring and quarterly reviews. In this scenario, FinCEN was consulted and MSB registration was not required, because the structure pays the client's own business obligations to known counterparties. Other businesses need their own legal review.
 
 ### Does the GENIUS Act affect a business that pays vendors in USDC?
 

@@ -61,7 +61,7 @@ As of 8 December 2026 we found no NAR change to the Clear Cooperation Policy aft
 
 ## Earnest Money: What a Smart Contract Can and Cannot Do
 
-The live version of this page proposed earnest money held in a smart contract and "released automatically" when closing conditions are met, with "no escrow company disputes". That promise does not survive state license law. Earnest money is trust money, and the law says who holds it and how fast.
+A common pitch is earnest money held in a smart contract and "released automatically" when closing conditions are met, with "no escrow company disputes". That promise does not survive state license law. Earnest money is trust money, and the law says who holds it and how fast.
 
 - **California:** a broker who accepts trust funds must place them in a trust account, with the principal, or with an escrow holder, and a salesperson must deliver funds to the broker immediately (Business and Professions Code [§10145](https://codes.findlaw.com/ca/business-and-professions-code/bpc-sect-10145/)). The regulation sets the deadline: no later than three business days after receipt ([10 CCR §2832](https://www.law.cornell.edu/regulations/california/10-CCR-2832)).
 - **Florida:** "immediately" means a deposit placed in an escrow account no later than the end of the third business day ([Fla. Admin. Code 61J2-14.008](https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-61J2-14-008)), and a sales associate must deliver a deposit to the broker by the end of the next business day ([61J2-14.009](https://www.law.cornell.edu/regulations/florida/Fla-Admin-Code-Ann-R-61J2-14-009)).
@@ -114,7 +114,7 @@ Where a ledger can help a brokerage or portal: recording fingerprints of listing
 
 ## Tokenized Property and NFT Listings: Where Agents Fit
 
-The live page suggested agents offer "fractional property investment listing" and earn an ongoing referral from the tokenization operator, and that agencies sell NFT packages for priority access. We removed both.
+Agents are sometimes told to offer "fractional property investment listing" and earn an ongoing referral from the tokenization operator, or to sell NFT packages for priority access. We do not recommend either.
 
 - Interests in a property-owning company sold to passive investors are securities. A real estate licence does not cover selling them, and receiving pay tied to securities transactions is a key sign that someone must register as a broker-dealer ([SEC guide to broker-dealer registration](https://www.sec.gov/about/reports-publications/investor-publications/guide-broker-dealer-registration)). An agent can introduce a client to a properly structured offering only within what securities counsel approves.
 - NFT "packages" that sell scheduling priority or access to unlisted properties raise fair dealing, license and advertising questions and add nothing a booking system cannot do.
