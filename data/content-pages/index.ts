@@ -214,6 +214,10 @@ const pages: ContentPageData[] = [
   require("./blog-enterprise-blockchain-proof-of-concept.json"),
   require("./blog-crypto-wallet-security-testing-checklist.json"),
   require("./blog-nft-marketplace-architecture.json"),
+  require("./blog-web3-app-development-timeline.json"),
+  require("./blog-gamefi-security.json"),
+  require("./blog-does-my-business-need-blockchain.json"),
+  require("./blog-crypto-payment-reconciliation.json"),
 ];
 /* eslint-enable @typescript-eslint/no-require-imports */
 

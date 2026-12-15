@@ -3919,6 +3919,166 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-web3-app-development-timeline",
+    source: "blog-web3-app-development-timeline-seo/11-page-content.md",
+    h1: "How Long Does It Take to Build a Web3 App? Timeline by Phase and Scope",
+    path: "/blogs/web3-app-development-timeline",
+    navLabel: "How Long Does It Take to Build a Web3 App?",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "How Long Does It Take to Build a Web3 App?",
+      description:
+        "How long it takes to build a Web3 app: timelines by scope, phase-by-phase durations, audit booking and fixes, testnet, app store review and common delays.",
+    },
+    imageDir: "blogs/web3-app-development-timeline",
+    og: "og-web3-app-development-timeline.webp",
+    hero: {
+      file: "web3-app-development-timeline-hero.webp",
+      alt: "How long it takes to build a Web3 app: a few weeks for a Web3 feature in an existing app, 4 to 10 weeks for a proof of concept, 2 to 4 months for an MVP, 4 to 9 months for a production launch with an independent audit, and 6 to 12 months or more for DeFi, regulated or multi-chain platforms",
+    },
+    images: [
+      {
+        heading: "Web3 App Timelines by Project Scope",
+        file: "web3-app-timeline-by-project-scope.webp",
+        alt: "Web3 app timelines by project scope on a scale of months: Web3 feature in an existing app about half a month to one and a half months, proof of concept 1 to 2.5 months, MVP 2 to 4 months, mobile Web3 app 2.5 to 4 months, production platform with an independent audit 4 to 9 months, DeFi, regulated or multi-chain platform 6 to 12 months or more",
+      },
+      {
+        heading: "An Illustrative 16-Week MVP Schedule",
+        file: "web3-mvp-16-week-schedule.webp",
+        alt: "Illustrative 16-week Web3 MVP schedule with overlapping phases: discovery in weeks 1 to 2, architecture and UX in weeks 2 to 4, smart contracts in weeks 3 to 8, frontend, backend and indexer in weeks 4 to 11, internal testing and code freeze in weeks 9 to 10, independent audit in weeks 11 to 13, testnet beta in weeks 11 to 15, fixes and re-check in weeks 14 to 15, and mainnet launch in week 16; the audit slot is requested in week 1",
+      },
+      {
+        heading: "How Long Does a Smart Contract Audit Take?",
+        file: "smart-contract-audit-timeline-stages.webp",
+        alt: "The four parts of a smart contract audit timeline: booking lead time of weeks to a couple of months, so contact auditors during design; the review, from days for a small contract to weeks or more for a large protocol; the fix window, usually about two weeks; and the auditor's re-check of the fixes, with a second review if findings require redesign",
+      },
+    ],
+  },
+  {
+    key: "blog-gamefi-security",
+    source: "blog-gamefi-security-seo/11-page-content.md",
+    h1: "GameFi Security: Common Risks, Real Exploits and How to Protect Blockchain Games",
+    path: "/blogs/gamefi-security",
+    navLabel: "GameFi Security: Risks and Protection",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "GameFi Security: Risks and Best Practices",
+      description:
+        "GameFi security risks across contracts, game servers, keys, wallets, bridges and bots, with verified incident lessons and a pre-launch security checklist.",
+    },
+    imageDir: "blogs/gamefi-security",
+    og: "og-gamefi-security.webp",
+    hero: {
+      file: "gamefi-security-hero.webp",
+      alt: "GameFi security covers five layers of a blockchain game: the player client and wallet, the game server and APIs, keys and admin roles, smart contracts, and bridges, marketplaces and oracles; the largest losses came from keys and roles",
+    },
+    images: [
+      {
+        heading: "The GameFi Threat Surface: On-Chain and Off-Chain",
+        file: "gamefi-threat-surface-layers.webp",
+        alt: "The GameFi threat surface in five layers: off-chain, the player client and wallet (trusted client scores, phishing, malicious approvals) and the game server and APIs (replayable reward requests, keys in app config); in between, keys and admin roles (one party holding a threshold, dormant roles); on-chain, smart contracts (access control, upgrades, logic, randomness) and bridges, marketplaces and oracles (small validator sets, unchecked inputs). The most damaging failures happen where one layer trusts another",
+      },
+      {
+        heading: "What Went Wrong: Verified GameFi Incident Lessons",
+        file: "gamefi-incidents-by-root-cause.webp",
+        alt: "Verified GameFi incidents grouped by root cause: keys, roles and access (Ronin bridge 2022, PlayDapp 2024, Gala Games 2024, GAMEE 2024); upgrades and privileged developers (Ronin bridge 2024, Munchables 2024); contract logic (TreasureDAO marketplace 2022, Super Sushi Samurai 2024); and predictable randomness (Meebits 2021). Limits such as withdrawal caps and blocklists reduced the damage where they existed",
+      },
+      {
+        heading: "GameFi Security Checklist Before Launch",
+        file: "gamefi-pre-launch-security-checklist.webp",
+        alt: "GameFi pre-launch security checklist in four groups: contracts (roles listed and held by a multisig, mint caps per epoch and player, vouchers with nonce, expiry and chain ID, verifiable randomness, fuzz and invariant tests, independent audit); keys and upgrades (separate keys, none in repositories, timelocked upgrades tested on a fork, unused roles revoked); game backend and players (server-calculated results, authenticated and rate-limited reward APIs, scoped session keys, bot detection before payouts); operations (alerts on mints and outflows, rehearsed pause and recovery, published bug bounty)",
+      },
+    ],
+  },
+  {
+    key: "blog-does-my-business-need-blockchain",
+    source: "blog-does-my-business-need-blockchain-seo/11-page-content.md",
+    h1: "Does Your Business Need Blockchain? A Practical Feasibility Checklist",
+    path: "/blogs/does-my-business-need-blockchain",
+    navLabel: "Does Your Business Need Blockchain?",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Does Your Business Need Blockchain?",
+      description:
+        "Does your business need blockchain? A practical feasibility checklist: when blockchain fits, when a database is better, costs, governance and a no-go test.",
+    },
+    imageDir: "blogs/does-my-business-need-blockchain",
+    og: "og-does-my-business-need-blockchain.webp",
+    hero: {
+      file: "does-my-business-need-blockchain-hero.webp",
+      alt: "Does your business need blockchain? Blockchain fits when several independent organizations must share and update the same record, no trusted operator is acceptable to all, and each needs to verify it; otherwise a conventional database is usually cheaper and simpler. A feasibility assessment ends in go, pilot or no-go",
+    },
+    images: [
+      {
+        heading: "A Quick Blockchain Decision Framework: Six Questions",
+        file: "blockchain-decision-framework-six-questions.webp",
+        alt: "Blockchain decision framework in six questions, each with the alternative if the answer is no: 1 need a shared record, otherwise use application logic or messaging; 2 several independent writers, otherwise use a database; 3 no trusted operator acceptable to all, otherwise let that operator run a database; 4 writers lack full trust in each other, otherwise a shared database with access control; 5 independent verification needed, otherwise signed audit logs may be enough; 6 data can live with hard-to-delete records, otherwise keep that data off-chain or redesign. Six yes answers mean blockchain is worth a detailed assessment",
+      },
+      {
+        heading: "Blockchain vs a Traditional Database",
+        file: "blockchain-vs-database-for-business.webp",
+        alt: "Blockchain vs traditional database for business: governance, one owner decides versus participants agree rules; data control, owner can edit and delete versus append-only records; performance, high throughput versus consensus adds delay and cost; privacy, access control in one place versus data replicated unless kept off-chain; cost, mature hosting versus nodes, fees, integration and governance; auditability, owner-controlled logs versus shared tamper-evident history",
+      },
+      {
+        heading: "How to Run a Blockchain Feasibility Assessment",
+        file: "blockchain-feasibility-assessment-steps.webp",
+        alt: "Blockchain feasibility assessment in eleven steps across three stages: fit (define the business problem, identify participants, map data ownership and trust, test whether a shared record is necessary), feasibility (compare alternatives, check technical feasibility, assess security and privacy, review legal and regulatory constraints) and decision (estimate total cost of ownership, define measurable outcomes, recommend go, pilot or no-go)",
+      },
+    ],
+  },
+  {
+    key: "blog-crypto-payment-reconciliation",
+    source: "blog-crypto-payment-reconciliation-seo/11-page-content.md",
+    h1: "Crypto Payment Reconciliation: How to Match Blockchain Transactions to Orders and Accounting Records",
+    path: "/blogs/crypto-payment-reconciliation",
+    navLabel: "Crypto Payment Reconciliation",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Crypto Payment Reconciliation Guide",
+      description:
+        "Crypto payment reconciliation explained: match on-chain payments to orders, verify webhooks, handle payment exceptions and keep audit-ready records.",
+    },
+    imageDir: "blogs/crypto-payment-reconciliation",
+    og: "og-crypto-payment-reconciliation.webp",
+    hero: {
+      file: "crypto-payment-reconciliation-hero.webp",
+      alt: "Crypto payment reconciliation connects five records that must agree: the customer order, the payment invoice, the blockchain transaction, the wallet or settlement record, and the accounting entry",
+    },
+    images: [
+      {
+        heading: "How to Match Blockchain Payments to Customer Orders",
+        file: "crypto-payment-reconciliation-workflow.webp",
+        alt: "Ten-step crypto payment reconciliation workflow: create the order, create the payment invoice, assign a unique address or reference, watch the right network, detect incoming transactions, verify network, token, destination and amount, apply the confirmation policy, link the transaction to the invoice and order, notify the merchant backend with a signed webhook, and record the receipt in the ledger. Detection, confirmation, settlement and reconciliation are separate states",
+      },
+      {
+        heading: "How Webhooks Automate Crypto Payment Reconciliation",
+        file: "crypto-payment-webhook-to-ledger.webp",
+        alt: "Safe webhook handling for crypto payment reconciliation: receive the event, verify the signature on the raw body, re-fetch the payment status from the gateway API, skip duplicate event IDs, apply only forward status changes, update the order, then post to the ledger in a separate retryable job; a scheduled comparison catches webhooks that never arrived. A 2xx response means the event was received, not that it was booked",
+      },
+      {
+        heading: "How to Automate Crypto Payment Reconciliation",
+        file: "crypto-payment-reconciliation-architecture.webp",
+        alt: "Automated crypto payment reconciliation architecture with six parts: payment gateway, blockchain monitoring, wallet infrastructure, webhook and event system, merchant backend, and accounting or ERP connector, with a reconciliation job across all six that compares records on a schedule, assigns exceptions and produces audit evidence",
+      },
+    ],
+  },
+  {
     key: "blog-how-to-evaluate-rwa-tokenization-platform-provider",
     source:
       "blog-how-to-evaluate-rwa-tokenization-platform-provider-seo/11-page-content.md",
