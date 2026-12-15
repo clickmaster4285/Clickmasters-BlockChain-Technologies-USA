@@ -2,161 +2,6 @@
 // "Web3 & Digital Assets" and "Advisory & Security" pages.
 // Generated from /content by `node scripts/content-pages/build.mjs`. Do not edit
 // the JSON files by hand; edit the source markdown and rebuild.
-import blockchainDevelopmentServices from "./blockchain-development-services.json";
-import cosmosSdkAppchainDevelopment from "./cosmos-sdk-appchain-development.json";
-import web3MobileAppDevelopment from "./web3-mobile-app-development.json";
-import smartContractDevelopment from "./smart-contract-development.json";
-import enterpriseBlockchainSolutions from "./enterprise-blockchain-solutions.json";
-import blockchainOracleIntegration from "./blockchain-oracle-integration.json";
-import web3DevelopmentCompany from "./web3-development-company.json";
-import dappDevelopment from "./dapp-development.json";
-import nftDevelopmentCompany from "./nft-development-company.json";
-import cryptoWalletDevelopment from "./crypto-wallet-development.json";
-import howToLaunchAToken from "./how-to-launch-a-token.json";
-import cryptoExchangeDevelopment from "./crypto-exchange-development.json";
-import assetTokenizationPlatform from "./asset-tokenization-platform.json";
-import smartContractAuditProcess from "./smart-contract-audit-process.json";
-import blockchainConsulting from "./blockchain-consulting.json";
-import blockchainSolutions from "./blockchain-solutions.json";
-import blockchainTechnologies from "./blockchain-technologies.json";
-import hireBlockchainDevelopers from "./hire-blockchain-developers.json";
-import blockchainDevelopmentFinance from "./blockchain-development-finance.json";
-import blockchainDevelopmentSupplyChain from "./blockchain-development-supply-chain.json";
-import blockchainDevelopmentHealthcare from "./blockchain-development-healthcare.json";
-import blockchainDevelopmentInsurance from "./blockchain-development-insurance.json";
-import blockchainDevelopmentGaming from "./blockchain-development-gaming.json";
-import blockchainDevelopmentEnergy from "./blockchain-development-energy.json";
-import blockchainDevelopmentRealEstate from "./blockchain-development-real-estate.json";
-import blockchainDevelopmentRetail from "./blockchain-development-retail.json";
-import blockchainDevelopmentAgriculture from "./blockchain-development-agriculture.json";
-import blockchainDevelopmentEducation from "./blockchain-development-education.json";
-import blockchainDevelopmentMedia from "./blockchain-development-media.json";
-import blockchainDevelopmentLogistics from "./blockchain-development-logistics.json";
-import blockchainDevelopmentGovernment from "./blockchain-development-government.json";
-import blockchainDevelopmentHr from "./blockchain-development-hr.json";
-import blockchainDevelopmentProptech from "./blockchain-development-proptech.json";
-import blockchainDevelopmentFintech from "./blockchain-development-fintech.json";
-import blockchainDevelopmentLegal from "./blockchain-development-legal.json";
-import blockchainForSmallBusiness from "./blockchain-for-small-business.json";
-import blockchainDevelopmentStartups from "./blockchain-development-startups.json";
-import defiDevelopmentCompany from "./defi-development-company.json";
-import blockchainArchitectureDesign from "./blockchain-architecture-design.json";
-import blockchainQaTestingStrategy from "./blockchain-qa-testing-strategy.json";
-import blockchainDevelopmentProcessHub from "./blockchain-development-process-hub.json";
-import blockchainCaseStudiesHub from "./blockchain-case-studies-hub.json";
-import blockchainPortfolio from "./blockchain-portfolio.json";
-import blockchainExampleEngagements from "./blockchain-example-engagements.json";
-import caseStudyDefiLendingProtocol from "./case-study-defi-lending-protocol.json";
-import caseStudySupplyChainBlockchainPharma from "./case-study-supply-chain-blockchain-pharma.json";
-import caseStudyManufacturingSupplyChainBlockchain from "./case-study-manufacturing-supply-chain-blockchain.json";
-import caseStudySupplyChainTransparencyCoffee from "./case-study-supply-chain-transparency-coffee.json";
-import caseStudyTokenizedRealEstateFund from "./case-study-tokenized-real-estate-fund.json";
-import caseStudyRealEstateTokenization from "./case-study-real-estate-tokenization.json";
-import caseStudySmartContractEscrowRealEstate from "./case-study-smart-contract-escrow-real-estate.json";
-import caseStudyNftLoyaltyProgramRetail from "./case-study-nft-loyalty-program-retail.json";
-import caseStudyNftTicketingMusicFestival from "./case-study-nft-ticketing-music-festival.json";
-import caseStudyLuxuryGoodsAuthenticationBlockchain from "./case-study-luxury-goods-authentication-blockchain.json";
-import caseStudyBlockchainGovernmentProcurement from "./case-study-blockchain-government-procurement.json";
-import caseStudyClinicalTrialBlockchain from "./case-study-clinical-trial-blockchain.json";
-import caseStudyCarbonCreditTokenization from "./case-study-carbon-credit-tokenization.json";
-import caseStudyBlockchainSettlementFinancialServices from "./case-study-blockchain-settlement-financial-services.json";
-import caseStudyStablecoinPayrollProtocol from "./case-study-stablecoin-payroll-protocol.json";
-import caseStudyCrossBorderPaymentBlockchain from "./case-study-cross-border-payment-blockchain.json";
-import caseStudyDefiProtocolLaunchArbitrum from "./case-study-defi-protocol-launch-arbitrum.json";
-import caseStudyDefiYieldAggregator from "./case-study-defi-yield-aggregator.json";
-import caseStudyTokenLaunchDaoGovernance from "./case-study-token-launch-dao-governance.json";
-import caseStudyGamefiTokenomicsBearMarket from "./case-study-gamefi-tokenomics-bear-market.json";
-import blockchainEngineering from "./blockchain-engineering.json";
-import web3DigitalAssets from "./web3-digital-assets.json";
-import blockchainAdvisorySecurity from "./blockchain-advisory-security.json";
-import blockchainDevelopmentForBusinesses from "./blockchain-development-for-businesses.json";
-import blockchainIndustriesHub from "./blockchain-industries-hub.json";
-import blockchainProjectPlanning from "./blockchain-project-planning.json";
-import clickmastersDifference from "./clickmasters-difference.json";
-import blockchainQualityOutcomes from "./blockchain-quality-outcomes.json";
-import whyChooseClickmasters from "./why-choose-clickmasters.json";
-import blockchainExpertise from "./blockchain-expertise.json";
-import blockchainTechnologyStack from "./blockchain-technology-stack.json";
-import blockchainDevelopmentBenefits from "./blockchain-development-benefits.json";
-import blockchainPostLaunchSupport from "./blockchain-post-launch-support.json";
-import cryptoExchangeAmlCompliance from "./crypto-exchange-aml-compliance.json";
-import hardwareWalletIntegration from "./hardware-wallet-integration.json";
-import realEstateTokenizationPlatform from "./real-estate-tokenization-platform.json";
-import concentratedLiquidityMarketMaking from "./concentrated-liquidity-market-making.json";
-import tokenBurnMechanisms from "./token-burn-mechanisms.json";
-import healthcareDataExchangeBlockchain from "./healthcare-data-exchange-blockchain.json";
-import gamefiDevelopmentCompany from "./gamefi-development-company.json";
-import cryptoPaymentGatewayDevelopment from "./crypto-payment-gateway-development.json";
-import blockchainConsultingBanks from "./blockchain-consulting-banks.json";
-import blockchainDevelopmentRealEstateAgents from "./blockchain-development-real-estate-agents.json";
-import blockchainDevelopmentPharmaceutical from "./blockchain-development-pharmaceutical.json";
-import blockchainDevelopmentFoodSafety from "./blockchain-development-food-safety.json";
-import biometricWalletAuthentication from "./biometric-wallet-authentication.json";
-import cryptoExchangeKycAml from "./crypto-exchange-kyc-aml.json";
-import assetTokenizationMultiTrancheArchitecture from "./asset-tokenization-multi-tranche-architecture.json";
-import blockchainDevelopmentSports from "./blockchain-development-sports.json";
-import cryptoTaxReportingIntegration from "./crypto-tax-reporting-integration.json";
-import blockchainDisasterRecoveryPlanning from "./blockchain-disaster-recovery-planning.json";
-import blockchainMedicalDeviceManufacturer from "./blockchain-medical-device-manufacturer.json";
-import blockchainNonprofitGrantManagement from "./blockchain-nonprofit-grant-management.json";
-import blockchainPoliticalCampaignFinance from "./blockchain-political-campaign-finance.json";
-import sustainablePlayToEarnDesign from "./sustainable-play-to-earn-design.json";
-import smartContractDesignPatterns from "./smart-contract-design-patterns.json";
-import smartContractUpgradePatterns from "./smart-contract-upgrade-patterns.json";
-import employeeStockOptionTokenizationEsop from "./employee-stock-option-tokenization-esop.json";
-import blockchainDevelopmentPublishingEbooks from "./blockchain-development-publishing-ebooks.json";
-import blockchainNonprofitDonorEngagement from "./blockchain-nonprofit-donor-engagement.json";
-import blockchainRegenerativeAgriculture from "./blockchain-regenerative-agriculture.json";
-import blockchainP2pLendingPlatform from "./blockchain-p2p-lending-platform.json";
-import blockchainReitTokenization from "./blockchain-reit-tokenization.json";
-import nftArtPlatformDevelopment from "./nft-art-platform-development.json";
-import nftGameAssetRoyalties from "./nft-game-asset-royalties.json";
-import defiStablecoinMechanisms from "./defi-stablecoin-mechanisms.json";
-import socialRecoveryWallet from "./social-recovery-wallet.json";
-import cryptoWalletPushNotifications from "./crypto-wallet-push-notifications.json";
-import blockchainDevelopmentCompanyFortCollins from "./blockchain-development-company-fort-collins.json";
-import blockchainDevelopmentCompanyHuntsville from "./blockchain-development-company-huntsville.json";
-import blockchainDevelopmentCompanyShreveport from "./blockchain-development-company-shreveport.json";
-import blockchainDevelopmentCompanyLaredo from "./blockchain-development-company-laredo.json";
-import blockchainDevelopmentCompanyCorpusChristi from "./blockchain-development-company-corpus-christi.json";
-import blockchainDevelopmentCompanyKnoxville from "./blockchain-development-company-knoxville.json";
-import blockchainDevelopmentCompanyChattanooga from "./blockchain-development-company-chattanooga.json";
-import blockchainDevelopmentCompanyTallahassee from "./blockchain-development-company-tallahassee.json";
-import blockchainDevelopmentCompanyFortLauderdale from "./blockchain-development-company-fort-lauderdale.json";
-import blockchainDevelopmentCompanyAugusta from "./blockchain-development-company-augusta.json";
-import blockchainDevelopmentCompanyWestPalmBeach from "./blockchain-development-company-west-palm-beach.json";
-import blockchainDevelopmentCompanyGreensboro from "./blockchain-development-company-greensboro.json";
-import blockchainDevelopmentCompanyWinstonSalem from "./blockchain-development-company-winston-salem.json";
-import blockchainDevelopmentCompanyColumbiaSc from "./blockchain-development-company-columbia-sc.json";
-import blockchainDevelopmentCompanySavannah from "./blockchain-development-company-savannah.json";
-import blockchainDevelopmentCompanyBrownsville from "./blockchain-development-company-brownsville.json";
-import blockchainDevelopmentCompanyHuntingtonBeach from "./blockchain-development-company-huntington-beach.json";
-import listicleBestBlockchainPlatformsEnterprise from "./listicle-best-blockchain-platforms-enterprise.json";
-import listicleBestCryptoPaymentGateways from "./listicle-best-crypto-payment-gateways.json";
-import resourceTopBlockchainConferences from "./resource-top-blockchain-conferences.json";
-import comparisonHardhatVsFoundry from "./comparison-hardhat-vs-foundry.json";
-import blockchainPrivateEquityVentureCapital from "./blockchain-private-equity-venture-capital.json";
-import blockchainDataMarketplacePlatform from "./blockchain-data-marketplace-platform.json";
-import blockchainRealEstateCrowdfunding from "./blockchain-real-estate-crowdfunding.json";
-import smartContractSecurityChecklist from "./smart-contract-security-checklist.json";
-import blogWhatIsBlockchainDevelopment from "./blog-what-is-blockchain-development.json";
-import blogHowToChooseTheRightBlockchain from "./blog-how-to-choose-the-right-blockchain.json";
-import blogHowBlockchainIsTransformingIndustries from "./blog-how-blockchain-is-transforming-industries.json";
-import blogBlockchainDevelopmentCostFactors from "./blog-blockchain-development-cost-factors.json";
-import blogBlockchainVsTraditionalSoftwareDevelopment from "./blog-blockchain-vs-traditional-software-development.json";
-import blogHowToBuildABlockchainApplication from "./blog-how-to-build-a-blockchain-application.json";
-import blogCryptoAmlRedFlags from "./blog-crypto-aml-red-flags.json";
-import blogIntegrateLedgerTrezorWeb3App from "./blog-integrate-ledger-trezor-web3-app.json";
-import blogTokenizedRealEstateLiquidity from "./blog-tokenized-real-estate-liquidity.json";
-import blogUniswapV3PriceRange from "./blog-uniswap-v3-price-range.json";
-import blogPatientConsentManagementBlockchain from "./blog-patient-consent-management-blockchain.json";
-import blogHowToChooseABlockchainDevelopmentCompany from "./blog-how-to-choose-a-blockchain-development-company.json";
-import blogSmartContractAdminKeysMultisigGovernance from "./blog-smart-contract-admin-keys-multisig-governance.json";
-import blogHowToScopeADefiProtocolMvp from "./blog-how-to-scope-a-defi-protocol-mvp.json";
-import blogHowToEvaluateRwaTokenizationPlatformProvider from "./blog-how-to-evaluate-rwa-tokenization-platform-provider.json";
-import blogEnterpriseBlockchainProofOfConcept from "./blog-enterprise-blockchain-proof-of-concept.json";
-import blogCryptoWalletSecurityTestingChecklist from "./blog-crypto-wallet-security-testing-checklist.json";
-import blogNftMarketplaceArchitecture from "./blog-nft-marketplace-architecture.json";
 
 export type Inline =
   | { t: "text"; v: string }
@@ -205,163 +50,172 @@ export type ContentPageData = {
   faq: { q: string; a: Block[]; text: string }[];
 };
 
-const pages = [
-  blockchainDevelopmentServices,
-  cosmosSdkAppchainDevelopment,
-  web3MobileAppDevelopment,
-  smartContractDevelopment,
-  enterpriseBlockchainSolutions,
-  blockchainOracleIntegration,
-  web3DevelopmentCompany,
-  dappDevelopment,
-  nftDevelopmentCompany,
-  cryptoWalletDevelopment,
-  howToLaunchAToken,
-  cryptoExchangeDevelopment,
-  assetTokenizationPlatform,
-  smartContractAuditProcess,
-  blockchainConsulting,
-  blockchainSolutions,
-  blockchainTechnologies,
-  hireBlockchainDevelopers,
-  blockchainDevelopmentFinance,
-  blockchainDevelopmentSupplyChain,
-  blockchainDevelopmentHealthcare,
-  blockchainDevelopmentInsurance,
-  blockchainDevelopmentGaming,
-  blockchainDevelopmentEnergy,
-  blockchainDevelopmentRealEstate,
-  blockchainDevelopmentRetail,
-  blockchainDevelopmentAgriculture,
-  blockchainDevelopmentEducation,
-  blockchainDevelopmentMedia,
-  blockchainDevelopmentLogistics,
-  blockchainDevelopmentGovernment,
-  blockchainDevelopmentHr,
-  blockchainDevelopmentProptech,
-  blockchainDevelopmentFintech,
-  blockchainDevelopmentLegal,
-  blockchainForSmallBusiness,
-  blockchainDevelopmentStartups,
-  defiDevelopmentCompany,
-  blockchainArchitectureDesign,
-  blockchainQaTestingStrategy,
-  blockchainDevelopmentProcessHub,
-  blockchainCaseStudiesHub,
-  blockchainPortfolio,
-  blockchainExampleEngagements,
-  caseStudyDefiLendingProtocol,
-  caseStudySupplyChainBlockchainPharma,
-  caseStudyManufacturingSupplyChainBlockchain,
-  caseStudySupplyChainTransparencyCoffee,
-  caseStudyTokenizedRealEstateFund,
-  caseStudyRealEstateTokenization,
-  caseStudySmartContractEscrowRealEstate,
-  caseStudyNftLoyaltyProgramRetail,
-  caseStudyNftTicketingMusicFestival,
-  caseStudyLuxuryGoodsAuthenticationBlockchain,
-  caseStudyBlockchainGovernmentProcurement,
-  caseStudyClinicalTrialBlockchain,
-  caseStudyCarbonCreditTokenization,
-  caseStudyBlockchainSettlementFinancialServices,
-  caseStudyStablecoinPayrollProtocol,
-  caseStudyCrossBorderPaymentBlockchain,
-  caseStudyDefiProtocolLaunchArbitrum,
-  caseStudyDefiYieldAggregator,
-  caseStudyTokenLaunchDaoGovernance,
-  caseStudyGamefiTokenomicsBearMarket,
-  blockchainEngineering,
-  web3DigitalAssets,
-  blockchainAdvisorySecurity,
-  blockchainDevelopmentForBusinesses,
-  blockchainIndustriesHub,
-  blockchainProjectPlanning,
-  clickmastersDifference,
-  blockchainQualityOutcomes,
-  whyChooseClickmasters,
-  blockchainExpertise,
-  blockchainTechnologyStack,
-  blockchainDevelopmentBenefits,
-  blockchainPostLaunchSupport,
-  cryptoExchangeAmlCompliance,
-  hardwareWalletIntegration,
-  realEstateTokenizationPlatform,
-  concentratedLiquidityMarketMaking,
-  tokenBurnMechanisms,
-  healthcareDataExchangeBlockchain,
-  gamefiDevelopmentCompany,
-  cryptoPaymentGatewayDevelopment,
-  blockchainConsultingBanks,
-  blockchainDevelopmentRealEstateAgents,
-  blockchainDevelopmentPharmaceutical,
-  blockchainDevelopmentFoodSafety,
-  biometricWalletAuthentication,
-  cryptoExchangeKycAml,
-  assetTokenizationMultiTrancheArchitecture,
-  blockchainDevelopmentSports,
-  cryptoTaxReportingIntegration,
-  blockchainDisasterRecoveryPlanning,
-  blockchainMedicalDeviceManufacturer,
-  blockchainNonprofitGrantManagement,
-  blockchainPoliticalCampaignFinance,
-  sustainablePlayToEarnDesign,
-  smartContractDesignPatterns,
-  smartContractUpgradePatterns,
-  employeeStockOptionTokenizationEsop,
-  blockchainDevelopmentPublishingEbooks,
-  blockchainNonprofitDonorEngagement,
-  blockchainRegenerativeAgriculture,
-  blockchainP2pLendingPlatform,
-  blockchainReitTokenization,
-  nftArtPlatformDevelopment,
-  nftGameAssetRoyalties,
-  defiStablecoinMechanisms,
-  socialRecoveryWallet,
-  cryptoWalletPushNotifications,
-  blockchainDevelopmentCompanyFortCollins,
-  blockchainDevelopmentCompanyHuntsville,
-  blockchainDevelopmentCompanyShreveport,
-  blockchainDevelopmentCompanyLaredo,
-  blockchainDevelopmentCompanyCorpusChristi,
-  blockchainDevelopmentCompanyKnoxville,
-  blockchainDevelopmentCompanyChattanooga,
-  blockchainDevelopmentCompanyTallahassee,
-  blockchainDevelopmentCompanyFortLauderdale,
-  blockchainDevelopmentCompanyAugusta,
-  blockchainDevelopmentCompanyWestPalmBeach,
-  blockchainDevelopmentCompanyGreensboro,
-  blockchainDevelopmentCompanyWinstonSalem,
-  blockchainDevelopmentCompanyColumbiaSc,
-  blockchainDevelopmentCompanySavannah,
-  blockchainDevelopmentCompanyBrownsville,
-  blockchainDevelopmentCompanyHuntingtonBeach,
-  listicleBestBlockchainPlatformsEnterprise,
-  listicleBestCryptoPaymentGateways,
-  resourceTopBlockchainConferences,
-  comparisonHardhatVsFoundry,
-  blockchainPrivateEquityVentureCapital,
-  blockchainDataMarketplacePlatform,
-  blockchainRealEstateCrowdfunding,
-  smartContractSecurityChecklist,
-  blogWhatIsBlockchainDevelopment,
-  blogHowToChooseTheRightBlockchain,
-  blogHowBlockchainIsTransformingIndustries,
-  blogBlockchainDevelopmentCostFactors,
-  blogBlockchainVsTraditionalSoftwareDevelopment,
-  blogHowToBuildABlockchainApplication,
-  blogCryptoAmlRedFlags,
-  blogIntegrateLedgerTrezorWeb3App,
-  blogTokenizedRealEstateLiquidity,
-  blogUniswapV3PriceRange,
-  blogPatientConsentManagementBlockchain,
-  blogHowToChooseABlockchainDevelopmentCompany,
-  blogSmartContractAdminKeysMultisigGovernance,
-  blogHowToScopeADefiProtocolMvp,
-  blogHowToEvaluateRwaTokenizationPlatformProvider,
-  blogEnterpriseBlockchainProofOfConcept,
-  blogCryptoWalletSecurityTestingChecklist,
-  blogNftMarketplaceArchitecture,
-] as unknown as ContentPageData[];
+// Loaded with require() rather than `import x from "./x.json"` on purpose.
+// With resolveJsonModule, every JSON import makes TypeScript build an exact
+// literal type for the whole page (8 MB across 155 pages). That pushed the
+// type-check in `next build` to ~2.6 GB and made the production build run out
+// of memory (Dec 2026). require() is typed as `any`, so TypeScript skips that
+// work, while the bundler still inlines each JSON file exactly as before.
+// To add a page: generate its JSON, then add a require() line below.
+/* eslint-disable @typescript-eslint/no-require-imports */
+const pages: ContentPageData[] = [
+  require("./blockchain-development-services.json"),
+  require("./cosmos-sdk-appchain-development.json"),
+  require("./web3-mobile-app-development.json"),
+  require("./smart-contract-development.json"),
+  require("./enterprise-blockchain-solutions.json"),
+  require("./blockchain-oracle-integration.json"),
+  require("./web3-development-company.json"),
+  require("./dapp-development.json"),
+  require("./nft-development-company.json"),
+  require("./crypto-wallet-development.json"),
+  require("./how-to-launch-a-token.json"),
+  require("./crypto-exchange-development.json"),
+  require("./asset-tokenization-platform.json"),
+  require("./smart-contract-audit-process.json"),
+  require("./blockchain-consulting.json"),
+  require("./blockchain-solutions.json"),
+  require("./blockchain-technologies.json"),
+  require("./hire-blockchain-developers.json"),
+  require("./blockchain-development-finance.json"),
+  require("./blockchain-development-supply-chain.json"),
+  require("./blockchain-development-healthcare.json"),
+  require("./blockchain-development-insurance.json"),
+  require("./blockchain-development-gaming.json"),
+  require("./blockchain-development-energy.json"),
+  require("./blockchain-development-real-estate.json"),
+  require("./blockchain-development-retail.json"),
+  require("./blockchain-development-agriculture.json"),
+  require("./blockchain-development-education.json"),
+  require("./blockchain-development-media.json"),
+  require("./blockchain-development-logistics.json"),
+  require("./blockchain-development-government.json"),
+  require("./blockchain-development-hr.json"),
+  require("./blockchain-development-proptech.json"),
+  require("./blockchain-development-fintech.json"),
+  require("./blockchain-development-legal.json"),
+  require("./blockchain-for-small-business.json"),
+  require("./blockchain-development-startups.json"),
+  require("./defi-development-company.json"),
+  require("./blockchain-architecture-design.json"),
+  require("./blockchain-qa-testing-strategy.json"),
+  require("./blockchain-development-process-hub.json"),
+  require("./blockchain-case-studies-hub.json"),
+  require("./blockchain-portfolio.json"),
+  require("./blockchain-example-engagements.json"),
+  require("./case-study-defi-lending-protocol.json"),
+  require("./case-study-supply-chain-blockchain-pharma.json"),
+  require("./case-study-manufacturing-supply-chain-blockchain.json"),
+  require("./case-study-supply-chain-transparency-coffee.json"),
+  require("./case-study-tokenized-real-estate-fund.json"),
+  require("./case-study-real-estate-tokenization.json"),
+  require("./case-study-smart-contract-escrow-real-estate.json"),
+  require("./case-study-nft-loyalty-program-retail.json"),
+  require("./case-study-nft-ticketing-music-festival.json"),
+  require("./case-study-luxury-goods-authentication-blockchain.json"),
+  require("./case-study-blockchain-government-procurement.json"),
+  require("./case-study-clinical-trial-blockchain.json"),
+  require("./case-study-carbon-credit-tokenization.json"),
+  require("./case-study-blockchain-settlement-financial-services.json"),
+  require("./case-study-stablecoin-payroll-protocol.json"),
+  require("./case-study-cross-border-payment-blockchain.json"),
+  require("./case-study-defi-protocol-launch-arbitrum.json"),
+  require("./case-study-defi-yield-aggregator.json"),
+  require("./case-study-token-launch-dao-governance.json"),
+  require("./case-study-gamefi-tokenomics-bear-market.json"),
+  require("./blockchain-engineering.json"),
+  require("./web3-digital-assets.json"),
+  require("./blockchain-advisory-security.json"),
+  require("./blockchain-development-for-businesses.json"),
+  require("./blockchain-industries-hub.json"),
+  require("./blockchain-project-planning.json"),
+  require("./clickmasters-difference.json"),
+  require("./blockchain-quality-outcomes.json"),
+  require("./why-choose-clickmasters.json"),
+  require("./blockchain-expertise.json"),
+  require("./blockchain-technology-stack.json"),
+  require("./blockchain-development-benefits.json"),
+  require("./blockchain-post-launch-support.json"),
+  require("./crypto-exchange-aml-compliance.json"),
+  require("./hardware-wallet-integration.json"),
+  require("./real-estate-tokenization-platform.json"),
+  require("./concentrated-liquidity-market-making.json"),
+  require("./token-burn-mechanisms.json"),
+  require("./healthcare-data-exchange-blockchain.json"),
+  require("./gamefi-development-company.json"),
+  require("./crypto-payment-gateway-development.json"),
+  require("./blockchain-consulting-banks.json"),
+  require("./blockchain-development-real-estate-agents.json"),
+  require("./blockchain-development-pharmaceutical.json"),
+  require("./blockchain-development-food-safety.json"),
+  require("./biometric-wallet-authentication.json"),
+  require("./crypto-exchange-kyc-aml.json"),
+  require("./asset-tokenization-multi-tranche-architecture.json"),
+  require("./blockchain-development-sports.json"),
+  require("./crypto-tax-reporting-integration.json"),
+  require("./blockchain-disaster-recovery-planning.json"),
+  require("./blockchain-medical-device-manufacturer.json"),
+  require("./blockchain-nonprofit-grant-management.json"),
+  require("./blockchain-political-campaign-finance.json"),
+  require("./sustainable-play-to-earn-design.json"),
+  require("./smart-contract-design-patterns.json"),
+  require("./smart-contract-upgrade-patterns.json"),
+  require("./employee-stock-option-tokenization-esop.json"),
+  require("./blockchain-development-publishing-ebooks.json"),
+  require("./blockchain-nonprofit-donor-engagement.json"),
+  require("./blockchain-regenerative-agriculture.json"),
+  require("./blockchain-p2p-lending-platform.json"),
+  require("./blockchain-reit-tokenization.json"),
+  require("./nft-art-platform-development.json"),
+  require("./nft-game-asset-royalties.json"),
+  require("./defi-stablecoin-mechanisms.json"),
+  require("./social-recovery-wallet.json"),
+  require("./crypto-wallet-push-notifications.json"),
+  require("./blockchain-development-company-fort-collins.json"),
+  require("./blockchain-development-company-huntsville.json"),
+  require("./blockchain-development-company-shreveport.json"),
+  require("./blockchain-development-company-laredo.json"),
+  require("./blockchain-development-company-corpus-christi.json"),
+  require("./blockchain-development-company-knoxville.json"),
+  require("./blockchain-development-company-chattanooga.json"),
+  require("./blockchain-development-company-tallahassee.json"),
+  require("./blockchain-development-company-fort-lauderdale.json"),
+  require("./blockchain-development-company-augusta.json"),
+  require("./blockchain-development-company-west-palm-beach.json"),
+  require("./blockchain-development-company-greensboro.json"),
+  require("./blockchain-development-company-winston-salem.json"),
+  require("./blockchain-development-company-columbia-sc.json"),
+  require("./blockchain-development-company-savannah.json"),
+  require("./blockchain-development-company-brownsville.json"),
+  require("./blockchain-development-company-huntington-beach.json"),
+  require("./listicle-best-blockchain-platforms-enterprise.json"),
+  require("./listicle-best-crypto-payment-gateways.json"),
+  require("./resource-top-blockchain-conferences.json"),
+  require("./comparison-hardhat-vs-foundry.json"),
+  require("./blockchain-private-equity-venture-capital.json"),
+  require("./blockchain-data-marketplace-platform.json"),
+  require("./blockchain-real-estate-crowdfunding.json"),
+  require("./smart-contract-security-checklist.json"),
+  require("./blog-what-is-blockchain-development.json"),
+  require("./blog-how-to-choose-the-right-blockchain.json"),
+  require("./blog-how-blockchain-is-transforming-industries.json"),
+  require("./blog-blockchain-development-cost-factors.json"),
+  require("./blog-blockchain-vs-traditional-software-development.json"),
+  require("./blog-how-to-build-a-blockchain-application.json"),
+  require("./blog-crypto-aml-red-flags.json"),
+  require("./blog-integrate-ledger-trezor-web3-app.json"),
+  require("./blog-tokenized-real-estate-liquidity.json"),
+  require("./blog-uniswap-v3-price-range.json"),
+  require("./blog-patient-consent-management-blockchain.json"),
+  require("./blog-how-to-choose-a-blockchain-development-company.json"),
+  require("./blog-smart-contract-admin-keys-multisig-governance.json"),
+  require("./blog-how-to-scope-a-defi-protocol-mvp.json"),
+  require("./blog-how-to-evaluate-rwa-tokenization-platform-provider.json"),
+  require("./blog-enterprise-blockchain-proof-of-concept.json"),
+  require("./blog-crypto-wallet-security-testing-checklist.json"),
+  require("./blog-nft-marketplace-architecture.json"),
+];
+/* eslint-enable @typescript-eslint/no-require-imports */
 
 const byPath = new Map(pages.map((p) => [p.path, p]));
 

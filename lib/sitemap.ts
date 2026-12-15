@@ -15,7 +15,10 @@
  *
  * Excluded: redirected paths (config/content-redirects.json), entries marked
  * `noIndex`, and URLs containing spaces. <lastmod> is emitted only from a real
- * modification date on the item (never the build time).
+ * modification date (never the build time): first the per-URL content dates in
+ * data/sitemap-lastmod.generated.json (written by scripts/sitemap-lastmod.cjs
+ * from git history at prebuild), then a dateModified-style field on the item.
+ * A URL with neither gets no <lastmod>.
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -182,6 +185,38 @@ function lastModified(item: Item): string | undefined {
   return undefined;
 }
 
+/** Per-URL content dates ("/path" → "YYYY-MM-DD"); empty if not generated. */
+let cachedContentDates: Record<string, string> | null = null;
+function contentDates(): Record<string, string> {
+  if (cachedContentDates) return cachedContentDates;
+  try {
+    const file = path.join(
+      process.cwd(),
+      "data",
+      "sitemap-lastmod.generated.json",
+    );
+    const parsed: unknown = JSON.parse(fs.readFileSync(file, "utf8"));
+    cachedContentDates =
+      parsed && typeof parsed === "object"
+        ? (parsed as Record<string, string>)
+        : {};
+  } catch {
+    cachedContentDates = {};
+  }
+  return cachedContentDates;
+}
+
+function lastmodFor(pathname: string, item?: Item): string | undefined {
+  const date = contentDates()[pathname];
+  if (typeof date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(date)) return date;
+  return item ? lastModified(item) : undefined;
+}
+
+const withLastmod = (pathname: string, item?: Item) => {
+  const lastmod = lastmodFor(pathname, item);
+  return lastmod ? { lastmod } : {};
+};
+
 const isNoIndex = (item: Item) =>
   !!item &&
   typeof item === "object" &&
@@ -282,6 +317,7 @@ export async function getSitemapUrls(
     const isSectionIndex = name !== "main";
     urls.push({
       loc: toLoc(p),
+      ...withLastmod(p),
       ...(STATIC_OVERRIDES[p] ??
         (isSectionIndex
           ? { changefreq: "daily" as const, priority: 0.8 }
@@ -292,7 +328,12 @@ export async function getSitemapUrls(
   // self-canonical, so they belong in their section after the index page.
   for (const { section, path: p } of getListingPagePaths()) {
     if (sectionOf(`/${section}`) !== name || !listable(p)) continue;
-    urls.push({ loc: toLoc(p), changefreq: "weekly", priority: 0.4 });
+    urls.push({
+      loc: toLoc(p),
+      ...withLastmod(p),
+      changefreq: "weekly",
+      priority: 0.4,
+    });
   }
   // Category landing pages (/templates/category/development, …) that are
   // indexable and self-canonical; thinner categories 301 to the hub instead.
@@ -301,7 +342,12 @@ export async function getSitemapUrls(
     for (const slug of slugs) {
       const p = `${hub}/category/${slug}`;
       if (!listable(p)) continue;
-      urls.push({ loc: toLoc(p), changefreq: "weekly", priority: 0.5 });
+      urls.push({
+        loc: toLoc(p),
+        ...withLastmod(p),
+        changefreq: "weekly",
+        priority: 0.5,
+      });
     }
   }
   if (name === "main") {
@@ -322,7 +368,7 @@ export async function getSitemapUrls(
     const loc = toLoc(pathname);
     if (seen.has(loc)) continue;
     seen.add(loc);
-    const lastmod = lastModified(item);
+    const lastmod = lastmodFor(pathname, item);
     urls.push({
       loc,
       changefreq: "weekly",

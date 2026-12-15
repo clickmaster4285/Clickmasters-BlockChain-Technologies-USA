@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "next dev",
-    "prebuild": "node scripts/clean-stale-sitemaps.cjs",
+    "prebuild": "node scripts/clean-stale-sitemaps.cjs && node scripts/sitemap-lastmod.cjs",
     "build": "next build",
     "start": "next start",
     "lint": "eslint .",
