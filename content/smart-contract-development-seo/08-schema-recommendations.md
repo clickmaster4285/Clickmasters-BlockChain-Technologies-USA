@@ -25,7 +25,7 @@ Inspected in the raw HTML on 26 Nov 2026.
 Placeholders in `«»` must be filled or removed.
 
 - Do not add an address, telephone number, `foundingDate`, ratings or certifications unless they are verified.
-- The site has a "Founded 2014" claim on a template page. It is unverified, so it is **not** included.
+- The site has a "Founded in 2022" claim on a template page. It is unverified, so it is **not** included.
 
 ```json
 {

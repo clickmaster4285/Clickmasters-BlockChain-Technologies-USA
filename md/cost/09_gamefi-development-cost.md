@@ -17,13 +17,13 @@
 
 ### H1: GameFi Development Cost in 2025 — What You Pay for a Blockchain Game, P2E Mechanic, or NFT Gaming Platform
 
-**H2: We have built blockchain game infrastructure since 2014 across 1,000+ projects. Here is what GameFi development actually costs — and why the tokenomics design phase, which typically costs $15,000–$40,000, determines whether your $400,000 game generates revenue for three years or collapses in three months.**
+**H2: We have built blockchain game infrastructure since 2022 across 1,000+ projects. Here is what GameFi development actually costs — and why the tokenomics design phase, which typically costs $15,000–$40,000, determines whether your $400,000 game generates revenue for three years or collapses in three months.**
 
 GameFi cost is not primarily a development cost question. It is an economics design question. A technically well-built game with broken tokenomics will fail. The cost of that failure — refunds, community implosion, token price collapse — is not recoverable. The cost of doing the tokenomics correctly upfront is $15,000–$40,000. The ratio is important.
 
 **Trust indicators:**
-- ✦ Blockchain game infrastructure since 2014
-- ✦ 1,000+ blockchain projects across gaming, NFT, and DeFi
+- ✦ Blockchain game infrastructure since 2022
+- ✦ 1,000+ projects across gaming, NFT, and DeFi
 - ✦ Tokenomics stress-tested against market cycle scenarios before development
 - ✦ Every game contract independently audited before mainnet
 

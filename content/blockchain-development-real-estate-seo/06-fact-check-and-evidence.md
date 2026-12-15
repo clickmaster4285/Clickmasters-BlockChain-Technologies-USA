@@ -8,7 +8,7 @@ See file 01 §4 for the full wording. Outcomes:
 
 | # | Claim | Status | Evidence | Action |
 |---|---|---|---|---|
-| 1 | Real estate delivery "since 2014" | NV | No real estate client named on the site | Generic "since 2014" kept once [CONFIRM] |
+| 1 | Real estate delivery "since 2022" | NV | No real estate client named on the site | Generic "since 2022" kept once [CONFIRM] |
 | 2 | 1,000+ projects | NV | Approved positioning (style guide) | Kept once [CONFIRM] |
 | 3 | "SEC Reg D compliant" | W (framing) | Compliance is a property of an offering, not software. SEC staff statement, 28 Jan 2026: format "does not affect application of the federal securities laws" | Removed |
 | 4 | "Every contract audited" | NV | — | Replaced by "Independent contract review before launch" [CONFIRM] |
@@ -94,7 +94,7 @@ See file 01 §4 for the full wording. Outcomes:
 
 ## 4. Company claims needing confirmation
 
-1. "Built blockchain systems since 2014 across 1,000+ projects" (no real estate client named on the site).
+1. "Built blockchain systems since 2022 across 1,000+ projects" (no real estate client named on the site).
 2. "Mutual NDA before the first call."
 3. DEED method name, stage outputs and week ranges.
 4. Cost rows not on the cost page: assessment from $15,000; closing/escrow/deed-record pilot from $80,000, 12–20 weeks.

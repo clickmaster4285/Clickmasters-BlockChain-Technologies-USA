@@ -74,7 +74,7 @@ File 02 scored competitors on this same rubric. Best commercial competitor: **Ev
 
 ## 5. `[CONFIRM]` items for the company
 
-1. "Clickmasters has built blockchain systems since 2014 across 1,000+ projects" — no media client or project is named on the site.
+1. "Clickmasters has built blockchain systems since 2022 across 1,000+ projects" — no media client or project is named on the site.
 2. "Mutual NDA before the first call."
 3. SCORE method name, stage outputs and week ranges.
 4. Timelines not on the site's cost pages: single smart contract 4–10 weeks; fan passes or ticketing added to an app 6–12 weeks. (Costs come from the style guide, including its custom NFT marketplace range.)

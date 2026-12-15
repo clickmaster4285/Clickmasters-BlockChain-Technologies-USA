@@ -16,7 +16,7 @@ export default {
         body += text(80, 236, "Expertise is the", { size: 50, weight: 700 });
         body += text(80, 296, "hard problems solved", { size: 50, weight: 700, fill: C.amber });
         body += text(80, 352, "Not a list of chains: the problems a team\nalready knows how to handle before they\nreach your project.", { size: 20, fill: C.muted, lh: 29 });
-        ["Since 2014", "1,000+ projects", "4 areas of expertise"].forEach((l, i) => {
+        ["Since 2022", "1,000+ projects", "4 areas of expertise"].forEach((l, i) => {
           body += pill(80, 480 + i * 56, l, { size: 15, w: 260 });
         });
         const probs = ["Safe contract upgrades", "No signature replay", "Fees users will pay", "No single-verifier bridges", "Tokens that obey transfer rules", "Keys nobody can steal alone"];

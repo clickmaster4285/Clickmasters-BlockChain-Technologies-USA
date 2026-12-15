@@ -16,13 +16,13 @@
 | Hero badge | AGRICULTURE | — |
 | Read time | 24 min read (data entry word count ÷ 230) | — |
 
-**Credibility strip (data entry):** Building blockchain systems since 2014 · Farm data stays off-chain · FSMA 204, NOP and EUDR fields mapped · Independent review before go-live
+**Credibility strip (data entry):** Building blockchain systems since 2022 · Farm data stays off-chain · FSMA 204, NOP and EUDR fields mapped · Independent review before go-live
 
 ## `[CONFIRM]` markers
 
 The markers below appear in this draft and file 11 only; they are stripped from the published page and the data entry. Full list in file 10 §5:
 
-- "Clickmasters has built blockchain systems since 2014 across 1,000+ projects" (intro, trust chip). No agriculture client is named on the site.
+- "Clickmasters has built blockchain systems since 2022 across 1,000+ projects" (intro, trust chip). No agriculture client is named on the site.
 - "Mutual NDA before the first call" (trust chip, CTA).
 - FIELD method name, stage outputs and week ranges.
 - Timelines for a single smart contract (4–10 weeks), app integration (6–12 weeks) and a receipt or commodity token platform (16–30 weeks).
@@ -39,7 +39,7 @@ The markers below appear in this draft and file 11 only; they are stripped from 
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-field-delivery-method)
 
-- Building blockchain systems since 2014 [CONFIRM]
+- Building blockchain systems since 2022 [CONFIRM]
 - Farm data stays off-chain
 - FSMA 204, NOP and EUDR fields mapped
 - You own the code, keys and accounts
@@ -58,7 +58,7 @@ The live version of this page described three uses: farm-to-table traceability, 
 
 Multi-tier traceability across processors, distributors and retailers is covered in depth on our page on [blockchain development for supply chain](/industries/blockchain-development-supply-chain), and freight and shipment tracking on [blockchain development for logistics](/industries/blockchain-development-logistics). Insurer-side systems are covered on [blockchain development for insurance](/industries/blockchain-development-insurance). This page covers the farm end: field, harvest, certification, storage, sale and crop risk.
 
-Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On an agriculture project the first deliverable is not a smart contract. It is a farm-to-buyer data map: which lots, fields and animals are in scope, who records each event and on what device, which certificates and contracts each record depends on, and which food safety, organic, export, insurance and payment rules apply. [CONFIRM: since 2014 and 1,000+ projects are approved positioning; no named agriculture client appears on the site]
+Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On an agriculture project the first deliverable is not a smart contract. It is a farm-to-buyer data map: which lots, fields and animals are in scope, who records each event and on what device, which certificates and contracts each record depends on, and which food safety, organic, export, insurance and payment rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named agriculture client appears on the site]
 
 ## The Agriculture Problems a Shared Ledger Can Help With
 

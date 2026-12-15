@@ -16,7 +16,7 @@ You are writing a researched, publish-ready SEO content package for ONE service 
 - **Child or target pages to link** (with exact anchor text if you have it):
   {{- /path-a — "anchor text a"}}
   {{- /path-b — "anchor text b"}}
-- **Approved company claims** (the ONLY company facts allowed on the page): {{e.g. "founded 2014", "500+ projects", "offices in X"}}. If none, use none.
+- **Approved company claims** (the ONLY company facts allowed on the page): {{e.g. "Founded in 2022", "1,000+ projects delivered"}}. If none, use none.
 - **Banned claims:** {{e.g. NDA promises, named proprietary methods, specific support prices}}
 - **Primary market / regulations that matter:** {{e.g. US + EU; HIPAA; GDPR}}
 - **Package folder:** `content/{{slug}}-seo/`

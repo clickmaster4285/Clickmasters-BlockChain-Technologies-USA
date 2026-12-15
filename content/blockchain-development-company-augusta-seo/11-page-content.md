@@ -8,7 +8,7 @@ URL: /service/blockchain-development-company-augusta (keeps the existing /faqs/b
 Breadcrumb: Home › Services › Blockchain Development in Augusta
 Primary keyword: blockchain development company Augusta (secondary: blockchain developers Augusta GA, blockchain development Augusta Georgia, security incident record blockchain, breach notification timeline ledger, incident evidence chain of custody blockchain, HIPAA breach notification record, tamper-evident incident timeline)
 Not targeted (owned elsewhere): "blockchain development for healthcare", health data exchange, provider credentialing (/industries/blockchain-development-healthcare, /service/healthcare-data-exchange-blockchain), "blockchain security", incident response for blockchain systems (/service/blockchain-advisory-security), insurance claims (/industries/blockchain-development-insurance), "enterprise blockchain solutions" (/service/enterprise-blockchain-solutions), "blockchain consulting" (/service/blockchain-consulting), "blockchain architecture design" (/process/blockchain-architecture-design), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost), statewide "blockchain development Georgia" and "blockchain development Atlanta" (no /locations page; not linked), commercial nuclear supplier quality records (Knoxville), research provenance, part traceability, royalty statements, load records, export cargo, freight claims, public records requests and vessel records (other city pages).
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Augusta, Georgia or South Carolina; every named organization is a public example with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, superlatives, any "-compliant" claim. Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Augusta, Georgia or South Carolina; every named organization is a public example with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, superlatives, any "-compliant" claim. Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # Blockchain Development Company for Augusta: Security Incident Records From First Alert to Breach Notice
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See where blockchain fits the Augusta economy](#where-blockchain-fits-in-the-augusta-economy)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys, data and cloud accounts
 
@@ -146,7 +146,7 @@ Searches for Augusta return Georgia-wide and Atlanta directory pages, an Atlanta
 - **Confirm ownership.** Code in your repository, cloud resources in your accounts, admin keys with your people, and intellectual property assigned to you in the contract.
 - **Ask where the evidence lives.** Incident evidence belongs in write-once storage or your case tool; the shared record should prove when each hand-off and notice happened without exposing the evidence itself.
 
-How we answer the same questions: ClickMasters has built software since 2014 and delivered 1,000+ projects. We work remotely and have no office in Augusta, which this page says plainly. Scope, architecture, code and test builds are delivered in writing and in your accounts, so you can compare us with any other firm on the same terms.
+How we answer the same questions: ClickMasters has built software since 2022 and delivered 1,000+ projects. We work remotely and have no office in Augusta, which this page says plainly. Scope, architecture, code and test builds are delivered in writing and in your accounts, so you can compare us with any other firm on the same terms.
 
 ## Who Does What
 

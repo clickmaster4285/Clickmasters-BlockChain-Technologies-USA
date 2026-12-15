@@ -15,7 +15,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-score-delivery-method)
 
-- Building blockchain systems since 2014 [CONFIRM]
+- Building blockchain systems since 2022 [CONFIRM]
 - DDEX, ISRC and ISWC data first
 - Securities and ticketing rules mapped
 - You own the code, keys and accounts
@@ -34,7 +34,7 @@ The live version of this page described three uses: automated royalty distributi
 
 Generic NFT development is covered on our [NFT development company](/service/nft-development-company) page, and resale royalties on NFT marketplaces in our guide to [NFT royalty mechanics](/process/nft-royalty-mechanics). Game assets are covered on [blockchain development for gaming](/industries/blockchain-development-gaming). This page covers the media business: rights, royalties, provenance, fans and events.
 
-Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a media project the first deliverable is not a smart contract. It is a rights and revenue map: which works, recordings and titles are in scope, which identifiers and agreements define who owns what, where revenue arrives and on what schedule, who must be paid and reported to, and which copyright, securities, ticketing, payment and tax rules apply. [CONFIRM: since 2014 and 1,000+ projects are approved positioning; no named media client appears on the site]
+Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a media project the first deliverable is not a smart contract. It is a rights and revenue map: which works, recordings and titles are in scope, which identifiers and agreements define who owns what, where revenue arrives and on what schedule, who must be paid and reported to, and which copyright, securities, ticketing, payment and tax rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named media client appears on the site]
 
 ## The Media Problems a Shared Ledger Can Help With
 

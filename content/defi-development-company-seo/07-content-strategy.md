@@ -49,7 +49,7 @@ H1 → hero, CTA, trust bullets, At a glance → What Our DeFi Development Servi
 - Security firms for incident analysis: Trail of Bits (Balancer, v4 hooks, key risk).
 - Secondary news only where no primary exists (The Block, CoinDesk, Cointelegraph), attributed by name.
 - Staff statements labeled as staff views; legal section framed as questions for counsel with a "not legal advice" footer.
-- Company claims (since 2014, 1,000+ projects, NDA, CAPITAL, post-launch service) marked `[CONFIRM]` and stripped from the published build until approved.
+- Company claims (since 2022, 1,000+ projects, NDA, CAPITAL, post-launch service) marked `[CONFIRM]` and stripped from the published build until approved.
 - Case studies linked only with "illustrative" in the anchor text.
 
 ## 7. Conversion plan

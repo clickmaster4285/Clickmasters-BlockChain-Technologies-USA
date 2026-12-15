@@ -80,7 +80,7 @@ Where competitors remain stronger: ScienceSoft has a named client case (FIDÉwin
 
 | # | Item | Where | Risk if wrong |
 |---|---|---|---|
-| 1 | "Building blockchain systems since 2014" | Intro paragraph; credibility strip | High: not on homepage/About/Organization schema |
+| 1 | "Founded in 2022" | Intro paragraph; credibility strip | High: not on homepage/About/Organization schema |
 | 2 | GS1 EPCIS 2.0 event model as standard practice | Credibility strip; comparison table | Medium |
 | 3 | Independent audit/review before go-live where contracts control value or regulated records | Credibility strip; method stage 5; comparison table | Medium |
 | 4 | "We do not sell a ready-made traceability SaaS" | Comparison table | Low |
@@ -97,7 +97,7 @@ Where competitors remain stronger: ScienceSoft has a named client case (FIDÉwin
 |---|---|
 | "$950 billion annually" supply chain fraud | No source found |
 | OECD "3.3% / $509 billion" | 2016 data; replaced by 2.3% / $467bn (2021 data, May 2025) |
-| "1,000+ blockchain projects"; "Supply chain since 2014" | Unverified company claims (the first removed, the second narrowed) |
+| "1,000+ projects"; "Supply chain since 2022" | Unverified company claims (the first removed, the second narrowed) |
 | "FDA traceability-ready", "CBP import/export integration", CBP 10+2 ISF, USDA BE standard | Unsupported labels or off-scope |
 | "Highest-value blockchain use case in manufacturing" | Unsupported superlative |
 | "Eliminating the 30–60 day payment cycle"; GPS-triggered release | Unsourced; logistics scope |

@@ -20,7 +20,7 @@ export default {
           fill: C.muted,
           lh: 29,
         });
-        ["Since 2014", "1,000+ projects", "Independent audit"].forEach((l, i) => {
+        ["Since 2022", "1,000+ projects", "Independent audit"].forEach((l, i) => {
           body += pill(80, 480 + i * 56, l, { size: 15, w: 260 });
         });
         const stages = [

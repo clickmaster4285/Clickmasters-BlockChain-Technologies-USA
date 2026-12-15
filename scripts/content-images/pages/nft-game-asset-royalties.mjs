@@ -16,7 +16,7 @@ export default {
         body += text(80, 236, "Royalties on game items", { size: 46, weight: 700 });
         body += text(80, 292, "paid where the game settles", { size: 46, weight: 700, fill: C.amber });
         body += text(80, 350, "Item contracts, an in-game market and creator\nshares, with the limits of outside\nmarketplaces stated up front.", { size: 20, fill: C.muted, lh: 29 });
-        ["Since 2014", "1,000+ projects", "You own contracts + keys"].forEach((l, i) => {
+        ["Since 2022", "1,000+ projects", "You own contracts + keys"].forEach((l, i) => {
           body += pill(80, 480 + i * 56, l, { size: 15, w: 300 });
         });
         body += box(760, 150, 380, 120, { title: "Item resold", sub: "Skin, weapon, card or\nplayer-made creation", titleSize: 23, subSize: 17, accent: true });

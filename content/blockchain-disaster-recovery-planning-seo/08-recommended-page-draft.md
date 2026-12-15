@@ -31,7 +31,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See what a recovery plan covers](#what-blockchain-disaster-recovery-covers)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the plan, the keys, the backups and every account
 

@@ -51,7 +51,7 @@ Upgrade the live logistics page from ~325 words led by two unsourced figures int
 
 - Every figure dated and linked (file 06); 19 unique external citations.
 - Walmart Canada figures labelled as company-reported; the cross-border payment case study linked with "illustrative" in the anchor.
-- "Since 2014" and "1,000+ projects" once each with [CONFIRM].
+- "Since 2022" and "1,000+ projects" once each with [CONFIRM].
 
 ## 7. Conversion plan
 

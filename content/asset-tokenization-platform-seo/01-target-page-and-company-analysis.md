@@ -119,7 +119,7 @@ Engineering-first, direct, technical. Earlier pages rewritten in this workspace 
 
 | Claim | Where | Problem |
 |---|---|---|
-| "We have been building tokenization infrastructure since 2014 across 1,000+ blockchain projects" | /cost/asset-tokenization-cost | No founding year on /about. Earlier projects flagged "1,000+ projects since 2014" as unverified |
+| "We have been building tokenization infrastructure since 2022 across 1,000+ projects" | /cost/asset-tokenization-cost | No founding year on /about. Earlier projects flagged "1,000+ projects since 2022" as unverified |
 | Case-study metrics | /case-studies/* | Pages carry the label **"Illustrative case study: this scenario and its reported metrics are examples only and are not verified client results."** (confirmed on case-study-carbon-credit-tokenization, 1 Dec 2026) |
 | "SEC compliance" focus tags | /service/real-estate-tokenization-platform | Same issue as the target page |
 | "Typical target return: 12–18% IRR" | /service/asset-tokenization-multi-tranche-architecture | Return figures on a development-services page invite misreading as investment marketing. Flag to the company |

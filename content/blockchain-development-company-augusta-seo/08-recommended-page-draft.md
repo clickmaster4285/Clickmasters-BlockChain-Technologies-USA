@@ -34,7 +34,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See where blockchain fits the Augusta economy](#where-blockchain-fits-in-the-augusta-economy)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys, data and cloud accounts
 

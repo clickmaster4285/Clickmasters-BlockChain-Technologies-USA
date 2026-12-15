@@ -38,7 +38,7 @@ Facts shared with the finance industry package were re-used from its file 06 (ch
 | 28 | Amazon Managed Blockchain stopped accepting new customers from 29 Oct 2026 | AWS docs end-of-support page (200) | 2026 | VP (verified 2 Dec 2026 in enterprise package) |
 | 29 | Gramm-Leach-Bliley privacy obligations apply to customer data | Statute (general) | — | VS |
 | 30 | Cost rows: use case assessment $15,000–$30,000, 2–4 weeks; focused pilot $100,000–$200,000 incl. audit, 12–18 weeks; banking core integration $50,000–$120,000, +10–18 weeks; "Indicative USD estimates, not a quote • Reviewed Dec 2026" | `/cost/enterprise-blockchain-cost` (rendered 8 Dec 2026) | Dec 2026 | SITE |
-| 31 | Since 2014; 1,000+ projects; one project lead; four ways to work; client owns deliverables, code, keys and accounts; independent audit of a frozen commit | Approved company claims | — | CO (approved) |
+| 31 | Since 2022; 1,000+ projects; one project lead; four ways to work; client owns deliverables, code, keys and accounts; independent audit of a frozen commit | Approved company claims | — | CO (approved) |
 | 32 | Partners: Cooley LLP, Trail of Bits, Certora, Fireblocks, Chainlink, AWS (all real, `/partners` pages 200) | `/partners` | — | SITE / CO (owner confirmed 8 Dec 2026) |
 
 ## 2. Claims deliberately not used

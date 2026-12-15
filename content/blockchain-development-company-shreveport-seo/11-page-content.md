@@ -8,7 +8,7 @@ URL: /service/blockchain-development-company-shreveport (no /faqs redirect exist
 Breadcrumb: Home › Services › Blockchain Development in Shreveport
 Primary keyword: blockchain development company Shreveport (secondary: blockchain developers Shreveport LA, blockchain development Shreveport Louisiana, blockchain Bossier City, natural gas royalty records blockchain, Haynesville royalty transparency, healthcare credential verification blockchain Louisiana, Louisiana Virtual Currency Businesses Act blockchain, Louisiana Data Privacy Act blockchain)
 Not targeted (owned elsewhere): "blockchain development for energy" (/industries/blockchain-development-energy), "blockchain development for healthcare" (/industries/blockchain-development-healthcare), "healthcare data exchange blockchain" (/service/healthcare-data-exchange-blockchain), "blockchain development for logistics" (/industries/blockchain-development-logistics), "enterprise blockchain solutions" (/service/enterprise-blockchain-solutions), "blockchain architecture design" (/process/blockchain-architecture-design), "blockchain consulting" (/service/blockchain-consulting), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost), "blockchain development company Fort Collins" and "... Huntsville" (their city pages).
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Shreveport, Bossier City or Louisiana; no clearances or CMMC status; no defense work; every named organization is a public example with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, any "-compliant" claim. Not legal, tax or medical advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Shreveport, Bossier City or Louisiana; no clearances or CMMC status; no defense work; every named organization is a public example with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, any "-compliant" claim. Not legal, tax or medical advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # Blockchain Development Company for Shreveport-Bossier: Gas Royalty Records, Healthcare Credentials and Freight Custody
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See where blockchain fits the Shreveport-Bossier economy](#where-blockchain-fits-in-the-shreveport-bossier-economy)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys, data and cloud accounts
 
@@ -146,7 +146,7 @@ Searches for Shreveport return Louisiana-wide and New Orleans lists, Dallas and 
 - **Confirm ownership.** Code in your repository, cloud resources in your accounts, admin keys with your people, and intellectual property assigned to you in the contract.
 - **Ask what stays off the ledger.** For royalty and healthcare records, owner payment details and patient data belong in your own systems, with only references and status on the shared record.
 
-How we answer the same questions: ClickMasters has built software since 2014 and delivered 1,000+ projects. We work remotely and have no office in Shreveport, which this page says plainly. Scope, architecture, code and test builds are delivered in writing and in your accounts, so you can compare us with any other firm on the same terms.
+How we answer the same questions: ClickMasters has built software since 2022 and delivered 1,000+ projects. We work remotely and have no office in Shreveport, which this page says plainly. Scope, architecture, code and test builds are delivered in writing and in your accounts, so you can compare us with any other firm on the same terms.
 
 ## Who Does What
 

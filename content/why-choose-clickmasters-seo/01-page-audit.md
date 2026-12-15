@@ -13,7 +13,7 @@
 
 | Asset | Status | Used? |
 |---|---|---|
-| "Since 2014", "1,000+ projects" | Approved by the user (5 Dec 2026) | Yes |
+| "Since 2022", "1,000+ projects" | Approved by the user (5 Dec 2026) | Yes |
 | Homepage "Why Choose" cards | Live | Yes, except "fixed-price scoping" (unconfirmed) and "Built for U.S. business needs" (no evidence) |
 | Homepage `Comparison.tsx` | Live | **No.** Contains "Signed before the first meeting" (NDA, rejected 5 Dec 2026) and "Fixed price after discovery" (unconfirmed) |
 | `Awards.tsx` (Clutch, Web3 Awards, "Audit League", ProductHunt) | Not rendered on the homepage | **No.** Unverified; do not publish |

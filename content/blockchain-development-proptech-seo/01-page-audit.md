@@ -26,8 +26,8 @@
 ## 3. Content inventory (verbatim from the entry before the edit)
 
 - **Title:** "Blockchain Development for PropTech — Smart Buildings, Tenant Onboarding, and Property Data Networks"
-- **Excerpt:** "We have built property technology on blockchain since 2014. We build smart building data platforms, tenant credential verification systems, and property data networks."
-- **Credibility chips:** PropTech since 2014 · 1,000+ projects · Tenant credentialing · IoT integration
+- **Excerpt:** "We have built property technology on blockchain since 2022. We build smart building data platforms, tenant credential verification systems, and property data networks."
+- **Credibility chips:** PropTech since 2022 · 1,000+ projects · Tenant credentialing · IoT integration
 - **Featured answer:** "The PropTech market is projected to reach $86.5 billion by 2032 (Grand View Research). The fundamental data problem in property management — multiple parties holding multiple versions of the same property data, reconciled manually — is exactly the problem blockchain's shared immutable ledger solves."
 - **Smart Lease Agreements:** "Lease terms encoded as smart contracts: automated rent collection on due date, automatic late fee calculation, security deposit release on inspection confirmation, and lease renewal notification."
 - **Property Data Network:** "A permissioned blockchain network for property data sharing between owners, lenders, appraisers, and insurers — providing verified, real-time property condition and financial data…"
@@ -41,7 +41,7 @@
 
 | # | Claim | Status | Action |
 |---|---|---|---|
-| 1 | PropTech since 2014 | Unverified | Generalised; [CONFIRM] |
+| 1 | PropTech since 2022 | Unverified | Generalised; [CONFIRM] |
 | 2 | 1,000+ projects | Company positioning | Kept once; [CONFIRM] |
 | 3 | "$86.5 billion by 2032 (Grand View Research)" | **Wrong source:** a Future Market Insights figure; Grand View projects $115bn by 2033; forecasts vary widely | Removed (no market-size figure used) |
 | 4 | "Exactly the problem blockchain's shared immutable ledger solves" | Overstated | Replaced with a fit test and no-blockchain option |

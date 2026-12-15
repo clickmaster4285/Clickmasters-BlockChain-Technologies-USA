@@ -1,4 +1,5 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
+import { notFound } from "next/navigation";
 import { ArrowRight, ChevronLeft, ChevronRight } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
@@ -54,6 +55,10 @@ export default async function HowToPage({ searchParams }: HowToPageProps) {
   const allGuides = getHowToCards();
 
   const totalPages = Math.ceil(allGuides.length / PER_PAGE);
+
+  // A page past the last one does not exist: answer 404, not a copy of the
+  // last page (Dec 2026 404 audit).
+  if (currentPage > totalPages) notFound();
 
   const start = (currentPage - 1) * PER_PAGE;
 

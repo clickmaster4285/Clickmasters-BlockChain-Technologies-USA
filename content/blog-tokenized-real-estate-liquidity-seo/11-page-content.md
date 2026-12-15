@@ -9,7 +9,7 @@ Breadcrumb: Home › Blog › Tokenized Real Estate Liquidity
 Primary keyword: tokenized real estate liquidity; secondary: tokenized real estate secondary market, can you sell tokenized real estate, how to sell real estate tokens, real estate token buyback, real estate token redemption, ATS for tokenized real estate, real estate token lock-up period
 Supports: /service/real-estate-tokenization-platform (keeps "real estate tokenization platform"). Not targeted: "how to tokenize real estate" (/howto), "REIT tokenization" (/service/blockchain-reit-tokenization), "Reg CF" (/service/blockchain-real-estate-crowdfunding), "asset tokenization platform" (pillar).
 Author: Clickmasters Blockchain Team · Published 11 December 2026
-Company claims limited to "since 2014". No invented features, statistics, prices or case studies. Buyback numbers are labelled illustrative. Not legal, tax or investment advice; we are not a broker-dealer, transfer agent or law firm.
+Company claims limited to "since 2022". No invented features, statistics, prices or case studies. Buyback numbers are labelled illustrative. Not legal, tax or investment advice; we are not a broker-dealer, transfer agent or law firm.
 -->
 
 # Tokenized Real Estate Liquidity: Why Property Tokens Rarely Trade, and How to Design the Exits
@@ -238,4 +238,4 @@ Tell us how your offering is structured, who your investors are and how you expe
 
 **[Book a Free Strategy Call](/contact)** · [See our real estate tokenization platform services](/service/real-estate-tokenization-platform)
 
-*This guide is general information, current to 11 December 2026. It is not legal, tax or investment advice. Clickmasters Blockchain Technologies is not a broker-dealer, transfer agent or law firm; your counsel decides the offering structure. Building blockchain systems since 2014.*
+*This guide is general information, current to 11 December 2026. It is not legal, tax or investment advice. Clickmasters Blockchain Technologies is not a broker-dealer, transfer agent or law firm; your counsel decides the offering structure. Building blockchain systems since 2022.*

@@ -17,12 +17,12 @@
 
 ### H1: Enterprise Blockchain Development Cost in 2025 — What Organizations Pay for Private Blockchain, Hyperledger, and ERP Integration
 
-**H2: Based on 1,000+ blockchain projects since 2014, here is what US enterprise organizations pay for private blockchain development — from a focused pilot to a full multi-organization consortium network. And why the integration layer is the component that most consistently breaks enterprise blockchain budgets.**
+**H2: Based on 1,000+ projects since 2022, here is what US enterprise organizations pay for private blockchain development — from a focused pilot to a full multi-organization consortium network. And why the integration layer is the component that most consistently breaks enterprise blockchain budgets.**
 
 Enterprise blockchain projects fail budgets for a consistent reason: integration with existing enterprise systems (ERP, CRM, banking core, supply chain platforms) is scoped as a footnote and delivered as a budget overrun. Integration work accounts for 30–50% of total enterprise blockchain cost — a fact that most enterprise blockchain vendors do not disclose in their initial estimates.
 
 **Trust indicators:**
-- ✦ Enterprise blockchain delivery since 2014
+- ✦ Enterprise blockchain delivery since 2022
 - ✦ 1,000+ projects across finance, real estate, and enterprise operations
 - ✦ Hyperledger Fabric, private Ethereum, Quorum — all enterprise platforms
 - ✦ SAP, Oracle, and custom ERP integration delivered
@@ -210,7 +210,7 @@ Step 2: Use case and integration assessment — 2–3 weeks, honest go/no-go eva
 
 Step 3: Pilot scope and fixed-price proposal — all integration costs itemized.
 
-*NDA signed before the first call. Founded 2014. 1,000+ Projects. Finance, Real Estate, Enterprise.*
+*NDA signed before the first call. Founded in 2022. 1,000+ Projects. Finance, Real Estate, Enterprise.*
 
 ---
 

@@ -34,7 +34,7 @@
 1. **Overview, not sector depth:** owns "how blockchain is transforming industries", "blockchain in different industries", "blockchain use cases across industries", "industries using blockchain 2026". Each of the 17 industry pages keeps "blockchain development for <industry>"; the post gives each a ~100-word original summary with one dated fact and a status, links it twice, and never uses the industry keyword in a heading (file 05).
 2. **Production / pilot / failed framing** with named, dated sources (TradeLens, B3i, Contour, Starbucks Odyssey, RealT, CoinGecko games data alongside Kinexys, tokenized Treasuries, USDC, Tracr, eBLs).
 3. **Six commercial anchors as links only** (exact once, first in hero/H2 1, 2–3 links per target).
-4. **Only approved company claims** (since 2014; 1,000+ projects); site case studies described as illustrative.
+4. **Only approved company claims** (since 2022; 1,000+ projects); site case studies described as illustrative.
 5. **Every price from a site page**; integration cost share omitted because the two cost guides conflict.
 6. **Images in a nested dir** `public/images/blogs/how-blockchain-is-transforming-industries/`.
 

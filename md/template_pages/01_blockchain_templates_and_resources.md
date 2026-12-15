@@ -224,21 +224,21 @@ We coordinate the audit engagement: kickoff call, technical questions, findings 
 ---
 **URL:** /about/
 **Primary KW:** blockchain development company US
-**Secondary KWs:** about Clickmasters blockchain, blockchain development firm USA, US blockchain company since 2014
+**Secondary KWs:** about Clickmasters blockchain, blockchain development firm USA, US blockchain company since 2022
 **Schema:** Organization, BreadcrumbList
 **Internal Links:** /blockchain-development-services/, /case-study/manufacturing-supply-chain-blockchain/, /smart-contract-development/
 
 ---
 
-## H1: Clickmasters Blockchain Technologies — US Blockchain Development Since 2014
+## H1: Clickmasters Blockchain Technologies — Blockchain Development Since 2022
 
-**H2: Founded in 2014, Clickmasters Blockchain Technologies has delivered 1,000+ blockchain projects across financial services, real estate, enterprise, and consumer Web3. Here is what that experience looks like in practice.**
+**H2: Founded in 2022, Clickmasters Blockchain Technologies has delivered 1,000+ projects across financial services, real estate, enterprise, and consumer Web3. Here is what that experience looks like in practice.**
 
 ---
 
 ## What We Have Built
 
-Since 2014 we have delivered blockchain systems across every major category:
+Since 2022 we have delivered blockchain systems across every major category:
 
 **Financial services:** Cross-border payment systems, tokenized fund products, institutional crypto custody infrastructure, stablecoin payment rails.
 

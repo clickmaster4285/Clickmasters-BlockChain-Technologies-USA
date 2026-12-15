@@ -9,7 +9,7 @@
 |---|---|---|
 | HTTP status | 200 | OK |
 | `<title>` | Blockchain Development for Logistics \| Clickmasters (51 chars) | Good: exact keyword. Kept and now pinned in the title overrides |
-| Meta description | "We have built logistics technology on blockchain since 2014. We build freight tracking platforms, carrier compliance record systems." (133 chars, truncated excerpt) | Leads with an unverified claim; nothing on bills of lading or payments |
+| Meta description | "We have built logistics technology on blockchain since 2022. We build freight tracking platforms, carrier compliance record systems." (133 chars, truncated excerpt) | Leads with an unverified claim; nothing on bills of lading or payments |
 | Canonical | https://clickmastersblockchaintechnologies.com/industries/blockchain-development-logistics | Correct |
 | Robots / sitemap | Indexable; in the live sitemap list | OK |
 | H1 | "Blockchain Development for Logistics" with the 101-char descriptive title as hero text | Long hero and breadcrumb label |
@@ -31,9 +31,9 @@
 ## 3. Content inventory (verbatim from the entry before the edit)
 
 - **Title:** "Blockchain Development for Logistics — Shipment Tracking, Freight Automation, and Carrier Compliance"
-- **Excerpt:** "We have built logistics technology on blockchain since 2014. We build freight tracking platforms, carrier compliance record systems, and bill of lading automation tools."
+- **Excerpt:** "We have built logistics technology on blockchain since 2022. We build freight tracking platforms, carrier compliance record systems, and bill of lading automation tools."
 - **Hero description:** "… We build freight tracking platforms, carrier compliance record systems, and bill of lading automation tools that give every party in a logistics chain the same, verifiable version of the truth."
-- **Credibility chips:** Logistics since 2014 · 1,000+ projects · Freight automation · Carrier compliance
+- **Credibility chips:** Logistics since 2022 · 1,000+ projects · Freight automation · Carrier compliance
 - **Featured answer:** "US freight logistics generates $1.3 trillion annually and loses an estimated $140 billion to administrative friction — duplicate data entry, document discrepancies, and reconciliation disputes between shippers, carriers, brokers, and consignees. Each party maintains a separate system of record. When those records conflict, someone pays the dispute cost."
 - **Bill of Lading Automation:** "Electronic bills of lading issued as blockchain tokens: transferable between parties, automatically updated on delivery milestone confirmation, and presenting a single source of truth to all parties simultaneously."
 - **Carrier Compliance Records:** "Driver certifications, vehicle inspections, insurance certificates, and FMCSA compliance records stored on-chain with immutable timestamps. Shippers can verify carrier compliance instantly before tender."
@@ -47,8 +47,8 @@
 
 | # | Claim | Status | Action |
 |---|---|---|---|
-| 1 | Built logistics technology on blockchain since 2014 | Unverified; no logistics client named | Generalised; [CONFIRM] |
-| 2 | 1,000+ blockchain projects | Company positioning | Kept once; [CONFIRM] |
+| 1 | Built logistics technology on blockchain since 2022 | Unverified; no logistics client named | Generalised; [CONFIRM] |
+| 2 | 1,000+ projects | Company positioning | Kept once; [CONFIRM] |
 | 3 | "US freight logistics generates $1.3 trillion annually" | **Wrong/outdated.** CSCMP: US business logistics costs ~$2.4T in 2025; ATA trucking revenue $936.4bn | Replaced with the CSCMP figure (via SCDigest summary) |
 | 4 | "Loses an estimated $140 billion to administrative friction" | **Not found** anywhere | Removed |
 | 5 | eBLs "issued as blockchain tokens … single source of truth" | Partly true; legal effect comes from law (UCC Art. 7, UK ETDA 2023, MLETR) or an approved rulebook, not the chain | Corrected (failure mode 1, eBL use case, regulation, FAQ 4) |

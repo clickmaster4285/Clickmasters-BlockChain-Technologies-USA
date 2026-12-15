@@ -43,7 +43,7 @@ All checked **10 December 2026**. Status: **VP** verified against the primary so
 | 35 | Sketch type-checks: TypeScript 7.0.2 `--strict`, firebase-admin 14.6.0, @types/node; local run: signature valid/tampered/short = true/false/false; duplicate, zero-value and removed events filtered | Scratch folder `C:\Users\pc\AppData\Local\Temp\claude\s\121019911556\scratchpad\pushts` (`alerts.ts`, `test.mjs`) | 10 Dec 2026 | VP |
 | 36 | Single-chain non-custodial mobile wallet $47,000–$92,000 (incl. audit), 10–16 weeks | `data/costs.ts` `crypto-wallet-development-cost` table | 10 Dec 2026 | SITE |
 | 37 | No published cost figure for a notification service alone | `data/costs.ts` grep for "notification": none | 10 Dec 2026 | SITE |
-| 38 | Since 2014; 1,000+ projects; one project lead; client owns code/keys/data; independent audit of a frozen commit (contract code only); four ways; written scope and estimate | Approved claims list | — | CO |
+| 38 | Since 2022; 1,000+ projects; one project lead; client owns code/keys/data; independent audit of a frozen commit (contract code only); four ways; written scope and estimate | Approved claims list | — | CO |
 
 ## Legacy claims removed
 

@@ -40,7 +40,7 @@ URL: /service/blockchain-development-company-columbia-sc (no /faqs redirect exis
 Breadcrumb: Home › Services › Blockchain Development in Columbia, SC
 Primary keyword: blockchain development company Columbia SC (secondary: blockchain developers Columbia South Carolina, blockchain development Columbia SC, Midlands blockchain development, Richland County blockchain company, third-party administrator records blockchain, TPA fiduciary account reconciliation, insurer and administrator shared ledger, claim funding authorization record)
 Not targeted (owned elsewhere): "blockchain development for insurance", insurance blockchain, parametric insurance, claims processing automation and claims data exchange, subrogation, duplicate-claim registries, reinsurance bordereaux, certificates of insurance, insurance-linked securities (/industries/blockchain-development-insurance), provider credentialing, claims and prior authorization status, consent registries (/industries/blockchain-development-healthcare, /service/healthcare-data-exchange-blockchain), bank settlement (/service/blockchain-consulting-banks), public records requests and government records (Tallahassee; government industry page), security incident and breach notice records (Augusta), fund commitments and capital calls (West Palm Beach), research provenance (Fort Collins), research specimens (Winston-Salem), "enterprise blockchain solutions", "blockchain consulting", "blockchain architecture design", "enterprise blockchain cost" and the other city pages' lead records.
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Columbia or South Carolina; every named organization is a public source with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Nothing is called compliant, certified or approved. Not legal, regulatory or tax advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Columbia or South Carolina; every named organization is a public source with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Nothing is called compliant, certified or approved. Not legal, regulatory or tax advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # Blockchain Development Company for Columbia, SC: Third-Party Administrator Records, From Premium Received to Claim Paid
@@ -49,7 +49,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See where blockchain fits the Columbia economy](#where-blockchain-fits-in-the-columbia-sc-economy)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys, data and cloud accounts
 

@@ -11,12 +11,12 @@
 
 ## H1: Blockchain Development for Supply Chain — Traceability, Provenance, and Multi-Party Coordination
 
-**H2: We have built supply chain traceability systems on blockchain since 2014. 1,000+ blockchain projects. We build permissioned networks that give every supply chain participant — supplier, manufacturer, logistics provider, retailer — a single, tamper-evident record of every custody transfer, quality certification, and compliance event.**
+**H2: We have built supply chain traceability systems on blockchain since 2022. 1,000+ projects. We build permissioned networks that give every supply chain participant — supplier, manufacturer, logistics provider, retailer — a single, tamper-evident record of every custody transfer, quality certification, and compliance event.**
 
 Supply chain fraud costs US businesses $950 billion annually. Counterfeit goods alone account for 3.3% of global trade — $509 billion — according to the OECD. The fundamental problem is that each supply chain participant maintains a separate system of record, creating a fragmented, unverifiable picture that fraudsters exploit. Blockchain creates a shared, immutable record that every participant can trust without trusting each other.
 
 **Trust indicators:**
-- ✦ Supply chain blockchain since 2014
+- ✦ Supply chain blockchain since 2022
 - ✦ 1,000+ enterprise and finance blockchain projects
 - ✦ FDA supply chain traceability-ready architecture
 - ✦ CBP import/export documentation integration capability
@@ -74,7 +74,7 @@ Yes. On-chain sustainability certifications — carbon offset records, fair trad
 ---
 
 **[BUTTON — PRIMARY] Book a Free Strategy Call →**
-*NDA signed before the call. Founded 2014. 1,000+ Projects.*
+*NDA signed before the call. Founded in 2022. 1,000+ Projects.*
 
 **SCHEMA:** Service + FAQPage.
 
@@ -94,13 +94,13 @@ Yes. On-chain sustainability certifications — carbon offset records, fair trad
 
 ## H1: Blockchain Development for Healthcare — Patient Records, Clinical Trials, and Supply Chain Integrity
 
-**H2: We have built healthcare data systems on blockchain since 2014. 1,000+ blockchain projects. We build HIPAA-aware permissioned blockchain infrastructure that gives authorized healthcare providers access to verified patient data — without the single-point-of-failure risk of a centralized health data repository.**
+**H2: We have built healthcare data systems on blockchain since 2022. 1,000+ projects. We build HIPAA-aware permissioned blockchain infrastructure that gives authorized healthcare providers access to verified patient data — without the single-point-of-failure risk of a centralized health data repository.**
 
 US healthcare data breaches cost an average of $10.9 million per incident in 2023 — the highest of any industry for the 13th consecutive year, according to IBM's Cost of a Data Breach Report. The problem is architecture: centralized health data repositories are single targets. A blockchain-based health data infrastructure distributes the risk, gives patients control of their own records, and provides every authorized provider with a verified, up-to-date record without requiring a central custodian.
 
 **Trust indicators:**
-- ✦ Healthcare blockchain development since 2014
-- ✦ 1,000+ blockchain projects in regulated industries
+- ✦ Healthcare blockchain development since 2022
+- ✦ 1,000+ projects in regulated industries
 - ✦ HIPAA-aware design — PHI stored off-chain, hashes on-chain
 - ✦ EHR integration capability (Epic, Cerner API)
 
@@ -173,13 +173,13 @@ A focused pilot (patient consent management for a single hospital network): $100
 
 ## H1: Blockchain Development for Insurance — Claims Automation, Parametric Products, and Fraud Reduction
 
-**H2: We have built insurance technology on blockchain since 2014. 1,000+ blockchain projects. We build parametric insurance contracts that pay automatically on verified trigger events, fraud detection systems with immutable claim history, and reinsurance settlement networks that eliminate manual reconciliation.**
+**H2: We have built insurance technology on blockchain since 2022. 1,000+ projects. We build parametric insurance contracts that pay automatically on verified trigger events, fraud detection systems with immutable claim history, and reinsurance settlement networks that eliminate manual reconciliation.**
 
 US insurance fraud costs the industry $308 billion annually, according to the Coalition Against Insurance Fraud. Claims processing consumes 25–40% of insurance operating expense. Smart contract insurance addresses both: automating claims for verifiable events eliminates adjudication cost, and immutable claim history eliminates the duplicate claims and inflated losses that drive fraud.
 
 **Trust indicators:**
-- ✦ Insurance blockchain since 2014
-- ✦ 1,000+ blockchain projects in finance and regulated industries
+- ✦ Insurance blockchain since 2022
+- ✦ 1,000+ projects in finance and regulated industries
 - ✦ Oracle integration for real-world trigger data (weather, flight, agriculture)
 - ✦ Reinsurance settlement network experience
 
@@ -249,12 +249,12 @@ A parametric insurance contract pilot (single product, single trigger type): $60
 
 ## H1: Blockchain Development for Gaming — NFT Assets, Play-to-Earn Mechanics, and Player-Owned Economies
 
-**H2: We have built blockchain game infrastructure since 2014. 1,000+ blockchain projects. We build GameFi ecosystems with NFT in-game assets, tokenomics models that survive bear markets, and player-owned economies that retain players because the game is genuinely worth playing — not only because it pays.**
+**H2: We have built blockchain game infrastructure since 2022. 1,000+ projects. We build GameFi ecosystems with NFT in-game assets, tokenomics models that survive bear markets, and player-owned economies that retain players because the game is genuinely worth playing — not only because it pays.**
 
 The global gaming market generates $184 billion annually. Blockchain gives players genuine asset ownership — not a terms-of-service license that a publisher can revoke. Players who own their in-game assets have a fundamentally different relationship with the game than those who only borrow them. According to Newzoo's 2024 Global Games Market Report, the addressable market for blockchain gaming is estimated at $300B by 2030.
 
 **Trust indicators:**
-- ✦ Blockchain game development since 2014
+- ✦ Blockchain game development since 2022
 - ✦ 1,000+ projects including GameFi, NFT platforms, and DeFi
 - ✦ Tokenomics economic modeling — stress-tested before development
 - ✦ Polygon, Immutable X, Solana, Avalanche — all gaming chains
@@ -326,12 +326,12 @@ Smart contracts only: $60,000–$170,000. Full mobile GameFi: $310,000–$620,00
 
 ## H1: Blockchain Development for Legal Services — Smart Contract Automation, Evidence Integrity, and Escrow Systems
 
-**H2: We have built legal technology on blockchain since 2014. 1,000+ blockchain projects. We build smart contract escrow systems, immutable evidence management platforms, and legal document authenticity verification tools that reduce manual legal work and eliminate the trust gaps that create disputes.**
+**H2: We have built legal technology on blockchain since 2022. 1,000+ projects. We build smart contract escrow systems, immutable evidence management platforms, and legal document authenticity verification tools that reduce manual legal work and eliminate the trust gaps that create disputes.**
 
 Legal services in the US generate $350 billion annually — a significant portion of which is dispute resolution, document verification, and escrow management that blockchain can automate or eliminate. The American Bar Association's 2024 Legal Technology Survey found that 28% of attorneys in firms of 100+ are already using or evaluating blockchain for smart contract automation and evidence management.
 
 **Trust indicators:**
-- ✦ Legal technology blockchain since 2014
+- ✦ Legal technology blockchain since 2022
 - ✦ 1,000+ projects in finance, real estate, and enterprise
 - ✦ Smart contract escrow with legally defensible documentation
 - ✦ ESIGN Act-compatible digital signature integration
@@ -402,13 +402,13 @@ Smart contract escrow system: $30,000–$80,000. Document authenticity platform:
 
 ## H1: Blockchain Development for Energy — Renewable Certificates, Carbon Credits, and Peer-to-Peer Trading
 
-**H2: We have built energy sector blockchain infrastructure since 2014. 1,000+ blockchain projects. We build renewable energy certificate trading platforms, carbon credit tokenization systems, and peer-to-peer energy trading networks that create verifiable, tradeable markets for clean energy attributes.**
+**H2: We have built energy sector blockchain infrastructure since 2022. 1,000+ projects. We build renewable energy certificate trading platforms, carbon credit tokenization systems, and peer-to-peer energy trading networks that create verifiable, tradeable markets for clean energy attributes.**
 
 US voluntary carbon market transaction volume exceeded $2 billion in 2023, according to BloombergNEF. Renewable Energy Certificate (REC) trading is a $2.5 billion annual market. Both markets are plagued by double-counting fraud and opacity that blockchain's immutability directly addresses. According to the Rocky Mountain Institute, blockchain-based energy attribute tracking could eliminate $500M annually in REC verification cost.
 
 **Trust indicators:**
-- ✦ Energy blockchain development since 2014
-- ✦ 1,000+ blockchain projects in finance and enterprise
+- ✦ Energy blockchain development since 2022
+- ✦ 1,000+ projects in finance and enterprise
 - ✦ Carbon credit tokenization with Verra and Gold Standard registry alignment
 - ✦ FERC-aware peer-to-peer energy trading design
 
@@ -475,12 +475,12 @@ REC tokenization platform: $80,000–$180,000. Carbon credit marketplace: $100,0
 
 ## H1: Blockchain Development for SaaS Companies — Web3 Features, Crypto Payments, and Token-Based Monetization
 
-**H2: We have integrated Web3 features into SaaS products since 2014. 1,000+ blockchain projects. We add crypto payment acceptance, token-gated access, NFT loyalty programs, and on-chain license management to existing SaaS products — without rebuilding your core application.**
+**H2: We have integrated Web3 features into SaaS products since 2022. 1,000+ projects. We add crypto payment acceptance, token-gated access, NFT loyalty programs, and on-chain license management to existing SaaS products — without rebuilding your core application.**
 
 SaaS companies face two structural pressures that blockchain addresses directly: payment processor dependency (Stripe takes 2.9% + $0.30 per transaction, blocks certain business categories, and can terminate accounts without appeal) and customer churn from commoditized subscription models. Crypto payments reduce payment cost. Token-based access creates loyalty mechanics that subscriptions cannot replicate.
 
 **Trust indicators:**
-- ✦ Web3 SaaS integration since 2014
+- ✦ Web3 SaaS integration since 2022
 - ✦ 1,000+ projects including payment gateways and Web3 integrations
 - ✦ API-first integration — no rebuild of existing SaaS stack
 - ✦ FinCEN-aligned crypto payment compliance for US SaaS
@@ -551,12 +551,12 @@ We integrate blockchain payment records with accounting software (QuickBooks, Xe
 
 ## H1: Blockchain for Small Business — Crypto Payments, Customer Loyalty, and Invoice Automation Without Enterprise Budgets
 
-**H2: We have delivered blockchain solutions for businesses of every size since 2014. 1,000+ projects. Here is what blockchain can realistically do for a US small business — what is worth the investment, what is not, and what the entry price looks like for each use case.**
+**H2: We have delivered blockchain solutions for businesses of every size since 2022. 1,000+ projects. Here is what blockchain can realistically do for a US small business — what is worth the investment, what is not, and what the entry price looks like for each use case.**
 
 Small businesses do not need enterprise blockchain infrastructure. They need specific, high-ROI applications: accepting crypto payments to reduce processing fees, NFT loyalty programs that retain customers more effectively than points programs, and smart contract invoicing that eliminates 30–60 day payment terms. The technology cost for these focused applications is within reach of most established small businesses.
 
 **Trust indicators:**
-- ✦ Blockchain delivery since 2014 for businesses of all sizes
+- ✦ Blockchain delivery since 2022 for businesses of all sizes
 - ✦ 1,000+ projects across finance, real estate, and small business
 - ✦ Honest assessment — we tell you when blockchain is not the right choice
 - ✦ US market focus — FinCEN-aligned, USD-settled

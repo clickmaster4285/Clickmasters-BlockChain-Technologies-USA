@@ -20,7 +20,7 @@ export default {
           fill: C.muted,
           lh: 29,
         });
-        ["Since 2014", "1,000+ projects", "Two planning steps"].forEach((l, i) => {
+        ["Since 2022", "1,000+ projects", "Two planning steps"].forEach((l, i) => {
           body += pill(80, 480 + i * 56, l, { size: 15, w: 260 });
         });
         body += box(700, 180, 380, 200, { title: "1. Discovery", sub: "Should we build this,\nand what exactly?", titleSize: 26, subSize: 18, accent: true });

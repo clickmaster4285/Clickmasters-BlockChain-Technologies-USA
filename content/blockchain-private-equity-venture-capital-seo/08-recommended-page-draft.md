@@ -29,7 +29,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See the US rules the fund token has to respect](#us-rules-the-fund-token-has-to-respect)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, contracts, keys and investor data
 

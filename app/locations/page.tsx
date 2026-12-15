@@ -3,13 +3,13 @@
 // closing bar). City pages describe markets we work with remotely: do NOT
 // claim offices, local teams, addresses, team size, client names, awards,
 // ratings, NDA-before-first-call or fixed prices. Approved facts: building
-// blockchain systems since 2014, 1,000+ projects, US as the primary market,
+// blockchain systems since 2022, 1,000+ projects, US as the primary market,
 // client owns code and keys, independent audit before launch.
 
 import { createPageMetadata } from "@/lib/cms/page-metadata";
 import Link from "next/link";
 
-import { redirect } from "next/navigation";
+import { notFound } from "next/navigation";
 
 import {
   ArrowRight,
@@ -44,6 +44,7 @@ import { faqPageSchema } from "@/lib/schema-primitives";
 
 import { getLocationCards, getLocationsCount } from "@/lib/location";
 import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
+import { company } from "@/config/company";
 
 /* =========================================================
    Metadata
@@ -279,11 +280,9 @@ export default async function LocationsPage({
 
   const totalPages = Math.max(1, Math.ceil(locations.length / cardsPerPage));
 
-  if (currentPage > totalPages) {
-    redirect(
-      totalPages === 1 ? "/locations" : getPageHref("/locations", totalPages),
-    );
-  }
+  // A page past the last one does not exist: answer 404 instead of a
+  // temporary redirect to the last page (Dec 2026 404 audit).
+  if (currentPage > totalPages) notFound();
 
   const startIndex = (currentPage - 1) * cardsPerPage;
 
@@ -316,8 +315,11 @@ export default async function LocationsPage({
           lead="We work with businesses across the United States, remotely. Each city guide covers the state rules, industries and integrations that shape a blockchain project there, so you know what to plan for before the first call."
           stats={[
             { value: `${totalLocations}`, label: "City guides" },
-            { value: "2014", label: "Building blockchain systems since" },
-            { value: "1,000+", label: "Projects delivered" },
+            { value: String(company.foundingYear.value), label: "Founded" },
+            {
+              value: company.projectsDelivered.value,
+              label: "Projects delivered",
+            },
           ]}
           sections={
             isFirstPage
@@ -578,9 +580,10 @@ export default async function LocationsPage({
                   How Remote Engagement Works Across US Time Zones
                 </h2>
                 <p className={HUB_INTRO_CLASS}>
-                  We have been building blockchain systems since 2014, across
-                  1,000+ projects. The process is the same whichever city you
-                  are in; only the meeting times change.
+                  We have been building blockchain systems since{" "}
+                  {company.foundingYear.value}, across{" "}
+                  {company.projectsDelivered.value} projects. The process is the
+                  same whichever city you are in; only the meeting times change.
                 </p>
 
                 <ol className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">

@@ -31,7 +31,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See the US tax rules for crypto donations](#us-tax-rules-for-crypto-donations)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, the keys and the donor data
 

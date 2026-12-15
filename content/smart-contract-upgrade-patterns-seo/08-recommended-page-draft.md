@@ -31,7 +31,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [Compare the upgrade patterns](#the-upgrade-patterns-compared)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - Independent audit of a frozen commit before launch
 

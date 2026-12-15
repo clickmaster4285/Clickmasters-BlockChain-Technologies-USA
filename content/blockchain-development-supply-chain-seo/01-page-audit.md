@@ -11,7 +11,7 @@
 | HTTP status | 200 | — |
 | `<title>` | Blockchain Development for Supply Chain \| Clickmasters | Generated from the data title (text before the em dash); no override existed |
 | Meta description | "Blockchain development for supply chains: end-to-end traceability, supplier data sharing and compliance records on permissioned or public networks." | From `config/description-overrides.ts`, not from `excerpt`. 150 chars. Generic, no regulation named |
-| `excerpt` (data) | "We have built supply chain traceability systems on blockchain since 2014…" | Not served as meta because the override wins |
+| `excerpt` (data) | "We have built supply chain traceability systems on blockchain since 2022…" | Not served as meta because the override wins |
 | H1 | Blockchain Development for Supply Chain | The template splits the long hero title at the em dash |
 | Canonical | https://clickmastersblockchaintechnologies.com/industries/blockchain-development-supply-chain | Correct, self-referencing |
 | Robots | index, follow | Indexable |
@@ -47,7 +47,7 @@ Template sections after content: "An Industry Platform Is More Than a Smart Cont
 | Internal links in body | 0 |
 | External citations | 0 |
 | Read-time label | 8 min read (overstated for ~530 words) |
-| Credibility strip | "Supply chain since 2014", "1,000+ projects", "FDA traceability-ready", "CBP import/export integration" |
+| Credibility strip | "Supply chain since 2022", "1,000+ projects", "FDA traceability-ready", "CBP import/export integration" |
 
 ## 4. Claims inventory
 
@@ -57,8 +57,8 @@ Full evidence and sources in file 06. Summary:
 |---|---|---|---|
 | C1 | "Supply chain fraud costs US businesses $950 billion annually" | **Unverified** (no source found) | Remove |
 | C2 | "Counterfeit goods alone account for 3.3% of global trade — $509 billion — according to the OECD" | **Outdated** (2016 data, OECD/EUIPO 2019). Current: up to 2.3%, USD 467bn, 2021 data (OECD/EUIPO May 2025) | Replace with current figure |
-| C3 | "We have built supply chain traceability systems on blockchain since 2014" / "Supply chain since 2014" | **Company claim, unverified.** Blockchain since 2014 is the approved positioning; supply-chain-specific since 2014 is not evidenced | Qualify to "built blockchain systems since 2014" + [CONFIRM] |
-| C4 | "1,000+ blockchain projects" | **Company claim, unverified** (not on homepage/About/Organization schema per finance audit) | Remove from this page |
+| C3 | "We have built supply chain traceability systems on blockchain since 2022" / "Supply chain since 2022" | **Company claim, unverified.** Blockchain since 2022 is the approved positioning; supply-chain-specific since 2022 is not evidenced | Qualify to "built blockchain systems since 2022" + [CONFIRM] |
+| C4 | "1,000+ projects" | **Company claim, unverified** (not on homepage/About/Organization schema per finance audit) | Remove from this page |
 | C5 | "FDA traceability-ready" | Marketing label; no rule certifies "readiness" | Remove |
 | C6 | "CBP import/export integration" / "CBP 10+2 Importer Security Filing data" | No evidence of delivered CBP integration. ISF is an ocean-freight filing (logistics page territory) | Remove; replace with UFLPA evidence use case |
 | C7 | "USDA National Bioengineered Food Disclosure Standard" listed as alignment | Real standard, but unrelated to multi-party traceability | Remove |
@@ -102,7 +102,7 @@ See file 05. Main findings: `/service/blockchain-development-supply-chain` dupli
 
 | Keep | Fix | Remove |
 |---|---|---|
-| Slug, id, image, category, author, date; badge "SUPPLY CHAIN"; provenance, supplier documents, cold chain and DSCSA/FSMA ideas; both FAQ ideas | H1 (add "Traceability and Provenance"); meta description; heading hierarchy; regulation with current dates; "since 2014" phrasing; CTA | $950bn and 3.3%/$509bn stats; "1,000+ projects"; "FDA traceability-ready"; CBP 10+2/ISF; USDA BE standard; 30–60 day payment claim; case-study section and its figures |
+| Slug, id, image, category, author, date; badge "SUPPLY CHAIN"; provenance, supplier documents, cold chain and DSCSA/FSMA ideas; both FAQ ideas | H1 (add "Traceability and Provenance"); meta description; heading hierarchy; regulation with current dates; "since 2022" phrasing; CTA | $950bn and 3.3%/$509bn stats; "1,000+ projects"; "FDA traceability-ready"; CBP 10+2/ISF; USDA BE standard; 30–60 day payment claim; case-study section and its figures |
 
 ## 10. How the new draft builds on the live page
 
@@ -111,7 +111,7 @@ The new page is an upgrade of this page, not a replacement. Every live topic is 
 | Live page element | In the new page | What changed |
 |---|---|---|
 | Title idea "Traceability, Provenance, and Multi-Party Coordination" | Kept in the descriptive `title`; H1 "…Supply Chain Traceability and Provenance"; "multi-party coordination problem" stated in the first H2 | H1 now carries both core terms within 70 chars |
-| Hero: permissioned networks giving supplier, manufacturer, logistics provider and retailer one tamper-evident record of custody, certification and compliance events | Featured answer and hero description (same idea, plain definition first) | "Since 2014 … 1,000+ projects" removed from hero (see C3, C4) |
+| Hero: permissioned networks giving supplier, manufacturer, logistics provider and retailer one tamper-evident record of custody, certification and compliance events | Featured answer and hero description (same idea, plain definition first) | "Since 2022 … 1,000+ projects" removed from hero (see C3, C4) |
 | H2 "Supply Chain Blockchain Use Cases" | H2 "Use Cases for Manufacturers, Pharma, Food and Consumer Goods" | Expanded from 4 to 9 use cases, each with mechanism and outcome |
 | "Product Provenance and Traceability" (custody transfers, QR verification, FSMA, DSCSA, luxury anti-counterfeiting) | Split into H3s: FSMA 204 records, DSCSA verification, product authentication and anti-counterfeiting, recall scoping | Superlative "highest-value use case" removed (C9) |
 | "Supplier Compliance Documentation" (hash-verified certificates; conflict minerals, fair trade, environmental) | H3 "Supplier certifications and compliance documents" + UFLPA evidence H3 | "Eliminates the verification burden" softened (C10); verifiable credentials added |

@@ -69,7 +69,7 @@ ScienceSoft keeps the edge on named clients, certifications and awards; this pag
 
 ## 5. `[CONFIRM]` items for the company
 
-1. "Building blockchain systems since 2014" and "1,000+ projects".
+1. "Founded in 2022" and "1,000+ projects".
 2. "Mutual NDA before the first call."
 3. STRATA method name (phases are the `/process` phases).
 4. Post-launch support from $5,000 a month.

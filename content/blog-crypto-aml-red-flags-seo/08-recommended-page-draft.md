@@ -9,7 +9,7 @@ Breadcrumb: Home › Blog › Crypto AML Red Flags
 Primary keyword: crypto AML red flags (secondary: cryptocurrency money laundering red flags, virtual asset red flag indicators, crypto suspicious activity indicators, crypto transaction monitoring rules)
 Supports: /service/crypto-exchange-aml-compliance (keeps "crypto exchange AML compliance" and "crypto exchange transaction monitoring"); /service/crypto-exchange-kyc-aml keeps KYC terms.
 Author: Clickmasters Blockchain Team · Published 11 December 2026
-No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2014" and "1,000+ projects". No thresholds are invented: rule parameters are shown as settings the compliance officer chooses. ClickMasters is an engineering firm, not a law firm or compliance provider.
+No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2022" and "1,000+ projects". No thresholds are invented: rule parameters are shown as settings the compliance officer chooses. ClickMasters is an engineering firm, not a law firm or compliance provider.
 -->
 
 # Crypto AML Red Flags: How Exchanges Turn FATF and FinCEN Indicators Into Monitoring Rules
@@ -295,4 +295,4 @@ Tell us which assets, products and states you serve, which analytics and Travel 
 
 **[Book a Free Strategy Call](/contact)** · [See our AML compliance systems](/service/crypto-exchange-aml-compliance)
 
-*This guide is general information, current to 11 December 2026. It is not legal advice. Clickmasters Blockchain Technologies is an engineering firm, not a law firm or compliance provider, building blockchain systems since 2014.*
+*This guide is general information, current to 11 December 2026. It is not legal advice. Clickmasters Blockchain Technologies is an engineering firm, not a law firm or compliance provider, building blockchain systems since 2022.*

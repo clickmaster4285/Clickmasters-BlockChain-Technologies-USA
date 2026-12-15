@@ -40,7 +40,7 @@ Write the post as a **planning and budgeting guide**. It does not repeat the cos
 
 ## 5. Constraints carried from earlier packages
 
-- Approved company claims only: "since 2014", "1,000+ projects". No NDA, "fixed-scope proposals", "no surprise invoices", "post-launch support from $5,000 a month", or named client results.
+- Approved company claims only: "since 2022", "1,000+ projects". No NDA, "fixed-scope proposals", "no surprise invoices", "post-launch support from $5,000 a month", or named client results.
 - Every price must be copied from a live site page (file 05 §4); every external figure dated and sourced (file 06).
 - Site case studies are illustrative.
 - The six service anchors supplied by the user are links only, exact once each.

@@ -17,13 +17,13 @@
 
 ### H1: Asset Tokenization Cost in 2025 — What US Businesses Pay to Tokenize Real Estate, Securities, and Revenue Streams
 
-**H2: We have been building tokenization infrastructure since 2014 across 1,000+ blockchain projects. Here is what a compliant, production-ready tokenization platform costs in the US market — and why legal architecture is the largest single cost variable, not the blockchain development.**
+**H2: We have been building tokenization infrastructure since 2022 across 1,000+ projects. Here is what a compliant, production-ready tokenization platform costs in the US market — and why legal architecture is the largest single cost variable, not the blockchain development.**
 
 Asset tokenization is one of the few blockchain use cases where legal costs consistently equal or exceed development costs. An asset tokenization platform for a US audience that has not been reviewed by securities counsel and structured for SEC compliance is not an asset tokenization platform — it is an unregistered securities offering with criminal liability attached. This guide separates legal from technical costs and explains both.
 
 **Trust indicators:**
-- ✦ Asset tokenization since 2014
-- ✦ 1,000+ blockchain projects across real estate and finance
+- ✦ Asset tokenization since 2022
+- ✦ 1,000+ projects across real estate and finance
 - ✦ SEC Regulation D and Regulation A+ compliant platform architectures
 - ✦ Every smart contract independently audited before deployment
 
@@ -197,7 +197,7 @@ Step 2: Legal and technical assessment — we assess the regulatory structure an
 
 Step 3: Fixed-scope proposal — legal and development costs itemized separately.
 
-*NDA signed before the first call. Founded 2014. 1,000+ Projects. Real Estate, Finance, Securities.*
+*NDA signed before the first call. Founded in 2022. 1,000+ Projects. Real Estate, Finance, Securities.*
 
 ---
 

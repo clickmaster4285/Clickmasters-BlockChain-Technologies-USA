@@ -13,7 +13,7 @@ All JSON-LD below has been parsed as valid JSON. Before publishing, run it throu
 | **FAQPage** | Optional (see note) | The visible page has 14 FAQs, so the markup is legitimate. But Google has limited FAQ rich results to well-known, authoritative government and health websites since August 2023. A commercial services site should not expect an FAQ rich result. The markup is still valid, harmless and readable by other systems. Include it only if the template can guarantee the markup always matches the visible FAQ text. |
 | AggregateRating / Review | **No** | No verified reviews exist on the site. Adding them would breach Google's guidelines and the "no fabrication" rule. |
 | LocalBusiness / PostalAddress | **No** | No verified street address. The site only says "USA". |
-| `foundingDate`, `award`, `numberOfEmployees` | **No** | Not verified ("since 2014" is unsubstantiated) |
+| `foundingDate`, `award`, `numberOfEmployees` | **No** | Not verified ("since 2022" is unsubstantiated) |
 | `sameAs` | Add later | **CONFIRM:** the company's official LinkedIn, Clutch, GitHub or X profiles. Add only URLs the company controls. |
 | `logo` | Add | **CONFIRM:** the absolute URL of the logo file (not found during research) |
 

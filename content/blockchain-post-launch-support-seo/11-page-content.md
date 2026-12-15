@@ -8,7 +8,7 @@ URL: /service/blockchain-post-launch-support
 Breadcrumb: Home › Services › Blockchain Maintenance and Support
 Primary keyword: blockchain maintenance and support (secondary: post-launch blockchain support, smart contract monitoring)
 Not targeted (owned elsewhere): "blockchain development quality" (pillar), "blockchain development benefits" (Client Benefits), "smart contract audit process" (/process/smart-contract-audit-process), "crypto wallet key management" (/process/crypto-wallet-key-management), "blockchain development cost" incl. ongoing cost figures (/cost/blockchain-development-cost), "blockchain technology stack" (/service/blockchain-technology-stack).
-No [CONFIRM] items are in this file. Company claims: approved "since 2014" and "1,000+ projects"; the homepage's post-launch support list (Benefits.tsx: contract and node monitoring, incident response, upgrades and migrations, new features); same project lead from discovery to post-launch support (WhyChooseAgency.tsx); site policies (independent audit; client ownership). Not used: response-time SLAs, uptime guarantees, 24/7 claims, support prices. External facts are dated and sourced (file 06).
+No [CONFIRM] items are in this file. Company claims: approved "since 2022" and "1,000+ projects"; the homepage's post-launch support list (Benefits.tsx: contract and node monitoring, incident response, upgrades and migrations, new features); same project lead from discovery to post-launch support (WhyChooseAgency.tsx); site policies (independent audit; client ownership). Not used: response-time SLAs, uptime guarantees, 24/7 claims, support prices. External facts are dated and sourced (file 06).
 -->
 
 # Blockchain Maintenance and Support: What Happens After Launch
@@ -17,7 +17,7 @@ No [CONFIRM] items are in this file. Company claims: approved "since 2014" and "
 
 **[Book a Free Strategy Call](/contact)** · [See what support covers](#what-post-launch-support-covers)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - Same project lead from build to support
 

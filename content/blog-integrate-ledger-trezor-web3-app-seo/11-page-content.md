@@ -10,7 +10,7 @@ Primary keyword: how to integrate Ledger and Trezor (into a Web3 app); secondary
 Supports: /service/hardware-wallet-integration (keeps "hardware wallet integration" and "hardware wallet integration for dApps").
 Author: Clickmasters Blockchain Team · Published 11 December 2026
 Code: type-checked on 11 December 2026 against @ledgerhq/device-management-kit 1.14.0, @ledgerhq/ledger-wallet-provider 2.0.4 (+ -evm 1.0.4), @ledgerhq/device-signer-kit-ethereum 1.20.0, @ledgerhq/device-transport-kit-web-hid 1.2.5, @trezor/connect-web 10.0.1 and viem 2.x. Not run against physical devices for this article; the testing section says so.
-Company claims limited to "since 2014" and "1,000+ projects". No invented features, statistics or case studies.
+Company claims limited to "since 2022" and "1,000+ projects". No invented features, statistics or case studies.
 -->
 
 # How to Integrate Ledger and Trezor Into a Web3 App: A 2026 Developer Guide
@@ -447,4 +447,4 @@ Tell us which devices your users hold, which browsers and platforms you support 
 
 **[Book a Free Strategy Call](/contact)** · [See our hardware wallet integration services](/service/hardware-wallet-integration)
 
-*This guide is general technical information, current to 11 December 2026. SDKs change often; check the vendors' documentation before shipping. Clickmasters Blockchain Technologies, building blockchain systems since 2014.*
+*This guide is general technical information, current to 11 December 2026. SDKs change often; check the vendors' documentation before shipping. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*

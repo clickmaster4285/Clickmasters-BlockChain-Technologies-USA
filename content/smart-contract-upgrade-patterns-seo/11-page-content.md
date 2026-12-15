@@ -8,7 +8,7 @@ URL: /service/smart-contract-upgrade-patterns
 Breadcrumb: Home › Services › Smart Contract Upgrade Patterns
 Primary keyword: smart contract upgrade patterns (secondary: upgradeable smart contracts, UUPS vs transparent proxy, beacon proxy, diamond proxy ERC-2535, proxy upgrade pattern solidity, OpenZeppelin upgradeable contracts 5.x, storage collision upgradeable contract, ERC-7201 namespaced storage, _disableInitializers, upgrade timelock)
 Not targeted (owned elsewhere): "upgradeable vs immutable smart contracts" (/comparison/upgradeable-vs-immutable-smart-contracts), "smart contract design patterns" (/service/smart-contract-design-patterns), "smart contract security checklist" / OWASP Smart Contract Top 10 mapping (/tools/smart-contract-security-checklist), "smart contract audit process" (/process/smart-contract-audit-process), "smart contract development services/company" (/service/smart-contract-development), "smart contract development cost" (/cost/smart-contract-development-cost), "DAO governance design" (/process/dao-governance-design), "DeFi protocol security" (/process/defi-protocol-security).
-Company claims: approved "since 2014", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No clients or past projects claimed. Named products and incidents (OpenZeppelin, Parity, Wormhole, Immunefi, Audius) are public examples only, no relationship or involvement. Price: labelled starting points copied from /cost/smart-contract-development-cost. Code samples compiled with solc 0.8.28, OpenZeppelin Contracts 5.4.0 and Contracts Upgradeable 5.4.0, storage layout checked with the OpenZeppelin Upgrades Core validator; labelled illustrative, not tested or audited. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No clients or past projects claimed. Named products and incidents (OpenZeppelin, Parity, Wormhole, Immunefi, Audius) are public examples only, no relationship or involvement. Price: labelled starting points copied from /cost/smart-contract-development-cost. Code samples compiled with solc 0.8.28, OpenZeppelin Contracts 5.4.0 and Contracts Upgradeable 5.4.0, storage layout checked with the OpenZeppelin Upgrades Core validator; labelled illustrative, not tested or audited. External facts are dated and sourced (file 06).
 -->
 
 # Smart Contract Upgrade Patterns: UUPS, Transparent, Beacon and Diamond Proxies
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", one project lead, clie
 
 **[Book a Free Strategy Call](/contact)** · [Compare the upgrade patterns](#the-upgrade-patterns-compared)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - Independent audit of a frozen commit before launch
 

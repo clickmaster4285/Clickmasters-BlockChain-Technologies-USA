@@ -76,7 +76,7 @@ Not changed: template, route and lib files; any other slug's entry; the finance,
 
 ## 5. `[CONFIRM]` items for the company
 
-1. "Clickmasters has built blockchain systems since 2014 across 1,000+ projects" — no energy client or project is named on the site.
+1. "Clickmasters has built blockchain systems since 2022 across 1,000+ projects" — no energy client or project is named on the site.
 2. "Mutual NDA before the first call."
 3. METER method name, stage outputs and week ranges.
 4. Cost and timeline ranges: $15,000–$30,000 assessment; $15,000 registry integration; $60,000 marketplace; $80,000 consortium pilot; $150,000–$250,000 multi-registry platform; $2,000–$5,000/month running costs.
@@ -86,7 +86,7 @@ Not changed: template, route and lib files; any other slug's entry; the finance,
 
 ## 6. Removed or corrected claims (from the live page)
 
-BloombergNEF "$2B US VCM 2023" (wrong); "$2.5B REC market" (unsourced); RMI "$500M" (unsourced); "paper-based" REC tracking (wrong); "eliminates reconciliation cost" (unmeasured); the $4.2M / 0 double counts / 90% / 30 days → real time case study as a result (illustrative example with different figures on the site); "Energy since 2014" and "FERC-aware design" chips (unverified capability). Details in file 06 §1.
+BloombergNEF "$2B US VCM 2023" (wrong); "$2.5B REC market" (unsourced); RMI "$500M" (unsourced); "paper-based" REC tracking (wrong); "eliminates reconciliation cost" (unmeasured); the $4.2M / 0 double counts / 90% / 30 days → real time case study as a result (illustrative example with different figures on the site); "Energy since 2022" and "FERC-aware design" chips (unverified capability). Details in file 06 §1.
 
 ## 7. Unresolved issues
 

@@ -16,7 +16,7 @@ export default {
         body += text(80, 236, "After launch,", { size: 50, weight: 700 });
         body += text(80, 296, "the work continues", { size: 50, weight: 700, fill: C.amber });
         body += text(80, 352, "Monitoring, incident response, upgrades\nand new features, with the same project\nlead and your keys staying yours.", { size: 20, fill: C.muted, lh: 29 });
-        ["Since 2014", "1,000+ projects", "You own the keys"].forEach((l, i) => {
+        ["Since 2022", "1,000+ projects", "You own the keys"].forEach((l, i) => {
           body += pill(80, 480 + i * 56, l, { size: 15, w: 260 });
         });
         const b = [

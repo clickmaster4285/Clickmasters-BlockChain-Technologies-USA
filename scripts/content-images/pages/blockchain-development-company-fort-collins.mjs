@@ -16,7 +16,7 @@ export default {
         body += text(80, 226, "Shared records for", { size: 46, weight: 700 });
         body += text(80, 282, "Fort Collins work", { size: 46, weight: 700, fill: C.amber });
         body += text(80, 340, "Research, manufacturing, food and energy\nrecords that several organizations must\ntrust, built remotely, owned by you.", { size: 20, fill: C.muted, lh: 29 });
-        ["Since 2014", "1,000+ projects", "Remote, US-wide, no local office"].forEach((l, i) => {
+        ["Since 2022", "1,000+ projects", "Remote, US-wide, no local office"].forEach((l, i) => {
           body += pill(80, 470 + i * 56, l, { size: 15, w: 360 });
         });
         const rows = [

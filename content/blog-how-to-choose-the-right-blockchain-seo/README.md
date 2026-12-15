@@ -34,7 +34,7 @@
 1. **Method, not ranking:** owns "how to choose the right blockchain (for business)", selection criteria, scoring and process; head-to-heads stay with /comparison/*, "best" lists with /listicles/*, the platform catalog with /technologies (file 05).
 2. **Six commercial anchors as links only** (exact once, first in hero/H2 1, 2–3 links per target), never in title/H1/headings/meta.
 3. **Primary regulatory sources** (EDPB v2.0, ESMA, OCC) and dated December 2026 platform facts; every price copied from /process or the cost guides.
-4. **Only approved company claims** (since 2014; 1,000+ projects). Rejected claims excluded.
+4. **Only approved company claims** (since 2022; 1,000+ projects). Rejected claims excluded.
 5. **Images in a nested dir** `public/images/blogs/how-to-choose-the-right-blockchain/`.
 
 ## SEO score (editorial rubric, /100)

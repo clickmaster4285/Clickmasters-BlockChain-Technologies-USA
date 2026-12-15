@@ -27,7 +27,7 @@
 - Every market figure cites the operator, regulator or data provider (file 06 Part B).
 - Pilots are labelled as pilots; no unverified "live" claims.
 - No client names, logos, testimonials or results until the company supplies verified, permissioned evidence.
-- Company claims ("since 2014", "1,000+", NDA, audit policy, method name) appear at most once or twice and are marked `[CONFIRM]` where not supported by the homepage/About page.
+- Company claims ("since 2022", "1,000+", NDA, audit policy, method name) appear at most once or twice and are marked `[CONFIRM]` where not supported by the homepage/About page.
 - Regulatory section: currency date + "not legal advice".
 
 ## 4. Outline (as built in file 08)

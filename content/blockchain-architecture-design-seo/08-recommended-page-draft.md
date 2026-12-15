@@ -18,7 +18,7 @@ This is the full page draft. Its body is identical to `11-page-content.md`, whic
 
 ## `[CONFIRM]` markers
 
-1. "Building blockchain systems since 2014" and "1,000+ projects".
+1. "Founded in 2022" and "1,000+ projects".
 2. "Mutual NDA before the first call."
 3. The FRAME method: name, outputs and durations.
 4. Architecture engagement prices (review, sprint, full design).
@@ -33,7 +33,7 @@ This is the full page draft. Its body is identical to `11-page-content.md`, whic
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-frame-delivery-method)
 
-- Building blockchain systems since 2014 [CONFIRM]
+- Building blockchain systems since 2022 [CONFIRM]
 - Decisions recorded with the reasons behind them
 - Threat model before code
 - You own the code, keys and accounts
@@ -59,7 +59,7 @@ An architecture engagement covers:
 
 The previous version of this page described four layers in about 600 words. Several references were out of date. "WalletConnect 2.0" is now simply the WalletConnect protocol, usually integrated through Reown AppKit ([Reown](https://docs.reown.com/appkit/overview)). "Gnosis Safe" has been called Safe since 2022. Alchemy no longer sells a "Growth" tier ([Alchemy](https://www.alchemy.com/docs/reference/pricing-plans)). OpenZeppelin Defender shut down on 1 July 2026 ([OpenZeppelin](https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender)).
 
-Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On an architecture engagement the first deliverable is a written list of the decisions to be made, the options for each and the facts still missing. [CONFIRM: since 2014 and 1,000+ projects are approved positioning]
+Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On an architecture engagement the first deliverable is a written list of the decisions to be made, the options for each and the facts still missing. [CONFIRM: since 2022 and 1,000+ projects are approved positioning]
 
 ## Why Most Blockchain Losses Are Architecture Failures
 

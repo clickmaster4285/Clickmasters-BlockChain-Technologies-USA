@@ -43,14 +43,14 @@
 ## 4. Keep / change / remove (from the live page)
 
 - **Keep and expand:** NFT in-game assets, play-to-earn mechanics, player-owned economies, economy-before-code, chain FAQ, Unity FAQ, the "worth playing, not only because it pays" positioning.
-- **Change:** market figure (Newzoo 2025), royalties (voluntary), cross-game use (needs partners), chain list (Immutable X closed), Polygon fees (vary), "Gaming since 2014" (company-wide claim).
+- **Change:** market figure (Newzoo 2025), royalties (voluntary), cross-game use (needs partners), chain list (Immutable X closed), Polygon fees (vary), "Gaming since 2022" (company-wide claim).
 - **Remove:** Newzoo $300B attribution; the case study as a client result.
 
 ## 5. Trust and evidence plan
 
 - Every external figure links to its source (41 unique external citations, mostly primary or official).
 - "Current to 3 December 2026" stamp and re-verify schedule (file 10 §8).
-- Company claims limited to "since 2014" and "1,000+ projects" once each in body plus credibility strip, and NDA in CTA, all [CONFIRM].
+- Company claims limited to "since 2022" and "1,000+ projects" once each in body plus credibility strip, and NDA in CTA, all [CONFIRM].
 - No new case study; the existing illustrative one is labelled.
 
 ## 6. Conversion plan

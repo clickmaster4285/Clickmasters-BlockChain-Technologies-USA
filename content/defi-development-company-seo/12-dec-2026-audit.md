@@ -12,7 +12,7 @@ The brief described an older, concise page (single-protocol price $120,000–$26
 Issues found in the current page:
 
 - A visitor-facing paragraph described "the previous version of this page" and its pricing errors: an internal changelog, not buyer content.
-- "Clickmasters has built blockchain systems since 2014 across 1,000+ projects": the 1,000+ figure has no evidence and has been removed from other service pages.
+- "Clickmasters has built blockchain systems since 2022 across 1,000+ projects": the 1,000+ figure has no evidence and has been removed from other service pages.
 - The protocol sections ("What We Build") were one or two sentences each: no trade-offs between AMM designs, no lending parameters, no vault share accounting or strategy-failure handling, no emission risk for staking, no perps mechanics.
 - No infrastructure section: indexing, RPC, wallets, keepers, monitoring and admin tooling were mentioned only in passing.
 - Testing was summarised in one FAQ; no explanation of what each method catches.
@@ -82,6 +82,6 @@ Service, BreadcrumbList and FAQPage from the content-page route; no ratings, rev
 - Confirm the price ranges and inclusions against current quotes.
 - Confirm who contracts the audit firm (client or Clickmasters).
 - Confirm scope and pricing of post-launch risk management.
-- Confirm "since 2014" positioning and the CAPITAL method name and stage lengths.
+- Confirm "since 2022" positioning and the CAPITAL method name and stage lengths.
 - Decide whether to remove the figures from the yield aggregator case study H1, and clean the "$14M TVL / ROI 177:1" example on the cost guide.
 - Add one verifiable DeFi case study (client permission, contract addresses, audit report).

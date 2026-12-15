@@ -19,13 +19,13 @@
 
 ### H1: NFT Development Company — Platforms, Marketplaces, and Smart Contracts That Generate Revenue
 
-**H2: We have been building NFT infrastructure since before the term entered the mainstream. 1,000+ blockchain projects delivered since 2014. We build NFT platforms for businesses — not collectors.**
+**H2: We have been building NFT infrastructure since before the term entered the mainstream. 1,000+ projects delivered since 2022. We build NFT platforms for businesses — not collectors.**
 
 **Proof stat:** The global NFT market is projected to reach $231 billion by 2030. — Grand View Research, 2024. Businesses that establish NFT infrastructure now will capture a structural first-mover position in digital ownership markets that are still forming.
 
 **Trust indicators:**
-- ✦ NFT smart contract development since 2014
-- ✦ 1,000+ blockchain projects across real estate, finance, gaming, and enterprise
+- ✦ NFT smart contract development since 2022
+- ✦ 1,000+ projects across real estate, finance, gaming, and enterprise
 - ✦ Full-stack delivery: smart contracts, marketplace, wallet, admin panel
 - ✦ Ethereum, Polygon, Solana, BNB Chain, Avalanche — your choice of chain
 - ✦ Every NFT contract independently audited before deployment
@@ -61,7 +61,7 @@ The three most expensive NFT platform mistakes we encounter:
 
 ### H2: How We Build NFT Platforms — The MINT Framework
 
-Eleven years and 1,000+ blockchain projects produced our NFT delivery methodology. We call it the MINT Framework:
+Eleven years and 1,000+ projects produced our NFT delivery methodology. We call it the MINT Framework:
 
 **M — Map the Business Model**
 Before architecture begins, we map every revenue stream, every user type, every content category, and every regulatory constraint of your NFT platform. The output is a Business Model Document that becomes the governing specification for every technical decision.
@@ -109,7 +109,7 @@ A platform for creators and projects to conduct NFT sales with built-in token ve
 ### H2: What Eleven Years of Blockchain Delivery Means for Your NFT Platform
 
 **We have seen every failure mode — and built the checklist to avoid them.**
-Every major NFT platform vulnerability that has emerged since 2014 — from re-entrancy exploits in early ERC-721 implementations to the more recent free mint and signature replay attacks — has been incorporated into our development and audit process. When we say a contract is secure, it has been tested against the current threat model, not last year's.
+Every major NFT platform vulnerability that has emerged since 2022 — from re-entrancy exploits in early ERC-721 implementations to the more recent free mint and signature replay attacks — has been incorporated into our development and audit process. When we say a contract is secure, it has been tested against the current threat model, not last year's.
 
 **We build for your revenue model, not ours.**
 NFT platform development engagements are scoped and priced on a fixed-fee basis for defined deliverables. We do not take equity, token allocations, or revenue shares. Your platform's financial success is entirely yours.
@@ -248,7 +248,7 @@ Step 3: Fixed-scope proposal delivered within 48 hours of the workshop.
 *NDA signed before the first call. Every smart contract independently audited before deployment.*
 
 ---
-*Clickmasters Blockchain Technologies — NFT Development Since 2014. 1,000+ Projects. Real Estate, Finance, Gaming, Enterprise.*
+*Clickmasters Blockchain Technologies — NFT Development Since 2022. 1,000+ Projects. Real Estate, Finance, Gaming, Enterprise.*
 
 ---
 
@@ -260,7 +260,7 @@ Step 3: Fixed-scope proposal delivered within 48 hours of the workshop.
   "provider": {
     "@type": "Organization",
     "name": "Clickmasters Blockchain Technologies",
-    "foundingDate": "2014"
+    "foundingDate": "2022"
   },
   "serviceType": "NFT Platform Development"
 }

@@ -40,7 +40,7 @@
 4. Delivery capability on Stellar, Hedera, XRPL, Canton and Polymesh, as opposed to evaluating them.
 5. Any vendor-specific integrations (KYC, custody, transfer agent) completed before. Name vendors only if real.
 6. That ClickMasters serves clients outside the US (schema `areaServed`).
-7. The /cost/asset-tokenization-cost ranges are still current. That page also claims "since 2014 across 1,000+ blockchain projects", which is unverified (01 §3.3). Remove it or substantiate it.
+7. The /cost/asset-tokenization-cost ranges are still current. That page also claims "since 2022 across 1,000+ projects", which is unverified (01 §3.3). Remove it or substantiate it.
 8. The final image paths for the new diagrams (09 §2, 11).
 
 ### 3.2 Requires technical verification

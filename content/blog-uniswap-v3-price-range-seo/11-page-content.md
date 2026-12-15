@@ -9,7 +9,7 @@ Breadcrumb: Home › Blog › Uniswap v3 Price Range
 Primary keyword: uniswap v3 price range; secondary: how to choose a uniswap v3 range, uniswap v3 range strategy, concentrated liquidity range width, uniswap v3 out of range, liquidity range optimization, uniswap v3 rebalancing cost
 Supports: /service/concentrated-liquidity-market-making (keeps "concentrated liquidity market making", "concentrated liquidity management", "LP vault development"). Not targeted: impermanent loss (/service/defi-impermanent-loss-deep-dive), MEV protection (/service/defi-mev-protection), DeFi yield (/calculators/defi-yield-calculator), token launch liquidity (/howto/how-to-launch-a-token), crypto market making services (not offered).
 Author: Clickmasters Blockchain Team · Published 11 December 2026
-Numbers: computed 11 December 2026 (scratch Python; time-in-range formula checked by Monte Carlo); all volatility, fee and cost inputs are illustrative, not market data or forecasts. Code runs on Node 24 (type stripping). Company claim: "since 2014". No APY, return or performance claims. Not investment advice.
+Numbers: computed 11 December 2026 (scratch Python; time-in-range formula checked by Monte Carlo); all volatility, fee and cost inputs are illustrative, not market data or forecasts. Code runs on Node 24 (type stripping). Company claim: "since 2022". No APY, return or performance claims. Not investment advice.
 -->
 
 # How to Choose a Uniswap v3 Price Range: Width, Volatility, Time in Range and Rebalancing Costs
@@ -277,4 +277,4 @@ Tell us your pairs, venues and how the liquidity is meant to behave. We will bac
 
 **[Book a Free Strategy Call](/contact)** · [See our concentrated liquidity market making services](/service/concentrated-liquidity-market-making)
 
-*This guide is general technical information, current to 11 December 2026. It is not investment advice. The numbers are illustrative outputs of simple models. Clickmasters Blockchain Technologies, building blockchain systems since 2014.*
+*This guide is general technical information, current to 11 December 2026. It is not investment advice. The numbers are illustrative outputs of simple models. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*

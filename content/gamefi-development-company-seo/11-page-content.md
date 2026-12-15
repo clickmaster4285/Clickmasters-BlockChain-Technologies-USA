@@ -8,7 +8,7 @@ URL: /service/gamefi-development-company
 Breadcrumb: Home › Services › GameFi Development Company
 Primary keyword: GameFi development company (secondary: GameFi development services, blockchain game development company, GameFi game development, GameFi platform development, embedded wallets for games, gas sponsorship for games, GameFi stack 2026)
 Not targeted (owned elsewhere): "blockchain development for gaming" / blockchain gaming use cases / app store and US law detail (/industries/blockchain-development-gaming), "GameFi development cost" (/cost/gamefi-development-cost), "hire GameFi developer" (/hire/hire-gamefi-developer), "GameFi smart contracts" / tournament and crafting contract code (/service/gamefi-smart-contract-suite), "sustainable play-to-earn" / "P2E 2.0" / "blockchain gaming economy design" / retention funnel (/service/sustainable-play-to-earn-design, which absorbed /service/blockchain-gaming-economy-design by 301), "NFT royalties for game assets" (/service/nft-game-asset-royalties), "GameFi vs traditional gaming" (/comparison/gamefi-vs-traditional-gaming), "what is GameFi" definitions (/faqs/gamefi-development-faq), GameFi tokenomics case study (/case-studies/case-study-gamefi-tokenomics-bear-market), "NFT development company" (/service/nft-development-company), "token burn mechanisms" (/service/token-burn-mechanisms), "Chainlink VRF integration" (/howto/how-to-integrate-chainlink-vrf).
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; partners Trail of Bits, Certora, OpenZeppelin, Chainlink, Magic & Privy, Fireblocks, Alchemy, AWS, Cooley LLP (real, /partners). Owner to confirm: Unity/Unreal SDK integration capability (FAQ "existing game"). Not used: client names, game titles we built, prices beyond the published cost guide, team size, or any claim on the excluded list in file 06 §4. Not legal advice. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; partners Trail of Bits, Certora, OpenZeppelin, Chainlink, Magic & Privy, Fireblocks, Alchemy, AWS, Cooley LLP (real, /partners). Owner to confirm: Unity/Unreal SDK integration capability (FAQ "existing game"). Not used: client names, game titles we built, prices beyond the published cost guide, team size, or any claim on the excluded list in file 06 §4. Not legal advice. External facts are dated and sourced (file 06).
 -->
 
 # GameFi Development Company: Game Economies, Item Contracts and Player Wallets
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See what changed in 2025 and 2026](#what-changed-in-2025-and-2026)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, contracts, keys and vendor accounts
 
@@ -226,7 +226,7 @@ Two store rules did not change and still decide most designs. Steam does not acc
 
 ## How We Work
 
-Clickmasters has built blockchain systems since 2014 and has delivered 1,000+ projects. One project lead runs your engagement from the fit check to launch. Choose one of four ways to work:
+Clickmasters has built blockchain systems since 2022 and has delivered 1,000+ projects. One project lead runs your engagement from the fit check to launch. Choose one of four ways to work:
 
 - **Full build:** we design and build the economy model, contracts, wallet integration, backend and marketplace, and work with your game team or art studio on the client.
 - **Team extension:** our blockchain engineers join your game team for contracts, wallet and backend work.

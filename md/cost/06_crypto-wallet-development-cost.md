@@ -17,13 +17,13 @@
 
 ### H1: Crypto Wallet Development Cost in 2025 — Custodial, Non-Custodial, and Multi-Chain Wallet Pricing
 
-**H2: Based on 1,000+ blockchain projects delivered since 2014, here is what US businesses pay to build crypto wallet infrastructure — and why the key management architecture decision, made in week one, determines more of your final cost than any other single variable.**
+**H2: Based on 1,000+ projects delivered since 2022, here is what US businesses pay to build crypto wallet infrastructure — and why the key management architecture decision, made in week one, determines more of your final cost than any other single variable.**
 
 Crypto wallet development cost ranges from $15,000 for a Web3 wallet integration into an existing app to $300,000+ for a custodial wallet system with HSM key management, institutional-grade security, and FinCEN-compliant AML monitoring. The spread is explained almost entirely by two variables: custody model and multi-chain scope.
 
 **Trust indicators:**
-- ✦ Crypto wallet development since 2014
-- ✦ 1,000+ blockchain projects across finance, exchange infrastructure, and fintech
+- ✦ Crypto wallet development since 2022
+- ✦ 1,000+ projects across finance, exchange infrastructure, and fintech
 - ✦ HSM, MPC, and multi-sig architectures delivered for institutional clients
 - ✦ Every wallet independently security audited before deployment
 

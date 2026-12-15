@@ -97,7 +97,7 @@ export default function ToolHero({
               <Sparkles className="h-6 w-6 text-amber-base" />
               <h2 className="mt-3 font-black">Professional</h2>
               <p className="mt-2 text-sm text-silver">
-                Trusted by blockchain teams.
+                Written for founders and engineering teams.
               </p>
             </div>
           </div>

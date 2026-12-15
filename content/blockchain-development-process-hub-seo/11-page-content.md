@@ -15,7 +15,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **[Book a Free Strategy Call](/contact)** · [See the six phases](#the-six-phases-at-a-glance)
 
-- Building blockchain systems since 2014 [CONFIRM]
+- Building blockchain systems since 2022 [CONFIRM]
 - Written exit gate at the end of every phase
 - Security work in every phase, not only the audit
 - You own the code, keys and accounts

@@ -17,12 +17,12 @@
 
 ### H1: Blockchain Development Cost in 2025 — What US Businesses Actually Pay, and Why
 
-**H2: After 1,000+ blockchain projects delivered since 2014, we can tell you exactly what drives cost, what inflates it unnecessarily, and what a well-scoped project should realistically cost at every level of complexity.**
+**H2: After 1,000+ projects delivered since 2022, we can tell you exactly what drives cost, what inflates it unnecessarily, and what a well-scoped project should realistically cost at every level of complexity.**
 
 Blockchain development is one of the most difficult categories of software to price accurately. Vendor quotes for the same project can range from $15,000 to $500,000 — not because of dishonesty, but because scope assumptions, architecture decisions, and security requirements drive cost more than any other variable. This guide breaks down every cost driver so you can evaluate proposals accurately.
 
 **Trust indicators:**
-- ✦ Founded 2014 — 11+ years of blockchain delivery
+- ✦ Founded in 2022
 - ✦ 1,000+ projects across finance, real estate, and enterprise
 - ✦ US clients across fintech, CRE, supply chain, and gaming
 - ✦ Fixed-scope proposals — no surprise invoices
@@ -237,7 +237,7 @@ The only way to get an accurate quote is through a scoped discovery engagement. 
 
 ### H2: Get a Fixed-Scope Estimate for Your Blockchain Project
 
-We have delivered 1,000+ blockchain projects since 2014. In 30 minutes, we can tell you what your specific project should cost, what the realistic timeline looks like, and which architectural decisions will have the biggest impact on your budget.
+We have delivered 1,000+ projects since 2022. In 30 minutes, we can tell you what your specific project should cost, what the realistic timeline looks like, and which architectural decisions will have the biggest impact on your budget.
 
 **[BUTTON — PRIMARY] Book a Free Strategy Call →**
 
@@ -251,7 +251,7 @@ Step 2: Discovery session — 2–4 weeks, producing a Technical Specification D
 
 Step 3: Fixed-scope proposal — delivered within 48 hours of specification sign-off.
 
-*NDA signed before the first call. Founded 2014. 1,000+ Projects. Finance, Real Estate, Enterprise.*
+*NDA signed before the first call. Founded in 2022. 1,000+ Projects. Finance, Real Estate, Enterprise.*
 
 ---
 
@@ -261,7 +261,7 @@ Step 3: Fixed-scope proposal — delivered within 48 hours of specification sign
   "@type": "Article",
   "headline": "How Much Does Blockchain Development Cost in 2025?",
   "author": {"@type": "Organization", "name": "Clickmasters Blockchain Technologies"},
-  "publisher": {"@type": "Organization", "name": "Clickmasters Blockchain Technologies", "foundingDate": "2014"}
+  "publisher": {"@type": "Organization", "name": "Clickmasters Blockchain Technologies", "foundingDate": "2022"}
 }
 ```
 FAQPage schema on all 8 FAQ items.

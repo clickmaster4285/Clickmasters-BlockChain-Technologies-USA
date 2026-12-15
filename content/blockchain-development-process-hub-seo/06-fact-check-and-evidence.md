@@ -34,7 +34,7 @@
 
 ## 3. `[CONFIRM]` items
 
-1. "Building blockchain systems since 2014".
+1. "Founded in 2022".
 2. "Mutual NDA before the first call".
 3. Phase prices table (architecture sprint, full architecture, testing sprint, support).
 4. FAQ 10 support price ("from $5,000 a month").

@@ -16,7 +16,7 @@ export default {
         body += text(80, 236, "Face ID approves.", { size: 44, weight: 700 });
         body += text(80, 294, "The key signs.", { size: 44, weight: 700, fill: C.amber });
         body += text(80, 350, "Passkeys and device biometrics for\nwallets, with a recovery plan that\nworks when the phone is lost.", { size: 20, fill: C.muted, lh: 29 });
-        ["Since 2014", "1,000+ projects", "You own code, keys, accounts"].forEach((l, i) => {
+        ["Since 2022", "1,000+ projects", "You own code, keys, accounts"].forEach((l, i) => {
           body += pill(80, 480 + i * 56, l, { size: 15, w: 320 });
         });
         const b = [

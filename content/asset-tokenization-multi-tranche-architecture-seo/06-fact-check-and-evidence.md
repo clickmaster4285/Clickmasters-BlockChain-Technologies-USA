@@ -32,7 +32,7 @@ Senior/mezzanine/junior ranking; interest vs principal waterfalls; sequential vs
 
 | Claim | Basis |
 |---|---|
-| Since 2014; 1,000+ projects; US primary market | Approved |
+| Since 2022; 1,000+ projects; US primary market | Approved |
 | One project lead; four ways to work | Approved |
 | Client owns code, keys and accounts | Approved |
 | Independent audit of a frozen commit before launch | Approved |

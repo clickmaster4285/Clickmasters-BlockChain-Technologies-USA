@@ -8,7 +8,7 @@ URL: /service/blockchain-development-sports
 Breadcrumb: Home › Services › Blockchain for Sports
 Primary keyword: blockchain for sports (secondary: blockchain in sports, sports blockchain development, fan token development, blockchain ticketing for sports, NFT tickets for sports events, sports digital collectibles, memorabilia authentication blockchain)
 Not targeted (owned elsewhere): "NFT development company" / NFT minting contracts (/service/nft-development-company), "blockchain for media and entertainment" / music royalties / live events outside sports (/industries/blockchain-development-media), "blockchain gaming" / GameFi / play-to-earn (/industries/blockchain-development-gaming, /service/gamefi-development-company), "blockchain loyalty program" how-to (/howto/how-to-build-blockchain-loyalty-program), "NFT development cost" (/cost/nft-development-cost), "NFT royalties" mechanics (/process/nft-royalty-mechanics), sports team equity tokenization (/service/asset-tokenization-platform).
-Company claims: approved "since 2014", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work. No sports clients, leagues, teams or platforms claimed; every named program is a public example with no relationship stated or implied. Price: labelled starting points copied from /cost/nft-development-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work. No sports clients, leagues, teams or platforms claimed; every named program is a public example with no relationship stated or implied. Price: labelled starting points copied from /cost/nft-development-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # Blockchain for Sports Teams and Leagues: Fan Tokens, Ticketing and Collectibles
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", one project lead, clie
 
 **[Book a Free Strategy Call](/contact)** · [See what has worked in sports so far](#what-has-worked-in-sports-and-what-has-not)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, contracts and fan data
 

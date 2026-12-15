@@ -29,7 +29,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See why ebook resale is a licensing question](#why-ebook-resale-is-a-licensing-question)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, the keys and the catalogue and reader data
 

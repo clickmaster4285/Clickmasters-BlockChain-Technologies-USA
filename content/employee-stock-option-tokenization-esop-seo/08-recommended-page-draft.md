@@ -29,7 +29,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See which records belong on a chain](#what-goes-on-chain-and-what-stays-off-chain)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, the keys and the equity data
 

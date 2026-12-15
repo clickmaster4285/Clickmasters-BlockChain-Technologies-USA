@@ -7,7 +7,7 @@ Meta description: Blockchain project planning: decide if you need a blockchain, 
 URL: /service/blockchain-project-planning
 Breadcrumb: Home › Services › Blockchain Project Planning
 Primary keyword: blockchain project planning
-No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2014" and "1,000+ projects". Every Clickmasters price is copied from a page with no [CONFIRM] marker (file 05 §3). External facts are dated and sourced (file 06).
+No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2022" and "1,000+ projects". Every Clickmasters price is copied from a page with no [CONFIRM] marker (file 05 §3). External facts are dated and sourced (file 06).
 -->
 
 # Blockchain Project Planning: From Idea to a Build-Ready Plan
@@ -16,7 +16,7 @@ No [CONFIRM] items are in this file. Company claims are limited to the approved 
 
 **[Book a Free Strategy Call](/contact)** · [See the two planning steps](#the-two-planning-steps)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - Two planning steps, each with its own guide
 
@@ -134,7 +134,7 @@ The two steps stay the same, but the emphasis changes:
 
 ## How We Plan Projects
 
-We have built blockchain systems since 2014, across 1,000+ projects. Planning is the first two phases of our [blockchain development process](/process): discovery, then architecture. Each ends with documents you can review, and nothing moves to build until the open questions are closed.
+We have built blockchain systems since 2022, across 1,000+ projects. Planning is the first two phases of our [blockchain development process](/process): discovery, then architecture. Each ends with documents you can review, and nothing moves to build until the open questions are closed.
 
 - **We start with the problem, not the chain.** The first question is whether a blockchain is needed at all.
 - **Decisions are written down.** You get the options, the choice and the reason, so another team can check or continue the work.

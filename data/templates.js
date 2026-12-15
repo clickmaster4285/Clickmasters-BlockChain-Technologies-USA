@@ -111,7 +111,7 @@ export const templates = [
     id: 3,
     slug: "blockchain-audit-partners",
     title:
-      "Our Smart Contract Audit Partners — The Firms We Use for Production Deployments",
+      "Smart Contract Audit Firms — Who We Recommend for Production Deployments",
     excerpt:
       "We work with a curated set of independent audit firms across different protocol types and budget ranges. We do not audit code we write ourselves — independence is non-negotiable.",
     category: "Audit",
@@ -123,7 +123,7 @@ export const templates = [
     hero: {
       badge: "AUDIT PARTNERS",
       title:
-        "Our Smart Contract Audit Partners — The Firms We Use for Production Deployments",
+        "Smart Contract Audit Firms — Who We Recommend for Production Deployments",
       description:
         "We work with a curated set of independent audit firms across different protocol types and budget ranges. We do not audit code we write ourselves — independence is non-negotiable.",
     },
@@ -186,7 +186,7 @@ export const templates = [
       },
       {
         type: "paragraph",
-        text: "Immunefi — every production protocol we deliver has an Immunefi bug bounty listed. Standard bounty range: $50,000–$500,000 based on protocol TVL.",
+        text: "Immunefi — bug bounty platform we recommend listing on after launch. Bounty size should scale with the value the protocol holds.",
       },
       {
         type: "heading",
@@ -227,9 +227,9 @@ export const templates = [
     id: 4,
     slug: "about-clickmasters-blockchain",
     title:
-      "Clickmasters Blockchain Technologies — US Blockchain Development Since 2014",
+      "Clickmasters Blockchain Technologies — Blockchain Development Since 2022",
     excerpt:
-      "Founded in 2014, Clickmasters Blockchain Technologies has delivered 1,000+ blockchain projects across financial services, real estate, enterprise, and consumer Web3.",
+      "Founded in 2022, Clickmasters Blockchain Technologies has delivered 1,000+ projects across financial services, real estate, enterprise, and consumer Web3.",
     category: "About",
     author: "ClickMasters Team",
     date: "2026-07-16",
@@ -239,13 +239,13 @@ export const templates = [
     hero: {
       badge: "ABOUT US",
       title:
-        "Clickmasters Blockchain Technologies — US Blockchain Development Since 2014",
+        "Clickmasters Blockchain Technologies — Blockchain Development Since 2022",
       description:
-        "Founded in 2014, Clickmasters Blockchain Technologies has delivered 1,000+ blockchain projects across financial services, real estate, enterprise, and consumer Web3. Here is what that experience looks like in practice.",
+        "Founded in 2022, Clickmasters Blockchain Technologies has delivered 1,000+ projects across financial services, real estate, enterprise, and consumer Web3. Here is what that experience looks like in practice.",
     },
 
     credibility: [
-      "Founded 2014",
+      "Founded in 2022",
       "1,000+ projects delivered",
       "US-based and regulated",
       "End-to-end development",
@@ -258,7 +258,7 @@ export const templates = [
       },
       {
         type: "paragraph",
-        text: "Since 2014 we have delivered blockchain systems across every major category:",
+        text: "Since 2022 we have delivered blockchain systems across every major category:",
       },
       {
         type: "paragraph",
@@ -266,7 +266,7 @@ export const templates = [
       },
       {
         type: "paragraph",
-        text: "Real estate: Fractional ownership tokenization platforms under SEC Regulation D, smart contract escrow systems that reduced closing time from 21 days to 48 hours, automated rental income distribution to 340+ investors.",
+        text: "Real estate: Fractional ownership tokenization platforms under SEC Regulation D, smart contract escrow systems, automated rental income distribution.",
       },
       {
         type: "paragraph",
@@ -278,11 +278,11 @@ export const templates = [
       },
       {
         type: "paragraph",
-        text: "NFT and gaming: NFT collection launches (minting contracts, marketplace integration, metadata architecture), GameFi token economies with documented sustainability through the 2022 bear market, NFT loyalty programs with 340% repeat visit improvement.",
+        text: "NFT and gaming: NFT collection launches (minting contracts, marketplace integration, metadata architecture), GameFi token economies, NFT loyalty programs.",
       },
       {
         type: "paragraph",
-        text: "Crypto exchanges: Matching engines (2,400 TPS tested), hot wallet infrastructure (HSM and MPC), KYC/AML integration (Jumio + Chainalysis), mobile trading apps.",
+        text: "Crypto exchanges: Matching engines, hot wallet infrastructure (HSM and MPC), KYC/AML integration with third-party providers, mobile trading apps.",
       },
       {
         type: "heading",

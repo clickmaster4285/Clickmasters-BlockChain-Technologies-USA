@@ -51,4 +51,4 @@
 
 - Trust: every figure dated and sourced; status table includes failures; registry-first stance; "where we are not the right choice" row; illustrative case study disclosed.
 - Conversion: hero CTA with anchor to method; cost ranges; fit test; three-step closing CTA with a no-build outcome; secondary CTA "Request an energy market assessment".
-- Company claims (since 2014, 1,000+ projects, NDA, method, ranges) are marked [CONFIRM] in files 08/11 and listed in file 10.
+- Company claims (since 2022, 1,000+ projects, NDA, method, ranges) are marked [CONFIRM] in files 08/11 and listed in file 10.

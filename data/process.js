@@ -192,7 +192,7 @@ const processData = [
       title:
         "DeFi Protocol Security — The Attack Vectors That Have Stolen $6B and How to Design Against Them",
       description:
-        "The DeFi exploit catalog is detailed, publicly documented, and largely preventable. We have built DeFi protocols since 2014 and audited dozens more. Here is the systematic security architecture that prevents the attack patterns responsible for the majority of DeFi losses.",
+        "The DeFi exploit catalog is detailed, publicly documented, and largely preventable. We have delivered blockchain projects since 2022. Here is the systematic security architecture that prevents the attack patterns responsible for the majority of DeFi losses.",
     },
     credibility: [
       "$6B+ in exploits",
@@ -335,7 +335,7 @@ const processData = [
       title:
         "Blockchain Architecture Design — The System Design Decisions That Determine Production Performance",
       description:
-        "Blockchain architecture is not just smart contracts. It is the complete system design: contract architecture, indexing strategy, API design, wallet infrastructure, oracle integration, and upgrade path. After 1,000+ production systems since 2014, here are the architectural decisions that separate reliable production systems from systems that fail under load.",
+        "Blockchain architecture is not just smart contracts. It is the complete system design: contract architecture, indexing strategy, API design, wallet infrastructure, oracle integration, and upgrade path. After 1,000+ projects since 2022, here are the architectural decisions that separate reliable production systems from systems that fail under load.",
     },
     credibility: [
       "Four-layer architecture",
@@ -437,7 +437,7 @@ const processData = [
       title:
         "Crypto Exchange Matching Engine — Architecture, Performance Requirements, and Development Cost",
       description:
-        "The matching engine is the core of a centralized crypto exchange. A race condition or priority queue error produces incorrect fills and financial liability. After building exchange infrastructure since 2014, here is what a production matching engine requires.",
+        "The matching engine is the core of a centralized crypto exchange. A race condition or priority queue error produces incorrect fills and financial liability. After building exchange infrastructure since 2022, here is what a production matching engine requires.",
     },
     credibility: [
       "Order book management",
@@ -888,7 +888,7 @@ const processData = [
       title:
         "Cross-Chain Bridge Architecture — How Blockchain Bridges Work, Why They Get Hacked, and How to Build Them Securely",
       description:
-        "Cross-chain bridges have been the single largest source of blockchain losses: the Ronin bridge ($625M), Wormhole ($320M), Nomad ($190M), and Harmony Horizon ($100M) were all bridge exploits. After building bridge infrastructure since 2014, here is the architecture that works — and the patterns that produce disasters.",
+        "Cross-chain bridges have been the single largest source of blockchain losses: the Ronin bridge ($625M), Wormhole ($320M), Nomad ($190M), and Harmony Horizon ($100M) were all bridge exploits. After building bridge infrastructure since 2022, here is the architecture that works — and the patterns that produce disasters.",
     },
     credibility: [
       "Bridge architecture patterns",

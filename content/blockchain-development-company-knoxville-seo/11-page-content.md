@@ -8,7 +8,7 @@ URL: /service/blockchain-development-company-knoxville (no /faqs redirect exists
 Breadcrumb: Home › Services › Blockchain Development in Knoxville
 Primary keyword: blockchain development company Knoxville (secondary: blockchain developers Knoxville TN, blockchain development Knoxville Tennessee, nuclear supplier quality records blockchain, CMTR heat number traceability ledger, commercial grade dedication records blockchain, 10 CFR Part 21 notification records, Tennessee smart contract law blockchain)
 Not targeted (owned elsewhere): "blockchain development for energy", RECs, grid and energy trading (/industries/blockchain-development-energy), "blockchain development for supply chain" (/industries/blockchain-development-supply-chain), "enterprise blockchain solutions" (/service/enterprise-blockchain-solutions), "blockchain consulting" (/service/blockchain-consulting), "blockchain architecture design" (/process/blockchain-architecture-design), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost), "blockchain development Nashville" and statewide "blockchain development Tennessee" (/locations/blockchain-development-nashville, not linked), research data provenance ("... Fort Collins"), electronic part traceability, CMMC and ITAR ("... Huntsville"), "... Shreveport", "... Laredo", "... Corpus Christi" (their city pages).
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Knoxville or Tennessee; no DOE or national-security work; not a QA supplier or dedicating entity; every named organization is a public example with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, superlatives about any lab or site, any "-compliant" claim. Not legal or export-control advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Knoxville or Tennessee; no DOE or national-security work; not a QA supplier or dedicating entity; every named organization is a public example with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, superlatives about any lab or site, any "-compliant" claim. Not legal or export-control advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # Blockchain Development Company for Knoxville: Nuclear Supplier Quality Records, Dedication Evidence and Defect Notice Trails
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See where blockchain fits the Knoxville economy](#where-blockchain-fits-in-the-knoxville-economy)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys, data and cloud accounts
 
@@ -140,7 +140,7 @@ Searches for Knoxville return Tennessee-wide lists, Nashville directory pages, B
 - **Confirm ownership.** Code in your repository, cloud resources in your accounts, admin keys with your people, and intellectual property assigned to you in the contract.
 - **Ask how export-controlled nuclear information stays off the ledger,** and how the system fits your NQA-1 program and document control rather than replacing them.
 
-How we answer the same questions: ClickMasters has built software since 2014 and delivered 1,000+ projects. We work remotely and have no office in Knoxville, which this page says plainly. Scope, architecture, code and test builds are delivered in writing and in your accounts, so you can compare us with any other firm on the same terms.
+How we answer the same questions: ClickMasters has built software since 2022 and delivered 1,000+ projects. We work remotely and have no office in Knoxville, which this page says plainly. Scope, architecture, code and test builds are delivered in writing and in your accounts, so you can compare us with any other firm on the same terms.
 
 ## Who Does What
 

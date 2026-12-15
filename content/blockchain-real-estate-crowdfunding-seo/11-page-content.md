@@ -8,7 +8,7 @@ URL: /service/blockchain-real-estate-crowdfunding
 Breadcrumb: Home › Services › Real Estate Crowdfunding on Blockchain
 Primary keyword: blockchain real estate crowdfunding (secondary: real estate crowdfunding blockchain, real estate crowdfunding platform development, tokenized real estate crowdfunding, Reg CF real estate offering, Regulation Crowdfunding real estate, Reg A+ real estate crowdfunding, funding portal software, Reg CF investment limits, Reg CF resale restriction token)
 Not targeted (owned elsewhere): "real estate tokenization platform" / "property tokenization platform" / "fractional real estate tokens" (/service/real-estate-tokenization-platform), "asset tokenization platform" (/service/asset-tokenization-platform, pillar), "blockchain for real estate" / "real estate tokenization" what-is and is-it-legal (/industries/blockchain-development-real-estate), "how to tokenize real estate" (/howto/how-to-tokenize-real-estate), "REIT tokenization" and Regulation A REITs (/service/blockchain-reit-tokenization), "multi-tranche tokenization" / waterfalls (/service/asset-tokenization-multi-tranche-architecture), "private equity fund tokenization" (/service/blockchain-private-equity-venture-capital), "blockchain for real estate agents" (/service/blockchain-development-real-estate-agents), "asset tokenization cost" / "real estate tokenization cost" (/cost/asset-tokenization-cost), "Reg D vs Reg A+ vs Reg CF" (/comparison/regulation-d-vs-regulation-a-plus-vs-cf), "asset tokenization legal structure" (/process/asset-tokenization-legal-structure), "hire security token developer" (/hire/hire-security-token-developer).
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No sponsor, portal, broker-dealer or transfer agent clients claimed; no platform is named. Price: labelled starting points copied from /cost/asset-tokenization-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, partnerships, "compliant". Not legal, tax or investment advice; we are not a funding portal, broker-dealer, transfer agent, investment adviser, custodian or law firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No sponsor, portal, broker-dealer or transfer agent clients claimed; no platform is named. Price: labelled starting points copied from /cost/asset-tokenization-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, partnerships, "compliant". Not legal, tax or investment advice; we are not a funding portal, broker-dealer, transfer agent, investment adviser, custodian or law firm. External facts are dated and sourced (file 06).
 -->
 
 # Blockchain Real Estate Crowdfunding: Reg CF and Reg A+ Platforms With On-Chain Investor Records
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See how the one-year resale restriction works in the token](#the-one-year-resale-restriction-in-the-token)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, contracts, keys and investor data
 

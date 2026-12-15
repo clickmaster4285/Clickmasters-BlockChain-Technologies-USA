@@ -6,7 +6,7 @@
 
 | Claim | Status |
 |---|---|
-| Building blockchain systems since 2014 | Approved |
+| Building blockchain systems since 2022 | Approved |
 | More than 1,000 projects delivered | Approved |
 | Fixed-scope proposals / no surprise invoices; NDA; post-launch support from $5,000 a month; named client results | **Not used** (not approved) |
 

@@ -24,6 +24,7 @@ import { Blocks, CtaButtons, Figure, Inlines } from "@/components/content-page/B
 import ScrollReveal from "@/components/content-page/ScrollReveal";
 import TableOfContents from "@/components/content-page/TableOfContents";
 import { titleAlt } from "@/lib/alt-text";
+import { company } from "@/config/company";
 
 const plain = (nodes: Inline[]): string =>
   nodes.map((n) => ("v" in n ? n.v : plain(n.c))).join("");
@@ -343,7 +344,7 @@ export default function BlogPost({
                     <p className="font-bold text-text-primary">{meta.author}</p>
                     <p className="mt-1 text-sm leading-6 text-text-secondary">
                       Engineers and architects at Clickmasters, building blockchain
-                      systems since 2014. See{" "}
+                      systems since {company.foundingYear.value}. See{" "}
                       <Link
                         href="/service/blockchain-engineering"
                         className="font-semibold text-amber-700 hover:text-amber-800"

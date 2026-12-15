@@ -29,7 +29,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See all the patterns at a glance](#the-patterns-at-a-glance)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - Independent audit of a frozen commit before launch
 

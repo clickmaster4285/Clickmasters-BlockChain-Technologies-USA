@@ -117,7 +117,7 @@ No "free consultation", NDA, response-time or pricing promises unless the client
 | Industry statistics, compliance badges, industry use-case lists | /industries/* (after verification) |
 | Platform TPS, TVL, fee figures | /technologies/* (after refresh) |
 | Case-study metrics | /case-studies (status unresolved) |
-| Company counts ("1,000+ projects since 2014") | Not used until verified |
+| Company counts ("1,000+ projects since 2022") | Not used until verified |
 | Detailed regulation | Detail pages / counsel |
 | Technical explainers (consensus, cryptography) | Glossary / technology pages |
 

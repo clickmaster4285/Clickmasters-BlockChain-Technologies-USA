@@ -20,13 +20,13 @@
 
 **Hero description (`data/industries.js`):** We design and build NFT in-game assets, player-owned economies and reward systems for game studios and publishers. The game has to be worth playing without the token, and the economy is modelled and stress-tested before any contract is written. App store rules and securities, gambling and children's privacy questions are mapped before you commit a budget.
 
-**Credibility strip:** Building blockchain systems since 2014 · Economy modelled before any code · Steam, Apple and Google Play rules mapped · Independent contract review before launch
+**Credibility strip:** Building blockchain systems since 2022 · Economy modelled before any code · Steam, Apple and Google Play rules mapped · Independent contract review before launch
 
 ## `[CONFIRM]` markers
 
 The `[CONFIRM]` markers below appear in this draft and file 11 only; they are stripped from the published page and the data entry. Full list in file 10 §5:
 
-- "Clickmasters has built blockchain systems since 2014 across 1,000+ projects" (intro, credibility strip). No game client or project is named anywhere on the site.
+- "Clickmasters has built blockchain systems since 2022 across 1,000+ projects" (intro, credibility strip). No game client or project is named anywhere on the site.
 - Independent smart contract review, economic attack review and a capped soft launch before full launch (LEVEL stage L, comparison table, credibility strip).
 - "We will not build" paid random drops of resellable items without a gambling licence route; "not a game art or full-service game studio" and "do not run token sales or market tokens" (fit list, comparison table).
 - LEVEL method name, stage outputs and week ranges.
@@ -45,7 +45,7 @@ This page is for game companies weighing on-chain items or rewards: independent 
 
 The case for ownership is real but limited. In a conventional game, an item is a licence under the publisher's terms of service, recorded in the publisher's database. An NFT moves the ownership record to a ledger the player can read and transfer without asking the studio. That lets players resell items, carry them to compatible games and keep them if a marketplace closes. It does not make the item useful outside your game unless another game chooses to support it, and the art and game logic still run on servers someone has to pay for.
 
-Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a game project the first deliverable is not a token contract. It is a loop, platform and regulatory map: which part of the game loop the chain touches, which stores the game ships on and what they allow, whether any token can be exchanged for money, and whether children play the game. [CONFIRM: since 2014 and 1,000+ projects are approved positioning; no named game client appears on the site]
+Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a game project the first deliverable is not a token contract. It is a loop, platform and regulatory map: which part of the game loop the chain touches, which stores the game ships on and what they allow, whether any token can be exchanged for money, and whether children play the game. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named game client appears on the site]
 
 The market is large and mostly not on-chain. Newzoo estimated global games revenue at $196.7 billion in 2025, including about $108 billion from mobile ([GamesBeat on Newzoo, December 2025](https://gamesbeat.com/global-game-revenues-hit-196-7b-in-2025-up-7-4-newzoo/)). Blockchain games are a small, volatile slice of that, and forecasts for their size disagree by hundreds of billions of dollars, so we do not plan projects around them.
 

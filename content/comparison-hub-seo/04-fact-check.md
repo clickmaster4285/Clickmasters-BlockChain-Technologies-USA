@@ -27,4 +27,4 @@ All platform facts were checked against official documentation or official repos
 
 ## Company claims
 
-Only "1,000+ projects since 2014" is used. It is an approved claim on record with the owner. No awards, client names, certifications, guarantees or past-client implications.
+Only "1,000+ projects since 2022" is used. It is an approved claim on record with the owner. No awards, client names, certifications, guarantees or past-client implications.

@@ -9,7 +9,7 @@ Breadcrumb: Home › Listicles › Best Enterprise Blockchain Platforms
 Primary keyword: best enterprise blockchain platforms (secondary: enterprise blockchain platforms, top enterprise blockchain platforms, best blockchain platforms for enterprise, enterprise blockchain comparison, permissioned blockchain platforms, Hyperledger Fabric vs Besu, enterprise blockchain software)
 Not targeted (owned elsewhere): enterprise blockchain solutions/service/development (/service/enterprise-blockchain-solutions), enterprise blockchain cost (/cost/enterprise-blockchain-cost), Ethereum vs Hyperledger (/comparison/ethereum-vs-hyperledger), Hyperledger vs Corda (/comparison/hyperledger-vs-corda), public vs private blockchain (/comparison/public-vs-private-blockchain-enterprise), how to choose a blockchain (/blogs/how-to-choose-the-right-blockchain)
 Author: Clickmasters Blockchain Team · Published 28 November 2026 · Updated 11 December 2026
-Company claims: approved "since 2014" and "1,000+ projects" only. No testing or benchmarking is claimed. Prices are copied, labelled, from /cost/enterprise-blockchain-cost. Every platform fact is dated and sourced in file 06.
+Company claims: approved "since 2022" and "1,000+ projects" only. No testing or benchmarking is claimed. Prices are copied, labelled, from /cost/enterprise-blockchain-cost. Every platform fact is dated and sourced in file 06.
 -->
 
 # Best Enterprise Blockchain Platforms in 2026, Compared
@@ -352,4 +352,4 @@ Book a 30-minute call with a solution architect. Tell us who needs to share the 
 
 **[Book a Free Strategy Call](/contact)** · [See how our process works](/process)
 
-*This comparison is general information, current to 11 December 2026. Platform versions and statuses change often; check the linked sources before you decide. It is not legal, financial or investment advice. ClickMasters has no commercial relationship with the platform stewards named. Clickmasters Blockchain Technologies, building blockchain systems since 2014.*
+*This comparison is general information, current to 11 December 2026. Platform versions and statuses change often; check the linked sources before you decide. It is not legal, financial or investment advice. ClickMasters has no commercial relationship with the platform stewards named. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*

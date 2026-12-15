@@ -32,7 +32,7 @@
 
 ## 3. Company claims
 
-Only "since 2014" and "1,000+ projects" (approved). Also stated, matching the published engineering pillar: written architecture before code, independent audits of value-holding contracts, client owns code, contracts and admin keys. No NDA, method names, retainer prices or client results. Rendered page: 0 matches for "NDA", "fixed-scope", "5,000 a month", "CONFIRM", "STRATA".
+Only "since 2022" and "1,000+ projects" (approved). Also stated, matching the published engineering pillar: written architecture before code, independent audits of value-holding contracts, client owns code, contracts and admin keys. No NDA, method names, retainer prices or client results. Rendered page: 0 matches for "NDA", "fixed-scope", "5,000 a month", "CONFIRM", "STRATA".
 
 ## 4. Wording
 

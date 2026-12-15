@@ -34,7 +34,7 @@
 
 | Claim | Basis |
 |---|---|
-| Since 2014; 1,000+ projects | Approved |
+| Since 2022; 1,000+ projects | Approved |
 | One project lead | Approved |
 | You own code, keys, infrastructure and vendor accounts | Approved (client ownership) |
 | Independent audit of a frozen commit before launch (for any smart contract code) | Approved |

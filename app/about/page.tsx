@@ -2,7 +2,7 @@
 // About ClickMasters, in the same hub look as the Insights pages (navy hero,
 // light body, white cards, dark closing bar).
 //
-// Company claims are limited to what the owner has approved: "since 2014",
+// Company claims are limited to what the owner has approved: "since 2022",
 // "1,000+ projects", US as the primary market, and the delivery policies
 // already published on the Why ClickMasters pages (client ownership of code
 // and keys, independent audit of a frozen commit, one project lead, four ways
@@ -19,6 +19,7 @@ import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import BackToTop from "@/components/ui/BackToTop";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { company } from "@/config/company";
 import { absoluteUrl, faqPageSchema } from "@/lib/schema-primitives";
 import HubHero, {
   HUB_CARD_CLASS,
@@ -30,12 +31,11 @@ import HubHero, {
 } from "@/components/hub/HubHero";
 
 const PATH = "/about";
-const DESCRIPTION =
-  "About ClickMasters: blockchain engineers building smart contracts, DeFi, tokenization, wallets and enterprise systems since 2014, across 1,000+ projects.";
+const DESCRIPTION = `About ClickMasters: blockchain engineers building smart contracts, DeFi, tokenization, wallets and enterprise systems since ${company.foundingYear.value}, across ${company.projectsDelivered.value} projects.`;
 
 export const generateMetadata = () =>
   createPageMetadata({
-    title: "About ClickMasters: Blockchain Engineers Since 2014",
+    title: `About ClickMasters: Blockchain Engineers Since ${company.foundingYear.value}`,
     description: DESCRIPTION,
     path: PATH,
   });
@@ -169,7 +169,7 @@ const notAFit = [
 const faqs = [
   {
     q: "What does ClickMasters do?",
-    a: "ClickMasters designs, builds and supports blockchain software: smart contracts, DeFi protocols, tokenization platforms, wallets, exchanges and permissioned enterprise networks. We have done this since 2014, across more than 1,000 projects.",
+    a: "ClickMasters designs, builds and supports blockchain software: smart contracts, DeFi protocols, tokenization platforms, wallets, exchanges and permissioned enterprise networks. We have done this since 2022, across more than 1,000 projects.",
   },
   {
     q: "Who are your clients?",
@@ -232,11 +232,14 @@ export default function AboutPage() {
         <HubHero
           breadcrumbs={[{ label: "About" }]}
           pill="About ClickMasters"
-          title="About ClickMasters: Blockchain Engineers Since 2014"
+          title={`About ClickMasters: Blockchain Engineers Since ${company.foundingYear.value}`}
           lead="We design, build and support blockchain software for companies that need it to work with real money and real users. Most of our clients are in the United States, in finance, real estate and enterprise operations."
           stats={[
-            { value: "2014", label: "Building blockchain systems since" },
-            { value: "1,000+", label: "Projects delivered" },
+            { value: String(company.foundingYear.value), label: "Founded" },
+            {
+              value: company.projectsDelivered.value,
+              label: "Projects delivered",
+            },
             { value: "100%", label: "Code and keys owned by the client" },
           ]}
           sections={[
@@ -273,8 +276,9 @@ export default function AboutPage() {
                 <div className="mt-4 space-y-4 leading-7 text-text-secondary">
                   <p>
                     ClickMasters is a team of blockchain engineers and
-                    architects. We started building on public chains in 2014 and
-                    have since delivered more than 1,000 projects, from single
+                    architects. The company was founded in{" "}
+                    {company.foundingYear.value} and has since delivered{" "}
+                    {company.projectsDelivered.value} projects, from single
                     smart contracts to tokenization platforms and permissioned
                     networks shared by several companies.
                   </p>

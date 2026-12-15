@@ -16,7 +16,7 @@ export default {
         body += text(80, 226, "Shared records for", { size: 46, weight: 700 });
         body += text(80, 282, "Shreveport-Bossier", { size: 46, weight: 700, fill: C.amber });
         body += text(80, 340, "Numbers that operators, purchasers,\nproviders and carriers must agree on,\nwith personal data kept in your systems.", { size: 20, fill: C.muted, lh: 29 });
-        ["Since 2014", "1,000+ projects", "Remote, US-wide, no local office"].forEach((l, i) => {
+        ["Since 2022", "1,000+ projects", "Remote, US-wide, no local office"].forEach((l, i) => {
           body += pill(80, 470 + i * 56, l, { size: 15, w: 360 });
         });
         const rows = [

@@ -38,7 +38,7 @@ URL: /service/blockchain-development-company-winston-salem (no /faqs redirect ex
 Breadcrumb: Home › Services › Blockchain Development in Winston-Salem
 Primary keyword: blockchain development company Winston-Salem (secondary: blockchain developers Winston-Salem NC, blockchain development Winston-Salem North Carolina, Forsyth County blockchain development, Piedmont Triad blockchain company (shared with Greensboro, used once), biospecimen chain of custody blockchain, research specimen consent tracking, biobank consent scope record, specimen withdrawal tracking)
 Not targeted (owned elsewhere): "healthcare blockchain development", consent registries for data exchange and clinical trial data integrity (/industries/blockchain-development-healthcare, /service/healthcare-data-exchange-blockchain), DSCSA and clinical trial supply (/service/blockchain-development-pharmaceutical), UDI and device records (/service/blockchain-medical-device-manufacturer), Part 11 audit trails for a clinical database (/case-studies/case-study-clinical-trial-blockchain, not linked), bank and financial services blockchain (/service/blockchain-consulting-banks), textile and apparel records (Greensboro), research dataset provenance (Fort Collins), security incident records (Augusta), "blockchain development Charlotte" and North Carolina statewide terms (/locations/blockchain-development-charlotte, not linked), "enterprise blockchain solutions", "blockchain consulting", "blockchain architecture design", "enterprise blockchain cost" and the other city pages' lead records.
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Winston-Salem or North Carolina; every named organization is a public source with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. 21 CFR Part 11 appears only as a design input; nothing is called validated or compliant. Not legal, regulatory or medical advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Winston-Salem or North Carolina; every named organization is a public source with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. 21 CFR Part 11 appears only as a design input; nothing is called validated or compliant. Not legal, regulatory or medical advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # Blockchain Development Company for Winston-Salem: One Record per Research Specimen, From Signed Consent to Last Aliquot
@@ -47,7 +47,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See where blockchain fits the Winston-Salem economy](#where-blockchain-fits-in-the-winston-salem-economy)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys, data and cloud accounts
 

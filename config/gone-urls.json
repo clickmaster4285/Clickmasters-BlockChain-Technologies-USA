@@ -1,0 +1,25 @@
+{
+  "_comment": "URLs that never had a replacement and are permanently gone: middleware.ts answers 410. They were advertised by the old build-time sitemap generator (scripts/generate-sitemaps.cjs, Jul–Nov 2026) or published as internal notes, and no page with the same intent exists. Lowercase, no trailing slash. A path must not also be a key in content-redirects.json or a live page.",
+  "urls": [
+    "/blockchain-accounting-firm-audit-trail",
+    "/blockchain-development-company-baton-rouge",
+    "/blockchain-event-venue-management",
+    "/blockchain-glossary/tokenomics-economics",
+    "/blockchain-news/crypto-mining-us-2025",
+    "/ens-integration-guide",
+    "/erc-6551-token-bound-accounts",
+    "/hire/blockchain-faq-defi-investors",
+    "/iot-blockchain-integration",
+    "/news/location-pages-schema",
+    "/news/schema-organization",
+    "/nft-fractionalization",
+    "/sitemap-blockchain-services.xml",
+    "/sitemap-md-services.xml",
+    "/sitemap-schemas.xml",
+    "/soulbound-token-development",
+    "/synthetic-asset-protocol-development",
+    "/testimonials",
+    "/the-graph-subgraph-development",
+    "/to_50_schema_pages"
+  ]
+}

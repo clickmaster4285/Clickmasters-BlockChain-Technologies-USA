@@ -3,7 +3,7 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
 import Link from "next/link";
 
-import { redirect } from "next/navigation";
+import { notFound } from "next/navigation";
 
 import {
   ArrowRight,
@@ -38,6 +38,7 @@ import { getPageHref, withPageContext } from "@/lib/pagination";
 import { faqPageSchema } from "@/lib/schema-primitives";
 
 import { getPartnerCards, getPartnersCount } from "@/lib/partner";
+import { company } from "@/config/company";
 
 /* =========================================================
    Metadata
@@ -230,11 +231,9 @@ export default async function PartnersPage({
 
   const totalPages = Math.max(1, Math.ceil(partners.length / cardsPerPage));
 
-  if (currentPage > totalPages) {
-    redirect(
-      totalPages === 1 ? "/partners" : getPageHref("/partners", totalPages),
-    );
-  }
+  // A page past the last one does not exist: answer 404 instead of a
+  // temporary redirect to the last page (Dec 2026 404 audit).
+  if (currentPage > totalPages) notFound();
 
   const startIndex = (currentPage - 1) * cardsPerPage;
 
@@ -264,8 +263,11 @@ export default async function PartnersPage({
           lead="Our technology partners: the audit firms, infrastructure platforms, custody systems, oracle networks, wallet tools and legal counsel we build blockchain products with. Each guide covers what the partner does, when we use it, and how we integrate it."
           stats={[
             { value: `${totalPartners}`, label: "Technology partners" },
-            { value: "2014", label: "Building blockchain systems since" },
-            { value: "1,000+", label: "Projects delivered" },
+            { value: String(company.foundingYear.value), label: "Founded" },
+            {
+              value: company.projectsDelivered.value,
+              label: "Projects delivered",
+            },
           ]}
           sections={
             isFirstPage

@@ -5,16 +5,16 @@ Source: 05-new-enterprise-blockchain-content.md → data/content-pages/enterpris
 
 ## 1. Where the outdated content came from
 
-- **The live page.** It is rendered from the content page above. It already used QBFT and carried no "since 2014" or "FedRAMP-ready" claims.
+- **The live page.** It is rendered from the content page above. It already used QBFT and carried no "since 2022" or "FedRAMP-ready" claims.
 - **The service directory.** /service cards, related-link cards and the legacy fallback all read `data/services.ts` (id 7, slug enterprise-blockchain-solutions). That record still had:
-  - credibility "Enterprise since 2014" and "FedRAMP-ready";
+  - credibility "Enterprise since 2022" and "FedRAMP-ready";
   - a featured answer with "private Ethereum networks (Besu) with IBFT consensus", plus unsourced pilot and full-network prices and timelines (12–18 and 28–44 weeks);
   - the list item "IBFT 2.0 consensus";
   - "Security audit" and "Post-launch support SLA".
 
-  The directory card renders the first two sections, so the IBFT text reached the directory. The old Google snippets ("since 2014", "FedRAMP-ready", older timelines) match this record and the earlier version of the page. Whether they are stale Google snippets or a live page, I can't confirm without GSC or a live crawl.
+  The directory card renders the first two sections, so the IBFT text reached the directory. The old Google snippets ("since 2022", "FedRAMP-ready", older timelines) match this record and the earlier version of the page. Whether they are stale Google snippets or a live page, I can't confirm without GSC or a live crawl.
 - **The Blockchain Development Services record** in `data/services.ts` (slug blockchain-development-services) had "FedRAMP-ready and FinCEN-aligned" in its enterprise paragraph.
-- **`data/md-services.js`** has an enterprise entry with "since 2014 / 1,000+". No route or component imports it (only a comment in data/index.ts), so it was left alone.
+- **`data/md-services.js`** has an enterprise entry with "since 2022 / 1,000+". No route or component imports it (only a comment in data/index.ts), so it was left alone.
 - **IBFT mentions left unchanged:**
   - /process/blockchain-consensus-mechanisms lists "PoA (IBFT)" for single-org private networks;
   - data/comparisons.js describes "PBFT, IBFT" generically.
@@ -87,7 +87,7 @@ Source: 05-new-enterprise-blockchain-content.md → data/content-pages/enterpris
 
 ### Cost guide (data/costs.ts, enterprise-blockchain-cost)
 - **Removed claims:**
-  - "1,000+ projects since 2014" (heading and trust bullets);
+  - "1,000+ projects since 2022" (heading and trust bullets);
   - "30–50% integration share";
   - "SAP, Oracle… integration delivered";
   - "most widely deployed".
@@ -118,5 +118,5 @@ The page's existing links (governance, Fabric setup, banking, insurance, DB comp
   The page keeps the CONFIRM note for these.
 - **Delivery scope:** whether ClickMasters delivers Corda builds, does permissioned tokenization, and what post-launch support terms it offers.
 - **Pricing:** confirm the cost guide's ranges.
-- **Search Console:** check whether "since 2014 / FedRAMP-ready" snippets still show, and request recrawling of the service page after deploy.
-- **Unused data:** remove or fix `data/md-services.js` enterprise data ("since 2014 / 1,000+").
+- **Search Console:** check whether "since 2022 / FedRAMP-ready" snippets still show, and request recrawling of the service page after deploy.
+- **Unused data:** remove or fix `data/md-services.js` enterprise data ("since 2022 / 1,000+").

@@ -12,7 +12,7 @@
 | 4 | IoT data on-chain for energy compliance and ESG | Partly verified | Reframed |
 | 5 | Portable tenant screening "with a single click" | Partly verified; FCRA and fair housing apply | Corrected |
 | 6 | Smart contracts don't replace leases | Verified | Kept |
-| 7 | "Since 2014", "1,000+ projects" | Company positioning | [CONFIRM] |
+| 7 | "Since 2022", "1,000+ projects" | Company positioning | [CONFIRM] |
 
 ## 2. Claims used in the new page
 
@@ -55,7 +55,7 @@
 
 | Claim | Status |
 |---|---|
-| Since 2014; 1,000+ projects | [CONFIRM] |
+| Since 2022; 1,000+ projects | [CONFIRM] |
 | Mutual NDA before the first call | [CONFIRM] |
 | LEASE method, outputs and week ranges | [CONFIRM] |
 | Timelines not on the cost pages (integration 6–12 weeks; single contract 4–10 weeks) | [CONFIRM] |

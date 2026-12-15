@@ -68,7 +68,7 @@
 - In-house MPC cryptography
 - "40+ chains"
 - Licensing or regulated status
-- Named clients, project counts, "1,000+ projects since 2014" and "$50,000+ average holdings" claims
+- Named clients, project counts, "1,000+ projects since 2022" and "$50,000+ average holdings" claims
 - Any audit results or security guarantees
 
 ### Issues on existing ClickMasters pages (for awareness; not changed)

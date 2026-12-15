@@ -31,9 +31,9 @@
 ## 3. Content inventory (verbatim from the entry before the edit)
 
 - **Title:** "Blockchain Development for Media and Entertainment — Royalty Distribution, IP Rights, and Direct Creator Monetization"
-- **Excerpt:** "We have built media and entertainment blockchain infrastructure since 2014. We build royalty distribution systems that pay creators in minutes instead of quarters, and direct fan monetization platforms."
+- **Excerpt:** "We have built media and entertainment blockchain infrastructure since 2022. We build royalty distribution systems that pay creators in minutes instead of quarters, and direct fan monetization platforms."
 - **Hero description:** "… We build royalty distribution systems that pay creators in minutes instead of quarters, IP rights registries that prove ownership without legal disputes, and direct fan monetization platforms that eliminate the label or publisher intermediary."
-- **Credibility chips:** Media since 2014 · 1,000+ projects · Royalty automation · Creator monetization
+- **Credibility chips:** Media since 2022 · 1,000+ projects · Royalty automation · Creator monetization
 - **Featured answer:** "US music industry royalty payments take 6–18 months to reach creators after the revenue is earned. Publishing rights disputes cost the industry $1.2 billion annually in litigation. Streaming platforms pay $0.003–$0.005 per stream, retaining 65–70% of streaming revenue. Blockchain addresses all three: automated royalty distribution, immutable IP ownership records, and direct creator-to-fan monetization."
 - **Automated Royalty Distribution:** smart contracts receive streaming or licensing revenue and distribute it "within hours of collection, not months" for music, film and literary rights.
 - **IP Rights Registry:** "On-chain registration of copyright, trademark, and patent claims with immutable creation timestamps. Licensing agreements encoded as smart contracts that auto-distribute royalties and auto-terminate on license expiry."
@@ -47,8 +47,8 @@
 
 | # | Claim | Status | Action |
 |---|---|---|---|
-| 1 | Built media and entertainment blockchain infrastructure since 2014 | Unverified; no media client named on the site | Generalised to "building blockchain systems since 2014"; [CONFIRM] |
-| 2 | 1,000+ blockchain projects | Company positioning; unverified | Kept once in body; [CONFIRM] |
+| 1 | Built media and entertainment blockchain infrastructure since 2022 | Unverified; no media client named on the site | Generalised to "building blockchain systems since 2022"; [CONFIRM] |
+| 2 | 1,000+ projects | Company positioning; unverified | Kept once in body; [CONFIRM] |
 | 3 | "Royalty payments take 6–18 months to reach creators" | Overgeneralised: The MLC pays monthly (~75 days after the usage month); ASCAP ~6–9 months; foreign collections can take 12–18+ | Replaced with sourced cadences |
 | 4 | "Publishing rights disputes cost the industry $1.2 billion annually in litigation" | **Not found anywhere** | Removed |
 | 5 | "$0.003–$0.005 per stream, retaining 65–70% of streaming revenue" | **Wrong.** Spotify pays about two-thirds of revenue to rightsholders (keeps about a third) and does not pay a per-stream rate | Removed; RIAA 2025 revenue used instead |

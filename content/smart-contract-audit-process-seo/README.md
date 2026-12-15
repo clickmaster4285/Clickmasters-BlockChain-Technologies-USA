@@ -99,7 +99,7 @@ smart-contract-audit-process-seo/
    - 95/90/88% coverage.
    - "40–60%" tool detection.
    - Preparation savings.
-   - "1,000+ projects since 2014".
+   - "1,000+ projects since 2022".
 6. Consolidation decisions for the overlapping audit pages.
 
 ## Research limitations

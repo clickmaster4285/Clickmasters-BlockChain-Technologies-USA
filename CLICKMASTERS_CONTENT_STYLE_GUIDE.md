@@ -10,8 +10,8 @@
 |---|---|
 | Company | Clickmasters Blockchain Technologies |
 | Domain | clickmastersblockchaintechnologies.com |
-| Founded | 2014 |
-| Projects delivered | 1,000+ |
+| Founded | 2022 (confirmed by the company, 15 Dec 2026; the earlier 2014 is outdated and must not be used) |
+| Projects delivered | 1,000+ (company-wide; write "1,000+ projects delivered", never "1,000+ blockchain projects"; no "N years of experience" figure) |
 | Core industries | Finance, real estate, enterprise |
 | Geographic focus | United States (primary) |
 | Confidentiality | Do not promise an NDA before the first call (owner decision, Dec 2026). Case studies stay anonymized; no client names |
@@ -34,7 +34,7 @@ Write like a senior blockchain architect explaining to a CFO or CTO who has been
 WRONG: "Our cutting-edge, innovative blockchain solutions leverage the power of 
 decentralization to disrupt your industry and empower your business."
 
-RIGHT: "We have delivered 1,000+ blockchain projects since 2014. Here is what 
+RIGHT: "We have delivered 1,000+ projects since 2022. Here is what 
 we know about whether blockchain solves your specific problem — and what it will 
 realistically cost if it does."
 ```
@@ -232,7 +232,7 @@ Every page, regardless of type, must contain:
 - 3 "What happens next" steps (numbered)
 - Primary: `[BUTTON — PRIMARY] Book a Free Strategy Call →`
 - Secondary: proposal or download
-- Footer credential line: "Clickmasters Blockchain Technologies — Founded 2014. 1,000+ Projects."
+- Footer credential line: "Clickmasters Blockchain Technologies — Founded in 2022. 1,000+ Projects."
 
 ---
 
@@ -291,7 +291,7 @@ All case studies must be:
 ## 10. EEAT SIGNALS — REQUIRED ON EVERY PAGE
 
 ### Experience
-- "Since 2014" — use at minimum once per page, in the intro
+- "Founded in 2022" / "1,000+ projects delivered" — use at minimum once per page, in the intro
 - "1,000+ projects" — use at minimum once per page
 - Specific project outcome (case study) — once per page
 - Named delivery methodology — once per page
@@ -358,7 +358,7 @@ All case studies must be:
   "provider": {
     "@type": "Organization",
     "name": "Clickmasters Blockchain Technologies",
-    "foundingDate": "2014",
+    "foundingDate": "2022",
     "url": "https://clickmastersblockchaintechnologies.com"
   },
   "areaServed": {
@@ -484,7 +484,7 @@ Every page must pass this check before final delivery:
 
 - [ ] H1 contains primary keyword
 - [ ] First 150 words define the primary topic directly
-- [ ] "Since 2014" appears in the intro
+- [ ] "Founded in 2022" (or "since 2022") appears in the intro
 - [ ] "1,000+ projects" appears in the intro
 - [ ] Minimum 2 third-party citations with source names
 - [ ] Named proprietary methodology included

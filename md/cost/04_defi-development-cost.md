@@ -17,13 +17,13 @@
 
 ### H1: DeFi Protocol Development Cost in 2025 — What You Pay for a DEX, Lending Protocol, or Yield Aggregator
 
-**H2: Based on 1,000+ blockchain projects delivered since 2014, here is what US businesses pay to build a DeFi protocol — from a single staking contract to a full multi-protocol DeFi system — and why the economic modeling phase determines more about your final cost than the development itself.**
+**H2: Based on 1,000+ projects delivered since 2022, here is what US businesses pay to build a DeFi protocol — from a single staking contract to a full multi-protocol DeFi system — and why the economic modeling phase determines more about your final cost than the development itself.**
 
 DeFi development is not a category where cost differences between vendors reflect price variation. They reflect scope variation — in what is included, whether economic modeling precedes contract development, and whether the audit scope covers economic attack vectors or only code-level vulnerabilities. A DeFi protocol that is cheap to build is almost always expensive to run.
 
 **Trust indicators:**
-- ✦ DeFi protocol development since 2014
-- ✦ 1,000+ blockchain projects across finance and enterprise
+- ✦ DeFi protocol development since 2022
+- ✦ 1,000+ projects across finance and enterprise
 - ✦ Every protocol independently audited with economic attack modeling
 - ✦ Fixed-scope proposals — cost locked before development
 

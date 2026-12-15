@@ -79,7 +79,7 @@ PixelPlex and Stepico show stronger proof of delivered games (named cases, clien
 
 | # | Claim | Where | Why |
 |---|---|---|---|
-| 1 | "Building blockchain systems since 2014" / "since 2014" | Credibility strip, intro | Approved positioning; not evidenced on the site |
+| 1 | "Founded in 2022" / "since 2022" | Credibility strip, intro | Approved positioning; not evidenced on the site |
 | 2 | "1,000+ projects" | Intro (once) | Approved positioning; no game client is named anywhere on the site |
 | 3 | Independent contract review, economic attack review, key management plan, withdrawal limits and a capped soft launch | Credibility strip, LEVEL stage L, comparison table | Process commitment |
 | 4 | "We will not build" paid random drops of resellable items without a gambling licence route; "not a game art or full-service game studio"; "do not run token sales or market tokens" | Fit list, comparison table | Policy statements |
@@ -92,7 +92,7 @@ PixelPlex and Stepico show stronger proof of delivered games (named cases, clien
 
 | Removed | Reason |
 |---|---|
-| "We have built blockchain game infrastructure since 2014" / "Gaming since 2014" | No evidence of game work since 2014; replaced by company-wide claim [CONFIRM] |
+| "We have built blockchain game infrastructure since 2022" / "Gaming since 2022" | No evidence of game work since 2022; replaced by company-wide claim [CONFIRM] |
 | "The global gaming market generates $184 billion annually" | Stale; replaced by Newzoo's 2025 $196.7B |
 | "According to Newzoo's 2024 Global Games Market Report, the addressable market for blockchain gaming is estimated at $300B by 2030" | No Newzoo source; matches Grand View Research's $301.53B projection; forecasts range $65B–$614B |
 | "Studios generate royalty income from every secondary sale" | ERC-2981 royalties are voluntary; major marketplaces made them optional in 2023 |

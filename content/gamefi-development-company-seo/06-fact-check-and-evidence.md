@@ -42,7 +42,7 @@ Facts shared with the gaming industry package were re-used from its file 06 (che
 | 32 | Google Play bars promoting earnings from play or trading | Google Play policy 13607354 (ind. #37) | Jul 2023 | VP |
 | 33 | ERC-2981 royalty payment voluntary; OpenSea fees optional 2023 | EIP-2981; The Block (ind. #24, #25) | — | VP / VS |
 | 34 | Cost table: tokenomics $15k–$40k (3–6 wks); NFT asset system $70k–$150k (14–20); P2E mechanic $85k–$190k (14–22); mobile $190k–$430k (24–38); full platform $310k–$620k+ (32–48), incl. audit; "Indicative ... not a quote • Reviewed Dec 2026" | `/cost/gamefi-development-cost` (rendered 8 Dec 2026) | Dec 2026 | SITE |
-| 35 | Since 2014; 1,000+ projects; one project lead; four ways to work; client owns code/keys/accounts; independent audit of a frozen commit | Approved company claims | — | CO (approved) |
+| 35 | Since 2022; 1,000+ projects; one project lead; four ways to work; client owns code/keys/accounts; independent audit of a frozen commit | Approved company claims | — | CO (approved) |
 | 36 | Partners: Trail of Bits, Certora, Cooley LLP, AWS, Alchemy, Magic & Privy, Fireblocks, Chainlink, OpenZeppelin | `/partners` pages (all 200) | — | SITE |
 | 37 | Unity/Unreal integration through the provider's or chain's SDK | Legacy credibility tags only | — | **CO — owner to confirm** |
 | 38 | Reward contract sketch (EIP-712 vouchers, per-epoch budget, pause) | Written for this page against OpenZeppelin Contracts v5 APIs (`EIP712`, `ECDSA`, `AccessControl`, `utils/Pausable`) | — | AN (not compiled in CI; labelled "Sketch, not audited") |

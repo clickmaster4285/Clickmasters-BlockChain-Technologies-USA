@@ -17,4 +17,4 @@
 
 Not measured: Core Web Vitals, live Google indexing, rankings (no GSC).
 
-Compliance language: no SEC-compliance or legal-approval claims; not legal, tax or investment advice; not a broker-dealer, transfer agent or law firm. Company claim used: "since 2014".
+Compliance language: no SEC-compliance or legal-approval claims; not legal, tax or investment advice; not a broker-dealer, transfer agent or law firm. Company claim used: "since 2022".

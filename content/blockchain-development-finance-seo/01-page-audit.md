@@ -53,7 +53,7 @@ About 25 H2s, with use-case sub-items flattened to H2 and template cards adding 
 - **Case study:** "10 Business Days to 4 Minutes", USDC on Polygon, $35–$85 → $0.08 per transaction, 4 FTE → 1 FTE, "$1.2M" annual saving.
 - **FAQs (3):** counterparties holding crypto; AML program; tokenized securities for retail.
 - **CTA:** "Book a Free Strategy Call" / "Request a Financial Services Blockchain Proposal"; 3 steps incl. NDA.
-- **Credibility strip:** "Financial services since 2014", "1,000+ projects", "FinCEN-aligned AML architecture", "Hyperledger Fabric, private Ethereum, Quorum".
+- **Credibility strip:** "Financial services since 2022", "1,000+ projects", "FinCEN-aligned AML architecture", "Hyperledger Fabric, private Ethereum, Quorum".
 - **Images:** one hero SVG (`/assets/finance-industry.svg`), alt text = full entry title (long, keyword-repeating). Related cards reuse their titles as alt.
 - **Internal links in body:** none. All internal links (57 unique paths) come from site navigation, footer, related-industry cards and the `RelatedLinks` component (e.g. `/service/blockchain-development-finance`, `/service/asset-tokenization-platform`, `/news/institutional-defi-2025`, `/listicles/blockchain-partner-law-firms`).
 - **Structured data (live):** Organization, WebSite, BreadcrumbList (3 items; last label "Blockchain Development Finance"), FAQPage (3 Q&As). No Service or WebPage node.
@@ -75,7 +75,7 @@ About 25 H2s, with use-case sub-items flattened to H2 and template cards adding 
 | C11 | Case study "10 Business Days to 4 Minutes", $1.2M saving | **Not a verified client result.** A matching page exists (`/case-studies/case-study-blockchain-settlement-financial-services`) but the site labels it "Illustrative case study… not verified client results", and its figures differ from the industry page ($45 fee vs $35–$85; 4.5→0.5 FTE vs 4→1; Fabric + Polygon vs Polygon only) | Remove figures; link once as an illustrative scenario |
 | C12 | CTR "above $10,000" | Correct for cash transactions (31 CFR 1010.311) | Retain, qualified "in cash" |
 | C13 | Reg A+ "up to $75M per year", Reg CF "up to $5M" | Correct (12-month period) | Retain |
-| C14 | "Since 2014", "1,000+ projects" | **Company claim, not verifiable externally.** Not stated on the homepage, About page or Organization schema; appears on industry/service templates and in the style guide | `[CONFIRM]`; use at most once |
+| C14 | "Since 2022", "1,000+ projects" | **Company claim, not verifiable externally.** Not stated on the homepage, About page or Organization schema; appears on industry/service templates and in the style guide | `[CONFIRM]`; use at most once |
 | C15 | "Mutual NDA before first call" | Consistent with homepage ("NDA before the first meeting") | Retain (once or twice) |
 | C16 | "Independent audit — mandatory" | Site's About page says "an independent audit where assets are at risk" — narrower | Qualify |
 | C17 | "Quorum" as a supported platform | GoQuorum is no longer actively developed by Consensys; Besu removed GoQuorum compatibility; Tessera privacy is being removed from Besu | Replace with Besu; mention Quorum only as legacy/migration |

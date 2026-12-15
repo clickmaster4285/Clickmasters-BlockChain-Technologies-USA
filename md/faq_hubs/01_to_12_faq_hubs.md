@@ -11,7 +11,7 @@
 
 ## H1: Blockchain Development FAQ — 40 Questions We Answer Every Week
 
-**H2: After 1,000+ blockchain projects since 2014, these are the questions we answer most often. Organized by decision stage — from "do we need blockchain at all" to "how do we run this in production."**
+**H2: After 1,000+ projects since 2022, these are the questions we answer most often. Organized by decision stage — from "do we need blockchain at all" to "how do we run this in production."**
 
 ---
 
@@ -149,7 +149,7 @@ If your contract has a pause function (recommended for all DeFi contracts): invo
 
 **[BUTTON — PRIMARY] Book a Free Strategy Call →**
 
-*NDA signed before the first call. Founded 2014. 1,000+ Projects.*
+*NDA signed before the first call. Founded in 2022. 1,000+ Projects.*
 
 **SCHEMA:** FAQPage on all Q&A items + BreadcrumbList.
 

@@ -11,7 +11,7 @@
 
 ## H1: Hire a Blockchain Developer — What to Look for, What to Pay, and Why a Specialized Team Outperforms a Solo Hire
 
-**H2: After 1,000+ blockchain projects since 2014, we have seen every hiring pattern and its outcomes. Here is the honest guide to hiring blockchain development talent — when to hire in-house, when to engage a specialized team, and what blockchain engineers actually cost in the US market.**
+**H2: After 1,000+ projects since 2022, we have seen every hiring pattern and its outcomes. Here is the honest guide to hiring blockchain development talent — when to hire in-house, when to engage a specialized team, and what blockchain engineers actually cost in the US market.**
 
 ---
 

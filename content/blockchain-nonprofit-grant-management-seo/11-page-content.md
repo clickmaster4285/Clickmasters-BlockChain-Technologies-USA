@@ -8,7 +8,7 @@ URL: /service/blockchain-nonprofit-grant-management
 Breadcrumb: Home › Services › Blockchain Grant Management
 Primary keyword: blockchain grant management (secondary: blockchain for nonprofit grant management, grant disbursement tracking, milestone-based grant payments, smart contract grant tranches, restricted funds tracking, grant audit trail, grant reporting to funders, subrecipient monitoring)
 Not targeted (owned elsewhere): "blockchain for nonprofits" / donation tracking overview (/comparison/blockchain-nonprofit-solutions), donor engagement, fundraising, donor-facing impact transparency and crypto donations incl. Form 8283 and appraisals (/service/blockchain-nonprofit-donor-engagement), "blockchain grants" / Web3 ecosystem grant funding for builders (/resources/blockchain-grant-funding), "blockchain for government" (/industries/blockchain-development-government), "smart contract development" (/service/smart-contract-development), "smart contract development cost" (/cost/smart-contract-development-cost), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost), "smart contract audit process" (/process/smart-contract-audit-process), wallet key management (/process/crypto-wallet-key-management).
-Company claims: approved "since 2014", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code only), four ways to work, written scope and estimate after a first call. No foundations, nonprofits or agencies claimed as clients; every named program is a public example with no relationship. Price: labelled starting points copied from /cost/smart-contract-development-cost and /cost/enterprise-blockchain-cost. Not legal, tax or accounting advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code only), four ways to work, written scope and estimate after a first call. No foundations, nonprofits or agencies claimed as clients; every named program is a public example with no relationship. Price: labelled starting points copied from /cost/smart-contract-development-cost and /cost/enterprise-blockchain-cost. Not legal, tax or accounting advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # Blockchain for Nonprofit Grant Management: Tranches, Restricted Funds and Audit Trails
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", one project lead, clie
 
 **[Book a Free Strategy Call](/contact)** · [See what has been tried in grant tracking](#what-has-been-tried-in-grant-tracking)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, the keys and the grant data
 

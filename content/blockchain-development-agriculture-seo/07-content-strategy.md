@@ -53,7 +53,7 @@
 - Every number linked to a primary or named secondary source, dated.
 - Company-reported figures labelled (Covantis, Walmart test).
 - Illustrative case studies linked with "illustrative" in the anchor.
-- Company claims limited to "since 2014" and "1,000+ projects" once each, with [CONFIRM].
+- Company claims limited to "since 2022" and "1,000+ projects" once each, with [CONFIRM].
 
 ## 7. Conversion plan
 

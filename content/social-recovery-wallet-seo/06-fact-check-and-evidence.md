@@ -35,7 +35,7 @@ All checked **10 December 2026**. Status: **VP** verified against the primary so
 | 27 | `GuardianRecoveryAccount` sketch compiles: 0 errors, 0 warnings | solc 0.8.28 + @openzeppelin/contracts 5.4.0 (`C:\Users\pc\AppData\Local\Temp\claude\s\121019911556\scratchpad\sol`) | 10 Dec 2026 | VP |
 | 28 | Account abstraction add-on $15,000–$40,000 | `data/costs.ts` `web3-development-cost` FAQ "What is account abstraction…" | 10 Dec 2026 | SITE |
 | 29 | Non-custodial mobile wallet, single chain $47,000–$92,000 (incl. audit), 10–16 weeks | `data/costs.ts` `crypto-wallet-development-cost` table | 10 Dec 2026 | SITE |
-| 30 | Since 2014; 1,000+ projects; one project lead; client owns code/keys/accounts; independent audit of a frozen commit; four ways to work; written scope and estimate | Approved claims list | — | CO |
+| 30 | Since 2022; 1,000+ projects; one project lead; client owns code/keys/accounts; independent audit of a frozen commit; four ways to work; written scope and estimate | Approved claims list | — | CO |
 
 ## Legacy claims removed
 

@@ -21,7 +21,7 @@
         "@type": "Organization",
         "name": "Clickmasters Blockchain Technologies",
         "url": "https://clickmastersblockchaintechnologies.com",
-        "foundingDate": "2014"
+        "foundingDate": "2022"
       },
       "areaServed": {"@type": "Country", "name": "United States"},
       "offers": {
@@ -536,8 +536,8 @@
       "name": "Clickmasters Blockchain Technologies",
       "url": "https://clickmastersblockchaintechnologies.com",
       "logo": "https://clickmastersblockchaintechnologies.com/logo.png",
-      "description": "US blockchain development company founded in 2014. 1,000+ blockchain projects across financial services, real estate, enterprise, and consumer Web3.",
-      "foundingDate": "2014",
+      "description": "Blockchain development company founded in 2022. 1,000+ projects across financial services, real estate, enterprise, and consumer Web3.",
+      "foundingDate": "2022",
       "areaServed": {"@type": "Country", "name": "United States"},
       "knowsAbout": [
         "Smart Contract Development",
@@ -584,7 +584,7 @@
           "name": "How long have you been building blockchain systems?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Since 2014 — before Ethereum launched its mainnet. We have delivered 1,000+ blockchain projects across financial services, real estate, enterprise supply chain, and consumer Web3."
+            "text": "Founded in 2022, we have delivered 1,000+ projects across financial services, real estate, enterprise supply chain, and consumer Web3."
           }
         },
         {
@@ -622,7 +622,7 @@
     {
       "@type": "LocalBusiness",
       "name": "Clickmasters Blockchain Technologies",
-      "description": "Blockchain development serving New York since 2014.",
+      "description": "Blockchain development for New York businesses.",
       "url": "https://clickmastersblockchaintechnologies.com",
       "areaServed": "New York, NY",
       "hasOfferCatalog": {

@@ -56,6 +56,7 @@ import type {
 } from "@/lib/partner";
 import { splitHeading } from "@/lib/seo";
 import { titleAlt } from "@/lib/alt-text";
+import { company } from "@/config/company";
 
 /* =========================================================
    Types
@@ -371,8 +372,8 @@ export default function PartnerDetailPage({
         label: "Technical delivery",
       },
       {
-        value: "1,000+",
-        label: "Projects since 2014",
+        value: company.projectsDelivered.value,
+        label: "Projects delivered",
       },
     ],
     [partnerName, partnerType],

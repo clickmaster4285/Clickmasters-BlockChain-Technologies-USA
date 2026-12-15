@@ -58,7 +58,7 @@
 | Pages | Issue | Recommendation |
 |---|---|---|
 | /faqs/blockchain-development-consulting-enterprise | Repeats the target page's sample assessment and form; uses different deliverable names | Reduce it to a concise FAQ answer that links to the target, or 301 it to the target. At minimum, remove the duplicated sample and align the deliverable names |
-| /service/complete-blockchain-services-overview | Title "Blockchain Consulting and Development Services Overview" competes for consulting terms; thin; carries the unverified "1,000+ projects since 2014" | Retitle it as a services hub (e.g., "Blockchain Services Overview") and link to the target for consulting |
+| /service/complete-blockchain-services-overview | Title "Blockchain Consulting and Development Services Overview" competes for consulting terms; thin; carries the unverified "1,000+ projects since 2022" | Retitle it as a services hub (e.g., "Blockchain Services Overview") and link to the target for consulting |
 | Three blockchain-vs-database pages | Near-duplicates with conflicting throughput figures | Keep one canonical (recommended: /comparison/blockchain-vs-traditional-database); 301 or canonicalise the others; align figures |
 | Three public/private comparison pages, four Fabric/Ethereum pages, two Ethereum/Solana pages | Duplicates | Consolidate each set |
 | /tools/ vs /calculators/ scope template | Duplicate slug | Canonicalise |

@@ -89,7 +89,7 @@ The full list is in `10` §3. The 11 `[CONFIRM]` markers in file 06 show where t
 - in-house MPC cryptography
 - "40+ chains"
 - licensing or regulated status
-- named clients and project counts ("1,000+ projects since 2014")
+- named clients and project counts ("1,000+ projects since 2022")
 - unsourced statistics
 - audit results
 - any security guarantee

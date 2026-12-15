@@ -54,6 +54,6 @@
 | 1 | Decide 301 vs reposition for `/service/blockchain-development-supply-chain`; remove its unsourced ROI figures | High |
 | 2 | Rewrite or confirm the ROI calculator meta ("12 documented supply chain deployments") | High |
 | 3 | Add inbound links from logistics, agriculture, retail, food-safety and pharmaceutical pages (file 09 §6) | Medium |
-| 4 | Remove "since 2014" supply-chain-specific claims and unsourced statistics on logistics/agriculture/retail excerpts when those slugs are upgraded | Medium (handled per slug by other tasks) |
+| 4 | Remove "since 2022" supply-chain-specific claims and unsourced statistics on logistics/agriculture/retail excerpts when those slugs are upgraded | Medium (handled per slug by other tasks) |
 
 No new pages are recommended: every keyword in file 03 already has an owner.

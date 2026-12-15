@@ -41,7 +41,7 @@
 
 | Claim | Basis |
 |---|---|
-| Since 2014; 1,000+ projects | Approved |
+| Since 2022; 1,000+ projects | Approved |
 | One project lead; four ways to work | Approved |
 | Client owns code, data, infrastructure and provider accounts, keys | Approved (client ownership) |
 | Independent audit of a frozen commit before launch (for any smart contract code) | Approved |

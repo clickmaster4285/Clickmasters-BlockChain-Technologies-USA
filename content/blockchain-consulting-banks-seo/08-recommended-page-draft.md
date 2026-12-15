@@ -30,7 +30,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See what changed for banks in 2025 and 2026](#what-changed-for-banks-in-2025-and-2026)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own every deliverable, and any code, keys and vendor accounts
 

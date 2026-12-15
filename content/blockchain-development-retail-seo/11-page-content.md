@@ -15,7 +15,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-cart-delivery-method)
 
-- Building blockchain systems since 2014 [CONFIRM]
+- Building blockchain systems since 2022 [CONFIRM]
 - Physical tag security designed first
 - Customer data kept off-chain
 - You own the code, keys and accounts
@@ -32,7 +32,7 @@ This page is for teams that sell physical goods and want a record several outsid
 
 The live version of this page set out three uses: product authentication, crypto payment acceptance and NFT loyalty programs. All three stay and are expanded below, with corrections. A QR code alone can be copied, so authentication now starts with the tag. Crypto checkout has moved from niche plugins to mainstream processors that settle in dollars. And the best-known brand loyalty tokens of 2022 were closed, which shows what a tradable reward program has to plan for.
 
-Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a retail project the first deliverable is not a token contract. It is a program and obligations map: which items and channels are in scope, which tag or code each item carries, which systems hold customer, inventory and payment data, which processors and marketplaces are involved, and which consumer protection, payment and data rules apply. [CONFIRM: since 2014 and 1,000+ projects are approved positioning; no named retail client appears on the site]
+Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a retail project the first deliverable is not a token contract. It is a program and obligations map: which items and channels are in scope, which tag or code each item carries, which systems hold customer, inventory and payment data, which processors and marketplaces are involved, and which consumer protection, payment and data rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named retail client appears on the site]
 
 ## The Retail Problems a Shared Ledger Can Help With
 

@@ -1405,7 +1405,7 @@ export const resources = [
       },
       {
         type: "paragraph",
-        text: "Full-stack blockchain development with US regulatory expertise. 1,000+ projects since 2014. Best for: complete technical delivery from specification through production deployment. Written scope and estimate before development.",
+        text: "Full-stack blockchain development with US regulatory expertise. 1,000+ projects since 2022. Best for: complete technical delivery from specification through production deployment. Written scope and estimate before development.",
       },
     ],
     faqs: [],
@@ -1617,7 +1617,7 @@ export const resources = [
     slug: "hire-blockchain-developer",
     title: "Hire Blockchain Developer — US-Focused Blockchain Development Team",
     excerpt:
-      "After 1,000+ projects since 2014, here is the honest guide to hiring blockchain developers — what to look for, what to pay, and why a specialized team outperforms a solo hire.",
+      "After 1,000+ projects since 2022, here is the honest guide to hiring blockchain developers — what to look for, what to pay, and why a specialized team outperforms a solo hire.",
     category: "Hire",
     author: "ClickMasters Team",
     date: "2025-06-23",
@@ -1628,7 +1628,7 @@ export const resources = [
       title:
         "Hire Blockchain Developer — US-Focused Blockchain Development Team",
       description:
-        "After 1,000+ blockchain projects since 2014, here is the honest guide to hiring blockchain developers — what to look for, what to pay, and why a specialized team outperforms a solo hire.",
+        "After 1,000+ projects since 2022, here is the honest guide to hiring blockchain developers — what to look for, what to pay, and why a specialized team outperforms a solo hire.",
     },
     credibility: [
       "Market rates",

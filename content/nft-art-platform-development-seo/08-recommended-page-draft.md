@@ -30,7 +30,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See what has happened to NFT art platforms](#what-has-happened-to-nft-art-platforms)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, contracts, keys and collector data
 

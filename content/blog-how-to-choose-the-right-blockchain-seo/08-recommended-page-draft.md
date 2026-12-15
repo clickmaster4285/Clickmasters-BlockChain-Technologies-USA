@@ -24,7 +24,7 @@ URL: /blogs/how-to-choose-the-right-blockchain
 Breadcrumb: Home › Blog › How to Choose a Blockchain
 Primary keyword: how to choose the right blockchain (for business)
 Author: Clickmasters Blockchain Team · Published 5 December 2026
-No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2014" and "1,000+ projects". Every price is copied from a live site page (file 05 §4). Platform figures are dated snapshots (file 06 §2).
+No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2022" and "1,000+ projects". Every price is copied from a live site page (file 05 §4). Platform figures are dated snapshots (file 06 §2).
 -->
 
 # How to Choose the Right Blockchain for Your Business in 2026
@@ -237,7 +237,7 @@ A good partner shortens the selection, but it should not have a favorite platfor
 
 For a fuller checklist, see [how to choose a blockchain development company](/howto/how-to-choose-blockchain-development-company). If you want an independent recommendation before committing to any build, our [blockchain consulting](/service/blockchain-consulting) service covers feasibility, platform and vendor decisions.
 
-Clickmasters has been building blockchain systems since 2014, across 1,000+ projects. Once a platform is chosen, the work moves to building on it: [smart contract development](/service/smart-contract-development) for the on-chain rules, [mobile blockchain app development](/service/web3-mobile-app-development) for the customer-facing side, and [integration work](/process/blockchain-oracle-integration) that connects the chain to your data and systems.
+Clickmasters has been building blockchain systems since 2022, across 1,000+ projects. Once a platform is chosen, the work moves to building on it: [smart contract development](/service/smart-contract-development) for the on-chain rules, [mobile blockchain app development](/service/web3-mobile-app-development) for the customer-facing side, and [integration work](/process/blockchain-oracle-integration) that connects the chain to your data and systems.
 
 ## Frequently Asked Questions
 
@@ -306,4 +306,4 @@ Book a 30-minute call with a solution architect. Tell us who needs to trust whom
 
 **[Book a Free Strategy Call](/contact)** · [See how our process works](/process)
 
-*This guide is general information, current to 5 December 2026. Platform figures are dated snapshots and change often. It is not legal, tax or investment advice. Clickmasters Blockchain Technologies, building blockchain systems since 2014.*
+*This guide is general information, current to 5 December 2026. Platform figures are dated snapshots and change often. It is not legal, tax or investment advice. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*

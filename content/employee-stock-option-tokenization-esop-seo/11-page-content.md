@@ -8,7 +8,7 @@ URL: /service/employee-stock-option-tokenization-esop
 Breadcrumb: Home › Services › ESOP Tokenization
 Primary keyword: ESOP tokenization (secondary: tokenized employee equity, tokenized stock options, on-chain cap table, blockchain stock ledger, employee token grants, token vesting for employees, restricted token grants, equity vesting smart contract)
 Not targeted (owned elsewhere): "asset tokenization platform" / "asset tokenization company" (/service/asset-tokenization-platform, pillar), "asset tokenization cost" (/cost/asset-tokenization-cost), "asset tokenization legal structure" / SPVs (/process/asset-tokenization-legal-structure), "multi-tranche tokenization" (/service/asset-tokenization-multi-tranche-architecture), token launch vesting and tokenomics (/howto/how-to-launch-a-token), "token vesting attack vectors" (/service/defi-vesting-attack-vectors), stablecoin payroll and contractor payouts (/industries/blockchain-development-hr), fund and portfolio cap tables for investors (/service/blockchain-private-equity-venture-capital), "blockchain development for startups" (/service/blockchain-development-startups).
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/data, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No clients, cap table providers or transfer agents claimed. Price: labelled starting points copied from /cost/asset-tokenization-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal, tax or securities advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No clients, cap table providers or transfer agents claimed. Price: labelled starting points copied from /cost/asset-tokenization-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal, tax or securities advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # Employee Stock Option Tokenization: On-Chain Equity Records, Vesting and Token Grants
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See which records belong on a chain](#what-goes-on-chain-and-what-stays-off-chain)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, the keys and the equity data
 

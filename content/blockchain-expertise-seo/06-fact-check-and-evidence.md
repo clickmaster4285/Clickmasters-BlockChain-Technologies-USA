@@ -15,7 +15,7 @@
 
 | Claim | Source |
 |---|---|
-| Since 2014; 1,000+ projects | Approved |
+| Since 2022; 1,000+ projects | Approved |
 | Four areas and their bullet points; Solidity, Vyper, Rust or Go | Homepage `Dominate.tsx` |
 | Gas costs, wallet edge cases, indexing, upgrade patterns | Homepage `Benefits.tsx` |
 | Six sectors and what we build in each | Homepage `Audience.tsx` |

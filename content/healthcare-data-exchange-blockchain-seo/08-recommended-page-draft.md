@@ -20,7 +20,7 @@ URL: /service/healthcare-data-exchange-blockchain (unchanged)
 Breadcrumb: Home › Services › Healthcare Data Exchange Blockchain
 Primary keyword: healthcare data exchange blockchain (development). Secondary: blockchain healthcare data exchange, blockchain healthcare interoperability, FHIR blockchain integration, blockchain healthcare consent management / patient consent management blockchain, healthcare consent registry, blockchain record locator, blockchain healthcare audit trail, tamper-evident healthcare audit logs, healthcare data integrity blockchain, blockchain EHR integration.
 Not targeted (owned elsewhere): "blockchain development for healthcare" / "healthcare blockchain development company" / "healthcare blockchain solutions" (broad) / healthcare blockchain cost / "is blockchain HIPAA compliant" / "can PHI be stored on a blockchain" (/industries/blockchain-development-healthcare); clinical trials (/case-studies/case-study-clinical-trial-blockchain); DSCSA (/industries/blockchain-development-supply-chain); pharma (/service/blockchain-development-pharmaceutical); medical devices (/service/blockchain-medical-device-manufacturer); Fabric setup (/service/hyperledger-fabric-network-setup); consortium governance (/process/enterprise-blockchain-governance); on-chain vs off-chain storage in general (/comparison/on-chain-vs-off-chain-storage); enterprise blockchain cost (/cost/enterprise-blockchain-cost).
-Company claims: approved "since 2014", "1,000+ projects", one project lead, client owns code/keys/accounts, four ways to work; Trail of Bits, Certora, Cooley LLP and AWS partnerships (real, /partners). No healthcare client, deployment or outcome is claimed. Not used: client names, prices, timelines, BAAs signed by us, "HIPAA-compliant" as a product property, 24/7, uptime, awards, NDA, fixed price. Not legal advice. External facts are dated and sourced (file 06). The Solidity sketch compiles on solc 0.8.28 with OpenZeppelin Contracts 5.4.0 (12 Dec 2026); it has not been audited or unit-tested.
+Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/accounts, four ways to work; Trail of Bits, Certora, Cooley LLP and AWS partnerships (real, /partners). No healthcare client, deployment or outcome is claimed. Not used: client names, prices, timelines, BAAs signed by us, "HIPAA-compliant" as a product property, 24/7, uptime, awards, NDA, fixed price. Not legal advice. External facts are dated and sourced (file 06). The Solidity sketch compiles on solc 0.8.28 with OpenZeppelin Contracts 5.4.0 (12 Dec 2026); it has not been audited or unit-tested.
 -->
 
 # Healthcare Data Exchange Blockchain Development
@@ -31,7 +31,7 @@ We build for health information exchanges, hospital and health system networks, 
 
 **[Book a Free Strategy Call](/contact)** · [See how a request flows](#how-a-healthcare-data-exchange-blockchain-works)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys and vendor accounts
 
@@ -420,7 +420,7 @@ Buyers usually compare us with two other kinds of provider: interoperability pla
 | Code and keys | You own the code, contracts, keys and vendor accounts | Varies | Platform-owned |
 | Healthcare proof | We do not claim healthcare client deployments we cannot show; our healthcare examples on this site are illustrative | Varies; often unnamed or non-healthcare | Named customers |
 
-Clickmasters has built blockchain systems since 2014 across 1,000+ projects. That experience is in blockchain engineering, governance and security reviews generally; for healthcare we show architectures and illustrative case studies, and we say plainly which is which.
+Clickmasters has built blockchain systems since 2022 across 1,000+ projects. That experience is in blockchain engineering, governance and security reviews generally; for healthcare we show architectures and illustrative case studies, and we say plainly which is which.
 
 ## Related Services and Guides
 

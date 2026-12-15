@@ -11,12 +11,12 @@
 
 ## H1: Blockchain Development for Financial Services — Settlement, Compliance, and Capital Markets Infrastructure
 
-**H2: Since 2014, we have delivered 1,000+ blockchain projects for financial services businesses. We build permissioned ledgers, smart contract settlement systems, and DeFi infrastructure that operate inside your compliance framework — not around it.**
+**H2: Since 2022, we have delivered 1,000+ projects for financial services businesses. We build permissioned ledgers, smart contract settlement systems, and DeFi infrastructure that operate inside your compliance framework — not around it.**
 
 The financial services sector is where blockchain creates the most documentable, auditable business value: real-time settlement eliminates counterparty risk, smart contracts automate agreement enforcement, and immutable audit trails reduce regulatory preparation costs by 60–80%. According to Deloitte's 2024 Global Blockchain Survey, 76% of financial services executives expect blockchain to serve as a strong alternative to existing financial systems within five years.
 
 **Trust indicators:**
-- ✦ Financial services blockchain since 2014 — 11+ years
+- ✦ Financial services blockchain since 2022
 - ✦ 1,000+ projects including settlement networks, DeFi protocols, and tokenization platforms
 - ✦ FinCEN-aligned AML architecture on every US financial services build
 - ✦ Hyperledger Fabric, private Ethereum, Quorum — all enterprise financial platforms
@@ -111,6 +111,6 @@ Step 1: 30-minute call — NDA signed beforehand.
 Step 2: Regulatory and technical assessment — 2 weeks.
 Step 3: Fixed-scope proposal — compliance architecture and development cost itemized separately.
 
-*Founded 2014. 1,000+ Projects. FinCEN-aligned. Every contract audited.*
+*Founded in 2022. 1,000+ Projects. FinCEN-aligned. Every contract audited.*
 
 **SCHEMA:** Service + FAQPage on all FAQ items.

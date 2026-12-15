@@ -18,7 +18,7 @@ This is the full page draft. Its body is identical to `11-page-content.md`, whic
 
 ## `[CONFIRM]` markers
 
-1. "Building blockchain systems since 2014" and "1,000+ projects"; no named DeFi client on the site.
+1. "Founded in 2022" and "1,000+ projects"; no named DeFi client on the site.
 2. "Mutual NDA before the first call."
 3. The CAPITAL method: name, outputs and week ranges.
 4. Scope and pricing of post-launch risk management (FAQ 12).
@@ -33,7 +33,7 @@ This is the full page draft. Its body is identical to `11-page-content.md`, whic
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-capital-delivery-method)
 
-- Building blockchain systems since 2014 [CONFIRM]
+- Building blockchain systems since 2022 [CONFIRM]
 - Risk parameters simulated before code
 - Independent audit before mainnet
 - You own the code, keys and accounts
@@ -52,7 +52,7 @@ The previous version of this page listed protocol types and two FAQs with prices
 
 For depth on a single protocol type, see our pages on [perpetuals architecture](/service/defi-perpetuals-architecture), [stablecoin mechanisms](/service/defi-stablecoin-mechanisms), [staking reward distribution](/service/defi-staking-distribution-architecture) and [concentrated liquidity market making](/service/concentrated-liquidity-market-making). For early-stage budgets, see [blockchain development for startups](/service/blockchain-development-startups).
 
-Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a DeFi project the first deliverable is a written mechanism and risk specification: what the protocol does, which parameters can change and who can change them, which oracles it trusts, and how it behaves when prices drop fast. [CONFIRM: since 2014 and 1,000+ projects are approved positioning; no named DeFi client appears on the site]
+Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a DeFi project the first deliverable is a written mechanism and risk specification: what the protocol does, which parameters can change and who can change them, which oracles it trusts, and how it behaves when prices drop fast. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named DeFi client appears on the site]
 
 ## The DeFi Market in December 2026
 

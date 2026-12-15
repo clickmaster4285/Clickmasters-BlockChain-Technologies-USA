@@ -8,7 +8,7 @@ Outcome of every claim in file 01 §4:
 
 | # | Claim | Outcome | Reason |
 |---|---|---|---|
-| 1 | Energy blockchain since 2014 | Replaced | No energy client named; general "since 2014" kept once, [CONFIRM] |
+| 1 | Energy blockchain since 2022 | Replaced | No energy client named; general "since 2022" kept once, [CONFIRM] |
 | 2 | 1,000+ projects | Kept once, [CONFIRM] | Approved positioning |
 | 3 | US VCM > $2B in 2023 (BloombergNEF) | **Removed (wrong)** | Global VCM value was $723M in 2023 (Ecosystem Marketplace); no BNEF source found |
 | 4 | REC market $2.5B a year | **Removed (unverified)** | No original source |

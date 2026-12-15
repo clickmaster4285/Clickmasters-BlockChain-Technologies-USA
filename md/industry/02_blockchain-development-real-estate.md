@@ -11,12 +11,12 @@
 
 ## H1: Blockchain Development for Real Estate — Title Transfer, Tokenization, and Settlement Automation
 
-**H2: Real estate is the world's largest asset class — and one of its most operationally inefficient. We have delivered blockchain infrastructure for real estate businesses since 2014: tokenization platforms, smart contract settlement, and fractional ownership systems that reduce transaction cost, expand the investor pool, and create liquidity where none existed.**
+**H2: Real estate is the world's largest asset class — and one of its most operationally inefficient. We have delivered blockchain infrastructure for real estate businesses since 2022: tokenization platforms, smart contract settlement, and fractional ownership systems that reduce transaction cost, expand the investor pool, and create liquidity where none existed.**
 
 US real estate transactions average 30–45 days to close, involve 4–7 intermediaries, and cost 6–10% of transaction value in combined fees and closing costs. A significant portion of these costs exist to verify what could be verified cryptographically on a blockchain. The Boston Consulting Group estimates that tokenization of real-world assets — primarily real estate — will reach $16 trillion by 2030. The infrastructure for that market is being built now.
 
 **Trust indicators:**
-- ✦ Real estate blockchain development since 2014
+- ✦ Real estate blockchain development since 2022
 - ✦ 1,000+ projects including tokenization platforms and settlement systems
 - ✦ SEC Regulation D compliant fractional ownership platforms for US markets
 - ✦ Every smart contract independently audited before deployment
@@ -110,6 +110,6 @@ Step 1: 30-minute call — asset class, investor target, capital to raise.
 Step 2: Legal and technical assessment — SEC structure + platform scope.
 Step 3: Fixed-scope proposal — legal and development cost itemized.
 
-*Founded 2014. 1,000+ Projects. SEC-compliant. Every contract audited.*
+*Founded in 2022. 1,000+ Projects. SEC-compliant. Every contract audited.*
 
 **SCHEMA:** Service + FAQPage.

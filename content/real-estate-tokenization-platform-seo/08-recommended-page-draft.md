@@ -19,7 +19,7 @@ URL: /service/real-estate-tokenization-platform
 Breadcrumb: Home › Services › Real Estate Tokenization Platform
 Primary keyword: real estate tokenization platform (secondary: real estate tokenization platform development, build a real estate tokenization platform, property tokenization platform, real estate tokenization software, tokenized rent distribution, ERC-3643 real estate token)
 Not targeted (owned elsewhere): "asset tokenization platform" (/service/asset-tokenization-platform, pillar), "real estate tokenization" as a what-is / is-it-legal query and "blockchain for real estate" (/industries/blockchain-development-real-estate), "how to tokenize real estate" (/howto/how-to-tokenize-real-estate), "asset tokenization cost" / "real estate tokenization cost" (/cost/asset-tokenization-cost), "Reg D vs Reg A+ vs Reg CF" (/comparison/regulation-d-vs-regulation-a-plus-vs-cf), "asset tokenization legal structure" (/process/asset-tokenization-legal-structure), "REIT tokenization" (/service/blockchain-reit-tokenization), "real estate crowdfunding" (/service/blockchain-real-estate-crowdfunding), "multi-tranche tokenization" (/service/asset-tokenization-multi-tranche-architecture), "hire security token developer" (/hire/hire-security-token-developer), "real estate blockchain use cases" (/listicles/best-blockchain-use-cases-real-estate), "proptech blockchain" (/industries/blockchain-development-proptech).
-No [CONFIRM] items are in this file. Company claims: approved "since 2014", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; Cooley LLP, Fireblocks, Trail of Bits, Certora and OpenZeppelin partnerships (real, /partners). Not used: client names, prices, timelines, SLAs, 24/7, uptime, awards, NDA, fixed price. Not legal, tax or investment advice; we are not a broker-dealer, transfer agent or law firm. External facts are dated and sourced (file 06).
+No [CONFIRM] items are in this file. Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; Cooley LLP, Fireblocks, Trail of Bits, Certora and OpenZeppelin partnerships (real, /partners). Not used: client names, prices, timelines, SLAs, 24/7, uptime, awards, NDA, fixed price. Not legal, tax or investment advice; we are not a broker-dealer, transfer agent or law firm. External facts are dated and sourced (file 06).
 -->
 
 # Real Estate Tokenization Platform Development: SPVs, Investors and Rent Payouts
@@ -28,7 +28,7 @@ No [CONFIRM] items are in this file. Company claims: approved "since 2014", "1,0
 
 **[Book a Free Strategy Call](/contact)** · [See what changed in 2025 and 2026](#what-changed-in-2025-and-2026)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys and vendor accounts
 

@@ -19,6 +19,6 @@
 
 **Code:** `code/decide.ts.txt` type-checked with `tsc --strict` (TypeScript from the site's node_modules) and 14 assertions pass on Node 24.21 (`code/decide.test.ts.txt`).
 
-**Company claims:** "since 2014" only. No clients, deployments, certifications, BAAs or compliance claims. Disclaimer: not legal advice.
+**Company claims:** "since 2022" only. No clients, deployments, certifications, BAAs or compliance claims. Disclaimer: not legal advice.
 
 **Legal review recommended before publishing:** the consent instruments table (especially the Part 2 and WA MHMDA rows), the revocation paragraph citing 164.508(b)(5), and the emergency access section.

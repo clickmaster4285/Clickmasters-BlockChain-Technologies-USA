@@ -17,13 +17,13 @@
 
 ### H1: Crypto Exchange Development Cost in 2025 — CEX, DEX, and White-Label Platform Pricing
 
-**H2: We have built crypto exchange infrastructure since 2014 across 1,000+ blockchain projects. Here is what US businesses actually pay to build a cryptocurrency exchange — broken down by exchange type, required components, and compliance architecture.**
+**H2: We have built crypto exchange infrastructure since 2022 across 1,000+ projects. Here is what US businesses actually pay to build a cryptocurrency exchange — broken down by exchange type, required components, and compliance architecture.**
 
 The range of crypto exchange development quotes in the market is wide: $40,000 at the low end to $600,000+ for a full enterprise CEX. The variance is not arbitrary. A $40,000 exchange quote is almost always missing either the matching engine, the compliance architecture, the security audit, or the mobile application — or some combination of all four. This guide breaks down what a production-ready exchange actually requires and what each component costs.
 
 **Trust indicators:**
-- ✦ Crypto exchange development since 2014
-- ✦ 1,000+ blockchain projects across finance and fintech
+- ✦ Crypto exchange development since 2022
+- ✦ 1,000+ projects across finance and fintech
 - ✦ CEX, DEX, P2P, hybrid — every exchange model delivered
 - ✦ FinCEN-aligned AML and KYC architecture on every regulated build
 

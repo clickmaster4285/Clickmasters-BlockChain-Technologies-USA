@@ -18,7 +18,7 @@ This is the full page draft. Its body is identical to `11-page-content.md`, whic
 
 ## `[CONFIRM]` markers
 
-1. "Since 2014 across 1,000+ projects" — no HR client named on the site.
+1. "Since 2022 across 1,000+ projects" — no HR client named on the site.
 2. "Mutual NDA before the first call."
 3. HIRED method name, outputs and week ranges.
 4. Timelines not on the cost pages: ATS integration 6–12 weeks; single smart contract 4–10 weeks.
@@ -35,7 +35,7 @@ This is the full page draft. Its body is identical to `11-page-content.md`, whic
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-hired-delivery-method)
 
-- Building blockchain systems since 2014 [CONFIRM]
+- Building blockchain systems since 2022 [CONFIRM]
 - FCRA, I-9 and wage rules mapped
 - No candidate data on-chain
 - You own the code, keys and accounts
@@ -54,7 +54,7 @@ The live version of this page described three uses and a case study: employee cr
 
 Credential issuance by universities, colleges and training providers is covered on our page on [blockchain development for education](/industries/blockchain-development-education). Cross-border business payments in general are covered on [blockchain development for fintech](/industries/blockchain-development-fintech), and self-sovereign identity on our [blockchain customer identity management](/comparison/blockchain-customer-identity-management) comparison. This page covers the employer: checking candidates, onboarding them and paying the workforce.
 
-Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On an HR project the first deliverable is not a smart contract. It is a hiring and payment map: which checks are made, by whom and with what consent, which records come from which issuers, how workers are classified and paid in each country, and which background-check, anti-discrimination, immigration, wage, tax, privacy and sanctions rules apply. [CONFIRM: since 2014 and 1,000+ projects are approved positioning; no named HR client appears on the site]
+Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On an HR project the first deliverable is not a smart contract. It is a hiring and payment map: which checks are made, by whom and with what consent, which records come from which issuers, how workers are classified and paid in each country, and which background-check, anti-discrimination, immigration, wage, tax, privacy and sanctions rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named HR client appears on the site]
 
 ## The Workforce Problems a Shared Ledger Can Help With
 

@@ -39,7 +39,7 @@ External URLs on the page: 21 unique. 19 returned 200 to curl on 8 Dec 2026; dsc
 | 29 | Wholesale distributors store prescription drugs at appropriate temperatures per labeling or compendium | 21 CFR 205.50(c), https://www.law.cornell.edu/cfr/text/21/205.50 | current | VS (200; Part 205 is the federal guideline for state licensing of wholesale distributors) |
 | 30 | Amazon Managed Blockchain stopped accepting new customers on 29 Oct 2026 | https://docs.aws.amazon.com/managed-blockchain/latest/hyperledger-fabric-dev/managed-blockchain-end-of-support.html (200); owner brief | 29 Oct 2026 | VP (as used in other packages) |
 | 31 | Cost rows: use case assessment $15,000–$30,000, 2–4 weeks; focused pilot $100,000–$200,000 incl. audit, 12–18 weeks; consortium network $430,000–$840,000+, 36–52 weeks; SAP integration +$40,000–$100,000 | `data/costs.ts` ~934–936 (`/cost/enterprise-blockchain-cost`) | Dec 2026 | SITE |
-| 32 | Since 2014; 1,000+ projects; client owns code, keys and accounts; independent audit of a frozen commit; one project lead; four ways to work | Owner-approved claims | — | CO |
+| 32 | Since 2022; 1,000+ projects; client owns code, keys and accounts; independent audit of a frozen commit; one project lead; four ways to work | Owner-approved claims | — | CO |
 | 33 | Trail of Bits, Certora, Cooley LLP are partners | /partners (owner confirmed the nine partnerships, 8 Dec 2026) | — | CO |
 
 ## 2. Claims considered and not used

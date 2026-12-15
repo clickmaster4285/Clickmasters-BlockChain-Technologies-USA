@@ -9,7 +9,7 @@
 | Element | Live value | Assessment |
 |---|---|---|
 | `<title>` | Blockchain Development for Energy \| Clickmasters | 48 chars. Good: primary keyword first. Not pinned in `config/title-overrides-2026.ts` (generated from the entry) |
-| Meta description | We have built energy sector blockchain infrastructure since 2014. We build renewable energy certificate trading platforms, carbon credit tokenization systems. | 157 chars, truncated mid-list (the entry's 199-char excerpt cut by the template). Leads with an unverified company claim; no keyword at the start; peer-to-peer trading missing |
+| Meta description | We have built energy sector blockchain infrastructure since 2022. We build renewable energy certificate trading platforms, carbon credit tokenization systems. | 157 chars, truncated mid-list (the entry's 199-char excerpt cut by the template). Leads with an unverified company claim; no keyword at the start; peer-to-peer trading missing |
 | Canonical | https://clickmastersblockchaintechnologies.com/industries/blockchain-development-energy | Correct, self-referencing |
 | Robots | index, follow | Indexable |
 | OG title / description | Same as title / description | OG image is `/assets/energy-industry.svg`; SVG is not supported as an OG image by most social platforms |
@@ -41,9 +41,9 @@ Problems: the use cases are sibling H2s of their own parent; the parent H2 is em
 
 ## 3. Verbatim content inventory (entry copy)
 
-**Hero:** "Renewable Certificates, Carbon Credits, and Peer-to-Peer Trading — We have built energy sector blockchain infrastructure since 2014. 1,000+ blockchain projects. We build renewable energy certificate trading platforms, carbon credit tokenization systems, and peer-to-peer energy trading networks that create verifiable, tradeable markets for clean energy attributes."
+**Hero:** "Renewable Certificates, Carbon Credits, and Peer-to-Peer Trading — We have built energy sector blockchain infrastructure since 2022. 1,000+ projects. We build renewable energy certificate trading platforms, carbon credit tokenization systems, and peer-to-peer energy trading networks that create verifiable, tradeable markets for clean energy attributes."
 
-**Credibility chips:** Energy since 2014 · 1,000+ projects · Carbon credit tokenization · FERC-aware design
+**Credibility chips:** Energy since 2022 · 1,000+ projects · Carbon credit tokenization · FERC-aware design
 
 **Executive answer (featuredAnswer):** "US voluntary carbon market transaction volume exceeded $2 billion in 2023, according to BloombergNEF. Renewable Energy Certificate (REC) trading is a $2.5 billion annual market. Both markets are plagued by double-counting fraud and opacity that blockchain's immutability directly addresses. According to the Rocky Mountain Institute, blockchain-based energy attribute tracking could eliminate $500M annually in REC verification cost."
 
@@ -69,8 +69,8 @@ Problems: the use cases are sibling H2s of their own parent; the parent H2 is em
 
 | # | Claim | Status | Evidence | Action |
 |---|---|---|---|---|
-| 1 | "Built energy sector blockchain infrastructure since 2014" | Unverified | No energy client or project named anywhere on the site | Replace with the approved "since 2014 / 1,000+ projects" positioning, once, marked [CONFIRM]; drop "energy since 2014" chip |
-| 2 | "1,000+ blockchain projects" | Unverified (approved positioning) | Style guide | Keep once, [CONFIRM] |
+| 1 | "Built energy sector blockchain infrastructure since 2022" | Unverified | No energy client or project named anywhere on the site | Replace with the approved "since 2022 / 1,000+ projects" positioning, once, marked [CONFIRM]; drop "energy since 2022" chip |
+| 2 | "1,000+ projects" | Unverified (approved positioning) | Style guide | Keep once, [CONFIRM] |
 | 3 | US voluntary carbon market volume > $2B in 2023 (BloombergNEF) | Wrong / unsupported | Ecosystem Marketplace measured the global VCM at $723M in 2023 and $535M in 2024; a US-only figure above $2B is not plausible and no BNEF source was found | Remove; replace with Ecosystem Marketplace figures |
 | 4 | REC trading is a $2.5B annual market | Unverified | No original source found | Remove |
 | 5 | RMI: blockchain could eliminate $500M a year in REC verification cost | Unverified | RMI's blockchain and Energy Web material contains no such figure | Remove |
@@ -109,7 +109,7 @@ Problems: the use cases are sibling H2s of their own parent; the parent H2 is em
 |---|---|---|
 | Slug, id, image, category, author, date | Meta description (peer-to-peer added, claim removed) | BloombergNEF $2B, $2.5B REC market, RMI $500M |
 | The three use cases | Double-counting explanation (token vs registry) | Case study as a result claim |
-| ERC-1155 and burn-on-retirement | "Paper-based tracking" → electronic tracking systems | "Energy since 2014" chip |
+| ERC-1155 and burn-on-retirement | "Paper-based tracking" → electronic tracking systems | "Energy since 2022" chip |
 | Both FAQs (expanded) | P2P regulatory answer | "Eliminates reconciliation cost" |
 | CTA intent | Heading hierarchy | |
 

@@ -5,7 +5,7 @@
 | Element | Current (live) | Recommended and applied | Length |
 |---|---|---|---|
 | `<title>` | Blockchain Development for Gaming \| Clickmasters (slug-generated) | Blockchain Development for Gaming \| Clickmasters, now pinned in `config/title-overrides-2026.ts` | 48 chars (well under ~555 px) |
-| Meta description | Cut-down excerpt leading with "since 2014" | Blockchain development for gaming: NFT in-game assets, player-owned economies and reward systems, built around app store rules and SEC, FTC and COPPA law. | 154 chars; equals `excerpt` and the description override; unique on the site (grep) |
+| Meta description | Cut-down excerpt leading with "since 2022" | Blockchain development for gaming: NFT in-game assets, player-owned economies and reward systems, built around app store rules and SEC, FTC and COPPA law. | 154 chars; equals `excerpt` and the description override; unique on the site (grep) |
 | H1 | 99-char title split into H1 + subtitle | Blockchain Development for Gaming: NFT Assets and Player Economies | 66 chars |
 | URL | `/industries/blockchain-development-gaming` | Unchanged | — |
 | Canonical | Self | Self (template) | — |

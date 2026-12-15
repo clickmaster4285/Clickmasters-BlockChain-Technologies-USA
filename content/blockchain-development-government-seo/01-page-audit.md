@@ -27,8 +27,8 @@
 ## 3. Content inventory (verbatim from the entry before the edit)
 
 - **Title:** "Blockchain Development for Government — Land Records, Voting Systems, and Public Procurement Transparency"
-- **Excerpt:** "We have built government and public sector blockchain infrastructure since 2014. We build permissioned blockchain systems for land registries, procurement transparency, and benefit payment automation."
-- **Credibility chips:** Government since 2014 · 1,000+ projects · FedRAMP-ready · Procurement case study
+- **Excerpt:** "We have built government and public sector blockchain infrastructure since 2022. We build permissioned blockchain systems for land registries, procurement transparency, and benefit payment automation."
+- **Credibility chips:** Government since 2022 · 1,000+ projects · FedRAMP-ready · Procurement case study
 - **Featured answer:** "US government IT procurement spends $92 billion annually. Inefficiencies in land recording, benefit distribution, and public procurement cost taxpayers an estimated $175 billion in fraud, duplication, and administrative waste per year. Blockchain's immutable, transparent audit trail addresses these problems structurally — not through process improvement, but through architectural change."
 - **Procurement Transparency:** "Public procurement records on blockchain: RFP issuance, bid submission, evaluation scoring, award, and contract performance — all recorded immutably and publicly verifiable. Eliminates bid manipulation and contract fraud through transparency."
 - **Benefits Payment Automation:** "Government benefits (housing assistance, food assistance, unemployment) issued as smart contract-governed digital tokens that auto-release on eligibility verification — reducing administrative overhead and eliminating payment fraud through blockchain identity verification."
@@ -43,7 +43,7 @@
 
 | # | Claim | Status | Action |
 |---|---|---|---|
-| 1 | Government blockchain infrastructure since 2014 | Unverified; no government client named | Generalised; [CONFIRM] |
+| 1 | Government blockchain infrastructure since 2022 | Unverified; no government client named | Generalised; [CONFIRM] |
 | 2 | 1,000+ projects | Company positioning | Kept once; [CONFIRM] |
 | 3 | "US government IT procurement spends $92 billion annually" | **Wrong:** FY2021 IT budget request (not procurement), now out of date | Removed |
 | 4 | "$175 billion in fraud, duplication, and administrative waste" | **No source** | Replaced with GAO FY2025 improper payments (~$186bn) and GAO fraud range ($233–521bn), labelled as not comparable |

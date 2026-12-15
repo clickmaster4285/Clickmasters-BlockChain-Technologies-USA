@@ -15,7 +15,7 @@ const industries = [
       description: "We design and build tokenization, settlement and shared-ledger systems for banks, asset managers and market infrastructure firms. Regulatory mapping, audited contracts and core-system integration are planned together from the first week.",
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "Permissioned and public-chain delivery",
       "US regulatory mapping in discovery",
       "Independent audit before go-live",
@@ -35,7 +35,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2014 and has delivered 1,000+ projects across finance, real estate and enterprise. For a financial client the deliverable is rarely a single smart contract. It is a ledger design, the controls around it, and the integrations that let treasury, operations and compliance teams use it without changing how they report.",
+        text: "Clickmasters has built blockchain systems since 2022 and has delivered 1,000+ projects across finance, real estate and enterprise. For a financial client the deliverable is rarely a single smart contract. It is a ledger design, the controls around it, and the integrations that let treasury, operations and compliance teams use it without changing how they report.",
       },
       {
         type: "paragraph",
@@ -655,7 +655,7 @@ const industries = [
       description: "We design and build shared traceability ledgers for manufacturers, pharmaceutical companies, food brands and consumer goods makers. Partner data agreements, regulatory records and ERP integration are planned together, and we tell you when a shared database will do the job instead.",
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "GS1 EPCIS-based event design",
       "FSMA 204, DSCSA and UFLPA mapping",
       "Independent review before go-live",
@@ -679,7 +679,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2014. On a supply chain project the main deliverable is less a smart contract than a data agreement: which events each partner records, in which standard format, who can see them, and how the shared record answers a regulator's request on time.",
+        text: "Clickmasters has built blockchain systems since 2022. On a supply chain project the main deliverable is less a smart contract than a data agreement: which events each partner records, in which standard format, who can see them, and how the shared record answers a regulator's request on time.",
       },
       {
         type: "paragraph",
@@ -1284,7 +1284,7 @@ const industries = [
       description: "We design and build permissioned ledgers for health systems, payers, research sponsors and pharmaceutical companies. Protected health information stays in your own systems; the ledger records consent, access and record-integrity events that several organizations need to agree on. HIPAA, FDA and state privacy rules are mapped before any code is written.",
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "PHI kept off-chain by design",
       "HIPAA, Part 11 and TEFCA mapping",
       "Independent review before go-live",
@@ -1304,7 +1304,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2014 and has delivered 1,000+ projects across industries. On a healthcare project the first deliverable is a data boundary, not a smart contract: a written map of which data is protected health information (PHI), which systems hold it, and which small set of non-identifying facts the participants will share on a ledger. Everything else on this page follows from that boundary.",
+        text: "Clickmasters has built blockchain systems since 2022 and has delivered 1,000+ projects across industries. On a healthcare project the first deliverable is a data boundary, not a smart contract: a written map of which data is protected health information (PHI), which systems hold it, and which small set of non-identifying facts the participants will share on a ledger. Everything else on this page follows from that boundary.",
       },
       {
         type: "paragraph",
@@ -1929,7 +1929,7 @@ const industries = [
       description: "We design and build parametric products, claims data exchanges and reinsurance records on blockchain for carriers, MGAs, reinsurers and brokers. Policyholder data stays in your own systems and the filed policy form stays the contract. State insurance law, NAIC data security rules and OFAC sanctions screening are mapped before any code is written."
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "Policyholder data kept off-chain",
       "State, NAIC and OFAC rules mapped",
       "Independent review before go-live"
@@ -1949,7 +1949,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2014 and has delivered 1,000+ projects across industries. On an insurance project the first deliverable is not a smart contract. It is a coverage and obligations map: which product is in scope, which state's law and which filed policy form govern it, which personal data stays in your systems, and which small set of facts the participants will share. The code then executes the terms of the filed policy. It does not replace them."
+        text: "Clickmasters has built blockchain systems since 2022 and has delivered 1,000+ projects across industries. On an insurance project the first deliverable is not a smart contract. It is a coverage and obligations map: which product is in scope, which state's law and which filed policy form govern it, which personal data stays in your systems, and which small set of facts the participants will share. The code then executes the terms of the filed policy. It does not replace them."
       },
       {
         type: "paragraph",
@@ -2601,7 +2601,7 @@ const industries = [
       description: "We design and build NFT in-game assets, player-owned economies and reward systems for game studios and publishers. The game has to be worth playing without the token, and the economy is modelled and stress-tested before any contract is written. App store rules and securities, gambling and children's privacy questions are mapped before you commit a budget."
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "Economy modelled before any code",
       "Steam, Apple and Google Play rules mapped",
       "Independent contract review before launch"
@@ -2625,7 +2625,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a game project the first deliverable is not a token contract. It is a loop, platform and regulatory map: which part of the game loop the chain touches, which stores the game ships on and what they allow, whether any token can be exchanged for money, and whether children play the game."
+        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a game project the first deliverable is not a token contract. It is a loop, platform and regulatory map: which part of the game loop the chain touches, which stores the game ships on and what they allow, whether any token can be exchanged for money, and whether children play the game."
       },
       {
         type: "paragraph",
@@ -3381,7 +3381,7 @@ const industries = [
       description: "We build renewable energy certificate platforms, carbon credit tokenization systems and peer-to-peer energy trading software for generators, utilities, traders and corporate buyers. The registry that issues a certificate stays the record that counts, and meter and project data are checked before anything goes on a ledger. FERC, state utility and registry rules are mapped before you commit a budget."
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "Registry stays the source of truth",
       "FERC and state rules mapped first",
       "Independent contract review before launch"
@@ -3405,7 +3405,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On an energy project the first deliverable is not a token contract. It is a market and obligations map: which registry issues the attribute, what its terms allow, who must be able to verify each transfer, which meters and data sources feed the record, and which federal and state rules apply to the transaction."
+        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On an energy project the first deliverable is not a token contract. It is a market and obligations map: which registry issues the attribute, what its terms allow, who must be able to verify each transfer, which meters and data sources feed the record, and which federal and state rules apply to the transaction."
       },
       {
         type: "heading",
@@ -4108,7 +4108,7 @@ const industries = [
       description: "We build tokenized property offerings, deed and title record systems and closing settlement workflows for sponsors, fund managers, title and escrow companies, lenders and recorders. The deed recorded with the county stays the legal record of ownership, and the securities route is chosen with your counsel before any token is designed."
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "County record stays the legal title",
       "Securities route chosen before code",
       "Independent contract review before launch"
@@ -4132,7 +4132,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a real estate project the first deliverable is not a token contract. It is a transaction and obligations map: which entity holds title, which county records it, which securities exemption the offering will use, who acts as transfer agent and escrow holder, which payment rails move the money, and which reporting duties apply."
+        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a real estate project the first deliverable is not a token contract. It is a transaction and obligations map: which entity holds title, which county records it, which securities exemption the offering will use, who acts as transfer agent and escrow holder, which payment rails move the money, and which reporting duties apply."
       },
       {
         type: "heading",
@@ -4857,7 +4857,7 @@ const industries = [
       description: "We build product authentication and digital product passports, tokenized loyalty programs and crypto or stablecoin checkout for brands, retailers, marketplaces and resale platforms. Each design starts with what a ledger cannot fix on its own: the tag on the item, the customer who does not want a wallet, and the refund, tax and money-transmission rules.",
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "Physical tag security designed first",
       "Customer data kept off-chain",
       "Independent contract review before launch",
@@ -4881,7 +4881,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a retail project the first deliverable is not a token contract. It is a program and obligations map: which items and channels are in scope, which tag or code each item carries, which systems hold customer, inventory and payment data, which processors and marketplaces are involved, and which consumer protection, payment and data rules apply.",
+        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a retail project the first deliverable is not a token contract. It is a program and obligations map: which items and channels are in scope, which tag or code each item carries, which systems hold customer, inventory and payment data, which processors and marketplaces are involved, and which consumer protection, payment and data rules apply.",
       },
       {
         type: "heading",
@@ -5503,7 +5503,7 @@ const industries = [
       description: "We design and build shared ledgers for growers, packers, cooperatives, grain merchants, food companies and agricultural insurers: lot traceability, certification and origin records, trade documents and index-based crop insurance contracts. Farm data stays in each party's own systems, and FSMA 204, USDA organic, EUDR, insurance and payment rules are mapped before any code is written."
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "Farm data stays off-chain",
       "FSMA 204, NOP and EUDR fields mapped",
       "Independent review before go-live"
@@ -5531,7 +5531,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On an agriculture project the first deliverable is not a smart contract. It is a farm-to-buyer data map: which lots, fields and animals are in scope, who records each event and on what device, which certificates and contracts each record depends on, and which food safety, organic, export, insurance and payment rules apply."
+        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On an agriculture project the first deliverable is not a smart contract. It is a farm-to-buyer data map: which lots, fields and animals are in scope, who records each event and on what device, which certificates and contracts each record depends on, and which food safety, organic, export, insurance and payment rules apply."
       },
       {
         type: "heading",
@@ -6192,7 +6192,7 @@ const industries = [
       description: "We design and build credential issuance and verification systems for universities, colleges, school systems, training providers and professional bodies: digital diplomas, transcripts and learner records, badges, continuing education credits and research records. Credentials follow W3C and 1EdTech standards, student records stay in the institution's systems, and FERPA, accessibility and regulator rules are mapped before any code is written."
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "Student records stay off-chain",
       "W3C VC 2.0 and Open Badges 3.0",
       "Independent review before go-live"
@@ -6220,7 +6220,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On an education project the first deliverable is not a smart contract. It is a credential and obligations map: which credentials are in scope, who signs each one and with which key, which systems hold the source record, who will verify them and how, and which student privacy, accessibility and regulator rules apply."
+        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On an education project the first deliverable is not a smart contract. It is a credential and obligations map: which credentials are in scope, who signs each one and with which key, which systems hold the source record, who will verify them and how, and which student privacy, accessibility and regulator rules apply."
       },
       {
         type: "heading",
@@ -6667,7 +6667,7 @@ const industries = [
       description: "We design and build royalty, rights and fan systems for labels, publishers, distributors, studios, streaming and live event companies: royalty splits and payouts, rights and licence records, content provenance, fan access passes and ticketing. Rates, usage and fan data stay in each company's systems, and copyright, securities, ticketing, payment and tax rules are mapped before any code is written."
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "DDEX, ISRC and ISWC data first",
       "Securities and ticketing rules mapped",
       "Independent review before go-live"
@@ -6695,7 +6695,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a media project the first deliverable is not a smart contract. It is a rights and revenue map: which works, recordings and titles are in scope, which identifiers and agreements define who owns what, where revenue arrives and on what schedule, who must be paid and reported to, and which copyright, securities, ticketing, payment and tax rules apply."
+        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a media project the first deliverable is not a smart contract. It is a rights and revenue map: which works, recordings and titles are in scope, which identifiers and agreements define who owns what, where revenue arrives and on what schedule, who must be paid and reported to, and which copyright, securities, ticketing, payment and tax rules apply."
       },
       {
         type: "heading",
@@ -7152,7 +7152,7 @@ const industries = [
       description: "We design and build shared records for shippers, brokers, carriers, forwarders, ocean carriers, terminals and freight payers: electronic bills of lading and proof of delivery, carrier vetting records, freight invoice audit and payment, accessorial charges and shipment condition events. Rates and driver data stay in each company's systems, and document-of-title, FMCSA, ocean shipping, customs and payment rules are mapped before any code is written."
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "DCSA, UCC Article 7 and FMCSA rules mapped",
       "TMS and freight audit integration",
       "Independent review before go-live"
@@ -7180,7 +7180,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a logistics project the first deliverable is not a smart contract. It is a lane and document map: which lanes, modes and partners are in scope, which documents and data each handover produces, who must trust them, where money changes hands, and which transport, customs, ocean shipping and payment rules apply."
+        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a logistics project the first deliverable is not a smart contract. It is a lane and document map: which lanes, modes and partners are in scope, which documents and data each handover produces, who must trust them, where money changes hands, and which transport, customs, ocean shipping and payment rules apply."
       },
       {
         type: "heading",
@@ -7634,7 +7634,7 @@ const industries = [
       description: "We design and build tamper-evident record systems for federal, state and local agencies and their integrators: public records integrity, procurement and benefits audit trails, trust lists for government-issued credentials, recorder data and election chain-of-custody logs. Records and personal data stay in agency systems, and security, records, procurement, privacy, accessibility and election rules are mapped before any code is written."
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "NIST SP 800-53 controls mapped",
       "No personal data on-chain",
       "Independent review before go-live"
@@ -7662,7 +7662,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a government project the first deliverable is not a smart contract. It is a records and obligations map: which records and decisions are in scope, who creates and signs each one, which must stay confidential and for how long, who needs to verify them, and which security, records, procurement, privacy, accessibility and election rules apply."
+        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a government project the first deliverable is not a smart contract. It is a records and obligations map: which records and decisions are in scope, who creates and signs each one, which must stay confidential and for how long, who needs to verify them, and which security, records, procurement, privacy, accessibility and election rules apply."
       },
       {
         type: "heading",
@@ -8125,7 +8125,7 @@ const industries = [
       description: "We design and build verification and payment systems for employers, staffing firms, screening companies, HR platforms and employer-of-record providers: checks of work history and credentials, candidate identity checks, contractor payouts in regulated stablecoins and portable work records. Worker data stays in HR and screening systems, and background-check, immigration, wage, tax, privacy and sanctions rules are mapped before any code is written."
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "FCRA, I-9 and wage rules mapped",
       "No candidate data on-chain",
       "Independent review before go-live"
@@ -8153,7 +8153,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On an HR project the first deliverable is not a smart contract. It is a hiring and payment map: which checks are made, by whom and with what consent, which records come from which issuers, how workers are classified and paid in each country, and which background-check, anti-discrimination, immigration, wage, tax, privacy and sanctions rules apply."
+        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On an HR project the first deliverable is not a smart contract. It is a hiring and payment map: which checks are made, by whom and with what consent, which records come from which issuers, how workers are classified and paid in each country, and which background-check, anti-discrimination, immigration, wage, tax, privacy and sanctions rules apply."
       },
       {
         type: "heading",
@@ -8608,7 +8608,7 @@ const industries = [
       description: "We design and build shared records for property managers, landlords, proptech platforms, lenders, appraisers, insurers and building owners: lease and rent records, security deposits, tenant-consented rental history, property data and building energy and maintenance data. Tenant data stays in property and screening systems, and landlord-tenant, FCRA, fair housing, payment and building performance rules are mapped before any code is written."
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "State landlord-tenant rules mapped",
       "No tenant data on-chain",
       "Independent review before go-live"
@@ -8636,7 +8636,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a proptech project the first deliverable is not a smart contract. It is a property data and obligations map: which properties, units and parties are in scope, which records each party creates and relies on, which payments flow and when, and which landlord-tenant, consumer reporting, fair housing, payment, building performance and privacy rules apply in each state and city."
+        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a proptech project the first deliverable is not a smart contract. It is a property data and obligations map: which properties, units and parties are in scope, which records each party creates and relies on, which payments flow and when, and which landlord-tenant, consumer reporting, fair housing, payment, building performance and privacy rules apply in each state and city."
       },
       {
         type: "heading",
@@ -9105,7 +9105,7 @@ const industries = [
       description: "We design and build stablecoin and crypto features for payment companies, neobanks and their partner banks, remittance and wallet apps, lenders and marketplaces: stablecoin pay-ins and payouts, cross-border transfers, crypto buy, sell and hold through licensed partners, crypto-backed lending and compliance tooling. Money flows, licences and partner bank reconciliation are mapped before any code is written."
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "Licensing, BSA and GENIUS Act mapped",
       "Ledgers reconciled to bank records",
       "Independent review before go-live"
@@ -9133,7 +9133,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a fintech project the first deliverable is not a smart contract. It is a money flow and licence map: where customer funds sit at each step, which entity holds which licence, which partner bank, stablecoin issuer and on- and off-ramp providers are involved, and which state, federal and card-network rules apply."
+        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a fintech project the first deliverable is not a smart contract. It is a money flow and licence map: where customer funds sit at each step, which entity holds which licence, which partner bank, stablecoin issuer and on- and off-ramp providers are involved, and which state, federal and card-network rules apply."
       },
       {
         type: "heading",
@@ -9590,7 +9590,7 @@ const industries = [
       description: "We design and build blockchain records and smart contracts for law firms, legal technology companies and legal departments: document attestation and timestamps, evidence and chain-of-custody records, escrow and settlement records, smart legal contracts and DAO legal wrappers. Documents, keys, funds and the evidence, ethics and entity rules are mapped with your counsel before any code is written."
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "Evidence rules and bar opinions mapped",
       "Hashes on-chain, client documents off-chain",
       "Independent review before go-live"
@@ -9618,7 +9618,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a legal project the first deliverable is not a smart contract. It is a matter and rules map: which documents, parties and funds are involved, who holds keys and money, what must stay confidential, which evidence and ethics rules apply, and which outside counsel signs off."
+        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a legal project the first deliverable is not a smart contract. It is a matter and rules map: which documents, parties and funds are involved, who holds keys and money, what must stay confidential, which evidence and ethics rules apply, and which outside counsel signs off."
       },
       {
         type: "heading",
@@ -10075,7 +10075,7 @@ const industries = [
       description: "We help owner-run US businesses decide what blockchain is worth using, and build it when it is: stablecoin and crypto payments through mainstream processors, payouts to overseas contractors and suppliers, loyalty rewards, milestone payments, product records and small-farm traceability. Processor options, fees, refunds and tax records are compared before any build is quoted."
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "Processor options compared before any build",
       "Fees, refunds and tax records mapped",
       "Independent review before go-live"
@@ -10103,7 +10103,7 @@ const industries = [
       },
       {
         type: "paragraph",
-        text: "Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a small business project the first deliverable is not a smart contract. It is a short fit and cost review: which customers or partners actually want to pay or be paid this way, which processor already offers it, what it costs per month, and the one or two places a small build might pay for itself."
+        text: "Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a small business project the first deliverable is not a smart contract. It is a short fit and cost review: which customers or partners actually want to pay or be paid this way, which processor already offers it, what it costs per month, and the one or two places a small build might pay for itself."
       },
       {
         type: "heading",

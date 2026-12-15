@@ -7,7 +7,7 @@ Meta description: Blockchain solutions by industry: compare 18 sectors by what i
 URL: /industries
 Breadcrumb: Home › Industries
 Primary keyword: blockchain solutions by industry
-No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2014" and "1,000+ projects". Prices come only from industry pages and cost guides without [CONFIRM] markers (file 05 §3). External facts are dated and sourced (file 06).
+No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2022" and "1,000+ projects". Prices come only from industry pages and cost guides without [CONFIRM] markers (file 05 §3). External facts are dated and sourced (file 06).
 -->
 
 # Blockchain Solutions by Industry
@@ -16,7 +16,7 @@ No [CONFIRM] items are in this file. Company claims are limited to the approved 
 
 **[Book a Free Strategy Call](/contact)** · [Find your industry](#find-your-industry)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - 18 industry guides
 
@@ -201,4 +201,4 @@ Book a 30-minute call with a solution architect. Tell us your industry and the p
 
 **[Book a Free Strategy Call](/contact)** · [Estimate your project](/calculators/blockchain-development-cost-estimator)
 
-*Status, figures and regulatory dates are current to 5 December 2026. Nothing on this page is legal advice. Clickmasters Blockchain Technologies, building blockchain systems since 2014.*
+*Status, figures and regulatory dates are current to 5 December 2026. Nothing on this page is legal advice. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*

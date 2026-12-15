@@ -16,7 +16,7 @@ export default {
         body += text(80, 236, "Lose the phone,", { size: 46, weight: 700 });
         body += text(80, 292, "keep the account", { size: 46, weight: 700, fill: C.amber });
         body += text(80, 350, "Guardians who can replace a lost key\nbut never spend, a delay the owner can\ncancel, and alerts that reach them.", { size: 20, fill: C.muted, lh: 29 });
-        ["Since 2014", "1,000+ projects", "You own contracts + keys"].forEach((l, i) => {
+        ["Since 2022", "1,000+ projects", "You own contracts + keys"].forEach((l, i) => {
           body += pill(80, 480 + i * 56, l, { size: 15, w: 300 });
         });
         const gs = [

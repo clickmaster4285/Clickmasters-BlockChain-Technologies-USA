@@ -72,7 +72,7 @@ ScienceSoft keeps the edge on named clients and certifications; this page leads 
 
 ## 5. `[CONFIRM]` items for the company
 
-1. "Building blockchain systems since 2014" and "1,000+ projects"; no named startup client on the site.
+1. "Founded in 2022" and "1,000+ projects"; no named startup client on the site.
 2. "Mutual NDA before the first call."
 3. "About a third of startup enquiries end with a smaller on-chain scope… and some with none."
 4. PROVE method name, outputs and week ranges.

@@ -29,7 +29,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See what has worked in sports so far](#what-has-worked-in-sports-and-what-has-not)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, contracts and fan data
 

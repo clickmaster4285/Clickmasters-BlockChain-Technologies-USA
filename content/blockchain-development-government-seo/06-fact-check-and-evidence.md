@@ -15,7 +15,7 @@
 | 7 | "FedRAMP-ready" | Wrong/misleading (formal designation) | Removed |
 | 8 | Voting audit trails incl. "tabulation records" | Partly verified | Limited to custody and audits |
 | 9 | Online voting FAQ | Verified (NASEM 2018, CISA) | Kept, sourced |
-| 10 | "Since 2014", "1,000+ projects" | Company positioning | [CONFIRM] |
+| 10 | "Since 2022", "1,000+ projects" | Company positioning | [CONFIRM] |
 
 ## 2. Claims used in the new page
 
@@ -66,7 +66,7 @@
 
 | Claim | Status |
 |---|---|
-| Since 2014; 1,000+ projects | [CONFIRM] |
+| Since 2022; 1,000+ projects | [CONFIRM] |
 | Mutual NDA before the first call | [CONFIRM] |
 | CIVIC method, outputs and week ranges | [CONFIRM] |
 | Timelines not on the cost pages (single contract 4–10 weeks; anchoring 6–12 weeks) | [CONFIRM] |

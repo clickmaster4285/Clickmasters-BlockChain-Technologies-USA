@@ -13,7 +13,7 @@
 | 5 | Neobank deposits into Aave Arc / Compound Treasury at 4–7% | Wrong (deposits at partner banks; products defunct; no source for yield) | Withdrawn |
 | 6 | Smart contracts automate KYC/AML/sanctions; reduce FTE cost | Wrong as worded; Not verified (FTE) | Reframed |
 | 7 | FAQ: "most states require" a separate VC licence | Partly verified | Rewritten |
-| 8 | "Since 2014", "1,000+ projects" | Company positioning | [CONFIRM] |
+| 8 | "Since 2022", "1,000+ projects" | Company positioning | [CONFIRM] |
 
 ## 2. Claims used in the new page
 
@@ -58,7 +58,7 @@
 
 | Claim | Status |
 |---|---|
-| Since 2014; 1,000+ projects | [CONFIRM] |
+| Since 2022; 1,000+ projects | [CONFIRM] |
 | Mutual NDA before the first call | [CONFIRM] |
 | RAILS method, outputs and week ranges | [CONFIRM] |
 | Timeline for provider integration (6–12 weeks) | [CONFIRM] |

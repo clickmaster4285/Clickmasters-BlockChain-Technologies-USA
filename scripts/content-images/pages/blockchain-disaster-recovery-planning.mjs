@@ -16,7 +16,7 @@ export default {
         body += text(80, 236, "When something breaks,", { size: 50, weight: 700 });
         body += text(80, 296, "recovery is rehearsed", { size: 50, weight: 700, fill: C.amber });
         body += text(80, 352, "A written, tested plan for keys, contracts,\nnodes, RPC providers, chain halts and the\noff-chain data the chain does not keep.", { size: 20, fill: C.muted, lh: 29 });
-        ["Since 2014", "1,000+ projects", "You own keys + backups"].forEach((l, i) => {
+        ["Since 2022", "1,000+ projects", "You own keys + backups"].forEach((l, i) => {
           body += pill(80, 480 + i * 56, l, { size: 15, w: 280 });
         });
         const b = [

@@ -16,13 +16,13 @@
 | Hero badge | RETAIL | — |
 | Read time | 20 min read (data entry word count ÷ 230) | — |
 
-**Credibility strip (data entry):** Building blockchain systems since 2014 · Physical tag security designed first · Customer data kept off-chain · Independent contract review before launch
+**Credibility strip (data entry):** Building blockchain systems since 2022 · Physical tag security designed first · Customer data kept off-chain · Independent contract review before launch
 
 ## `[CONFIRM]` markers
 
 The markers below appear in this draft and file 11 only; they are stripped from the published page and the data entry. Full list in file 10 §5:
 
-- "Clickmasters has built blockchain systems since 2014 across 1,000+ projects" (intro, trust chip). No retail client or project is named on the site.
+- "Clickmasters has built blockchain systems since 2022 across 1,000+ projects" (intro, trust chip). No retail client or project is named on the site.
 - "Mutual NDA before the first call" (trust chip, CTA).
 - CART method name, stage outputs and week ranges.
 - Cost rows not on the site's cost pages: assessment from $15,000; loyalty build timeline 8–16 weeks.
@@ -39,7 +39,7 @@ The markers below appear in this draft and file 11 only; they are stripped from 
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-cart-delivery-method)
 
-- Building blockchain systems since 2014 [CONFIRM]
+- Building blockchain systems since 2022 [CONFIRM]
 - Physical tag security designed first
 - Customer data kept off-chain
 - You own the code, keys and accounts
@@ -56,7 +56,7 @@ This page is for teams that sell physical goods and want a record several outsid
 
 The live version of this page set out three uses: product authentication, crypto payment acceptance and NFT loyalty programs. All three stay and are expanded below, with corrections. A QR code alone can be copied, so authentication now starts with the tag. Crypto checkout has moved from niche plugins to mainstream processors that settle in dollars. And the best-known brand loyalty tokens of 2022 were closed, which shows what a tradable reward program has to plan for.
 
-Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a retail project the first deliverable is not a token contract. It is a program and obligations map: which items and channels are in scope, which tag or code each item carries, which systems hold customer, inventory and payment data, which processors and marketplaces are involved, and which consumer protection, payment and data rules apply. [CONFIRM: since 2014 and 1,000+ projects are approved positioning; no named retail client appears on the site]
+Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a retail project the first deliverable is not a token contract. It is a program and obligations map: which items and channels are in scope, which tag or code each item carries, which systems hold customer, inventory and payment data, which processors and marketplaces are involved, and which consumer protection, payment and data rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named retail client appears on the site]
 
 ## The Retail Problems a Shared Ledger Can Help With
 

@@ -16,7 +16,7 @@ export default {
         body += text(80, 236, "Established tools,", { size: 50, weight: 700 });
         body += text(80, 296, "chosen per project", { size: 50, weight: 700, fill: C.amber });
         body += text(80, 352, "Standard, well-audited building blocks,\npicked for your users, fees, partners\nand rules, with no lock-in.", { size: 20, fill: C.muted, lh: 29 });
-        ["Since 2014", "1,000+ projects", "No lock-in"].forEach((l, i) => {
+        ["Since 2022", "1,000+ projects", "No lock-in"].forEach((l, i) => {
           body += pill(80, 480 + i * 56, l, { size: 15, w: 260 });
         });
         const layers = [

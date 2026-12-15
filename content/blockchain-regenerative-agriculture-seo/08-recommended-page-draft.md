@@ -31,7 +31,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See the rules that shape these products](#rules-and-standards-for-regenerative-and-soil-carbon-claims)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, the records and the farm data
 

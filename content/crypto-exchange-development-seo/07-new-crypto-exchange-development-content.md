@@ -533,7 +533,7 @@ We choose technologies for each component's job:
 
 **One accountable team.** The same project lead from discovery through launch and post-launch support.
 
-**Building blockchain software since 2014.** ClickMasters has delivered 1,000+ projects across blockchain and software development. We don't publish exchange client names or results without permission, so ask us on the call what we can share for your type of platform.
+**Building blockchain software since 2022.** ClickMasters has delivered 1,000+ projects across blockchain and software development. We don't publish exchange client names or results without permission, so ask us on the call what we can share for your type of platform.
 
 ---
 

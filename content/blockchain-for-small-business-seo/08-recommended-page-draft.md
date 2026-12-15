@@ -18,7 +18,7 @@ This is the full page draft. Its body is identical to `11-page-content.md`, whic
 
 ## `[CONFIRM]` markers
 
-1. "Since 2014 across 1,000+ projects" — no small-business client named.
+1. "Since 2022 across 1,000+ projects" — no small-business client named.
 2. "Mutual NDA before the first call."
 3. "In our experience most small businesses stop at the first two columns."
 4. START method name, outputs and week ranges.
@@ -36,7 +36,7 @@ This is the full page draft. Its body is identical to `11-page-content.md`, whic
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-start-delivery-method)
 
-- Building blockchain systems since 2014 [CONFIRM]
+- Building blockchain systems since 2022 [CONFIRM]
 - Processor options compared before any build
 - Fees, refunds and tax records mapped
 - You own the code, keys and accounts
@@ -55,7 +55,7 @@ The live version of this page described three uses: crypto payment acceptance, N
 
 Brand-scale loyalty, product authentication and store checkout are covered on our page on [blockchain development for retail](/industries/blockchain-development-retail), farm and food traceability on our page on [blockchain development for agriculture](/industries/blockchain-development-agriculture), and stablecoin payouts in depth on our page on [blockchain development for fintech](/industries/blockchain-development-fintech). Our [small business blockchain services](/service/blockchain-for-small-business) page lists engagement options. This page helps you decide.
 
-Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a small business project the first deliverable is not a smart contract. It is a short fit and cost review: which customers or partners actually want to pay or be paid this way, which processor already offers it, what it costs per month, and the one or two places a small build might pay for itself. [CONFIRM: since 2014 and 1,000+ projects are approved positioning; no named small-business client appears on the site]
+Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a small business project the first deliverable is not a smart contract. It is a short fit and cost review: which customers or partners actually want to pay or be paid this way, which processor already offers it, what it costs per month, and the one or two places a small build might pay for itself. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named small-business client appears on the site]
 
 ## Buy, Configure or Build: The Decision First
 

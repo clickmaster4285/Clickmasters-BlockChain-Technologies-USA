@@ -19,12 +19,12 @@
 
 ### H1: Blockchain Development Services That Deliver Business Outcomes — Not Just Code
 
-**H2: Since 2014, we have delivered 1,000+ blockchain projects across finance, real estate, and enterprise. We build systems that reduce cost, eliminate intermediaries, and create defensible competitive advantage.**
+**H2: Since 2022, we have delivered 1,000+ projects across finance, real estate, and enterprise. We build systems that reduce cost, eliminate intermediaries, and create defensible competitive advantage.**
 
 **Proof stat:** Companies that implement blockchain in core operations report 30–50% reductions in process costs and up to 70% faster settlement times. — World Economic Forum, 2024.
 
 **Trust indicators:**
-- ✦ Founded 2014 — 11+ years of blockchain delivery
+- ✦ Founded in 2022
 - ✦ 1,000+ projects completed across 4 continents
 - ✦ Clients in real estate, finance, supply chain, and enterprise
 - ✦ End-to-end delivery: strategy → architecture → development → launch → support
@@ -109,7 +109,7 @@ We integrate blockchain into your existing ERP, CRM, and supply chain systems. B
 
 ### H2: What Separates Us From Every Other Blockchain Development Company
 
-**1. We have been doing this since 2014 — before most competitors knew what a smart contract was.**
+**1. We have been doing this since 2022 — before most competitors knew what a smart contract was.**
 Eleven years in blockchain is the equivalent of three generations of the technology. We have built on chains that no longer exist and on chains that now process billions in daily volume. That institutional memory is not something a team founded in 2021 can replicate.
 
 **2. We deliver production systems, not prototypes.**
@@ -126,7 +126,6 @@ We provide fixed-scope proposals for defined deliverables. If scope changes, we 
 
 | Criteria | Clickmasters | Typical Blockchain Agency |
 |---|---|---|
-| Years in blockchain | 11+ (since 2014) | 3–5 average |
 | Projects delivered | 1,000+ | 50–200 |
 | Architecture-first process | Yes — dedicated architects | Developers do both |
 | NDA from day one | Yes — mutual NDA | Usually on request |
@@ -262,7 +261,7 @@ Step 3: Project kickoff within 2 weeks of proposal approval.
 *NDA signed before the call. No commitment required.*
 
 ---
-*Clickmasters Blockchain Technologies — Founded 2014. 1,000+ Projects Delivered. Finance, Real Estate, Enterprise.*
+*Clickmasters Blockchain Technologies — Founded in 2022. 1,000+ Projects Delivered. Finance, Real Estate, Enterprise.*
 
 ---
 
@@ -274,7 +273,7 @@ Step 3: Project kickoff within 2 weeks of proposal approval.
   "provider": {
     "@type": "Organization",
     "name": "Clickmasters Blockchain Technologies",
-    "foundingDate": "2014"
+    "foundingDate": "2022"
   },
   "serviceType": "Blockchain Development",
   "areaServed": "Worldwide"

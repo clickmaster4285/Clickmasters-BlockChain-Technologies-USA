@@ -22,8 +22,8 @@
 **H2: Blockchain is a distributed database that records transactions permanently, transparently, and without requiring a central authority to verify them. For businesses, this means automating trust — removing the intermediaries, delays, and costs associated with verifying that agreements have been honoured.**
 
 **Trust indicators:**
-- Written by Clickmasters Blockchain Technologies — 11 years of enterprise blockchain delivery
-- 1,000+ blockchain projects across finance, real estate, and enterprise since 2014
+- Written by Clickmasters Blockchain Technologies — founded in 2022
+- 1,000+ projects across finance, real estate, and enterprise since 2022
 - Used by businesses in the UK, UAE, Singapore, Pakistan, and beyond
 
 **[BUTTON] Talk to a Blockchain Expert →**
@@ -219,12 +219,12 @@ The correct starting point is a discovery and specification phase — not a deve
 
 **[BUTTON — SECONDARY] Download Our Blockchain for Business Guide →**
 
-You do not need to understand blockchain to use it in your business. You need a partner who does. Since 2014, we have delivered over 1,000 blockchain projects across finance, real estate, and enterprise — and we have told just as many clients that blockchain was not the right solution for their specific problem.
+You do not need to understand blockchain to use it in your business. You need a partner who does. Since 2022, we have delivered over 1,000 blockchain projects across finance, real estate, and enterprise — and we have told just as many clients that blockchain was not the right solution for their specific problem.
 
 *The consultation is free. The honesty costs us nothing. Come with your business problem, not a blockchain brief.*
 
 ---
-*Clickmasters Blockchain Technologies — Founded 2014. 1,000+ Blockchain Projects. Finance, Real Estate, Enterprise.*
+*Clickmasters Blockchain Technologies — Founded in 2022. 1,000+ Projects. Finance, Real Estate, Enterprise.*
 
 ---
 
@@ -240,7 +240,7 @@ You do not need to understand blockchain to use it in your business. You need a 
   "publisher": {
     "@type": "Organization",
     "name": "Clickmasters Blockchain Technologies",
-    "foundingDate": "2014"
+    "foundingDate": "2022"
   }
 }
 ```

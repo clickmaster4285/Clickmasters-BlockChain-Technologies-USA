@@ -18,7 +18,7 @@ URL: /blogs/blockchain-vs-traditional-software-development
 Breadcrumb: Home › Blog › Blockchain vs Traditional Development
 Primary keyword: blockchain vs traditional software development
 Author: Clickmasters Blockchain Team · Published 5 December 2026
-No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2014" and "1,000+ projects". Every Clickmasters price and timeline is copied from a live cost page (file 05 §4). Every external fact is dated and sourced (file 06).
+No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2022" and "1,000+ projects". Every Clickmasters price and timeline is copied from a live cost page (file 05 §4). Every external fact is dated and sourced (file 06).
 -->
 
 # Blockchain vs. Traditional Software Development: Key Differences
@@ -178,7 +178,7 @@ Consider blockchain when several organisations that do not fully trust each othe
 
 ## Where a Development Partner Fits
 
-A good partner treats the on-chain part as the high-risk core and builds everything around it with ordinary engineering discipline. Clickmasters has built blockchain systems since 2014 and delivered more than 1,000 projects. Depending on the project, our teams cover:
+A good partner treats the on-chain part as the high-risk core and builds everything around it with ordinary engineering discipline. Clickmasters has built blockchain systems since 2022 and delivered more than 1,000 projects. Depending on the project, our teams cover:
 
 - end-to-end [blockchain development](/service/blockchain-development-services), from architecture to launch;
 - [smart contracts with audit preparation](/service/smart-contract-development);
@@ -246,4 +246,4 @@ Book a 30-minute call with a solution architect. Tell us what you want to build 
 
 **[Book a Free Strategy Call](/contact)** · [See how our process works](/process)
 
-*This guide is general information, current to 5 December 2026. Network parameters, loss figures and tooling change often; figures are dated snapshots from the sources linked. It is not legal advice. Clickmasters Blockchain Technologies, building blockchain systems since 2014.*
+*This guide is general information, current to 5 December 2026. Network parameters, loss figures and tooling change often; figures are dated snapshots from the sources linked. It is not legal advice. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*

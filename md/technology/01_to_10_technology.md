@@ -11,7 +11,7 @@
 
 ## H1: Ethereum Blockchain Development — Smart Contracts, DeFi, NFT, and Enterprise Applications
 
-**H2: Ethereum is the world's largest programmable blockchain — $50B+ in DeFi TVL, the largest developer ecosystem, and the most audited smart contract environment. We have been building on Ethereum since 2014. 1,000+ projects. Here is what we deliver and when Ethereum is the right choice.**
+**H2: Ethereum is the world's largest programmable blockchain — $50B+ in DeFi TVL, the largest developer ecosystem, and the most audited smart contract environment. 1,000+ projects since 2022. Here is what we deliver and when Ethereum is the right choice.**
 
 Ethereum is the correct chain for most DeFi, NFT, and tokenization applications. Its security record (Ethereum mainnet has had effectively zero consensus-layer failures since launch), its liquidity depth, and its composability with the existing DeFi ecosystem make it the default choice for financial applications. The primary constraint is gas cost — which is why most high-frequency applications now deploy on Ethereum L2 (Arbitrum, Optimism, Base, Polygon) rather than mainnet.
 
@@ -80,7 +80,7 @@ Hardhat and Foundry for development and testing. Slither and Mythril for automat
 
 ## H1: Hyperledger Fabric Development — Enterprise Permissioned Blockchain for Finance, Supply Chain, and Healthcare
 
-**H2: Hyperledger Fabric is the enterprise blockchain standard: permissioned, private, channel-based data segregation, and designed for multi-organization networks. We have been delivering Hyperledger Fabric implementations since 2014. 1,000+ blockchain projects. Here is when Fabric is the right choice and what we deliver.**
+**H2: Hyperledger Fabric is the enterprise blockchain standard: permissioned, private, channel-based data segregation, and designed for multi-organization networks. We have been delivering Hyperledger Fabric implementations since 2022. 1,000+ projects. Here is when Fabric is the right choice and what we deliver.**
 
 Hyperledger Fabric is not a public blockchain. It is an enterprise-grade framework for deploying permissioned blockchain networks where membership is controlled, transactions are private, and governance is shared across known organizations. It is the correct choice when your use case requires multi-party coordination, transaction privacy between participants, and compliance with regulated industry data requirements.
 
@@ -149,7 +149,7 @@ Via channels (separate ledgers visible only to channel members) and private data
 
 ## H1: Solana Blockchain Development — High-Throughput dApps, DeFi, and NFT Infrastructure
 
-**H2: Solana processes 50,000+ transactions per second at $0.00025 per transaction. We have been delivering Solana applications since its mainnet launch. 1,000+ blockchain projects. Here is what Solana is designed for and what we build on it.**
+**H2: Solana processes 50,000+ transactions per second at $0.00025 per transaction. 1,000+ projects. Here is what Solana is designed for and what we build on it.**
 
 Solana's throughput and transaction cost make it the correct chain for applications where Ethereum's throughput or gas costs are barriers: gaming with frequent on-chain actions, high-frequency DEX trading, and consumer applications requiring sub-cent micropayments. The trade-off: Rust development has a steeper learning curve and a smaller developer pool, which increases development cost.
 
@@ -214,7 +214,7 @@ Phantom (dominant Solana wallet), Backpack, Solflare, and Glow. All major Solana
 
 ## H1: Polygon Blockchain Development — Ethereum-Compatible Applications at Fraction of Gas Cost
 
-**H2: Polygon processes 65,000 TPS at $0.001–$0.10 per transaction with full Ethereum compatibility. We have been building on Polygon since its launch. 1,000+ blockchain projects. It is our recommended chain for consumer NFT platforms, gaming applications, and high-frequency DeFi.**
+**H2: Polygon processes 65,000 TPS at $0.001–$0.10 per transaction with full Ethereum compatibility. 1,000+ projects. It is our recommended chain for consumer NFT platforms, gaming applications, and high-frequency DeFi.**
 
 Polygon PoS is EVM-compatible: Solidity contracts, Ethereum tooling (Hardhat, Foundry), and Ethereum wallets (MetaMask, WalletConnect) all work without modification. For developers with Ethereum experience, deploying to Polygon requires changing the RPC endpoint — not rewriting the code. For users, gas costs drop from $2–$50 on Ethereum mainnet to $0.001–$0.10.
 
@@ -277,7 +277,7 @@ The development cost is the same as an Ethereum NFT marketplace — the contract
 
 ## H1: Avalanche Blockchain Development — Subnets, DeFi, and Enterprise Applications
 
-**H2: Avalanche's subnet architecture allows enterprises and protocols to deploy custom blockchain networks with application-specific gas tokens, transaction rules, and validator sets. We have been building on Avalanche since its mainnet launch. 1,000+ blockchain projects.**
+**H2: Avalanche's subnet architecture allows enterprises and protocols to deploy custom blockchain networks with application-specific gas tokens, transaction rules, and validator sets. 1,000+ projects.**
 
 Avalanche's most distinctive feature for enterprise and protocol builders is the subnet: a custom blockchain network that inherits Avalanche's consensus mechanism but has configurable gas tokens, transaction rules, and permissioned validator sets. For gaming studios that want a custom gas token (eliminating AVAX price volatility for players), for enterprises that need a permissioned network with Avalanche security, or for DeFi protocols that need guaranteed throughput — subnets are the value proposition.
 
@@ -338,7 +338,7 @@ Subnet architecture and deployment (configuration only, no dApp): $30,000–$60,
 
 ## H1: BNB Chain Development — Ethereum-Compatible Applications for the Binance Ecosystem
 
-**H2: BNB Chain (formerly Binance Smart Chain) is EVM-compatible with low transaction costs and access to Binance's liquidity ecosystem. We have been building on BNB Chain since its launch. 1,000+ blockchain projects.**
+**H2: BNB Chain (formerly Binance Smart Chain) is EVM-compatible with low transaction costs and access to Binance's liquidity ecosystem. We have been building on BNB Chain since its launch. 1,000+ projects.**
 
 BNB Chain is EVM-compatible — Solidity contracts, MetaMask, and Ethereum tooling all work. Transaction costs are $0.05–$0.50 per transaction. The chain's primary advantage is its integration with the Binance exchange ecosystem: projects building on BNB Chain have native exposure to Binance's 150M+ user base and BNB token holders.
 
@@ -385,7 +385,7 @@ Development cost is essentially the same — the same Solidity code. Audit cost 
 
 ## H1: Arbitrum Development — Ethereum L2 DeFi and dApp Development at 90–99% Lower Cost
 
-**H2: Arbitrum One is the largest Ethereum L2 by TVL ($20B+). It inherits Ethereum's security through optimistic rollup settlement while reducing gas costs by 90–99%. We have been building on Arbitrum since its launch. It is our recommended chain for DeFi applications requiring Ethereum security at scale.**
+**H2: Arbitrum One is the largest Ethereum L2 by TVL ($20B+). It inherits Ethereum's security through optimistic rollup settlement while reducing gas costs by 90–99%. It is our recommended chain for DeFi applications requiring Ethereum security at scale.**
 
 Arbitrum One processes transactions off-chain and posts compressed batches to Ethereum mainnet — inheriting Ethereum's security while reducing gas costs from $2–$50 on mainnet to $0.02–$0.50 on Arbitrum. The DeFi ecosystem on Arbitrum includes GMX (top decentralized perpetuals exchange), Camelot, Radiant Capital, and Uniswap V3 — making Arbitrum the most composable L2 for DeFi applications.
 

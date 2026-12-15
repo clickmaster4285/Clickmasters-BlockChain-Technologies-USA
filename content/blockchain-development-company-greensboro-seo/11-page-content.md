@@ -8,7 +8,7 @@ URL: /service/blockchain-development-company-greensboro (no /faqs redirect exist
 Breadcrumb: Home › Services › Blockchain Development in Greensboro
 Primary keyword: blockchain development company Greensboro (secondary: blockchain developers Greensboro NC, blockchain development Greensboro North Carolina, Piedmont Triad blockchain company, Guilford County blockchain development, recycled content claim records, fiber content records blockchain, textile fiber claim traceability, yarn lot traceability ledger)
 Not targeted (owned elsewhere): "supply chain blockchain development" and supply chain traceability in general (/industries/blockchain-development-supply-chain), digital product passports and retail authentication (/industries/blockchain-development-retail), freight and shipment tracking (/industries/blockchain-development-logistics), "blockchain development Charlotte" and North Carolina statewide terms (/locations/blockchain-development-charlotte, not linked), "enterprise blockchain solutions" (/service/enterprise-blockchain-solutions), "blockchain consulting" (/service/blockchain-consulting), "blockchain architecture design" (/process/blockchain-architecture-design), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost), carbon and renewable energy claims (/industries/blockchain-development-energy), aircraft and electronic part traceability (Huntsville), load records (Laredo), heat-number records (Knoxville), freight claims (Chattanooga), vessel sale records (Fort Lauderdale), security incident records (Augusta), fund commitment records (West Palm Beach) and the other city pages' lead records. Healthcare, research and tobacco records are left for Winston-Salem.
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Greensboro or North Carolina; every named organization is a public source with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, superlatives, undated Chamber or state figures, any "-compliant" claim. Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Greensboro or North Carolina; every named organization is a public source with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, superlatives, undated Chamber or state figures, any "-compliant" claim. Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # Blockchain Development Company for Greensboro: One Record per Fiber Claim, From Yarn Lot to Garment Label
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See where blockchain fits the Greensboro economy](#where-blockchain-fits-in-the-greensboro-economy)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys, data and cloud accounts
 
@@ -145,7 +145,7 @@ Searches for Greensboro return North Carolina-wide and Raleigh directory pages, 
 - **Confirm ownership.** Code in your repository, cloud resources in your accounts, admin keys with your people, and intellectual property assigned to you in the contract.
 - **Ask how lab test reports and certificates are referenced.** Fiber and recycled-content claims rest on documents from labs and certifiers; the shared record should point to them and show who supplied what, not make the claim itself.
 
-How we answer the same questions: ClickMasters has built software since 2014 and delivered 1,000+ projects. We work remotely and have no office in Greensboro, which this page says plainly. Scope, architecture, code and test builds are delivered in writing and in your accounts, so you can compare us with any other firm on the same terms.
+How we answer the same questions: ClickMasters has built software since 2022 and delivered 1,000+ projects. We work remotely and have no office in Greensboro, which this page says plainly. Scope, architecture, code and test builds are delivered in writing and in your accounts, so you can compare us with any other firm on the same terms.
 
 ## Who Does What
 

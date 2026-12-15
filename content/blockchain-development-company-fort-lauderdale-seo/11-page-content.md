@@ -8,7 +8,7 @@ URL: /service/blockchain-development-company-fort-lauderdale (no /faqs redirect 
 Breadcrumb: Home › Services › Blockchain Development in Fort Lauderdale
 Primary keyword: blockchain development company Fort Lauderdale (secondary: blockchain developers Fort Lauderdale FL, blockchain development Fort Lauderdale Florida, yacht sale records blockchain, vessel ownership history ledger, yacht refit and survey records, documented vessel lien records, Florida yacht broker closing records, Florida vessel title blockchain)
 Not targeted (owned elsewhere): "blockchain development Miami", "South Florida crypto", crypto exchanges, real estate tokenization and Latin America stablecoin payments (/locations/blockchain-development-miami, not linked), "asset tokenization" and fractional yacht tokens (/service/asset-tokenization-platform), port and terminal events, detention and demurrage, container tracking (/industries/blockchain-development-logistics), "blockchain development for finance" (/industries/blockchain-development-finance), "enterprise blockchain solutions" (/service/enterprise-blockchain-solutions), "blockchain consulting" (/service/blockchain-consulting), "blockchain architecture design" (/process/blockchain-architecture-design), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost), research provenance, part traceability, royalty statements, load records, cargo records (Corpus Christi), heat-number records, freight claims (Chattanooga) and contractor public records requests (Tallahassee).
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Fort Lauderdale or Florida; every named organization is a public example with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, superlatives ("Yachting Capital", port rankings), any "-compliant" claim. Not legal or maritime advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Fort Lauderdale or Florida; every named organization is a public example with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, superlatives ("Yachting Capital", port rankings), any "-compliant" claim. Not legal or maritime advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # Blockchain Development Company for Fort Lauderdale: Vessel Records From Listing to Closing, With Liens, Surveys and Refits
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See where blockchain fits the Fort Lauderdale economy](#where-blockchain-fits-in-the-fort-lauderdale-economy)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys, data and cloud accounts
 
@@ -142,7 +142,7 @@ Searches for Fort Lauderdale return Florida-wide and Miami lists, and some liste
 - **Confirm ownership.** Code in your repository, cloud resources in your accounts, admin keys with your people, and intellectual property assigned to you in the contract.
 - **Ask how vessel documents stay with their owners.** Titles, liens, surveys and refit records belong to the registry, broker, surveyor and yard. The shared record should show who signed what and when, not replace those documents.
 
-How we answer the same questions: ClickMasters has built software since 2014 and delivered 1,000+ projects. We work remotely and have no office in Fort Lauderdale, which this page says plainly. Scope, architecture, code and test builds are delivered in writing and in your accounts, so you can compare us with any other firm on the same terms.
+How we answer the same questions: ClickMasters has built software since 2022 and delivered 1,000+ projects. We work remotely and have no office in Fort Lauderdale, which this page says plainly. Scope, architecture, code and test builds are delivered in writing and in your accounts, so you can compare us with any other firm on the same terms.
 
 ## Who Does What
 

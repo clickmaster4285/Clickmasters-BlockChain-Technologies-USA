@@ -47,7 +47,7 @@
 ## 5. Trust and evidence plan
 
 - Every statistic dated and linked to its publisher (file 06).
-- Company claims ("since 2014", "1,000+ projects", NDA) used once each and marked [CONFIRM] in the source.
+- Company claims ("since 2022", "1,000+ projects", NDA) used once each and marked [CONFIRM] in the source.
 - Illustrative case studies linked with "illustrative" in the anchor.
 - "Not legal, tax or investment advice" in the regulation section and footer.
 

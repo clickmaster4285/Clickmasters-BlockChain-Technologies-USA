@@ -433,7 +433,7 @@ Under Regulation D: accredited investors only ($1M net worth or $200K income). U
 
 **7. Chainalysis:** Blockchain analytics and compliance. The standard for AML compliance infrastructure at crypto exchanges. Best for: compliance program design, not development.
 
-**8. Clickmasters Blockchain Technologies:** Full-stack blockchain development with US regulatory expertise. 1,000+ projects since 2014. Best for: complete technical delivery from specification through production deployment. Fixed-scope, NDA before first call.
+**8. Clickmasters Blockchain Technologies:** Full-stack blockchain development with US regulatory expertise. 1,000+ projects since 2022. Best for: complete technical delivery from specification through production deployment. Fixed-scope, NDA before first call.
 
 **9. HashiCorp (Vault for HSM):** Infrastructure security that underpins blockchain custody systems. Relevant as vendor infrastructure, not blockchain-specific consulting.
 

@@ -8,7 +8,7 @@ URL: /service/social-recovery-wallet
 Breadcrumb: Home › Services › Social Recovery Wallet
 Primary keyword: social recovery wallet (secondary: social recovery wallet development, guardian recovery, smart account recovery, ERC-4337 social recovery, wallet recovery without a seed phrase, recovery delay / time lock, Safe recovery module, ERC-7579 recovery module, email recovery guardians, EIP-7702 recovery)
 Not targeted (owned elsewhere): "crypto wallet development" / "smart account wallet development" / MPC wallet (/service/crypto-wallet-development), "passkey wallet" / "passkey wallet recovery" / "biometric wallet authentication" (/service/biometric-wallet-authentication), "hardware wallet integration" (/service/hardware-wallet-integration), "crypto wallet key management" (/process/crypto-wallet-key-management), "multisig vs MPC vs hardware wallet" (/comparison/multisig-vs-hardware-vs-mpc-wallet), "custodial vs non-custodial wallet" (/comparison/custodial-vs-non-custodial-wallet), "Web3 mobile app development" (/service/web3-mobile-app-development), "crypto wallet push notifications" (/service/crypto-wallet-push-notifications), "blockchain disaster recovery" (/service/blockchain-disaster-recovery-planning), "crypto wallet development cost" (/cost/crypto-wallet-development-cost).
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No wallet clients or past projects claimed; every named wallet, module and vendor is a public example with no relationship. Price: labelled starting points copied from /cost/crypto-wallet-development-cost and /cost/web3-development-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No wallet clients or past projects claimed; every named wallet, module and vendor is a public example with no relationship. Price: labelled starting points copied from /cost/crypto-wallet-development-cost and /cost/web3-development-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # Social Recovery Wallet Development: Guardians, Recovery Delays and Smart Accounts
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See what social recovery protects against, and what it does not](#what-social-recovery-protects-against-and-what-it-does-not)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the account contracts, keys and recovery services
 

@@ -27,4 +27,4 @@ Write a side-by-side explainer for product owners and engineering managers. Keep
 
 ## 4. Constraints carried from earlier packages
 
-Approved company claims only ("since 2014", "1,000+ projects"); prices from site pages only; external facts dated and sourced; six user anchors exact once each.
+Approved company claims only ("since 2022", "1,000+ projects"); prices from site pages only; external facts dated and sourced; six user anchors exact once each.

@@ -49,7 +49,7 @@
 
 - Every figure dated and linked to its original publisher (file 06 §2).
 - Status table includes failures and "not confirmed" where evidence stops.
-- Company claims limited to "since 2014" and "1,000+ projects" once each, flagged [CONFIRM].
+- Company claims limited to "since 2022" and "1,000+ projects" once each, flagged [CONFIRM].
 - Scope statement: Clickmasters is not a title insurer, escrow agent, broker-dealer, transfer agent or law firm.
 - Not-legal-advice lines in the regulatory section and footer.
 

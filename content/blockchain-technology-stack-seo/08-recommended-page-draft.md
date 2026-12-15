@@ -28,7 +28,7 @@ No [CONFIRM] items are in this file. Tools named are only those the live homepag
 
 **[Book a Free Strategy Call](/contact)** · [See the stack at a glance](#our-stack-at-a-glance)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - Established tools, chosen per project
 

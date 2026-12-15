@@ -10,4 +10,4 @@
 | Safe multisig; OpenZeppelin TimelockController and AccessControl | docs.safe.global; docs.openzeppelin.com 5.x (200) | Verified |
 | Bridges have been the target of some of the largest losses | Widely reported (Ronin, Wormhole, Nomad); stated without a figure | General, no statistic |
 
-No statistics, rates, rankings, client names or Clickmasters experience claims beyond "since 2014". The commercial-terms section is flagged as not legal advice.
+No statistics, rates, rankings, client names or Clickmasters experience claims beyond "since 2022". The commercial-terms section is flagged as not legal advice.

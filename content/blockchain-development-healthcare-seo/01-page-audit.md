@@ -10,7 +10,7 @@
 | HTTP status | 200 | — |
 | `<title>` | Blockchain Development for Healthcare \| Clickmasters | 52 chars. Generated from the slug pattern; the path had no entry in `config/title-overrides-2026.ts` |
 | Meta description | Blockchain development for healthcare: HIPAA-aware permissioned networks, consent management and verified data sharing between authorized providers. | 151 chars, set in `config/description-overrides.ts`. Overrides the entry's `excerpt` |
-| Entry `excerpt` (not shown as meta) | "We have built healthcare data systems on blockchain since 2014. We build HIPAA-aware permissioned blockchain infrastructure…" | Unverified healthcare-specific claim |
+| Entry `excerpt` (not shown as meta) | "We have built healthcare data systems on blockchain since 2022. We build HIPAA-aware permissioned blockchain infrastructure…" | Unverified healthcare-specific claim |
 | Canonical | https://clickmastersblockchaintechnologies.com/industries/blockchain-development-healthcare | Self-referencing |
 | Robots | index, follow | — |
 | Open Graph | og:title = SEO title; og:type article; og:image `/assets/healthcare-industry.svg` | SVG OG images are not rendered by most social platforms |
@@ -43,8 +43,8 @@ The use-case sub-topics are all H2s, so "Healthcare Blockchain Use Cases" is an 
 
 | Block | Live content | Words |
 |---|---|---|
-| Hero description | "We have built healthcare data systems on blockchain since 2014. 1,000+ blockchain projects. We build HIPAA-aware permissioned blockchain infrastructure that gives authorized healthcare providers access to verified patient data — without the single-point-of-failure risk of a centralized health data repository." | 45 |
-| Credibility strip | Healthcare since 2014 · 1,000+ projects · HIPAA-aware design · EHR integration capability | — |
+| Hero description | "We have built healthcare data systems on blockchain since 2022. 1,000+ projects. We build HIPAA-aware permissioned blockchain infrastructure that gives authorized healthcare providers access to verified patient data — without the single-point-of-failure risk of a centralized health data repository." | 45 |
+| Credibility strip | Healthcare since 2022 · 1,000+ projects · HIPAA-aware design · EHR integration capability | — |
 | Featured answer | US healthcare breaches cost an average of $10.9 million per incident in 2023, the highest of any industry for the 13th consecutive year (IBM). "The problem is architecture: centralized health data repositories are single targets." A blockchain infrastructure "distributes the risk, gives patients control of their own records" and gives every authorized provider a verified record without a central custodian | 75 |
 | Patient Health Record Sharing | Permissioned chain; patients control which providers can access records; providers query an authorized record index, retrieve from encrypted storage, write back with consent; "no central repository… reducing the breach surface area dramatically"; PHI in encrypted off-chain storage with only hashes and permissions on-chain | 83 |
 | Clinical Trial Data Integrity | Recording trial data on blockchain before analysis "eliminates the possibility of post-hoc data manipulation"; immutable timestamps prove the protocol was not modified after interim results; "FDA 21 CFR Part 11 requirements for electronic records are met by the blockchain's immutable audit trail" | 52 |
@@ -61,8 +61,8 @@ The use-case sub-topics are all H2s, so "Healthcare Blockchain Use Cases" is an 
 
 | # | Claim (live) | Status | Action |
 |---|---|---|---|
-| C1 | "We have built healthcare data systems on blockchain since 2014" / "Healthcare since 2014" | **Unverified.** "Since 2014" is the company's approved positioning (style guide), but nothing on the site names a healthcare client or project | Replace with company-wide "Building blockchain systems since 2014" [CONFIRM] |
-| C2 | "1,000+ blockchain projects" | Unverified company claim (style guide positioning) | Keep once, company-wide, [CONFIRM] |
+| C1 | "We have built healthcare data systems on blockchain since 2022" / "Healthcare since 2022" | **Unverified.** "Since 2022" is the company's approved positioning (style guide), but nothing on the site names a healthcare client or project | Replace with company-wide "Founded in 2022" [CONFIRM] |
+| C2 | "1,000+ projects" | Unverified company claim (style guide positioning) | Keep once, company-wide, [CONFIRM] |
 | C3 | IBM: US healthcare breach cost $10.9M in 2023, highest for 13th consecutive year | **Outdated and imprecise.** IBM 2023 healthcare figure was $10.93M and is a global industry average, not "US". IBM 2025: $7.42M, still the most expensive industry | Replace with the 2025 IBM figure |
 | C4 | Centralized repositories are the problem; blockchain "distributes the risk" and reduces "breach surface area dramatically" | **Unsupported / misleading.** PHI still lives in off-chain stores; replicating data across nodes adds copies | Reframe: a ledger removes the need for one party to hold everyone's consent and access records; it does not prevent breaches of PHI stores |
 | C5 | Blockchain "gives patients control of their own records" | **Overstated.** Under HIPAA the covered entity holds the designated record set; patients have access, amendment and consent rights | Qualify: patients' consent decisions are recorded and enforced across members |
@@ -113,7 +113,7 @@ See file 05. Main overlaps: `/service/blockchain-development-healthcare` (same i
 | Slug, id, image, category, author, date | Featured answer (new 54-word definition) | 40% admin overhead figure |
 | Patient record sharing / consent pattern (expanded) | Breach statistic (IBM 2025, Change Healthcare) | Case-study metrics (100%, 2.3 s, 55%) |
 | Clinical trial integrity (corrected and sourced) | Part 11 claim (corrected) | "Eliminates the possibility of manipulation" |
-| DSCSA (short, linked to supply chain page) | FAQ 1 reasoning (amendment works by appending) | "Healthcare since 2014" |
+| DSCSA (short, linked to supply chain page) | FAQ 1 reasoning (amendment works by appending) | "Healthcare since 2022" |
 | Claims automation (reframed to shared status) | "Patients control their records" (qualified) | "Distributes the risk / reduces breach surface dramatically" |
 | Both FAQs (rewritten, kept as FAQ 3 and 4) | Heading hierarchy (use cases as H3) | — |
 | CTA intent, "HIPAA-aware" design principle | Credibility strip | — |

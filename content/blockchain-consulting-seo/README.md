@@ -67,7 +67,7 @@ It contains no invented statistics, prices, durations, clients or certifications
 10. Technical sign-off on the fictional sample rationale.
 
 Elsewhere on the site, and not to be imported:
-- "1,000+ projects since 2014";
+- "1,000+ projects since 2022";
 - conflicting throughput figures;
 - unsourced cost ranges and ROI paybacks;
 

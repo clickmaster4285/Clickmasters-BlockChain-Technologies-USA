@@ -18,7 +18,7 @@ This is the full page draft. Its body is identical to `11-page-content.md`, whic
 
 ## `[CONFIRM]` markers
 
-1. "Building blockchain systems since 2014" and "since 2014 across 1,000+ projects" — no government client named on the site.
+1. "Founded in 2022" and "since 2022 across 1,000+ projects" — no government client named on the site.
 2. "Mutual NDA before the first call."
 3. CIVIC method name, outputs and week ranges.
 4. Timelines not on the cost pages: single smart contract 4–10 weeks; records anchoring 6–12 weeks.
@@ -35,7 +35,7 @@ This is the full page draft. Its body is identical to `11-page-content.md`, whic
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-civic-delivery-method)
 
-- Building blockchain systems since 2014 [CONFIRM]
+- Building blockchain systems since 2022 [CONFIRM]
 - NIST SP 800-53 controls mapped
 - No personal data on-chain
 - You own the code, keys and accounts
@@ -54,7 +54,7 @@ The live version of this page described four uses: procurement transparency, ben
 
 Deed and title records for buyers, lenders and title companies are covered on our page on [blockchain development for real estate](/industries/blockchain-development-real-estate). Academic credentials are covered on [blockchain development for education](/industries/blockchain-development-education), and general self-sovereign identity on our [blockchain customer identity management](/comparison/blockchain-customer-identity-management) comparison. This page covers the agency: its records, purchases, payments, credentials and elections.
 
-Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a government project the first deliverable is not a smart contract. It is a records and obligations map: which records and decisions are in scope, who creates and signs each one, which must stay confidential and for how long, who needs to verify them, and which security, records, procurement, privacy, accessibility and election rules apply. [CONFIRM: since 2014 and 1,000+ projects are approved positioning; no named government client appears on the site]
+Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a government project the first deliverable is not a smart contract. It is a records and obligations map: which records and decisions are in scope, who creates and signs each one, which must stay confidential and for how long, who needs to verify them, and which security, records, procurement, privacy, accessibility and election rules apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named government client appears on the site]
 
 ## The Public-Sector Problems a Shared Ledger Can Help With
 

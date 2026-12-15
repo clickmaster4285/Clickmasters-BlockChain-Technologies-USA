@@ -12,12 +12,12 @@
       "@type": "Service",
       "@id": "https://clickmastersblockchaintechnologies.com/blockchain-development-services/#service",
       "name": "Blockchain Development Services",
-      "description": "Full-stack blockchain development services since 2014: DeFi protocols, NFT platforms, crypto exchanges, enterprise blockchain, asset tokenization, and crypto wallets. 1,000+ projects delivered.",
+      "description": "Full-stack blockchain development services since 2022: DeFi protocols, NFT platforms, crypto exchanges, enterprise blockchain, asset tokenization, and crypto wallets. 1,000+ projects delivered.",
       "provider": {
         "@type": "Organization",
         "@id": "https://clickmastersblockchaintechnologies.com/#organization",
         "name": "Clickmasters Blockchain Technologies",
-        "foundingDate": "2014",
+        "foundingDate": "2022",
         "url": "https://clickmastersblockchaintechnologies.com"
       },
       "serviceType": "Blockchain Development",
@@ -43,7 +43,7 @@
           "name": "How long has Clickmasters Blockchain Technologies been delivering blockchain projects?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Founded in 2014, Clickmasters Blockchain Technologies has been delivering blockchain development projects for over 10 years. We have completed 1,000+ projects across DeFi, NFT, exchange, wallet, enterprise blockchain, and asset tokenization."
+            "text": "Founded in 2022, Clickmasters Blockchain Technologies has delivered 1,000+ projects across DeFi, NFT, exchange, wallet, enterprise blockchain, and asset tokenization."
           }
         },
         {

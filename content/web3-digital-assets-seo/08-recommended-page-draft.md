@@ -15,7 +15,7 @@
 
 ## [CONFIRM] list
 
-None on the page. Company claims are limited to the approved "since 2014" and "1,000+ projects" and to policies already published on live pages (key ownership; no self-audit). Suggested claims the company could approve later are in file 10 §5 and are **not** on the page.
+None on the page. Company claims are limited to the approved "since 2022" and "1,000+ projects" and to policies already published on live pages (key ownership; no self-audit). Suggested claims the company could approve later are in file 10 §5 and are **not** on the page.
 
 ---
 
@@ -26,7 +26,7 @@ None on the page. Company claims are limited to the approved "since 2014" and "1
 
 **[Book a Free Strategy Call](/contact)** · [Find the right service](#find-the-right-web3-or-digital-asset-service)
 
-- Building blockchain systems since 2014, across 1,000+ projects
+- Founded in 2022, 1,000+ projects delivered
 - Price ranges copied from our published cost guides
 - Code, repositories and admin keys owned by you
 
@@ -357,4 +357,4 @@ Book a 30-minute call with a solution architect. Here is what happens next:
 
 **[Book a Free Strategy Call](/contact)** · [Request a digital asset architecture review](/contact)
 
-*This page is general information, current to 5 December 2026. It is not legal, tax or investment advice. Clickmasters Blockchain Technologies, building blockchain systems since 2014.*
+*This page is general information, current to 5 December 2026. It is not legal, tax or investment advice. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*

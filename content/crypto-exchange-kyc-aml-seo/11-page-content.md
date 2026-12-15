@@ -8,7 +8,7 @@ URL: /service/crypto-exchange-kyc-aml
 Breadcrumb: Home › Services › Crypto Exchange KYC
 Primary keyword: crypto exchange KYC (secondary: crypto exchange KYC integration, identity verification for crypto exchanges, KYC tiers / verification levels, KYB for crypto exchanges, crypto KYC deepfake detection, KYC selfie BIPA)
 Not targeted (owned elsewhere): "crypto exchange AML compliance" / transaction monitoring / KYT / Travel Rule / sanctions and address screening / SAR (/service/crypto-exchange-aml-compliance), "crypto exchange license" / MSB registration / BitLicense roadmap (/service/crypto-exchange-regulatory-strategy), "crypto exchange development" (/service/crypto-exchange-development), "crypto exchange development cost" (/cost/crypto-exchange-development-cost), "biometric wallet authentication" / passkeys (/service/biometric-wallet-authentication), "how to start a crypto exchange" (/howto/how-to-start-crypto-exchange).
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch (for any smart contract code), four ways to work. Identity providers named as examples only, not as past integrations. Price: one labelled starting point copied from /cost/crypto-exchange-development-cost. Not used: client names, partnerships with identity vendors, NDA, fixed price, SLAs, 24/7, uptime. ClickMasters is an engineering firm, not a law firm or compliance provider; stated in the answer, the "Who Does What" section and an FAQ. Not legal advice. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch (for any smart contract code), four ways to work. Identity providers named as examples only, not as past integrations. Price: one labelled starting point copied from /cost/crypto-exchange-development-cost. Not used: client names, partnerships with identity vendors, NDA, fixed price, SLAs, 24/7, uptime. ClickMasters is an engineering firm, not a law firm or compliance provider; stated in the answer, the "Who Does What" section and an FAQ. Not legal advice. External facts are dated and sourced (file 06).
 -->
 
 # Crypto Exchange KYC Integration: Identity Verification and Onboarding
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See what the rules require at onboarding](#what-us-rules-require-at-onboarding)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, data and provider accounts
 

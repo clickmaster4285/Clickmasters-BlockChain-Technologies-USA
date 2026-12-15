@@ -16,7 +16,7 @@ export default {
         body += text(80, 226, "One record per request", { size: 46, weight: 700 });
         body += text(80, 282, "from notice to production", { size: 46, weight: 700, fill: C.amber });
         body += text(80, 340, "Agency notices, contractor searches and\nrecords produced, signed by each side\nfor public records held under contract.", { size: 20, fill: C.muted, lh: 29 });
-        ["Since 2014", "1,000+ projects", "Remote, US-wide, no local office"].forEach((l, i) => {
+        ["Since 2022", "1,000+ projects", "Remote, US-wide, no local office"].forEach((l, i) => {
           body += pill(80, 470 + i * 56, l, { size: 15, w: 360 });
         });
         const rows = [

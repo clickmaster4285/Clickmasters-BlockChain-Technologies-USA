@@ -47,7 +47,7 @@
 
 | Claim | Status |
 |---|---|
-| Since 2014; 1,000+ projects; one project lead; client owns code, contracts, keys and accounts; independent audit of a frozen commit before launch; four ways to work | Approved list |
+| Since 2022; 1,000+ projects; one project lead; client owns code, contracts, keys and accounts; independent audit of a frozen commit before launch; four ways to work | Approved list |
 | Partnerships: Cooley LLP (`/partners/partners-blockchain-legal-counsel`), Fireblocks, Trail of Bits, Certora, OpenZeppelin | Real partnerships, approved; phrased as "describe the kind of review we plan for" / "explains how we work with securities lawyers", not as a promise that a named firm is engaged on every project |
 | "We are software engineers, not a broker-dealer, funding portal, transfer agent, custodian or law firm" | Required scope statement |
 | "We build these platforms for sponsors, fund managers and proptech companies in the US" | Capability statement; no past client implied. **Owner to confirm** real estate is an active service line (the style guide lists real estate as a core industry) |

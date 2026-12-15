@@ -15,7 +15,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-pulse-delivery-method)
 
-- Building blockchain systems since 2014 [CONFIRM]
+- Building blockchain systems since 2022 [CONFIRM]
 - PHI kept off-chain by design
 - HIPAA, Part 11 and TEFCA mapped
 - You own the code, keys and accounts
@@ -30,7 +30,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 This page is for organizations that exchange health data or regulated records with other organizations they do not control: health systems and hospital networks, health information exchanges, payers, contract research organizations and trial sponsors, pharmaceutical manufacturers and distributors, and digital health companies that hold consumer health data. Inside one organization, a well-run database with an audit log is usually enough. The problem a ledger can address is narrower: several independent parties need the same answer to questions such as who consented to what, who accessed which record, and whether a trial record has changed since it was signed.
 
-Clickmasters has built blockchain systems since 2014 and has delivered 1,000+ projects across industries. On a healthcare project the first deliverable is a data boundary, not a smart contract: a written map of which data is protected health information (PHI), which systems hold it, and which small set of non-identifying facts the participants will share on a ledger. Everything else on this page follows from that boundary. [CONFIRM: since 2014 and 1,000+ projects are approved positioning; no healthcare client or project is named on the site]
+Clickmasters has built blockchain systems since 2022 and has delivered 1,000+ projects across industries. On a healthcare project the first deliverable is a data boundary, not a smart contract: a written map of which data is protected health information (PHI), which systems hold it, and which small set of non-identifying facts the participants will share on a ledger. Everything else on this page follows from that boundary. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no healthcare client or project is named on the site]
 
 The pressure behind these projects is real. The February 2024 ransomware attack on Change Healthcare affected about 192.7 million people, the largest health data breach reported to HHS ([TechTarget, August 2025](https://www.techtarget.com/healthtechsecurity/news/366628716/Change-Healthcare-data-breach-victim-count-rises-to-193-million)). IBM's 2025 Cost of a Data Breach study found that healthcare breaches averaged $7.42 million and remained the most expensive of any industry it studied ([IBM, July 2025](https://newsroom.ibm.com/2025-07-30-ibm-report-13-of-organizations-reported-breaches-of-ai-models-or-applications,-97-of-which-reported-lacking-proper-ai-access-controls)). A ledger does not prevent breaches of the systems that hold PHI. What it can do is remove the need for one organization to hold everyone's consent and access records, and make tampering with shared records detectable.
 

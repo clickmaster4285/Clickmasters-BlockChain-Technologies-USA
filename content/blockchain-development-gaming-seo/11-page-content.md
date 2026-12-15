@@ -15,7 +15,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-level-delivery-method)
 
-- Building blockchain systems since 2014 [CONFIRM]
+- Building blockchain systems since 2022 [CONFIRM]
 - Economy stress-tested before code
 - App store rules checked in discovery
 - You own the code, keys and accounts
@@ -32,7 +32,7 @@ This page is for game companies weighing blockchain game development, meaning on
 
 The case for ownership is real but limited. In a conventional game, an item is a licence under the publisher's terms of service, recorded in the publisher's database. An NFT moves the ownership record to a ledger the player can read and transfer without asking the studio. That lets players resell items, carry them to compatible games and keep them if a marketplace closes. It does not make the item useful outside your game unless another game chooses to support it, and the art and game logic still run on servers someone has to pay for.
 
-Clickmasters has built blockchain systems since 2014 across 1,000+ projects. In blockchain game development, the first deliverable is not a token contract. It is a loop, platform and regulatory map: which part of the game loop the chain touches, which stores the game ships on and what they allow, whether any token can be exchanged for money, and whether children play the game. [CONFIRM: since 2014 and 1,000+ projects are approved positioning; no named game client appears on the site]
+Clickmasters has built blockchain systems since 2022 across 1,000+ projects. In blockchain game development, the first deliverable is not a token contract. It is a loop, platform and regulatory map: which part of the game loop the chain touches, which stores the game ships on and what they allow, whether any token can be exchanged for money, and whether children play the game. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named game client appears on the site]
 
 The market is large and mostly not on-chain. Newzoo estimated global games revenue at $196.7 billion in 2025, including about $108 billion from mobile ([GamesBeat on Newzoo, December 2025](https://gamesbeat.com/global-game-revenues-hit-196-7b-in-2025-up-7-4-newzoo/)). Blockchain games are a small, volatile slice of that, and forecasts for their size disagree by hundreds of billions of dollars, so we do not plan projects around them.
 

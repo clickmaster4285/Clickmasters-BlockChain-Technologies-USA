@@ -15,7 +15,7 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-lease-delivery-method)
 
-- Building blockchain systems since 2014 [CONFIRM]
+- Building blockchain systems since 2022 [CONFIRM]
 - State landlord-tenant rules mapped
 - No tenant data on-chain
 - You own the code, keys and accounts
@@ -34,7 +34,7 @@ The live version of this page described three uses: smart lease agreements, a pr
 
 Buying, selling, tokenizing and recording property, including deeds, title and closing escrow, is covered on our page on [blockchain development for real estate](/industries/blockchain-development-real-estate). Grid, renewable energy certificate and energy trading systems are covered on [blockchain development for energy](/industries/blockchain-development-energy). This page covers operating the building: leases, tenants, money, data and performance.
 
-Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a proptech project the first deliverable is not a smart contract. It is a property data and obligations map: which properties, units and parties are in scope, which records each party creates and relies on, which payments flow and when, and which landlord-tenant, consumer reporting, fair housing, payment, building performance and privacy rules apply in each state and city. [CONFIRM: since 2014 and 1,000+ projects are approved positioning; no named proptech client appears on the site]
+Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a proptech project the first deliverable is not a smart contract. It is a property data and obligations map: which properties, units and parties are in scope, which records each party creates and relies on, which payments flow and when, and which landlord-tenant, consumer reporting, fair housing, payment, building performance and privacy rules apply in each state and city. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named proptech client appears on the site]
 
 ## The Property Problems a Shared Ledger Can Help With
 

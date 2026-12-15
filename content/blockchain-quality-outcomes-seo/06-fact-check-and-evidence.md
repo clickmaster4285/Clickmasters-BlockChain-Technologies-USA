@@ -22,4 +22,4 @@
 
 ## 3. Company claims
 
-"Since 2014" and "1,000+ projects" (approved). Homepage lists copied from `components/landing/Benefits.tsx`. "An independent firm audits" and "you own every document, test and configuration" are site policy (advisory 06 §1 rows 2–3). "Targets set per project" is phrased as a recommendation, not a promise.
+"Since 2022" and "1,000+ projects" (approved). Homepage lists copied from `components/landing/Benefits.tsx`. "An independent firm audits" and "you own every document, test and configuration" are site policy (advisory 06 §1 rows 2–3). "Targets set per project" is phrased as a recommendation, not a promise.

@@ -8,7 +8,7 @@ URL: /service/why-choose-clickmasters
 Breadcrumb: Home › Services › Why Choose ClickMasters
 Primary keyword: why choose ClickMasters
 Not targeted (owned elsewhere): "blockchain development partner" (pillar), "blockchain development company" (homepage), "hire blockchain developers" (/hire), "questions to ask before hiring a blockchain firm" (listicle).
-No [CONFIRM] items are in this file. Company claims: approved "since 2014" and "1,000+ projects"; delivery commitments published on the homepage; site policies published on the engineering pillar (client owns repositories, deployer wallets and multisig; independent audit of a frozen commit; four ways to work; not-the-right-fit list). NOT used: NDA before the first meeting (rejected 5 Dec 2026), "fixed price after discovery"/"fixed-price scoping" (unconfirmed), "independent-style", awards, client names, ratings, reviews, team size, location. No Clickmasters prices are quoted.
+No [CONFIRM] items are in this file. Company claims: approved "since 2022" and "1,000+ projects"; delivery commitments published on the homepage; site policies published on the engineering pillar (client owns repositories, deployer wallets and multisig; independent audit of a frozen commit; four ways to work; not-the-right-fit list). NOT used: NDA before the first meeting (rejected 5 Dec 2026), "fixed price after discovery"/"fixed-price scoping" (unconfirmed), "independent-style", awards, client names, ratings, reviews, team size, location. No Clickmasters prices are quoted.
 -->
 
 # Why Choose ClickMasters for Blockchain Development
@@ -17,7 +17,7 @@ No [CONFIRM] items are in this file. Company claims: approved "since 2014" and "
 
 **[Book a Free Strategy Call](/contact)** · [See the seven reasons](#seven-reasons-teams-choose-clickmasters)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys and documents
 
@@ -39,7 +39,7 @@ No [CONFIRM] items are in this file. Company claims: approved "since 2014" and "
 | 6 | We will tell you if you don't need a blockchain | Read how we plan projects; ask what a "stop" outcome looks like |
 | 7 | Our information is sourced and dated; illustrative examples are labelled | Check the sources on any of our guides |
 
-We have built blockchain systems since 2014, across 1,000+ projects. The reasons below explain what each one means in practice.
+We have built blockchain systems since 2022, across 1,000+ projects. The reasons below explain what each one means in practice.
 
 ### 1. Engineers and architects do the work
 
@@ -131,7 +131,7 @@ Because engineers do the work from the first call, security is built into every 
 
 ### How long has ClickMasters been building blockchain systems?
 
-Since 2014, across 1,000+ projects.
+Since 2022, across 1,000+ projects.
 
 ### Who owns the code and keys?
 

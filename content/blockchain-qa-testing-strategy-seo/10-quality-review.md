@@ -73,7 +73,7 @@ Protofire keeps the edge on named clients (CoW Protocol, Chainlink) and wallet-r
 
 ## 5. `[CONFIRM]` items for the company
 
-1. "Building blockchain systems since 2014" and "1,000+ projects".
+1. "Founded in 2022" and "1,000+ projects".
 2. "Mutual NDA before the first call."
 3. The PROVE method: its name, stages, outputs and durations.
 4. Testing prices:

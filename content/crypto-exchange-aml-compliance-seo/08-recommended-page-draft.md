@@ -19,7 +19,7 @@ URL: /service/crypto-exchange-aml-compliance
 Breadcrumb: Home › Services › Crypto Exchange AML Compliance
 Primary keyword: crypto exchange AML compliance (secondary: crypto exchange transaction monitoring, AML transaction monitoring for crypto exchanges, Travel Rule compliance for crypto exchanges, crypto sanctions screening, KYT)
 Not targeted (owned elsewhere): "crypto exchange KYC" / "KYC/AML integration" / identity verification (/service/crypto-exchange-kyc-aml), "crypto exchange license" / money transmitter licensing / BitLicense roadmap (/service/crypto-exchange-regulatory-strategy), "crypto exchange development" (/service/crypto-exchange-development), "crypto exchange development cost" incl. AML build cost figures (/cost/crypto-exchange-development-cost), "how to start a crypto exchange" (/howto/how-to-start-crypto-exchange), "GENIUS Act" / stablecoin law explainer (/news/us-stablecoin-legislation), "US blockchain regulations" (/listicles/us-blockchain-regulations-complete).
-No [CONFIRM] items are in this file. Company claims: approved "since 2014", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work. Responsibility split matches /service/crypto-exchange-development. Not used: provider partnerships, client names, prices, SLAs, 24/7, uptime. ClickMasters is an engineering firm, not a law firm or compliance provider; stated in the answer, the "Who Does What" section and an FAQ. External facts are dated and sourced (file 06).
+No [CONFIRM] items are in this file. Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work. Responsibility split matches /service/crypto-exchange-development. Not used: provider partnerships, client names, prices, SLAs, 24/7, uptime. ClickMasters is an engineering firm, not a law firm or compliance provider; stated in the answer, the "Who Does What" section and an FAQ. External facts are dated and sourced (file 06).
 -->
 
 # Crypto Exchange AML Compliance Systems: Monitoring, Screening and Travel Rule
@@ -28,7 +28,7 @@ No [CONFIRM] items are in this file. Company claims: approved "since 2014", "1,0
 
 **[Book a Free Strategy Call](/contact)** · [See what changed in 2025 and 2026](#what-changed-in-2025-and-2026)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys and vendor accounts
 

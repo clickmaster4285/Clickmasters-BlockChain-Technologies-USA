@@ -73,7 +73,7 @@ ScienceSoft keeps the edge on brand and enterprise case studies. QuickNode keeps
 
 ## 5. `[CONFIRM]` items for the company
 
-1. "Building blockchain systems since 2014" and "1,000+ projects".
+1. "Founded in 2022" and "1,000+ projects".
 2. "Mutual NDA before the first call."
 3. The FRAME method: its name, stages, outputs and durations.
 4. Architecture prices:

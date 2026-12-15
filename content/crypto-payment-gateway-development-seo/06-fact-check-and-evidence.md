@@ -50,7 +50,7 @@ Facts shared with the fintech industry package were re-used from its file 06 (ch
 | 40 | Tron: 27 SRs; solidified after 19 (70%) build on a block; ~57 s at 3 s blocks | TRON docs | live | VP / AN (time) |
 | 41 | USDC supports a signed permit (EIP-2612) | Circle FiatToken v2 (widely documented) | — | VS |
 | 42 | Cost rows: gateway $15,000 / $40,000–$80,000 / $150,000+; payment acceptance $15,000–$40,000, 5–10 weeks; "Indicative USD estimates, not a quote • Reviewed Dec 2026" | `/cost/blockchain-development-cost`, `/cost/web3-development-cost` (rendered 8 Dec 2026) | Dec 2026 | SITE |
-| 43 | Since 2014; 1,000+ projects; one project lead; four ways to work; client owns code/keys/accounts; independent audit of a frozen commit | Approved company claims | — | CO (approved) |
+| 43 | Since 2022; 1,000+ projects; one project lead; four ways to work; client owns code/keys/accounts; independent audit of a frozen commit | Approved company claims | — | CO (approved) |
 | 44 | Partners: Trail of Bits, Certora, Cooley LLP, AWS, Alchemy, Magic & Privy, Fireblocks, Chainlink, OpenZeppelin | `/partners` pages (all 200) | — | SITE |
 | 45 | InvoiceCheckout contract sketch | Written for this page against OpenZeppelin Contracts v5 APIs (`EIP712`, `ECDSA`, `SafeERC20`) | — | AN (not compiled in CI; labelled "Sketch, not audited") |
 

@@ -31,7 +31,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See the federal rules a contribution system has to apply](#the-federal-rules-a-contribution-system-has-to-apply)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, the keys and the contributor data
 

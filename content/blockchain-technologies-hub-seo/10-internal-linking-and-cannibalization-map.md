@@ -30,7 +30,7 @@
 | Cosmos SDK | /service/cosmos-sdk-appchain-development | Cosmos SDK appchain development service | Cosmos card | Cosmos appchain service | **Overlaps the guide.** Differentiate: guide = overview, service = engagement |
 | Avalanche | /technologies/avalanche-blockchain-development | Avalanche development guide | Avalanche card | Avalanche development | Guide uses "subnets"; update |
 | Polkadot | /technologies/polkadot-development | Polkadot development guide | Polkadot card | Polkadot development | Guide outdated (auctions, XCM v3) |
-| Hyperledger Fabric | /technologies/hyperledger-development | Hyperledger Fabric development guide | Fabric card | Fabric development | "Since 2014" impossible |
+| Hyperledger Fabric | /technologies/hyperledger-development | Hyperledger Fabric development guide | Fabric card | Fabric development | "Since 2022" impossible |
 | Hyperledger Fabric | /service/hyperledger-fabric-network-setup | Fabric network setup service | Fabric card | Fabric deployment service | Overlaps the guide; differentiate |
 | Hyperledger Fabric | /comparison/hyperledger-vs-corda | Hyperledger Fabric vs Corda | Fabric card; compare list | Fabric vs Corda | — |
 | Permissioned | /comparison/public-vs-private-vs-consortium-blockchain | Public, private and consortium blockchains | Fabric card; compare list | Network types | Duplicates: /comparison/public-vs-private-blockchain, …-enterprise |

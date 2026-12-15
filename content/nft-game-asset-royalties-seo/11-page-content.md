@@ -8,7 +8,7 @@ URL: /service/nft-game-asset-royalties
 Breadcrumb: Home › Services › NFT Royalties for Game Assets
 Primary keyword: NFT royalties for game assets (secondary: in-game item royalties, game NFT marketplace royalties, royalties on in-game NFTs, UGC creator royalties in games, ERC-2981 for game items, enforce royalties in a game marketplace, ERC-721C for games)
 Not targeted (owned elsewhere): generic "NFT royalties" / "EIP-2981 explained" / "NFT royalty enforcement" (/process/nft-royalty-mechanics), "NFT artist royalties" (/service/nft-art-platform-development), "GameFi development company" (/service/gamefi-development-company), "blockchain development for gaming" and store rules in depth (/industries/blockchain-development-gaming), "play-to-earn game design" (/service/sustainable-play-to-earn-design), "NFT marketplace smart contract" (/service/nft-marketplace-smart-contract), "GameFi development cost" (/cost/gamefi-development-cost), "NFT development company" (/service/nft-development-company).
-Company claims: approved "since 2014", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No game clients or past projects claimed; every named marketplace, store and platform is a public example with no relationship. Price: labelled starting points copied from /cost/gamefi-development-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal or tax advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No game clients or past projects claimed; every named marketplace, store and platform is a public example with no relationship. Price: labelled starting points copied from /cost/gamefi-development-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal or tax advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # NFT Royalties for Game Assets: In-Game Markets, Creator Shares and ERC-2981
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", one project lead, clie
 
 **[Book a Free Strategy Call](/contact)** · [See where a royalty is paid and where it is not](#where-a-game-item-royalty-is-paid-and-where-it-is-not)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the contracts, admin keys and the market
 

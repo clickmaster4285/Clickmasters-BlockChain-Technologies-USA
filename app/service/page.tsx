@@ -1,4 +1,5 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
+import { notFound } from "next/navigation";
 import Link from "next/link";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
@@ -54,6 +55,9 @@ export default async function ServicesIndex({
   const resolvedSearchParams = await searchParams;
   const requestedPage = getRequestedPage(resolvedSearchParams?.page);
   const totalPages = Math.max(Math.ceil(services.length / ITEMS_PER_PAGE), 1);
+  // A page past the last one does not exist: answer 404, not a copy of the
+  // last page (Dec 2026 404 audit).
+  if (requestedPage > totalPages) notFound();
   const safeCurrentPage = Math.min(requestedPage, totalPages);
   const start = (safeCurrentPage - 1) * ITEMS_PER_PAGE;
   const paginatedServices = services.slice(start, start + ITEMS_PER_PAGE);
@@ -359,7 +363,7 @@ export default async function ServicesIndex({
             {[
               {
                 title: "Senior engineers",
-                desc: "Every engineer on your project has 5+ years of production blockchain experience. No juniors, no hand-holding.",
+                desc: "Experienced blockchain engineers build and review your project.",
               },
               {
                 title: "Security-first",

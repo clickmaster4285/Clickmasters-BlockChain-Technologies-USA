@@ -11,7 +11,7 @@
 
 ## H1: GameFi vs Traditional Gaming — What Blockchain Actually Adds to Games, and Where It Falls Short
 
-**H2: We have delivered GameFi infrastructure since 2014. Here is what blockchain genuinely changes about game economics, what it does not change, and why the tokenomics model — not the technology — is what determines whether a blockchain game succeeds.**
+**H2: We have delivered GameFi infrastructure since 2022. Here is what blockchain genuinely changes about game economics, what it does not change, and why the tokenomics model — not the technology — is what determines whether a blockchain game succeeds.**
 
 ---
 

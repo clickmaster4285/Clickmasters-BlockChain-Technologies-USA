@@ -8,7 +8,7 @@ URL: /service/crypto-tax-reporting-integration
 Breadcrumb: Home › Services › Crypto Tax Reporting Integration
 Primary keyword: crypto tax reporting integration (secondary: Form 1099-DA reporting, 1099-DA integration, 1099-DA cost basis reporting, digital asset broker reporting, crypto cost basis tracking by wallet, wallet-by-wallet cost basis, crypto tax data export, 1099-DA file generation, crypto tax reconciliation)
 Not targeted (owned elsewhere): "crypto payment gateway development" / payment processor 1099-DA (/service/crypto-payment-gateway-development), "crypto exchange development" (/service/crypto-exchange-development), "crypto exchange KYC" (/service/crypto-exchange-kyc-aml), "crypto exchange AML compliance" (/service/crypto-exchange-aml-compliance), "crypto exchange regulatory strategy" (/service/crypto-exchange-regulatory-strategy), "DeFi regulation US" news (/news/defi-regulation-us-2025), "DeFi development company" (/service/defi-development-company), "crypto exchange development cost" (/cost/crypto-exchange-development-cost), consumer "best crypto tax software" reviews (no page; not targeted), personal crypto tax filing advice (not offered).
-Company claims: approved "since 2014", "1,000+ projects", one project lead, client owns code/data/keys/accounts, independent audit of a frozen commit before launch (smart contract code only), four ways to work, written scope and estimate after a first call. No clients, brokers or exchanges claimed; every named vendor or product is an example with no relationship. No price: no /cost page lists a tax reporting figure. Not tax or legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/data/keys/accounts, independent audit of a frozen commit before launch (smart contract code only), four ways to work, written scope and estimate after a first call. No clients, brokers or exchanges claimed; every named vendor or product is an example with no relationship. No price: no /cost page lists a tax reporting figure. Not tax or legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # Crypto Tax Reporting Integration: Form 1099-DA, Cost Basis and Reconciliation
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", one project lead, clie
 
 **[Book a Free Strategy Call](/contact)** · [See what changed for Form 1099-DA](#what-changed-form-1099-da-from-2025-to-2027)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, the pipelines and the tax data
 

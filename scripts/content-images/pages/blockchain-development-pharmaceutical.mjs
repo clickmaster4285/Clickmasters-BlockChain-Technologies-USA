@@ -16,7 +16,7 @@ export default {
         body += text(80, 236, "One record every trading", { size: 44, weight: 700 });
         body += text(80, 294, "partner can check.", { size: 44, weight: 700, fill: C.amber });
         body += text(80, 350, "For US manufacturers, distributors, dispensers\nand their software: shared DSCSA and GMP\nevidence on top of GS1 EPCIS exchange.", { size: 20, fill: C.muted, lh: 29 });
-        ["Since 2014", "1,000+ projects", "You own code, keys, accounts"].forEach((l, i) => {
+        ["Since 2022", "1,000+ projects", "You own code, keys, accounts"].forEach((l, i) => {
           body += pill(80, 480 + i * 56, l, { size: 15, w: 320 });
         });
         const b = [

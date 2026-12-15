@@ -17,13 +17,13 @@
 
 ### H1: NFT Development Cost in 2025 — What a Marketplace, Minting Platform, or Custom Contract Actually Costs
 
-**H2: We have built NFT infrastructure since 2014 across 1,000+ blockchain projects. Here is what US businesses pay for NFT marketplace development, smart contracts, and minting platforms — broken down by scope, chain, and delivery model.**
+**H2: We have built NFT infrastructure since 2022 across 1,000+ projects. Here is what US businesses pay for NFT marketplace development, smart contracts, and minting platforms — broken down by scope, chain, and delivery model.**
 
 NFT development cost varies as widely as the NFT market itself. A single audited minting contract for an existing brand's collection costs $14,000–$32,000. A fully custom NFT marketplace with secondary trading, royalty enforcement, and a creator dashboard costs $90,000–$250,000. A regulated real estate fractional ownership platform built on NFT infrastructure costs significantly more. The difference is architecture, compliance, and what the platform is actually supposed to do.
 
 **Trust indicators:**
-- ✦ NFT development since 2014
-- ✦ 1,000+ blockchain projects including real estate and finance NFT applications
+- ✦ NFT development since 2022
+- ✦ 1,000+ projects including real estate and finance NFT applications
 - ✦ Every contract independently audited before deployment
 - ✦ Fixed-scope proposals — cost locked before development begins
 
@@ -202,7 +202,7 @@ Step 2: Specification and business model workshop — 1–2 weeks.
 
 Step 3: Fixed-scope proposal — development cost and audit cost, both locked.
 
-*NDA signed before the first call. Founded 2014. 1,000+ Projects. Finance, Real Estate, Gaming.*
+*NDA signed before the first call. Founded in 2022. 1,000+ Projects. Finance, Real Estate, Gaming.*
 
 ---
 

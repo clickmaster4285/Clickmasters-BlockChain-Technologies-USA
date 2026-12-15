@@ -18,13 +18,13 @@
 
 **Hero description:** We design and build shared traceability ledgers for manufacturers, pharmaceutical companies, food brands and consumer goods makers. Partner data agreements, regulatory records and ERP integration are planned together, and we tell you when a shared database will do the job instead.
 
-**Credibility strip:** Building blockchain systems since 2014 [CONFIRM] · GS1 EPCIS-based event design [CONFIRM] · FSMA 204, DSCSA and UFLPA mapping · Independent review before go-live [CONFIRM]
+**Credibility strip:** Building blockchain systems since 2022 [CONFIRM] · GS1 EPCIS-based event design [CONFIRM] · FSMA 204, DSCSA and UFLPA mapping · Independent review before go-live [CONFIRM]
 
 ## `[CONFIRM]` markers
 
 The live entry carries no `[CONFIRM]` markers. These sentences depend on company confirmation (full list in file 10 §5):
 
-- "Clickmasters has built blockchain systems since 2014" (intro paragraph, credibility strip).
+- "Clickmasters has built blockchain systems since 2022" (intro paragraph, credibility strip).
 - "GS1 EPCIS 2.0 event model agreed before contracts are written" (comparison table, credibility strip).
 - "Independent audit where contracts control value or regulated records, before go-live" (TRACE stage E, comparison table).
 - "We do not sell a ready-made traceability SaaS" (comparison table).
@@ -46,7 +46,7 @@ This page is for companies that need several independent organizations to agree 
 
 Shipment tracking, freight documents and carrier compliance are covered on our page on [blockchain development for logistics](/industries/blockchain-development-logistics). Farm records and crop programs sit under [blockchain development for agriculture](/industries/blockchain-development-agriculture), and consumer loyalty and payments under [blockchain development for retail](/industries/blockchain-development-retail). This page covers the multi-party traceability and provenance layer that runs across all three.
 
-Clickmasters has built blockchain systems since 2014. On a supply chain project the main deliverable is less a smart contract than a data agreement: which events each partner records, in which standard format, who can see them, and how the shared record answers a regulator's request on time.
+Clickmasters has built blockchain systems since 2022. On a supply chain project the main deliverable is less a smart contract than a data agreement: which events each partner records, in which standard format, who can see them, and how the shared record answers a regulator's request on time.
 
 The pressure to prove provenance is commercial as well as regulatory. The OECD and EUIPO estimate that counterfeit and pirated goods made up as much as 2.3% of world trade in 2021, about $467 billion ([OECD, May 2025](https://www.oecd.org/en/about/news/press-releases/2025/05/global-trade-in-fake-goods-reached-USD-467-billion-posing-risks-to-consumer-safety-and-compromising-intellectual-property.html)). US rules now ask for records that cross company boundaries: lot-level food traceability, package-level drug tracing, and evidence that inputs were not made with forced labor. A shared ledger is one way to hold those records. It is not the only way, and the fit section below says when another approach is better.
 

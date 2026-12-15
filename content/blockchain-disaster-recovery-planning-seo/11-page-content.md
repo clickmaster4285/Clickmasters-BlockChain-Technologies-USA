@@ -8,7 +8,7 @@ URL: /service/blockchain-disaster-recovery-planning
 Breadcrumb: Home › Services › Blockchain Disaster Recovery Planning
 Primary keyword: blockchain disaster recovery planning (secondary: blockchain disaster recovery, blockchain business continuity plan, RTO and RPO for blockchain, multisig signer recovery, key recovery plan, RPC failover, chain halt response, blockchain tabletop exercise, disaster recovery for validators and nodes)
 Not targeted (owned elsewhere): "blockchain maintenance and support", "smart contract monitoring", "smart contract incident response" (/service/blockchain-post-launch-support), "blockchain advisory and security" (/service/blockchain-advisory-security), "crypto wallet key management" (/process/crypto-wallet-key-management), "multisig vs MPC" (/comparison/multisig-vs-hardware-vs-mpc-wallet), "blockchain monitoring setup" (/howto/how-to-set-up-blockchain-monitoring), "DeFi protocol security" (/process/defi-protocol-security), "cross-chain bridge architecture" (/process/cross-chain-bridge-architecture), "upgradeable vs immutable smart contracts" (/comparison/upgradeable-vs-immutable-smart-contracts), "Hyperledger Fabric setup" (/howto/how-to-set-up-hyperledger-fabric), "blockchain development cost" (/cost/blockchain-development-cost).
-Company claims: approved "since 2014", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code only), four ways to work, written scope and estimate after a first call. No clients or past incidents claimed; named products (Safe, OpenZeppelin, Infura, AWS) are examples or incident subjects only, with no relationship. No uptime, recovery-time or SLA figures. Prices only as labelled starting points copied from /cost pages. Not legal advice. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code only), four ways to work, written scope and estimate after a first call. No clients or past incidents claimed; named products (Safe, OpenZeppelin, Infura, AWS) are examples or incident subjects only, with no relationship. No uptime, recovery-time or SLA figures. Prices only as labelled starting points copied from /cost pages. Not legal advice. External facts are dated and sourced (file 06).
 -->
 
 # Blockchain Disaster Recovery Planning: Keys, Nodes, Contracts and Drills
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", one project lead, clie
 
 **[Book a Free Strategy Call](/contact)** · [See what a recovery plan covers](#what-blockchain-disaster-recovery-covers)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the plan, the keys, the backups and every account
 

@@ -30,7 +30,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See the DSCSA dates and who they apply to](#dscsa-dates-and-who-they-apply-to)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys and accounts from the start
 

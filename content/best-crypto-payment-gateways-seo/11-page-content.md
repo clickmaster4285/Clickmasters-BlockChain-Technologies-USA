@@ -6,7 +6,7 @@ Meta description: Compare crypto payment gateways for US businesses, including f
 URL: /listicles/best-crypto-payment-gateways (unchanged)
 Author: ClickMasters Team · Published 23 June 2025 · Updated 11 December 2026
 Facts: every provider fact is sourced in 06-fact-check-and-evidence.md. Checked 11 December 2026.
-Company claims: approved "since 2014" and "1,000+ projects" only. No product testing is claimed.
+Company claims: approved "since 2022" and "1,000+ projects" only. No product testing is claimed.
 -->
 
 # Best Crypto Payment Gateways for US Businesses
@@ -429,6 +429,6 @@ Eligibility for your business type and state, supported coins and networks, the 
 
 If a hosted provider fits, start with its sign-up and test mode, and confirm fees in your account. If you're weighing a custom gateway, run the break-even numbers with your own volume and provider quotes first.
 
-Our [crypto payments FAQ](/faqs/crypto-payment-gateway-faq) answers common setup and tax questions. If your requirements go beyond what the providers offer, ClickMasters has built blockchain software since 2014, and we can talk through whether a custom gateway makes sense for you.
+Our [crypto payments FAQ](/faqs/crypto-payment-gateway-faq) answers common setup and tax questions. If your requirements go beyond what the providers offer, ClickMasters has built blockchain software since 2022, and we can talk through whether a custom gateway makes sense for you.
 
 **[Talk Through Your Payment Setup](/contact)**

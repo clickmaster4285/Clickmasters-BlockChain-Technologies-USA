@@ -5,7 +5,7 @@
 | Element | Current (live) | Recommended (applied) |
 |---|---|---|
 | Title | Blockchain Development for Agriculture \| Clickmasters (53) | Unchanged, now pinned in `config/title-overrides-2026.ts` (unique; grep count 1) |
-| Meta description | 145-char truncation leading with "since 2014" | "Blockchain development for agriculture: farm lot traceability, organic and EUDR origin records, grain trade documents and index-based crop insurance." (149) |
+| Meta description | 145-char truncation leading with "since 2022" | "Blockchain development for agriculture: farm lot traceability, organic and EUDR origin records, grain trade documents and index-based crop insurance." (149) |
 | H1 | Blockchain Development for Agriculture (+ 106-char descriptive line) | Blockchain Development for Agriculture: Traceability, Trade, Insurance (70) |
 | URL | /industries/blockchain-development-agriculture | Unchanged |
 | Canonical | Self | Self (unchanged) |

@@ -31,9 +31,9 @@
 ## 3. Content inventory (verbatim from the entry before the edit)
 
 - **Title:** "Blockchain Development for Education — Credential Verification, Learning Records, and Academic IP"
-- **Excerpt:** "We have built blockchain systems for education institutions since 2014. We build credential issuance systems where degrees, certificates, and professional qualifications are verifiable by any employer in seconds."
-- **Hero description:** "We have built blockchain systems for education institutions since 2014. 1,000+ blockchain projects. We build credential issuance systems where degrees, certificates, and professional qualifications are verifiable by any employer in seconds — without calling the registrar, without waiting for a paper transcript, and without the possibility of forgery."
-- **Credibility chips:** Education since 2014 · 1,000+ projects · Blockcerts standard · FERPA-compliant design
+- **Excerpt:** "We have built blockchain systems for education institutions since 2022. We build credential issuance systems where degrees, certificates, and professional qualifications are verifiable by any employer in seconds."
+- **Hero description:** "We have built blockchain systems for education institutions since 2022. 1,000+ projects. We build credential issuance systems where degrees, certificates, and professional qualifications are verifiable by any employer in seconds — without calling the registrar, without waiting for a paper transcript, and without the possibility of forgery."
+- **Credibility chips:** Education since 2022 · 1,000+ projects · Blockcerts standard · FERPA-compliant design
 - **Featured answer:** "Academic credential fraud costs US employers an estimated $600 million annually in fraudulent hire costs, according to the Society for Human Resource Management. 31% of job applicants misrepresent their education credentials, according to HireRight's 2024 employment screening report. Blockchain-issued credentials are verifiable by any employer in seconds — by checking the issuing institution's on-chain record, not by calling a registrar."
 - **Digital Credential Issuance:** "Degrees and certifications issued as blockchain records with the institution's cryptographic signature. Graduates share a verifiable link; employers verify instantly without institution involvement. Forgery is impossible — a fraudulent credential does not have the institution's verifiable signature."
 - **Continuing Education Credits:** "Professional development credits issued as verifiable credentials on completion of accredited programs. Professionals aggregate credits from multiple providers in a single verifiable portfolio. CPE, CLE, and CME credit tracking with tamper-proof issuance records."
@@ -47,8 +47,8 @@
 
 | # | Claim | Status | Action |
 |---|---|---|---|
-| 1 | Built blockchain systems for education institutions since 2014 | Unverified; no education client named on the site | Generalised to "building blockchain systems since 2014"; [CONFIRM] |
-| 2 | 1,000+ blockchain projects | Company positioning (style guide); unverified | Kept once in body; [CONFIRM] |
+| 1 | Built blockchain systems for education institutions since 2022 | Unverified; no education client named on the site | Generalised to "building blockchain systems since 2022"; [CONFIRM] |
+| 2 | 1,000+ projects | Company positioning (style guide); unverified | Kept once in body; [CONFIRM] |
 | 3 | "$600 million annually … according to SHRM" | **Not found.** SHRM's degree-fraud article (June 2017) gives no dollar figure; no other source has it | Removed |
 | 4 | "31% of job applicants misrepresent their education credentials, according to HireRight's 2024 … report" | **Wrong.** HireRight 2024 surveyed employers, not applicants, and its release contains no 31% figure | Removed; replaced with HireRight 2025 employer wording and SHRM's "about half of employers verify education" |
 | 5 | "Verifiable by any employer in seconds … without institution involvement" | Misleading. Fast, and no phone call, but verifiers depend on keys and revocation lists the issuer hosts, and must decide which issuers to trust | Reworded: "without a phone call to the registrar"; issuer registry and status list explained |

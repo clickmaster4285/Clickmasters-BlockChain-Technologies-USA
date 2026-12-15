@@ -70,7 +70,7 @@ Emitted (local check, port 3000): Organization, WebSite, Service, BreadcrumbList
 ## 8. Pre-publish checks
 
 - [x] Title ≤60; description 149 = excerpt; H1 ≤70 with keyword
-- [x] Definition first; "since 2014" and "1,000+ projects" once each ([CONFIRM])
+- [x] Definition first; "since 2022" and "1,000+ projects" once each ([CONFIRM])
 - [x] RAILS method; comparison (8 rows); costs; fit list; 12 FAQs; CTA and NDA line
 - [x] 17 internal destinations + /contact, all 200 and in the sitemap
 - [x] No forbidden words (the live CTA's "innovative" removed)

@@ -19,7 +19,7 @@ const locations = [
         "Building for New York customers: BitLicense and limited-purpose trust charters, NYDFS expectations, and use cases in banking, capital markets and real estate.",
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "1,000+ projects",
       "NYDFS BitLicense–aware",
       "Tokenization built around SEC offering exemptions",
@@ -119,7 +119,7 @@ const locations = [
         "Building for Bay Area teams: DeFi and Web3 infrastructure, California's digital financial assets licensing, and what investors and auditors expect before mainnet.",
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "1,000+ projects",
       "DeFi specialization",
       "Technical sophistication",
@@ -195,7 +195,7 @@ const locations = [
         "Building for Chicago's markets: derivatives, commodities and clearing workflows, Illinois licensing, and where tokenization fits beside existing exchanges.",
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "1,000+ projects",
       "Derivatives expertise",
       "Manufacturing supply chain",
@@ -269,7 +269,7 @@ const locations = [
         "Building for Florida crypto, real estate and fintech companies: money transmitter licensing, cross-border payments to Latin America, and property tokenization.",
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "1,000+ projects",
       "Crypto hub expertise",
       "Latin American gateway",
@@ -342,7 +342,7 @@ const locations = [
         "Building for Austin startups and enterprises: Texas money transmission rules for virtual currency, energy use cases, and integrating with existing products.",
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "1,000+ projects",
       "Texas crypto-friendly",
       "Startup ecosystem",
@@ -422,7 +422,7 @@ const locations = [
         "Building for entertainment, media and creator businesses: NFT and royalty systems, rights management, wallet onboarding for mainstream users and California licensing.",
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "1,000+ projects",
       "Entertainment NFTs",
       "GameFi expertise",
@@ -502,7 +502,7 @@ const locations = [
         "Seattle is home to Amazon and Microsoft and a large aerospace supply chain. Blockchain work for Seattle companies usually means integrating with AWS or Azure, enterprise identity systems, and multi-tier supplier records.",
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "1,000+ projects",
       "AWS/Azure expertise",
       "Aerospace supply chain",
@@ -562,7 +562,7 @@ const locations = [
         "Building for Boston's asset managers, insurers, research and healthcare organizations: tokenized funds, data integrity and Massachusetts compliance.",
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "1,000+ projects",
       "Institutional finance",
       "MIT DCI connection",
@@ -616,7 +616,7 @@ const locations = [
         "Building for Colorado's energy, mining, aerospace and tech companies: supply chain provenance, Colorado's Digital Token Act, and enterprise integration.",
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "1,000+ projects",
       "Digital Token Act",
       "Cannabis traceability",
@@ -677,7 +677,7 @@ const locations = [
         "Building for Arizona businesses: the state fintech sandbox, legal recognition of blockchain signatures and smart contracts, and real estate and payments use cases.",
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "1,000+ projects",
       "Smart contract recognition",
       "Blockchain sandbox",
@@ -725,7 +725,7 @@ const locations = [
         "Building for Dallas-Fort Worth financial services and enterprise companies: Texas virtual currency rules, payments and settlement, and core banking integration.",
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "1,000+ projects",
       "Insurance cluster",
       "Energy sector",
@@ -800,7 +800,7 @@ const locations = [
         "Building for Atlanta's payments and fintech companies: settlement, card and merchant integrations, Georgia money transmitter licensing, and stablecoin payment flows.",
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "1,000+ projects",
       "Payments expertise",
       "Supply chain",
@@ -866,7 +866,7 @@ const locations = [
         "Building for Houston's energy companies: commodity trading and settlement, emissions and carbon credit tracking, and supply chain records across joint ventures.",
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "1,000+ projects",
       "Energy expertise",
       "Carbon credit tokenization",
@@ -941,7 +941,7 @@ const locations = [
         "Building for Nevada businesses: gaming and hospitality loyalty systems, Nevada's recognition of blockchain records and smart contracts, and trust company options.",
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "1,000+ projects",
       "Hospitality loyalty",
       "Gaming expertise",
@@ -1009,7 +1009,7 @@ const locations = [
         "Building for Charlotte's banks and financial services firms: tokenized deposits and settlement, permissioned networks, and how bank regulators view pilots.",
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "1,000+ projects",
       "Banking expertise",
       "Regulatory compliance",
@@ -1068,7 +1068,7 @@ const locations = [
         "Building for Nashville's healthcare, music and fintech businesses: HIPAA-aware data design, music rights and royalty tracking, and Tennessee licensing.",
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "1,000+ projects",
       "Healthcare expertise",
       "Music royalty automation",
@@ -1142,7 +1142,7 @@ const locations = [
         "Portland-area companies in semiconductors, apparel and manufacturing use blockchain mainly for supply chain records: product provenance, sustainability claims that can be verified, and supplier data shared across companies.",
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "1,000+ projects",
       "Sustainability focus",
       "Semiconductor supply chain",
@@ -1208,7 +1208,7 @@ const locations = [
         "Building for Michigan's automotive manufacturers and suppliers: parts provenance, multi-tier supply chain records, and integration with existing ERP systems.",
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "1,000+ projects",
       "Automotive expertise",
       "Parts traceability",
@@ -1274,7 +1274,7 @@ const locations = [
         "Building for Indianapolis logistics, pharmaceutical and insurance companies: shipment tracking, drug supply chain traceability, and claims automation.",
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "1,000+ projects",
       "Pharmaceutical expertise",
       "Logistics hub",
@@ -1334,7 +1334,7 @@ const locations = [
         "Building for San Diego's life sciences and defense technology companies: research data integrity, clinical supply chains, and California licensing questions.",
     },
     credibility: [
-      "Building blockchain systems since 2014",
+      "Founded in 2022",
       "1,000+ projects",
       "Biotech expertise",
       "Defense supply chain",

@@ -1,4 +1,5 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
+import { notFound } from "next/navigation";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -27,6 +28,7 @@ import {
 import { getPageHref, withPageContext } from "@/lib/pagination";
 import KeywordSupplement from "@/components/keyword-supplement/KeywordSupplement";
 import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
+import { company } from "@/config/company";
 
 const ITEMS_PER_PAGE = LISTING_PAGE_SIZE.comparison;
 
@@ -164,10 +166,11 @@ export default async function ComparisonPage({
 }: ComparisonPageProps) {
   const resolvedSearchParams = await searchParams;
   const totalPages = getTotalPages();
-  const safeCurrentPage = Math.min(
-    getRequestedPage(resolvedSearchParams?.page),
-    totalPages,
-  );
+  const requestedPage = getRequestedPage(resolvedSearchParams?.page);
+  // A page past the last one does not exist: answer 404, not a copy of the
+  // last page (Dec 2026 404 audit).
+  if (requestedPage > totalPages) notFound();
+  const safeCurrentPage = Math.min(requestedPage, totalPages);
   const isFirstPage = safeCurrentPage === 1;
 
   const startIndex = (safeCurrentPage - 1) * ITEMS_PER_PAGE;
@@ -243,7 +246,10 @@ export default async function ComparisonPage({
                   label: "Guides in the library",
                 },
                 { value: `${topicGroups.length}`, label: "Topics covered" },
-                { value: "1,000+", label: "Projects since 2014" },
+                {
+                  value: company.projectsDelivered.value,
+                  label: "Projects delivered",
+                },
               ].map((s) => (
                 <div key={s.label} className="flex flex-col-reverse">
                   <dt className="text-sm text-slate-400">{s.label}</dt>

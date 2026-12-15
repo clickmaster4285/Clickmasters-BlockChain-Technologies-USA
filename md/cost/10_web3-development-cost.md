@@ -17,13 +17,13 @@
 
 ### H1: Web3 Development Cost in 2025 — dApp, Platform, and Web3 Integration Pricing for US Businesses
 
-**H2: Based on 1,000+ blockchain projects delivered since 2014, here is what US businesses pay to build Web3 applications — from a $15,000 Web3 wallet integration into an existing app to a $500,000+ full Web3 platform with tokenomics, governance, and multi-chain support.**
+**H2: Based on 1,000+ projects delivered since 2022, here is what US businesses pay to build Web3 applications — from a $15,000 Web3 wallet integration into an existing app to a $500,000+ full Web3 platform with tokenomics, governance, and multi-chain support.**
 
 Web3 development cost is frequently quoted without the indexing layer, the wallet onboarding UX, or the compliance architecture — three components that together account for 30–45% of a production Web3 application's total cost. This guide breaks down every component so you can evaluate proposals accurately.
 
 **Trust indicators:**
-- ✦ Web3 development since 2014
-- ✦ 1,000+ blockchain projects across finance, real estate, gaming, and enterprise
+- ✦ Web3 development since 2022
+- ✦ 1,000+ projects across finance, real estate, gaming, and enterprise
 - ✦ Full-stack delivery: smart contracts, indexing, API, front-end, wallet integration
 - ✦ US regulatory compliance architecture on every regulated build
 
@@ -201,7 +201,7 @@ Step 2: Web3 architecture and UX assessment — 1–2 weeks.
 
 Step 3: Fixed-scope proposal — all components itemized, cost locked.
 
-*NDA signed before the first call. Founded 2014. 1,000+ Projects. Finance, Real Estate, Gaming, Enterprise.*
+*NDA signed before the first call. Founded in 2022. 1,000+ Projects. Finance, Real Estate, Gaming, Enterprise.*
 
 ---
 

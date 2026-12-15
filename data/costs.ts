@@ -200,10 +200,10 @@ export const costs = [
       {
         heading: "ABOVE THE FOLD",
         content:
-          "### H1: Blockchain Development Cost — What US Businesses Actually Pay, and Why\n\n**H2: After 1,000+ blockchain projects delivered since 2014, we can tell you exactly what drives cost, what inflates it unnecessarily, and what a well-scoped project should realistically cost at every level of complexity.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
+          "### H1: Blockchain Development Cost — What US Businesses Actually Pay, and Why\n\n**H2: After 1,000+ projects delivered since 2022, we can tell you exactly what drives cost, what inflates it unnecessarily, and what a well-scoped project should realistically cost at every level of complexity.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
         bullets: [
           "Blockchain development is one of the most difficult categories of software to price accurately. Vendor quotes for the same project can range from $15,000 to $500,000 — not because of dishonesty, but because scope assumptions, architecture decisions, and security requirements drive cost more than any other variable. This guide breaks down every cost driver so you can evaluate proposals accurately.",
-          "- ✦ Founded 2014 — 11+ years of blockchain delivery",
+          "- ✦ Founded in 2022",
           "✦ 1,000+ projects across finance, real estate, and enterprise",
           "✦ US clients across fintech, CRE, supply chain, and gaming",
           "✦ Written scope and estimate before development begins",
@@ -269,9 +269,9 @@ export const costs = [
       {
         heading: "SECTION 6: CASE STUDY",
         content:
-          "### H2: How a US Fintech Firm Reduced Its Blockchain Project Cost by 34% Through Proper Scoping\n\n**The challenge:*\n**What we found:*\n**What we built:*\n**The result:*\n**The lesson:*\n---",
+          "### H2: Illustrative Example — How a US Fintech Firm Reduced Its Blockchain Project Cost by 34% Through Proper Scoping\n\n**The challenge:*\n**What we found:*\n**What we built:*\n**The result:*\n**The lesson:*\n---",
         bullets: [
-          "A US-based fintech business approached us with a project that had already been quoted by two vendors — one at $85,000, one at $310,000, for what appeared to be the same project. They needed help understanding the discrepancy before committing.",
+          "Illustrative example: a composite scenario built from typical scoping figures, not a named client engagement or a verified result. A US-based fintech business approached us with a project that had already been quoted by two vendors — one at $85,000, one at $310,000, for what appeared to be the same project. They needed help understanding the discrepancy before committing.",
           "The $85,000 quote excluded the security audit entirely, used a shared-custody wallet architecture with known key management vulnerabilities, and assumed FinCEN AML requirements would be met by a third-party integration that did not, in fact, satisfy Bank Secrecy Act requirements. The $310,000 quote included a correctly scoped audit and compliance architecture — but over-engineered the front-end for a B2B product that would have 40 users.",
           "A correctly scoped system at $204,000 — including a full independent audit, FinCEN-aligned AML architecture, and a functional but appropriately simple B2B interface. Delivered in 19 weeks.",
           "The client saved $106,000 against the over-engineered quote, avoided the regulatory exposure of the under-scoped quote, and launched on time. The audit produced zero critical findings — which the client used as evidence of technical diligence with their institutional banking partners.",
@@ -392,11 +392,11 @@ export const costs = [
       {
         heading: "ABOVE THE FOLD",
         content:
-          "### H1: Crypto Exchange Development Cost — CEX, DEX, and White-Label Platform Pricing\n\n**H2: We have built crypto exchange infrastructure since 2014 across 1,000+ blockchain projects. Here is what US businesses actually pay to build a cryptocurrency exchange — broken down by exchange type, required components, and compliance architecture.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
+          "### H1: Crypto Exchange Development Cost — CEX, DEX, and White-Label Platform Pricing\n\n**H2: We have built crypto exchange infrastructure since 2022 across 1,000+ projects. Here is what US businesses actually pay to build a cryptocurrency exchange — broken down by exchange type, required components, and compliance architecture.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
         bullets: [
           "The range of crypto exchange development quotes in the market is wide: $40,000 at the low end to $600,000+ for a full enterprise CEX. The variance is not arbitrary. A $40,000 exchange quote is almost always missing either the matching engine, the compliance architecture, the security audit, or the mobile application — or some combination of all four. This guide breaks down what a production-ready exchange actually requires and what each component costs.",
-          "- ✦ Crypto exchange development since 2014",
-          "✦ 1,000+ blockchain projects across finance and fintech",
+          "- ✦ Crypto exchange development since 2022",
+          "✦ 1,000+ projects across finance and fintech",
           "✦ CEX, DEX, P2P, hybrid — every exchange model delivered",
           "✦ FinCEN-aligned AML and KYC architecture on every regulated build",
           "*Pricing note: all figures are indicative ranges from ClickMasters project scoping, last reviewed December 2026. They are not a quote; final cost depends on scope, chains, integrations and audit requirements.*",
@@ -457,9 +457,9 @@ export const costs = [
       {
         heading: "SECTION 5: CASE STUDY",
         content:
-          "### H2: US-Facing Fintech Exchange — Platform Built for FinCEN MSB Obligations, Delivered in 28 Weeks\n\n**The challenge:*\n**What we built:*\n**Cost breakdown:*\n**Timeline:*\n**Audit results:*\n---",
+          "### H2: Illustrative Example — US-Facing Fintech Exchange — Platform Built for FinCEN MSB Obligations, Delivered in 28 Weeks\n\n**The challenge:*\n**What we built:*\n**Cost breakdown:*\n**Timeline:*\n**Audit results:*\n---",
         bullets: [
-          "A US fintech business wanted to launch a spot trading platform for 8 cryptocurrency pairs, targeting retail US investors. Requirements: FinCEN MSB registration compliance, state money transmitter license-ready architecture, ACH fiat deposits and withdrawals, and mobile apps for iOS and Android.",
+          "Illustrative example: a composite scenario built from typical scoping figures, not a named client engagement or a verified result. A US fintech business wanted to launch a spot trading platform for 8 cryptocurrency pairs, targeting retail US investors. Requirements: FinCEN MSB registration compliance, state money transmitter license-ready architecture, ACH fiat deposits and withdrawals, and mobile apps for iOS and Android.",
           "A custom spot CEX with: a matching engine handling 1,200 TPS with sub-8ms latency, multi-signature hot and cold wallet infrastructure (HSM-backed), Jumio KYC integration with tiered verification levels, Chainalysis transaction monitoring with automated SAR flag generation, ACH on-ramp via a partner bank integration, web trading interface with TradingView charting, iOS and Android apps, and an operations dashboard for compliance staff.",
           "- Discovery and specification: $18,000",
           "Matching engine: $68,000",
@@ -743,11 +743,11 @@ export const costs = [
       {
         heading: "ABOVE THE FOLD",
         content:
-          "### H1: DeFi Protocol Development Cost — What You Pay for a DEX, Lending Protocol, or Yield Aggregator\n\n**H2: Based on 1,000+ blockchain projects delivered since 2014, here is what US businesses pay to build a DeFi protocol — from a single staking contract to a full multi-protocol DeFi system — and why the economic modeling phase determines more about your final cost than the development itself.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
+          "### H1: DeFi Protocol Development Cost — What You Pay for a DEX, Lending Protocol, or Yield Aggregator\n\n**H2: Based on 1,000+ projects delivered since 2022, here is what US businesses pay to build a DeFi protocol — from a single staking contract to a full multi-protocol DeFi system — and why the economic modeling phase determines more about your final cost than the development itself.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
         bullets: [
           "DeFi development is not a category where cost differences between vendors reflect price variation. They reflect scope variation — in what is included, whether economic modeling precedes contract development, and whether the audit scope covers economic attack vectors or only code-level vulnerabilities. A DeFi protocol that is cheap to build is almost always expensive to run.",
-          "- ✦ DeFi protocol development since 2014",
-          "✦ 1,000+ blockchain projects across finance and enterprise",
+          "- ✦ DeFi protocol development since 2022",
+          "✦ 1,000+ projects across finance and enterprise",
           "✦ Every protocol independently audited with economic attack modeling",
           "✦ Written scope and estimate before development begins",
           "*Pricing note: all figures are indicative ranges from ClickMasters project scoping, last reviewed December 2026. They are not a quote; final cost depends on scope, chains, integrations and audit requirements.*",
@@ -797,9 +797,9 @@ export const costs = [
       {
         heading: "SECTION 5: CASE STUDY",
         content:
-          "### H2: Institutional Lending Protocol — Economic Model That Prevented a $3.2M Loss\n\n**The challenge:*\n**What we found in the economic modeling phase:*\n**What we changed:*\n**The result:*\n**The cost of skipping the economic modeling:*\n---",
+          "### H2: Illustrative Example — Institutional Lending Protocol — Economic Model That Prevented a $3.2M Loss\n\n**The challenge:*\n**What we found in the economic modeling phase:*\n**What we changed:*\n**The result:*\n**The cost of skipping the economic modeling:*\n---",
         bullets: [
-          "An institutional asset manager building a permissioned DeFi lending protocol wanted to go directly to development after completing an architecture specification. The tokenomics and economic parameters had been set by the founding team without external review.",
+          "Illustrative example: a composite scenario built from typical scoping figures, not a named client engagement or a verified result. An institutional asset manager building a permissioned DeFi lending protocol wanted to go directly to development after completing an architecture specification. The tokenomics and economic parameters had been set by the founding team without external review.",
           "The proposed liquidation threshold (125% collateralization ratio minimum) was too aggressive for the protocol's collateral asset volatility profile. Under a simulation of the March 2020 crypto market conditions (60% price drop in 72 hours), the protocol's liquidation engine would have been unable to process liquidations fast enough to prevent bad debt accumulation — leaving the protocol insolvent with approximately $3.2M in unrecoverable bad debt at the protocol's planned initial TVL cap.",
           "Increased the minimum collateralization ratio to 150%, introduced a tiered liquidation bonus structure to incentivize faster liquidation at large discount levels, and added a circuit breaker that halted new borrowing when the oracle's 1-hour price change exceeded 15%. These three changes added 3 weeks to the economic modeling phase and $18,000 to the project cost.",
           "The economic model passed stress testing under all historical market conditions. The protocol launched 6 weeks later than originally planned. At 6-month post-launch review: $14M TVL, 0 liquidation failures, 0 bad debt events — including through a 28% collateral asset price drop in month 4.",
@@ -1091,11 +1091,11 @@ export const costs = [
       {
         heading: "ABOVE THE FOLD",
         content:
-          "### H1: GameFi Development Cost — What You Pay for a Blockchain Game, P2E Mechanic, or NFT Gaming Platform\n\n**H2: We have built blockchain game infrastructure since 2014 across 1,000+ projects. Here is what GameFi development actually costs — and why the tokenomics design phase, which typically costs $15,000–$40,000, determines whether your $400,000 game generates revenue for three years or collapses in three months.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
+          "### H1: GameFi Development Cost — What You Pay for a Blockchain Game, P2E Mechanic, or NFT Gaming Platform\n\n**H2: We have built blockchain game infrastructure since 2022 across 1,000+ projects. Here is what GameFi development actually costs — and why the tokenomics design phase, which typically costs $15,000–$40,000, determines whether your $400,000 game generates revenue for three years or collapses in three months.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
         bullets: [
           "GameFi cost is not primarily a development cost question. It is an economics design question. A technically well-built game with broken tokenomics will fail. The cost of that failure — refunds, community implosion, token price collapse — is not recoverable. The cost of doing the tokenomics correctly upfront is $15,000–$40,000. The ratio is important.",
-          "- ✦ Blockchain game infrastructure since 2014",
-          "✦ 1,000+ blockchain projects across gaming, NFT, and DeFi",
+          "- ✦ Blockchain game infrastructure since 2022",
+          "✦ 1,000+ projects across gaming, NFT, and DeFi",
           "✦ Tokenomics stress-tested against market cycle scenarios before development",
           "✦ Every game contract independently audited before mainnet",
           "*Pricing note: all figures are indicative ranges from ClickMasters project scoping, last reviewed December 2026. They are not a quote; final cost depends on scope, chains, integrations and audit requirements.*",
@@ -1148,9 +1148,9 @@ export const costs = [
       {
         heading: "SECTION 5: CASE STUDY",
         content:
-          "### H2: Mobile Strategy Game — Tokenomics That Survived the Bear Market\n\n**The challenge:*\n**What we built:*\nPhase 2 — Smart contracts and audit ($96,000, 14 weeks): reward distribution, tournament entry and prize contracts, governance token with staking, NFT item contracts (ERC-1155, dynamic attributes), in-game marketplace with 3% trading fee.\n\n**Cost breakdown:*\n**Results at 6 months post-launch:*\n**What the $28,000 tokenomics phase produced:*\n---",
+          "### H2: Illustrative Example — Mobile Strategy Game — Tokenomics That Survived the Bear Market\n\n**The challenge:*\n**What we built:*\nPhase 2 — Smart contracts and audit ($96,000, 14 weeks): reward distribution, tournament entry and prize contracts, governance token with staking, NFT item contracts (ERC-1155, dynamic attributes), in-game marketplace with 3% trading fee.\n\n**Cost breakdown:*\n**Results at 6 months post-launch:*\n**What the $28,000 tokenomics phase produced:*\n---",
         bullets: [
-          "A mobile strategy game studio with 180,000 MAU wanted to add P2E mechanics. First attempt at tokenomics design (done internally) produced a model that stress-tested against market data and showed a death spiral at month 3 under bear market conditions. The studio needed a viable economic model before they would commit the development budget.",
+          "Illustrative example: a composite scenario built from typical scoping figures, not a named client engagement or a verified result. A mobile strategy game studio with 180,000 MAU wanted to add P2E mechanics. First attempt at tokenomics design (done internally) produced a model that stress-tested against market data and showed a death spiral at month 3 under bear market conditions. The studio needed a viable economic model before they would commit the development budget.",
           "Phase 1 — Tokenomics design ($28,000, 5 weeks): new token model with activity-capped emission (daily emission tied to active player count, not fixed), competitive tournament burn mechanic, governance token separate from reward token. Stress-tested against 2022 market conditions: model held within 15% of baseline under 70% token price drop scenario.",
           "- Tokenomics design: $28,000",
           "Smart contract development: $62,000",
@@ -1449,11 +1449,11 @@ export const costs = [
       {
         heading: "ABOVE THE FOLD",
         content:
-          "### H1: Smart Contract Development Cost — What You Pay, What Drives the Price, and What a Security Audit Actually Costs\n\n**H2: Based on 1,000+ blockchain projects delivered since 2014, here is what smart contract development realistically costs across every use case — and why the security audit is the line item you should never compress.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
+          "### H1: Smart Contract Development Cost — What You Pay, What Drives the Price, and What a Security Audit Actually Costs\n\n**H2: Based on 1,000+ projects delivered since 2022, here is what smart contract development realistically costs across every use case — and why the security audit is the line item you should never compress.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
         bullets: [
           "Smart contract cost is more variable than almost any other software category. A standard ERC-20 token contract can cost $8,000. A multi-protocol DeFi system with complex interaction patterns can cost $250,000 or more — for contracts alone, before any front-end or infrastructure. Understanding what drives that range is essential before you accept or reject any vendor quote.",
-          "- ✦ Smart contract development since 2014 — 11+ years",
-          "✦ 1,000+ blockchain projects across finance, real estate, and enterprise",
+          "- ✦ Smart contract development since 2022",
+          "✦ 1,000+ projects across finance, real estate, and enterprise",
           "✦ Every contract independently audited before deployment",
           "✦ Written scope and estimate before development begins",
           "*Pricing note: all figures are indicative ranges from ClickMasters project scoping, last reviewed December 2026. They are not a quote; final cost depends on scope, chains, integrations and audit requirements.*",
@@ -1518,9 +1518,9 @@ export const costs = [
       {
         heading: "SECTION 6: CASE STUDY",
         content:
-          "### H2: Conditional Payment Escrow Contract — From Specification to Audited Deployment in 11 Weeks\n\n**The challenge:*\n**What we built:*\n**Cost breakdown:*\n**Timeline:*\n**Audit findings:*\n**Business outcome:*\n---",
+          "### H2: Illustrative Example — Conditional Payment Escrow Contract — From Specification to Audited Deployment in 11 Weeks\n\n**The challenge:*\n**What we built:*\n**Cost breakdown:*\n**Timeline:*\n**Audit findings:*\n**Business outcome:*\n---",
         bullets: [
-          "A US commercial real estate technology business needed a smart contract that would hold buyer funds and release them automatically when four verified conditions were met: title search complete, environmental inspection clear, financing confirmed, and completion date reached. The contract needed to handle partial condition satisfaction, disputed conditions, and a 72-hour window for either party to raise a formal dispute before automated release.",
+          "Illustrative example: a composite scenario built from typical scoping figures, not a named client engagement or a verified result. A US commercial real estate technology business needed a smart contract that would hold buyer funds and release them automatically when four verified conditions were met: title search complete, environmental inspection clear, financing confirmed, and completion date reached. The contract needed to handle partial condition satisfaction, disputed conditions, and a 72-hour window for either party to raise a formal dispute before automated release.",
           "A Solidity escrow contract on Ethereum mainnet (later bridged to Polygon for gas efficiency) with a multi-condition release mechanism, a two-party dispute window, and a three-of-five multisig arbitration panel for disputed releases. Oracle integration for the financing confirmation condition — pulling from an on-chain registry maintained by a regulated title company.",
           "- Discovery and specification: $8,500",
           "Architecture design: $5,500",
@@ -1647,11 +1647,11 @@ export const costs = [
       {
         heading: "ABOVE THE FOLD",
         content:
-          "### H1: Web3 Development Cost — dApp, Platform, and Web3 Integration Pricing for US Businesses\n\n**H2: Based on 1,000+ blockchain projects delivered since 2014, here is what US businesses pay to build Web3 applications — from a $15,000 Web3 wallet integration into an existing app to a $500,000+ full Web3 platform with tokenomics, governance, and multi-chain support.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
+          "### H1: Web3 Development Cost — dApp, Platform, and Web3 Integration Pricing for US Businesses\n\n**H2: Based on 1,000+ projects delivered since 2022, here is what US businesses pay to build Web3 applications — from a $15,000 Web3 wallet integration into an existing app to a $500,000+ full Web3 platform with tokenomics, governance, and multi-chain support.*\n**Trust indicators:*\n**[BUTTON — PRIMARY] Book a Free Strategy Call →*\n---",
         bullets: [
           "Web3 development cost is frequently quoted without the indexing layer, the wallet onboarding UX, or the compliance architecture — three components that together account for 30–45% of a production Web3 application's total cost. This guide breaks down every component so you can evaluate proposals accurately.",
-          "- ✦ Web3 development since 2014",
-          "✦ 1,000+ blockchain projects across finance, real estate, gaming, and enterprise",
+          "- ✦ Web3 development since 2022",
+          "✦ 1,000+ projects across finance, real estate, gaming, and enterprise",
           "✦ Full-stack delivery: smart contracts, indexing, API, front-end, wallet integration",
           "✦ US regulatory compliance architecture on every regulated build",
           "*Pricing note: all figures are indicative ranges from ClickMasters project scoping, last reviewed December 2026. They are not a quote; final cost depends on scope, chains, integrations and audit requirements.*",
@@ -1706,9 +1706,9 @@ export const costs = [
       {
         heading: "SECTION 5: CASE STUDY",
         content:
-          "### H2: Web3 Creator Platform — From Concept to 12,000 Active Users in 20 Weeks\n\n**The challenge:*\n**What we built:*\n**Cost breakdown:*\n**Timeline:*\n**Results at 90 days post-launch:*\n**What drove the 78% wallet onboarding rate:*\n---",
+          "### H2: Illustrative Example — Web3 Creator Platform — From Concept to 12,000 Active Users in 20 Weeks\n\n**The challenge:*\n**What we built:*\n**Cost breakdown:*\n**Timeline:*\n**Results at 90 days post-launch:*\n**What drove the 78% wallet onboarding rate:*\n---",
         bullets: [
-          "A US media company wanted to launch a platform allowing independent journalists to publish and monetize subscriber-supported content through blockchain-based access control. Subscribers would purchase access tokens (ERC-20) and hold them in a wallet to unlock premium content. Publishers would receive streaming revenue proportional to reader engagement.",
+          "Illustrative example: a composite scenario built from typical scoping figures, not a named client engagement or a verified result. A US media company wanted to launch a platform allowing independent journalists to publish and monetize subscriber-supported content through blockchain-based access control. Subscribers would purchase access tokens (ERC-20) and hold them in a wallet to unlock premium content. Publishers would receive streaming revenue proportional to reader engagement.",
           "A full-stack Web3 creator platform: ERC-20 access token per publication (minted by subscribers, burned on cancellation), time-weighted revenue distribution to publishers (smart contract distributing collected subscription tokens proportionally based on monthly reader engagement score tracked off-chain and committed on-chain via Merkle root), Magic Link social login wallet (Google and email login — no seed phrase for readers), content gateway middleware checking token balance for content access, and a publisher dashboard for analytics and revenue tracking.",
           "- Tokenomics design (revenue distribution model): $18,000",
           "Smart contracts (access token + revenue distribution): $42,000",

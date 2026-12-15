@@ -101,7 +101,7 @@ Recommended ownership (not implemented; needs owner approval):
 
 ### Cost guide (data/costs.ts, crypto-wallet-development-cost)
 - **Unverified claims removed:**
-  - "since 2014", "1,000+ projects" and "every wallet independently security audited";
+  - "since 2022", "1,000+ projects" and "every wallet independently security audited";
   - "delivered for institutional clients".
 - **Lead figure:** now says $17,000 to match the table (it said $15,000).
 - **Table note:** the audit column is the independent firm's fee, and third-party running costs are excluded.
@@ -141,7 +141,7 @@ Recommended ownership (not implemented; needs owner approval):
 - **Sister domain:** the strategy in section 4.
 - **Duplicate how-to entry:** the second, unrendered `how-to-build-crypto-wallet` entry in data/howtos.js (id 31) still contains "custodial = FinCEN MSB" wording. It is unreachable, but should be removed or corrected.
 - **Still open from earlier pages:**
-  - "since 2014 / 1,000+" in other cost guides and in the blog author line;
+  - "since 2022 / 1,000+" in other cost guides and in the blog author line;
   - the DeFi price confirmation;
   - the $28M case-study H1;
   - the overlap between the choose-company blog and the /howto and /resources pages.

@@ -9,7 +9,7 @@ Breadcrumb: Home › Blog › How to Choose a Blockchain Development Company
 Primary keyword: how to choose a blockchain development company; secondary: questions to ask a blockchain development company, hiring a blockchain development company, blockchain development company checklist, evaluate blockchain development vendor, blockchain development partner, red flags blockchain developers
 Supports: /service/blockchain-development-services (keeps "blockchain development services" and "blockchain development company" commercial intent). Not targeted: best blockchain development companies (/listicles/best-blockchain-development-companies), choosing a blockchain network (/blogs/how-to-choose-the-right-blockchain), hire blockchain developer (/hire/hire-blockchain-developer), blockchain development cost (/cost/blockchain-development-cost).
 Author: Clickmasters Blockchain Team · Published 12 December 2026
-Company claims: none beyond "since 2014". The scorecard is vendor-neutral and applies to Clickmasters too. No statistics, rankings, rates or client claims. Not legal advice.
+Company claims: none beyond "since 2022". The scorecard is vendor-neutral and applies to Clickmasters too. No statistics, rankings, rates or client claims. Not legal advice.
 -->
 
 # How to Choose a Blockchain Development Company: A Technical Buyer's Checklist
@@ -293,4 +293,4 @@ Use this checklist on every vendor you speak to, including us. If you would like
 
 **[Book a Scoping Call](/contact)** · [See our blockchain development services](/service/blockchain-development-services)
 
-*This guide is general information, current to 12 December 2026. It is not legal advice. Clickmasters Blockchain Technologies, building blockchain systems since 2014.*
+*This guide is general information, current to 12 December 2026. It is not legal advice. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*

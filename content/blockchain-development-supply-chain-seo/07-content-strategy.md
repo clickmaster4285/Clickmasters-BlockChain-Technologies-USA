@@ -45,12 +45,12 @@
 
 | Keep (from current page) | Change | Remove |
 |---|---|---|
-| Provenance, supplier documents, cold chain, DSCSA, FSMA ideas; supplier-portal and ERP FAQs; badge; slug; image | "Since 2014" scope; meta; H1; heading levels; CTA; regulation with dates | $950bn; 3.3%/$509bn; 1,000+ projects; FDA-ready; CBP ISF; USDA BE; 30–60 day payment claim; case-study section and figures |
+| Provenance, supplier documents, cold chain, DSCSA, FSMA ideas; supplier-portal and ERP FAQs; badge; slug; image | "Since 2022" scope; meta; H1; heading levels; CTA; regulation with dates | $950bn; 3.3%/$509bn; 1,000+ projects; FDA-ready; CBP ISF; USDA BE; 30–60 day payment claim; case-study section and figures |
 
 ## 5. Trust and evidence plan
 
 - 13 external citations to primary/official sources (FDA ×2, Congress, CBP, EC ×2, Maersk, Walmart, NABP, GIA, OECD).
-- Every statistic dated and sourced; company claims limited to "since 2014", method, pricing and NDA, all flagged [CONFIRM].
+- Every statistic dated and sourced; company claims limited to "since 2022", method, pricing and NDA, all flagged [CONFIRM].
 - Illustrative case study linked once, labelled.
 
 ## 6. Conversion plan

@@ -8,7 +8,7 @@ URL: /service/asset-tokenization-multi-tranche-architecture
 Breadcrumb: Home › Services › Multi-Tranche Tokenization
 Primary keyword: multi-tranche tokenization (secondary: tokenized tranches, tranche tokenization smart contract, waterfall distribution smart contract, senior / mezzanine / junior tranche tokens, tokenized structured credit, sequential vs pro-rata waterfall, ERC-7540 tranche vault)
 Not targeted (owned elsewhere): "asset tokenization platform" / "asset tokenization company" (/service/asset-tokenization-platform, pillar), "real estate tokenization platform" / "property tokenization platform" (/service/real-estate-tokenization-platform), "private credit tokenization" (/service/private-credit-tokenization, pending its own audit; not linked), "REIT tokenization" (/service/blockchain-reit-tokenization), "asset tokenization cost" (/cost/asset-tokenization-cost), "asset tokenization legal structure" (/process/asset-tokenization-legal-structure), "Reg D vs Reg A+ vs Reg CF" (/comparison/regulation-d-vs-regulation-a-plus-vs-cf).
-Company claims: approved "since 2014", "1,000+ projects", US primary market, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work. No prices on the page (cost page linked). Centrifuge is a dated public example read from its own repositories, not a client or partner. Not used: client names, return figures, NDA, fixed price, SLAs, 24/7, uptime, awards, "compliant" as a software property. Not legal, tax or investment advice; we are not a broker-dealer, transfer agent, trustee or law firm.
+Company claims: approved "since 2022", "1,000+ projects", US primary market, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work. No prices on the page (cost page linked). Centrifuge is a dated public example read from its own repositories, not a client or partner. Not used: client names, return figures, NDA, fixed price, SLAs, 24/7, uptime, awards, "compliant" as a software property. Not legal, tax or investment advice; we are not a broker-dealer, transfer agent, trustee or law firm.
 -->
 
 # Multi-Tranche Tokenization: Waterfall Smart Contract Architecture
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US primary market, one
 
 **[Book a Free Strategy Call](/contact)** · [See how a payment waterfall works](#how-a-payment-waterfall-works)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys and accounts
 

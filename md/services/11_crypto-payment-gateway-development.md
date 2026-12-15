@@ -19,13 +19,13 @@
 
 ### H1: Crypto Payment Gateway Development — Accept Cryptocurrency Payments Without Custody Risk or Regulatory Uncertainty
 
-**H2: We have built crypto payment infrastructure since 2014. 1,000+ blockchain projects delivered. We build payment gateways that integrate with your existing checkout, auto-convert to your settlement currency, and satisfy the AML/KYC obligations of your jurisdiction.**
+**H2: We have built crypto payment infrastructure since 2022. 1,000+ projects delivered. We build payment gateways that integrate with your existing checkout, auto-convert to your settlement currency, and satisfy the AML/KYC obligations of your jurisdiction.**
 
 **Proof stat:** Global crypto payment transaction volume reached $14 trillion in 2023. — Chainalysis, 2024. Businesses that accept crypto payments today capture a rapidly growing segment of digital-native customers who actively choose merchants that support their preferred payment method.
 
 **Trust indicators:**
-- ✦ Crypto payment infrastructure since 2014
-- ✦ 1,000+ blockchain projects across finance and enterprise
+- ✦ Crypto payment infrastructure since 2022
+- ✦ 1,000+ projects across finance and enterprise
 - ✦ E-commerce, SaaS, marketplace, B2B, subscription — all business models
 - ✦ Auto-conversion, multi-coin, stablecoin settlement options
 - ✦ AML/KYC compliance architecture for regulated markets
@@ -222,10 +222,10 @@ Step 2: Payment specification document with settlement model and compliance asse
 
 Step 3: Fixed-scope proposal delivered within 48 hours.
 
-*NDA signed before the first call. Finance and enterprise payment experience since 2014.*
+*NDA signed before the first call. Finance and enterprise payment experience since 2022.*
 
 ---
-*Clickmasters Blockchain Technologies — Crypto Payment Infrastructure Since 2014. 1,000+ Projects. Finance, E-Commerce, Enterprise.*
+*Clickmasters Blockchain Technologies — Crypto Payment Infrastructure Since 2022. 1,000+ Projects. Finance, E-Commerce, Enterprise.*
 
 ---
 
@@ -237,7 +237,7 @@ Step 3: Fixed-scope proposal delivered within 48 hours.
   "provider": {
     "@type": "Organization",
     "name": "Clickmasters Blockchain Technologies",
-    "foundingDate": "2014"
+    "foundingDate": "2022"
   },
   "serviceType": "Cryptocurrency Payment Gateway Development"
 }

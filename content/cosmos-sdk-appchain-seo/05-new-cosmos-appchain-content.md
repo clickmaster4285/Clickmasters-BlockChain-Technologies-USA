@@ -564,7 +564,7 @@ Choosing a partner for Cosmos SDK appchain development means choosing who will m
 > 5. Clutch, GoodFirms or similar profile links.
 > 6. Audit partners that cover Cosmos code.
 >
-> Confirm that the "You own what we build" bullet matches ClickMasters' standard contract terms. **Do not reuse the "1,000+ projects" or "since 2014" claims on this page.** They conflict with the homepage's "illustrative examples" disclaimers and are unrelated to Cosmos.
+> Confirm that the "You own what we build" bullet matches ClickMasters' standard contract terms. **Do not reuse the "1,000+ projects" or "since 2022" claims on this page.** They conflict with the homepage's "illustrative examples" disclaimers and are unrelated to Cosmos.
 
 ---
 

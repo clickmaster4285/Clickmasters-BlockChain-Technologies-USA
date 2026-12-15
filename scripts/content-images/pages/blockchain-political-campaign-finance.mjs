@@ -16,7 +16,7 @@ export default {
         body += text(80, 236, "A crypto contribution", { size: 48, weight: 700 });
         body += text(80, 300, "is still a contribution", { size: 48, weight: 700, fill: C.amber });
         body += text(80, 356, "Identification, limits, source checks and\nreporting for campaign committees, PACs\nand the vendors that serve them.", { size: 20, fill: C.muted, lh: 29 });
-        ["Since 2014", "1,000+ projects", "You own code, keys + data"].forEach((l, i) => {
+        ["Since 2022", "1,000+ projects", "You own code, keys + data"].forEach((l, i) => {
           body += pill(80, 480 + i * 56, l, { size: 15, w: 280 });
         });
         const b = [

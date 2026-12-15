@@ -16,13 +16,13 @@
 | Hero badge | REAL ESTATE | — |
 | Read time | 25 min read (≈5,770 words incl. tables and FAQs, ÷230) | — |
 
-**Credibility strip (data entry):** Building blockchain systems since 2014 · County record stays the legal title · Securities route chosen before code · Independent contract review before launch
+**Credibility strip (data entry):** Building blockchain systems since 2022 · County record stays the legal title · Securities route chosen before code · Independent contract review before launch
 
 ## `[CONFIRM]` markers
 
 The markers below appear in this draft and file 11 only; they are stripped from the published page and the data entry. Full list in file 10 §5:
 
-- "Clickmasters has built blockchain systems since 2014 across 1,000+ projects" (intro, trust chip). No real estate client or project is named anywhere on the site.
+- "Clickmasters has built blockchain systems since 2022 across 1,000+ projects" (intro, trust chip). No real estate client or project is named anywhere on the site.
 - "Mutual NDA before the first call" (trust chip, CTA).
 - DEED method name, stage outputs and week ranges.
 - Cost rows not on the site's cost page: assessment from $15,000; closing, escrow or deed-record pilot from $80,000 (style-guide enterprise pilot entry point), 12–20 weeks.
@@ -41,7 +41,7 @@ The markers below appear in this draft and file 11 only; they are stripped from 
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-deed-delivery-method)
 
-- Building blockchain systems since 2014 [CONFIRM]
+- Building blockchain systems since 2022 [CONFIRM]
 - County record stays the legal title
 - Securities route chosen before code
 - You own the code, keys and accounts
@@ -58,7 +58,7 @@ This page is for organizations that move money, ownership or records in property
 
 The live version of this page set out three uses: title transfer, property tokenization with fractional ownership, and smart contract settlement and escrow. All three stay, and each is expanded below. What has changed is the evidence. Ten years of pilots show which designs held up: the ones that worked alongside the county recorder and the title company rather than trying to replace them, and the tokenized offerings that treated the token as a security from the first day. Since January 2026 the SEC's staff has said plainly that putting a security on a blockchain does not change how securities law applies to it.
 
-Clickmasters has built blockchain systems since 2014 across 1,000+ projects. On a real estate project the first deliverable is not a token contract. It is a transaction and obligations map: which entity holds title, which county records it, which securities exemption the offering will use, who acts as transfer agent and escrow holder, which payment rails move the money, and which reporting duties apply. [CONFIRM: since 2014 and 1,000+ projects are approved positioning; no named real estate client appears on the site]
+Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a real estate project the first deliverable is not a token contract. It is a transaction and obligations map: which entity holds title, which county records it, which securities exemption the offering will use, who acts as transfer agent and escrow holder, which payment rails move the money, and which reporting duties apply. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named real estate client appears on the site]
 
 ## How a US Property Transaction Works Today
 

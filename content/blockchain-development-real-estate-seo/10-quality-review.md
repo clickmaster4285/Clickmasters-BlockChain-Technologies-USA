@@ -77,7 +77,7 @@ Not changed: template, route and lib files; any other slug's entry; the six fini
 
 ## 5. `[CONFIRM]` items for the company
 
-1. "Clickmasters has built blockchain systems since 2014 across 1,000+ projects" — no real estate client or project is named on the site.
+1. "Clickmasters has built blockchain systems since 2022 across 1,000+ projects" — no real estate client or project is named on the site.
 2. "Mutual NDA before the first call."
 3. DEED method name, stage outputs and week ranges.
 4. Cost rows not on the cost page: fit and structure assessment from $15,000 (3–5 weeks); closing, escrow or deed-record pilot from $80,000 (12–20 weeks). Other rows come from `/cost/asset-tokenization-cost`.
@@ -87,7 +87,7 @@ Not changed: template, route and lib files; any other slug's entry; the six fini
 
 ## 6. Removed or corrected claims (from the live page)
 
-"30–45 days, 4–7 intermediaries, 6–10% of transaction value" (unsourced; replaced with ICE's 36.8 days); BCG "$16T primarily real estate" (2022 forecast for all illiquid assets); "thousands of accredited investors / minimum from $500,000" (unsupported); "secondary trading … an active market" (misleading; Rule 144 and ATS rules); "releases funds within minutes" (qualified); "21 days to 48–72 hours" (unverified, matches an illustrative case study); the $8M / 340 investors / 22 days / $48,000 / $340,000 case study as a result (site version is $5M and labelled illustrative); "paper-based SPV placement 60–90 days" (unsourced); "SEC Reg D compliant" and "Every contract audited" chips; "SEC-compliant platform" CTA; "real estate since 2014" (unverified, generalised). Details in file 06 §1.
+"30–45 days, 4–7 intermediaries, 6–10% of transaction value" (unsourced; replaced with ICE's 36.8 days); BCG "$16T primarily real estate" (2022 forecast for all illiquid assets); "thousands of accredited investors / minimum from $500,000" (unsupported); "secondary trading … an active market" (misleading; Rule 144 and ATS rules); "releases funds within minutes" (qualified); "21 days to 48–72 hours" (unverified, matches an illustrative case study); the $8M / 340 investors / 22 days / $48,000 / $340,000 case study as a result (site version is $5M and labelled illustrative); "paper-based SPV placement 60–90 days" (unsourced); "SEC Reg D compliant" and "Every contract audited" chips; "SEC-compliant platform" CTA; "real estate since 2022" (unverified, generalised). Details in file 06 §1.
 
 ## 7. Unresolved issues
 

@@ -25,4 +25,4 @@
 
 ## 3. Company claims
 
-"Since 2014" and "1,000+ projects" only. Rendered page: 0 matches for NDA, CONFIRM, 24/7, fixed-scope, STRATA.
+"Since 2022" and "1,000+ projects" only. Rendered page: 0 matches for NDA, CONFIRM, 24/7, fixed-scope, STRATA.

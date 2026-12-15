@@ -11,7 +11,7 @@
 
 ## H1: Blockchain Development FAQ — 30 Questions Every Business Owner Asks
 
-**H2: After 1,000+ blockchain projects since 2014, we have answered every question. Here are the 30 most common — with honest, direct answers.**
+**H2: After 1,000+ projects since 2022, we have answered every question. Here are the 30 most common — with honest, direct answers.**
 
 ---
 

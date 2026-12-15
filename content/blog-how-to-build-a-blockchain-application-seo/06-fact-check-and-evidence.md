@@ -37,7 +37,7 @@ All copied from live site pages; see file 05 §3 for the source of each. No figu
 
 ## 4. Company claims
 
-Only "since 2014" and "more than 1,000 projects". No NDA, fixed-scope, retainer, or client-result claims. Checked on the rendered page: 0 matches for "NDA", "fixed-scope", "5,000 a month", "[CONFIRM]".
+Only "since 2022" and "more than 1,000 projects". No NDA, fixed-scope, retainer, or client-result claims. Checked on the rendered page: 0 matches for "NDA", "fixed-scope", "5,000 a month", "[CONFIRM]".
 
 ## 5. Wording decisions
 

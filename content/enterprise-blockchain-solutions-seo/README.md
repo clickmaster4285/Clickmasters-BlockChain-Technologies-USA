@@ -27,7 +27,7 @@
 These are marked `[CONFIRM: …]` in file 05 (9 notes). Remove every note before publishing.
 
 **Company facts and trust signals**
-1. **Trust strip figures.** "Enterprise since 2014" and "1,000+ projects" appear on the site but aren't substantiated. Publish only evidenced numbers.
+1. **Trust strip figures.** "Enterprise since 2022" and "1,000+ projects" appear on the site but aren't substantiated. Publish only evidenced numbers.
 2. **Case studies.** Any real enterprise project, named or anonymized, with client permission. The homepage's are labelled illustrative and can't be used.
 3. **Named experts** for an author or technical-reviewer box
 4. **Certifications** (company or staff), if any

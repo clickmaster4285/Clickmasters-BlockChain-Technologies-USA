@@ -10,7 +10,7 @@
 
 ## H1: Blockchain Development for DeFi Startups — Protocol Architecture, Tokenomics, and Audit From Day One
 
-**H2: We have been the technical partner behind DeFi protocols since 2014. 1,000+ blockchain projects. DeFi startups that launch with correct economics and audited contracts outperform those that don't by every measurable metric — TVL retention, token price stability, and user retention at 12 months.**
+**H2: We have been the technical partner behind DeFi protocols since 2022. 1,000+ projects. DeFi startups that launch with correct economics and audited contracts outperform those that don't by every measurable metric — TVL retention, token price stability, and user retention at 12 months.**
 
 The DeFi startup failure rate is high and the failure mode is consistent: a protocol launched with unaudited contracts, or with tokenomics designed as a whitepaper exercise rather than a quantitative model, or both. We have delivered the economic modeling and technical infrastructure for DeFi protocols that have sustained user bases through two market cycles. Here is how.
 
@@ -73,7 +73,7 @@ Tokenomics modeling: 3–6 weeks. Architecture: 2–3 weeks. Development and aud
 
 ## H1: Blockchain Development for NFT Artists and Creators — Minting Platforms, Royalty Enforcement, and Marketplace Infrastructure
 
-**H2: We have built NFT infrastructure for brands and independent creators since 2014. 1,000+ blockchain projects. Whether you are launching a 10,000-item PFP collection, a 1-of-1 fine art marketplace, or a token-gated creative community — we build the infrastructure that turns creative output into a sustainable revenue model.**
+**H2: We have built NFT infrastructure for brands and independent creators since 2022. 1,000+ projects. Whether you are launching a 10,000-item PFP collection, a 1-of-1 fine art marketplace, or a token-gated creative community — we build the infrastructure that turns creative output into a sustainable revenue model.**
 
 The promise of NFTs for creators is on-chain royalty enforcement: every time your work is resold, you receive a percentage automatically, forever. The reality is that most NFT platforms use royalty enforcement selectively — blur and OpenSea have both modified royalty enforcement at different points. Building on a platform you do not own means your royalty revenue depends on decisions made by someone else. Building your own infrastructure means your royalty income is encoded in the contract and cannot be modified by any marketplace.
 
@@ -121,7 +121,7 @@ OpenSea is appropriate for initial launches. A custom marketplace is appropriate
 
 ## H1: Blockchain Development for Logistics — Shipment Tracking, Freight Automation, and Carrier Compliance
 
-**H2: We have built logistics technology on blockchain since 2014. 1,000+ blockchain projects. We build freight tracking platforms, carrier compliance record systems, and bill of lading automation tools that give every party in a logistics chain the same, verifiable version of the truth.**
+**H2: We have built logistics technology on blockchain since 2022. 1,000+ projects. We build freight tracking platforms, carrier compliance record systems, and bill of lading automation tools that give every party in a logistics chain the same, verifiable version of the truth.**
 
 US freight logistics generates $1.3 trillion annually and loses an estimated $140 billion to administrative friction — duplicate data entry, document discrepancies, and reconciliation disputes between shippers, carriers, brokers, and consignees. Each party maintains a separate system of record. When those records conflict, someone pays the dispute cost.
 
@@ -169,7 +169,7 @@ Single lane, two counterparties, focused on freight payment automation: $80,000�
 
 ## H1: Blockchain Development for Government — Land Records, Voting Systems, and Public Procurement Transparency
 
-**H2: We have built government and public sector blockchain infrastructure since 2014. 1,000+ blockchain projects. We build permissioned blockchain systems for land registries, procurement transparency, benefit payment automation, and voting record integrity — systems where the immutability and auditability of the record are prerequisites, not advantages.**
+**H2: We have built government and public sector blockchain infrastructure since 2022. 1,000+ projects. We build permissioned blockchain systems for land registries, procurement transparency, benefit payment automation, and voting record integrity — systems where the immutability and auditability of the record are prerequisites, not advantages.**
 
 US government IT procurement spends $92 billion annually. Inefficiencies in land recording, benefit distribution, and public procurement cost taxpayers an estimated $175 billion in fraud, duplication, and administrative waste per year. Blockchain's immutable, transparent audit trail addresses these problems structurally — not through process improvement, but through architectural change.
 
@@ -217,7 +217,7 @@ Federal civilian agency systems require FedRAMP authorization for cloud infrastr
 
 ## H1: Blockchain Development for Education — Credential Verification, Learning Records, and Academic IP
 
-**H2: We have built blockchain systems for education institutions since 2014. 1,000+ blockchain projects. We build credential issuance systems where degrees, certificates, and professional qualifications are verifiable by any employer in seconds — without calling the registrar, without waiting for a paper transcript, and without the possibility of forgery.**
+**H2: We have built blockchain systems for education institutions since 2022. 1,000+ projects. We build credential issuance systems where degrees, certificates, and professional qualifications are verifiable by any employer in seconds — without calling the registrar, without waiting for a paper transcript, and without the possibility of forgery.**
 
 Academic credential fraud costs US employers an estimated $600 million annually in fraudulent hire costs, according to the Society for Human Resource Management. 31% of job applicants misrepresent their education credentials, according to HireRight's 2024 employment screening report. Blockchain-issued credentials are verifiable by any employer in seconds — by checking the issuing institution's on-chain record, not by calling a registrar.
 
@@ -265,7 +265,7 @@ A blockchain credential issuance platform for a single institution: $40,000–$9
 
 ## H1: Blockchain Development for Media and Entertainment — Royalty Distribution, IP Rights, and Direct Creator Monetization
 
-**H2: We have built media and entertainment blockchain infrastructure since 2014. 1,000+ blockchain projects. We build royalty distribution systems that pay creators in minutes instead of quarters, IP rights registries that prove ownership without legal disputes, and direct fan monetization platforms that eliminate the label or publisher intermediary.**
+**H2: We have built media and entertainment blockchain infrastructure since 2022. 1,000+ projects. We build royalty distribution systems that pay creators in minutes instead of quarters, IP rights registries that prove ownership without legal disputes, and direct fan monetization platforms that eliminate the label or publisher intermediary.**
 
 US music industry royalty payments take 6–18 months to reach creators after the revenue is earned. Publishing rights disputes cost the industry $1.2 billion annually in litigation. Streaming platforms pay $0.003–$0.005 per stream, retaining 65–70% of streaming revenue. Blockchain addresses all three: automated royalty distribution, immutable IP ownership records, and direct creator-to-fan monetization.
 
@@ -313,7 +313,7 @@ $60,000–$140,000 for a production system handling multiple rights holders and 
 
 ## H1: Blockchain Development for Agriculture — Farm-to-Table Traceability, Crop Insurance, and Commodity Trading
 
-**H2: We have built agricultural technology on blockchain since 2014. 1,000+ blockchain projects. We build farm-to-table traceability systems, parametric crop insurance contracts, and commodity trading platforms that bring transparency and automation to an industry whose paper-based processes have not materially changed in 50 years.**
+**H2: We have built agricultural technology on blockchain since 2022. 1,000+ projects. We build farm-to-table traceability systems, parametric crop insurance contracts, and commodity trading platforms that bring transparency and automation to an industry whose paper-based processes have not materially changed in 50 years.**
 
 US food fraud costs the industry $40 billion annually (USDA, 2023). The 2022 romaine lettuce E. coli outbreak required 10 days to trace to the source farm — during which $276M in romaine lettuce was destroyed as a precaution. A blockchain traceability system can trace contamination to the source in minutes. FDA FSMA Section 204 now requires traceback records for 16 high-risk food categories to be accessible within 24 hours.
 
@@ -361,7 +361,7 @@ Single commodity, regional supply chain (3–5 participants): $80,000–$160,000
 
 ## H1: Blockchain Development for HR and Workforce — Credential Verification, Contractor Payments, and Skills Records
 
-**H2: We have built workforce technology on blockchain since 2014. 1,000+ blockchain projects. We build credential verification systems that eliminate hiring fraud, contractor payment systems that settle in minutes across borders, and portable skills records that workers own and control.**
+**H2: We have built workforce technology on blockchain since 2022. 1,000+ projects. We build credential verification systems that eliminate hiring fraud, contractor payment systems that settle in minutes across borders, and portable skills records that workers own and control.**
 
 US employers spend $3,400 per hire on average — a significant portion on background checks and credential verification. 85% of employers catch applicants lying on resumes (CareerBuilder, 2024). Blockchain-issued credentials eliminate resume fraud: a verifiable blockchain credential cannot be faked.
 
@@ -409,7 +409,7 @@ Contractor payment system: $15,000–$40,000. Credential verification tool (empl
 
 ## H1: Blockchain Development for Retail — Product Authenticity, Crypto Payments, and NFT Loyalty Programs
 
-**H2: We have built retail technology on blockchain since 2014. 1,000+ blockchain projects. We build product authentication systems that eliminate counterfeits, crypto payment gateways that reduce processing costs, and NFT loyalty programs that retain customers at rates that points programs cannot match.**
+**H2: We have built retail technology on blockchain since 2022. 1,000+ projects. We build product authentication systems that eliminate counterfeits, crypto payment gateways that reduce processing costs, and NFT loyalty programs that retain customers at rates that points programs cannot match.**
 
 US retail loses $80 billion annually to organized retail crime and counterfeiting. Online marketplace counterfeit products account for 25% of luxury goods sold online, according to the Global Brand Counterfeiting Report 2023. Blockchain product authentication — a unique token tied to the physical item — provides buyers instant, unforgeable proof of authenticity.
 
@@ -457,7 +457,7 @@ Crypto payment gateway for e-commerce: $15,000–$40,000. Product authentication
 
 ## H1: Blockchain Development for PropTech — Smart Buildings, Tenant Onboarding, and Property Data Networks
 
-**H2: We have built property technology on blockchain since 2014. 1,000+ blockchain projects. We build smart building data platforms, tenant credential verification systems, and property data networks that give every PropTech participant — owner, manager, tenant, lender — a verifiable, shared record.**
+**H2: We have built property technology on blockchain since 2022. 1,000+ projects. We build smart building data platforms, tenant credential verification systems, and property data networks that give every PropTech participant — owner, manager, tenant, lender — a verifiable, shared record.**
 
 The PropTech market is projected to reach $86.5 billion by 2032 (Grand View Research). The fundamental data problem in property management — multiple parties holding multiple versions of the same property data, reconciled manually — is exactly the problem blockchain's shared immutable ledger solves.
 

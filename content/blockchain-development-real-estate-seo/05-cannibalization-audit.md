@@ -6,7 +6,7 @@
 
 | Page | Live title | Live meta description (abridged) | Intent |
 |---|---|---|---|
-| `/industries/blockchain-development-real-estate` (this page) | Blockchain Development for Real Estate \| Clickmasters | "We have delivered blockchain infrastructure for real estate businesses since 2014…" | Industry hub (title, tokenization, settlement) |
+| `/industries/blockchain-development-real-estate` (this page) | Blockchain Development for Real Estate \| Clickmasters | "We have delivered blockchain infrastructure for real estate businesses since 2022…" | Industry hub (title, tokenization, settlement) |
 | `/service/blockchain-development-real-estate` | Blockchain for Real Estate \| Clickmasters | "We build real estate blockchain solutions: fractional ownership tokenization, smart contract escrow (21-day closing → 48 hours), and title management." | Service (same three topics) |
 | `/service/real-estate-tokenization-platform` | Real Estate Tokenization Platform \| Clickmasters | "…fractional ownership from $1,000+, automated rent distribution." | Service: tokenization platform |
 | `/service/asset-tokenization-platform` | Asset Tokenization Platform Development Company | "…real estate, funds, private credit and commodities: ERC-3643 tokens, KYC…" | Service: multi-asset platform |

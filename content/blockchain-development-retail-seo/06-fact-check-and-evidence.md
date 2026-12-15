@@ -7,8 +7,8 @@ Access notes: oecd.org, theblock.co, nxp.com, axios.com and congress.gov return 
 
 | # | Exact claim | Evidence | Status | Action |
 |---|---|---|---|---|
-| L1 | "We have built retail technology on blockchain since 2014" | No retail client or project on the site | Unverified | Generalised; [CONFIRM] |
-| L2 | "1,000+ blockchain projects" | Style guide positioning only | Unverified | Kept once; [CONFIRM] |
+| L1 | "We have built retail technology on blockchain since 2022" | No retail client or project on the site | Unverified | Generalised; [CONFIRM] |
+| L2 | "1,000+ projects" | Style guide positioning only | Unverified | Kept once; [CONFIRM] |
 | L3 | "US retail loses $80 billion annually to organized retail crime and counterfeiting" | No source found. NRF stopped its annual shrink report in 2024; its 2026 study reports survey percentages, not dollar totals | Unverified | Removed |
 | L4 | "25% of luxury goods sold online… Global Brand Counterfeiting Report 2023" | Report not found at an original publisher; figure not reproducible | Unverified | Removed |
 | L5 | "instant, unforgeable proof of authenticity" | A record can be unforgeable; a copied QR or cloned basic NFC tag can point a fake to it | Wrong as stated | Corrected |

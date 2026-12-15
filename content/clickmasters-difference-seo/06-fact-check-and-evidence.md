@@ -19,4 +19,4 @@
 
 ## 3. Company claims
 
-"Since 2014" and "1,000+ projects" (approved 5 Dec 2026). Delivery commitments copied from the live homepage (`components/landing/WhyChooseAgency.tsx`, `Dominate.tsx`, `TechStack.tsx`). Not used: "fixed-price scoping", "built for U.S. business needs", "independent-style".
+"Since 2022" and "1,000+ projects" (approved 5 Dec 2026). Delivery commitments copied from the live homepage (`components/landing/WhyChooseAgency.tsx`, `Dominate.tsx`, `TechStack.tsx`). Not used: "fixed-price scoping", "built for U.S. business needs", "independent-style".

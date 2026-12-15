@@ -29,7 +29,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See what changed in 2025 and 2026](#what-changed-in-2025-and-2026)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, contracts, keys and vendor accounts
 
@@ -238,7 +238,7 @@ Two store rules did not change and still decide most designs. Steam does not acc
 
 ## How We Work
 
-Clickmasters has built blockchain systems since 2014 and has delivered 1,000+ projects. One project lead runs your engagement from the fit check to launch. Choose one of four ways to work:
+Clickmasters has built blockchain systems since 2022 and has delivered 1,000+ projects. One project lead runs your engagement from the fit check to launch. Choose one of four ways to work:
 
 - **Full build:** we design and build the economy model, contracts, wallet integration, backend and marketplace, and work with your game team or art studio on the client.
 - **Team extension:** our blockchain engineers join your game team for contracts, wallet and backend work.

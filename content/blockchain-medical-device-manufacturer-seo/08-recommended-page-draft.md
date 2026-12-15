@@ -30,7 +30,7 @@
 
 **[Book a Free Strategy Call](/contact)** · [See the US rules a device record has to follow](#us-rules-a-device-record-has-to-follow)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, the keys and the quality data
 

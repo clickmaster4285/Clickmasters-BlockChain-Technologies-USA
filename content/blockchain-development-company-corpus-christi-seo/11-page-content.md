@@ -8,7 +8,7 @@ URL: /service/blockchain-development-company-corpus-christi (no /faqs redirect e
 Breadcrumb: Home › Services › Blockchain Development in Corpus Christi
 Primary keyword: blockchain development company Corpus Christi (secondary: blockchain developers Corpus Christi TX, blockchain development Corpus Christi Texas, crude oil export cargo record blockchain, marine custody transfer blockchain, quantity and quality certificate ledger, LNG cargo methane data blockchain, EU methane regulation importer evidence ledger)
 Not targeted (owned elsewhere): "blockchain development for energy", RECs, carbon credits, P2P energy trading (/industries/blockchain-development-energy), "commodity tokenization" (/service/commodity-tokenization), "blockchain development for logistics" (/industries/blockchain-development-logistics), "blockchain development for supply chain" (/industries/blockchain-development-supply-chain), "enterprise blockchain solutions" (/service/enterprise-blockchain-solutions), "blockchain consulting" (/service/blockchain-consulting), "blockchain architecture design" (/process/blockchain-architecture-design), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost), "blockchain development Houston" and energy commodity trading or carbon credit tokenization (/locations/blockchain-development-houston, not linked), "blockchain development Texas", USMCA origin files, cross-border truck and rail records ("... Laredo"), "... Fort Collins", "... Huntsville", "... Shreveport" (their city pages).
-Company claims: approved "since 2014", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Corpus Christi or Texas; not a cargo inspector, laboratory or export filer; no defense work; every named organization is a public example with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, port rankings, any "-compliant" claim. Not legal, tax, customs or export-control advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
+Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code), four ways to work, written scope and estimate after a first call. No office, staff, clients or projects in Corpus Christi or Texas; not a cargo inspector, laboratory or export filer; no defense work; every named organization is a public example with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, port rankings, any "-compliant" claim. Not legal, tax, customs or export-control advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
 # Blockchain Development Company for Corpus Christi: Export Cargo Records, Inspection Evidence and LNG Methane Data
@@ -17,7 +17,7 @@ Company claims: approved "since 2014", "1,000+ projects", US focus, one project 
 
 **[Book a Free Strategy Call](/contact)** · [See where blockchain fits the Corpus Christi energy port economy](#where-blockchain-fits-in-the-corpus-christi-energy-port-economy)
 
-- Building blockchain systems since 2014
+- Building blockchain systems since 2022
 - 1,000+ projects delivered
 - You own the code, keys, data and cloud accounts
 
@@ -143,7 +143,7 @@ Searches for Corpus Christi return Texas-wide lists, Austin, San Antonio, Dallas
 - **Confirm ownership.** Code in your repository, cloud resources in your accounts, admin keys with your people, and intellectual property assigned to you in the contract.
 - **Ask how certificates and filings stay with their issuers.** Quantity and quality certificates, bills of lading and export filings belong to the inspector, carrier and filer. The shared record should link to them and record who accepted what, not reissue them.
 
-How we answer the same questions: ClickMasters has built software since 2014 and delivered 1,000+ projects. We work remotely and have no office in Corpus Christi, which this page says plainly. Scope, architecture, code and test builds are delivered in writing and in your accounts, so you can compare us with any other firm on the same terms.
+How we answer the same questions: ClickMasters has built software since 2022 and delivered 1,000+ projects. We work remotely and have no office in Corpus Christi, which this page says plainly. Scope, architecture, code and test builds are delivered in writing and in your accounts, so you can compare us with any other firm on the same terms.
 
 ## Who Does What
 

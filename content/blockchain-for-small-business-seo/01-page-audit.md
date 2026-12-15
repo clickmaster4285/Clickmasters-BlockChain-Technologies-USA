@@ -9,7 +9,7 @@
 |---|---|---|
 | HTTP status | 200 | OK |
 | `<title>` | Blockchain for Small Business \| Clickmasters (44 chars, override) | Good; kept |
-| Meta description | "We have delivered blockchain solutions for businesses of every size since 2014. Here is what blockchain can realistically do for a US small business." (151 chars, from the excerpt; no override) | Company claim first; no offer or specifics |
+| Meta description | "We have delivered blockchain solutions for businesses of every size since 2022. Here is what blockchain can realistically do for a US small business." (151 chars, from the excerpt; no override) | Company claim first; no offer or specifics |
 | Canonical | Self-referencing | OK |
 | H1 | "Blockchain for Small Business" with a 115-char descriptive title as hero text | Long hero and breadcrumb label |
 | Hero / OG image | `/assets/small-business.svg` | SVG; no page-specific OG image |
@@ -34,8 +34,8 @@ The three use cases render as H2s, not as H3s under the empty H2.
 ## 3. Content inventory (verbatim from the entry before the edit)
 
 - **Title:** "Blockchain for Small Business — Crypto Payments, Customer Loyalty, and Invoice Automation Without Enterprise Budgets"
-- **Excerpt:** "We have delivered blockchain solutions for businesses of every size since 2014. Here is what blockchain can realistically do for a US small business."
-- **Hero description:** "… since 2014. 1,000+ projects. Here is what blockchain can realistically do for a US small business — what is worth the investment, what is not, and what the entry price looks like for each use case."
+- **Excerpt:** "We have delivered blockchain solutions for businesses of every size since 2022. Here is what blockchain can realistically do for a US small business."
+- **Hero description:** "… since 2022. 1,000+ projects. Here is what blockchain can realistically do for a US small business — what is worth the investment, what is not, and what the entry price looks like for each use case."
 - **Credibility chips:** All business sizes · 1,000+ projects · Honest assessment · US market focus
 - **Featured answer:** "Small businesses do not need enterprise blockchain infrastructure. They need specific, high-ROI applications: accepting crypto payments to reduce processing fees, NFT loyalty programs that retain customers more effectively than points programs, and smart contract invoicing that eliminates 30–60 day payment terms. The technology cost for these focused applications is within reach of most established small businesses."
 - **Crypto payment acceptance ($15,000–$40,000):** "Accept Bitcoin, Ethereum, USDC, and USDT from customers. Instant settlement. No chargebacks. Processing cost under 0.5% (vs. 2.9% + $0.30 on card). For small businesses with high average transaction values, the fee saving compounds significantly."
@@ -51,7 +51,7 @@ The three use cases render as H2s, not as H3s under the empty H2.
 
 | # | Claim | Status (file 06) | Action |
 |---|---|---|---|
-| 1 | "Delivered blockchain solutions for businesses of every size since 2014"; "1,000+ projects" | Company positioning; no small-business client named | Generalised; [CONFIRM] |
+| 1 | "Delivered blockchain solutions for businesses of every size since 2022"; "1,000+ projects" | Company positioning; no small-business client named | Generalised; [CONFIRM] |
 | 2 | Crypto acceptance costs $15,000–$40,000 | **Contradicts the site:** `/service/blockchain-for-small-business` says "Do not build a crypto payment system" without demand and a compliance plan; hosted processors need no build | Reframed: use a processor first; custom gateway only with volume |
 | 3 | "Processing cost under 0.5% (vs. 2.9% + $0.30 on card)" | See file 06 for processor pricing; card figure is one provider's online rate | Replaced with dated processor pricing |
 | 4 | "Instant settlement. No chargebacks." | Partly: on-chain transfer is final, but processor payout timing varies, and refunds and consumer protection duties remain | Corrected |

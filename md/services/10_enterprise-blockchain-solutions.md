@@ -19,12 +19,12 @@
 
 ### H1: Enterprise Blockchain Solutions — Reduce Operational Cost, Eliminate Process Friction, and Create Audit-Ready Infrastructure
 
-**H2: Since 2014, we have delivered enterprise blockchain systems for finance, real estate, and large-scale operations. 1,000+ projects. We build private, permissioned, and consortium blockchain infrastructure that integrates with your existing enterprise systems — without replacing them.**
+**H2: Since 2022, we have delivered enterprise blockchain systems for finance, real estate, and large-scale operations. 1,000+ projects. We build private, permissioned, and consortium blockchain infrastructure that integrates with your existing enterprise systems — without replacing them.**
 
 **Proof stat:** Enterprise blockchain adoption in financial services alone is expected to generate $22.5 billion in business value by 2026. — Gartner, 2024. Businesses that implement blockchain in their core operations this year are building structural efficiency advantages that will compound over the next decade.
 
 **Trust indicators:**
-- ✦ Enterprise blockchain delivery since 2014 — 11+ years
+- ✦ Enterprise blockchain delivery since 2022
 - ✦ 1,000+ projects across finance, real estate, and enterprise operations
 - ✦ Hyperledger Fabric, private Ethereum, Polygon, Quorum — all enterprise platforms
 - ✦ ERP, CRM, and supply chain integration — API-first architecture
@@ -57,7 +57,7 @@ The three failure modes we encounter most frequently in enterprise contexts:
 
 ### H2: How We Deliver Enterprise Blockchain — The ENTERPRISE Framework
 
-We developed our enterprise delivery methodology from eleven years of experience delivering blockchain systems to organizations with complex existing infrastructure.
+We developed our enterprise delivery methodology from our experience delivering blockchain systems to organizations with complex existing infrastructure.
 
 **E — Evaluate the Use Case Honestly**
 The first output of every enterprise engagement is a Use Case Assessment — an honest evaluation of whether blockchain creates genuine value for the specific process in question. We document the current-state process, identify where trust, immutability, or multi-party coordination requirements create friction or cost, and assess whether blockchain addresses those specific requirements better than conventional alternatives. If it does not, we say so.
@@ -250,7 +250,7 @@ A pilot is a focused deployment of a single process with a defined set of partic
 
 ### H2: Ready to Start Your Enterprise Blockchain Assessment? Let's Talk.
 
-We have delivered enterprise blockchain systems in finance, real estate, and large-scale operations since 2014. We know which use cases deliver ROI and which do not — and we will tell you honestly which category yours falls into.
+We have delivered enterprise blockchain systems in finance, real estate, and large-scale operations since 2022. We know which use cases deliver ROI and which do not — and we will tell you honestly which category yours falls into.
 
 **[BUTTON — PRIMARY] Book a Free Strategy Call →**
 
@@ -267,7 +267,7 @@ Step 3: Pilot scope and fixed-price proposal — delivered within 48 hours of us
 *NDA signed before the first call. 11 years. 1,000+ projects. Finance, real estate, enterprise.*
 
 ---
-*Clickmasters Blockchain Technologies — Enterprise Blockchain Since 2014. Finance, Real Estate, Supply Chain, Operations.*
+*Clickmasters Blockchain Technologies — Enterprise Blockchain Since 2022. Finance, Real Estate, Supply Chain, Operations.*
 
 ---
 
@@ -279,7 +279,7 @@ Step 3: Pilot scope and fixed-price proposal — delivered within 48 hours of us
   "provider": {
     "@type": "Organization",
     "name": "Clickmasters Blockchain Technologies",
-    "foundingDate": "2014"
+    "foundingDate": "2022"
   },
   "serviceType": "Enterprise Blockchain Development and Integration"
 }

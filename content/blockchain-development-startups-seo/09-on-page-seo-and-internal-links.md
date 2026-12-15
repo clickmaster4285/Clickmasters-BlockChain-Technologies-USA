@@ -84,7 +84,7 @@ Emitted (local check, port 3000, 4 Dec 2026): Service, BreadcrumbList ×2, FAQPa
 ## 8. Pre-publish checks
 
 - [x] Title ≤60; description 147 chars; H1 ≤70 with the primary keyword
-- [x] Definition first; "since 2014" and "1,000+ projects" once each ([CONFIRM])
+- [x] Definition first; "since 2022" and "1,000+ projects" once each ([CONFIRM])
 - [x] Decision table, stage plan, 8-step list, architecture, chain table, security table, rules, grants, method, costs, fit list, comparison, 12 FAQs, CTA with NDA line, "not legal, tax or investment advice" footer
 - [x] 23 internal destinations + /contact, all 200
 - [ ] `/service/dapp-development` is missing from `sitemap.xml` (a sitemap issue, not this page's)

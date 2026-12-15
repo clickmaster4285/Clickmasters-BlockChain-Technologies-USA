@@ -16,7 +16,7 @@ Nothing on this page is legal advice; the page says so.
 | L6 | "Members are the token holders" | **Not as a rule.** Membership is set by the articles, smart contract or operating agreement; by default, holding an interest conferring voting or economic rights makes a person a member | SF0068 (2022) | Corrected: membership *can* be defined by tokens |
 | L7 | "The operating agreement references the smart contracts as governing documents" | **Inaccurate.** The articles and smart contracts govern; the operating agreement supplements them and may itself be a smart contract; the smart contract prevails over the articles except for required statements (§17-31-115) | SF0038; SF0068 | Corrected |
 | L8 | Smart contracts cannot replace attorney-drafted agreements (FAQ) | Sound; consistent with UK Law Commission 2021 analysis and US practice | — | Kept |
-| L9 | "Legal since 2014; 1,000+ projects" | Company positioning; no named legal client | — | [CONFIRM] |
+| L9 | "Legal since 2022; 1,000+ projects" | Company positioning; no named legal client | — | [CONFIRM] |
 
 ## 2. Claims used in the new page
 
@@ -70,7 +70,7 @@ Nothing on this page is legal advice; the page says so.
 
 | Claim | Status |
 |---|---|
-| Building blockchain systems since 2014; 1,000+ projects | [CONFIRM] approved positioning; no legal client named |
+| Building blockchain systems since 2022; 1,000+ projects | [CONFIRM] approved positioning; no legal client named |
 | Mutual NDA before the first call | [CONFIRM] |
 | BRIEF method name, outputs and week ranges | [CONFIRM] |
 | Cost ranges for attestation and escrow-records builds | [CONFIRM]; derived from the style guide's single smart contract and Web3 integration ranges |
