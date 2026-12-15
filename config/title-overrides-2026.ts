@@ -24,6 +24,8 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "OpenZeppelin Partnership: Contract Libraries | Clickmasters",
   "/partners/partners-aws-blockchain":
     "AWS Blockchain Partnership: Fabric and KMS | Clickmasters",
+  "/partners/partners-certora":
+    "Certora Partnership: Formal Verification | Clickmasters",
   "/partners/partners-blockchain-legal-counsel":
     "Cooley LLP Partnership: Blockchain Legal | Clickmasters",
   "/partners/partners-trail-of-bits":

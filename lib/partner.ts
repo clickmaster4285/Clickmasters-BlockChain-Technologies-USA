@@ -76,6 +76,33 @@ export type PartnerCTA = {
    Main Partner Type
 ========================================================= */
 
+/**
+ * How ClickMasters works with this company. Kept explicit so pages do not
+ * imply the same formal arrangement (or an endorsement) for every partner.
+ */
+export type PartnerRelationship = {
+  /** Short label, e.g. "Security audit firm". */
+  label: string;
+  /** How a client gets access: own engagement, own account, open source… */
+  access: string;
+  /** What ClickMasters does in the relationship. */
+  role: string;
+};
+
+/** A ClickMasters service relevant to this partner, with why it fits. */
+export type PartnerService = {
+  label: string;
+  href: string;
+  reason: string;
+};
+
+/** A related guide, comparison or industry page. */
+export type PartnerLink = {
+  label: string;
+  href: string;
+  kind: string;
+};
+
 export type PartnerEntry = {
   id: number;
   slug: string;
@@ -98,6 +125,15 @@ export type PartnerEntry = {
   faqs?: PartnerFAQ[];
 
   cta?: PartnerCTA;
+
+  relationship?: PartnerRelationship;
+
+  services?: PartnerService[];
+
+  links?: PartnerLink[];
+
+  /** Slugs of the partners most relevant to this one, in display order. */
+  relatedSlugs?: string[];
 };
 
 /* =========================================================
@@ -289,14 +325,28 @@ export function getRelatedPartners(
 
   const safeLimit = Number.isInteger(limit) && limit > 0 ? limit : 3;
 
-  return partners
-    .filter((partner) => partner.slug !== normalizedCurrentSlug)
-    .slice(0, safeLimit)
-    .map((partner) => ({
-      ...partner,
+  const current = partners.find(
+    (partner) => partner.slug === normalizedCurrentSlug,
+  );
 
-      content: [],
+  // Curated, topic-related partners first; list order only fills any gap.
+  const curated = (current?.relatedSlugs ?? [])
+    .map((slug) => partners.find((partner) => partner.slug === slug))
+    .filter(
+      (partner): partner is NormalizedPartnerEntry =>
+        Boolean(partner) && partner!.slug !== normalizedCurrentSlug,
+    );
 
-      faqs: [],
-    }));
+  const rest = partners.filter(
+    (partner) =>
+      partner.slug !== normalizedCurrentSlug && !curated.includes(partner),
+  );
+
+  return [...curated, ...rest].slice(0, safeLimit).map((partner) => ({
+    ...partner,
+
+    content: [],
+
+    faqs: [],
+  }));
 }

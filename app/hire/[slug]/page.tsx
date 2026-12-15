@@ -15,7 +15,6 @@ import {
   Code2,
   HelpCircle,
   Quote,
-  ShieldCheck,
   Sparkles,
   Users,
 } from "lucide-react";
@@ -118,6 +117,28 @@ function HireContentRenderer({ blocks }: { blocks: HireContentBlock[] }) {
             );
 
           case "heading":
+            if (block.level === 4) {
+              return (
+                <h4
+                  key={key}
+                  className="pt-1 text-base font-black leading-snug text-text-primary md:text-lg"
+                >
+                  {block.text}
+                </h4>
+              );
+            }
+
+            if (block.level === 3) {
+              return (
+                <h3
+                  key={key}
+                  className="pt-2 font-display text-xl font-black leading-tight tracking-tight text-text-primary md:text-2xl"
+                >
+                  {block.text}
+                </h3>
+              );
+            }
+
             return (
               <h2
                 key={key}
@@ -361,7 +382,7 @@ export default async function HireDetailPage({ params }: HireDetailPageProps) {
                     href="/contact"
                     className="inline-flex items-center gap-2 rounded-full bg-amber-base px-6 py-3.5 text-sm font-bold text-bg-base shadow-glow transition-all hover:-translate-y-1"
                   >
-                    Hire This Expert
+                    Discuss Your Project
                     <ArrowRight className="h-4 w-4" />
                   </Link>
 
@@ -379,15 +400,12 @@ export default async function HireDetailPage({ params }: HireDetailPageProps) {
                     {hirePage.readTime || "Hiring guide"}
                   </span>
 
-                  <span className="inline-flex items-center gap-2 text-sm text-silver">
-                    <BadgeCheck className="h-4 w-4 text-amber-base" />
-                    Specialist reviewed
-                  </span>
-
-                  <span className="inline-flex items-center gap-2 text-sm text-silver">
-                    <ShieldCheck className="h-4 w-4 text-amber-base" />
-                    Security focused
-                  </span>
+                  {hirePage.date && (
+                    <span className="inline-flex items-center gap-2 text-sm text-silver">
+                      <BadgeCheck className="h-4 w-4 text-amber-base" />
+                      Updated {hirePage.date}
+                    </span>
+                  )}
                 </div>
               </div>
 
@@ -411,51 +429,17 @@ export default async function HireDetailPage({ params }: HireDetailPageProps) {
                     <div className="absolute inset-0 bg-gradient-to-t from-bg-base via-bg-base/20 to-transparent" />
                     <div className="absolute inset-0 bg-gradient-to-r from-bg-base/55 via-transparent to-bg-base/20" />
 
-                    <div className="absolute left-5 top-5 inline-flex items-center gap-2 rounded-full border border-white/10 bg-bg-base/80 px-4 py-2 text-xs font-bold text-text-primary backdrop-blur-xl">
-                      <span className="relative flex h-2.5 w-2.5">
-                        <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-amber-base opacity-60" />
-                        <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-amber-base" />
-                      </span>
-                      Expert match ready
-                    </div>
-
                     <div className="absolute right-5 top-5 grid h-12 w-12 place-items-center rounded-2xl border border-amber-base/20 bg-bg-base/80 text-amber-base backdrop-blur-xl">
                       <Code2 className="h-6 w-6" />
                     </div>
 
-                    <div className="absolute left-5 right-5 top-24 rounded-3xl border border-white/10 bg-bg-base/55 p-4 backdrop-blur-xl md:left-auto md:w-[260px]">
-                      <p className="text-xs font-black uppercase tracking-[0.18em] text-amber-base">
-                        Delivery Fit
-                      </p>
-
-                      <div className="mt-3 grid grid-cols-2 gap-3 text-sm">
-                        <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-3">
-                          <p className="font-display text-xl font-black text-text-primary">
-                            24–72h
-                          </p>
-                          <p className="mt-1 text-xs text-silver">
-                            Expert match
-                          </p>
-                        </div>
-
-                        <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-3">
-                          <p className="font-display text-xl font-black text-text-primary">
-                            Secure
-                          </p>
-                          <p className="mt-1 text-xs text-silver">
-                            Build review
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-
                     <div className="absolute inset-x-5 bottom-5 rounded-3xl border border-white/10 bg-bg-base/80 p-5 backdrop-blur-xl">
                       <p className="text-xs font-black uppercase tracking-[0.2em] text-amber-base">
-                        Available Expertise
+                        Role
                       </p>
 
                       <p className="mt-2 text-lg font-black text-text-primary">
-                        {hirePage.title}
+                        {hirePage.roleName}
                       </p>
 
                       {heroSkills.length > 0 && (
@@ -512,21 +496,60 @@ export default async function HireDetailPage({ params }: HireDetailPageProps) {
           <section id="hire-guide" className="scroll-mt-28 pt-20">
             <div className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_320px]">
               <article className="min-w-0">
-                <div className="mb-9">
-                  <p className="font-mono text-xs uppercase tracking-[0.3em] text-amber-base">
-                    Complete Hiring Guide
-                  </p>
-
-                  <h2 className="mt-3 text-3xl font-black tracking-tight text-text-primary md:text-5xl">
-                    Everything You Need to Know
-                  </h2>
-
-                  <p className="mt-5 max-w-3xl text-base leading-8 text-silver">
-                    {hirePage.excerpt}
-                  </p>
-                </div>
-
                 <HireContentRenderer blocks={hirePage.content} />
+
+                {hirePage.services.length > 0 && (
+                  <section className="mt-14">
+                    <h2 className="font-display text-2xl font-black leading-tight tracking-tight text-text-primary md:text-4xl">
+                      Where a {hirePage.roleName} Fits in Our Services
+                    </h2>
+
+                    <div className="mt-6 grid gap-4 md:grid-cols-2">
+                      {hirePage.services.map((service) => (
+                        <Link
+                          key={service.href}
+                          href={service.href}
+                          className="group rounded-3xl border border-white/10 bg-surface/70 p-5 transition-colors hover:border-amber-base/40"
+                        >
+                          <h3 className="text-base font-black text-text-primary transition-colors group-hover:text-amber-base">
+                            {service.label}
+                          </h3>
+                          {service.note && (
+                            <p className="mt-2 text-sm leading-7 text-silver">
+                              {service.note}
+                            </p>
+                          )}
+                        </Link>
+                      ))}
+                    </div>
+                  </section>
+                )}
+
+                {hirePage.links.length > 0 && (
+                  <section className="mt-12">
+                    <h2 className="font-display text-xl font-black leading-tight tracking-tight text-text-primary md:text-2xl">
+                      Further Reading
+                    </h2>
+
+                    <ul className="mt-5 grid gap-3">
+                      {hirePage.links.map((link) => (
+                        <li key={link.href}>
+                          <Link
+                            href={link.href}
+                            className="inline-flex flex-wrap items-baseline gap-2 text-sm font-semibold text-amber-base hover:underline md:text-base"
+                          >
+                            {link.label}
+                            {link.note && (
+                              <span className="text-xs font-normal uppercase tracking-[0.14em] text-silver">
+                                {link.note}
+                              </span>
+                            )}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </section>
+                )}
               </article>
 
               {/* Sticky sidebar */}
@@ -543,11 +566,6 @@ export default async function HireDetailPage({ params }: HireDetailPageProps) {
                     <h2 className="mt-5 text-xl font-black text-text-primary">
                       Need this expertise?
                     </h2>
-
-                    <p className="mt-3 text-sm leading-7 text-silver">
-                      Share your requirements and receive a recommendation for
-                      the right developer or delivery team.
-                    </p>
 
                     <Link
                       href="/contact"
@@ -602,7 +620,10 @@ export default async function HireDetailPage({ params }: HireDetailPageProps) {
             </div>
           </section>
 
-          <KeywordSupplement path={`/hire/${slug}`} className="mx-auto mt-24 max-w-5xl" />
+          <KeywordSupplement
+            path={`/hire/${slug}`}
+            className="mx-auto mt-24 max-w-5xl"
+          />
 
           {/* FAQs */}
 
@@ -618,7 +639,7 @@ export default async function HireDetailPage({ params }: HireDetailPageProps) {
                 </p>
 
                 <h2 className="mt-3 text-3xl font-black tracking-tight text-text-primary md:text-5xl">
-                  Questions About Hiring
+                  Hiring a {hirePage.roleName}: FAQs
                 </h2>
               </div>
 
@@ -730,9 +751,9 @@ export default async function HireDetailPage({ params }: HireDetailPageProps) {
                         <Code2 className="h-5 w-5" />
                       </span>
 
-                      <h2 className="mt-6 text-xl font-black leading-tight text-text-primary transition-colors group-hover:text-amber-base">
+                      <h3 className="mt-6 text-xl font-black leading-tight text-text-primary transition-colors group-hover:text-amber-base">
                         {item.title}
-                      </h2>
+                      </h3>
 
                       <p className="mt-4 line-clamp-3 text-sm leading-7 text-silver">
                         {item.excerpt}

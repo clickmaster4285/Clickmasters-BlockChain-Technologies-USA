@@ -50,6 +50,24 @@ export type LocationCTA = {
 };
 
 /* =========================================================
+   City-specific service and reading links
+========================================================= */
+
+/** A service relevant to this city, with the city-specific reason it fits. */
+export type LocationService = {
+  label: string;
+  href: string;
+  reason: string;
+};
+
+/** An industry, case study or guide that relates to the city's sectors. */
+export type LocationLink = {
+  label: string;
+  href: string;
+  kind: "Industry" | "Illustrative case study" | "Guide" | "Service";
+};
+
+/* =========================================================
    Hero Type
 ========================================================= */
 
@@ -83,6 +101,16 @@ export type LocationEntry = {
   city?: string;
 
   region?: string;
+
+  /** US state (or equivalent), used for regulatory headings and labels. */
+  state?: string;
+
+  /** City centre coordinates; related locations are the nearest ones. */
+  coordinates?: { lat: number; lng: number };
+
+  services?: LocationService[];
+
+  links?: LocationLink[];
 
   author?: string;
 
@@ -271,7 +299,8 @@ export function getLocationSlugs(): string[] {
 /**
  * Return related locations.
  *
- * Priority:
+ * When every location has coordinates: the nearest ones by distance.
+ * Otherwise, priority:
  * 1. Same country
  * 2. Same region
  * 3. Same category
@@ -287,8 +316,25 @@ export function getRelatedLocations(
     return normalizedLocations.slice(0, limit);
   }
 
-  return normalizedLocations
-    .filter((location) => location.slug !== currentLocation.slug)
+  const others = normalizedLocations.filter(
+    (location) => location.slug !== currentLocation.slug,
+  );
+
+  // Geographic neighbours first: every entry shares the same category, so
+  // relevance scoring alone gave every page the same three cards.
+  const origin = currentLocation.coordinates;
+  if (origin && others.every((location) => location.coordinates)) {
+    return others
+      .map((location) => ({
+        location,
+        distance: distanceKm(origin, location.coordinates!),
+      }))
+      .sort((first, second) => first.distance - second.distance)
+      .slice(0, Math.max(0, limit))
+      .map(({ location }) => location);
+  }
+
+  return others
     .map((location) => {
       let relevanceScore = 0;
 
@@ -321,6 +367,20 @@ export function getRelatedLocations(
     .sort((first, second) => second.relevanceScore - first.relevanceScore)
     .slice(0, Math.max(0, limit))
     .map(({ location }) => location);
+}
+
+/** Great-circle distance in kilometres. */
+function distanceKm(
+  a: { lat: number; lng: number },
+  b: { lat: number; lng: number },
+): number {
+  const rad = (deg: number) => (deg * Math.PI) / 180;
+  const dLat = rad(b.lat - a.lat);
+  const dLng = rad(b.lng - a.lng);
+  const h =
+    Math.sin(dLat / 2) ** 2 +
+    Math.cos(rad(a.lat)) * Math.cos(rad(b.lat)) * Math.sin(dLng / 2) ** 2;
+  return 2 * 6371 * Math.asin(Math.sqrt(h));
 }
 
 /**

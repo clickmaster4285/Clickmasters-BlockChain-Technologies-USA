@@ -1,0 +1,1091 @@
+{
+  "blockchain-development-new-york": {
+    "city": "New York",
+    "state": "New York",
+    "coordinates": {
+      "lat": 40.7128,
+      "lng": -74.006
+    },
+    "credibility": [
+      "Founded in 2022",
+      "1,000+ projects delivered",
+      "BitLicense and trust-charter routes mapped at design stage"
+    ],
+    "content": [
+      {
+        "type": "featuredAnswer",
+        "text": "Most New York blockchain projects start with one question: does the product touch customer virtual currency? If it does, NYDFS rules decide the architecture before any code is written: either a BitLicense under 23 NYCRR Part 200 or a limited purpose trust charter under the Banking Law."
+      },
+      {
+        "type": "heading",
+        "text": "Where Blockchain Fits in New York's Economy"
+      },
+      {
+        "type": "paragraph",
+        "text": "Empire State Development describes New York City as the world's leading financial centre, and NYCEDC lists finance, healthcare, media and fashion among the city's anchor industries. The blockchain work that follows from that mix is mostly institutional: settlement and reconciliation between counterparties, tokenized funds and real estate interests, custody, and compliance tooling for firms that already answer to bank and securities regulators."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Securities and fund tokenization, built around federal offering exemptions your securities counsel selects",
+          "Custody and wallet infrastructure for NYDFS-regulated firms, including segregation of customer assets",
+          "Post-trade settlement and reconciliation between known counterparties on permissioned networks",
+          "Fractional interests in commercial property, with distributions handled by smart contracts"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "NYDFS Rules That Shape the Build"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "BitLicense or limited purpose trust company"
+      },
+      {
+        "type": "paragraph",
+        "text": "NYDFS issued Part 200 in June 2015. It covers virtual currency business activity involving New York or its residents, including transmission, custody, exchange services, and buying and selling as a customer business. A firm can instead obtain a limited purpose trust charter, which allows fiduciary activity and money transmission without a separate money transmitter licence. A BitLicensee that also moves fiat needs that separate licence."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Custody, coin listing and analytics guidance"
+      },
+      {
+        "type": "paragraph",
+        "text": "NYDFS has published guidance on custodial structures (updated September 2025), on listing and delisting coins (November 2023), and on using blockchain analytics (April 2022). For an exchange or wallet product, these documents translate into concrete requirements: ledger-level segregation of customer assets, an approval workflow for each new token, and transaction-monitoring hooks in the backend."
+      },
+      {
+        "type": "paragraph",
+        "text": "NYDFS publishes no standard approval timeline and states that incomplete applications may be delayed indefinitely. Plan product milestones around your counsel's filing strategy rather than a fixed number of months. This section summarises public guidance as of December 2026 and is not legal advice."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Which New York activities need a BitLicense?",
+        "answer": "Part 200 covers virtual currency business activity involving New York or its residents: receiving virtual currency for transmission, storing or controlling it for others, buying and selling it as a customer business, running exchange services, and controlling, administering or issuing a virtual currency. Software that never holds or moves customer assets may fall outside it, but that depends on the facts, so confirm scope with New York counsel before launch."
+      },
+      {
+        "question": "How long does NYDFS take to approve an application?",
+        "answer": "NYDFS does not publish a standard timeline, and it says incomplete applications may be delayed indefinitely. Approval times have varied widely between applicants. A complete application, with policies that match how the software actually behaves, is the part a development team can influence."
+      },
+      {
+        "question": "Do you have an office in New York?",
+        "answer": "No. ClickMasters does not list a New York office. We work with New York teams remotely, and your company, not ClickMasters, holds any NYDFS licence or charter. We build the systems and documentation your compliance team needs for its filing."
+      }
+    ],
+    "services": [
+      {
+        "label": "Crypto Exchange Regulatory Strategy",
+        "href": "/service/crypto-exchange-regulatory-strategy",
+        "reason": "Maps BitLicense or trust-charter requirements to product scope before architecture is fixed."
+      },
+      {
+        "label": "Crypto Exchange Cold Storage",
+        "href": "/service/crypto-exchange-cold-storage",
+        "reason": "Custody design that follows NYDFS's 2025 guidance on segregating customer virtual currency."
+      },
+      {
+        "label": "Real Estate Tokenization Platform",
+        "href": "/service/real-estate-tokenization-platform",
+        "reason": "Fractional property interests with investor eligibility checks and automated distributions."
+      },
+      {
+        "label": "Crypto Exchange AML Compliance",
+        "href": "/service/crypto-exchange-aml-compliance",
+        "reason": "Transaction monitoring and blockchain-analytics integration of the kind NYDFS guidance expects."
+      }
+    ],
+    "links": [
+      {
+        "kind": "Industry",
+        "label": "Blockchain for financial services",
+        "href": "/industries/blockchain-development-finance"
+      },
+      {
+        "kind": "Illustrative case study",
+        "label": "Blockchain settlement for financial services",
+        "href": "/case-studies/case-study-blockchain-settlement-financial-services"
+      },
+      {
+        "kind": "Industry",
+        "label": "Blockchain for real estate",
+        "href": "/industries/blockchain-development-real-estate"
+      }
+    ],
+    "cta": {
+      "title": "Planning a NYDFS-Regulated Product?",
+      "description": "Tell us whether customer assets are involved and which route your counsel prefers. We'll scope an architecture around that."
+    }
+  },
+  "blockchain-development-san-francisco": {
+    "city": "San Francisco",
+    "state": "California",
+    "coordinates": {
+      "lat": 37.7749,
+      "lng": -122.4194
+    },
+    "credibility": [
+      "Founded in 2022",
+      "1,000+ projects delivered",
+      "California DFAL scope reviewed before build"
+    ],
+    "content": [
+      {
+        "type": "featuredAnswer",
+        "text": "Since 1 July 2026, anyone running digital financial asset business activity with California residents (exchange, transfer, custody or kiosks) needs a DFPI licence under the Digital Financial Assets Law, unless a complete application was pending on that date. For Bay Area teams, that decision now comes before mainnet."
+      },
+      {
+        "type": "heading",
+        "text": "What Bay Area Teams Typically Build"
+      },
+      {
+        "type": "paragraph",
+        "text": "San Francisco's crypto companies are mostly venture-funded product teams, and the regulatory line runs between protocol software and customer-facing financial services. Compound Labs was based in San Francisco. Many well-known DeFi teams are not: Uniswap Labs is in New York and Aave Labs is in London. The work Bay Area teams commission therefore tends to be specialised: protocol mechanics, audits, wallets and developer infrastructure, rather than whole regulated platforms."
+      },
+      {
+        "type": "list",
+        "items": [
+          "DeFi protocol design: lending, AMM and staking mechanics, plus economic stress testing before audit",
+          "Wallets and onboarding flows for consumer apps, including account abstraction and recovery",
+          "Indexers, SDKs and other developer tooling that sit outside DFAL's financial activities",
+          "Token offerings structured with counsel under federal exemptions and California notice rules"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "California's Digital Financial Assets Law"
+      },
+      {
+        "type": "paragraph",
+        "text": "AB 1934 moved the DFAL licensing date from July 2025 to 1 July 2026. DFPI began taking applications through NMLS on 9 March 2026. Businesses entering California after the deadline must be licensed before they start. The law covers more than exchanges: transfer, custody and kiosk operators are in scope too. That affects whether a product holds keys on users' behalf, and it is the most consequential architecture choice a California team makes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Token sales are a separate track. A Regulation D Rule 506 offering with a California buyer needs a Form D notice filing with DFPI within 15 days of the first California sale, under Corporations Code section 25102.1(d). These points reflect DFPI guidance as of December 2026; your counsel makes the call on any specific structure."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a non-custodial wallet need a California DFAL licence?",
+        "answer": "DFAL targets digital financial asset business activity such as exchange, transfer and custody conducted for California residents. Software that never controls user assets is generally treated differently from a custodial service, but DFPI's FAQs and your counsel decide the specifics. Design decisions such as who holds keys, who can freeze funds, and whether you route orders are where we can keep options open."
+      },
+      {
+        "question": "What changed in California crypto licensing in 2026?",
+        "answer": "Licensing under the Digital Financial Assets Law took effect on 1 July 2026, a year later than the original date because AB 1934 extended it. DFPI started accepting NMLS applications on 9 March 2026, and kiosk operators also had to comply from 1 July 2026."
+      },
+      {
+        "question": "Can you work alongside our in-house Bay Area engineers?",
+        "answer": "Yes. Many engagements are scoped as specialist modules, such as a protocol component, an audit-readiness review or a wallet SDK, delivered remotely into your repository and review process. ClickMasters does not list a San Francisco office."
+      }
+    ],
+    "services": [
+      {
+        "label": "DeFi Development",
+        "href": "/service/defi-development-company",
+        "reason": "Protocol mechanics and economic testing for teams whose core product is on-chain."
+      },
+      {
+        "label": "Smart Contract Development",
+        "href": "/service/smart-contract-development",
+        "reason": "Audit-ready contracts with the test coverage reviewers expect before mainnet."
+      },
+      {
+        "label": "Crypto Wallet Development",
+        "href": "/service/crypto-wallet-development",
+        "reason": "Custodial or non-custodial designs, chosen with DFAL's custody scope in mind."
+      },
+      {
+        "label": "Crypto Exchange Regulatory Strategy",
+        "href": "/service/crypto-exchange-regulatory-strategy",
+        "reason": "Works out whether a product is DFAL-licensable before you commit to a launch date."
+      }
+    ],
+    "links": [
+      {
+        "kind": "Industry",
+        "label": "Blockchain for fintech",
+        "href": "/industries/blockchain-development-fintech"
+      },
+      {
+        "kind": "Illustrative case study",
+        "label": "DeFi lending protocol",
+        "href": "/case-studies/case-study-defi-lending-protocol"
+      },
+      {
+        "kind": "Service",
+        "label": "Web3 development",
+        "href": "/service/web3-development-company"
+      }
+    ],
+    "cta": {
+      "title": "Shipping a Protocol or Wallet From the Bay Area?",
+      "description": "Send us your architecture and launch plan. We'll flag DFAL-sensitive design choices and scope the engineering."
+    }
+  },
+  "blockchain-development-chicago": {
+    "city": "Chicago",
+    "state": "Illinois",
+    "coordinates": {
+      "lat": 41.8781,
+      "lng": -87.6298
+    },
+    "credibility": [
+      "Founded in 2022",
+      "1,000+ projects delivered",
+      "Illinois DACPA registration timeline factored into plans"
+    ],
+    "content": [
+      {
+        "type": "featuredAnswer",
+        "text": "Chicago is home to CME Group, which runs the CME, CBOT, NYMEX and COMEX exchanges, and to Cboe Global Markets. Blockchain work here follows the city's derivatives and clearing culture: settlement, collateral and commodity-linked tokens, built for counterparties who already expect exchange-grade controls."
+      },
+      {
+        "type": "heading",
+        "text": "Chicago Use Cases: Trading, Commodities and Logistics"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Collateral and margin movements recorded on a shared ledger between clearing participants",
+          "Commodity-backed tokens with warehouse receipts and custody attestations linked on-chain",
+          "Multi-party logistics records. World Business Chicago describes the city as a transportation and logistics hub",
+          "Settlement logic for over-the-counter agreements, with oracle-fed reference prices"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Derivatives users care about latency, auditability and failure modes more than token mechanics. Designs here usually keep the matching engine off-chain, use a permissioned ledger for post-trade state, and treat the oracle as a controlled, monitored dependency instead of a public feed."
+      },
+      {
+        "type": "heading",
+        "text": "Illinois Law: Two Statutes to Know"
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Digital Assets and Consumer Protection Act (205 ILCS 731)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Signed on 18 August 2025, the Act requires digital asset businesses serving Illinois residents to register with the Illinois Department of Financial and Professional Regulation. Existing businesses have until 1 July 2027. As of mid-2026, IDFPR's implementing rules were still at the proposed stage. The separate Digital Asset Kiosk Act, signed the same day, covers crypto ATMs."
+      },
+      {
+        "type": "heading",
+        "level": 3,
+        "text": "Blockchain Technology Act (205 ILCS 730)"
+      },
+      {
+        "type": "paragraph",
+        "text": "In force since 1 January 2020, this Act provides that a record, signature or smart contract cannot be denied legal effect solely because it uses a blockchain, subject to listed exceptions. It also bars local governments from taxing or licensing the use of blockchain itself. These summaries are current as of December 2026 and are not legal advice."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Illinois now regulate crypto businesses?",
+        "answer": "Yes. The Digital Assets and Consumer Protection Act, signed in August 2025, requires digital asset businesses to register with IDFPR. Firms already operating have until 1 July 2027, and some consumer-protection provisions applied immediately. Whether your product counts as a digital asset business is a question for Illinois counsel."
+      },
+      {
+        "question": "Are smart contracts legally recognised in Illinois?",
+        "answer": "The Blockchain Technology Act, effective 1 January 2020, says a smart contract or blockchain record cannot be denied legal effect solely because a blockchain was used. It does not make every smart contract enforceable; ordinary contract law still applies to the agreement itself."
+      },
+      {
+        "question": "Can blockchain settlement work alongside existing clearing systems?",
+        "answer": "Usually as a complement, not a replacement. The ledger records agreed post-trade state and collateral movements between participants, while existing clearing, risk and reporting systems stay the system of record until participants agree otherwise."
+      }
+    ],
+    "services": [
+      {
+        "label": "Commodity Tokenization",
+        "href": "/service/commodity-tokenization",
+        "reason": "Tokens linked to warehouse receipts and custody attestations for physical commodities."
+      },
+      {
+        "label": "Enterprise Blockchain Solutions",
+        "href": "/service/enterprise-blockchain-solutions",
+        "reason": "Permissioned post-trade and reconciliation ledgers for known counterparties."
+      },
+      {
+        "label": "Hyperledger Fabric Network Setup",
+        "href": "/service/hyperledger-fabric-network-setup",
+        "reason": "Private channels for logistics and supply-chain partners who should not see each other's data."
+      },
+      {
+        "label": "Crypto Exchange KYC/AML",
+        "href": "/service/crypto-exchange-kyc-aml",
+        "reason": "Onboarding and monitoring controls to prepare for IDFPR registration under the new Act."
+      }
+    ],
+    "links": [
+      {
+        "kind": "Industry",
+        "label": "Blockchain for supply chain",
+        "href": "/industries/blockchain-development-supply-chain"
+      },
+      {
+        "kind": "Illustrative case study",
+        "label": "Manufacturing supply chain blockchain",
+        "href": "/case-studies/case-study-manufacturing-supply-chain-blockchain"
+      },
+      {
+        "kind": "Industry",
+        "label": "Blockchain for logistics",
+        "href": "/industries/blockchain-development-logistics"
+      }
+    ],
+    "cta": {
+      "title": "Building Post-Trade or Commodity Infrastructure?",
+      "description": "Share the participants, assets and existing systems involved. We'll propose where a ledger helps and where it doesn't."
+    }
+  },
+  "blockchain-development-miami": {
+    "city": "Miami",
+    "state": "Florida",
+    "coordinates": {
+      "lat": 25.7617,
+      "lng": -80.1918
+    },
+    "credibility": [
+      "Founded in 2022",
+      "1,000+ projects delivered",
+      "Florida Chapter 560 virtual currency rules built into scope"
+    ],
+    "content": [
+      {
+        "type": "featuredAnswer",
+        "text": "Since 1 January 2023, Florida law has treated receiving virtual currency for transmission as money transmission. A Miami payments or exchange product therefore needs a plan for an Office of Financial Regulation licence before it moves customer funds, whether those funds are dollars or stablecoins."
+      },
+      {
+        "type": "heading",
+        "text": "Miami's Cross-Border Finance Context"
+      },
+      {
+        "type": "paragraph",
+        "text": "The Miami-Dade Beacon Council reports more than 60 banks in Brickell, which it describes as the second-largest international banking centre in the US. Its target industries include banking and finance, trade and logistics, and IT, and its 2024–25 annual report names fintech as an emerging opportunity. Blockchain projects here tend to involve money moving between the US and Latin America, or property with international buyers."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Stablecoin payment and payout rails for cross-border transfers, with sanctions screening at both ends",
+          "Real estate tokenization for property offerings that include non-US investors",
+          "Merchant crypto acceptance that settles to dollars, so the merchant never holds volatile assets",
+          "Trade-finance documentation shared between exporters, importers and banks"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Florida Rules for Virtual Currency"
+      },
+      {
+        "type": "paragraph",
+        "text": "CS/HB 273 (2022) added virtual currency to Chapter 560 of the Florida Statutes, effective 1 January 2023, and OFR said it would strictly enforce the change. Before that, OFR had advised in August 2021 that selling virtual currency in Florida required a money services business licence. Florida also runs a financial technology sandbox under section 559.952. Separately, SB 7054 (2023) excluded a federally issued central bank digital currency from the definition of money in Florida's Uniform Commercial Code."
+      },
+      {
+        "type": "paragraph",
+        "text": "Cross-border flows add federal obligations, including FinCEN rules for money services businesses and OFAC sanctions screening, on top of the state licence. These notes summarise public sources as of December 2026 and are not legal advice."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Florida require a licence to transmit cryptocurrency?",
+        "answer": "Yes, in most cases. Since CS/HB 273 took effect on 1 January 2023, a money transmitter under Chapter 560 includes a person who receives virtual currency for transmission, and OFR licenses those businesses. Whether a particular product is in scope depends on who controls the funds, so confirm with Florida counsel."
+      },
+      {
+        "question": "How do stablecoin payouts to Latin America usually work technically?",
+        "answer": "Funds are converted to a dollar stablecoin, sent on a low-fee network, and paid out by a local partner into the recipient's bank or wallet. The engineering work is in the edges: KYC on both sides, sanctions screening, rate quotes that expire, and reconciliation between the ledger and each partner's records."
+      },
+      {
+        "question": "Can Miami real estate be sold to foreign investors through tokens?",
+        "answer": "Tokenization changes how ownership is recorded, not who may legally invest. Offerings still need a securities exemption, investor eligibility checks and, for non-US buyers, the relevant offshore rules. The platform enforces the transfer restrictions your counsel sets."
+      }
+    ],
+    "services": [
+      {
+        "label": "Crypto Payment Gateway Development",
+        "href": "/service/crypto-payment-gateway-development",
+        "reason": "Stablecoin collection and payout flows for US–Latin America transfers."
+      },
+      {
+        "label": "Real Estate Tokenization Platform",
+        "href": "/service/real-estate-tokenization-platform",
+        "reason": "Property offerings with eligibility checks for domestic and international investors."
+      },
+      {
+        "label": "Crypto Exchange AML Compliance",
+        "href": "/service/crypto-exchange-aml-compliance",
+        "reason": "Screening and monitoring that a Chapter 560 licence application will be asked about."
+      },
+      {
+        "label": "Crypto Wallet Development",
+        "href": "/service/crypto-wallet-development",
+        "reason": "Wallets for recipients who may never have used crypto, with simple recovery."
+      }
+    ],
+    "links": [
+      {
+        "kind": "Illustrative case study",
+        "label": "Cross-border payment blockchain",
+        "href": "/case-studies/case-study-cross-border-payment-blockchain"
+      },
+      {
+        "kind": "Industry",
+        "label": "Blockchain for proptech",
+        "href": "/industries/blockchain-development-proptech"
+      },
+      {
+        "kind": "Industry",
+        "label": "Blockchain for fintech",
+        "href": "/industries/blockchain-development-fintech"
+      }
+    ],
+    "cta": {
+      "title": "Moving Money Between the US and Latin America?",
+      "description": "Tell us the corridors, currencies and partners involved. We'll scope a payment flow that fits your licensing plan."
+    }
+  },
+  "blockchain-development-austin": {
+    "city": "Austin",
+    "state": "Texas",
+    "coordinates": {
+      "lat": 30.2672,
+      "lng": -97.7431
+    },
+    "credibility": [
+      "Founded in 2022",
+      "1,000+ projects delivered",
+      "Texas Supervisory Memorandum 1037 applied to product design"
+    ],
+    "content": [
+      {
+        "type": "featuredAnswer",
+        "text": "Texas regulates crypto by what moves rather than by the word \"crypto\". Under Department of Banking Supervisory Memorandum 1037, transmitting a sovereign-currency-backed stablecoin is licensable money transmission, while decentralised virtual currency such as bitcoin, on its own, is not. For Austin founders, that distinction shapes the product from day one."
+      },
+      {
+        "type": "heading",
+        "text": "What Austin Teams Are Building"
+      },
+      {
+        "type": "paragraph",
+        "text": "Austin's blockchain activity is mostly startups and software companies adding on-chain features to existing products. Bitcoin financial-services company Unchained is headquartered downtown. Texas has no personal income tax, though businesses pay the state franchise (margin) tax. Typical projects are bitcoin-native financial products, SaaS platforms adding wallets or tokens, and stablecoin payment features."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Bitcoin custody and collaborative-custody products, where key management is the core design problem",
+          "Stablecoin payment features inside existing SaaS or marketplace products",
+          "Token-gated memberships and loyalty programs for consumer apps",
+          "Reserve and segregation reporting for platforms that hold customer digital assets"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "The Texas Rulebook in 2026"
+      },
+      {
+        "type": "paragraph",
+        "text": "The Money Services Modernization Act (Texas Finance Code chapter 152) replaced the old Money Services Act on 1 September 2023. Supervisory Memorandum 1037, revised on 28 January 2025, explains how virtual currency fits into it. Chapter 160, added by HB 1666 and also effective September 2023, sets custody rules for digital asset service providers: customer assets may not be commingled with company funds, and reserves must be sufficient to meet customer obligations. In 2021, HB 4474 also brought virtual currency into the Texas UCC (Business and Commerce Code chapter 12), which governs control and security interests."
+      },
+      {
+        "type": "paragraph",
+        "text": "In June 2025 Texas also created a Strategic Bitcoin Reserve (SB 21), a fund managed by the Comptroller. It does not change licensing for private companies. These notes reflect public sources as of December 2026 and are not legal advice."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do I need a Texas money transmitter licence for a crypto app?",
+        "answer": "It depends on what the app moves. Under Supervisory Memorandum 1037, transmitting fiat or sovereign-backed stablecoins is money transmission under chapter 152, while decentralised virtual currency alone is not treated as money. Exchanges that handle dollars usually need a licence. Confirm your specific flow with Texas counsel."
+      },
+      {
+        "question": "What does Texas chapter 160 require from crypto custodians?",
+        "answer": "Chapter 160, added by HB 1666 in 2023, prohibits digital asset service providers from commingling customer assets with company funds and requires reserves sufficient to meet customer obligations. Which providers fall under it depends on how they are licensed and what they hold, so check the scope with Texas counsel before designing custody and reconciliation."
+      },
+      {
+        "question": "Is a remote development team practical for an Austin startup?",
+        "answer": "For most startup scopes, yes. Work runs in sprints with demos, code lands in your repository, and you own the IP. ClickMasters does not list an Austin office, so in-person workshops would need to be arranged specifically."
+      }
+    ],
+    "services": [
+      {
+        "label": "Blockchain Development for Startups",
+        "href": "/service/blockchain-development-startups",
+        "reason": "MVP scopes sized for seed-stage budgets, with a path to audit."
+      },
+      {
+        "label": "Crypto Exchange Cold Storage",
+        "href": "/service/crypto-exchange-cold-storage",
+        "reason": "Segregated custody and reserve tracking of the kind chapter 160 expects."
+      },
+      {
+        "label": "Crypto Payment Gateway Development",
+        "href": "/service/crypto-payment-gateway-development",
+        "reason": "Stablecoin payment features designed around SM-1037's licensing line."
+      },
+      {
+        "label": "Web3 Development",
+        "href": "/service/web3-development-company",
+        "reason": "Wallet and token features added to an existing SaaS product."
+      }
+    ],
+    "links": [
+      {
+        "kind": "Industry",
+        "label": "Blockchain for small business",
+        "href": "/industries/blockchain-for-small-business"
+      },
+      {
+        "kind": "Illustrative case study",
+        "label": "DeFi protocol launch on Arbitrum",
+        "href": "/case-studies/case-study-defi-protocol-launch-arbitrum"
+      },
+      {
+        "kind": "Industry",
+        "label": "Blockchain for fintech",
+        "href": "/industries/blockchain-development-fintech"
+      }
+    ],
+    "cta": {
+      "title": "Adding Crypto Features to an Austin Product?",
+      "description": "Tell us what the feature moves: bitcoin, stablecoins or dollars. We'll scope a build around the Texas rules that apply."
+    }
+  },
+  "blockchain-development-los-angeles": {
+    "city": "Los Angeles",
+    "state": "California",
+    "coordinates": {
+      "lat": 34.0522,
+      "lng": -118.2437
+    },
+    "credibility": [
+      "Founded in 2022",
+      "1,000+ projects delivered",
+      "Royalty and rights logic designed with counsel"
+    ],
+    "content": [
+      {
+        "type": "featuredAnswer",
+        "text": "The Los Angeles County Economic Development Corporation counts entertainment and digital media among the county's leading industry clusters. Blockchain projects here are mostly about rights and revenue: who owns a piece of media, who gets paid when it is used or resold, and how fans can hold something without needing to understand crypto."
+      },
+      {
+        "type": "heading",
+        "text": "Entertainment, Games and Fan Products"
+      },
+      {
+        "type": "paragraph",
+        "text": "Activision Blizzard's corporate headquarters is in Santa Monica, and Riot Games is headquartered in West Los Angeles. LA sports teams have run NFT programmes: the Dodgers issued 2021 World Series ring NFTs with MLB and Candy Digital, and the Rams partnered with Dapper Labs in 2022. Those programmes are now several years old, and the lesson most product teams draw is that mainstream users need custodial-feeling onboarding and clear utility."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Royalty split contracts that pay songwriters, producers and rights holders from one income stream",
+          "Digital collectibles and ticketing with email sign-in instead of seed phrases",
+          "In-game item ownership with marketplace rules set by the studio",
+          "Production financing structures, using Regulation A+ where non-accredited fans invest"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "California Rules for Media and Fan Offerings"
+      },
+      {
+        "type": "paragraph",
+        "text": "If fans can buy a share of royalties or production revenue, the token is likely a security. Regulation A+ is the federal route that allows non-accredited investors. A Rule 506 offering with California buyers needs a Form D notice and a $300 fee filed with DFPI within 15 days of the first California sale. If a platform holds or exchanges fans' digital assets, California's Digital Financial Assets Law has required a DFPI licence since 1 July 2026. These points are current as of December 2026 and are not legal advice."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can music royalties be tokenized for fans in California?",
+        "answer": "Yes, but a royalty-sharing token is usually a security, so the offering needs a federal exemption. Regulation A+ allows non-accredited investors, and Rule 506 offerings with California buyers need a Form D notice to DFPI within 15 days of the first California sale. The smart contract enforces the payout and transfer rules your counsel sets."
+      },
+      {
+        "question": "How do you onboard fans who have never used a crypto wallet?",
+        "answer": "Email or social sign-in creates an embedded wallet, the platform sponsors gas fees, and the purchase looks like an ordinary checkout. Fans can later export to a self-custody wallet. If the platform holds assets for users, check California DFAL custody scope with counsel."
+      },
+      {
+        "question": "Which gaming items make sense on-chain?",
+        "answer": "Items players trade or keep between seasons, such as cosmetics, passes and limited editions, are the usual candidates. Core gameplay state usually stays on game servers for speed and anti-cheat reasons, with the chain recording ownership."
+      }
+    ],
+    "services": [
+      {
+        "label": "NFT Royalty Enforcement Architecture",
+        "href": "/service/nft-royalty-enforcement-architecture",
+        "reason": "Royalty logic that survives resales across marketplaces."
+      },
+      {
+        "label": "NFT Game Asset Royalties",
+        "href": "/service/nft-game-asset-royalties",
+        "reason": "Studio-controlled item economies with creator payouts."
+      },
+      {
+        "label": "Web3 Mobile App Development",
+        "href": "/service/web3-mobile-app-development",
+        "reason": "Fan apps with embedded wallets and sponsored transactions."
+      },
+      {
+        "label": "GameFi Development",
+        "href": "/service/gamefi-development-company",
+        "reason": "Game economies designed so tokens don't become the product."
+      }
+    ],
+    "links": [
+      {
+        "kind": "Industry",
+        "label": "Blockchain for media",
+        "href": "/industries/blockchain-development-media"
+      },
+      {
+        "kind": "Industry",
+        "label": "Blockchain for gaming",
+        "href": "/industries/blockchain-development-gaming"
+      },
+      {
+        "kind": "Illustrative case study",
+        "label": "NFT ticketing for a music festival",
+        "href": "/case-studies/case-study-nft-ticketing-music-festival"
+      }
+    ],
+    "cta": {
+      "title": "Building for Fans, Players or Rights Holders?",
+      "description": "Describe the asset and who should get paid when it moves. We'll design the contract and onboarding around it."
+    }
+  },
+  "blockchain-development-seattle": {
+    "city": "Seattle",
+    "state": "Washington",
+    "coordinates": {
+      "lat": 47.6062,
+      "lng": -122.3321
+    },
+    "credibility": [
+      "Founded in 2022",
+      "1,000+ projects delivered",
+      "Cloud-hosted ledgers planned without retired managed services"
+    ],
+    "content": [
+      {
+        "type": "featuredAnswer",
+        "text": "Seattle-area enterprises usually ask how a blockchain will run on the cloud they already use. That answer changed when Microsoft retired Azure Blockchain Service on 10 September 2021. Today the choice is between self-managed nodes, a managed partner service, or a permissioned framework deployed in your own cloud account."
+      },
+      {
+        "type": "heading",
+        "text": "The Seattle-Area Industry Mix"
+      },
+      {
+        "type": "paragraph",
+        "text": "Washington's Department of Commerce lists aerospace, software, life sciences and maritime trade among its key sectors. Amazon is headquartered in Seattle, Microsoft in nearby Redmond, and Boeing Commercial Airplanes remains in the region although Boeing's corporate headquarters moved to Arlington, Virginia in 2022. The blockchain work that fits this mix is mostly supply-chain records and enterprise data sharing, not consumer tokens."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Parts and maintenance records shared between suppliers, with each party controlling its own node",
+          "Shipping and port documentation shared between carriers, forwarders and customs brokers",
+          "Permissioned ledgers deployed in your own AWS or Azure account, with infrastructure as code",
+          "Wallet and payment features for consumer apps, with Washington licensing reviewed first"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Running a Ledger After Azure Blockchain Service"
+      },
+      {
+        "type": "paragraph",
+        "text": "Projects that depended on Azure Blockchain Service had to migrate, and Microsoft pointed customers to ConsenSys Quorum Blockchain Service or self-managed infrastructure. For new builds we treat the ledger like any other stateful service: nodes defined in Terraform, keys in a cloud HSM or KMS, monitoring in your existing stack, and a documented disaster-recovery runbook."
+      },
+      {
+        "type": "heading",
+        "text": "Washington's Money Services Rules"
+      },
+      {
+        "type": "paragraph",
+        "text": "Washington's Uniform Money Services Act (RCW 19.230) is administered by the Department of Financial Institutions. It treats virtual currency as part of money transmission and requires specific consumer disclosures. DFI sets a $100,000 minimum net worth for licensees that store virtual currency for others, and since 2018 its rules have required an information-security audit report with the application. A 2019 law (SSB 5638) also says an electronic record may not be denied legal effect solely because it uses distributed ledger technology. These are summaries as of December 2026, not legal advice."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What replaced Azure Blockchain Service?",
+        "answer": "Microsoft retired it on 10 September 2021 and pointed customers to ConsenSys Quorum Blockchain Service or self-managed infrastructure. Most new enterprise deployments run a framework such as Hyperledger Fabric or Besu on Kubernetes in the customer's own cloud account."
+      },
+      {
+        "question": "Does Washington require a licence for a crypto wallet?",
+        "answer": "Custodial services that transmit or store virtual currency for others generally need a Washington money transmitter licence from DFI, and those storing virtual currency must meet a $100,000 minimum net worth. Business-to-business record-keeping ledgers that never move customer value are a different question. Confirm with Washington counsel."
+      },
+      {
+        "question": "Can a supply-chain ledger include suppliers with very different IT maturity?",
+        "answer": "Yes, if smaller suppliers don't have to run nodes. They submit records through a web portal or API, while larger participants run their own nodes and verify what others write."
+      }
+    ],
+    "services": [
+      {
+        "label": "Hyperledger Fabric Network Setup",
+        "href": "/service/hyperledger-fabric-network-setup",
+        "reason": "Self-hosted permissioned networks in your own AWS or Azure account."
+      },
+      {
+        "label": "Enterprise Blockchain Solutions",
+        "href": "/service/enterprise-blockchain-solutions",
+        "reason": "Shared records for supplier and logistics networks."
+      },
+      {
+        "label": "Blockchain Disaster Recovery Planning",
+        "href": "/service/blockchain-disaster-recovery-planning",
+        "reason": "Runbooks and key recovery for ledgers your operations team will own."
+      },
+      {
+        "label": "Crypto Wallet Development",
+        "href": "/service/crypto-wallet-development",
+        "reason": "Wallet features designed around DFI's virtual currency rules."
+      }
+    ],
+    "links": [
+      {
+        "kind": "Industry",
+        "label": "Blockchain for logistics",
+        "href": "/industries/blockchain-development-logistics"
+      },
+      {
+        "kind": "Industry",
+        "label": "Blockchain for supply chain",
+        "href": "/industries/blockchain-development-supply-chain"
+      },
+      {
+        "kind": "Illustrative case study",
+        "label": "Supply chain transparency for coffee",
+        "href": "/case-studies/case-study-supply-chain-transparency-coffee"
+      }
+    ],
+    "cta": {
+      "title": "Deploying a Ledger Into Your Own Cloud?",
+      "description": "Tell us your cloud, compliance boundaries and the parties who will share data. We'll design the deployment."
+    }
+  },
+  "blockchain-development-boston": {
+    "city": "Boston",
+    "state": "Massachusetts",
+    "coordinates": {
+      "lat": 42.3601,
+      "lng": -71.0589
+    },
+    "credibility": [
+      "Founded in 2022",
+      "1,000+ projects delivered",
+      "Massachusetts c. 169B licensing reviewed for custody products"
+    ],
+    "content": [
+      {
+        "type": "featuredAnswer",
+        "text": "Massachusetts brought virtual currency transmission under a new money transmitter law, M.G.L. chapter 169B, on 1 January 2026. Applications were due through NMLS by 1 July 2026. For Boston asset managers and fintechs, it is now the first compliance checkpoint for any product that moves customer crypto."
+      },
+      {
+        "type": "heading",
+        "text": "Asset Management, Life Sciences and Research"
+      },
+      {
+        "type": "paragraph",
+        "text": "Boston's custody and fund industry is large: State Street reported $59.17 trillion in assets under custody and/or administration at 30 September 2026. The city also reports more than 12,000 life-sciences jobs, and healthcare, social assistance and education make up 28.4% of jobs in the city. Two different kinds of blockchain project follow: fund and custody infrastructure, and research or clinical data integrity."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Tokenized fund shares with transfer agent records kept in sync with the ledger",
+          "Audit trails for clinical and research data, with patient data kept off-chain",
+          "Pharmaceutical supply-chain records that support track-and-trace obligations",
+          "Credential and certificate verification for universities and training providers"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Research Lineage: Project Hamilton"
+      },
+      {
+        "type": "paragraph",
+        "text": "The Federal Reserve Bank of Boston and MIT's Digital Currency Initiative ran Project Hamilton, a central bank digital currency research project, from 2020 to 2022. It released OpenCBDC, an open-source codebase under the MIT licence. It was exploratory research rather than a pilot, but its published transaction-processing designs are a useful reference for high-throughput ledger architecture."
+      },
+      {
+        "type": "heading",
+        "text": "Massachusetts Licensing in Practice"
+      },
+      {
+        "type": "paragraph",
+        "text": "Under chapter 169B, the Division of Banks considers most common transactional virtual currencies to be covered, so transmitting them generally requires a licence. Firms that missed the July 2026 application date must stop covered activity until licensed. Before 2026, the Division issued case-by-case opinions under the old foreign-transmittal law, and those may not carry over. This is a summary as of December 2026, not legal advice."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Massachusetts license crypto businesses?",
+        "answer": "Yes. Massachusetts money transmitter law, M.G.L. c. 169B, took effect on 1 January 2026, and the Division of Banks treats most common transactional virtual currencies as covered. Applications were due through NMLS by 1 July 2026. Ask Massachusetts counsel whether your activity counts as transmission."
+      },
+      {
+        "question": "How can blockchain help with clinical research data without exposing patient information?",
+        "answer": "The ledger stores fingerprints (hashes) of datasets, consent records and protocol versions, never the data itself. Anyone can later prove a dataset was not altered after a given date, while the records stay in systems that meet HIPAA and IRB requirements."
+      },
+      {
+        "question": "Is Project Hamilton's code usable in production?",
+        "answer": "OpenCBDC is released under the MIT licence and is useful as research and as a reference architecture. It was built for experimentation, not as a supported production system, so a production design would adopt its ideas rather than deploy it unchanged."
+      }
+    ],
+    "services": [
+      {
+        "label": "Asset Tokenization Platform",
+        "href": "/service/asset-tokenization-platform",
+        "reason": "Tokenized fund shares reconciled with transfer agent records."
+      },
+      {
+        "label": "Healthcare Data Exchange Blockchain",
+        "href": "/service/healthcare-data-exchange-blockchain",
+        "reason": "Integrity and consent records with protected data kept off-chain."
+      },
+      {
+        "label": "Blockchain for Pharmaceutical Companies",
+        "href": "/service/blockchain-development-pharmaceutical",
+        "reason": "Supply-chain records for the region's life-sciences manufacturers."
+      },
+      {
+        "label": "Crypto Exchange Regulatory Strategy",
+        "href": "/service/crypto-exchange-regulatory-strategy",
+        "reason": "Product scoping against Massachusetts chapter 169B."
+      }
+    ],
+    "links": [
+      {
+        "kind": "Industry",
+        "label": "Blockchain for healthcare",
+        "href": "/industries/blockchain-development-healthcare"
+      },
+      {
+        "kind": "Illustrative case study",
+        "label": "Clinical trial blockchain",
+        "href": "/case-studies/case-study-clinical-trial-blockchain"
+      },
+      {
+        "kind": "Industry",
+        "label": "Blockchain for insurance",
+        "href": "/industries/blockchain-development-insurance"
+      }
+    ],
+    "cta": {
+      "title": "Working on Fund Infrastructure or Research Data?",
+      "description": "Tell us which records need to be trusted and by whom. We'll suggest a ledger design and what stays off-chain."
+    }
+  },
+  "blockchain-development-denver": {
+    "title": "Blockchain Development Company Serving Denver, Colorado — Energy, Aerospace, and Financial Services",
+    "excerpt": "Building for Colorado's energy, aerospace and financial services companies: the Money Transmission Modernization Act, resource and emissions records, and enterprise integration.",
+    "hero": {
+      "title": "Blockchain Development Company Serving Denver, Colorado — Energy, Aerospace, and Financial Services",
+      "description": "Building for Colorado's energy, aerospace and financial services companies: the Money Transmission Modernization Act, resource and emissions records, and enterprise integration."
+    },
+    "city": "Denver",
+    "state": "Colorado",
+    "coordinates": {
+      "lat": 39.7392,
+      "lng": -104.9903
+    },
+    "credibility": [
+      "Founded in 2022",
+      "1,000+ projects delivered",
+      "Colorado MTMA crypto guidance reviewed"
+    ],
+    "content": [
+      {
+        "type": "featuredAnswer",
+        "text": "Colorado's rules for crypto businesses were rewritten recently. The Digital Token Act was repealed in August 2024, and the Money Transmission Modernization Act took effect on 6 August 2025, with Division of Banking guidance on virtual currency following in December 2025. Plans based on older Colorado guidance need checking."
+      },
+      {
+        "type": "heading",
+        "text": "Denver's Industry Clusters and Blockchain Fit"
+      },
+      {
+        "type": "paragraph",
+        "text": "Metro Denver Economic Development Corporation tracks nine industry clusters, including aerospace, aviation, energy and natural resources, and financial services. The blockchain uses that fit them are records shared between companies that don't fully trust each other: production and emissions data, parts histories, and financial settlement."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Production, royalty and emissions records shared between operators, royalty owners and buyers",
+          "Carbon credit and environmental attribute registries with retirement records anyone can verify",
+          "Parts provenance for aerospace and aviation suppliers",
+          "Settlement and payment features for financial services firms, scoped against the MTMA"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "What Changed in Colorado Law"
+      },
+      {
+        "type": "paragraph",
+        "text": "SB24-180 repealed the Colorado Digital Token Act effective 7 August 2024. The 2019 Act had offered a conditional securities exemption for consumptive tokens, so token offerings now fall under the general Colorado Securities Act. HB25-1201 replaced the Money Transmitters Act with the Money Transmission Modernization Act, administered by the Division of Banking, which issued interim guidance on cryptocurrency under it on 18 December 2025. A separate crypto-kiosk statute took effect on 1 January 2026."
+      },
+      {
+        "type": "paragraph",
+        "text": "Two corrections that often appear online: Colorado accepts crypto for state taxes through a PayPal-based administrative programme that began in September 2022, not through legislation, and the state's cannabis tracking requirement is the Metrc system, not a blockchain. This is a summary as of December 2026, not legal advice."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is the Colorado Digital Token Act still in effect?",
+        "answer": "No. SB24-180 repealed it effective 7 August 2024. Token offerings in Colorado are now assessed under the general Colorado Securities Act, so any plan that relied on the old consumptive-token exemption needs reviewing with counsel."
+      },
+      {
+        "question": "Does Colorado's Money Transmission Modernization Act cover crypto?",
+        "answer": "The Act took effect on 6 August 2025, and the Division of Banking published interim guidance on cryptocurrency under it on 18 December 2025. Whether your activity needs a licence depends on how that guidance applies to your flow of funds, so review it with Colorado counsel."
+      },
+      {
+        "question": "Can blockchain replace Metrc for Colorado cannabis tracking?",
+        "answer": "No. The Marijuana Enforcement Division requires licensed businesses to use Metrc as the inventory tracking system of record. A separate ledger could add audit history for a company's own partners, but it does not satisfy or replace the MED requirement."
+      }
+    ],
+    "services": [
+      {
+        "label": "Commodity Tokenization",
+        "href": "/service/commodity-tokenization",
+        "reason": "Resource and production interests represented with clear ownership records."
+      },
+      {
+        "label": "Enterprise Blockchain Solutions",
+        "href": "/service/enterprise-blockchain-solutions",
+        "reason": "Shared records for operators, suppliers and buyers."
+      },
+      {
+        "label": "Blockchain Consulting",
+        "href": "/service/blockchain-consulting",
+        "reason": "Re-checking older plans against Colorado's 2024–2025 legal changes."
+      },
+      {
+        "label": "Crypto Exchange Regulatory Strategy",
+        "href": "/service/crypto-exchange-regulatory-strategy",
+        "reason": "Scoping payment features against the MTMA and the December 2025 guidance."
+      }
+    ],
+    "links": [
+      {
+        "kind": "Industry",
+        "label": "Blockchain for energy",
+        "href": "/industries/blockchain-development-energy"
+      },
+      {
+        "kind": "Illustrative case study",
+        "label": "Carbon credit tokenization",
+        "href": "/case-studies/case-study-carbon-credit-tokenization"
+      },
+      {
+        "kind": "Industry",
+        "label": "Blockchain for supply chain",
+        "href": "/industries/blockchain-development-supply-chain"
+      }
+    ],
+    "cta": {
+      "title": "Revisiting a Colorado Blockchain Plan?",
+      "description": "Share what you planned before the 2024–2025 law changes. We'll help you work out which design decisions still hold."
+    }
+  },
+  "blockchain-development-phoenix": {
+    "city": "Phoenix",
+    "state": "Arizona",
+    "coordinates": {
+      "lat": 33.4484,
+      "lng": -112.074
+    },
+    "credibility": [
+      "Founded in 2022",
+      "1,000+ projects delivered",
+      "Arizona A.R.S. 44-7061 considered in contract design"
+    ],
+    "content": [
+      {
+        "type": "featuredAnswer",
+        "text": "Arizona was one of the first states to write blockchain into statute. HB 2417 (2017) amended the state's Electronic Transactions Act so that blockchain-secured signatures and records count as electronic signatures and records, and a contract cannot be denied legal effect solely because it contains a smart contract term."
+      },
+      {
+        "type": "heading",
+        "text": "Arizona's Statutes and Programmes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "A.R.S. 44-7061 (HB 2417, 2017): legal recognition of blockchain signatures, records and smart contract terms",
+          "Arizona Regulatory Sandbox (HB 2434, 2018): the first state fintech sandbox, run by the Attorney General's office",
+          "Money transmitter licensing, including virtual currency transmission, by the Department of Insurance and Financial Institutions (DIFI)",
+          "HB 2749 (2025): rules for abandoned digital assets and a reserve fund holding unclaimed crypto",
+          "HB 2387 (2025): crypto kiosk rules covering disclosures, limits, refunds and blockchain analytics"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The sandbox lets qualifying fintech products be tested with real customers under relaxed requirements for a limited period. It is a fintech sandbox rather than a blockchain-specific one. HB 2749's reserve fund holds unclaimed digital assets but does not invest public money; a separate bill that would have allowed that was vetoed. These notes reflect public sources as of December 2026 and are not legal advice."
+      },
+      {
+        "type": "heading",
+        "text": "Semiconductors, Real Estate and Where Blockchain Fits"
+      },
+      {
+        "type": "paragraph",
+        "text": "Phoenix is becoming a semiconductor manufacturing centre: the US Commerce Department finalised a CHIPS Act award of up to $6.6 billion to TSMC Arizona for leading-edge fabs, part of a planned investment of more than $65 billion. Supplier networks of that size need shared, tamper-evident records of materials and components. Arizona's smart contract statute is also relevant to property and escrow workflows, where contract terms can be executed by code."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Component and materials provenance across semiconductor supplier tiers",
+          "Escrow and closing workflows where smart contract terms release funds on recorded conditions",
+          "Fintech products piloted through the Attorney General's sandbox before full licensing"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are smart contracts legally recognised in Arizona?",
+        "answer": "Arizona law (A.R.S. 44-7061) says a contract may not be denied legal effect solely because it contains a smart contract term, and treats blockchain-secured signatures and records as electronic ones. The agreement still has to satisfy ordinary contract law, so the legal terms and the code should be drafted together."
+      },
+      {
+        "question": "Can a blockchain startup use Arizona's regulatory sandbox?",
+        "answer": "The sandbox, created by HB 2434 in 2018 and run by the Attorney General's office, is open to innovative financial products, which can include blockchain-based ones. Admission is not automatic: products need to fit its criteria and accept its limits on customers and duration."
+      },
+      {
+        "question": "Who licenses crypto money transmitters in Arizona?",
+        "answer": "The Arizona Department of Insurance and Financial Institutions (DIFI) licenses money transmitters, including businesses that transmit virtual currency. Kiosk operators also have specific obligations under HB 2387 (2025)."
+      }
+    ],
+    "services": [
+      {
+        "label": "Smart Contract Development",
+        "href": "/service/smart-contract-development",
+        "reason": "Contract terms in code, drafted alongside the legal agreement A.R.S. 44-7061 recognises."
+      },
+      {
+        "label": "Real Estate Tokenization Platform",
+        "href": "/service/real-estate-tokenization-platform",
+        "reason": "Property interests and escrow logic with recorded release conditions."
+      },
+      {
+        "label": "Enterprise Blockchain Solutions",
+        "href": "/service/enterprise-blockchain-solutions",
+        "reason": "Provenance records shared across manufacturing supplier tiers."
+      },
+      {
+        "label": "Blockchain Development for Startups",
+        "href": "/service/blockchain-development-startups",
+        "reason": "MVPs scoped to fit a sandbox test period."
+      }
+    ],
+    "links": [
+      {
+        "kind": "Illustrative case study",
+        "label": "Smart contract escrow for real estate",
+        "href": "/case-studies/case-study-smart-contract-escrow-real-estate"
+      },
+      {
+        "kind": "Industry",
+        "label": "Blockchain for real estate",
+        "href": "/industries/blockchain-development-real-estate"
+      },
+      {
+        "kind": "Industry",
+        "label": "Blockchain for supply chain",
+        "href": "/industries/blockchain-development-supply-chain"
+      }
+    ],
+    "cta": {
+      "title": "Using Arizona's Blockchain Statutes in a Product?",
+      "description": "Tell us which workflow should run on contract terms. We'll design the code and flag what your counsel should draft."
+    }
+  }
+}

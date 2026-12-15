@@ -10,6 +10,7 @@ export type HireContentBlock =
   | {
       type: "heading";
       text: string;
+      level?: 2 | 3 | 4;
     }
   | {
       type: "paragraph";
@@ -40,6 +41,13 @@ export interface HireHero {
   description: string;
 }
 
+export interface HireLink {
+  label: string;
+  href: string;
+  /** Short reason the link is relevant to this role (services) or its type (guides). */
+  note: string;
+}
+
 export interface HireCta {
   title: string;
   description: string;
@@ -62,6 +70,14 @@ export interface HirePage {
   content: HireContentBlock[];
   faqs: HireFaq[];
   cta: HireCta;
+  /** Short role name used in section headings, e.g. "Solidity Developer". */
+  roleName: string;
+  /** Services this role is genuinely relevant to. */
+  services: HireLink[];
+  /** Guides, comparisons and technology pages for further reading. */
+  links: HireLink[];
+  /** Curated related hire pages, most relevant first. */
+  relatedSlugs: string[];
 }
 
 export interface HireCardData {
@@ -89,6 +105,10 @@ type RawHirePage = Partial<HirePage> & {
   content?: unknown;
   faqs?: unknown;
   cta?: unknown;
+  roleName?: unknown;
+  services?: unknown;
+  links?: unknown;
+  relatedSlugs?: unknown;
 };
 
 const hireVisuals = [
@@ -207,6 +227,23 @@ function normalizeFaqs(value: unknown): HireFaq[] {
     .filter((item) => item.question.length > 0 && item.answer.length > 0);
 }
 
+function normalizeLinks(value: unknown): HireLink[] {
+  if (!Array.isArray(value)) {
+    return [];
+  }
+
+  return value
+    .filter((item): item is Partial<HireLink> =>
+      Boolean(item && typeof item === "object"),
+    )
+    .map((item) => ({
+      label: normalizeText(item.label),
+      href: normalizeText(item.href),
+      note: normalizeText(item.note),
+    }))
+    .filter((item) => item.label.length > 0 && item.href.startsWith("/"));
+}
+
 function normalizeContent(value: unknown): HireContentBlock[] {
   if (!Array.isArray(value)) {
     return [];
@@ -289,6 +326,14 @@ function normalizeHirePage(item: unknown): HirePage | null {
     faqs: normalizeFaqs(page.faqs),
 
     cta: normalizeCta(page.cta, title),
+
+    roleName: normalizeText(page.roleName, title),
+
+    services: normalizeLinks(page.services),
+
+    links: normalizeLinks(page.links),
+
+    relatedSlugs: normalizeStringArray(page.relatedSlugs).map(normalizeSlug),
   };
 }
 
@@ -368,12 +413,30 @@ export function getRelatedHirePages(
     return [];
   }
 
+  const allPages = getAllHirePages();
+
+  // Curated relations first, so each page links to the roles a reader is
+  // most likely to compare it with.
+  const curated = currentPage.relatedSlugs
+    .map((relatedSlug) => allPages.find((page) => page.slug === relatedSlug))
+    .filter(
+      (page): page is HirePage =>
+        Boolean(page) && page?.slug !== currentPage.slug,
+    );
+
+  if (curated.length >= limit) {
+    return curated.slice(0, limit).map(toHireCard);
+  }
+
   const currentKeywords = new Set(
     currentPage.credibility.map((item) => item.toLowerCase()),
   );
+  const curatedSlugs = new Set(curated.map((page) => page.slug));
 
-  return getAllHirePages()
-    .filter((page) => page.slug !== currentPage.slug)
+  const filled = allPages
+    .filter(
+      (page) => page.slug !== currentPage.slug && !curatedSlugs.has(page.slug),
+    )
     .map((page) => {
       const relevanceScore = page.credibility.reduce(
         (score, item) =>
@@ -393,8 +456,10 @@ export function getRelatedHirePages(
 
       return a.page.title.localeCompare(b.page.title);
     })
-    .slice(0, limit)
-    .map(({ page }) => toHireCard(page));
+    .slice(0, limit - curated.length)
+    .map(({ page }) => page);
+
+  return [...curated, ...filled].map(toHireCard);
 }
 
 export function getFeaturedHirePages(limit = 6): HireCardData[] {
