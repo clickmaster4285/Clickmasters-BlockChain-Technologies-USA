@@ -19,5 +19,6 @@
 | /comparison/public-vs-private-vs-consortium-blockchain | "Public vs private vs consortium blockchain" |
 | /contact | "Discuss Your Governance Model" (CTA) |
 
-## Recommended (not done, needs owner approval)
-Add an inbound link from /service/blockchain-consulting-banks (e.g. in "Network Choice for a Bank") and from /service/enterprise-blockchain-governance to this post. Not done because the brief forbids modifying service pages.
+## Inbound links (added 15 Dec 2026, owner approved)
+- /service/blockchain-consulting-banks: sentence at the end of "Network Choice for a Bank", anchor "blockchain consortium governance for banks" (content/blockchain-consulting-banks-seo/11-page-content.md → data/content-pages/blockchain-consulting-banks.json).
+- /service/enterprise-blockchain-governance: new optional `relatedGuides` field in data/services.ts, rendered as a "Related guides" box after the sections in app/service/[...slug]/page.tsx (only on services that set it; currently this one).
