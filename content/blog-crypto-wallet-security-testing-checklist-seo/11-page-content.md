@@ -147,7 +147,7 @@ Most wallet losses involve a user approving something they didn't understand. Th
 **Example test scenarios:**
 - Feed the signing component a library of recorded transactions and typed-data messages. For each, assert that the decoded preview matches the signed bytes field by field.
 - Connect a test dApp you control that sends mismatched or malformed requests, and confirm each is rejected or warned on.
-- Confirm that the app never signs without an explicit user action, including after backgrounding, deep links and WalletConnect session resumes.
+- Confirm that the app never signs without an explicit user action, including after backgrounding, deep links and WalletConnect session resumes. Our guide to [testing WalletConnect deep links](/blogs/walletconnect-deep-link-testing) covers these mobile handoff cases.
 
 ---
 

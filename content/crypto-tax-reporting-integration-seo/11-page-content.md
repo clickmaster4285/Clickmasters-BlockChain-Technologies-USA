@@ -193,7 +193,7 @@ When a correction is needed, because a price feed was wrong or a transfer was mi
 
 Since the DeFi broker rule was repealed, a non-custodial protocol or wallet does not file Form 1099-DA. Its users still owe tax on swaps, rewards and other events, and they ask the app for their history. What helps them:
 
-- **A complete history per wallet**, including contract interactions that do not look like transfers: swaps, deposits into pools, claims, liquidations, bridging and fees paid in another asset.
+- **A complete history per wallet**, including contract interactions that do not look like transfers: swaps, deposits into pools, claims, liquidations, bridging and fees paid in another asset. Our guide to [cross-chain transfer reconciliation](/blogs/cross-chain-crypto-transfer-reconciliation) explains how the two legs of a bridge are matched.
 - **Event types, not raw logs.** The export labels each event (swap, reward claim, liquidity deposit) and leaves the tax treatment to the user's preparer. We do not publish a table of how each event is taxed, because several are unsettled and depend on facts.
 - **Dollar values with the source named**, so a preparer can check them.
 - **Formats tax tools import.** Consumer tax tools such as Koinly, CoinTracker and CoinLedger each take their own CSV layout or API; we build to the published import formats you choose. We have no relationship with any of them.
@@ -264,6 +264,7 @@ The cost depends on how many event types you have, how clean your ledger history
 - [Crypto payment gateway development](/service/crypto-payment-gateway-development) for processors of digital asset payments.
 - [Crypto exchange KYC](/service/crypto-exchange-kyc-aml) for identity checks and tax form collection at onboarding.
 - [Crypto exchange AML compliance](/service/crypto-exchange-aml-compliance) for transaction monitoring.
+- [Matching bridge transfers across chains](/blogs/cross-chain-crypto-transfer-reconciliation) without losing cost basis.
 - [Crypto exchange regulatory strategy](/service/crypto-exchange-regulatory-strategy) for licensing and the wider rule set.
 - [DeFi regulation in the US](/news/defi-regulation-us-2025) for the background to the DeFi broker rule.
 

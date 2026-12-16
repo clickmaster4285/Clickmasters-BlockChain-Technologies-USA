@@ -43,3 +43,9 @@ https://clickmastersblockchaintechnologies.com/blogs/how-to-test-passkey-based-c
 https://clickmastersblockchaintechnologies.com/blogs/crypto-travel-rule-implementation
 https://clickmastersblockchaintechnologies.com/blogs/loan-tape-data-validation
 https://clickmastersblockchaintechnologies.com/blogs/offline-blockchain-ticketing
+https://clickmastersblockchaintechnologies.com/blogs/blockchain-indexer-testing
+https://clickmastersblockchaintechnologies.com/blogs/cross-chain-crypto-transfer-reconciliation
+https://clickmastersblockchaintechnologies.com/blogs/ethereum-validator-disaster-recovery
+https://clickmastersblockchaintechnologies.com/blogs/walletconnect-deep-link-testing
+https://clickmastersblockchaintechnologies.com/blogs/medical-device-traceability-data-validation
+https://clickmastersblockchaintechnologies.com/blogs/nonprofit-grant-cost-allocation

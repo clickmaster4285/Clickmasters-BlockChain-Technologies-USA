@@ -76,7 +76,7 @@ What the plan specifies for each signing setup:
 | MPC custody | Key share backups held by different parties, in different places, under different accounts | Restore or reshare from backups with the provider's documented procedure; test it on a non-production wallet |
 | HSM-held keys | Encrypted key backups and the HSM's own backup and recovery mechanism, with the quorum of administrators it requires | Restore into a replacement HSM; check that the admin quorum can actually be assembled |
 | Seed phrases (treasury or deployer) | Split or duplicated copies in separate secure locations; nobody holds every copy | A documented, witnessed restore to a fresh device, then move funds if the old device may be exposed |
-| Validator keys | One active signing location at a time, plus slashing protection data | Fail over only after the old machine is confirmed stopped. Two machines signing with one key can sign two different blocks or votes for the same slot, which is a slashable offence on Ethereum ([ethereum.org](https://ethereum.org/en/developers/docs/consensus-mechanisms/pos/rewards-and-penalties/)) |
+| Validator keys | One active signing location at a time, plus slashing protection data | Fail over only after the old machine is confirmed stopped. Two machines signing with one key can sign two different blocks or votes for the same slot, which is a slashable offence on Ethereum ([ethereum.org](https://ethereum.org/en/developers/docs/consensus-mechanisms/pos/rewards-and-penalties/)). Our [Ethereum validator recovery guide](/blogs/ethereum-validator-disaster-recovery) covers safe failover and EIP-3076 signing history |
 
 Key custody design itself is covered in our [crypto wallet key management](/process/crypto-wallet-key-management) guide and the [multisig vs hardware vs MPC wallet comparison](/comparison/multisig-vs-hardware-vs-mpc-wallet). This page is about getting signing back after something has gone wrong.
 
@@ -302,6 +302,7 @@ None of our cost guides publishes a figure for disaster recovery planning on its
 - [Multisig vs hardware vs MPC wallets](/comparison/multisig-vs-hardware-vs-mpc-wallet) for choosing a signing setup.
 - [Smart contract audit process](/process/smart-contract-audit-process) for how changed contract code is reviewed.
 - [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions) for permissioned and consortium networks.
+- [Ethereum validator disaster recovery](/blogs/ethereum-validator-disaster-recovery) for safe failover, slashing protection and key recovery.
 
 ## FAQ
 

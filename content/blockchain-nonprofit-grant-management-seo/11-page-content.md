@@ -200,7 +200,7 @@ Conditions and restrictions are different things, and mixing them up changes whe
 
 Most grantees report to several funders, each with its own form and schedule. Re-keying the same numbers into each is where errors start. The design we use:
 
-- **One record, many reports.** Awards, tranches, expenses and restriction releases are recorded once, signed by whoever approved them, and every funder report is generated from that record.
+- **One record, many reports.** Awards, tranches, expenses and restriction releases are recorded once, signed by whoever approved them, and every funder report is generated from that record. Shared staff, rent and software are split by a documented basis first; our guide to [allocating shared costs across multiple grants](/blogs/nonprofit-grant-cost-allocation) covers the method, duplicate checks and reconciliation.
 - **Hashes on the ledger, documents in your systems.** Agreements, invoices, timesheets and reports stay in your grants and document systems. The ledger holds their fingerprints, so anyone with the document can prove it has not changed.
 - **The funder sees its own grants.** Access is per funder and per grant; a funder can check the entries for its awards without seeing other funders' data.
 - **Ready for the questions auditors and the IRS ask.** Federal expenditure per fiscal year against the $1,000,000 Single Audit threshold, Schedule I purpose and amount per recipient, expenditure responsibility reports for private foundations, and retention dates per award.
@@ -290,6 +290,7 @@ You get a written scope and estimate after a first call.
 - [Smart contract development](/service/smart-contract-development) for the contracts behind on-chain tranche payments.
 - [Wallet key management](/process/crypto-wallet-key-management) for multisig and recovery design.
 - [Enterprise blockchain governance](/service/enterprise-blockchain-governance) for ledgers shared by several funders.
+- [Nonprofit grant cost allocation](/blogs/nonprofit-grant-cost-allocation) for splitting shared costs across grants and reconciling them.
 - [Blockchain grant funding guide](/resources/blockchain-grant-funding) if you are seeking grants for a Web3 project.
 
 ## FAQ

@@ -1,0 +1,11 @@
+import { rescale, decide } from "./match";
+const base = { logIndex: 0, decimals: 6, status: "success" as const, finalized: true };
+const src = { ...base, chain: "eip155:1", txHash: "0xa", asset: "A", amount: 1_000_000_000n, messageId: "m1" };
+const dst = { ...base, chain: "eip155:8453", txHash: "0xb", asset: "B", amount: 999_800_000n, messageId: "m1" };
+console.log(JSON.stringify(decide(src, dst, "B", 200_000n, 0n)));
+console.log(JSON.stringify(decide(src, dst, "B", 100_000n, 0n)));
+console.log(JSON.stringify(decide(src, { ...dst, messageId: undefined }, "B", undefined, 500_000n)));
+console.log(JSON.stringify(decide(src, dst, "C", 200_000n, 0n)));
+console.log(JSON.stringify(decide({ ...src, status: "reverted" }, dst, "B", 0n, 0n)));
+console.log(JSON.stringify(decide(src, { ...dst, messageId: undefined }, "B", undefined, 100_000n)));
+console.log(String(rescale(1_000_000_000n, 6, 18)), String(rescale(1_000_000_000_000_000_001n, 18, 6)));

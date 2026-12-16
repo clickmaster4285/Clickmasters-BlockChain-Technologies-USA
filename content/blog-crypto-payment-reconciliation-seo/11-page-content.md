@@ -39,7 +39,7 @@ Reconciliation is complete only when all five agree, or when every difference is
 
 ## Why Crypto Reconciliation Is Different
 
-- **Many networks, one symbol.** USDC is issued on dozens of chains, and Circle publishes a [different contract address for each](https://developers.circle.com/stablecoins/usdc-contract-addresses). "USDC" on Ethereum and "USDC" on Base are different tokens to your system; bridged versions may not be issued by Circle at all.
+- **Many networks, one symbol.** USDC is issued on dozens of chains, and Circle publishes a [different contract address for each](https://developers.circle.com/stablecoins/usdc-contract-addresses). "USDC" on Ethereum and "USDC" on Base are different tokens to your system; bridged versions may not be issued by Circle at all. For how tax systems link a token that leaves one chain and arrives on another, see [reconciling cross-chain crypto transfers](/blogs/cross-chain-crypto-transfer-reconciliation).
 - **Confirmation differs by chain.** Bitcoin finality is probabilistic, and the Bitcoin developer guide [warns](https://developer.bitcoin.org/devguide/payment_processing.html) that a double spend "is still a real possibility" after one confirmation. Ethereum blocks take [about 15 minutes](https://ethereum.org/en/roadmap/single-slot-finality/) to finalize. Other chains use their own commitment levels.
 - **Fees sit outside the invoice.** The customer pays the network fee to send; you may pay fees later to move or consolidate funds.
 - **Prices move.** For BTC or ETH, the fiat value at receipt differs from the value at quote and at conversion.

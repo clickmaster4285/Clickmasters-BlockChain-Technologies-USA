@@ -223,7 +223,7 @@ For a shared ledger this means one device record may have to line up with both G
 ## When Blockchain Is Not the Right Fit
 
 - **One company writes and reads every record.** Your QMS audit trail already does the job.
-- **The problem is data quality.** Missing UDI capture at receiving or inconsistent lot formats need fixes in the process and integrations, not a ledger.
+- **The problem is data quality.** Missing UDI capture at receiving or inconsistent lot formats need fixes in the process and integrations, not a ledger. Our guide to [validating medical device traceability data](/blogs/medical-device-traceability-data-validation) covers what to check before anything is anchored.
 - **Partners will not run a node or sign their own records.** A ledger written by one company is just a slower database. See [blockchain vs a traditional database](/comparison/blockchain-vs-traditional-database).
 - **The plan puts patient, customer or price data on-chain.** Fingerprints only, or no ledger.
 - **You need a GUDID or EUDAMED submission tool.** Use the registration routes the regulators provide; a ledger does not submit anything for you.
@@ -292,6 +292,7 @@ What moves the cost: how many partners sign records, how many systems connect (Q
 - [Healthcare data exchange blockchain](/service/healthcare-data-exchange-blockchain) for consent and audit records alongside FHIR exchange.
 - [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions) for permissioned networks outside life sciences.
 - [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) for the network layer.
+- [Validating device traceability data before blockchain integration](/blogs/medical-device-traceability-data-validation) for UDI, supplier lot, genealogy and distribution checks.
 
 ## FAQ
 

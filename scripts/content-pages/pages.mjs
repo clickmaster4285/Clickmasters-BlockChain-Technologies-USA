@@ -4079,6 +4079,193 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-nonprofit-grant-cost-allocation",
+    source: "blog-nonprofit-grant-cost-allocation-seo/11-page-content.md",
+    h1: "How Nonprofits Allocate Shared Costs Across Multiple Grants: Expense Reconciliation and Audit Trails",
+    path: "/blogs/nonprofit-grant-cost-allocation",
+    navLabel: "Nonprofit Grant Cost Allocation",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Nonprofit Grant Cost Allocation: Shared Costs",
+      description:
+        "How nonprofits allocate shared costs across multiple grants: direct vs indirect costs, allocation bases, duplicate charge checks and budget reconciliation.",
+    },
+    imageDir: "blogs/nonprofit-grant-cost-allocation",
+    og: "og-nonprofit-grant-cost-allocation.webp",
+    hero: {
+      file: "nonprofit-grant-cost-allocation-hero.webp",
+      alt: "Nonprofit grant cost allocation: a shared cost such as rent, software or staff time is split across several grants by a documented basis, checked for duplicates and budget, approved and reconciled to the books",
+    },
+    images: [
+      {
+        heading: "An Exception and Approval Workflow",
+        file: "grant-shared-cost-allocation-workflow.webp",
+        alt: "Grant shared-cost allocation workflow in the accounting process: expense source, cost classification, allocation basis, grant-level expense split, duplicate and budget checks, approval, accounting reconciliation and audit evidence, with exceptions returned for review; below it, a separate optional blockchain audit-trail layer records only hashes of approved allocation batches, signed approvals and corrections, and does not decide allowability",
+      },
+    ],
+  },
+  {
+    key: "blog-medical-device-traceability-data-validation",
+    source:
+      "blog-medical-device-traceability-data-validation-seo/11-page-content.md",
+    h1: "How to Validate Medical Device Traceability Data Before Blockchain Integration",
+    path: "/blogs/medical-device-traceability-data-validation",
+    navLabel: "Medical Device Traceability Data Validation",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Medical Device Traceability Data Validation",
+      description:
+        "How to validate medical device traceability data before blockchain integration: UDI checks, supplier lots, genealogy, distribution and exception handling.",
+    },
+    imageDir: "blogs/medical-device-traceability-data-validation",
+    og: "og-medical-device-traceability-data-validation.webp",
+    hero: {
+      file: "medical-device-traceability-data-validation-hero.webp",
+      alt: "Medical device traceability data validation: UDI, supplier lot, genealogy and distribution records are checked in the systems that own them, failures go to an exception queue, and only approved records are anchored on a ledger",
+    },
+    images: [
+      {
+        heading: "Why Source Data Validation Comes First",
+        file: "medical-device-traceability-validation-workflow.webp",
+        alt: "Medical device traceability validation workflow: supplier records pass receiving validation, then component genealogy and manufacturing records are checked, then finished-device UDI validation and distribution reconciliation; records that fail any check go to an exception queue for quarantine, review and correction at the source; only records that pass the validation gate become approved ledger events, and the ledger records them without validating the source data",
+      },
+    ],
+  },
+  {
+    key: "blog-walletconnect-deep-link-testing",
+    source: "blog-walletconnect-deep-link-testing-seo/11-page-content.md",
+    h1: "How to Test WalletConnect Deep Links in Web3 Mobile Apps: iOS and Android Failure Scenarios",
+    path: "/blogs/walletconnect-deep-link-testing",
+    navLabel: "WalletConnect Deep Link Testing",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "WalletConnect Deep Link Testing",
+      description:
+        "How to test WalletConnect deep links in iOS and Android Web3 apps: Universal Links, App Links, cold starts, duplicate callbacks and transaction safety.",
+    },
+    imageDir: "blogs/walletconnect-deep-link-testing",
+    og: "og-walletconnect-deep-link-testing.webp",
+    hero: {
+      file: "walletconnect-deep-link-testing-hero.webp",
+      alt: "WalletConnect deep link testing for Web3 mobile apps: a dApp opens a wallet through a deep link or universal link, the user approves or rejects, the wallet returns the user, and the dApp checks the real request status on iOS and Android",
+    },
+    images: [
+      {
+        heading: "How the Mobile Wallet Handoff Works",
+        file: "walletconnect-mobile-handoff-lifecycle.webp",
+        alt: "WalletConnect mobile handoff lifecycle: the dApp persists the pending request and opens the wallet through a deep link or universal link; the user approves, rejects or abandons in the wallet; the wallet returns the user by opening the dApp's redirect link, which carries no result; the wallet's response travels separately over the encrypted WalletConnect relay, or inside universal links in Link Mode; the dApp matches the response to the pending request and session, checks expiry and ignores duplicates, then tracks any transaction on chain before showing confirmed, rejected, expired or still pending",
+      },
+    ],
+  },
+  {
+    key: "blog-ethereum-validator-disaster-recovery",
+    source: "blog-ethereum-validator-disaster-recovery-seo/11-page-content.md",
+    h1: "Ethereum Validator Disaster Recovery: Safe Failover, Slashing Protection and Key Recovery",
+    path: "/blogs/ethereum-validator-disaster-recovery",
+    navLabel: "Ethereum Validator Disaster Recovery",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Ethereum Validator Disaster Recovery",
+      description:
+        "How to recover an Ethereum validator without slashing: safe failover, EIP-3076 signing history, client migration, backups and an 18-scenario test matrix.",
+    },
+    imageDir: "blogs/ethereum-validator-disaster-recovery",
+    og: "og-ethereum-validator-disaster-recovery.webp",
+    hero: {
+      file: "ethereum-validator-disaster-recovery-hero.webp",
+      alt: "Ethereum validator disaster recovery: the original signer is stopped and isolated, its slashing-protection history is exported and validated in the EIP-3076 format, and a single replacement signer takes over with doppelganger protection and monitoring",
+    },
+    images: [
+      {
+        heading: "How to Safely Recover an Ethereum Validator",
+        file: "validator-single-signer-recovery.webp",
+        alt: "Single-active-signer recovery architecture: host A, the original validator signer, is stopped, disabled and isolated, with its keys and snapshots removed, and the chain must show at least two epochs of missed attestations; its slashing-protection history is exported after the stop and validated as an EIP-3076 file, checking the format version, the genesis validators root, that the public keys match the inventory, that the newest entry matches the stop time and the checksum; history is imported into host B first, then the keys, and host B starts with doppelganger protection as the only active signer; redundant beacon nodes and execution clients hold no keys; post-recovery monitoring watches duties, slashing-protection errors, clock sync and any process on the old host; a direct path that would leave host A and host B signing at the same time is marked as never allowed",
+      },
+    ],
+  },
+  {
+    key: "blog-cross-chain-crypto-transfer-reconciliation",
+    source:
+      "blog-cross-chain-crypto-transfer-reconciliation-seo/11-page-content.md",
+    h1: "How to Reconcile Cross-Chain Crypto Transfers for Tax Reporting: Bridge Matching, Fees and Cost Basis",
+    path: "/blogs/cross-chain-crypto-transfer-reconciliation",
+    navLabel: "Cross-Chain Transfer Reconciliation",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Cross-Chain Crypto Transfer Reconciliation",
+      description:
+        "How crypto tax systems match bridge transfers across chains: protocol message IDs, token mapping, fees, failed bridges, cost-basis provenance and tests.",
+    },
+    imageDir: "blogs/cross-chain-crypto-transfer-reconciliation",
+    og: "og-cross-chain-transfer-reconciliation.webp",
+    hero: {
+      file: "cross-chain-transfer-reconciliation-hero.webp",
+      alt: "Cross-chain crypto transfer reconciliation: a source-chain burn or lock and a destination-chain mint or release are linked by a bridge message ID, checked against a token mapping and recorded fee, and joined by a reconciliation engine into one transfer that carries the original cost-basis lot",
+    },
+    images: [
+      {
+        heading: "How Cross-Chain Crypto Transfer Matching Works",
+        file: "cross-chain-matching-flow.webp",
+        alt: "Hypothetical cross-chain matching flow: on the source chain, lot L1 is burned in transaction 0xa1 for 1,000,000,000 base units with message ID m-71 and a recorded fee of 200,000; on the destination chain, transaction 0xd4 mints 999,800,000 base units with the same message ID; the reconciliation engine checks the shared message ID, the approved token mapping between the two contracts, that sent minus fee equals received, and that both legs are final, then records a confirmed match that carries lot L1 with both transaction references; without a message ID the result is only probable, and conflicting evidence goes to human review",
+      },
+    ],
+  },
+  {
+    key: "blog-blockchain-indexer-testing",
+    source: "blog-blockchain-indexer-testing-seo/11-page-content.md",
+    h1: "How to Test Blockchain Indexers: Reorgs, Event Replay and On-Chain Data Consistency",
+    path: "/blogs/blockchain-indexer-testing",
+    navLabel: "Blockchain Indexer Testing",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain Indexer Testing: Reorgs and Replay",
+      description:
+        "How to test blockchain indexers: reorg rollback, duplicate and missing events, replay and backfill, reconciliation, plus a 22-scenario test matrix.",
+    },
+    imageDir: "blogs/blockchain-indexer-testing",
+    og: "og-blockchain-indexer-testing.webp",
+    hero: {
+      file: "blockchain-indexer-testing-hero.webp",
+      alt: "Blockchain indexer testing: blocks and logs flow from the chain through the indexer, which decodes events and applies rules, into a database of entities and checkpoints that serves the API and app; tests cover reorg rollback, idempotent writes, gap detection and a clean-rebuild comparison",
+    },
+    images: [
+      {
+        heading: "What Can Go Wrong in a Blockchain Indexer",
+        file: "indexer-reorg-rollback-replay.webp",
+        alt: "Hypothetical reorg handled by an indexer: the indexer has stored blocks 97 to 100, with block 99 as hash 0xa1 and block 100 as hash 0xb2; the network switches to a branch where block 99 is 0xc3 and block 100 is 0xd4, both built on block 98; when block 101 arrives its parent hash does not match the stored block 100, so the indexer walks back to common ancestor 98, deletes rows from 0xa1 and 0xb2, replays 0xc3, 0xd4 and 101, and the test asserts that no rows reference the orphaned hashes and the database equals a clean rebuild",
+      },
+      {
+        heading: "A Testing Strategy for Blockchain Indexers",
+        file: "indexer-test-harness-clean-rebuild.webp",
+        alt: "Indexer test harness: a local chain such as Anvil, which can reorganise blocks on demand, feeds a fault-injecting RPC proxy that drops connections, returns empty or range-limited responses and serves lagging data; the indexer under test reads through the proxy and writes database A, while a clean indexer reads the same chain with no faults and writes database B; a comparison of table hashes at the same block passes only if the two databases match",
+      },
+    ],
+  },
+  {
     key: "blog-offline-blockchain-ticketing",
     source: "blog-offline-blockchain-ticketing-seo/11-page-content.md",
     h1: "Offline Blockchain Sports Ticketing: How to Prevent Duplicate Entry and Synchronize Stadium Scanners",
