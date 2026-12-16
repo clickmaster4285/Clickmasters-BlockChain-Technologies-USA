@@ -227,6 +227,7 @@ const pages: ContentPageData[] = [
   require("./blog-crypto-travel-rule-implementation.json"),
   require("./blog-loan-tape-data-validation.json"),
   require("./blog-offline-blockchain-ticketing.json"),
+  require("./blog-blockchain-indexer-testing.json"),
 ];
 /* eslint-enable @typescript-eslint/no-require-imports */
 

@@ -913,6 +913,27 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "blockchain-indexer-testing",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-16",
+    readMinutes: 25,
+    excerpt:
+      "How to test a blockchain indexer: reorg rollback, duplicate and missing events, replay and backfill, reconciliation, and a 22-scenario test matrix.",
+    services: [
+      {
+        label: "Blockchain QA and Testing",
+        href: "/service/blockchain-qa-testing-strategy",
+        desc: "Reorg, replay and fault-injection tests wired into CI and release gates.",
+      },
+      {
+        label: "DApp Development",
+        href: "/service/dapp-development",
+        desc: "Front ends, backends, subgraphs and custom indexers for Web3 apps.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>

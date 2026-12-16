@@ -4079,6 +4079,41 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-blockchain-indexer-testing",
+    source: "blog-blockchain-indexer-testing-seo/11-page-content.md",
+    h1: "How to Test Blockchain Indexers: Reorgs, Event Replay and On-Chain Data Consistency",
+    path: "/blogs/blockchain-indexer-testing",
+    navLabel: "Blockchain Indexer Testing",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain Indexer Testing: Reorgs and Replay",
+      description:
+        "How to test blockchain indexers: reorg rollback, duplicate and missing events, replay and backfill, reconciliation, plus a 22-scenario test matrix.",
+    },
+    imageDir: "blogs/blockchain-indexer-testing",
+    og: "og-blockchain-indexer-testing.webp",
+    hero: {
+      file: "blockchain-indexer-testing-hero.webp",
+      alt: "Blockchain indexer testing: blocks and logs flow from the chain through the indexer, which decodes events and applies rules, into a database of entities and checkpoints that serves the API and app; tests cover reorg rollback, idempotent writes, gap detection and a clean-rebuild comparison",
+    },
+    images: [
+      {
+        heading: "What Can Go Wrong in a Blockchain Indexer",
+        file: "indexer-reorg-rollback-replay.webp",
+        alt: "Hypothetical reorg handled by an indexer: the indexer has stored blocks 97 to 100, with block 99 as hash 0xa1 and block 100 as hash 0xb2; the network switches to a branch where block 99 is 0xc3 and block 100 is 0xd4, both built on block 98; when block 101 arrives its parent hash does not match the stored block 100, so the indexer walks back to common ancestor 98, deletes rows from 0xa1 and 0xb2, replays 0xc3, 0xd4 and 101, and the test asserts that no rows reference the orphaned hashes and the database equals a clean rebuild",
+      },
+      {
+        heading: "A Testing Strategy for Blockchain Indexers",
+        file: "indexer-test-harness-clean-rebuild.webp",
+        alt: "Indexer test harness: a local chain such as Anvil, which can reorganise blocks on demand, feeds a fault-injecting RPC proxy that drops connections, returns empty or range-limited responses and serves lagging data; the indexer under test reads through the proxy and writes database A, while a clean indexer reads the same chain with no faults and writes database B; a comparison of table hashes at the same block passes only if the two databases match",
+      },
+    ],
+  },
+  {
     key: "blog-offline-blockchain-ticketing",
     source: "blog-offline-blockchain-ticketing-seo/11-page-content.md",
     h1: "Offline Blockchain Sports Ticketing: How to Prevent Duplicate Entry and Synchronize Stadium Scanners",
