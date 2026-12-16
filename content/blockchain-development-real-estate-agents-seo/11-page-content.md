@@ -173,6 +173,7 @@ What moves the cost: the number of states and contract forms, how many title par
 - [Blockchain development for proptech](/industries/blockchain-development-proptech) for leases, rent, deposits and building data.
 - [REIT tokenization](/service/blockchain-reit-tokenization) and [real estate crowdfunding](/service/blockchain-real-estate-crowdfunding) for investment structures agents may be asked about.
 - [How to tokenize real estate](/howto/how-to-tokenize-real-estate) for a step-by-step structuring guide.
+- [Blockchain property records](/blogs/blockchain-property-records) for what a document hash proves, what still needs a title search, and how brokerages can verify documents.
 - [Smart contract audit process](/process/smart-contract-audit-process) for how escrow and payment contracts are reviewed before launch.
 - [Blockchain consulting services](/service/blockchain-consulting) for feasibility questions outside real estate.
 
