@@ -4079,6 +4079,91 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-pharmaceutical-traceability-drill",
+    source: "blog-pharmaceutical-traceability-drill-seo/11-page-content.md",
+    h1: "How to Run a Pharmaceutical Supply Chain Traceability Drill: A Practical Guide to Recall Readiness",
+    path: "/blogs/pharmaceutical-traceability-drill",
+    navLabel: "Pharmaceutical Traceability Drill",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Pharma Mock Recall & Traceability Drill Guide",
+      description:
+        "How to run a pharmaceutical mock recall that tests lot distribution records, DSCSA transaction information and partner responses, with a checklist.",
+    },
+    imageDir: "blogs/pharmaceutical-traceability-drill",
+    og: "og-pharmaceutical-traceability-drill.webp",
+    hero: {
+      file: "pharmaceutical-traceability-drill-hero.webp",
+      alt: "Pharmaceutical traceability drill: one lot is traced from manufacturer through a 3PL distribution center and wholesaler to pharmacies, with distribution records, transaction information and EPCIS events retrieved and compared at each handoff during a simulated recall",
+    },
+    images: [
+      {
+        heading: "What Is a Pharmaceutical Supply Chain Traceability Drill?",
+        file: "pharmaceutical-traceability-drill-steps.webp",
+        alt: "Five steps of a pharmaceutical traceability drill: select a product, lot and scenario; reconstruct the distribution history; test trading-partner data exchange; measure response and record retrieval; document gaps and corrective actions, then repeat with a different lot or partner set",
+      },
+      {
+        heading: "Two Record Paths a Drill Should Test",
+        file: "pharmaceutical-recall-two-record-paths.webp",
+        alt: "Two record paths in a pharmaceutical recall drill: lot-level distribution records under 21 CFR 211.150 and 211.196 drive the recall notification list, while DSCSA transaction information with package-level identifiers must be provided to FDA or state officials on request within 1 business day and no more than 48 hours for manufacturers and wholesale distributors",
+      },
+      {
+        heading: "Where Blockchain Can Support Pharmaceutical Traceability",
+        file: "pharmaceutical-traceability-ledger-role.webp",
+        alt: "Where a shared ledger fits in pharmaceutical traceability: it can add shared event evidence, document fingerprints, signed and timestamped records and a cross-organization audit trail; it does not correct source data, replace EPCIS exchange, make a company DSCSA compliant, replace the quality system or guarantee a recall succeeds",
+      },
+    ],
+  },
+  {
+    key: "blog-blockchain-property-records",
+    source: "blog-blockchain-property-records-seo/11-page-content.md",
+    h1: "Blockchain Property Records: What Real Estate Agents Can Verify and What Still Needs a Title Search",
+    path: "/blogs/blockchain-property-records",
+    navLabel: "Blockchain Property Records",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Blockchain Property Records vs Title Search",
+      description:
+        "What a blockchain property record proves, what still needs a title search, and how brokerages can use hash-based document checks without overpromising.",
+    },
+    imageDir: "blogs/blockchain-property-records",
+    og: "og-blockchain-property-records.webp",
+    hero: {
+      file: "blockchain-property-records-hero.webp",
+      alt: "Blockchain property records for real estate agents: a signed property document stays in secure storage while only its hash and a timestamp go on-chain; a hash match proves the file is unchanged, while ownership, liens and recording are still confirmed by the county record and a title search",
+    },
+    images: [
+      {
+        heading: "How Blockchain Property Verification Works",
+        file: "blockchain-property-document-verification-workflow.webp",
+        alt: "Blockchain property document verification in eight steps: a document is created or received, the original is stored securely, a SHA-256 hash is calculated, the hash and limited metadata are written to a blockchain, authorized parties get access, a later copy is hashed again, the two hashes are compared, and a mismatch shows the file has changed",
+      },
+      {
+        heading: "What Blockchain Can and Cannot Verify",
+        file: "blockchain-can-cannot-verify-property.webp",
+        alt: "What blockchain can and cannot verify for property documents: it can show a file matches a registered hash, that a record existed at a given time, that the event history is unchanged and which key registered each step; it cannot show the document was legally valid, the signer had authority, the seller owns the property, no liens exist or the deed was properly recorded",
+      },
+      {
+        heading: "Blockchain Property Records vs Traditional Title Searches",
+        file: "blockchain-records-vs-title-search.webp",
+        alt: "Four systems in a property transaction compared: the county recorder gives public notice and sets priority, the title search finds defects and liens, title insurance pays covered claims including certain forgery losses, and a blockchain document registry proves document integrity and timing but has no legal effect on its own",
+      },
+      {
+        heading: "What a Blockchain Property Verification System Needs",
+        file: "brokerage-document-verification-architecture.webp",
+        alt: "Brokerage document verification architecture: transaction management and e-signature platforms send executed documents to a hashing service; originals go to encrypted off-chain storage with role-based access, only hashes and minimal metadata go to the blockchain, and a verification page or API lets authorized agents, title officers, lenders and clients check a file",
+      },
+    ],
+  },
+  {
     key: "blog-blockchain-consortium-governance-for-banks",
     source: "blog-blockchain-consortium-governance-for-banks-seo/11-page-content.md",
     h1: "Blockchain Consortium Governance for Banks: Operating Models and Risk Controls",

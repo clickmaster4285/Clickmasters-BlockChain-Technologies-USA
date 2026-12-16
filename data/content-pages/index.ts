@@ -219,6 +219,8 @@ const pages: ContentPageData[] = [
   require("./blog-does-my-business-need-blockchain.json"),
   require("./blog-crypto-payment-reconciliation.json"),
   require("./blog-blockchain-consortium-governance-for-banks.json"),
+  require("./blog-blockchain-property-records.json"),
+  require("./blog-pharmaceutical-traceability-drill.json"),
 ];
 /* eslint-enable @typescript-eslint/no-require-imports */
 

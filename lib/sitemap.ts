@@ -56,8 +56,8 @@ import { getResourceBySlug } from "@/lib/resources";
 import { getToolBySlug } from "@/lib/tools";
 import { getServiceBySlug } from "@/data/services";
 import { getBlogBySlug } from "@/data/blogs";
-import { getListingPagePaths } from "@/lib/listing-pagination";
 import { INDEXABLE_LISTING_CATEGORIES } from "@/config/listing-categories";
+import { getListingPagePaths } from "@/lib/listing-pagination";
 
 export const SITE_URL = siteConfig.url.replace(/\/$/, "");
 
@@ -326,6 +326,7 @@ export async function getSitemapUrls(
   }
   // Pages 2..N of paginated listings (/news/page/2, …) are indexable and
   // self-canonical, so they belong in their section after the index page.
+  // /service is not paginated (all services on one page).
   for (const { section, path: p } of getListingPagePaths()) {
     if (sectionOf(`/${section}`) !== name || !listable(p)) continue;
     urls.push({

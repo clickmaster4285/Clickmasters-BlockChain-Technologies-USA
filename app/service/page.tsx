@@ -1,51 +1,27 @@
 import { createPageMetadata } from "@/lib/cms/page-metadata";
-import { notFound } from "next/navigation";
+import { permanentRedirect } from "next/navigation";
 import Link from "next/link";
-import { ChevronLeft, ChevronRight } from "lucide-react";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
-import { createMetadata } from "@/config/metadata";
 import { services } from "@/data/services";
 import ServiceCard from "@/components/service/ServiceCard";
 import CaseStudyCarousel from "@/components/service/CaseStudyCarousel";
 import { Process } from "@/components/landing/Process";
 import BackToTop from "@/components/ui/BackToTop";
-import { getPageHref, withPageContext } from "@/lib/pagination";
 import { getServiceHubGroups } from "@/lib/related-links";
-import { LISTING_PAGE_SIZE } from "@/lib/listing-page-size";
 
-// Kept high so paginated listing pages stay shallow; the category hub below
-// links every service directly from page 1 as well.
-const ITEMS_PER_PAGE = LISTING_PAGE_SIZE.service;
-
+// /service is a single page listing every service. It used to be paginated;
+// old /service/page/N URLs (rewritten by middleware to ?page=N) 301 here.
 type ServicesIndexProps = {
   searchParams?: Promise<{ page?: string }>;
 };
 
-function getRequestedPage(page?: string) {
-  const parsedPage = Number(page || 1);
-  return Number.isFinite(parsedPage) && parsedPage > 0 ? parsedPage : 1;
-}
-
-export async function generateMetadata({ searchParams }: ServicesIndexProps) {
-  const resolvedSearchParams = await searchParams;
-  const totalPages = Math.max(Math.ceil(services.length / ITEMS_PER_PAGE), 1);
-  const currentPage = Math.min(
-    getRequestedPage(resolvedSearchParams?.page),
-    totalPages,
-  );
-  const metadata = withPageContext(
-    currentPage > 1
-      ? "Blockchain & Web3 Services"
-      : "Blockchain & Web3 Development Services",
-    "End-to-end blockchain engineering and product teams that ship secure, performant systems: smart contracts, indexers, wallets, and Web3 UX.",
-    currentPage,
-    totalPages,
-  );
-
+export async function generateMetadata() {
   return createPageMetadata({
-    ...metadata,
-    path: getPageHref("/service", currentPage),
+    title: "Blockchain & Web3 Development Services",
+    description:
+      "End-to-end blockchain engineering and product teams that ship secure, performant systems: smart contracts, indexers, wallets, and Web3 UX.",
+    path: "/service",
   });
 }
 
@@ -53,15 +29,7 @@ export default async function ServicesIndex({
   searchParams,
 }: ServicesIndexProps) {
   const resolvedSearchParams = await searchParams;
-  const requestedPage = getRequestedPage(resolvedSearchParams?.page);
-  const totalPages = Math.max(Math.ceil(services.length / ITEMS_PER_PAGE), 1);
-  // A page past the last one does not exist: answer 404, not a copy of the
-  // last page (Dec 2026 404 audit).
-  if (requestedPage > totalPages) notFound();
-  const safeCurrentPage = Math.min(requestedPage, totalPages);
-  const start = (safeCurrentPage - 1) * ITEMS_PER_PAGE;
-  const paginatedServices = services.slice(start, start + ITEMS_PER_PAGE);
-
+  if (resolvedSearchParams?.page !== undefined) permanentRedirect("/service");
   return (
     <div className="min-h-screen bg-background text-foreground">
       <Navbar />
@@ -107,8 +75,6 @@ export default async function ServicesIndex({
                 </p>
                 <h1 className="mt-4 text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight">
                   What we build — production-ready Web3 systems
-                  {safeCurrentPage > 1 &&
-                    ` — Page ${safeCurrentPage} of ${totalPages}`}
                 </h1>
                 <p className="mt-4 text-lg text-silver-base max-w-xl">
                   End-to-end blockchain engineering and product teams that ship
@@ -219,8 +185,8 @@ export default async function ServicesIndex({
               </h2>
             </div>
             <p className="max-w-xl text-sm leading-6 text-silver-base">
-              Showing {paginatedServices.length} of {services.length} services.
-              Open any service to view the full scope.
+              All {services.length} services. Open any service to view the full
+              scope.
             </p>
           </div>
 
@@ -228,65 +194,10 @@ export default async function ServicesIndex({
             id="services"
             className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3"
           >
-            {paginatedServices.map((s, i) => (
+            {services.map((s, i) => (
               <ServiceCard key={s.slug} service={s} index={i} />
             ))}
           </div>
-
-          {totalPages > 1 && (
-            <div className="mt-12 flex flex-wrap items-center justify-center gap-3">
-              {safeCurrentPage > 1 ? (
-                <Link
-                  href={getPageHref("/service", safeCurrentPage - 1)}
-                  className="inline-flex h-11 items-center gap-2 rounded-full border border-white/10 bg-surface px-5 text-sm font-bold text-silver-base transition-all hover:border-amber-base/40 hover:text-amber-base"
-                >
-                  <ChevronLeft className="h-4 w-4" />
-                  Back
-                </Link>
-              ) : (
-                <span className="inline-flex h-11 cursor-not-allowed items-center gap-2 rounded-full border border-white/5 bg-white/[0.02] px-5 text-sm font-bold text-silver-base/40">
-                  <ChevronLeft className="h-4 w-4" />
-                  Back
-                </span>
-              )}
-
-              {/* Link every page number so no listing page is more than one hop from page 1. */}
-              {Array.from({ length: totalPages }).map((_, i) => {
-                const pageNumber = i + 1;
-                const isActive = pageNumber === safeCurrentPage;
-
-                return (
-                  <Link
-                    key={pageNumber}
-                    href={getPageHref("/service", pageNumber)}
-                    className={`grid h-11 w-11 place-items-center rounded-full border text-sm font-black transition-all ${
-                      isActive
-                        ? "border-amber-base bg-amber-base text-bg-base shadow-glow"
-                        : "border-white/10 bg-surface text-silver-base hover:border-amber-base/40 hover:text-amber-base"
-                    }`}
-                    aria-current={isActive ? "page" : undefined}
-                  >
-                    {pageNumber}
-                  </Link>
-                );
-              })}
-
-              {safeCurrentPage < totalPages ? (
-                <Link
-                  href={getPageHref("/service", safeCurrentPage + 1)}
-                  className="inline-flex h-11 items-center gap-2 rounded-full bg-amber-base px-5 text-sm font-bold text-bg-base transition-transform hover:-translate-y-0.5"
-                >
-                  Next
-                  <ChevronRight className="h-4 w-4" />
-                </Link>
-              ) : (
-                <span className="inline-flex h-11 cursor-not-allowed items-center gap-2 rounded-full bg-amber-base/30 px-5 text-sm font-bold text-bg-base/50">
-                  Next
-                  <ChevronRight className="h-4 w-4" />
-                </span>
-              )}
-            </div>
-          )}
 
           {/* Category hub: every service, grouped under its core service */}
           <section

@@ -3,7 +3,6 @@
 // the XML sitemap (lib/listing-pagination.ts). Constants only: safe to import
 // from client components.
 export const LISTING_PAGE_SIZE = {
-  service: 24,
   news: 18,
   comparison: 24,
   locations: 9,

@@ -1,8 +1,7 @@
 // lib/listing-pagination.ts
-// Page sizes of the paginated listing pages (/service/page/2, /news/page/2, …)
+// Page sizes of the paginated listing pages (/news/page/2, …)
 // in one place, so the listings and the XML sitemap agree on how many pages
 // each listing has. middleware.ts rewrites /<base>/page/<n> to ?page=<n>.
-import { services } from "@/data/services";
 import { getAllComparisonArticles } from "@/lib/comparison";
 import { getAllFAQs } from "@/lib/faqs";
 import { getGlossaryCards } from "@/lib/glossary";
@@ -21,7 +20,6 @@ export { LISTING_PAGE_SIZE };
 type Listing = keyof typeof LISTING_PAGE_SIZE;
 
 const ITEM_COUNT: Record<Listing, () => number> = {
-  service: () => services.length,
   news: () => getNewsCards().length,
   comparison: () => getAllComparisonArticles().length,
   locations: () => getLocationCards().length,

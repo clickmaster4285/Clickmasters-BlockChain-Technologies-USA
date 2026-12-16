@@ -745,6 +745,48 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "blockchain-property-records",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-16",
+    readMinutes: 14,
+    excerpt:
+      "What a blockchain property record proves, what still needs a title search, and how agents and brokerages can verify documents and keep tamper-evident deal records.",
+    services: [
+      {
+        label: "Blockchain for Real Estate Agents",
+        href: "/service/blockchain-development-real-estate-agents",
+        desc: "Deal records, signed wire instructions and document trails for brokerages.",
+      },
+      {
+        label: "Blockchain Development for Real Estate",
+        href: "/industries/blockchain-development-real-estate",
+        desc: "Deed and title records, tokenization and closing settlement.",
+      },
+    ],
+  },
+  {
+    slug: "pharmaceutical-traceability-drill",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-16",
+    readMinutes: 13,
+    excerpt:
+      "How to run a pharmaceutical mock recall: pick a lot, reconstruct its distribution, test DSCSA transaction information and partner responses, measure and fix gaps.",
+    services: [
+      {
+        label: "Pharmaceutical Blockchain Development",
+        href: "/service/blockchain-development-pharmaceutical",
+        desc: "DSCSA records, EPCIS integration, verification and GMP data.",
+      },
+      {
+        label: "Blockchain Development for Supply Chain",
+        href: "/industries/blockchain-development-supply-chain",
+        desc: "Traceability across industries: DSCSA, FSMA 204 and UFLPA.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>

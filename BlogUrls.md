@@ -27,3 +27,5 @@ https://clickmastersblockchaintechnologies.com/blogs/gamefi-security
 https://clickmastersblockchaintechnologies.com/blogs/does-my-business-need-blockchain
 https://clickmastersblockchaintechnologies.com/blogs/crypto-payment-reconciliation
 https://clickmastersblockchaintechnologies.com/blogs/blockchain-consortium-governance-for-banks
+https://clickmastersblockchaintechnologies.com/blogs/blockchain-property-records
+https://clickmastersblockchaintechnologies.com/blogs/pharmaceutical-traceability-drill
