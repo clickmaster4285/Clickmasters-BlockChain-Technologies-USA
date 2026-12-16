@@ -1,4 +1,4 @@
-# Crypto Travel Rule Implementation: How Exchanges Share Originator and Beneficiary Data Before On-Chain Transfers
+# Crypto Travel Rule Implementation: How Exchanges Share Originator and Beneficiary Data
 
 Verifying who your customer is answers one question. When that customer withdraws crypto to an account at another exchange, a second question follows: what information about the sender and the recipient has to travel with that transfer, to whom, and how? That second question is the Travel Rule, and it is an engineering problem as much as a compliance one.
 
@@ -316,7 +316,7 @@ We build the software. Your compliance officer and counsel own the policy, and n
 
 - FATF, [Virtual assets topic page](https://www.fatf-gafi.org/en/topics/virtual-assets.html)
 - FATF, [Updated Guidance for a Risk-Based Approach to Virtual Assets and VASPs](https://www.fatf-gafi.org/content/dam/fatf-gafi/guidance/Updated-Guidance-VA-VASP.pdf) (October 2021)
-- FATF, [Best Practices on Travel Rule Supervision](https://www.fatf-gafi.org/content/dam/fatf-gafi/recommendations/Best-Practices-Travel-Rule-Supervision.pdf) (June 2025)
+- FATF, [Best Practices in Travel Rule Supervision](https://www.fatf-gafi.org/content/dam/fatf-gafi/recommendations/Best-Practices-Travel-Rule-Supervision.pdf) (June 2025)
 - FATF, [Update to Recommendation 16 on payment transparency](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/update-Recommendation-16-payment-transparency-june-2025.html) (June 2025)
 - FATF, [Seventh Targeted Update on Virtual Assets and VASPs](https://www.fatf-gafi.org/en/publications/Fatfrecommendations/targeted-updated-virtualassets-vasps-2026.html) (July 2026)
 - US Code of Federal Regulations, [31 CFR 1010.410](https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1010/subpart-D/section-1010.410) and [31 CFR 1010.430](https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1010/subpart-D/section-1010.430)

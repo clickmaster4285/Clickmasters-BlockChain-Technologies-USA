@@ -40,3 +40,5 @@ https://clickmastersblockchaintechnologies.com/blogs/pharmaceutical-traceability
 https://clickmastersblockchaintechnologies.com/blogs/ibc-relayer-troubleshooting
 https://clickmastersblockchaintechnologies.com/blogs/food-cold-chain-temperature-excursions
 https://clickmastersblockchaintechnologies.com/blogs/how-to-test-passkey-based-crypto-wallets
+https://clickmastersblockchaintechnologies.com/blogs/crypto-travel-rule-implementation
+https://clickmastersblockchaintechnologies.com/blogs/loan-tape-data-validation

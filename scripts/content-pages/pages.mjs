@@ -4079,6 +4079,77 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-loan-tape-data-validation",
+    source: "blog-loan-tape-data-validation-seo/11-page-content.md",
+    h1: "Loan Tape Data Validation for Tokenized Private Credit: A Practical Guide",
+    path: "/blogs/loan-tape-data-validation",
+    navLabel: "Loan Tape Data Validation",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Loan Tape Data Validation for Private Credit",
+      description:
+        "Loan tape data validation for tokenized private credit: reconciliation, field, cross-field and cross-time checks, lineage and approval before waterfalls.",
+    },
+    imageDir: "blogs/loan-tape-data-validation",
+    og: "og-loan-tape-data-validation.webp",
+    hero: {
+      file: "loan-tape-data-validation-hero.webp",
+      alt: "Loan tape data validation for tokenized private credit: servicer data is reconciled, checked field by field, across fields and across periods, then approved and versioned before the off-chain waterfall calculation and the on-chain distribution",
+    },
+    images: [
+      {
+        heading: "Five Types of Loan Tape Validation",
+        file: "loan-tape-validation-check-types.webp",
+        alt: "Five types of loan tape validation: reconciliation checks compare tape totals with the source system; field-specific checks test presence, format, range and duplicates; cross-field checks find contradictions such as a loan marked current at 95 days past due; sense checks review distributions and outliers; cross-time checks roll each loan forward from the previous period. Each result is a pass, a warning for human review or a hard failure that blocks the period",
+      },
+      {
+        heading: "Building a Loan Tape Validation Pipeline",
+        file: "loan-tape-validation-pipeline.webp",
+        alt: "Loan tape validation pipeline: servicer source systems feed secure loan tape ingestion, then schema and field validation, then cross-system reconciliation, then exception review and approval, then versioned validated data, then the off-chain waterfall calculation. Only after that does the approved distribution reach the on-chain contract, which checks invariants on the approved figures but cannot independently verify the original loan records",
+      },
+    ],
+  },
+  {
+    key: "blog-crypto-travel-rule-implementation",
+    source: "blog-crypto-travel-rule-implementation-seo/11-page-content.md",
+    h1: "Crypto Travel Rule Implementation: How Exchanges Share Originator and Beneficiary Data",
+    path: "/blogs/crypto-travel-rule-implementation",
+    navLabel: "Crypto Travel Rule Implementation",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Crypto Travel Rule Implementation Guide",
+      description:
+        "How exchanges implement the crypto Travel Rule: counterparty checks, originator and beneficiary data, messaging, unhosted wallets and failure handling.",
+    },
+    imageDir: "blogs/crypto-travel-rule-implementation",
+    og: "og-crypto-travel-rule-implementation.webp",
+    hero: {
+      file: "crypto-travel-rule-implementation-hero.webp",
+      alt: "Crypto Travel Rule implementation: an exchange classifies the destination, identifies the counterparty, validates and screens originator and beneficiary data, sends it through a secure messaging layer, then releases the on-chain transfer and reconciles it to the compliance record",
+    },
+    images: [
+      {
+        heading: "The Travel Rule Transfer Lifecycle",
+        file: "travel-rule-data-exchange-architecture.webp",
+        alt: "Travel Rule data exchange architecture: in the off-chain compliance lane, the originating exchange passes customer data to compliance validation and screening, then a secure messaging layer delivers it to the beneficiary exchange. In the separate on-chain lane, the signed withdrawal is broadcast to the blockchain and detected as a deposit. A reconciliation step links the internal transfer ID, the message ID and the transaction hash; the hash alone does not prove the data was exchanged",
+      },
+      {
+        heading:
+          "Travel Rule System Architecture: Components Developers Need to Build",
+        file: "travel-rule-system-components.webp",
+        alt: "Travel Rule system components: sanctions and address screening feeds a versioned compliance policy engine, customer identity feeds the transfer orchestration service, and a counterparty directory supplies endpoints to a messaging adapter that reaches external Travel Rule networks; orchestration asks the policy engine for decisions and writes holds, decisions and records to case management, an audit log, encrypted storage and monitoring",
+      },
+    ],
+  },
+  {
     key: "blog-how-to-test-passkey-based-crypto-wallets",
     source:
       "blog-how-to-test-passkey-based-crypto-wallets-seo/11-page-content.md",

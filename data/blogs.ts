@@ -850,6 +850,48 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "crypto-travel-rule-implementation",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-16",
+    readMinutes: 19,
+    excerpt:
+      "How exchanges build Travel Rule handling into withdrawals and deposits: counterparty checks, data exchange, unhosted wallets, failures and reconciliation.",
+    services: [
+      {
+        label: "Crypto Exchange KYC and Identity Verification",
+        href: "/service/crypto-exchange-kyc-aml",
+        desc: "Onboarding, verification tiers and the customer data the Travel Rule relies on.",
+      },
+      {
+        label: "Crypto Exchange AML Compliance",
+        href: "/service/crypto-exchange-aml-compliance",
+        desc: "Monitoring, screening, Travel Rule and SAR case systems.",
+      },
+    ],
+  },
+  {
+    slug: "loan-tape-data-validation",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-16",
+    readMinutes: 20,
+    excerpt:
+      "How to validate private credit loan tapes before tokenized waterfall calculations: five check types, reconciliation, lineage, approval and on-chain handoff.",
+    services: [
+      {
+        label: "Multi-Tranche Tokenization",
+        href: "/service/asset-tokenization-multi-tranche-architecture",
+        desc: "Tranche tokens, waterfalls, triggers and on-chain distributions built on approved figures.",
+      },
+      {
+        label: "Asset Tokenization Platform",
+        href: "/service/asset-tokenization-platform",
+        desc: "Onboarding, registers, custody and investor dashboards around tokenized assets.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>
