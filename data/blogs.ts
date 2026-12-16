@@ -976,6 +976,69 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "walletconnect-deep-link-testing",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-16",
+    readMinutes: 27,
+    excerpt:
+      "How to test the WalletConnect handoff in iOS and Android Web3 apps: Universal Links, App Links, cold starts, duplicate callbacks and transaction safety.",
+    services: [
+      {
+        label: "Web3 Mobile App Development",
+        href: "/service/web3-mobile-app-development",
+        desc: "iOS and Android apps with wallet connection, signing and real-device testing.",
+      },
+      {
+        label: "Blockchain QA and Testing",
+        href: "/service/blockchain-qa-testing-strategy",
+        desc: "Test matrices for wallet flows, contracts and releases.",
+      },
+    ],
+  },
+  {
+    slug: "medical-device-traceability-data-validation",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-16",
+    readMinutes: 24,
+    excerpt:
+      "How to validate UDI, supplier lot, genealogy and distribution records before anchoring them on a ledger, with a validation matrix, exception handling and a gate checklist.",
+    services: [
+      {
+        label: "Blockchain for Medical Device Manufacturers",
+        href: "/service/blockchain-medical-device-manufacturer",
+        desc: "UDI, quality record and recall traceability on a shared ledger.",
+      },
+      {
+        label: "Pharmaceutical Blockchain",
+        href: "/service/blockchain-development-pharmaceutical",
+        desc: "DSCSA tracing, product verification and GMP records.",
+      },
+    ],
+  },
+  {
+    slug: "nonprofit-grant-cost-allocation",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-16",
+    readMinutes: 21,
+    excerpt:
+      "How to allocate shared staff, rent, software and contractor costs across multiple grants, catch duplicate charges, reconcile budgets and keep an audit-ready record.",
+    services: [
+      {
+        label: "Blockchain Grant Management",
+        href: "/service/blockchain-nonprofit-grant-management",
+        desc: "Tranche releases, restricted funds, funder reports and audit trails.",
+      },
+      {
+        label: "Enterprise Blockchain Governance",
+        href: "/service/enterprise-blockchain-governance",
+        desc: "Shared ledgers with clear membership and approval rules.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>

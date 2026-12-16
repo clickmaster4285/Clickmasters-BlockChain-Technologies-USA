@@ -4079,6 +4079,97 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-nonprofit-grant-cost-allocation",
+    source: "blog-nonprofit-grant-cost-allocation-seo/11-page-content.md",
+    h1: "How Nonprofits Allocate Shared Costs Across Multiple Grants: Expense Reconciliation and Audit Trails",
+    path: "/blogs/nonprofit-grant-cost-allocation",
+    navLabel: "Nonprofit Grant Cost Allocation",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Nonprofit Grant Cost Allocation: Shared Costs",
+      description:
+        "How nonprofits allocate shared costs across multiple grants: direct vs indirect costs, allocation bases, duplicate charge checks and budget reconciliation.",
+    },
+    imageDir: "blogs/nonprofit-grant-cost-allocation",
+    og: "og-nonprofit-grant-cost-allocation.webp",
+    hero: {
+      file: "nonprofit-grant-cost-allocation-hero.webp",
+      alt: "Nonprofit grant cost allocation: a shared cost such as rent, software or staff time is split across several grants by a documented basis, checked for duplicates and budget, approved and reconciled to the books",
+    },
+    images: [
+      {
+        heading: "An Exception and Approval Workflow",
+        file: "grant-shared-cost-allocation-workflow.webp",
+        alt: "Grant shared-cost allocation workflow in the accounting process: expense source, cost classification, allocation basis, grant-level expense split, duplicate and budget checks, approval, accounting reconciliation and audit evidence, with exceptions returned for review; below it, a separate optional blockchain audit-trail layer records only hashes of approved allocation batches, signed approvals and corrections, and does not decide allowability",
+      },
+    ],
+  },
+  {
+    key: "blog-medical-device-traceability-data-validation",
+    source:
+      "blog-medical-device-traceability-data-validation-seo/11-page-content.md",
+    h1: "How to Validate Medical Device Traceability Data Before Blockchain Integration",
+    path: "/blogs/medical-device-traceability-data-validation",
+    navLabel: "Medical Device Traceability Data Validation",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Medical Device Traceability Data Validation",
+      description:
+        "How to validate medical device traceability data before blockchain integration: UDI checks, supplier lots, genealogy, distribution and exception handling.",
+    },
+    imageDir: "blogs/medical-device-traceability-data-validation",
+    og: "og-medical-device-traceability-data-validation.webp",
+    hero: {
+      file: "medical-device-traceability-data-validation-hero.webp",
+      alt: "Medical device traceability data validation: UDI, supplier lot, genealogy and distribution records are checked in the systems that own them, failures go to an exception queue, and only approved records are anchored on a ledger",
+    },
+    images: [
+      {
+        heading: "Why Source Data Validation Comes First",
+        file: "medical-device-traceability-validation-workflow.webp",
+        alt: "Medical device traceability validation workflow: supplier records pass receiving validation, then component genealogy and manufacturing records are checked, then finished-device UDI validation and distribution reconciliation; records that fail any check go to an exception queue for quarantine, review and correction at the source; only records that pass the validation gate become approved ledger events, and the ledger records them without validating the source data",
+      },
+    ],
+  },
+  {
+    key: "blog-walletconnect-deep-link-testing",
+    source: "blog-walletconnect-deep-link-testing-seo/11-page-content.md",
+    h1: "How to Test WalletConnect Deep Links in Web3 Mobile Apps: iOS and Android Failure Scenarios",
+    path: "/blogs/walletconnect-deep-link-testing",
+    navLabel: "WalletConnect Deep Link Testing",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "WalletConnect Deep Link Testing",
+      description:
+        "How to test WalletConnect deep links in iOS and Android Web3 apps: Universal Links, App Links, cold starts, duplicate callbacks and transaction safety.",
+    },
+    imageDir: "blogs/walletconnect-deep-link-testing",
+    og: "og-walletconnect-deep-link-testing.webp",
+    hero: {
+      file: "walletconnect-deep-link-testing-hero.webp",
+      alt: "WalletConnect deep link testing for Web3 mobile apps: a dApp opens a wallet through a deep link or universal link, the user approves or rejects, the wallet returns the user, and the dApp checks the real request status on iOS and Android",
+    },
+    images: [
+      {
+        heading: "How the Mobile Wallet Handoff Works",
+        file: "walletconnect-mobile-handoff-lifecycle.webp",
+        alt: "WalletConnect mobile handoff lifecycle: the dApp persists the pending request and opens the wallet through a deep link or universal link; the user approves, rejects or abandons in the wallet; the wallet returns the user by opening the dApp's redirect link, which carries no result; the wallet's response travels separately over the encrypted WalletConnect relay, or inside universal links in Link Mode; the dApp matches the response to the pending request and session, checks expiry and ignores duplicates, then tracks any transaction on chain before showing confirmed, rejected, expired or still pending",
+      },
+    ],
+  },
+  {
     key: "blog-ethereum-validator-disaster-recovery",
     source: "blog-ethereum-validator-disaster-recovery-seo/11-page-content.md",
     h1: "Ethereum Validator Disaster Recovery: Safe Failover, Slashing Protection and Key Recovery",

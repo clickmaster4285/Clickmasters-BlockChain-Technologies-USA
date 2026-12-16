@@ -36,5 +36,5 @@
 
 1. **Brief URLs that 404:** /service/crypto-wallet-key-management (used /process/crypto-wallet-key-management) and /service/blockchain-maintenance-support (used /service/blockchain-post-launch-support).
 2. **No FAQPage:** questions sit under "Common Questions About Validator Recovery", which the template does not mark up as FAQ.
-3. **Inbound links** from the DR page not added (service-page edits out of scope); candidates in 09.
+3. **Inbound links** added 16 Dec 2026 at the owner's request: DR page validator-keys row and Related list.
 4. **Client commands** must be rechecked when clients release breaking CLI changes; versions are named in the article.

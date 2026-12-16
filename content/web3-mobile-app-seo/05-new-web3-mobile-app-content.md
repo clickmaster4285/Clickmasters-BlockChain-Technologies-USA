@@ -109,7 +109,7 @@ Crypto-native users already have wallets and want to use them. On mobile, the co
 
 We implement this with **Reown AppKit** (the current WalletConnect SDK family, formerly Web3Modal), which has SDKs for Swift, Kotlin, React Native and Flutter. Where supported, we use **Link Mode**, which routes requests through verified universal links and app links so app switching is faster and more reliable. We also integrate **MetaMask Connect** and **Base Account** (Coinbase's successor to the Coinbase Wallet SDK) for React Native apps. On Android, Solana apps can use **Mobile Wallet Adapter** to talk to wallets such as Phantom and Solflare. Solana Mobile doesn't support it on iOS, so iOS Solana apps need a different design, usually an embedded wallet.
 
-The details that make or break this flow are mostly about the return trip. The app should confirm the session from the wallet's response, not just assume success because the user came back. It has to recover when iOS or Android kills the app in the background, and it has to handle users who have several wallets installed. We test these paths on real devices, not just simulators.
+The details that make or break this flow are mostly about the return trip. The app should confirm the session from the wallet's response, not just assume success because the user came back. It has to recover when iOS or Android kills the app in the background, and it has to handle users who have several wallets installed. We test these paths on real devices, not just simulators. Our guide to [testing WalletConnect deep links on iOS and Android](/blogs/walletconnect-deep-link-testing) covers the failure cases in detail.
 
 ### Embedded Wallets with Email, Social and Passkey Login
 
@@ -497,3 +497,4 @@ Bring your idea, an existing app or a half-finished dApp. In a free 30-minute st
 - Custodial vs Non-Custodial Wallets → /comparison/custodial-vs-non-custodial-wallet
 - Solana Mobile and Mobile-First Web3 → /news/solana-mobile-chapter2-2025
 - Web3 Development Cost Guide → /cost/web3-development-cost
+- Testing WalletConnect Deep Links on iOS and Android → /blogs/walletconnect-deep-link-testing

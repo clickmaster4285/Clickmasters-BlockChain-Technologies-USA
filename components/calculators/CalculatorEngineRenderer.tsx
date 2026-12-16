@@ -11,53 +11,25 @@ import {
 ========================================================= */
 
 const BlockchainGasCalculator = dynamic(
-  () => import("./engines/BlockchainGasCalculator"),
-  {
-    loading: CalculatorEngineLoading,
-  },
-);
+  () => import("./engines/BlockchainGasCalculator"));
 
 const DefiYieldCalculator = dynamic(
-  () => import("./engines/DefiYieldCalculator"),
-  {
-    loading: CalculatorEngineLoading,
-  },
-);
+  () => import("./engines/DefiYieldCalculator"));
 
 const NFTRarityCalculator = dynamic(
-  () => import("./engines/NFTRarityCalculator"),
-  {
-    loading: CalculatorEngineLoading,
-  },
-);
+  () => import("./engines/NFTRarityCalculator"));
 
 const ExchangeVolumeCalculator = dynamic(
-  () => import("./engines/ExchangeVolumeCalculator"),
-  {
-    loading: CalculatorEngineLoading,
-  },
-);
+  () => import("./engines/ExchangeVolumeCalculator"));
 
 const EthereumGasCalculator = dynamic(
-  () => import("./engines/EthereumGasCalculator"),
-  {
-    loading: CalculatorEngineLoading,
-  },
-);
+  () => import("./engines/EthereumGasCalculator"));
 
 const SupplyChainROICalculator = dynamic(
-  () => import("./engines/SupplyChainROICalculator"),
-  {
-    loading: CalculatorEngineLoading,
-  },
-);
+  () => import("./engines/SupplyChainROICalculator"));
 
 const TokenEconomicsSimulator = dynamic(
-  () => import("./engines/TokenEconomicsSimulator"),
-  {
-    loading: CalculatorEngineLoading,
-  },
-);
+  () => import("./engines/TokenEconomicsSimulator"));
 
 /* =========================================================
    Props
