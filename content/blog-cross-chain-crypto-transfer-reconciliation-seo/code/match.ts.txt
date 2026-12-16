@@ -1,0 +1,57 @@
+// Illustrative TypeScript: not a production matcher. Amounts are integers in base units.
+type Leg = {
+  chain: string;            // CAIP-2, e.g. "eip155:1"
+  txHash: string;
+  logIndex: number;
+  asset: string;            // CAIP-19 asset ID
+  amount: bigint;           // base units, never floating point
+  decimals: number;
+  status: "success" | "reverted";
+  finalized: boolean;
+  messageId?: string;       // protocol identifier, when the bridge exposes one
+};
+
+type Decision =
+  | { result: "confirmed"; evidence: string[] }
+  | { result: "probable"; evidence: string[] }
+  | { result: "pending" | "failed" | "review"; reason: string };
+
+// Rescale between decimal settings without losing precision.
+function rescale(amount: bigint, from: number, to: number): bigint | null {
+  if (to >= from) return amount * 10n ** BigInt(to - from);
+  const factor = 10n ** BigInt(from - to);
+  return amount % factor === 0n ? amount / factor : null; // remainder: flag, don't round
+}
+
+function decide(
+  src: Leg,
+  dst: Leg | undefined,
+  mappedAsset: string | undefined, // destination asset approved in the token mapping
+  feeFromProtocol: bigint | undefined, // e.g. a fee field recorded in the bridge message
+  maxShortfall: bigint, // per-protocol limit set in configuration, not a universal value
+): Decision {
+  if (src.status === "reverted") return { result: "failed", reason: "source reverted" };
+  if (!dst) return { result: "pending", reason: "no destination event yet" };
+  if (dst.status === "reverted") return { result: "failed", reason: "destination reverted" };
+  if (!src.finalized || !dst.finalized) return { result: "pending", reason: "not final" };
+  if (mappedAsset === undefined || dst.asset !== mappedAsset)
+    return { result: "review", reason: "asset not in approved mapping" };
+
+  const sent = rescale(src.amount, src.decimals, dst.decimals);
+  if (sent === null) return { result: "review", reason: "precision loss on rescale" };
+  const expected = feeFromProtocol === undefined ? undefined : sent - feeFromProtocol;
+
+  if (src.messageId && src.messageId === dst.messageId) {
+    if (expected !== undefined && dst.amount !== expected)
+      return { result: "review", reason: "amount differs from protocol-recorded fee" };
+    return { result: "confirmed", evidence: ["messageId", "asset mapping", "finality"] };
+  }
+  // No shared identifier: amount and timing can only make a match probable.
+  // (Timing and block-order checks are omitted here for brevity.)
+  const shortfall = sent - dst.amount;
+  if (shortfall < 0n || shortfall > maxShortfall)
+    return { result: "review", reason: "amount outside configured range" };
+  return { result: "probable", evidence: ["asset mapping", "amount within range"] };
+}
+
+export { rescale, decide };

@@ -4079,6 +4079,37 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-cross-chain-crypto-transfer-reconciliation",
+    source:
+      "blog-cross-chain-crypto-transfer-reconciliation-seo/11-page-content.md",
+    h1: "How to Reconcile Cross-Chain Crypto Transfers for Tax Reporting: Bridge Matching, Fees and Cost Basis",
+    path: "/blogs/cross-chain-crypto-transfer-reconciliation",
+    navLabel: "Cross-Chain Transfer Reconciliation",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Cross-Chain Crypto Transfer Reconciliation",
+      description:
+        "How crypto tax systems match bridge transfers across chains: protocol message IDs, token mapping, fees, failed bridges, cost-basis provenance and tests.",
+    },
+    imageDir: "blogs/cross-chain-crypto-transfer-reconciliation",
+    og: "og-cross-chain-transfer-reconciliation.webp",
+    hero: {
+      file: "cross-chain-transfer-reconciliation-hero.webp",
+      alt: "Cross-chain crypto transfer reconciliation: a source-chain burn or lock and a destination-chain mint or release are linked by a bridge message ID, checked against a token mapping and recorded fee, and joined by a reconciliation engine into one transfer that carries the original cost-basis lot",
+    },
+    images: [
+      {
+        heading: "How Cross-Chain Crypto Transfer Matching Works",
+        file: "cross-chain-matching-flow.webp",
+        alt: "Hypothetical cross-chain matching flow: on the source chain, lot L1 is burned in transaction 0xa1 for 1,000,000,000 base units with message ID m-71 and a recorded fee of 200,000; on the destination chain, transaction 0xd4 mints 999,800,000 base units with the same message ID; the reconciliation engine checks the shared message ID, the approved token mapping between the two contracts, that sent minus fee equals received, and that both legs are final, then records a confirmed match that carries lot L1 with both transaction references; without a message ID the result is only probable, and conflicting evidence goes to human review",
+      },
+    ],
+  },
+  {
     key: "blog-blockchain-indexer-testing",
     source: "blog-blockchain-indexer-testing-seo/11-page-content.md",
     h1: "How to Test Blockchain Indexers: Reorgs, Event Replay and On-Chain Data Consistency",

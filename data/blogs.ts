@@ -934,6 +934,27 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "cross-chain-crypto-transfer-reconciliation",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-16",
+    readMinutes: 25,
+    excerpt:
+      "How crypto tax systems match bridge transfers across chains: message IDs, token mapping, fees, failed bridges, cost-basis provenance and a test matrix.",
+    services: [
+      {
+        label: "Crypto Tax Reporting Integration",
+        href: "/service/crypto-tax-reporting-integration",
+        desc: "Tax data pipelines, lot engines, reconciliation and Form 1099-DA files.",
+      },
+      {
+        label: "Blockchain QA and Testing",
+        href: "/service/blockchain-qa-testing-strategy",
+        desc: "Test matrices and full-year replays wired into CI.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>

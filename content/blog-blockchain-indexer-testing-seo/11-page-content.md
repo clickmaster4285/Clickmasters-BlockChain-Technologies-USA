@@ -75,6 +75,10 @@ An indexer can silently skip data:
 - **Nodes can return well-formed but incomplete results.** Envio's write-up [Nodes Silently Miss Events](https://docs.envio.dev/blog/nodes-silently-miss-events) points out that a JSON-RPC response "does not carry proof of its own completeness" and that a filtered `eth_getLogs` response cannot be verified against the block's receipts root. Verifying completeness requires the full block's receipts.
 - **Provider limits.** Many providers cap the block range or result size of `eth_getLogs`. An indexer that ignores the error, or truncates silently, loses data.
 
+## Ordering, Drift and Side-Effect Failures
+
+Reorgs, duplicates and gaps are about which events reach the indexer. The next group of failures happens after the events arrive: in the order they are applied, in the state derived from them, and in what the indexer does with them.
+
 ### Out-of-order and partial processing
 
 Events that depend on each other must be applied in chain order: block number, then transaction index, then log index. Parallel fetching, multiple workers or a message queue between fetcher and writer can reorder them. Separately, a crash after writing half of a block's events but before saving the checkpoint leaves the database in a state that never existed on-chain.
@@ -160,6 +164,10 @@ Rules for a useful reorg test:
 
 Hosted frameworks may disable rollback in their test harness. Envio's documentation notes that its test indexer runs with reorg rollback off, so reorg behaviour still needs a run against a real or simulated chain.
 
+## Proving Indexer Correctness: Parent Hashes and Clean Rebuilds
+
+Unit, idempotency and reorg tests each target one failure. The two techniques below check the result as a whole: whether the stored chain links together, and whether the database is what it should be.
+
 ### Verify parent-hash continuity
 
 Whatever the delivery mechanism, the core invariant is that the indexer's stored chain of blocks links together. Each block's `parentHash` must equal the stored hash of the block below it. A check like this belongs in the code and in the tests:
@@ -182,7 +190,7 @@ async function onNewBlock(block: { number: bigint; hash: string; parentHash: str
 }
 ```
 
-The test is not "does this function exist" but "does the database end up identical to a clean index of the canonical chain". That leads to the most powerful technique in this article.
+The test is not "does this function exist" but "does the database end up identical to a clean index of the canonical chain". That leads to the most useful technique in this article.
 
 ### Compare against a clean rebuild
 
@@ -193,6 +201,10 @@ An indexer's output should be a deterministic function of the canonical chain up
 3. Compare the two databases table by table, ignoring only fields that are legitimately non-deterministic (ingestion timestamps, surrogate IDs).
 
 Any difference is a defect. The Graph uses a related idea at network scale: its [indexing overview](https://thegraph.com/docs/en/indexing/overview/) describes a proof of indexing (POI) as a digest of entity store transactions up to a given block, so independent indexers can be checked for agreement. You can apply the same principle in a test suite with an ordered hash of each table.
+
+## Testing Replay, Fault Injection and Live Reconciliation
+
+With a clean-rebuild oracle in place, the remaining tests are about the paths an indexer takes when things go wrong in operation: recovering, coping with a bad data source, and staying consistent with the chain over time.
 
 ### Test replay, backfill and checkpoint recovery
 
