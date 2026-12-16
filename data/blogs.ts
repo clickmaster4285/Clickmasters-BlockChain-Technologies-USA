@@ -955,6 +955,27 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "ethereum-validator-disaster-recovery",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-16",
+    readMinutes: 34,
+    excerpt:
+      "How to recover an Ethereum validator without slashing: one active signer, EIP-3076 signing history, client migration, backups and an 18-scenario test matrix.",
+    services: [
+      {
+        label: "Blockchain Disaster Recovery Planning",
+        href: "/service/blockchain-disaster-recovery-planning",
+        desc: "Recovery plans, signer and key runbooks, failover and drills.",
+      },
+      {
+        label: "Blockchain QA and Testing",
+        href: "/service/blockchain-qa-testing-strategy",
+        desc: "Recovery test matrices with defined checks and retained evidence.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>

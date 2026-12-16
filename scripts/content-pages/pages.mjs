@@ -4079,6 +4079,36 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-ethereum-validator-disaster-recovery",
+    source: "blog-ethereum-validator-disaster-recovery-seo/11-page-content.md",
+    h1: "Ethereum Validator Disaster Recovery: Safe Failover, Slashing Protection and Key Recovery",
+    path: "/blogs/ethereum-validator-disaster-recovery",
+    navLabel: "Ethereum Validator Disaster Recovery",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Ethereum Validator Disaster Recovery",
+      description:
+        "How to recover an Ethereum validator without slashing: safe failover, EIP-3076 signing history, client migration, backups and an 18-scenario test matrix.",
+    },
+    imageDir: "blogs/ethereum-validator-disaster-recovery",
+    og: "og-ethereum-validator-disaster-recovery.webp",
+    hero: {
+      file: "ethereum-validator-disaster-recovery-hero.webp",
+      alt: "Ethereum validator disaster recovery: the original signer is stopped and isolated, its slashing-protection history is exported and validated in the EIP-3076 format, and a single replacement signer takes over with doppelganger protection and monitoring",
+    },
+    images: [
+      {
+        heading: "How to Safely Recover an Ethereum Validator",
+        file: "validator-single-signer-recovery.webp",
+        alt: "Single-active-signer recovery architecture: host A, the original validator signer, is stopped, disabled and isolated, with its keys and snapshots removed, and the chain must show at least two epochs of missed attestations; its slashing-protection history is exported after the stop and validated as an EIP-3076 file, checking the format version, the genesis validators root, that the public keys match the inventory, that the newest entry matches the stop time and the checksum; history is imported into host B first, then the keys, and host B starts with doppelganger protection as the only active signer; redundant beacon nodes and execution clients hold no keys; post-recovery monitoring watches duties, slashing-protection errors, clock sync and any process on the old host; a direct path that would leave host A and host B signing at the same time is marked as never allowed",
+      },
+    ],
+  },
+  {
     key: "blog-cross-chain-crypto-transfer-reconciliation",
     source:
       "blog-cross-chain-crypto-transfer-reconciliation-seo/11-page-content.md",
