@@ -69,7 +69,7 @@ How a link reaches your code depends on the app's state and on whether it uses t
 | Not running (cold start) | `scene(_:willConnectTo:options:)`, in `connectionOptions.urlContexts` (custom scheme) or `connectionOptions.userActivities` (Universal Link) |
 | Running or suspended in the background | `scene(_:openURLContexts:)` (custom scheme) or `scene(_:continue:)` (Universal Link) |
 
-Apps without scenes receive the same links through `AppDelegate` methods instead. The React Native documentation warns about mixing the two: if `Info.plist` declares `UIApplicationSceneManifest`, React Native's `RCTLinkingManager` "ignores the `AppDelegate` linking methods", and links must be forwarded from `SceneDelegate`. It also says the scene callbacks "only cover links that arrive while the scene is connected". For a cold start, the scene's connection options must be handed to React Native when it starts, "otherwise `getInitialURL()` resolves to `null`". This is the single most common cause of a response that is lost only when iOS has terminated the app.
+Apps without scenes receive the same links through `AppDelegate` methods instead. The React Native documentation warns about mixing the two: if `Info.plist` declares `UIApplicationSceneManifest`, React Native's `RCTLinkingManager` "ignores the `AppDelegate` linking methods", and links must be forwarded from `SceneDelegate`. It also says the scene callbacks "only cover links that arrive while the scene is connected". For a cold start, the scene's connection options must be handed to React Native when it starts, "otherwise `getInitialURL()` resolves to `null`". When a response is lost only after iOS has terminated the app, check this first.
 
 ### Returning from the wallet on iOS
 

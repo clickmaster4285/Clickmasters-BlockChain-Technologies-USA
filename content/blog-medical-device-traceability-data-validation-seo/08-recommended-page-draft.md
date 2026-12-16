@@ -58,7 +58,7 @@ The map also settles an architecture question early. A traceability ledger does 
 
 ## Validate the UDI Structure: DI and PI as Separate Data
 
-The most common structural problem in device traceability data is treating the UDI as one string. Under 21 CFR 830.3 it has two parts with different behaviour:
+A structural problem to check first in device traceability data is treating the UDI as one string. Under 21 CFR 830.3 it has two parts with different behaviour:
 
 - **The device identifier (DI)** is mandatory and fixed. It identifies the labeler and the specific version or model. It is the key for the device's GUDID record.
 - **The production identifier (PI)** is conditional and variable. When it is included on the label, it identifies one or more of the lot or batch, serial number, expiration date, manufacturing date, or, for HCT/Ps regulated as devices, a distinct identification code.

@@ -11,25 +11,32 @@ import {
 ========================================================= */
 
 const BlockchainGasCalculator = dynamic(
-  () => import("./engines/BlockchainGasCalculator"));
+  () => import("./engines/BlockchainGasCalculator"),
+);
 
 const DefiYieldCalculator = dynamic(
-  () => import("./engines/DefiYieldCalculator"));
+  () => import("./engines/DefiYieldCalculator"),
+);
 
 const NFTRarityCalculator = dynamic(
-  () => import("./engines/NFTRarityCalculator"));
+  () => import("./engines/NFTRarityCalculator"),
+);
 
 const ExchangeVolumeCalculator = dynamic(
-  () => import("./engines/ExchangeVolumeCalculator"));
+  () => import("./engines/ExchangeVolumeCalculator"),
+);
 
 const EthereumGasCalculator = dynamic(
-  () => import("./engines/EthereumGasCalculator"));
+  () => import("./engines/EthereumGasCalculator"),
+);
 
 const SupplyChainROICalculator = dynamic(
-  () => import("./engines/SupplyChainROICalculator"));
+  () => import("./engines/SupplyChainROICalculator"),
+);
 
 const TokenEconomicsSimulator = dynamic(
-  () => import("./engines/TokenEconomicsSimulator"));
+  () => import("./engines/TokenEconomicsSimulator"),
+);
 
 /* =========================================================
    Props
@@ -85,42 +92,6 @@ function renderCalculatorEngine(
     case "token-economics":
       return <TokenEconomicsSimulator title={title} />;
   }
-}
-
-/* =========================================================
-   Loading State
-========================================================= */
-
-function CalculatorEngineLoading() {
-  return (
-    <div
-      aria-busy="true"
-      aria-label="Loading calculator"
-      className="overflow-hidden rounded-[2rem] border border-white/10 bg-slate-950 text-white shadow-[0_24px_90px_rgba(0,0,0,0.22)]"
-    >
-      <div className="border-b border-white/10 px-6 py-6 sm:px-8">
-        <div className="h-4 w-32 animate-pulse rounded-full bg-white/10" />
-
-        <div className="mt-4 h-8 w-64 max-w-full animate-pulse rounded-lg bg-white/10" />
-
-        <div className="mt-4 h-4 w-full max-w-xl animate-pulse rounded-full bg-white/[0.07]" />
-      </div>
-
-      <div className="grid gap-8 p-6 sm:p-8 lg:grid-cols-2">
-        <div className="space-y-5">
-          {Array.from({ length: 4 }).map((_, index) => (
-            <div key={index} className="space-y-2">
-              <div className="h-3 w-28 animate-pulse rounded-full bg-white/10" />
-
-              <div className="h-12 animate-pulse rounded-xl bg-white/[0.06]" />
-            </div>
-          ))}
-        </div>
-
-        <div className="min-h-[320px] animate-pulse rounded-[24px] bg-white/[0.05]" />
-      </div>
-    </div>
-  );
 }
 
 /* =========================================================
