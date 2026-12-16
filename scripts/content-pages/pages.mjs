@@ -4079,6 +4079,123 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-how-to-test-passkey-based-crypto-wallets",
+    source:
+      "blog-how-to-test-passkey-based-crypto-wallets-seo/11-page-content.md",
+    h1: "How to Test Passkey-Based Crypto Wallets: A Security Testing Checklist",
+    path: "/blogs/how-to-test-passkey-based-crypto-wallets",
+    navLabel: "How to Test Passkey-Based Crypto Wallets",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "How to Test Passkey-Based Crypto Wallets",
+      description:
+        "Security testing checklist for passkey crypto wallets: WebAuthn ceremony checks, transaction binding, P-256 verifier tests, ERC-4337 and signer lifecycle.",
+    },
+    imageDir: "blogs/how-to-test-passkey-based-crypto-wallets",
+    og: "og-how-to-test-passkey-based-crypto-wallets.webp",
+    hero: {
+      file: "how-to-test-passkey-based-crypto-wallets-hero.webp",
+      alt: "Testing a passkey-based crypto wallet in four layers: the WebAuthn ceremony, the transaction the signature commits to, the P-256 signature verifier, and the smart account's validation logic, each with its own negative tests",
+    },
+    images: [
+      {
+        heading: "Map the Passkey Wallet Authentication Flow",
+        file: "passkey-wallet-verifier-responsibility-map.webp",
+        alt: "Passkey wallet flow and who checks what: the wallet interface builds the transaction and shows recipient, amount and network; the authenticator verifies the user with a biometric or PIN and signs the authenticator data and a hash of the client data; a backend verifier checks origin, RP ID hash, challenge, session, UP and UV flags and the counter; a smart account checks that the challenge equals the operation hash, the ceremony type, the flags and the P-256 signature, and often does not check origin or RP ID",
+      },
+      {
+        heading: "Test Transaction Authorization, Not Just Wallet Login",
+        file: "passkey-transaction-authorization-binding.webp",
+        alt: "How a passkey signature authorises a specific transaction: the account, chain ID, verifying contract, nonce, call data, fee fields and validity window are hashed into a digest; the digest becomes the WebAuthn challenge inside the client data; the authenticator signs it with P-256; the verifier recomputes the digest from the operation it is about to execute and compares. Changing the recipient, amount, chain, nonce or call data, or reusing a login assertion, must fail",
+      },
+    ],
+  },
+  {
+    key: "blog-food-cold-chain-temperature-excursions",
+    source:
+      "blog-food-cold-chain-temperature-excursions-seo/11-page-content.md",
+    h1: "How to Handle Food Cold Chain Temperature Excursions: Monitoring, Investigation, and Corrective Actions",
+    path: "/blogs/food-cold-chain-temperature-excursions",
+    navLabel: "Food Cold Chain Temperature Excursions",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Food Cold Chain Temperature Excursion Guide",
+      description:
+        "What to do when a refrigerated food shipment or cold room goes out of range: hold the product, investigate, get a qualified assessment, and document it.",
+    },
+    imageDir: "blogs/food-cold-chain-temperature-excursions",
+    og: "og-food-cold-chain-temperature-excursions.webp",
+    hero: {
+      file: "food-cold-chain-temperature-excursions-hero.webp",
+      alt: "Food cold chain temperature excursion handling: a refrigerated shipment's sensor raises an alert, the affected lots are identified and held, the readings and product temperatures are checked, a qualified individual decides, and the decision and corrective actions are recorded",
+    },
+    images: [
+      {
+        heading: "Air Temperature Is Not Product Temperature",
+        file: "food-cold-chain-air-vs-product-temperature.webp",
+        alt: "Where temperature is measured in a refrigerated trailer: the refrigeration unit's return air sensor reads air near the unit and floor, a logger near the doors reacts to door openings, while product temperature is measured with a probe in the product, a thermometer between cases or an infrared reading of sealed packaging at loading and receiving",
+      },
+      {
+        heading: "What to Do When a Temperature Excursion Occurs",
+        file: "food-temperature-excursion-response-workflow.webp",
+        alt: "Temperature excursion response workflow for food: detect and record the alert, identify the shipment and lot codes, place product on hold, preserve raw readings and check the sensor, establish magnitude and duration and measure product temperature, have a qualified individual assess the food, then document the decision and corrective actions and update the traceability record",
+      },
+      {
+        heading: "Where IoT, EPCIS and a Shared Ledger Fit",
+        file: "food-cold-chain-iot-epcis-ledger-layers.webp",
+        alt: "Four layers of cold chain temperature evidence: sensors and loggers measure at a point and time; a monitoring platform stores raw readings and routes alerts; EPCIS 2.0 events share temperature summaries tied to lots and locations with a link to raw data; a permissioned ledger keeps tamper-evident fingerprints and signatures across companies. None of them decides whether the food is safe",
+      },
+    ],
+  },
+  {
+    key: "blog-ibc-relayer-troubleshooting",
+    source: "blog-ibc-relayer-troubleshooting-seo/11-page-content.md",
+    h1: "IBC Relayer Troubleshooting: How to Diagnose Stuck Packets, Timeouts, and Client Errors on Cosmos Chains",
+    path: "/blogs/ibc-relayer-troubleshooting",
+    navLabel: "IBC Relayer Troubleshooting",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "IBC Relayer Troubleshooting: Stuck Packets",
+      description:
+        "Learn how to diagnose stuck IBC packets, relayer backlogs, timeouts, and expired clients on Cosmos chains with practical Hermes troubleshooting steps.",
+    },
+    imageDir: "blogs/ibc-relayer-troubleshooting",
+    og: "og-ibc-relayer-troubleshooting.webp",
+    hero: {
+      file: "ibc-relayer-troubleshooting-hero.webp",
+      alt: "IBC relayer troubleshooting: a relayer carries packets and proofs between a source chain and a destination chain, each verifying the other with a light client; the four checks are relayer health, client status, channel state and pending packets",
+    },
+    images: [
+      {
+        heading: "How an IBC Packet Moves, and Where It Can Stall",
+        file: "ibc-packet-lifecycle-stall-points.webp",
+        alt: "IBC classic packet lifecycle: the source chain stores a packet commitment; a relayer submits MsgRecvPacket with a commitment proof and the destination writes a receipt and acknowledgement; the relayer returns MsgAcknowledgement and the source deletes the commitment. If the deadline passes first, MsgTimeout with a proof that no receipt exists deletes the commitment instead. Packets stall before receipt (pending-sends) or before the acknowledgement returns (pending-acks)",
+      },
+      {
+        heading: "A Triage Order for IBC Relayer Problems",
+        file: "ibc-relayer-triage-order.webp",
+        alt: "Triage order for IBC relayer problems: first relayer health (config, logs, fees, wallet, nodes), then client status (active, expired or frozen), then connection and channel state, then pending packets and acknowledgements, then timeouts; only then clear packets, change configuration or start a recovery",
+      },
+      {
+        heading: "Step 2: Check Client Status Before Anything Else",
+        file: "ibc-expired-vs-frozen-client.webp",
+        alt: "Expired versus frozen IBC light client: an expired client missed updates for longer than its trusting period, an operational failure; a frozen client received evidence of misbehaviour such as conflicting headers, a possible security event; relayers cannot update either, and both are recovered by a governance proposal with MsgRecoverClient on the host chain",
+      },
+    ],
+  },
+  {
     key: "blog-pharmaceutical-traceability-drill",
     source: "blog-pharmaceutical-traceability-drill-seo/11-page-content.md",
     h1: "How to Run a Pharmaceutical Supply Chain Traceability Drill: A Practical Guide to Recall Readiness",

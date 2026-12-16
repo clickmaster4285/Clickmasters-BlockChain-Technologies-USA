@@ -787,6 +787,69 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "ibc-relayer-troubleshooting",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-16",
+    readMinutes: 12,
+    excerpt:
+      "Diagnose stuck IBC packets, timeouts and expired or frozen clients: a triage order with verified Hermes commands, safe clearing and governance recovery.",
+    services: [
+      {
+        label: "Cosmos SDK Appchain Development",
+        href: "/service/cosmos-sdk-appchain-development",
+        desc: "Appchains, IBC integration, relayer operations and upgrades.",
+      },
+      {
+        label: "Blockchain QA & Testing Strategy",
+        href: "/service/blockchain-qa-testing-strategy",
+        desc: "Test plans for protocol, integration and upgrade changes.",
+      },
+    ],
+  },
+  {
+    slug: "food-cold-chain-temperature-excursions",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-16",
+    readMinutes: 16,
+    excerpt:
+      "What to do when refrigerated food goes out of range: hold the lots, check the readings and product temperature, get a qualified decision, and document it.",
+    services: [
+      {
+        label: "Food Safety Blockchain Development",
+        href: "/service/blockchain-development-food-safety",
+        desc: "FSMA 204 records, lot codes and shared traceability evidence.",
+      },
+      {
+        label: "Blockchain Development for Logistics",
+        href: "/industries/blockchain-development-logistics",
+        desc: "Shipment records, carrier data and condition events.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-test-passkey-based-crypto-wallets",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-16",
+    readMinutes: 18,
+    excerpt:
+      "Test passkey wallets beyond login: WebAuthn ceremony checks, whether the signature commits to the transaction, P-256 verifier edge cases and signer rotation.",
+    services: [
+      {
+        label: "Biometric Wallet Authentication",
+        href: "/service/biometric-wallet-authentication",
+        desc: "Passkey signers, Face ID unlock and P-256 smart accounts.",
+      },
+      {
+        label: "Blockchain QA & Testing Strategy",
+        href: "/service/blockchain-qa-testing-strategy",
+        desc: "Test plans for protocol, integration and upgrade changes.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>
