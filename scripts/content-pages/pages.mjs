@@ -4079,6 +4079,42 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-offline-blockchain-ticketing",
+    source: "blog-offline-blockchain-ticketing-seo/11-page-content.md",
+    h1: "Offline Blockchain Sports Ticketing: How to Prevent Duplicate Entry and Synchronize Stadium Scanners",
+    path: "/blogs/offline-blockchain-ticketing",
+    navLabel: "Offline Blockchain Ticketing",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Offline Blockchain Ticketing for Stadiums",
+      description:
+        "Offline blockchain ticketing for stadiums: online vs offline validation, duplicate entry across scanners, sync, refunds and post-event reconciliation.",
+    },
+    imageDir: "blogs/offline-blockchain-ticketing",
+    og: "og-offline-blockchain-ticketing.webp",
+    hero: {
+      file: "offline-blockchain-ticketing-hero.webp",
+      alt: "Offline blockchain sports ticketing: blockchain holds ticket ownership, a central access-control service prepares admission data, stadium scanners validate locally when the network fails and queue their scans, and the scans are uploaded, checked for duplicates and reconciled after reconnection",
+    },
+    images: [
+      {
+        heading:
+          "The Duplicate-Entry Problem: When Two Scanners Accept One Ticket",
+        file: "offline-duplicate-entry-two-gates.webp",
+        alt: "Hypothetical duplicate entry at two disconnected gates: both scanners sync at 14:05 and show ticket T-4471 as not admitted; the network fails at 14:20; gate 3 accepts the ticket at 14:31:10 and gate 9 accepts a copy at 14:31:40 because neither has seen the other's scan; at 14:48 both reconnect and upload, and the server flags a conflict, but the second entry has already happened",
+      },
+      {
+        heading: "Designing a Reliable Scanner Synchronization Architecture",
+        file: "offline-ticketing-sync-architecture.webp",
+        alt: "Offline ticketing architecture in three layers: in the blockchain layer, ticket issuance and ownership records and, after reconciliation, appropriate record updates such as attendance badges; in the central access-control layer, the event ticketing backend, duplicate and conflict detection and central reconciliation; in the local scanner layer, scanner data synchronization, local admission validation, a scan event queue and reconnection with event upload. Scanners never contact the blockchain at the gate",
+      },
+    ],
+  },
+  {
     key: "blog-loan-tape-data-validation",
     source: "blog-loan-tape-data-validation-seo/11-page-content.md",
     h1: "Loan Tape Data Validation for Tokenized Private Credit: A Practical Guide",

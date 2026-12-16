@@ -892,6 +892,27 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "offline-blockchain-ticketing",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-16",
+    readMinutes: 21,
+    excerpt:
+      "How blockchain sports ticketing keeps stadium gates working offline: validation modes, duplicate entry across scanners, sync, refunds and reconciliation.",
+    services: [
+      {
+        label: "Blockchain for Sports",
+        href: "/service/blockchain-development-sports",
+        desc: "Fan tokens, digital tickets, transfer rules and collectibles for teams and leagues.",
+      },
+      {
+        label: "Blockchain QA and Testing",
+        href: "/service/blockchain-qa-testing-strategy",
+        desc: "Test plans for contracts, integrations and game-day load.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>

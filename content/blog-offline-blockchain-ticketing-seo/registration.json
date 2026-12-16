@@ -1,0 +1,6 @@
+{
+  "key": "blog-offline-blockchain-ticketing",
+  "source": "blog-offline-blockchain-ticketing-seo/11-page-content.md",
+  "path": "/blogs/offline-blockchain-ticketing",
+  "note": "Authoritative entry in scripts/content-pages/pages.mjs; also data/content-pages/index.ts, data/blogs.ts, BlogUrls.md."
+}

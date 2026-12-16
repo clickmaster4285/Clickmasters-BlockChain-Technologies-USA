@@ -42,3 +42,4 @@ https://clickmastersblockchaintechnologies.com/blogs/food-cold-chain-temperature
 https://clickmastersblockchaintechnologies.com/blogs/how-to-test-passkey-based-crypto-wallets
 https://clickmastersblockchaintechnologies.com/blogs/crypto-travel-rule-implementation
 https://clickmastersblockchaintechnologies.com/blogs/loan-tape-data-validation
+https://clickmastersblockchaintechnologies.com/blogs/offline-blockchain-ticketing
