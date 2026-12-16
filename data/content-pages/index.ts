@@ -221,6 +221,12 @@ const pages: ContentPageData[] = [
   require("./blog-blockchain-consortium-governance-for-banks.json"),
   require("./blog-blockchain-property-records.json"),
   require("./blog-pharmaceutical-traceability-drill.json"),
+  require("./blog-ibc-relayer-troubleshooting.json"),
+  require("./blog-food-cold-chain-temperature-excursions.json"),
+  require("./blog-how-to-test-passkey-based-crypto-wallets.json"),
+  require("./blog-crypto-travel-rule-implementation.json"),
+  require("./blog-loan-tape-data-validation.json"),
+  require("./blog-offline-blockchain-ticketing.json"),
 ];
 /* eslint-enable @typescript-eslint/no-require-imports */
 

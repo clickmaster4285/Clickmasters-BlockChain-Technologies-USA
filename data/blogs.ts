@@ -787,6 +787,132 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "ibc-relayer-troubleshooting",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-16",
+    readMinutes: 12,
+    excerpt:
+      "Diagnose stuck IBC packets, timeouts and expired or frozen clients: a triage order with verified Hermes commands, safe clearing and governance recovery.",
+    services: [
+      {
+        label: "Cosmos SDK Appchain Development",
+        href: "/service/cosmos-sdk-appchain-development",
+        desc: "Appchains, IBC integration, relayer operations and upgrades.",
+      },
+      {
+        label: "Blockchain QA & Testing Strategy",
+        href: "/service/blockchain-qa-testing-strategy",
+        desc: "Test plans for protocol, integration and upgrade changes.",
+      },
+    ],
+  },
+  {
+    slug: "food-cold-chain-temperature-excursions",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-16",
+    readMinutes: 16,
+    excerpt:
+      "What to do when refrigerated food goes out of range: hold the lots, check the readings and product temperature, get a qualified decision, and document it.",
+    services: [
+      {
+        label: "Food Safety Blockchain Development",
+        href: "/service/blockchain-development-food-safety",
+        desc: "FSMA 204 records, lot codes and shared traceability evidence.",
+      },
+      {
+        label: "Blockchain Development for Logistics",
+        href: "/industries/blockchain-development-logistics",
+        desc: "Shipment records, carrier data and condition events.",
+      },
+    ],
+  },
+  {
+    slug: "how-to-test-passkey-based-crypto-wallets",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-16",
+    readMinutes: 18,
+    excerpt:
+      "Test passkey wallets beyond login: WebAuthn ceremony checks, whether the signature commits to the transaction, P-256 verifier edge cases and signer rotation.",
+    services: [
+      {
+        label: "Biometric Wallet Authentication",
+        href: "/service/biometric-wallet-authentication",
+        desc: "Passkey signers, Face ID unlock and P-256 smart accounts.",
+      },
+      {
+        label: "Blockchain QA & Testing Strategy",
+        href: "/service/blockchain-qa-testing-strategy",
+        desc: "Test plans for protocol, integration and upgrade changes.",
+      },
+    ],
+  },
+  {
+    slug: "crypto-travel-rule-implementation",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-16",
+    readMinutes: 19,
+    excerpt:
+      "How exchanges build Travel Rule handling into withdrawals and deposits: counterparty checks, data exchange, unhosted wallets, failures and reconciliation.",
+    services: [
+      {
+        label: "Crypto Exchange KYC and Identity Verification",
+        href: "/service/crypto-exchange-kyc-aml",
+        desc: "Onboarding, verification tiers and the customer data the Travel Rule relies on.",
+      },
+      {
+        label: "Crypto Exchange AML Compliance",
+        href: "/service/crypto-exchange-aml-compliance",
+        desc: "Monitoring, screening, Travel Rule and SAR case systems.",
+      },
+    ],
+  },
+  {
+    slug: "loan-tape-data-validation",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-16",
+    readMinutes: 20,
+    excerpt:
+      "How to validate private credit loan tapes before tokenized waterfall calculations: five check types, reconciliation, lineage, approval and on-chain handoff.",
+    services: [
+      {
+        label: "Multi-Tranche Tokenization",
+        href: "/service/asset-tokenization-multi-tranche-architecture",
+        desc: "Tranche tokens, waterfalls, triggers and on-chain distributions built on approved figures.",
+      },
+      {
+        label: "Asset Tokenization Platform",
+        href: "/service/asset-tokenization-platform",
+        desc: "Onboarding, registers, custody and investor dashboards around tokenized assets.",
+      },
+    ],
+  },
+  {
+    slug: "offline-blockchain-ticketing",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-16",
+    readMinutes: 21,
+    excerpt:
+      "How blockchain sports ticketing keeps stadium gates working offline: validation modes, duplicate entry across scanners, sync, refunds and reconciliation.",
+    services: [
+      {
+        label: "Blockchain for Sports",
+        href: "/service/blockchain-development-sports",
+        desc: "Fan tokens, digital tickets, transfer rules and collectibles for teams and leagues.",
+      },
+      {
+        label: "Blockchain QA and Testing",
+        href: "/service/blockchain-qa-testing-strategy",
+        desc: "Test plans for contracts, integrations and game-day load.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>

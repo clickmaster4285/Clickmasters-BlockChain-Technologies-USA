@@ -4079,6 +4079,230 @@ export const PAGES = [
     ],
   },
   {
+    key: "blog-offline-blockchain-ticketing",
+    source: "blog-offline-blockchain-ticketing-seo/11-page-content.md",
+    h1: "Offline Blockchain Sports Ticketing: How to Prevent Duplicate Entry and Synchronize Stadium Scanners",
+    path: "/blogs/offline-blockchain-ticketing",
+    navLabel: "Offline Blockchain Ticketing",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Offline Blockchain Ticketing for Stadiums",
+      description:
+        "Offline blockchain ticketing for stadiums: online vs offline validation, duplicate entry across scanners, sync, refunds and post-event reconciliation.",
+    },
+    imageDir: "blogs/offline-blockchain-ticketing",
+    og: "og-offline-blockchain-ticketing.webp",
+    hero: {
+      file: "offline-blockchain-ticketing-hero.webp",
+      alt: "Offline blockchain sports ticketing: blockchain holds ticket ownership, a central access-control service prepares admission data, stadium scanners validate locally when the network fails and queue their scans, and the scans are uploaded, checked for duplicates and reconciled after reconnection",
+    },
+    images: [
+      {
+        heading:
+          "The Duplicate-Entry Problem: When Two Scanners Accept One Ticket",
+        file: "offline-duplicate-entry-two-gates.webp",
+        alt: "Hypothetical duplicate entry at two disconnected gates: both scanners sync at 14:05 and show ticket T-4471 as not admitted; the network fails at 14:20; gate 3 accepts the ticket at 14:31:10 and gate 9 accepts a copy at 14:31:40 because neither has seen the other's scan; at 14:48 both reconnect and upload, and the server flags a conflict, but the second entry has already happened",
+      },
+      {
+        heading: "Designing a Reliable Scanner Synchronization Architecture",
+        file: "offline-ticketing-sync-architecture.webp",
+        alt: "Offline ticketing architecture in three layers: in the blockchain layer, ticket issuance and ownership records and, after reconciliation, appropriate record updates such as attendance badges; in the central access-control layer, the event ticketing backend, duplicate and conflict detection and central reconciliation; in the local scanner layer, scanner data synchronization, local admission validation, a scan event queue and reconnection with event upload. Scanners never contact the blockchain at the gate",
+      },
+    ],
+  },
+  {
+    key: "blog-loan-tape-data-validation",
+    source: "blog-loan-tape-data-validation-seo/11-page-content.md",
+    h1: "Loan Tape Data Validation for Tokenized Private Credit: A Practical Guide",
+    path: "/blogs/loan-tape-data-validation",
+    navLabel: "Loan Tape Data Validation",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Loan Tape Data Validation for Private Credit",
+      description:
+        "Loan tape data validation for tokenized private credit: reconciliation, field, cross-field and cross-time checks, lineage and approval before waterfalls.",
+    },
+    imageDir: "blogs/loan-tape-data-validation",
+    og: "og-loan-tape-data-validation.webp",
+    hero: {
+      file: "loan-tape-data-validation-hero.webp",
+      alt: "Loan tape data validation for tokenized private credit: servicer data is reconciled, checked field by field, across fields and across periods, then approved and versioned before the off-chain waterfall calculation and the on-chain distribution",
+    },
+    images: [
+      {
+        heading: "Five Types of Loan Tape Validation",
+        file: "loan-tape-validation-check-types.webp",
+        alt: "Five types of loan tape validation: reconciliation checks compare tape totals with the source system; field-specific checks test presence, format, range and duplicates; cross-field checks find contradictions such as a loan marked current at 95 days past due; sense checks review distributions and outliers; cross-time checks roll each loan forward from the previous period. Each result is a pass, a warning for human review or a hard failure that blocks the period",
+      },
+      {
+        heading: "Building a Loan Tape Validation Pipeline",
+        file: "loan-tape-validation-pipeline.webp",
+        alt: "Loan tape validation pipeline: servicer source systems feed secure loan tape ingestion, then schema and field validation, then cross-system reconciliation, then exception review and approval, then versioned validated data, then the off-chain waterfall calculation. Only after that does the approved distribution reach the on-chain contract, which checks invariants on the approved figures but cannot independently verify the original loan records",
+      },
+    ],
+  },
+  {
+    key: "blog-crypto-travel-rule-implementation",
+    source: "blog-crypto-travel-rule-implementation-seo/11-page-content.md",
+    h1: "Crypto Travel Rule Implementation: How Exchanges Share Originator and Beneficiary Data",
+    path: "/blogs/crypto-travel-rule-implementation",
+    navLabel: "Crypto Travel Rule Implementation",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Crypto Travel Rule Implementation Guide",
+      description:
+        "How exchanges implement the crypto Travel Rule: counterparty checks, originator and beneficiary data, messaging, unhosted wallets and failure handling.",
+    },
+    imageDir: "blogs/crypto-travel-rule-implementation",
+    og: "og-crypto-travel-rule-implementation.webp",
+    hero: {
+      file: "crypto-travel-rule-implementation-hero.webp",
+      alt: "Crypto Travel Rule implementation: an exchange classifies the destination, identifies the counterparty, validates and screens originator and beneficiary data, sends it through a secure messaging layer, then releases the on-chain transfer and reconciles it to the compliance record",
+    },
+    images: [
+      {
+        heading: "The Travel Rule Transfer Lifecycle",
+        file: "travel-rule-data-exchange-architecture.webp",
+        alt: "Travel Rule data exchange architecture: in the off-chain compliance lane, the originating exchange passes customer data to compliance validation and screening, then a secure messaging layer delivers it to the beneficiary exchange. In the separate on-chain lane, the signed withdrawal is broadcast to the blockchain and detected as a deposit. A reconciliation step links the internal transfer ID, the message ID and the transaction hash; the hash alone does not prove the data was exchanged",
+      },
+      {
+        heading:
+          "Travel Rule System Architecture: Components Developers Need to Build",
+        file: "travel-rule-system-components.webp",
+        alt: "Travel Rule system components: sanctions and address screening feeds a versioned compliance policy engine, customer identity feeds the transfer orchestration service, and a counterparty directory supplies endpoints to a messaging adapter that reaches external Travel Rule networks; orchestration asks the policy engine for decisions and writes holds, decisions and records to case management, an audit log, encrypted storage and monitoring",
+      },
+    ],
+  },
+  {
+    key: "blog-how-to-test-passkey-based-crypto-wallets",
+    source:
+      "blog-how-to-test-passkey-based-crypto-wallets-seo/11-page-content.md",
+    h1: "How to Test Passkey-Based Crypto Wallets: A Security Testing Checklist",
+    path: "/blogs/how-to-test-passkey-based-crypto-wallets",
+    navLabel: "How to Test Passkey-Based Crypto Wallets",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "How to Test Passkey-Based Crypto Wallets",
+      description:
+        "Security testing checklist for passkey crypto wallets: WebAuthn ceremony checks, transaction binding, P-256 verifier tests, ERC-4337 and signer lifecycle.",
+    },
+    imageDir: "blogs/how-to-test-passkey-based-crypto-wallets",
+    og: "og-how-to-test-passkey-based-crypto-wallets.webp",
+    hero: {
+      file: "how-to-test-passkey-based-crypto-wallets-hero.webp",
+      alt: "Testing a passkey-based crypto wallet in four layers: the WebAuthn ceremony, the transaction the signature commits to, the P-256 signature verifier, and the smart account's validation logic, each with its own negative tests",
+    },
+    images: [
+      {
+        heading: "Map the Passkey Wallet Authentication Flow",
+        file: "passkey-wallet-verifier-responsibility-map.webp",
+        alt: "Passkey wallet flow and who checks what: the wallet interface builds the transaction and shows recipient, amount and network; the authenticator verifies the user with a biometric or PIN and signs the authenticator data and a hash of the client data; a backend verifier checks origin, RP ID hash, challenge, session, UP and UV flags and the counter; a smart account checks that the challenge equals the operation hash, the ceremony type, the flags and the P-256 signature, and often does not check origin or RP ID",
+      },
+      {
+        heading: "Test Transaction Authorization, Not Just Wallet Login",
+        file: "passkey-transaction-authorization-binding.webp",
+        alt: "How a passkey signature authorises a specific transaction: the account, chain ID, verifying contract, nonce, call data, fee fields and validity window are hashed into a digest; the digest becomes the WebAuthn challenge inside the client data; the authenticator signs it with P-256; the verifier recomputes the digest from the operation it is about to execute and compares. Changing the recipient, amount, chain, nonce or call data, or reusing a login assertion, must fail",
+      },
+    ],
+  },
+  {
+    key: "blog-food-cold-chain-temperature-excursions",
+    source:
+      "blog-food-cold-chain-temperature-excursions-seo/11-page-content.md",
+    h1: "How to Handle Food Cold Chain Temperature Excursions: Monitoring, Investigation, and Corrective Actions",
+    path: "/blogs/food-cold-chain-temperature-excursions",
+    navLabel: "Food Cold Chain Temperature Excursions",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Food Cold Chain Temperature Excursion Guide",
+      description:
+        "What to do when a refrigerated food shipment or cold room goes out of range: hold the product, investigate, get a qualified assessment, and document it.",
+    },
+    imageDir: "blogs/food-cold-chain-temperature-excursions",
+    og: "og-food-cold-chain-temperature-excursions.webp",
+    hero: {
+      file: "food-cold-chain-temperature-excursions-hero.webp",
+      alt: "Food cold chain temperature excursion handling: a refrigerated shipment's sensor raises an alert, the affected lots are identified and held, the readings and product temperatures are checked, a qualified individual decides, and the decision and corrective actions are recorded",
+    },
+    images: [
+      {
+        heading: "Air Temperature Is Not Product Temperature",
+        file: "food-cold-chain-air-vs-product-temperature.webp",
+        alt: "Where temperature is measured in a refrigerated trailer: the refrigeration unit's return air sensor reads air near the unit and floor, a logger near the doors reacts to door openings, while product temperature is measured with a probe in the product, a thermometer between cases or an infrared reading of sealed packaging at loading and receiving",
+      },
+      {
+        heading: "What to Do When a Temperature Excursion Occurs",
+        file: "food-temperature-excursion-response-workflow.webp",
+        alt: "Temperature excursion response workflow for food: detect and record the alert, identify the shipment and lot codes, place product on hold, preserve raw readings and check the sensor, establish magnitude and duration and measure product temperature, have a qualified individual assess the food, then document the decision and corrective actions and update the traceability record",
+      },
+      {
+        heading: "Where IoT, EPCIS and a Shared Ledger Fit",
+        file: "food-cold-chain-iot-epcis-ledger-layers.webp",
+        alt: "Four layers of cold chain temperature evidence: sensors and loggers measure at a point and time; a monitoring platform stores raw readings and routes alerts; EPCIS 2.0 events share temperature summaries tied to lots and locations with a link to raw data; a permissioned ledger keeps tamper-evident fingerprints and signatures across companies. None of them decides whether the food is safe",
+      },
+    ],
+  },
+  {
+    key: "blog-ibc-relayer-troubleshooting",
+    source: "blog-ibc-relayer-troubleshooting-seo/11-page-content.md",
+    h1: "IBC Relayer Troubleshooting: How to Diagnose Stuck Packets, Timeouts, and Client Errors on Cosmos Chains",
+    path: "/blogs/ibc-relayer-troubleshooting",
+    navLabel: "IBC Relayer Troubleshooting",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "IBC Relayer Troubleshooting: Stuck Packets",
+      description:
+        "Learn how to diagnose stuck IBC packets, relayer backlogs, timeouts, and expired clients on Cosmos chains with practical Hermes troubleshooting steps.",
+    },
+    imageDir: "blogs/ibc-relayer-troubleshooting",
+    og: "og-ibc-relayer-troubleshooting.webp",
+    hero: {
+      file: "ibc-relayer-troubleshooting-hero.webp",
+      alt: "IBC relayer troubleshooting: a relayer carries packets and proofs between a source chain and a destination chain, each verifying the other with a light client; the four checks are relayer health, client status, channel state and pending packets",
+    },
+    images: [
+      {
+        heading: "How an IBC Packet Moves, and Where It Can Stall",
+        file: "ibc-packet-lifecycle-stall-points.webp",
+        alt: "IBC classic packet lifecycle: the source chain stores a packet commitment; a relayer submits MsgRecvPacket with a commitment proof and the destination writes a receipt and acknowledgement; the relayer returns MsgAcknowledgement and the source deletes the commitment. If the deadline passes first, MsgTimeout with a proof that no receipt exists deletes the commitment instead. Packets stall before receipt (pending-sends) or before the acknowledgement returns (pending-acks)",
+      },
+      {
+        heading: "A Triage Order for IBC Relayer Problems",
+        file: "ibc-relayer-triage-order.webp",
+        alt: "Triage order for IBC relayer problems: first relayer health (config, logs, fees, wallet, nodes), then client status (active, expired or frozen), then connection and channel state, then pending packets and acknowledgements, then timeouts; only then clear packets, change configuration or start a recovery",
+      },
+      {
+        heading: "Step 2: Check Client Status Before Anything Else",
+        file: "ibc-expired-vs-frozen-client.webp",
+        alt: "Expired versus frozen IBC light client: an expired client missed updates for longer than its trusting period, an operational failure; a frozen client received evidence of misbehaviour such as conflicting headers, a possible security event; relayers cannot update either, and both are recovered by a governance proposal with MsgRecoverClient on the host chain",
+      },
+    ],
+  },
+  {
     key: "blog-pharmaceutical-traceability-drill",
     source: "blog-pharmaceutical-traceability-drill-seo/11-page-content.md",
     h1: "How to Run a Pharmaceutical Supply Chain Traceability Drill: A Practical Guide to Recall Readiness",

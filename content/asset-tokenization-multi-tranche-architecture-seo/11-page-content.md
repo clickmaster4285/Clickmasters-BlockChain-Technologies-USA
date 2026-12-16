@@ -100,6 +100,8 @@ We calculate the waterfall off-chain and pay it on-chain. That matches how our p
 
 The **two-key pattern** we use: the calculation agent proposes a period's figures (a hash of the per-class amounts and the holder entitlement list); the trustee or administrator approves and funds the exact same figures; the contract rejects anything that does not match the proposal or breaks its invariants. Neither key alone can move cash.
 
+Neither key can tell whether the servicer's numbers are right, so the loan tape is checked before the model runs. Our guide to [loan tape data validation](/blogs/loan-tape-data-validation) covers reconciliation, cross-field and cross-time checks, and how a validated, versioned package feeds each period's posting.
+
 ## Representing Tranches On-Chain: Separate Tokens or Partitions
 
 | Option | Standard and status (checked 8 Dec 2026) | How tranches are represented | Fits when | Watch out for |
