@@ -434,6 +434,8 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Patient Consent Management on Blockchain | Clickmasters",
   "/blogs/uniswap-v3-price-range":
     "How to Choose a Uniswap v3 Price Range | Clickmasters",
+  "/blogs/concentrated-liquidity-strategy-backtesting":
+    "Concentrated Liquidity Backtesting Guide | Clickmasters",
   "/blogs/crypto-aml-red-flags":
     "Crypto AML Red Flags: How to Detect Them | Clickmasters",
   "/blogs/what-is-blockchain-development":

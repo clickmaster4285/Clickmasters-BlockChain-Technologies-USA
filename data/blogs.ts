@@ -1039,6 +1039,37 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "concentrated-liquidity-strategy-backtesting",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-17",
+    readMinutes: 24,
+    excerpt:
+      "How to backtest a concentrated liquidity strategy: event data, fees after protocol fees, IL versus LVR, rebalancing costs, stress tests and out-of-sample checks.",
+    services: [
+      {
+        label: "Concentrated Liquidity Market Making",
+        href: "/services/concentrated-liquidity-market-making",
+        desc: "Range strategies, LP vaults, keepers and monitoring.",
+      },
+      {
+        label: "Impermanent Loss Deep Dive",
+        href: "/services/defi-impermanent-loss-deep-dive",
+        desc: "Divergence-loss maths and mitigation.",
+      },
+      {
+        label: "DeFi Yield Strategy Optimization",
+        href: "/services/defi-yield-strategy-optimization",
+        desc: "Strategy selection, routing and rebalancing triggers.",
+      },
+      {
+        label: "MEV Protection",
+        href: "/services/defi-mev-protection",
+        desc: "Rebalances that cannot be sandwiched.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>

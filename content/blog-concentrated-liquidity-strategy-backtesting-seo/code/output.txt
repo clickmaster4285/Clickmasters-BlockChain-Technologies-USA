@@ -1,0 +1,66 @@
+CE ±10% = 20.4  CE ±30% = 7.0
+Headline APR shown for ±10% (gross fee yield x CE): 196%  after protocol fee: 147%
+LVR full range per year sigma^2/8 = 4.50%
+gas per rebalance at 5 gwei, ETH 3000: $ 11.63  at 50 gwei: $ 116.25
+
+== Worked example, seed 7: start 3000, end 3466.65, min 2938, max 3561
+Fixed ±10%           fees   10,153 (no proto   13,537) TIR 82.4% rebal   0 gas       0 swap       0 Vend    102,321 hold    107,398 | net   12,474 hold_pnl    7,398 vs_hold    5,077 | rebalPnL    8,628 LVR   6,307 check    0.0 | IL(vs hold, ex-costs)   5,076
+Reset ±3%            fees   34,744 (no proto   46,325) TIR 95.5% rebal  16 gas     195 swap     593 Vend     89,447 hold    107,662 | net   24,191 hold_pnl    7,662 vs_hold   16,530 | rebalPnL   11,742 LVR  21,506 check   -0.0 | IL(vs hold, ex-costs)  17,426
+Wide ±30%            fees    4,244 (no proto    5,659) TIR 100.0% rebal   0 gas       0 swap       0 Vend    104,717 hold    106,680 | net    8,961 hold_pnl    6,680 vs_hold    2,281 | rebalPnL    7,336 LVR   2,619 check    0.0 | IL(vs hold, ex-costs)   1,963
+Reset ±10%           fees   12,307 (no proto   16,409) TIR 99.8% rebal   1 gas      13 swap      39 Vend    103,878 hold    107,398 | net   16,185 hold_pnl    7,398 vs_hold    8,787 | rebalPnL   11,523 LVR   7,594 check   -0.0 | IL(vs hold, ex-costs)   3,468
+Vol-adjusted (k=2)   fees   11,113 (no proto   14,817) TIR 99.8% rebal   1 gas      13 swap      38 Vend    103,993 hold    107,398 | net   15,106 hold_pnl    7,398 vs_hold    7,708 | rebalPnL   10,920 LVR   6,877 check    0.0 | IL(vs hold, ex-costs)   3,354
+
+== Sampling: same seed-7 path, fixed ±10%
+5-minute  points  8641 TIR 82.4% fees   10,153 LVR   6,307
+hourly    points   721 TIR 82.4% fees   10,152 LVR   6,086
+daily     points    31 TIR 80.0% fees    9,845 LVR   3,514
+
+== Overfitting: reset strategy width tuned on sigma=45% paths, tested on sigma=90% paths (mean edge vs rebalancing)
+±2%: train   31,335 ( 25.6 rebal)  test  -17,351 ( 68.7 rebal)
+±3%: train   22,577 ( 12.9 rebal)  test  -13,186 ( 39.2 rebal)
+±5%: train   14,393 (  5.2 rebal)  test   -8,719 ( 18.4 rebal)
+±10%: train    7,606 (  1.1 rebal)  test   -4,716 (  5.5 rebal)
+±15%: train    5,172 (  0.5 rebal)  test   -3,235 (  2.1 rebal)
+±20%: train    3,931 (  0.2 rebal)  test   -2,457 (  1.1 rebal)
+±30%: train    2,659 (  0.0 rebal)  test   -1,660 (  0.4 rebal)
+best on train ±2% -> test -17,351; best on test ±30% -> -1,660
+
+== Monte Carlo: base (200 paths, 30 days, sigma=60%, gwei=5.0)
+strategy             edge vs hold (med) edge vs rebal (med)       p5      p95    fees     LVR  costs   TIR  rebal
+Fixed ±10%                        4,524               3,097      739    4,507   7,739   4,850      0   64%    0.0
+Reset ±3%                        11,496              11,534   10,411   12,880  33,648  21,106    991   95%   21.1
+Wide ±30%                         2,978               1,528    1,277    1,652   4,037   2,530      0   98%    0.0
+Reset ±10%                        4,773               4,233    3,729    4,627  11,650   7,301    121   99%    2.4
+Vol-adjusted (k=2)                3,591               3,144    2,563    4,331   8,854   5,548     70  100%    1.4
+
+== Monte Carlo: high volatility (200 paths, 30 days, sigma=120%, gwei=5.0)
+strategy             edge vs hold (med) edge vs rebal (med)       p5      p95    fees     LVR  costs   TIR  rebal
+Fixed ±10%                       -4,698              -6,330  -14,266   -1,431   4,572  11,456      0   38%    0.0
+Reset ±3%                       -35,565             -36,682  -42,973  -31,225  22,777  57,272  2,262   87%   59.7
+Wide ±30%                        -1,180              -5,602   -6,423   -2,163   3,361   8,428      0   82%    0.0
+Reset ±10%                      -15,236             -16,002  -18,995  -13,137  10,354  25,964    396   98%    8.7
+Vol-adjusted (k=2)               -7,253              -6,513   -9,066   -5,247   4,417  11,067     81  100%    1.7
+
+== Monte Carlo: low volume (fee yield halved) (200 paths, 30 days, sigma=60%, gwei=5.0)
+strategy             edge vs hold (med) edge vs rebal (med)       p5      p95    fees     LVR  costs   TIR  rebal
+Fixed ±10%                          496              -1,037   -1,586     -265   3,870   4,850      0   64%    0.0
+Reset ±3%                        -5,497              -5,230   -6,024   -4,627  16,824  21,106    991   95%   21.1
+Wide ±30%                           915                -516     -590     -411   2,019   2,530      0   98%    0.0
+Reset ±10%                         -854              -1,594   -1,864   -1,384   5,825   7,301    121   99%    2.4
+Vol-adjusted (k=2)                 -563              -1,168   -1,521     -941   4,427   5,548     70  100%    1.4
+
+== Monte Carlo: high gas 50 gwei (200 paths, 30 days, sigma=60%, gwei=50)
+strategy             edge vs hold (med) edge vs rebal (med)       p5      p95    fees     LVR  costs   TIR  rebal
+Fixed ±10%                        4,524               3,097      739    4,507   7,739   4,850      0   64%    0.0
+Reset ±3%                         8,892               9,178    7,536   10,648  33,261  20,863  3,204   95%   21.1
+Wide ±30%                         2,978               1,528    1,277    1,652   4,037   2,530      0   98%    0.0
+Reset ±10%                        4,593               3,975    3,343    4,533  11,636   7,291    380   99%    2.4
+Vol-adjusted (k=2)                3,427               2,996    2,350    4,288   8,848   5,545    219  100%    1.4
+
+== Monte Carlo: -20% jump on day 10 (200 paths, 30 days, sigma=60%, gwei=5.0)
+strategy             edge vs hold (med) edge vs rebal (med)       p5      p95    fees     LVR  costs   TIR  rebal
+Fixed ±10%                       -3,868              -5,276  -10,006    1,277   4,835   9,561      0   40%    0.0
+Reset ±3%                         2,324               2,169   -5,018    8,441  29,488  26,754    900   95%   22.0
+Wide ±30%                           -15              -2,546   -3,012   -2,273   3,469   6,045      0   89%    0.0
+Reset ±10%                       -3,721              -3,825   -7,181    1,541  10,306  13,724    137   99%    3.1
+Vol-adjusted (k=2)               -4,927              -4,579   -8,971     -334   5,225   9,777     78  100%    1.6
