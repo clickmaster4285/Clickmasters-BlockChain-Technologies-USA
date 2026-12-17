@@ -49,3 +49,4 @@ https://clickmastersblockchaintechnologies.com/blogs/ethereum-validator-disaster
 https://clickmastersblockchaintechnologies.com/blogs/walletconnect-deep-link-testing
 https://clickmastersblockchaintechnologies.com/blogs/medical-device-traceability-data-validation
 https://clickmastersblockchaintechnologies.com/blogs/nonprofit-grant-cost-allocation
+https://clickmastersblockchaintechnologies.com/blogs/concentrated-liquidity-strategy-backtesting

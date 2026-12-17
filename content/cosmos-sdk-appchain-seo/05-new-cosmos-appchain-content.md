@@ -1,9 +1,9 @@
 > **FILE NOTES. Not part of the page; do not publish this block.**
 > - **Target URL:** https://clickmastersblockchaintechnologies.com/services/cosmos-sdk-appchain-development
-> - **SEO title:** Cosmos SDK Appchain Development Services | Clickmasters
-> - **Meta description:** Build a sovereign Cosmos SDK appchain: custom Go modules, CometBFT, IBC to Cosmos and Ethereum, validators and mainnet launch. Book an architecture review.
+> - **SEO title:** Cosmos SDK Appchain Development Company | Clickmasters
+> - **Meta description:** Cosmos SDK appchain development: custom Go modules, CometBFT consensus, IBC integration, tokenomics and secure mainnet launch. Book an architecture review.
 > - **Schema:** Service + BreadcrumbList + FAQPage, values in 08-schema-recommendations.md
-> - **Technical facts verified:** 26 November 2026 (03-technical-research.md). Re-verify versions before publishing and every 6 months.
+> - **Technical facts verified:** 17 December 2026 (versions per docs.cosmos.network supported-versions page and CosmWasm/wasmd releases). Re-verify every 6 months.
 > - **Status:** Final copy, version 2, revised after the independent technical and competitor review in 09. Blocks marked **[EDITOR NOTE]** are instructions for ClickMasters and **must be resolved and removed before publishing**. They mark the only places where ClickMasters must supply verified facts: pricing, evidence, team details and contract terms.
 > - **Links:** all internal links point to URLs verified live on 26 Nov 2026 (07-internal-linking.md).
 > - **The page content starts below the line.**
@@ -16,10 +16,10 @@
 
 Your protocol has outgrown shared block space. You need control of transaction ordering, fees, validator economics and upgrades, which a smart contract on someone else's chain cannot give you. **ClickMasters provides Cosmos SDK appchain development** from the first architecture decision to a running mainnet. We design the custom modules, consensus parameters, token economics, IBC connections and validator infrastructure, and we support the chain after launch.
 
-We build on the current, supported Cosmos stack: the Cosmos SDK, CometBFT consensus, IBC (including IBC v2 connections to Ethereum), and CosmWasm or Cosmos EVM where you need smart contracts. We also tell you plainly when an appchain is the wrong choice.
+Our Cosmos SDK developers build on the current, supported Cosmos stack: the Cosmos SDK, CometBFT consensus, IBC (including IBC v2 connections to Ethereum), and CosmWasm development or Cosmos EVM where you need smart contracts. We also tell you plainly when an appchain is the wrong choice.
 
 **[Book a Cosmos Appchain Architecture Review →](/contact)**
-*Free 30-minute session with an engineer.*
+*Free 30-minute strategy call. NDA signed before the first meeting.*
 
 > **[EDITOR NOTE — remove before publishing]:** The site already offers "Free 30-min strategy call. NDA signed before the first meeting." Confirm that the person on this call is an engineer before keeping "with an engineer". Otherwise use "Free 30-minute strategy call."
 
@@ -191,7 +191,7 @@ Who secures your chain is the most important economic decision you will make. Th
 | **Proof of authority (permissioned)** | Known, authorised organisations run validators | Consortia, regulated assets, enterprise ledgers | Trust rests on participants' identities and agreements; Enterprise PoA module needs a commercial licence |
 | **External security services** | Economic security borrowed from another network (for example Bitcoin-staking protocols built on Cosmos) | Teams wanting extra security without a large validator set | Newer designs; extra integration and dependency risk; evaluated case by case |
 
-**Interchain Security is no longer an option on the Cosmos Hub.** In 2026 the Hub stopped accepting new consumer chains and removed its provider module, after the remaining consumer chains moved to their own security models. Some vendor pages still advertise "replicated security" or "consumer chains". Treat those as out of date.
+**Interchain Security is no longer an option on the Cosmos Hub.** In 2026 Hub governance disabled the creation of new consumer chains (Gaia v27) and started removing the Interchain Security module, with the last consumer chains moving to their own security models. Some vendor pages still advertise "replicated security" or "consumer chains". Treat those as out of date.
 
 For most public appchains the realistic choice is sovereign proof of stake. That is why the validator strategy and the token model must be designed together.
 
@@ -252,7 +252,7 @@ For other interoperability patterns, see our [cross-chain bridge architecture](/
 
 ---
 
-## Smart Contracts on Your Appchain: Native Modules, CosmWasm or Cosmos EVM
+## CosmWasm Development and Cosmos EVM: Choosing a Smart Contract Layer
 
 You can run a Cosmos appchain without smart contracts, and many of the best-known chains keep core logic in native modules. A contract environment makes sense when you want third-party developers, faster iteration or an existing contract codebase.
 
@@ -262,7 +262,7 @@ You can run a Cosmos appchain without smart contracts, and many of the best-know
 | **Upgrade path** | Chain upgrade via governance | Contract migration by an admin, or immutable | Proxy patterns or redeployment |
 | **Tooling** | Go, protobuf, SDK test frameworks | Rust, CosmWasm libraries, multi-contract test harness | Hardhat, Foundry, Remix, MetaMask |
 | **Interop** | Full IBC access | IBC entry points built in (including IBC v2 in CosmWasm 3) | Precompiles for native modules and ICS-20 transfers |
-| **Watch-outs** | A bug can halt the chain; fixes need a chain upgrade | Your SDK version is limited by the wasmd release (currently on SDK v0.54) | Pre-1.0 software; gas token must use 18 decimals |
+| **Watch-outs** | A bug can halt the chain; fixes need a chain upgrade | Your SDK version follows the wasmd release line (wasmd 0.80.x is the supported line for SDK v0.55.x) | Pre-1.0 software; gas token must use 18 decimals |
 
 ### CosmWasm in practice
 
@@ -302,7 +302,7 @@ We set each parameter against your threat model:
   - It also caps the trusting period of the IBC light clients other chains use to track yours. Shorten it, and counterparties must refresh those clients more often.
 - **Slashing and jailing.** Penalties should deter misbehaviour without driving away careful validators over one outage. Double-signing is punished severely, and brief downtime usually less so.
 - **Active set and commission rules.** We decide how many validators earn rewards and set minimum commissions so that validation stays sustainable.
-- **Key rotation.** Cosmos SDK v0.55 lets validators rotate consensus keys without creating a new validator, which helps key hygiene and incident response. CosmWasm chains get it once wasmd supports v0.55.
+- **Key rotation.** Cosmos SDK v0.55 lets validators rotate consensus keys without creating a new validator, which helps key hygiene and incident response. CosmWasm chains get it on the wasmd 0.80.x line, which is paired with SDK v0.55.
 
 For reward-distribution patterns beyond staking, see our [staking reward distribution architecture](/services/defi-staking-distribution-architecture) service.
 
@@ -504,7 +504,7 @@ Every phase ends with a review point where you approve scope before the next pha
 
 ---
 
-## Cosmos Appchain Development Cost and Timeline
+## Cosmos Blockchain Development Cost and Timeline
 
 Each appchain is scoped individually. The cost depends far more on *what the chain does* than on the framework. These factors drive budget and schedule most:
 
@@ -546,14 +546,14 @@ Our [blockchain development cost guide](/cost/blockchain-development-cost) cover
 
 ---
 
-## Why Work With ClickMasters on Your Cosmos Appchain
+## Why Choose ClickMasters as Your Cosmos SDK Development Company
 
 Choosing a partner for Cosmos SDK appchain development means choosing who will make decisions you'll live with for years: parameters, keys, upgrade paths. Here is how we approach that responsibility:
 - **Engineering-first advice.** We start by asking whether you need a chain at all. We document the trade-offs so your team can defend the decision to investors, regulators or your board.
 - **Built on the current stack.** We target supported release lines of the SDK, CometBFT, IBC, CosmWasm and Cosmos EVM, and we track deprecations and retracted releases. Your chain won't launch on software that is about to lose security support.
 - **Full lifecycle in one team.** Architecture, Go modules, smart contracts, economics, infrastructure, launch and operations. You don't have to integrate four vendors at the riskiest moment of the project.
 - **Security as a process.** Threat modelling, simulation, multi-chain testing, independent audits and conservative launch controls.
-- **Broader blockchain depth.** As a [Cosmos blockchain development company](/services/blockchain-development-services) that also delivers EVM, DeFi, wallet and enterprise systems, we can help when your appchain must reach Ethereum-based users and products.
+- **Broader blockchain depth.** As a [blockchain development company](/services/blockchain-development-services) that also delivers EVM, DeFi, wallet and enterprise systems, we can help when your appchain must reach Ethereum-based users and products.
 - **You own what we build.** Specifications, source code, runbooks and operational procedures are documented and handed over, so your team can run the chain without depending on us.
 
 > **[EDITOR NOTE — remove before publishing]:** Verified evidence will carry the most weight in this section. Competitors claim "50+ chains" without naming one, so specific, checkable facts will set ClickMasters apart. Supply any of the following that are **true and publishable**:
@@ -583,7 +583,7 @@ The Cosmos SDK is the Go framework for the chain's application logic. CometBFT i
 The Cosmos SDK uses Go. Each chain usually secures itself with its own validators, interoperates through IBC, and upgrades by swapping the node binary at a governance-approved height. Substrate uses Rust with a WebAssembly runtime, typically takes security from the Polkadot relay chain, uses XCM, and supports forkless runtime upgrades. See our [Polkadot and Substrate development](/technologies/polkadot-development) page for that path.
 
 ### Which Cosmos SDK and CometBFT versions will you build on?
-We use a currently supported release family and choose the exact version based on your execution environment. For example, CosmWasm chains are limited by the latest wasmd release. We avoid retracted releases and plan your first upgrade before the chosen line reaches end of life.
+We use a currently supported release family and choose the exact version based on your execution environment. For example, CosmWasm chains follow the wasmd release line paired with the SDK (as of December 2026, Cosmos SDK v0.55.x, CometBFT v0.40.x and wasmd v0.80.x form the supported set). We avoid retracted releases and plan your first upgrade before the chosen line reaches end of life.
 
 ### Do we need our own validators, and can you provide or run nodes?
 A public proof-of-stake chain needs independent validators, and recruiting them is part of the launch plan. A permissioned chain uses a known group of organisations under proof of authority. We can deploy and operate the non-validator infrastructure (RPC, archive, relayer and monitoring nodes). We also prepare documentation and onboarding for the validators who will secure the network.
@@ -635,4 +635,4 @@ Tell us what you are building. In a free architecture review we will:
 
 *No commitment required.*
 
-*Technical details reviewed: November 2026.*
+*Technical details reviewed: December 2026.*

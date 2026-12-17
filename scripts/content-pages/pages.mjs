@@ -61,16 +61,16 @@ export const PAGES = [
     source: "cosmos-sdk-appchain-seo/05-new-cosmos-appchain-content.md",
     h1: "Cosmos SDK Appchain Development Services",
     path: "/services/cosmos-sdk-appchain-development",
-    navLabel: "Custom Blockchain Development",
+    navLabel: "Cosmos SDK Appchain Development",
     kicker: "Custom Blockchain Development",
     breadcrumb: [
       { name: "Home", path: "/" },
       { name: "Services", path: "/services" },
     ],
     meta: {
-      title: "Cosmos SDK Appchain Development Services",
+      title: "Cosmos SDK Appchain Development Company",
       description:
-        "Build a sovereign Cosmos SDK appchain: custom Go modules, CometBFT, IBC to Cosmos and Ethereum, validators and mainnet launch. Book an architecture review.",
+        "Cosmos SDK appchain development: custom Go modules, CometBFT consensus, IBC integration, tokenomics and secure mainnet launch. Book an architecture review.",
     },
     imageDir: "cosmos-sdk-appchain",
     og: "cosmos-sdk-appchain-development-og.webp",
@@ -130,16 +130,16 @@ export const PAGES = [
     source: "web3-mobile-app-seo/05-new-web3-mobile-app-content.md",
     h1: "Web3 Mobile App Development Services",
     path: "/services/web3-mobile-app-development",
-    navLabel: "Blockchain App Development",
+    navLabel: "Web3 Mobile App Development",
     kicker: "Blockchain App Development",
     breadcrumb: [
       { name: "Home", path: "/" },
       { name: "Services", path: "/services" },
     ],
     meta: {
-      title: "Web3 Mobile App Development for iOS & Android",
+      title: "Web3 Mobile App Development Company",
       description:
-        "Web3 mobile app development for iOS and Android: wallet connection, embedded wallets, smart contract integration and secure signing. Book a free call.",
+        "Web3 mobile app development for iOS and Android: wallet integration, smart contracts, multi-chain support and clear transaction signing. Book a free call.",
     },
     imageDir: "web3-mobile-app",
     og: "og-web3-mobile-app-development.webp",
@@ -4105,6 +4105,47 @@ export const PAGES = [
         heading: "An Exception and Approval Workflow",
         file: "grant-shared-cost-allocation-workflow.webp",
         alt: "Grant shared-cost allocation workflow in the accounting process: expense source, cost classification, allocation basis, grant-level expense split, duplicate and budget checks, approval, accounting reconciliation and audit evidence, with exceptions returned for review; below it, a separate optional blockchain audit-trail layer records only hashes of approved allocation batches, signed approvals and corrections, and does not decide allowability",
+      },
+    ],
+  },
+  {
+    key: "blog-concentrated-liquidity-strategy-backtesting",
+    source:
+      "blog-concentrated-liquidity-strategy-backtesting-seo/11-page-content.md",
+    h1: "How to Backtest Concentrated Liquidity Strategies: Fees, Impermanent Loss, LVR and Rebalancing Costs",
+    path: "/blogs/concentrated-liquidity-strategy-backtesting",
+    navLabel: "Concentrated Liquidity Backtesting",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "How to Backtest Concentrated Liquidity Strategies",
+      description:
+        "How to backtest concentrated liquidity LP strategies: event data, fees after protocol fees, IL vs LVR, rebalancing costs, stress tests and overfitting.",
+    },
+    imageDir: "blogs/concentrated-liquidity-strategy-backtesting",
+    og: "og-concentrated-liquidity-strategy-backtesting.webp",
+    hero: {
+      file: "concentrated-liquidity-backtesting-hero.webp",
+      alt: "How to backtest concentrated liquidity strategies: a headline APR of 147% becomes $10,153 of fees in 30 days on $100,000, measured against a hold benchmark with impermanent loss and against a rebalancing benchmark with loss-versus-rebalancing, after gas and swap costs",
+    },
+    images: [
+      {
+        heading: "Designing a Backtesting Framework",
+        file: "concentrated-liquidity-backtesting-architecture.webp",
+        alt: "Concentrated liquidity backtesting architecture in seven stages: historical blockchain data (swaps, liquidity events, fee changes, gas, external prices) feeds pool-state reconstruction, then strategy simulation using only past data, position management with exact token amounts, fee calculation per swap after the protocol fee, cost calculation for gas, swap fees, slippage and failed transactions, and performance evaluation against hold and rebalancing benchmarks; reconstruction is checked against on-chain state",
+      },
+      {
+        heading: "A Worked Example: Gross Fees Versus Net LP Performance",
+        file: "concentrated-liquidity-backtesting-two-benchmarks.webp",
+        alt: "The same $12,474 net P&L explained two ways for an illustrative ETH/USDC ±10% position over 30 days: against holding, hold P&L $7,398 plus fees $10,153 minus impermanent loss $5,076; against rebalancing, rebalancing P&L $8,628 plus fees $10,153 minus LVR $6,307; subtracting both losses gives a wrong −$1,230",
+      },
+      {
+        heading: "Backtest Limitations and Overfitting",
+        file: "concentrated-liquidity-backtesting-overfitting.webp",
+        alt: "Overfitting a concentrated liquidity range width in an illustrative model: tuned on calm paths with 45% volatility, a ±2% re-centring range earned $31,335 mean edge versus rebalancing while ±30% earned $2,659; on turbulent test paths with 90% volatility and unchanged fees, ±2% lost $17,351 and ±30% lost $1,660, so the width that won training lost most in testing",
       },
     ],
   },

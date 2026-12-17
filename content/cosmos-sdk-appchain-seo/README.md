@@ -43,3 +43,13 @@
 - **Keyword metrics:** no keyword tool was available. The Ubersuggest connector needs authorisation in claude.ai connector settings. Volume and difficulty are qualitative estimates and must be confirmed in Keyword Planner, Semrush or Search Console.
 - **Competitor pages:** 8 ranking pages could not be fetched (403, 404 or DNS errors); see 01 §2.
 - **Version facts** were accurate on 26 Nov 2026. The Cosmos stack changes quickly, so re-verify before publishing.
+
+## Optimisation pass, 17 Dec 2026
+- **Metadata:** title "Cosmos SDK Appchain Development Company | Clickmasters" (554px, fits 561px); description rewritten to 155 chars around the primary keyword, CometBFT, IBC integration and tokenomics.
+- **Breadcrumb:** the last crumb (visible and in BreadcrumbList schema) now reads "Cosmos SDK Appchain Development" instead of "Custom Blockchain Development" (`navLabel` in scripts/content-pages/pages.mjs).
+- **Facts refreshed** against docs.cosmos.network "Supported Versions" and CosmWasm/wasmd releases: the supported set is SDK v0.55.x, CometBFT v0.40.x and wasmd v0.80.x (v0.80.0 released 14 Dec 2026). The "wasmd on SDK v0.54" and "once wasmd supports v0.55" lines were outdated. The ICS sentence is now limited to what is confirmed: Gaia v27 disabled new consumer chains, and module removal follows offboarding. Leap's 28 May 2026 shutdown was confirmed.
+- **Keywords in headings:** "CosmWasm Development and Cosmos EVM: Choosing a Smart Contract Layer", "Cosmos Blockchain Development Cost and Timeline", "Why Choose ClickMasters as Your Cosmos SDK Development Company". The intro now mentions Cosmos SDK developers and CosmWasm development.
+- **Claim removed:** "Free 30-minute session with an engineer" is now "Free 30-minute strategy call. NDA signed before the first meeting." (the owner-confirmed wording). Put "engineer" back only if the owner confirms it.
+- **Anchor fix:** "Cosmos blockchain development company" linked to the generic /services/blockchain-development-services page. It now reads "blockchain development company".
+- **Shared fix (components/content-page/Blocks.tsx):** ordered-list badge numbers were real DOM text, so snippets and copy-paste read "1Threat modelling". The number is now drawn by CSS (`data-n` + `::before`, `aria-hidden`). It looks the same on every content page.
+- **Still open, owner input needed:** see the EDITOR NOTE blocks at lines 24, 404, 451, 480, 503, 543 and 559 of 05 (they do not render).

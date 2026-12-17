@@ -7279,6 +7279,13 @@ const rawServices: RawService[] = [
           "Rebalancing costs gas + potential slippage on position changes. For most strategies: rebalance when yield differential exceeds 1% APY AND the gas cost of rebalancing is less than 1 week of yield improvement. In practice: weekly rebalancing on L1, daily on L2 (lower gas).",
       },
     ],
+    relatedGuides: [
+      {
+        label: "How to backtest concentrated liquidity strategies",
+        href: "/blogs/concentrated-liquidity-strategy-backtesting",
+        desc: "How to compare LP strategies before allocating capital: fees after protocol fees, IL vs LVR, rebalancing costs and overfitting.",
+      },
+    ],
     cta: {
       text: "Book a Free Strategy Call →",
       type: "primary",
@@ -8299,6 +8306,13 @@ const rawServices: RawService[] = [
         question: "Does impermanent loss disappear if I wait long enough?",
         answer:
           "Only if prices return to entry levels. In practice, ETH has historically trended up over 4-year periods — meaning long-term ETH/USDC LPs have experienced more IL than if they had just held. Short-duration LP positions in high-fee pools can capture more in fees than they lose to IL, but this requires active management.",
+      },
+    ],
+    relatedGuides: [
+      {
+        label: "How to backtest concentrated liquidity strategies",
+        href: "/blogs/concentrated-liquidity-strategy-backtesting",
+        desc: "Backtest it net of IL, LVR and costs: hold and rebalancing benchmarks, event data, stress and out-of-sample tests.",
       },
     ],
     cta: {

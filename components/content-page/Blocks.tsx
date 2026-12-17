@@ -87,9 +87,12 @@ function List({ list, nested = false }: { list: ListBlock; nested?: boolean }) {
       <ol className={`${nested ? "mt-3" : "my-6"} space-y-3`}>
         {list.items.map((it, i) => (
           <li key={i} className="flex gap-4">
-            <span className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-amber-base/10 text-xs font-bold text-amber-700 ring-1 ring-amber-base/25">
-              {i + 1}
-            </span>
+            {/* Number drawn by CSS so it is not glued to the item text ("1Threat…") in snippets and copy-paste; the <ol> already conveys order. */}
+            <span
+              aria-hidden="true"
+              data-n={i + 1}
+              className="mt-0.5 flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-amber-base/10 text-xs font-bold text-amber-700 ring-1 ring-amber-base/25 before:content-[attr(data-n)]"
+            />
             <div className="min-w-0 flex-1 leading-7 text-text-secondary">
               <Inlines nodes={it.c} />
               {it.children && <List list={it.children} nested />}

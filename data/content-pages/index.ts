@@ -233,6 +233,7 @@ const pages: ContentPageData[] = [
   require("./blog-walletconnect-deep-link-testing.json"),
   require("./blog-medical-device-traceability-data-validation.json"),
   require("./blog-nonprofit-grant-cost-allocation.json"),
+  require("./blog-concentrated-liquidity-strategy-backtesting.json"),
 ];
 /* eslint-enable @typescript-eslint/no-require-imports */
 

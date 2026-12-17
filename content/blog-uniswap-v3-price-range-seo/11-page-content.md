@@ -267,6 +267,7 @@ The maths of a range is the same, but v4 pools can use any tick spacing the crea
 - [Concentrated liquidity market making](/services/concentrated-liquidity-market-making): range strategies, LP vaults, rebalancing keepers and v4 hooks we build
 - [Impermanent loss deep dive](/services/defi-impermanent-loss-deep-dive): the divergence-loss formula and mitigation
 - [MEV protection](/services/defi-mev-protection): keeping rebalances from being sandwiched
+- [How to backtest concentrated liquidity strategies](/blogs/concentrated-liquidity-strategy-backtesting): testing a range strategy against hold and rebalancing benchmarks, with every cost
 - [DeFi development company](/services/defi-development-company): AMMs, lending, yield and perpetuals
 - [DeFi yield calculator](/calculators/defi-yield-calculator): quick yield estimates
 - [How to launch a token](/howto/how-to-launch-a-token): launch liquidity and single-sided ranges

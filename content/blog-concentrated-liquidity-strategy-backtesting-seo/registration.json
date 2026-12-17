@@ -1,0 +1,20 @@
+{
+  "key": "blog-concentrated-liquidity-strategy-backtesting",
+  "source": "blog-concentrated-liquidity-strategy-backtesting-seo/11-page-content.md",
+  "path": "/blogs/concentrated-liquidity-strategy-backtesting",
+  "note": "Authoritative entry in scripts/content-pages/pages.mjs; also data/content-pages/index.ts, data/content-pages/paths.json, data/blogs.ts, config/title-overrides-2026.ts, BlogUrls.md.",
+  "titleOverride": "Concentrated Liquidity Backtesting Guide | Clickmasters",
+  "blog": {
+    "slug": "concentrated-liquidity-strategy-backtesting",
+    "category": "Guides",
+    "author": "Clickmasters Blockchain Team",
+    "datePublished": "2026-12-17",
+    "readMinutes": 24,
+    "services": [
+      "/services/concentrated-liquidity-market-making",
+      "/services/defi-impermanent-loss-deep-dive",
+      "/services/defi-yield-strategy-optimization",
+      "/services/defi-mev-protection"
+    ]
+  }
+}

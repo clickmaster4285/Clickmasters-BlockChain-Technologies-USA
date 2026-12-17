@@ -1,0 +1,163 @@
+# Illustrative concentrated-liquidity backtest (ClickMasters blog, Dec 2026).
+# Pure Python 3, no dependencies:  python backtest.py.txt
+# Every number in the article comes from this file. All inputs are ILLUSTRATIVE,
+# not market data and not client results.
+import math, random, statistics as st
+
+# ---------------- assumptions ----------------
+P0      = 3000.0      # ETH price in USDC at start
+V0      = 100_000.0   # USDC value deposited
+DAYS    = 30
+STEP_M  = 5           # minutes per step
+SIGMA   = 0.60        # annual volatility of ETH/USDC (base case)
+F_GROSS = 0.096       # full-range-equivalent LP fee yield per year, before protocol fee
+PROTO   = 0.25        # v3 0.05% tier: protocol takes 0.0125% of 0.05% = 25% of LP fees
+GAS_UNITS = 775_000   # mint ~430k + burn/collect ~215k + swap ~130k (illustrative)
+GWEI    = 5.0         # base gas price
+SWAP_FEE= 0.0005      # pool fee paid on the re-centring swap
+IMPACT  = 0.0003      # slippage / price impact on that swap (illustrative)
+YEAR_M  = 365*24*60
+N_STEPS = DAYS*24*60//STEP_M
+DT      = STEP_M/YEAR_M
+
+def amounts(L, P, pa, pb):
+    sp, sa, sb = math.sqrt(P), math.sqrt(pa), math.sqrt(pb)
+    if P <= pa: return L*(1/sa-1/sb), 0.0
+    if P >= pb: return 0.0, L*(sb-sa)
+    return L*(1/sp-1/sb), L*(sp-sa)
+
+def liquidity_for_value(V, P, pa, pb):
+    x, y = amounts(1.0, P, pa, pb)
+    return V/(x*P+y)
+
+def path(seed, sigma=SIGMA, mu=0.0, jump=None):
+    rnd = random.Random(seed); p=[P0]; s=sigma*math.sqrt(DT)
+    for i in range(N_STEPS):
+        r = rnd.gauss((mu-0.5*sigma*sigma)*DT, s)
+        if jump and i == jump[0]: r += math.log(1+jump[1])
+        p.append(p[-1]*math.exp(r))
+    return p
+
+def gas_usd(P, gwei): return GAS_UNITS*gwei*1e-9*P
+
+def run(prices, width, mode="fixed", f_gross=F_GROSS, proto=PROTO, gwei=GWEI,
+        k_vol=None, out_wait_steps=12, apply_proto=True):
+    """mode: fixed | reset (re-centre after price has been out of range for out_wait_steps)
+       | vol (reset, with width = k_vol * trailing 24h realised vol * sqrt(7d))"""
+    f = f_gross*(1-proto) if apply_proto else f_gross
+    DT = DAYS/365/(len(prices)-1)               # step length follows the sampling of the input path
+    P = prices[0]
+    pa, pb = P*(1-width), P*(1+width)
+    L = liquidity_for_value(V0, P, pa, pb)
+    x0, y0 = amounts(L, P, pa, pb)              # hold benchmark = initial tokens
+    fees = gas = swapcost = 0.0; rebal = 0; inrange = 0; out_for = 0
+    lvr = 0.0; rebal_pnl = 0.0
+    rets = []
+    for i in range(1, len(prices)):
+        Pp, P = prices[i-1], prices[i]
+        x, y = amounts(L, Pp, pa, pb)
+        Vprev = x*Pp + y
+        rebal_pnl += x*(P-Pp)                   # benchmark keeps the LP's token mix, trades at market
+        x1, y1 = amounts(L, P, pa, pb); Vnow = x1*P + y1
+        lvr += x*(P-Pp) - (Vnow - Vprev)        # loss versus rebalancing on this step
+        rets.append(math.log(P/Pp))
+        if pa < P < pb:
+            inrange += 1; out_for = 0
+            fees += f*2*L*math.sqrt(P)*DT        # fee per unit L scales with the full-range value 2L*sqrt(P)
+        else:
+            out_for += 1
+        if mode in ("reset","vol") and out_for >= out_wait_steps:
+            w = width
+            if mode == "vol":
+                look = rets[-288:]
+                rv = st.pstdev(look)/math.sqrt(DT) if len(look) > 10 else SIGMA
+                w = min(0.5, max(0.02, k_vol*rv*math.sqrt(7/365)))
+            g = gas_usd(P, gwei)
+            npa, npb = P*(1-w), P*(1+w)
+            Lt = liquidity_for_value(1.0, P, npa, npb); xt, yt = amounts(Lt, P, npa, npb)
+            ratio_x = xt*P/(xt*P+yt)              # share of value the new range needs in ETH
+            Vpos = Vnow
+            swap_notional = abs(ratio_x*Vpos - x1*P)
+            c = swap_notional*(SWAP_FEE+IMPACT)
+            Vpos -= c + g
+            gas += g; swapcost += c; rebal += 1; out_for = 0
+            pa, pb, L = npa, npb, liquidity_for_value(Vpos, P, npa, npb)
+    xe, ye = amounts(L, prices[-1], pa, pb)
+    Vend = xe*prices[-1] + ye
+    hold = x0*prices[-1] + y0
+    net = Vend + fees - V0                       # costs are already inside Vend
+    return dict(net=net, fees=fees, gas=gas, swap=swapcost, rebal=rebal,
+                tir=inrange/(len(prices)-1), lvr=lvr, rebal_pnl=rebal_pnl,
+                hold_pnl=hold-V0, vs_hold=Vend+fees-hold, Vend=Vend, hold=hold,
+                il_vs_hold=hold-(Vend+gas+swapcost))
+
+def ce(w):
+    P=1; pa=1-w; pb=1+w
+    return 2/(2-1/math.sqrt(pb)-math.sqrt(pa))
+
+STRATS = [("Fixed ±10%", 0.10, "fixed", None),
+          ("Reset ±3%", 0.03, "reset", None),
+          ("Wide ±30%", 0.30, "fixed", None),
+          ("Reset ±10%", 0.10, "reset", None),
+          ("Vol-adjusted (k=2)", 0.10, "vol", 2.0)]
+
+def pct(a, q):
+    a = sorted(a); return a[int(q*(len(a)-1))]
+
+def mc(n=200, label="base", **kw):
+    sig = kw.pop("sigma", SIGMA); jump = kw.pop("jump", None); mu = kw.pop("mu", 0.0)
+    out = {}
+    for name, w, mode, k in STRATS:
+        res = [run(path(s, sig, mu, jump), w, mode, k_vol=k, **kw) for s in range(n)]
+        out[name] = res
+    print(f"\n== Monte Carlo: {label} ({n} paths, {DAYS} days, sigma={sig:.0%}, gwei={kw.get('gwei',GWEI)})")
+    print(f"{'strategy':20} {'edge vs hold (med)':>18} {'edge vs rebal (med)':>19} {'p5':>8} {'p95':>8} {'fees':>7} {'LVR':>7} {'costs':>6} {'TIR':>5} {'rebal':>6}")
+    for name in out:
+        r = out[name]
+        edge = [q['fees']-q['lvr']-q['gas']-q['swap'] for q in r]
+        print(f"{name:20} {st.median([q['vs_hold'] for q in r]):18,.0f} {st.median(edge):19,.0f} {pct(edge,.05):8,.0f} {pct(edge,.95):8,.0f} "
+              f"{st.mean([q['fees'] for q in r]):7,.0f} {st.mean([q['lvr'] for q in r]):7,.0f} {st.mean([q['gas']+q['swap'] for q in r]):6,.0f} "
+              f"{st.mean([q['tir'] for q in r]):5.0%} {st.mean([q['rebal'] for q in r]):6.1f}")
+    return out
+
+if __name__ == "__main__":
+    print("CE ±10% =", round(ce(0.10),1), " CE ±30% =", round(ce(0.30),1))
+    print("Headline APR shown for ±10% (gross fee yield x CE):", f"{F_GROSS*ce(0.10):.0%}",
+          " after protocol fee:", f"{F_GROSS*(1-PROTO)*ce(0.10):.0%}")
+    print("LVR full range per year sigma^2/8 =", f"{SIGMA**2/8:.2%}")
+    print("gas per rebalance at 5 gwei, ETH 3000: $", round(gas_usd(3000,5),2), " at 50 gwei: $", round(gas_usd(3000,50),2))
+    # ---- worked example: one seeded path ----
+    SEED = 7
+    pr = path(SEED)
+    print(f"\n== Worked example, seed {SEED}: start {pr[0]:.0f}, end {pr[-1]:.2f}, min {min(pr):.0f}, max {max(pr):.0f}")
+    for name, w, mode, k in STRATS:
+        r = run(pr, w, mode, k_vol=k)
+        g = run(pr, w, mode, k_vol=k, apply_proto=False)
+        print(f"{name:20} fees {r['fees']:8,.0f} (no proto {g['fees']:8,.0f}) TIR {r['tir']:.1%} rebal {r['rebal']:3d} "
+              f"gas {r['gas']:7,.0f} swap {r['swap']:7,.0f} Vend {r['Vend']:10,.0f} hold {r['hold']:10,.0f} "
+              f"| net {r['net']:8,.0f} hold_pnl {r['hold_pnl']:8,.0f} vs_hold {r['vs_hold']:8,.0f} "
+              f"| rebalPnL {r['rebal_pnl']:8,.0f} LVR {r['lvr']:7,.0f} check {r['rebal_pnl']-r['lvr']+r['fees']-r['gas']-r['swap']-r['net']:6.1f} "
+              f"| IL(vs hold, ex-costs) {r['il_vs_hold']:7,.0f}")
+    # ---- sampling error: same path, 5-minute vs hourly vs daily observations ----
+    print("\n== Sampling: same seed-7 path, fixed ±10%")
+    for lab, k in [("5-minute", 1), ("hourly", 12), ("daily", 288)]:
+        sub = pr[::k]
+        r = run(sub, 0.10, "fixed")
+        print(f"{lab:9} points {len(sub):5d} TIR {r['tir']:.1%} fees {r['fees']:8,.0f} LVR {r['lvr']:7,.0f}")
+    # ---- overfitting: tune reset width on a calm regime, test on a volatile one ----
+    print("\n== Overfitting: reset strategy width tuned on sigma=45% paths, tested on sigma=90% paths (mean edge vs rebalancing)")
+    widths = [0.02, 0.03, 0.05, 0.10, 0.15, 0.20, 0.30]
+    def edge_mean(sig, w, seeds):
+        rs = [run(path(s, sig), w, "reset") for s in seeds]
+        return st.mean([q['fees']-q['lvr']-q['gas']-q['swap'] for q in rs]), st.mean([q['rebal'] for q in rs])
+    tr = {w: edge_mean(0.45, w, range(1000, 1060)) for w in widths}
+    te = {w: edge_mean(0.90, w, range(2000, 2060)) for w in widths}
+    for w in widths:
+        print(f"±{w:.0%}: train {tr[w][0]:8,.0f} ({tr[w][1]:5.1f} rebal)  test {te[w][0]:8,.0f} ({te[w][1]:5.1f} rebal)")
+    bt = max(widths, key=lambda w: tr[w][0]); bo = max(widths, key=lambda w: te[w][0])
+    print(f"best on train ±{bt:.0%} -> test {te[bt][0]:,.0f}; best on test ±{bo:.0%} -> {te[bo][0]:,.0f}")
+    mc(200, "base")
+    mc(200, "high volatility", sigma=1.20)
+    mc(200, "low volume (fee yield halved)", f_gross=F_GROSS/2)
+    mc(200, "high gas 50 gwei", gwei=50)
+    mc(200, "-20% jump on day 10", jump=(N_STEPS//3, -0.20))
