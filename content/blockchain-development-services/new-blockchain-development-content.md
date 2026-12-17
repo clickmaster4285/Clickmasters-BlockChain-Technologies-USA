@@ -1,8 +1,8 @@
 <!--
 PAGE: https://clickmastersblockchaintechnologies.com/services/blockchain-development-services
-SEO TITLE: Blockchain Development Services for Business | ClickMasters
-META DESCRIPTION: End-to-end blockchain development services: feasibility, architecture, smart contracts, dApps, integrations, security testing and operations.
-REVISED: 12 December 2026 (SEO audit; see content/blockchain-development-services/12-dec-2026-audit.md)
+SEO TITLE: Blockchain Development Services | Clickmasters
+META DESCRIPTION: Blockchain development services: smart contracts, dApps, enterprise networks, backend integrations and secure infrastructure, from architecture to launch.
+REVISED: 12 December 2026 (SEO audit; see content/blockchain-development-services/12-dec-2026-audit.md); 17 December 2026 (accuracy and audit-positioning pass; see README section in 12-dec-2026-audit.md)
 Notes for the web team:
 - Markdown links are the recommended internal links. See internal-linking-recommendations.md.
 - "IMAGE n" comments mark recommended image placements. Alt text is in seo-metadata-and-optimization.md.
@@ -19,7 +19,7 @@ Before any of that, we help you settle the question that decides whether a proje
 **[Book a scoping call](/contact)** · [See how we work](#how-we-build)
 
 - **Architecture before code.** Network choice, contract design and key management are decided and documented before the first sprint.
-- **Security in every phase.** Threat modelling, fuzz and invariant testing, and audit preparation are part of the build, not an add-on at the end.
+- **Security in every phase.** Threat modelling, fuzz and invariant testing, peer review and audit preparation are part of the build, not an add-on at the end. For contracts we write, we recommend an independent external audit.
 - **Built to be operated.** You get the source code, test suites, deployment scripts, monitoring and runbooks along with the product, so launch day isn't the last time anyone understands the system. [See exactly what you receive](#what-you-receive).
 
 > - **What we build:** smart contracts, dApps, backend and indexing services, wallet experiences, and integrations for public, L2, and permissioned networks.
@@ -49,14 +49,14 @@ Our blockchain development services are built around getting those early decisio
 
 ## When Blockchain Is the Right Choice, and When It Isn't
 
-A blockchain is a shared database that no single party controls, where every change is signed, ordered and permanently recorded. That property is valuable in some situations and expensive overhead in others. We would rather tell you that in the first call than six months into a build.
+A blockchain is a shared ledger where changes are signed, ordered and hard to alter after the fact. Who controls it depends on the type. On a **public blockchain** such as Ethereum or Solana, anyone can read and transact, and an open set of validators secures the network. A **private or permissioned network** limits who can validate, write and read to approved organizations, and a **consortium network** is a permissioned network governed jointly by its members. **Hybrid architectures** combine the two. Governance, validator permissions and how easily history can be changed differ across these types, so "tamper-evident" means something different on each. That property is valuable in some situations and expensive overhead in others. We would rather tell you that in the first call than six months into a build.
 
 **Blockchain is usually a strong fit when:**
 
 - **Several parties who don't fully trust each other need the same record.** Think suppliers, shippers and buyers tracking the same consignment, or banks settling with each other. Today, each keeps its own copy and spends time reconciling them.
 - **Assets or rights need to move between parties without an intermediary checking every step.** Payments, tokenized securities, loyalty points, in-game items and digital collectibles all fit here.
 - **Rules need to be enforced by code anyone can inspect.** Escrow releases, royalty splits, vesting schedules and lending collateral rules are good examples.
-- **Users should hold their own assets.** Self-custody, portability between apps, and ownership that survives your company's decisions are features only a public blockchain provides.
+- **Users should hold their own assets.** Self-custody means users control their own keys, which is possible on public and permissioned networks alike. Portability between apps, and ownership that survives your company's decisions, depend on an open network and shared standards, which is where public blockchains are strongest.
 - **A tamper-evident audit trail is a commercial or regulatory requirement,** and your current approach depends on logs that the system's operator could edit.
 
 **Blockchain is usually a poor fit when:**
@@ -97,11 +97,15 @@ On-chain code is often the smallest part of a blockchain product. Around it sits
 
 Our blockchain software development work includes:
 
-- **Backend services** in Node.js with REST and GraphQL APIs, built to handle the realities of blockchains: pending transactions, chain reorganizations, RPC outages and retries that must never double-spend.
+- **Backend services** in Node.js with REST and GraphQL APIs, built to handle the realities of blockchains: pending transactions, chain reorganizations, RPC outages and retries. Retries must not repeat a business action, such as crediting an account twice, and must not submit the same transfer twice; transaction nonces and contract-level checks prevent the on-chain side of that.
 - **Indexing and data layers** using The Graph, PostgreSQL and Redis, so dashboards and search stay fast without querying the chain on every page load.
 - **Web applications** in React and Next.js, and **mobile apps** in React Native or Flutter.
 - **Wallet connection and transaction UX** that explains what users are signing, shows clear pending and confirmed states, and recovers gracefully when something fails.
 - **Admin and operations consoles** with role-based access, so your team can manage the product without touching raw contract calls.
+
+## Smart Contract, dApp and Web3 Development
+
+The on-chain layer and the products built directly on it.
 
 ### Smart Contract Development
 
@@ -119,15 +123,19 @@ That includes wallet onboarding (including embedded and smart contract wallets f
 
 ### Web3 Product Development
 
-Web3 products put ownership and participation at the center: token-gated communities, DAO governance, creator platforms, on-chain loyalty and reputation systems. Success depends as much on incentive design and onboarding as on code, so we work through token flows, governance rules and abuse scenarios with you before building them. If you are looking for a DAO blockchain development company, ask how proposals, quorum and treasury permissions will be tested before launch.
+Web3 products put ownership and participation at the center: token-gated communities, DAO governance, creator platforms, on-chain loyalty and reputation systems. Success depends as much on incentive design and onboarding as on code, so we work through token flows, governance rules and abuse scenarios with you before building them. If you are planning a DAO, ask any development partner how proposals, quorum and treasury permissions will be tested before launch.
 
 Explore our [Web3 development services](/services/web3-development-company) for the full scope.
+
+## Enterprise Blockchain, Consulting and Integration Services
+
+Work for organizations that need permissioned networks, an architecture decision, or blockchain connected to the systems they already run.
 
 ### Enterprise Blockchain Development
 
 Enterprise projects bring different priorities: known participants, data privacy, integration with identity providers, auditability for regulators, and governance across organizations that may also be competitors. We design permissioned networks where each participant sees only the data they're entitled to, and where joining, leaving and upgrading follow rules everyone has agreed in advance.
 
-This is usually what teams mean when they look for a private blockchain development company: a network that only approved organizations can join and read. Common enterprise patterns we build include multi-party document and workflow tracking, inter-company settlement, provenance records and tamper-evident audit trails. Our [enterprise blockchain solutions](/services/enterprise-blockchain-solutions) page covers this in detail.
+This is usually what teams mean by a private blockchain: a network that only approved organizations can join and read. Common enterprise patterns we build include multi-party document and workflow tracking, inter-company settlement, provenance records and tamper-evident audit trails. Our [enterprise blockchain solutions](/services/enterprise-blockchain-solutions) page covers this in detail.
 
 ### Blockchain Consulting and Architecture
 
@@ -141,8 +149,8 @@ A blockchain that doesn't connect to your existing systems becomes one more silo
 
 Good integration on a blockchain has specific requirements:
 
-- **Wait for finality before acting.** Don't ship goods or credit an account on a transaction that could still be reorganized away.
-- **Make every handler idempotent,** so a retried event never creates a duplicate payment or record.
+- **Match confirmation thresholds to the risk.** How long to wait before acting depends on the network's finality, the transaction's value and what the business action is. A low-value notification can act on inclusion; shipping goods or crediting a large deposit should wait until a reorganization is no longer a realistic risk.
+- **Make every event handler idempotent,** so a retried or re-delivered event never creates a duplicate payment or record in your systems. Idempotency protects your off-chain records; preventing a duplicate on-chain transfer is a separate job, handled by nonce management on the sending side and checks in the contract.
 - **Reconcile continuously** between on-chain state and your system of record, and alert someone when they diverge.
 - **Keep signing keys out of application servers,** using hardware-backed or managed key services with tight permissions.
 - **Treat oracles and bridges as part of your trust model.** An oracle feed or a cross-chain bridge can fail or be attacked independently of your contracts, so we document what each one is trusted to do, add sanity checks and limits, and plan what the system does when one misbehaves.
@@ -163,7 +171,7 @@ For focused product types, we have dedicated teams and service pages:
 | Accepting crypto and stablecoin payments | [Crypto payment gateway development](/services/crypto-payment-gateway-development) |
 | Blockchain games and in-game economies | [GameFi development](/services/gamefi-development-company) |
 
-If you need your own application-specific chain rather than contracts on an existing one, and are comparing a Cosmos blockchain development company with rollup providers, start with [Cosmos SDK appchain development](/services/cosmos-sdk-appchain-development).
+If you need your own application-specific chain rather than contracts on an existing one, and are weighing a Cosmos appchain against a rollup, start with [Cosmos SDK appchain development](/services/cosmos-sdk-appchain-development).
 
 **[Tell us what you're building, and we'll point you to the right team →](/contact)**
 
@@ -177,11 +185,11 @@ The network you choose sets your transaction costs, how fast transactions become
 
 | Network type | Examples we work with | Best suited to | Trade-offs to weigh |
 |---|---|---|---|
-| **Ethereum mainnet** | Ethereum | High-value assets, DeFi protocols, anything where maximum decentralization and liquidity matter | Higher and more variable fees. Blocks arrive every 12 seconds; full finality takes two epochs, about 13 minutes |
-| **Ethereum Layer 2 rollups** | Arbitrum, Optimism, Base | Consumer apps, payments, marketplaces and DeFi that need low fees and Ethereum compatibility | Security leans on Ethereum but adds sequencer, upgrade-key and bridge assumptions that differ per rollup; check each one's maturity stage on ETHBEAT (formerly L2BEAT). Optimistic rollups such as Arbitrum and OP Stack chains have a withdrawal challenge period of about seven days |
+| **Ethereum mainnet** | Ethereum | High-value assets, DeFi protocols, anything where maximum decentralization and liquidity matter | Higher and more variable fees. Blocks arrive every 12 seconds; finality normally takes two epochs, about 13 minutes, but it can take longer if the network has trouble finalizing |
+| **Ethereum Layer 2 rollups** | Arbitrum, Optimism, Base | Consumer apps, payments, marketplaces and DeFi that need low fees and Ethereum compatibility | Security leans on Ethereum but adds sequencer, upgrade-key and bridge assumptions that differ per rollup; check each one's maturity stage on ETHBEAT (formerly L2BEAT). A transaction is ordered by the rollup's sequencer within seconds, published to Ethereum later, and settled on Ethereum after that. On optimistic rollups such as Arbitrum and OP Stack chains, withdrawals through the rollup's own bridge wait out a challenge period, about seven days on the major rollups (each sets its own); third-party liquidity providers can pay out sooner for a fee |
 | **Other EVM networks** | Polygon, Avalanche | Products that want EVM tooling with a specific ecosystem, fee profile or the option of dedicated blockspace (e.g. Avalanche L1s) | Different security and decentralization profiles per network. Dedicated chains mean running or incentivizing validators |
-| **Solana** | Solana | High-throughput consumer apps, trading and payments where low latency and very low fees are central | Non-EVM: programs are written in Rust with a different account model, so tooling and audit expertise differ from Ethereum |
-| **Permissioned / enterprise ledgers** | Hyperledger Fabric, Hyperledger Besu (LF Decentralized Trust projects) | Consortiums and regulated workflows with known participants and strict data privacy needs | No public network effects or liquidity. You operate the network, and trust depends on consortium governance |
+| **Solana** | Solana | High-throughput consumer apps, trading and payments where low latency and very low fees are central | Non-EVM: programs are written in Rust with a different account model, so tooling and audit expertise differ from Ethereum. Fees and confirmation times vary with network load |
+| **Permissioned / enterprise ledgers** | Hyperledger Fabric, Hyperledger Besu (LF Decentralized Trust projects) | Consortiums and regulated workflows with known participants and strict data privacy needs | No public network effects or liquidity. You operate the network, finality depends on the consensus you configure, and trust depends on consortium governance and who runs validators |
 
 **How we make the call with you:**
 
@@ -201,7 +209,7 @@ Many production systems end up **hybrid**: a public chain for settlement and ass
 
 ## Our Blockchain Technology Stack
 
-We pick tools for reliability and auditability. Mature, widely reviewed tooling makes your code easier for auditors to assess and for future engineers to maintain.
+We pick tools for reliability and auditability. Mature, widely reviewed tooling makes your code easier for auditors to assess and for future engineers to maintain. The table lists the tools we choose from; each project uses the subset its network and product need.
 
 | Layer | Technologies | Why it matters |
 |---|---|---|
@@ -242,21 +250,21 @@ If one assumption carries most of the risk (a novel mechanism, an unproven integ
 
 ### 4. Iterative Build
 
-Development runs in short sprints with working software on a testnet at the end of each one. Every change goes through peer review and an automated pipeline that runs the full test suite, static analysis and gas reports.
+Development runs in short sprints with working software on a testnet at the end of each one. By default, changes go through peer review and an automated pipeline that runs the test suite, static analysis and gas reports.
 
 **You receive:** regular testnet demos, access to the repository and issue tracker, and visibility into progress against the plan.
 
 ### 5. Security Review and Launch Preparation
 
-Before mainnet, contracts are frozen and reviewed. For contracts that will hold meaningful value, we prepare an audit package and work with an independent audit firm, then fix and re-verify every finding. In parallel we write deployment scripts, configure multisig wallets for admin roles, set up monitoring and rehearse the launch on a testnet.
+Before mainnet, contracts are frozen and reviewed internally. For contracts that will hold meaningful value, we recommend an independent external audit: a team shouldn't audit its own code, so we don't. The audit isn't automatically part of every engagement; it is agreed in writing, priced by the audit firm, and we prepare the audit package and fix and re-verify every finding. In parallel we write deployment scripts, configure multisig wallets for admin roles, set up monitoring and rehearse the launch on a testnet.
 
-**You receive:** audit-ready documentation, remediation reports, deployment runbooks and a staged launch plan.
+**You receive:** audit-ready documentation, internal review notes, remediation reports for any audit, deployment runbooks and a staged launch plan.
 
 ### 6. Operate and Evolve
 
 After launch we monitor contracts, admin actions and infrastructure, respond to incidents, and ship upgrades through the governance process agreed in phase two. We also keep up with network upgrades and dependency changes that could affect your product.
 
-**You receive:** monitoring dashboards, an incident response runbook, and a roadmap for the next release.
+**You receive (when post-launch support is in scope):** monitoring dashboards, an incident response runbook, and a roadmap for the next release.
 
 For more detail on how projects run day to day, visit [our process](/process), including our [blockchain architecture design](/process/blockchain-architecture-design) and [smart contract audit process](/process/smart-contract-audit-process) pages.
 
@@ -268,17 +276,17 @@ Each phase above ends with a deliverable. By handover, a full build typically le
 |---|---|---|
 | Architecture documentation | Network choice and its rationale, on-chain and off-chain data split, contract architecture, admin roles, upgrade path, key management plan | Auditors, investors and future engineers can see why the system works the way it does |
 | Threat model | Who could profit from breaking the system, how, and which control addresses each risk | Makes the security review and audit scope concrete |
-| Source code and repositories | Contracts, backend, indexers, front ends and infrastructure code, in repositories your organization owns, with full history | You can run, audit, extend or hand over the product without us |
+| Source code and repositories | Contracts, backend, indexers, front ends and infrastructure code, in repositories under your organization's control as set out in the project agreement, with full history | You can run, audit, extend or hand over the product without us |
 | Test suites | Unit, integration, fuzz and invariant tests, with instructions to run them and the latest coverage and gas reports | Any engineer can check that a change did not break a core rule |
 | Deployment scripts | Reproducible scripts for every network, with the deployed addresses and verified source on the block explorer | Deployments can be repeated and checked, not reconstructed from memory |
-| Security findings and remediation | Internal review notes, the independent audit report where one is commissioned, and how each finding was fixed or accepted | A written record of what was found and what was done about it |
+| Security findings and remediation | Internal review notes, the independent audit report where an external audit is commissioned, and how each finding was fixed or accepted | A written record of what was found and what was done about it |
 | Integration documentation | API specifications, event schemas, finality and retry rules, and reconciliation procedures for each connected system | Your team can maintain and extend the integrations |
 | Monitoring configuration | Dashboards and alert rules for contracts, admin actions, RPC health and infrastructure | Problems are noticed by your team, not by your users |
 | Operational runbooks | Deployment, upgrade, key rotation, pause and incident response procedures | The first hour of an incident is spent acting, not working out who to call |
-| Admin and key setup | Admin roles held by multisig wallets and hardware or managed keys controlled by your organization, with signer procedures documented | No single person, including anyone at ClickMasters, can control the system alone |
+| Admin and key setup | Admin roles held by multisig wallets and hardware or managed keys controlled by your organization, with signer procedures documented | With independent signers, no single person, including anyone at ClickMasters, can act alone. How strong that is depends on the signer setup you choose |
 | Handover and support | Walkthrough sessions with your engineers and an agreed support arrangement after launch | Responsibilities and costs after go-live are clear before you launch |
 
-Smaller engagements, such as an architecture review or a single contract, receive the subset that applies. If you are comparing vendors, our guide on [how to choose a blockchain development company](/blogs/how-to-choose-a-blockchain-development-company) explains how to check these deliverables before you sign.
+Smaller engagements, such as an architecture review or a single contract, receive the subset that applies; monitoring, runbooks and post-launch support come with engagements that include operations. If you are comparing vendors, our guide on [how to choose a blockchain development company](/blogs/how-to-choose-a-blockchain-development-company) explains how to check these deliverables before you sign.
 
 ---
 
@@ -313,15 +321,20 @@ No honest team can promise a contract is unhackable. What we can do is shrink th
 - **Static analysis** in the CI pipeline to flag risky patterns automatically.
 - **End-to-end tests** of signing flows, error states and wallet interactions in the front end.
 
-### Independent Review
+### Internal Review and Independent Audits
 
-- Internal review by a second engineer who didn't write the code.
-- **Third-party audits** for value-bearing contracts, by an audit firm independent of our engineering team. We prepare the documentation auditors need, which makes audits faster and findings more useful. Whether you or we engage the firm is agreed in writing; either way you receive the full report. An audit reduces risk; it is not a guarantee that a contract cannot be exploited.
-- A remediation cycle with re-verification of each fix.
+Four levels of assurance are easy to confuse, so we keep them separate:
+
+- **Internal testing:** the unit, fuzz, invariant and forked-mainnet tests above.
+- **Peer review:** a second engineer who didn't write the code reviews it.
+- **Internal security assessment:** a focused review of the contracts and their integrations against known attack patterns before launch.
+- **Independent external audit:** a separate audit firm reviews the code. For contracts we write, we recommend one for anything that will hold value, because a team shouldn't audit its own code. It isn't automatically included in every engagement; whether you or we engage the firm is agreed in writing, and either way you receive the full report. We prepare the documentation auditors need, which makes audits faster and findings more useful, and run a remediation cycle with re-verification of each fix. An audit reduces risk; it is not a guarantee that a contract cannot be exploited.
+
+We also audit smart contracts written by other teams. See our [smart contract audit process](/process/smart-contract-audit-process).
 
 ### Operational Security
 
-- Admin and deployment keys held in **hardware wallets or managed key services,** never on developer machines or application servers.
+- Admin and deployment keys held in **hardware wallets or managed key services,** kept off developer machines and application servers as our standard practice.
 - **On-chain monitoring and alerting** for unusual transactions, large movements and every admin action.
 - An **incident response runbook** agreed before launch, so the first hour of an incident isn't spent working out who to call.
 - A recommendation on whether a **bug bounty** program makes sense for your risk profile.
@@ -397,7 +410,7 @@ Every blockchain project is priced on its scope, so any honest estimate starts w
 - **Number of user-facing surfaces:** web, mobile, admin console and partner portals each add design and engineering time.
 - **Integrations:** every connection to an ERP, banking system, KYC provider or oracle adds build and testing effort.
 - **Compliance features:** allowlists, transfer restrictions, screening and reporting.
-- **Third-party audits:** priced by the audit firm based on code size and complexity, and often booked weeks ahead, so we plan for them early.
+- **Independent external audits:** recommended for value-bearing contracts, priced separately by the audit firm based on code size and complexity, and often booked weeks ahead, so we plan for them early.
 - **Post-launch operations:** monitoring, infrastructure and ongoing development.
 
 **Typical scope stages (planning guide only):**
@@ -407,7 +420,7 @@ Every blockchain project is priced on its scope, so any honest estimate starts w
 | Feasibility and architecture | Should we build this, and how? | Workshops, architecture document, threat model, estimate | 1–3 weeks |
 | Proof of concept | Does the riskiest part work? | Core contract logic on a testnet, minimal interface | 3–6 weeks |
 | MVP | Will users adopt it? | Production-quality contracts, core app flows, basic admin, security review | 2–4 months |
-| Production platform | Can it scale and operate safely? | Full feature set, integrations, independent audit, monitoring, runbooks | 4–9 months |
+| Production platform | Can it scale and operate safely? | Full feature set, integrations, independent audit (commissioned separately), monitoring, runbooks | 4–9 months |
 | Enterprise or consortium network | Can multiple organizations run it together? | Permissioned network, governance, identity integration, multi-party onboarding | 6–12+ months |
 
 These ranges reflect common project shapes across the industry, not a quote. Your estimate comes after discovery, broken down by phase so you can see what each part costs. For more detail, see our [blockchain development cost guide](/cost/blockchain-development-cost), the [factors that drive blockchain development cost](/blogs/blockchain-development-cost-factors) and our [project calculators](/calculators).
@@ -435,7 +448,7 @@ These ranges reflect common project shapes across the industry, not a quote. You
 
 **EVM and non-EVM experience.** We build on Ethereum and EVM-compatible networks including Polygon, Avalanche, Arbitrum, Optimism and Base, on Solana, and on permissioned enterprise ledgers. So our network recommendation reflects your needs, not a single-chain preference.
 
-**Security in every phase.** Threat modelling, fuzz and invariant testing, multisig administration, audit preparation and post-launch monitoring are part of how we work on every value-bearing project.
+**Security in every phase.** Threat modelling, fuzz and invariant testing, multisig administration, audit preparation and post-launch monitoring are part of how we work on every value-bearing project. We recommend an independent auditor for the contracts we write, and we audit contracts written by other teams.
 
 **Documentation you can hand to anyone.** The [deliverables listed above](#what-you-receive) make audits faster, onboarding easier and your product less dependent on any one engineer, including ours.
 
@@ -467,7 +480,7 @@ Not always. Blockchain earns its place when several parties need a shared record
 
 ### Which blockchain platform is best for my project?
 
-There's no single best platform. Ethereum suits high-value assets and DeFi. Layer 2 networks like Arbitrum, Optimism and Base suit consumer apps that need low fees with Ethereum compatibility. Solana suits high-throughput, low-latency products. Permissioned ledgers suit consortiums with strict privacy needs. We compare options on value at risk, users, privacy, cost per transaction, ecosystem and exit cost before recommending one.
+There's no single best platform. Ethereum suits high-value assets and DeFi. Layer 2 networks like Arbitrum, Optimism and Base suit consumer apps that need low fees with Ethereum compatibility, with extra sequencer and bridge assumptions to weigh. Solana suits high-throughput, low-latency products. Permissioned ledgers suit consortiums with strict privacy needs. We compare options on value at risk, users, privacy, cost per transaction, ecosystem and exit cost before recommending one.
 
 ### What's the difference between public, private and hybrid blockchains?
 
@@ -475,11 +488,11 @@ Anyone can read and transact on a public blockchain, and an open set of validato
 
 ### Can blockchain integrate with our ERP, CRM or banking systems?
 
-Yes. Most business value comes from that integration. We build services that listen for confirmed on-chain events and update your systems of record, and that submit transactions when something happens in your existing software. The key engineering points are waiting for finality, making every handler idempotent so retries never duplicate records, continuous reconciliation, and keeping signing keys out of application servers.
+Yes. Most business value comes from that integration. We build services that listen for confirmed on-chain events and update your systems of record, and that submit transactions when something happens in your existing software. The key engineering points are confirmation thresholds matched to the network and the value at risk, idempotent event handlers so retries never duplicate records, nonce management so transactions aren't submitted twice, continuous reconciliation, and keeping signing keys out of application servers.
 
 ### How do you make smart contracts secure?
 
-Security runs through the whole project: threat modelling during design, minimal admin powers protected by multisig wallets and timelocks, reviewed libraries, fuzz and invariant testing, forked-mainnet tests, static analysis in CI, peer review, independent audits for value-bearing contracts, and on-chain monitoring after launch. No team can guarantee a contract can't be exploited, but this approach greatly reduces both the likelihood and the impact of failures.
+Security runs through the whole project: threat modelling during design, minimal admin powers protected by multisig wallets and timelocks, reviewed libraries, fuzz and invariant testing, forked-mainnet tests, static analysis in CI, peer review, a recommended independent external audit for value-bearing contracts (we don't audit our own code), and on-chain monitoring after launch. No team can guarantee a contract can't be exploited, but this approach greatly reduces both the likelihood and the impact of failures.
 
 ### How is sensitive or personal data handled on a blockchain?
 

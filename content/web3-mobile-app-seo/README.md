@@ -109,3 +109,17 @@
 - **Cost:** the WalletConnect timeline was corrected from 3–6 to 4–8 weeks to match /cost/crypto-wallet-development-cost. The page now says the wallet rows include an estimated audit fee, as the guide does. Prices are unchanged.
 - **Structure:** "Smart Accounts, Gas Sponsorship and Passkey Wallets" is now its own H2. Without the split, the wallet section was 7,171px on mobile and its heading never revealed. Added FAQs on passkeys and on custodial vs non-custodial wallets.
 - **Still open:** the VERIFY notes on native Swift/Kotlin delivery, embedded-wallet providers actually shipped, the audit policy and partner names, and the 10–16 week mobile-app timeline; the proof block.
+
+## Second pass, 17 Dec 2026
+- **New table:** what kind of product it is, who holds the keys, and whether it's delivered on its own or as part of a project. It covers the dApp with external wallets, wallet app, existing app plus Web3, embedded wallets and multi-chain.
+- **Keys and passkeys:**
+  - The page now separates four things: the wallet private key, the encryption key in secure hardware, the passkey credential, and a smart account that accepts passkey signatures.
+  - Passkeys are no longer said to "never leave the phone". Synced passkeys (iCloud Keychain, Google Password Manager) copy to the user's other devices; device-bound ones don't.
+  - Hardware support, biometrics, sync and export are described as depending on the device and implementation.
+- **No absolutes:**
+  - "React Native has the broadest support" is now "wide support".
+  - "Native is the safer choice" is now direct platform control, which doesn't guarantee security on its own.
+  - "Adding a chain is a configuration change" now applies only to adding another EVM network; a different signing model needs more engineering.
+- **Confirmation:** when a transaction counts as confirmed or final depends on the network.
+- **Cost:** the embedded-wallet add-on is marked as a separate development cost. Hosting and ongoing maintenance were added to the external costs.
+- **Known risk:** the security section is now 5,529px on mobile. Scroll-reveal still works, but sections longer than about 6,000px have failed before, so don't add more to it without splitting it.

@@ -122,3 +122,31 @@ Canonicals, robots meta and schema on the other two domains could not be read (t
 6. Legacy `data/services.ts` hero text ("pass independent security audits and perform under load") is not rendered for this URL but is unverified; consider aligning it.
 7. Re-scope `/listicles/best-blockchain-development-companies`: it is a thin (~700 words) legacy page whose copy evaluates vendors like the new blog and includes unsupported claims ("Mandatory independent audit on every smart contract deployment", hourly-rate tiers, offshore risk claims). Recommend rebuilding it as a true list-intent page, or consolidating, after owner review.
 8. Reconnect Ubersuggest or provide a GSC export to add real volume and ranking data.
+
+## Accuracy and audit-positioning pass, 17 Dec 2026
+- **Metadata:**
+  - Title is now "Blockchain Development Services | Clickmasters" (433px).
+  - New 154-character description.
+  - The last breadcrumb item is now "Blockchain Development Services".
+- **Mobile bug fixed:** "Our Blockchain Development Services" was about 9,800px tall on mobile, so its content never revealed. The bug is also on the live site. The section is now split into three H2s: Our Blockchain Development Services; Smart Contract, dApp and Web3 Development; and Enterprise Blockchain, Consulting and Integration Services.
+- **Company facts:** no "2014" anywhere in this page's source or rendered HTML. The page makes no founding-year or project-count claim.
+- **Audit positioning:**
+  - The page separates internal testing, peer review, internal security assessment and independent external audit.
+  - For contracts we write, an external audit is recommended, not automatically included, and we don't audit our own code.
+  - We audit other teams' contracts, linked to /process/smart-contract-audit-process.
+  - This now reads consistently in the hero, process step 5, the deliverables, the cost factors and table, Why Us and the FAQ.
+- **Technical accuracy:**
+  - Blockchain types are now distinguished: public, permissioned, consortium and hybrid.
+  - Self-custody is separated from portability.
+  - The idempotency text now distinguishes off-chain duplicates from on-chain nonce and contract checks.
+  - Confirmation thresholds now depend on network, value and risk.
+  - Ethereum finality is "normally ~13 min".
+  - Rollups now separate sequencing, publication and settlement. The 7-day window applies only to optimistic-rollup withdrawals through the rollup's own bridge, and liquidity providers can pay out sooner.
+  - Verified 17 Dec 2026: ERC-6551 is still in Review; ERC-20, 721, 1155, 2981 and 4337 are Final; L2BEAT is now ETHBEAT.
+- **Qualified claims:**
+  - "Every change goes through peer review" is now "by default".
+  - Keys are kept off developer machines "as our standard practice".
+  - "No single person can control the system alone" now depends on the signer setup chosen.
+  - Repository ownership now follows "as set out in the project agreement".
+  - Monitoring and runbooks are delivered "when post-launch support is in scope".
+- **Keyword phrasing:** removed the forced phrases "DAO / private / Cosmos blockchain development company".
