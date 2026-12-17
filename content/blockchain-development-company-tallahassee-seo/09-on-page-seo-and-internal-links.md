@@ -38,7 +38,7 @@
 | #where-blockchain-fits-in-the-tallahassee-economy | See where blockchain fits the Tallahassee economy | Hero |
 | /industries/blockchain-development-education | blockchain development for education | Economy table, Related |
 | /industries/blockchain-development-government | blockchain development for government | Request H2, Related |
-| /service/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
+| /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
 | /service/blockchain-consulting | Blockchain consulting | Related |
 | /service/hyperledger-fabric-network-setup | Hyperledger Fabric | How We Build It |
 | /process/blockchain-architecture-design | blockchain architecture design | How We Build It |

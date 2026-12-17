@@ -43,7 +43,7 @@ What is a blockchain data marketplace? · How does a buyer get access to encrypt
 | blockchain oracle integration; oracle comparison | `/process/blockchain-oracle-integration`; `/comparison/blockchain-oracle-comparison` |
 | on-chain vs off-chain storage; IPFS vs Arweave | `/comparison/on-chain-vs-off-chain-storage`; `/comparison/ipfs-vs-arweave-vs-on-chain-nft` |
 | blockchain vs traditional database | `/comparison/blockchain-vs-traditional-database` |
-| enterprise blockchain solutions / development | `/service/enterprise-blockchain-solutions` |
+| enterprise blockchain solutions / development | `/services/enterprise-blockchain-solutions` |
 | Hyperledger Fabric network setup | `/service/hyperledger-fabric-network-setup` |
 | enterprise blockchain governance / consortium governance | `/process/enterprise-blockchain-governance` |
 | blockchain customer identity management; self-sovereign identity | `/comparison/blockchain-customer-identity-management` |

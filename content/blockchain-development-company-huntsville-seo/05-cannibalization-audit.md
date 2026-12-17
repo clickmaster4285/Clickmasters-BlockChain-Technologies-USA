@@ -12,7 +12,7 @@ Checked 10 December 2026: `data/locations.js` (20 cities; none in Alabama), `dat
 | `/service/blockchain-development-company-fort-collins` | Same city-page pattern; manufacturer records, research provenance | **Not a twin.** Different city, different lead use case. Linked in Related |
 | `/industries/blockchain-development-supply-chain` | Supplier networks generally | Owner of "supply chain" depth; linked |
 | `/industries/blockchain-development-government` | Public-sector records | Linked; this page does not target government work (and claims none) |
-| `/service/enterprise-blockchain-solutions`, `/service/hyperledger-fabric-network-setup`, `/process/blockchain-architecture-design`, `/service/blockchain-advisory-security`, `/service/blockchain-consulting` | Platform, architecture, security, assessment | Linked; not targeted |
+| `/services/enterprise-blockchain-solutions`, `/service/hyperledger-fabric-network-setup`, `/process/blockchain-architecture-design`, `/service/blockchain-advisory-security`, `/service/blockchain-consulting` | Platform, architecture, security, assessment | Linked; not targeted |
 | `/cost/enterprise-blockchain-cost` | Assessment, traceability pilot and consortium ranges | Source of labelled starting points |
 | Legacy internal link `/blockchain-aerospace-defense-manufacturing/` | Would be the natural owner of aerospace/defense depth | **Does not exist** (no route, no data entry). Not linked |
 | Other `blockchain-development-company-<city>` entries (Augusta, Shreveport, …) | Same template, other cities | Not twins; each gets its own package |

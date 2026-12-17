@@ -67,7 +67,7 @@ Inspected: `content/healthcare-data-exchange-blockchain-seo/11-page-content.md` 
 | Sources | None |
 | Schema | Service and BreadcrumbList only; no FAQPage |
 | Related cards | Enterprise Blockchain Solutions, Blockchain for Healthcare (legacy duplicate), the healthcare industry page, Pharmaceutical Manufacturers, Boston location; "Related guides" include unrelated items (How to Start a Crypto Exchange, Supply Chain ROI Calculator, Government Procurement case study, Manufacturing comparison) |
-| Inbound links | `/industries/blockchain-development-healthcare` (consent use case, exact anchor "healthcare data exchange blockchain"), `/service/enterprise-blockchain-solutions` ("healthcare data exchange on blockchain"), related cards on `/service/blockchain-development-healthcare`, `/service/blockchain-development-pharmaceutical`, `/case-studies/case-study-clinical-trial-blockchain`, `/service` listing |
+| Inbound links | `/industries/blockchain-development-healthcare` (consent use case, exact anchor "healthcare data exchange blockchain"), `/services/enterprise-blockchain-solutions` ("healthcare data exchange on blockchain"), related cards on `/service/blockchain-development-healthcare`, `/service/blockchain-development-pharmaceutical`, `/case-studies/case-study-clinical-trial-blockchain`, `/service` listing |
 
 ## Errors in the legacy copy
 

@@ -23,7 +23,7 @@ Why ClickMasters › Quality & Outcomes (pillar) › **Client Benefits** (this p
 
 ## 4. Internal links (15 unique paths, all 200)
 
-/contact; /listicles/how-to-evaluate-blockchain-roi; /service/blockchain-quality-outcomes; /process/smart-contract-audit-process; /cost; /service/blockchain-technology-stack; /service/blockchain-development-startups; /service/enterprise-blockchain-solutions; /service/blockchain-development-for-businesses; /service/web3-digital-assets; /service/blockchain-project-planning; /example-engagements; /service/why-choose-clickmasters; /tools/smart-contract-security-checklist; /cost/blockchain-development-cost.
+/contact; /listicles/how-to-evaluate-blockchain-roi; /service/blockchain-quality-outcomes; /process/smart-contract-audit-process; /cost; /service/blockchain-technology-stack; /service/blockchain-development-startups; /services/enterprise-blockchain-solutions; /service/blockchain-development-for-businesses; /service/web3-digital-assets; /service/blockchain-project-planning; /example-engagements; /service/why-choose-clickmasters; /tools/smart-contract-security-checklist; /cost/blockchain-development-cost.
 
 External (6, all 200): CertiK, Sherlock, Immunefi, EY-Parthenon, White House, CSSF.
 

@@ -118,7 +118,7 @@ Enterprise smart contract development has different priorities from consumer Web
 - **Regulated asset tokens.** For tokenized securities and real-world assets, permissioned token standards such as ERC-3643 limit transfers to verified, eligible holders and support the recovery and forced-transfer functions regulators may require. We implement these against the standard's reference interfaces; the contract enforces the rules you define, while legal structuring and compliance remain a matter for your counsel. **[VERIFY: confirm ERC-3643 delivery experience; otherwise reduce this to a link to the tokenization page.]**
 - **Permissioned ledgers.** Where data must not be public, we build Go chaincode on Hyperledger Fabric, using channels and private data collections to control who sees what.
 
-For broader enterprise programmes, see [enterprise blockchain solutions](/service/enterprise-blockchain-solutions). For tokenization platforms, see [asset tokenization platform development](/service/asset-tokenization-platform).
+For broader enterprise programmes, see [enterprise blockchain solutions](/services/enterprise-blockchain-solutions). For tokenization platforms, see [asset tokenization platform development](/service/asset-tokenization-platform).
 
 ### Smart Accounts and Account Abstraction
 
@@ -474,7 +474,7 @@ Tell us what you are building, whether it is a token launch, a DeFi protocol, an
 - [DeFi development company](/service/defi-development-company)
 - [NFT development company](/service/nft-development-company)
 - [Web3 development company](/service/web3-development-company)
-- [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions)
+- [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions)
 - [Asset tokenization platform development](/service/asset-tokenization-platform)
 - [Hire smart contract developers](/hire/hire-smart-contract-developer)
 - [Smart contract audit process](/process/smart-contract-audit-process)

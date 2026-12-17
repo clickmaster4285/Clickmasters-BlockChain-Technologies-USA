@@ -4,7 +4,7 @@
 
 | Element | Recommendation | Notes |
 |---|---|---|
-| **URL** | `https://clickmastersblockchaintechnologies.com/service/enterprise-blockchain-solutions`, **unchanged** | Already matches the primary keyword. Changing it would risk losing existing equity, and there is no SEO reason to change it. |
+| **URL** | `https://clickmastersblockchaintechnologies.com/services/enterprise-blockchain-solutions`, **unchanged** | Already matches the primary keyword. Changing it would risk losing existing equity, and there is no SEO reason to change it. |
 | **SEO title** | `Enterprise Blockchain Solutions & Development \| ClickMasters` | 58 characters. Primary keyword first, commercial variant second. The current title uses "Clickmasters"; keep whichever brand casing the site standardizes on. |
 | Title alternative | `Enterprise Blockchain Solutions: Fabric, Besu & Integration \| ClickMasters` | 74 characters, so likely truncated. Use only if testing a platform-led title. |
 | **Meta description** | `Enterprise blockchain solutions for multi-party processes: consulting, Hyperledger Fabric and Besu networks, ERP integration, security and operations. Talk to our team.` | About 165 characters. May truncate on mobile. Shorter option below. |

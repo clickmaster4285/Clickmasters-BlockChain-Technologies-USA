@@ -10,7 +10,7 @@
 | `/service/blockchain-development-services` (rewritten) | Blockchain Development Services | Full-service hub; mentions "an architecture review" as a standalone engagement | Low–medium; link here as the architecture engagement |
 | `/service/dapp-development` (rewritten) | DApp Development Services | Has "DApp Architecture and Technology Stack" and "Choosing a Blockchain Network" H2s | Medium for "dapp architecture"; dApp page keeps stack-at-build depth, this page owns the design method. Link |
 | `/service/smart-contract-development` (rewritten) | Smart Contract Development Services | "Deciding What Belongs On-Chain", "How We Architect a Smart Contract System" | Low–medium; contract-level architecture. Link |
-| `/service/enterprise-blockchain-solutions` (rewritten) | Enterprise Blockchain Solutions | Enterprise platforms, ERP integration, privacy | Low–medium; link from the permissioned/enterprise section |
+| `/services/enterprise-blockchain-solutions` (rewritten) | Enterprise Blockchain Solutions | Enterprise platforms, ERP integration, privacy | Low–medium; link from the permissioned/enterprise section |
 | `/service/cosmos-sdk-appchain-development` (rewritten) | Cosmos SDK Appchain Development Services | Appchain decision framework | Low; link from the chain-choice section |
 | 18 industry pages and `/service/blockchain-development-startups`, `/service/defi-development-company` | "Reference Architecture: What Goes On-Chain and What Stays Off-Chain" sections | Industry-specific reference architectures | Low; this page is the general method. Four industry pages already link here; the rest should (file 09 §6) |
 | `/technologies` (rewritten) | Technologies | Platform list, "How to choose a blockchain platform" | Low–medium; link |

@@ -32,7 +32,7 @@ How is blockchain used by medical device manufacturers? · Does the FDA require 
 | healthcare data exchange, FHIR, TEFCA | `/service/healthcare-data-exchange-blockchain` |
 | enterprise blockchain cost | `/cost/enterprise-blockchain-cost` (starting points repeated and linked) |
 | Hyperledger Fabric network setup | `/service/hyperledger-fabric-network-setup` |
-| enterprise blockchain solutions | `/service/enterprise-blockchain-solutions` |
+| enterprise blockchain solutions | `/services/enterprise-blockchain-solutions` |
 | medical device regulatory consulting, 510(k) submissions | Not offered; not targeted |
 
 DSCSA appears only to say it does not apply; the page does not target "DSCSA" terms.

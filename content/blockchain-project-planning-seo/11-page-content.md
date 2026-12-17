@@ -128,7 +128,7 @@ Integration is where enterprise effort goes. In EY-Parthenon's 2026 survey, 76% 
 The two steps stay the same, but the emphasis changes:
 
 - **Startup MVP:** keep the on-chain part small and prove one idea with real users. Plan the audit and token decisions for after product fit. See [blockchain development for startups](/service/blockchain-development-startups).
-- **Enterprise or multi-company network:** governance, membership and integration dominate. Plan who runs nodes, who admits members and how ERP data flows. See [enterprise blockchain solutions](/service/enterprise-blockchain-solutions).
+- **Enterprise or multi-company network:** governance, membership and integration dominate. Plan who runs nodes, who admits members and how ERP data flows. See [enterprise blockchain solutions](/services/enterprise-blockchain-solutions).
 - **DeFi protocol:** security planning dominates: invariants, oracle choices, admin controls, audit scope and launch caps. See the [smart contract audit process](/process/smart-contract-audit-process).
 - **Payments or tokenization:** licensing, reserves and custody dominate. Plan partners and compliance before contracts. See [blockchain development for businesses](/service/blockchain-development-for-businesses) by business type, or [blockchain solutions by industry](/industries).
 

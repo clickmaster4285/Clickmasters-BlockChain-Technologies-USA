@@ -58,7 +58,7 @@
 | blockchain maintenance and support | /service/blockchain-post-launch-support | After launch |
 | Web3 development cost guide | /cost/web3-development-cost | Cost owner |
 | enterprise blockchain cost guide | /cost/enterprise-blockchain-cost | Consortium cost owner |
-| Enterprise blockchain solutions | /service/enterprise-blockchain-solutions | Parent |
+| Enterprise blockchain solutions | /services/enterprise-blockchain-solutions | Parent |
 | Enterprise blockchain governance | /process/enterprise-blockchain-governance | Consortium rules |
 | Smart contract development | /service/smart-contract-development | Contracts alone |
 | Hire a smart contract developer | /hire/hire-smart-contract-developer | Hire intent |
@@ -69,7 +69,7 @@ Not linked on purpose: `/comparison/blockchain-customer-identity-management` (id
 
 ## Inbound links (recommended, not applied)
 
-- `/service/enterprise-blockchain-solutions` use cases → this page ("blockchain data marketplace").
+- `/services/enterprise-blockchain-solutions` use cases → this page ("blockchain data marketplace").
 - `/comparison/on-chain-vs-off-chain-storage` → this page where it discusses selling access to off-chain files.
 
 ## External sources

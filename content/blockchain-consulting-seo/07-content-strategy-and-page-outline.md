@@ -138,7 +138,7 @@ Exclude: glossary questions ("What is blockchain?"); invented durations or price
 | /process/smart-contract-audit-process | smart contract audit process | Security |
 | /service/blockchain-consulting-banks | blockchain consulting for banks | Audience note |
 | /service/blockchain-development-services | blockchain development services | Consulting vs development |
-| /service/enterprise-blockchain-solutions | enterprise blockchain implementation | Consulting vs development |
+| /services/enterprise-blockchain-solutions | enterprise blockchain implementation | Consulting vs development |
 | /industries/blockchain-development-supply-chain | supply chain blockchain projects | Sample (optional) |
 | /contact | request a consulting discussion | CTAs |
 

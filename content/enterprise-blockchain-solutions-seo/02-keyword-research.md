@@ -22,7 +22,7 @@ Priority key: **P1** = target in title/H1/H2 and body. **P2** = target in H2/H3 
 **`enterprise blockchain solutions`**
 
 Why this one:
-- It matches the existing URL slug (`/service/enterprise-blockchain-solutions`) and the current page title, so continuity is preserved.
+- It matches the existing URL slug (`/services/enterprise-blockchain-solutions`) and the current page title, so continuity is preserved.
 - It's the broadest commercial-and-informational term for this service.
 - Its results mix educational and vendor pages (IBM, Visa, Oracle), so a page combining explainer depth with services can satisfy both intents.
 

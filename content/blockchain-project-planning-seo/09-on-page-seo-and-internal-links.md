@@ -31,7 +31,7 @@ H1 → The Two Planning Steps (H3 × 2) · Does Your Project Need a Blockchain? 
 
 ## 4. Internal links (21, all 200)
 
-Children (2); /process; /service/blockchain-development-for-businesses; /industries; /service/blockchain-engineering; /service/enterprise-blockchain-solutions; /service/blockchain-development-startups; /service/blockchain-development-services; /service/blockchain-qa-testing-strategy; /process/smart-contract-audit-process; /cost/enterprise-blockchain-cost; /calculators/blockchain-development-cost-estimator; /templates; /templates/blockchain-scope-document-template; /templates/blockchain-consulting-engagement-template; /templates/blockchain-whitepaper-template; /blogs/how-to-choose-the-right-blockchain; /blogs/how-to-build-a-blockchain-application; /example-engagements; /contact.
+Children (2); /process; /service/blockchain-development-for-businesses; /industries; /service/blockchain-engineering; /services/enterprise-blockchain-solutions; /service/blockchain-development-startups; /service/blockchain-development-services; /service/blockchain-qa-testing-strategy; /process/smart-contract-audit-process; /cost/enterprise-blockchain-cost; /calculators/blockchain-development-cost-estimator; /templates; /templates/blockchain-scope-document-template; /templates/blockchain-consulting-engagement-template; /templates/blockchain-whitepaper-template; /blogs/how-to-choose-the-right-blockchain; /blogs/how-to-build-a-blockchain-application; /example-engagements; /contact.
 
 **Inbound added:** Related sections of the engineering, Web3, advisory and businesses pillars.
 

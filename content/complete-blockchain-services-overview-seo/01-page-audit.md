@@ -41,7 +41,7 @@ No fixed-price, award, client-name, 24/7 or uptime claims.
 | Every service in one place; head term "blockchain services" | `/service` index (`app/service/page.tsx`; title "Blockchain & Web3 Development Services"; `config/keywords.ts` 54 assigns it "blockchain services", "blockchain development services", "web3 development services" etc.) |
 | Engineering (contracts, dApps, oracles, L2) | `/service/blockchain-engineering` pillar; `/service/blockchain-development-services` (registered) "Our Blockchain Development Services" |
 | DeFi, exchanges, payments, NFTs, GameFi, wallets | `/service/web3-digital-assets` pillar; `/service/blockchain-development-services` "Specialized Blockchain Solutions" table (source 148–160) |
-| Enterprise, tokenization, consulting | `/service/blockchain-advisory-security` pillar; `/service/enterprise-blockchain-solutions`; `/service/blockchain-consulting` |
+| Enterprise, tokenization, consulting | `/service/blockchain-advisory-security` pillar; `/services/enterprise-blockchain-solutions`; `/service/blockchain-consulting` |
 | How engagements run | `/service/blockchain-development-services` "How We Build" and "Ways to Work With Us"; `/service/blockchain-project-planning` |
 | When not to use blockchain | `/service/blockchain-development-services` "When Blockchain Is the Right Choice, and When It Isn't"; `/solution` "When blockchain isn't the right tool"; `/comparison/blockchain-vs-traditional-database` |
 | Use-case routing | `/solution` ("Blockchain Solutions by Use Case") |

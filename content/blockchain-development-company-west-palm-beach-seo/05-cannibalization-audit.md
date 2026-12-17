@@ -16,7 +16,7 @@ Checked 10 December 2026: `data/locations.js` (Florida has only `/locations/bloc
 | `/industries/blockchain-development-legal` | Document attestation, evidence records | Linked from Related for law firms |
 | `/service/blockchain-development-company-augusta` | Business email compromise appears here as a risk | Not a twin: Augusta owns the incident record; this page has no incident workflow |
 | Other city pages (Fort Collins, Huntsville, Shreveport, Laredo, Corpus Christi, Knoxville, Chattanooga, Tallahassee) | Same frame | Not twins; all linked in Related |
-| `/service/enterprise-blockchain-solutions`, `/process/blockchain-architecture-design`, `/service/blockchain-consulting`, `/service/hyperledger-fabric-network-setup` | Platform, architecture, assessment | Linked; not targeted |
+| `/services/enterprise-blockchain-solutions`, `/process/blockchain-architecture-design`, `/service/blockchain-consulting`, `/service/hyperledger-fabric-network-setup` | Platform, architecture, assessment | Linked; not targeted |
 | `/cost/enterprise-blockchain-cost` | Assessment, focused pilot, consortium, integration add-on | Source of labelled starting points |
 
 No `/industries`, `/hire` or `/locations` page targets West Palm Beach, so the 301 pattern does not apply.

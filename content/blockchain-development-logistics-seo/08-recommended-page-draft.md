@@ -272,7 +272,7 @@ Running costs are separate: hosting and monitoring, node operation, eBL platform
 - [Blockchain development for fintech](/industries/blockchain-development-fintech) for payments and lending products.
 - [Smart contract development](/service/smart-contract-development) for payment release and document logic.
 - [Blockchain architecture design](/process/blockchain-architecture-design) for platform and governance choices.
-- [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions) for permissioned networks across companies.
+- [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks across companies.
 - [Illustrative cross-border payment case study](/case-studies/case-study-cross-border-payment-blockchain): an example scenario, not a verified client result.
 - [All industries we serve](/industries).
 

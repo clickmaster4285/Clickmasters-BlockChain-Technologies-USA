@@ -1,6 +1,6 @@
 # New Page Content — Enterprise Blockchain Solutions
 
-**URL (unchanged):** https://clickmastersblockchaintechnologies.com/service/enterprise-blockchain-solutions
+**URL (unchanged):** https://clickmastersblockchaintechnologies.com/services/enterprise-blockchain-solutions
 **SEO title:** Enterprise Blockchain Solutions & Development | ClickMasters
 **Meta description:** Enterprise blockchain solutions for multi-party processes: consulting, Hyperledger Fabric and Besu networks, ERP integration, security and operations. Talk to our team.
 

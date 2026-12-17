@@ -216,7 +216,7 @@ For comparison, blockchain discovery packages listed on Clutch in 2026 ranged fr
 ## Related Services and Guides
 
 - [Blockchain consulting](/service/blockchain-consulting) for feasibility, platform and vendor decisions.
-- [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions) for permissioned networks and ERP integration.
+- [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks and ERP integration.
 - [DeFi development](/service/defi-development-company) for protocol architecture with economic risk.
 - [Asset tokenization platform](/service/asset-tokenization-platform) for issuance and transfer-restriction design.
 - [Enterprise blockchain governance](/process/enterprise-blockchain-governance) for multi-party networks.

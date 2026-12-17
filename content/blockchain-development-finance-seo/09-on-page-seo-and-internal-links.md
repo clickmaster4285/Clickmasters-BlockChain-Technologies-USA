@@ -93,7 +93,7 @@ URLs considered and **not** used: `/service/blockchain-development-finance` (can
 | Source page | Anchor | Placement |
 |---|---|---|
 | /industries/blockchain-development-fintech | blockchain development for banks and asset managers | Intro or FAQ, to route institutional visitors |
-| /service/enterprise-blockchain-solutions | blockchain development for financial services | "Enterprise Blockchain Use Cases by Industry" section |
+| /services/enterprise-blockchain-solutions | blockchain development for financial services | "Enterprise Blockchain Use Cases by Industry" section |
 | /service/blockchain-development-services | financial services blockchain development | "Blockchain Applications by Industry" section |
 | /service/asset-tokenization-platform | tokenized funds for asset managers and banks | Asset-classes section |
 | /service/blockchain-consulting-banks | financial services blockchain development | Engagement model, Phase 2 |

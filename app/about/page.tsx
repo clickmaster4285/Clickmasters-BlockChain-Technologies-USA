@@ -86,7 +86,7 @@ const serviceAreas = [
   },
   {
     label: "Enterprise blockchain solutions",
-    href: "/service/enterprise-blockchain-solutions",
+    href: "/services/enterprise-blockchain-solutions",
     desc: "Permissioned networks, consortium governance and integration with existing systems.",
   },
   {

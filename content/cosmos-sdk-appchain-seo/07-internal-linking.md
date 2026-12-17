@@ -32,7 +32,7 @@ Domain prefix omitted below: `https://clickmastersblockchaintechnologies.com`
 | /service/cosmos-sdk-appchain-development | ✅ /howto/how-to-set-up-blockchain-monitoring | blockchain monitoring setup guide | Operations & monitoring | Supporting guide |
 | /service/cosmos-sdk-appchain-development | ✅ /service/blockchain-disaster-recovery-planning | disaster recovery planning | Incident response / maintenance | Commercial cross-sell |
 | /service/cosmos-sdk-appchain-development | ✅ /service/defi-development-company | DeFi protocol development | Use cases (DeFi chains) | Pass relevance to DeFi service |
-| /service/cosmos-sdk-appchain-development | ✅ /service/enterprise-blockchain-solutions | enterprise blockchain solutions | Use cases (permissioned chains) | Pass relevance to enterprise service |
+| /service/cosmos-sdk-appchain-development | ✅ /services/enterprise-blockchain-solutions | enterprise blockchain solutions | Use cases (permissioned chains) | Pass relevance to enterprise service |
 | /service/cosmos-sdk-appchain-development | ✅ /service/asset-tokenization-platform | asset tokenization platform | Use cases (RWA chains) | Commercial cross-sell |
 | /service/cosmos-sdk-appchain-development | ✅ /service/blockchain-development-services | blockchain development services | "Why ClickMasters" (parent service) | Topical hierarchy: child → parent |
 | /service/cosmos-sdk-appchain-development | ✅ /howto/how-to-write-blockchain-technical-specification | how to write a blockchain technical specification | Engagement / first step | Pre-sale education |
@@ -43,7 +43,7 @@ Domain prefix omitted below: `https://clickmastersblockchaintechnologies.com`
 
 **Recommended replacements in the template's "Related services" block.** The current block links to `/hire/hire-polkadot-developer`, `/service/cross-chain-yield-aggregation`, `/service/web3-development-company`, `/service/crypto-wallet-development` and `/service/defi-bridge-security-advanced`.
 - Replace `/hire/hire-polkadot-developer`: it sends Cosmos buyers to a competing ecosystem.
-- Replacement: `/service/blockchain-consulting` and `/service/enterprise-blockchain-solutions`.
+- Replacement: `/service/blockchain-consulting` and `/services/enterprise-blockchain-solutions`.
 
 ---
 
@@ -54,7 +54,7 @@ Domain prefix omitted below: `https://clickmastersblockchaintechnologies.com`
 | ✅ /technologies/cosmos-blockchain-development | /service/cosmos-sdk-appchain-development | Cosmos SDK appchain development services | First "What we build" paragraph (replace the existing generic link if one is there) | **Most important link.** Consolidates commercial intent onto the service page. |
 | ✅ /service/blockchain-development-services | /service/cosmos-sdk-appchain-development | Cosmos SDK appchain development | Where Go/Rust or custom chains are mentioned | Parent → child hierarchy |
 | ✅ /service/complete-blockchain-services-overview | /service/cosmos-sdk-appchain-development | custom Cosmos appchains | Services list | Hub coverage |
-| ✅ /service/enterprise-blockchain-solutions | /service/cosmos-sdk-appchain-development | permissioned Cosmos SDK chain | Permissioned network paragraph | Enterprise relevance |
+| ✅ /services/enterprise-blockchain-solutions | /service/cosmos-sdk-appchain-development | permissioned Cosmos SDK chain | Permissioned network paragraph | Enterprise relevance |
 | ✅ /service/defi-development-company | /service/cosmos-sdk-appchain-development | launch your protocol as its own appchain | DeFi architecture options | DeFi buyers outgrowing shared L1/L2 |
 | ✅ /service/blockchain-consulting | /service/cosmos-sdk-appchain-development | application-specific blockchain development | "Platform selection" content | Decision-stage routing |
 | ✅ /technologies/polkadot-development | /service/cosmos-sdk-appchain-development | Cosmos SDK appchain alternative | Substrate vs Cosmos mention | Cross-ecosystem comparison |

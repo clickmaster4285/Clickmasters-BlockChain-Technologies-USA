@@ -99,7 +99,7 @@ The largest savings came from audit preparation and from moving 2.7 full-time co
 
 ## Related Pages
 
-- [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions): how we build permissioned networks.
+- [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions): how we build permissioned networks.
 - [Blockchain for healthcare](/industries/blockchain-development-healthcare): pharma, records and clinical use cases.
 - [Supply chain blockchain development](/industries/blockchain-development-supply-chain): traceability across industries.
 - [Auto parts supply chain case study](/case-studies/case-study-manufacturing-supply-chain-blockchain): 22 suppliers on Fabric, 5-second component tracing.
@@ -136,4 +136,4 @@ Yes. In this network, 3 large chains ran nodes; the other pharmacy accounts appe
 
 Working on DSCSA tracing or a recall process that still runs on spreadsheets? Tell us who your trading partners are and what requests you must answer, and we will show you what a shared record would change.
 
-**[Book a Free Strategy Call](/contact)** · [Explore enterprise blockchain](/service/enterprise-blockchain-solutions)
+**[Book a Free Strategy Call](/contact)** · [Explore enterprise blockchain](/services/enterprise-blockchain-solutions)

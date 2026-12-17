@@ -81,7 +81,7 @@ The hero and nine section images use the alt text in `scripts/content-images/pag
 | /process/defi-protocol-security | DeFi protocol security | Related |
 | /process/blockchain-oracle-integration | Blockchain oracle integration | Related |
 | /process/cross-chain-bridge-architecture | cross-chain bridge architecture | Related |
-| /service/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
+| /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
 | /comparison/hardhat-vs-foundry | Hardhat vs Foundry | Related |
 | /howto/how-to-set-up-blockchain-monitoring | Blockchain monitoring setup | Related |
 

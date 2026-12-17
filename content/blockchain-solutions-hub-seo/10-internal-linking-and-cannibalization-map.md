@@ -19,7 +19,7 @@
 | Automate agreements | /service/smart-contract-development | Smart contract development | Card | smart contract development | — |
 | | /service/smart-contract-design-patterns | Smart contract design patterns | Card | design patterns (technical) | — |
 | | /service/smart-contract-upgrade-patterns | Smart contract upgrade patterns | Card; stage | upgrade patterns | **Duplicate** at /calculators/smart-contract-upgrade-patterns |
-| Share trusted records | /service/enterprise-blockchain-solutions | Enterprise blockchain solutions | Card | enterprise blockchain solutions | Overlaps industry pages; don't use "blockchain solutions" alone as anchor |
+| Share trusted records | /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Card | enterprise blockchain solutions | Overlaps industry pages; don't use "blockchain solutions" alone as anchor |
 | | /service/hyperledger-fabric-network-setup | Hyperledger Fabric network setup | Card | Fabric setup | Several Fabric vs Ethereum comparison duplicates exist (not linked) |
 | | /service/enterprise-blockchain-governance | Enterprise blockchain governance | Card | consortium governance | — |
 | Tokenize assets | /service/asset-tokenization-platform | Asset tokenization platforms | Card | asset tokenization platform | Many tokenization variants (REIT, crowdfunding, multi-tranche, ESOP); hub links only 4 |

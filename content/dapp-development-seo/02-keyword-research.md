@@ -120,7 +120,7 @@ Only categories supported by verified ClickMasters service pages are included.
 | DAO application development / DAO governance | Smart contract page lists DAO governance contracts; /service/hire-dao-governance-consultant | P2 | Services H3 + use case |
 | Gaming DApps / GameFi | /service/gamefi-development-company | P2 | Use case |
 | Tokenization platform / RWA tokenization | /service/asset-tokenization-platform | P2 | Use case |
-| Enterprise DApps | /service/enterprise-blockchain-solutions | P2 | Use case |
+| Enterprise DApps | /services/enterprise-blockchain-solutions | P2 | Use case |
 | Decentralized marketplace | NFT marketplace + DEX work on DeFi page | P3 | Use case |
 | Supply chain DApps | /service/blockchain-development-supply-chain (listed in sitemap, not fetched) | P3 | Mention within enterprise use case **[CONFIRM]** |
 | Social DApps | No verified ClickMasters page | — | **Excluded** |

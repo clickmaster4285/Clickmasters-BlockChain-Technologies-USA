@@ -23,7 +23,7 @@
 |---|---|
 | blockchain development for supply chain | `/industries/blockchain-development-supply-chain` |
 | blockchain development for government, public records blockchain | `/industries/blockchain-development-government` |
-| enterprise blockchain solutions | `/service/enterprise-blockchain-solutions` |
+| enterprise blockchain solutions | `/services/enterprise-blockchain-solutions` |
 | Hyperledger Fabric network setup | `/service/hyperledger-fabric-network-setup` |
 | blockchain architecture design | `/process/blockchain-architecture-design` |
 | blockchain security advisory | `/service/blockchain-advisory-security` |

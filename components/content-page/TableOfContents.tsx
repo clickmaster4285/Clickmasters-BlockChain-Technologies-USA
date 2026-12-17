@@ -4,7 +4,15 @@ import { useEffect, useState } from "react";
 
 type Item = { id: string; label: string };
 
-export default function TableOfContents({ items }: { items: Item[] }) {
+export default function TableOfContents({
+  items,
+  fill = false,
+}: {
+  items: Item[];
+  // fill: shrink to the space a flex-column parent leaves (the list scrolls
+  // inside), so cards stacked under it in a sticky sidebar stay on screen.
+  fill?: boolean;
+}) {
   const [active, setActive] = useState(items[0]?.id);
 
   useEffect(() => {
@@ -28,12 +36,18 @@ export default function TableOfContents({ items }: { items: Item[] }) {
   return (
     <nav
       aria-label="On this page"
-      className="rounded-2xl border border-slate-200 bg-white p-5 shadow-sm"
+      className={`rounded-2xl border border-slate-200 bg-white p-5 shadow-sm ${
+        fill ? "flex min-h-0 flex-col" : ""
+      }`}
     >
       <p className="text-[11px] font-bold uppercase tracking-[0.18em] text-amber-700">
         On this page
       </p>
-      <ol className="mt-4 max-h-[calc(100vh-15rem)] space-y-0.5 overflow-y-auto pr-1">
+      <ol
+        className={`mt-4 space-y-0.5 overflow-y-auto pr-1 ${
+          fill ? "min-h-0 flex-1" : "max-h-[calc(100vh-15rem)]"
+        }`}
+      >
         {items.map((item, i) => {
           const isActive = item.id === active;
           return (

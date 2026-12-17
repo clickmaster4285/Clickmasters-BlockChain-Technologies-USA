@@ -32,7 +32,7 @@ H1 → Find Your Business Type · Blockchain by Business Type (H3 × 6) · What 
 | Child | Exact anchor (once) | Table link | Rendered total* |
 |---|---|---|---|
 | /service/blockchain-development-startups | blockchain development for startups | "Startups" | 2 |
-| /service/enterprise-blockchain-solutions | enterprise blockchain solutions | "Enterprise" | 3 |
+| /services/enterprise-blockchain-solutions | enterprise blockchain solutions | "Enterprise" | 3 |
 | /industries/blockchain-development-finance | blockchain development for financial services | "Financial services" | 2 |
 | /industries/blockchain-development-fintech | blockchain development for fintech | "FinTech" | 2 |
 | /service/defi-development-company | DeFi development company | "DeFi" | 3 |

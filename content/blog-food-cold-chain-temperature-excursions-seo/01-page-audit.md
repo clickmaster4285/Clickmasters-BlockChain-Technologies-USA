@@ -25,7 +25,7 @@
 | **Sensor / IoT data** | **No** |
 
 ## Internal links on the service page (exact URLs)
-/industries/blockchain-development-agriculture, /industries/blockchain-development-supply-chain, /industries/blockchain-development-retail, /industries/blockchain-development-logistics, /service/blockchain-development-pharmaceutical, /service/enterprise-blockchain-solutions, /process/smart-contract-audit-process, /technologies/hyperledger-development, /comparison/hyperledger-fabric-vs-ethereum, /process/enterprise-blockchain-governance, /comparison/blockchain-vs-traditional-database, /cost/enterprise-blockchain-cost (in metadata), /contact.
+/industries/blockchain-development-agriculture, /industries/blockchain-development-supply-chain, /industries/blockchain-development-retail, /industries/blockchain-development-logistics, /service/blockchain-development-pharmaceutical, /services/enterprise-blockchain-solutions, /process/smart-contract-audit-process, /technologies/hyperledger-development, /comparison/hyperledger-fabric-vs-ethereum, /process/enterprise-blockchain-governance, /comparison/blockchain-vs-traditional-database, /cost/enterprise-blockchain-cost (in metadata), /contact.
 
 ## Claims the article must not contradict
 - A blockchain is not required by FSMA 204; the rule requires records.

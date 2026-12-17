@@ -38,7 +38,7 @@
 | #where-blockchain-fits-in-the-knoxville-economy | See where blockchain fits the Knoxville economy | Hero |
 | /industries/blockchain-development-supply-chain | blockchain development for supply chain | Heat-number H2, Related |
 | /industries/blockchain-development-energy | blockchain development for energy | Part 21 H2, Related |
-| /service/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
+| /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
 | /service/blockchain-consulting | Blockchain consulting | Related |
 | /service/hyperledger-fabric-network-setup | Hyperledger Fabric | How We Build It |
 | /process/blockchain-architecture-design | blockchain architecture design | How We Build It |

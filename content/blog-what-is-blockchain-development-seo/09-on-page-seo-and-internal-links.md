@@ -42,7 +42,7 @@ All six commercial targets are linked 3 times. Each has the exact anchor (lowerc
 | custom blockchain development | /service/cosmos-sdk-appchain-development | H2 "What Is Blockchain Development?" bullet "A network of your own" (exact) | H3 "Custom blockchain development": "custom chain development" | H2 "Choosing Where…" appchain row: "custom blockchain" |
 | blockchain application development | /service/web3-mobile-app-development | H2 1 bullet "Apps people use" (exact) | H3 "Blockchain application development": "blockchain app development for iOS and Android" | Cost table row: "mobile blockchain app" |
 | smart contract development | /service/smart-contract-development | H2 1 bullet "On-chain rules" (exact) | H2 "How Blockchain Development Works": "smart contract work" | H3 "Smart contract development": "smart contract development" (exact) |
-| enterprise blockchain solutions | /service/enterprise-blockchain-solutions | H2 1 bullet "Shared business networks" (exact) | H3 "Enterprise blockchain development": "enterprise blockchain" | Cost table pilot row (exact) |
+| enterprise blockchain solutions | /services/enterprise-blockchain-solutions | H2 1 bullet "Shared business networks" (exact) | H3 "Enterprise blockchain development": "enterprise blockchain" | Cost table pilot row (exact) |
 | blockchain integration services | /process/blockchain-oracle-integration | H2 1 bullet "Outside data and systems" (exact) | H2 "How Blockchain Development Works" step 5: "blockchain integration" | H3 "Integration development": "oracle and system integration" |
 
 ## 5. All internal links (36 destinations, 56 links; all 200 on port 3000, 5 Dec 2026)

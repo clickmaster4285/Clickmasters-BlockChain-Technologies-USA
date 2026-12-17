@@ -241,7 +241,7 @@ Costs grow with the amount of value-moving code, the number of chains and integr
 - [DeFi development](/service/defi-development-company) for protocols where economic invariants matter most.
 - [DeFi protocol security](/process/defi-protocol-security) for attack categories to test against.
 - [Blockchain oracle integration](/process/blockchain-oracle-integration) and [cross-chain bridge architecture](/process/cross-chain-bridge-architecture) for integration risks.
-- [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions) for permissioned networks that need test evidence for risk reviews.
+- [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks that need test evidence for risk reviews.
 - [Hardhat vs Foundry](/comparison/hardhat-vs-foundry) for choosing a test framework.
 - [Blockchain monitoring setup](/howto/how-to-set-up-blockchain-monitoring) for after launch.
 

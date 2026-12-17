@@ -44,7 +44,7 @@ This guide looks across 17 industries as of December 2026: what actually changes
 
 Blockchain changes how an industry works in four ways. Most successful projects rely on one or two of them, not all four.
 
-1. **One shared record instead of many private copies.** Banks, shippers, insurers or suppliers stop reconciling separate databases and read from a ledger that no single member can quietly edit. For companies that know each other, [enterprise blockchain solutions](/service/enterprise-blockchain-solutions) usually take the form of a permissioned ledger with private channels.
+1. **One shared record instead of many private copies.** Banks, shippers, insurers or suppliers stop reconciling separate databases and read from a ledger that no single member can quietly edit. For companies that know each other, [enterprise blockchain solutions](/services/enterprise-blockchain-solutions) usually take the form of a permissioned ledger with private channels.
 2. **Programmable money and assets.** Stablecoins, tokenized fund shares and digital titles can move and settle at any hour, with rules attached, such as who may hold them. These assets reach customers through wallets and apps, which is why [blockchain app development services](/service/web3-mobile-app-development) are scoped alongside the ledger, not afterwards. Our [web3 and digital asset](/service/web3-digital-assets) overview covers the token side.
 3. **Provenance.** A product, certificate or document gets a tamper-evident history from its origin, which helps with counterfeits, recalls and compliance checks. Usually only a fingerprint (a hash) goes on-chain; the data itself stays in ordinary systems.
 4. **Automation between parties.** Business rules run as code that all parties can inspect: release payment on delivery, pay a claim when a published index crosses a threshold, distribute income to token holders. Writing those rules safely is the work of [smart contract development solutions](/service/smart-contract-development), and a few sectors need rules at the network level, which is where [custom blockchain development](/service/cosmos-sdk-appchain-development) of an application-specific chain comes in.
@@ -98,7 +98,7 @@ The working use case is pharmaceutical verification, not patient records. The Me
 
 ### Supply Chain
 
-Supply chains use blockchain for provenance: proving where a diamond, luxury good or medicine came from and who handled it. Tracr has registered more than five million rough diamonds at source. Broad, all-supplier traceability is harder, because every supplier must enter accurate data. Projects among known companies generally run on permissioned ledgers built as [enterprise blockchain](/service/enterprise-blockchain-solutions) systems. **Status: production for high-value goods; broad food and component traceability still uneven.** Our [supply chain use cases ranking](/listicles/best-blockchain-use-cases-supply-chain) compares options, and the industry page covers [blockchain development for supply chain](/industries/blockchain-development-supply-chain).
+Supply chains use blockchain for provenance: proving where a diamond, luxury good or medicine came from and who handled it. Tracr has registered more than five million rough diamonds at source. Broad, all-supplier traceability is harder, because every supplier must enter accurate data. Projects among known companies generally run on permissioned ledgers built as [enterprise blockchain](/services/enterprise-blockchain-solutions) systems. **Status: production for high-value goods; broad food and component traceability still uneven.** Our [supply chain use cases ranking](/listicles/best-blockchain-use-cases-supply-chain) compares options, and the industry page covers [blockchain development for supply chain](/industries/blockchain-development-supply-chain).
 
 ### Logistics and Shipping
 
@@ -220,7 +220,7 @@ These are starting ranges from our published cost pages, not quotes. Browse all 
 
 A good partner should tell you when an industry idea does not need a blockchain, and should be able to show working, audited systems in the model you are considering. Clickmasters has been building blockchain systems since 2022, across 1,000+ projects. We publish [illustrative case studies](/case-studies) that show how typical industry engagements are structured; they are examples of scope and approach, not independently verified results.
 
-For industry work we usually combine three pieces: [blockchain application development](/service/web3-mobile-app-development) for the people who use the system, [blockchain development](/service/blockchain-development-services) of the contracts and network, and [permissioned ledger work](/service/enterprise-blockchain-solutions) when known companies share the record.
+For industry work we usually combine three pieces: [blockchain application development](/service/web3-mobile-app-development) for the people who use the system, [blockchain development](/service/blockchain-development-services) of the contracts and network, and [permissioned ledger work](/services/enterprise-blockchain-solutions) when known companies share the record.
 
 ## Frequently Asked Questions
 

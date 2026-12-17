@@ -29,7 +29,7 @@ const FOOTER_COLUMNS: {
     links: [
       ["Blockchain Development", "/service/blockchain-development-services"],
       ["Smart Contract Development", "/service/smart-contract-development"],
-      ["Enterprise Blockchain", "/service/enterprise-blockchain-solutions"],
+      ["Enterprise Blockchain", "/services/enterprise-blockchain-solutions"],
       ["Blockchain Consulting", "/service/blockchain-consulting"],
       ["DeFi Development", "/service/defi-development-company"],
       ["Web3 Development", "/service/web3-development-company"],

@@ -15,7 +15,7 @@
 | Backup strategy | "Daily snapshot backups of CouchDB state database, weekly full backups of LevelDB block files … Cross-region replication" | Unsourced cadences; backs up the rebuildable state DB more often than the block store; no mention of Fabric ledger snapshots (which the docs say are **not** full backups), MSP/identity backups or private data |
 | FAQ (1) | "RTO of 4 hours is reasonable … under 1 hour … documented in your SLA, and tested annually" | Unsourced RTO figures presented as norms; SLA reference |
 | CTA | "Book a Free Strategy Call →" | Fine |
-| Internal links (data) | `/enterprise-blockchain-solutions/`, `/hyperledger-fabric-development/`, `/tools/blockchain-incident-response/` | First is a legacy path (live page is `/service/enterprise-blockchain-solutions`); second and third do not exist |
+| Internal links (data) | `/enterprise-blockchain-solutions/`, `/hyperledger-fabric-development/`, `/tools/blockchain-incident-response/` | First is a legacy path (live page is `/services/enterprise-blockchain-solutions`); second and third do not exist |
 | Schema | Service, FAQPage, BreadcrumbList declared | FAQPage with one answer containing invented figures |
 
 ## Word count and depth

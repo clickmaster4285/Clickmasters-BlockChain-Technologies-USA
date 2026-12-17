@@ -16,7 +16,7 @@
 | 4 | /service/web3-development-company | Web3 development | Custom NFT Product Development H3 | Sibling pillar |
 | 5 | /service/nft-art-platform-development | NFT art platform development | Generative H3 | Owns the art and generative terms |
 | 6 | /service/nft-marketplace-smart-contract | NFT marketplace smart contract · NFT marketplace smart contracts | Marketplace H2, marketplace FAQ | Owns the marketplace-contract depth |
-| 7 | /service/enterprise-blockchain-solutions | enterprise blockchain solutions | Enterprise H3 | Service cluster |
+| 7 | /services/enterprise-blockchain-solutions | enterprise blockchain solutions | Enterprise H3 | Service cluster |
 | 8 | /service/nft-game-asset-royalties | NFT game asset royalties | Gaming H3 | NFT depth page |
 | 9 | /service/gamefi-development-company | GameFi development | Gaming H3 | Owns GameFi |
 | 10 | /comparison/erc20-vs-erc721-vs-erc1155 | ERC-20 vs ERC-721 vs ERC-1155 comparison | Standards H3 | Depth |

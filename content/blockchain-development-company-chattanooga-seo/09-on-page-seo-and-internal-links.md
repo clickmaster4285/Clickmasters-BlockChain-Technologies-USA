@@ -40,7 +40,7 @@
 | /industries/blockchain-development-insurance | insurance industry page / blockchain development for insurance | Economy table, overlapping-claims H2, Related |
 | /industries/blockchain-development-logistics | blockchain development for logistics | Claim H2, Related |
 | /industries/blockchain-development-supply-chain | Blockchain development for supply chain | Related |
-| /service/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
+| /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
 | /service/blockchain-consulting | Blockchain consulting | Related |
 | /service/hyperledger-fabric-network-setup | Hyperledger Fabric | How We Build It |
 | /process/blockchain-architecture-design | blockchain architecture design | How We Build It |

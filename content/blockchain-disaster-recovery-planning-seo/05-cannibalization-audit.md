@@ -17,7 +17,7 @@ Checked 9 December 2026: `data/industries.js`, `data/hire.js`, `data/comparisons
 | `/comparison/upgradeable-vs-immutable-smart-contracts`, legacy `/service/smart-contract-upgrade-patterns`, `/service/defi-protocol-upgradeability` | Upgrade mechanics | This page only states upgrade-or-migrate as a recovery decision and links the comparison |
 | `/process/cross-chain-bridge-architecture`, legacy `/service/defi-bridge-security-advanced` | Bridge design and security | Linked for limits/caps; this page only covers bridges as a third-party dependency |
 | legacy `/service/social-recovery-wallet` | End-user wallet recovery (guardians) | Different audience (consumers); not linked, not targeted |
-| `/howto/how-to-set-up-hyperledger-fabric`, `/service/enterprise-blockchain-solutions` | Fabric networks | Linked; this page covers Fabric recovery only |
+| `/howto/how-to-set-up-hyperledger-fabric`, `/services/enterprise-blockchain-solutions` | Fabric networks | Linked; this page covers Fabric recovery only |
 | `/tools/...`, `/hire/...`, `/industries/...` | No disaster recovery page (legacy link `/tools/blockchain-incident-response/` does not exist) | No twin |
 
 ## Keyword ownership

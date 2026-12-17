@@ -76,7 +76,7 @@ All eight images have descriptive alt text (file `10-images.md`). The primary ke
 | 12 | Related | /service/blockchain-energy-solutions | Blockchain development for energy companies | Service page |
 | 13 | Related | /service/commodity-tokenization | Commodity tokenization | Repeat in related list |
 | 14 | Related | /service/asset-tokenization-platform | Asset tokenization platform | Issuance |
-| 15 | Related | /service/enterprise-blockchain-solutions | Enterprise blockchain solutions | Consortium networks |
+| 15 | Related | /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Consortium networks |
 | 16 | Related | /process/enterprise-blockchain-governance | Enterprise blockchain governance | Consortium rules |
 | 17 | Related | /industries/blockchain-development-agriculture | Blockchain development for agriculture | Soil carbon sibling |
 | 18 | Related | /locations/blockchain-development-houston | Blockchain development in Houston | Local energy hub |

@@ -359,9 +359,11 @@ export default function BlogPost({
             </div>
 
             <aside className="hidden self-stretch lg:block">
-              <div className="sticky top-24 z-20 space-y-5">
-                <TableOfContents items={toc} />
-                <ServicesCard meta={meta} />
+              <div className="sticky top-28 z-20 flex max-h-[calc(100vh-8.5rem)] flex-col gap-5">
+                <TableOfContents items={toc} fill />
+                <div className="shrink-0">
+                  <ServicesCard meta={meta} />
+                </div>
               </div>
             </aside>
           </div>

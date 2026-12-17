@@ -23,7 +23,7 @@
 | blockchain development for finance; settlement; lending | `/industries/blockchain-development-finance` |
 | fintech payments, stablecoin payments | `/industries/blockchain-development-fintech` |
 | legal document attestation, evidence records | `/industries/blockchain-development-legal` (linked) |
-| enterprise blockchain solutions; permissioned networks | `/service/enterprise-blockchain-solutions` |
+| enterprise blockchain solutions; permissioned networks | `/services/enterprise-blockchain-solutions` |
 | blockchain consulting; use case assessment | `/service/blockchain-consulting` |
 | blockchain architecture design | `/process/blockchain-architecture-design` |
 | enterprise blockchain cost | `/cost/enterprise-blockchain-cost` |

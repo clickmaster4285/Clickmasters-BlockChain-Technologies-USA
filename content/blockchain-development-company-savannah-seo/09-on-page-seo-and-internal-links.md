@@ -45,7 +45,7 @@
 | /cost/enterprise-blockchain-cost | Cost (twice) and Related |
 | /industries/blockchain-development-logistics | Related (owner of logistics, eBL, container tracking head terms) |
 | /industries/blockchain-development-supply-chain | Related |
-| /service/enterprise-blockchain-solutions | Related |
+| /services/enterprise-blockchain-solutions | Related |
 | /service/blockchain-consulting | Related |
 | 14 city pages (Augusta … Fort Collins) | Related |
 

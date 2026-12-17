@@ -23,7 +23,7 @@
 | blockchain development for government; public records integrity in general, procurement and benefits audit trails, credential trust lists, election custody | /industries/blockchain-development-government |
 | blockchain development for education; digital diplomas, transcripts, learner records, badges, continuing education credits, research records | /industries/blockchain-development-education |
 | blockchain grant management; subaward and subrecipient tracking | /service/blockchain-nonprofit-grant-management (not linked: not this page's subject) |
-| enterprise blockchain solutions | /service/enterprise-blockchain-solutions |
+| enterprise blockchain solutions | /services/enterprise-blockchain-solutions |
 | blockchain architecture design | /process/blockchain-architecture-design |
 | blockchain consulting | /service/blockchain-consulting |
 | enterprise blockchain cost | /cost/enterprise-blockchain-cost |

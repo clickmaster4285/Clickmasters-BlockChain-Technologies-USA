@@ -46,7 +46,7 @@
 | Blockchain development for healthcare | /industries/blockchain-development-healthcare | Related |
 | Blockchain development for supply chain | /industries/blockchain-development-supply-chain | Related |
 | Healthcare data exchange blockchain | /service/healthcare-data-exchange-blockchain | Related |
-| Enterprise blockchain solutions | /service/enterprise-blockchain-solutions | Related |
+| Enterprise blockchain solutions | /services/enterprise-blockchain-solutions | Related |
 | Book a Free Strategy Call | /contact | Hero, closing |
 
 All destinations exist (seo-validate static link check: 768 passed, 0 failed). Legacy dead links (`/blockchain-development-healthcare/`, `/enterprise-blockchain-pharmaceutical/`, `/enterprise-blockchain-solutions/`) replaced by their live equivalents.

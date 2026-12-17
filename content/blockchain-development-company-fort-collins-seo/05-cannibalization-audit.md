@@ -13,7 +13,7 @@ Checked 10 December 2026: `data/locations.js`, `app/locations/[slug]`, `data/ind
 | `/industries/blockchain-development-agriculture`, `-energy`, `-supply-chain` | Sector pages | Linked from sections and Related; this page uses them as owners of sector depth |
 | `/service/blockchain-development-food-safety` | FSMA 204 in depth | Linked; this page gives only the date and a one-paragraph summary |
 | `/service/blockchain-regenerative-agriculture` | Soil carbon MRV | Linked; the legacy carbon section was dropped to avoid overlap |
-| `/service/enterprise-blockchain-solutions`, `/service/blockchain-consulting` | Permissioned networks, assessments | Linked in Related |
+| `/services/enterprise-blockchain-solutions`, `/service/blockchain-consulting` | Permissioned networks, assessments | Linked in Related |
 | `/cost/enterprise-blockchain-cost` | Pilot and assessment ranges | Source of labelled starting points |
 | Other `blockchain-development-company-<city>` entries in `services.ts` (Huntsville, Augusta, Shreveport, …) | Same template, other cities | Not twins; each will get its own package |
 

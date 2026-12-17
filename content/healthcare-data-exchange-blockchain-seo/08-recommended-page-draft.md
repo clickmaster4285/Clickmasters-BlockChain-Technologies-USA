@@ -425,7 +425,7 @@ Clickmasters has built blockchain systems since 2022 across 1,000+ projects. Tha
 ## Related Services and Guides
 
 - [Blockchain development for healthcare](/industries/blockchain-development-healthcare) for every healthcare use case, platform choice and cost range.
-- [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions) for shared ledgers between organizations in any industry.
+- [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for shared ledgers between organizations in any industry.
 - [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) if your members choose Fabric.
 - [Clinical trial data on blockchain](/case-studies/case-study-clinical-trial-blockchain), an illustrative case study of fingerprinting trial records.
 - [Blockchain for medical device manufacturers](/service/blockchain-medical-device-manufacturer) and [pharmaceutical blockchain development](/service/blockchain-development-pharmaceutical) for the manufacturing side of healthcare.

@@ -45,7 +45,7 @@ Each of the six targets is linked 2–3 times; the exact anchor (lowercase, mid-
 | smart contract development services | /service/smart-contract-development | H2 1, decision 3 (contract layer) | Process H2 step: "smart contract development" | Partner H2: "smart contract development" | 3 |
 | blockchain application development | /service/web3-mobile-app-development | H2 1, decision 4 (app and wallet layer) | Use-case table: "wallet-based mobile apps" | Partner H2: "mobile blockchain app development" | 3 |
 | blockchain integration solutions | /process/blockchain-oracle-integration | H2 1, decision 5 (integration layer) | Criterion 6: "oracle and system integration" | Partner H2: "integration work" | 3 |
-| enterprise blockchain development | /service/enterprise-blockchain-solutions | H2 1, closing paragraph | Network-model table, permissioned row: "enterprise blockchain" | Use-case table: "enterprise ledger projects" | 3 |
+| enterprise blockchain development | /services/enterprise-blockchain-solutions | H2 1, closing paragraph | Network-model table, permissioned row: "enterprise blockchain" | Use-case table: "enterprise ledger projects" | 3 |
 
 None of the six phrases is in the title, H1, meta description or any heading.
 
@@ -99,7 +99,7 @@ None of the six phrases is in the title, H1, meta description or any heading.
     "Pick a blockchain for your business with a need-it test, nine criteria, a scoring worksheet and dated 2026 profiles of Ethereum, Solana, Fabric and more.",
   services: [
     { label: "Blockchain Development", href: "/service/blockchain-development-services", desc: "Build on the platform you choose, end to end." },
-    { label: "Enterprise Blockchain Solutions", href: "/service/enterprise-blockchain-solutions", desc: "Permissioned ledgers connected to ERP and identity." },
+    { label: "Enterprise Blockchain Solutions", href: "/services/enterprise-blockchain-solutions", desc: "Permissioned ledgers connected to ERP and identity." },
     { label: "Custom Blockchain Development", href: "/service/cosmos-sdk-appchain-development", desc: "Your own application-specific chain." },
     { label: "Smart Contract Development", href: "/service/smart-contract-development", desc: "Contracts in Solidity, Rust or Go." },
     { label: "Blockchain App Development", href: "/service/web3-mobile-app-development", desc: "Wallet-based mobile apps." },

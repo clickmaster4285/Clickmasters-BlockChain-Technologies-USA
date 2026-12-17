@@ -409,7 +409,7 @@ Observation: intent is mixed: build-a-platform agencies, plus "choose an off-the
 - SERP order is from the search tool, not verified Google ranking; no volumes claimed. Competitor stats (project counts, awards, prices) are self-reported marketing claims.
 
 
-## 7. "enterprise blockchain solutions" → /service/enterprise-blockchain-solutions
+## 7. "enterprise blockchain solutions" → /services/enterprise-blockchain-solutions
 
 ### SERP (one standard web search, 15 Dec 2026, US index; order as returned, duplicates merged)
 | # | URL | Type |

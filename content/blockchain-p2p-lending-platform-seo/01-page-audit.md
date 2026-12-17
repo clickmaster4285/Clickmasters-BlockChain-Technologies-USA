@@ -12,7 +12,7 @@
 | Section "On-Chain Credit Reputation System" | `OnChainCreditReputation` contract, nothing else | **Does not compile** (solc 0.8.28: `DeclarationError: Identifier not found` for `onlyLendingPlatform`; no pragma, no SPDX). **Scoring bugs:** profiles start at 0, not 300; a late payment on a score ≤ 30 sets it to 300 (raises it); a default on a score ≤ 100 sets it to 300 (raises it). **Design:** public credit profile keyed by wallet, so private credit data is visible to anyone, cannot be corrected after a dispute (FCRA), gives no specific reasons for a denial (ECOA/Reg B), and a borrower escapes a bad history with a new wallet. `totalBorrowed` and `activeLoansCount` never updated |
 | FAQ (1) | "Is an on-chain credit score legally usable…?" — ECOA, FCRA, "engage compliance counsel" | Hedged and broadly right, but undated, no sources, and it undercuts the page's own pitch |
 | CTA | "Book a Free Strategy Call →" | Fine |
-| Internal links (data) | `/defi-lending-protocol-development/`, `/blockchain-development-finance/`, `/enterprise-blockchain-solutions/` | First does not exist anywhere; second and third are root paths (live pages are `/industries/blockchain-development-finance` and `/service/enterprise-blockchain-solutions`) |
+| Internal links (data) | `/defi-lending-protocol-development/`, `/blockchain-development-finance/`, `/enterprise-blockchain-solutions/` | First does not exist anywhere; second and third are root paths (live pages are `/industries/blockchain-development-finance` and `/services/enterprise-blockchain-solutions`) |
 | Schema | Service, FAQPage, BreadcrumbList declared | FAQPage with one question |
 
 ## Word count and depth

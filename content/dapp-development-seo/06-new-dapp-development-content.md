@@ -128,7 +128,7 @@ We build governance contracts with token-weighted voting, quorum rules and timel
 
 ### Enterprise DApp Development
 
-For organizations that need known participants and private data, we build applications on permissioned networks such as Hyperledger Fabric and Besu, integrated with existing ERP and business systems. Learn more about our [enterprise blockchain solutions](/service/enterprise-blockchain-solutions).
+For organizations that need known participants and private data, we build applications on permissioned networks such as Hyperledger Fabric and Besu, integrated with existing ERP and business systems. Learn more about our [enterprise blockchain solutions](/services/enterprise-blockchain-solutions).
 
 ### Multi-Chain DApp Development
 

@@ -91,7 +91,7 @@ The hero and nine section images use the alt text in `scripts/content-images/pag
 | /service/blockchain-development-services | blockchain development services | Cost |
 | /service/blockchain-development-startups | startups | Cost |
 | /process/smart-contract-audit-process | audit process | Not the right fit |
-| /service/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
+| /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
 | /service/defi-development-company | DeFi development | Related |
 | /service/asset-tokenization-platform | Asset tokenization platform | Related |
 | /process/enterprise-blockchain-governance | Enterprise blockchain governance | Related |

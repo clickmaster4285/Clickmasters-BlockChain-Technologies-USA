@@ -135,7 +135,7 @@ const solutions: Solution[] = [
     links: [
       {
         label: "Enterprise blockchain solutions",
-        href: "/service/enterprise-blockchain-solutions",
+        href: "/services/enterprise-blockchain-solutions",
       },
       {
         label: "Hyperledger Fabric network setup",

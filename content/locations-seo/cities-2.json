@@ -64,7 +64,7 @@
       },
       {
         "label": "Enterprise Blockchain Solutions",
-        "href": "/service/enterprise-blockchain-solutions",
+        "href": "/services/enterprise-blockchain-solutions",
         "reason": "Claims and reinsurance records shared between carriers."
       },
       {
@@ -149,7 +149,7 @@
       },
       {
         "label": "Enterprise Blockchain Solutions",
-        "href": "/service/enterprise-blockchain-solutions",
+        "href": "/services/enterprise-blockchain-solutions",
         "reason": "Custody records shared across shippers, carriers and warehouses."
       },
       {
@@ -565,7 +565,7 @@
     "services": [
       {
         "label": "Enterprise Blockchain Solutions",
-        "href": "/service/enterprise-blockchain-solutions",
+        "href": "/services/enterprise-blockchain-solutions",
         "reason": "Provenance records shared across manufacturing suppliers."
       },
       {
@@ -651,7 +651,7 @@
     "services": [
       {
         "label": "Enterprise Blockchain Solutions",
-        "href": "/service/enterprise-blockchain-solutions",
+        "href": "/services/enterprise-blockchain-solutions",
         "reason": "Multi-tier traceability ledgers that connect to supplier ERP systems."
       },
       {
@@ -737,7 +737,7 @@
       },
       {
         "label": "Enterprise Blockchain Solutions",
-        "href": "/service/enterprise-blockchain-solutions",
+        "href": "/services/enterprise-blockchain-solutions",
         "reason": "Custody handoffs between carriers, hubs and warehouses."
       },
       {

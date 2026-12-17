@@ -30,7 +30,7 @@ The question was whether `/service/blockchain-development-pharmaceutical` owns a
 | `/case-studies/case-study-clinical-trial-blockchain` (registered) | Clinical trial case study | Trial data integrity | Low | Linked once, labelled "illustrative", as the healthcare hub does |
 | `/service/blockchain-medical-device-manufacturer` (legacy, `data/services.ts` ~2677) | "Blockchain for Medical Device Manufacturers — FDA UDI, DSCSA, and Quality Systems" | Device UDI | Low (title says DSCSA; body does not cover it) | Keep; linked in Related. Title issue §5.3 |
 | `/service/blockchain-development-food-safety` (legacy, ~2116; duplicate ~3255) | "Blockchain for Food and Beverage Companies — FSMA Traceability and Premium Positioning" | FSMA 204 | None | Keep; linked in Related |
-| `/service/enterprise-blockchain-solutions`, `/technologies/hyperledger-development`, `/comparison/hyperledger-fabric-vs-ethereum`, `/comparison/blockchain-vs-traditional-database`, `/process/enterprise-blockchain-governance`, `/process/crypto-wallet-key-management`, `/process/smart-contract-audit-process` | — | Depth | Low | Linked |
+| `/services/enterprise-blockchain-solutions`, `/technologies/hyperledger-development`, `/comparison/hyperledger-fabric-vs-ethereum`, `/comparison/blockchain-vs-traditional-database`, `/process/enterprise-blockchain-governance`, `/process/crypto-wallet-key-management`, `/process/smart-contract-audit-process` | — | Depth | Low | Linked |
 | `/cost/enterprise-blockchain-cost` | — | Cost | Low | Four rows quoted and linked |
 
 ## 3. Inbound links to `/service/blockchain-development-pharmaceutical`

@@ -255,7 +255,7 @@ export const PAGES = [
     source:
       "enterprise-blockchain-solutions-seo/05-new-enterprise-blockchain-content.md",
     h1: "Enterprise Blockchain Solutions",
-    path: "/service/enterprise-blockchain-solutions",
+    path: "/services/enterprise-blockchain-solutions",
     navLabel: "Enterprise Blockchain Development",
     kicker: "Enterprise Blockchain Development",
     breadcrumb: [

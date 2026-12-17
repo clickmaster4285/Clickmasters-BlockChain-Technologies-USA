@@ -24,7 +24,7 @@ No keyword-volume tool is connected, and the repo holds no per-query GSC export 
 
 | Keyword | Owner |
 |---|---|
-| enterprise blockchain solutions / enterprise blockchain service / enterprise blockchain development | /service/enterprise-blockchain-solutions |
+| enterprise blockchain solutions / enterprise blockchain service / enterprise blockchain development | /services/enterprise-blockchain-solutions |
 | enterprise blockchain cost | /cost/enterprise-blockchain-cost |
 | ethereum vs hyperledger (and Fabric vs Ethereum variants) | /comparison/ethereum-vs-hyperledger (+ two sibling comparison pages) |
 | hyperledger vs corda | /comparison/hyperledger-vs-corda |

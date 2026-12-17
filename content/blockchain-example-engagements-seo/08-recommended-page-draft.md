@@ -80,7 +80,7 @@ Budgets are typical ranges in USD for the build, not quotes. Independent audits 
 
 **You receive:** the network, chaincode, partner onboarding guide, integration adapters, an auditor portal and operations runbooks.
 
-**Related:** [enterprise blockchain solutions](/service/enterprise-blockchain-solutions), [enterprise blockchain governance](/process/enterprise-blockchain-governance), [pharmaceutical traceability case study](/case-studies/case-study-supply-chain-blockchain-pharma).
+**Related:** [enterprise blockchain solutions](/services/enterprise-blockchain-solutions), [enterprise blockchain governance](/process/enterprise-blockchain-governance), [pharmaceutical traceability case study](/case-studies/case-study-supply-chain-blockchain-pharma).
 
 ## 4. NFT Gaming Marketplace
 

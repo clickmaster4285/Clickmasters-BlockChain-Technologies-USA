@@ -46,7 +46,7 @@
 | /industries/blockchain-development-insurance | Related (owner of insurance head terms) |
 | /industries/blockchain-development-healthcare | Related |
 | /service/healthcare-data-exchange-blockchain | Related |
-| /service/enterprise-blockchain-solutions | Related |
+| /services/enterprise-blockchain-solutions | Related |
 | /service/blockchain-consulting | Related |
 | 13 city pages (Winston-Salem … Fort Collins) | Related |
 

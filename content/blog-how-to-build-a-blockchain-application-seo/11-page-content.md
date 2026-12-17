@@ -52,7 +52,7 @@ The chain decides your fees, speed, tools, wallet support and audience. For most
 
 For the escrow we choose an EVM-compatible L2 because fees are low enough for small payments, major stablecoins are available, and the same Solidity tools work across many chains.
 
-Two other routes exist. Companies sharing data with known partners may need a permissioned network instead of a public chain; that is the territory of [enterprise blockchain solutions](/service/enterprise-blockchain-solutions). And if you need your own fee rules, privacy or throughput, you may build an application-specific chain through [custom blockchain development](/service/cosmos-sdk-appchain-development), which is a much bigger project than an application. Our guide on [how to choose the right blockchain](/blogs/how-to-choose-the-right-blockchain) gives a scoring method.
+Two other routes exist. Companies sharing data with known partners may need a permissioned network instead of a public chain; that is the territory of [enterprise blockchain solutions](/services/enterprise-blockchain-solutions). And if you need your own fee rules, privacy or throughput, you may build an application-specific chain through [custom blockchain development](/service/cosmos-sdk-appchain-development), which is a much bigger project than an application. Our guide on [how to choose the right blockchain](/blogs/how-to-choose-the-right-blockchain) gives a scoring method.
 
 **Output:** a short decision record naming the chain, the stablecoin, and why.
 
@@ -325,7 +325,7 @@ You can build a blockchain application in-house if you have experienced smart co
 - the whole build through our [blockchain development](/service/blockchain-development-services) and [dApp development](/service/dapp-development) services;
 - [smart contracts and audit preparation](/service/smart-contract-development);
 - [mobile apps for blockchain products](/service/web3-mobile-app-development);
-- [permissioned networks for companies](/service/enterprise-blockchain-solutions);
+- [permissioned networks for companies](/services/enterprise-blockchain-solutions);
 - [oracles and integrations with existing systems](/process/blockchain-oracle-integration);
 - [application-specific chains](/service/cosmos-sdk-appchain-development) when an existing network is not enough.
 

@@ -55,7 +55,7 @@ The H2 "Where the Food Traceability Rule Stands in December 2026" carries a date
 | /industries/blockchain-development-retail (×3 + Related) | retail / blockchain development for retail | **Hub** (store side) |
 | /industries/blockchain-development-logistics (×1 + Related) | logistics | Lateral (transport temperature) |
 | /service/blockchain-development-pharmaceutical | Pharmaceutical blockchain | Lateral |
-| /service/enterprise-blockchain-solutions | Enterprise blockchain solutions | Lateral (general) |
+| /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Lateral (general) |
 | /technologies/hyperledger-development | Hyperledger development | Depth |
 | /comparison/hyperledger-fabric-vs-ethereum | Hyperledger Fabric vs Ethereum | Depth |
 | /comparison/blockchain-vs-traditional-database | blockchain vs a traditional database | Fit check |

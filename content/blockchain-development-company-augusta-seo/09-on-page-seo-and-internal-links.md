@@ -26,7 +26,7 @@ H1 → H2 Where Blockchain Fits in the Augusta Economy → H2 How We Work Remote
 | /service/blockchain-advisory-security | blockchain advisory and security | Hand-offs H2; Related |
 | /service/healthcare-data-exchange-blockchain | Healthcare data exchange on blockchain | Related |
 | /industries/blockchain-development-insurance | Blockchain development for insurance | Related |
-| /service/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
+| /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
 | /service/blockchain-consulting | Blockchain consulting | Related |
 | /tools/blockchain-technical-due-diligence | blockchain technical due diligence | How We Build It |
 | /service/hyperledger-fabric-network-setup | Hyperledger Fabric | How We Build It |

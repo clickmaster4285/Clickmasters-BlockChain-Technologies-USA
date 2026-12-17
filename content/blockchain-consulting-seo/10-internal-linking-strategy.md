@@ -23,7 +23,7 @@
 | 8 | https://clickmastersblockchaintechnologies.com/howto/how-to-write-blockchain-business-case | business case | PoC/planning H3 | Next step after feasibility |
 | 9 | https://clickmastersblockchaintechnologies.com/howto/how-to-write-blockchain-technical-specification | technical specification | PoC/planning H3 | Handoff to implementation |
 | 10 | https://clickmastersblockchaintechnologies.com/service/blockchain-development-services | blockchain development services | "Consulting is separate from development" | Routes implementation intent |
-| 11 | https://clickmastersblockchaintechnologies.com/service/enterprise-blockchain-solutions | enterprise blockchain solutions | Same | Routes enterprise implementation intent |
+| 11 | https://clickmastersblockchaintechnologies.com/services/enterprise-blockchain-solutions | enterprise blockchain solutions | Same | Routes enterprise implementation intent |
 | 12 | https://clickmastersblockchaintechnologies.com/contact | Request a consulting discussion | CTAs (header) | Conversion |
 
 **Related guides block:** repeats links 2, 6, 8 and 5 with their titles, which is acceptable as navigation.
@@ -47,7 +47,7 @@
 | /resources/enterprise-blockchain-vendor-evaluation | have your vendor proposals reviewed | CTA box | Same |
 | /howto/how-to-write-blockchain-business-case | blockchain consulting services | Intro or CTA | Same |
 | /service/blockchain-development-services | assess feasibility before you build | Discovery section | Routes undecided visitors to consulting |
-| /service/enterprise-blockchain-solutions | consortium and platform consulting | Platform section | Same |
+| /services/enterprise-blockchain-solutions | consortium and platform consulting | Platform section | Same |
 | /service/complete-blockchain-services-overview | blockchain consulting | Consulting tab | Hub link |
 | /service/blockchain-consulting-banks | general blockchain consulting | "Not a bank?" note | Two-way routing |
 | /faqs/blockchain-development-consulting-enterprise | see the full consulting service | Short answer | Consolidation (see §5) |

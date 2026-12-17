@@ -22,7 +22,7 @@
 | blockchain security; incident response for blockchain systems; smart contract exploits | `/service/blockchain-advisory-security` |
 | insurance claims; subrogation | `/industries/blockchain-development-insurance` |
 | verifiable credentials for workers, licence checks | `/industries/blockchain-development-hr` |
-| enterprise blockchain solutions; permissioned networks | `/service/enterprise-blockchain-solutions` |
+| enterprise blockchain solutions; permissioned networks | `/services/enterprise-blockchain-solutions` |
 | blockchain consulting; use case assessment | `/service/blockchain-consulting` |
 | blockchain architecture design | `/process/blockchain-architecture-design` |
 | enterprise blockchain cost | `/cost/enterprise-blockchain-cost` |

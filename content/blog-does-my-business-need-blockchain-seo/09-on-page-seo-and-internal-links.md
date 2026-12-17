@@ -16,7 +16,7 @@
 | blockchain development cost guide | /cost/blockchain-development-cost |
 | blockchain vendor comparison tool · related list | /tools/blockchain-vendor-comparison |
 | blockchain consulting for banks | /service/blockchain-consulting-banks |
-| enterprise blockchain solutions | /service/enterprise-blockchain-solutions |
+| enterprise blockchain solutions | /services/enterprise-blockchain-solutions |
 | blockchain project planning | /service/blockchain-project-planning |
 | Blockchain development services (related) | /service/blockchain-development-services |
 | Discuss Your Use Case (CTA) | /contact |

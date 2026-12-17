@@ -15,7 +15,7 @@
 | `/industries/blockchain-development-insurance` | Claims automation, parametric products | Commercial (industry) | Claims: insurer products owned there; this page covers payer–provider status sharing only |
 | `/case-studies/case-study-clinical-trial-blockchain` | "Blockchain for Clinical Trial Data Integrity — FDA 21 CFR Part 11" | Case study | Supports this page. **Labelled on the page: "Illustrative case study: this scenario and its reported metrics are examples only and are not verified client results."** Its meta description still says a CRO "implemented… resolving critical FDA findings" without the label |
 | `/case-studies/case-study-supply-chain-blockchain-pharma` | Pharmaceutical supply chain (DSCSA) | Case study | Labelled illustrative; linked from the supply chain page, not here |
-| `/service/enterprise-blockchain-solutions`, `/service/blockchain-consulting` | General enterprise / consulting | Commercial | Low; linked as related services |
+| `/services/enterprise-blockchain-solutions`, `/service/blockchain-consulting` | General enterprise / consulting | Commercial | Low; linked as related services |
 | `/technologies/hyperledger-development`, `/service/hyperledger-fabric-network-setup` | Platform pages | Commercial (technology) | Low; platform table links to the Fabric setup page |
 | `/comparison/on-chain-vs-off-chain-storage` | Comparison | Informational | Supports architecture; linked |
 

@@ -9,6 +9,7 @@
  * Selection is deterministic (topic score, then slug) — never random — so the
  * link graph is stable between builds and crawls.
  */
+import { servicePath } from "@/lib/moved-service-urls";
 import { services } from "@/data/services";
 import { caseStudies } from "@/data/case-studies";
 import { costs } from "@/data/costs";
@@ -337,7 +338,8 @@ function collect(): IndexedEntry[] {
       // The content library is a hub page, not a topical page.
       if (type === "service" && slug.startsWith("resources/")) continue;
 
-      const href = `${ROUTE_PREFIX[type]}/${slug}`;
+      const href =
+        type === "service" ? servicePath(slug) : `${ROUTE_PREFIX[type]}/${slug}`;
       if (seen.has(href)) continue;
       seen.add(href);
 
@@ -414,7 +416,7 @@ function getIndex() {
 
   // Assign every service-type page to its parent core service.
   const coreEntries = CORE_SERVICES.map((core) =>
-    byHref.get(`/service/${core.slug}`),
+    byHref.get(servicePath(core.slug)),
   ).filter((entry): entry is IndexedEntry => Boolean(entry));
 
   for (const entry of entries) {
@@ -450,9 +452,9 @@ function score(a: IndexedEntry, b: IndexedEntry) {
 function findParentCore(entry: IndexedEntry, coreEntries: IndexedEntry[]) {
   // City / state pages sit under the general development service.
   if (entry.type === "locations" || entry.topics.has("location"))
-    return `/service/${GENERIC_CORE}`;
+    return servicePath(GENERIC_CORE);
 
-  let best = `/service/${GENERIC_CORE}`;
+  let best = servicePath(GENERIC_CORE);
   let bestScore = 0;
   for (const core of CORE_SERVICES) {
     const coreEntry = coreEntries.find((item) => item.slug === core.slug);
@@ -591,7 +593,9 @@ export function getRelatedLinks(
   type: ContentType,
   slug: string,
 ): RelatedLinkGroups {
-  const links = getAllLinks().get(`${ROUTE_PREFIX[type]}/${slug}`);
+  const links = getAllLinks().get(
+    type === "service" ? servicePath(slug) : `${ROUTE_PREFIX[type]}/${slug}`,
+  );
   if (!links) return { services: [], guides: [], children: [], extra: [] };
   return {
     services: links.services.map(toLink),
@@ -613,7 +617,7 @@ function computeLinks(current: IndexedEntry): ComputedLinks {
   let parentHref = index.parentOf.get(href);
   if (!parentHref && !(type === "service" && CORE_SLUGS.has(slug))) {
     const coreEntries = CORE_SERVICES.map((core) =>
-      index.byHref.get(`/service/${core.slug}`),
+      index.byHref.get(servicePath(core.slug)),
     ).filter((entry): entry is IndexedEntry => Boolean(entry));
     parentHref = findParentCore(current, coreEntries);
   }
@@ -641,7 +645,7 @@ function computeLinks(current: IndexedEntry): ComputedLinks {
   // Top up with remaining core services when the topic match is thin.
   for (const core of CORE_SERVICES) {
     if (servicesOut.length >= Math.min(3, serviceLimit)) break;
-    const entry = index.byHref.get(`/service/${core.slug}`);
+    const entry = index.byHref.get(servicePath(core.slug));
     if (entry && !used.has(entry.href)) {
       servicesOut.push(entry);
       used.add(entry.href);
@@ -698,7 +702,7 @@ export function getSectionLinks(type: ContentType): LinkEntry[] {
 export function getServiceHubGroups() {
   const index = getIndex();
   return CORE_SERVICES.map((core) => {
-    const href = `/service/${core.slug}`;
+    const href = servicePath(core.slug);
     const entry = index.byHref.get(href);
     return {
       core: entry ? toLink(entry) : undefined,

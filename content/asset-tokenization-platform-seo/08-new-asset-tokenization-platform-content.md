@@ -506,7 +506,7 @@ The right network depends on regulators, custodians and investors as much as on 
 
 **Excluded:** Polygon zkEVM was sunset in 2026, so we don't recommend it for new deployments.
 
-Our core delivery stack is Ethereum and EVM networks, Solana and enterprise ledgers. <!-- [CONFIRM]: delivery capability on Stellar, Hedera, XRPL, Canton and Polymesh before listing them as build targets rather than evaluation options. --> For permissioned networks see [enterprise blockchain solutions](/service/enterprise-blockchain-solutions).
+Our core delivery stack is Ethereum and EVM networks, Solana and enterprise ledgers. <!-- [CONFIRM]: delivery capability on Stellar, Hedera, XRPL, Canton and Polymesh before listing them as build targets rather than evaluation options. --> For permissioned networks see [enterprise blockchain solutions](/services/enterprise-blockchain-solutions).
 
 ---
 

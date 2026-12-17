@@ -18,7 +18,7 @@ All URLs below were found linked on the live ClickMasters site on 26 November 20
 | 5 | Not sure blockchain fits? Ask us… | /contact | After fit filter | Conversion |
 | 6 | smart contract development services | /service/smart-contract-development | Services, smart contracts H3 | Child service |
 | 7 | Web3 development services | /service/web3-development-company | Services, Web3 H3 | Child service |
-| 8 | enterprise blockchain solutions | /service/enterprise-blockchain-solutions | Services, enterprise H3 | Child service |
+| 8 | enterprise blockchain solutions | /services/enterprise-blockchain-solutions | Services, enterprise H3 | Child service |
 | 9 | blockchain consulting services | /service/blockchain-consulting | Services, consulting H3 | Child service |
 | 10 | DeFi development | /service/defi-development-company | Specialized solutions table | Child service |
 | 11 | NFT development | /service/nft-development-company | Specialized solutions table | Child service |
@@ -68,7 +68,7 @@ Strengthen the hub by linking to it from child and related pages with **varied, 
 |---|---|---|
 | Homepage `/` | blockchain development services | "Our Blockchain Development Services" section heading or intro link |
 | /service/smart-contract-development | our full blockchain development services | Intro or closing paragraph |
-| /service/enterprise-blockchain-solutions | end-to-end blockchain development | Intro |
+| /services/enterprise-blockchain-solutions | end-to-end blockchain development | Intro |
 | /service/web3-development-company | blockchain development services | Related services block |
 | /service/blockchain-consulting | from consulting into full development | Closing "next step" paragraph |
 | /service/defi-development-company, /nft-development-company, /crypto-wallet-development, /crypto-exchange-development, /asset-tokenization-platform, /gamefi-development-company, /crypto-payment-gateway-development | custom blockchain development | Related services block on each |

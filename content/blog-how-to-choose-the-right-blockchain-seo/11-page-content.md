@@ -34,7 +34,7 @@ Most teams ask "which blockchain?" as if they were picking a cloud region. In pr
 4. **The app and wallet layer.** Wallet support, embedded sign-in options and app-store rules differ by chain, so [blockchain application development](/service/web3-mobile-app-development) has to be scoped together with the platform, not after it.
 5. **The integration layer.** Oracles, bridges, ERP connectors and payment rails vary by platform. For many companies, the available [blockchain integration solutions](/process/blockchain-oracle-integration) decide the matter, because a ledger that existing systems cannot write to will not be used.
 
-For businesses, the fifth decision often carries the most weight. In [enterprise blockchain development](/service/enterprise-blockchain-solutions), connecting the ledger to ERP, identity and finance systems usually costs more than running the chain itself (see criterion 8 below). Our [blockchain engineering](/service/blockchain-engineering) overview shows how these layers fit together as one system.
+For businesses, the fifth decision often carries the most weight. In [enterprise blockchain development](/services/enterprise-blockchain-solutions), connecting the ledger to ERP, identity and finance systems usually costs more than running the chain itself (see criterion 8 below). Our [blockchain engineering](/service/blockchain-engineering) overview shows how these layers fit together as one system.
 
 ## Step Zero: Do You Need a Blockchain at All?
 
@@ -59,7 +59,7 @@ The network model decides who runs the infrastructure, who can read the data and
 | Public layer 1 (Ethereum, Solana, BNB Chain, Avalanche C-Chain) | Validators the protocol admits; sets range from open to small and elected | Anyone | Market-priced fees; protocol rules set by the network's community | Assets must be publicly verifiable or tradable, and users bring their own wallets | Data is public by default; fees and upgrades are outside your control |
 | Ethereum layer 2 (Base, Arbitrum and others) | A sequencer orders transactions; Ethereum settles them | Anyone | Low fees; you accept the rollup's sequencer and upgrade arrangements | Consumer apps, payments and DeFi that want Ethereum's assets at lower cost | Withdrawal delays, sequencer outages and liquidity split across many layer 2s |
 | Appchain (Cosmos SDK, Avalanche L1) | Validators you recruit, or a known set | Public or restricted | You set fees, transaction ordering and governance | The product needs its own ordering, fee model or protocol-level rules | You fund validator security, relayers and upgrades for the life of the chain; see [custom chain development](/service/cosmos-sdk-appchain-development) |
-| Permissioned ledger (Hyperledger Fabric, Besu, Corda) | Known member organizations | Members only, with private channels or data | No public fees; members share running costs | Known companies share records that must stay private | Consortium governance and onboarding; little public liquidity; see our [enterprise blockchain](/service/enterprise-blockchain-solutions) work |
+| Permissioned ledger (Hyperledger Fabric, Besu, Corda) | Known member organizations | Members only, with private channels or data | No public fees; members share running costs | Known companies share records that must stay private | Consortium governance and onboarding; little public liquidity; see our [enterprise blockchain](/services/enterprise-blockchain-solutions) work |
 
 Hybrid designs are common. A permissioned network can publish hashes of its records to a public chain as an independent timestamp, and a public-chain product can keep customer data in an ordinary database. Corda networks, for example, can now connect to Solana through an on-chain notary that R3 and SIX Group presented in August 2026; Corda Enterprise 4.14 includes the Solana notary ([Genfinity](https://genfinity.io/2026/08/18/corda-networks-connect-to-solana-public-liquidity/), 18 August 2026).
 
@@ -164,7 +164,7 @@ The same criteria produce patterns you can recognize. Use this table as a starti
 
 | Use case | Usual network model | Often shortlisted | What usually decides it |
 |---|---|---|---|
-| Supply-chain traceability among known companies | Permissioned ledger, sometimes anchoring hashes to a public chain | Fabric, Besu | Partner onboarding and ERP integration, the core of most [enterprise ledger projects](/service/enterprise-blockchain-solutions) |
+| Supply-chain traceability among known companies | Permissioned ledger, sometimes anchoring hashes to a public chain | Fabric, Besu | Partner onboarding and ERP integration, the core of most [enterprise ledger projects](/services/enterprise-blockchain-solutions) |
 | Settlement between banks or institutions | Permissioned ledger, or a public chain with permissioned tokens | Corda, Besu, Ethereum | What regulators expect and which networks counterparties already use |
 | Stablecoin payments and payouts | Public layer 1 or layer 2 | Base, Arbitrum, Solana, Polygon PoS | Where your stablecoin and payment partners already settle; fees under load |
 | Tokenized funds and real-world assets | Public chain, with transfer rules in the token contract | Ethereum and its layer 2s, Solana | Investor eligibility rules, custodian support and access to secondary markets |

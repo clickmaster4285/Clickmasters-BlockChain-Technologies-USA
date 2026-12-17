@@ -208,7 +208,7 @@ The deliverables depend on the agreed scope. [CONFIRM-4: confirm the deliverable
 
 ### Consulting is separate from development
 
-A consulting engagement ends with assessment and recommendations. It doesn't include building anything. Your internal team or any vendor can use the deliverables. If you want ClickMasters to carry out development afterwards, that is scoped and agreed as a separate engagement. See [blockchain development services](https://clickmastersblockchaintechnologies.com/service/blockchain-development-services) and [enterprise blockchain solutions](https://clickmastersblockchaintechnologies.com/service/enterprise-blockchain-solutions).
+A consulting engagement ends with assessment and recommendations. It doesn't include building anything. Your internal team or any vendor can use the deliverables. If you want ClickMasters to carry out development afterwards, that is scoped and agreed as a separate engagement. See [blockchain development services](https://clickmastersblockchaintechnologies.com/service/blockchain-development-services) and [enterprise blockchain solutions](https://clickmastersblockchaintechnologies.com/services/enterprise-blockchain-solutions).
 
 ### How recommendations stay requirement-led [CONFIRM-7]
 

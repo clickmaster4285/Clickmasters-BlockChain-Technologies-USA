@@ -191,7 +191,7 @@ Our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) lists a
 
 ## Related
 
-- [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions) for permissioned networks in depth.
+- [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks in depth.
 - [Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for supplier networks beyond aerospace and defense.
 - [Blockchain development for government](/industries/blockchain-development-government) for public-sector records.
 - [Blockchain advisory and security](/service/blockchain-advisory-security) for key handling and security reviews.

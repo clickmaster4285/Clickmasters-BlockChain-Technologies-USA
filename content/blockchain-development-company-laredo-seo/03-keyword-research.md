@@ -24,7 +24,7 @@
 | blockchain development for logistics | /industries/blockchain-development-logistics |
 | blockchain development for supply chain | /industries/blockchain-development-supply-chain |
 | crypto payment gateway development | /service/crypto-payment-gateway-development |
-| enterprise blockchain solutions | /service/enterprise-blockchain-solutions |
+| enterprise blockchain solutions | /services/enterprise-blockchain-solutions |
 | blockchain architecture design | /process/blockchain-architecture-design |
 | blockchain consulting | /service/blockchain-consulting |
 | enterprise blockchain cost | /cost/enterprise-blockchain-cost |

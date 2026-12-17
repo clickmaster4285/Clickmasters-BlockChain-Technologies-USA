@@ -306,7 +306,7 @@ We build oracle integrations on the networks where ClickMasters already delivers
 **Data:** Invoices, inventory levels, payment confirmations, compliance status.
 **How it works:** Inbound oracles bring records on-chain. Outbound oracles watch contract events and update internal systems.
 **Contract action:** Automates settlement, releases escrow, updates shared records.
-**Limits:** On a permissioned chain, a decentralised oracle network may be unnecessary. A well-secured first-party signer with audit logs can be the right answer. See [enterprise blockchain solutions](/service/enterprise-blockchain-solutions).
+**Limits:** On a permissioned chain, a decentralised oracle network may be unnecessary. A well-secured first-party signer with audit logs can be the right answer. See [enterprise blockchain solutions](/services/enterprise-blockchain-solutions).
 
 ---
 

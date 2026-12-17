@@ -37,7 +37,7 @@ Every blockchain project, from a single token to a bank network, is built from t
 6. **Compliance.** Identity checks (KYC), anti-money-laundering controls, data-protection design and legal review where tokens or payments are involved.
 7. **Launch and operations.** Deployment, monitoring, node or RPC access, upgrades and incident response for as long as the system runs.
 
-For companies connecting partners on a permissioned network, layers 4 and 6 usually outweigh the smart contracts. That is why [enterprise blockchain development solutions](/service/enterprise-blockchain-solutions) are scoped around integrations and governance first.
+For companies connecting partners on a permissioned network, layers 4 and 6 usually outweigh the smart contracts. That is why [enterprise blockchain development solutions](/services/enterprise-blockchain-solutions) are scoped around integrations and governance first.
 
 ## The Factors That Move the Price
 
@@ -210,7 +210,7 @@ A partner should help you spend less in total, not just quote less. In practice 
 - end-to-end [blockchain development](/service/blockchain-development-services), from discovery to launch;
 - [smart contract development](/service/smart-contract-development) with audit preparation;
 - [web and mobile apps for blockchain products](/service/web3-mobile-app-development);
-- [permissioned networks for companies](/service/enterprise-blockchain-solutions);
+- [permissioned networks for companies](/services/enterprise-blockchain-solutions);
 - [ERP, oracle and data integrations](/process/blockchain-oracle-integration);
 - [application-specific chains](/service/cosmos-sdk-appchain-development) when an existing network is not enough.
 

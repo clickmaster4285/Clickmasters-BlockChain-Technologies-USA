@@ -149,7 +149,7 @@ The talent pool is small. Electric Capital counted about 23,613 monthly active c
 - a DevOps engineer who understands nodes, keys and monitoring;
 - an independent auditor, and for tokens or payments, legal and compliance advice.
 
-Companies building networks shared with partners also need people who can design governance, permissions and onboarding, which is where [enterprise blockchain development](/service/enterprise-blockchain-solutions) differs most from a typical IT project.
+Companies building networks shared with partners also need people who can design governance, permissions and onboarding, which is where [enterprise blockchain development](/services/enterprise-blockchain-solutions) differs most from a typical IT project.
 
 ## Timelines and Cost
 
@@ -183,7 +183,7 @@ A good partner treats the on-chain part as the high-risk core and builds everyth
 - end-to-end [blockchain development](/service/blockchain-development-services), from architecture to launch;
 - [smart contracts with audit preparation](/service/smart-contract-development);
 - [web and mobile apps on top of the chain](/service/web3-mobile-app-development);
-- [permissioned networks for companies and partners](/service/enterprise-blockchain-solutions);
+- [permissioned networks for companies and partners](/services/enterprise-blockchain-solutions);
 - [connections to ERP, payment and data systems](/process/blockchain-oracle-integration);
 - [application-specific chains](/service/cosmos-sdk-appchain-development) when an existing network is not enough.
 

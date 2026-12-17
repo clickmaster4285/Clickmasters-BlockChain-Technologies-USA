@@ -32,7 +32,7 @@
 | custom blockchain development solutions | /service/cosmos-sdk-appchain-development | "When Traditional Software…" | Partner: "application-specific chains" | 4 |
 | blockchain application development | /service/web3-mobile-app-development | "Why the Differences Exist" | Partner: "web and mobile apps on top of the chain" | 4 |
 | smart contract development services | /service/smart-contract-development | Security section | Partner: "smart contracts with audit preparation" | 5 |
-| enterprise blockchain development | /service/enterprise-blockchain-solutions | Languages, tools and team | Partner: "permissioned networks for companies and partners" | 5 |
+| enterprise blockchain development | /services/enterprise-blockchain-solutions | Languages, tools and team | Partner: "permissioned networks for companies and partners" | 5 |
 | blockchain integration services | /process/blockchain-oracle-integration | Deployment and operations | Partner: "connections to ERP, payment and data systems" | 4 |
 
 *Including the "Services in this guide" rail and site navigation, 5 Dec 2026.

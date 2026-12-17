@@ -65,7 +65,7 @@ Organization, WebSite, Service, BreadcrumbList, FAQPage (11 questions, all visib
 | Target | Anchor (varied) | Placement | New in v2? | Reason |
 |---|---|---|---|---|
 | /industries/blockchain-development-healthcare | Blockchain development for healthcare | Related | Existing | Parent pillar |
-| /service/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related | Existing | Broader service |
+| /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related | Existing | Broader service |
 | /service/hyperledger-fabric-network-setup | Hyperledger Fabric network setup | Related | Existing | Platform service |
 | /technologies/hyperledger-development | Hyperledger development | Platforms H2, decision 3 | **New** | Fabric option |
 | /comparison/hyperledger-fabric-vs-ethereum | Hyperledger Fabric vs Ethereum | Platforms H2 | Existing | Platform choice |
@@ -92,7 +92,7 @@ Organization, WebSite, Service, BreadcrumbList, FAQPage (11 questions, all visib
 | Source URL | Anchor | Placement | Status |
 |---|---|---|---|
 | /industries/blockchain-development-healthcare | healthcare data exchange blockchain | Consent use case | Existing |
-| /service/enterprise-blockchain-solutions | healthcare data exchange on blockchain | Body | Existing |
+| /services/enterprise-blockchain-solutions | healthcare data exchange on blockchain | Body | Existing |
 | /service/blockchain-development-pharmaceutical, /service/blockchain-medical-device-manufacturer, /service/blockchain-data-marketplace-platform, 4 city pages | various | Body | Existing |
 | /case-studies/case-study-clinical-trial-blockchain | Healthcare data exchange ledgers | Related pages list | **New** |
 | /listicles/best-blockchain-platforms-enterprise | healthcare data exchange blockchain | Healthcare H3 ("for consent registries and record locators on Fabric or a permissioned EVM network") | **New** |

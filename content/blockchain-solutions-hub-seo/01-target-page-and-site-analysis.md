@@ -38,7 +38,7 @@
 | Asset tokenization | /service/asset-tokenization-platform · /service/private-credit-tokenization |
 | Wallets and crypto payments | /service/crypto-wallet-development · /service/crypto-payment-gateway-development |
 | Crypto exchanges | /service/crypto-exchange-development · /service/crypto-exchange-kyc-aml |
-| Enterprise blockchain | /service/enterprise-blockchain-solutions · /service/hyperledger-fabric-network-setup |
+| Enterprise blockchain | /services/enterprise-blockchain-solutions · /service/hyperledger-fabric-network-setup |
 | Web3 applications and games | /service/web3-development-company · /service/gamefi-development-company |
 | Strategy and consulting | /service/blockchain-consulting · /service/blockchain-development-services |
 

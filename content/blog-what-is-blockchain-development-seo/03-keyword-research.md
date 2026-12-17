@@ -53,7 +53,7 @@
 | custom blockchain development | /service/cosmos-sdk-appchain-development |
 | blockchain application development / blockchain app development | /service/web3-mobile-app-development |
 | smart contract development (services) | /service/smart-contract-development |
-| enterprise blockchain solutions | /service/enterprise-blockchain-solutions |
+| enterprise blockchain solutions | /services/enterprise-blockchain-solutions |
 | blockchain integration services | /process/blockchain-oracle-integration |
 | what is blockchain | /technologies/what-is-blockchain |
 | blockchain developer salary / how to become a blockchain developer | Not targeted (career; nearest page /resources/blockchain-developer-learning-path) |

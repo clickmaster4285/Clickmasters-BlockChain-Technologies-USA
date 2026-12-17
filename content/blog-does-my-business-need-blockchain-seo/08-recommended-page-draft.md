@@ -201,7 +201,7 @@ Independent advice is most useful when:
 - You need a business case for a board or investment committee.
 - You are a regulated institution; see our [blockchain consulting for banks](/service/blockchain-consulting-banks).
 
-A good consultant should be willing to recommend against blockchain and should not be tied to one platform. Our [blockchain consulting services](/service/blockchain-consulting) cover feasibility assessment, platform selection, architecture planning and vendor review, and an assessment can end with a recommendation not to build. If the answer is yes, our [enterprise blockchain solutions](/service/enterprise-blockchain-solutions) and [blockchain project planning](/service/blockchain-project-planning) pages describe the next steps.
+A good consultant should be willing to recommend against blockchain and should not be tied to one platform. Our [blockchain consulting services](/service/blockchain-consulting) cover feasibility assessment, platform selection, architecture planning and vendor review, and an assessment can end with a recommendation not to build. If the answer is yes, our [enterprise blockchain solutions](/services/enterprise-blockchain-solutions) and [blockchain project planning](/service/blockchain-project-planning) pages describe the next steps.
 
 ## Frequently Asked Questions
 

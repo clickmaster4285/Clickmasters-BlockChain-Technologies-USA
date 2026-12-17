@@ -148,7 +148,7 @@ ClickMasters' own pages name and describe these networks. Each row below is back
 | Avalanche C-Chain | L1, EVM | EVM apps; option of dedicated chains later | Ecosystem smaller than Ethereum's | Smart contract page; /technologies/avalanche-blockchain-development (sitemap, not fetched) |
 | Solana | L1, non-EVM (Rust/Anchor) | High-throughput, low-fee consumer, trading and NFT apps | Different programming model and wallet ecosystem; EVM code is not portable | /technologies/solana-development; smart contract page |
 | Cosmos SDK appchain | Sovereign app-specific chain | Apps needing custom execution, fees or governance; IBC interoperability | Must bootstrap validators and security; longer timeline | /service/cosmos-sdk-appchain-development |
-| Hyperledger Fabric / Besu | Permissioned | Enterprise consortia that need privacy and known participants | Not public; no open composability | /service/enterprise-blockchain-solutions |
+| Hyperledger Fabric / Besu | Permissioned | Enterprise consortia that need privacy and known participants | Not public; no open composability | /services/enterprise-blockchain-solutions |
 
 **Selection criteria to explain on the page:**
 - application requirements
@@ -329,7 +329,7 @@ These are drawn from live ClickMasters pages fetched on 30 Nov 2026. They are se
 | Asset tokenization platforms (security tokens, KYC/AML) | /service/asset-tokenization-platform |
 | GameFi economies and contracts | /service/gamefi-development-company |
 | Cosmos SDK appchains (CometBFT, IBC, CosmWasm / Cosmos EVM) | /service/cosmos-sdk-appchain-development |
-| Enterprise permissioned networks (Hyperledger Fabric, Besu) with ERP integration | /service/enterprise-blockchain-solutions |
+| Enterprise permissioned networks (Hyperledger Fabric, Besu) with ERP integration | /services/enterprise-blockchain-solutions |
 | Infrastructure: AWS, Docker, CI/CD, PostgreSQL, Redis; Node.js, REST/GraphQL; IPFS | Homepage |
 | Engagement: NDA before first meeting, fixed-price scoping after discovery, one accountable project lead, support after launch, free 30-minute strategy call | Homepage |
 

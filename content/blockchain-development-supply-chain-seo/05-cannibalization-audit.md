@@ -18,7 +18,7 @@
 | `/case-studies/case-study-supply-chain-blockchain-pharma` | Illustrative DSCSA scenario | Labelled illustrative; old industry page presented its (different) figures as results |
 | `/case-studies/case-study-supply-chain-transparency-coffee` | Illustrative coffee origin scenario | Labelled illustrative |
 | `/case-studies/case-study-manufacturing-supply-chain-blockchain` (also reached via 301 from `/faqs/…`) | "Auto Parts Supply Chain Case Study"; illustrative | Labelled illustrative |
-| `/service/enterprise-blockchain-solutions`, `/service/hyperledger-fabric-network-setup` | Enterprise/platform builds | Low: technology intent |
+| `/services/enterprise-blockchain-solutions`, `/service/hyperledger-fabric-network-setup` | Enterprise/platform builds | Low: technology intent |
 
 ## 2. Keyword-to-page ownership
 

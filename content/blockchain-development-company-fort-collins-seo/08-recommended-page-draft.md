@@ -183,7 +183,7 @@ Our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) lists a
 
 ## Related
 
-- [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions) for permissioned networks in depth.
+- [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks in depth.
 - [Blockchain consulting](/service/blockchain-consulting) for a use case assessment on its own.
 - [Blockchain development for agriculture](/industries/blockchain-development-agriculture) for farm and food use cases.
 - [Blockchain development for energy](/industries/blockchain-development-energy) for energy records and certificates.

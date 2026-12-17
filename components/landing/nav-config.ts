@@ -132,7 +132,7 @@ export const primaryNav: MenuSection[] = [
           },
           {
             label: "Enterprise Blockchain Development",
-            href: "/service/enterprise-blockchain-solutions",
+            href: "/services/enterprise-blockchain-solutions",
             desc: "Hyperledger Fabric, private Ethereum and consortiums.",
             icon: Building2,
           },
@@ -275,7 +275,7 @@ export const primaryNav: MenuSection[] = [
           },
           {
             label: "Enterprise Businesses",
-            href: "/service/enterprise-blockchain-solutions",
+            href: "/services/enterprise-blockchain-solutions",
             desc: "Permissioned networks and consortium systems.",
             icon: Building2,
           },

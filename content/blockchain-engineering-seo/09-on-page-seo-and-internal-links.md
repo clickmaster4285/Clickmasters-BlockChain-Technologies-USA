@@ -45,7 +45,7 @@ See `10-images.md`: hero, eight section diagrams and the OG image.
 | 3 | /hire | Hire blockchain developers | Terms table; ways to work |
 | 4 | /service/web3-mobile-app-development | Web3 mobile app development | Router; track H3; layers |
 | 5 | /service/smart-contract-development | Smart contract development services | Router; track H3; layers |
-| 6 | /service/enterprise-blockchain-solutions | Enterprise blockchain solutions | Router; track H3 |
+| 6 | /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Router; track H3 |
 | 7 | /process/blockchain-oracle-integration | Blockchain oracle integration | Router; track H3; layers |
 | 8 | /service/blockchain-consulting | blockchain consulting | Router note; FAQ 5 |
 | 9 | /service/blockchain-vs-traditional-database | when to use blockchain over a database | Router note |

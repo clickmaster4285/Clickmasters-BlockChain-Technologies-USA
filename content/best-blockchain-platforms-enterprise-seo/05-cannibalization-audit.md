@@ -4,7 +4,7 @@ Checked 11 December 2026: `data/*.js|ts`, registered content pages, `config/cont
 
 | Page | Its keyword | Risk | Handling |
 |---|---|---|---|
-| /service/enterprise-blockchain-solutions | enterprise blockchain solutions / development | **High** (old listicle repeated "enterprise blockchain service" ~15x) | Phrase removed; one contextual link to the service page from the "who builds it" passage |
+| /services/enterprise-blockchain-solutions | enterprise blockchain solutions / development | **High** (old listicle repeated "enterprise blockchain service" ~15x) | Phrase removed; one contextual link to the service page from the "who builds it" passage |
 | /comparison/ethereum-vs-hyperledger, /ethereum-vs-hyperledger-fabric-enterprise, /hyperledger-fabric-vs-ethereum | Ethereum vs Hyperledger | Medium | No head-to-head section on Ethereum vs Fabric; one link to /comparison/ethereum-vs-hyperledger. (Three near-duplicate comparison pages exist: flagged in file 10 §6, not changed here) |
 | /comparison/hyperledger-vs-corda | Hyperledger vs Corda | Medium | Matrix only; link out for the deep comparison |
 | /comparison/public-vs-private-blockchain-enterprise, /public-vs-private-vs-consortium-blockchain | public vs private | Medium | One FAQ defines private vs permissioned in 3 sentences and links out |

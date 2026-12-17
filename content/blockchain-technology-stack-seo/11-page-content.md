@@ -109,9 +109,9 @@ These are starting points, not fixed recipes:
 | Project | Typical network | Typical contract tools | Related service |
 |---|---|---|---|
 | DeFi protocol | Ethereum or a layer-2 | Solidity, Foundry fuzz and invariant tests, OpenZeppelin | [Web3 and digital assets](/service/web3-digital-assets) |
-| Tokenized assets | EVM chain with permissioned tokens | ERC-3643, OpenZeppelin access control | [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions) |
+| Tokenized assets | EVM chain with permissioned tokens | ERC-3643, OpenZeppelin access control | [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) |
 | NFT or gaming product | Low-fee EVM chain or layer-2 | ERC-721 or ERC-1155, ERC-2981, smart accounts | [Smart contract development](/service/smart-contract-development) |
-| Enterprise or consortium network | Permissioned ledger framework | Platform-native chaincode or contracts | [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions) |
+| Enterprise or consortium network | Permissioned ledger framework | Platform-native chaincode or contracts | [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) |
 | Multi-chain or appchain | Cosmos with IBC, or several EVM chains | Rust or Go; Solidity | [Cosmos SDK appchain development](/service/cosmos-sdk-appchain-development) |
 
 ## Related

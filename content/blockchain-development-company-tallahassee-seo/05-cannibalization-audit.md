@@ -14,7 +14,7 @@ Checked 10 December 2026: `data/locations.js` (Florida has only `/locations/bloc
 | `/service/blockchain-nonprofit-grant-management` | Subaward and subrecipient tracking (2 CFR 200) | Considered as a lead (university subawards) and rejected because that page owns it; not linked |
 | `/case-studies/case-study-blockchain-government-procurement` | Sealed bids | Not linked (would imply government work) |
 | City pages (Fort Collins, Huntsville, Shreveport, Laredo, Corpus Christi, Knoxville, Chattanooga) | Same frame | Not twins; linked in Related |
-| `/service/enterprise-blockchain-solutions`, `/process/blockchain-architecture-design`, `/service/blockchain-consulting`, `/service/hyperledger-fabric-network-setup` | Platform, architecture, assessment | Linked; not targeted |
+| `/services/enterprise-blockchain-solutions`, `/process/blockchain-architecture-design`, `/service/blockchain-consulting`, `/service/hyperledger-fabric-network-setup` | Platform, architecture, assessment | Linked; not targeted |
 | `/cost/enterprise-blockchain-cost` | Assessment, focused pilot, integration add-ons | Source of labelled starting points |
 
 No `/industries`, `/hire` or `/locations` page targets Tallahassee, so the 301 pattern does not apply.

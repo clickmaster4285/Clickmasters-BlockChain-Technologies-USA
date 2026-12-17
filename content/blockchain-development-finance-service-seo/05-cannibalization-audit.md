@@ -27,7 +27,7 @@ The question was whether `/service/blockchain-development-finance` can own a sea
    - "FinCEN-compliant / SEC-compliant blockchain": asserts compliance as a software property, which the owner's rules prohibit.
    - "Development finance blockchain" (aid, multilateral banks): a different audience (World Bank, UNDP); no service offer behind it, and the URL would still read as a duplicate.
 6. **Precedent.** The finance industry package recommended this exact 301 (or repositioning, now rejected above). The healthcare, insurance and supply chain packages made the same call for their `/service/blockchain-development-<industry>` twins; `/service/blockchain-development-healthcare` was concluded "not distinct → 301" on 8 Dec 2026.
-7. **Inbound equity is small and internal.** No nav item, no footer link, no homepage card, and neither industry page links here. Inbound links are one hand-written paragraph on `/service/enterprise-blockchain-solutions`, the paginated `/service` listing, and auto-generated related cards (§3). The legacy page has no sources or unique content that would earn external links.
+7. **Inbound equity is small and internal.** No nav item, no footer link, no homepage card, and neither industry page links here. Inbound links are one hand-written paragraph on `/services/enterprise-blockchain-solutions`, the paginated `/service` listing, and auto-generated related cards (§3). The legacy page has no sources or unique content that would earn external links.
 
 **Decision:** 301 `/service/blockchain-development-finance` → `/industries/blockchain-development-finance`. Owner to apply. Nothing registered, no redirect added, `data/services.ts` untouched.
 
@@ -54,7 +54,7 @@ From a full crawl of the 552 sitemap paths plus a source grep. See README §"Int
 
 | # | Where | How it is produced | Anchor |
 |---|---|---|---|
-| 1 | `/service/enterprise-blockchain-solutions` | Hand-written: `content/enterprise-blockchain-solutions-seo/05-new-enterprise-blockchain-content.md` line ~245 (compiled to `data/content-pages/enterprise-blockchain-solutions.json`) | "blockchain for financial services" |
+| 1 | `/services/enterprise-blockchain-solutions` | Hand-written: `content/enterprise-blockchain-solutions-seo/05-new-enterprise-blockchain-content.md` line ~245 (compiled to `data/content-pages/enterprise-blockchain-solutions.json`) | "blockchain for financial services" |
 | 2 | `/service`, `/service/page/2` … `/service/page/6` | Service listing generated from `data/services.ts` (card on `/service`; full-index link list on every listing page) | "Blockchain for Financial Services" |
 | 3 | Related-card blocks on `/service/blockchain-private-equity-venture-capital`, `/service/blockchain-development-supply-chain`, `/process/asset-tokenization-legal-structure`, `/glossary/regulatory-glossary`, `/listicles/blockchain-partner-law-firms`, `/case-studies/case-study-blockchain-government-procurement`, `/comparison/blockchain-telecom-5g-networks` | `components/RelatedLinks.tsx` via `lib/related-links.ts` topic matching over `data/services.ts` | "Service · Blockchain for Financial Services" |
 | 4 | Unrendered `internalLinks` arrays in `data/services.ts` (~3240 and ~4648 consulting-banks ×2, ~3355 and ~4763 insurance-solutions ×2, ~6021 p2p-lending, ~7322 Fort Lauderdale, ~7414 West Palm Beach, ~10367 enterprise-blockchain-banking) | Old-URL format `/blockchain-development-finance/`; not rendered by any component | — |

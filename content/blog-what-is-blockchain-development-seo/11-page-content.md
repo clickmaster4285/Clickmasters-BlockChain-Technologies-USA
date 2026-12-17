@@ -33,7 +33,7 @@ Blockchain development is that building work. A real project usually combines se
 - **Apps people use.** The work of [blockchain application development](/service/web3-mobile-app-development) produces the web and mobile apps, wallet sign-in and dashboards that sit in front of the contracts.
 - **Outside data and systems.** Specialist [blockchain integration services](/process/blockchain-oracle-integration) connect contracts to prices, payments, shipment scans and ERP records through oracles and APIs.
 - **A network of your own.** Some products call for [custom blockchain development](/service/cosmos-sdk-appchain-development): a dedicated chain with its own fees, validators and upgrade rules.
-- **Shared business networks.** Groups of known companies use [enterprise blockchain solutions](/service/enterprise-blockchain-solutions) to share one permissioned ledger that plugs into the systems they already run.
+- **Shared business networks.** Groups of known companies use [enterprise blockchain solutions](/services/enterprise-blockchain-solutions) to share one permissioned ledger that plugs into the systems they already run.
 
 Taken together, these tracks form one system, which we describe on our [blockchain engineering](/service/blockchain-engineering) page. Few projects need all five, but almost every project needs at least contracts, an app and one integration.
 
@@ -92,7 +92,7 @@ Some products outgrow shared blockspace. An order book, an auction or a payments
 
 ### Enterprise blockchain development
 
-When the participants are known companies rather than anonymous users, a permissioned ledger usually fits better than a public chain. Hyperledger Fabric and Besu are the common choices, now hosted by LF Decentralized Trust; Fabric 3.0, released in September 2024, added a Byzantine fault tolerant ordering service ([LF Decentralized Trust](https://www.lfdecentralizedtrust.org/announcements/version-3.0-of-hyperledger-fabric-an-lf-decentralized-trust-project-now-available)). Most of the value comes from integration with ERP and finance systems, so staff never re-key data. See [enterprise blockchain](/service/enterprise-blockchain-solutions) development and our [Hyperledger overview](/technologies/hyperledger-development).
+When the participants are known companies rather than anonymous users, a permissioned ledger usually fits better than a public chain. Hyperledger Fabric and Besu are the common choices, now hosted by LF Decentralized Trust; Fabric 3.0, released in September 2024, added a Byzantine fault tolerant ordering service ([LF Decentralized Trust](https://www.lfdecentralizedtrust.org/announcements/version-3.0-of-hyperledger-fabric-an-lf-decentralized-trust-project-now-available)). Most of the value comes from integration with ERP and finance systems, so staff never re-key data. See [enterprise blockchain](/services/enterprise-blockchain-solutions) development and our [Hyperledger overview](/technologies/hyperledger-development).
 
 ### Integration development
 
@@ -184,7 +184,7 @@ These ranges come from our published service pages and cost guides. They are sta
 | Wallet connection added to an existing mobile app | $17,000–$40,000 | 3–6 weeks |
 | Testnet MVP: contracts, web app, wallet sign-in and indexer | $40,000–$90,000 | 8–14 weeks |
 | iOS and Android app for an existing Web3 product ([mobile blockchain app](/service/web3-mobile-app-development) development) | $60,000–$140,000 | 10–16 weeks |
-| Focused pilot of [enterprise blockchain solutions](/service/enterprise-blockchain-solutions) (one process, limited participants) | $100,000–$200,000 | 12–18 weeks |
+| Focused pilot of [enterprise blockchain solutions](/services/enterprise-blockchain-solutions) (one process, limited participants) | $100,000–$200,000 | 12–18 weeks |
 | Mainnet launch: hardened MVP, independent audit, multisig, timelock and monitoring | $120,000–$220,000 | 5–7 months from start |
 | Independent audit, paid to the audit firm | Most DeFi audits $25,000–$100,000; each re-audit $5,000–$20,000 | Book weeks ahead |
 

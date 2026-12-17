@@ -614,7 +614,7 @@ const partnersData = [
       },
       {
         label: "Enterprise blockchain solutions",
-        href: "/service/enterprise-blockchain-solutions",
+        href: "/services/enterprise-blockchain-solutions",
         reason:
           "Permissioned networks where the cloud and identity design matter as much as the chaincode.",
       },

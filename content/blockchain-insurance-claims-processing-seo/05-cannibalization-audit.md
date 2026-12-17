@@ -20,7 +20,7 @@
 | `/industries/blockchain-development-insurance` (registered; nav "Insurance") | Total on intent; covers every accurate idea here | **Redirect target.** Links this URL from its subrogation paragraph (§3 row 1): remove the link |
 | `/service/blockchain-insurance-solutions`, `/service/blockchain-development-insurance` | Same cluster | Already 301 → industry page |
 | `/service/enterprise-blockchain-insurance` (legacy, `data/services.ts` 7943) | Medium: parametric and fraud architecture | Out of scope; last unaudited insurance twin. Linked next to this URL on the enterprise solutions page |
-| `/service/enterprise-blockchain-solutions` (registered) | Insurance use-case paragraph links here (§3 row 3) | Repoint to the industry page |
+| `/services/enterprise-blockchain-solutions` (registered) | Insurance use-case paragraph links here (§3 row 3) | Repoint to the industry page |
 
 ## 3. Inbound links to `/service/blockchain-insurance-claims-processing`
 

@@ -52,7 +52,7 @@
 | /service/blockchain-medical-device-manufacturer | Blockchain for medical device manufacturers | Lateral |
 | /service/blockchain-development-food-safety | Blockchain for food safety | Lateral |
 | /case-studies/case-study-clinical-trial-blockchain | illustrative clinical trial case study | Evidence (labelled illustrative) |
-| /service/enterprise-blockchain-solutions | Enterprise blockchain solutions | Lateral (general) |
+| /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Lateral (general) |
 | /technologies/hyperledger-development | Hyperledger development | Depth |
 | /comparison/hyperledger-fabric-vs-ethereum | Hyperledger Fabric vs Ethereum | Depth |
 | /comparison/blockchain-vs-traditional-database | blockchain vs a traditional database | Fit check |

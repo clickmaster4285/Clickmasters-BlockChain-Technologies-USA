@@ -27,7 +27,7 @@ const HREF: Record<string, string> = {
   "blockchain-app-development": "/service/web3-mobile-app-development",
   "smart-contract-development": "/service/smart-contract-development",
   "enterprise-blockchain-development":
-    "/service/enterprise-blockchain-solutions",
+    "/services/enterprise-blockchain-solutions",
   "blockchain-platform-development": "/service/blockchain-development-services",
   "dapp-development": "/service/dapp-development",
   "nft-marketplace-development": "/service/nft-development-company",

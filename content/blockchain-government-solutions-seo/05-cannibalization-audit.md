@@ -23,7 +23,7 @@
 | `/service/blockchain-development-government` | Same intent | Already 301 → industry page (`config/content-redirects.json` line 50) |
 | `/comparison/blockchain-government-solutions` | Same slug under `/comparison/`; general use-cases list | **Different URL; not affected.** Its title/description overrides stay. Do not let a find-and-replace on `blockchain-government-solutions` touch it |
 | `/case-studies/case-study-blockchain-government-procurement` | Illustrative procurement scenario | Keep; linked from the industry page; does not link here |
-| `/service/enterprise-blockchain-solutions` (registered content page) | Government subsection | Links here (§3 row 3); repoint |
+| `/services/enterprise-blockchain-solutions` (registered content page) | Government subsection | Links here (§3 row 3); repoint |
 | `/service/blockchain-political-campaign-finance` (legacy) | Low | Unrendered `internalLinks` only (§3 row 7) |
 
 ## 3. Inbound links to `/service/blockchain-government-solutions`
@@ -34,7 +34,7 @@ Rendered sources (exact strings for find-and-replace):
 |---|---|---|---|---|
 | 1 | `content/blockchain-development-government-seo/11-page-content.md` (the target page) | 90 | `Our [government procurement blockchain service](/service/blockchain-government-solutions) covers this in more detail, and our [illustrative procurement case study]` | `The step-by-step flow below shows how this works, and our [illustrative procurement case study]` (self-link on the target: drop the link, keep the case-study link) |
 | 2 | same file (target page) | 253 | `- [Government procurement blockchain](/service/blockchain-government-solutions) for procurement audit trails.` | **Remove the item** (whole line) |
-| 3 | `content/enterprise-blockchain-solutions-seo/05-new-enterprise-blockchain-content.md` (renders at `/service/enterprise-blockchain-solutions`) | 287 | `See [blockchain for government procurement](/service/blockchain-government-solutions).` | `See [blockchain for government](/industries/blockchain-development-government).` (matches the sibling "See [blockchain for real estate](/industries/blockchain-development-real-estate)." two subsections up; the page does not yet link the government industry page) |
+| 3 | `content/enterprise-blockchain-solutions-seo/05-new-enterprise-blockchain-content.md` (renders at `/services/enterprise-blockchain-solutions`) | 287 | `See [blockchain for government procurement](/service/blockchain-government-solutions).` | `See [blockchain for government](/industries/blockchain-development-government).` (matches the sibling "See [blockchain for real estate](/industries/blockchain-development-real-estate)." two subsections up; the page does not yet link the government industry page) |
 | 4 | `data/content-pages/blockchain-development-government.json`, `data/content-pages/enterprise-blockchain-solutions.json` | generated | same links | `node scripts/content-pages/build.mjs` after rows 1–3 |
 
 Unrendered fallback copy (industry page renders from the content page, so `data/industries.js` is not shown for this slug; keep in sync if the owner maintains it):

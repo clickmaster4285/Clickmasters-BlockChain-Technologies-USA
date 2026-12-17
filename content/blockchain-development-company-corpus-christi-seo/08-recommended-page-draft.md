@@ -191,7 +191,7 @@ Our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) lists a
 - [Blockchain development for energy](/industries/blockchain-development-energy) for renewable energy certificates, carbon credits and energy trading.
 - [Commodity tokenization](/service/commodity-tokenization) if you want tokens that represent commodities, rather than records about cargoes.
 - [Blockchain development for logistics](/industries/blockchain-development-logistics) for freight documents and carrier payments.
-- [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions) for permissioned networks.
+- [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks.
 - [Blockchain consulting](/service/blockchain-consulting) for a use case assessment on its own.
 - [Blockchain development in Laredo](/service/blockchain-development-company-laredo), [in Shreveport](/service/blockchain-development-company-shreveport), [in Huntsville](/service/blockchain-development-company-huntsville) and [in Fort Collins](/service/blockchain-development-company-fort-collins) for other city pages.
 - [Enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) for pilot and network ranges.

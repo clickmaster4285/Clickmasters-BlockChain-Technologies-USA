@@ -193,7 +193,7 @@ Our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) lists a
 - [Healthcare data exchange on blockchain](/service/healthcare-data-exchange-blockchain) for sharing records between providers.
 - [Blockchain advisory and security](/service/blockchain-advisory-security) for incidents on blockchain systems themselves.
 - [Blockchain development for insurance](/industries/blockchain-development-insurance) for claims data between insurers.
-- [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions) for permissioned networks.
+- [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks.
 - [Blockchain consulting](/service/blockchain-consulting) for a use case assessment on its own.
 - [Blockchain development in Knoxville](/service/blockchain-development-company-knoxville), [in Huntsville](/service/blockchain-development-company-huntsville), [in Chattanooga](/service/blockchain-development-company-chattanooga), [in Tallahassee](/service/blockchain-development-company-tallahassee) and [in Fort Collins](/service/blockchain-development-company-fort-collins) for other city pages.
 - [Enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) for pilot and integration ranges.
