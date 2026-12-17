@@ -587,7 +587,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/services/crypto-wallet-push-notifications":
     "Crypto Wallet Push Notifications | Clickmasters",
   "/services/web3-development-company":
-    "Web3 Development Company | Clickmasters",
+    "Full-Stack Web3 Development Company | Clickmasters",
   "/services/web3-mobile-app-development":
     "Web3 Mobile App Development Company | Clickmasters",
   "/templates/blockchain-consulting-engagement-template":

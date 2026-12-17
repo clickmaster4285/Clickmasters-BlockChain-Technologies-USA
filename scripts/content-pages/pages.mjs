@@ -380,7 +380,7 @@ export const PAGES = [
       },
     ],
     meta: {
-      title: "Web3 Development Company | Full-Stack dApps",
+      title: "Full-Stack Web3 Development Company",
       description:
         "Web3 development company building full-stack dApps: smart contracts, wallet integration, indexing and post-launch support. Book a free strategy call.",
     },
@@ -2210,7 +2210,7 @@ export const PAGES = [
     meta: {
       title: "DeFi Development Company",
       description:
-        "DeFi development company building DEXs, lending markets, ERC-4626 vaults and perps, with risk modeling, independent audits, launch caps and monitoring.",
+        "DeFi development company building DEXs, lending markets, ERC-4626 vaults and perps, with risk modeling, audit-ready code, launch caps and monitoring.",
     },
     imageDir: "defi-development-company",
     og: "og-defi-development-company.webp",
@@ -4146,6 +4146,66 @@ export const PAGES = [
         heading: "Backtest Limitations and Overfitting",
         file: "concentrated-liquidity-backtesting-overfitting.webp",
         alt: "Overfitting a concentrated liquidity range width in an illustrative model: tuned on calm paths with 45% volatility, a ±2% re-centring range earned $31,335 mean edge versus rebalancing while ±30% earned $2,659; on turbulent test paths with 90% volatility and unchanged fees, ±2% lost $17,351 and ±30% lost $1,660, so the width that won training lost most in testing",
+      },
+    ],
+  },
+  {
+    key: "blog-enterprise-blockchain-integration",
+    source: "blog-enterprise-blockchain-integration-seo/11-page-content.md",
+    h1: "Enterprise Blockchain Integration: Connecting ERP, CRM and Legacy Systems",
+    path: "/blogs/enterprise-blockchain-integration",
+    navLabel: "Enterprise Blockchain Integration",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Enterprise Blockchain Integration: ERP & CRM",
+      description:
+        "How enterprise blockchain integration works: connecting ERP, CRM and legacy systems through APIs, middleware and events, with sync and reconciliation.",
+    },
+    imageDir: "blogs/enterprise-blockchain-integration",
+    og: "og-enterprise-blockchain-integration.webp",
+    hero: {
+      file: "enterprise-blockchain-integration-hero.webp",
+      alt: "Enterprise blockchain integration: existing ERP, CRM and legacy systems stay in place and connect through an integration layer of APIs, middleware, queues and a signing service to a shared ledger, with confirmed ledger events flowing back into business workflows",
+    },
+    images: [
+      {
+        heading: "How Enterprise Blockchain Integration Architecture Works",
+        file: "enterprise-blockchain-integration-architecture.webp",
+        alt: "Reference architecture for enterprise blockchain integration: ERP, CRM and legacy database events pass through an API gateway, a middleware layer that validates and maps data, a message queue with an outbox and dead-letter queue, and a signing service that submits transactions to smart contracts or chaincode on the ledger network; documents stay in off-chain storage with only hashes on-chain; an event listener tracks each transaction from submitted to final and updates the ERP workflow; a reconciliation and monitoring job compares ledger state with ERP records and reports exceptions. Simplified reference model, not a complete production design",
+      },
+    ],
+  },
+  {
+    key: "blog-ethereum-account-abstraction-erc-4337",
+    source: "blog-ethereum-account-abstraction-erc-4337-seo/11-page-content.md",
+    h1: "Ethereum Account Abstraction: ERC-4337 Smart Accounts, Paymasters, and Bundlers",
+    path: "/blogs/ethereum-account-abstraction-erc-4337",
+    navLabel: "Ethereum Account Abstraction (ERC-4337)",
+    kicker: "Guide",
+    breadcrumb: [
+      { name: "Home", path: "/" },
+      { name: "Blog", path: "/blogs" },
+    ],
+    meta: {
+      title: "Ethereum Account Abstraction & ERC-4337",
+      description:
+        "Ethereum account abstraction explained: how ERC-4337 smart accounts, UserOperations, bundlers and paymasters work, what fails, and how EIP-7702 differs.",
+    },
+    imageDir: "blogs/ethereum-account-abstraction-erc-4337",
+    og: "og-ethereum-account-abstraction-erc-4337.webp",
+    hero: {
+      file: "ethereum-account-abstraction-erc-4337-hero.webp",
+      alt: "Ethereum account abstraction with ERC-4337: a smart account signs a UserOperation, a bundler submits it to the EntryPoint contract, and an optional paymaster pays the gas",
+    },
+    images: [
+      {
+        heading: "The UserOperation Lifecycle, Step by Step",
+        file: "ethereum-account-abstraction-erc-4337-lifecycle.webp",
+        alt: "ERC-4337 UserOperation lifecycle: the application estimates gas with the bundler, the paymaster approves sponsorship, the user signs, the application sends the UserOperation, the bundler simulates it against the validation rules and calls handleOps on the EntryPoint, the EntryPoint runs a verification loop (deploy account if needed, validateUserOp, nonce, paymaster validation) and then an execution loop (account executes, paymaster postOp), and the application reads the receipt. Simplified sequence based on ERC-4337 with EntryPoint v0.7 and later",
       },
     ],
   },

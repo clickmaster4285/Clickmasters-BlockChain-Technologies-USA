@@ -234,6 +234,8 @@ const pages: ContentPageData[] = [
   require("./blog-medical-device-traceability-data-validation.json"),
   require("./blog-nonprofit-grant-cost-allocation.json"),
   require("./blog-concentrated-liquidity-strategy-backtesting.json"),
+  require("./blog-enterprise-blockchain-integration.json"),
+  require("./blog-ethereum-account-abstraction-erc-4337.json"),
 ];
 /* eslint-enable @typescript-eslint/no-require-imports */
 

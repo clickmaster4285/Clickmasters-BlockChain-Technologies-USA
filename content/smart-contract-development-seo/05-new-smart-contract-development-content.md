@@ -14,7 +14,7 @@
 
 # Smart Contract Development Services for Products That Hold Real Value
 
-ClickMasters designs, develops, tests and deploys smart contracts for products that manage assets, enforce business rules or coordinate on-chain operations. Once a smart contract is deployed, it does exactly what its code says. It does this for every user and every attacker, often with no way to stop it. Our smart contract development services are built around that fact. We turn your business rules into on-chain logic, design the permissions and upgrade path before any code is written, and test the system against the ways it can fail. We deliver contracts in a state an independent auditor can review efficiently, with the specification, tests and deployment records your team needs to run them. [See exactly what you receive](#what-you-receive).
+ClickMasters designs, develops, tests and deploys smart contracts for products that manage assets, enforce business rules or coordinate on-chain operations. Once a smart contract is deployed, it does exactly what its code says. It does this for every user and every attacker, often with no way to stop it. Our smart contract development services are built around that fact. We turn your business rules into on-chain logic, design the permissions and upgrade path before any code is written, and test the system against the ways it can fail. We deliver contracts in a state an independent auditor can review efficiently, with the specification, tests and deployment records your team needs to run them. Building contracts and auditing them are separate jobs: we recommend an independent audit firm for code we write, and we audit contracts written by other teams. [See exactly what you receive](#what-you-receive).
 
 We build on Ethereum and EVM-compatible networks in Solidity and Vyper, on Solana in Rust with Anchor, and on Hyperledger Fabric in Go for permissioned enterprise networks.
 
@@ -37,6 +37,8 @@ Most projects that reach us fall into one of five situations. Each needs a diffe
 - **You already have contracts.** You need an experienced Solidity team to review, extend, upgrade or take over code written by someone else.
 
 For each of these, we start with how the product creates and protects value. Code comes after.
+
+This page covers the contracts themselves. If you need the whole application around them (interface, wallet onboarding, indexing and backend), see [DApp development](/services/dapp-development). If the contracts are a lending market, exchange or vault, the economic design matters as much as the code, and our [DeFi development](/services/defi-development-company) page covers that work.
 
 ---
 
@@ -164,6 +166,8 @@ Solana programs are written in Rust and work differently from EVM contracts. Pro
 
 On Fabric, business logic runs as chaincode, which we write in Go. It runs on a network of known organisations, with endorsement policies that specify which participants must approve each transaction. This suits consortium use cases where a public chain's transparency is a drawback rather than a benefit.
 
+Go is also the language of Cosmos SDK modules. Those are part of the chain itself rather than contracts deployed onto one, so they are covered on our [Cosmos SDK appchain development](/services/cosmos-sdk-appchain-development) page.
+
 > Editor: Move (Sui/Aptos), Cairo and other ecosystems are not listed anywhere on the ClickMasters site. Do not add them to this page unless ClickMasters confirms delivered work in those languages.
 
 ---
@@ -274,6 +278,17 @@ Our [smart contract vulnerabilities](/comparison/smart-contract-vulnerabilities)
 
 The two are often confused, and the difference matters to your users, investors and exchange partners.
 
+Four kinds of review are often described with the same word. They are not equivalent:
+
+| Review type | Who does it | What it can catch | What it can't do |
+|---|---|---|---|
+| **Internal code review** | Another engineer on the development team, on every change | Logic mistakes, missing checks, unclear code, deviations from the specification | Give independent assurance: the reviewer shares the team's assumptions |
+| **Automated security testing** | Tools run in CI: static analysis, fuzzing, invariant tests | Known vulnerability patterns and edge cases across many inputs and call sequences | Judge whether the business logic itself is economically sound |
+| **Manual security assessment** | Engineers reviewing the code adversarially against the threat model | Design flaws, privilege problems and attack paths that tools miss | Replace an audit when the reviewers also built the code |
+| **Independent third-party audit** | A separate audit firm with no part in writing the code | Issues the development team is too close to see, assessed against a frozen commit | Guarantee the absence of vulnerabilities, or cover code changed after the audit |
+
+Test coverage belongs in the second row: a high coverage figure shows that code was executed by tests, not that it is secure.
+
 **What our development process provides:** secure design, a threat model, a complete test suite with fuzz and invariant testing, static analysis and internal peer review of every change. This reduces the number of issues that reach an audit and makes the audit faster and more productive.
 
 **What an independent audit provides:** a separate security team with no stake in the code reviews a frozen version of it and publishes its findings. The value is in the independence. **A team should not be the final reviewer of its own code, and our internal review is not presented as an audit.**
@@ -282,11 +297,13 @@ How we prepare your contracts for audit:
 
 1. **Freeze the scope.** A tagged commit, with the exact files and networks in scope.
 2. **Deliver an audit package.** The specification, the admin powers table, the threat model, the invariant list, known limitations and the full test suite.
-3. **Coordinate the audit.** We help you select and schedule an independent firm and answer auditor questions during the review. **[VERIFY: confirm the audit coordination model. The current page names specific audit firms and says every production contract is externally audited, while the homepage describes internal security review. Choose one accurate statement, and name audit firms only where a verifiable working relationship exists.]**
+3. **Coordinate the audit.** We help you select and schedule an independent firm and answer auditor questions during the review. The audit isn't automatically part of a development engagement: it is agreed with you, and the audit firm quotes and prices it separately. **[VERIFY: confirm the audit coordination model. The current page names specific audit firms and says every production contract is externally audited, while the homepage describes internal security review. Choose one accurate statement, and name audit firms only where a verifiable working relationship exists.]**
 4. **Remediate.** We fix the findings and return the changes for the auditor's fix review.
 5. **Publish.** We help you publish the final report alongside the deployed, verified contract addresses.
 
 Our [smart contract audit process](/process/smart-contract-audit-process) page explains each stage, and our [audit preparation guide](/resources/smart-contract-audit-preparation) lists what to have ready.
+
+**Auditing other teams' contracts.** We do perform smart contract audits, of code written by other teams. We don't audit contracts we built ourselves, for the same reason we recommend an outside firm for them: the value of an audit is its separation from the people who wrote the code.
 
 No development process or audit can guarantee that a contract is free of vulnerabilities. Testing, independent audits, bug bounties and monitoring each reduce risk in different ways, and production systems holding significant value should use all of them.
 
@@ -406,7 +423,11 @@ For a full vendor evaluation method, including the questions to ask and a weight
 - **We keep internal review and independent audits separate.** We tell you plainly what our testing covers and what an independent audit adds.
 - **We work across ecosystems.** EVM chains, Solana and Hyperledger Fabric, so the network is chosen to fit your product rather than our habits.
 - **Your organisation controls the result.** Code, tests and deployment scripts are delivered to your repository and admin roles are handed to your multisig; ownership terms are set out in the project agreement.
-- **We support you after launch.** Monitoring, upgrades and maintenance from the team that built the system.
+- **Support after launch, in writing.** Monitoring, upgrades and maintenance are available under a separate agreement that states what's covered.
+
+> - **Founded in 2022,** with 1,000+ projects delivered across blockchain, Web3 and software.
+> - **Free 30-minute strategy call** to talk through your contracts, network and main risks.
+> - **Written specification and estimate** after discovery, before any production code is written.
 
 > Editor: **Proof section, required before launch.** The site's existing case studies are labelled "illustrative" and must not be presented as client work. Add 2–4 verified smart contract case studies, each with the client name (or approved description), network, verified contract address or explorer link, audit report link (if audited), scope, and the dated outcome. Add a named technical lead with a short bio: role, years of Solidity/Rust experience, notable public work such as GitHub or audit contest results. Add client testimonials only if they are verifiable. Until this exists, omit the section entirely rather than using placeholders on the live page.
 
@@ -436,7 +457,10 @@ Yes, if they are designed to be. Proxy patterns such as UUPS or Transparent prox
 We combine unit and integration tests with fuzz testing, invariant testing (checking that core properties hold across long random sequences of actions), tests on a fork of the live network, static analysis and internal peer review. Gas usage is tracked in the test suite so cost regressions are caught early.
 
 ### Do my smart contracts need an independent audit?
-For any contract holding meaningful value, yes. Our internal testing and review reduce risk and make the audit more efficient, but an independent audit adds review by a team with no stake in the code. We prepare an audit package, coordinate with the audit firm and fix the findings. No audit can guarantee a contract is free of vulnerabilities, so we also recommend monitoring and a bug bounty.
+For any contract holding meaningful value, yes. Our internal testing and review reduce risk and make the audit more efficient, but an independent audit adds review by a team with no stake in the code. The audit isn't automatically included in a development engagement; it is agreed with you and priced by the audit firm. We prepare an audit package, coordinate with the firm and fix the findings. No audit can guarantee a contract is free of vulnerabilities, so we also recommend monitoring and a bug bounty.
+
+### Do you audit smart contracts?
+Yes, for contracts written by other teams. We review the architecture, privileged roles, upgrade path and known vulnerability classes, and deliver a written report with findings by severity. For contracts we build, we recommend an independent firm instead, because an audit is only independent if the auditor didn't write the code. Our [smart contract audit process](/process/smart-contract-audit-process) explains the stages.
 
 ### What are the most common smart contract vulnerabilities?
 The OWASP Smart Contract Top 10 (2026) lists access control flaws first, followed by business logic errors, price oracle manipulation and flash-loan-facilitated attacks. Reentrancy, unchecked external calls, arithmetic errors and proxy upgrade issues also appear. Many large losses come from compromised admin keys, which is why key management is part of our design work.
@@ -460,7 +484,7 @@ The source code is verified on the block explorer, admin roles are moved to your
 
 ---
 
-## Start Your Smart Contract Project
+## Discuss Your Smart Contract Project
 
 Tell us what you are building, whether it is a token launch, a DeFi protocol, an NFT collection, a governance system or an internal business workflow. In a scoping call we will discuss what belongs on-chain, which network fits, what the main security risks are and what a realistic timeline looks like. You will leave with a clear next step whether or not you work with us.
 
@@ -472,6 +496,7 @@ Tell us what you are building, whether it is a token launch, a DeFi protocol, an
 
 - [Blockchain development services](/services/blockchain-development-services)
 - [DeFi development company](/services/defi-development-company)
+- [DApp development](/services/dapp-development)
 - [NFT development company](/services/nft-development-company)
 - [Web3 development company](/services/web3-development-company)
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions)
