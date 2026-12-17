@@ -21,7 +21,7 @@
 | Term | Owner |
 |---|---|
 | blockchain development Miami; South Florida crypto; statewide "blockchain development Florida"; crypto exchanges, real estate tokenization, Latin America stablecoin payments | /locations/blockchain-development-miami (not linked; FAQ error noted in 10 §6) |
-| asset tokenization; fractional yacht or asset tokens | /service/asset-tokenization-platform (linked once, as the place for that question) |
+| asset tokenization; fractional yacht or asset tokens | /services/asset-tokenization-platform (linked once, as the place for that question) |
 | port and terminal events, container tracking, detention and demurrage | /industries/blockchain-development-logistics |
 | crude and LNG export cargo records | Corpus Christi city page |
 | freight claims | Chattanooga city page |
@@ -30,7 +30,7 @@
 | research provenance; part traceability; royalty statements; heat-number records | Fort Collins, Huntsville, Shreveport, Knoxville city pages |
 | blockchain development for finance; lending and settlement in general | /industries/blockchain-development-finance |
 | enterprise blockchain solutions | /services/enterprise-blockchain-solutions |
-| blockchain consulting | /service/blockchain-consulting |
+| blockchain consulting | /services/blockchain-consulting |
 | blockchain architecture design | /process/blockchain-architecture-design |
 | enterprise blockchain cost | /cost/enterprise-blockchain-cost |
 

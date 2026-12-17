@@ -15,7 +15,7 @@
 
 ## Internal links (all 200 on localhost, 4 Dec 2026)
 
-/contact, /service/smart-contract-development, /industries/blockchain-development-proptech, /industries/blockchain-development-real-estate, /process/smart-contract-audit-process, /case-studies/case-study-real-estate-tokenization, /case-studies/case-study-tokenized-real-estate-fund, /example-engagements, /case-studies.
+/contact, /services/smart-contract-development, /industries/blockchain-development-proptech, /industries/blockchain-development-real-estate, /process/smart-contract-audit-process, /case-studies/case-study-real-estate-tokenization, /case-studies/case-study-tokenized-real-estate-fund, /example-engagements, /case-studies.
 
 External: NAR (IC3 figures), IC3 2024 report PDF.
 

@@ -2,7 +2,7 @@
   "key": "blockchain-reit-tokenization",
   "source": "blockchain-reit-tokenization-seo/11-page-content.md",
   "h1": "REIT Tokenization: Tokenized Shares for Private and Non-Traded REITs",
-  "path": "/service/blockchain-reit-tokenization",
+  "path": "/services/blockchain-reit-tokenization",
   "navLabel": "REIT Tokenization",
   "kicker": "Asset Tokenization",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

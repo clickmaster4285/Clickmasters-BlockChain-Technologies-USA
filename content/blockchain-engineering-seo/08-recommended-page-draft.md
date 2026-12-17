@@ -6,7 +6,7 @@ This is the full page draft. Its body is identical to `11-page-content.md`, whic
 
 | Field | Value |
 |---|---|
-| URL | /service/blockchain-engineering (new) |
+| URL | /services/blockchain-engineering (new) |
 | SEO title (58 chars) | Blockchain Engineering Services, End to End \| Clickmasters |
 | Meta title in registration (43 chars, suffix added by the template) | Blockchain Engineering Services, End to End |
 | Meta description (140 chars) | Blockchain engineering services from architecture to operations: smart contracts, custom chains, apps, enterprise networks and integrations. |
@@ -59,8 +59,8 @@ The terms overlap, and vendors use them loosely. Here is how we use them on this
 | Term | What it means | Where to go |
 |---|---|---|
 | Blockchain engineering | The whole system and its lifecycle: architecture, contracts, apps, integrations, security and operations | This page |
-| Blockchain development | Building a blockchain product, usually contracts plus the app around them | [Blockchain development services](/service/blockchain-development-services) |
-| Core protocol engineering | Writing node clients, consensus and the chain software itself | [Custom blockchain development with Cosmos SDK](/service/cosmos-sdk-appchain-development) for app-specific chains |
+| Blockchain development | Building a blockchain product, usually contracts plus the app around them | [Blockchain development services](/services/blockchain-development-services) |
+| Core protocol engineering | Writing node clients, consensus and the chain software itself | [Custom blockchain development with Cosmos SDK](/services/cosmos-sdk-appchain-development) for app-specific chains |
 | Blockchain engineer (job) | A role that designs and builds blockchain systems | [Hire blockchain developers](/hire) |
 
 ## Find the Right Service: Six Blockchain Engineering Tracks
@@ -69,30 +69,30 @@ Each track below has its own detailed page. Use this table to find yours, then r
 
 | If you need to… | Track | Detailed page |
 |---|---|---|
-| Build a blockchain product end to end, from contracts to app | Blockchain development | [Blockchain development services](/service/blockchain-development-services) |
-| Run your own chain with its own fees, validators and rules | Custom blockchain development | [Cosmos SDK appchain development](/service/cosmos-sdk-appchain-development) |
-| Put wallets and on-chain assets in an iOS or Android app | Blockchain app development | [Web3 mobile app development](/service/web3-mobile-app-development) |
-| Write or fix the on-chain logic that holds value | Smart contract development | [Smart contract development services](/service/smart-contract-development) |
+| Build a blockchain product end to end, from contracts to app | Blockchain development | [Blockchain development services](/services/blockchain-development-services) |
+| Run your own chain with its own fees, validators and rules | Custom blockchain development | [Cosmos SDK appchain development](/services/cosmos-sdk-appchain-development) |
+| Put wallets and on-chain assets in an iOS or Android app | Blockchain app development | [Web3 mobile app development](/services/web3-mobile-app-development) |
+| Write or fix the on-chain logic that holds value | Smart contract development | [Smart contract development services](/services/smart-contract-development) |
 | Share one record across companies, suppliers or regulators | Enterprise blockchain development | [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) |
 | Connect contracts to prices, APIs, ERP or other systems | Blockchain integration | [Blockchain oracle integration](/process/blockchain-oracle-integration) |
 
-If you are not sure any of these fit, start with [blockchain consulting](/service/blockchain-consulting) or our guide to [when to use blockchain over a database](/service/blockchain-vs-traditional-database). Sometimes the right answer is a conventional system, and we will say so.
+If you are not sure any of these fit, start with [blockchain consulting](/services/blockchain-consulting) or our guide to [when to use blockchain over a database](/services/blockchain-vs-traditional-database). Sometimes the right answer is a conventional system, and we will say so.
 
 ### Blockchain development
 
-The general-purpose track: contracts, backend services, web front end, wallet sign-in and indexing, built as one product. Choose it when you have a product idea and need a team to take it from feasibility to launch. Typical planning ranges are a proof of concept in 3–6 weeks, an MVP in 2–4 months and a production platform with an independent audit in 4–9 months. Our [blockchain development services](/service/blockchain-development-services) page covers engagement types, industries and the full process.
+The general-purpose track: contracts, backend services, web front end, wallet sign-in and indexing, built as one product. Choose it when you have a product idea and need a team to take it from feasibility to launch. Typical planning ranges are a proof of concept in 3–6 weeks, an MVP in 2–4 months and a production platform with an independent audit in 4–9 months. Our [blockchain development services](/services/blockchain-development-services) page covers engagement types, industries and the full process.
 
 ### Custom blockchain development
 
-Building your own application-specific chain instead of deploying contracts on someone else's. This makes sense when a product needs control of transaction ordering, fees, validator economics or upgrades. It also means you run validators, relayers and chain upgrades for as long as the chain exists. We build these on the Cosmos SDK with CometBFT consensus and IBC. A public proof-of-stake appchain usually takes six months or more. See [Cosmos SDK appchain development](/service/cosmos-sdk-appchain-development).
+Building your own application-specific chain instead of deploying contracts on someone else's. This makes sense when a product needs control of transaction ordering, fees, validator economics or upgrades. It also means you run validators, relayers and chain upgrades for as long as the chain exists. We build these on the Cosmos SDK with CometBFT consensus and IBC. A public proof-of-stake appchain usually takes six months or more. See [Cosmos SDK appchain development](/services/cosmos-sdk-appchain-development).
 
 ### Blockchain app development
 
-The part users touch. On mobile that means wallet connection or embedded wallets with email or passkey login, readable transaction signing, fast reads of chain data and passing App Store and Google Play review. Adding wallet connection to an existing app typically costs $17,000–$40,000, and a full iOS and Android app for a Web3 product $60,000–$140,000. See [Web3 mobile app development](/service/web3-mobile-app-development). Browser-based products are covered under [dApp development](/service/dapp-development).
+The part users touch. On mobile that means wallet connection or embedded wallets with email or passkey login, readable transaction signing, fast reads of chain data and passing App Store and Google Play review. Adding wallet connection to an existing app typically costs $17,000–$40,000, and a full iOS and Android app for a Web3 product $60,000–$140,000. See [Web3 mobile app development](/services/web3-mobile-app-development). Browser-based products are covered under [dApp development](/services/dapp-development).
 
 ### Smart contract development
 
-The on-chain logic in Solidity, Vyper, Rust or Go: tokens, DeFi, NFTs, governance, escrow and enterprise workflows. This is where code bugs cost money directly, so the work centers on permissions, upgrade design, fuzz and invariant testing, and delivering code an independent auditor can review efficiently. A single standard contract typically costs $10,000–$40,000 including review. See [smart contract development services](/service/smart-contract-development).
+The on-chain logic in Solidity, Vyper, Rust or Go: tokens, DeFi, NFTs, governance, escrow and enterprise workflows. This is where code bugs cost money directly, so the work centers on permissions, upgrade design, fuzz and invariant testing, and delivering code an independent auditor can review efficiently. A single standard contract typically costs $10,000–$40,000 including review. See [smart contract development services](/services/smart-contract-development).
 
 ### Enterprise blockchain development
 
@@ -109,10 +109,10 @@ Every blockchain product, whatever the track, is built from the same layers. Pro
 | Layer | Main engineering decisions | Detailed page |
 |---|---|---|
 | Network and consensus | Public chain, layer 2, appchain or permissioned ledger; finality and fees | [Blockchain platforms compared](/technologies) |
-| Smart contracts | What is on-chain, roles and permissions, upgrade path | [Smart contract development](/service/smart-contract-development) |
+| Smart contracts | What is on-chain, roles and permissions, upgrade path | [Smart contract development](/services/smart-contract-development) |
 | Off-chain services and indexing | RPC providers, indexers, event processing, databases | [Blockchain architecture design](/process/blockchain-architecture-design) |
 | Integrations and oracles | Price feeds, APIs, ERP and banking connections, failure handling | [Blockchain oracle integration](/process/blockchain-oracle-integration) |
-| Apps and wallets | Web and mobile apps, wallet type, signing and recovery | [Web3 mobile app development](/service/web3-mobile-app-development) |
+| Apps and wallets | Web and mobile apps, wallet type, signing and recovery | [Web3 mobile app development](/services/web3-mobile-app-development) |
 | Keys, security and operations | Multisig and timelock, monitoring, incident response, upgrades | [Smart contract audit process](/process/smart-contract-audit-process) |
 
 ### On-chain or off-chain
@@ -149,7 +149,7 @@ We run every track through the same six phases. Each ends with a document or sof
 5. **Third-party audit and launch.** Independent audit of a frozen commit, fixes reviewed, staged launch with value caps. Output: audit report, runbooks, live keys and monitoring. 3–10 weeks.
 6. **Always-on operations.** Monitoring, incident response, upgrades and re-audits. Output: monthly security and usage summary. Ongoing.
 
-These lengths are for one product on one chain and assume discovery is done first. Consortium networks, custom chains and multi-chain products take longer. Our [blockchain architecture design](/process/blockchain-architecture-design) page covers phase 2 in depth, and [blockchain QA and testing services](/service/blockchain-qa-testing-strategy) covers phase 4.
+These lengths are for one product on one chain and assume discovery is done first. Consortium networks, custom chains and multi-chain products take longer. Our [blockchain architecture design](/process/blockchain-architecture-design) page covers phase 2 in depth, and [blockchain QA and testing services](/services/blockchain-qa-testing-strategy) covers phase 4.
 
 ## Security Engineering Across the Stack
 
@@ -173,7 +173,7 @@ A blockchain system keeps changing after launch, even if your code does not. The
 - **Test networks.** Holesky has been shut down; Sepolia is the application testnet and Hoodi is for validator testing ([Ethereum Foundation](https://blog.ethereum.org/2025/09/01/holesky-shutdown-announcement)).
 - **Tooling.** OpenZeppelin closed new sign-ups to its Defender monitoring service on 30 June 2025 and planned the shutdown for 1 July 2026 ([OpenZeppelin](https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender)). Monitoring built on it had to move.
 - **Your own upgrades.** Every contract upgrade repeats phases 4 and 5 at a smaller scale: tests, review, often a re-audit, then a timelocked release.
-- **Recovery.** Node, RPC and indexer outages need a written plan. See [blockchain disaster recovery planning](/service/blockchain-disaster-recovery-planning).
+- **Recovery.** Node, RPC and indexer outages need a written plan. See [blockchain disaster recovery planning](/services/blockchain-disaster-recovery-planning).
 
 ## Three Blockchain Engineering Failure Modes
 
@@ -226,7 +226,7 @@ What moves the price most:
 - **Architecture only.** We design and document the system; your team or another vendor builds it.
 - **Takeover or rescue.** We review contracts, infrastructure and keys another team left behind, then fix, re-test and prepare them for audit.
 
-If you would rather hire your own engineers, see [hire blockchain developers](/hire). If you are a startup deciding what to build first, see [blockchain development for startups](/service/blockchain-development-startups).
+If you would rather hire your own engineers, see [hire blockchain developers](/hire). If you are a startup deciding what to build first, see [blockchain development for startups](/services/blockchain-development-startups).
 
 ## When We Are Not the Right Fit
 
@@ -251,15 +251,15 @@ If you would rather hire your own engineers, see [hire blockchain developers](/h
 
 ## Related Services and Guides
 
-- [Blockchain advisory and security](/service/blockchain-advisory-security) for feasibility, architecture review, audit readiness, key management and incident response.
-- [Web3 and digital asset development](/service/web3-digital-assets) for tokens, stablecoin payments, NFTs, wallets, exchanges and tokenized assets.
-- [Blockchain development for businesses](/service/blockchain-development-for-businesses) for the right starting point by business type, from startups and small businesses to banks and enterprises.
-- [Blockchain project planning](/service/blockchain-project-planning) for deciding whether you need a blockchain and turning the idea into a build-ready plan before development starts.
-- [The ClickMasters difference](/service/clickmasters-difference) for what to expect from a blockchain development partner and how to check any partner's claims.
-- [Blockchain quality and outcomes](/service/blockchain-quality-outcomes) for the quality gates, outcome measures and post-launch support we work to.
+- [Blockchain advisory and security](/services/blockchain-advisory-security) for feasibility, architecture review, audit readiness, key management and incident response.
+- [Web3 and digital asset development](/services/web3-digital-assets) for tokens, stablecoin payments, NFTs, wallets, exchanges and tokenized assets.
+- [Blockchain development for businesses](/services/blockchain-development-for-businesses) for the right starting point by business type, from startups and small businesses to banks and enterprises.
+- [Blockchain project planning](/services/blockchain-project-planning) for deciding whether you need a blockchain and turning the idea into a build-ready plan before development starts.
+- [The ClickMasters difference](/services/clickmasters-difference) for what to expect from a blockchain development partner and how to check any partner's claims.
+- [Blockchain quality and outcomes](/services/blockchain-quality-outcomes) for the quality gates, outcome measures and post-launch support we work to.
 - [Blockchain development process](/process) for the six phases in detail.
 - [Blockchain architecture design](/process/blockchain-architecture-design) for phase 2 deliverables and pricing.
-- [Blockchain QA and testing services](/service/blockchain-qa-testing-strategy) for audit-readiness testing.
+- [Blockchain QA and testing services](/services/blockchain-qa-testing-strategy) for audit-readiness testing.
 - [Cross-chain bridge architecture](/process/cross-chain-bridge-architecture) for products that span networks.
 - [Blockchain consensus mechanisms](/process/blockchain-consensus-mechanisms) for how network choice affects finality.
 - [Blockchain solutions by use case](/solution) for problems organized by industry and stage.
@@ -285,7 +285,7 @@ Blockchain development usually means building a product: contracts plus the app 
 
 ### Which service should I start with?
 
-If you know what you need, use the table in the "Find the right service" section above. If you are unsure whether blockchain fits at all, start with an architecture and scoping sprint or [blockchain consulting](/service/blockchain-consulting). Both can end with a recommendation not to build on-chain.
+If you know what you need, use the table in the "Find the right service" section above. If you are unsure whether blockchain fits at all, start with an architecture and scoping sprint or [blockchain consulting](/services/blockchain-consulting). Both can end with a recommendation not to build on-chain.
 
 ### Should we build on a public chain, a layer 2, our own chain or a private network?
 

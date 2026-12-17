@@ -1,7 +1,7 @@
 # Web3 Development Company — New Service Page Content
 
 > **Editor's notes (delete before publishing)**
-> - Page URL (unchanged): `/service/web3-development-company`
+> - Page URL (unchanged): `/services/web3-development-company`
 > - SEO title, meta description, schema and image specs are in `06-on-page-seo.md` and `08-schema-recommendations.md`.
 > - Placeholders have been filled with draft copy based on claims ClickMasters already publishes (homepage, About page). Review the lines listed in 09 §3. **One `[CONFIRM]` remains, in the Proof of work block.** The site labels its case studies as illustrative scenarios, not verified client results, so no case-study figures are quoted.
 > - `[IMAGE: …]` marks a recommended visual. Specs and alt text are in 06.
@@ -73,11 +73,11 @@ We build complete decentralized applications: a React or Next.js frontend, typed
 ### Smart Contract Development and Integration
 
 We write, test and deploy smart contracts in Solidity for Ethereum and EVM-compatible networks. Where a project calls for Solana, we use Rust. Contracts are built on established, audited libraries where possible. Access control, upgrade and pause mechanisms are designed in from the start, not bolted on later. If your contracts already exist, we integrate them into a new application or extend them safely.
-For contract-only engagements, see our dedicated [blockchain smart contract development services](/service/smart-contract-development).
+For contract-only engagements, see our dedicated [blockchain smart contract development services](/services/smart-contract-development).
 
 ### Web3 Frontend Development
 
-We build interfaces that make blockchain interactions understandable. They connect to several wallets, explain what a user is signing, show transaction progress honestly, and recover gracefully when a user rejects a request or switches networks. We build for desktop browsers and mobile wallets. For native iOS and Android apps, our [Web3 mobile app development](/service/web3-mobile-app-development) team takes over.
+We build interfaces that make blockchain interactions understandable. They connect to several wallets, explain what a user is signing, show transaction progress honestly, and recover gracefully when a user rejects a request or switches networks. We build for desktop browsers and mobile wallets. For native iOS and Android apps, our [Web3 mobile app development](/services/web3-mobile-app-development) team takes over.
 
 ### Web3 Backend and API Development
 
@@ -94,15 +94,15 @@ Not everything belongs on a blockchain. Our backend work covers:
 ### Web3 Wallet Integration
 
 We connect your product to the wallets your users already have: browser extensions, mobile wallets through WalletConnect, and embedded wallets that let newcomers start with an email or passkey. Where it improves conversion, we add account abstraction features such as sponsored gas and batched transactions. (More detail [below](#wallet-and-smart-contract-integration).)
-If you're building a wallet product itself, not integrating one, see [crypto wallet development](/service/crypto-wallet-development).
+If you're building a wallet product itself, not integrating one, see [crypto wallet development](/services/crypto-wallet-development).
 
 ### DeFi Development
 
-We develop lending, exchange, staking and yield products where contract correctness and economic design matter as much as the code. That means oracle selection, liquidation logic, slippage and front-running protection, and stress-testing assumptions before real liquidity arrives. Our [DeFi development](/service/defi-development-company) page covers protocol types in depth.
+We develop lending, exchange, staking and yield products where contract correctness and economic design matter as much as the code. That means oracle selection, liquidation logic, slippage and front-running protection, and stress-testing assumptions before real liquidity arrives. Our [DeFi development](/services/defi-development-company) page covers protocol types in depth.
 
 ### NFT Platform Development
 
-We build NFT minting, marketplace and digital-asset platforms using ERC-721 and ERC-1155. We pay specific attention to where metadata and media are stored, since an NFT that points to a deleted file is a broken product, and to how royalties and transfer rules behave across marketplaces. See [NFT development](/service/nft-development-company).
+We build NFT minting, marketplace and digital-asset platforms using ERC-721 and ERC-1155. We pay specific attention to where metadata and media are stored, since an NFT that points to a deleted file is a broken product, and to how royalties and transfer rules behave across marketplaces. See [NFT development](/services/nft-development-company).
 
 ### DAO and Governance Systems
 
@@ -110,7 +110,7 @@ We build governance contracts and interfaces for proposals, voting and treasury 
 
 ### Tokenization and Token Integration
 
-We integrate fungible and non-fungible tokens into products (utility tokens, rewards, access passes, stablecoin payments). For regulated assets such as real estate, funds or private credit, we build transfer-restricted tokens with investor onboarding through our [asset tokenization platform](/service/asset-tokenization-platform) service. Legal structuring is done with your counsel, not by us.
+We integrate fungible and non-fungible tokens into products (utility tokens, rewards, access passes, stablecoin payments). For regulated assets such as real estate, funds or private credit, we build transfer-restricted tokens with investor onboarding through our [asset tokenization platform](/services/asset-tokenization-platform) service. Legal structuring is done with your counsel, not by us.
 
 ### Blockchain Integration for Existing Products
 
@@ -118,7 +118,7 @@ You may not need a new product. You may need an existing one to accept crypto pa
 
 ### Web3 Consulting and Architecture
 
-Before you commit budget to a build, we can validate the use case, compare chains, model transaction costs, review tokenomics and produce an architecture document and estimate. Sometimes the conclusion is that a conventional database fits better, and we'll say so. For broader strategy work, see [blockchain consulting](/service/blockchain-consulting).
+Before you commit budget to a build, we can validate the use case, compare chains, model transaction costs, review tokenomics and produce an architecture document and estimate. Sometimes the conclusion is that a conventional database fits better, and we'll say so. For broader strategy work, see [blockchain consulting](/services/blockchain-consulting).
 
 **Not sure which of these you need?** [Describe your product idea](/contact) and we'll suggest a starting scope.
 
@@ -222,7 +222,7 @@ The factors we weigh in discovery:
 - **Maturity.** Some Layer 2s still rely on centralized sequencers or upgrade keys. We tell you which.
 - **Exit cost.** How hard it would be to move or expand later.
 
-Further reading: [Layer 1 vs Layer 2 blockchains](/comparison/layer1-vs-layer2-blockchain), [Arbitrum vs Optimism vs Base](/comparison/arbitrum-vs-optimism-vs-base), and [Ethereum vs Solana for dApps](/comparison/ethereum-vs-solana-dapp). If your product needs its own chain, see [Cosmos SDK app-chain development](/service/cosmos-sdk-appchain-development).
+Further reading: [Layer 1 vs Layer 2 blockchains](/comparison/layer1-vs-layer2-blockchain), [Arbitrum vs Optimism vs Base](/comparison/arbitrum-vs-optimism-vs-base), and [Ethereum vs Solana for dApps](/comparison/ethereum-vs-solana-dapp). If your product needs its own chain, see [Cosmos SDK app-chain development](/services/cosmos-sdk-appchain-development).
 
 ### Multi-Chain and Cross-Chain Applications
 
@@ -266,7 +266,7 @@ Lending, trading and payment products that settle without an intermediary and wh
 Provable ownership of digital items, such as tickets, memberships, collectibles and in-game assets, that can be resold or used across platforms. *Watch for:* metadata stored on servers that can disappear, and royalties that not every marketplace enforces.
 
 **Gaming.**
-Player-owned items and tradeable economies, with most game logic kept off-chain for speed. *Watch for:* token economies that only work while new players keep arriving. See [GameFi development](/service/gamefi-development-company).
+Player-owned items and tradeable economies, with most game logic kept off-chain for speed. *Watch for:* token economies that only work while new players keep arriving. See [GameFi development](/services/gamefi-development-company).
 
 **Real estate and real-world asset tokenization.**
 Fractional ownership with transfer restrictions coded into the token, faster settlement and automated distributions. *Watch for:* securities law and off-chain custody of the underlying asset, which still needs a trusted party.

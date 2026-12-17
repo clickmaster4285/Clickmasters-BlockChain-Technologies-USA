@@ -1,6 +1,6 @@
 # 01 — Page Audit (legacy)
 
-**Page:** /service/blockchain-development-company-huntington-beach
+**Page:** /services/blockchain-development-company-huntington-beach
 **Audited:** 11 December 2026
 
 ## Where the live page comes from
@@ -22,8 +22,8 @@
 | 6 | FAQ 1, "How We Work" | "remotely on US Pacific hours", "an on-site visit can be arranged", "Plant visits can be arranged", "On-site sessions scheduled around audits" | Forbidden (rule 2: no time-zone promises, no site visits) |
 | 7 | FAQ 3 | "Indicatively … $15,000 to $30,000 … between $120,000 and $200,000 over 12 to 18 weeks … not a quote" | Unlinked; the $120k–$200k figure is the supply chain pilot row, which does not fit a well record. Replaced with linked enterprise cost rows |
 | 8 | `schema` | `["LocalBusiness", "FAQPage", "BreadcrumbList"]` | LocalBusiness for a firm with no Huntington Beach address (rule 3) |
-| 9 | `internalLinks` | `/blockchain-aerospace-defense-manufacturing/`, `/enterprise-blockchain-solutions/` | Non-canonical (no `/service/`), trailing slashes; the first does not resolve as a page. Not rendered |
-| 10 | `url` | `/blockchain-development-company-huntington-beach/` | Not the live path (`/service/…`), trailing slash |
+| 9 | `internalLinks` | `/blockchain-aerospace-defense-manufacturing/`, `/enterprise-blockchain-solutions/` | Non-canonical (no `/services/`), trailing slashes; the first does not resolve as a page. Not rendered |
+| 10 | `url` | `/blockchain-development-company-huntington-beach/` | Not the live path (`/services/…`), trailing slash |
 | 11 | Title | "— Aerospace Manufacturing" | Angle owned by Huntsville and out of scope |
 | 12 | Whole page | No dated sources, no local data, no rules table with dates, no "not legal advice" | E-E-A-T gap |
 

@@ -1,7 +1,7 @@
 # Blog SEO package — Does Your Business Need Blockchain?
 
 **URL:** /blogs/does-my-business-need-blockchain
-**Supports:** /service/blockchain-consulting
+**Supports:** /services/blockchain-consulting
 **Published:** 15 December 2026 · Category: Guides · Author: Clickmasters Blockchain Team
 
 | File | Contents |

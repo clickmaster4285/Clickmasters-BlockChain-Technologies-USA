@@ -28,8 +28,8 @@ Why:
 
 | Keyword | Intent | Section | Role |
 |---|---|---|---|
-| FSMA 204 blockchain / FSMA 204 traceability technology | Informational with commercial follow-up | FSMA 204 H3, use case, FAQ 4 | Supporting (deeper owner: `/service/blockchain-development-food-safety`) |
-| DSCSA blockchain / DSCSA compliance solution | Informational/commercial | DSCSA H3, use case, FAQ 5 | Supporting (deeper owner: `/service/blockchain-development-pharmaceutical`) |
+| FSMA 204 blockchain / FSMA 204 traceability technology | Informational with commercial follow-up | FSMA 204 H3, use case, FAQ 4 | Supporting (deeper owner: `/services/blockchain-development-food-safety`) |
+| DSCSA blockchain / DSCSA compliance solution | Informational/commercial | DSCSA H3, use case, FAQ 5 | Supporting (deeper owner: `/services/blockchain-development-pharmaceutical`) |
 | UFLPA supply chain tracing | Informational | UFLPA H3, use case, FAQ 11 | Supporting |
 | EU digital product passport blockchain / battery passport | Informational | EU H3, DPP use case | Supporting |
 | EUDR traceability | Informational | EU H3 | Supporting |

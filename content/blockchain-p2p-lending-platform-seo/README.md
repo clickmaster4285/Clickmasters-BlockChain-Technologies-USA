@@ -1,6 +1,6 @@
 # Blockchain P2P Lending Platform Development (service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-p2p-lending-platform (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-p2p-lending-platform (URL unchanged)
 **Prepared:** 9 December 2026
 **Status:** cannibalization decision (no DeFi lending twin; keep as the P2P / marketplace lending build page, no redirect), then the full package. Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (14 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (783/0/0), `check-titles` and `tsc` pass. **Render-checked** on the existing local dev server (port 3000, left running). Not committed or deployed.
 

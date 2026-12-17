@@ -9,7 +9,7 @@
 | Source | Legacy `slug: "blockchain-development-finance"` entry in `data/services.ts` (id 14, line ~1971), rendered by the generic service template (`app/service/[...slug]/page.tsx`). Not a registered content page |
 | Title | "Blockchain for Financial Services \| Clickmasters" (no override in `config/title-overrides-2026.ts`) |
 | Meta description | "We build FinCEN-aligned blockchain solutions for financial services: settlement, compliance, tokenization, and DeFi infrastructure." (excerpt-derived; no entry in `config/description-overrides.ts`) |
-| Canonical / robots | Self-canonical `/service/blockchain-development-finance`; `index, follow` |
+| Canonical / robots | Self-canonical `/services/blockchain-development-finance`; `index, follow` |
 | Sitemap | Listed in `sitemap-services.xml` |
 | H1 | "Blockchain for Financial Services" with subtitle "Settlement, Compliance, and Capital Markets" |
 | Body (rendered) | One "Overview" featured answer truncated mid-sentence ("...permissioned ledger eliminating T+..."), four credibility tags shown twice ("FinCEN-aligned", "SEC-compliant tokenization", "Settlement automation", "DeFi for institutions"), template blocks "Technical deliverables", "Integrations: The Graph, Alchemy/Infura, OpenZeppelin Defender, and popular wallet providers", "Timeline: Discovery 1-2 weeks / Build 3-8 weeks / Launch 1-2 weeks", "Quick estimate: Small module 2–4 weeks · Medium 6–10 weeks · Large 10+ weeks", two FAQs, related cards. Under 300 words of page-specific text |
@@ -48,7 +48,7 @@
 | Trade finance (letters of credit, receivables) | "Trade finance documents" (~94) + failure mode 1 (~54) |
 | Institutional / permissioned DeFi | "Permissioned access to on-chain lending and liquidity" (~98) |
 | AML architecture from day one | Failure mode 3 "Compliance added after the contracts are written" (~62) + BSA/AML H3 (~150) |
-| Crypto payment gateways | Fintech page and `/service/crypto-payment-gateway-development` |
+| Crypto payment gateways | Fintech page and `/services/crypto-payment-gateway-development` |
 | Both FAQs | Both answered, corrected, among 12 FAQs (~249, ~253) |
 
 Every legacy topic except one passing mention (ATS secondary trading) is already covered on the industry page with sources. Nothing else on the legacy page is unique except the unsourced figures.

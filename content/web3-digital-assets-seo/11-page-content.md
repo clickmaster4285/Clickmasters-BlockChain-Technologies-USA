@@ -3,7 +3,7 @@ PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 SEO title: Web3 & Digital Asset Development Services | Clickmasters
 Meta description: Web3 and digital asset development: tokens, stablecoin payments, NFTs, wallets, exchanges and tokenized assets, with costs, custody and US rules.
-URL: /service/web3-digital-assets (new pillar; the "Web3 & Digital Assets" heading in the What We Do menu links here)
+URL: /services/web3-digital-assets (new pillar; the "Web3 & Digital Assets" heading in the What We Do menu links here)
 Breadcrumb: Home › Services › Web3 & Digital Assets
 Primary keyword: web3 and digital asset development (+ digital asset development services)
 No [CONFIRM] items are left in this file: company claims are limited to the approved "since 2022" and "1,000+ projects", and policies already published on live pages.
@@ -34,14 +34,14 @@ The assets fall into five families, each with different rules.
 | Asset family | What it is | Where to go |
 |---|---|---|
 | Utility and governance tokens | Fungible tokens that give access, voting or rewards inside a product | [How to launch a token](/howto/how-to-launch-a-token) |
-| Payment stablecoins | Tokens pegged to a currency, usually the US dollar | [Crypto payment gateway development](/service/crypto-payment-gateway-development) |
-| NFTs | Unique tokens for tickets, memberships, loyalty, credentials and game items | [NFT marketplace development](/service/nft-development-company) |
-| Tokenized real-world assets | Tokens that represent fund units, property, loans or commodities | [Asset tokenization platform](/service/asset-tokenization-platform) |
-| DeFi positions | Pool shares, vault shares and loans held in protocol contracts | [DeFi development](/service/defi-development-company) |
+| Payment stablecoins | Tokens pegged to a currency, usually the US dollar | [Crypto payment gateway development](/services/crypto-payment-gateway-development) |
+| NFTs | Unique tokens for tickets, memberships, loyalty, credentials and game items | [NFT marketplace development](/services/nft-development-company) |
+| Tokenized real-world assets | Tokens that represent fund units, property, loans or commodities | [Asset tokenization platform](/services/asset-tokenization-platform) |
+| DeFi positions | Pool shares, vault shares and loans held in protocol contracts | [DeFi development](/services/defi-development-company) |
 
 Central bank digital currencies and media asset management software are outside this page's scope.
 
-Our [blockchain engineering](/service/blockchain-engineering) pillar covers the system underneath any blockchain product: networks, contracts, integrations and operations. This page covers products whose purpose is the asset itself.
+Our [blockchain engineering](/services/blockchain-engineering) pillar covers the system underneath any blockchain product: networks, contracts, integrations and operations. This page covers products whose purpose is the asset itself.
 
 ## Find the Right Web3 or Digital Asset Service
 
@@ -50,15 +50,15 @@ Start from the outcome you want. Each row links to the page that covers that wor
 | You want to… | What gets built | Detailed page | Typical starting range |
 |---|---|---|---|
 | Launch a utility or governance token | Token contract, vesting, treasury multisig, distribution | [How to launch a token](/howto/how-to-launch-a-token) | $10,000–$22,000 for a standard ERC-20 contract including audit; legal and liquidity extra |
-| Issue NFTs or run an NFT marketplace | Minting contracts, metadata storage, minting site or marketplace | [NFT marketplace development](/service/nft-development-company) | $14,000–$30,000 for a standard ERC-721 minting contract |
-| Let people hold and send assets | Non-custodial, smart account, MPC or custodial wallet | [Crypto wallet development](/service/crypto-wallet-development) | $47,000–$92,000 for a single-chain non-custodial mobile wallet |
-| Build an app people use with a wallet | Front end, contracts, indexer and wallet sign-in | [DApp development](/service/dapp-development) | $52,000–$115,000 for a focused single-function dApp |
-| Build a full Web3 product or add Web3 features to an existing one | Contracts, backend, apps and integrations as one product | [Web3 development](/service/web3-development-company) | $17,000–$45,000 to add wallet sign-in to an existing app |
-| Run a trading venue | Centralized, decentralized or hybrid exchange | [Crypto exchange development](/service/crypto-exchange-development) | $70,000–$130,000 for a configured white-label exchange |
-| Tokenize a fund, property, credit or commodity | Permissioned tokens, investor onboarding, registry, distributions | [Asset tokenization platform](/service/asset-tokenization-platform) | $110,000–$230,000 for a single-asset platform, legal included |
-| Build lending, swaps, vaults or a stablecoin protocol | DeFi contracts, oracles, risk limits | [DeFi development](/service/defi-development-company) | $90,000–$180,000 for a constant-product DEX |
+| Issue NFTs or run an NFT marketplace | Minting contracts, metadata storage, minting site or marketplace | [NFT marketplace development](/services/nft-development-company) | $14,000–$30,000 for a standard ERC-721 minting contract |
+| Let people hold and send assets | Non-custodial, smart account, MPC or custodial wallet | [Crypto wallet development](/services/crypto-wallet-development) | $47,000–$92,000 for a single-chain non-custodial mobile wallet |
+| Build an app people use with a wallet | Front end, contracts, indexer and wallet sign-in | [DApp development](/services/dapp-development) | $52,000–$115,000 for a focused single-function dApp |
+| Build a full Web3 product or add Web3 features to an existing one | Contracts, backend, apps and integrations as one product | [Web3 development](/services/web3-development-company) | $17,000–$45,000 to add wallet sign-in to an existing app |
+| Run a trading venue | Centralized, decentralized or hybrid exchange | [Crypto exchange development](/services/crypto-exchange-development) | $70,000–$130,000 for a configured white-label exchange |
+| Tokenize a fund, property, credit or commodity | Permissioned tokens, investor onboarding, registry, distributions | [Asset tokenization platform](/services/asset-tokenization-platform) | $110,000–$230,000 for a single-asset platform, legal included |
+| Build lending, swaps, vaults or a stablecoin protocol | DeFi contracts, oracles, risk limits | [DeFi development](/services/defi-development-company) | $90,000–$180,000 for a constant-product DEX |
 
-Ranges include an independent audit unless noted and come from our [cost guides](/cost). They are starting points for the scope shown, not quotes. If none of the rows fits, or you are not sure a blockchain is needed at all, start with [blockchain consulting](/service/blockchain-consulting).
+Ranges include an independent audit unless noted and come from our [cost guides](/cost). They are starting points for the scope shown, not quotes. If none of the rows fits, or you are not sure a blockchain is needed at all, start with [blockchain consulting](/services/blockchain-consulting).
 
 ### Tokens and token launches
 
@@ -66,31 +66,31 @@ The token contract is a few hundred lines of tested code. A launch succeeds or f
 
 ### Stablecoin payments
 
-Most businesses want to pay or get paid in stablecoins, not issue one. Typical builds are checkout, payouts and cross-border settlement in USDC or another dollar stablecoin, through a regulated provider's API so you never hold customer funds. See [crypto payment gateway development](/service/crypto-payment-gateway-development) and [how to accept crypto payments](/howto/how-to-accept-crypto-payments). Issuing a payment stablecoin is covered in the rules section below, and collateral-backed designs in [DeFi stablecoin mechanisms](/service/defi-stablecoin-mechanisms).
+Most businesses want to pay or get paid in stablecoins, not issue one. Typical builds are checkout, payouts and cross-border settlement in USDC or another dollar stablecoin, through a regulated provider's API so you never hold customer funds. See [crypto payment gateway development](/services/crypto-payment-gateway-development) and [how to accept crypto payments](/howto/how-to-accept-crypto-payments). Issuing a payment stablecoin is covered in the rules section below, and collateral-backed designs in [DeFi stablecoin mechanisms](/services/defi-stablecoin-mechanisms).
 
 ### NFTs and NFT marketplaces
 
-NFTs earn their place when the token does a job: a ticket that cannot be faked, a membership with perks, a tradable loyalty reward or a game item. The build covers ERC-721 or ERC-1155 contracts, metadata on IPFS or Arweave, a minting site or marketplace, and email or passkey sign-in. Royalties can be published with ERC-2981, but the standard says payment is voluntary. See [NFT marketplace development](/service/nft-development-company).
+NFTs earn their place when the token does a job: a ticket that cannot be faked, a membership with perks, a tradable loyalty reward or a game item. The build covers ERC-721 or ERC-1155 contracts, metadata on IPFS or Arweave, a minting site or marketplace, and email or passkey sign-in. Royalties can be published with ERC-2981, but the standard says payment is voluntary. See [NFT marketplace development](/services/nft-development-company).
 
 ### Tokenized real-world assets
 
-A token for a share of a fund, a building or a loan pool is usually a security, so it must enforce who may hold it. ERC-3643, a final Ethereum standard for permissioned tokens, checks each transfer against identity and eligibility rules. The platform around it handles onboarding, the registry, distributions and redemptions. Start with [asset tokenization platform development](/service/asset-tokenization-platform), then see the asset-specific pages for [real estate tokenization](/service/real-estate-tokenization-platform), [private credit tokenization](/service/private-credit-tokenization) and [commodity tokenization](/service/commodity-tokenization).
+A token for a share of a fund, a building or a loan pool is usually a security, so it must enforce who may hold it. ERC-3643, a final Ethereum standard for permissioned tokens, checks each transfer against identity and eligibility rules. The platform around it handles onboarding, the registry, distributions and redemptions. Start with [asset tokenization platform development](/services/asset-tokenization-platform), then see the asset-specific pages for [real estate tokenization](/services/real-estate-tokenization-platform), [private credit tokenization](/services/private-credit-tokenization) and [commodity tokenization](/services/commodity-tokenization).
 
 ### Wallets and custody
 
-Options run from wallets where only the user holds the keys, through smart accounts with passkey login and recovery, to custodial systems using multi-party computation (MPC), hardware security modules or multisig. The custody section below compares them. For the build, see [crypto wallet development](/service/crypto-wallet-development) and our guide to [crypto wallet key management](/process/crypto-wallet-key-management).
+Options run from wallets where only the user holds the keys, through smart accounts with passkey login and recovery, to custodial systems using multi-party computation (MPC), hardware security modules or multisig. The custody section below compares them. For the build, see [crypto wallet development](/services/crypto-wallet-development) and our guide to [crypto wallet key management](/process/crypto-wallet-key-management).
 
 ### Exchanges and trading venues
 
-Centralized exchanges match orders in their own engine and hold customer assets; decentralized exchanges settle in smart contracts while users keep custody; hybrids do both. All need an accurate ledger, hot and cold wallets, compliance checks and surveillance. See [crypto exchange development](/service/crypto-exchange-development) and the comparison of [white-label and custom exchanges](/comparison/crypto-exchange-white-label-vs-custom).
+Centralized exchanges match orders in their own engine and hold customer assets; decentralized exchanges settle in smart contracts while users keep custody; hybrids do both. All need an accurate ledger, hot and cold wallets, compliance checks and surveillance. See [crypto exchange development](/services/crypto-exchange-development) and the comparison of [white-label and custom exchanges](/comparison/crypto-exchange-white-label-vs-custom).
 
 ### DApps and full Web3 products
 
-Most of a digital asset product is off-chain: apps, backend, an indexer, admin tools and reports. [DApp development](/service/dapp-development) focuses on decentralized apps and clear transactions. [Web3 development](/service/web3-development-company) covers full products and adding wallet sign-in or token-gated content to an existing app. Native apps are on [Web3 mobile app development](/service/web3-mobile-app-development).
+Most of a digital asset product is off-chain: apps, backend, an indexer, admin tools and reports. [DApp development](/services/dapp-development) focuses on decentralized apps and clear transactions. [Web3 development](/services/web3-development-company) covers full products and adding wallet sign-in or token-gated content to an existing app. Native apps are on [Web3 mobile app development](/services/web3-mobile-app-development).
 
 ### DeFi protocols
 
-Lending, automated market makers, vaults and collateral-backed stablecoins have their own failure modes: oracle errors, mistimed liquidations and rounding bugs. [DeFi development](/service/defi-development-company) covers mechanism design, simulation and audits.
+Lending, automated market makers, vaults and collateral-backed stablecoins have their own failure modes: oracle errors, mistimed liquidations and rounding bugs. [DeFi development](/services/defi-development-company) covers mechanism design, simulation and audits.
 
 ## The Digital Asset Market in December 2026
 
@@ -102,7 +102,7 @@ Three dated figures frame most projects right now.
 
 **NFTs have narrowed to uses with a purpose.** CoinGecko data put the value of the NFT market at about $2.5 billion in December 2025, 72% below its January 2025 peak of $9.2 billion ([Cointelegraph](https://cointelegraph.com/news/nft-collections-no-santa-rally-market-2025-lows)), and below $1.5 billion by February 2026 ([Cointelegraph](https://cointelegraph.com/news/nft-market-cap-returns-pre-hype-levels-2021)). Speculative collections have faded. Tickets, memberships, loyalty and in-game items still work when the token is useful to the holder.
 
-Current DeFi figures, such as value locked and exchange volume, are kept up to date on our [DeFi development](/service/defi-development-company) page.
+Current DeFi figures, such as value locked and exchange volume, are kept up to date on our [DeFi development](/services/defi-development-company) page.
 
 ## Six Layers of Every Digital Asset Product
 
@@ -117,7 +117,7 @@ A stablecoin checkout, an NFT ticket and a tokenized fund look nothing alike to 
 | Data and reporting | Show balances, history, accounting and tax records | Indexer, database, cost-basis and reporting exports | Contracts only emit events; reports need them indexed and reconciled |
 | Markets and liquidity | Let the asset be priced, traded or redeemed | DEX pools, exchange listings, market makers, redemption desks | An asset nobody can sell or redeem has little value to holders |
 
-Admin roles that can mint, pause or upgrade belong in a multisig with signers on separate hardware devices, and behind a timelock wherever holders need time to react. Our [smart contract development](/service/smart-contract-development) page covers how contracts are written and tested for this.
+Admin roles that can mint, pause or upgrade belong in a multisig with signers on separate hardware devices, and behind a timelock wherever holders need time to react. Our [smart contract development](/services/smart-contract-development) page covers how contracts are written and tested for this.
 
 ## Custody Decides Most of the Risk and Regulation
 
@@ -132,7 +132,7 @@ Who controls the keys is the biggest design decision in a digital asset product.
 
 FinCEN's 2019 guidance treats hosted wallet providers as money transmitters, while providers that only supply unhosted wallet software, and never accept or transmit users' value, generally are not ([FinCEN](https://www.fincen.gov/resources/statutes-regulations/guidance/application-fincens-regulations-certain-business-models)). States add their own licenses. Smart accounts have been practical on Ethereum since ERC-4337 went live in March 2023, and since the Pectra upgrade on 7 May 2025 ordinary wallets can use smart account features through EIP-7702 ([Ethereum Foundation](https://blog.ethereum.org/2025/04/23/pectra-mainnet)).
 
-For deeper comparisons, read [custodial vs non-custodial wallets](/comparison/custodial-vs-non-custodial-wallet) and [multisig vs MPC wallets](/comparison/multisig-vs-hardware-vs-mpc-wallet), or go straight to [crypto wallet development](/service/crypto-wallet-development).
+For deeper comparisons, read [custodial vs non-custodial wallets](/comparison/custodial-vs-non-custodial-wallet) and [multisig vs MPC wallets](/comparison/multisig-vs-hardware-vs-mpc-wallet), or go straight to [crypto wallet development](/services/crypto-wallet-development).
 
 ## Build, White-Label or Use a Platform
 
@@ -272,15 +272,15 @@ What moves the price most:
 
 ## Related Services and Guides
 
-- [Blockchain advisory and security](/service/blockchain-advisory-security) for feasibility, architecture review, audit readiness, key management and incident response.
-- [Blockchain engineering](/service/blockchain-engineering) for the networks, contracts, integrations and operations underneath any product.
-- [Blockchain development for businesses](/service/blockchain-development-for-businesses) for the right starting point by business type, from startups and small businesses to banks and enterprises.
-- [Blockchain project planning](/service/blockchain-project-planning) for deciding whether you need a blockchain and turning the idea into a build-ready plan before development starts.
-- [The ClickMasters difference](/service/clickmasters-difference) for what to expect from a blockchain development partner and how to check any partner's claims.
-- [Blockchain quality and outcomes](/service/blockchain-quality-outcomes) for the quality gates, outcome measures and post-launch support we work to.
-- [Smart contract development](/service/smart-contract-development) for contract scope, testing and upgrade design.
-- [Web3 mobile app development](/service/web3-mobile-app-development) for native iOS and Android apps with wallets.
-- [Blockchain development for startups](/service/blockchain-development-startups) for stage-by-stage budgets and funding.
+- [Blockchain advisory and security](/services/blockchain-advisory-security) for feasibility, architecture review, audit readiness, key management and incident response.
+- [Blockchain engineering](/services/blockchain-engineering) for the networks, contracts, integrations and operations underneath any product.
+- [Blockchain development for businesses](/services/blockchain-development-for-businesses) for the right starting point by business type, from startups and small businesses to banks and enterprises.
+- [Blockchain project planning](/services/blockchain-project-planning) for deciding whether you need a blockchain and turning the idea into a build-ready plan before development starts.
+- [The ClickMasters difference](/services/clickmasters-difference) for what to expect from a blockchain development partner and how to check any partner's claims.
+- [Blockchain quality and outcomes](/services/blockchain-quality-outcomes) for the quality gates, outcome measures and post-launch support we work to.
+- [Smart contract development](/services/smart-contract-development) for contract scope, testing and upgrade design.
+- [Web3 mobile app development](/services/web3-mobile-app-development) for native iOS and Android apps with wallets.
+- [Blockchain development for startups](/services/blockchain-development-startups) for stage-by-stage budgets and funding.
 - [Blockchain development cost guides](/cost) for every published price range.
 - [Illustrative blockchain case studies](/case-studies) for example engagements by industry; they are illustrative, not verified client results.
 
@@ -292,7 +292,7 @@ It is building the software that creates, holds, moves or trades assets recorded
 
 ### What is the difference between Web3 development and digital asset development?
 
-Web3 development is the broader work of building applications on blockchains, where users sign in with a wallet and smart contracts hold the rules. Digital asset development focuses on the assets and the systems that issue, hold and trade them. Most products need both. Our [Web3 development](/service/web3-development-company) and [dApp development](/service/dapp-development) pages cover the application side in depth.
+Web3 development is the broader work of building applications on blockchains, where users sign in with a wallet and smart contracts hold the rules. Digital asset development focuses on the assets and the systems that issue, hold and trade them. Most products need both. Our [Web3 development](/services/web3-development-company) and [dApp development](/services/dapp-development) pages cover the application side in depth.
 
 ### How much does it cost to build a digital asset product?
 
@@ -300,7 +300,7 @@ It depends mainly on the product and the custody model. Including an independent
 
 ### How long does a digital asset project take?
 
-A token contract takes about 4–8 weeks and an NFT minting site 8–12 weeks. A single-chain non-custodial mobile wallet takes 10–16 weeks. Custodial wallets, [custom exchanges](/service/crypto-exchange-development) and tokenization platforms usually take 4–8 months, because custody, compliance integrations and audits add work. Booking the auditor early saves the most time.
+A token contract takes about 4–8 weeks and an NFT minting site 8–12 weeks. A single-chain non-custodial mobile wallet takes 10–16 weeks. Custodial wallets, [custom exchanges](/services/crypto-exchange-development) and tokenization platforms usually take 4–8 months, because custody, compliance integrations and audits add work. Booking the auditor early saves the most time.
 
 ### Do we need our own token?
 

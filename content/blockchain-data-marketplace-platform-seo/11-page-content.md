@@ -4,10 +4,10 @@ Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service depth page under /services/enterprise-blockchain-solutions (no nav item). Owns building a data marketplace on a ledger: dataset listings, time-limited licences paid in stablecoins, key release and compute-to-data access, the privacy design that keeps personal data off-chain, and the EU and US data rules a marketplace operator meets. Health information exchange stays on the healthcare data exchange page; oracles, storage comparisons and costs stay with their owners.
 SEO title: Blockchain Data Marketplace Development | Clickmasters
 Meta description: Blockchain data marketplace development: dataset licences and stablecoin payments on-chain, compute-to-data access, personal data kept off the chain.
-URL: /service/blockchain-data-marketplace-platform
+URL: /services/blockchain-data-marketplace-platform
 Breadcrumb: Home › Services › Blockchain Data Marketplace
 Primary keyword: blockchain data marketplace (secondary: blockchain data marketplace development, decentralized data marketplace, data marketplace platform development, data licensing on blockchain, compute-to-data, tokenized data access, datatokens, data monetization platform, AI training data marketplace, EU Data Act smart contracts, data intermediation service)
-Not targeted (owned elsewhere): "healthcare data exchange blockchain" / health data sharing (/service/healthcare-data-exchange-blockchain), "blockchain oracle integration" (/process/blockchain-oracle-integration), "on-chain vs off-chain storage" (/comparison/on-chain-vs-off-chain-storage), "blockchain vs traditional database" (/comparison/blockchain-vs-traditional-database), "enterprise blockchain solutions" / "enterprise blockchain development" (/services/enterprise-blockchain-solutions), "Hyperledger Fabric network setup" (/service/hyperledger-fabric-network-setup), "enterprise blockchain governance" (/process/enterprise-blockchain-governance), "blockchain customer identity management" / self-sovereign identity (/comparison/blockchain-customer-identity-management), "web3 development cost" (/cost/web3-development-cost), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost), "NFT marketplace development" (/service/nft-development-company), "hire smart contract developer" (/hire/hire-smart-contract-developer).
+Not targeted (owned elsewhere): "healthcare data exchange blockchain" / health data sharing (/services/healthcare-data-exchange-blockchain), "blockchain oracle integration" (/process/blockchain-oracle-integration), "on-chain vs off-chain storage" (/comparison/on-chain-vs-off-chain-storage), "blockchain vs traditional database" (/comparison/blockchain-vs-traditional-database), "enterprise blockchain solutions" / "enterprise blockchain development" (/services/enterprise-blockchain-solutions), "Hyperledger Fabric network setup" (/services/hyperledger-fabric-network-setup), "enterprise blockchain governance" (/process/enterprise-blockchain-governance), "blockchain customer identity management" / self-sovereign identity (/comparison/blockchain-customer-identity-management), "web3 development cost" (/cost/web3-development-cost), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost), "NFT marketplace development" (/services/nft-development-company), "hire smart contract developer" (/hire/hire-smart-contract-developer).
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No marketplace, data seller or buyer clients claimed; Ocean Protocol is named as a public example with no relationship. Prices: labelled starting points copied from /cost/web3-development-cost and /cost/enterprise-blockchain-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, partnerships, "compliant". Not legal advice; we are an engineering firm, not a law firm, data protection officer or data intermediation service. External facts are dated and sourced (file 06).
 -->
 
@@ -23,7 +23,7 @@ Company claims: approved "since 2022", "1,000+ projects", US focus, one project 
 
 > - **Who this is for:** companies that want to sell or license data they hold, consortia that want to share data between members on agreed terms, and teams building marketplaces for AI training data, sensor and IoT data, or research datasets.
 > - **The short version:** the ledger is good at one thing here: a shared, tamper-evident record of who licensed which dataset version, on which terms, for how much, and when access ran out. It cannot stop a buyer copying a file once it is decrypted, and it is the wrong place for personal data. Most of the engineering is the key service, the compute environment and the privacy design around the contracts.
-> - **What this page is not:** sharing patient records between hospitals is on our [healthcare data exchange blockchain](/service/healthcare-data-exchange-blockchain) page; feeding outside data into smart contracts is [blockchain oracle integration](/process/blockchain-oracle-integration); where to keep files is compared on [on-chain vs off-chain storage](/comparison/on-chain-vs-off-chain-storage).
+> - **What this page is not:** sharing patient records between hospitals is on our [healthcare data exchange blockchain](/services/healthcare-data-exchange-blockchain) page; feeding outside data into smart contracts is [blockchain oracle integration](/process/blockchain-oracle-integration); where to keep files is compared on [on-chain vs off-chain storage](/comparison/on-chain-vs-off-chain-storage).
 
 ---
 
@@ -273,7 +273,7 @@ The licence contract above already has the parts Article 36 names: an emergency 
 We choose the ledger and any protocol from who must be able to verify the records:
 
 - **Public EVM networks and their layer 2s** for open marketplaces with stablecoin payments and wallets, where any buyer can check its licence. Fees and confidentiality of prices are the trade-offs.
-- **Permissioned ledgers** for consortia where members are known and prices stay private. In Hyperledger Fabric, private data collections send private data only to authorised organisations, put only a hash on every peer's ledger, and can purge private data ([Fabric private data docs](https://hyperledger-fabric.readthedocs.io/en/latest/private-data/private-data.html)). Network setup is covered on our [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) page.
+- **Permissioned ledgers** for consortia where members are known and prices stay private. In Hyperledger Fabric, private data collections send private data only to authorised organisations, put only a hash on every peer's ledger, and can purge private data ([Fabric private data docs](https://hyperledger-fabric.readthedocs.io/en/latest/private-data/private-data.html)). Network setup is covered on our [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) page.
 - **Existing data marketplace protocols** where their model fits yours. Ocean Protocol is the best-known example. Its history matters for anyone planning on its token: in March 2024 Fetch.ai, SingularityNET and Ocean launched the Artificial Superintelligence Alliance, consolidating the AGIX and OCEAN tokens into Fetch.ai's FET, and on 9 October 2025 the Ocean Protocol Foundation withdrew its directors and resigned as a member of the alliance ([The Block](https://www.theblock.co/post/373977/ocean-protocol-withdraws-from-artificial-superintelligence-alliance)). On 10 December 2026 its site lists Ocean Network, Ocean Nodes, Data NFTs, Datatokens and Compute-to-Data ([oceanprotocol.com](https://oceanprotocol.com/)). We have no relationship with Ocean Protocol or any project named on this page, and we do not recommend any token.
 
 Payment in a stablecoin works for buyers who hold one; for buyers who do not, the platform can take card or bank payments off-chain and record the licence on-chain from the confirmed payment.
@@ -329,7 +329,7 @@ How an engagement runs:
 3. **Build and integration:** contracts, key service, compute environment, storage, indexer and portals.
 4. **Testing:** a full marketplace cycle in a test environment: a listing, a purchase, a new dataset version, an expired licence, a revocation, a paused market, a compute job with a blocked output, and a deletion request that produces a new version.
 5. **Launch:** contracts are independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** new dataset types, payment methods and rule changes go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new dataset types, payment methods and rule changes go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the contracts and admin keys, the storage accounts and the marketplace data throughout.
 
@@ -339,12 +339,12 @@ Our [Web3 development cost guide](/cost/web3-development-cost) lists a Web3 mark
 
 ## Related
 
-- [Healthcare data exchange blockchain](/service/healthcare-data-exchange-blockchain) for consent, record locators and audit trails between health organizations.
+- [Healthcare data exchange blockchain](/services/healthcare-data-exchange-blockchain) for consent, record locators and audit trails between health organizations.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks across business processes.
 - [Blockchain oracle integration](/process/blockchain-oracle-integration) for bringing outside data into smart contracts.
 - [On-chain vs off-chain storage](/comparison/on-chain-vs-off-chain-storage) for where files and records should live.
 - [Enterprise blockchain governance](/process/enterprise-blockchain-governance) for consortium rules, membership and decision rights.
-- [Smart contract development](/service/smart-contract-development) for the contracts on their own.
+- [Smart contract development](/services/smart-contract-development) for the contracts on their own.
 - [Hire a smart contract developer](/hire/hire-smart-contract-developer) if you need engineers on your own team.
 
 ## FAQ

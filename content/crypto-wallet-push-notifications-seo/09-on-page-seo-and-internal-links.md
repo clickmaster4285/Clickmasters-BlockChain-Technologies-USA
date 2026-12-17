@@ -7,7 +7,7 @@
 | Title | Crypto Wallet Push Notifications \| Clickmasters | 47 chars; `check-titles` 0 over 60 / 0 over 561px |
 | Description | Crypto wallet push notifications: on-chain event monitoring, APNs and FCM delivery, reorg-safe transaction alerts, security alerts and private payloads. | 152 chars (validator limit 155) |
 | H1 | Crypto Wallet Push Notifications: Transaction Alerts, Security Alerts and Privacy | Primary keyword first |
-| URL | /service/crypto-wallet-push-notifications | Unchanged |
+| URL | /services/crypto-wallet-push-notifications | Unchanged |
 | Canonical / OG | Page path; `og-crypto-wallet-push-notifications.webp` (1200×630) | Render-checked |
 
 ## Heading tree (content H2s as rendered)
@@ -33,12 +33,12 @@ Primary keyword placement: title, H1, meta, first sentence, H2 1, FAQ 1 and 10, 
 
 | Destination | Anchor(s) | Where |
 |---|---|---|
-| /service/crypto-wallet-development | crypto wallet development services; Crypto wallet development | Key points; Related |
-| /service/web3-mobile-app-development | Web3 mobile app development | Related |
-| /service/social-recovery-wallet | social recovery wallet; Social recovery wallet | H2 1; Related |
-| /service/biometric-wallet-authentication | Biometric wallet authentication | Related |
+| /services/crypto-wallet-development | crypto wallet development services; Crypto wallet development | Key points; Related |
+| /services/web3-mobile-app-development | Web3 mobile app development | Related |
+| /services/social-recovery-wallet | social recovery wallet; Social recovery wallet | H2 1; Related |
+| /services/biometric-wallet-authentication | Biometric wallet authentication | Related |
 | /howto/how-to-set-up-blockchain-monitoring | how to set up blockchain monitoring; How to set up blockchain monitoring | Key points; Related |
-| /service/blockchain-post-launch-support | blockchain maintenance and support; Blockchain maintenance and support | How We Build It; Related |
+| /services/blockchain-post-launch-support | blockchain maintenance and support; Blockchain maintenance and support | How We Build It; Related |
 | /comparison/custodial-vs-non-custodial-wallet | Custodial vs non-custodial wallet | Related |
 | /process/smart-contract-audit-process | smart contract audit process | How We Build It |
 | /tools/blockchain-technical-due-diligence | blockchain technical due diligence | How We Build It |

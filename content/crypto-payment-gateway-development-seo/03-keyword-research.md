@@ -32,14 +32,14 @@
 | blockchain for small business; accept crypto small business | `/industries/blockchain-for-small-business` |
 | blockchain development for fintech; stablecoin payouts, remittances, cross-border payments | `/industries/blockchain-development-fintech` |
 | blockchain for retail payments / loyalty | `/industries/blockchain-development-retail` |
-| crypto exchange AML compliance; transaction monitoring; Travel Rule systems | `/service/crypto-exchange-aml-compliance` |
-| crypto wallet development | `/service/crypto-wallet-development` |
-| crypto tax reporting integration | `/service/crypto-tax-reporting-integration` |
+| crypto exchange AML compliance; transaction monitoring; Travel Rule systems | `/services/crypto-exchange-aml-compliance` |
+| crypto wallet development | `/services/crypto-wallet-development` |
+| crypto tax reporting integration | `/services/crypto-tax-reporting-integration` |
 | GENIUS Act explained / US stablecoin legislation | `/news/us-stablecoin-legislation` |
 | CBDC vs stablecoin | `/comparison/cbdc-vs-stablecoin` |
 | blockchain development cost | `/cost/blockchain-development-cost` |
 | stablecoin payroll; USDC cross-border payment rail case | `/case-studies/case-study-stablecoin-payroll-protocol`, `/case-studies/case-study-cross-border-payment-blockchain` |
-| crypto exchange development | `/service/crypto-exchange-development` |
+| crypto exchange development | `/services/crypto-exchange-development` |
 
 ## Question set (PAA-style, inferred)
 

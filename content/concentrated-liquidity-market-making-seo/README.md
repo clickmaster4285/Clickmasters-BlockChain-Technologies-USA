@@ -1,6 +1,6 @@
 # Concentrated Liquidity Market Making (service depth page under DeFi Development): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/concentrated-liquidity-market-making (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/concentrated-liquidity-market-making (URL unchanged)
 **Prepared:** 8 December 2026
 **Status:** registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (15 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). Render-checked on the local dev server with 5 original images. Not browser-checked, committed or deployed.
 

@@ -20,12 +20,12 @@
 |---|---|
 | real estate title, deeds, closings, property tokenization | /industries/blockchain-development-real-estate; real estate service pages |
 | energy certificates, RECs, carbon credits (incl. orphan well credits) | /industries/blockchain-development-energy; carbon credit case study |
-| aircraft and aerospace part traceability, AS9100, counterfeit parts (legacy angle) | /service/blockchain-development-company-huntsville |
-| supplier quality records, heat numbers, mill certificates | /service/blockchain-development-company-knoxville |
-| gas royalty statements | /service/blockchain-development-company-shreveport |
-| crude and LNG export cargo | /service/blockchain-development-company-corpus-christi |
-| research specimens; healthcare and medical device records | /service/blockchain-development-company-winston-salem; healthcare pages |
-| public records requests | /service/blockchain-development-company-tallahassee |
+| aircraft and aerospace part traceability, AS9100, counterfeit parts (legacy angle) | /services/blockchain-development-company-huntsville |
+| supplier quality records, heat numbers, mill certificates | /services/blockchain-development-company-knoxville |
+| gas royalty statements | /services/blockchain-development-company-shreveport |
+| crude and LNG export cargo | /services/blockchain-development-company-corpus-christi |
+| research specimens; healthcare and medical device records | /services/blockchain-development-company-winston-salem; healthcare pages |
+| public records requests | /services/blockchain-development-company-tallahassee |
 | supply chain blockchain, traceability (head terms) | /industries/blockchain-development-supply-chain |
 | enterprise blockchain solutions, blockchain consulting, enterprise blockchain cost | their own service and cost pages (linked, not targeted) |
 | "blockchain development California" (statewide), Los Angeles, Bay Area | /locations Bay Area and Los Angeles pages (not linked: see file 10 §6) |

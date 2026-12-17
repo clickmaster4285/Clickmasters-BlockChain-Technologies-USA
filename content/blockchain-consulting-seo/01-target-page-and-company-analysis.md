@@ -1,6 +1,6 @@
 # 01 — Target Page and Company Analysis
 
-**Target URL:** https://clickmastersblockchaintechnologies.com/service/blockchain-consulting
+**Target URL:** https://clickmastersblockchaintechnologies.com/services/blockchain-consulting
 **Inspected:** 2 December 2026 (live fetch; raw HTML head and JSON-LD extracted with curl/Python; 33 related URLs checked for HTTP status and `<title>`; all 19 child sitemaps scanned for "consult" URLs).
 **Access date for all ClickMasters URLs in this file:** 2 Dec 2026.
 
@@ -97,11 +97,11 @@ No links to platform comparisons, architecture, technical specification, enterpr
 
 | URL | Title / H1 | Focus | Relationship to target |
 |---|---|---|---|
-| /service/blockchain-consulting-banks | "Blockchain Consulting for Banks — Digital Asset Strategy and Implementation" | Phased bank programme (strategy Weeks 1–6, pilot Weeks 7–16, production Weeks 17–40+), digital assets, regulation, ROI payback claims | **Owns banking intent.** Target should route banks there. Note: the banks page *includes* implementation, unlike the target page. |
-| /service/complete-blockchain-services-overview | "Blockchain Consulting and Development — Complete Service Overview" | Thin overview; claims "delivered 1,000+ projects since 2022"; generic timeline boilerplate | Overlaps "blockchain consulting and development"; should be hub for combined intent, not compete for "blockchain consulting". |
+| /services/blockchain-consulting-banks | "Blockchain Consulting for Banks — Digital Asset Strategy and Implementation" | Phased bank programme (strategy Weeks 1–6, pilot Weeks 7–16, production Weeks 17–40+), digital assets, regulation, ROI payback claims | **Owns banking intent.** Target should route banks there. Note: the banks page *includes* implementation, unlike the target page. |
+| /services/complete-blockchain-services-overview | "Blockchain Consulting and Development — Complete Service Overview" | Thin overview; claims "delivered 1,000+ projects since 2022"; generic timeline boilerplate | Overlaps "blockchain consulting and development"; should be hub for combined intent, not compete for "blockchain consulting". |
 | /faqs/blockchain-development-consulting-enterprise | "What Does Enterprise Blockchain Consulting Include?" | **Repeats the target page's fictional sample assessment and form**, plus five deliverables named differently (feasibility recommendation, platform decision matrix, build/buy comparison, vendor evaluation, executive decision brief) | **High cannibalization** — same topic, duplicated sample. Deliverable names are inconsistent with the target page. |
-| /comparison/blockchain-vs-traditional-database (+ /comparison/…-comprehensive, /service/blockchain-vs-traditional-database) | Blockchain vs database decision guides | Three near-duplicates; conflicting PostgreSQL throughput claims ("hundreds of thousands" vs "millions" TPS); TPS table; FAQ price "$30,000–$100,000" | Owns "blockchain vs database". Target should summarise and link to **one** canonical version. |
-| /service/blockchain-development-services | "Blockchain Development Services" | Development pillar | Owns implementation intent. |
+| /comparison/blockchain-vs-traditional-database (+ /comparison/…-comprehensive, /services/blockchain-vs-traditional-database) | Blockchain vs database decision guides | Three near-duplicates; conflicting PostgreSQL throughput claims ("hundreds of thousands" vs "millions" TPS); TPS table; FAQ price "$30,000–$100,000" | Owns "blockchain vs database". Target should summarise and link to **one** canonical version. |
+| /services/blockchain-development-services | "Blockchain Development Services" | Development pillar | Owns implementation intent. |
 | /services/enterprise-blockchain-solutions | "Enterprise Blockchain Solutions for Business Processes That Cross Company Lines" | Permissioned/consortium networks, ERP integration | Owns enterprise implementation; link from architecture/platform sections. |
 | /process/blockchain-architecture-design | Architecture design process | Four-layer architecture; "1,000+ projects since 2022" | Link for architecture depth. |
 | /comparison/public-vs-private-blockchain, /comparison/public-vs-private-vs-consortium-blockchain | Network-type comparisons | Cost claims ("$80,000–$200,000", "$250,000–$700,000") | Link one for network-type depth. |
@@ -114,9 +114,9 @@ No links to platform comparisons, architecture, technical specification, enterpr
 | /templates/blockchain-consulting-engagement-template | Engagement letter template | Development-agreement provisions; payment milestones | Low relevance for page body; possible FAQ link on terms. |
 | /process/smart-contract-audit-process | Audit process guide | — | Link from security planning. |
 | /industries/blockchain-development-supply-chain, -healthcare, -finance | Industry development pages | Contain unsourced statistics and case figures (e.g., "$950 billion annually", "100% DSCSA compliance", "$1.2M" saving) | Link only to supply chain (matches sample), with caution; do not import figures. |
-| /service/hire-dao-governance-consultant | (not loaded; in sitemap) | DAO governance consulting | Not linked unless reviewed. |
+| /services/hire-dao-governance-consultant | (not loaded; in sitemap) | DAO governance consulting | Not linked unless reviewed. |
 
-**All URLs containing "consult" in the sitemaps:** /service/blockchain-consulting, /service/blockchain-consulting-banks, /service/hire-dao-governance-consultant, /faqs/blockchain-development-consulting-enterprise, /templates/blockchain-consulting-engagement-template. No "hire blockchain consultant" page and no consulting cost guide exist.
+**All URLs containing "consult" in the sitemaps:** /services/blockchain-consulting, /services/blockchain-consulting-banks, /services/hire-dao-governance-consultant, /faqs/blockchain-development-consulting-enterprise, /templates/blockchain-consulting-engagement-template. No "hire blockchain consultant" page and no consulting cost guide exist.
 
 ## 6. Topic ownership — what belongs here vs elsewhere
 
@@ -130,8 +130,8 @@ No links to platform comparisons, architecture, technical specification, enterpr
 | Technical due diligence | What it covers (if confirmed) | — |
 | Security and audit planning | Brief | /process/smart-contract-audit-process |
 | Business case / ROI | Brief; no ROI claims | /howto/how-to-write-blockchain-business-case |
-| Implementation | Excluded; one-line pointer | /service/blockchain-development-services, /services/enterprise-blockchain-solutions |
-| Banking / digital-asset strategy for banks | Route only | /service/blockchain-consulting-banks |
+| Implementation | Excluded; one-line pointer | /services/blockchain-development-services, /services/enterprise-blockchain-solutions |
+| Banking / digital-asset strategy for banks | Route only | /services/blockchain-consulting-banks |
 | Costs of building | Not covered | /cost/blockchain-development-cost |
 | Regulation | Non-advisory: identify when counsel is needed | — |
 

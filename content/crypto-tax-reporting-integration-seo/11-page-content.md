@@ -1,13 +1,13 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: service page (no nav item). Engineering page for US digital asset brokers, exchanges, wallets and DeFi teams that need tax data: Form 1099-DA files, wallet-by-wallet cost basis, lot tracking and reconciliation. Sits below /service/crypto-exchange-development and beside /service/crypto-payment-gateway-development (payment processor 1099-DA), /service/crypto-exchange-kyc-aml (identity, W-9/W-8 collection at onboarding) and /service/crypto-exchange-regulatory-strategy.
+Page type: service page (no nav item). Engineering page for US digital asset brokers, exchanges, wallets and DeFi teams that need tax data: Form 1099-DA files, wallet-by-wallet cost basis, lot tracking and reconciliation. Sits below /services/crypto-exchange-development and beside /services/crypto-payment-gateway-development (payment processor 1099-DA), /services/crypto-exchange-kyc-aml (identity, W-9/W-8 collection at onboarding) and /services/crypto-exchange-regulatory-strategy.
 SEO title: Crypto Tax Reporting Integration for 1099-DA | Clickmasters
 Meta description: Crypto tax reporting integration for US brokers, exchanges and DeFi apps: Form 1099-DA files, wallet-by-wallet cost basis, lot tracking and reconciliation.
-URL: /service/crypto-tax-reporting-integration
+URL: /services/crypto-tax-reporting-integration
 Breadcrumb: Home › Services › Crypto Tax Reporting Integration
 Primary keyword: crypto tax reporting integration (secondary: Form 1099-DA reporting, 1099-DA integration, 1099-DA cost basis reporting, digital asset broker reporting, crypto cost basis tracking by wallet, wallet-by-wallet cost basis, crypto tax data export, 1099-DA file generation, crypto tax reconciliation)
-Not targeted (owned elsewhere): "crypto payment gateway development" / payment processor 1099-DA (/service/crypto-payment-gateway-development), "crypto exchange development" (/service/crypto-exchange-development), "crypto exchange KYC" (/service/crypto-exchange-kyc-aml), "crypto exchange AML compliance" (/service/crypto-exchange-aml-compliance), "crypto exchange regulatory strategy" (/service/crypto-exchange-regulatory-strategy), "DeFi regulation US" news (/news/defi-regulation-us-2025), "DeFi development company" (/service/defi-development-company), "crypto exchange development cost" (/cost/crypto-exchange-development-cost), consumer "best crypto tax software" reviews (no page; not targeted), personal crypto tax filing advice (not offered).
+Not targeted (owned elsewhere): "crypto payment gateway development" / payment processor 1099-DA (/services/crypto-payment-gateway-development), "crypto exchange development" (/services/crypto-exchange-development), "crypto exchange KYC" (/services/crypto-exchange-kyc-aml), "crypto exchange AML compliance" (/services/crypto-exchange-aml-compliance), "crypto exchange regulatory strategy" (/services/crypto-exchange-regulatory-strategy), "DeFi regulation US" news (/news/defi-regulation-us-2025), "DeFi development company" (/services/defi-development-company), "crypto exchange development cost" (/cost/crypto-exchange-development-cost), consumer "best crypto tax software" reviews (no page; not targeted), personal crypto tax filing advice (not offered).
 Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/data/keys/accounts, independent audit of a frozen commit before launch (smart contract code only), four ways to work, written scope and estimate after a first call. No clients, brokers or exchanges claimed; every named vendor or product is an example with no relationship. No price: no /cost page lists a tax reporting figure. Not tax or legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
@@ -23,7 +23,7 @@ Company claims: approved "since 2022", "1,000+ projects", one project lead, clie
 
 > - **Who this is for:** engineering, finance, tax and compliance leads at custodial exchanges and brokers, crypto apps that sell for customers, payment processors, and DeFi or wallet teams whose users need tax exports.
 > - **The short version:** custodial brokers report gross proceeds on Form 1099-DA for sales from 1 January 2025 and basis for covered assets sold from 1 January 2026. The separate DeFi broker rule was repealed in April 2025. Cost basis is now tracked wallet by wallet, and backup withholding starts for 2027 sales. Each of those is a data problem before it is a form.
-> - **What this page is not:** personal crypto tax filing, tax opinions or a review of consumer tax apps. Payment processors that settle crypto for merchants are covered on our [crypto payment gateway development](/service/crypto-payment-gateway-development) page.
+> - **What this page is not:** personal crypto tax filing, tax opinions or a review of consumer tax apps. Payment processors that settle crypto for merchants are covered on our [crypto payment gateway development](/services/crypto-payment-gateway-development) page.
 
 ---
 
@@ -53,7 +53,7 @@ The rules apply to brokers that effect sales of digital assets for customers. Ou
 |---|---|---|
 | Custodial exchange or broker | Reports each sale it effects: gross proceeds from 2025, basis for covered units from 2026 | The full pipeline: ledger, lots, forms, filing, corrections |
 | Digital asset kiosk operator | Treated as a broker | Sale records, customer identity and form data per kiosk sale |
-| Processor of digital asset payments | A broker; a customer's payment sales of $600 or less a year need not be reported | Payment-level records and the threshold test; see our [crypto payment gateway](/service/crypto-payment-gateway-development) page |
+| Processor of digital asset payments | A broker; a customer's payment sales of $600 or less a year need not be reported | Payment-level records and the threshold test; see our [crypto payment gateway](/services/crypto-payment-gateway-development) page |
 | Platform selling stablecoins or NFTs | Optional methods: aggregate reporting above $10,000 a year in qualifying stablecoin sales, and above $600 a year for specified NFTs | Aggregation by customer and asset, and the switch between methods |
 | Non-custodial DeFi protocol or wallet | Not a Form 1099-DA filer after the DeFi broker rule was repealed | Clean transaction exports so users and their preparers can report |
 | Validators and providers of key software or hardware only | Not brokers for these purposes | Usually nothing on this page |
@@ -174,7 +174,7 @@ Most reporting errors start upstream of the form. We build the pipeline in six s
 5. **Forms and exports:** Form 1099-DA records for the IRS filing and customer statements, state copies where a state asks for them, and transaction exports for customers and their preparers.
 6. **Reconcile and correct:** totals checked against the ledger and custody balances before filing; corrected returns generated from the same pipeline when something changes.
 
-Identity and tax forms come in at onboarding: Form W-9 for US customers and the right Form W-8 for others, collected and stored with your KYC records, as on our [crypto exchange KYC](/service/crypto-exchange-kyc-aml) page.
+Identity and tax forms come in at onboarding: Form W-9 for US customers and the right Form W-8 for others, collected and stored with your KYC records, as on our [crypto exchange KYC](/services/crypto-exchange-kyc-aml) page.
 
 ## Reconciliation and Corrections
 
@@ -198,7 +198,7 @@ Since the DeFi broker rule was repealed, a non-custodial protocol or wallet does
 - **Dollar values with the source named**, so a preparer can check them.
 - **Formats tax tools import.** Consumer tax tools such as Koinly, CoinTracker and CoinLedger each take their own CSV layout or API; we build to the published import formats you choose. We have no relationship with any of them.
 
-Protocol teams building those exports usually work from the same indexer that powers their app; our [DeFi development company](/service/defi-development-company) page covers that side.
+Protocol teams building those exports usually work from the same indexer that powers their app; our [DeFi development company](/services/defi-development-company) page covers that side.
 
 ## Backup Withholding, TINs and State Filing
 
@@ -250,7 +250,7 @@ How an engagement runs:
 3. **Build:** ingestion, classification, pricing, the lot engine, forms, exports and the review queues.
 4. **Testing:** full-year replays of real data in a test environment, transfers between accounts, forks and migrations, thresholds at the edge, corrections and regenerating last year's forms.
 5. **Launch:** a parallel run against your current method before the first live filing. If the project includes smart contract code, it is independently audited on a frozen commit before launch.
-6. **After launch:** new guidance and new assets go through the same specification and test cycle; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new guidance and new assets go through the same specification and test cycle; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the pipelines, the data and every account throughout.
 
@@ -260,12 +260,12 @@ The cost depends on how many event types you have, how clean your ledger history
 
 ## Related
 
-- [Crypto exchange development](/service/crypto-exchange-development) for the exchange the reporting sits inside.
-- [Crypto payment gateway development](/service/crypto-payment-gateway-development) for processors of digital asset payments.
-- [Crypto exchange KYC](/service/crypto-exchange-kyc-aml) for identity checks and tax form collection at onboarding.
-- [Crypto exchange AML compliance](/service/crypto-exchange-aml-compliance) for transaction monitoring.
+- [Crypto exchange development](/services/crypto-exchange-development) for the exchange the reporting sits inside.
+- [Crypto payment gateway development](/services/crypto-payment-gateway-development) for processors of digital asset payments.
+- [Crypto exchange KYC](/services/crypto-exchange-kyc-aml) for identity checks and tax form collection at onboarding.
+- [Crypto exchange AML compliance](/services/crypto-exchange-aml-compliance) for transaction monitoring.
 - [Matching bridge transfers across chains](/blogs/cross-chain-crypto-transfer-reconciliation) without losing cost basis.
-- [Crypto exchange regulatory strategy](/service/crypto-exchange-regulatory-strategy) for licensing and the wider rule set.
+- [Crypto exchange regulatory strategy](/services/crypto-exchange-regulatory-strategy) for licensing and the wider rule set.
 - [DeFi regulation in the US](/news/defi-regulation-us-2025) for the background to the DeFi broker rule.
 
 ## FAQ

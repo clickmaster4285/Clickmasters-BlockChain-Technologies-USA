@@ -10,12 +10,12 @@ Checked 10 December 2026: `data/locations.js` (20 slugs; Florida has only `/loca
 |---|---|---|
 | `/locations/blockchain-development-miami` | South Florida; crypto exchanges, real estate tokenization, Latin America payments | **Not a twin** (different city and uses). Not linked: its FAQ says a "Florida Digital Assets Bill (2023)" put certain crypto activity outside money transmission rules, which the statutes do not support (10 §6). Its terms ("Miami", "South Florida crypto", statewide Florida) are not targeted |
 | `/industries/blockchain-development-logistics` | Port, terminal and container events; FMC detention and demurrage | Owner of port logistics. Linked from the economy table and Related |
-| `/service/asset-tokenization-platform` | Tokenizing real-world assets | Owner of yacht tokenization questions. Linked from FAQ 7 and Related |
+| `/services/asset-tokenization-platform` | Tokenizing real-world assets | Owner of yacht tokenization questions. Linked from FAQ 7 and Related |
 | `/industries/blockchain-development-finance` | Lending and settlement | Linked in Related; not targeted |
 | Corpus Christi city page | Port cargo records (crude, LNG) | Not a twin; Port Everglades cargo and fuel appear here only as economy facts |
 | Tallahassee city page | Florida rules rows | Not a twin; Florida rows reused after re-check, ch. 119 dropped (rule 19) |
 | Other city pages | Same frame | Not twins; linked in Related |
-| `/services/enterprise-blockchain-solutions`, `/process/blockchain-architecture-design`, `/service/blockchain-consulting`, `/service/hyperledger-fabric-network-setup` | Platform, architecture, assessment | Linked; not targeted |
+| `/services/enterprise-blockchain-solutions`, `/process/blockchain-architecture-design`, `/services/blockchain-consulting`, `/services/hyperledger-fabric-network-setup` | Platform, architecture, assessment | Linked; not targeted |
 | `/cost/enterprise-blockchain-cost` | Assessment, focused pilot, consortium, integration add-ons | Source of labelled starting points |
 
 No `/industries`, `/hire` or `/locations` page targets Fort Lauderdale, so the 301 pattern does not apply.

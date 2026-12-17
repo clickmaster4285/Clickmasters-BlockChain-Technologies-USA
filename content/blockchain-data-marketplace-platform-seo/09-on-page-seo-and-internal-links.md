@@ -9,7 +9,7 @@
 | SEO title | Blockchain Data Marketplace Development \| Clickmasters | 54 chars; `check-titles` passes (≤ 561px). Existing override in `config/title-overrides-2026.ts`, kept unchanged |
 | Meta description | Blockchain data marketplace development: dataset licences and stablecoin payments on-chain, compute-to-data access, personal data kept off the chain. | 149 chars (≤ 155 seo-validate limit); new entry in `config/description-overrides.ts` |
 | H1 | Blockchain Data Marketplace Development: Dataset Licences, Payments and Compute-to-Data | One H1; primary keyword first |
-| URL | /service/blockchain-data-marketplace-platform | Unchanged |
+| URL | /services/blockchain-data-marketplace-platform | Unchanged |
 | Canonical | Self (site default) | — |
 | OG image | og-blockchain-data-marketplace-platform.webp (1200×630) | Verified in render |
 
@@ -48,19 +48,19 @@
 | Anchor | Target | Why |
 |---|---|---|
 | Book a Free Strategy Call (×2) | /contact | Conversion |
-| healthcare data exchange blockchain | /service/healthcare-data-exchange-blockchain | Twin boundary (key points, Related) |
+| healthcare data exchange blockchain | /services/healthcare-data-exchange-blockchain | Twin boundary (key points, Related) |
 | blockchain oracle integration | /process/blockchain-oracle-integration | Oracle owner (key points, Related) |
 | on-chain vs off-chain storage | /comparison/on-chain-vs-off-chain-storage | Storage owner (key points, Related) |
 | blockchain vs traditional database | /comparison/blockchain-vs-traditional-database | Wrong-tool section |
-| Hyperledger Fabric network setup | /service/hyperledger-fabric-network-setup | Permissioned ledger option |
+| Hyperledger Fabric network setup | /services/hyperledger-fabric-network-setup | Permissioned ledger option |
 | blockchain technical due diligence | /tools/blockchain-technical-due-diligence | Takeover/rescue |
 | smart contract audit process | /process/smart-contract-audit-process | Launch step |
-| blockchain maintenance and support | /service/blockchain-post-launch-support | After launch |
+| blockchain maintenance and support | /services/blockchain-post-launch-support | After launch |
 | Web3 development cost guide | /cost/web3-development-cost | Cost owner |
 | enterprise blockchain cost guide | /cost/enterprise-blockchain-cost | Consortium cost owner |
 | Enterprise blockchain solutions | /services/enterprise-blockchain-solutions | Parent |
 | Enterprise blockchain governance | /process/enterprise-blockchain-governance | Consortium rules |
-| Smart contract development | /service/smart-contract-development | Contracts alone |
+| Smart contract development | /services/smart-contract-development | Contracts alone |
 | Hire a smart contract developer | /hire/hire-smart-contract-developer | Hire intent |
 
 In-page anchors: `#personal-data-gdpr-and-us-privacy-laws` (hero CTA line) and `#when-a-blockchain-is-the-wrong-tool` (first H2); both IDs present in the render.

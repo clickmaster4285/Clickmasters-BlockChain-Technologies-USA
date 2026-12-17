@@ -25,15 +25,15 @@ What is blockchain disaster recovery planning? · If the blockchain is replicate
 
 | Keyword | Owner |
 |---|---|
-| blockchain maintenance and support; post-launch support; smart contract monitoring; smart contract incident response | `/service/blockchain-post-launch-support` |
-| blockchain advisory and security services | `/service/blockchain-advisory-security` (pillar) |
+| blockchain maintenance and support; post-launch support; smart contract monitoring; smart contract incident response | `/services/blockchain-post-launch-support` |
+| blockchain advisory and security services | `/services/blockchain-advisory-security` (pillar) |
 | crypto wallet key management | `/process/crypto-wallet-key-management` |
 | multisig vs MPC / hardware wallet | `/comparison/multisig-vs-hardware-vs-mpc-wallet` |
 | blockchain monitoring setup / alerting | `/howto/how-to-set-up-blockchain-monitoring` |
 | DeFi protocol security | `/process/defi-protocol-security` |
 | cross-chain bridge architecture / bridge security | `/process/cross-chain-bridge-architecture` |
-| upgradeable vs immutable smart contracts; smart contract upgrade patterns | `/comparison/upgradeable-vs-immutable-smart-contracts` (and legacy `/service/smart-contract-upgrade-patterns`) |
-| social recovery wallet (end-user wallet recovery) | legacy `/service/social-recovery-wallet` |
+| upgradeable vs immutable smart contracts; smart contract upgrade patterns | `/comparison/upgradeable-vs-immutable-smart-contracts` (and legacy `/services/smart-contract-upgrade-patterns`) |
+| social recovery wallet (end-user wallet recovery) | legacy `/services/social-recovery-wallet` |
 | Hyperledger Fabric setup | `/howto/how-to-set-up-hyperledger-fabric` |
 | blockchain development cost / ongoing costs | `/cost/blockchain-development-cost` (linked, figures copied as starting points) |
 

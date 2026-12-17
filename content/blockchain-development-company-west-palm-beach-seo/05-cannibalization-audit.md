@@ -9,14 +9,14 @@ Checked 10 December 2026: `data/locations.js` (Florida has only `/locations/bloc
 | Candidate | Overlap | Verdict |
 |---|---|---|
 | `/locations/blockchain-development-miami` | Same metropolitan area; crypto exchanges, real estate tokenization, Latin America payments | **Not a twin** (different city, different uses). Not linked: its FAQ misstates Florida's 2022 money services change (10 §6) |
-| `/service/blockchain-development-company-fort-lauderdale` | Same metropolitan area; Florida rows | Not a twin (vessel records). Linked from Related as another city page only |
-| `/service/asset-tokenization-platform` | Fund managers, fund administrators, capital calls for **tokenized** funds | Owner of tokenization. This page does not tokenize anything; linked from Mistakes, FAQ 7 and Related |
-| `/service/blockchain-private-equity-venture-capital` (legacy `data/services.ts`) | LP capital tracking, distribution waterfalls, tokenized carry, DAO funds | GP-side automation and tokenized structures; this page is investor-side records with no tokens. Not linked (legacy content with unsourced "as of 2025" market claims; 10 §6) |
+| `/services/blockchain-development-company-fort-lauderdale` | Same metropolitan area; Florida rows | Not a twin (vessel records). Linked from Related as another city page only |
+| `/services/asset-tokenization-platform` | Fund managers, fund administrators, capital calls for **tokenized** funds | Owner of tokenization. This page does not tokenize anything; linked from Mistakes, FAQ 7 and Related |
+| `/services/blockchain-private-equity-venture-capital` (legacy `data/services.ts`) | LP capital tracking, distribution waterfalls, tokenized carry, DAO funds | GP-side automation and tokenized structures; this page is investor-side records with no tokens. Not linked (legacy content with unsourced "as of 2025" market claims; 10 §6) |
 | `/industries/blockchain-development-finance` | Settlement, lending, banking | Owner of finance terms; linked from Related |
 | `/industries/blockchain-development-legal` | Document attestation, evidence records | Linked from Related for law firms |
-| `/service/blockchain-development-company-augusta` | Business email compromise appears here as a risk | Not a twin: Augusta owns the incident record; this page has no incident workflow |
+| `/services/blockchain-development-company-augusta` | Business email compromise appears here as a risk | Not a twin: Augusta owns the incident record; this page has no incident workflow |
 | Other city pages (Fort Collins, Huntsville, Shreveport, Laredo, Corpus Christi, Knoxville, Chattanooga, Tallahassee) | Same frame | Not twins; all linked in Related |
-| `/services/enterprise-blockchain-solutions`, `/process/blockchain-architecture-design`, `/service/blockchain-consulting`, `/service/hyperledger-fabric-network-setup` | Platform, architecture, assessment | Linked; not targeted |
+| `/services/enterprise-blockchain-solutions`, `/process/blockchain-architecture-design`, `/services/blockchain-consulting`, `/services/hyperledger-fabric-network-setup` | Platform, architecture, assessment | Linked; not targeted |
 | `/cost/enterprise-blockchain-cost` | Assessment, focused pilot, consortium, integration add-on | Source of labelled starting points |
 
 No `/industries`, `/hire` or `/locations` page targets West Palm Beach, so the 301 pattern does not apply.

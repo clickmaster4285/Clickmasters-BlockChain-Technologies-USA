@@ -1,7 +1,7 @@
 # Blog SEO package — IBC Relayer Troubleshooting
 
 **URL:** /blogs/ibc-relayer-troubleshooting
-**Supports:** /service/cosmos-sdk-appchain-development
+**Supports:** /services/cosmos-sdk-appchain-development
 **Published:** 16 December 2026 · Category: Guides · Author: Clickmasters Blockchain Team
 
 | File | Contents |

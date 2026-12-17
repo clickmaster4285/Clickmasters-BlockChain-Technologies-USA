@@ -1,7 +1,7 @@
 # Blog SEO package — Pharmaceutical Traceability Drill
 
 **URL:** /blogs/pharmaceutical-traceability-drill
-**Supports:** /service/blockchain-development-pharmaceutical
+**Supports:** /services/blockchain-development-pharmaceutical
 **Published:** 16 December 2026 · Category: Guides · Author: Clickmasters Blockchain Team
 
 | File | Contents |

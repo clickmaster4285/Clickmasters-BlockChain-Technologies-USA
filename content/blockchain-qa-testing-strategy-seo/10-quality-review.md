@@ -23,7 +23,7 @@ The legacy entry in `data/services.ts` was not edited; it may still feed listing
 | `build.mjs` | 18 sections, 12 FAQs; `[CONFIRM]` in JSON = 0 |
 | `npx tsc --noEmit -p .` | 0 errors |
 | Forbidden words and British spellings | 0 |
-| Internal links (21 destinations) | All 200; all in the sitemap except `/service/dapp-development` |
+| Internal links (21 destinations) | All 200; all in the sitemap except `/services/dapp-development` |
 | External citations (27 unique) | 27 of 27 return 200 to curl |
 | Snippet-sourced claims spot-checked against source pages | Euler, Penpie, Resupply, QASource, EVMbench, re-evaluation, bankrun: 3 corrections made (§4) |
 | Images | 11 generated and inspected; no overlaps |
@@ -94,7 +94,7 @@ Protofire keeps the edge on named clients (CoW Protocol, Chainlink) and wallet-r
 
 ## 7. Unresolved issues
 
-- `/service/dapp-development` is missing from the sitemap.
+- `/services/dapp-development` is missing from the sitemap.
 - The BreadcrumbList is duplicated by the site template.
 - Four site pages still call 95% line coverage a standard, and three audit-preparation checklists overlap (file 05 §3).
 - `/comparison/hardhat-vs-foundry` predates Hardhat 3's stable release (May 2026); `/howto/how-to-set-up-blockchain-monitoring` still lists The Graph's hosted service.

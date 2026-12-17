@@ -4,7 +4,7 @@ Metadata and body are identical to `11-page-content.md` (the build source). Edit
 
 - **SEO title:** Hardware Wallet Integration: Ledger, Trezor | Clickmasters
 - **Meta description:** Hardware wallet integration for wallets, exchanges and dApps: Ledger DMK, Trezor Connect 10, QR signers, PSBT and ERC-7730 clear signing.
-- **URL:** /service/hardware-wallet-integration
+- **URL:** /services/hardware-wallet-integration
 - **[CONFIRM] items:** none in the page. Owner confirmations are listed in file 10 §3.
 
 ---
@@ -12,13 +12,13 @@ Metadata and body are identical to `11-page-content.md` (the build source). Edit
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: service depth page under /service/crypto-wallet-development (no nav item; not a pillar child)
+Page type: service depth page under /services/crypto-wallet-development (no nav item; not a pillar child)
 SEO title: Hardware Wallet Integration: Ledger, Trezor | Clickmasters
 Meta description: Hardware wallet integration for wallets, exchanges and dApps: Ledger DMK, Trezor Connect 10, QR signers, PSBT and ERC-7730 clear signing.
-URL: /service/hardware-wallet-integration
+URL: /services/hardware-wallet-integration
 Breadcrumb: Home › Services › Hardware Wallet Integration
 Primary keyword: hardware wallet integration (secondary: Ledger integration / Ledger Device Management Kit, Trezor Connect integration, clear signing / ERC-7730, air-gapped QR signing, PSBT hardware wallet signing, hardware wallet support for exchanges)
-Not targeted (owned elsewhere): "crypto wallet development" (/service/crypto-wallet-development), "multisig vs MPC vs hardware wallet" / "multisig hardware wallet" (/comparison/multisig-vs-hardware-vs-mpc-wallet), "crypto wallet key management" / HSM key ceremonies (/process/crypto-wallet-key-management), "exchange cold storage" (/service/crypto-exchange-cold-storage), "custodial vs non-custodial wallet" (/comparison/custodial-vs-non-custodial-wallet), "crypto wallet development cost" (/cost/crypto-wallet-development-cost), "how to build a crypto wallet" (/howto/how-to-build-crypto-wallet), "dApp development" (/service/dapp-development), "hardware wallet integration for dApps" (legacy /service/hardware-wallet-dapp-integration; consolidation recommended in file 05), "best hardware wallet" (consumer review intent, not served).
+Not targeted (owned elsewhere): "crypto wallet development" (/services/crypto-wallet-development), "multisig vs MPC vs hardware wallet" / "multisig hardware wallet" (/comparison/multisig-vs-hardware-vs-mpc-wallet), "crypto wallet key management" / HSM key ceremonies (/process/crypto-wallet-key-management), "exchange cold storage" (/services/crypto-exchange-cold-storage), "custodial vs non-custodial wallet" (/comparison/custodial-vs-non-custodial-wallet), "crypto wallet development cost" (/cost/crypto-wallet-development-cost), "how to build a crypto wallet" (/howto/how-to-build-crypto-wallet), "dApp development" (/services/dapp-development), "hardware wallet integration for dApps" (legacy /services/hardware-wallet-dapp-integration; consolidation recommended in file 05), "best hardware wallet" (consumer review intent, not served).
 No [CONFIRM] items are in this file. Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; Fireblocks partnership (real, /partners). Devices are phrased as "devices such as…", not as named past integrations. Not used: client names, prices, SLAs, 24/7, uptime, awards. External facts are dated and sourced (file 06).
 -->
 
@@ -72,7 +72,7 @@ There is no single "hardware wallet API". Each device family is reached in one o
 
 ### When a dApp should not integrate devices directly
 
-If you build a dApp, the usual answer is not to ship device code at all. Support EIP-6963 so every injected wallet is listed, add WalletConnect for mobile and desktop wallets, and let the wallet handle the device. Your job is then to make the transaction readable on the device: send EIP-712 typed data instead of raw hashes, and publish ERC-7730 descriptors for your contracts. Our [dApp development](/service/dapp-development) page covers the wider wallet connection stack.
+If you build a dApp, the usual answer is not to ship device code at all. Support EIP-6963 so every injected wallet is listed, add WalletConnect for mobile and desktop wallets, and let the wallet handle the device. Your job is then to make the transaction readable on the device: send EIP-712 typed data instead of raw hashes, and publish ERC-7730 descriptors for your contracts. Our [dApp development](/services/dapp-development) page covers the wider wallet connection stack.
 
 Direct integration makes sense when you are the wallet, or when the device approves something your own platform controls: exchange withdrawals, treasury payments, admin actions on contracts.
 
@@ -122,7 +122,7 @@ Consumer hardware wallets are personal signing devices. They are a good fit wher
 |---|---|---|
 | Customer withdrawals to self-custody | The destination is just an address; the exchange needs nothing device-specific, but can support address verification and labels | Withdrawal screening and address allowlists |
 | Exchange hot wallet | Not suitable; automated signing needs HSMs or MPC with policy limits | [Crypto wallet key management](/process/crypto-wallet-key-management) |
-| Cold reserves and admin keys | Signers in a multisig, each holding one key on a device | [Multisig vs MPC vs hardware wallets](/comparison/multisig-vs-hardware-vs-mpc-wallet); [exchange cold storage](/service/crypto-exchange-cold-storage) |
+| Cold reserves and admin keys | Signers in a multisig, each holding one key on a device | [Multisig vs MPC vs hardware wallets](/comparison/multisig-vs-hardware-vs-mpc-wallet); [exchange cold storage](/services/crypto-exchange-cold-storage) |
 | Business treasury approvals | Executives approve payments and contract admin actions on devices | A Safe-style multisig or an MPC platform such as [Fireblocks](/partners/blockchain-partner-fireblocks), with policies |
 | Contract deployment and upgrades | Deployer and admin keys on devices, never in repositories | Timelocks and a second approver |
 
@@ -176,17 +176,17 @@ How an engagement runs:
 3. **Build:** transports, signer integrations, ERC-7730 descriptors, PSBT handling and interface states.
 4. **Testing:** emulators in CI, a real-device matrix and the failure cases above.
 5. **Audit and launch:** any smart contract code in scope is independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** vendor SDK and firmware changes are tracked and tested before they reach users; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** vendor SDK and firmware changes are tracked and tested before they reach users; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the descriptors, the developer and partner accounts, and the keys throughout. Our [crypto wallet development cost guide](/cost/crypto-wallet-development-cost) lists hardware wallet integration as a separate line item for budgeting.
 
 ## Related
 
-- [Crypto wallet development](/service/crypto-wallet-development) for the full wallet build.
+- [Crypto wallet development](/services/crypto-wallet-development) for the full wallet build.
 - [Multisig vs MPC vs hardware wallets](/comparison/multisig-vs-hardware-vs-mpc-wallet) for choosing a custody model.
 - [Crypto wallet key management](/process/crypto-wallet-key-management) for HSMs, key ceremonies and recovery.
-- [Crypto exchange cold storage](/service/crypto-exchange-cold-storage) for exchange reserves.
-- [DApp development](/service/dapp-development) for wallet connections in dApps.
+- [Crypto exchange cold storage](/services/crypto-exchange-cold-storage) for exchange reserves.
+- [DApp development](/services/dapp-development) for wallet connections in dApps.
 - [How to build a crypto wallet](/howto/how-to-build-crypto-wallet) for the build sequence.
 
 ## FAQ

@@ -29,7 +29,7 @@
 | Preparation checklist | Summary table of the package and why each item matters | `/calculators/smart-contract-audit-preparation` (or the consolidated prep URL) |
 | Pre-launch checklist | Readiness areas table | `/tools/smart-contract-security-checklist`; `/calculators/defi-launch-checklist` |
 | Choosing auditors / named firms | Selection criteria only; no firm list | `/listicles/top-smart-contract-auditors` |
-| DeFi attack vectors | Economic security overview | `/process/defi-protocol-security`; `/service/flash-loan-attack-simulation` |
+| DeFi attack vectors | Economic security overview | `/process/defi-protocol-security`; `/services/flash-loan-attack-simulation` |
 | Bridge security | One paragraph + example | `/process/cross-chain-bridge-architecture` |
 | Upgrade patterns | Review points only | `/calculators/smart-contract-upgrade-patterns` |
 | Monitoring setup | Readiness/post-launch summary | `/howto/how-to-set-up-blockchain-monitoring` |

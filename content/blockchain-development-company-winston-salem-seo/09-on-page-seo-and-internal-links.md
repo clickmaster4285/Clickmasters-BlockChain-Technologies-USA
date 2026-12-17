@@ -9,7 +9,7 @@
 | SEO title | Winston-Salem Blockchain Development Company \| Clickmasters | 59 chars; `check-titles` 0 over 561px. Rule 10 primary form. Replaces the earlier override "Blockchain Development in Winston-Salem \| Clickmasters" |
 | Meta description | Remote blockchain development for Winston-Salem hospitals, biobanks and labs: one shared record per research specimen, consent to use. No local office. | 151 chars (≤152); ends "No local office" |
 | H1 | Blockchain Development Company for Winston-Salem: One Record per Research Specimen, From Signed Consent to Last Aliquot | Primary keyword first |
-| URL | /service/blockchain-development-company-winston-salem | Unchanged |
+| URL | /services/blockchain-development-company-winston-salem | Unchanged |
 | Breadcrumb | Home › Services › Blockchain Development in Winston-Salem | One BreadcrumbList |
 | OG image | og-blockchain-development-company-winston-salem.webp (1200×630) | New |
 
@@ -36,20 +36,20 @@
 |---|---|
 | /contact | CTA ×2 |
 | #where-blockchain-fits-in-the-winston-salem-economy | Hero secondary CTA |
-| /service/blockchain-consulting-banks | Economy table (banks row) |
-| /service/blockchain-development-company-greensboro | Economy table (apparel/textile), Related |
+| /services/blockchain-consulting-banks | Economy table (banks row) |
+| /services/blockchain-development-company-greensboro | Economy table (apparel/textile), Related |
 | /tools/blockchain-technical-due-diligence | How We Build It (takeover) |
-| /service/hyperledger-fabric-network-setup | Specification step |
+| /services/hyperledger-fabric-network-setup | Specification step |
 | /process/blockchain-architecture-design | Specification step |
 | /process/smart-contract-audit-process | Launch step |
-| /service/blockchain-post-launch-support | After launch step |
+| /services/blockchain-post-launch-support | After launch step |
 | /cost/enterprise-blockchain-cost | Cost, Related |
 | /industries/blockchain-development-healthcare | Related |
-| /service/healthcare-data-exchange-blockchain | Related |
-| /service/blockchain-development-pharmaceutical | Related |
-| /service/blockchain-medical-device-manufacturer | Related |
+| /services/healthcare-data-exchange-blockchain | Related |
+| /services/blockchain-development-pharmaceutical | Related |
+| /services/blockchain-medical-device-manufacturer | Related |
 | /services/enterprise-blockchain-solutions | Related |
-| /service/blockchain-consulting | Related |
+| /services/blockchain-consulting | Related |
 | Eleven other city pages (West Palm Beach, Augusta, Fort Lauderdale, Tallahassee, Chattanooga, Knoxville, Corpus Christi, Laredo, Shreveport, Huntsville, Fort Collins) | Related |
 
 26 internal pages (including /contact) plus the hero anchor. **Not linked:** `/locations/blockchain-development-charlotte` (unsourced patent superlative and "Regulatory compliance" badge; see Greensboro 10 §6), `/case-studies/case-study-clinical-trial-blockchain` (illustrative figures; owns the Part 11 clinical database story).

@@ -27,18 +27,18 @@ What is a token burn mechanism? · Does burning tokens increase the price? · Bu
 |---|---|
 | how to launch a token; token development (nav) | `/howto/how-to-launch-a-token` (nav "Token Development") |
 | token launch checklist | `/tools/token-launch-checklist`, `/tools/token-launch-checklist-40-steps`, `/howto/how-to-launch-token-checklist` |
-| tokenomics design; hire tokenomics designer; tokenomics consultant | `/comparison/hire-tokenomics-designer` (no `/service` tokenomics page exists; `/service/tokenomics*` return 404) |
+| tokenomics design; hire tokenomics designer; tokenomics consultant | `/comparison/hire-tokenomics-designer` (no `/services` tokenomics page exists; `/services/tokenomics*` return 404) |
 | token economics simulator; tokenomics calculator | `/calculators/token-economics-simulator` |
 | tokenomics audit (template) | `/templates/tokenomics-audit-template` |
 | DeFi tokenomics model / spreadsheet | `/templates/defi-tokenomics-modeling-template` |
 | token economics whitepaper template | `/templates/token-economics-whitepaper-template` |
 | ERC-20 token template / contract template | `/templates/erc20-token-template` |
 | ERC-20 vs ERC-721 vs ERC-1155 | `/comparison/erc20-vs-erc721-vs-erc1155` |
-| smart contract development (company/services) | `/service/smart-contract-development` |
+| smart contract development (company/services) | `/services/smart-contract-development` |
 | smart contract development cost; token development cost | `/cost/smart-contract-development-cost` (linked, no figures) |
-| veToken / vote-escrow tokenomics | `/service/vetoken-governance-economics` |
-| token vesting | `/service/defi-vesting-attack-vectors` |
-| MEV protection | `/service/defi-mev-protection` |
-| concentrated liquidity / protocol-owned liquidity strategy | `/service/concentrated-liquidity-market-making` |
+| veToken / vote-escrow tokenomics | `/services/vetoken-governance-economics` |
+| token vesting | `/services/defi-vesting-attack-vectors` |
+| MEV protection | `/services/defi-mev-protection` |
+| concentrated liquidity / protocol-owned liquidity strategy | `/services/concentrated-liquidity-market-making` |
 | token launchpad | `/howto/how-to-build-token-launchpad` |
 | ETH/BNB/UNI/HYPE price, "best deflationary tokens", "tokens with burns to buy" | **Not served** (investment intent; the page gives no price views) |

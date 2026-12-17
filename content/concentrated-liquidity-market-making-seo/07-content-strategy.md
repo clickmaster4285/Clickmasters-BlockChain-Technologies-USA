@@ -18,6 +18,6 @@
 13. How We Build It: four ways to work, six steps, ownership, cost link.
 14. Related, FAQ (10), CTA.
 
-**Linking:** up to `/service/defi-development-company`; across to impermanent loss, MEV protection, yield strategy, fork analysis, flash loan simulation, launch-a-token how-to; down/out to DeFi protocol security, audit process, key management, due diligence, post-launch support, cost, hire page, illustrative case; partner pages for Trail of Bits, Certora, OpenZeppelin, Chainlink, Fireblocks, Alchemy, Cooley. External links go to Uniswap (whitepaper, blog, governance), arXiv, protocol docs, the SEC, CFTC, a federal court order, Trail of Bits and KyberSwap post-mortems, with The Block and CNBC where no primary page was reachable.
+**Linking:** up to `/services/defi-development-company`; across to impermanent loss, MEV protection, yield strategy, fork analysis, flash loan simulation, launch-a-token how-to; down/out to DeFi protocol security, audit process, key management, due diligence, post-launch support, cost, hire page, illustrative case; partner pages for Trail of Bits, Certora, OpenZeppelin, Chainlink, Fireblocks, Alchemy, Cooley. External links go to Uniswap (whitepaper, blog, governance), arXiv, protocol docs, the SEC, CFTC, a federal court order, Trail of Bits and KyberSwap post-mortems, with The Block and CNBC where no primary page was reachable.
 
 **Tone:** plain US English, CTO/quant reading level, no hype words, numbers with their conditions, no return figures, no investment or legal advice.

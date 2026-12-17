@@ -1,13 +1,13 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: service page (no nav item). The site's one deep page on how stablecoin designs hold or lose their peg and how one is built. Sits under /service/defi-development-company (which links here twice for stablecoin depth) and beside /service/web3-digital-assets (payments), /service/crypto-payment-gateway-development (checkout), /service/blockchain-consulting-banks (bank stablecoin subsidiary decisions) and /news/us-stablecoin-legislation (GENIUS Act news). /service/defi-stablecoin-mechanics 301s here.
+Page type: service page (no nav item). The site's one deep page on how stablecoin designs hold or lose their peg and how one is built. Sits under /services/defi-development-company (which links here twice for stablecoin depth) and beside /services/web3-digital-assets (payments), /services/crypto-payment-gateway-development (checkout), /services/blockchain-consulting-banks (bank stablecoin subsidiary decisions) and /news/us-stablecoin-legislation (GENIUS Act news). /services/defi-stablecoin-mechanics 301s here.
 SEO title: Stablecoin Mechanisms: Peg Design and Risks | Clickmasters
 Meta description: Stablecoin mechanisms for builders: reserve-backed, CDP, delta-neutral and algorithmic designs, how each holds its peg, how each has failed, and US rules.
-URL: /service/defi-stablecoin-mechanisms
+URL: /services/defi-stablecoin-mechanisms
 Breadcrumb: Home › Services › Stablecoin Mechanisms
 Primary keyword: stablecoin mechanisms (secondary: how stablecoins maintain their peg, stablecoin peg mechanism, types of stablecoins by design, collateralized vs algorithmic stablecoins, CDP stablecoin design, delta-neutral stablecoin, stablecoin depeg risk, stablecoin development)
-Not targeted (owned elsewhere): "DeFi development company", "stablecoin protocol development", "overcollateralized stablecoin development" (/service/defi-development-company); "DeFi development cost" (/cost/defi-development-cost); "stablecoin payments for business" (/service/web3-digital-assets); "stablecoin payment gateway development" / USDC checkout (/service/crypto-payment-gateway-development); stablecoin payouts for fintechs (/industries/blockchain-development-fintech); "GENIUS Act readiness for banks" / bank stablecoin subsidiary (/service/blockchain-consulting-banks); "GENIUS Act" / "US stablecoin legislation" (/news/us-stablecoin-legislation); "CBDC vs stablecoin" (/comparison/cbdc-vs-stablecoin); oracle integration (/process/blockchain-oracle-integration).
+Not targeted (owned elsewhere): "DeFi development company", "stablecoin protocol development", "overcollateralized stablecoin development" (/services/defi-development-company); "DeFi development cost" (/cost/defi-development-cost); "stablecoin payments for business" (/services/web3-digital-assets); "stablecoin payment gateway development" / USDC checkout (/services/crypto-payment-gateway-development); stablecoin payouts for fintechs (/industries/blockchain-development-fintech); "GENIUS Act readiness for banks" / bank stablecoin subsidiary (/services/blockchain-consulting-banks); "GENIUS Act" / "US stablecoin legislation" (/news/us-stablecoin-legislation); "CBDC vs stablecoin" (/comparison/cbdc-vs-stablecoin); oracle integration (/process/blockchain-oracle-integration).
 Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No clients, issuers or protocols claimed; every named stablecoin is a public example with no relationship stated or implied. Price: labelled starting point copied from /cost/defi-development-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, "compliant". Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
@@ -62,7 +62,7 @@ The code is the simple part. The token contract handles minting, burning, pausin
 - **Admin keys are the risk.** Whoever controls minting can create unbacked tokens. Mint authority sits behind multi-signature approval, hardware keys, per-day limits and an alert on every mint.
 - **Reserves can be safe and still unreachable.** On 10 March 2023 Circle said $3.3 billion of USDC reserves were at the failed Silicon Valley Bank; USDC traded as low as about $0.88 before regulators said depositors would be made whole ([Circle](https://www.circle.com/pressroom/3-3-billion-of-usdc-reserve-risk-removed-dollar-de-peg-closes); [The Block](https://www.theblock.co/post/218993/usdc-and-dai-remain-at-about-0-90-following-circles-disclosure-of-funds-at-svb)). Diversified banking and a tested plan for a frozen bank matter more than any contract feature.
 
-Issuing a payment stablecoin to the US public now needs a permitted issuer under the GENIUS Act (see the rules section below). Most businesses do not issue: they accept or pay out an existing stablecoin through a provider, which our [crypto payment gateway development](/service/crypto-payment-gateway-development) page covers.
+Issuing a payment stablecoin to the US public now needs a permitted issuer under the GENIUS Act (see the rules section below). Most businesses do not issue: they accept or pay out an existing stablecoin through a provider, which our [crypto payment gateway development](/services/crypto-payment-gateway-development) page covers.
 
 ## Overcollateralized CDP Stablecoins
 
@@ -197,7 +197,7 @@ Current to 9 December 2026. Your counsel decides how each rule applies to your d
 | [OCC final rule](https://occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html) (issued 21 October 2026, effective 18 January 2027) | For OCC-supervised issuers: redemption within two business days, a 40% single-counterparty limit on reserves, Treasuries of 93 days or less, a $5 million capital floor and an operational backstop of 12 months of expenses ([Davis Polk summary](https://clsbluesky.law.columbia.edu/2026/11/17/davis-polk-discusses-occs-final-regulatory-framework-to-implement-genius-act/)) | Redemption operations that can meet two business days at peak demand |
 | FDIC, Federal Reserve, NCUA and Treasury rules | Proposed between December 2025 and September 2026; we found no final versions as of 9 December 2026 | Re-check before launch |
 
-Whether a crypto-collateralized coin with no issuer promise to redeem for a fixed amount counts as a "payment stablecoin" is a question for counsel. The Act asked the Treasury to study non-payment stablecoins rather than settling it. Our [GENIUS Act explainer](/news/us-stablecoin-legislation) has the background, and banks deciding on a stablecoin subsidiary should start with [blockchain consulting for banks](/service/blockchain-consulting-banks).
+Whether a crypto-collateralized coin with no issuer promise to redeem for a fixed amount counts as a "payment stablecoin" is a question for counsel. The Act asked the Treasury to study non-payment stablecoins rather than settling it. Our [GENIUS Act explainer](/news/us-stablecoin-legislation) has the background, and banks deciding on a stablecoin subsidiary should start with [blockchain consulting for banks](/services/blockchain-consulting-banks).
 
 ## Build, Integrate or Issue: Which Work You Need
 
@@ -205,10 +205,10 @@ Stablecoin development means different work depending on where you sit:
 
 | You are | What you need | Where to start |
 |---|---|---|
-| A DeFi protocol accepting stablecoins as collateral | Per-coin risk limits, several price sources, depeg playbooks | This page, then [DeFi development](/service/defi-development-company) |
+| A DeFi protocol accepting stablecoins as collateral | Per-coin risk limits, several price sources, depeg playbooks | This page, then [DeFi development](/services/defi-development-company) |
 | A team designing a CDP or synthetic stablecoin | Mechanism design, simulation, contracts, liquidations, audit | This page: How We Build It |
 | A company planning to issue a payment stablecoin | Issuer licensing with counsel, reserves with a bank and custodian, a token contract with mint controls | Counsel first; we build the token, mint controls and reconciliation |
-| A business paying or getting paid in stablecoins | A provider integration, not a new stablecoin | [Crypto payment gateway development](/service/crypto-payment-gateway-development) |
+| A business paying or getting paid in stablecoins | A provider integration, not a new stablecoin | [Crypto payment gateway development](/services/crypto-payment-gateway-development) |
 
 ## Mistakes We Correct
 
@@ -249,7 +249,7 @@ How an engagement runs:
 3. **Simulation:** price crashes, congestion, oracle failure, bank runs and funding flips run against the parameters before code is final.
 4. **Build:** contracts, oracle adapters, keepers and dashboards, with tests for every rule in the specification.
 5. **Audit and launch:** contracts are independently audited on a frozen commit before launch, then released with supply caps that rise as the system proves itself; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** peg, collateral and reserve monitoring, parameter changes through the same review, and upgrades; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** peg, collateral and reserve monitoring, parameter changes through the same review, and upgrades; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the contracts and admin keys, and the data throughout.
 
@@ -259,11 +259,11 @@ Our [DeFi development cost guide](/cost/defi-development-cost) lists a collatera
 
 ## Related
 
-- [DeFi development company](/service/defi-development-company) for lending markets, exchanges and vaults that use stablecoins.
-- [Crypto payment gateway development](/service/crypto-payment-gateway-development) for accepting and paying out stablecoins.
-- [Web3 and digital asset development](/service/web3-digital-assets) for the wider set of tokens and assets.
+- [DeFi development company](/services/defi-development-company) for lending markets, exchanges and vaults that use stablecoins.
+- [Crypto payment gateway development](/services/crypto-payment-gateway-development) for accepting and paying out stablecoins.
+- [Web3 and digital asset development](/services/web3-digital-assets) for the wider set of tokens and assets.
 - [Blockchain oracle integration](/process/blockchain-oracle-integration) for price feeds and their failure modes.
-- [Smart contract upgrade patterns](/service/smart-contract-upgrade-patterns) for upgradeable token and vault contracts.
+- [Smart contract upgrade patterns](/services/smart-contract-upgrade-patterns) for upgradeable token and vault contracts.
 - [US stablecoin legislation](/news/us-stablecoin-legislation) for GENIUS Act background.
 - [CBDC vs stablecoin](/comparison/cbdc-vs-stablecoin) for how central bank money differs.
 

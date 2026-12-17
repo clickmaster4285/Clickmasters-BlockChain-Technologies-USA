@@ -27,7 +27,7 @@
 | 12 | **OpenZeppelin Defender has been sunset** (see the Web3 research, 03) | https://www.openzeppelin.com/news/defender-sunset-faq | The current page lists it under Integrations. Remove it |
 | 13 | **Chainlink VRF is now v2.5.** V1 and V2 were deprecated on 29 Nov 2024 [S] | https://docs.chain.link/vrf | Say "Chainlink VRF". Don't name old versions |
 | 14 | **OpenZeppelin version:** v5.7.0 on GitHub, npm `latest` 5.6.1 [V] | https://github.com/OpenZeppelin/openzeppelin-contracts/releases | Write "OpenZeppelin Contracts 5.x" |
-| 15 | **ClickMasters' own marketplace contract page** (/service/nft-marketplace-smart-contract) imports `@openzeppelin/contracts/security/ReentrancyGuard.sol`. That is a 4.x path, and in 5.x the module lives under `utils/`. Its page also lists Defender | Site page | Separate fix, out of scope (noted in 10) |
+| 15 | **ClickMasters' own marketplace contract page** (/services/nft-marketplace-smart-contract) imports `@openzeppelin/contracts/security/ReentrancyGuard.sol`. That is a 4.x path, and in 5.x the module lives under `utils/`. Its page also lists Defender | Site page | Separate fix, out of scope (noted in 10) |
 
 ---
 

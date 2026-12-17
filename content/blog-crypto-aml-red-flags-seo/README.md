@@ -1,6 +1,6 @@
 # Blog: Crypto AML Red Flags — SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/blogs/crypto-aml-red-flags (new blog post; supports /service/crypto-exchange-aml-compliance)
+**Page:** https://clickmastersblockchaintechnologies.com/blogs/crypto-aml-red-flags (new blog post; supports /services/crypto-exchange-aml-compliance)
 **Prepared:** 11 December 2026
 **Status:** written, images generated, registered (`pages.mjs`, `data/content-pages/index.ts`, `data/blogs.ts`, title override in `config/title-overrides-2026.ts`), built and checked locally on :3110. Not committed or deployed.
 

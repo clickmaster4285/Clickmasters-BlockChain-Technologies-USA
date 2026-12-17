@@ -1,7 +1,7 @@
 # Blog package: Cross-Chain Crypto Transfer Reconciliation
 
 - **URL:** /blogs/cross-chain-crypto-transfer-reconciliation
-- **Supports:** /service/crypto-tax-reporting-integration
+- **Supports:** /services/crypto-tax-reporting-integration
 - **Primary keyword:** cross-chain crypto transfer reconciliation
 - **Status:** implemented and validated locally on 16 December 2026. Not committed, pushed or deployed.
 
@@ -35,7 +35,7 @@
 
 ## Owner decisions
 
-1. **Brief URLs that 404:** /service/defi-development (real page: /service/defi-development-company) and /service/blockchain-oracle-integration (real page: /process/blockchain-oracle-integration). No page in the repo links to either 404 path (grep of content, data and pages.mjs).
+1. **Brief URLs that 404:** /services/defi-development (real page: /services/defi-development-company) and /services/blockchain-oracle-integration (real page: /process/blockchain-oracle-integration). No page in the repo links to either 404 path (grep of content, data and pages.mjs).
 2. **FAQPage schema** stays as the blog template emits it; no FAQ rich result is expected (Google limits these to government and health sites).
 3. **Inbound links** not added (service-page edits were out of scope); three candidates in 09.
 4. **Koinly** could not be read (HTTP 403) and is not cited.

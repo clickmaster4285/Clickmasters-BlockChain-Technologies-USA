@@ -118,7 +118,7 @@ Also replace the generic `og:image` (`/media/hero.webp`) with image 1 at 1200×6
 
 Keep the self-referencing canonical, exactly as it is today:
 
-`<link rel="canonical" href="https://clickmastersblockchaintechnologies.com/service/smart-contract-development" />`
+`<link rel="canonical" href="https://clickmastersblockchaintechnologies.com/services/smart-contract-development" />`
 
 - Do not change the URL.
 - Make sure there are no parameter or trailing-slash variants, and that internal links use the canonical form.
@@ -127,7 +127,7 @@ Keep the self-referencing canonical, exactly as it is today:
 
 - Link to the cost, audit-process, hire, DeFi, NFT and upgrade-pattern pages instead of duplicating their content (see 02 and 07).
 - **Recommended site hygiene (out of scope for this page, flagged for the team):**
-  - Consolidate `/service/hire-solidity-developer` with `/hire/hire-solidity-developer`.
-  - Consolidate `/service/defi-stablecoin-mechanisms` with `/service/defi-stablecoin-mechanics`.
+  - Consolidate `/services/hire-solidity-developer` with `/hire/hire-solidity-developer`.
+  - Consolidate `/services/defi-stablecoin-mechanisms` with `/services/defi-stablecoin-mechanics`.
   - Consolidate `/howto/how-to-conduct-smart-contract-audit` with `/howto/how-to-conduct-smart-contract-audit-process`.
   - Use 301 redirects or canonicals for each pair.

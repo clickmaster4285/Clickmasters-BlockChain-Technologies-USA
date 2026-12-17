@@ -1,13 +1,13 @@
 # 01 — Page Audit (legacy)
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-company-knoxville
+**URL:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-company-knoxville
 **Audited:** 10 December 2026, before the content page was registered.
 
 ## Where the legacy page came from
 
 | Source | Location | Notes |
 |---|---|---|
-| `data/services.ts` | One entry, `slug: "blockchain-development-company-knoxville"` (~line 4402) | Rendered by the `/service/[slug]` template. No duplicate entry. Now shadowed by the content page; not edited |
+| `data/services.ts` | One entry, `slug: "blockchain-development-company-knoxville"` (~line 4402) | Rendered by the `/services/[slug]` template. No duplicate entry. Now shadowed by the content page; not edited |
 | `data/md-services.js` | Two copies (~lines 2972 and 3728) | Mirror of the markdown source; not routed |
 | `md/services/04_final_enterprise_deep_dives.md`, `md/services/06_final_58.md`, `md/faq_hubs/04_final_faq_news_resources.md` (~line 73) | Same H1 and intro ("Oak Ridge National Laboratory ... one of the Department of Energy's largest research facilities, with active blockchain research programs ...") | Source text only |
 | `md/locations/05_us_cities_201_to_250.md` (~line 299), `md/locations/101_to_150_location_pages.md` (~line 411) | Older drafts: "America's largest science and energy laboratory", "DOE's largest energy science laboratory", "TVA power grid settlement", "University of Tennessee's emerging blockchain research program has produced several startup companies", Volkswagen and Nissan named | Source text only, not routed |

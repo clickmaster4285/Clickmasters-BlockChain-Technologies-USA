@@ -1,6 +1,6 @@
 # Blockchain for Nonprofit Donor Engagement (service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-nonprofit-donor-engagement (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-nonprofit-donor-engagement (URL unchanged)
 **Prepared:** 9 December 2026
 **Status:** cannibalization decision (no twin; keep, no redirect; split with the grant management page honoured), then the full package. Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (16 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (781/0/0), `check-titles` and `tsc` pass. **Render-checked** on the repo's already-running `next dev` (port 3000, left running). Not committed or deployed.
 

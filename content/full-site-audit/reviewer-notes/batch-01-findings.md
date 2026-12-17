@@ -39,7 +39,7 @@ Positive confirmations worth keeping: Part 2 compliance date (16 Feb 2026), Bybi
 - /calculators/blockchain-gas-calculator + /calculators/ethereum-gas-calculator (+ /listicles/how-to-calculate-blockchain-gas-costs): same intent, same reference tables, 38-42% shared 5-grams, conflicting numbers. Consolidate into one gas page (Ethereum + L2 sections) after updating figures.
 - /calculators/smart-contract-audit-preparation + /resources/smart-contract-audit-preparation (title similarity 0.71) + /tools/smart-contract-security-checklist: same checklist intent.
 - /calculators/blockchain-development-cost-estimator vs /cost/blockchain-development-cost and /news/blockchain-development-pricing-faq: the cost pages give actual numbers; the estimator does not.
-- /blogs/what-is-blockchain-development vs /service/blockchain-development-services, /technologies/what-is-blockchain, /blogs/how-to-choose-the-right-blockchain: overlapping head-term intent and repeated cost/process text.
+- /blogs/what-is-blockchain-development vs /services/blockchain-development-services, /technologies/what-is-blockchain, /blogs/how-to-choose-the-right-blockchain: overlapping head-term intent and repeated cost/process text.
 - /case-studies/case-study-defi-protocol-launch-arbitrum vs /case-studies/case-study-defi-yield-aggregator: both Arbitrum yield products; differentiate or cross-position clearly.
 - /case-studies/case-study-cross-border-payment-blockchain vs /case-studies/case-study-stablecoin-payroll-protocol vs settlement case: three USDC payment-rail studies.
 

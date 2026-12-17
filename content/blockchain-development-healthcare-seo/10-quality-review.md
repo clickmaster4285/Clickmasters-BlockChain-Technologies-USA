@@ -105,9 +105,9 @@ ScienceSoft has stronger visible credentials (ISO 13485, named experts, a long h
 
 ## 7. Unresolved issues
 
-1. `/service/blockchain-development-healthcare` duplicates this page's intent and FAQs and carries unsourced "200ms / 90% audit cost reduction" and "Part 11 compliant" claims (file 05). Needs a 301 or repositioning.
+1. `/services/blockchain-development-healthcare` duplicates this page's intent and FAQs and carries unsourced "200ms / 90% audit cost reduction" and "Part 11 compliant" claims (file 05). Needs a 301 or repositioning.
 2. Clinical trial case study meta description omits its "illustrative" label.
-3. `/service/healthcare-data-exchange-blockchain` dates TEFCA's launch to January 2022.
+3. `/services/healthcare-data-exchange-blockchain` dates TEFCA's launch to January 2022.
 4. Duplicate BreadcrumbList on the rendered page (template).
 5. The Privacy Rule final rule details rest on law-firm summaries; HHS pages block automated fetching. Re-verify against the Federal Register text.
 6. Synaptic, Change Healthcare network and Akiri statuses are inferred from the absence of updates and from website captures, and are worded accordingly.

@@ -147,7 +147,7 @@ ClickMasters' own pages name and describe these networks. Each row below is back
 | BNB Chain | L1, EVM | Large retail user base in some regions; low fees | More centralized validator set | Smart contract page; /technologies/bnb-chain-development (sitemap, not fetched) |
 | Avalanche C-Chain | L1, EVM | EVM apps; option of dedicated chains later | Ecosystem smaller than Ethereum's | Smart contract page; /technologies/avalanche-blockchain-development (sitemap, not fetched) |
 | Solana | L1, non-EVM (Rust/Anchor) | High-throughput, low-fee consumer, trading and NFT apps | Different programming model and wallet ecosystem; EVM code is not portable | /technologies/solana-development; smart contract page |
-| Cosmos SDK appchain | Sovereign app-specific chain | Apps needing custom execution, fees or governance; IBC interoperability | Must bootstrap validators and security; longer timeline | /service/cosmos-sdk-appchain-development |
+| Cosmos SDK appchain | Sovereign app-specific chain | Apps needing custom execution, fees or governance; IBC interoperability | Must bootstrap validators and security; longer timeline | /services/cosmos-sdk-appchain-development |
 | Hyperledger Fabric / Besu | Permissioned | Enterprise consortia that need privacy and known participants | Not public; no open composability | /services/enterprise-blockchain-solutions |
 
 **Selection criteria to explain on the page:**
@@ -249,7 +249,7 @@ Transactions in a public mempool can be observed and reordered. Mitigations:
 - batch auctions
 - private transaction submission where supported
 
-ClickMasters has a /service/defi-mev-protection page in its sitemap (not fetched).
+ClickMasters has a /services/defi-mev-protection page in its sitemap (not fetched).
 
 ### Application and wallet security
 - SIWE domain binding
@@ -316,19 +316,19 @@ These are drawn from live ClickMasters pages fetched on 30 Nov 2026. They are se
 
 | Capability | Where stated |
 |---|---|
-| Full-stack dApps (Next.js/React), smart contract read/write integration, The Graph subgraphs, wallet connection (WalletConnect, MetaMask, social login), ERC-4337 account abstraction, real-time data via WebSockets | /service/web3-development-company |
-| Deliverables: auditable contract source, test suite with CI, deployment scripts and infrastructure-as-code, monitoring dashboard and runbooks | /service/web3-development-company |
-| Smart contracts in Solidity/Vyper (EVM), Rust/Anchor (Solana), Go chaincode (Hyperledger Fabric); tokens, DeFi, NFT, DAO governance, enterprise, smart accounts (ERC-4337/EIP-7702), review/upgrade/takeover | /service/smart-contract-development |
-| Testing: unit, integration, fork, fuzz, invariant, Slither, gas snapshots; independent audit by a separate firm; internal review not presented as an audit | /service/smart-contract-development |
-| EVM networks: Ethereum, Arbitrum, Optimism, Base, Polygon, Avalanche C-Chain, BNB Chain; plus Solana and Hyperledger Fabric | /service/smart-contract-development |
-| Mobile dApps (React Native, Expo, Flutter, Swift, Kotlin); Reown AppKit, MetaMask Connect, Base Account, Solana Mobile Wallet Adapter; embedded wallets (Privy, Dynamic, Turnkey, MetaMask Embedded Wallets, Coinbase CDP); ERC-4337 paymasters; SIWE; OWASP MASVS | /service/web3-mobile-app-development |
-| Hardware wallet integration for dApps (Ledger, Trezor via WalletConnect / Ledger Connect Kit), including UX for slow hardware confirmations | /service/hardware-wallet-dapp-integration |
+| Full-stack dApps (Next.js/React), smart contract read/write integration, The Graph subgraphs, wallet connection (WalletConnect, MetaMask, social login), ERC-4337 account abstraction, real-time data via WebSockets | /services/web3-development-company |
+| Deliverables: auditable contract source, test suite with CI, deployment scripts and infrastructure-as-code, monitoring dashboard and runbooks | /services/web3-development-company |
+| Smart contracts in Solidity/Vyper (EVM), Rust/Anchor (Solana), Go chaincode (Hyperledger Fabric); tokens, DeFi, NFT, DAO governance, enterprise, smart accounts (ERC-4337/EIP-7702), review/upgrade/takeover | /services/smart-contract-development |
+| Testing: unit, integration, fork, fuzz, invariant, Slither, gas snapshots; independent audit by a separate firm; internal review not presented as an audit | /services/smart-contract-development |
+| EVM networks: Ethereum, Arbitrum, Optimism, Base, Polygon, Avalanche C-Chain, BNB Chain; plus Solana and Hyperledger Fabric | /services/smart-contract-development |
+| Mobile dApps (React Native, Expo, Flutter, Swift, Kotlin); Reown AppKit, MetaMask Connect, Base Account, Solana Mobile Wallet Adapter; embedded wallets (Privy, Dynamic, Turnkey, MetaMask Embedded Wallets, Coinbase CDP); ERC-4337 paymasters; SIWE; OWASP MASVS | /services/web3-mobile-app-development |
+| Hardware wallet integration for dApps (Ledger, Trezor via WalletConnect / Ledger Connect Kit), including UX for slow hardware confirmations | /services/hardware-wallet-dapp-integration |
 | Chainlink price feeds, VRF and Automation integration | /partners/blockchain-partner-chainlink |
-| DeFi protocols (AMM, lending, yield, staking, perpetuals) | /service/defi-development-company |
-| NFT minting, marketplaces, royalties (ERC-2981) | /service/nft-development-company |
-| Asset tokenization platforms (security tokens, KYC/AML) | /service/asset-tokenization-platform |
-| GameFi economies and contracts | /service/gamefi-development-company |
-| Cosmos SDK appchains (CometBFT, IBC, CosmWasm / Cosmos EVM) | /service/cosmos-sdk-appchain-development |
+| DeFi protocols (AMM, lending, yield, staking, perpetuals) | /services/defi-development-company |
+| NFT minting, marketplaces, royalties (ERC-2981) | /services/nft-development-company |
+| Asset tokenization platforms (security tokens, KYC/AML) | /services/asset-tokenization-platform |
+| GameFi economies and contracts | /services/gamefi-development-company |
+| Cosmos SDK appchains (CometBFT, IBC, CosmWasm / Cosmos EVM) | /services/cosmos-sdk-appchain-development |
 | Enterprise permissioned networks (Hyperledger Fabric, Besu) with ERP integration | /services/enterprise-blockchain-solutions |
 | Infrastructure: AWS, Docker, CI/CD, PostgreSQL, Redis; Node.js, REST/GraphQL; IPFS | Homepage |
 | Engagement: NDA before first meeting, fixed-price scoping after discovery, one accountable project lead, support after launch, free 30-minute strategy call | Homepage |

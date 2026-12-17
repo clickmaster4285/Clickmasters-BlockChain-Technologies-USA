@@ -1,6 +1,6 @@
 # 01 — Page Audit (legacy page)
 
-**Audited:** 10 December 2026. **URL:** https://clickmastersblockchaintechnologies.com/service/blockchain-real-estate-crowdfunding
+**Audited:** 10 December 2026. **URL:** https://clickmastersblockchaintechnologies.com/services/blockchain-real-estate-crowdfunding
 
 ## 1. Where the live page came from
 
@@ -33,7 +33,7 @@
 | 10 | FAQ: tokenized interests "can only be traded on registered ATSs or between qualifying investors according to applicable holding period requirements" | Wrong for Reg A (not restricted securities under Rule 144(a)(3)); vague for Reg CF, where Rule 501 sets a one-year restriction with four specific exceptions |
 | 11 | No mention of the qualified third party for funds, the cancellation rules, Form C annual reports, Rule 12g-6 or the Section 3(c) exclusion from Reg CF | Missing the rules that actually shape a crowdfunding platform |
 | 12 | `/blockchain-regulatory-compliance-us/` | **Dead link** (no such page under any route) |
-| 13 | `/real-estate-tokenization-platform/`, `/asset-tokenization-platform/` | Old root-level URL forms; live pages are under `/service/` |
+| 13 | `/real-estate-tokenization-platform/`, `/asset-tokenization-platform/` | Old root-level URL forms; live pages are under `/services/` |
 
 No code on the legacy page.
 

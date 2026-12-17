@@ -1,6 +1,6 @@
 # 01 — Target page audit, content audit and URL decision
 
-Date: 16 December 2026. Supporting article for `/service/asset-tokenization-multi-tranche-architecture`. The live page returned 200 and matches the repository source `content/asset-tokenization-multi-tranche-architecture-seo/11-page-content.md` (about 5,100 words).
+Date: 16 December 2026. Supporting article for `/services/asset-tokenization-multi-tranche-architecture`. The live page returned 200 and matches the repository source `content/asset-tokenization-multi-tranche-architecture-seo/11-page-content.md` (about 5,100 words).
 
 ## Target service page (read only, not changed)
 
@@ -11,16 +11,16 @@ Date: 16 December 2026. Supporting article for `/service/asset-tokenization-mult
 - Intent: commercial, for the "multi-tranche tokenization" head term and the tranche and waterfall build.
 - Already covers, in depth: senior, mezzanine and junior mechanics; interest and principal waterfalls; sequential vs pro-rata; arrears; bottom-up write-downs; OC/IC triggers; off-chain calculation with on-chain checks; the two-key propose/approve-and-fund pattern with a figures hash; ERC-3643 vs partitions; ERC-7540 vaults; Merkle pull claims; servicer, calculation agent, trustee and transfer agent roles; ten failure modes; an illustrative Solidity sketch.
 - What it says about input data: one table row ("Inputs: loan-level data that is off-chain anyway"), the servicer role ("a signed tape upload with versioning"), the calculation agent role ("a reproducible link from tape to posting"), a "Stale NAV or tape" failure mode and the sentence "What it cannot guarantee is that the model's figures are right". **It never explains how the tape is checked.** That is the gap this article fills.
-- Links out: /service/asset-tokenization-platform, /service/real-estate-tokenization-platform, /service/blockchain-reit-tokenization, /process/asset-tokenization-legal-structure, /hire/hire-security-token-developer, /glossary/regulatory-glossary, /tools/smart-contract-security-checklist, /cost/asset-tokenization-cost. CTA: "Plan Your Tranche Structure".
+- Links out: /services/asset-tokenization-platform, /services/real-estate-tokenization-platform, /services/blockchain-reit-tokenization, /process/asset-tokenization-legal-structure, /hire/hire-security-token-developer, /glossary/regulatory-glossary, /tools/smart-contract-security-checklist, /cost/asset-tokenization-cost. CTA: "Plan Your Tranche Structure".
 
 ## Existing content audit (repository and live routes)
 
 | Page | Covers loan data validation? | Notes |
 |---|---|---|
-| /service/asset-tokenization-multi-tranche-architecture | No (mentions signed, versioned tape only) | Target |
-| /service/asset-tokenization-platform | No | Pillar; tranches in one bullet |
-| /service/private-credit-tokenization (legacy data/services.ts page) | No; generic, with unverified statistics ("$1.7T AUM") and an `Ownable` contract sketch | The multi-tranche page deliberately does not link it ("pending its own audit"); not linked here either |
-| /service/blockchain-p2p-lending-platform | Loan and payment record, backup servicer | Different asset model (P2P lending); not about tape validation |
+| /services/asset-tokenization-multi-tranche-architecture | No (mentions signed, versioned tape only) | Target |
+| /services/asset-tokenization-platform | No | Pillar; tranches in one bullet |
+| /services/private-credit-tokenization (legacy data/services.ts page) | No; generic, with unverified statistics ("$1.7T AUM") and an `Ownable` contract sketch | The multi-tranche page deliberately does not link it ("pending its own audit"); not linked here either |
+| /services/blockchain-p2p-lending-platform | Loan and payment record, backup servicer | Different asset model (P2P lending); not about tape validation |
 | /blogs/how-to-evaluate-rwa-tokenization-platform-provider | Register reconciliation questions | Buyer's guide; no loan data checks |
 | /faqs/asset-tokenization-faq, /cost/asset-tokenization-cost | No | — |
 | /tools/smart-contract-security-checklist, /tools/blockchain-technical-due-diligence | Code and controls | Linked for the code side |

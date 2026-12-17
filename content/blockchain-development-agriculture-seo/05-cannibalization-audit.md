@@ -6,13 +6,13 @@
 
 | Page | Live title | Intent | Overlap with this page |
 |---|---|---|---|
-| `/service/blockchain-development-agriculture` | Blockchain for Agriculture \| Clickmasters | Service summary for agriculture | **High: duplicate.** Same three uses (traceability, parametric insurance, commodity trading), same two FAQs word for word, including "fastest and most reliable compliance path" |
+| `/services/blockchain-development-agriculture` | Blockchain for Agriculture \| Clickmasters | Service summary for agriculture | **High: duplicate.** Same three uses (traceability, parametric insurance, commodity trading), same two FAQs word for word, including "fastest and most reliable compliance path" |
 | `/industries/blockchain-development-supply-chain` | Blockchain Development for Supply Chain \| Clickmasters | Multi-tier traceability, DSCSA, UFLPA, FSMA 204, EUDR | Medium: FSMA 204 and EUDR. Already links to this page for "farm records and crop programs" |
-| `/service/blockchain-regenerative-agriculture` | Blockchain for Regenerative Agriculture \| Clickmasters | Organic/regenerative credentials, soil-carbon MRV | Medium: certification records |
-| `/service/blockchain-development-food-safety` | Blockchain for Food and Beverage Companies \| Clickmasters | FSMA 204 at food brands | Medium: FSMA 204 |
+| `/services/blockchain-regenerative-agriculture` | Blockchain for Regenerative Agriculture \| Clickmasters | Organic/regenerative credentials, soil-carbon MRV | Medium: certification records |
+| `/services/blockchain-development-food-safety` | Blockchain for Food and Beverage Companies \| Clickmasters | FSMA 204 at food brands | Medium: FSMA 204 |
 | `/industries/blockchain-development-insurance` | (industry page, upgraded) | Parametric insurance and claims for insurers | Low–medium: parametric crop/weather. Already links here for crop programs |
 | `/industries/blockchain-development-logistics` | (industry page) | Shipment tracking, freight | Low |
-| `/service/commodity-tokenization` | Commodity Tokenization \| Clickmasters | Gold, carbon, RECs | Low: physical commodity tokens |
+| `/services/commodity-tokenization` | Commodity Tokenization \| Clickmasters | Gold, carbon, RECs | Low: physical commodity tokens |
 | `/case-studies/case-study-supply-chain-transparency-coffee` | Supply Chain Transparency for Premium Coffee | Illustrative case | Low; labelled illustrative |
 | `/case-studies/case-study-carbon-credit-tokenization` | Carbon Credit Tokenization | Illustrative case | Low; labelled illustrative |
 
@@ -32,7 +32,7 @@
 | grain trade documents, warehouse receipts, grower prompt payment | **This page** | Own (no other page covers it) |
 | livestock EID movement records | **This page** | Own |
 
-## 3. The duplicate `/service/blockchain-development-agriculture`
+## 3. The duplicate `/services/blockchain-development-agriculture`
 
 - Same intent and use cases; FAQs copied from the old industry entry, including the now-removed claim that blockchain is "the fastest and most reliable compliance path" for FSMA 204, and an overview saying smart contracts "pay automatically on NOAA weather triggers" with no mention of the licensed insurer.
 - Its overview still says "FDA FSMA Section 204 compliance" without the 2028 date.

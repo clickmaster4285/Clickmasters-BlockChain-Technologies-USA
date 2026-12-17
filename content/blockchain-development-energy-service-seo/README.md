@@ -1,6 +1,6 @@
-# /service/blockchain-development-energy: Consolidation Package
+# /services/blockchain-development-energy: Consolidation Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-energy (legacy `slug: "blockchain-development-energy"`, `data/services.ts` id 18, ~line 1958; one entry)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-energy (legacy `slug: "blockchain-development-energy"`, `data/services.ts` id 18, ~line 1958; one entry)
 **Prepared:** 8 December 2026
 **Status:** decision documented. Lightweight package. Nothing registered, no redirect added; `data/services.ts`, `config/content-redirects.json`, `middleware.ts` untouched.
 
@@ -19,10 +19,10 @@
 
 | From | To | Type |
 |---|---|---|
-| `/service/blockchain-development-energy` | `/industries/blockchain-development-energy` | 301 |
+| `/services/blockchain-development-energy` | `/industries/blockchain-development-energy` | 301 |
 
 ```json
-"/service/blockchain-development-energy": "/industries/blockchain-development-energy"
+"/services/blockchain-development-energy": "/industries/blockchain-development-energy"
 ```
 
 Add to `config/content-redirects.json` → `redirects`. Retire the `data/services.ts` entry (id 18).
@@ -36,7 +36,7 @@ Add to `config/content-redirects.json` → `redirects`. Retire the `data/service
 | 3 | `config/title-overrides-2026.ts` | ~461 | title override | Remove the entry |
 | 4 | `data/services.ts` | ~10023 | `"/blockchain-development-energy/"` (old format, `/commodity-tokenization/` internalLinks, not rendered) | Optional: `/industries/blockchain-development-energy` |
 | 5 | `data/content-pages/blockchain-development-energy.json` | generated | — | Rebuild |
-| 6 | `/service` listing, related cards | generated | — | Disappear when the entry is retired |
+| 6 | `/services` listing, related cards | generated | — | Disappear when the entry is retired |
 
 ## What to merge into the industry page
 
@@ -44,7 +44,7 @@ Nothing. No gaps.
 
 ## Other notes
 
-- `/service/blockchain-energy-solutions` (defined twice in `data/services.ts`, ~3289 and ~4604) is linked from the industry page (~271) and may be a further twin. Not assessed here.
+- `/services/blockchain-energy-solutions` (defined twice in `data/services.ts`, ~3289 and ~4604) is linked from the industry page (~271) and may be a further twin. Not assessed here.
 - Industry page still has NDA (~21, ~333) and "fixed-scope" (~220, ~263, ~337) wording; see file 05 §5.
 
 ## Research limitations

@@ -1,6 +1,6 @@
 # Food Safety Blockchain (service page, supply chain, agriculture and retail clusters): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-food-safety (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-food-safety (URL unchanged)
 **Prepared:** 8 December 2026
 **Status:** registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (18 sections, 11 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched; it holds two identical copies of this slug, slug lines ~2116 and ~2988). `seo-validate` (724/0/0) and `tsc` pass. **Not render-checked**: the shared dev server on port 3011 did not answer the one request allowed within 60 seconds; it was not stopped or restarted. Not committed or deployed.
 

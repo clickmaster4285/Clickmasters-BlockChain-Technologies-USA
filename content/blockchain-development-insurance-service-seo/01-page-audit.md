@@ -10,7 +10,7 @@
 | Duplicate entries | None. The slug appears once in `data/services.ts` |
 | Title | No entry in `config/title-overrides-2026.ts`; derived by `createPageMetadata` from the entry title "Blockchain for Insurance — Parametric Claims, Fraud Detection, and Reinsurance" (exact rendered string not fetched) |
 | Meta description | Excerpt-derived: "We build insurance blockchain solutions: parametric insurance claims, fraud detection, reinsurance settlement, and certificate of insurance verification." |
-| Canonical / robots | Self-canonical `/service/blockchain-development-insurance`; indexable; listed in `sitemap-services.xml` (not excluded by `config/content-redirects.json`) |
+| Canonical / robots | Self-canonical `/services/blockchain-development-insurance`; indexable; listed in `sitemap-services.xml` (not excluded by `config/content-redirects.json`) |
 | H1 | "Blockchain for Insurance — Parametric Claims, Fraud Detection, and Reinsurance" |
 | Body | One featured answer, four H3 groups with bullets (Parametric Insurance Claims, Claims Fraud Detection, Reinsurance Settlement, Certificate of Insurance (COI) Verification), plus the template's generic deliverables / integrations / timeline / quick-estimate blocks. Roughly 250 words of page-specific text |
 | FAQs | "What is parametric insurance and how does blockchain enable it?" (same question as an industry-page FAQ) and "Can blockchain reduce insurance fraud?" (near-identical to the industry FAQ "Can blockchain stop insurance fraud?") |

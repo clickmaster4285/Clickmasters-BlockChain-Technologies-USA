@@ -1,7 +1,7 @@
 # Blog package: Offline Blockchain Ticketing
 
 - **URL:** /blogs/offline-blockchain-ticketing
-- **Supports:** /service/blockchain-development-sports
+- **Supports:** /services/blockchain-development-sports
 - **Primary keyword:** offline blockchain ticketing
 - **Status:** implemented and validated locally on 16 December 2026. Not committed, pushed or deployed.
 

@@ -29,7 +29,7 @@
 
 ## Key decisions
 
-1. **Scope split with consulting.** This page covers the technical design once the decision to build is made. Questions about whether to use a blockchain, and which vendor to hire, go to `/service/blockchain-consulting`.
+1. **Scope split with consulting.** This page covers the technical design once the decision to build is made. Questions about whether to use a blockchain, and which vendor to hire, go to `/services/blockchain-consulting`.
 2. **Security framing from real losses.** In H1 2026, keys, interfaces, providers and verifiers caused most losses. TRM puts infrastructure and operational compromises at 76% of value; CertiK puts code bugs at $151.6M of $1.32B. Bybit, Radiant, WazirX, Drift and Kelp DAO illustrate the point.
 3. **Five layers instead of four.** Keys and operations is a new layer. App layers are no longer called "Layer 1/Layer 2", which clashed with chain terms.
 4. **A priced engagement.** Three offers with prices: a review, a sprint and a full design. The sprint matches the startups page's $8K–$20K, and Clutch market data is shown for comparison.
@@ -58,5 +58,5 @@ The body is about 3,200 words, plus about 630 FAQ words. The page has:
 1. Resolve the four `[CONFIRM]` items (file 10 §5), together with the startups page's sprint price.
 2. Add the inbound links in file 09 §6, especially from the "Reference Architecture" sections on the industry pages.
 3. Merge the overlapping upgrade-pattern and on-chain/off-chain pages (file 05 §3).
-4. Add `/service/dapp-development` to the sitemap.
+4. Add `/services/dapp-development` to the sitemap.
 5. Run the production build and deploy, then request indexing.

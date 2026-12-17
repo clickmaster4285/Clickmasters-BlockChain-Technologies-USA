@@ -2,7 +2,7 @@
   "key": "blockchain-quality-outcomes",
   "source": "blockchain-quality-outcomes-seo/11-page-content.md",
   "h1": "Blockchain Development Quality and Outcomes: What Good Looks Like and How to Measure It",
-  "path": "/service/blockchain-quality-outcomes",
+  "path": "/services/blockchain-quality-outcomes",
   "navLabel": "Blockchain Quality and Outcomes",
   "kicker": "Why ClickMasters",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

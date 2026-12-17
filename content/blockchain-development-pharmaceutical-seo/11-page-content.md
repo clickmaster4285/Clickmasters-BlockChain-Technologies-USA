@@ -1,13 +1,13 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: service page (pharmaceutical depth page in the supply chain and healthcare clusters). /industries/blockchain-development-supply-chain is the hub for product traceability across industries and summarises DSCSA in one H3, one regulatory H3 and one FAQ; its keyword research (03 ~32) names this URL as the deeper owner of "DSCSA blockchain". /industries/blockchain-development-healthcare is the hub for consent, access, clinical trial data integrity and pharmaceutical chargebacks; its keyword research (03 ~84) assigns GMP / CMC and pharma manufacturing data integrity to this URL. /service/healthcare-data-exchange-blockchain owns clinical data exchange (its 03 ~34 assigns "pharmaceutical blockchain" here).
+Page type: service page (pharmaceutical depth page in the supply chain and healthcare clusters). /industries/blockchain-development-supply-chain is the hub for product traceability across industries and summarises DSCSA in one H3, one regulatory H3 and one FAQ; its keyword research (03 ~32) names this URL as the deeper owner of "DSCSA blockchain". /industries/blockchain-development-healthcare is the hub for consent, access, clinical trial data integrity and pharmaceutical chargebacks; its keyword research (03 ~84) assigns GMP / CMC and pharma manufacturing data integrity to this URL. /services/healthcare-data-exchange-blockchain owns clinical data exchange (its 03 ~34 assigns "pharmaceutical blockchain" here).
 SEO title: Pharmaceutical Blockchain for DSCSA & GMP | Clickmasters
 Meta description: Pharmaceutical blockchain development for DSCSA: package-level tracing, product verification, saleable returns, suspect product records and GMP data.
-URL: /service/blockchain-development-pharmaceutical
+URL: /services/blockchain-development-pharmaceutical
 Breadcrumb: Home › Services › Pharmaceutical Blockchain
 Primary keyword: pharmaceutical blockchain (secondary: blockchain for pharmaceutical companies, DSCSA blockchain, blockchain DSCSA verification, EPCIS blockchain, saleable returns verification blockchain, suspect product investigation records, GMP data integrity blockchain, clinical trial supply blockchain, pharmaceutical cold chain records)
-Not targeted (owned elsewhere): "blockchain development for supply chain" / "supply chain blockchain" / FSMA 204 / UFLPA (/industries/blockchain-development-supply-chain), "blockchain development for healthcare" / "healthcare blockchain" / clinical trial data integrity / pharmaceutical chargebacks (/industries/blockchain-development-healthcare), healthcare data exchange / TEFCA / FHIR (/service/healthcare-data-exchange-blockchain), "DSCSA blockchain case study" (/case-studies/case-study-supply-chain-blockchain-pharma), "clinical trial blockchain" (/case-studies/case-study-clinical-trial-blockchain), medical device UDI (/service/blockchain-medical-device-manufacturer), food traceability (/service/blockchain-development-food-safety), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost).
+Not targeted (owned elsewhere): "blockchain development for supply chain" / "supply chain blockchain" / FSMA 204 / UFLPA (/industries/blockchain-development-supply-chain), "blockchain development for healthcare" / "healthcare blockchain" / clinical trial data integrity / pharmaceutical chargebacks (/industries/blockchain-development-healthcare), healthcare data exchange / TEFCA / FHIR (/services/healthcare-data-exchange-blockchain), "DSCSA blockchain case study" (/case-studies/case-study-supply-chain-blockchain-pharma), "clinical trial blockchain" (/case-studies/case-study-clinical-trial-blockchain), medical device UDI (/services/blockchain-medical-device-manufacturer), food traceability (/services/blockchain-development-food-safety), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost).
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; partners Trail of Bits, Certora, AWS, Cooley LLP (real, /partners). Owner to confirm: DSCSA and pharmaceutical engagements as an offered service, EPCIS / serialization-system and VRS integration experience, GMP computerized-system validation support (file 10 §5). Not used: client names, prices beyond the published cost guide, team size, NDA or fixed-price promises. We are engineers, not a regulatory consultancy, a VRS or EPCIS provider, a 3PL or a law firm. Not legal or regulatory advice. External facts are dated and sourced (file 06).
 -->
 
@@ -161,7 +161,7 @@ We work in four ways: advice and specification only, a design phase followed by 
 3. **Design.** Which events and fingerprints go on the ledger, who writes them, key management (see [crypto wallet key management](/process/crypto-wallet-key-management)), network governance and integration with your ERP, serialization and quality systems.
 4. **Build, test and validate.** Chaincode or contracts and services, tested against your partners' real EPCIS files, with validation documentation for any component in GMP scope.
 5. **Independent audit and pilot.** An independent audit of a frozen commit before launch, for example by [Trail of Bits](/partners/partners-trail-of-bits) or [Certora](/partners/partners-certora), then a pilot with one product family and two or three partners.
-6. **Handover and support.** You own the code, keys and accounts from the start; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **Handover and support.** You own the code, keys and accounts from the start; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 ## Cost and Timeline
 
@@ -189,9 +189,9 @@ What moves the cost: the number of trading partners and their EPCIS versions, ho
 
 - [Blockchain development for supply chain](/industries/blockchain-development-supply-chain), the hub for product traceability across industries, with FSMA 204, DSCSA and UFLPA side by side.
 - [Blockchain development for healthcare](/industries/blockchain-development-healthcare) for consent, access audit trails, clinical trial data and pharmaceutical chargebacks.
-- [Healthcare data exchange blockchain](/service/healthcare-data-exchange-blockchain) for consent and audit records alongside FHIR and TEFCA exchange.
-- [Blockchain for medical device manufacturers](/service/blockchain-medical-device-manufacturer) for UDI and device quality records.
-- [Blockchain for food safety](/service/blockchain-development-food-safety) for FSMA 204 traceability records.
+- [Healthcare data exchange blockchain](/services/healthcare-data-exchange-blockchain) for consent and audit records alongside FHIR and TEFCA exchange.
+- [Blockchain for medical device manufacturers](/services/blockchain-medical-device-manufacturer) for UDI and device quality records.
+- [Blockchain for food safety](/services/blockchain-development-food-safety) for FSMA 204 traceability records.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks outside life sciences.
 - [Smart contract audit process](/process/smart-contract-audit-process) for how contracts and chaincode are reviewed before launch.
 

@@ -56,7 +56,7 @@ Our default for a new product: start with two managed providers on each chain (o
 4. **Separate keys from RPC.** Never keep signing keys on a public-facing RPC server.
 5. **Fail over automatically.** Route traffic through a load balancer that drops lagging nodes and falls back to a provider.
 
-The infrastructure gap is a real cost in the Ethereum vs Solana node budget, but for most dApps it is small next to development and audit costs. Our [dApp development](/service/dapp-development) team sets this up as part of every launch, and the [Ethereum vs Solana comparison](/comparison/ethereum-vs-solana) covers the broader chain decision.
+The infrastructure gap is a real cost in the Ethereum vs Solana node budget, but for most dApps it is small next to development and audit costs. Our [dApp development](/services/dapp-development) team sets this up as part of every launch, and the [Ethereum vs Solana comparison](/comparison/ethereum-vs-solana) covers the broader chain decision.
 
 ## FAQ
 

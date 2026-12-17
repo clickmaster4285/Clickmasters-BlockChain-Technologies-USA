@@ -10,8 +10,8 @@ The engineers who tell a brokerage where a shared ledger helps and where it does
 |---|---|---|
 | `/industries/blockchain-development-real-estate` (hub) | Tokenized offerings, deed and title records, closing settlement for title/escrow, lenders, recorders | Brokerage operations; links to the hub for title, escrow-holder and tokenization design |
 | `/industries/blockchain-development-proptech` | Leases, rent, security deposits, building data | Linked for rental and building topics |
-| `/service/real-estate-tokenization-platform` | Issuer platforms | Linked from "Where Agents Fit"; explains why agents cannot sell tokens |
-| `/service/blockchain-real-estate-crowdfunding`, `/service/blockchain-reit-tokenization` | Offering structures | Linked in Related only |
+| `/services/real-estate-tokenization-platform` | Issuer platforms | Linked from "Where Agents Fit"; explains why agents cannot sell tokens |
+| `/services/blockchain-real-estate-crowdfunding`, `/services/blockchain-reit-tokenization` | Offering structures | Linked in Related only |
 
 ## Outline
 

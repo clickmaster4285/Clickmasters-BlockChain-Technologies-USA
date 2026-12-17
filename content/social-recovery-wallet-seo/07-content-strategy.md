@@ -2,7 +2,7 @@
 
 ## Positioning
 
-The guardian-recovery satellite of the wallet cluster. Where competitors define social recovery and stop, this page answers the questions a wallet team has to settle before building it: what it does not protect against, which guardians and threshold, how long a delay, where the logic lives (custom, Safe, ERC-7579, EIP-7702), and what breaks across chains. It hands passkey depth to `/service/biometric-wallet-authentication` and the full wallet build to `/service/crypto-wallet-development`.
+The guardian-recovery satellite of the wallet cluster. Where competitors define social recovery and stop, this page answers the questions a wallet team has to settle before building it: what it does not protect against, which guardians and threshold, how long a delay, where the logic lives (custom, Safe, ERC-7579, EIP-7702), and what breaks across chains. It hands passkey depth to `/services/biometric-wallet-authentication` and the full wallet build to `/services/crypto-wallet-development`.
 
 ## Split from related pages
 

@@ -19,7 +19,7 @@ Not edited: `scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, `c
 | Dry-run of `build.mjs` (scratch copy with `PAGES = [registration.json]`, output to scratch dir) | **15 sections, 12 FAQs**; `[CONFIRM]` in JSON = 0; hero = lead paragraph, CTA, bullets, at-a-glance quote; Related = `related`, FAQ = `faq`, closing = `cta` |
 | Image placement | All 8 `images[].heading` values matched (1 on an H3, 7 on H2s); no "no heading matches" error |
 | Word count (dry-run JSON) | ~3,280 words body incl. tables and hero; ~600 words of FAQ answers |
-| Internal links | 27 destinations + /contact, all 200 on port 3000; `/service/blockchain-engineering` itself 404 until registered |
+| Internal links | 27 destinations + /contact, all 200 on port 3000; `/services/blockchain-engineering` itself 404 until registered |
 | External citations | 13 links; 5 opened today, 8 re-used from the 4 Dec 2026 startups fact-check (file 06) |
 | Forbidden words / British spelling | 0 in page copy and the diagram module |
 | Images | 10 generated and inspected; layer-stack spacing and platform-table text alignment fixed; Holesky label corrected to "shutdown announced" |
@@ -81,10 +81,10 @@ No existing page, so nothing removed. Avoided: market-size forecasts, salary dat
 
 ## 7. Unresolved issues
 
-- Page not registered; `/service/blockchain-engineering` is a 404 while the working-tree nav already links to it.
+- Page not registered; `/services/blockchain-engineering` is a 404 while the working-tree nav already links to it.
 - Enterprise pilot price differs between style guide §5 ($80K entry) and `/cost/enterprise-blockchain-cost` ($100K–$200K); the page follows the cost guide.
 - `/cost/blockchain-development-cost` shows single audited contracts at $8K entry / $20K–$60K mid, while startups and this page say $10K–$40K incl. review. Compatible but presented differently.
-- Legacy `/service/complete-blockchain-services-overview` competes as a generic hub (file 05 §4).
+- Legacy `/services/complete-blockchain-services-overview` competes as a generic hub (file 05 §4).
 - Sibling-pillar cross-links pending until they are live.
 - No render check of the page itself (not registered); Core Web Vitals not measured.
 

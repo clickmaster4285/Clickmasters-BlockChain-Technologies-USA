@@ -4,13 +4,13 @@ Format: URL | source file | old (short) | new (short) | source URL(s) | date che
 
 ## 1. OpenZeppelin Defender (future tense -> past tense) — FIXED
 Verification: OpenZeppelin Defender sunset FAQ: "Defender remains fully operational ... through July 1, 2026" (https://www.openzeppelin.com/news/defender-sunset-faq), announcement https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender — primary (shutdown date). Post-shutdown confirmation only secondary (KeeperHub migration guide https://docs.keeperhub.com/guides/defender-migration). 15 Dec 2026.
-- /service/blockchain-advisory-security | content/blockchain-advisory-security-seo/11-page-content.md + data/content-pages/blockchain-advisory-security.json | "planned to shut the service down on 1 July 2026" | "shut the service down on 1 July 2026" | as above | primary
-- /service/blockchain-post-launch-support | content/blockchain-post-launch-support-seo/11-page-content.md + JSON | "and planned to shut it down on 1 July 2026" | "and shut it down on 1 July 2026" | primary
-- /service/blockchain-quality-outcomes | content/blockchain-quality-outcomes-seo/11-page-content.md + JSON | same | same | primary
-- /service/blockchain-technology-stack | content/blockchain-technology-stack-seo/11-page-content.md + JSON | same | same | primary
+- /services/blockchain-advisory-security | content/blockchain-advisory-security-seo/11-page-content.md + data/content-pages/blockchain-advisory-security.json | "planned to shut the service down on 1 July 2026" | "shut the service down on 1 July 2026" | as above | primary
+- /services/blockchain-post-launch-support | content/blockchain-post-launch-support-seo/11-page-content.md + JSON | "and planned to shut it down on 1 July 2026" | "and shut it down on 1 July 2026" | primary
+- /services/blockchain-quality-outcomes | content/blockchain-quality-outcomes-seo/11-page-content.md + JSON | same | same | primary
+- /services/blockchain-technology-stack | content/blockchain-technology-stack-seo/11-page-content.md + JSON | same | same | primary
 - /blogs/what-is-blockchain-development | content/blog-what-is-blockchain-development-seo/11-page-content.md + JSON | same | same | primary
-- EXTRA (grep): /service/blockchain-development-startups | content/blockchain-development-startups-seo/11-page-content.md + JSON | "and planned the shutdown for 1 July 2026" | "and shut it down on 1 July 2026" | primary
-- EXTRA (grep): /service/blockchain-engineering | content/blockchain-engineering-seo/11-page-content.md + JSON | same | same | primary
+- EXTRA (grep): /services/blockchain-development-startups | content/blockchain-development-startups-seo/11-page-content.md + JSON | "and planned the shutdown for 1 July 2026" | "and shut it down on 1 July 2026" | primary
+- EXTRA (grep): /services/blockchain-engineering | content/blockchain-engineering-seo/11-page-content.md + JSON | same | same | primary
 - NOT CHANGED: image alt texts that describe the image's own wording ("Defender's planned shutdown on 1 July 2026" on post-launch-support, quality-outcomes; "Defender shutdown planned for July 2026" on blockchain-engineering). The images themselves contain this wording; changing alt alone would mis-describe the image. Optional: regenerate images later.
 - NOT CHANGED: data/md-services.js (Defender Automate / Defender Relay code, lines ~42, ~7894, ~9048) and md/services/*.md — md-services.js is not imported by any route (only a comment in data/index.ts) and no crawled page contains this text, so it is not published.
 - Already correct (past tense): howtos.js monitoring step, partners.js OpenZeppelin, defi-development-company, gamefi-development-company, smart-contract-development, consulting-banks, process-hub, qa-testing-strategy, architecture-design, smart-contract-audit-process, nft-development-company, web3-development-company.
@@ -18,7 +18,7 @@ Verification: OpenZeppelin Defender sunset FAQ: "Defender remains fully operatio
 ## 2. L2BEAT -> ETHBEAT — VERIFIED, FIXED
 Verification: l2beat.com returns 301 to https://ethbeat.org/; https://ethbeat.org/stages footer "formerly L2BEAT" (primary). Rebrand date 4 Nov 2026 from secondary press (ChainCatcher/RootData/TechFlow). 15 Dec 2026.
 - /blogs/how-to-choose-a-blockchain-development-company | content/blog-how-to-choose-a-blockchain-development-company-seo/11-page-content.md + data/content-pages/blog-how-to-choose-a-blockchain-development-company.json | "[L2BEAT's stages framework](https://l2beat.com/stages)" and reference "L2BEAT, Stages framework" | "the stages framework from ETHBEAT (formerly L2BEAT)" -> https://ethbeat.org/stages (both places) | primary
-- EXTRA: /service/blockchain-development-services | content/blockchain-development-services/new-blockchain-development-content.md + data/content-pages/blockchain-development-services.json | "maturity stage on L2BEAT." | "on ETHBEAT (formerly L2BEAT)." | primary
+- EXTRA: /services/blockchain-development-services | content/blockchain-development-services/new-blockchain-development-content.md + data/content-pages/blockchain-development-services.json | "maturity stage on L2BEAT." | "on ETHBEAT (formerly L2BEAT)." | primary
 - EXTRA: /comparison/ethereum-vs-solana (data/comparisons.js) | "check L2BEAT or each network's explorer" | "check ETHBEAT (formerly L2BEAT) or ..." | primary
 - Not changed: comparisons.js "Reached L2BEAT Stage 1 in April 2025" (historical, accurate at the time).
 
@@ -55,7 +55,7 @@ Verification: https://hyperledger-fabric.readthedocs.io/en/latest/create_channel
   - Prerequisites: "curl -sSL https://bit.ly/2ysbOFE | bash -s -- 2.5.0 1.5.7" -> "curl -sSLO https://raw.githubusercontent.com/hyperledger/fabric/main/scripts/install-fabric.sh && chmod +x install-fabric.sh" + "./install-fabric.sh --fabric-version 2.5.16 docker samples binary"
   - Step 3: removed -outputCreateChannelTx and orderer system genesis block (TwoOrgsOrdererGenesis) -> single "configtxgen -profile TwoOrgsApplicationGenesis -outputBlock ./channel-artifacts/mychannel.block -channelID mychannel" with comment that 3.x has no system channel
   - Step 5: "peer channel create ..." -> "osnadmin channel join --channelID mychannel --config-block ... -o orderer.fabric.test:7053 --ca-file --client-cert --client-key"; peer join paths now ./channel-artifacts/mychannel.block
-- /service/hyperledger-fabric-network-setup | data/services.ts ("Channel Creation and Chaincode Deployment" code) | "peer channel create -o ... -f ./channel-artifacts/mychannel.tx" | configtxgen -outputBlock + osnadmin channel join (admin port 7053) + peer channel join with the block | primary
+- /services/hyperledger-fabric-network-setup | data/services.ts ("Channel Creation and Chaincode Deployment" code) | "peer channel create -o ... -f ./channel-artifacts/mychannel.tx" | configtxgen -outputBlock + osnadmin channel join (admin port 7053) + peer channel join with the block | primary
 - Note: profile name "TwoOrgsApplicationGenesis" is a placeholder that must match the reader's configtx.yaml (Fabric samples use ChannelUsingRaft); the Kubernetes sample still uses image hyperledger/fabric-peer:2.5 (valid).
 
 ## 8. /technologies/* chain pages — FIXED (data/technology.js)
@@ -70,11 +70,11 @@ Verification: https://hyperledger-fabric.readthedocs.io/en/latest/create_channel
 
 ## 9. GMX GLP, dYdX v3, Lyra/Dopex/Ribbon — FIXED (data/services.ts)
 Verification: GMX V1 GLP exploit July 2025, V1 trading and GLP mint/redeem disabled (The Block https://www.theblock.co/post/361806/..., Cointelegraph — secondary); dYdX v3 sunset 28 Oct 2024 (https://www.dydx.xyz/blog/v3-product-sunset — primary); Lyra -> Derive (https://insights.derive.xyz/derive/ — primary); Dopex -> Stryke 2024 (secondary); Ribbon merged into Aevo (Blockworks — secondary). 15 Dec 2026.
-- /service/defi-perpetuals-architecture (+ /service/page/4 card, which shows the first section) | "Here is the two dominant architectures: GLP pool model (GMX)..." | added dated status note: GMX V1/GLP exploited July 2025, V1 trading and GLP minting/redemption disabled, V2 uses GM pools; GLP design described for reference | secondary
+- /services/defi-perpetuals-architecture (+ /services/page/4 card, which shows the first section) | "Here is the two dominant architectures: GLP pool model (GMX)..." | added dated status note: GMX V1/GLP exploited July 2025, V1 trading and GLP minting/redemption disabled, V2 uses GM pools; GLP design described for reference | secondary
   - heading "(dYdX v3/v4)" -> "(dYdX v4)"; added "(dYdX v3, the earlier StarkEx-based version, shut down on 28 October 2024.)"; "User assets in non-custodial smart contracts" -> "User assets held non-custodially on the dYdX Chain" | primary
   - NOT CHANGED: title "DeFi Perpetuals Protocol Architecture — GLP Pool Model and Order Book Hybrid" (title — needs meta change, not done); "$10B+ in daily volume" (unverified, undated — flag); "Oracle: Chainlink + GMX custom TWAP".
-- /service/defi-options-protocol-architecture | "the leading DeFi options protocols — Lyra, Dopex, Hegic — approach" | "protocols such as Lyra, Dopex and Hegic approached ... Lyra is now Derive, Dopex rebranded as Stryke in 2024, and Ribbon Finance was merged into Aevo..."; approach labels "(historically Lyra and Dopex)", "(historically Ribbon Finance, now part of Aevo; Opyn)" | primary/secondary. Opyn and Hegic status not verified (left).
-- EXTRA: /service/defi-yield-strategy-optimization | "USDC can earn: ... GMX GLP (Arbitrum): 12.4% APY" | "USDC might earn (illustrative rates, not current quotes) ... GLP minting was disabled after the July 2025 GMX V1 exploit" | secondary
+- /services/defi-options-protocol-architecture | "the leading DeFi options protocols — Lyra, Dopex, Hegic — approach" | "protocols such as Lyra, Dopex and Hegic approached ... Lyra is now Derive, Dopex rebranded as Stryke in 2024, and Ribbon Finance was merged into Aevo..."; approach labels "(historically Lyra and Dopex)", "(historically Ribbon Finance, now part of Aevo; Opyn)" | primary/secondary. Opyn and Hegic status not verified (left).
+- EXTRA: /services/defi-yield-strategy-optimization | "USDC can earn: ... GMX GLP (Arbitrum): 12.4% APY" | "USDC might earn (illustrative rates, not current quotes) ... GLP minting was disabled after the July 2025 GMX V1 exploit" | secondary
 - EXTRA: /comparison (data/comparisons.js ~line 431, Arbitrum ecosystem) | "Dopex (options)" | "Stryke (options, formerly Dopex)" | secondary
 
 ## 10. TradeLens, Everledger, Starbucks Odyssey — FIXED

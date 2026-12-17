@@ -9,7 +9,7 @@
 | SEO title | Fort Collins Blockchain Development Company \| Clickmasters (58 chars, passes the 561px check) |
 | Meta description | Remote blockchain development for Fort Collins research, manufacturing, agtech and clean energy teams: shared records, Colorado rules, no local office. (151 chars) |
 | H1 | Blockchain Development Company for Fort Collins: Research, Manufacturing and Agtech Records |
-| URL | /service/blockchain-development-company-fort-collins (unchanged; /faqs/blockchain-development-company-fort-collins 301s here) |
+| URL | /services/blockchain-development-company-fort-collins (unchanged; /faqs/blockchain-development-company-fort-collins 301s here) |
 | Breadcrumb | Home › Services › Blockchain Development in Fort Collins |
 | Kicker | Fort Collins, Colorado |
 | OG image | /images/blockchain-development-company-fort-collins/og-blockchain-development-company-fort-collins.webp |
@@ -109,7 +109,7 @@ Agriculture in Northern Colorado links growers, packers, processors, distributor
 
 The federal rule that shapes food traceability is the FDA Food Traceability Rule (FSMA 204). FDA states the compliance date is 20 July 2028 and that Congress directed it not to enforce the rule before that date. Under the rule, covered businesses must be able to give FDA an electronic sortable spreadsheet of traceability records within 24 hours when asked ([FDA](https://www.fda.gov/food/food-safety-modernization-act-fsma/fsma-final-rule-requirements-additional-traceability-records-certain-foods), content current as of 4 November 2026).
 
-The rule does not require a blockchain. A shared ledger helps when several companies must keep one consistent record of the same lots without handing their data to one of them. Our [food safety blockchain](/service/blockchain-development-food-safety) page covers the rule's key data elements and the sortable spreadsheet in detail, and [blockchain development for agriculture](/industries/blockchain-development-agriculture) covers farm use cases beyond food safety. For soil carbon and regenerative claims, see [blockchain for regenerative agriculture](/service/blockchain-regenerative-agriculture).
+The rule does not require a blockchain. A shared ledger helps when several companies must keep one consistent record of the same lots without handing their data to one of them. Our [food safety blockchain](/services/blockchain-development-food-safety) page covers the rule's key data elements and the sortable spreadsheet in detail, and [blockchain development for agriculture](/industries/blockchain-development-agriculture) covers farm use cases beyond food safety. For soil carbon and regenerative claims, see [blockchain for regenerative agriculture](/services/blockchain-regenerative-agriculture).
 
 ## Colorado Rules That Shape the Design
 
@@ -173,7 +173,7 @@ How an engagement runs:
 3. **Specification:** data map, platform choice (usually a permissioned network such as Hyperledger Fabric or a private EVM network), governance rules and integrations.
 4. **Pilot build:** one process with a small set of partners, real data and agreed success criteria.
 5. **Launch:** smart contract code is independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** new partners, new record types and rule changes go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new partners, new record types and rule changes go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, keys, data and cloud accounts throughout.
 
@@ -184,11 +184,11 @@ Our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) lists a
 ## Related
 
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks in depth.
-- [Blockchain consulting](/service/blockchain-consulting) for a use case assessment on its own.
+- [Blockchain consulting](/services/blockchain-consulting) for a use case assessment on its own.
 - [Blockchain development for agriculture](/industries/blockchain-development-agriculture) for farm and food use cases.
 - [Blockchain development for energy](/industries/blockchain-development-energy) for energy records and certificates.
 - [Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for supplier networks.
-- [Food safety blockchain](/service/blockchain-development-food-safety) for FSMA 204 records.
+- [Food safety blockchain](/services/blockchain-development-food-safety) for FSMA 204 records.
 - [Enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) for pilot and platform ranges.
 
 ## FAQ

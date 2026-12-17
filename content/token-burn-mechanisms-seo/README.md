@@ -1,6 +1,6 @@
 # Token Burn Mechanisms (service depth page under token contracts): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/token-burn-mechanisms (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/token-burn-mechanisms (URL unchanged)
 **Prepared:** 8 December 2026
 **Status:** registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (13 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). Render-checked on the local dev server with 5 original images. Not browser-checked, committed or deployed.
 
@@ -12,7 +12,7 @@
 | `02-competitor-research.md` | 3 queries, 10 pages scored; vendor pages thin; gaps |
 | `03-keyword-research.md` | Primary "token burn mechanisms"; must-not-target list |
 | `04-audience-and-search-intent.md` | Segments; mixed intent |
-| `05-cannibalization-audit.md` | 16 related pages; keep-and-differentiate; **301 recommended for `/service/healthcare-token-burn-mechanisms`**; issues on other pages |
+| `05-cannibalization-audit.md` | 16 related pages; keep-and-differentiate; **301 recommended for `/services/healthcare-token-burn-mechanisms`**; issues on other pages |
 | `06-fact-check-and-evidence.md` | ~45 sourced facts with status; primary supply data; what was left out; company claims |
 | `07-content-strategy.md` | Positioning, structure, linking |
 | **`08-recommended-page-draft.md`** | **Metadata, plus a body identical to file 11** |

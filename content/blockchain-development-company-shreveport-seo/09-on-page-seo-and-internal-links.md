@@ -7,7 +7,7 @@
 | SEO title | Shreveport Blockchain Development Company \| Clickmasters | 56 chars; passes `check-titles` (≤561px) |
 | Meta description | Remote blockchain development for Shreveport-Bossier gas, healthcare and freight teams: royalty records, PHI kept off-chain, no local office. | 141 chars (≤152) |
 | H1 | Blockchain Development Company for Shreveport-Bossier: Gas Royalty Records, Healthcare Credentials and Freight Custody | Primary keyword at the start |
-| URL | /service/blockchain-development-company-shreveport | Unchanged |
+| URL | /services/blockchain-development-company-shreveport | Unchanged |
 | Canonical | Self | Set by the content page template |
 | OG image | og-blockchain-development-company-shreveport.webp (1200×630) | Generated |
 
@@ -36,18 +36,18 @@
 | Book a Free Strategy Call (×2) | /contact |
 | See where blockchain fits … (in-page) | #where-blockchain-fits-in-the-shreveport-bossier-economy |
 | blockchain development for energy | /industries/blockchain-development-energy |
-| healthcare data exchange blockchain | /service/healthcare-data-exchange-blockchain |
+| healthcare data exchange blockchain | /services/healthcare-data-exchange-blockchain |
 | blockchain development for logistics | /industries/blockchain-development-logistics |
 | blockchain development for healthcare | /industries/blockchain-development-healthcare |
 | blockchain technical due diligence | /tools/blockchain-technical-due-diligence |
-| Hyperledger Fabric | /service/hyperledger-fabric-network-setup |
+| Hyperledger Fabric | /services/hyperledger-fabric-network-setup |
 | blockchain architecture design | /process/blockchain-architecture-design |
 | smart contract audit process | /process/smart-contract-audit-process |
-| blockchain maintenance and support | /service/blockchain-post-launch-support |
+| blockchain maintenance and support | /services/blockchain-post-launch-support |
 | enterprise blockchain cost guide (×2) | /cost/enterprise-blockchain-cost |
 | Enterprise blockchain solutions | /services/enterprise-blockchain-solutions |
-| Blockchain consulting | /service/blockchain-consulting |
-| Blockchain development in Huntsville / in Fort Collins | /service/blockchain-development-company-huntsville, /service/blockchain-development-company-fort-collins |
+| Blockchain consulting | /services/blockchain-consulting |
+| Blockchain development in Huntsville / in Fort Collins | /services/blockchain-development-company-huntsville, /services/blockchain-development-company-fort-collins |
 
 16 distinct internal destinations. The legacy dead link `/blockchain-development-healthcare/` and the trailing-slash energy link are gone.
 

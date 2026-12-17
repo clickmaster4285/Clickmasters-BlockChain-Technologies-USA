@@ -10,7 +10,7 @@ Run 16 December 2026 against a local production build (`next build` + `next star
 | Title / meta / canonical / OG | As in 09; title 54 chars, meta 151 chars, canonical absolute, robots index,follow |
 | Headings | 1 H1, 16 H2, 15 H3 |
 | JSON-LD | Organization, WebSite, BreadcrumbList, BlogPosting (headline 86 chars, not truncated), FAQPage (8) |
-| Internal links | 51 unique paths on the page, all 200, including /service/crypto-exchange-regulatory-strategy |
+| Internal links | 51 unique paths on the page, all 200, including /services/crypto-exchange-regulatory-strategy |
 | Image files | 13 files (4 webp + 1920 webp + avif variants + OG), all 200 |
 | External links | 200: eCFR ×2, Federal Register ×2, FinCEN, EBA, trisa.dev, OpenVASP GitLab, intervasp.org. 403: 5 fatf-gafi.org URLs (bot blocking; URLs confirmed in fatf-gafi.org search results). 202: EUR-Lex (bot challenge; standard ELI URL) |
 | Sitemap | Listed in /sitemap-blogs.xml |

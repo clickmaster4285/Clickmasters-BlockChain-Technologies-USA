@@ -27,7 +27,7 @@ Not edited: `data/services.ts` (legacy entry now shadowed), `config/content-redi
 | Title / description | 59 chars / 155 chars |
 | FanPoll sketch | solc 0.8.28 + OpenZeppelin Contracts 5.4.0: 0 errors, 0 warnings (scratch folder outside repo) |
 | SEC release 33-11412 | PDF text read: fan tokens listed as a digital collectible example (p.17, fn 57 → socios.com, "could be classified as digital tools"); fractionalized collectibles (p.19); effective 23 March 2026 (p.1) |
-| **Render check** | `next dev` on port 3110 (port 3001 was another app), stopped afterwards by PID. `GET /service/blockchain-development-sports` → 200; new title, H1 and description; 12 content H2s in order; one `<main>`, no hidden streamed content; 1 FAQPage with 10 Questions; 1 BreadcrumbList; OG image is the new file; hero and 3 section images present; code block rendered; legacy strings ("SportsFanToken", "SportsMemorabiliaAuth", "proven models", "$1B+") absent |
+| **Render check** | `next dev` on port 3110 (port 3001 was another app), stopped afterwards by PID. `GET /services/blockchain-development-sports` → 200; new title, H1 and description; 12 content H2s in order; one `<main>`, no hidden streamed content; 1 FAQPage with 10 Questions; 1 BreadcrumbList; OG image is the new file; hero and 3 section images present; code block rendered; legacy strings ("SportsFanToken", "SportsMemorabiliaAuth", "proven models", "$1B+") absent |
 | Images | Hero, fan token table, ticket lifecycle and memorabilia diagrams inspected at 1920px: no overlaps or clipped text |
 | Forbidden claims (generated JSON) | 0: NDA, fixed price/quote/scope, awards, ratings, client names, team size, 24/7, uptime, STRATA, "compliant". "guarantee" appears once, in "did not guarantee entry" (FIFA fact) |
 

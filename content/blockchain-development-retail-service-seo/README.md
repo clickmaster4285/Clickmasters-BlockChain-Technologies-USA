@@ -1,6 +1,6 @@
-# /service/blockchain-development-retail: Consolidation Package
+# /services/blockchain-development-retail: Consolidation Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-retail (legacy `slug: "blockchain-development-retail"`, `data/services.ts` id 24, ~line 2587; one entry, no duplicate)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-retail (legacy `slug: "blockchain-development-retail"`, `data/services.ts` id 24, ~line 2587; one entry, no duplicate)
 **Prepared:** 8 December 2026
 **Status:** decision documented. **Lightweight package** (no content page, no draft). Nothing registered, no redirect added; no file outside this folder edited. The owner applies the redirect.
 
@@ -23,10 +23,10 @@
 
 | From | To | Type |
 |---|---|---|
-| `/service/blockchain-development-retail` | `/industries/blockchain-development-retail` | 301 |
+| `/services/blockchain-development-retail` | `/industries/blockchain-development-retail` | 301 |
 
 ```json
-"/service/blockchain-development-retail": "/industries/blockchain-development-retail"
+"/services/blockchain-development-retail": "/industries/blockchain-development-retail"
 ```
 
 Add to `config/content-redirects.json` → `redirects`. Retire the `data/services.ts` entry (id 24) so the listing and related cards stop linking to it.
@@ -35,11 +35,11 @@ Add to `config/content-redirects.json` → `redirects`. Retire the `data/service
 
 | # | Source | Line | Current | Action |
 |---|---|---|---|---|
-| 1 | `content/blockchain-development-retail-seo/11-page-content.md` | ~250 | "[Retail blockchain services overview](/service/blockchain-development-retail) for a short summary of the same services." | Self-link: **remove the item**; rebuild |
+| 1 | `content/blockchain-development-retail-seo/11-page-content.md` | ~250 | "[Retail blockchain services overview](/services/blockchain-development-retail) for a short summary of the same services." | Self-link: **remove the item**; rebuild |
 | 2 | `data/industries.js` | ~5433 | same bullet | **Remove the item** |
 | 3 | `data/content-pages/blockchain-development-retail.json` | generated | same bullet | Rebuild |
-| 4 | `config/title-overrides-2026.ts` | ~471 | `/service/blockchain-development-retail` title override | **Remove the override** |
-| 5 | `/service` listing, related cards | generated | — | Disappear when the entry is retired |
+| 4 | `config/title-overrides-2026.ts` | ~471 | `/services/blockchain-development-retail` title override | **Remove the override** |
+| 5 | `/services` listing, related cards | generated | — | Disappear when the entry is retired |
 
 Planning-doc mentions listed in file 05 §3 (note only).
 

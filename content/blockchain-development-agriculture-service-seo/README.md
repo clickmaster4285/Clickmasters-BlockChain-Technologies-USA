@@ -1,6 +1,6 @@
-# /service/blockchain-development-agriculture: Consolidation Package
+# /services/blockchain-development-agriculture: Consolidation Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-agriculture (legacy `slug: "blockchain-development-agriculture"`, `data/services.ts` id 20, ~line 2170; one entry)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-agriculture (legacy `slug: "blockchain-development-agriculture"`, `data/services.ts` id 20, ~line 2170; one entry)
 **Prepared:** 8 December 2026
 **Status:** decision documented. Lightweight package (no content page, no draft). Owner approved 301-redirecting service/industry twins; the redirect, entry retirement and link repointing are applied separately. No file outside this folder was edited.
 
@@ -17,28 +17,28 @@
 
 - Same slug, topic and commercial intent. The industry page says it expands the legacy page's three uses (traceability, parametric insurance, commodity trading) with corrections, and answers both legacy FAQs.
 - The legacy page's only unique content is unsourced figures ("10 days → minutes", "hours vs 60–90 days", "30–60 day payment cycle", "3 seconds"), "compliant" as a property ("FSMA compliance", "USDA-compliant") and "no fraud, zero processing cost".
-- Narrower intents stay with `/service/blockchain-regenerative-agriculture`, `/service/blockchain-development-food-safety`, `/service/commodity-tokenization` and the supply chain and insurance industry pages.
+- Narrower intents stay with `/services/blockchain-regenerative-agriculture`, `/services/blockchain-development-food-safety`, `/services/commodity-tokenization` and the supply chain and insurance industry pages.
 
 ## Redirect spec
 
 | From | To | Type |
 |---|---|---|
-| `/service/blockchain-development-agriculture` | `/industries/blockchain-development-agriculture` | 301 |
+| `/services/blockchain-development-agriculture` | `/industries/blockchain-development-agriculture` | 301 |
 
 ```json
-"/service/blockchain-development-agriculture": "/industries/blockchain-development-agriculture"
+"/services/blockchain-development-agriculture": "/industries/blockchain-development-agriculture"
 ```
 
-Add to `config/content-redirects.json` → `redirects` (lowercase, no trailing slash; destination is a live registered content page, not itself a key). Sitemap drops it automatically. Retire the `data/services.ts` entry (id 20) so the `/service` listing and related cards stop linking to it.
+Add to `config/content-redirects.json` → `redirects` (lowercase, no trailing slash; destination is a live registered content page, not itself a key). Sitemap drops it automatically. Retire the `data/services.ts` entry (id 20) so the `/services` listing and related cards stop linking to it.
 
 ## Inbound links to repoint
 
 | # | File:line | Current | Action |
 |---|---|---|---|
-| 1 | `content/blockchain-development-agriculture-seo/11-page-content.md:261` | "[Agriculture blockchain services overview](/service/blockchain-development-agriculture) for a short summary of the same services." (Related Services, industry page itself) | Self-link after redirect: **remove the item**; rebuild |
+| 1 | `content/blockchain-development-agriculture-seo/11-page-content.md:261` | "[Agriculture blockchain services overview](/services/blockchain-development-agriculture) for a short summary of the same services." (Related Services, industry page itself) | Self-link after redirect: **remove the item**; rebuild |
 | 2 | `data/industries.js:6123` | Same bullet | **Remove the item** |
 | 3 | `data/content-pages/blockchain-development-agriculture.json` | Generated | Rebuild |
-| 4 | `/service` listing, related cards (`lib/related-links.ts`) | Generated from `data/services.ts` | Disappear when entry retired |
+| 4 | `/services` listing, related cards (`lib/related-links.ts`) | Generated from `data/services.ts` | Disappear when entry retired |
 | 5 | `data/services.ts:5346`, `:5861`, `:7421` | Unrendered old-format `/blockchain-development-agriculture/` | Optional: `/industries/blockchain-development-agriculture` |
 | 6 | Planning docs (see file 05 §3) | Markdown | Note only |
 

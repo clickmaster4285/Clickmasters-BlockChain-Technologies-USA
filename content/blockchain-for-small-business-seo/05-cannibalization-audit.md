@@ -6,11 +6,11 @@
 
 | Page | Live title | Intent | Overlap with this page |
 |---|---|---|---|
-| `/service/blockchain-for-small-business` | Small Business Blockchain Use Cases \| Clickmasters | Service summary: four SMB use cases under $25,000 | **High: duplicate topic, conflicting advice.** It says "Do not build a crypto payment system" unless customers ask and there is a compliance plan, while this page priced a crypto payment build at $15k–$40k. Prices differ for the same use cases (loyalty $12k–$18k vs $25k–$60k; invoicing $8k–$15k vs $8k–$25k) |
+| `/services/blockchain-for-small-business` | Small Business Blockchain Use Cases \| Clickmasters | Service summary: four SMB use cases under $25,000 | **High: duplicate topic, conflicting advice.** It says "Do not build a crypto payment system" unless customers ask and there is a compliance plan, while this page priced a crypto payment build at $15k–$40k. Prices differ for the same use cases (loyalty $12k–$18k vs $25k–$60k; invoicing $8k–$15k vs $8k–$25k) |
 | `/industries/blockchain-development-retail` (upgraded) | Blockchain Development for Retail \| Clickmasters | Retail: authentication, tokenized loyalty, stablecoin checkout | **Medium–high** for loyalty and checkout. Retail owns brand-scale programs; this page owns owner-run businesses and links there |
 | `/industries/blockchain-development-agriculture` (upgraded) | Blockchain Development for Agriculture | Farm and food traceability | Medium for small-farm traceability; linked |
 | `/industries/blockchain-development-fintech` (upgraded) | Blockchain Development for FinTech | Stablecoin payments for fintechs | Low; linked for payout detail |
-| `/service/crypto-payment-gateway-development` | Crypto Payment Gateway \| Clickmasters | Custom gateway build | Low–medium; linked for businesses that outgrow processors |
+| `/services/crypto-payment-gateway-development` | Crypto Payment Gateway \| Clickmasters | Custom gateway build | Low–medium; linked for businesses that outgrow processors |
 | `/howto/how-to-accept-crypto-payments`, `/howto/how-to-integrate-crypto-payment-gateway`, `/listicles/best-crypto-payment-gateways`, `/faqs/crypto-payment-gateway-faq` | Guides | Informational | Medium for "accept crypto small business"; linked as supporting guides |
 | `/howto/how-to-build-blockchain-loyalty-program` | How to Build a Blockchain Loyalty Program | Informational | Medium for loyalty queries; linked |
 | `/case-studies/case-study-nft-loyalty-program-retail` | NFT Loyalty Program (labelled illustrative) | Illustrative case | Low; linked with "illustrative" in the anchor |
@@ -30,7 +30,7 @@
 | farm and food traceability | Agriculture page | Link |
 | stablecoin payouts for fintechs | FinTech page | Link |
 
-## 3. The duplicate `/service/blockchain-for-small-business`
+## 3. The duplicate `/services/blockchain-for-small-business`
 
 - Same topic; conflicting advice on crypto payments; different prices; its own "What SMBs should NOT build" section is closer to the evidence than the industry page was.
 - **Recommendation (not actioned):** align its prices and payment advice with this page, or retitle toward a service offer ("Small Business Blockchain Packages") and link here for the decision guide. Check Search Console before any 301. This page links to it once.

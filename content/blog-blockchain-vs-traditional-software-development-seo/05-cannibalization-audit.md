@@ -7,11 +7,11 @@
 | Page | Relationship | Handling on the post |
 |---|---|---|
 | `/comparison/blockchain-vs-traditional-database` (+ `-comprehensive`) | Owns "blockchain vs database", "when to use blockchain vs a database" | Linked from "When Traditional Software Is the Better Choice" and the data section; the post does not repeat its decision framework or benchmarks |
-| `/comparison/upgradeable-vs-immutable-smart-contracts`, `/service/smart-contract-upgrade-patterns` | Own upgrade-pattern depth | Linked from the immutability section; the post summarises patterns in one paragraph |
+| `/comparison/upgradeable-vs-immutable-smart-contracts`, `/services/smart-contract-upgrade-patterns` | Own upgrade-pattern depth | Linked from the immutability section; the post summarises patterns in one paragraph |
 | `/comparison/solidity-vs-rust-smart-contracts` | Owns language choice | Linked from languages section |
 | `/blogs/what-is-blockchain-development` | Owns "what is blockchain development" | Linked in intro and Related |
 | `/blogs/blockchain-development-cost-factors`, `/cost/blockchain-development-cost` | Own cost | Linked from the timelines and cost section |
-| `/process/smart-contract-audit-process`, `/service/blockchain-qa-testing-strategy`, `/process/crypto-wallet-key-management`, `/process/blockchain-architecture-design`, `/process` | Own process depth | Linked where each topic is mentioned |
+| `/process/smart-contract-audit-process`, `/services/blockchain-qa-testing-strategy`, `/process/crypto-wallet-key-management`, `/process/blockchain-architecture-design`, `/process` | Own process depth | Linked where each topic is mentioned |
 | Six service pages | Commercial targets | Anchors exact once (file 09) |
 
 ## 2. Overlap decision

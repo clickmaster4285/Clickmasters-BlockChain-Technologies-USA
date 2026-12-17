@@ -34,7 +34,7 @@ All checks 9 December 2026. "Read" = page or statute text read via fetch; "Searc
 | Do Kwon sentenced to 15 years, 11 December 2025, after guilty plea (August 2025) | Bloomberg 11 Dec 2025; DOJ SDNY release (search snippet; page did not render for fetch) | Search |
 | Worked mint (10 ETH at $3,000, 150%, liquidation at $2,250) | Arithmetic | Checked; labelled illustrative |
 | MintGuard sketch | solc 0.8.28 (npm `solc`), `@openzeppelin/contracts@5.4.0`, scratch folder outside repo | **Compiled: 0 errors, 0 warnings.** Labelled illustrative, not tested or audited |
-| Cost: collateral-backed stablecoin protocol $220,000–$420,000 incl. audit, 26–38 weeks | `data/costs.ts` (`defi-development-cost`, line 760), `/cost/defi-development-cost` | Copied from our cost guide; matches `/service/defi-development-company` |
+| Cost: collateral-backed stablecoin protocol $220,000–$420,000 incl. audit, 26–38 weeks | `data/costs.ts` (`defi-development-cost`, line 760), `/cost/defi-development-cost` | Copied from our cost guide; matches `/services/defi-development-company` |
 
 ## Hedged statements
 

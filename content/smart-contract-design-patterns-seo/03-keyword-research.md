@@ -28,11 +28,11 @@ What are smart contract design patterns? · What is checks-effects-interactions?
 
 | Keyword | Owner |
 |---|---|
-| smart contract upgrade patterns; UUPS vs transparent vs diamond decision; upgrade timelock set-up | `/calculators/smart-contract-upgrade-patterns` (also the legacy `/service/smart-contract-upgrade-patterns`, see file 10 §6) |
+| smart contract upgrade patterns; UUPS vs transparent vs diamond decision; upgrade timelock set-up | `/calculators/smart-contract-upgrade-patterns` (also the legacy `/services/smart-contract-upgrade-patterns`, see file 10 §6) |
 | upgradeable vs immutable smart contracts | `/comparison/upgradeable-vs-immutable-smart-contracts` |
 | smart contract security checklist; smart contract audit checklist; OWASP Smart Contract Top 10 mapping | `/tools/smart-contract-security-checklist` |
 | smart contract audit process; how audits run | `/process/smart-contract-audit-process` |
-| smart contract development services / company | `/service/smart-contract-development` |
+| smart contract development services / company | `/services/smart-contract-development` |
 | smart contract development cost | `/cost/smart-contract-development-cost` (starting points repeated and linked) |
 | DeFi protocol security | `/process/defi-protocol-security` |
 | smart contract vulnerabilities (list) | `/comparison/smart-contract-vulnerabilities` |

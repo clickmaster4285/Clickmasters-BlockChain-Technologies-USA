@@ -2,7 +2,7 @@
   "key": "asset-tokenization-multi-tranche-architecture",
   "source": "asset-tokenization-multi-tranche-architecture-seo/11-page-content.md",
   "h1": "Multi-Tranche Tokenization: Waterfall Smart Contract Architecture",
-  "path": "/service/asset-tokenization-multi-tranche-architecture",
+  "path": "/services/asset-tokenization-multi-tranche-architecture",
   "navLabel": "Multi-Tranche Tokenization",
   "kicker": "Asset Tokenization",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

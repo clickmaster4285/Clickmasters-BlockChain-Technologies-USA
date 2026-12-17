@@ -38,9 +38,9 @@
 |---|---|
 | blockchain development for agriculture, blockchain in agriculture, agriculture blockchain solutions | `/industries/blockchain-development-agriculture` |
 | farm / food traceability blockchain, organic certification blockchain, EUDR, crop insurance, grain trade | `/industries/blockchain-development-agriculture` |
-| food traceability, FSMA 204 | `/service/blockchain-development-food-safety`, `/industries/blockchain-development-supply-chain` |
+| food traceability, FSMA 204 | `/services/blockchain-development-food-safety`, `/industries/blockchain-development-supply-chain` |
 | carbon credit tokenization (platform), REC tokenization, "can you tokenize Verra carbon credits" | `/industries/blockchain-development-energy` |
-| commodity tokenization, carbon credit custody tokens | `/service/commodity-tokenization` |
+| commodity tokenization, carbon credit custody tokens | `/services/commodity-tokenization` |
 | enterprise blockchain cost | `/cost/enterprise-blockchain-cost` |
 | blockchain oracle integration | `/process/blockchain-oracle-integration` |
 

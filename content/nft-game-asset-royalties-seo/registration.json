@@ -2,7 +2,7 @@
   "key": "nft-game-asset-royalties",
   "source": "nft-game-asset-royalties-seo/11-page-content.md",
   "h1": "NFT Royalties for Game Assets: In-Game Markets, Creator Shares and ERC-2981",
-  "path": "/service/nft-game-asset-royalties",
+  "path": "/services/nft-game-asset-royalties",
   "navLabel": "NFT Royalties for Game Assets",
   "kicker": "GameFi",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

@@ -9,7 +9,7 @@
 | SEO title | Blockchain Development in West Palm Beach, FL \| Clickmasters | 60 chars; `check-titles` 0 over 561px. Rule 10 fallback: "West Palm Beach Blockchain Development Company \| Clickmasters" is 61 chars. Replaces the earlier override "Blockchain Development in West Palm Beach \| Clickmasters" |
 | Meta description | Remote blockchain development for West Palm Beach family offices, trustees and fund managers: one shared record per fund commitment, no local office. | 149 chars (≤152); ends "no local office" |
 | H1 | Blockchain Development Company for West Palm Beach: One Record per Fund Commitment, From Capital Call to Distribution | Primary keyword first |
-| URL | /service/blockchain-development-company-west-palm-beach | Unchanged |
+| URL | /services/blockchain-development-company-west-palm-beach | Unchanged |
 | Breadcrumb | Home › Services › Blockchain Development in West Palm Beach | One BreadcrumbList |
 | OG image | og-blockchain-development-company-west-palm-beach.webp (1200×630) | New |
 
@@ -38,19 +38,19 @@
 | #where-blockchain-fits-in-the-west-palm-beach-economy | Hero secondary CTA |
 | /industries/blockchain-development-healthcare | Economy table (aerospace/healthcare row) |
 | /tools/blockchain-technical-due-diligence | How We Build It (takeover) |
-| /service/hyperledger-fabric-network-setup | Specification step |
+| /services/hyperledger-fabric-network-setup | Specification step |
 | /process/blockchain-architecture-design | Specification step |
 | /process/smart-contract-audit-process | Launch step |
-| /service/blockchain-post-launch-support | After launch step |
+| /services/blockchain-post-launch-support | After launch step |
 | /cost/enterprise-blockchain-cost | Cost ×1, Related |
 | /industries/blockchain-development-finance | Related |
-| /service/asset-tokenization-platform | Related, FAQ 7 |
+| /services/asset-tokenization-platform | Related, FAQ 7 |
 | /industries/blockchain-development-legal | Related |
 | /services/enterprise-blockchain-solutions | Related |
-| /service/blockchain-consulting | Related |
+| /services/blockchain-consulting | Related |
 | Ten city pages (Fort Lauderdale, Tallahassee, Augusta, Chattanooga, Knoxville, Corpus Christi, Laredo, Shreveport, Huntsville, Fort Collins) | Related |
 
-24 internal pages plus the hero anchor. **Not linked:** `/locations/blockchain-development-miami` (Florida money services error), `/service/blockchain-private-equity-venture-capital` (legacy, unsourced market claims).
+24 internal pages plus the hero anchor. **Not linked:** `/locations/blockchain-development-miami` (Florida money services error), `/services/blockchain-private-equity-venture-capital` (legacy, unsourced market claims).
 
 ## External links (primary, dated)
 

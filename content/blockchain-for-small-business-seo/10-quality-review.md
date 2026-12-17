@@ -86,7 +86,7 @@ File 02 used its own rubric. Best agency page: **PixelPlex cost guide, 78/100** 
 
 ## 7. Unresolved issues
 
-- `/service/blockchain-for-small-business` still advises differently and quotes different prices (file 05): align or retitle.
+- `/services/blockchain-for-small-business` still advises differently and quotes different prices (file 05): align or retitle.
 - Template "related guides" card still shows the "$1.2M annual saving" case-study title.
 - Promotional rates (Stripe 0.8% to 1 Jan 2027; PayPal 0.99% to 31 Jul 2027) will expire; BitPay and Coinbase Business fees not verified.
 - Duplicate BreadcrumbList; inbound links pending; Core Web Vitals not measured.

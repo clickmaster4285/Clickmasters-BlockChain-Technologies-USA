@@ -35,22 +35,22 @@ Uses only facts already visible on the page or in the existing markup. `areaServ
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/blockchain-consulting#webpage",
-      "url": "https://clickmastersblockchaintechnologies.com/service/blockchain-consulting",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/blockchain-consulting#webpage",
+      "url": "https://clickmastersblockchaintechnologies.com/services/blockchain-consulting",
       "name": "Blockchain Consulting Services: Feasibility, Platform & Vendor",
       "description": "Blockchain consulting for feasibility, platform selection, architecture planning and vendor evaluation. See deliverables, a sample assessment and how fees are set.",
       "inLanguage": "en-US",
       "isPartOf": { "@id": "https://clickmastersblockchaintechnologies.com/#website" },
-      "breadcrumb": { "@id": "https://clickmastersblockchaintechnologies.com/service/blockchain-consulting#breadcrumb" },
-      "mainEntity": { "@id": "https://clickmastersblockchaintechnologies.com/service/blockchain-consulting#service" }
+      "breadcrumb": { "@id": "https://clickmastersblockchaintechnologies.com/services/blockchain-consulting#breadcrumb" },
+      "mainEntity": { "@id": "https://clickmastersblockchaintechnologies.com/services/blockchain-consulting#service" }
     },
     {
       "@type": "Service",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/blockchain-consulting#service",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/blockchain-consulting#service",
       "name": "Blockchain Consulting Services",
       "serviceType": "Blockchain consulting",
       "description": "Consulting to assess blockchain feasibility, compare network types and platforms, plan architecture and review vendor proposals, delivered as written recommendations. Implementation is scoped separately.",
-      "url": "https://clickmastersblockchaintechnologies.com/service/blockchain-consulting",
+      "url": "https://clickmastersblockchaintechnologies.com/services/blockchain-consulting",
       "provider": { "@id": "https://clickmastersblockchaintechnologies.com/#organization" },
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
@@ -65,11 +65,11 @@ Uses only facts already visible on the page or in the existing markup. `areaServ
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/blockchain-consulting#breadcrumb",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/blockchain-consulting#breadcrumb",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://clickmastersblockchaintechnologies.com/" },
         { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://clickmastersblockchaintechnologies.com/service" },
-        { "@type": "ListItem", "position": 3, "name": "Blockchain consulting", "item": "https://clickmastersblockchaintechnologies.com/service/blockchain-consulting" }
+        { "@type": "ListItem", "position": 3, "name": "Blockchain consulting", "item": "https://clickmastersblockchaintechnologies.com/services/blockchain-consulting" }
       ]
     }
   ]
@@ -88,7 +88,7 @@ If kept, regenerate it from the final visible FAQ text (file 08, "Questions befo
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "@id": "https://clickmastersblockchaintechnologies.com/service/blockchain-consulting#faq",
+  "@id": "https://clickmastersblockchaintechnologies.com/services/blockchain-consulting#faq",
   "mainEntity": [
     {
       "@type": "Question",

@@ -32,7 +32,7 @@ Not edited: `data/services.ts`, `config/content-redirects.json`, `content/blockc
 | External citations | eCFR, Federal Register and FinCEN fetched (text read); Cornell LII read; FATF 403 to bots; ilga.gov, Texas and Washington statute sites refused connections (content confirmed via copies, marked "verify" in file 06) |
 | **Render check** | **Not run.** No dev server was running and, per instructions, none was started |
 
-To finish the render check: request `/service/crypto-exchange-kyc-aml` and confirm 200, the H1, 15 H2 anchors plus template sections, FAQPage with 10 questions, a single BreadcrumbList, the new OG image and the absence of the legacy blocks ("Pipeline Stages", the TypeScript samples, "SAR Filing Triggers").
+To finish the render check: request `/services/crypto-exchange-kyc-aml` and confirm 200, the H1, 15 H2 anchors plus template sections, FAQPage with 10 questions, a single BreadcrumbList, the new OG image and the absence of the legacy blocks ("Pipeline Stages", the TypeScript samples, "SAR Filing Triggers").
 
 ## 3. SEO SCORE (editorial rubric, not a tool score)
 
@@ -70,8 +70,8 @@ To finish the render check: request `/service/crypto-exchange-kyc-aml` and confi
 
 - **`/cost/crypto-exchange-development-cost` (`data/costs.ts` ~422–522):** two different KYC figures ($20,000–$50,000 component vs "$20,000–$40,000 development cost" for provider integration), unsourced per-verification fees ("$1–$5", "$0.50–$5"), vendor names presented as the build ("Jumio KYC integration", "Chainalysis … automated SAR flag generation") in a worked example that reads as a client project, and "compliance retrofitting … 40–60%" / "50–80%" figures with no source.
 - **`/hire/how-to-set-up-crypto-exchange-us-compliance` (`data/hire.js` ~215):** "49 states require MTLs (Montana exempts most crypto)", "California: 12–18 months" (pre-DFAL), "takes 1 hour", vendor prices ("$2–$5/verification", "$50,000–$250,000/year"), "SAR/CTR filing system" for a crypto-only exchange. Unsourced; should link this page and the AML page.
-- **`/service/crypto-exchange-development` (07 line 306):** `[CONFIRM: which providers ClickMasters has integrated…]` marker still in source; anchor on line 307 could become "crypto exchange KYC integration".
-- **`/service/biometric-wallet-authentication`:** BIPA FAQ mentions KYC selfies without linking here (09 §6).
+- **`/services/crypto-exchange-development` (07 line 306):** `[CONFIRM: which providers ClickMasters has integrated…]` marker still in source; anchor on line 307 could become "crypto exchange KYC integration".
+- **`/services/biometric-wallet-authentication`:** BIPA FAQ mentions KYC selfies without linking here (09 §6).
 - **`data/services.ts`:** the duplicate `crypto-exchange-kyc-aml` entry noted in file 01 is no longer present (one entry, line 2219, on 8 Dec 2026); the remaining legacy entry is now shadowed by the content page.
 
 ## 7. Re-verify dates

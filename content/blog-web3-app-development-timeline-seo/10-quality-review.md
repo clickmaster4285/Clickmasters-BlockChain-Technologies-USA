@@ -3,7 +3,7 @@
 ## Content
 - Word count: ~2,750 words of body text (markdown syntax excluded, Sources/Related/CTA excluded); 2,909 raw tokens. Target 2,000–2,800: met.
 - One H1, 14 H2 sections, 8 phase H3s, 8 FAQs.
-- No invented ClickMasters pricing, client results, case studies, statistics, guarantees or capabilities. Timeline ranges match /process and /service/web3-mobile-app-development; the 16-week schedule is labelled illustrative.
+- No invented ClickMasters pricing, client results, case studies, statistics, guarantees or capabilities. Timeline ranges match /process and /services/web3-mobile-app-development; the 16-week schedule is labelled illustrative.
 - External facts cite primary sources (see 06).
 
 ## Technical (local production build, `next start` on port 3110)
@@ -23,7 +23,7 @@
 | Images (all variants) and all 55 internal hrefs on the page | 200 |
 | /blogs listing | links to the post |
 | Sitemap | listed in /sitemap-blogs.xml |
-| /service/web3-development-company | still 200 |
+| /services/web3-development-company | still 200 |
 | Duplicate routes | none (only new path in paths.json) |
 
 ## Open items

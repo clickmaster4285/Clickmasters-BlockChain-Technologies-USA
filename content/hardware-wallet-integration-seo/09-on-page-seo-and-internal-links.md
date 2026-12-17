@@ -7,7 +7,7 @@
 | SEO title | Hardware Wallet Integration: Ledger, Trezor \| Clickmasters | 58 |
 | Meta description | Hardware wallet integration for wallets, exchanges and dApps: Ledger DMK, Trezor Connect 10, QR signers, PSBT and ERC-7730 clear signing. | 137 |
 | H1 | Hardware Wallet Integration: Ledger, Trezor and QR Signers, With Clear Signing | 78 |
-| URL | /service/hardware-wallet-integration (unchanged) | — |
+| URL | /services/hardware-wallet-integration (unchanged) | — |
 | Breadcrumb | Home › Services › Hardware Wallet Integration | — |
 | Kicker / navLabel | Crypto Wallet Development / Hardware Wallet Integration | — |
 | OG image | /images/hardware-wallet-integration/og-hardware-wallet-integration.webp | 1200×630 |
@@ -29,11 +29,11 @@ Depth page under What We Do › Crypto Wallet Development. No nav item and no pi
 
 ## 5. Internal links (13 unique paths in body, all 200 on 8 Dec 2026; 54 unique hrefs incl. site chrome, all 200)
 
-/contact; /service/dapp-development; /process/crypto-wallet-key-management; /comparison/multisig-vs-hardware-vs-mpc-wallet; /service/crypto-exchange-cold-storage; /partners/blockchain-partner-fireblocks; /comparison/custodial-vs-non-custodial-wallet; /tools/blockchain-technical-due-diligence; /process/smart-contract-audit-process; /service/blockchain-post-launch-support; /cost/crypto-wallet-development-cost; /service/crypto-wallet-development; /howto/how-to-build-crypto-wallet.
+/contact; /services/dapp-development; /process/crypto-wallet-key-management; /comparison/multisig-vs-hardware-vs-mpc-wallet; /services/crypto-exchange-cold-storage; /partners/blockchain-partner-fireblocks; /comparison/custodial-vs-non-custodial-wallet; /tools/blockchain-technical-due-diligence; /process/smart-contract-audit-process; /services/blockchain-post-launch-support; /cost/crypto-wallet-development-cost; /services/crypto-wallet-development; /howto/how-to-build-crypto-wallet.
 
-**Inbound (existing):** `/service/crypto-wallet-development` (×3–4, "hardware wallet integration" / "Hardware wallet connectivity"), `/solution` ("Hardware wallet integration"), `/comparison/multisig-vs-hardware-vs-mpc-wallet` ("hardware wallet integration"), related cards on key management, how-to and biometric pages.
+**Inbound (existing):** `/services/crypto-wallet-development` (×3–4, "hardware wallet integration" / "Hardware wallet connectivity"), `/solution` ("Hardware wallet integration"), `/comparison/multisig-vs-hardware-vs-mpc-wallet` ("hardware wallet integration"), related cards on key management, how-to and biometric pages.
 
-**Recommended inbound change:** if `/service/hardware-wallet-dapp-integration` is consolidated, repoint `/service/dapp-development`'s "hardware wallet integration for dApps" link here.
+**Recommended inbound change:** if `/services/hardware-wallet-dapp-integration` is consolidated, repoint `/services/dapp-development`'s "hardware wallet integration for dApps" link here.
 
 **External (40 unique, 42 links):** Ledger ×9, Trezor ×7, GitHub (vendors, BIPs, registry) ×10, eips.ethereum.org ×3, npm ×3, FBI, Safe, NIST, MDN, WHATWG, caniuse ×2, MetaMask, Reown, WalletConnect, GridPlus docs. Primary sources only.
 

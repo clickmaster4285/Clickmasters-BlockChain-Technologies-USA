@@ -1,13 +1,13 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: service depth page under /service/crypto-wallet-development (no nav item; not a pillar child). The wallet hub links here twice ("push notifications via APNs and FCM", "push notifications") and its linking plan (crypto-wallet-development-seo/08 ~23) names this URL the "Satellite feature page"; /service/web3-mobile-app-development links here from its backend section ("push notifications for crypto wallets"); /service/biometric-wallet-authentication and /service/social-recovery-wallet link here for alerts.
+Page type: service depth page under /services/crypto-wallet-development (no nav item; not a pillar child). The wallet hub links here twice ("push notifications via APNs and FCM", "push notifications") and its linking plan (crypto-wallet-development-seo/08 ~23) names this URL the "Satellite feature page"; /services/web3-mobile-app-development links here from its backend section ("push notifications for crypto wallets"); /services/biometric-wallet-authentication and /services/social-recovery-wallet link here for alerts.
 SEO title: Crypto Wallet Push Notifications | Clickmasters
 Meta description: Crypto wallet push notifications: on-chain event monitoring, APNs and FCM delivery, reorg-safe transaction alerts, security alerts and private payloads.
-URL: /service/crypto-wallet-push-notifications
+URL: /services/crypto-wallet-push-notifications
 Breadcrumb: Home › Services › Crypto Wallet Push Notifications
 Primary keyword: crypto wallet push notifications (secondary: crypto wallet notifications, wallet transaction alerts, blockchain push notifications, web3 push notifications, crypto transaction notifications, wallet security alerts, APNs and FCM for crypto wallets, address activity webhook, push notification privacy for wallets, Push Protocol / WalletConnect Notify alternatives)
-Not targeted (owned elsewhere): "crypto wallet development" (/service/crypto-wallet-development), "Web3 mobile app development" (/service/web3-mobile-app-development), "social recovery wallet" (/service/social-recovery-wallet), "biometric wallet authentication" / "passkey wallet" (/service/biometric-wallet-authentication), "hardware wallet integration" (/service/hardware-wallet-integration), "blockchain monitoring and alerting" for protocol operators (/howto/how-to-set-up-blockchain-monitoring), "blockchain maintenance and support" / "smart contract monitoring" (/service/blockchain-post-launch-support), "crypto wallet key management" (/process/crypto-wallet-key-management), "crypto wallet development cost" (/cost/crypto-wallet-development-cost).
+Not targeted (owned elsewhere): "crypto wallet development" (/services/crypto-wallet-development), "Web3 mobile app development" (/services/web3-mobile-app-development), "social recovery wallet" (/services/social-recovery-wallet), "biometric wallet authentication" / "passkey wallet" (/services/biometric-wallet-authentication), "hardware wallet integration" (/services/hardware-wallet-integration), "blockchain monitoring and alerting" for protocol operators (/howto/how-to-set-up-blockchain-monitoring), "blockchain maintenance and support" / "smart contract monitoring" (/services/blockchain-post-launch-support), "crypto wallet key management" (/process/crypto-wallet-key-management), "crypto wallet development cost" (/cost/crypto-wallet-development-cost).
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch (smart contract code only), four ways to work, written scope and estimate after a first call. No wallet clients or past projects claimed; every named vendor, protocol and wallet is a public example with no relationship. Price: one labelled starting point copied from /cost/crypto-wallet-development-cost; no published figure exists for a notification service alone, so none is given. Not used: client names, NDA, fixed price, 24/7, uptime, SLA, awards, "compliant". Not legal advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
@@ -23,7 +23,7 @@ Company claims: approved "since 2022", "1,000+ projects", US focus, one project 
 
 > - **Who this is for:** product and engineering leads at self-custody wallets, fintech and consumer apps with a wallet inside, and teams whose current alerts are late, duplicated or missing.
 > - **The short version:** watch the chain on a server, decide per alert type when a transaction counts as real, send a short alert that names no amounts or addresses, and fill in the details on the device. Keep the address-to-device table as private as the keys.
-> - **What this page is not:** a guide to building the whole wallet (see our [crypto wallet development services](/service/crypto-wallet-development)) or to monitoring a protocol's own contracts (see [how to set up blockchain monitoring](/howto/how-to-set-up-blockchain-monitoring)). Nothing here is legal advice.
+> - **What this page is not:** a guide to building the whole wallet (see our [crypto wallet development services](/services/crypto-wallet-development)) or to monitoring a protocol's own contracts (see [how to set up blockchain monitoring](/howto/how-to-set-up-blockchain-monitoring)). Nothing here is legal advice.
 
 ---
 
@@ -46,7 +46,7 @@ A transfer alert then runs in four steps:
 3. The push sender sends each of their devices a short alert.
 4. The app fetches the transaction details from your API and shows them once the user opens it.
 
-The same pipeline carries security alerts from your own contracts, for example a recovery started on a [social recovery wallet](/service/social-recovery-wallet), where a delay protects the owner only if the alert reaches them.
+The same pipeline carries security alerts from your own contracts, for example a recovery started on a [social recovery wallet](/services/social-recovery-wallet), where a delay protects the owner only if the alert reaches them.
 
 ## Which Alerts a Wallet Should Send
 
@@ -273,7 +273,7 @@ How an engagement runs:
 3. **Build and integration:** watcher or webhook integration, processor, queue, push sender, app handlers and permission flow.
 4. **Testing:** reorgs on a test network, duplicate and out-of-order webhooks, dead registrations, permission refusals, poisoning transfers, and users with many devices and addresses.
 5. **Launch:** gradual rollout with delivery and error dashboards. If the work adds or changes smart contract events, that contract code is independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** platform changes such as the FCM move to installation IDs, provider changes and new chains go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** platform changes such as the FCM move to installation IDs, provider changes and new chains go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the push credentials and the notification data throughout.
 
@@ -289,12 +289,12 @@ Notifications are one part of such a build. Adding or fixing them in an existing
 
 ## Related
 
-- [Crypto wallet development](/service/crypto-wallet-development) for the full wallet build.
-- [Web3 mobile app development](/service/web3-mobile-app-development) for the iOS and Android app around the wallet.
-- [Social recovery wallet](/service/social-recovery-wallet) for guardian recovery, whose delay depends on alerts.
-- [Biometric wallet authentication](/service/biometric-wallet-authentication) for passkey signers and new-device sign-in.
+- [Crypto wallet development](/services/crypto-wallet-development) for the full wallet build.
+- [Web3 mobile app development](/services/web3-mobile-app-development) for the iOS and Android app around the wallet.
+- [Social recovery wallet](/services/social-recovery-wallet) for guardian recovery, whose delay depends on alerts.
+- [Biometric wallet authentication](/services/biometric-wallet-authentication) for passkey signers and new-device sign-in.
 - [How to set up blockchain monitoring](/howto/how-to-set-up-blockchain-monitoring) for monitoring your own contracts as an operator.
-- [Blockchain maintenance and support](/service/blockchain-post-launch-support) for running the system after launch.
+- [Blockchain maintenance and support](/services/blockchain-post-launch-support) for running the system after launch.
 - [Custodial vs non-custodial wallet](/comparison/custodial-vs-non-custodial-wallet) for the custody choice behind the wallet.
 
 ## FAQ

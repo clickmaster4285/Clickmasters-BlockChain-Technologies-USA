@@ -22,7 +22,7 @@
 - Sibling pillars: engineering, Web3, advisory, planning, businesses, /industries.
 - Down: audit process, security checklist tool, /process, /hire, comparisons, questions listicle, best companies listicle, case studies, example engagements.
 - Nav: "Our Difference" heading → this page.
-- Next sibling: **Quality & Outcomes** pillar (`/service/blockchain-quality-outcomes`); cross-link both ways once it is live.
+- Next sibling: **Quality & Outcomes** pillar (`/services/blockchain-quality-outcomes`); cross-link both ways once it is live.
 
 ## Maintenance
 

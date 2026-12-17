@@ -7,7 +7,7 @@ Meta description: Crypto AML red flags from FATF and FinCEN, mapped to the data,
 URL: /blogs/crypto-aml-red-flags
 Breadcrumb: Home › Blog › Crypto AML Red Flags
 Primary keyword: crypto AML red flags (secondary: cryptocurrency money laundering red flags, virtual asset red flag indicators, crypto suspicious activity indicators, crypto transaction monitoring rules)
-Supports: /service/crypto-exchange-aml-compliance (keeps "crypto exchange AML compliance" and "crypto exchange transaction monitoring"); /service/crypto-exchange-kyc-aml keeps KYC terms.
+Supports: /services/crypto-exchange-aml-compliance (keeps "crypto exchange AML compliance" and "crypto exchange transaction monitoring"); /services/crypto-exchange-kyc-aml keeps KYC terms.
 Author: Clickmasters Blockchain Team · Published 11 December 2026
 No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2022" and "1,000+ projects". No thresholds are invented: rule parameters are shown as settings the compliance officer chooses. ClickMasters is an engineering firm, not a law firm or compliance provider.
 -->
@@ -16,7 +16,7 @@ No [CONFIRM] items are in this file. Company claims are limited to the approved 
 
 **Crypto AML red flags are signs that a customer, wallet or transaction may be linked to money laundering, sanctions evasion, fraud or other crime: a deposit withdrawn minutes later with no trading, funds that passed through a mixer, accounts sharing one device, or transfers to an exchange in a high-risk jurisdiction. A single red flag is a reason to look, not proof. An exchange's job is to detect each flag reliably, review it, and decide whether the facts add up to a suspicious activity report.**
 
-Regulators publish red flags as lists. They do not tell you what data a flag needs, how a rule should catch it or what an analyst should check first. This guide does that. It maps the main FATF and FinCEN crypto red flags to the data, the detection logic and the first review question for each, shows how one flag becomes a tested monitoring rule, and follows an alert through to the US SAR deadline. It is written for compliance officers, MLROs and the engineers who build [crypto exchange AML compliance systems](/service/crypto-exchange-aml-compliance).
+Regulators publish red flags as lists. They do not tell you what data a flag needs, how a rule should catch it or what an analyst should check first. This guide does that. It maps the main FATF and FinCEN crypto red flags to the data, the detection logic and the first review question for each, shows how one flag becomes a tested monitoring rule, and follows an alert through to the US SAR deadline. It is written for compliance officers, MLROs and the engineers who build [crypto exchange AML compliance systems](/services/crypto-exchange-aml-compliance).
 
 > - **The sources:** FATF's 2020 virtual asset red flag report (six categories), FinCEN's 2019 crypto advisory (30 red flags) and later FinCEN alerts, plus OFAC's sanctions guidance.
 > - **The rule of thumb:** a red flag becomes useful only when it has data behind it, a written rule, an owner and a test set.
@@ -89,7 +89,7 @@ The tables below follow FATF's six categories and add the FinCEN flags that fit 
 | Red flag | Data needed | Detection logic | First review question |
 |---|---|---|---|
 | Several accounts sharing one device, IP address, bank account or withdrawal address | Device fingerprint, IP, payment instruments, withdrawal addresses | Graph links between accounts above a set count | Is one person running several accounts to get around limits? |
-| Incomplete, inconsistent or falsified KYC information | Onboarding records, document checks, later profile changes | Verification failures, document edits or repeated attempts with different details | Is the identity genuine? See our [crypto exchange KYC/AML integration](/service/crypto-exchange-kyc-aml) guide for onboarding checks |
+| Incomplete, inconsistent or falsified KYC information | Onboarding records, document checks, later profile changes | Verification failures, document edits or repeated attempts with different details | Is the identity genuine? See our [crypto exchange KYC/AML integration](/services/crypto-exchange-kyc-aml) guide for onboarding checks |
 | Customer profile that does not fit the activity, for example an older or inexperienced user suddenly sending large amounts to a new wallet | KYC profile, account age, behavior history | Outbound volume to a never-seen address far above the customer's past range | Could the customer be a scam victim or a money mule rather than a launderer? |
 | Many unrelated senders paying one account, or one account paying many recipients | Counterparty graph, deposit sources | Number of distinct senders or recipients per account above a set level | Is this a peer-to-peer trading business operating without registration? |
 
@@ -152,7 +152,7 @@ tests:
   must_not_fire: [normal-active-trader-01]
 ```
 
-Two design choices decide whether a rule like this works in production. First, **when** it runs: a rule that evaluates withdrawals after they are signed can only report, while one that runs before signing can also hold. Second, **what it remembers**: the rule needs rolling sums and linked-account data ready in milliseconds, which means the compliance service reads the same event stream as the ledger. Our [crypto exchange AML compliance](/service/crypto-exchange-aml-compliance#how-an-exchange-aml-compliance-engine-fits-together) page shows how that engine fits beside the [matching engine](/process/crypto-exchange-matching-engine) and wallet services.
+Two design choices decide whether a rule like this works in production. First, **when** it runs: a rule that evaluates withdrawals after they are signed can only report, while one that runs before signing can also hold. Second, **what it remembers**: the rule needs rolling sums and linked-account data ready in milliseconds, which means the compliance service reads the same event stream as the ledger. Our [crypto exchange AML compliance](/services/crypto-exchange-aml-compliance#how-an-exchange-aml-compliance-engine-fits-together) page shows how that engine fits beside the [matching engine](/process/crypto-exchange-matching-engine) and wallet services.
 
 ## The Data Each Red Flag Needs
 
@@ -166,7 +166,7 @@ Most monitoring gaps are data gaps. A rule cannot detect shared devices if devic
 | Device, IP and login data | Linked accounts, Tor and VPN use, location mismatch, account takeover | Security and compliance keep separate logs that are never joined |
 | Travel Rule messages | Missing or inconsistent originator data, counterparty identity | Messages are stored but not fed back into monitoring |
 
-The ledger is the anchor: every other source has to join to it by customer, account and transaction. That is an architecture decision made early in [crypto exchange development](/service/crypto-exchange-development), and it is much harder to retrofit. Blockchain analytics usually comes from a provider such as Chainalysis, TRM Labs or Elliptic; these are examples, not endorsements, and no provider's risk score replaces your own rule logic and review.
+The ledger is the anchor: every other source has to join to it by customer, account and transaction. That is an architecture decision made early in [crypto exchange development](/services/crypto-exchange-development), and it is much harder to retrofit. Blockchain analytics usually comes from a provider such as Chainalysis, TRM Labs or Elliptic; these are examples, not endorsements, and no provider's risk score replaces your own rule logic and review.
 
 ## From Alert to SAR: What Happens After a Red Flag Fires
 
@@ -185,7 +185,7 @@ Three things sit alongside this process:
 - **Confidentiality:** an MSB may not disclose a SAR or any information that would reveal one exists. Case tools must limit who can see SAR status, and customer-facing staff must not reveal it.
 - **Sanctions are a separate duty:** if a red flag turns out to be a sanctions match, OFAC rules apply whether or not a SAR is filed. OFAC says blocked virtual currency must be reported within 10 business days and annually after that while it stays blocked, and that obligations are the same for digital and fiat currency ([OFAC FAQs](https://ofac.treasury.gov/faqs/topic/1626)).
 
-Our service page describes how we build [SAR case management](/service/crypto-exchange-aml-compliance#sar-case-management-from-alert-to-filing) around this flow. We build and maintain the tools; your compliance officer makes every filing decision.
+Our service page describes how we build [SAR case management](/services/crypto-exchange-aml-compliance#sar-case-management-from-alert-to-filing) around this flow. We build and maintain the tools; your compliance officer makes every filing decision.
 
 ## Tuning Red Flag Rules Without Hiding Risk
 
@@ -198,7 +198,7 @@ A rule that fires on every customer gets ignored. A rule tuned until it never fi
 - **Look for false negatives.** Sample closed cases, law enforcement requests and external tips, and ask which rule should have caught them. This is where new rules come from.
 - **Keep a change log.** Every setting change records who approved it, when, why and what the back-test showed. Examiners ask for this, and it protects the analysts who tune the rules.
 
-If your existing monitoring already has a backlog nobody can clear, start with the data checks in the previous section before touching thresholds. Our [AML compliance service](/service/crypto-exchange-aml-compliance#faq) covers how we review and fix inherited setups.
+If your existing monitoring already has a backlog nobody can clear, start with the data checks in the previous section before touching thresholds. Our [AML compliance service](/services/crypto-exchange-aml-compliance#faq) covers how we review and fix inherited setups.
 
 ## Red Flags That Changed After 2020
 
@@ -280,10 +280,10 @@ Collected and checked 11 December 2026.
 
 ## Related Guides and Services
 
-- [Crypto exchange AML compliance](/service/crypto-exchange-aml-compliance): monitoring, screening, Travel Rule and SAR case systems we build for exchanges
-- [Crypto exchange KYC/AML integration](/service/crypto-exchange-kyc-aml): onboarding, identity checks and the customer data red flag rules depend on
-- [Crypto exchange regulatory strategy](/service/crypto-exchange-regulatory-strategy): FinCEN registration and state licensing planning
-- [Crypto exchange development](/service/crypto-exchange-development): the exchange architecture that compliance data comes from
+- [Crypto exchange AML compliance](/services/crypto-exchange-aml-compliance): monitoring, screening, Travel Rule and SAR case systems we build for exchanges
+- [Crypto exchange KYC/AML integration](/services/crypto-exchange-kyc-aml): onboarding, identity checks and the customer data red flag rules depend on
+- [Crypto exchange regulatory strategy](/services/crypto-exchange-regulatory-strategy): FinCEN registration and state licensing planning
+- [Crypto exchange development](/services/crypto-exchange-development): the exchange architecture that compliance data comes from
 - [Cross-chain bridge architecture](/process/cross-chain-bridge-architecture): how bridges work, and why chain-hopping is hard to trace
 - [Blockchain regulatory glossary](/glossary/regulatory-glossary): MSB, SAR, VASP, OFAC and other terms
 - [US blockchain regulations](/listicles/us-blockchain-regulations-complete): the wider US rulebook
@@ -293,6 +293,6 @@ Collected and checked 11 December 2026.
 
 Tell us which assets, products and states you serve, which analytics and Travel Rule providers you use, and where your alert queue hurts today. A solution architect will show you where each red flag rule should sit in your architecture and what data it needs. Your compliance officer keeps every rule decision and every filing.
 
-**[Book a Free Strategy Call](/contact)** · [See our AML compliance systems](/service/crypto-exchange-aml-compliance)
+**[Book a Free Strategy Call](/contact)** · [See our AML compliance systems](/services/crypto-exchange-aml-compliance)
 
 *This guide is general information, current to 11 December 2026. It is not legal advice. Clickmasters Blockchain Technologies is an engineering firm, not a law firm or compliance provider, building blockchain systems since 2022.*

@@ -38,7 +38,7 @@
 
 1. **Confirm device scope:** the page says "we integrate devices such as Ledger, Trezor, Keystone and GridPlus Lattice1". The site already states Ledger and Trezor support; confirm Keystone (QR) and Lattice1 are in scope, or drop them from the answer and FAQ 2.
 2. **Confirm service scope:** the page offers migration of existing integrations (LedgerJS → DMK, Trezor Connect 10) and ERC-7730 descriptor work. Remove if the company disagrees.
-3. **Consolidate `/service/hardware-wallet-dapp-integration`** (file 05 §1): same head term, Ledger Connect Kit code, unsourced statistics. Recommend a 301 to this page and repointing the `/service/dapp-development` link.
+3. **Consolidate `/services/hardware-wallet-dapp-integration`** (file 05 §1): same head term, Ledger Connect Kit code, unsourced statistics. Recommend a 301 to this page and repointing the `/services/dapp-development` link.
 4. **Re-check dates:** Ledger's LedgerJS end-of-support details, Trezor Connect 10.x point releases, ERC-7730 status (Draft), Trezor Suite WalletConnect status, NIST CMVP historical-list date (21 vs 22 Sept 2026).
 5. Other pages (file 05 §4): "FIPS 140-2 Level 3" on cold storage; "fixed-price scope" on the wallet hub and wallet cost page; legacy titles on related cards.
 6. Carried over: the homepage `Comparison.tsx` NDA and fixed-price rows; `Awards.tsx`.

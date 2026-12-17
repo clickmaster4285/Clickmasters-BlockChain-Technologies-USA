@@ -2,7 +2,7 @@
 
 - **URL:** /blogs/how-to-evaluate-rwa-tokenization-platform-provider
 - **Source:** 11-page-content.md (08 is an identical copy)
-- **Supports:** /service/asset-tokenization-platform
+- **Supports:** /services/asset-tokenization-platform
 - **Built:** 12 December 2026, locally only. It isn't live until the branch is committed and deployed.
 
 **Files**

@@ -15,7 +15,7 @@
 
 ## Internal links
 
-/contact (×2), /service/nft-development-company (×2), /process/nft-royalty-mechanics, /service/nft-royalty-enforcement-architecture, /industries/blockchain-development-media, /case-studies/case-study-nft-loyalty-program-retail, /case-studies/case-study-luxury-goods-authentication-blockchain, /example-engagements, /case-studies. All returned 200 on localhost, 4 December 2026.
+/contact (×2), /services/nft-development-company (×2), /process/nft-royalty-mechanics, /services/nft-royalty-enforcement-architecture, /industries/blockchain-development-media, /case-studies/case-study-nft-loyalty-program-retail, /case-studies/case-study-luxury-goods-authentication-blockchain, /example-engagements, /case-studies. All returned 200 on localhost, 4 December 2026.
 
 External: EIP-1155, EIP-2981, Decrypt, congress.gov (BOTS Act), NPR.
 

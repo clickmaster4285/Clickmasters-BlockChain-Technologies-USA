@@ -32,7 +32,7 @@
 | Forbidden claims and words | 0 in the visible copy: NDA, fixed price/quote/scope, awards, ratings, client names, team size, address, 24/7, uptime, STRATA, "compliant"/"compliance" (checked on the generated JSON) |
 | **Render check** | **Not completed.** One request to the shared dev server on http://localhost:3011 returned 500 ("Jest worker encountered 2 child process exceptions, exceeding retry limit"), as expected. Per instructions the server was not stopped or restarted |
 
-To finish the render check once the server is healthy: request `/service/blockchain-development-pharmaceutical` and confirm 200, the H1, the TOC (16 H2 anchors plus template sections), FAQPage with 11 questions, a single BreadcrumbList, the new OG image and the absence of legacy blocks ("FDA's ALCOA+ principles", "GMPBatchRecord", "IPFS hash").
+To finish the render check once the server is healthy: request `/services/blockchain-development-pharmaceutical` and confirm 200, the H1, the TOC (16 H2 anchors plus template sections), FAQPage with 11 questions, a single BreadcrumbList, the new OG image and the absence of legacy blocks ("FDA's ALCOA+ principles", "GMPBatchRecord", "IPFS hash").
 
 ## 3. SEO SCORE (editorial rubric, not a tool score)
 
@@ -78,7 +78,7 @@ ALCOA+ "satisfied" by blockchain (contemporaneous, original, accurate); Solidity
 - Duplicate legacy record for this slug in `data/services.ts` (~3002); not rendered. Left in place.
 - Pharma case study framing (05 §5.2); medical device title says "DSCSA" (05 §5.3); healthcare 03 keyword-map conflict (05 §5.4); supply chain hub "compliance" FAQ wording and leftover `[CONFIRM]` in its source (05 §5.5).
 - Inbound anchors and optional nav entry (09 §6).
-- Shared dev server on port 3011 returns 500 on `/service/*` (Jest worker crash).
+- Shared dev server on port 3011 returns 500 on `/services/*` (Jest worker crash).
 - Core Web Vitals and mobile rendering not measured.
 
 ## 8. Re-verify dates

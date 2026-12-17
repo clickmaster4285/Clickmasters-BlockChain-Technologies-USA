@@ -1,13 +1,13 @@
 # 01 — Page Audit (legacy)
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-company-laredo
+**URL:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-company-laredo
 **Audited:** 10 December 2026, before the content page was registered.
 
 ## Where the legacy page came from
 
 | Source | Location | Notes |
 |---|---|---|
-| `data/services.ts` | One entry, `slug: "blockchain-development-company-laredo"` (~line 4218) | Rendered by the `/service/[slug]` template. No duplicate entry. Now shadowed by the content page; not edited |
+| `data/services.ts` | One entry, `slug: "blockchain-development-company-laredo"` (~line 4218) | Rendered by the `/services/[slug]` template. No duplicate entry. Now shadowed by the content page; not edited |
 | `data/md-services.js` | Two copies (~lines 2960 and 3716) | Mirror of the markdown source ("busiest US-Mexico land border crossing by trade volume — handling over $300B in annual trade"); not routed |
 | `md/services/04_final_enterprise_deep_dives.md`, `md/services/06_final_58.md`, `md/faq_hubs/04_final_faq_news_resources.md` (~line 49) | Same H1 and intro | Source text only |
 | `config/title-overrides-2026.ts` | "Blockchain Development Company in Laredo \| Clickmasters" | Replaced |

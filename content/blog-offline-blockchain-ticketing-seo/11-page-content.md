@@ -22,7 +22,7 @@ The fan's phone has the same problem. A ticket that has to be fetched or refresh
 
 ## How Blockchain Sports Tickets Are Validated
 
-On a blockchain ticketing system, the ticket is a token or entitlement record that says which event and seat it covers and who holds it. Our [blockchain sports ticketing development](/service/blockchain-development-sports) page describes issuing, holding, transferring and reselling those tickets under the club's rules. For the gate, what matters is the chain of decisions from ticket to turnstile:
+On a blockchain ticketing system, the ticket is a token or entitlement record that says which event and seat it covers and who holds it. Our [blockchain sports ticketing development](/services/blockchain-development-sports) page describes issuing, holding, transferring and reselling those tickets under the club's rules. For the gate, what matters is the chain of decisions from ticket to turnstile:
 
 1. **Entitlement:** a ticket exists for this event, seat or zone, and has not been cancelled or refunded.
 2. **Holder:** the person presenting it is the current holder, after any transfer.
@@ -187,7 +187,7 @@ Only after reconciliation should attendance badges be minted or an attendance co
 
 ## Testing Offline Sports Ticketing Before Match Day
 
-Run these on the real devices, network and venue configuration, not just in a staging environment. See also our [blockchain QA and testing strategy](/service/blockchain-qa-testing-strategy) for test planning across contracts and integrations.
+Run these on the real devices, network and venue configuration, not just in a staging environment. See also our [blockchain QA and testing strategy](/services/blockchain-qa-testing-strategy) for test planning across contracts and integrations.
 
 | Scenario | Expected behaviour | Evidence to capture | Operational risk if it fails |
 |---|---|---|---|
@@ -295,7 +295,7 @@ Ownership answers "who holds this ticket?" and can live on a blockchain. Admissi
 
 A sports ticketing product works on match day when four things fit together: an ownership record fans and partners can trust, an access-control layer that keeps gates moving when the network does not, venue procedures for the cases software cannot settle, and reconciliation that turns scans into a figure people can rely on. Blockchain contributes the first and the audit trail. The other three are engineering and operations.
 
-We design and build that whole path, from token contracts and transfer rules to admission data builds, scanner sync, conflict handling and post-event reconciliation, working with your ticketing partner and venue team. See how it fits our [sports digital ticketing architecture](/service/blockchain-development-sports) work, how fan accounts can be secured with [passkey-based wallet authentication](/service/biometric-wallet-authentication), and how new seasons and rule changes are handled under [blockchain maintenance and support](/service/blockchain-post-launch-support).
+We design and build that whole path, from token contracts and transfer rules to admission data builds, scanner sync, conflict handling and post-event reconciliation, working with your ticketing partner and venue team. See how it fits our [sports digital ticketing architecture](/services/blockchain-development-sports) work, how fan accounts can be secured with [passkey-based wallet authentication](/services/biometric-wallet-authentication), and how new seasons and rule changes are handled under [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 ## Sources
 

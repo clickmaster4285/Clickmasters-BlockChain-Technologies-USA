@@ -1,6 +1,6 @@
 # PE and VC Fund Tokenization (service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-private-equity-venture-capital (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-private-equity-venture-capital (URL unchanged)
 **Prepared:** 10 December 2026
 **Status:** twin check first (not a twin: no page owns PE/VC fund tokenization; the pillar has one H3 and leaves the vertical unowned; West Palm Beach, ESOP and finance packages already route PE/VC fund work here; no redirect), then the full package. Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title override updated, description override added) and built (14 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (800/0/0), `check-titles` and `tsc` pass. **Render-checked** on a dev server started on port 3110 and stopped afterwards. Not committed, staged or deployed.
 

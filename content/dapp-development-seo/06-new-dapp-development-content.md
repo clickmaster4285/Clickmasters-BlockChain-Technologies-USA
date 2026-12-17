@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 SEO title: DApp Development Services | Production-Grade UX | ClickMasters
 Meta description: DApp development from smart contracts to wallet onboarding. ClickMasters builds decentralized apps with clear transactions, fast data and production-grade UX.
-Recommended URL: /service/dapp-development
+Recommended URL: /services/dapp-development
 Breadcrumb: Home › Services › DApp Development
 Primary keyword: DApp development
 Items marked [CONFIRM] need ClickMasters approval before publishing. Remove the markers once resolved.
@@ -86,7 +86,7 @@ We write contracts in Solidity or Vyper for EVM networks, and in Rust with Ancho
 - revert reasons the interface can explain
 - functions that support batched, low-prompt user flows
 
-Deep contract work is covered on our [smart contract development](/service/smart-contract-development) page.
+Deep contract work is covered on our [smart contract development](/services/smart-contract-development) page.
 
 ### Web3 Frontend Development
 
@@ -112,15 +112,15 @@ We integrate:
 - embedded wallets with email, social or passkey login
 - hardware wallets such as Ledger and Trezor
 
-Where it suits the product, we use ERC-4337 smart accounts and paymasters for sponsored gas, and EIP-7702 for batching on existing wallets. See also [hardware wallet integration for dApps](/service/hardware-wallet-integration), and our guide on [how to integrate Ledger and Trezor into a Web3 app](/blogs/integrate-ledger-trezor-web3-app) for the developer view.
+Where it suits the product, we use ERC-4337 smart accounts and paymasters for sponsored gas, and EIP-7702 for batching on existing wallets. See also [hardware wallet integration for dApps](/services/hardware-wallet-integration), and our guide on [how to integrate Ledger and Trezor into a Web3 app](/blogs/integrate-ledger-trezor-web3-app) for the developer view.
 
 ### DeFi DApp Development
 
-We build interfaces and contracts for lending, staking, vaults, AMMs and yield products. These need transaction previews, slippage controls, oracle integrations and the monitoring that financial applications demand. Protocol-level work is covered on our [DeFi development](/service/defi-development-company) page.
+We build interfaces and contracts for lending, staking, vaults, AMMs and yield products. These need transaction previews, slippage controls, oracle integrations and the monitoring that financial applications demand. Protocol-level work is covered on our [DeFi development](/services/defi-development-company) page.
 
 ### NFT DApp Development
 
-We build minting sites, NFT marketplaces and utility-NFT applications using ERC-721 and ERC-1155, ERC-2981 royalties, and metadata on content-addressed storage. Explore our [NFT development services](/service/nft-development-company).
+We build minting sites, NFT marketplaces and utility-NFT applications using ERC-721 and ERC-1155, ERC-2981 royalties, and metadata on content-addressed storage. Explore our [NFT development services](/services/nft-development-company).
 
 ### DAO and Governance Applications
 
@@ -138,11 +138,11 @@ We build DApps that run on more than one network. That means:
 - a single interface that knows which network each asset lives on
 - clear prompts when a user needs to switch
 
-Where a product outgrows shared networks, we also build [Cosmos SDK appchains](/service/cosmos-sdk-appchain-development).
+Where a product outgrows shared networks, we also build [Cosmos SDK appchains](/services/cosmos-sdk-appchain-development).
 
 ### Mobile DApp Development
 
-We bring DApps to iOS and Android through native or cross-platform apps with mobile wallet handoff, embedded wallets and push notifications for transaction updates. See [Web3 mobile app development](/service/web3-mobile-app-development).
+We bring DApps to iOS and Android through native or cross-platform apps with mobile wallet handoff, embedded wallets and push notifications for transaction updates. See [Web3 mobile app development](/services/web3-mobile-app-development).
 
 ### DApp Review, Takeover and Maintenance
 
@@ -327,7 +327,7 @@ For applications exposed to front-running and MEV, we use slippage limits, deadl
 - **Frontend end-to-end tests** across wallets, networks and failure scenarios.
 - **Performance testing** of RPC usage, indexers and APIs under expected load.
 
-Our approach to test coverage is detailed in our [blockchain QA and testing strategy](/service/blockchain-qa-testing-strategy).
+Our approach to test coverage is detailed in our [blockchain QA and testing strategy](/services/blockchain-qa-testing-strategy).
 
 ### Application and wallet security
 
@@ -360,8 +360,8 @@ We set up:
 | DeFi applications | Lending, staking, vaults, swaps, yield products | Transparent rules, self-custody and composability with other protocols |
 | NFT platforms and marketplaces | Minting, trading, royalties, token-gated access | Verifiable ownership and portable assets |
 | DAO and governance platforms | Proposals, voting, treasury management | Rules that members can verify and no single party can override |
-| Web3 gaming (GameFi) | In-game assets, rewards, player economies | Players own assets that can move outside a single game ([GameFi development](/service/gamefi-development-company)) |
-| Tokenization platforms | Real-world assets represented as on-chain tokens with compliance controls | Programmable ownership, transfer rules and distributions ([asset tokenization](/service/asset-tokenization-platform)) |
+| Web3 gaming (GameFi) | In-game assets, rewards, player economies | Players own assets that can move outside a single game ([GameFi development](/services/gamefi-development-company)) |
+| Tokenization platforms | Real-world assets represented as on-chain tokens with compliance controls | Programmable ownership, transfer rules and distributions ([asset tokenization](/services/asset-tokenization-platform)) |
 | Decentralized marketplaces | Peer-to-peer trading and escrow | Settlement without a central custodian |
 | Enterprise applications | Shared records across organizations, such as settlement or supply chain tracking | A single verifiable record that no one participant controls |
 

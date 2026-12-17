@@ -27,14 +27,14 @@ How is blockchain used in grant management? · Can a smart contract release gran
 | Keyword | Owner |
 |---|---|
 | blockchain for nonprofits (general), donation tracking, donation transparency | `/comparison/blockchain-nonprofit-solutions` |
-| **Reserved for the later queue page:** nonprofit donor engagement, fundraising, donor-facing impact transparency, impact NFTs, crypto donations (incl. Form 8283 and qualified appraisals over $5,000), donor privacy | `/service/blockchain-nonprofit-donor-engagement` (legacy entry live; full package not yet written) |
+| **Reserved for the later queue page:** nonprofit donor engagement, fundraising, donor-facing impact transparency, impact NFTs, crypto donations (incl. Form 8283 and qualified appraisals over $5,000), donor privacy | `/services/blockchain-nonprofit-donor-engagement` (legacy entry live; full package not yet written) |
 | blockchain grants / Web3 grant funding / ecosystem grants for builders | `/resources/blockchain-grant-funding` |
 | blockchain for government | `/industries/blockchain-development-government` |
-| smart contract development | `/service/smart-contract-development` |
+| smart contract development | `/services/smart-contract-development` |
 | smart contract development cost; enterprise blockchain cost | `/cost/smart-contract-development-cost`, `/cost/enterprise-blockchain-cost` (linked, figures copied as starting points) |
 | smart contract audit process | `/process/smart-contract-audit-process` |
 | crypto wallet key management / multisig | `/process/crypto-wallet-key-management` |
-| enterprise blockchain governance / consortium | `/service/enterprise-blockchain-governance` |
+| enterprise blockchain governance / consortium | `/services/enterprise-blockchain-governance` |
 | grants management software reviews, how to write a grant proposal | Not targeted anywhere; out of scope |
 
 The title and H1 lead with "grant management", "tranches", "restricted funds" and "audit trails". Words such as "donor", "donation", "fundraising" and "crypto donation" appear only in the "what this page is not" line and the Related list pointing to the donor engagement page.

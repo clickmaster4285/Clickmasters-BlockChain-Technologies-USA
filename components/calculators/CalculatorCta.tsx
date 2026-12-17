@@ -11,7 +11,7 @@ type CalculatorCtaProps = {
 export default function CalculatorCta({ cta }: CalculatorCtaProps) {
   const primaryHref = cta.primaryHref || "/contact";
 
-  const secondaryHref = cta.secondaryHref || "/service";
+  const secondaryHref = cta.secondaryHref || "/services";
 
   return (
     <section>

@@ -1,6 +1,6 @@
-# /service/blockchain-vs-traditional-database: Consolidation Package
+# /services/blockchain-vs-traditional-database: Consolidation Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-vs-traditional-database (legacy `slug: "blockchain-vs-traditional-database"`, `data/services.ts` 3173–3216 on 8 Dec 2026; single entry)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-vs-traditional-database (legacy `slug: "blockchain-vs-traditional-database"`, `data/services.ts` 3173–3216 on 8 Dec 2026; single entry)
 **Prepared:** 8 December 2026
 **Status:** decision documented. **Lightweight package** (no content page, no draft). Nothing registered, no redirect added; no file outside this folder edited. The owner applies the redirect.
 
@@ -16,7 +16,7 @@
 **Not distinct. 301 to `/comparison/blockchain-vs-traditional-database`.**
 
 - Same slug, same question, same informational intent as the `/comparison/` page, which has its own title and description overrides and is the page `lib/comparison-topics.ts` uses for "Blockchain or a regular database?".
-- It is a comparison article filed under `/service/` with no service offer.
+- It is a comparison article filed under `/services/` with no service offer.
 - Legacy-only content: unmarked cost ranges ("$50-500/month" vs "$1,000-50,000+/month"), "PostgreSQL handles millions of transactions per second", and an FAQ recommending Amazon QLDB, which AWS stopped supporting on 31 July 2025.
 - **Gaps: none required.** Two optional additions (append-only table FAQ without QLDB; one line on indexing) in file 05 §5.
 
@@ -24,10 +24,10 @@
 
 | From | To | Type |
 |---|---|---|
-| `/service/blockchain-vs-traditional-database` | `/comparison/blockchain-vs-traditional-database` | 301 |
+| `/services/blockchain-vs-traditional-database` | `/comparison/blockchain-vs-traditional-database` | 301 |
 
 ```json
-"/service/blockchain-vs-traditional-database": "/comparison/blockchain-vs-traditional-database"
+"/services/blockchain-vs-traditional-database": "/comparison/blockchain-vs-traditional-database"
 ```
 
 Add to `config/content-redirects.json` → `redirects`. The target is live (`data/comparisons.js` id 20, first entry for that slug) and is not a key in that file (checked 8 December 2026), so one hop via `middleware.ts`; the sitemap drops the source via `lib/sitemap.ts`. Delete the `data/services.ts` entry (3173–3216).
@@ -38,28 +38,28 @@ One. `grep -c 'slug: "blockchain-vs-traditional-database"' data/services.ts` →
 
 ## Internal links to repoint
 
-Grep scope: `app`, `components`, `lib`, `config`, `data` (excluding generated `data/content-pages/*.json`), `middleware.ts`, `content/gsc-keywords`, and every `source:` markdown in `scripts/content-pages/pages.mjs`, for `/service/blockchain-vs-traditional-database` followed by `"`, `'`, `)`, `#`, `?` or line end. No source page already links the comparison URL, so each is a straight URL swap with the anchor kept.
+Grep scope: `app`, `components`, `lib`, `config`, `data` (excluding generated `data/content-pages/*.json`), `middleware.ts`, `content/gsc-keywords`, and every `source:` markdown in `scripts/content-pages/pages.mjs`, for `/services/blockchain-vs-traditional-database` followed by `"`, `'`, `)`, `#`, `?` or line end. No source page already links the comparison URL, so each is a straight URL swap with the anchor kept.
 
 | # | File | Line | Current (verbatim) | Replacement |
 |---|---|---|---|---|
-| 1 | `content/blockchain-development-services/new-blockchain-development-content.md` | 68 | `[blockchain vs. a traditional database](/service/blockchain-vs-traditional-database)` | `[blockchain vs. a traditional database](/comparison/blockchain-vs-traditional-database)` |
-| 2 | `content/enterprise-blockchain-solutions-seo/05-new-enterprise-blockchain-content.md` | 85 | `[blockchain vs a traditional database](/service/blockchain-vs-traditional-database)` | `[blockchain vs a traditional database](/comparison/blockchain-vs-traditional-database)` |
-| 3 | `content/blockchain-development-startups-seo/11-page-content.md` | 40 | `[when to use blockchain over a database](/service/blockchain-vs-traditional-database)` | `[when to use blockchain over a database](/comparison/blockchain-vs-traditional-database)` |
-| 4 | `content/blockchain-architecture-design-seo/11-page-content.md` | 31 | `[when a blockchain beats a database](/service/blockchain-vs-traditional-database)` | `[when a blockchain beats a database](/comparison/blockchain-vs-traditional-database)` |
-| 5 | `content/blockchain-engineering-seo/11-page-content.md` | 60 | `[when to use blockchain over a database](/service/blockchain-vs-traditional-database)` | `[when to use blockchain over a database](/comparison/blockchain-vs-traditional-database)` |
-| 6 | `content/web3-digital-assets-seo/11-page-content.md` | 248 | `[when to use blockchain over a database](/service/blockchain-vs-traditional-database)` | `[when to use blockchain over a database](/comparison/blockchain-vs-traditional-database)` |
-| 7 | `content/blockchain-advisory-security-seo/11-page-content.md` | 294 | `- [Blockchain vs a traditional database](/service/blockchain-vs-traditional-database) if you are still deciding whether you need a blockchain.` | `- [Blockchain vs a traditional database](/comparison/blockchain-vs-traditional-database) if you are still deciding whether you need a blockchain.` |
-| 8 | `content/blog-what-is-blockchain-development-seo/11-page-content.md` | 225 | `[blockchain vs traditional database](/service/blockchain-vs-traditional-database)` | `[blockchain vs traditional database](/comparison/blockchain-vs-traditional-database)` |
+| 1 | `content/blockchain-development-services/new-blockchain-development-content.md` | 68 | `[blockchain vs. a traditional database](/services/blockchain-vs-traditional-database)` | `[blockchain vs. a traditional database](/comparison/blockchain-vs-traditional-database)` |
+| 2 | `content/enterprise-blockchain-solutions-seo/05-new-enterprise-blockchain-content.md` | 85 | `[blockchain vs a traditional database](/services/blockchain-vs-traditional-database)` | `[blockchain vs a traditional database](/comparison/blockchain-vs-traditional-database)` |
+| 3 | `content/blockchain-development-startups-seo/11-page-content.md` | 40 | `[when to use blockchain over a database](/services/blockchain-vs-traditional-database)` | `[when to use blockchain over a database](/comparison/blockchain-vs-traditional-database)` |
+| 4 | `content/blockchain-architecture-design-seo/11-page-content.md` | 31 | `[when a blockchain beats a database](/services/blockchain-vs-traditional-database)` | `[when a blockchain beats a database](/comparison/blockchain-vs-traditional-database)` |
+| 5 | `content/blockchain-engineering-seo/11-page-content.md` | 60 | `[when to use blockchain over a database](/services/blockchain-vs-traditional-database)` | `[when to use blockchain over a database](/comparison/blockchain-vs-traditional-database)` |
+| 6 | `content/web3-digital-assets-seo/11-page-content.md` | 248 | `[when to use blockchain over a database](/services/blockchain-vs-traditional-database)` | `[when to use blockchain over a database](/comparison/blockchain-vs-traditional-database)` |
+| 7 | `content/blockchain-advisory-security-seo/11-page-content.md` | 294 | `- [Blockchain vs a traditional database](/services/blockchain-vs-traditional-database) if you are still deciding whether you need a blockchain.` | `- [Blockchain vs a traditional database](/comparison/blockchain-vs-traditional-database) if you are still deciding whether you need a blockchain.` |
+| 8 | `content/blog-what-is-blockchain-development-seo/11-page-content.md` | 225 | `[blockchain vs traditional database](/services/blockchain-vs-traditional-database)` | `[blockchain vs traditional database](/comparison/blockchain-vs-traditional-database)` |
 | 9 | 8 generated `data/content-pages/*.json` (same page keys as rows 1–8) | generated | same links | `node scripts/content-pages/build.mjs` |
 | 10 | `data/services.ts` entry | 3173–3216 | the page | Delete |
-| 11 | `/service` listing, related cards | generated | — | Disappear when the entry is removed |
+| 11 | `/services` listing, related cards | generated | — | Disappear when the entry is removed |
 
 Full sentences for each row are in file 05 §3. The target page does not link this URL, so there is no self-link to remove. Nothing in `app`, `components`, `lib`, `middleware.ts` or `content/gsc-keywords` links it.
 
 **Title / description overrides:** title override to delete, `config/title-overrides-2026.ts` 497–498:
 
 ```
-  "/service/blockchain-vs-traditional-database":
+  "/services/blockchain-vs-traditional-database":
     "When to Use Blockchain Over a Database | Clickmasters",
 ```
 

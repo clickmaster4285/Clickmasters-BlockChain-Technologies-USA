@@ -4,7 +4,7 @@ Metadata and body are identical to `11-page-content.md` (the build source). Edit
 
 - **SEO title:** Blockchain Development Expertise | Clickmasters
 - **Meta description:** Our blockchain development expertise in planning, smart contracts, security and Web3 apps: the hard problems we solve, the sectors we know and where we stop.
-- **URL:** /service/blockchain-expertise
+- **URL:** /services/blockchain-expertise
 - **[CONFIRM] items:** none
 
 ---
@@ -12,13 +12,13 @@ Metadata and body are identical to `11-page-content.md` (the build source). Edit
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: inner page of the "Why ClickMasters › Our Difference" pillar (/service/clickmasters-difference)
+Page type: inner page of the "Why ClickMasters › Our Difference" pillar (/services/clickmasters-difference)
 SEO title: Blockchain Development Expertise | Clickmasters
 Meta description: Our blockchain development expertise in planning, smart contracts, security and Web3 apps: the hard problems we solve, the sectors we know and where we stop.
-URL: /service/blockchain-expertise
+URL: /services/blockchain-expertise
 Breadcrumb: Home › Services › Blockchain Development Expertise
 Primary keyword: blockchain development expertise
-Not targeted (owned elsewhere): "blockchain engineering services" (/service/blockchain-engineering), "blockchain technology stack" (Technology Advantage, planned /service/blockchain-technology-stack), "blockchain development partner" (pillar), "why choose ClickMasters".
+Not targeted (owned elsewhere): "blockchain engineering services" (/services/blockchain-engineering), "blockchain technology stack" (Technology Advantage, planned /services/blockchain-technology-stack), "blockchain development partner" (pillar), "why choose ClickMasters".
 No [CONFIRM] items are in this file. Company claims: approved "since 2022" and "1,000+ projects"; homepage capability copy (Dominate.tsx, Benefits.tsx, Audience.tsx); engineering pillar policies. External facts are dated and sourced (file 06). No Clickmasters prices are quoted.
 -->
 
@@ -34,7 +34,7 @@ No [CONFIRM] items are in this file. Company claims: approved "since 2022" and "
 
 > - **Who this is for:** CTOs, technical founders and architects who want to know whether a team has depth in the specific problems their project will hit.
 > - **The short version:** most blockchain failures come from a handful of known hard problems. Ask any team how they handle the ones on this page.
-> - **Looking for the services list instead?** See [blockchain engineering services](/service/blockchain-engineering).
+> - **Looking for the services list instead?** See [blockchain engineering services](/services/blockchain-engineering).
 
 ---
 
@@ -44,14 +44,14 @@ Our expertise covers four connected areas. A project usually needs all four, eve
 
 | Area | What it covers | Where it shows | Service |
 |---|---|---|---|
-| Product planning and architecture | What belongs on-chain, network choice, running-cost model | Scope and budget hold through the build | [Blockchain consulting](/service/blockchain-consulting) |
-| Smart contract engineering | Contracts in Solidity, Vyper, Rust or Go with an explicit permission and upgrade model | Fuzz and invariant tests; documented, gas-aware code | [Smart contract development](/service/smart-contract-development) |
+| Product planning and architecture | What belongs on-chain, network choice, running-cost model | Scope and budget hold through the build | [Blockchain consulting](/services/blockchain-consulting) |
+| Smart contract engineering | Contracts in Solidity, Vyper, Rust or Go with an explicit permission and upgrade model | Fuzz and invariant tests; documented, gas-aware code | [Smart contract development](/services/smart-contract-development) |
 | Security and audit readiness | Threat modelling per contract, internal review, audit preparation and fixes | Fewer audit findings; faster audit | [Our audit process](/process/smart-contract-audit-process) |
-| Web3 applications and infrastructure | Frontends, wallet onboarding, indexing, APIs, monitoring | Products people can use, monitored after launch | [Web3 development](/service/web3-development-company) |
+| Web3 applications and infrastructure | Frontends, wallet onboarding, indexing, APIs, monitoring | Products people can use, monitored after launch | [Web3 development](/services/web3-development-company) |
 
 ### Product planning and architecture
 
-We decide what belongs on-chain, choose the network and model running costs before development starts, so scope and budget hold. That includes chain and architecture selection, on-chain versus off-chain design and a technical roadmap with an estimate. See [blockchain project planning](/service/blockchain-project-planning).
+We decide what belongs on-chain, choose the network and model running costs before development starts, so scope and budget hold. That includes chain and architecture selection, on-chain versus off-chain design and a technical roadmap with an estimate. See [blockchain project planning](/services/blockchain-project-planning).
 
 ### Smart contract engineering
 
@@ -119,7 +119,7 @@ Expertise should be visible in the work, not only in the sales call. On our proj
 - **The audit:** code arrives tested and documented, so the auditor spends time on hard problems rather than basic bugs.
 - **After launch:** monitoring, incident response and upgrades handled by the people who built the system.
 
-The gates and measures we use are set out in [blockchain quality and outcomes](/service/blockchain-quality-outcomes).
+The gates and measures we use are set out in [blockchain quality and outcomes](/services/blockchain-quality-outcomes).
 
 ## Where Our Expertise Ends
 
@@ -132,10 +132,10 @@ Knowing the limits is part of expertise. We are not the right team for:
 
 ## Related
 
-- [The ClickMasters difference](/service/clickmasters-difference) for what to expect from a blockchain development partner.
-- [Why choose ClickMasters](/service/why-choose-clickmasters) for seven reasons you can check.
-- [Blockchain engineering services](/service/blockchain-engineering) for every engineering track.
-- [Blockchain advisory and security](/service/blockchain-advisory-security) for key management and incident response.
+- [The ClickMasters difference](/services/clickmasters-difference) for what to expect from a blockchain development partner.
+- [Why choose ClickMasters](/services/why-choose-clickmasters) for seven reasons you can check.
+- [Blockchain engineering services](/services/blockchain-engineering) for every engineering track.
+- [Blockchain advisory and security](/services/blockchain-advisory-security) for key management and incident response.
 - [Blockchain case studies](/case-studies) for illustrative projects by sector.
 
 ## FAQ

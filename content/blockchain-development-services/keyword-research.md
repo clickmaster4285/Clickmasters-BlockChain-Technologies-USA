@@ -1,6 +1,6 @@
 # Keyword Research: Blockchain Development Services
 
-**Target URL:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-services
+**Target URL:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-services
 **Date:** 26 November 2026
 
 ## Data integrity statement
@@ -37,10 +37,10 @@ Competition labels below are qualitative. **High** means the results are full of
 | 4 | blockchain development solutions | Commercial | Innowise, Toptal, SoluLab headings | H2 for what we build |
 | 5 | blockchain application development / blockchain app development | Commercial | ScienceSoft (contrasted with "software development"), SpaceDev, Peiko | Body + H3 |
 | 6 | enterprise blockchain development | Commercial (B2B) | Its own results page: Innowise, Vention, PixelPlex, Ksolves. **ClickMasters has /services/enterprise-blockchain-solutions** | Summary H2 linking to the enterprise page. Don't go deep here |
-| 7 | blockchain consulting | Commercial | LimeChain home H1. Toptal, PixelPlex, Aetsoft cards. **Dedicated page exists** (/service/blockchain-consulting) | Summary H3 + link |
+| 7 | blockchain consulting | Commercial | LimeChain home H1. Toptal, PixelPlex, Aetsoft cards. **Dedicated page exists** (/services/blockchain-consulting) | Summary H3 + link |
 | 8 | smart contract development | Commercial | On 10 of 11 pages. **Dedicated page exists** | Summary H3 + link |
 | 9 | dApp development / decentralized application development | Commercial | 9 of 11 pages | H3 in solutions |
-| 10 | Web3 development | Commercial | PixelPlex, SpaceDev. **Dedicated page exists** (/service/web3-development-company) | Summary H3 + link |
+| 10 | Web3 development | Commercial | PixelPlex, SpaceDev. **Dedicated page exists** (/services/web3-development-company) | Summary H3 + link |
 | 11 | blockchain integration services | Commercial | Toptal, PixelPlex, SoluLab, Peiko ("Blockchain System Integration") | H3 or H2 on integration |
 | 12 | private blockchain development / permissioned blockchain | Commercial (enterprise) | Toptal, PixelPlex, Peiko, Ksolves | H3 in the networks section |
 | 13 | blockchain development cost | Informational / commercial | Its own results page full of guides (Clutch, Alchemy, PixelPlex, Purrweb). Cost H2 on 6 of 11 pages. **Site has a /cost hub** | H2 "What shapes cost and timeline" + link to /cost |
@@ -123,20 +123,20 @@ These belong to existing dedicated ClickMasters pages. Mention them only with a 
 
 | Keyword cluster | Owning page |
 |---|---|
-| smart contract development company / services | /service/smart-contract-development |
-| DeFi development company | /service/defi-development-company |
-| NFT development / NFT marketplace development | /service/nft-development-company |
-| crypto wallet development | /service/crypto-wallet-development |
-| crypto exchange development | /service/crypto-exchange-development |
+| smart contract development company / services | /services/smart-contract-development |
+| DeFi development company | /services/defi-development-company |
+| NFT development / NFT marketplace development | /services/nft-development-company |
+| crypto wallet development | /services/crypto-wallet-development |
+| crypto exchange development | /services/crypto-exchange-development |
 | enterprise blockchain solutions (deep) | /services/enterprise-blockchain-solutions |
-| asset tokenization platform / RWA tokenization | /service/asset-tokenization-platform |
-| Web3 development company | /service/web3-development-company |
-| GameFi development | /service/gamefi-development-company |
-| blockchain consulting services (deep) | /service/blockchain-consulting |
-| crypto payment gateway development | /service/crypto-payment-gateway-development |
+| asset tokenization platform / RWA tokenization | /services/asset-tokenization-platform |
+| Web3 development company | /services/web3-development-company |
+| GameFi development | /services/gamefi-development-company |
+| blockchain consulting services (deep) | /services/blockchain-consulting |
+| crypto payment gateway development | /services/crypto-payment-gateway-development |
 | hire blockchain developers | /hire/hire-blockchain-developer |
-| blockchain development company in [city] | /service/blockchain-development-company-[city] pages |
-| blockchain for [industry] | industry pages under /industries and /service/blockchain-development-[industry] |
+| blockchain development company in [city] | /services/blockchain-development-company-[city] pages |
+| blockchain for [industry] | industry pages under /industries and /services/blockchain-development-[industry] |
 
 ---
 

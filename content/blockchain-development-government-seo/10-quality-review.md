@@ -85,7 +85,7 @@ File 02 used this rubric. Best commercial competitor: **Chainlink, "Strengthenin
 
 ## 7. Unresolved issues
 
-- `/service/blockchain-development-government` duplicates this page and quotes the illustrative "78%" figure as documented.
+- `/services/blockchain-development-government` duplicates this page and quotes the illustrative "78%" figure as documented.
 - `/comparison/blockchain-government-solutions` competes for "government blockchain".
 - California DMV consumer title launch and Bergen County results not confirmed.
 - mDL state count from a secondary source citing AAMVA.

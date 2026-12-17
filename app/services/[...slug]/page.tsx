@@ -37,7 +37,7 @@ const contentLibraryTopics: Array<{
     description:
       "Explore smart contract development, DeFi protocols, NFT systems, crypto wallets, exchanges, enterprise blockchain, and consulting.",
     links: [
-      ["All blockchain services", "/service"],
+      ["All blockchain services", "/services"],
       ["Hire blockchain developers", "/hire"],
       ["Case studies", "/case-studies"],
     ],
@@ -100,7 +100,7 @@ function ContentLibraryPage({ title }: { title: string }) {
               Home
             </Link>
             <span aria-hidden="true">/</span>
-            <Link href="/service" className="hover:text-amber-800">
+            <Link href="/services" className="hover:text-amber-800">
               Services
             </Link>
             <span aria-hidden="true">/</span>
@@ -306,7 +306,7 @@ export async function generateStaticParams() {
   // hubs), which have no entry in data/services.ts.
   const slugs = new Set(getAllServiceSlugs());
   for (const path of getAllContentPagePaths()) {
-    if (path.startsWith("/service/")) slugs.add(path.slice("/service/".length));
+    if (path.startsWith("/services/")) slugs.add(path.slice("/services/".length));
   }
   return [...slugs].map((slug) => ({ slug: slug.split("/") }));
 }
@@ -322,7 +322,7 @@ export async function generateMetadata({
   params: Promise<{ slug: string[] }>;
 }) {
   const slug = (await params).slug.join("/");
-  const contentPage = getContentPage(`/service/${slug}`);
+  const contentPage = getContentPage(`/services/${slug}`);
   const svc = getServiceBySlug(slug);
   if (!svc && !contentPage) return {};
 
@@ -341,7 +341,7 @@ export async function generateMetadata({
     return createPageMetadata({
       title: consultingService.metaTitle,
       description: consultingService.metaDescription,
-      path: `/service/${slug}`,
+      path: `/services/${slug}`,
       type: "article",
     });
   }
@@ -352,7 +352,7 @@ export async function generateMetadata({
       slug === "resources/blockchain-content-library"
         ? "Browse blockchain development resources covering services, industry applications, technical guides, compliance, and practical tools."
         : (svc.description ?? svc.hero.blurb),
-    path: `/service/${slug}`,
+    path: `/services/${slug}`,
     type: "article",
   });
 }
@@ -364,7 +364,7 @@ export default async function ServicePage({
 }) {
   const slug = (await params).slug.join("/");
   const service = getServiceBySlug(slug);
-  const contentPage = getContentPage(`/service/${slug}`);
+  const contentPage = getContentPage(`/services/${slug}`);
   if (!service && !contentPage) return notFound();
   if (service && slug === "resources/blockchain-content-library") {
     return <ContentLibraryPage title={service.title} />;
@@ -407,11 +407,11 @@ export default async function ServicePage({
           serviceSchema({
             name: service.title,
             description: service.description ?? service.hero.blurb,
-            path: `/service/${slug}`,
+            path: `/services/${slug}`,
             serviceType: service.category,
             image: service.image,
           }),
-          faqPageSchema(withSupplementFaqs(service.faq, `/service/${slug}`)),
+          faqPageSchema(withSupplementFaqs(service.faq, `/services/${slug}`)),
         ]}
       />
       <main className="pt-32 pb-24 bg-gradient-to-b from-surface/30 to-bg-base relative overflow-clip">
@@ -457,7 +457,7 @@ export default async function ServicePage({
             </Link>
             <span aria-hidden="true">/</span>
             <Link
-              href="/service"
+              href="/services"
               className="hover:text-amber-base transition-colors"
             >
               Services
@@ -560,7 +560,7 @@ export default async function ServicePage({
                 <ServiceTestimonials testimonials={service.testimonials} />
               )}
 
-              <KeywordSupplement path={`/service/${slug}`} />
+              <KeywordSupplement path={`/services/${slug}`} />
 
               {/* FAQ */}
               <ServiceFAQ items={service.faq} />

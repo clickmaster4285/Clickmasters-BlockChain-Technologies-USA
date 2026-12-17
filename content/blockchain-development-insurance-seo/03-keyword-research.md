@@ -21,7 +21,7 @@
 | insurance blockchain development services | Commercial | US | High | Secondary | Intro, "Related Services" |
 | blockchain in insurance | Informational | Global | Medium | Supporting | Deployments table, definition |
 | parametric insurance blockchain / parametric insurance smart contract | Informational → commercial | US/global | High | Secondary | Parametric H3, payout H2, FAQ 4–6 |
-| smart contract insurance claims / blockchain claims processing | Informational → commercial | US | High | Secondary | Claims H3, FAQ 8; owner for deep detail is `/service/blockchain-insurance-claims-processing` |
+| smart contract insurance claims / blockchain claims processing | Informational → commercial | US | High | Secondary | Claims H3, FAQ 8; owner for deep detail is `/services/blockchain-insurance-claims-processing` |
 | blockchain insurance fraud detection | Informational | US | Medium | Supporting | Fraud H3, FAQ 7 |
 | blockchain reinsurance / reinsurance settlement blockchain | Informational | Global | Medium | Supporting | Reinsurance H3, B3i FAQ |
 | subrogation blockchain | Informational | US | Medium | Supporting | Subrogation H3 |

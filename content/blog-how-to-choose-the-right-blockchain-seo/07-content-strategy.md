@@ -45,7 +45,7 @@ Second person, plain US English, short paragraphs, tables for comparisons, no "b
 
 ## 5. Conversion path
 
-Decision-stage reader → scoring worksheet → step-by-step process (scoping sprint $8,000–$20,000) → contextual links to the six service pages → closing CTA "Get a Platform Recommendation" → /contact; secondary → /process. /service/blockchain-consulting is offered for readers who want an independent recommendation.
+Decision-stage reader → scoring worksheet → step-by-step process (scoping sprint $8,000–$20,000) → contextual links to the six service pages → closing CTA "Get a Platform Recommendation" → /contact; secondary → /process. /services/blockchain-consulting is offered for readers who want an independent recommendation.
 
 ## 6. Maintenance
 

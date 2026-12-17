@@ -1,6 +1,6 @@
 # 01 — Page Audit
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/smart-contract-upgrade-patterns
+**URL:** https://clickmastersblockchaintechnologies.com/services/smart-contract-upgrade-patterns
 **Audited:** 9 December 2026, from the two sources that served this topic before today:
 
 1. **This URL**: `data/services.ts` entry `smart-contract-upgrade-patterns` (lines ~8726–8790; one entry, no duplicate in `data/services.ts`). Mirror text in `data/md-services.js` (~line 15079; an older H1 variant at ~line 3522 adds "and Beacon") and `md/services/31_to_60_service_variants.md` (~line 180), `md/services/04_final_complete.md` (~line 288). No content page was registered, so `app/service/[...slug]` rendered the legacy template.
@@ -17,7 +17,7 @@
 | Diamond sample | `diamondCut(cuts, address(0), "")` fragment | Fragment, unlabelled; "Most storage collision risk" unsourced |
 | "Storage Layout Invariant" | "V2 can use slots 2–51 (from the gap)" | Wrong as written (only if the gap is shrunk); no mention of ERC-7201, which OZ 5.x uses instead of gaps, or of layout validation tools |
 | FAQ (1) | "At minimum: … TimelockController with 48-hour delay and community governance vote" | A choice presented as a minimum rule |
-| Internal links (data) | `/smart-contract-development/`, `/defi-protocol-security/`, `/smart-contract-audit-process/` | All legacy paths (live equivalents: `/service/smart-contract-development`, `/process/defi-protocol-security`, `/process/smart-contract-audit-process`) |
+| Internal links (data) | `/smart-contract-development/`, `/defi-protocol-security/`, `/smart-contract-audit-process/` | All legacy paths (live equivalents: `/services/smart-contract-development`, `/process/defi-protocol-security`, `/process/smart-contract-audit-process`) |
 | Schema | Article, FAQPage, BreadcrumbList | FAQPage with one question |
 
 ## What the removed calculator page said (folded in or corrected)

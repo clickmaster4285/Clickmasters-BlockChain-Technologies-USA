@@ -105,7 +105,7 @@ Modeled figures for this illustrative scenario, six months after launch. Over th
 - [Token launch and DAO governance case study](/case-studies/case-study-token-launch-dao-governance): a governance token stress-tested for investor sell pressure.
 - [Token economics simulator](/calculators/token-economics-simulator): model emission, sinks and supply.
 - [How to launch a token](/howto/how-to-launch-a-token): the steps from tokenomics to launch.
-- [Smart contract development](/service/smart-contract-development): token and game contracts.
+- [Smart contract development](/services/smart-contract-development): token and game contracts.
 - [All case studies](/case-studies)
 
 ## Frequently Asked Questions

@@ -9,7 +9,7 @@
 | Title | Tallahassee Blockchain Development Company \| Clickmasters | 57 chars; passes `check-titles` (≤60, ≤561px) |
 | Description | Remote blockchain development for Tallahassee firms that act for Florida agencies: public records request and transfer trails, no local office. | 143 chars (validator limit 155; target ≤152) |
 | H1 | Blockchain Development Company for Tallahassee: Contractor Public Records, Request Trails and End-of-Contract Transfers | Primary keyword at the start |
-| URL | /service/blockchain-development-company-tallahassee | Unchanged |
+| URL | /services/blockchain-development-company-tallahassee | Unchanged |
 | Breadcrumb | Home › Services › Blockchain Development in Tallahassee | One BreadcrumbList |
 | OG | og-blockchain-development-company-tallahassee.webp (1200×630) | Rendered in `og:image` |
 
@@ -39,16 +39,16 @@
 | /industries/blockchain-development-education | blockchain development for education | Economy table, Related |
 | /industries/blockchain-development-government | blockchain development for government | Request H2, Related |
 | /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
-| /service/blockchain-consulting | Blockchain consulting | Related |
-| /service/hyperledger-fabric-network-setup | Hyperledger Fabric | How We Build It |
+| /services/blockchain-consulting | Blockchain consulting | Related |
+| /services/hyperledger-fabric-network-setup | Hyperledger Fabric | How We Build It |
 | /process/blockchain-architecture-design | blockchain architecture design | How We Build It |
 | /process/smart-contract-audit-process | smart contract audit process | How We Build It |
-| /service/blockchain-post-launch-support | blockchain maintenance and support | How We Build It |
+| /services/blockchain-post-launch-support | blockchain maintenance and support | How We Build It |
 | /tools/blockchain-technical-due-diligence | blockchain technical due diligence | How We Build It |
 | /cost/enterprise-blockchain-cost | enterprise blockchain cost guide | Cost, Related |
-| /service/blockchain-development-company-chattanooga, -knoxville, -huntsville, -fort-collins, -shreveport, -laredo, -corpus-christi | in Chattanooga / Knoxville / … | Related |
+| /services/blockchain-development-company-chattanooga, -knoxville, -huntsville, -fort-collins, -shreveport, -laredo, -corpus-christi | in Chattanooga / Knoxville / … | Related |
 
-Not linked: `/locations/blockchain-development-miami` (unsupported Florida law claim, 10 §6); `/case-studies/case-study-blockchain-government-procurement` (would imply government work); `/service/blockchain-nonprofit-grant-management` (not this page's subject).
+Not linked: `/locations/blockchain-development-miami` (unsupported Florida law claim, 10 §6); `/case-studies/case-study-blockchain-government-procurement` (would imply government work); `/services/blockchain-nonprofit-grant-management` (not this page's subject).
 
 ## External links (dated, primary where possible)
 

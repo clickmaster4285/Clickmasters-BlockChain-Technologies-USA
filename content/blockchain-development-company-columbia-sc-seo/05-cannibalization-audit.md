@@ -10,7 +10,7 @@
 | `data/industries.js` | `/industries/blockchain-development-insurance` (parametric, claims processing and data exchange, subrogation, fraud registry, reinsurance, certificates of insurance, ILS; NAIC #668 in its rules) | Different head term and record; linked, not targeted |
 | `data/hire.js`, `comparisons.js`, `process.js`, `howtos.js`, `costs.ts` | No Columbia entries; "stop-loss" appears only as a trading order type in `services.ts` | No twin |
 | `scripts/content-pages/pages.mjs` | Insurance industry page, healthcare industry page (provider credentialing, claims and prior authorization status), healthcare data exchange, thirteen city pages. `grep` for "third-party administrator", "fiduciary account", "self-funded", "38-51": no hits in any 11-page-content.md | No twin; administrator records are new to the site |
-| `config/content-redirects.json` | No `/service/…columbia-sc` or `/faqs/…columbia-sc` key. `/service/blockchain-insurance-solutions`, `/service/blockchain-insurance-claims-processing`, `/service/blockchain-development-insurance` and `/service/enterprise-blockchain-insurance` → `/industries/blockchain-development-insurance` | Nothing to keep or add (brief: add none); the insurance head terms belong to the industry page |
+| `config/content-redirects.json` | No `/services/…columbia-sc` or `/faqs/…columbia-sc` key. `/services/blockchain-insurance-solutions`, `/services/blockchain-insurance-claims-processing`, `/services/blockchain-development-insurance` and `/services/enterprise-blockchain-insurance` → `/industries/blockchain-development-insurance` | Nothing to keep or add (brief: add none); the insurance head terms belong to the industry page |
 
 **Decision: distinct, keep. Full package; no redirect.**
 

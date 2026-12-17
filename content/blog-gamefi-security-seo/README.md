@@ -1,7 +1,7 @@
 # Blog SEO package — GameFi Security
 
 **URL:** /blogs/gamefi-security
-**Supports:** /service/gamefi-development-company
+**Supports:** /services/gamefi-development-company
 **Published:** 15 December 2026 · Category: Guides · Author: Clickmasters Blockchain Team
 
 | File | Contents |

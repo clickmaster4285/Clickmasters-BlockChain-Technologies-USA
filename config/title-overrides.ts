@@ -18,7 +18,7 @@
  */
 export const TITLE_OVERRIDES: Record<string, string> = {
   // Nonprofits: comparison article vs service page.
-  "/service/blockchain-nonprofit-donor-engagement":
+  "/services/blockchain-nonprofit-donor-engagement":
     "Blockchain for Nonprofits — Donor Engagement | Clickmasters",
 
   // Glossaries (the /glossary hub keeps "Blockchain Glossary").

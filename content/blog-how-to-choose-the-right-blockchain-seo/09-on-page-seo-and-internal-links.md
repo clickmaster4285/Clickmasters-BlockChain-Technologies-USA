@@ -40,10 +40,10 @@ Each of the six targets is linked 2–3 times; the exact anchor (lowercase, mid-
 
 | Anchor (exact) | Target | Link 1 (first, exact) | Link 2 | Link 3 | Count |
 |---|---|---|---|---|---|
-| blockchain development solutions | /service/blockchain-development-services | Hero scope paragraph | Process H2 closing: "blockchain development services" | — | 2 |
-| custom blockchain networks | /service/cosmos-sdk-appchain-development | H2 1, decision 1 (network model) | Network-model table, appchain row: "custom chain development" | Use-case table: "appchain development" | 3 |
-| smart contract development services | /service/smart-contract-development | H2 1, decision 3 (contract layer) | Process H2 step: "smart contract development" | Partner H2: "smart contract development" | 3 |
-| blockchain application development | /service/web3-mobile-app-development | H2 1, decision 4 (app and wallet layer) | Use-case table: "wallet-based mobile apps" | Partner H2: "mobile blockchain app development" | 3 |
+| blockchain development solutions | /services/blockchain-development-services | Hero scope paragraph | Process H2 closing: "blockchain development services" | — | 2 |
+| custom blockchain networks | /services/cosmos-sdk-appchain-development | H2 1, decision 1 (network model) | Network-model table, appchain row: "custom chain development" | Use-case table: "appchain development" | 3 |
+| smart contract development services | /services/smart-contract-development | H2 1, decision 3 (contract layer) | Process H2 step: "smart contract development" | Partner H2: "smart contract development" | 3 |
+| blockchain application development | /services/web3-mobile-app-development | H2 1, decision 4 (app and wallet layer) | Use-case table: "wallet-based mobile apps" | Partner H2: "mobile blockchain app development" | 3 |
 | blockchain integration solutions | /process/blockchain-oracle-integration | H2 1, decision 5 (integration layer) | Criterion 6: "oracle and system integration" | Partner H2: "integration work" | 3 |
 | enterprise blockchain development | /services/enterprise-blockchain-solutions | H2 1, closing paragraph | Network-model table, permissioned row: "enterprise blockchain" | Use-case table: "enterprise ledger projects" | 3 |
 
@@ -55,7 +55,7 @@ None of the six phrases is in the title, H1, meta description or any heading.
 |---|---|---|
 | The six targets above | 17 | §4 |
 | /blogs/what-is-blockchain-development | 2 | Hero "what blockchain development is"; Related |
-| /service/blockchain-engineering (pillar) | 2 | H2 1 "blockchain engineering"; Related |
+| /services/blockchain-engineering (pillar) | 2 | H2 1 "blockchain engineering"; Related |
 | /technologies (hub) | 2 | Criterion 3 "blockchain platforms"; Related "Blockchain platforms compared" |
 | /process | 2 | Process H2 "blockchain development process"; CTA "See how our process works" |
 | /process/blockchain-architecture-design | 2 | Process H2; Related |
@@ -75,7 +75,7 @@ None of the six phrases is in the title, H1, meta description or any heading.
 | /industries | 1 | Use-case H2 "blockchain development by industry" |
 | /howto/how-to-choose-blockchain-development-company | 1 | Partner H2 |
 | /howto/how-to-write-blockchain-business-case | 1 | Related |
-| /service/blockchain-consulting | 1 | Partner H2 |
+| /services/blockchain-consulting | 1 | Partner H2 |
 | /contact | 1 | CTA "Book a Free Strategy Call" |
 
 ## 6. Inbound links to add after the post ships (shared files; not actioned)
@@ -98,11 +98,11 @@ None of the six phrases is in the title, H1, meta description or any heading.
   excerpt:
     "Pick a blockchain for your business with a need-it test, nine criteria, a scoring worksheet and dated 2026 profiles of Ethereum, Solana, Fabric and more.",
   services: [
-    { label: "Blockchain Development", href: "/service/blockchain-development-services", desc: "Build on the platform you choose, end to end." },
+    { label: "Blockchain Development", href: "/services/blockchain-development-services", desc: "Build on the platform you choose, end to end." },
     { label: "Enterprise Blockchain Solutions", href: "/services/enterprise-blockchain-solutions", desc: "Permissioned ledgers connected to ERP and identity." },
-    { label: "Custom Blockchain Development", href: "/service/cosmos-sdk-appchain-development", desc: "Your own application-specific chain." },
-    { label: "Smart Contract Development", href: "/service/smart-contract-development", desc: "Contracts in Solidity, Rust or Go." },
-    { label: "Blockchain App Development", href: "/service/web3-mobile-app-development", desc: "Wallet-based mobile apps." },
+    { label: "Custom Blockchain Development", href: "/services/cosmos-sdk-appchain-development", desc: "Your own application-specific chain." },
+    { label: "Smart Contract Development", href: "/services/smart-contract-development", desc: "Contracts in Solidity, Rust or Go." },
+    { label: "Blockchain App Development", href: "/services/web3-mobile-app-development", desc: "Wallet-based mobile apps." },
     { label: "Blockchain Integration", href: "/process/blockchain-oracle-integration", desc: "Oracles, ERP and payment connections." },
   ],
 },

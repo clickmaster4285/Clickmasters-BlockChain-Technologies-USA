@@ -35,7 +35,7 @@ Following the brief's rule against fabricating metrics, the volume and difficult
 - It is the head term in the brief's positioning ("DApp Development — Decentralized apps with production-grade UX").
 - Its SERP is commercial, made up of agency service pages, which matches a service page.
 - The page can naturally capture "DApp development company" and "DApp development services" as close variants, because the same competitor pages rank for all three.
-- The recommended slug (`/service/dapp-development`) and H1 can carry it without awkward phrasing.
+- The recommended slug (`/services/dapp-development`) and H1 can carry it without awkward phrasing.
 
 **Primary close variants (target in title, H1 support copy and an H2):**
 - DApp development services
@@ -115,14 +115,14 @@ Only categories supported by verified ClickMasters service pages are included.
 
 | Keyword | Verified ClickMasters basis | Priority | Section |
 |---|---|---|---|
-| DeFi DApp development | /service/defi-development-company | P1 | Services H3 + use case |
-| NFT DApp development / NFT marketplace development | /service/nft-development-company | P1 | Services H3 + use case |
-| DAO application development / DAO governance | Smart contract page lists DAO governance contracts; /service/hire-dao-governance-consultant | P2 | Services H3 + use case |
-| Gaming DApps / GameFi | /service/gamefi-development-company | P2 | Use case |
-| Tokenization platform / RWA tokenization | /service/asset-tokenization-platform | P2 | Use case |
+| DeFi DApp development | /services/defi-development-company | P1 | Services H3 + use case |
+| NFT DApp development / NFT marketplace development | /services/nft-development-company | P1 | Services H3 + use case |
+| DAO application development / DAO governance | Smart contract page lists DAO governance contracts; /services/hire-dao-governance-consultant | P2 | Services H3 + use case |
+| Gaming DApps / GameFi | /services/gamefi-development-company | P2 | Use case |
+| Tokenization platform / RWA tokenization | /services/asset-tokenization-platform | P2 | Use case |
 | Enterprise DApps | /services/enterprise-blockchain-solutions | P2 | Use case |
 | Decentralized marketplace | NFT marketplace + DEX work on DeFi page | P3 | Use case |
-| Supply chain DApps | /service/blockchain-development-supply-chain (listed in sitemap, not fetched) | P3 | Mention within enterprise use case **[CONFIRM]** |
+| Supply chain DApps | /services/blockchain-development-supply-chain (listed in sitemap, not fetched) | P3 | Mention within enterprise use case **[CONFIRM]** |
 | Social DApps | No verified ClickMasters page | — | **Excluded** |
 | Identity DApps | No verified ClickMasters page (SIWE wallet authentication only) | — | **Excluded as a category**; covered only as a wallet-authentication feature |
 
@@ -132,7 +132,7 @@ Only categories supported by verified ClickMasters service pages are included.
 
 | Keyword | Intent | Priority | Placement |
 |---|---|---|---|
-| hire DApp developers | Hiring | P2 | "Why ClickMasters" + link to /service/hire-web3-full-stack-developer |
+| hire DApp developers | Hiring | P2 | "Why ClickMasters" + link to /services/hire-web3-full-stack-developer |
 | DApp development agency | Vendor selection | P3 | Natural mention in "Why ClickMasters" |
 | DApp development cost | Commercial investigation | P1 | Cost H2 + FAQ |
 | DApp development timeline / how long to build a DApp | Commercial investigation | P2 | FAQ |
@@ -166,8 +166,8 @@ Only categories supported by verified ClickMasters service pages are included.
 
 ## 7. Keywords deliberately excluded or limited
 
-- **"Blockchain development company" / "blockchain development services":** already targeted by `/service/blockchain-development-services` and the homepage. Mention only in passing to avoid cannibalization.
-- **"Web3 development company":** targeted by `/service/web3-development-company`. The DApp page should link to it, not compete for it (see the cannibalization note in `05`).
+- **"Blockchain development company" / "blockchain development services":** already targeted by `/services/blockchain-development-services` and the homepage. Mention only in passing to avoid cannibalization.
+- **"Web3 development company":** targeted by `/services/web3-development-company`. The DApp page should link to it, not compete for it (see the cannibalization note in `05`).
 - **"Crypto wallet development":** has its own page. Wallet *integration* belongs on the DApp page; wallet *building* does not.
 - **Metaverse, AI-blockchain and social DApps:** no verified ClickMasters capability. Excluded.
 - **Networks shown only in the homepage logo strip** (Cardano, Near, Sui): excluded from keyword targeting until ClickMasters confirms delivery capability.

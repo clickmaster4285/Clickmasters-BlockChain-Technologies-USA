@@ -1,7 +1,7 @@
 # Blog package — Crypto Travel Rule Implementation
 
 - **URL:** /blogs/crypto-travel-rule-implementation
-- **Supports:** /service/crypto-exchange-kyc-aml (target), /service/crypto-exchange-aml-compliance
+- **Supports:** /services/crypto-exchange-kyc-aml (target), /services/crypto-exchange-aml-compliance
 - **Primary keyword:** crypto Travel Rule implementation
 - **Status:** implemented and validated locally, 16 December 2026. Not committed, pushed or deployed by Claude.
 

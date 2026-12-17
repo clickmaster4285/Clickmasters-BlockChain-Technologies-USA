@@ -1,6 +1,6 @@
 # Why Choose ClickMasters (inner page of Why ClickMasters › Our Difference): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/why-choose-clickmasters
+**Page:** https://clickmastersblockchaintechnologies.com/services/why-choose-clickmasters
 **Prepared:** 7 December 2026
 **Status:** registered (`pages.mjs`, `data/content-pages/index.ts`, title and description overrides), nav item and pillar table repointed here, built (9 sections, 8 FAQs), render-checked on the local dev server. PillarLinks card renders. 5 original images. Not browser-checked, committed or deployed.
 
@@ -24,10 +24,10 @@
 
 ## The map
 
-- **Our Difference** (pillar) → `/service/clickmasters-difference`
-  - **Why Choose ClickMasters → `/service/why-choose-clickmasters`** (this page, live)
-  - Our Expertise → `/#dominate` → planned `/service/blockchain-expertise`
-  - Technology Advantage → `/#tech-stack` → planned `/service/blockchain-technology-stack`
+- **Our Difference** (pillar) → `/services/clickmasters-difference`
+  - **Why Choose ClickMasters → `/services/why-choose-clickmasters`** (this page, live)
+  - Our Expertise → `/#dominate` → planned `/services/blockchain-expertise`
+  - Technology Advantage → `/#tech-stack` → planned `/services/blockchain-technology-stack`
 
 ## Metadata
 

@@ -9,7 +9,7 @@ Pages audited: 15 of 15. Average score 80.0. Strong: AML red flags 89, wallet te
 - The "Keep reading" block on all 13 posts shows the same three posts (Patient Consent, How to Choose a Dev Company, Admin Keys/Multisig). Related-article linking is not topical.
 - Author is always "Clickmasters Blockchain Team" with no named person or credentials. Weak E-E-A-T for the compliance, security and regulatory posts.
 - Date stamps make many figures time-bound (5, 11, 12 Dec 2026). A large number of Dec 2026 and future-dated external statistics could not be verified (see below).
-- Exact-match anchors that point to loosely related pages, e.g. "custom blockchain development services" and "custom blockchain networks" both link to /service/cosmos-sdk-appchain-development; "blockchain integration solutions" links to /process/blockchain-oracle-integration.
+- Exact-match anchors that point to loosely related pages, e.g. "custom blockchain development services" and "custom blockchain networks" both link to /services/cosmos-sdk-appchain-development; "blockchain integration solutions" links to /process/blockchain-oracle-integration.
 
 **Hub /blogs.** Useful intro and "Read by goal" path, but 55% of its phrases are shared with /resources/blockchain-guides and the 18 cards are a flat list.
 
@@ -41,7 +41,7 @@ Pages audited: 15 of 15. Average score 80.0. Strong: AML red flags 89, wallet te
 | /blogs/how-blockchain-is-transforming-industries vs /listicles/best-blockchain-use-cases-enterprise and /comparison/blockchain-use-cases-proven-roi | blockchain use cases across industries | Blog links to both as deeper dives | Medium |
 | /blogs/how-to-choose-the-right-blockchain vs /comparison/ethereum-vs-solana, /comparison/layer1-vs-layer2-blockchain, /technologies | which blockchain | Profile table repeats comparison topics | Medium |
 | /blogs/how-to-scope-a-defi-protocol-mvp vs /howto/how-to-build-defi-protocol-step-by-step | building a DeFi protocol | Different angle (scoping vs build steps) | Medium-low |
-| /about vs /service/why-choose-clickmasters and /service/clickmasters-difference | why us / trust | 18.4% phrase overlap | Low |
+| /about vs /services/why-choose-clickmasters and /services/clickmasters-difference | why us / trust | 18.4% phrase overlap | Low |
 
 ## Pages to improve rather than remove
 

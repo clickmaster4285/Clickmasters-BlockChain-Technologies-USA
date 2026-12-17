@@ -10,7 +10,7 @@
 | `data/industries.js` | `/industries/blockchain-development-logistics`: one table row ("Disputed accessorial charges"), one H3 ("Detention, demurrage and accessorial charges"), one rules paragraph and one FAQ ("Can blockchain resolve detention and demurrage disputes?") on a shared event timeline | Partial topic overlap, different depth and record; see below |
 | `data/hire.js`, `comparisons.js`, `process.js`, `howtos.js`, `costs.ts`, `blogs.ts` | No Savannah or demurrage entries | No twin |
 | `scripts/content-pages/pages.mjs` | Logistics and supply chain industry pages; fourteen city pages. Fort Lauderdale's not-targeted list names "detention and demurrage" as the logistics page's; no city page leads with it | No twin |
-| `config/content-redirects.json` | No `/service/…savannah` or `/faqs/…savannah` key. `/service/blockchain-development-supply-chain` → `/industries/blockchain-development-supply-chain` | Nothing to keep or add (brief: add none) |
+| `config/content-redirects.json` | No `/services/…savannah` or `/faqs/…savannah` key. `/services/blockchain-development-supply-chain` → `/industries/blockchain-development-supply-chain` | Nothing to keep or add (brief: add none) |
 
 **Decision: distinct, keep. Full package; no redirect.**
 

@@ -62,7 +62,7 @@ On Solana, the Metaplex standards play the role of `tokenURI`. Each NFT has a me
 3. **Who pays for storage in year five?** If nobody will, use Arweave or on-chain storage instead of a setup that depends on a pinning bill.
 4. **Does the image fit on-chain?** Small SVG or generative art can live in the contract; photos and video cannot.
 
-Our [NFT development](/service/nft-development-company) team sets up storage, reveal mechanics and metadata freezing as part of every collection, and our [NFT launch guide](/howto/how-to-launch-nft-collection) covers the steps around it.
+Our [NFT development](/services/nft-development-company) team sets up storage, reveal mechanics and metadata freezing as part of every collection, and our [NFT launch guide](/howto/how-to-launch-nft-collection) covers the steps around it.
 
 ## FAQ
 

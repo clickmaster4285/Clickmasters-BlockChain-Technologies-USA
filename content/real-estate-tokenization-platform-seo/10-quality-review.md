@@ -41,6 +41,6 @@
 2. **Legal review:** every regulatory statement (holder caps, DST limits, exemptions, Rule 144, transfer agent proposal, FinCEN status, GENIUS Act timing) should be read by securities and tax counsel before publication. Nothing is framed as advice, but these are the statements most likely to change.
 3. **Partner framing:** Cooley LLP is linked as "how we work with securities lawyers" and Trail of Bits/Certora as "the kind of review we plan for". Confirm the owner is comfortable with that wording.
 4. **Re-check dates on publication:** status of the transfer agent proposal (final rule?), the FinCEN RRE appeal, GENIUS Act effective date, ERC-7943 and ERC-3643 status, Detroit/RealT proceedings.
-5. **Update the `/service` listing card** (legacy title and "from $1,000+" excerpt, file 05 §5.1).
-6. **Other pages (file 05 §5):** redirect `/service/blockchain-development-real-estate`; fix "SEC-compliant" and minimum-investment wording on the how-to; "FINRA-registered funding portal" on the comparison; the unlabelled $12M case study and template badges on the cost page.
+5. **Update the `/services` listing card** (legacy title and "from $1,000+" excerpt, file 05 §5.1).
+6. **Other pages (file 05 §5):** redirect `/services/blockchain-development-real-estate`; fix "SEC-compliant" and minimum-investment wording on the how-to; "FINRA-registered funding portal" on the comparison; the unlabelled $12M case study and template badges on the cost page.
 7. Carried over: the homepage `Comparison.tsx` NDA and fixed-price rows; `Awards.tsx`; style guide still requires an NDA line.

@@ -27,10 +27,10 @@ What are smart contract upgrade patterns? · Which should I use? · UUPS vs tran
 | Keyword | Owner |
 |---|---|
 | upgradeable vs immutable smart contracts (the trust trade-off comparison) | `/comparison/upgradeable-vs-immutable-smart-contracts` (linked from the decision section and Related; "immutable" appears here only as one option) |
-| smart contract design patterns; solidity design patterns; checks-effects-interactions; clones | `/service/smart-contract-design-patterns` |
+| smart contract design patterns; solidity design patterns; checks-effects-interactions; clones | `/services/smart-contract-design-patterns` |
 | smart contract security checklist; OWASP Smart Contract Top 10 mapping | `/tools/smart-contract-security-checklist` (SC10:2026 named once, linked) |
 | smart contract audit process | `/process/smart-contract-audit-process` |
-| smart contract development services / company | `/service/smart-contract-development` |
+| smart contract development services / company | `/services/smart-contract-development` |
 | smart contract development cost | `/cost/smart-contract-development-cost` (starting points repeated and linked) |
 | DAO governance design | `/process/dao-governance-design` |
 | DeFi protocol security | `/process/defi-protocol-security` |

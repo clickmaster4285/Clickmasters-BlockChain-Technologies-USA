@@ -53,11 +53,11 @@ The use-case sub-topics are all H2s, so "Insurance Blockchain Use Cases" is an e
 | Case study (results) | "$1.2M in indemnity payments to 84 policyholders in 4 hours of trigger confirmation. Claims adjudication staff time: zero. Policyholder satisfaction: 94% (vs. 61% under traditional claims process)." | 29 |
 | FAQ 1 | "What is parametric insurance and how does blockchain enable it?" — pays a defined amount when a measurable trigger occurs regardless of actual loss; smart contracts make it "commercially scalable by automating the trigger verification (via oracle) and the payment execution — eliminating the manual steps that make parametric products uneconomical for small ticket sizes." | 56 |
 | FAQ 2 | "What data oracles are used for insurance triggers?" — "Chainlink provides oracle feeds for weather data (NOAA, DTN), flight data (FlightAware, OAG), commodity prices (CME Group), and IoT sensor data. We integrate the appropriate oracle for each coverage type and verify oracle data authenticity before trigger execution." | 50 |
-| CTA | "Ready to Build Your Insurance Blockchain?" / "Let's automate claims and reduce fraud." / Book a Free Strategy Call · Explore Our Insurance Services (links to `/service`) | — |
+| CTA | "Ready to Build Your Insurance Blockchain?" / "Let's automate claims and reduce fraud." / Book a Free Strategy Call · Explore Our Insurance Services (links to `/services`) | — |
 
 **Totals:** about 356 body words + 106 FAQ words (~500 with hero), 12 content blocks, 2 FAQs, **0 internal links in the body** (only template links), 0 external citations, 0 tables, 0 lists.
 
-**Template links seen on the live page:** `/industries`, `/contact`, three related industries, `/service` (CTA secondary button), and "Related services / guides" cards: `/service/blockchain-development-services`, `/service/blockchain-development-insurance`, `/service/blockchain-insurance-solutions`, `/industries/blockchain-development-agriculture`, `/industries/blockchain-development-logistics`, `/comparison/blockchain-development-manufacturing`, `/templates/blockchain-sow-template`, two case studies (government procurement, cross-border payment), `/news/defi-insurance-2025`, `/tools/blockchain-development-by-industry`, `/service/blockchain-insurance-claims-processing`, `/service/enterprise-blockchain-insurance` and others. These are emitted by the template and are not changed by this task.
+**Template links seen on the live page:** `/industries`, `/contact`, three related industries, `/services` (CTA secondary button), and "Related services / guides" cards: `/services/blockchain-development-services`, `/services/blockchain-development-insurance`, `/services/blockchain-insurance-solutions`, `/industries/blockchain-development-agriculture`, `/industries/blockchain-development-logistics`, `/comparison/blockchain-development-manufacturing`, `/templates/blockchain-sow-template`, two case studies (government procurement, cross-border payment), `/news/defi-insurance-2025`, `/tools/blockchain-development-by-industry`, `/services/blockchain-insurance-claims-processing`, `/services/enterprise-blockchain-insurance` and others. These are emitted by the template and are not changed by this task.
 
 ## 4. Claims inventory
 
@@ -110,7 +110,7 @@ The use-case sub-topics are all H2s, so "Insurance Blockchain Use Cases" is an e
 
 ## 8. Cannibalization summary
 
-See file 05. Main overlaps: `/service/blockchain-development-insurance` (same intent; repeats FAQ 1 word for word; unsourced "4 hours vs 60–90 days", "zero claims processing cost", "10–15% of premiums" ROI), `/service/blockchain-insurance-solutions` (fraud "$80B+" figure; HIPAA FAQ calling hashes "not PII"), `/service/blockchain-insurance-claims-processing` (subrogation; accurate fraud FAQ), `/service/enterprise-blockchain-insurance` (architecture; says AXA "deployed live" products without noting fizzy closed). No insurance case study exists on the site.
+See file 05. Main overlaps: `/services/blockchain-development-insurance` (same intent; repeats FAQ 1 word for word; unsourced "4 hours vs 60–90 days", "zero claims processing cost", "10–15% of premiums" ROI), `/services/blockchain-insurance-solutions` (fraud "$80B+" figure; HIPAA FAQ calling hashes "not PII"), `/services/blockchain-insurance-claims-processing` (subrogation; accurate fraud FAQ), `/services/enterprise-blockchain-insurance` (architecture; says AXA "deployed live" products without noting fizzy closed). No insurance case study exists on the site.
 
 ## 9. Keep / fix / remove
 

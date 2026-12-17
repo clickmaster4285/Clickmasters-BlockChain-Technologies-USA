@@ -53,7 +53,7 @@ This page is for owners and managers of the 36.2 million US small businesses cou
 
 The live version of this page described three uses: crypto payment acceptance, NFT customer loyalty and smart contract invoice payments, plus two FAQs. All stay and are rewritten below, with corrections. Crypto acceptance was priced as a $15,000–$40,000 build; today a small business can switch it on through Stripe, PayPal, Shopify or Coinbase without building anything. The claimed processing cost "under 0.5%" was too low for those processors, and "no chargebacks" left out that refunds and consumer-protection duties remain. We found no evidence that NFT loyalty keeps customers better than points, and the best-known brand programs have closed. And a smart contract cannot end 30–60 day payment terms on its own: it can only release money a client has already put in escrow.
 
-Brand-scale loyalty, product authentication and store checkout are covered on our page on [blockchain development for retail](/industries/blockchain-development-retail), farm and food traceability on our page on [blockchain development for agriculture](/industries/blockchain-development-agriculture), and stablecoin payouts in depth on our page on [blockchain development for fintech](/industries/blockchain-development-fintech). Our [small business blockchain services](/service/blockchain-for-small-business) page lists engagement options. This page helps you decide.
+Brand-scale loyalty, product authentication and store checkout are covered on our page on [blockchain development for retail](/industries/blockchain-development-retail), farm and food traceability on our page on [blockchain development for agriculture](/industries/blockchain-development-agriculture), and stablecoin payouts in depth on our page on [blockchain development for fintech](/industries/blockchain-development-fintech). Our [small business blockchain services](/services/blockchain-for-small-business) page lists engagement options. This page helps you decide.
 
 Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a small business project the first deliverable is not a smart contract. It is a short fit and cost review: which customers or partners actually want to pay or be paid this way, which processor already offers it, what it costs per month, and the one or two places a small build might pay for itself. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named small-business client appears on the site]
 
@@ -114,7 +114,7 @@ A stablecoin payment cannot be pulled back through a card network. The FTC warns
 
 ### Accepting crypto and stablecoin payments
 
-Switch on stablecoin or crypto checkout in your processor, convert to dollars automatically, and treat it as one more payment method, not a replacement for cards. It suits online stores with international customers, high-ticket sales to customers who ask to pay this way, and businesses whose customers already hold stablecoins. Our guides on [how to accept crypto payments](/howto/how-to-accept-crypto-payments) and the [best crypto payment gateways](/listicles/best-crypto-payment-gateways) compare options. A [custom crypto payment gateway](/service/crypto-payment-gateway-development) makes sense only at volume.
+Switch on stablecoin or crypto checkout in your processor, convert to dollars automatically, and treat it as one more payment method, not a replacement for cards. It suits online stores with international customers, high-ticket sales to customers who ask to pay this way, and businesses whose customers already hold stablecoins. Our guides on [how to accept crypto payments](/howto/how-to-accept-crypto-payments) and the [best crypto payment gateways](/listicles/best-crypto-payment-gateways) compare options. A [custom crypto payment gateway](/services/crypto-payment-gateway-development) makes sense only at volume.
 
 ### Paying overseas contractors and suppliers
 
@@ -269,8 +269,8 @@ Running costs are separate: processor fees, network fees, hosting and monitoring
 ## Related Services for Small Businesses
 
 - [How to accept crypto payments](/howto/how-to-accept-crypto-payments) for step-by-step setup.
-- [Crypto payment gateway development](/service/crypto-payment-gateway-development) for businesses that outgrow processors.
-- [Smart contract development](/service/smart-contract-development) for milestone escrow and reward contracts.
+- [Crypto payment gateway development](/services/crypto-payment-gateway-development) for businesses that outgrow processors.
+- [Smart contract development](/services/smart-contract-development) for milestone escrow and reward contracts.
 - [Smart contract audit process](/process/smart-contract-audit-process) for review before launch.
 - [Blockchain development for retail](/industries/blockchain-development-retail) for brand-scale loyalty and authentication.
 - [Blockchain development for agriculture](/industries/blockchain-development-agriculture) for farm and food traceability.

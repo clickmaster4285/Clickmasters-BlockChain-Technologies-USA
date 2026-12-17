@@ -21,8 +21,8 @@
 | blockchain game development services | Commercial | Secondary | Intro, related services |
 | NFT in-game assets / NFT game assets | Commercial / informational | Secondary | H3 "NFT in-game assets", hero, meta |
 | player-owned economies | Informational | Secondary (from live H1) | H1, use case H3, economy H2 |
-| play-to-earn game development | Mixed | Supporting (owned by `/service/sustainable-play-to-earn-design`) | H2 "What Happened to Play-to-Earn", H3, FAQ |
-| GameFi development | Commercial | Supporting (owned by `/service/gamefi-development-company`) | Related links, cost table |
+| play-to-earn game development | Mixed | Supporting (owned by `/services/sustainable-play-to-earn-design`) | H2 "What Happened to Play-to-Earn", H3, FAQ |
+| GameFi development | Commercial | Supporting (owned by `/services/gamefi-development-company`) | Related links, cost table |
 | web3 game development | Commercial | Supporting | Chain and wallet sections (natural mentions) |
 | blockchain game development cost | Commercial investigation | Supporting (owned by `/cost/gamefi-development-cost`) | Cost H2, FAQ 1 |
 | best blockchain for games | Informational / commercial | Supporting | Chain H2, FAQ 3 |

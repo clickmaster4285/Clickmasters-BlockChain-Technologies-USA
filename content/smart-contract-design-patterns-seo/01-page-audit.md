@@ -1,6 +1,6 @@
 # 01 — Page Audit
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/smart-contract-design-patterns
+**URL:** https://clickmastersblockchaintechnologies.com/services/smart-contract-design-patterns
 **Audited:** 9 December 2026, from the source that rendered the page (`data/services.ts` entry `smart-contract-design-patterns`, lines ~3053–3135; one entry, no duplicates in `data/services.ts`). Mirror text: `data/md-services.js` (entry `design_patterns_database_nft_art_esop_publishing`, ~line 2105) and `md/services/05_design_patterns_database_nft_art_esop_publishing.md`. No content page was registered, so `app/service/[...slug]` rendered the legacy template.
 
 ## What the live page showed
@@ -16,7 +16,7 @@
 | Circuit breaker sample | `PausableProtocol is Pausable, AccessControl` | **Does not compile:** `AccessControl` is not imported. **No role is ever granted**, so nobody can pause or unpause. `deposit`/`withdraw` bodies are empty |
 | FAQ (1) | "Should we always use upgradeable contracts for production DeFi?" | Reasonable answer, but one FAQ only; no dates or sources |
 | CTA | "Book a Free Strategy Call →" | Fine |
-| Internal links (data) | `/smart-contract-development/`, `/smart-contract-upgrade-patterns/`, `/smart-contract-testing-best-practices/` | All three are legacy paths. The first two exist under `/service/…`; the third does not exist anywhere on the site |
+| Internal links (data) | `/smart-contract-development/`, `/smart-contract-upgrade-patterns/`, `/smart-contract-testing-best-practices/` | All three are legacy paths. The first two exist under `/services/…`; the third does not exist anywhere on the site |
 | Schema | Article, FAQPage, BreadcrumbList declared | FAQPage with one question |
 
 ## Word count and depth

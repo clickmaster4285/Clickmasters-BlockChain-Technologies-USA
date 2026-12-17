@@ -4,7 +4,7 @@ Metadata and body are identical to `11-page-content.md` (the build source). Edit
 
 - **SEO title:** Blockchain Project Planning | Clickmasters
 - **Meta description:** Blockchain project planning: decide if you need a blockchain, then plan network, data, keys, audit and launch, with timelines, costs and templates.
-- **URL:** /service/blockchain-project-planning
+- **URL:** /services/blockchain-project-planning
 - **[CONFIRM] items:** none
 
 ---
@@ -15,7 +15,7 @@ Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: pillar hub for the "How We Work › Plan" nav heading
 SEO title: Blockchain Project Planning | Clickmasters
 Meta description: Blockchain project planning: decide if you need a blockchain, then plan network, data, keys, audit and launch, with timelines, costs and templates.
-URL: /service/blockchain-project-planning
+URL: /services/blockchain-project-planning
 Breadcrumb: Home › Services › Blockchain Project Planning
 Primary keyword: blockchain project planning
 No [CONFIRM] items are in this file. Company claims are limited to the approved "since 2022" and "1,000+ projects". Every Clickmasters price is copied from a page with no [CONFIRM] marker (file 05 §3). External facts are dated and sourced (file 06).
@@ -43,14 +43,14 @@ Planning has two steps. The first decides whether and what to build; the second 
 
 | Step | Question it answers | What you get | Guide |
 |---|---|---|---|
-| 1. Discovery and consultation | Should this be on a blockchain, and what exactly should we build? | Feasibility finding, platform and vendor options, risk list, scope | [Blockchain consulting](/service/blockchain-consulting) |
+| 1. Discovery and consultation | Should this be on a blockchain, and what exactly should we build? | Feasibility finding, platform and vendor options, risk list, scope | [Blockchain consulting](/services/blockchain-consulting) |
 | 2. Architecture and planning | How will it work, and how could it fail? | Architecture decisions, threat model, key plan, build plan and estimate | [Architecture design](/process/blockchain-architecture-design) |
 
 Small projects often combine both into one short engagement. Large or multi-company projects run them separately, with a decision to continue, change or stop at the end of step 1.
 
 ### Step 1: Discovery and consultation
 
-Discovery tests the idea against the problem. It looks at who needs to share the record or move the value, what existing systems are involved, which rules apply and what a simpler alternative would cost. It can end with a decision not to build, which is a good result if the evidence points that way. The UK government's service manual makes the same point for any discovery: "It's not a failure to stop at the end of the discovery phase" ([GOV.UK Service Manual](https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works), updated June 2021). Our [blockchain consulting services](/service/blockchain-consulting) cover feasibility, network and platform selection, vendor and proposal reviews, and security and audit planning.
+Discovery tests the idea against the problem. It looks at who needs to share the record or move the value, what existing systems are involved, which rules apply and what a simpler alternative would cost. It can end with a decision not to build, which is a good result if the evidence points that way. The UK government's service manual makes the same point for any discovery: "It's not a failure to stop at the end of the discovery phase" ([GOV.UK Service Manual](https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works), updated June 2021). Our [blockchain consulting services](/services/blockchain-consulting) cover feasibility, network and platform selection, vendor and proposal reviews, and security and audit planning.
 
 ### Step 2: Architecture and planning
 
@@ -114,7 +114,7 @@ Planning is a small share of a project's cost and the cheapest place to change c
 
 The three package prices come from one agency's public listing on [Clutch](https://clutch.co/profile/ideasoft-1/blockchain-package) and show the market range; they are not our prices. For comparison, the UK government's service manual says "around 4 to 8 weeks is typical" for a discovery phase across all kinds of digital services ([GOV.UK](https://www.gov.uk/service-manual/agile-delivery/how-the-discovery-phase-works)).
 
-What comes after planning depends on the plan. A startup testnet MVP typically costs $40,000–$90,000 over 8–14 weeks ([startups guide](/service/blockchain-development-startups)); an enterprise pilot $100,000–$200,000 including audit, over 12–18 weeks ([enterprise cost guide](/cost/enterprise-blockchain-cost)). For a first estimate of your own build, try the [blockchain development cost estimator](/calculators/blockchain-development-cost-estimator).
+What comes after planning depends on the plan. A startup testnet MVP typically costs $40,000–$90,000 over 8–14 weeks ([startups guide](/services/blockchain-development-startups)); an enterprise pilot $100,000–$200,000 including audit, over 12–18 weeks ([enterprise cost guide](/cost/enterprise-blockchain-cost)). For a first estimate of your own build, try the [blockchain development cost estimator](/calculators/blockchain-development-cost-estimator).
 
 ## Where Blockchain Plans Go Wrong
 
@@ -138,10 +138,10 @@ Integration is where enterprise effort goes. In EY-Parthenon's 2026 survey, 76% 
 
 The two steps stay the same, but the emphasis changes:
 
-- **Startup MVP:** keep the on-chain part small and prove one idea with real users. Plan the audit and token decisions for after product fit. See [blockchain development for startups](/service/blockchain-development-startups).
+- **Startup MVP:** keep the on-chain part small and prove one idea with real users. Plan the audit and token decisions for after product fit. See [blockchain development for startups](/services/blockchain-development-startups).
 - **Enterprise or multi-company network:** governance, membership and integration dominate. Plan who runs nodes, who admits members and how ERP data flows. See [enterprise blockchain solutions](/services/enterprise-blockchain-solutions).
 - **DeFi protocol:** security planning dominates: invariants, oracle choices, admin controls, audit scope and launch caps. See the [smart contract audit process](/process/smart-contract-audit-process).
-- **Payments or tokenization:** licensing, reserves and custody dominate. Plan partners and compliance before contracts. See [blockchain development for businesses](/service/blockchain-development-for-businesses) by business type, or [blockchain solutions by industry](/industries).
+- **Payments or tokenization:** licensing, reserves and custody dominate. Plan partners and compliance before contracts. See [blockchain development for businesses](/services/blockchain-development-for-businesses) by business type, or [blockchain solutions by industry](/industries).
 
 ## How We Plan Projects
 
@@ -152,17 +152,17 @@ We have built blockchain systems since 2022, across 1,000+ projects. Planning is
 - **Security is planned, not added.** Keys, admin controls, audit timing and launch limits are part of the architecture.
 - **The estimate follows the plan.** Build pricing is tied to the documents, so changes in scope are visible.
 
-After planning, the build follows the plan: see our [blockchain development services](/service/blockchain-development-services) and the [blockchain testing services](/service/blockchain-qa-testing-strategy) that check it.
+After planning, the build follows the plan: see our [blockchain development services](/services/blockchain-development-services) and the [blockchain testing services](/services/blockchain-qa-testing-strategy) that check it.
 
 ## Related
 
-- [Blockchain consulting services](/service/blockchain-consulting) for feasibility, platform and vendor decisions.
+- [Blockchain consulting services](/services/blockchain-consulting) for feasibility, platform and vendor decisions.
 - [Blockchain architecture design](/process/blockchain-architecture-design) for the technical plan, threat model and build estimate.
 - [Blockchain development process](/process) for all six phases from discovery to support.
 - [How to build a blockchain application](/blogs/how-to-build-a-blockchain-application) for a worked example from idea to launch.
-- [Blockchain engineering](/service/blockchain-engineering) for what we build once the plan is agreed.
-- [The ClickMasters difference](/service/clickmasters-difference) for what to expect from a blockchain development partner and how to check any partner's claims.
-- [Blockchain quality and outcomes](/service/blockchain-quality-outcomes) for the quality gates, outcome measures and post-launch support we work to.
+- [Blockchain engineering](/services/blockchain-engineering) for what we build once the plan is agreed.
+- [The ClickMasters difference](/services/clickmasters-difference) for what to expect from a blockchain development partner and how to check any partner's claims.
+- [Blockchain quality and outcomes](/services/blockchain-quality-outcomes) for the quality gates, outcome measures and post-launch support we work to.
 - [Example engagements](/example-engagements) for illustrative scopes and costs.
 
 ## FAQ

@@ -2,7 +2,7 @@
   "key": "biometric-wallet-authentication",
   "source": "biometric-wallet-authentication-seo/11-page-content.md",
   "h1": "Biometric Wallet Authentication: Passkeys, Face ID and P-256 Smart Account Signers",
-  "path": "/service/biometric-wallet-authentication",
+  "path": "/services/biometric-wallet-authentication",
   "navLabel": "Biometric Wallet Authentication",
   "kicker": "Wallet Security",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

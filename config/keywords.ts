@@ -51,7 +51,7 @@ export const PAGE_KEYWORDS: Record<string, string[]> = {
     "nft project development",
     "blockchain consultation",
   ],
-  "/service": [
+  "/services": [
     "blockchain development services",
     "blockchain services",
     "smart contract development services",

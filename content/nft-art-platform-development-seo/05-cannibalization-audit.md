@@ -8,10 +8,10 @@ Checked 9 December 2026: `data/industries.js`, `data/hire.js`, `data/comparisons
 
 | Candidate | Overlap | Verdict |
 |---|---|---|
-| `/service/nft-development-company` (registered content page) | Generic NFT builds: contracts, minting, marketplaces, one "generative art pipelines" line. Its own package (`content/nft-development-company-seo/02` and `04`) explicitly leaves "NFT art platform" and "generative art" to **this** URL and links here | Not a twin. It owns "NFT development company" and generic "NFT marketplace development"; this page owns the art-sector angle. A 301 would also break the inbound link that page already has |
+| `/services/nft-development-company` (registered content page) | Generic NFT builds: contracts, minting, marketplaces, one "generative art pipelines" line. Its own package (`content/nft-development-company-seo/02` and `04`) explicitly leaves "NFT art platform" and "generative art" to **this** URL and links here | Not a twin. It owns "NFT development company" and generic "NFT marketplace development"; this page owns the art-sector angle. A 301 would also break the inbound link that page already has |
 | `data/blockchain-services.ts` `nft-marketplace-development` (card) | Generic marketplace card on the services grid | Card only; generic marketplace intent belongs to the NFT company page |
-| `/service/nft-marketplace-smart-contract` | Marketplace contract code (fixed price, auctions, EIP-2981) | Code page. This page links to it for listings and auctions and shows only a per-artwork record |
-| `/service/nft-royalty-enforcement-architecture` (legacy) and `/process/nft-royalty-mechanics` | How royalties work and are enforced | This page covers royalties for artists (what a platform can promise, the US resale-right gap) and links to the process page for mechanics |
+| `/services/nft-marketplace-smart-contract` | Marketplace contract code (fixed price, auctions, EIP-2981) | Code page. This page links to it for listings and auctions and shows only a per-artwork record |
+| `/services/nft-royalty-enforcement-architecture` (legacy) and `/process/nft-royalty-mechanics` | How royalties work and are enforced | This page covers royalties for artists (what a platform can promise, the US resale-right gap) and links to the process page for mechanics |
 | `/cost/nft-development-cost` | Costs | Starting points copied and linked; "cost" is not targeted beyond "NFT art platform cost" |
 | `/comparison/ipfs-vs-arweave-vs-on-chain-nft` | Storage comparison | This page has one storage table framed as "survives a platform closure" and links to the comparison |
 | `/howto/how-to-launch-nft-collection`, `/listicles/best-blockchain-for-nfts`, `/faqs/nft-development-faq`, `/hire/hire-nft-developer` | Generic NFT intents | Linked from Related where useful; not targeted |
@@ -31,7 +31,7 @@ Checked 9 December 2026: `data/industries.js`, `data/hire.js`, `data/comparisons
 
 ## Inbound links
 
-Existing: `/service/nft-development-company` links here from its minting/generative section ("NFT art platform development"), per its package. Plus the `/service` listing card.
+Existing: `/services/nft-development-company` links here from its minting/generative section ("NFT art platform development"), per its package. Plus the `/services` listing card.
 
 Recommended (not applied): `/process/nft-royalty-mechanics` and `/comparison/ipfs-vs-arweave-vs-on-chain-nft` could link "NFT art platform" here. Owner to approve.
 

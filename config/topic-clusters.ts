@@ -28,7 +28,7 @@ export const TOPIC_CLUSTERS: TopicCluster[] = [
         role: "Indicative build costs by wallet type",
       },
       {
-        href: "/service/crypto-wallet-development",
+        href: "/services/crypto-wallet-development",
         label: "Crypto wallet development",
         role: "Our wallet development service",
       },

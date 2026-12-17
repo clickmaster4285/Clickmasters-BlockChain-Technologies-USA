@@ -20,7 +20,7 @@ Not edited: `scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, `c
 | Leftover notes | `[CONFIRM]` = 0 in source and JSON; no NUL markers |
 | Image placement | All 7 `images[].heading` values matched H2s (no "no heading matches" error); hero + 7 inline images |
 | Word count (dry-run JSON) | ~190 hero + ~3,575 body incl. tables = **~3,760**; ~780 words of FAQ answers |
-| Internal links | 42 destinations + anchors, **all 200** on port 3000; each child linked 3× (DeFi 4×); `/service/web3-digital-assets` itself 404 until registered |
+| Internal links | 42 destinations + anchors, **all 200** on port 3000; each child linked 3× (DeFi 4×); `/services/web3-digital-assets` itself 404 until registered |
 | External citations | 20 links; 9 opened today, the rest re-used from the 4–5 Dec 2026 startups and engineering fact-checks (file 06) |
 | Prices | Every figure traced to a `/cost/*` guide or `/process` (file 05 §3) |
 | Child keyword phrases | 0 uses of "web3 development services/company", "nft development company", "digital asset wallet" |

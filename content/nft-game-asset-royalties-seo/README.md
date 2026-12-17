@@ -1,6 +1,6 @@
 # NFT Royalties for Game Assets (service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/nft-game-asset-royalties (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/nft-game-asset-royalties (URL unchanged)
 **Prepared:** 9 December 2026
 **Status:** cannibalization decision (distinct game-item angle; no redirect; generic "NFT royalties" left to `/process/nft-royalty-mechanics`), then the full package. Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (14 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (785/0/0), `check-titles` and `tsc` pass. **Render-checked** on this repo's running dev server (port 3000, left running). Not committed or deployed.
 
@@ -45,7 +45,7 @@ Game royalty work and "takeover or rescue" as services; no relationship with nam
 
 ## Problems found elsewhere
 
-- `/service/nft-royalty-enforcement-architecture` (legacy, live): Operator Filter-era content; recommend 301 to `/process/nft-royalty-mechanics` or a rewrite.
+- `/services/nft-royalty-enforcement-architecture` (legacy, live): Operator Filter-era content; recommend 301 to `/process/nft-royalty-mechanics` or a rewrite.
 - `/process/nft-royalty-mechanics`: outdated OpenSea and Blur statements, unsourced "90–95%" and "0–10%" figures.
 - `/cost/nft-development-cost`: says EIP-2981 makes marketplaces pay "automatically".
 - Magic Eden mentioned as a marketplace in several data files; EVM side closed in 2026.

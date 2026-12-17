@@ -68,7 +68,7 @@ Pick **Rust** when:
 - You are building on a CosmWasm chain or NEAR
 - You are on Arbitrum and a specific contract is compute-heavy enough that Stylus saves real gas
 
-For most teams, the Rust vs Solidity answer comes from the chain decision first. Our [Ethereum vs Solana comparison](/comparison/ethereum-vs-solana) covers that choice, and our [smart contract development](/service/smart-contract-development) team builds in both languages. If you are staffing a Solana project, see [hire a Solana developer](/hire/hire-solana-developer).
+For most teams, the Rust vs Solidity answer comes from the chain decision first. Our [Ethereum vs Solana comparison](/comparison/ethereum-vs-solana) covers that choice, and our [smart contract development](/services/smart-contract-development) team builds in both languages. If you are staffing a Solana project, see [hire a Solana developer](/hire/hire-solana-developer).
 
 ## FAQ
 

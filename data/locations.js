@@ -105,25 +105,25 @@ const locations = [
     services: [
       {
         label: "Crypto Exchange Regulatory Strategy",
-        href: "/service/crypto-exchange-regulatory-strategy",
+        href: "/services/crypto-exchange-regulatory-strategy",
         reason:
           "Maps BitLicense or trust-charter requirements to product scope before architecture is fixed.",
       },
       {
         label: "Crypto Exchange Cold Storage",
-        href: "/service/crypto-exchange-cold-storage",
+        href: "/services/crypto-exchange-cold-storage",
         reason:
           "Custody design that follows NYDFS's 2025 guidance on segregating customer virtual currency.",
       },
       {
         label: "Real Estate Tokenization Platform",
-        href: "/service/real-estate-tokenization-platform",
+        href: "/services/real-estate-tokenization-platform",
         reason:
           "Fractional property interests with investor eligibility checks and automated distributions.",
       },
       {
         label: "Crypto Exchange AML Compliance",
-        href: "/service/crypto-exchange-aml-compliance",
+        href: "/services/crypto-exchange-aml-compliance",
         reason:
           "Transaction monitoring and blockchain-analytics integration of the kind NYDFS guidance expects.",
       },
@@ -238,25 +238,25 @@ const locations = [
     services: [
       {
         label: "DeFi Development",
-        href: "/service/defi-development-company",
+        href: "/services/defi-development-company",
         reason:
           "Protocol mechanics and economic testing for teams whose core product is on-chain.",
       },
       {
         label: "Smart Contract Development",
-        href: "/service/smart-contract-development",
+        href: "/services/smart-contract-development",
         reason:
           "Audit-ready contracts with the test coverage reviewers expect before mainnet.",
       },
       {
         label: "Crypto Wallet Development",
-        href: "/service/crypto-wallet-development",
+        href: "/services/crypto-wallet-development",
         reason:
           "Custodial or non-custodial designs, chosen with DFAL's custody scope in mind.",
       },
       {
         label: "Crypto Exchange Regulatory Strategy",
-        href: "/service/crypto-exchange-regulatory-strategy",
+        href: "/services/crypto-exchange-regulatory-strategy",
         reason:
           "Works out whether a product is DFAL-licensable before you commit to a launch date.",
       },
@@ -275,7 +275,7 @@ const locations = [
       {
         kind: "Service",
         label: "Web3 development",
-        href: "/service/web3-development-company",
+        href: "/services/web3-development-company",
       },
     ],
   },
@@ -382,7 +382,7 @@ const locations = [
     services: [
       {
         label: "Commodity Tokenization",
-        href: "/service/commodity-tokenization",
+        href: "/services/commodity-tokenization",
         reason:
           "Tokens linked to warehouse receipts and custody attestations for physical commodities.",
       },
@@ -394,13 +394,13 @@ const locations = [
       },
       {
         label: "Hyperledger Fabric Network Setup",
-        href: "/service/hyperledger-fabric-network-setup",
+        href: "/services/hyperledger-fabric-network-setup",
         reason:
           "Private channels for logistics and supply-chain partners who should not see each other's data.",
       },
       {
         label: "Crypto Exchange KYC/AML",
-        href: "/service/crypto-exchange-kyc-aml",
+        href: "/services/crypto-exchange-kyc-aml",
         reason:
           "Onboarding and monitoring controls to prepare for IDFPR registration under the new Act.",
       },
@@ -517,25 +517,25 @@ const locations = [
     services: [
       {
         label: "Crypto Payment Gateway Development",
-        href: "/service/crypto-payment-gateway-development",
+        href: "/services/crypto-payment-gateway-development",
         reason:
           "Stablecoin collection and payout flows for US–Latin America transfers.",
       },
       {
         label: "Real Estate Tokenization Platform",
-        href: "/service/real-estate-tokenization-platform",
+        href: "/services/real-estate-tokenization-platform",
         reason:
           "Property offerings with eligibility checks for domestic and international investors.",
       },
       {
         label: "Crypto Exchange AML Compliance",
-        href: "/service/crypto-exchange-aml-compliance",
+        href: "/services/crypto-exchange-aml-compliance",
         reason:
           "Screening and monitoring that a Chapter 560 licence application will be asked about.",
       },
       {
         label: "Crypto Wallet Development",
-        href: "/service/crypto-wallet-development",
+        href: "/services/crypto-wallet-development",
         reason:
           "Wallets for recipients who may never have used crypto, with simple recovery.",
       },
@@ -652,25 +652,25 @@ const locations = [
     services: [
       {
         label: "Blockchain Development for Startups",
-        href: "/service/blockchain-development-startups",
+        href: "/services/blockchain-development-startups",
         reason:
           "MVP scopes sized for seed-stage budgets, with a path to audit.",
       },
       {
         label: "Crypto Exchange Cold Storage",
-        href: "/service/crypto-exchange-cold-storage",
+        href: "/services/crypto-exchange-cold-storage",
         reason:
           "Segregated custody and reserve tracking of the kind chapter 160 expects.",
       },
       {
         label: "Crypto Payment Gateway Development",
-        href: "/service/crypto-payment-gateway-development",
+        href: "/services/crypto-payment-gateway-development",
         reason:
           "Stablecoin payment features designed around SM-1037's licensing line.",
       },
       {
         label: "Web3 Development",
-        href: "/service/web3-development-company",
+        href: "/services/web3-development-company",
         reason: "Wallet and token features added to an existing SaaS product.",
       },
     ],
@@ -781,22 +781,22 @@ const locations = [
     services: [
       {
         label: "NFT Royalty Enforcement Architecture",
-        href: "/service/nft-royalty-enforcement-architecture",
+        href: "/services/nft-royalty-enforcement-architecture",
         reason: "Royalty logic that survives resales across marketplaces.",
       },
       {
         label: "NFT Game Asset Royalties",
-        href: "/service/nft-game-asset-royalties",
+        href: "/services/nft-game-asset-royalties",
         reason: "Studio-controlled item economies with creator payouts.",
       },
       {
         label: "Web3 Mobile App Development",
-        href: "/service/web3-mobile-app-development",
+        href: "/services/web3-mobile-app-development",
         reason: "Fan apps with embedded wallets and sponsored transactions.",
       },
       {
         label: "GameFi Development",
-        href: "/service/gamefi-development-company",
+        href: "/services/gamefi-development-company",
         reason: "Game economies designed so tokens don't become the product.",
       },
     ],
@@ -915,7 +915,7 @@ const locations = [
     services: [
       {
         label: "Hyperledger Fabric Network Setup",
-        href: "/service/hyperledger-fabric-network-setup",
+        href: "/services/hyperledger-fabric-network-setup",
         reason:
           "Self-hosted permissioned networks in your own AWS or Azure account.",
       },
@@ -926,13 +926,13 @@ const locations = [
       },
       {
         label: "Blockchain Disaster Recovery Planning",
-        href: "/service/blockchain-disaster-recovery-planning",
+        href: "/services/blockchain-disaster-recovery-planning",
         reason:
           "Runbooks and key recovery for ledgers your operations team will own.",
       },
       {
         label: "Crypto Wallet Development",
-        href: "/service/crypto-wallet-development",
+        href: "/services/crypto-wallet-development",
         reason: "Wallet features designed around DFI's virtual currency rules.",
       },
     ],
@@ -1051,24 +1051,24 @@ const locations = [
     services: [
       {
         label: "Asset Tokenization Platform",
-        href: "/service/asset-tokenization-platform",
+        href: "/services/asset-tokenization-platform",
         reason: "Tokenized fund shares reconciled with transfer agent records.",
       },
       {
         label: "Healthcare Data Exchange Blockchain",
-        href: "/service/healthcare-data-exchange-blockchain",
+        href: "/services/healthcare-data-exchange-blockchain",
         reason:
           "Integrity and consent records with protected data kept off-chain.",
       },
       {
         label: "Blockchain for Pharmaceutical Companies",
-        href: "/service/blockchain-development-pharmaceutical",
+        href: "/services/blockchain-development-pharmaceutical",
         reason:
           "Supply-chain records for the region's life-sciences manufacturers.",
       },
       {
         label: "Crypto Exchange Regulatory Strategy",
-        href: "/service/crypto-exchange-regulatory-strategy",
+        href: "/services/crypto-exchange-regulatory-strategy",
         reason: "Product scoping against Massachusetts chapter 169B.",
       },
     ],
@@ -1184,7 +1184,7 @@ const locations = [
     services: [
       {
         label: "Commodity Tokenization",
-        href: "/service/commodity-tokenization",
+        href: "/services/commodity-tokenization",
         reason:
           "Resource and production interests represented with clear ownership records.",
       },
@@ -1195,13 +1195,13 @@ const locations = [
       },
       {
         label: "Blockchain Consulting",
-        href: "/service/blockchain-consulting",
+        href: "/services/blockchain-consulting",
         reason:
           "Re-checking older plans against Colorado's 2024–2025 legal changes.",
       },
       {
         label: "Crypto Exchange Regulatory Strategy",
-        href: "/service/crypto-exchange-regulatory-strategy",
+        href: "/services/crypto-exchange-regulatory-strategy",
         reason:
           "Scoping payment features against the MTMA and the December 2025 guidance.",
       },
@@ -1321,13 +1321,13 @@ const locations = [
     services: [
       {
         label: "Smart Contract Development",
-        href: "/service/smart-contract-development",
+        href: "/services/smart-contract-development",
         reason:
           "Contract terms in code, drafted alongside the legal agreement A.R.S. 44-7061 recognises.",
       },
       {
         label: "Real Estate Tokenization Platform",
-        href: "/service/real-estate-tokenization-platform",
+        href: "/services/real-estate-tokenization-platform",
         reason:
           "Property interests and escrow logic with recorded release conditions.",
       },
@@ -1339,7 +1339,7 @@ const locations = [
       },
       {
         label: "Blockchain Development for Startups",
-        href: "/service/blockchain-development-startups",
+        href: "/services/blockchain-development-startups",
         reason: "MVPs scoped to fit a sandbox test period.",
       },
     ],
@@ -1454,13 +1454,13 @@ const locations = [
     services: [
       {
         label: "Blockchain Consulting for Banks",
-        href: "/service/blockchain-consulting-banks",
+        href: "/services/blockchain-consulting-banks",
         reason:
           "Digital-asset pilots designed to fit existing bank controls and examiners' expectations.",
       },
       {
         label: "Blockchain P2P Lending Platform",
-        href: "/service/blockchain-p2p-lending-platform",
+        href: "/services/blockchain-p2p-lending-platform",
         reason:
           "Collateral control designed around Texas's UCC rules for virtual currency.",
       },
@@ -1471,7 +1471,7 @@ const locations = [
       },
       {
         label: "Smart Contract Development",
-        href: "/service/smart-contract-development",
+        href: "/services/smart-contract-development",
         reason: "Parametric payout contracts with audited oracle integrations.",
       },
     ],
@@ -1586,13 +1586,13 @@ const locations = [
     services: [
       {
         label: "Crypto Payment Gateway Development",
-        href: "/service/crypto-payment-gateway-development",
+        href: "/services/crypto-payment-gateway-development",
         reason:
           "Checkout and merchant settlement flows that work alongside card processing.",
       },
       {
         label: "Crypto Exchange AML Compliance",
-        href: "/service/crypto-exchange-aml-compliance",
+        href: "/services/crypto-exchange-aml-compliance",
         reason:
           "Controls a Georgia money transmitter application will be asked about.",
       },
@@ -1604,7 +1604,7 @@ const locations = [
       },
       {
         label: "Crypto Tax Reporting Integration",
-        href: "/service/crypto-tax-reporting-integration",
+        href: "/services/crypto-tax-reporting-integration",
         reason:
           "Reporting for merchants and platforms that handle digital assets.",
       },
@@ -1720,25 +1720,25 @@ const locations = [
     services: [
       {
         label: "Commodity Tokenization",
-        href: "/service/commodity-tokenization",
+        href: "/services/commodity-tokenization",
         reason:
           "Physical commodity interests with custody and delivery records.",
       },
       {
         label: "Enterprise Blockchain Governance",
-        href: "/service/enterprise-blockchain-governance",
+        href: "/services/enterprise-blockchain-governance",
         reason:
           "Rules for who runs nodes and approves changes in a joint-venture network.",
       },
       {
         label: "Hyperledger Fabric Network Setup",
-        href: "/service/hyperledger-fabric-network-setup",
+        href: "/services/hyperledger-fabric-network-setup",
         reason:
           "Private channels so partners share only the data they're supposed to.",
       },
       {
         label: "Blockchain Regenerative Agriculture",
-        href: "/service/blockchain-regenerative-agriculture",
+        href: "/services/blockchain-regenerative-agriculture",
         reason:
           "Environmental attribute tracking with registry-linked retirement.",
       },
@@ -1854,23 +1854,23 @@ const locations = [
     services: [
       {
         label: "Social Recovery Wallet",
-        href: "/service/social-recovery-wallet",
+        href: "/services/social-recovery-wallet",
         reason: "Guest wallets that can be recovered without seed phrases.",
       },
       {
         label: "NFT Development",
-        href: "/service/nft-development-company",
+        href: "/services/nft-development-company",
         reason:
           "Tickets and credentials with organiser-defined transfer rules.",
       },
       {
         label: "Crypto Wallet Push Notifications",
-        href: "/service/crypto-wallet-push-notifications",
+        href: "/services/crypto-wallet-push-notifications",
         reason: "Event and reward alerts for guests' wallets.",
       },
       {
         label: "Blockchain Consulting",
-        href: "/service/blockchain-consulting",
+        href: "/services/blockchain-consulting",
         reason:
           "Separating gaming-linked features from hospitality features before build.",
       },
@@ -1987,23 +1987,23 @@ const locations = [
     services: [
       {
         label: "Enterprise Blockchain for Banking",
-        href: "/service/enterprise-blockchain-banking",
+        href: "/services/enterprise-blockchain-banking",
         reason:
           "Permissioned settlement and tokenized deposit pilots inside bank controls.",
       },
       {
         label: "Blockchain Consulting for Banks",
-        href: "/service/blockchain-consulting-banks",
+        href: "/services/blockchain-consulting-banks",
         reason: "Risk assessments and pilot scoping in line with IL 1183.",
       },
       {
         label: "Crypto Exchange Cold Storage",
-        href: "/service/crypto-exchange-cold-storage",
+        href: "/services/crypto-exchange-cold-storage",
         reason: "Custody key management designed for examination.",
       },
       {
         label: "Enterprise Blockchain Governance",
-        href: "/service/enterprise-blockchain-governance",
+        href: "/services/enterprise-blockchain-governance",
         reason: "Participant rules and change control for interbank networks.",
       },
     ],
@@ -2121,23 +2121,23 @@ const locations = [
     services: [
       {
         label: "Healthcare Data Exchange Blockchain",
-        href: "/service/healthcare-data-exchange-blockchain",
+        href: "/services/healthcare-data-exchange-blockchain",
         reason:
           "Consent and access logs with protected data kept in compliant systems.",
       },
       {
         label: "Blockchain for Medical Device Manufacturers",
-        href: "/service/blockchain-medical-device-manufacturer",
+        href: "/services/blockchain-medical-device-manufacturer",
         reason: "Device and supply chain-of-custody records across facilities.",
       },
       {
         label: "NFT Royalty Enforcement Architecture",
-        href: "/service/nft-royalty-enforcement-architecture",
+        href: "/services/nft-royalty-enforcement-architecture",
         reason: "Split logic for multi-party music income.",
       },
       {
         label: "Smart Contract Development",
-        href: "/service/smart-contract-development",
+        href: "/services/smart-contract-development",
         reason:
           "Contract terms drafted with Tennessee's smart-contract statute in mind.",
       },
@@ -2254,18 +2254,18 @@ const locations = [
       },
       {
         label: "Blockchain for Food Safety",
-        href: "/service/blockchain-development-food-safety",
+        href: "/services/blockchain-development-food-safety",
         reason:
           "Sourcing and handling records that retailers and auditors can check.",
       },
       {
         label: "NFT Development",
-        href: "/service/nft-development-company",
+        href: "/services/nft-development-company",
         reason: "Digital product records linked to physical tags.",
       },
       {
         label: "Crypto Exchange Regulatory Strategy",
-        href: "/service/crypto-exchange-regulatory-strategy",
+        href: "/services/crypto-exchange-regulatory-strategy",
         reason:
           "Checking whether a product needs an Oregon money transmitter licence.",
       },
@@ -2391,19 +2391,19 @@ const locations = [
       },
       {
         label: "Hyperledger Fabric Network Setup",
-        href: "/service/hyperledger-fabric-network-setup",
+        href: "/services/hyperledger-fabric-network-setup",
         reason:
           "Private data between OEMs and suppliers with different visibility rights.",
       },
       {
         label: "Enterprise Blockchain Governance",
-        href: "/service/enterprise-blockchain-governance",
+        href: "/services/enterprise-blockchain-governance",
         reason:
           "Rules for who writes, who verifies and how disputes are handled.",
       },
       {
         label: "Blockchain Consulting",
-        href: "/service/blockchain-consulting",
+        href: "/services/blockchain-consulting",
         reason:
           "Deciding whether battery passport data needs a ledger or a shared database.",
       },
@@ -2515,7 +2515,7 @@ const locations = [
     services: [
       {
         label: "Blockchain for Pharmaceutical Companies",
-        href: "/service/blockchain-development-pharmaceutical",
+        href: "/services/blockchain-development-pharmaceutical",
         reason:
           "Product tracing and verification between DSCSA trading partners.",
       },
@@ -2526,12 +2526,12 @@ const locations = [
       },
       {
         label: "Blockchain for Medical Device Manufacturers",
-        href: "/service/blockchain-medical-device-manufacturer",
+        href: "/services/blockchain-medical-device-manufacturer",
         reason: "Device traceability for life-sciences manufacturers.",
       },
       {
         label: "Blockchain Data Marketplace Platform",
-        href: "/service/blockchain-data-marketplace-platform",
+        href: "/services/blockchain-data-marketplace-platform",
         reason:
           "Controlled sharing of logistics and sensor data between partners.",
       },
@@ -2651,22 +2651,22 @@ const locations = [
     services: [
       {
         label: "Healthcare Data Exchange Blockchain",
-        href: "/service/healthcare-data-exchange-blockchain",
+        href: "/services/healthcare-data-exchange-blockchain",
         reason: "Integrity and access records for clinical and research data.",
       },
       {
         label: "Blockchain for Pharmaceutical Companies",
-        href: "/service/blockchain-development-pharmaceutical",
+        href: "/services/blockchain-development-pharmaceutical",
         reason: "Clinical supply chain-of-custody between sponsors and sites.",
       },
       {
         label: "Blockchain for Medical Device Manufacturers",
-        href: "/service/blockchain-medical-device-manufacturer",
+        href: "/services/blockchain-medical-device-manufacturer",
         reason: "Device and component histories for regulated manufacturers.",
       },
       {
         label: "Blockchain Advisory and Security",
-        href: "/service/blockchain-advisory-security",
+        href: "/services/blockchain-advisory-security",
         reason:
           "Security review of ledgers handling sensitive research or defense data.",
       },

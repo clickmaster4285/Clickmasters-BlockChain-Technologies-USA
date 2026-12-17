@@ -1,6 +1,6 @@
 # 01 — Target page audit, content audit and URL decision
 
-Date: 16 December 2026. Supporting article for `/service/blockchain-development-sports`. Source read: `content/blockchain-development-sports-seo/11-page-content.md` (about 4,000 words).
+Date: 16 December 2026. Supporting article for `/services/blockchain-development-sports`. Source read: `content/blockchain-development-sports-seo/11-page-content.md` (about 4,000 words).
 
 ## Target service page (read only, not changed)
 
@@ -11,19 +11,19 @@ Date: 16 December 2026. Supporting article for `/service/blockchain-development-
 - Intent: commercial. Primary keyword "blockchain for sports"; secondary keywords include "blockchain ticketing for sports" and "NFT tickets for sports events".
 - Ticketing coverage: a five-step lifecycle (primary sale, holding, transfer and resale, entry with a rotating code, after-game badge); purchase limits per verified fan. Its products table says "the gate still scans a rotating code; the chain is the record behind it". Its "Who Does What" table says "Primary ticketing system and gate scanners: we integrate with your provider". "Game-day load" appears in testing, and "Tens of thousands of tickets and badges in a few hours" in chain selection.
 - **Not covered:** offline validation, scanner synchronization, duplicate entry across gates, refunds and transfers during outages, scan timestamps, reconciliation and attendance rules.
-- Links out: /service/biometric-wallet-authentication, /process/nft-royalty-mechanics, /tools/blockchain-technical-due-diligence, /process/smart-contract-audit-process, /service/blockchain-post-launch-support, /cost/nft-development-cost, /service/nft-development-company, /industries/blockchain-development-media, /industries/blockchain-development-gaming, /service/gamefi-development-company, /howto/how-to-build-blockchain-loyalty-program, /service/asset-tokenization-platform. CTA: "Plan Your Fan Product".
+- Links out: /services/biometric-wallet-authentication, /process/nft-royalty-mechanics, /tools/blockchain-technical-due-diligence, /process/smart-contract-audit-process, /services/blockchain-post-launch-support, /cost/nft-development-cost, /services/nft-development-company, /industries/blockchain-development-media, /industries/blockchain-development-gaming, /services/gamefi-development-company, /howto/how-to-build-blockchain-loyalty-program, /services/asset-tokenization-platform. CTA: "Plan Your Fan Product".
 
 ## Existing content audit
 
 | Page | Ticketing coverage | Offline or scanner sync? |
 |---|---|---|
-| /service/blockchain-development-sports | Lifecycle, rotating codes, resale rules | No |
+| /services/blockchain-development-sports | Lifecycle, rotating codes, resale rules | No |
 | /case-studies/case-study-nft-ticketing-music-festival | ERC-1155 tickets on Polygon, resale cap, gate check | No. Says "Check tickets on-chain at the gate" (see concerns) |
 | /industries/blockchain-development-media | Ticket fees, FTC all-in pricing, fan access | No |
-| /service/nft-development-company, /blogs/nft-marketplace-architecture, /process/nft-royalty-mechanics | Contracts, marketplaces, royalties | No |
-| /service/blockchain-qa-testing-strategy | Testing strategy | No offline-scanner content |
-| /service/biometric-wallet-authentication | Passkey-secured wallets | No |
-| /service/blockchain-post-launch-support | Maintenance | No |
+| /services/nft-development-company, /blogs/nft-marketplace-architecture, /process/nft-royalty-mechanics | Contracts, marketplaces, royalties | No |
+| /services/blockchain-qa-testing-strategy | Testing strategy | No offline-scanner content |
+| /services/biometric-wallet-authentication | Passkey-secured wallets | No |
+| /services/blockchain-post-launch-support | Maintenance | No |
 | Legacy md-services entries ("ticketing_defender_eip4626" and others) | Not routed as pages | — |
 
 `grep -l -i offline` across all content, filtered for scan, ticket or gate, finds no page covering offline ticket scanning.

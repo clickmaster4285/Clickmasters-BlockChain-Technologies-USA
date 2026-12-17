@@ -97,7 +97,7 @@ Modeled figures for this illustrative scenario. The premium is a modeled compari
 
 ## Related Pages
 
-- [Asset tokenization platform](/service/asset-tokenization-platform): how we build issuance, transfer and redemption for real-world assets.
+- [Asset tokenization platform](/services/asset-tokenization-platform): how we build issuance, transfer and redemption for real-world assets.
 - [Blockchain development for energy](/industries/blockchain-development-energy): carbon, renewable certificates and grid data.
 - [Blockchain development for agriculture](/industries/blockchain-development-agriculture): farm practice records behind soil-carbon claims.
 - [Government procurement case study](/case-studies/case-study-blockchain-government-procurement): a tamper-evident record shared with auditors.
@@ -128,10 +128,10 @@ Low and predictable fees for frequent small transfers, a proof-of-stake chain th
 
 ### What did it cost and how long did it take?
 
-$125,000 over 22 weeks. See [example engagements](/example-engagements) for typical budgets and the [asset tokenization platform](/service/asset-tokenization-platform) page for the build process.
+$125,000 over 22 weeks. See [example engagements](/example-engagements) for typical budgets and the [asset tokenization platform](/services/asset-tokenization-platform) page for the build process.
 
 ## Discuss Your Project
 
 Running a registry, issuing credits or buying them at scale? Tell us where your credits are issued today and we will tell you what tokenization could fix and what the standards would require.
 
-**[Book a Free Strategy Call](/contact)** · [Explore asset tokenization](/service/asset-tokenization-platform)
+**[Book a Free Strategy Call](/contact)** · [Explore asset tokenization](/services/asset-tokenization-platform)

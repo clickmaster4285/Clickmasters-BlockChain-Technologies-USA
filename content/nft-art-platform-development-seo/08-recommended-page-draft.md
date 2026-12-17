@@ -9,7 +9,7 @@
 | SEO title | NFT Art Platform Development for Galleries \| Clickmasters (57 chars, 518px; passes the 561px check) |
 | Meta description | NFT art platform development for artists, galleries and museums: curated drops, generative art, certificates for physical works and artist royalties. (149 chars) |
 | H1 | NFT Art Platform Development for Artists, Galleries and Museums (63 chars) |
-| URL | /service/nft-art-platform-development (unchanged) |
+| URL | /services/nft-art-platform-development (unchanged) |
 | Breadcrumb | Home › Services › NFT Art Platform Development |
 | Kicker | NFT Development |
 | OG image | /images/nft-art-platform-development/og-nft-art-platform-development.webp |
@@ -36,7 +36,7 @@
 
 > - **Who this is for:** founders of art platforms, gallery and auction house digital teams, museum collections and digital staff, and artists or studios running their own drops.
 > - **The short version:** in the US a token does not carry copyright, there is no general artist resale royalty, and marketplaces can ignore royalty signals. A platform has to be designed around those facts: enforce what you can at sale, put rights in written terms, and store the art where it outlives the platform.
-> - **What this page is not:** general NFT contract and marketplace work is on our [NFT development company](/service/nft-development-company) page; music and film rights are on our [media and entertainment](/industries/blockchain-development-media) page.
+> - **What this page is not:** general NFT contract and marketplace work is on our [NFT development company](/services/nft-development-company) page; music and film rights are on our [media and entertainment](/industries/blockchain-development-media) page.
 
 ---
 
@@ -173,7 +173,7 @@ contract ArtworkRegistry is ERC721URIStorage, ERC2981, AccessControl {
 }
 ```
 
-The royalty goes to the artist's address, not to whoever holds the token, and the 10% cap is a platform policy you can change before deployment. In production the curator role sits behind a multisig, and artists who want their own contract get one deployed for them instead of sharing the platform's. The sketch compiles with Solidity 0.8.28 and OpenZeppelin Contracts 5.4.0; it is illustrative, not tested or audited. For listings and auctions, see our [NFT marketplace smart contract](/service/nft-marketplace-smart-contract) page.
+The royalty goes to the artist's address, not to whoever holds the token, and the 10% cap is a platform policy you can change before deployment. In production the curator role sits behind a multisig, and artists who want their own contract get one deployed for them instead of sharing the platform's. The sketch compiles with Solidity 0.8.28 and OpenZeppelin Contracts 5.4.0; it is illustrative, not tested or audited. For listings and auctions, see our [NFT marketplace smart contract](/services/nft-marketplace-smart-contract) page.
 
 ## Keeping the Art When the Platform Closes
 
@@ -260,7 +260,7 @@ How an engagement runs:
 3. **Build and integration:** contracts, the minting and sale flow, storage, collector accounts, payments, identity checks and your CRM.
 4. **Testing:** a drop under load, failed payments, sanctioned wallets, metadata errors before a freeze, and the full export-and-exit path.
 5. **Launch:** contracts are independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** new drops, artists and rule changes go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new drops, artists and rule changes go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the contracts and admin keys, and the collector data throughout.
 
@@ -270,8 +270,8 @@ Our [NFT development cost guide](/cost/nft-development-cost) lists a single audi
 
 ## Related
 
-- [NFT development company](/service/nft-development-company) for NFT contracts and marketplaces in any sector.
-- [NFT marketplace smart contract](/service/nft-marketplace-smart-contract) for listing, auction and settlement code.
+- [NFT development company](/services/nft-development-company) for NFT contracts and marketplaces in any sector.
+- [NFT marketplace smart contract](/services/nft-marketplace-smart-contract) for listing, auction and settlement code.
 - [NFT royalty mechanics](/process/nft-royalty-mechanics) for how ERC-2981 royalties are paid or ignored.
 - [IPFS vs Arweave vs on-chain storage](/comparison/ipfs-vs-arweave-vs-on-chain-nft) for storage choices.
 - [How to launch an NFT collection](/howto/how-to-launch-nft-collection) for the steps of a single drop.

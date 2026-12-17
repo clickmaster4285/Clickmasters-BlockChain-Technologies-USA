@@ -4,10 +4,10 @@
 
 | Page | Primary | Relationship |
 |---|---|---|
-| /service/clickmasters-difference | blockchain development partner | Parent pillar; now links here as "Blockchain development expertise" |
-| /service/blockchain-expertise | blockchain development expertise | This page |
-| /service/blockchain-engineering | blockchain engineering services | Linked once with its keyword; this page does not repeat tracks, layers or lifecycle |
-| /service/why-choose-clickmasters | why choose ClickMasters | Sibling; linked in Related |
+| /services/clickmasters-difference | blockchain development partner | Parent pillar; now links here as "Blockchain development expertise" |
+| /services/blockchain-expertise | blockchain development expertise | This page |
+| /services/blockchain-engineering | blockchain engineering services | Linked once with its keyword; this page does not repeat tracks, layers or lifecycle |
+| /services/why-choose-clickmasters | why choose ClickMasters | Sibling; linked in Related |
 
 ## 2. Overlap checked
 
@@ -20,8 +20,8 @@
 
 ## 3. Nav and pillar changes
 
-- `nav-config.ts`: "Our Expertise" href `/#dominate` → `/service/blockchain-expertise`.
-- Pillar table: `[Our capabilities](/#dominate)` → `[Blockchain development expertise](/service/blockchain-expertise)` (files 08 and 11, rebuilt).
+- `nav-config.ts`: "Our Expertise" href `/#dominate` → `/services/blockchain-expertise`.
+- Pillar table: `[Our capabilities](/#dominate)` → `[Blockchain development expertise](/services/blockchain-expertise)` (files 08 and 11, rebuilt).
 - PillarLinks renders "Why ClickMasters · Our Difference" on this page (checked).
 
 ## 4. Prices

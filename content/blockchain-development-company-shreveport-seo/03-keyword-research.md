@@ -22,11 +22,11 @@
 |---|---|
 | blockchain development for energy / energy blockchain | /industries/blockchain-development-energy |
 | blockchain development for healthcare | /industries/blockchain-development-healthcare |
-| healthcare data exchange blockchain | /service/healthcare-data-exchange-blockchain |
+| healthcare data exchange blockchain | /services/healthcare-data-exchange-blockchain |
 | blockchain development for logistics | /industries/blockchain-development-logistics |
 | enterprise blockchain solutions | /services/enterprise-blockchain-solutions |
 | blockchain architecture design | /process/blockchain-architecture-design |
-| blockchain consulting | /service/blockchain-consulting |
+| blockchain consulting | /services/blockchain-consulting |
 | enterprise blockchain cost | /cost/enterprise-blockchain-cost |
 | blockchain development company Fort Collins / Huntsville | their city pages |
 | blockchain development Louisiana (statewide), New Orleans, Baton Rouge | unowned; no `/locations` page exists for Louisiana. This page does not target statewide terms beyond the rules table |

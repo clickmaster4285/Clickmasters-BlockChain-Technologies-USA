@@ -12,4 +12,4 @@ No keyword tool was connected, so the clusters come from SERP patterns and site 
 
 ## Not targeted (owned elsewhere)
 
-smart contract audit process (`/process/smart-contract-audit-process`); blockchain testing services (`/service/blockchain-qa-testing-strategy`); DeFi protocol security (`/process/defi-protocol-security`); blockchain development quality (pillar); blockchain maintenance and support (`/service/blockchain-post-launch-support`).
+smart contract audit process (`/process/smart-contract-audit-process`); blockchain testing services (`/services/blockchain-qa-testing-strategy`); DeFi protocol security (`/process/defi-protocol-security`); blockchain development quality (pillar); blockchain maintenance and support (`/services/blockchain-post-launch-support`).

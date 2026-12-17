@@ -16,8 +16,8 @@
 | Images | OG falls back to the site-wide `/media/hero.webp`; card image `/assets/token-burn-mechanisms.webp` |
 | Sources | None |
 | Schema | Service and BreadcrumbList only; no FAQPage |
-| Related cards | Links to "Concentrated Liquidity Healthcare Tokenomics" (`/service/healthcare-token-burn-mechanisms`, a garbled duplicate topic, see file 05) |
-| Inbound links | `/howto/how-to-launch-a-token` (anchor "token burn mechanisms"), `/service` listing card (×2, one per duplicate entry), related cards on `/comparison/how-to-launch-a-token`, `/howto/how-to-launch-token-checklist`, `/tools/token-launch-checklist`, `/templates/tokenomics-audit-template`, `/templates/token-economics-whitepaper-template`, `/howto/how-to-build-token-launchpad`, `/service/healthcare-token-burn-mechanisms` |
+| Related cards | Links to "Concentrated Liquidity Healthcare Tokenomics" (`/services/healthcare-token-burn-mechanisms`, a garbled duplicate topic, see file 05) |
+| Inbound links | `/howto/how-to-launch-a-token` (anchor "token burn mechanisms"), `/services` listing card (×2, one per duplicate entry), related cards on `/comparison/how-to-launch-a-token`, `/howto/how-to-launch-token-checklist`, `/tools/token-launch-checklist`, `/templates/tokenomics-audit-template`, `/templates/token-economics-whitepaper-template`, `/howto/how-to-build-token-launchpad`, `/services/healthcare-token-burn-mechanisms` |
 
 ## Errors in the legacy copy
 

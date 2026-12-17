@@ -6,17 +6,17 @@
 
 | Page | Title / H1 | Target intent | Overlap with this page |
 |---|---|---|---|
-| `/service/gamefi-development-company` | "GameFi Development \| Clickmasters" / "GameFi Development" — "Play-to-Earn Tokenomics, NFT Items, and Player Economies" | Service: build a GameFi game | **High.** Same topics (tokenomics, NFT items, player economies, chain FAQ). Its FAQ calls the +34% / -91% example "Our documented case study" |
-| `/service/sustainable-play-to-earn-design` | "P2E 2.0 — Sustainable Play-to-Earn Design Without Token Death Spirals" | Service: P2E economy design | Medium (P2E design) |
-| `/service/blockchain-gaming-economy-design` | "Blockchain Gaming Economy Design" | Service: acquisition-to-retention economy design | Medium (economy) |
-| `/service/gamefi-smart-contract-suite` | "GameFi Smart Contract Suite" | Service: contracts (token, NFT, staking, tournament, crafting) | Low–medium |
-| `/service/nft-game-asset-royalties` | "NFT Royalties for Game Assets" | Service: royalties in Unity/Unreal | Low (royalties) |
-| `/service/nft-development-company` | "NFT Development Company" | Service: NFT contracts and marketplaces across industries | Low |
+| `/services/gamefi-development-company` | "GameFi Development \| Clickmasters" / "GameFi Development" — "Play-to-Earn Tokenomics, NFT Items, and Player Economies" | Service: build a GameFi game | **High.** Same topics (tokenomics, NFT items, player economies, chain FAQ). Its FAQ calls the +34% / -91% example "Our documented case study" |
+| `/services/sustainable-play-to-earn-design` | "P2E 2.0 — Sustainable Play-to-Earn Design Without Token Death Spirals" | Service: P2E economy design | Medium (P2E design) |
+| `/services/blockchain-gaming-economy-design` | "Blockchain Gaming Economy Design" | Service: acquisition-to-retention economy design | Medium (economy) |
+| `/services/gamefi-smart-contract-suite` | "GameFi Smart Contract Suite" | Service: contracts (token, NFT, staking, tournament, crafting) | Low–medium |
+| `/services/nft-game-asset-royalties` | "NFT Royalties for Game Assets" | Service: royalties in Unity/Unreal | Low (royalties) |
+| `/services/nft-development-company` | "NFT Development Company" | Service: NFT contracts and marketplaces across industries | Low |
 | `/cost/gamefi-development-cost` | "GameFi Development Cost" | Cost investigation | Medium (cost); owns cost keywords. Contains a case study (180,000 → 340,000 MAU, $152,000 cost) **without** an illustrative label |
 | `/case-studies/case-study-gamefi-tokenomics-bear-market` | "GameFi Tokenomics" | Case study | Medium. **Labelled "Illustrative case study … not verified client results"**; different numbers (50,000 → 61,200 MAU, $187,000) |
 | `/comparison/gamefi-vs-traditional-gaming` | "GameFi vs Traditional Gaming — Economic Model Comparison" | Comparison | Low |
 | `/faqs/gamefi-development-faq` | "GameFi FAQ — How Blockchain Games Work and What They Cost to Build" | FAQ hub | Low–medium (chain, death spiral questions) |
-| `/service/hire-gamefi-developer` and `/hire/hire-gamefi-developer` | "Hire GameFi Developer" | Hiring | Low. Note: two URLs with near-identical intent |
+| `/services/hire-gamefi-developer` and `/hire/hire-gamefi-developer` | "Hire GameFi Developer" | Hiring | Low. Note: two URLs with near-identical intent |
 | `/technologies/immutable-x-development` | "Immutable X Development" — "Zero-Gas NFT Gaming…" | Technology | Low overlap, but **content is outdated**: presents Immutable X as live and "our recommended chain" although it was sunset on 11 Feb 2026 |
 | `/industries/blockchain-development-media` | "Blockchain Development for Media and Entertainment" | Industry: rights, royalties, fans | Low (entertainment adjacency) |
 | `/locations/blockchain-development-los-angeles`, `/locations/blockchain-development-las-vegas` | Location pages | Local | Low |
@@ -26,11 +26,11 @@
 | Keyword / topic | Owner | This page's role |
 |---|---|---|
 | blockchain development for gaming; blockchain game development (industry level) | **This page** | Primary |
-| GameFi development; GameFi development company | `/service/gamefi-development-company` | Link with "GameFi development" anchor |
-| play-to-earn design; sustainable P2E | `/service/sustainable-play-to-earn-design` | Context section + link |
-| gaming economy design; tokenomics for games (deep) | `/service/blockchain-gaming-economy-design` | Summary H2 + link |
-| GameFi smart contracts | `/service/gamefi-smart-contract-suite` | Link |
-| NFT royalties in games | `/service/nft-game-asset-royalties` | One paragraph + link |
+| GameFi development; GameFi development company | `/services/gamefi-development-company` | Link with "GameFi development" anchor |
+| play-to-earn design; sustainable P2E | `/services/sustainable-play-to-earn-design` | Context section + link |
+| gaming economy design; tokenomics for games (deep) | `/services/blockchain-gaming-economy-design` | Summary H2 + link |
+| GameFi smart contracts | `/services/gamefi-smart-contract-suite` | Link |
+| NFT royalties in games | `/services/nft-game-asset-royalties` | One paragraph + link |
 | blockchain game development cost; GameFi cost | `/cost/gamefi-development-cost` | Summary table + link |
 | GameFi FAQ (definitions, scholarships) | `/faqs/gamefi-development-faq` | Link; FAQ here focuses on buyer decisions |
 | Store policy, US regulation for blockchain games | **This page** (no other page covers them) | Owns |

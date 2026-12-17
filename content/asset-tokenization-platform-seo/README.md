@@ -1,6 +1,6 @@
 # Asset Tokenization Platform Development: SEO Research and Service Page Package
 
-**Target URL (retained):** https://clickmastersblockchaintechnologies.com/service/asset-tokenization-platform
+**Target URL (retained):** https://clickmastersblockchaintechnologies.com/services/asset-tokenization-platform
 **Prepared:** 1 December 2026
 **Status:** Ready for company, editorial and legal review. Nothing has been published, deployed or changed on the live site. No git operations were performed.
 

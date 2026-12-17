@@ -7,7 +7,7 @@
 | Title | Blockchain Grant Management for Nonprofits \| Clickmasters | `config/title-overrides-2026.ts`, `pages.mjs` meta.title |
 | Description | Blockchain grant management for foundations and nonprofits: tranche releases against evidence, restricted fund tracking, funder reports and an audit trail. | `config/description-overrides.ts`, `pages.mjs` |
 | H1 | Blockchain for Nonprofit Grant Management: Tranches, Restricted Funds and Audit Trails | `pages.mjs` h1 and file 11 |
-| Canonical | /service/blockchain-nonprofit-grant-management | Route default |
+| Canonical | /services/blockchain-nonprofit-grant-management | Route default |
 | OG image | og-blockchain-nonprofit-grant-management.webp (1200×630) | `pages.mjs` og |
 
 ## Heading tree (rendered, checked on a local dev server, 9 Dec 2026)
@@ -34,15 +34,15 @@
 
 | Anchor | Destination | Section |
 |---|---|---|
-| blockchain for nonprofit donor engagement | /service/blockchain-nonprofit-donor-engagement | Key points, Related |
+| blockchain for nonprofit donor engagement | /services/blockchain-nonprofit-donor-engagement | Key points, Related |
 | blockchain grant funding guide | /resources/blockchain-grant-funding | Key points, Related |
 | wallet key management | /process/crypto-wallet-key-management | H3 sketch notes, Related |
-| enterprise blockchain governance | /service/enterprise-blockchain-governance | Ledger choice, Related |
+| enterprise blockchain governance | /services/enterprise-blockchain-governance | Ledger choice, Related |
 | blockchain technical due diligence | /tools/blockchain-technical-due-diligence | How We Build It |
-| smart contracts / Smart contract development | /service/smart-contract-development | How We Build It, Related |
+| smart contracts / Smart contract development | /services/smart-contract-development | How We Build It, Related |
 | integrating blockchain with an existing business | /howto/how-to-integrate-blockchain-existing-business | How We Build It |
 | smart contract audit process | /process/smart-contract-audit-process | How We Build It |
-| blockchain maintenance and support | /service/blockchain-post-launch-support | How We Build It |
+| blockchain maintenance and support | /services/blockchain-post-launch-support | How We Build It |
 | Enterprise blockchain cost guide | /cost/enterprise-blockchain-cost | Cost |
 | Smart contract development cost guide | /cost/smart-contract-development-cost | Cost |
 | Blockchain for nonprofits | /comparison/blockchain-nonprofit-solutions | Related |
@@ -60,7 +60,7 @@ eCFR: 2 CFR Part 200 and sections 200.305, 200.332, 200.334, 200.344, 200.414, 2
 | From | Anchor | Note |
 |---|---|---|
 | `/comparison/blockchain-nonprofit-solutions` | blockchain grant management | Its description mentions "grant disbursement"; owner approval |
-| `/service/blockchain-nonprofit-donor-engagement` | grant management | Add when its package is written |
+| `/services/blockchain-nonprofit-donor-engagement` | grant management | Add when its package is written |
 | `/industries/blockchain-development-government` | grant tracking | Only if it mentions federal grants |
 
 ## Schema

@@ -4,7 +4,7 @@
 
 | Field | Value |
 |---|---|
-| URL | /service/blockchain-development-company-augusta (existing `/faqs/blockchain-development-company-augusta` 301 kept) |
+| URL | /services/blockchain-development-company-augusta (existing `/faqs/blockchain-development-company-augusta` 301 kept) |
 | SEO title | Augusta Blockchain Development Company \| Clickmasters (53 chars) |
 | Meta description | Remote blockchain development for Augusta hospitals, clinics and firms: shared security incident and breach notice records, no local office. (140 chars) |
 | H1 | Blockchain Development Company for Augusta: Security Incident Records From First Alert to Breach Notice |
@@ -50,7 +50,7 @@ The Augusta-Richmond County metro area spans two states: Burke, Columbia, Lincol
 
 Health care stands out. In May 2025, healthcare practitioners and technical occupations made up 7.9 percent of the area's employment, against 6.3 percent nationally ([BLS, released 7 July 2026](https://www.bls.gov/regions/southeast/news-release/occupationalemploymentandwages_augusta.htm)). In Richmond County, privately owned hospitals averaged 10,622 jobs in 2025, a location quotient of 2.85: the share of private jobs in hospitals is almost three times the national share. Physician offices (1.36) and accounting, tax preparation and payroll services (2,066 jobs, 2.73) are also above the national share, while computer systems design firms averaged 1,090 jobs, below it (0.68) but up 27.3 percent on 2024 ([BLS QCEW, Richmond County, 2025 annual averages](https://data.bls.gov/cew/data/api/2025/a/area/13245.csv); the selection of industries is ours). The Medical College of Georgia describes itself as "the state's flagship medical school", teaching "since 1828" ([Augusta University](https://www.augusta.edu/mcg/)), and Augusta University's health system has been known locally as Wellstar MCG Health since 30 August 2023 ([Augusta University, 30 August 2023](https://jagwire.augusta.edu/wellstar-and-augusta-university-officially-launch-unified-health-system/)).
 
-Augusta is also a cybersecurity city. The $100 million Georgia Cyber Center opened in July 2018 ([Augusta University, 10 July 2018](https://jagwire.augusta.edu/100m-georgia-cyber-center-opens-in-augusta-georgia/)); it now presents itself as the Georgia Cyber Innovation and Training Center at Augusta University, working with Augusta University and Augusta Technical College ([gacybercenter.org](https://www.gacybercenter.org/)). The Augusta Economic Development Authority lists "Cybersecurity & Data Centers" among its target industries ([Augusta EDA](https://augustaeda.org/business-industry/target-industries/)). Much of that cyber work is military: the authority says "Augusta is home to the United States Army Cyber Command", and Fort Gordon, named Fort Eisenhower in October 2023 until the Army announced in June 2025 that it would again be Fort Gordon, hosts the Army's Cyber Center of Excellence ([US Army, 27 October 2023](https://www.army.mil/article/271241/); [US Army, 10 June 2025](https://www.army.mil/article/286223/army_to_change_names_of_seven_installations)). Across the river, the Savannah River Site is "a key U.S. Department of Energy industrial complex" in Aiken, South Carolina ([DOE](https://www.energy.gov/srs/savannah-river-site)). None of that is a use case on this page: we do no Army, DOE, NNSA or national-security work and hold no clearances. For commercial nuclear supplier records, see our [Knoxville page](/service/blockchain-development-company-knoxville).
+Augusta is also a cybersecurity city. The $100 million Georgia Cyber Center opened in July 2018 ([Augusta University, 10 July 2018](https://jagwire.augusta.edu/100m-georgia-cyber-center-opens-in-augusta-georgia/)); it now presents itself as the Georgia Cyber Innovation and Training Center at Augusta University, working with Augusta University and Augusta Technical College ([gacybercenter.org](https://www.gacybercenter.org/)). The Augusta Economic Development Authority lists "Cybersecurity & Data Centers" among its target industries ([Augusta EDA](https://augustaeda.org/business-industry/target-industries/)). Much of that cyber work is military: the authority says "Augusta is home to the United States Army Cyber Command", and Fort Gordon, named Fort Eisenhower in October 2023 until the Army announced in June 2025 that it would again be Fort Gordon, hosts the Army's Cyber Center of Excellence ([US Army, 27 October 2023](https://www.army.mil/article/271241/); [US Army, 10 June 2025](https://www.army.mil/article/286223/army_to_change_names_of_seven_installations)). Across the river, the Savannah River Site is "a key U.S. Department of Energy industrial complex" in Aiken, South Carolina ([DOE](https://www.energy.gov/srs/savannah-river-site)). None of that is a use case on this page: we do no Army, DOE, NNSA or national-security work and hold no clearances. For commercial nuclear supplier records, see our [Knoxville page](/services/blockchain-development-company-knoxville).
 
 Where a shared incident record can earn its cost in that economy, and where it cannot:
 
@@ -109,7 +109,7 @@ Three parts of an incident are hard to prove after the fact, and each one involv
 | Notices sent | Date, recipient type, count band and a hash of each letter or filing | Names, addresses and the notice lists |
 | Retention | Events kept at least as long as your longest rule requires, six years for HIPAA documentation | Nothing is deleted from your own systems because the ledger exists |
 
-Whether something is a breach, a notification event or a material incident stays a human decision. For incidents on a blockchain system itself, such as a smart contract exploit, see [blockchain advisory and security](/service/blockchain-advisory-security).
+Whether something is a breach, a notification event or a material incident stays a human decision. For incidents on a blockchain system itself, such as a smart contract exploit, see [blockchain advisory and security](/services/blockchain-advisory-security).
 
 ## Federal, Georgia and South Carolina Rules That Shape the Design
 
@@ -176,10 +176,10 @@ How an engagement runs:
 
 1. **Discovery:** one incident flow, its organizations and records, who decides what, and what your contracts, business associate agreements and insurer require.
 2. **Use case assessment:** whether a shared ledger is worth it compared with write-once storage or your case management tool; written either way.
-3. **Specification:** data map and on-chain field list, platform choice (usually a permissioned network such as [Hyperledger Fabric](/service/hyperledger-fabric-network-setup) or a private EVM network), hosting, retention plan, governance rules and integrations; see [blockchain architecture design](/process/blockchain-architecture-design).
+3. **Specification:** data map and on-chain field list, platform choice (usually a permissioned network such as [Hyperledger Fabric](/services/hyperledger-fabric-network-setup) or a private EVM network), hosting, retention plan, governance rules and integrations; see [blockchain architecture design](/process/blockchain-architecture-design).
 4. **Pilot build:** one type of incident with your security provider and one or two partners, synthetic incidents first, then real records loaded by your team.
 5. **Launch:** smart contract code is independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** new partners, incident types and rule changes go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new partners, incident types and rule changes go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, keys, data and cloud accounts throughout.
 
@@ -190,12 +190,12 @@ Our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) lists a
 ## Related
 
 - [Blockchain development for healthcare](/industries/blockchain-development-healthcare) for clinical records, consent and provider data.
-- [Healthcare data exchange on blockchain](/service/healthcare-data-exchange-blockchain) for sharing records between providers.
-- [Blockchain advisory and security](/service/blockchain-advisory-security) for incidents on blockchain systems themselves.
+- [Healthcare data exchange on blockchain](/services/healthcare-data-exchange-blockchain) for sharing records between providers.
+- [Blockchain advisory and security](/services/blockchain-advisory-security) for incidents on blockchain systems themselves.
 - [Blockchain development for insurance](/industries/blockchain-development-insurance) for claims data between insurers.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks.
-- [Blockchain consulting](/service/blockchain-consulting) for a use case assessment on its own.
-- [Blockchain development in Knoxville](/service/blockchain-development-company-knoxville), [in Huntsville](/service/blockchain-development-company-huntsville), [in Chattanooga](/service/blockchain-development-company-chattanooga), [in Tallahassee](/service/blockchain-development-company-tallahassee) and [in Fort Collins](/service/blockchain-development-company-fort-collins) for other city pages.
+- [Blockchain consulting](/services/blockchain-consulting) for a use case assessment on its own.
+- [Blockchain development in Knoxville](/services/blockchain-development-company-knoxville), [in Huntsville](/services/blockchain-development-company-huntsville), [in Chattanooga](/services/blockchain-development-company-chattanooga), [in Tallahassee](/services/blockchain-development-company-tallahassee) and [in Fort Collins](/services/blockchain-development-company-fort-collins) for other city pages.
 - [Enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) for pilot and integration ranges.
 
 ## FAQ

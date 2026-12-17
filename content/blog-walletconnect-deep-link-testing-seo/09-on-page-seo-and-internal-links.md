@@ -9,12 +9,12 @@
 
 | Anchor | Target | Section |
 |---|---|---|
-| Web3 mobile app development | /service/web3-mobile-app-development | Intro |
-| iOS and Android Web3 app development | /service/web3-mobile-app-development | Where ClickMasters Fits |
-| Talk to our Web3 mobile app development team | /service/web3-mobile-app-development | CTA |
+| Web3 mobile app development | /services/web3-mobile-app-development | Intro |
+| iOS and Android Web3 app development | /services/web3-mobile-app-development | Where ClickMasters Fits |
+| Talk to our Web3 mobile app development team | /services/web3-mobile-app-development | CTA |
 | crypto wallet security testing checklist | /blogs/crypto-wallet-security-testing-checklist | Security |
-| blockchain QA and testing | /service/blockchain-qa-testing-strategy | QA plan |
+| blockchain QA and testing | /services/blockchain-qa-testing-strategy | QA plan |
 
 Inbound links (added 16 Dec 2026 at the owner's request):
-- /service/web3-mobile-app-development: return-trip paragraph ("testing WalletConnect deep links on iOS and Android") and the Related Guides list.
+- /services/web3-mobile-app-development: return-trip paragraph ("testing WalletConnect deep links on iOS and Android") and the Related Guides list.
 - /blogs/crypto-wallet-security-testing-checklist: the deep-link/WalletConnect bullet ("testing WalletConnect deep links").

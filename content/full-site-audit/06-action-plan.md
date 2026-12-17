@@ -10,7 +10,7 @@ The plan is ordered by risk and impact, not by effort. Every item can be done wi
    - "Free" consultation or call wording: 57 pages. Change to "Book a strategy call" unless the owner confirms it is free. [owner]
    - "US blockchain development company", "US engineering firm", "company in the USA": the home page and 17 city pages. Change to "serving US organizations". "US-based and regulated" on `/templates/about-clickmasters-blockchain`.
    - "1,000+ projects" tied to blockchain or a niche: 51 pages, plus the chain tiles on `/technologies/*`. Use one sentence everywhere: "ClickMasters, founded in 2022, has delivered 1,000+ projects."
-   - The Chainlink denial on `/service/smart-contract-design-patterns` and `/process/blockchain-oracle-integration`.
+   - The Chainlink denial on `/services/smart-contract-design-patterns` and `/process/blockchain-oracle-integration`.
    - Client counts, client geography, deployment counts, "we have built", DFARS/ITAR, "since their launches", "200+ startups", "50+ exchange deployments", "12 documented deployments", "200+ project quotes", "50+ DeFi engagements".
    - Commercial terms on `/news/blockchain-development-pricing-faq`: $40k minimum, "US/Western team", "never had a dispute", 80% on time. [owner]
    - The dedicated-developer / team-extension model: `/hire`, `/hire/page/2`, `/about`, and the advisory, NFT, web3 and Cosmos service pages. [owner: confirm or remove]
@@ -29,7 +29,7 @@ The plan is ordered by risk and impact, not by effort. Every item can be done wi
    - Change "Documented ROI" badges to "Illustrative".
 5. **Correct the factual errors in `03-critical-issues.md` §4,** starting with those readers could act on:
    - the VRF coordinator address;
-   - the `/service` card thresholds (SAR, §7704, FSMA 204);
+   - the `/services` card thresholds (SAR, §7704, FSMA 204);
    - Chainlink TWAP on 5+ pages;
    - Ethereum finality figures;
    - Reg A+ resale;
@@ -46,7 +46,7 @@ The plan is ordered by risk and impact, not by effort. Every item can be done wi
 
 7. **Deploy the current build.** 315 live pages differ from source, including all 18 rebuilt hire pages. Deploy only after the Critical items above, which affect the rebuilt pages too. See `live-vs-local.csv`.
 8. **Fix the duplicate hubs** (`05-consolidation-opportunities.md` §1):
-   - give `/service/page/N` curated teasers;
+   - give `/services/page/N` curated teasers;
    - keep long hub essays and FAQPage schema on page 1 only;
    - write a unique intro for each category page;
    - make the page size large enough that one-card page-2s disappear.
@@ -59,7 +59,7 @@ The plan is ordered by risk and impact, not by effort. Every item can be done wi
     - fix the arithmetic;
     - remove the invented internal data;
     - merge the two gas calculators [GSC].
-11. **Fix Hyperledger Fabric content end to end.** Cover `/howto/how-to-set-up-hyperledger-fabric`, `/service/hyperledger-fabric-network-setup` and `/technologies/hyperledger-development`:
+11. **Fix Hyperledger Fabric content end to end.** Cover `/howto/how-to-set-up-hyperledger-fabric`, `/services/hyperledger-fabric-network-setup` and `/technologies/hyperledger-development`:
     - Fabric 3.x;
     - the channel participation API instead of the system channel;
     - an official install script instead of a bit.ly pipe;
@@ -116,7 +116,7 @@ The plan is ordered by risk and impact, not by effort. Every item can be done wi
     - Consolidate the six hubs into clear jobs.
     - Remove or source "90% of blockchain projects fail".
     - Refresh the June-2025 leaves: hiring guide, learning path, grant funding.
-22. **City pages** (`/service/blockchain-development-company-*`):
+22. **City pages** (`/services/blockchain-development-company-*`):
     - add a short plain answer to the "company in <city>" question at the top: remote delivery, what we build, how to compare;
     - cut the repeated no-office disclaimers to one plus the FAQ;
     - check the Corpus Christi EU methane date and the Huntsville CMMC tense;

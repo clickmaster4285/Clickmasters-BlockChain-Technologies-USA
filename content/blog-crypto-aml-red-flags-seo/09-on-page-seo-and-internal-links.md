@@ -9,12 +9,12 @@
 
 | Anchor | Target |
 |---|---|
-| crypto exchange AML compliance systems (intro) | /service/crypto-exchange-aml-compliance |
-| crypto exchange AML compliance (rule section) | /service/crypto-exchange-aml-compliance#how-an-exchange-aml-compliance-engine-fits-together |
-| SAR case management | /service/crypto-exchange-aml-compliance#sar-case-management-from-alert-to-filing |
-| AML compliance service (tuning) | /service/crypto-exchange-aml-compliance#faq |
-| crypto exchange KYC/AML integration | /service/crypto-exchange-kyc-aml |
-| crypto exchange development | /service/crypto-exchange-development |
+| crypto exchange AML compliance systems (intro) | /services/crypto-exchange-aml-compliance |
+| crypto exchange AML compliance (rule section) | /services/crypto-exchange-aml-compliance#how-an-exchange-aml-compliance-engine-fits-together |
+| SAR case management | /services/crypto-exchange-aml-compliance#sar-case-management-from-alert-to-filing |
+| AML compliance service (tuning) | /services/crypto-exchange-aml-compliance#faq |
+| crypto exchange KYC/AML integration | /services/crypto-exchange-kyc-aml |
+| crypto exchange development | /services/crypto-exchange-development |
 | matching engine | /process/crypto-exchange-matching-engine |
 | GENIUS Act explainer | /news/us-stablecoin-legislation |
 | Related list | AML, KYC, regulatory strategy, exchange development, bridge architecture, regulatory glossary, US regulations, how to start an exchange |
@@ -25,9 +25,9 @@ All internal links returned 200 on the local build; the three section anchors ex
 
 | Page | Anchor | Placement |
 |---|---|---|
-| /service/crypto-exchange-aml-compliance | crypto AML red flags | End of "Transaction Monitoring Rules for Crypto Exchanges" |
-| /service/crypto-exchange-kyc-aml | Red flags in customer behavior | Related list |
-| /service/crypto-exchange-development | how exchanges detect suspicious activity | "KYC/AML and Compliance Integrations" |
+| /services/crypto-exchange-aml-compliance | crypto AML red flags | End of "Transaction Monitoring Rules for Crypto Exchanges" |
+| /services/crypto-exchange-kyc-aml | Red flags in customer behavior | Related list |
+| /services/crypto-exchange-development | how exchanges detect suspicious activity | "KYC/AML and Compliance Integrations" |
 | /blogs | card | Automatic |
 
 Still possible later: `/glossary/regulatory-glossary` (AML entry) and `/faqs/crypto-exchange-development-faq`.

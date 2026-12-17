@@ -22,8 +22,8 @@ What is multi-tranche tokenization? · Sequential vs pro-rata waterfall? · Shou
 
 | Page | Title head terms |
 |---|---|
-| `/service/asset-tokenization-platform` | "Asset Tokenization **Platform** Development" |
-| `/service/real-estate-tokenization-platform` | "**Real Estate** Tokenization Platform Development" |
+| `/services/asset-tokenization-platform` | "Asset Tokenization **Platform** Development" |
+| `/services/real-estate-tokenization-platform` | "**Real Estate** Tokenization Platform Development" |
 | This page | "**Multi-Tranche** Tokenization and **Waterfalls**" |
 
 "Asset tokenization platform" and "real estate tokenization" do not appear in this page's title, H1 or any H2 (checked in the generated JSON). They appear only as body link anchors to their owners.
@@ -32,10 +32,10 @@ What is multi-tranche tokenization? · Sequential vs pro-rata waterfall? · Shou
 
 | Keyword | Owner |
 |---|---|
-| asset tokenization platform (development), asset tokenization company | `/service/asset-tokenization-platform` |
-| real estate tokenization platform, property tokenization platform | `/service/real-estate-tokenization-platform` |
-| private credit tokenization | `/service/private-credit-tokenization` (pending its own audit; not linked) |
-| REIT tokenization | `/service/blockchain-reit-tokenization` |
+| asset tokenization platform (development), asset tokenization company | `/services/asset-tokenization-platform` |
+| real estate tokenization platform, property tokenization platform | `/services/real-estate-tokenization-platform` |
+| private credit tokenization | `/services/private-credit-tokenization` (pending its own audit; not linked) |
+| REIT tokenization | `/services/blockchain-reit-tokenization` |
 | asset tokenization cost | `/cost/asset-tokenization-cost` |
 | asset tokenization legal structure | `/process/asset-tokenization-legal-structure` |
 | Reg D vs Reg A+ vs Reg CF | `/comparison/regulation-d-vs-regulation-a-plus-vs-cf` |

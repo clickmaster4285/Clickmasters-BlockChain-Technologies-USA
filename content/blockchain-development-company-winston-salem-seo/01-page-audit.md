@@ -1,6 +1,6 @@
 # 01 — Page Audit (legacy)
 
-**Page:** /service/blockchain-development-company-winston-salem
+**Page:** /services/blockchain-development-company-winston-salem
 **Audited:** 10 December 2026
 
 ## Where the live page comes from
@@ -20,7 +20,7 @@
 | 4 | FAQ 3 | "Indicatively … $15,000 to $30,000 … between $110,000 and $180,000 over 12 to 18 weeks … not a quote" | Matches `/cost/enterprise-blockchain-cost` rows (assessment; healthcare records pilot) but unlinked and not labelled as starting points |
 | 5 | FAQ 4 | "The bank still has a significant workforce in Winston-Salem"; "tokenized deposits research" | Unsourced; banking is not this page's subject. EDGAR confirms Truist's Charlotte business address and BB&T former name only |
 | 6 | Section 1 | "Hanesbrands, now part of Gildan", "Reynolds American", "Novant Health" named without filings or "no relationship" | Rule 4. Hanesbrands/Gildan verified (8-K filed 1 Dec 2025) and kept in one sentence; Reynolds American and Novant not used |
-| 7 | Section 3 | "Pharmacies and distributors can also use shared ledgers to exchange DSCSA tracing data" | Owned by `/service/blockchain-development-pharmaceutical`; removed |
+| 7 | Section 3 | "Pharmacies and distributors can also use shared ledgers to exchange DSCSA tracing data" | Owned by `/services/blockchain-development-pharmaceutical`; removed |
 | 8 | Sections 2–3 | Research data integrity, consent logs, access logs, DSCSA and clinician credentials in one short page | Template-like; overlaps the healthcare industry page (consent registry, access audit, trial data integrity), Fort Collins (research provenance) and pharma (DSCSA) (rules 5, 24) |
 | 9 | Section 2 | "data that sponsors and the FDA expect to be attributable and unaltered" | Unsourced paraphrase; not used |
 | 10 | `internalLinks` | `/blockchain-development-healthcare/`, `/enterprise-blockchain-solutions/` | Trailing-slash, non-canonical, not rendered (live pages are `/industries/blockchain-development-healthcare` and `/services/enterprise-blockchain-solutions`) |

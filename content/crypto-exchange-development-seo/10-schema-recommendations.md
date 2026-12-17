@@ -29,14 +29,14 @@
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/crypto-exchange-development#webpage",
-      "url": "https://clickmastersblockchaintechnologies.com/service/crypto-exchange-development",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/crypto-exchange-development#webpage",
+      "url": "https://clickmastersblockchaintechnologies.com/services/crypto-exchange-development",
       "name": "Crypto Exchange Development Company | CEX, DEX & Hybrid",
       "description": "Crypto exchange development for CEX, DEX and hybrid platforms: matching engines, ledgers, wallet custody, trading APIs and apps. Book an architecture call.",
       "inLanguage": "en-US",
       "isPartOf": { "@id": "https://clickmastersblockchaintechnologies.com/#website" },
-      "about": { "@id": "https://clickmastersblockchaintechnologies.com/service/crypto-exchange-development#service" },
-      "breadcrumb": { "@id": "https://clickmastersblockchaintechnologies.com/service/crypto-exchange-development#breadcrumb" },
+      "about": { "@id": "https://clickmastersblockchaintechnologies.com/services/crypto-exchange-development#service" },
+      "breadcrumb": { "@id": "https://clickmastersblockchaintechnologies.com/services/crypto-exchange-development#breadcrumb" },
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://clickmastersblockchaintechnologies.com/media/crypto-exchange-architecture.webp"
@@ -45,20 +45,20 @@
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/crypto-exchange-development#breadcrumb",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/crypto-exchange-development#breadcrumb",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://clickmastersblockchaintechnologies.com/" },
         { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://clickmastersblockchaintechnologies.com/service" },
-        { "@type": "ListItem", "position": 3, "name": "Crypto Exchange Development", "item": "https://clickmastersblockchaintechnologies.com/service/crypto-exchange-development" }
+        { "@type": "ListItem", "position": 3, "name": "Crypto Exchange Development", "item": "https://clickmastersblockchaintechnologies.com/services/crypto-exchange-development" }
       ]
     },
     {
       "@type": "Service",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/crypto-exchange-development#service",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/crypto-exchange-development#service",
       "name": "Crypto Exchange Development",
       "serviceType": "Cryptocurrency exchange software development",
       "description": "Design and development of centralized, decentralized and hybrid cryptocurrency exchange software: matching engines and order books, double-entry ledgers, wallet and withdrawal infrastructure, trading APIs, web, mobile and admin applications, and integrations with KYC/AML, custody, liquidity and payment providers.",
-      "url": "https://clickmastersblockchaintechnologies.com/service/crypto-exchange-development",
+      "url": "https://clickmastersblockchaintechnologies.com/services/crypto-exchange-development",
       "provider": { "@id": "https://clickmastersblockchaintechnologies.com/#organization" },
       "areaServed": { "@type": "Country", "name": "United States" },
       "audience": {
@@ -70,10 +70,10 @@
         "name": "Crypto exchange development services",
         "itemListElement": [
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Centralized exchange (CEX) development" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Decentralized exchange (DEX) development", "url": "https://clickmastersblockchaintechnologies.com/service/defi-development-company" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Decentralized exchange (DEX) development", "url": "https://clickmastersblockchaintechnologies.com/services/defi-development-company" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Matching engine and order book development", "url": "https://clickmastersblockchaintechnologies.com/process/crypto-exchange-matching-engine" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Exchange wallet and custody infrastructure", "url": "https://clickmastersblockchaintechnologies.com/service/crypto-exchange-cold-storage" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "KYC/AML provider integration", "url": "https://clickmastersblockchaintechnologies.com/service/crypto-exchange-kyc-aml" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Exchange wallet and custody infrastructure", "url": "https://clickmastersblockchaintechnologies.com/services/crypto-exchange-cold-storage" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "KYC/AML provider integration", "url": "https://clickmastersblockchaintechnologies.com/services/crypto-exchange-kyc-aml" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Trading API development" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Exchange web, mobile and admin applications" } }
         ]
@@ -100,7 +100,7 @@ Use the exact visible Q&As from 07, with `[CONFIRM]` and `[LEGAL REVIEW]` marker
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "@id": "https://clickmastersblockchaintechnologies.com/service/crypto-exchange-development#faq",
+  "@id": "https://clickmastersblockchaintechnologies.com/services/crypto-exchange-development#faq",
   "mainEntity": [
     {
       "@type": "Question",

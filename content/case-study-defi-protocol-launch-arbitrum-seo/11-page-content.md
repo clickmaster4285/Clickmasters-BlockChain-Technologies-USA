@@ -107,7 +107,7 @@ Weekly oracle health reports and a daily TVL dashboard let depositors check the 
 
 ## Related Pages
 
-- [DeFi development company](/service/defi-development-company): how we build vaults, lending markets and other DeFi protocols.
+- [DeFi development company](/services/defi-development-company): how we build vaults, lending markets and other DeFi protocols.
 - [DeFi yield aggregator case study](/case-studies/case-study-defi-yield-aggregator): another Arbitrum yield product, where the audit caught a critical harvest bug before launch.
 - [DeFi lending protocol case study](/case-studies/case-study-defi-lending-protocol): stress testing a lending market on Arbitrum before launch.
 - [How to launch a DeFi protocol](/howto/how-to-launch-defi-protocol): the steps from design to mainnet.
@@ -144,4 +144,4 @@ Keepers are automated bots that call functions on a schedule or when conditions 
 
 Planning a vault or yield product? Tell us your chain, yield sources and launch date, and we will tell you which controls and integrations we would build first.
 
-**[Book a Free Strategy Call](/contact)** · [Explore DeFi development](/service/defi-development-company)
+**[Book a Free Strategy Call](/contact)** · [Explore DeFi development](/services/defi-development-company)

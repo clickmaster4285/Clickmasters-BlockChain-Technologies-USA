@@ -2,7 +2,7 @@
 
 ## Target service page
 
-- **URL:** /service/crypto-tax-reporting-integration
+- **URL:** /services/crypto-tax-reporting-integration
 - **Source:** content/crypto-tax-reporting-integration-seo/11-page-content.md (about 4,500 words)
 - **Title:** Crypto Tax Reporting Integration for 1099-DA | Clickmasters
 - **Meta:** "Crypto tax reporting integration for US brokers, exchanges and DeFi apps: Form 1099-DA files, wallet-by-wallet cost basis, lot tracking and reconciliation."
@@ -22,11 +22,11 @@ That gap is the article's subject.
 
 | Page from brief | Status | Used |
 |---|---|---|
-| /service/crypto-exchange-development | 200 | Linked in "Where ClickMasters Fits" |
-| /service/crypto-payment-gateway-development | 200 | Not linked: payments angle is covered by /blogs/crypto-payment-reconciliation |
-| /service/defi-development | **404 on the live site** | Real page is /service/defi-development-company; linked |
-| /service/blockchain-qa-testing-strategy | 200 | Linked from the test matrix |
-| /service/blockchain-oracle-integration | **404 on the live site** | Real page is /process/blockchain-oracle-integration; not linked, as the article does not cover pricing |
+| /services/crypto-exchange-development | 200 | Linked in "Where ClickMasters Fits" |
+| /services/crypto-payment-gateway-development | 200 | Not linked: payments angle is covered by /blogs/crypto-payment-reconciliation |
+| /services/defi-development | **404 on the live site** | Real page is /services/defi-development-company; linked |
+| /services/blockchain-qa-testing-strategy | 200 | Linked from the test matrix |
+| /services/blockchain-oracle-integration | **404 on the live site** | Real page is /process/blockchain-oracle-integration; not linked, as the article does not cover pricing |
 
 ## URL decision
 

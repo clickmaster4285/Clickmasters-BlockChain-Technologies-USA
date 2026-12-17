@@ -130,7 +130,7 @@ Visible breadcrumb above the H1:
 `Home › Services › Enterprise Blockchain Solutions`
 
 - Home → `/`
-- Services → `/service` (the site's footer "All Services" link; the services library page also exists at `/services`). **CONFIRM which one is canonical.** The footer uses `/service`, and `/services` returned 200 with the library title. Use the canonical one consistently in the breadcrumb and schema.
+- Services → `/services` (the site's footer "All Services" link; the services library page also exists at `/services`). **CONFIRM which one is canonical.** The footer uses `/services`, and `/services` returned 200 with the library title. Use the canonical one consistently in the breadcrumb and schema.
 - Current page (not linked)
 
 ## 7. Technical on-page checks before publishing

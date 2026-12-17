@@ -1,5 +1,5 @@
 <!--
-PAGE: https://clickmastersblockchaintechnologies.com/service/blockchain-development-services
+PAGE: https://clickmastersblockchaintechnologies.com/services/blockchain-development-services
 SEO TITLE: Blockchain Development Services for Business | ClickMasters
 META DESCRIPTION: End-to-end blockchain development services: feasibility, architecture, smart contracts, dApps, integrations, security testing and operations.
 REVISED: 12 December 2026 (SEO audit; see content/blockchain-development-services/12-dec-2026-audit.md)
@@ -66,7 +66,7 @@ A blockchain is a shared database that no single party controls, where every cha
 - **You need very high-frequency, low-value writes** where response time matters more than independent verification.
 - **The main reason for "blockchain" in the plan is marketing.** Users rarely care which database you use. They care whether the product is better.
 
-If you're unsure which side of the line your idea sits on, that is a normal starting point. Our [blockchain consulting](/service/blockchain-consulting) work often begins with exactly this assessment, and we've written a plain-language comparison of [blockchain vs. a traditional database](/comparison/blockchain-vs-traditional-database).
+If you're unsure which side of the line your idea sits on, that is a normal starting point. Our [blockchain consulting](/services/blockchain-consulting) work often begins with exactly this assessment, and we've written a plain-language comparison of [blockchain vs. a traditional database](/comparison/blockchain-vs-traditional-database).
 
 **[Not sure blockchain fits? Ask us before you commit budget →](/contact)**
 
@@ -109,19 +109,19 @@ Smart contracts hold the rules and often the money, so we treat them as the high
 
 Typical work includes fungible tokens (ERC-20), NFTs and multi-token contracts (ERC-721, ERC-1155) with on-chain royalty information (ERC-2981), smart contract wallets using account abstraction (ERC-4337), escrow, vesting, staking, governance and marketplace logic. Newer proposals such as token-bound accounts (ERC-6551, still in Review status) are used only after we have weighed the risk of a standard that may change.
 
-Every contract gets a deliberate upgrade decision: immutable, upgradeable behind a proxy, or modular with replaceable components. Each choice changes how much users must trust you, so we document it. For a deeper look, see our dedicated [smart contract development services](/service/smart-contract-development), and use our [smart contract security checklist](/tools/smart-contract-security-checklist) to review any contract before launch.
+Every contract gets a deliberate upgrade decision: immutable, upgradeable behind a proxy, or modular with replaceable components. Each choice changes how much users must trust you, so we document it. For a deeper look, see our dedicated [smart contract development services](/services/smart-contract-development), and use our [smart contract security checklist](/tools/smart-contract-security-checklist) to review any contract before launch.
 
 ### Decentralized Application (dApp) Development
 
 A dApp is the full product built around smart contracts: the interface, the wallet experience, the off-chain storage and the data layer. We build dApps that feel familiar to mainstream users without hiding what's happening on-chain.
 
-That includes wallet onboarding (including embedded and smart contract wallets for users who've never installed a browser extension), gas sponsorship so first-time users don't need tokens to get started, file and metadata storage on **IPFS**, and front-end protection against common Web3 threats such as malicious approval requests and spoofed contract addresses. Our [dApp development](/service/dapp-development) page covers the product side in more depth, and our guide to [building a blockchain application](/blogs/how-to-build-a-blockchain-application) walks through one app from idea to launch.
+That includes wallet onboarding (including embedded and smart contract wallets for users who've never installed a browser extension), gas sponsorship so first-time users don't need tokens to get started, file and metadata storage on **IPFS**, and front-end protection against common Web3 threats such as malicious approval requests and spoofed contract addresses. Our [dApp development](/services/dapp-development) page covers the product side in more depth, and our guide to [building a blockchain application](/blogs/how-to-build-a-blockchain-application) walks through one app from idea to launch.
 
 ### Web3 Product Development
 
 Web3 products put ownership and participation at the center: token-gated communities, DAO governance, creator platforms, on-chain loyalty and reputation systems. Success depends as much on incentive design and onboarding as on code, so we work through token flows, governance rules and abuse scenarios with you before building them. If you are looking for a DAO blockchain development company, ask how proposals, quorum and treasury permissions will be tested before launch.
 
-Explore our [Web3 development services](/service/web3-development-company) for the full scope.
+Explore our [Web3 development services](/services/web3-development-company) for the full scope.
 
 ### Enterprise Blockchain Development
 
@@ -133,7 +133,7 @@ This is usually what teams mean when they look for a private blockchain developm
 
 Sometimes the most valuable output is a decision, not code. Our consulting engagements produce a written recommendation you can take to your board, investors or engineering team: whether to build, which network to use, how to split data between on-chain and off-chain storage, how keys and admin powers will be managed, what regulatory touchpoints exist, and what a realistic build plan looks like.
 
-See our [blockchain consulting services](/service/blockchain-consulting) for engagement options.
+See our [blockchain consulting services](/services/blockchain-consulting) for engagement options.
 
 ### Blockchain Integration
 
@@ -155,15 +155,15 @@ For focused product types, we have dedicated teams and service pages:
 
 | If you're building… | Go to |
 |---|---|
-| Lending, staking, DEXs or yield products | [DeFi development](/service/defi-development-company) |
-| NFT collections, marketplaces or NFT utilities | [NFT development](/service/nft-development-company) |
-| Custodial or self-custody wallets | [Crypto wallet development](/service/crypto-wallet-development) |
-| Centralized or decentralized trading platforms | [Crypto exchange development](/service/crypto-exchange-development) |
-| Tokenized real estate, funds or other real-world assets | [Asset tokenization platform development](/service/asset-tokenization-platform) |
-| Accepting crypto and stablecoin payments | [Crypto payment gateway development](/service/crypto-payment-gateway-development) |
-| Blockchain games and in-game economies | [GameFi development](/service/gamefi-development-company) |
+| Lending, staking, DEXs or yield products | [DeFi development](/services/defi-development-company) |
+| NFT collections, marketplaces or NFT utilities | [NFT development](/services/nft-development-company) |
+| Custodial or self-custody wallets | [Crypto wallet development](/services/crypto-wallet-development) |
+| Centralized or decentralized trading platforms | [Crypto exchange development](/services/crypto-exchange-development) |
+| Tokenized real estate, funds or other real-world assets | [Asset tokenization platform development](/services/asset-tokenization-platform) |
+| Accepting crypto and stablecoin payments | [Crypto payment gateway development](/services/crypto-payment-gateway-development) |
+| Blockchain games and in-game economies | [GameFi development](/services/gamefi-development-company) |
 
-If you need your own application-specific chain rather than contracts on an existing one, and are comparing a Cosmos blockchain development company with rollup providers, start with [Cosmos SDK appchain development](/service/cosmos-sdk-appchain-development).
+If you need your own application-specific chain rather than contracts on an existing one, and are comparing a Cosmos blockchain development company with rollup providers, start with [Cosmos SDK appchain development](/services/cosmos-sdk-appchain-development).
 
 **[Tell us what you're building, and we'll point you to the right team →](/contact)**
 
@@ -362,7 +362,7 @@ Patient consent records, audit trails of who accessed which data, and credential
 
 ### Gaming and Digital Collectibles
 
-Player-owned in-game items, marketplaces with creator royalties, and digital collectibles that work across experiences. *Watch for:* in-game economies need careful balancing, and wallet friction can kill retention. See our [GameFi development](/service/gamefi-development-company) work.
+Player-owned in-game items, marketplaces with creator royalties, and digital collectibles that work across experiences. *Watch for:* in-game economies need careful balancing, and wallet friction can kill retention. See our [GameFi development](/services/gamefi-development-company) work.
 
 ### Retail and E-Commerce
 

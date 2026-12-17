@@ -73,7 +73,7 @@ One genuine advantage: crypto payments have no chargebacks. Once confirmed, a pa
 
 A custom crypto gateway makes sense at high volume, for B2B stablecoin settlement, or when you need checkout, reporting or compliance flows no processor offers. The breakeven math above applies: below a few million dollars a year in crypto volume, a hosted processor is usually cheaper once you count build and maintenance.
 
-If you do build, scope it around stablecoins first, use a separate hot wallet with a small balance and sweep funds to cold or multisig storage, and add sanctions screening on incoming payments. Our [payment gateway development team](/service/crypto-payment-gateway-development) builds these, and our [crypto payments FAQ](/faqs/crypto-payment-gateway-faq) answers common compliance and tax questions.
+If you do build, scope it around stablecoins first, use a separate hot wallet with a small balance and sweep funds to cold or multisig storage, and add sanctions screening on incoming payments. Our [payment gateway development team](/services/crypto-payment-gateway-development) builds these, and our [crypto payments FAQ](/faqs/crypto-payment-gateway-faq) answers common compliance and tax questions.
 
 ## FAQ
 

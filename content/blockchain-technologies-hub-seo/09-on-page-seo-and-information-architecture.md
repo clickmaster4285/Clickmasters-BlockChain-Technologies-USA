@@ -109,6 +109,6 @@ Avoid images showing TPS or fee figures, since they go stale. Use SVG or WebP.
 
 - Primary: "Discuss your requirements" → /contact.
 - Secondary:
-  - "Get help shortlisting platforms" → /service/blockchain-consulting;
-  - "Explore our blockchain development services" → /service/blockchain-development-services.
+  - "Get help shortlisting platforms" → /services/blockchain-consulting;
+  - "Explore our blockchain development services" → /services/blockchain-development-services.
 - Remove "Book a free strategy call" unless the free offer is confirmed (CONFIRM-1).

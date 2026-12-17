@@ -10,9 +10,9 @@
 | Alternative title (A/B option) | `DApp Development Company \| Decentralized Apps \| ClickMasters` | 59 characters. Use if Search Console later shows "company" queries dominate |
 | **Meta description** | `DApp development from smart contracts to wallet onboarding. ClickMasters builds decentralized apps with clear transactions, fast data and production-grade UX.` | 158 characters. Primary keyword first; the differentiator; no unverifiable claims |
 | **H1** | `DApp Development Services: Decentralized Apps with Production-Grade UX` | One H1 only. Contains the primary keyword and positioning |
-| **URL slug** | `/service/dapp-development` | Matches the site's `/service/...` pattern. Confirmed to return 404 today, so it doesn't conflict with an existing page. Lowercase and hyphenated, no stop words |
-| Canonical | `https://clickmastersblockchaintechnologies.com/service/dapp-development` | Self-referencing. Avoid the canonical mismatch seen on a competitor page |
-| Breadcrumb | Home › Services › DApp Development | `/` › `/service` › `/service/dapp-development` |
+| **URL slug** | `/services/dapp-development` | Matches the site's `/services/...` pattern. Confirmed to return 404 today, so it doesn't conflict with an existing page. Lowercase and hyphenated, no stop words |
+| Canonical | `https://clickmastersblockchaintechnologies.com/services/dapp-development` | Self-referencing. Avoid the canonical mismatch seen on a competitor page |
+| Breadcrumb | Home › Services › DApp Development | `/` › `/services` › `/services/dapp-development` |
 | Indexing | `index, follow` | Add to `sitemap-services.xml` when published |
 | Open Graph / Twitter | og:title = SEO title; og:description = meta description; og:image = hero architecture graphic (1200×630) | **[CONFIRM]** image asset |
 

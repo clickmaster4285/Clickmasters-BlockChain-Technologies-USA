@@ -7,7 +7,7 @@
 | SEO title | Blockchain Maintenance and Support \| Clickmasters | 49 |
 | Meta description | Blockchain maintenance and support after launch: smart contract and node monitoring, incident response, upgrades and migrations, and new features. | 146 |
 | H1 | Blockchain Maintenance and Support: What Happens After Launch | 61 |
-| URL | /service/blockchain-post-launch-support | — |
+| URL | /services/blockchain-post-launch-support | — |
 | Breadcrumb | Home › Services › Blockchain Maintenance and Support | — |
 | Kicker / navLabel | Why ClickMasters / Blockchain Maintenance and Support | — |
 | OG image | /images/blockchain-post-launch-support/og-blockchain-post-launch-support.webp | 1200×630 |
@@ -24,7 +24,7 @@ H1 → What Post-Launch Support Covers · Smart Contract Monitoring: What We Wat
 
 ## 4. Internal links (13 unique paths, all 200)
 
-/contact; /tools/blockchain-technical-due-diligence; /service/blockchain-quality-outcomes; /process/crypto-wallet-key-management; /process/blockchain-oracle-integration; /process/defi-protocol-security; /service/blockchain-technology-stack; /tools/smart-contract-security-checklist; /cost/blockchain-development-cost; /service/blockchain-development-benefits; /process/smart-contract-audit-process; /service/blockchain-qa-testing-strategy; /process.
+/contact; /tools/blockchain-technical-due-diligence; /services/blockchain-quality-outcomes; /process/crypto-wallet-key-management; /process/blockchain-oracle-integration; /process/defi-protocol-security; /services/blockchain-technology-stack; /tools/smart-contract-security-checklist; /cost/blockchain-development-cost; /services/blockchain-development-benefits; /process/smart-contract-audit-process; /services/blockchain-qa-testing-strategy; /process.
 
 **Inbound added:** pillar table (anchor "Blockchain maintenance and support"); benefits page "Support after launch"; tech-stack "Keeping the Stack Current"; two nav items.
 

@@ -66,7 +66,7 @@ The hub draft (file 08) uses **qualitative** statements from this file and links
 | Use cases | Multi-organisation records with identified members, private channels and private data | — |
 | Limitations | Consortium governance, onboarding and operations; a shared database may suffice when one operator is trusted | — |
 | **Site claims to correct** | "The enterprise blockchain standard" → no formal standard; say "a widely used permissioned DLT framework". **"Fabric since 2022"** → impossible (Hyperledger announced Dec 2015; Fabric 1.0 in 2017). No mention of LF Decentralized Trust or Fabric 3.x | |
-| Related | /service/hyperledger-fabric-network-setup; /comparison/hyperledger-vs-corda; /comparison/hyperledger-fabric-vs-ethereum; /hire/hire-hyperledger-fabric-developer | |
+| Related | /services/hyperledger-fabric-network-setup; /comparison/hyperledger-vs-corda; /comparison/hyperledger-fabric-vs-ethereum; /hire/hire-hyperledger-fabric-developer | |
 
 ## 4. Solana
 
@@ -185,7 +185,7 @@ The hub draft (file 08) uses **qualitative** statements from this file and links
 | Strengths | Sovereignty over parameters, fees and governance; IBC interoperability | — |
 | Limitations | Validator recruitment and economic security are the chain's responsibility; operational burden | — |
 | **Site claims to correct** | Pricing "$200,000–$500,000+" and "$40,000–$120,000" → **needs client confirmation**/source. Hire link points to the **Polkadot** hire page → fix. No mention of IBC v2, Cosmos EVM or Cosmos Labs. "Since launch" → **needs client confirmation** | |
-| Related | /service/cosmos-sdk-appchain-development | |
+| Related | /services/cosmos-sdk-appchain-development | |
 
 ## 11. Immutable X → Immutable zkEVM
 

@@ -68,11 +68,11 @@ The best competitor keeps an edge on visible portfolio and named games. Closing 
 
 ## 7. Unresolved issues (other pages and template)
 
-- 301 `/service/hire-gamefi-developer` → `/hire/hire-gamefi-developer` (duplicate).
-- Merge `/service/blockchain-gaming-economy-design` into `/service/sustainable-play-to-earn-design` when upgraded.
+- 301 `/services/hire-gamefi-developer` → `/hire/hire-gamefi-developer` (duplicate).
+- Merge `/services/blockchain-gaming-economy-design` into `/services/sustainable-play-to-earn-design` when upgraded.
 - Legacy template pages in the GameFi cluster still list Defender and "Build 3-8 weeks"; unsourced claims on the royalties and sustainable P2E pages (file 05).
 - `/technologies/immutable-x-development` H1 names the closed Immutable X.
-- Digital Assets pillar `/service/web3-digital-assets` does not link here in its body.
+- Digital Assets pillar `/services/web3-digital-assets` does not link here in its body.
 - Duplicate legacy `gamefi-development-company` records in `data/services.ts` (lines ~10708, ~10867) and a stale schema draft in `data/schemas.js`; not rendered.
 - Core Web Vitals and mobile rendering not measured; not browser-checked beyond HTML and image requests.
 

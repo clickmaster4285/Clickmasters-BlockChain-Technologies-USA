@@ -9,7 +9,7 @@
 | **blockchain solutions by industry; blockchain by industry; industry blockchain solutions** | **/industries (this page)** | Targeted; no competing page was created |
 | how blockchain is transforming industries (sector analysis) | Blog | Linked from "What Separates…" and Related; the hub summarizes status, the blog explains it |
 | blockchain solutions by use case | `/solution` | Linked in Related |
-| blockchain development by business type | `/service/blockchain-development-for-businesses` | Linked after the table and in Related |
+| blockchain development by business type | `/services/blockchain-development-for-businesses` | Linked after the table and in Related |
 | blockchain development for <industry> (×18) | Industry pages | Linked, not targeted |
 
 ## 2. Site figures used

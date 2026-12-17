@@ -104,10 +104,10 @@ PixelPlex and Stepico show stronger proof of delivered games (named cases, clien
 
 ## 7. Unresolved issues
 
-1. `/service/gamefi-development-company` calls the illustrative example "Our documented case study" and recommends Immutable X with "zero gas". Needs correction (file 05).
+1. `/services/gamefi-development-company` calls the illustrative example "Our documented case study" and recommends Immutable X with "zero gas". Needs correction (file 05).
 2. `/cost/gamefi-development-cost` embeds the 180,000/340,000 MAU case study without the illustrative label, and its numbers differ from the case study page.
 3. `/technologies/immutable-x-development` presents Immutable X as live and "our recommended chain".
-4. Two hire pages with near-identical intent (`/service/hire-gamefi-developer`, `/hire/hire-gamefi-developer`).
+4. Two hire pages with near-identical intent (`/services/hire-gamefi-developer`, `/hire/hire-gamefi-developer`).
 5. Duplicate BreadcrumbList on the rendered page (template, shared with other content pages).
 6. `.next/dev/types/validator.ts` was truncated by the running dev server; restart the dev server or delete `.next/dev/types` to clear the `tsc` error. Not caused by this task.
 7. Several facts rest on trade press because primary sources block automated access or do not exist (Ronin hack details, Champions Tactics, 2025 shutdowns, Guild of Guardians, California and other sweepstakes laws, CLARITY Act Senate vote). Marked VS in file 06.

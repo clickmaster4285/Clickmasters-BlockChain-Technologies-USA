@@ -12,7 +12,7 @@
 | This post (platform) | /comparison/ethereum-vs-hyperledger-fabric-enterprise | Ethereum vs Hyperledger Fabric | Platform choice |
 | This post (platform) | /howto/how-to-set-up-hyperledger-fabric | how to set up Hyperledger Fabric | Fabric build |
 | This post (integration) | /howto/how-to-integrate-blockchain-existing-business | how to integrate blockchain into an existing business | Integration patterns |
-| This post (governance) | /service/enterprise-blockchain-governance | enterprise blockchain governance | Governance service |
+| This post (governance) | /services/enterprise-blockchain-governance | enterprise blockchain governance | Governance service |
 | This post (costs) | /cost/enterprise-blockchain-cost | enterprise blockchain cost guide | Pricing |
 | This post (CTA) | /services/enterprise-blockchain-solutions | enterprise blockchain development; enterprise blockchain solutions | Parent service |
 | /services/enterprise-blockchain-solutions (suitability) | this post | enterprise blockchain proof of concept | Supporting guide |

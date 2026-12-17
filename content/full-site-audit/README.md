@@ -29,7 +29,7 @@ Audit date: 15 December 2026. Read-only investigation: no page, metadata, link, 
 | URLs audited and scored | **534** |
 | URLs excluded or not audited | **0** |
 
-Every URL returned HTTP 200 both locally and live. Every page's full rendered main-content text was extracted and read by a reviewer; no score is based on a title, URL or snippet. Pagination and listing pages (for example `/service/page/4`, `/glossary/page/2`) are included and scored as hubs.
+Every URL returned HTTP 200 both locally and live. Every page's full rendered main-content text was extracted and read by a reviewer; no score is based on a title, URL or snippet. Pagination and listing pages (for example `/services/page/4`, `/glossary/page/2`) are included and scored as hubs.
 
 Important: the audit scored the **current source build** (branch `updated-pages`, including uncommitted hire-page changes). 315 live pages differ from that build, mainly because the hire rebuild and some location/partner changes are not deployed yet. See `live-vs-local.csv`.
 
@@ -60,7 +60,7 @@ Reviewer factual status: 57 pages judged accurate, 167 minor issues, 178 contain
 | Case studies | 21 | 75.3 | Good structure, but labelling problem (see D) |
 | Locations (rebuilt) | 23 | 74.2 | State-specific rules, no office claims |
 
-The best single pages: `/listicles/best-crypto-payment-gateways` (92), `/service/crypto-payment-gateway-development`, `/service/crypto-exchange-development`, `/process/smart-contract-audit-process`, `/howto/how-to-launch-a-token`, `/blogs/uniswap-v3-price-range` (all 91). These are the internal quality benchmark.
+The best single pages: `/listicles/best-crypto-payment-gateways` (92), `/services/crypto-payment-gateway-development`, `/services/crypto-exchange-development`, `/process/smart-contract-audit-process`, `/howto/how-to-launch-a-token`, `/blogs/uniswap-v3-price-range` (all 91). These are the internal quality benchmark.
 
 ### Weakest sections
 
@@ -80,7 +80,7 @@ The best single pages: `/listicles/best-crypto-payment-gateways` (92), `/service
 3. **Leftover editing notes in published copy.** 53 pages contain sentences such as "The live version of this page claimed…" or "The earlier version of this page did not compile". This republishes retracted claims and reads as a changelog.
 4. **Two-tier quality on the same topics.** Legacy template pages (stubs, "Download" buttons to nowhere, unsourced numbers) sit beside excellent rebuilt pages, often on the same keyword, so the site competes with itself and the weak page can be the one that ranks.
 5. **Duplicate hubs and cannibalization.** Pagination and category pages repeat 80–97% of their hub's text; 20+ clusters of pages target the same query (proof of work vs proof of stake ×3, token launch ×5, "how to choose a blockchain development company" ×5, Ethereum vs Hyperledger Fabric ×4).
-6. **Technical errors and outdated facts.** Examples: wrong Chainlink VRF coordinator labelled "Mainnet", "Chainlink TWAP" (no such product) on several pages, Ethereum finality given as 12 seconds or 2–30 seconds, wrong suspicious-activity-report and partnership-tax thresholds on `/service`, The Graph hosted service and Immutable X recommended after shutdown, code samples that do not compile.
+6. **Technical errors and outdated facts.** Examples: wrong Chainlink VRF coordinator labelled "Mainnet", "Chainlink TWAP" (no such product) on several pages, Ethereum finality given as 12 seconds or 2–30 seconds, wrong suspicious-activity-report and partnership-tax thresholds on `/services`, The Graph hosted service and Immutable X recommended after shutdown, code samples that do not compile.
 7. **Intent mismatches.** Calculators that do not calculate, "best companies" lists that list no companies, templates that are excerpts, city "company" pages that answer a narrow regulated niche instead of the vendor question.
 
 The remedy is mostly editing and consolidation, not deletion: no page in this audit is recommended for removal on score or word count alone.

@@ -54,5 +54,5 @@
 ## Recommended next steps
 
 1. Company confirms or removes the `[CONFIRM]` items (file 10 §5), including the Cooley LLP partner page.
-2. Decide the duplicate `/service/blockchain-development-legal` (retitle or 301; file 05); add inbound links (file 09 §6).
+2. Decide the duplicate `/services/blockchain-development-legal` (retitle or 301; file 05); add inbound links (file 09 §6).
 3. Build and deploy through the normal process; re-verify on the schedule in file 10 §8.

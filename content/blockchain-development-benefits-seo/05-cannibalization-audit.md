@@ -4,9 +4,9 @@
 
 | Page | Primary | Relationship |
 |---|---|---|
-| /service/blockchain-quality-outcomes | blockchain development quality | Parent pillar; now links here as "Blockchain development benefits". This page links up for the measures |
-| /service/blockchain-development-benefits | blockchain development benefits | This page |
-| /service/why-choose-clickmasters | why choose ClickMasters | Sibling under Our Difference; overlaps on ownership/one lead, linked rather than repeated |
+| /services/blockchain-quality-outcomes | blockchain development quality | Parent pillar; now links here as "Blockchain development benefits". This page links up for the measures |
+| /services/blockchain-development-benefits | blockchain development benefits | This page |
+| /services/why-choose-clickmasters | why choose ClickMasters | Sibling under Our Difference; overlaps on ownership/one lead, linked rather than repeated |
 | /listicles/how-to-evaluate-blockchain-roi | blockchain ROI | Linked from the key points for the technology business case |
 
 ## 2. Overlap checked
@@ -20,8 +20,8 @@
 
 ## 3. Nav and pillar changes
 
-- `nav-config.ts`: "Client Benefits" href `/#benefits` → `/service/blockchain-development-benefits`.
-- Pillar table: `[Client benefits](/#benefits)` → `[Blockchain development benefits](/service/blockchain-development-benefits)` (files 08 and 11, rebuilt).
+- `nav-config.ts`: "Client Benefits" href `/#benefits` → `/services/blockchain-development-benefits`.
+- Pillar table: `[Client benefits](/#benefits)` → `[Blockchain development benefits](/services/blockchain-development-benefits)` (files 08 and 11, rebuilt).
 - PillarLinks renders "Why ClickMasters · Quality & Outcomes" here (checked).
 
 ## 4. Prices

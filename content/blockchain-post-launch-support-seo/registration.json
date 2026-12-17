@@ -2,7 +2,7 @@
   "key": "blockchain-post-launch-support",
   "source": "blockchain-post-launch-support-seo/11-page-content.md",
   "h1": "Blockchain Maintenance and Support: What Happens After Launch",
-  "path": "/service/blockchain-post-launch-support",
+  "path": "/services/blockchain-post-launch-support",
   "navLabel": "Blockchain Maintenance and Support",
   "kicker": "Why ClickMasters",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

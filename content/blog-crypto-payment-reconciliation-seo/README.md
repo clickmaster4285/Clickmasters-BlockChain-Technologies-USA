@@ -1,7 +1,7 @@
 # Blog SEO package — Crypto Payment Reconciliation
 
 **URL:** /blogs/crypto-payment-reconciliation
-**Supports:** /service/crypto-payment-gateway-development
+**Supports:** /services/crypto-payment-gateway-development
 **Published:** 15 December 2026 · Category: Guides · Author: Clickmasters Blockchain Team
 
 | File | Contents |

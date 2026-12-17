@@ -58,14 +58,14 @@ Listed with markup in `10-images.md` (hero, six section diagrams, OG). Alt text 
 
 | # | Destination | Anchor | Section | Rationale |
 |---|---|---|---|---|
-| 1 | /service/real-estate-tokenization-platform | real estate tokenization platform service | Tokenization use case | Owner of the platform-build keyword |
+| 1 | /services/real-estate-tokenization-platform | real estate tokenization platform service | Tokenization use case | Owner of the platform-build keyword |
 | 2 | /case-studies/case-study-smart-contract-escrow-real-estate | illustrative escrow case study | Escrow use case | Example, labelled illustrative |
-| 3 | /service/blockchain-real-estate-crowdfunding | blockchain for real estate crowdfunding | Exemption section | Reg CF / Reg A depth |
+| 3 | /services/blockchain-real-estate-crowdfunding | blockchain for real estate crowdfunding | Exemption section | Reg CF / Reg A depth |
 | 4 | /process/asset-tokenization-legal-structure | asset tokenization legal structure guide | Exemption section | Entity and filing steps |
 | 5 | /comparison/public-vs-private-blockchain-enterprise | public vs private blockchain for enterprise | Platform section | Network trade-offs |
 | 6 | /cost/asset-tokenization-cost | asset tokenization cost guide | Cost section | Source of the ranges |
-| 7 | /service/asset-tokenization-platform | Asset tokenization platform development | Related | Multi-asset platforms |
-| 8 | /service/blockchain-reit-tokenization | REIT tokenization | Related | REIT owner page |
+| 7 | /services/asset-tokenization-platform | Asset tokenization platform development | Related | Multi-asset platforms |
+| 8 | /services/blockchain-reit-tokenization | REIT tokenization | Related | REIT owner page |
 | 9 | /howto/how-to-tokenize-real-estate | How to tokenize real estate | Related | How-to owner page |
 | 10 | /process/smart-contract-audit-process | Smart contract audit process | Related | Pre-launch review |
 | 11 | /industries/blockchain-development-proptech | Blockchain development for proptech | Related | Sibling industry; scope split stated |
@@ -79,8 +79,8 @@ Listed with markup in `10-images.md` (hero, six section diagrams, OG). Alt text 
 
 | Source page | Anchor | Placement |
 |---|---|---|
-| /service/blockchain-development-real-estate | real estate blockchain: title, tokenization and closings | Overview |
-| /service/real-estate-tokenization-platform | SEC exemptions and liquidity for tokenized property | FAQ on legality |
+| /services/blockchain-development-real-estate | real estate blockchain: title, tokenization and closings | Overview |
+| /services/real-estate-tokenization-platform | SEC exemptions and liquidity for tokenized property | FAQ on legality |
 | /industries/blockchain-development-proptech | property transactions, title and tokenization | Transaction-records use case |
 | /howto/how-to-tokenize-real-estate | blockchain development for real estate | Intro |
 | /cost/asset-tokenization-cost | real estate blockchain projects | Real estate row |

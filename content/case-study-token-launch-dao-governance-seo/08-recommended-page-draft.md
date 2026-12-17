@@ -127,7 +127,7 @@ Figures as reported by the client. Holders at 90 days were fewer than airdrop re
 - [DAO governance design](/process/dao-governance-design): how we choose quorum, thresholds and timelocks.
 - [Token economics simulator](/calculators/tools-token-economics-simulator): model supply, vesting and sell pressure.
 - [GameFi tokenomics case study](/case-studies/case-study-gamefi-tokenomics-bear-market): a dual-token model stress-tested for a 70% price drop.
-- [Smart contract development](/service/smart-contract-development): token, vesting and governance contracts.
+- [Smart contract development](/services/smart-contract-development): token, vesting and governance contracts.
 - [All case studies](/case-studies)
 
 ## Frequently Asked Questions
@@ -160,4 +160,4 @@ $78,000 over 14 weeks, covering tokenomics design, smart contracts, the audit, t
 
 Planning a token or a DAO? Send us your allocation draft and vesting schedule, and we will tell you where we expect sell pressure and how we would test it.
 
-**[Book a Free Strategy Call](/contact)** · [Explore smart contract development](/service/smart-contract-development)
+**[Book a Free Strategy Call](/contact)** · [Explore smart contract development](/services/smart-contract-development)

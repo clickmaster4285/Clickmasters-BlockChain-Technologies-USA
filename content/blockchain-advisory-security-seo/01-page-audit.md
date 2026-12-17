@@ -6,10 +6,10 @@
 
 | Item | Finding |
 |---|---|
-| URL | `/service/blockchain-advisory-security` returns **404** on the local server |
-| How visitors reach it | The "What We Do" mega menu group heading **"Advisory & Security"** links to it (`nav-config.ts`, `href: "/service/blockchain-advisory-security"`) |
+| URL | `/services/blockchain-advisory-security` returns **404** on the local server |
+| How visitors reach it | The "What We Do" mega menu group heading **"Advisory & Security"** links to it (`nav-config.ts`, `href: "/services/blockchain-advisory-security"`) |
 | Registration | Not in `scripts/content-pages/pages.mjs`; no `data/content-pages/blockchain-advisory-security.json` |
-| Route | `app/service/[...slug]/page.tsx` already serves content-only `/service/*` pages (the sibling pillars use it), so registering the page is enough |
+| Route | `app/service/[...slug]/page.tsx` already serves content-only `/services/*` pages (the sibling pillars use it), so registering the page is enough |
 | SEO value today | None. A nav heading pointing at a 404 also wastes crawl budget and sends a "broken" signal on every page that carries the menu |
 
 ## 2. The group this page heads
@@ -17,12 +17,12 @@
 | Nav label | URL | Live H1 (from `data/content-pages`) | Status |
 |---|---|---|---|
 | Blockchain Security Audits | /process/smart-contract-audit-process | Smart Contract Audit Process: Scope, Review, Findings and Launch Readiness | 200 |
-| Blockchain Consulting | /service/blockchain-consulting | Blockchain Consulting Services for Feasibility, Platform and Vendor Decisions | 200 |
+| Blockchain Consulting | /services/blockchain-consulting | Blockchain Consulting Services for Feasibility, Platform and Vendor Decisions | 200 |
 | Blockchain Solutions | /solution | Blockchain Solutions by Use Case, Industry and Project Stage | 200 |
 | Technologies We Work With | /technologies | Blockchain Platforms: Compare the Options and Choose the Right One | 200 |
 | Hire Blockchain Developers | /hire | Hire Blockchain Developers for Your Team or Project | 200 |
 
-Supporting pages used by the pillar (all 200): /process/blockchain-architecture-design, /service/blockchain-qa-testing-strategy, /process/crypto-wallet-key-management, /howto/how-to-set-up-blockchain-monitoring, /service/blockchain-disaster-recovery-planning, /tools/smart-contract-security-checklist, /resources/smart-contract-audit-preparation, /listicles/top-smart-contract-auditors, /hire/hire-smart-contract-auditor, /comparison/* (multisig vs hardware vs MPC; custodial vs non-custodial; upgradeable vs immutable), /process/defi-protocol-security, /tools/blockchain-technical-due-diligence, /service/crypto-exchange-kyc-aml, /news/us-stablecoin-legislation, /service/blockchain-vs-traditional-database, the /cost guides, and the sibling pillars /service/blockchain-engineering and /service/web3-digital-assets.
+Supporting pages used by the pillar (all 200): /process/blockchain-architecture-design, /services/blockchain-qa-testing-strategy, /process/crypto-wallet-key-management, /howto/how-to-set-up-blockchain-monitoring, /services/blockchain-disaster-recovery-planning, /tools/smart-contract-security-checklist, /resources/smart-contract-audit-preparation, /listicles/top-smart-contract-auditors, /hire/hire-smart-contract-auditor, /comparison/* (multisig vs hardware vs MPC; custodial vs non-custodial; upgradeable vs immutable), /process/defi-protocol-security, /tools/blockchain-technical-due-diligence, /services/crypto-exchange-kyc-aml, /news/us-stablecoin-legislation, /services/blockchain-vs-traditional-database, the /cost guides, and the sibling pillars /services/blockchain-engineering and /services/web3-digital-assets.
 
 ## 3. Gaps the pillar must fill
 
@@ -48,7 +48,7 @@ Supporting pages used by the pillar (all 200): /process/blockchain-architecture-
 | MiCA source (CSSF) | Fine, but ESMA's own statement is primary | ESMA statement used |
 | DORA source (ESMA page) | Replaced with the European Commission notice (opened in search) | — |
 | "Post-launch support: $3,000–$15,000 a month on a structured SLA" | Not traced to a published page in this form; implies an SLA (forbidden) | Removed |
-| Invented four-stage engagement model "Discover/Assess/Harden/Operate" with week ranges `[CONFIRM]` | Invented process with durations | Replaced with the four steps already published on /service/blockchain-consulting ("How an engagement works"), no durations |
+| Invented four-stage engagement model "Discover/Assess/Harden/Operate" with week ranges `[CONFIRM]` | Invented process with durations | Replaced with the four steps already published on /services/blockchain-consulting ("How an engagement works"), no durations |
 | `[CONFIRM]` on auditor partners, opsec pricing, out-of-hours incident support | Claims would have published without the notes | Sentences removed; no such offers claimed |
 | Audit cost rows mixing site and Sherlock figures | Mixed sources in one cell | Site cost-guide rows only; Sherlock kept in file 06 as market context |
 | Only one link to each sibling pillar; children linked unevenly | — | Five child H3s added; each child ≥3 links; each sibling pillar 2 links |

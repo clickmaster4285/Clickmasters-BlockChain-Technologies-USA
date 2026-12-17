@@ -12,7 +12,7 @@ Checked 9 December 2026: `data/industries.js`, `data/hire.js`, `data/comparisons
 | `/hire/...`, `/process/...`, `/howto/...`, `/cost/...` | No nonprofit, charity or grant pages | None |
 | `config/content-redirects.json` | No nonprofit or grant keys | None |
 | `/comparison/blockchain-nonprofit-solutions` ("Blockchain for Nonprofits — Donation Transparency and Impact Verification"; override title "Blockchain for Nonprofit Transparency") | Owns the broad "blockchain for nonprofits" head term and donation tracking; its sample contract includes a disbursement function and its override description mentions "grant disbursement" | Different head keyword and intent (overview of donation transparency vs a grant management build). This page links to it as the overview and does not use "blockchain for nonprofits" as a head term |
-| `/service/blockchain-nonprofit-donor-engagement` (later queue item; legacy entry live, package not yet written) | Same sector, different job | **Split kept explicit (below).** This page links to it from the key points and Related |
+| `/services/blockchain-nonprofit-donor-engagement` (later queue item; legacy entry live, package not yet written) | Same sector, different job | **Split kept explicit (below).** This page links to it from the key points and Related |
 | `/resources/blockchain-grant-funding` | "Grant" keyword, but about Web3 ecosystem grants for builders (Arbitrum, Optimism, EF) | Different intent; linked once from "what this page is not" |
 | `/industries/blockchain-development-government` | Public sector, federal grants context | Linked for agencies; this page does not target "blockchain for government" |
 | `md/industry/09_talent_vending_research_storage.md` "Blockchain Development for Scientific Research Funding and Grant Management" (`/blockchain-research-funding-grants/`) | Research grants with milestone funding | Markdown draft only; no route exists. If it is ever published, research grants should link here for the grant mechanics or be scoped to research-specific needs (reproducibility, multi-institution data) |
@@ -40,19 +40,19 @@ When the donor engagement package is written, its 05 file should list "blockchai
 |---|---|
 | blockchain grant management, blockchain for nonprofit grant management, milestone/tranche grant payments, restricted funds tracking, grant audit trail, grant disbursement tracking, subrecipient monitoring records | **This page** |
 | blockchain for nonprofits, donation transparency | `/comparison/blockchain-nonprofit-solutions` |
-| nonprofit donor engagement, crypto donations, impact NFTs | `/service/blockchain-nonprofit-donor-engagement` |
+| nonprofit donor engagement, crypto donations, impact NFTs | `/services/blockchain-nonprofit-donor-engagement` |
 | blockchain grants (Web3 funding) | `/resources/blockchain-grant-funding` |
 | blockchain for government | `/industries/blockchain-development-government` |
 | smart contract development / cost | Service and cost pages |
 
 ## Inbound links
 
-Before: no live page links to `/service/blockchain-nonprofit-grant-management` except the `/service` listing card (the only reference is a legacy markdown draft, `md/services/02_final_batch.md`).
+Before: no live page links to `/services/blockchain-nonprofit-grant-management` except the `/services` listing card (the only reference is a legacy markdown draft, `md/services/02_final_batch.md`).
 
 Recommended (not applied, to avoid editing other pages without review):
 
 1. `/comparison/blockchain-nonprofit-solutions`: link "grant disbursement" (it is in its override description and sample contract) to this page with the anchor "blockchain grant management".
-2. `/service/blockchain-nonprofit-donor-engagement`: when its package is written, link "grant management" here.
+2. `/services/blockchain-nonprofit-donor-engagement`: when its package is written, link "grant management" here.
 3. `/industries/blockchain-development-government`: if it mentions federal grants, link "grant tracking" here.
 
 ## Duplicate entries

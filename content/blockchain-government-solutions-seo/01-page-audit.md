@@ -8,7 +8,7 @@
 |---|---|
 | Source | Legacy entry `slug: "blockchain-government-solutions"` in `data/services.ts`, rendered by the generic service template. Not a registered content page |
 | Duplicate entries | **Two identical entries**: lines 2019–2080 (renders, first match) and 3050–3111 (dead copy). A `diff` of the two blocks shows no difference |
-| Title | No entry in `config/title-overrides-2026.ts` for `/service/blockchain-government-solutions`; derived from the entry title "Blockchain for Government Procurement — Transparency and Anti-Corruption". (The overrides at `config/title-overrides-2026.ts:100` and `config/description-overrides.ts:461` are for `/comparison/blockchain-government-solutions`, a different page with the same slug; not affected) |
+| Title | No entry in `config/title-overrides-2026.ts` for `/services/blockchain-government-solutions`; derived from the entry title "Blockchain for Government Procurement — Transparency and Anti-Corruption". (The overrides at `config/title-overrides-2026.ts:100` and `config/description-overrides.ts:461` are for `/comparison/blockchain-government-solutions`, a different page with the same slug; not affected) |
 | Meta description | No override; the 3 December audit found it is the bare H1 |
 | Canonical / robots | Self-canonical; indexable; in the services sitemap (no redirect in `config/content-redirects.json`) |
 | H1 | "Blockchain for Government Procurement — Transparency and Anti-Corruption" |

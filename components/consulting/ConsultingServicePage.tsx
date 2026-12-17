@@ -46,7 +46,7 @@ function SectionHeading({
 }
 
 /**
- * /service/blockchain-consulting — commercial landing page.
+ * /services/blockchain-consulting — commercial landing page.
  * Section order follows the handoff spec (section 5, "Service page section
  * specification"). Section 6, "Adviser and evidence", is intentionally
  * omitted until a verified adviser profile and approved work samples exist.
@@ -83,7 +83,7 @@ export default function ConsultingServicePage({ image }: { image?: string }) {
                 className="h-4 w-4 text-text-muted"
                 aria-hidden="true"
               />
-              <Link href="/service" className="hover:text-amber-base">
+              <Link href="/services" className="hover:text-amber-base">
                 Services
               </Link>
               <ChevronRight

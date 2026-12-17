@@ -11,10 +11,10 @@ Checked 10 December 2026: `data/locations.js` (Tennessee has only `/locations/bl
 | `/locations/blockchain-development-nashville` | Tennessee; healthcare, music royalties, real estate; one line on Tennessee's blockchain statute and money transmitter rules | **Not a twin** (different city and uses). Not linked: unsourced figures (see 10 §6) |
 | `/industries/blockchain-development-energy` | Certificates, grid data, energy trading | Owner of "blockchain development for energy"; linked from the Part 21 H2 and Related. Nuclear supplier records are not on it |
 | `/industries/blockchain-development-supply-chain` | General traceability | Owner of "blockchain development for supply chain"; linked from the heat-number H2 and Related. Nuclear quality rules are not on it |
-| `/service/blockchain-development-company-huntsville` | Part traceability, defense | **Not a twin**: electronic parts, DFARS/CMMC/ITAR vs nuclear construction, Appendix B/Part 21. Linked in Related |
-| `/service/blockchain-development-company-fort-collins` | Research provenance | Not a twin; this page does not use research provenance. Linked in Related |
-| `/service/blockchain-development-company-shreveport`, `…-laredo`, `…-corpus-christi` | Same city-page frame | Not twins; linked in Related |
-| `/services/enterprise-blockchain-solutions`, `/process/blockchain-architecture-design`, `/service/blockchain-consulting`, `/service/hyperledger-fabric-network-setup` | Platform, architecture, assessment | Linked; not targeted |
+| `/services/blockchain-development-company-huntsville` | Part traceability, defense | **Not a twin**: electronic parts, DFARS/CMMC/ITAR vs nuclear construction, Appendix B/Part 21. Linked in Related |
+| `/services/blockchain-development-company-fort-collins` | Research provenance | Not a twin; this page does not use research provenance. Linked in Related |
+| `/services/blockchain-development-company-shreveport`, `…-laredo`, `…-corpus-christi` | Same city-page frame | Not twins; linked in Related |
+| `/services/enterprise-blockchain-solutions`, `/process/blockchain-architecture-design`, `/services/blockchain-consulting`, `/services/hyperledger-fabric-network-setup` | Platform, architecture, assessment | Linked; not targeted |
 | `/cost/enterprise-blockchain-cost` | Assessment, supply chain traceability pilot, consortium, integration add-ons | Source of labelled starting points |
 | `/case-studies/case-study-manufacturing-supply-chain-blockchain` | Manufacturing traceability | Not linked (case studies are illustrative; avoids implying local work) |
 | Other `blockchain-development-company-<city>` entries (Chattanooga, Augusta, …) | Same template, other cities | Not twins; each gets its own package. Augusta's legacy entry also mentions nuclear supplier records (see 03) |

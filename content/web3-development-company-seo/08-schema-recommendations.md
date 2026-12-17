@@ -27,14 +27,14 @@ Replace the page-specific BreadcrumbList, Service and FAQPage scripts with this 
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/web3-development-company#webpage",
-      "url": "https://clickmastersblockchaintechnologies.com/service/web3-development-company",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/web3-development-company#webpage",
+      "url": "https://clickmastersblockchaintechnologies.com/services/web3-development-company",
       "name": "Web3 Development Company | Full-Stack dApps | ClickMasters",
       "description": "Web3 development company building full-stack dApps: smart contracts, wallet integration, indexing and post-launch support. Book a free strategy call.",
       "inLanguage": "en-US",
       "isPartOf": { "@id": "https://clickmastersblockchaintechnologies.com/#website" },
-      "about": { "@id": "https://clickmastersblockchaintechnologies.com/service/web3-development-company#service" },
-      "breadcrumb": { "@id": "https://clickmastersblockchaintechnologies.com/service/web3-development-company#breadcrumb" },
+      "about": { "@id": "https://clickmastersblockchaintechnologies.com/services/web3-development-company#service" },
+      "breadcrumb": { "@id": "https://clickmastersblockchaintechnologies.com/services/web3-development-company#breadcrumb" },
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://clickmastersblockchaintechnologies.com/media/full-stack-web3-application-architecture.webp"
@@ -43,20 +43,20 @@ Replace the page-specific BreadcrumbList, Service and FAQPage scripts with this 
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/web3-development-company#breadcrumb",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/web3-development-company#breadcrumb",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://clickmastersblockchaintechnologies.com/" },
         { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://clickmastersblockchaintechnologies.com/service" },
-        { "@type": "ListItem", "position": 3, "name": "Web3 Development Company", "item": "https://clickmastersblockchaintechnologies.com/service/web3-development-company" }
+        { "@type": "ListItem", "position": 3, "name": "Web3 Development Company", "item": "https://clickmastersblockchaintechnologies.com/services/web3-development-company" }
       ]
     },
     {
       "@type": "Service",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/web3-development-company#service",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/web3-development-company#service",
       "name": "Web3 Development Services",
       "serviceType": "Web3 application development",
       "description": "End-to-end Web3 development: architecture and blockchain selection, smart contract development and integration, full-stack dApp development, wallet integration and account abstraction, indexing and backend services, security testing, deployment and post-launch maintenance.",
-      "url": "https://clickmastersblockchaintechnologies.com/service/web3-development-company",
+      "url": "https://clickmastersblockchaintechnologies.com/services/web3-development-company",
       "provider": { "@id": "https://clickmastersblockchaintechnologies.com/#organization" },
       "areaServed": { "@type": "Country", "name": "United States" },
       "audience": {
@@ -69,13 +69,13 @@ Replace the page-specific BreadcrumbList, Service and FAQPage scripts with this 
         "itemListElement": [
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Custom Web3 product development" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Full-stack dApp development" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Smart contract development and integration", "url": "https://clickmastersblockchaintechnologies.com/service/smart-contract-development" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Smart contract development and integration", "url": "https://clickmastersblockchaintechnologies.com/services/smart-contract-development" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web3 wallet integration" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "DeFi development", "url": "https://clickmastersblockchaintechnologies.com/service/defi-development-company" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NFT platform development", "url": "https://clickmastersblockchaintechnologies.com/service/nft-development-company" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "DeFi development", "url": "https://clickmastersblockchaintechnologies.com/services/defi-development-company" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "NFT platform development", "url": "https://clickmastersblockchaintechnologies.com/services/nft-development-company" } },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "DAO and governance development" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Asset tokenization", "url": "https://clickmastersblockchaintechnologies.com/service/asset-tokenization-platform" } },
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web3 consulting and architecture", "url": "https://clickmastersblockchaintechnologies.com/service/blockchain-consulting" } }
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Asset tokenization", "url": "https://clickmastersblockchaintechnologies.com/services/asset-tokenization-platform" } },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web3 consulting and architecture", "url": "https://clickmastersblockchaintechnologies.com/services/blockchain-consulting" } }
         ]
       }
     }
@@ -135,7 +135,7 @@ Use the **exact** questions and answers from section "Frequently Asked Questions
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "@id": "https://clickmastersblockchaintechnologies.com/service/web3-development-company#faq",
+  "@id": "https://clickmastersblockchaintechnologies.com/services/web3-development-company#faq",
   "mainEntity": [
     {
       "@type": "Question",

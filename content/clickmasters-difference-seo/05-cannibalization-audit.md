@@ -6,9 +6,9 @@ The pillar targets "blockchain development partner" only. It summarizes the thre
 
 | Child (nav) | Link now | Link after inner page is built | Anchor reserved |
 |---|---|---|---|
-| Why Choose ClickMasters | **Live 7 Dec 2026:** /service/why-choose-clickmasters ("Why choose ClickMasters") | — | "why choose ClickMasters" |
-| Our Expertise | **Live 7 Dec 2026:** /service/blockchain-expertise ("Blockchain development expertise") | — | "blockchain development expertise" |
-| Technology Advantage | **Live 7 Dec 2026:** /service/blockchain-technology-stack ("Blockchain technology stack") | — | "blockchain technology stack" |
+| Why Choose ClickMasters | **Live 7 Dec 2026:** /services/why-choose-clickmasters ("Why choose ClickMasters") | — | "why choose ClickMasters" |
+| Our Expertise | **Live 7 Dec 2026:** /services/blockchain-expertise ("Blockchain development expertise") | — | "blockchain development expertise" |
+| Technology Advantage | **Live 7 Dec 2026:** /services/blockchain-technology-stack ("Blockchain technology stack") | — | "blockchain technology stack" |
 
 **Guardrails kept on this page:** none of the reserved phrases appear in the title, H1, H2s, H3s or anchors. H3s are neutral ("How we deliver", "What we can build", "What we build with"). The tools FAQ lists tools in one sentence and does not use "tech stack".
 
@@ -21,7 +21,7 @@ The pillar targets "blockchain development partner" only. It summarizes the thre
 | / (homepage) | Same delivery points | Homepage keeps "blockchain development company"; pillar uses "partner" and adds depth, evidence and FAQ |
 | /blogs/what-is-blockchain-development | H2 "How to Choose a Blockchain Development Partner" | The blog is informational ("what is"); its section is a short summary. Recommend linking that H2 to this pillar (open issue, file 10) |
 | /listicles/questions-before-hiring-blockchain-firm | Partner questions | Linked as the interview script; pillar does not list the 10 questions |
-| /service/blockchain-advisory-security | Security review | Pillar summarizes our build-time security and links there for reviews, keys, incidents |
+| /services/blockchain-advisory-security | Security review | Pillar summarizes our build-time security and links there for reviews, keys, incidents |
 | /process/smart-contract-audit-process | Audit readiness | Linked, not repeated |
 | /hire | Engineers | Linked once ("hire blockchain developers") for staff augmentation |
 

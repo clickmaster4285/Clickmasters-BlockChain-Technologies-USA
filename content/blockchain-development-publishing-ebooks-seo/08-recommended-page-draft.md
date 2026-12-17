@@ -9,7 +9,7 @@
 | SEO title | Blockchain Book Publishing: eBooks, Royalties \| Clickmasters (60 chars, passes the 561px check) |
 | Meta description | Blockchain book publishing for publishers, authors and ebook stores: tokenized ebook licences, licensed resale, royalty splits and rights records. (146 chars) |
 | H1 | Blockchain Development for Book Publishing: eBook Licences, Author Royalties and Rights Records (95 chars) |
-| URL | /service/blockchain-development-publishing-ebooks (unchanged) |
+| URL | /services/blockchain-development-publishing-ebooks (unchanged) |
 | Breadcrumb | Home › Services › Blockchain for Book Publishing |
 | Kicker | Industry Solutions |
 | OG image | /images/blockchain-development-publishing-ebooks/og-blockchain-development-publishing-ebooks.webp |
@@ -35,7 +35,7 @@
 
 > - **Who this is for:** trade, academic and independent publishers, authors and agents, self-publishing and ebook platforms, audiobook producers, and library and education ebook services in the US.
 > - **The short version:** the first-sale rule lets you resell a printed book, but US courts have held that it does not cover making a new digital copy, and the Copyright Office and USPTO noted in 2024 that rights in a work pass under signed written agreements, not by holding a token. So the useful jobs for a ledger are licence records the rights holder controls, resale or lending only on terms they set, royalty statements every contributor can check, and a clean rights history for each title.
-> - **What this page is not:** music, film and TV royalties are covered on our [blockchain for media and entertainment](/industries/blockchain-development-media) page, and art NFTs on our [NFT art platform development](/service/nft-art-platform-development) page.
+> - **What this page is not:** music, film and TV royalties are covered on our [blockchain for media and entertainment](/industries/blockchain-development-media) page, and art NFTs on our [NFT art platform development](/services/nft-art-platform-development) page.
 
 ---
 
@@ -258,7 +258,7 @@ How an engagement runs:
 3. **Build and integration:** contracts, storefront or lending flow, DRM or watermarking, catalogue feed and royalty statements.
 4. **Testing:** resale with licence revocation, refunds, lost wallets, edition limits, a full royalty run reconciled against a real statement.
 5. **Launch:** contracts are independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** new titles, contract changes and new stores go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new titles, contract changes and new stores go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the contracts and admin keys, and the catalogue, reader and royalty data throughout.
 
@@ -268,13 +268,13 @@ Our [NFT development cost guide](/cost/nft-development-cost) lists an ERC-1155 m
 
 ## Related
 
-- [NFT development company](/service/nft-development-company) for NFT contracts and marketplaces in any sector.
-- [NFT art platform development](/service/nft-art-platform-development) for artists, galleries and museums.
+- [NFT development company](/services/nft-development-company) for NFT contracts and marketplaces in any sector.
+- [NFT art platform development](/services/nft-art-platform-development) for artists, galleries and museums.
 - [NFT royalty mechanics](/process/nft-royalty-mechanics) for how EIP-2981 works and why enforcement is fragile.
 - [NFT development cost](/cost/nft-development-cost) for the full price ranges.
 - [Blockchain for media and entertainment](/industries/blockchain-development-media) for music, film and TV royalties and rights.
 - [Blockchain for education](/industries/blockchain-development-education) for credentials and research records.
-- [Crypto payment gateway development](/service/crypto-payment-gateway-development) for accepting stablecoin payments at checkout.
+- [Crypto payment gateway development](/services/crypto-payment-gateway-development) for accepting stablecoin payments at checkout.
 
 ## FAQ
 

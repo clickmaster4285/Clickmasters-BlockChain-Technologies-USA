@@ -80,7 +80,7 @@ These are marked inline in 05 as `[VERIFY]`:
    - Create Clutch and GoodFirms profiles and collect verified reviews.
    - Add a named technical reviewer with a public profile.
 2. **Fast-moving names.** SDK names change often: WalletConnect → Reown, MetaMask SDK → Connect, Coinbase → Base, and Magic's acquisition. Schedule a **quarterly technical review** of this page.
-3. **Cannibalization watch.** After launch, check Search Console to confirm "web3 app development company" queries go to /service/web3-development-company, and "crypto wallet development" queries go to /service/crypto-wallet-development. Adjust anchors if they don't.
+3. **Cannibalization watch.** After launch, check Search Console to confirm "web3 app development company" queries go to /services/web3-development-company, and "crypto wallet development" queries go to /services/crypto-wallet-development. Adjust anchors if they don't.
 4. **Page speed.** The site timed out several times during research. Make sure the new longer page doesn't make LCP or TTFB worse.
 5. **Partner page accuracy.** /partners/blockchain-partner-magic-privy should be checked against the Magic acquisition by Payward (Kraken) in July 2026.
 

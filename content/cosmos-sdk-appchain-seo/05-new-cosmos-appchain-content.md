@@ -1,5 +1,5 @@
 > **FILE NOTES. Not part of the page; do not publish this block.**
-> - **Target URL:** https://clickmastersblockchaintechnologies.com/service/cosmos-sdk-appchain-development
+> - **Target URL:** https://clickmastersblockchaintechnologies.com/services/cosmos-sdk-appchain-development
 > - **SEO title:** Cosmos SDK Appchain Development Services | Clickmasters
 > - **Meta description:** Build a sovereign Cosmos SDK appchain: custom Go modules, CometBFT, IBC to Cosmos and Ethereum, validators and mainnet launch. Book an architecture review.
 > - **Schema:** Service + BreadcrumbList + FAQPage, values in 08-schema-recommendations.md
@@ -49,7 +49,7 @@ An appchain is a long-term commitment. You are launching a network that needs va
 - **You cannot fund a security budget.** A proof-of-stake chain is only as secure as the value staked on it. Validators expect rewards, and a token with little market value buys little security.
 - **No one will own operations.** Someone must coordinate upgrades, watch validator health, maintain relayers and answer incidents, permanently.
 
-Not sure which side you're on? Our [blockchain consulting](/service/blockchain-consulting) team runs a structured feasibility assessment before you commit budget.
+Not sure which side you're on? Our [blockchain consulting](/services/blockchain-consulting) team runs a structured feasibility assessment before you commit budget.
 
 ### Appchain vs smart contracts vs rollup vs permissioned chain
 
@@ -246,7 +246,7 @@ IBC works only while relayers run. Current IBC releases no longer include on-cha
 - **IBC** verifies the counterparty chain's consensus on-chain, so its security reduces to the validator sets of the two connected chains.
 - **What it doesn't remove:** if a connected chain is compromised, assets that came from it are exposed. That is why rate limits and careful channel selection still matter.
 
-For other interoperability patterns, see our [cross-chain bridge architecture](/process/cross-chain-bridge-architecture) guide and our [bridge security engineering](/service/defi-bridge-security-advanced) service.
+For other interoperability patterns, see our [cross-chain bridge architecture](/process/cross-chain-bridge-architecture) guide and our [bridge security engineering](/services/defi-bridge-security-advanced) service.
 
 **[Map your IBC routes and trust models with an engineer →](/contact)**
 
@@ -280,7 +280,7 @@ Cosmos EVM adds an Ethereum-compatible execution layer with Ethereum JSON-RPC, s
 - **Licence and maintenance.** It is open source (Apache-2.0) and maintained by Cosmos Labs.
 - **Version risk.** Its releases are still below 1.0 and some updates are state-breaking. We pin versions and plan upgrades deliberately.
 
-We build contracts in both environments through our [smart contract development](/service/smart-contract-development) practice. If you are weighing the languages, our [Solidity vs Rust](/comparison/solidity-vs-rust-smart-contracts) comparison sets out the trade-offs.
+We build contracts in both environments through our [smart contract development](/services/smart-contract-development) practice. If you are weighing the languages, our [Solidity vs Rust](/comparison/solidity-vs-rust-smart-contracts) comparison sets out the trade-offs.
 
 ---
 
@@ -304,7 +304,7 @@ We set each parameter against your threat model:
 - **Active set and commission rules.** We decide how many validators earn rewards and set minimum commissions so that validation stays sustainable.
 - **Key rotation.** Cosmos SDK v0.55 lets validators rotate consensus keys without creating a new validator, which helps key hygiene and incident response. CosmWasm chains get it once wasmd supports v0.55.
 
-For reward-distribution patterns beyond staking, see our [staking reward distribution architecture](/service/defi-staking-distribution-architecture) service.
+For reward-distribution patterns beyond staking, see our [staking reward distribution architecture](/services/defi-staking-distribution-architecture) service.
 
 ### On-chain governance
 
@@ -376,7 +376,7 @@ A chain that wallets and explorers can't see is unusable, so we make yours usabl
 - **Chain registry.** Your chain's endpoints, assets and IBC paths go into the community registry that wallets, explorers and relayers read.
 - **Explorers and indexers.** Users, auditors and your support team need to follow transactions, so we set up both.
 - **Frontend SDKs.** TypeScript clients built on CosmJS and current wallet-connection kits, generated from your protobuf definitions.
-- **Applications.** The dApp, dashboards and admin tools on top of your chain. Our [wallet development](/service/crypto-wallet-development) team can build a dedicated wallet if your product needs one.
+- **Applications.** The dApp, dashboards and admin tools on top of your chain. Our [wallet development](/services/crypto-wallet-development) team can build a dedicated wallet if your product needs one.
 
 ---
 
@@ -399,7 +399,7 @@ A bug in a smart contract can drain that contract. A bug in a chain module can *
    - conservative governance thresholds
    - restricted contract uploads where appropriate
 
-Read more about our [blockchain QA and testing strategy](/service/blockchain-qa-testing-strategy) and our [audit process](/process/smart-contract-audit-process).
+Read more about our [blockchain QA and testing strategy](/services/blockchain-qa-testing-strategy) and our [audit process](/process/smart-contract-audit-process).
 
 > **[EDITOR NOTE — remove before publishing]:** Name the external audit partners ClickMasters actually uses for Go/Cosmos SDK and CosmWasm code. The site lists Trail of Bits, OpenZeppelin, CertiK, Halborn and Spearbit for EVM work. Name only firms that have agreed to audit Cosmos code for ClickMasters clients.
 
@@ -445,7 +445,7 @@ A Cosmos chain needs active maintenance to stay secure and compatible:
 - **Incident response.**
   - Runbooks for chain halts, missed blocks, stuck packets and abnormal outflows.
   - A post-incident review after each event.
-  - See our [disaster recovery planning](/service/blockchain-disaster-recovery-planning) service.
+  - See our [disaster recovery planning](/services/blockchain-disaster-recovery-planning) service.
 - **Feature releases.** New modules and parameter changes follow the same spec → test → audit → governance pipeline.
 
 > **[EDITOR NOTE — remove before publishing]:** Insert ClickMasters' actual post-launch support options, for example support tiers, response times and on-call coverage. Do not publish response-time commitments that are not offered contractually.
@@ -455,9 +455,9 @@ A Cosmos chain needs active maintenance to stay secure and compatible:
 ## What Teams Build With Cosmos Appchains
 
 These public projects are **ecosystem examples, not ClickMasters clients**. They show what the architecture supports:
-- **Derivatives and order-book exchanges.** dYdX moved its perpetuals exchange to a dedicated Cosmos SDK chain. Its order book and matching run inside the validator software rather than in smart contracts. This is the reference pattern for [DeFi protocols](/service/defi-development-company) that need custom matching, liquidation or MEV rules.
+- **Derivatives and order-book exchanges.** dYdX moved its perpetuals exchange to a dedicated Cosmos SDK chain. Its order book and matching run inside the validator software rather than in smart contracts. This is the reference pattern for [DeFi protocols](/services/defi-development-company) that need custom matching, liquidation or MEV rules.
 - **Stablecoins and payments.** Noble is an asset-issuance chain that brings natively issued USDC to the IBC ecosystem. Payment chains use custom fee tokens, sponsored fees and compliance modules.
-- **Tokenised real-world assets.** Issuers use permissioned modules for transfer restrictions, investor allow-lists and reporting. See our [asset tokenization platform](/service/asset-tokenization-platform) service.
+- **Tokenised real-world assets.** Issuers use permissioned modules for transfer restrictions, investor allow-lists and reporting. See our [asset tokenization platform](/services/asset-tokenization-platform) service.
 - **Enterprise and consortium ledgers.** Proof-of-authority validators, governed contract deployment and private endpoints suit banks, market infrastructure and supply-chain consortia. Explore our [enterprise blockchain solutions](/services/enterprise-blockchain-solutions).
 - **Decentralised infrastructure markets.** Akash runs a compute marketplace on its own Cosmos chain, with protocol-level bidding and leasing.
 - **Modular infrastructure.** Celestia's data-availability network is built on a fork of the Cosmos SDK.
@@ -553,7 +553,7 @@ Choosing a partner for Cosmos SDK appchain development means choosing who will m
 - **Built on the current stack.** We target supported release lines of the SDK, CometBFT, IBC, CosmWasm and Cosmos EVM, and we track deprecations and retracted releases. Your chain won't launch on software that is about to lose security support.
 - **Full lifecycle in one team.** Architecture, Go modules, smart contracts, economics, infrastructure, launch and operations. You don't have to integrate four vendors at the riskiest moment of the project.
 - **Security as a process.** Threat modelling, simulation, multi-chain testing, independent audits and conservative launch controls.
-- **Broader blockchain depth.** As a [Cosmos blockchain development company](/service/blockchain-development-services) that also delivers EVM, DeFi, wallet and enterprise systems, we can help when your appchain must reach Ethereum-based users and products.
+- **Broader blockchain depth.** As a [Cosmos blockchain development company](/services/blockchain-development-services) that also delivers EVM, DeFi, wallet and enterprise systems, we can help when your appchain must reach Ethereum-based users and products.
 - **You own what we build.** Specifications, source code, runbooks and operational procedures are documented and handed over, so your team can run the chain without depending on us.
 
 > **[EDITOR NOTE — remove before publishing]:** Verified evidence will carry the most weight in this section. Competitors claim "50+ chains" without naming one, so specific, checkable facts will set ClickMasters apart. Supply any of the following that are **true and publishable**:

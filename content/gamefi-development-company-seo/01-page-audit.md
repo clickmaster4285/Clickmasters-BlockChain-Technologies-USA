@@ -16,9 +16,9 @@
 | Images | OG falls back to site-wide `/media/hero.webp`; card image `/assets/gamefi-development.webp` |
 | Sources | None |
 | Schema | Service and BreadcrumbList only; no FAQPage, although two FAQs render |
-| Related cards | Hire GameFi Developer (listed twice: `/hire/...` and `/service/...` duplicate), Blockchain Development for Gaming, GameFi Development Cost, Los Angeles location; guides: GameFi tokenomics case study, Chainlink VRF how-to, Immutable X development, NFT launch calculator, NFT collection how-to and template |
+| Related cards | Hire GameFi Developer (listed twice: `/hire/...` and `/services/...` duplicate), Blockchain Development for Gaming, GameFi Development Cost, Los Angeles location; guides: GameFi tokenomics case study, Chainlink VRF how-to, Immutable X development, NFT launch calculator, NFT collection how-to and template |
 | Inbound links | Footer "GameFi Development" (site-wide), `/solution` ("GameFi development"), `/industries/blockchain-development-gaming` (Related, "GameFi development"), content-page JSON of blockchain-development-services, web3-development-company, nft-development-company, dapp-development, crypto-wallet-development, blockchain-solutions, blockchain-oracle-integration; `data/industries.js` gaming entry; `lib/related-links.ts` |
-| Nav | No nav item. Nav "Gaming" (By Industry) points to the industry page, which links here. The Digital Assets pillar `/service/web3-digital-assets` does not link here in its body (footer only) |
+| Nav | No nav item. Nav "Gaming" (By Industry) points to the industry page, which links here. The Digital Assets pillar `/services/web3-digital-assets` does not link here in its body (footer only) |
 
 ## Errors in the legacy copy
 

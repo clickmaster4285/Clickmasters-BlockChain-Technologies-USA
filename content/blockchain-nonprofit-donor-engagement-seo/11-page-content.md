@@ -1,13 +1,13 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: service page (no nav item). Donor engagement page for US nonprofits and the agencies and platforms that serve them: accepting crypto donations, receipts and IRS paperwork (Form 8283, qualified appraisals, Form 8282), donor-facing impact updates, giving badges and donor privacy. Sits beside /service/blockchain-nonprofit-grant-management (grantmaking, tranches, restricted funds, audit trails) and /comparison/blockchain-nonprofit-solutions (nonprofit overview, donation transparency), and links down to payment, wallet and NFT pages.
+Page type: service page (no nav item). Donor engagement page for US nonprofits and the agencies and platforms that serve them: accepting crypto donations, receipts and IRS paperwork (Form 8283, qualified appraisals, Form 8282), donor-facing impact updates, giving badges and donor privacy. Sits beside /services/blockchain-nonprofit-grant-management (grantmaking, tranches, restricted funds, audit trails) and /comparison/blockchain-nonprofit-solutions (nonprofit overview, donation transparency), and links down to payment, wallet and NFT pages.
 SEO title: Blockchain for Nonprofit Donor Engagement | Clickmasters
 Meta description: Blockchain for nonprofit donor engagement: crypto donations with correct IRS paperwork, impact updates donors can check, giving badges and donor privacy.
-URL: /service/blockchain-nonprofit-donor-engagement
+URL: /services/blockchain-nonprofit-donor-engagement
 Breadcrumb: Home › Services › Blockchain Donor Engagement
 Primary keyword: blockchain for nonprofit donor engagement (secondary: nonprofit donor engagement blockchain, accept crypto donations nonprofit, crypto donation receipt, crypto donation Form 8283, crypto donation qualified appraisal, Form 8282 crypto, impact NFTs for donors, donor giving badges, soulbound donor badge, donor impact updates, donor privacy blockchain, crypto fundraising for nonprofits)
-Not targeted (owned elsewhere): "blockchain grant management", "restricted funds tracking", "milestone-based grant payments", "grant audit trail" (/service/blockchain-nonprofit-grant-management), "blockchain for nonprofits" / donation tracking overview (/comparison/blockchain-nonprofit-solutions), "crypto campaign contributions" (/service/blockchain-political-campaign-finance), "accept crypto payments" for businesses (/howto/how-to-accept-crypto-payments), "crypto payment gateway development" (/service/crypto-payment-gateway-development), "crypto tax reporting" / Form 1099-DA (/service/crypto-tax-reporting-integration), "NFT development company" (/service/nft-development-company), "blockchain loyalty program" (/howto/how-to-build-blockchain-loyalty-program), wallet key management (/process/crypto-wallet-key-management), "crypto AML compliance" (/service/crypto-exchange-aml-compliance), cost head terms (/cost/...).
+Not targeted (owned elsewhere): "blockchain grant management", "restricted funds tracking", "milestone-based grant payments", "grant audit trail" (/services/blockchain-nonprofit-grant-management), "blockchain for nonprofits" / donation tracking overview (/comparison/blockchain-nonprofit-solutions), "crypto campaign contributions" (/services/blockchain-political-campaign-finance), "accept crypto payments" for businesses (/howto/how-to-accept-crypto-payments), "crypto payment gateway development" (/services/crypto-payment-gateway-development), "crypto tax reporting" / Form 1099-DA (/services/crypto-tax-reporting-integration), "NFT development company" (/services/nft-development-company), "blockchain loyalty program" (/howto/how-to-build-blockchain-loyalty-program), wallet key management (/process/crypto-wallet-key-management), "crypto AML compliance" (/services/crypto-exchange-aml-compliance), cost head terms (/cost/...).
 Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code only), four ways to work, written scope and estimate after a first call. No nonprofits, processors or platforms claimed as clients or partners; every named organization is a public example with no relationship. Price: labelled starting points copied from /cost/blockchain-development-cost, /cost/nft-development-cost and /cost/enterprise-blockchain-cost. Not tax, legal or accounting advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
@@ -23,7 +23,7 @@ Company claims: approved "since 2022", "1,000+ projects", one project lead, clie
 
 > - **Who this is for:** development, gift processing, finance and digital leads at US nonprofits that accept or plan to accept crypto gifts, and the fundraising agencies and platforms that build donor experiences for them.
 > - **The short version:** a crypto gift is a noncash gift. The receipt describes what arrived without putting a dollar value on it, gifts claimed above $5,000 need the donor's qualified appraisal and your signature on Form 8283, and selling such a gift within three years means filing Form 8282. Most nonprofits should start with a processor that converts to dollars, and add donor-facing records and badges only when donors ask for them.
-> - **What this page is not:** grantmaking, tranche releases and restricted funds tracking are on our [blockchain grant management](/service/blockchain-nonprofit-grant-management) page. Crypto contributions to campaigns and PACs follow election law; see [blockchain campaign finance](/service/blockchain-political-campaign-finance).
+> - **What this page is not:** grantmaking, tranche releases and restricted funds tracking are on our [blockchain grant management](/services/blockchain-nonprofit-grant-management) page. Crypto contributions to campaigns and PACs follow election law; see [blockchain campaign finance](/services/blockchain-political-campaign-finance).
 
 ---
 
@@ -87,7 +87,7 @@ How a gift moves through a system we build:
 5. **Hold or sell:** the gift is sold or held under your policy. Selling a gift with a signed Section B within three years starts the Form 8282 clock.
 6. **Report:** the gift feeds your year-end statements, Schedule M totals and the donor's impact updates.
 
-Taking crypto as payment for goods and services is a different job; see our guide on [how to accept crypto payments](/howto/how-to-accept-crypto-payments). The building blocks are on our [crypto payment gateway development](/service/crypto-payment-gateway-development) page.
+Taking crypto as payment for goods and services is a different job; see our guide on [how to accept crypto payments](/howto/how-to-accept-crypto-payments). The building blocks are on our [crypto payment gateway development](/services/crypto-payment-gateway-development) page.
 
 ## Receipts and Tax Paperwork for Crypto Gifts
 
@@ -113,7 +113,7 @@ Donors want to know what their gift did. A ledger can make your reports harder t
 - **Totals, not people:** public dashboards show campaign and program totals. Individual donors see their own gifts in their portal; no donor or beneficiary is named on-chain.
 - **Corrections in the open:** a wrong figure is reversed by a new signed entry with a reason, not edited away.
 
-Gifts with a donor restriction need the restriction tracked from receipt to release. That is the job of our [restricted funds tracking](/service/blockchain-nonprofit-grant-management) work on the grant management page; the donor-facing update reads from the same record.
+Gifts with a donor restriction need the restriction tracked from receipt to release. That is the job of our [restricted funds tracking](/services/blockchain-nonprofit-grant-management) work on the grant management page; the donor-facing update reads from the same record.
 
 ## Giving Badges and Impact Tokens Without Speculation
 
@@ -274,7 +274,7 @@ How an engagement runs:
 3. **Build and integration:** the giving flow, gift record, CRM and accounting connectors, donor portal and any contracts.
 4. **Testing:** a large gift that needs Section B, a same-day sale, a sanctions match, a refund request, a lost login and a donor asking to delete their badge.
 5. **Launch:** smart contract code is independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** new campaigns, assets and rule changes go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new campaigns, assets and rule changes go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the keys, the donor data and every account throughout.
 
@@ -292,13 +292,13 @@ You get a written scope and estimate after a first call.
 
 ## Related
 
-- [Blockchain grant management](/service/blockchain-nonprofit-grant-management) for tranches, restricted funds and grant audit trails.
+- [Blockchain grant management](/services/blockchain-nonprofit-grant-management) for tranches, restricted funds and grant audit trails.
 - [Blockchain for nonprofits](/comparison/blockchain-nonprofit-solutions) for an overview of donation transparency and impact verification.
-- [Crypto payment gateway development](/service/crypto-payment-gateway-development) for the payment components behind a giving page.
+- [Crypto payment gateway development](/services/crypto-payment-gateway-development) for the payment components behind a giving page.
 - [How to accept crypto payments](/howto/how-to-accept-crypto-payments) for crypto as payment for goods and services.
 - [Wallet key management](/process/crypto-wallet-key-management) if you will hold crypto yourself.
-- [NFT development company](/service/nft-development-company) for token contract work.
-- [Blockchain campaign finance](/service/blockchain-political-campaign-finance) for crypto contributions to campaigns and PACs.
+- [NFT development company](/services/nft-development-company) for token contract work.
+- [Blockchain campaign finance](/services/blockchain-political-campaign-finance) for crypto contributions to campaigns and PACs.
 
 ## FAQ
 

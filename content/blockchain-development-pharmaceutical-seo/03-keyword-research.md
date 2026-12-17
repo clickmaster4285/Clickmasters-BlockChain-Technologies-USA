@@ -2,7 +2,7 @@
 
 **No volumes or difficulty:** no keyword tool was authorized (Ubersuggest needs authorization in claude.ai connector settings). Priorities are editorial estimates from SERP make-up (file 02), the URL slug, the legacy title and the site's ownership maps:
 
-- Supply chain hub package: "DSCSA blockchain / DSCSA compliance solution" is supporting there, with "deeper owner: `/service/blockchain-development-pharmaceutical`" (`content/blockchain-development-supply-chain-seo/03-keyword-research.md` ~32; its 05 ~30 "DSCSA blockchain (pharma depth)").
+- Supply chain hub package: "DSCSA blockchain / DSCSA compliance solution" is supporting there, with "deeper owner: `/services/blockchain-development-pharmaceutical`" (`content/blockchain-development-supply-chain-seo/03-keyword-research.md` ~32; its 05 ~30 "DSCSA blockchain (pharma depth)").
 - Healthcare hub package: "GMP / CMC blockchain, pharma manufacturing data integrity" → this URL (`content/blockchain-development-healthcare-seo/03-keyword-research.md` ~84). The same file assigns "DSCSA blockchain, pharmaceutical traceability" to the supply chain hub (~82): the two hub packages disagree. Resolved here: the supply chain hub keeps the **summary** and the cross-industry head terms; this page owns **DSCSA depth** (dates, 582(g)(1), verification, returns, investigations), consistent with the supply chain package, which is the newer and more specific assignment.
 - Healthcare data exchange package: "pharmaceutical blockchain" → this URL (its 03 ~34).
 - Healthcare service and supply chain service (lightweight) packages: "pharmaceutical manufacturer blockchain; DSCSA manufacturing records" and "DSCSA blockchain (manufacturer depth)" → this URL.
@@ -36,11 +36,11 @@ No GSC keyword file exists for this URL in `content/gsc-keywords/`.
 |---|---|
 | blockchain development for supply chain; supply chain blockchain; traceability blockchain (cross-industry); FSMA 204; UFLPA | `/industries/blockchain-development-supply-chain` (hub; linked 3×, anchor text only) |
 | blockchain development for healthcare; healthcare blockchain; clinical trial data integrity; pharmaceutical chargebacks | `/industries/blockchain-development-healthcare` (hub; linked 3×) |
-| healthcare data exchange; TEFCA; FHIR consent | `/service/healthcare-data-exchange-blockchain` |
+| healthcare data exchange; TEFCA; FHIR consent | `/services/healthcare-data-exchange-blockchain` |
 | DSCSA blockchain case study | `/case-studies/case-study-supply-chain-blockchain-pharma` (not linked; file 05 §5) |
 | clinical trial blockchain (case study) | `/case-studies/case-study-clinical-trial-blockchain` |
-| medical device blockchain; UDI | `/service/blockchain-medical-device-manufacturer` |
-| food traceability blockchain; FSMA 204 records | `/service/blockchain-development-food-safety` |
+| medical device blockchain; UDI | `/services/blockchain-medical-device-manufacturer` |
+| food traceability blockchain; FSMA 204 records | `/services/blockchain-development-food-safety` |
 | enterprise blockchain cost | `/cost/enterprise-blockchain-cost` |
 
 ## Question set (PAA-style, inferred)

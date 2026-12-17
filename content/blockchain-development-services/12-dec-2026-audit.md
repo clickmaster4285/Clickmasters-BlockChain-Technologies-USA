@@ -1,7 +1,7 @@
 # Blockchain Development Services: SEO Audit and Optimization (12 December 2026)
 
-**Page:** /service/blockchain-development-services
-**Source:** `content/blockchain-development-services/new-blockchain-development-content.md` → `node scripts/content-pages/build.mjs` → `data/content-pages/blockchain-development-services.json`. Rendered by `components/content-page/ContentPage.tsx` via `app/service/[...slug]/page.tsx`. Registration: `scripts/content-pages/pages.mjs` (first entry). The legacy `data/services.ts` entry (id 1) only feeds the /service listing card, because the content page takes precedence.
+**Page:** /services/blockchain-development-services
+**Source:** `content/blockchain-development-services/new-blockchain-development-content.md` → `node scripts/content-pages/build.mjs` → `data/content-pages/blockchain-development-services.json`. Rendered by `components/content-page/ContentPage.tsx` via `app/service/[...slug]/page.tsx`. Registration: `scripts/content-pages/pages.mjs` (first entry). The legacy `data/services.ts` entry (id 1) only feeds the /services listing card, because the content page takes precedence.
 **Supporting blog created:** /blogs/how-to-choose-a-blockchain-development-company (package in `content/blog-how-to-choose-a-blockchain-development-company-seo/`).
 
 ## 1. Original state
@@ -33,11 +33,11 @@ The page was already strong: about 6,100 words, an honest "when blockchain is no
 | blockchain development company | Commercial | This page (secondary); city pages own "<city> blockchain development company" |
 | custom blockchain development, blockchain software development, blockchain application development | Commercial | This page (H3s) |
 | enterprise blockchain development / private blockchain development | Commercial | /services/enterprise-blockchain-solutions (this page links) |
-| blockchain consulting services | Commercial | /service/blockchain-consulting |
-| smart contract development services | Transactional | /service/smart-contract-development |
-| dApp development services | Transactional | /service/dapp-development |
+| blockchain consulting services | Commercial | /services/blockchain-consulting |
+| smart contract development services | Transactional | /services/smart-contract-development |
+| dApp development services | Transactional | /services/dapp-development |
 | blockchain integration services | Commercial | No dedicated page exists; this page's integration H3 plus /howto/how-to-integrate-blockchain-existing-business |
-| blockchain wallet integration | Transactional | /service/crypto-wallet-development, /service/hardware-wallet-integration |
+| blockchain wallet integration | Transactional | /services/crypto-wallet-development, /services/hardware-wallet-integration |
 | blockchain security testing | Commercial | /process/smart-contract-audit-process, /tools/smart-contract-security-checklist |
 | blockchain platform development | Commercial | This page (custom blockchain H3) |
 | how to choose a blockchain development company; questions to ask a blockchain development company | Informational / commercial investigation: Clutch lists, PixelPlex, SoluLab, Webisoft, Debut Infotech guides | **New blog** |
@@ -67,7 +67,7 @@ Appther (/services/blockchain-development), Webisoft (/blockchain/development), 
 
 | URL | Target | Location claim | Links to this site |
 |---|---|---|---|
-| clickmastersblockchaintechnologies.com/service/blockchain-development-services | blockchain development services | Previously "US-based" (now removed) | — |
+| clickmastersblockchaintechnologies.com/services/blockchain-development-services | blockchain development services | Previously "US-based" (now removed) | — |
 | clickmastersapplicationdevelopment.com/services/blockchain-development | "Blockchain Development Services USA" (H1), "Blockchain Development Services Company USA" (title) | "San Francisco · Remote" | No |
 | software.clickmasters.pk/blockchain-and-web3/blockchain-development | "Blockchain Development Company in Pakistan" | Islamabad, Pakistan | No |
 | software.clickmasters.pk/blockchain-and-web3 | "Blockchain & Web3" hub | Islamabad, Pakistan | No |
@@ -93,7 +93,7 @@ Canonicals, robots meta and schema on the other two domains could not be read (t
 - Stack: Web3.js → viem; Fabric chaincode languages; "Token and account standards" row (ERC-6551 removed from the table).
 - Independent review: auditor independence, who engages the firm, full report to the client, "an audit reduces risk; it is not a guarantee".
 - FAQ "Who owns the code" now references the deliverables table; new FAQ "How do I choose a blockchain development company?" links to the blog (14 FAQs).
-- New internal links: /service/dapp-development, /blogs/how-to-build-a-blockchain-application, /tools/smart-contract-security-checklist, /howto/how-to-integrate-blockchain-existing-business, /blogs/how-to-choose-the-right-blockchain, /process/blockchain-architecture-design, /process/smart-contract-audit-process, /cost/blockchain-development-cost, /blogs/blockchain-development-cost-factors, /blogs/how-to-choose-a-blockchain-development-company (×3: intro bullet anchor, deliverables paragraph, FAQ; varied anchors).
+- New internal links: /services/dapp-development, /blogs/how-to-build-a-blockchain-application, /tools/smart-contract-security-checklist, /howto/how-to-integrate-blockchain-existing-business, /blogs/how-to-choose-the-right-blockchain, /process/blockchain-architecture-design, /process/smart-contract-audit-process, /cost/blockchain-development-cost, /blogs/blockchain-development-cost-factors, /blogs/how-to-choose-a-blockchain-development-company (×3: intro bullet anchor, deliverables paragraph, FAQ; varied anchors).
 
 **Metadata** (`scripts/content-pages/pages.mjs`):
 - Meta description → "End-to-end blockchain development services: feasibility, architecture, smart contracts, dApps, integrations, security testing and post-launch operations." (153)
@@ -108,7 +108,7 @@ Canonicals, robots meta and schema on the other two domains could not be read (t
 - `check:titles`: no new flags; 5 pre-existing city titles flagged.
 - `npm run build`: exit 0 (run twice).
 - eslint: new files clean; `pages.mjs` stays at its pre-existing 231 Prettier errors, none of them in edited blocks.
-- Rendered (next start :3110): 200; title, description and self-canonical correct; robots index,follow; 1 H1; og and twitter tags present; JSON-LD parses (Organization, WebSite, Service, BreadcrumbList, FAQPage with 14 questions); no ratings or reviews in schema; 8 images, all with alt and dimensions; 59 internal links, all 200 after fixing one 404 (`/service/blockchain-integration` does not exist; replaced with the integration how-to). In sitemap-services.xml.
+- Rendered (next start :3110): 200; title, description and self-canonical correct; robots index,follow; 1 H1; og and twitter tags present; JSON-LD parses (Organization, WebSite, Service, BreadcrumbList, FAQPage with 14 questions); no ratings or reviews in schema; 8 images, all with alt and dimensions; 59 internal links, all 200 after fixing one 404 (`/services/blockchain-integration` does not exist; replaced with the integration how-to). In sitemap-services.xml.
 - Mobile: no page overflow at 390, 768 or 1440px; tables scroll inside their containers.
 - Core Web Vitals: not measured (local build only; measure on production with PageSpeed Insights or CrUX).
 

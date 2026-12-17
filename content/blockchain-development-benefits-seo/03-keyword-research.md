@@ -19,6 +19,6 @@
 | blockchain development quality | Pillar (linked) |
 | how to evaluate blockchain ROI | /listicles/how-to-evaluate-blockchain-roi (linked) |
 | benefits of blockchain in [sector] | Industry pages |
-| why choose ClickMasters | /service/why-choose-clickmasters (linked) |
+| why choose ClickMasters | /services/why-choose-clickmasters (linked) |
 | blockchain maintenance and support | Post-Launch Support (planned) |
 | blockchain development cost | /cost/blockchain-development-cost (linked) |

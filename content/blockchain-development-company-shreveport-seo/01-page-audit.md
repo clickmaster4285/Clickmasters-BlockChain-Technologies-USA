@@ -1,13 +1,13 @@
 # 01 — Page Audit (legacy)
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-company-shreveport
+**URL:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-company-shreveport
 **Audited:** 10 December 2026, before the content page was registered.
 
 ## Where the legacy page came from
 
 | Source | Location | Notes |
 |---|---|---|
-| `data/services.ts` | One entry, `slug: "blockchain-development-company-shreveport"` (~line 4126) | Rendered by the `/service/[slug]` template. No duplicate entry. Now shadowed by the content page; not edited |
+| `data/services.ts` | One entry, `slug: "blockchain-development-company-shreveport"` (~line 4126) | Rendered by the `/services/[slug]` template. No duplicate entry. Now shadowed by the content page; not edited |
 | `data/md-services.js` | Two copies (~lines 2954 and 3710) | Mirror of the markdown source ("Willis-Knighton Health System — one of Louisiana's largest healthcare providers"); not routed |
 | `md/services/04_final_enterprise_deep_dives.md`, `md/services/06_final_58.md`, `md/faq_hubs/04_final_faq_news_resources.md` (~line 37) | Same H1 and intro | Source text only |
 | `md/locations/01_to_50_location_pages.md` (~line 1497) | "Louisiana cities we serve: New Orleans · Baton Rouge · Shreveport · Lafayette" | Source only; implies existing service in those cities |

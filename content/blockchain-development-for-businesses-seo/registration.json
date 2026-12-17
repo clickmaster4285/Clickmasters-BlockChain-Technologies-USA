@@ -2,7 +2,7 @@
   "key": "blockchain-development-for-businesses",
   "source": "blockchain-development-for-businesses-seo/11-page-content.md",
   "h1": "Blockchain Development for Businesses: From Startups to Enterprises",
-  "path": "/service/blockchain-development-for-businesses",
+  "path": "/services/blockchain-development-for-businesses",
   "navLabel": "Blockchain for Businesses",
   "kicker": "By Business Type",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

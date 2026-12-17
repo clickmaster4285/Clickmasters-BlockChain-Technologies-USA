@@ -4,10 +4,10 @@ Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: core service page (Web3 and Digital Assets cluster). Footer "Crypto Payment Gateway", /solution ("Crypto payment gateways") and the Web3 & Digital Assets pillar link here; the fintech and small-business industry pages link here for merchant gateway builds.
 SEO title: Crypto Payment Gateway Development | Clickmasters
 Meta description: Crypto payment gateway development for US merchants and platforms: stablecoin checkout, confirmation rules, refunds, fiat settlement and reconciliation.
-URL: /service/crypto-payment-gateway-development
+URL: /services/crypto-payment-gateway-development
 Breadcrumb: Home › Services › Crypto Payment Gateway Development
 Primary keyword: crypto payment gateway development (secondary: crypto payment gateway development company, custom crypto payment gateway, stablecoin payment gateway development, USDC payment gateway, build a crypto payment gateway, crypto checkout API, crypto invoicing)
-Not targeted (owned elsewhere): "how to accept crypto payments" (/howto/how-to-accept-crypto-payments), "best crypto payment gateways" (/listicles/best-crypto-payment-gateways), crypto payment definitions (/faqs/crypto-payment-gateway-faq), "blockchain for small business" / accept crypto as a small business (/industries/blockchain-for-small-business), "blockchain development for fintech" / stablecoin payouts and remittances (/industries/blockchain-development-fintech), "crypto exchange AML compliance" / transaction monitoring (/service/crypto-exchange-aml-compliance), "crypto wallet development" (/service/crypto-wallet-development), "crypto tax reporting integration" (/service/crypto-tax-reporting-integration), "GENIUS Act explained" (/news/us-stablecoin-legislation), "CBDC vs stablecoin" (/comparison/cbdc-vs-stablecoin), "blockchain development cost" (/cost/blockchain-development-cost), stablecoin payroll and cross-border rail case studies.
+Not targeted (owned elsewhere): "how to accept crypto payments" (/howto/how-to-accept-crypto-payments), "best crypto payment gateways" (/listicles/best-crypto-payment-gateways), crypto payment definitions (/faqs/crypto-payment-gateway-faq), "blockchain for small business" / accept crypto as a small business (/industries/blockchain-for-small-business), "blockchain development for fintech" / stablecoin payouts and remittances (/industries/blockchain-development-fintech), "crypto exchange AML compliance" / transaction monitoring (/services/crypto-exchange-aml-compliance), "crypto wallet development" (/services/crypto-wallet-development), "crypto tax reporting integration" (/services/crypto-tax-reporting-integration), "GENIUS Act explained" (/news/us-stablecoin-legislation), "CBDC vs stablecoin" (/comparison/cbdc-vs-stablecoin), "blockchain development cost" (/cost/blockchain-development-cost), stablecoin payroll and cross-border rail case studies.
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; partners Trail of Bits, Certora, OpenZeppelin, Chainlink, Magic & Privy, Fireblocks, Alchemy, AWS, Cooley LLP (real, /partners). Owner to confirm: accounting-system integrations (QuickBooks, Xero, NetSuite) and Bitcoin UTXO watching (file 10 §5). Not used: client names, prices beyond the published cost pages, team size, or any claim on the excluded list in file 06 §4. We are engineers, not a payment processor, money services business or law firm. Not legal or tax advice. External facts are dated and sourced (file 06).
 -->
 
@@ -35,13 +35,13 @@ A gateway is several systems, not one integration. A vendor should tell you whic
 |---|---|---|
 | Model and fit check | A written recommendation: use a processor, build on a licensed partner, or run your own licensed gateway, with the costs and obligations of each | This page, "Buy, Integrate or Build" |
 | Checkout, invoices and payment links | Hosted checkout, invoices with expiry, payment links, an API and webhooks for your order system | This page, "How a Stablecoin Checkout Works" |
-| Address and contract layer | Per-invoice deposit addresses with sweeping, or a checkout contract that pays your treasury directly | [Smart contract development](/service/smart-contract-development) |
+| Address and contract layer | Per-invoice deposit addresses with sweeping, or a checkout contract that pays your treasury directly | [Smart contract development](/services/smart-contract-development) |
 | Chain watchers and confirmation rules | Indexers per chain, a confirmation rule per chain and amount, reorg handling and replay-safe webhooks | This page, "Confirmations and Finality by Chain" |
 | Quotes and payment exceptions | Dollar pricing, rate locks for non-stablecoins, rules for underpayment, overpayment, late and wrong-chain payments | This page, "Quotes, Underpayments, Refunds and Settlement" |
 | Settlement and off-ramp | Integration with a licensed partner that converts to dollars and pays out by ACH or wire, or treasury wallets you control | [Blockchain development for fintech](/industries/blockchain-development-fintech) |
 | Refunds and support tools | Refund requests, address checks, approvals and payout from a refund wallet, with an audit trail | This page |
-| Screening and AML data | Address screening, Travel Rule data where it applies, alerts and case records through a screening provider | [Crypto exchange AML compliance](/service/crypto-exchange-aml-compliance) |
-| Accounting and tax records | Payment-level ledger entries, fair market value at receipt, exports for your accounting system and, for brokers, Form 1099-DA data | [Crypto tax reporting integration](/service/crypto-tax-reporting-integration) |
+| Screening and AML data | Address screening, Travel Rule data where it applies, alerts and case records through a screening provider | [Crypto exchange AML compliance](/services/crypto-exchange-aml-compliance) |
+| Accounting and tax records | Payment-level ledger entries, fair market value at receipt, exports for your accounting system and, for brokers, Form 1099-DA data | [Crypto tax reporting integration](/services/crypto-tax-reporting-integration) |
 | Keys and treasury | Treasury and refund wallets in MPC or HSM custody with spending policies and approvals | [Crypto wallet key management](/process/crypto-wallet-key-management) |
 | Security, audit and launch | Threat model, tests, independent audit of a frozen commit, a staged launch with low limits, monitoring and pause runbooks | [Smart contract audit process](/process/smart-contract-audit-process) |
 
@@ -246,7 +246,7 @@ We work in four ways: a full build, team extension inside your engineering team,
 3. **Build.** Gateway API, checkout, chain watchers, contracts, partner integrations, screening and exports, with tests against each chain's test network and recorded reorg scenarios.
 4. **Audit.** An independent audit of a frozen commit before launch, for example by [Trail of Bits](/partners/partners-trail-of-bits) or [Certora](/partners/partners-certora); findings fixed and re-checked.
 5. **Staged launch.** Low per-payment and daily limits, a small set of coins and chains, monitoring of mismatches and stuck payments, and a pause runbook.
-6. **Operate.** Chain upgrades, coin list changes, partner changes and key rotation; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **Operate.** Chain upgrades, coin list changes, partner changes and key rotation; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the contracts, the keys and the vendor accounts throughout, including node, custody, screening and partner accounts.
 
@@ -294,8 +294,8 @@ Ask these of every vendor, including us.
 - [Best crypto payment gateways](/listicles/best-crypto-payment-gateways) to compare processors before building.
 - [Blockchain for small business](/industries/blockchain-for-small-business#accepting-crypto-and-stablecoin-payments) for stablecoin payments at small-business scale.
 - [Blockchain development for fintech](/industries/blockchain-development-fintech) for stablecoin payouts, remittances and licensing in depth.
-- [Crypto wallet development](/service/crypto-wallet-development) for customer and treasury wallets.
-- [Crypto exchange AML compliance](/service/crypto-exchange-aml-compliance) for monitoring, screening and Travel Rule systems.
+- [Crypto wallet development](/services/crypto-wallet-development) for customer and treasury wallets.
+- [Crypto exchange AML compliance](/services/crypto-exchange-aml-compliance) for monitoring, screening and Travel Rule systems.
 - [USDC payment rail case study](/case-studies/case-study-cross-border-payment-blockchain) (illustrative) for a cross-border settlement design.
 - [Crypto payment gateway FAQ](/faqs/crypto-payment-gateway-faq) for short definitions.
 

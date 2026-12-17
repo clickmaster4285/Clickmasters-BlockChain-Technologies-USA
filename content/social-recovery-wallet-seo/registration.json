@@ -2,7 +2,7 @@
   "key": "social-recovery-wallet",
   "source": "social-recovery-wallet-seo/11-page-content.md",
   "h1": "Social Recovery Wallet Development: Guardians, Recovery Delays and Smart Accounts",
-  "path": "/service/social-recovery-wallet",
+  "path": "/services/social-recovery-wallet",
   "navLabel": "Social Recovery Wallet",
   "kicker": "Wallet Security",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

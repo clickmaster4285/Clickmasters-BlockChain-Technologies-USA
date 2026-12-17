@@ -180,7 +180,7 @@ A custom gateway is software built for your business: invoices, address generati
 - **Fits:** high volume, B2B stablecoin invoicing, several brands or entities, or workflows no provider supports.
 - **Limitations:** a longer launch, ongoing engineering, and full responsibility for security. At most volumes it costs more than a hosted service; see the [break-even calculation](#custom-gateway-vs-hosted-processor-the-break-even-math).
 
-Our [crypto payment gateway development](/service/crypto-payment-gateway-development) page describes how we build these.
+Our [crypto payment gateway development](/services/crypto-payment-gateway-development) page describes how we build these.
 
 ---
 
@@ -303,7 +303,7 @@ This is general information, not legal or tax advice. Requirements depend on you
 
 **Sanctions.** OFAC's rules apply to crypto the same way they apply to dollars. OFAC's [guidance for the virtual currency industry](https://ofac.treasury.gov/media/913571/download?inline=) recommends a risk-based program, including screening and blockchain analytics. If you receive payments directly, screen incoming addresses.
 
-**Tax.** The IRS treats digital assets as property. A business that receives crypto as payment includes its fair market value in US dollars, at the time received, in income ([IRS digital assets FAQ](https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-digital-asset-transactions)). Keep records of the dollar value of every payment; [crypto tax reporting integration](/service/crypto-tax-reporting-integration) can automate this.
+**Tax.** The IRS treats digital assets as property. A business that receives crypto as payment includes its fair market value in US dollars, at the time received, in income ([IRS digital assets FAQ](https://www.irs.gov/individuals/international-taxpayers/frequently-asked-questions-on-digital-asset-transactions)). Keep records of the dollar value of every payment; [crypto tax reporting integration](/services/crypto-tax-reporting-integration) can automate this.
 
 ---
 
@@ -318,7 +318,7 @@ A custom gateway removes the provider's processing fee, but it adds costs a host
 
 Variable costs are conversion fees and network fees. Fixed running costs are hosting and monitoring, maintenance, security and compliance tools, and the staff time to operate it.
 
-**The assumptions below are illustrative.** They are not ClickMasters pricing, and real conversion and hosting costs depend on your providers and volume. Build costs use the indicative ranges on our [service page](/service/crypto-payment-gateway-development): $15,000–$40,000 for a focused gateway and $40,000–$80,000 for a more complex one.
+**The assumptions below are illustrative.** They are not ClickMasters pricing, and real conversion and hosting costs depend on your providers and volume. Build costs use the indicative ranges on our [service page](/services/crypto-payment-gateway-development): $15,000–$40,000 for a focused gateway and $40,000–$80,000 for a more complex one.
 
 | | Example A: online store | Example B: high-volume store | Example C: B2B USDC invoicing |
 |---|---|---|---|

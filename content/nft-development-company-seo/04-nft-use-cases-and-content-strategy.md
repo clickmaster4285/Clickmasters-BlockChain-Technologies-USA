@@ -1,6 +1,6 @@
 # 04 — NFT Use Cases and Content Strategy
 
-**Page URL:** https://clickmastersblockchaintechnologies.com/service/nft-development-company (keep this URL unchanged).
+**Page URL:** https://clickmastersblockchaintechnologies.com/services/nft-development-company (keep this URL unchanged).
 
 ## 1. Keyword targets
 
@@ -10,7 +10,7 @@
 | Co-primary | NFT development services |
 | Secondary | custom NFT development; NFT smart contract development; NFT minting platform development; NFT launchpad development; enterprise NFT development; NFT marketplace development (overview only); NFT development agency (one mention) |
 | Semantic groups | Standards (ERC-721, ERC-1155, ERC-2981, ERC-721A, soulbound); minting (allowlist, Merkle proof, reveal, supply cap, batch minting); metadata and storage (tokenURI, IPFS, pinning, Arweave, on-chain metadata); marketplace (listings, auctions, offers, indexer, royalties, moderation); UX (embedded wallets, gasless minting); networks (Ethereum, Base, Polygon PoS, Solana); security |
-| **Not** targeted | NFT developers / hiring terms (owned by /hire/hire-nft-developer); "nft platform development" as a head term (the results treat it as marketplace); white-label NFT marketplace; NFT art platform (owned by /service/nft-art-platform-development) |
+| **Not** targeted | NFT developers / hiring terms (owned by /hire/hire-nft-developer); "nft platform development" as a head term (the results treat it as marketplace); white-label NFT marketplace; NFT art platform (owned by /services/nft-art-platform-development) |
 
 Details are in 02. No volume data was available.
 
@@ -58,11 +58,11 @@ The page shows each industry as a problem, how NFTs help, and a caveat. It menti
 |---|---|---|
 | Ticketing | Homepage. Ticketing case study (marked illustrative on the site) | /case-studies/case-study-nft-ticketing-music-festival |
 | Loyalty and membership | Current page "loyalty programs, token-gated content". Loyalty case study (illustrative). Retail industry page | /case-studies/case-study-nft-loyalty-program-retail ; /industries/blockchain-development-retail |
-| Gaming assets | Homepage "gaming assets". GameFi pages | /service/gamefi-development-company |
-| Art and generative collections | Current page "generative art pipelines". Art platform page | /service/nft-art-platform-development (⚠ timed out during checks; see 08) |
+| Gaming assets | Homepage "gaming assets". GameFi pages | /services/gamefi-development-company |
+| Art and generative collections | Current page "generative art pipelines". Art platform page | /services/nft-art-platform-development (⚠ timed out during checks; see 08) |
 | Product authentication | Luxury goods case study (illustrative) | /case-studies/case-study-luxury-goods-authentication-blockchain |
 | Certificates and credentials | Generic capability (soulbound) | — |
-| Asset representation (RWA) | Asset tokenization page | /service/asset-tokenization-platform |
+| Asset representation (RWA) | Asset tokenization page | /services/asset-tokenization-platform |
 | Music and entertainment | Web3 login write-up (music NFT platform) | /news/web3-login-integration-case-study |
 
 ⚠ **Every /case-studies page is labelled on the site as "Illustrative case study: this scenario and its reported metrics are examples only and are not verified client results."** The new page links to them as *example scenarios* and **doesn't quote their numbers as outcomes**.

@@ -1,6 +1,6 @@
 # Blockchain for Book Publishing (service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-publishing-ebooks (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-publishing-ebooks (URL unchanged)
 **Prepared:** 9 December 2026
 **Status:** cannibalization decision (no twin: the media industry page covers music, film and TV, not books; keep, no redirect), then the full package. Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title override replaced, description added) and built (13 sections, 9 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (780/0/0), `check-titles` and `tsc` pass. **Render-checked** against the repo's already-running dev server on port 3000 (left running). Not committed or deployed.
 
@@ -48,6 +48,6 @@ Services offered (incl. takeover or rescue); no vendor or publisher relationship
 ## Problems found elsewhere
 
 - `/comparison/nft-vs-traditional-digital-asset`: "ebook licenses are explicitly non-transferable" generalisation.
-- `/service/nft-royalty-enforcement-architecture` (legacy): unsourced "Enforceability: 0%" comment.
+- `/services/nft-royalty-enforcement-architecture` (legacy): unsourced "Enforceability: 0%" comment.
 - `/cost/nft-development-cost`: "estimate in 30 minutes" and "every contract independently audited" wording need owner review.
 - `data/md-services.js` and `md/services/05_…publishing.md` still hold the legacy publishing text and contract.

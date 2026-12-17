@@ -1,14 +1,14 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: service depth page under /service/crypto-exchange-development (no nav item; not a pillar child)
+Page type: service depth page under /services/crypto-exchange-development (no nav item; not a pillar child)
 SEO title: Crypto Exchange AML Compliance Systems | Clickmasters
 Meta description: Crypto exchange AML compliance systems for US operators: transaction monitoring, OFAC screening, Travel Rule messaging and SAR case management.
-URL: /service/crypto-exchange-aml-compliance
+URL: /services/crypto-exchange-aml-compliance
 Breadcrumb: Home › Services › Crypto Exchange AML Compliance
 Primary keyword: crypto exchange AML compliance (secondary: crypto exchange transaction monitoring, AML transaction monitoring for crypto exchanges, Travel Rule compliance for crypto exchanges, crypto sanctions screening, KYT)
-Not targeted (owned elsewhere): "crypto exchange KYC" / "KYC/AML integration" / identity verification (/service/crypto-exchange-kyc-aml), "crypto exchange license" / money transmitter licensing / BitLicense roadmap (/service/crypto-exchange-regulatory-strategy), "crypto exchange development" (/service/crypto-exchange-development), "crypto exchange development cost" incl. AML build cost figures (/cost/crypto-exchange-development-cost), "how to start a crypto exchange" (/howto/how-to-start-crypto-exchange), "GENIUS Act" / stablecoin law explainer (/news/us-stablecoin-legislation), "US blockchain regulations" (/listicles/us-blockchain-regulations-complete).
-No [CONFIRM] items are in this file. Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work. Responsibility split matches /service/crypto-exchange-development. Not used: provider partnerships, client names, prices, SLAs, 24/7, uptime. ClickMasters is an engineering firm, not a law firm or compliance provider; stated in the answer, the "Who Does What" section and an FAQ. External facts are dated and sourced (file 06).
+Not targeted (owned elsewhere): "crypto exchange KYC" / "KYC/AML integration" / identity verification (/services/crypto-exchange-kyc-aml), "crypto exchange license" / money transmitter licensing / BitLicense roadmap (/services/crypto-exchange-regulatory-strategy), "crypto exchange development" (/services/crypto-exchange-development), "crypto exchange development cost" incl. AML build cost figures (/cost/crypto-exchange-development-cost), "how to start a crypto exchange" (/howto/how-to-start-crypto-exchange), "GENIUS Act" / stablecoin law explainer (/news/us-stablecoin-legislation), "US blockchain regulations" (/listicles/us-blockchain-regulations-complete).
+No [CONFIRM] items are in this file. Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work. Responsibility split matches /services/crypto-exchange-development. Not used: provider partnerships, client names, prices, SLAs, 24/7, uptime. ClickMasters is an engineering firm, not a law firm or compliance provider; stated in the answer, the "Who Does What" section and an FAQ. External facts are dated and sourced (file 06).
 -->
 
 # Crypto Exchange AML Compliance Systems: Monitoring, Screening and Travel Rule
@@ -23,7 +23,7 @@ No [CONFIRM] items are in this file. Company claims: approved "since 2022", "1,0
 
 > - **Who this is for:** founders, CTOs and compliance officers at US-facing centralized exchanges, brokers and on/off-ramps that need monitoring, screening and Travel Rule systems built, rebuilt or connected to their exchange.
 > - **The short version:** the rules say what an exchange must detect, record and report. The engineering decides whether that happens before funds move, whether each alert has an owner and a clock, and whether an examiner can trace every decision.
-> - **Onboarding and identity checks** are covered on our [crypto exchange KYC/AML integration](/service/crypto-exchange-kyc-aml) page. This page starts after the customer is verified.
+> - **Onboarding and identity checks** are covered on our [crypto exchange KYC/AML integration](/services/crypto-exchange-kyc-aml) page. This page starts after the customer is verified.
 
 ---
 
@@ -42,7 +42,7 @@ FinCEN treats a business that accepts and transmits convertible virtual currency
 
 Currency transaction reports (CTRs) apply to physical cash over $10,000, so a crypto-only exchange rarely files them; an exchange that takes cash, for example through kiosks, does.
 
-Which of these apply to you, and in which states, is a question for your counsel. Our [crypto exchange regulatory strategy](/service/crypto-exchange-regulatory-strategy) page covers licensing sequence and planning.
+Which of these apply to you, and in which states, is a question for your counsel. Our [crypto exchange regulatory strategy](/services/crypto-exchange-regulatory-strategy) page covers licensing sequence and planning.
 
 ## What Changed in 2025 and 2026
 
@@ -89,7 +89,7 @@ Sanctions exposure is decided in seconds, so the order of operations matters:
 4. **Location:** OFAC's guidance points to IP and geolocation controls. We record IP, device and declared address, and flag mismatches.
 5. **Counterparty exchanges:** keep a register of known exchanges and their status, including FinCEN special measures such as the MEXC Global order.
 
-Wallet architecture affects how cleanly a deposit can be held or returned; see our page on [crypto exchange cold storage](/service/crypto-exchange-cold-storage) and our guide to [crypto wallet key management](/process/crypto-wallet-key-management).
+Wallet architecture affects how cleanly a deposit can be held or returned; see our page on [crypto exchange cold storage](/services/crypto-exchange-cold-storage) and our guide to [crypto wallet key management](/process/crypto-wallet-key-management).
 
 ## Transaction Monitoring Rules for Crypto Exchanges
 
@@ -168,15 +168,15 @@ How an engagement runs:
 3. **Build and integration:** services, provider integrations, case tools and evidence exports.
 4. **Validation:** rules tested against historical and synthetic data, including known-bad addresses; false positive rates reported per rule.
 5. **Parallel run and launch:** new controls run beside old ones before cut-over. Any smart contract code in the exchange is independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** list updates, rule changes and provider changes go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** list updates, rule changes and provider changes go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the infrastructure accounts, the keys and the provider contracts throughout. For budget ranges, including monitoring and SAR workflow components, see our [crypto exchange development cost guide](/cost/crypto-exchange-development-cost).
 
 ## Related
 
-- [Crypto exchange development](/service/crypto-exchange-development) for the full exchange architecture.
-- [Crypto exchange KYC/AML integration](/service/crypto-exchange-kyc-aml) for onboarding and identity verification.
-- [Crypto exchange regulatory strategy](/service/crypto-exchange-regulatory-strategy) for licensing planning.
+- [Crypto exchange development](/services/crypto-exchange-development) for the full exchange architecture.
+- [Crypto exchange KYC/AML integration](/services/crypto-exchange-kyc-aml) for onboarding and identity verification.
+- [Crypto exchange regulatory strategy](/services/crypto-exchange-regulatory-strategy) for licensing planning.
 - [How to start a crypto exchange](/howto/how-to-start-crypto-exchange) for the launch sequence.
 - [GENIUS Act explained](/news/us-stablecoin-legislation) for the US stablecoin law.
 - [Blockchain regulatory glossary](/glossary/regulatory-glossary) for terms such as MSB, SAR and VASP.

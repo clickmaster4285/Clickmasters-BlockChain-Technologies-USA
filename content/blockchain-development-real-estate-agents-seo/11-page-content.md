@@ -1,13 +1,13 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: service page (real estate cluster, brokerage operations). The real estate industry page (/industries/blockchain-development-real-estate) is the hub for tokenized offerings, deed and title records and closing settlement; its keyword research (03 ~73) assigns "blockchain for real estate agents" to this URL. /industries/blockchain-development-proptech owns leases, tenants and building data; /service/real-estate-tokenization-platform owns tokenization platform builds.
+Page type: service page (real estate cluster, brokerage operations). The real estate industry page (/industries/blockchain-development-real-estate) is the hub for tokenized offerings, deed and title records and closing settlement; its keyword research (03 ~73) assigns "blockchain for real estate agents" to this URL. /industries/blockchain-development-proptech owns leases, tenants and building data; /services/real-estate-tokenization-platform owns tokenization platform builds.
 SEO title: Blockchain for Real Estate Agents & Brokers | Clickmasters
 Meta description: Blockchain for real estate agents and brokerages: earnest money records, signed wire instructions, agreement trails and commission splits under state law.
-URL: /service/blockchain-development-real-estate-agents
+URL: /services/blockchain-development-real-estate-agents
 Breadcrumb: Home › Services › Blockchain for Real Estate Agents
 Primary keyword: blockchain for real estate agents (secondary: blockchain for real estate brokerages, smart contract earnest money, real estate wire fraud prevention blockchain, blockchain transaction management real estate, buyer agreement records after the NAR settlement, commission split records, MLS listing data blockchain)
-Not targeted (owned elsewhere): "blockchain development for real estate" / "real estate blockchain" / deed and title records / closing settlement for title and escrow companies (/industries/blockchain-development-real-estate), "real estate tokenization platform" (/service/real-estate-tokenization-platform), "REIT tokenization" (/service/blockchain-reit-tokenization), "real estate crowdfunding" (/service/blockchain-real-estate-crowdfunding), "proptech blockchain" / leases / rent / building data (/industries/blockchain-development-proptech), "how to tokenize real estate" (/howto/how-to-tokenize-real-estate), "smart contract development cost" (/cost/smart-contract-development-cost), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost).
+Not targeted (owned elsewhere): "blockchain development for real estate" / "real estate blockchain" / deed and title records / closing settlement for title and escrow companies (/industries/blockchain-development-real-estate), "real estate tokenization platform" (/services/real-estate-tokenization-platform), "REIT tokenization" (/services/blockchain-reit-tokenization), "real estate crowdfunding" (/services/blockchain-real-estate-crowdfunding), "proptech blockchain" / leases / rent / building data (/industries/blockchain-development-proptech), "how to tokenize real estate" (/howto/how-to-tokenize-real-estate), "smart contract development cost" (/cost/smart-contract-development-cost), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost).
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; partners Trail of Bits, Certora, OpenZeppelin, Chainlink, Magic & Privy, Fireblocks, Alchemy, AWS, Cooley LLP (real, /partners). Owner to confirm: brokerage and brokerage-software engagements as an offered service, transaction-management integration experience (Dotloop, SkySlope and DocuSign named only as systems a brokerage already uses), cost-guide rows (file 10 §5). Not used: client names, prices beyond the published cost guides, team size, NDA or fixed-price promises. We are engineers, not a brokerage, escrow holder, title agent, broker-dealer or law firm. Not legal advice. External facts are dated and sourced (file 06).
 -->
 
@@ -119,7 +119,7 @@ Agents are sometimes told to offer "fractional property investment listing" and 
 - Interests in a property-owning company sold to passive investors are securities. A real estate licence does not cover selling them, and receiving pay tied to securities transactions is a key sign that someone must register as a broker-dealer ([SEC guide to broker-dealer registration](https://www.sec.gov/about/reports-publications/investor-publications/guide-broker-dealer-registration)). An agent can introduce a client to a properly structured offering only within what securities counsel approves.
 - NFT "packages" that sell scheduling priority or access to unlisted properties raise fair dealing, license and advertising questions and add nothing a booking system cannot do.
 
-Brokerages with investor clients should work with the sponsor's securities counsel and a registered broker-dealer. The technology side is covered on our [real estate tokenization platform](/service/real-estate-tokenization-platform) page.
+Brokerages with investor clients should work with the sponsor's securities counsel and a registered broker-dealer. The technology side is covered on our [real estate tokenization platform](/services/real-estate-tokenization-platform) page.
 
 ## Reference Architecture: What Goes On-Chain and What Stays Off-Chain
 
@@ -143,7 +143,7 @@ We work in four ways: advice and specification only, a design phase followed by 
 3. **Design.** Which records go on the ledger, which parties sign, key management, and integration with your transaction-management, accounting and title partners' systems.
 4. **Build and test.** Contracts and services with tests against your state's deadlines and your disbursement rules.
 5. **Independent audit and pilot.** An independent audit of a frozen commit before launch, for example by [Trail of Bits](/partners/partners-trail-of-bits) or [Certora](/partners/partners-certora), then a pilot with one office and one or two title partners.
-6. **Handover and support.** You own the code, keys and accounts from the start; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **Handover and support.** You own the code, keys and accounts from the start; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 ## Cost and Timeline
 
@@ -169,13 +169,13 @@ What moves the cost: the number of states and contract forms, how many title par
 ## Related
 
 - [Blockchain development for real estate](/industries/blockchain-development-real-estate), the hub for tokenized offerings, deed and title records and closing settlement with title and escrow companies.
-- [Real estate tokenization platform development](/service/real-estate-tokenization-platform) for investor onboarding, token issuance and distributions.
+- [Real estate tokenization platform development](/services/real-estate-tokenization-platform) for investor onboarding, token issuance and distributions.
 - [Blockchain development for proptech](/industries/blockchain-development-proptech) for leases, rent, deposits and building data.
-- [REIT tokenization](/service/blockchain-reit-tokenization) and [real estate crowdfunding](/service/blockchain-real-estate-crowdfunding) for investment structures agents may be asked about.
+- [REIT tokenization](/services/blockchain-reit-tokenization) and [real estate crowdfunding](/services/blockchain-real-estate-crowdfunding) for investment structures agents may be asked about.
 - [How to tokenize real estate](/howto/how-to-tokenize-real-estate) for a step-by-step structuring guide.
 - [Blockchain property records](/blogs/blockchain-property-records) for what a document hash proves, what still needs a title search, and how brokerages can verify documents.
 - [Smart contract audit process](/process/smart-contract-audit-process) for how escrow and payment contracts are reviewed before launch.
-- [Blockchain consulting services](/service/blockchain-consulting) for feasibility questions outside real estate.
+- [Blockchain consulting services](/services/blockchain-consulting) for feasibility questions outside real estate.
 
 ## FAQ
 

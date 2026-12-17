@@ -1,6 +1,6 @@
 <!--
 PAGE METADATA (implementation notes, not visible copy)
-URL (unchanged): https://clickmastersblockchaintechnologies.com/service/crypto-wallet-development
+URL (unchanged): https://clickmastersblockchaintechnologies.com/services/crypto-wallet-development
 SEO title: Crypto Wallet Development | Secure Multi-Chain | ClickMasters
 Meta description: Crypto wallet development for non-custodial, custodial, MPC and smart account wallets, with secure key management, multi-chain support and clear UX.
 Breadcrumb: Home › Services › Crypto Wallet Development
@@ -88,7 +88,7 @@ For exchanges, brokers and payment platforms that hold assets on behalf of custo
 - withdrawal engines with limits and approvals
 - reconciliation and monitoring
 
-Key protection uses HSMs, MPC or multisig. See our [crypto exchange cold storage operations](/service/crypto-exchange-cold-storage).
+Key protection uses HSMs, MPC or multisig. See our [crypto exchange cold storage operations](/services/crypto-exchange-cold-storage).
 
 ### MPC Wallet Architecture and Integration
 Multi-party computation wallets distribute signing across several parties so no single location ever holds a complete private key. We design the signing topology, approval policies and share backup procedures. We integrate institutional MPC platforms such as [Fireblocks](/partners/blockchain-partner-fireblocks) into your systems. **[CONFIRM: whether ClickMasters also implements threshold-signature protocols in-house, or works only through established MPC providers and libraries]**
@@ -103,13 +103,13 @@ Programmable smart account wallets on EVM networks, with:
 - passkey sign-in
 - session keys
 - spending limits
-- [social recovery](/service/social-recovery-wallet) without a seed phrase
+- [social recovery](/services/social-recovery-wallet) without a seed phrase
 
 ### Multi-Chain Wallet Development
 One wallet experience across Ethereum and other EVM networks, Bitcoin and Solana, with a separate, correctly implemented engine for each chain's keys, transactions and fees.
 
 ### Mobile and Embedded Wallet Development
-Native and cross-platform iOS and Android wallets, plus embedded wallets that live inside your app and let users start with an email, social login or passkey. See our [Web3 mobile app development](/service/web3-mobile-app-development) services.
+Native and cross-platform iOS and Android wallets, plus embedded wallets that live inside your app and let users start with an email, social login or passkey. See our [Web3 mobile app development](/services/web3-mobile-app-development) services.
 
 ### Enterprise and Treasury Wallet Infrastructure
 Wallet systems for companies that need several people to approve movements of funds:
@@ -121,7 +121,7 @@ Wallet systems for companies that need several people to approve movements of fu
 - integration with accounting and treasury systems
 
 ### Hardware Wallet Integration
-Ledger and Trezor support for high-value users and institutional signers, with on-device verification of what is being signed. Explore [hardware wallet integration](/service/hardware-wallet-integration), or read our developer guide to [integrating Ledger and Trezor with current SDKs](/blogs/integrate-ledger-trezor-web3-app).
+Ledger and Trezor support for high-value users and institutional signers, with on-device verification of what is being signed. Explore [hardware wallet integration](/services/hardware-wallet-integration), or read our developer guide to [integrating Ledger and Trezor with current SDKs](/blogs/integrate-ledger-trezor-web3-app).
 
 ### Wallet Maintenance and Optimization
 Ongoing work after launch:
@@ -289,7 +289,7 @@ On Ethereum and other EVM networks, a standard account is controlled by exactly 
 
 - **Gasless transactions.** Users can act before they own any of the network's native token.
 - **Batched actions.** Approve and swap, or mint and list, in one confirmation.
-- **Passkey sign-in.** A Face ID or fingerprint passkey can authorize transactions. Ethereum mainnet added a P-256 verification precompile (EIP-7951) in the Fusaka upgrade, and many rollups offer the equivalent (RIP-7212). Elsewhere, verification runs in contract code at a higher gas cost. See [biometric wallet authentication](/service/biometric-wallet-authentication).
+- **Passkey sign-in.** A Face ID or fingerprint passkey can authorize transactions. Ethereum mainnet added a P-256 verification precompile (EIP-7951) in the Fusaka upgrade, and many rollups offer the equivalent (RIP-7212). Elsewhere, verification runs in contract code at a higher gas cost. See [biometric wallet authentication](/services/biometric-wallet-authentication).
 - **Session keys.** Temporary, limited keys for games and trading apps. Example: "this app may make up to 20 small transactions in the next hour", with no pop-up for each one.
 - **Social recovery.** Trusted guardians can approve replacing a lost key after a waiting period, but cannot move funds themselves.
 - **Spending policies.** Daily limits, allowlisted recipients, or extra approval above a threshold.
@@ -390,7 +390,7 @@ No single technology secures a wallet. Each control protects against specific th
 - **Key derivation tests** against the official BIP-32, BIP-39, BIP-84/86 and SLIP-0010 test vectors, so the same recovery phrase produces the same addresses as other standard wallets.
 - **Recovery testing:** restoring wallets from phrases, backups, guardians or MPC share backups, before launch and as a recurring drill.
 - **Transaction testing** on each network's testnet, including fee spikes, expired and replaced transactions, and RPC outages.
-- **Smart contract testing** for smart accounts and multisig modules: unit, fuzz and invariant tests. See [smart contract development](/service/smart-contract-development).
+- **Smart contract testing** for smart accounts and multisig modules: unit, fuzz and invariant tests. See [smart contract development](/services/smart-contract-development).
 - **Mobile application security testing** against the OWASP MASVS standard.
 - **Dependency scanning,** pinned versions and review of wallet SDK updates.
 - **Monitoring after launch:** alerts for unusual withdrawals, policy changes, failed signing attempts and infrastructure health, tied to a written incident response procedure.
@@ -426,7 +426,7 @@ These measures significantly reduce risk, but no wallet is immune to attack. Any
 | dApp connectivity | Let the wallet connect to decentralized apps | WalletConnect via Reown WalletKit |
 | RPC and node access | Read state, broadcast transactions | Managed providers such as Alchemy, Infura and QuickNode, with failover; dedicated nodes where needed |
 | Indexing and balances | History, token balances, portfolio | Indexers and webhooks (e.g., The Graph, Alchemy webhooks), backed by PostgreSQL and Redis |
-| Backend services | Notifications, price data, relaying, KYC, custodial ledger | Node.js with REST or GraphQL APIs; event-driven workers; [push notifications via APNs and FCM](/service/crypto-wallet-push-notifications) |
+| Backend services | Notifications, price data, relaying, KYC, custodial ledger | Node.js with REST or GraphQL APIs; event-driven workers; [push notifications via APNs and FCM](/services/crypto-wallet-push-notifications) |
 | Smart contracts | Smart accounts, multisig, modules, paymasters | Solidity, audited standard implementations, Foundry and Hardhat testing |
 | Monitoring | Health, security alerts, reconciliation | Infrastructure and on-chain alerting, error tracking, runbooks |
 
@@ -470,14 +470,14 @@ Not every wallet needs every feature. We separate the essentials from the option
 **Advanced and optional features**
 - Multi-chain portfolio views with fiat values
 - WalletConnect connections to dApps
-- [Hardware wallet connectivity](/service/hardware-wallet-integration)
+- [Hardware wallet connectivity](/services/hardware-wallet-integration)
 - Push notifications and security alerts
 - Smart account features: gas sponsorship, batching, session keys, social recovery
 - MPC or multisig approvals for shared accounts
 - Spending limits and address allowlists
 - Staking, swaps or protocol-specific actions
 - Fiat on-ramp and off-ramp integration **[CONFIRM: whether ClickMasters delivers ramp integrations for wallets]**
-- KYC and sanctions screening for custodial products ([KYC/AML pipelines](/service/crypto-exchange-kyc-aml))
+- KYC and sanctions screening for custodial products ([KYC/AML pipelines](/services/crypto-exchange-kyc-aml))
 
 ---
 
@@ -502,15 +502,15 @@ Most wallet losses involve a person making a mistake, not cryptography failing. 
 
 | Use case | Business problem | Typical architecture |
 |---|---|---|
-| Crypto exchanges | Secure deposits and withdrawals at volume | Custodial: deposit addresses, internal ledger, hot/warm/cold tiers, HSM or MPC hot signing, multisig cold storage ([exchange development](/service/crypto-exchange-development)) |
+| Crypto exchanges | Secure deposits and withdrawals at volume | Custodial: deposit addresses, internal ledger, hot/warm/cold tiers, HSM or MPC hot signing, multisig cold storage ([exchange development](/services/crypto-exchange-development)) |
 | Fintech apps | Offer crypto alongside existing financial products | Embedded or custodial via licensed partners; KYC integration |
 | Enterprise treasury | Several approvers for company funds, plus accounting records | Multisig or MPC with policies; ERP and accounting integration |
 | Institutional custody | Control client assets with segregation of duties | MPC custody platform with policy engine, or multisig with hardware signers |
-| DeFi applications | Complex transactions and risky approvals | Non-custodial or smart account wallets with simulation, batching and readable previews ([DeFi development](/service/defi-development-company)) |
-| Web3 gaming | Players won't manage seed phrases or pay gas for every action | Embedded wallet, session keys and a paymaster ([GameFi development](/service/gamefi-development-company)) |
+| DeFi applications | Complex transactions and risky approvals | Non-custodial or smart account wallets with simulation, batching and readable previews ([DeFi development](/services/defi-development-company)) |
+| Web3 gaming | Players won't manage seed phrases or pay gas for every action | Embedded wallet, session keys and a paymaster ([GameFi development](/services/gamefi-development-company)) |
 | Digital asset management | One view across chains and accounts | Multi-chain wallet with indexing, roles and reporting |
 | Embedded wallet experiences | Wallet friction losing mainstream users | Provider-based embedded wallets with export to self-custody |
-| Crypto payments | Accept and settle crypto payments reliably | Per-order addresses, confirmation rules, sweeps and reconciliation ([crypto payment gateway](/service/crypto-payment-gateway-development)) |
+| Crypto payments | Accept and settle crypto payments reliably | Per-order addresses, confirmation rules, sweeps and reconciliation ([crypto payment gateway](/services/crypto-payment-gateway-development)) |
 
 ---
 
@@ -584,7 +584,7 @@ After discovery, you receive a written scope and estimate for the agreed work. O
 
 - **Custody-first architecture.** We start with who controls the keys and why, and build the wallet around that decision, not the other way round.
 - **Chain-correct engineering.** Derivation paths, signature schemes, fee models and failure handling are implemented per network and tested against official test vectors.
-- **Experience across the wallet stack.** Our related work spans [hardware wallet integration](/service/hardware-wallet-integration), [biometric and passkey authentication](/service/biometric-wallet-authentication), [social recovery](/service/social-recovery-wallet), [institutional MPC custody integration](/partners/blockchain-partner-fireblocks), [cold storage operations](/service/crypto-exchange-cold-storage) and [push notifications](/service/crypto-wallet-push-notifications).
+- **Experience across the wallet stack.** Our related work spans [hardware wallet integration](/services/hardware-wallet-integration), [biometric and passkey authentication](/services/biometric-wallet-authentication), [social recovery](/services/social-recovery-wallet), [institutional MPC custody integration](/partners/blockchain-partner-fireblocks), [cold storage operations](/services/crypto-exchange-cold-storage) and [push notifications](/services/crypto-wallet-push-notifications).
 - **Clear ownership.** Source code ownership is set in your contract, and signing authority follows the custody model you choose. We document key ceremonies, recovery procedures and vendor dependencies, so you can change providers or take operations in-house without migrating user funds under pressure.
 - **Honest security.** We explain what each control does and doesn't protect, separate internal review from independent audits, and never promise invulnerability.
 - **Clear engagement terms.** A written scope and estimate after discovery, and support after launch.

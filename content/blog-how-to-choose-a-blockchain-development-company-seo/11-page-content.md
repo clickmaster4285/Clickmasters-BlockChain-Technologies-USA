@@ -7,7 +7,7 @@ Meta description: How to choose a blockchain development company: evidence to as
 URL: /blogs/how-to-choose-a-blockchain-development-company
 Breadcrumb: Home › Blog › How to Choose a Blockchain Development Company
 Primary keyword: how to choose a blockchain development company; secondary: questions to ask a blockchain development company, hiring a blockchain development company, blockchain development company checklist, evaluate blockchain development vendor, blockchain development partner, red flags blockchain developers
-Supports: /service/blockchain-development-services (keeps "blockchain development services" and "blockchain development company" commercial intent). Not targeted: best blockchain development companies (/listicles/best-blockchain-development-companies), choosing a blockchain network (/blogs/how-to-choose-the-right-blockchain), hire blockchain developer (/hire/hire-blockchain-developer), blockchain development cost (/cost/blockchain-development-cost).
+Supports: /services/blockchain-development-services (keeps "blockchain development services" and "blockchain development company" commercial intent). Not targeted: best blockchain development companies (/listicles/best-blockchain-development-companies), choosing a blockchain network (/blogs/how-to-choose-the-right-blockchain), hire blockchain developer (/hire/hire-blockchain-developer), blockchain development cost (/cost/blockchain-development-cost).
 Author: Clickmasters Blockchain Team · Published 12 December 2026
 Company claims: none beyond "since 2022". The scorecard is vendor-neutral and applies to Clickmasters too. No statistics, rankings, rates or client claims. Not legal advice.
 -->
@@ -280,9 +280,9 @@ For most projects, a few weeks: one to two weeks to prepare the brief and shortl
 
 ## Related Guides and Services
 
-- [Blockchain development services](/service/blockchain-development-services): what we build, how we work and what you receive at handover
-- [Blockchain consulting](/service/blockchain-consulting): feasibility and architecture as a standalone engagement
-- [Smart contract development](/service/smart-contract-development): contracts, testing and audit preparation
+- [Blockchain development services](/services/blockchain-development-services): what we build, how we work and what you receive at handover
+- [Blockchain consulting](/services/blockchain-consulting): feasibility and architecture as a standalone engagement
+- [Smart contract development](/services/smart-contract-development): contracts, testing and audit preparation
 - [How to choose the right blockchain](/blogs/how-to-choose-the-right-blockchain): choosing the network itself
 - [Blockchain development cost factors](/blogs/blockchain-development-cost-factors): what moves the budget and timeline
 - [Smart contract audit process](/process/smart-contract-audit-process): what happens during an audit
@@ -291,6 +291,6 @@ For most projects, a few weeks: one to two weeks to prepare the brief and shortl
 
 Use this checklist on every vendor you speak to, including us. If you would like to see how we answer each question, send us your brief. We will reply with our view on fit, a suggested architecture direction and a phased plan, and we will show you the evidence behind each answer.
 
-**[Book a Scoping Call](/contact)** · [See our blockchain development services](/service/blockchain-development-services)
+**[Book a Scoping Call](/contact)** · [See our blockchain development services](/services/blockchain-development-services)
 
 *This guide is general information, current to 12 December 2026. It is not legal advice. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*

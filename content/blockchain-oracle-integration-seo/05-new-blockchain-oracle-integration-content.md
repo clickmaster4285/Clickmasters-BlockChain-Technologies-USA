@@ -244,7 +244,7 @@ We build oracle integrations on the networks where ClickMasters already delivers
 - **BNB Chain**: [BNB Chain development](/technologies/bnb-chain-development)
 - **Avalanche**: [Avalanche development](/technologies/avalanche-blockchain-development)
 - **Solana**: [Solana development](/technologies/solana-development). Solana integrations use Rust/Anchor and provider-specific Solana programs rather than EVM interfaces.
-- **Cosmos SDK appchains**: [Cosmos SDK appchain development](/service/cosmos-sdk-appchain-development)
+- **Cosmos SDK appchains**: [Cosmos SDK appchain development](/services/cosmos-sdk-appchain-development)
 
 **Important caveat:** oracle coverage varies by network. A provider may support a chain but not the specific asset you need on it, and update frequency can differ between chains for the same asset. Layer 2 networks with a sequencer need extra checks for sequencer downtime. We confirm feed availability for every asset on every target chain during discovery, before any architecture is fixed.
 
@@ -264,7 +264,7 @@ We build oracle integrations on the networks where ClickMasters already delivers
 **Data:** Collateral and debt asset prices, and sometimes interest-rate or exchange-rate data for yield-bearing tokens.
 **How it works:** The contract reads validated prices whenever health is checked. Liquidators call the contract when positions fall below the threshold.
 **Contract action:** Calculates borrowing power and allows liquidation.
-**Limits:** Stale prices during volatility are the classic failure. Liquidation bots must stay reliable under network congestion. See our [DeFi development](/service/defi-development-company) services.
+**Limits:** Stale prices during volatility are the classic failure. Liquidation bots must stay reliable under network congestion. See our [DeFi development](/services/defi-development-company) services.
 
 ### Insurance automation
 **Problem:** Claims are slow and costly to verify by hand.
@@ -278,7 +278,7 @@ We build oracle integrations on the networks where ClickMasters already delivers
 **Data:** NAV, interest rates, FX rates, proof of reserves.
 **How it works:** First-party or custom feeds signed by the administrator or custodian, or provider-run reserve feeds.
 **Contract action:** Updates token value, caps minting to verified reserves, distributes yield.
-**Limits:** The oracle reports what the off-chain party attests. It cannot independently verify a building or a bank balance. Updates may be daily rather than real-time. See [asset tokenization platform development](/service/asset-tokenization-platform).
+**Limits:** The oracle reports what the off-chain party attests. It cannot independently verify a building or a bank balance. Updates may be daily rather than real-time. See [asset tokenization platform development](/services/asset-tokenization-platform).
 
 ### Supply chain data
 **Problem:** Partners need a shared, tamper-evident record of goods moving and conditions met.
@@ -292,7 +292,7 @@ We build oracle integrations on the networks where ClickMasters already delivers
 **Data:** Random values with a cryptographic proof.
 **How it works:** The contract requests randomness, and the oracle returns a value plus a proof that's verified on-chain before use.
 **Contract action:** Assigns items, traits or outcomes.
-**Limits:** There's a delay between request and fulfilment, so game logic must handle pending states. Block hashes and timestamps are not a safe substitute. See [GameFi development](/service/gamefi-development-company).
+**Limits:** There's a delay between request and fulfilment, so game logic must handle pending states. Block hashes and timestamps are not a safe substitute. See [GameFi development](/services/gamefi-development-company).
 
 ### Cross-chain applications
 **Problem:** Protocols deployed on several chains need consistent prices and state.
@@ -388,10 +388,10 @@ If any of these apply, we'll say so on the strategy call.
 
 ## Why Choose ClickMasters for Blockchain Oracle Integration
 
-- **Full-stack Web3 engineering.** Oracle work rarely stands alone. We also build the [smart contracts](/service/smart-contract-development), off-chain services and front ends that depend on it, so validation and fallbacks are consistent across the whole system.
+- **Full-stack Web3 engineering.** Oracle work rarely stands alone. We also build the [smart contracts](/services/smart-contract-development), off-chain services and front ends that depend on it, so validation and fallbacks are consistent across the whole system.
 - **Provider-neutral recommendations.** We choose oracles based on your data, chain and risk. Chainlink is the provider we integrate most often, and we use pull-based or alternative oracles where they fit better. **[CONFIRM wording]**
 - **Up to date with oracle changes.** Oracle products change quickly. We track deprecations and migrations, such as Chainlink's move of Functions and Automation into CRE and the retirement of VRF v1/v2, so your integration isn't built on something that's being phased out.
-- **Testing that targets oracle failures.** Every integration ships with tests for stale, invalid and missing data, not just the happy path. See our [blockchain QA testing strategy](/service/blockchain-qa-testing-strategy).
+- **Testing that targets oracle failures.** Every integration ships with tests for stale, invalid and missing data, not just the happy path. See our [blockchain QA testing strategy](/services/blockchain-qa-testing-strategy).
 - **Audit-ready delivery.** Documentation and test evidence your auditor can use.
 - **Clear engagement terms.** A free 30-minute strategy call, and a written scope and estimate after discovery.
 

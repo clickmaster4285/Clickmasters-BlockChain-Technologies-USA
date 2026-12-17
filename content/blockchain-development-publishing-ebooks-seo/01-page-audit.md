@@ -1,6 +1,6 @@
 # 01 — Page Audit (legacy)
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-publishing-ebooks
+**URL:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-publishing-ebooks
 **Audited:** 9 December 2026
 
 ## Where the legacy page came from
@@ -30,7 +30,7 @@ Approximate length: ~150 words of prose plus ~70 lines of code.
 | 8 | Hard-coded `platformFeeBps = 1500; // 15%` presented as the model, without basis | Unsourced number |
 | 9 | FAQ: blockchain "allows used ebook resale (the buyer resells their wallet-held access right, similar to used physical books)". In the US, first sale (17 U.S.C. §109) covers owned copies; Capitol Records v. ReDigi (2d Cir. 2018) held digital resale by file transfer infringes; resale needs the rights holder's licence | Wrong / legally misleading |
 | 10 | FAQ: "verifiable author royalty tracking (readers can see exactly what percentage goes to the author vs platform)" and "genuine scarcity proofs": overstated, given points 2–5 | Overclaim |
-| 11 | `internalLinks`: `/blockchain-photography-licensing/` (no such page: **dead**), `/nft-development-company/` (old-style path; live at `/service/nft-development-company`), `/blockchain-media-entertainment/` (old-style path; live only as `/comparison/blockchain-media-entertainment`) | Dead / legacy links |
+| 11 | `internalLinks`: `/blockchain-photography-licensing/` (no such page: **dead**), `/nft-development-company/` (old-style path; live at `/services/nft-development-company`), `/blockchain-media-entertainment/` (old-style path; live only as `/comparison/blockchain-media-entertainment`) | Dead / legacy links |
 | 12 | No mention of ISBNs, DRM standards, library lending, Hachette v. Internet Archive, the 2024 Copyright Office/USPTO NFT report or royalty-share securities risk | Missing coverage |
 | 13 | Title 56 chars before the brand; no meta description; schema list claims FAQPage with one question; no images | On-page / thin |
 

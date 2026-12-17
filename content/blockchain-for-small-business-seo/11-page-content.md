@@ -93,7 +93,7 @@ A stablecoin payment cannot be pulled back through a card network. The FTC warns
 
 ### Accepting crypto and stablecoin payments
 
-Switch on stablecoin or crypto checkout in your processor, convert to dollars automatically, and treat it as one more payment method, not a replacement for cards. It suits online stores with international customers, high-ticket sales to customers who ask to pay this way, and businesses whose customers already hold stablecoins. Our guides on [how to accept crypto payments](/howto/how-to-accept-crypto-payments) and the [best crypto payment gateways](/listicles/best-crypto-payment-gateways) compare options. A [custom crypto payment gateway](/service/crypto-payment-gateway-development) makes sense only at volume.
+Switch on stablecoin or crypto checkout in your processor, convert to dollars automatically, and treat it as one more payment method, not a replacement for cards. It suits online stores with international customers, high-ticket sales to customers who ask to pay this way, and businesses whose customers already hold stablecoins. Our guides on [how to accept crypto payments](/howto/how-to-accept-crypto-payments) and the [best crypto payment gateways](/listicles/best-crypto-payment-gateways) compare options. A [custom crypto payment gateway](/services/crypto-payment-gateway-development) makes sense only at volume.
 
 ### Paying overseas contractors and suppliers
 
@@ -248,8 +248,8 @@ Running costs are separate: processor fees, network fees, hosting and monitoring
 ## Related Services for Small Businesses
 
 - [How to accept crypto payments](/howto/how-to-accept-crypto-payments) for step-by-step setup.
-- [Crypto payment gateway development](/service/crypto-payment-gateway-development) for businesses that outgrow processors.
-- [Smart contract development](/service/smart-contract-development) for milestone escrow and reward contracts.
+- [Crypto payment gateway development](/services/crypto-payment-gateway-development) for businesses that outgrow processors.
+- [Smart contract development](/services/smart-contract-development) for milestone escrow and reward contracts.
 - [Smart contract audit process](/process/smart-contract-audit-process) for review before launch.
 - [Blockchain development for retail](/industries/blockchain-development-retail) for brand-scale loyalty and authentication.
 - [Blockchain development for agriculture](/industries/blockchain-development-agriculture) for farm and food traceability.

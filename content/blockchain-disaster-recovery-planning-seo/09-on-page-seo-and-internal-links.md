@@ -7,7 +7,7 @@
 | Title | Blockchain Disaster Recovery Planning \| Clickmasters (52 chars) | `config/title-overrides-2026.ts`, `pages.mjs` meta.title |
 | Description | Blockchain disaster recovery planning: recovery targets for nodes and data, signer and key recovery, pause runbooks, RPC failover and tested drills. (148 chars) | `config/description-overrides.ts`, `pages.mjs` |
 | H1 | Blockchain Disaster Recovery Planning: Keys, Nodes, Contracts and Drills | `pages.mjs` h1 and file 11 |
-| Canonical | /service/blockchain-disaster-recovery-planning | Route default |
+| Canonical | /services/blockchain-disaster-recovery-planning | Route default |
 | OG image | og-blockchain-disaster-recovery-planning.webp (1200×630) | `pages.mjs` og |
 
 ## Heading tree
@@ -35,7 +35,7 @@
 
 | Anchor | Destination | Section |
 |---|---|---|
-| blockchain maintenance and support | /service/blockchain-post-launch-support | Key points, How We Build It, Related |
+| blockchain maintenance and support | /services/blockchain-post-launch-support | Key points, How We Build It, Related |
 | crypto wallet key management | /process/crypto-wallet-key-management | Signer H2, Related |
 | multisig vs hardware vs MPC wallet comparison | /comparison/multisig-vs-hardware-vs-mpc-wallet | Signer H2, Related |
 | upgradeable vs immutable smart contracts | /comparison/upgradeable-vs-immutable-smart-contracts | Runbook H2 |
@@ -47,7 +47,7 @@
 | blockchain development cost guide | /cost/blockchain-development-cost | Cost |
 | enterprise blockchain cost guide | /cost/enterprise-blockchain-cost | Cost |
 | DeFi development cost guide | /cost/defi-development-cost | Cost |
-| Blockchain advisory and security | /service/blockchain-advisory-security | Related |
+| Blockchain advisory and security | /services/blockchain-advisory-security | Related |
 | Smart contract audit process | /process/smart-contract-audit-process | Related |
 | Enterprise blockchain solutions | /services/enterprise-blockchain-solutions | Related |
 | Book a Free Strategy Call | /contact | Hero, closing |
@@ -60,9 +60,9 @@ NIST (SP 800-34 Rev. 1, CSF 2.0 release, SP 800-61 Rev. 3), New York regulations
 
 ## Inbound links
 
-Existing: `/service/blockchain-advisory-security` (2), `/service/blockchain-engineering`, `/solution`, `/service/cosmos-sdk-appchain-development`.
+Existing: `/services/blockchain-advisory-security` (2), `/services/blockchain-engineering`, `/solution`, `/services/cosmos-sdk-appchain-development`.
 
-Recommended (not applied): `/service/blockchain-post-launch-support` → "recovery plan" in its incident response H2 or "What to Agree Before Launch" list (anchor "blockchain disaster recovery planning"). Owner approval; edits another page.
+Recommended (not applied): `/services/blockchain-post-launch-support` → "recovery plan" in its incident response H2 or "What to Agree Before Launch" list (anchor "blockchain disaster recovery planning"). Owner approval; edits another page.
 
 ## Schema
 

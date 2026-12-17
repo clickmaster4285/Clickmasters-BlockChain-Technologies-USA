@@ -4,10 +4,10 @@
 
 | Page | Primary | Relationship |
 |---|---|---|
-| /service/blockchain-quality-outcomes | blockchain development quality | Parent pillar; links here as "Smart contract security checklist" (unchanged) |
+| /services/blockchain-quality-outcomes | blockchain development quality | Parent pillar; links here as "Smart contract security checklist" (unchanged) |
 | /tools/smart-contract-security-checklist | smart contract security checklist | This page |
 | /process/smart-contract-audit-process | smart contract audit process | Links here for pre-launch checks; this page links back for the audit itself |
-| /service/blockchain-qa-testing-strategy | blockchain testing services | Section 9 links there for how tests are met |
+| /services/blockchain-qa-testing-strategy | blockchain testing services | Section 9 links there for how tests are met |
 | /process/defi-protocol-security | DeFi protocol security | Linked for protocol-specific checks |
 | /tools/token-launch-checklist, /tools/nft-launch-checklist | launch checklists (business side) | Different intent; one linked from Related |
 

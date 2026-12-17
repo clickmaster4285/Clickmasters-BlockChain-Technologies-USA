@@ -11,7 +11,7 @@
 | /news/web3-login-integration-case-study | Low-medium; uses "case study" in a news title | Web3 login news |
 | /templates/blockchain-case-study-template | Low; "case study template" | Template intent (old /resources URL 301s here) |
 | /industries/* pages | Low; link individual studies (currently labelled "illustrative") | Industry intents |
-| /service/* pages (web3, NFT, DeFi, startups) | Low; link studies (currently labelled "illustrative") | Service intents |
+| /services/* pages (web3, NFT, DeFi, startups) | Low; link studies (currently labelled "illustrative") | Service intents |
 
 No other page targets the hub's primary keyword.
 

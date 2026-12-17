@@ -1,6 +1,6 @@
 # 01 — Page Audit
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/crypto-tax-reporting-integration
+**URL:** https://clickmastersblockchaintechnologies.com/services/crypto-tax-reporting-integration
 **Audited:** 9 December 2026, from the source that renders the page (`data/services.ts` entry `crypto-tax-reporting-integration`, lines ~2448–2500; mirror text in `md/services/03_dao_sports_qa_tax_dr_mobile.md` from line 255). No content page was registered, so `app/service/[...slug]` rendered the legacy template. `data/md-services.js` holds the combined markdown file under slug `dao_sports_qa_tax_dr_mobile`, not this slug.
 
 **Duplicates:** one `data/services.ts` entry for this slug (checked with `grep -n 'slug: "crypto-tax-reporting-integration"'`). No keyword supplement, title override or description override existed.
@@ -16,7 +16,7 @@
 | Python "Income Event Classification" | A dictionary mapping DeFi actions to tax treatment | Tax advice in code with no source: "liquidity provision generally not taxable", "liquidity removal: gain/loss based on value change since deposit", "borrowing not a taxable event". Several are unsettled and fact-dependent. Not something an engineering firm should publish as rules |
 | FAQ (1) | "Are DeFi protocols required to issue 1099 forms?" — "some DeFi front-ends may be classified as brokers … remains contested" | **Out of date:** the DeFi broker rule was repealed under the Congressional Review Act on 10 April 2025 (Public Law 119-5). Also says reporting is "phasing in starting tax year 2025 for certain categories" without saying what |
 | CTA | "Book a Free Strategy Call →" | Fine |
-| Internal links (data) | `/blockchain-regulatory-compliance-us/`, `/defi-development-company/`, `/crypto-wallets-for-business/` | First and third do not exist anywhere on the site; second exists only as `/service/defi-development-company` |
+| Internal links (data) | `/blockchain-regulatory-compliance-us/`, `/defi-development-company/`, `/crypto-wallets-for-business/` | First and third do not exist anywhere on the site; second exists only as `/services/defi-development-company` |
 | Schema | Service, FAQPage, BreadcrumbList declared | FAQPage with one outdated answer |
 
 ## Word count and depth

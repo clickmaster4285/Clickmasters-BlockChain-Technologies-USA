@@ -81,7 +81,7 @@ The most expensive token mistake is launching one that never needed to exist. On
 - fundraising for an early idea with no product
 - adding "Web3" to a product whose users don't need it
 
-Sometimes the better answer is a points program now and a token later, once real usage exists. [Blockchain consulting](/service/blockchain-consulting) can help test the fit before you commit.
+Sometimes the better answer is a points program now and a token later, once real usage exists. [Blockchain consulting](/services/blockchain-consulting) can help test the fit before you commit.
 
 **Before you move on:** a one-page statement of what the token does, for whom, and why it can't be replaced by something simpler.
 
@@ -98,7 +98,7 @@ The token's role decides its architecture, its distribution, its legal analysis 
 | **Rewards / incentives** | Distributed for staking, providing liquidity or using the product | Rewards add supply continuously, so they need equal or greater demand |
 | **Payments** | Used as a medium of exchange | Volatility undermines this role. Stablecoins are a separate, heavily regulated category |
 | **Community / membership** | Signals membership or status | Simple contracts. Value rests entirely on the community |
-| **Asset-backed / real-world asset** | Represents a claim on something off-chain | Usually a regulated financial instrument. Needs permissioned token designs and a legal structure. See [asset tokenization](/service/asset-tokenization-platform) |
+| **Asset-backed / real-world asset** | Represents a claim on something off-chain | Usually a regulated financial instrument. Needs permissioned token designs and a legal structure. See [asset tokenization](/services/asset-tokenization-platform) |
 | **Profit or revenue rights** | Shares revenue or profits with holders | Securities laws are very likely to apply. Legal structuring comes first |
 
 Many tokens combine roles, governance plus fee discounts for example. Every role you add is another promise to holders, another set of contract functions, and another fact a regulator will weigh.
@@ -153,7 +153,7 @@ Tokenomics is the economic design of your token: how much exists, who holds it, 
 
 - **Total supply and maximum supply.** The number of tokens that exist, and whether there is a hard cap that can never be exceeded.
 - **Fixed vs. inflationary supply.** A fixed supply is minted once. An inflationary supply keeps issuing new tokens, usually as rewards.
-- **Minting and burning.** Who can create new tokens (ideally nobody after launch, if the supply is fixed), and whether tokens are permanently removed, for example by burning fees. Our page on [token burn mechanisms](/service/token-burn-mechanisms) covers burn designs.
+- **Minting and burning.** Who can create new tokens (ideally nobody after launch, if the supply is fixed), and whether tokens are permanently removed, for example by burning fees. Our page on [token burn mechanisms](/services/token-burn-mechanisms) covers burn designs.
 - **Circulating supply.** Tokens that are unlocked and transferable.
 - **Fully diluted valuation (FDV).** Price multiplied by total supply. A small circulating supply with a high FDV means many tokens are waiting to unlock.
 - **Demand drivers.** Concrete reasons to acquire and hold the token: paying fees, accessing features, governance rights, collateral use.
@@ -244,7 +244,7 @@ Vesting that exists only in a spreadsheet or a promise is not credible:
 - **Use audited vesting contracts.** OpenZeppelin Contracts provides vesting wallets, including a cliff variant, as a starting point.
 - **Fund them before or at TGE.**
 - **Publish their addresses.**
-- **Test the edge cases** (revocation, start-time mistakes, rounding). Our page on [token vesting attack vectors](/service/defi-vesting-attack-vectors) covers the failure modes.
+- **Test the edge cases** (revocation, start-time mistakes, rounding). Our page on [token vesting attack vectors](/services/defi-vesting-attack-vectors) covers the failure modes.
 
 ### Treasury and admin controls
 
@@ -356,7 +356,7 @@ If a feature isn't in your utility map, leave it out.
 6. **Verify the source code** on the block explorer, so anyone can read it.
 7. Transfer ownership and admin roles to the multisig, and renounce any roles that the design says should not exist.
 
-For contract development, see our [smart contract development](/service/smart-contract-development) services.
+For contract development, see our [smart contract development](/services/smart-contract-development) services.
 
 **Before you move on:** code freeze, full test suite passing, and a written **admin-powers table** listing every privileged function, who controls it, and why it exists.
 
@@ -489,7 +489,7 @@ There is no universal liquidity amount or percentage of supply. Instead:
 
 Publish the official address, monitor pools and large wallets, and set clear expectations. **No liquidity plan can guarantee price stability, trading volume or demand.**
 
-For protocol-level DeFi work around liquidity, see our [DeFi development](/service/defi-development-company) services.
+For protocol-level DeFi work around liquidity, see our [DeFi development](/services/defi-development-company) services.
 
 **Before you move on:** pool parameters (pair, fee tier, price, range), funding source and signers, a timing plan relative to claims and announcements, and monitoring in place.
 
@@ -665,9 +665,9 @@ ClickMasters is a blockchain and Web3 development company. We help teams turn a 
 
 - **Token smart contracts** on EVM networks and Solana: supply rules, mint and burn authority, permits, and governance extensions. Only the features your design needs.
 - **Vesting and distribution contracts:** cliff-and-linear schedules, claim contracts and batch distribution, with the edge cases tested.
-- **Staking, rewards and governance contracts**, where your tokenomics calls for them. Related work includes [veToken governance economics](/service/vetoken-governance-economics).
+- **Staking, rewards and governance contracts**, where your tokenomics calls for them. Related work includes [veToken governance economics](/services/vetoken-governance-economics).
 - **Testing before your external audit:** fuzz and invariant tests and static analysis, plus an admin-powers table you can publish. We help you prepare for an independent audit; we don't replace one.
-- **Broader builds:** [DeFi protocols](/service/defi-development-company), [asset tokenization platforms](/service/asset-tokenization-platform) and token launchpads.
+- **Broader builds:** [DeFi protocols](/services/defi-development-company), [asset tokenization platforms](/services/asset-tokenization-platform) and token launchpads.
 
 We work alongside your legal, tax and tokenomics advisers. We don't provide legal advice or exchange listings.
 

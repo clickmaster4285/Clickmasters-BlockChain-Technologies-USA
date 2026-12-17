@@ -25,7 +25,7 @@ No [CONFIRM] items are in this file. Company claims are limited to the approved 
 
 **To build a blockchain application from scratch, validate that the idea needs a shared ledger, choose a chain, design what lives on-chain and off-chain, write and test the smart contracts, build an indexer and a front end with wallet sign-in, get an independent audit, then deploy and monitor it. This guide follows one escrow app through all ten steps.**
 
-"From scratch" here means building an application on an existing blockchain, which is what almost every product needs. Building a new blockchain network is a different, much larger project, covered briefly in Step 2. If you would rather hand the work to a team, our [blockchain application development services](/service/blockchain-development-services) follow the same steps. For background, see [what blockchain development is](/blogs/what-is-blockchain-development) and how it differs from [traditional software development](/blogs/blockchain-vs-traditional-software-development).
+"From scratch" here means building an application on an existing blockchain, which is what almost every product needs. Building a new blockchain network is a different, much larger project, covered briefly in Step 2. If you would rather hand the work to a team, our [blockchain application development services](/services/blockchain-development-services) follow the same steps. For background, see [what blockchain development is](/blogs/what-is-blockchain-development) and how it differs from [traditional software development](/blogs/blockchain-vs-traditional-software-development).
 
 > - **Worked example:** a two-party escrow app. A buyer locks stablecoin payment, the seller delivers, and the money is released or refunded under rules everyone can verify.
 > - **Ten steps,** each with the output you should have before moving on.
@@ -62,7 +62,7 @@ The chain decides your fees, speed, tools, wallet support and audience. For most
 
 For the escrow we choose an EVM-compatible L2 because fees are low enough for small payments, major stablecoins are available, and the same Solidity tools work across many chains.
 
-Two other routes exist. Companies sharing data with known partners may need a permissioned network instead of a public chain; that is the territory of [enterprise blockchain solutions](/services/enterprise-blockchain-solutions). And if you need your own fee rules, privacy or throughput, you may build an application-specific chain through [custom blockchain development](/service/cosmos-sdk-appchain-development), which is a much bigger project than an application. Our guide on [how to choose the right blockchain](/blogs/how-to-choose-the-right-blockchain) gives a scoring method.
+Two other routes exist. Companies sharing data with known partners may need a permissioned network instead of a public chain; that is the territory of [enterprise blockchain solutions](/services/enterprise-blockchain-solutions). And if you need your own fee rules, privacy or throughput, you may build an application-specific chain through [custom blockchain development](/services/cosmos-sdk-appchain-development), which is a much bigger project than an application. Our guide on [how to choose the right blockchain](/blogs/how-to-choose-the-right-blockchain) gives a scoring method.
 
 **Output:** a short decision record naming the chain, the stablecoin, and why.
 
@@ -167,7 +167,7 @@ A few things to notice, even if you do not write Solidity:
 - **Events** (`Deposited`, `Released`, `Refunded`) are the log the indexer in Step 5 reads.
 - **No owner or admin.** Nobody can change the terms after deployment, which is the point of an escrow.
 
-A production version would add more: support for many deals in one contract or a factory, fee handling, partial releases, dispute evidence and a policy on which tokens are allowed. Each addition is more code to test and audit, which is where experienced [smart contract development services](/service/smart-contract-development) earn their cost.
+A production version would add more: support for many deals in one contract or a factory, fee handling, partial releases, dispute evidence and a policy on which tokens are allowed. Each addition is more code to test and audit, which is where experienced [smart contract development services](/services/smart-contract-development) earn their cost.
 
 **Output:** contracts in a repository, with comments and a specification of each function's behaviour.
 
@@ -195,7 +195,7 @@ Newer wallet technology can remove much of this friction:
 - **EIP-7702,** activated with Ethereum's Pectra upgrade on 7 May 2025, lets ordinary wallet accounts gain smart-account features ([Ethereum Foundation](https://blog.ethereum.org/2025/04/23/pectra-mainnet)).
 - **Embedded or social-login wallets** let users sign in with email or Google and never see a seed phrase. Our [web3 cost guide](/cost/web3-development-cost) prices this at $8,000–$20,000.
 
-Many escrow users will be on phones. A responsive web app is enough at launch. Native apps, built through [Web3 mobile app development](/service/web3-mobile-app-development), add $60,000–$140,000 according to the same guide, so add them once the product has proven demand.
+Many escrow users will be on phones. A responsive web app is enough at launch. Native apps, built through [Web3 mobile app development](/services/web3-mobile-app-development), add $60,000–$140,000 according to the same guide, so add them once the product has proven demand.
 
 **Output:** a working web app connected to testnet contracts, with clear transaction states and error messages.
 
@@ -231,7 +231,7 @@ Then broaden the testing:
 - **Testnet deployment:** Sepolia is "the recommended default testnet for application development" ([ethereum.org](https://ethereum.org/en/developers/docs/networks/)). L2s have their own, such as Base Sepolia and Arbitrum Sepolia. Goerli and Holesky are deprecated, and Hoodi is meant for validator testing, not apps.
 - **User testing** with real people on the testnet, especially the approve-and-deposit flow.
 
-Our [testing strategy](/service/blockchain-qa-testing-strategy) page shows how we structure this for larger systems.
+Our [testing strategy](/services/blockchain-qa-testing-strategy) page shows how we structure this for larger systems.
 
 **Output:** a passing test suite with high coverage, a testnet deployment and a list of fixed issues.
 
@@ -332,12 +332,12 @@ A small team for the escrow app is a product lead, one or two smart contract eng
 
 You can build a blockchain application in-house if you have experienced smart contract engineers and security discipline. Many teams bring in a partner for the parts with the most risk. Clickmasters has built blockchain systems since 2022 and delivered more than 1,000 projects. Depending on the project, our teams cover:
 
-- the whole build through our [blockchain development](/service/blockchain-development-services) and [dApp development](/service/dapp-development) services;
-- [smart contracts and audit preparation](/service/smart-contract-development);
-- [mobile apps for blockchain products](/service/web3-mobile-app-development);
+- the whole build through our [blockchain development](/services/blockchain-development-services) and [dApp development](/services/dapp-development) services;
+- [smart contracts and audit preparation](/services/smart-contract-development);
+- [mobile apps for blockchain products](/services/web3-mobile-app-development);
 - [permissioned networks for companies](/services/enterprise-blockchain-solutions);
 - [oracles and integrations with existing systems](/process/blockchain-oracle-integration);
-- [application-specific chains](/service/cosmos-sdk-appchain-development) when an existing network is not enough.
+- [application-specific chains](/services/cosmos-sdk-appchain-development) when an existing network is not enough.
 
 ## Frequently Asked Questions
 

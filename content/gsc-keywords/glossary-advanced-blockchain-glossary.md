@@ -64,4 +64,4 @@ A standard for signing structured data with a domain separator (name, version, c
 
 An Ethereum change, activated in the 2025 Pectra upgrade, that lets an externally owned account set a delegation to smart contract code. The account keeps its address but can use features such as batching and gas sponsorship. A malicious delegation is as dangerous as signing away the key, so wallets restrict which code users can delegate to.
 
-For how several of these terms play out in real systems, see our guides to [DeFi protocol upgradeability](/service/defi-protocol-upgradeability) (storage layouts and proxies), [MEV protection](/service/defi-mev-protection) and [building a crypto wallet](/howto/how-to-build-crypto-wallet) (paymasters, EIP-7702 and signing).
+For how several of these terms play out in real systems, see our guides to [DeFi protocol upgradeability](/services/defi-protocol-upgradeability) (storage layouts and proxies), [MEV protection](/services/defi-mev-protection) and [building a crypto wallet](/howto/how-to-build-crypto-wallet) (paymasters, EIP-7702 and signing).

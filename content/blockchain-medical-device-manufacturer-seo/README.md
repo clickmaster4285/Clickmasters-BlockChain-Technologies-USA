@@ -1,6 +1,6 @@
 # Blockchain for Medical Device Manufacturers (service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-medical-device-manufacturer (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-medical-device-manufacturer (URL unchanged)
 **Prepared:** 9 December 2026
 **Status:** cannibalization decision (distinct; the healthcare, pharmaceutical, supply chain and data exchange packages already assign "medical device blockchain / UDI" to this URL; keep, no redirect), then the full package. Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (17 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (768/0/0), `check-titles` and `tsc` pass. **Render-checked** on a temporary local dev server (port 3110, stopped afterwards). Not committed or deployed.
 

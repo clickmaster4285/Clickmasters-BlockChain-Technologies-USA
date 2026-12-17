@@ -10,7 +10,7 @@
 | `data/industries.js` | `/industries/blockchain-development-healthcare` (consent registry, access audit, clinical trial data integrity, credentialing, DSCSA) | Different head term and record; linked, not targeted |
 | `data/hire.js`, `comparisons.js`, `process.js`, `howtos.js`, `costs.ts` | No Winston-Salem entries; `hire.js` has healthcare use-case and pharma case-study entries (not live as content pages for this term) | No twin |
 | `scripts/content-pages/pages.mjs` | Healthcare data exchange (consent registry beside TEFCA), pharmaceutical (DSCSA, GMP, clinical trial supply), medical device (UDI, Part 11/QMSR), clinical trial case study (Part 11 audit ledger for a clinical database), twelve city pages (Greensboro is the only NC one). `grep` for "specimen", "biobank", "aliquot", "1271": no hits in any package | No twin; biospecimen custody is new to the site |
-| `config/content-redirects.json` | No `/service/…winston-salem` or `/faqs/…winston-salem` key | Nothing to keep or add (brief: add none) |
+| `config/content-redirects.json` | No `/services/…winston-salem` or `/faqs/…winston-salem` key | Nothing to keep or add (brief: add none) |
 
 **Decision: distinct, keep. Full package; no redirect.**
 

@@ -1,7 +1,7 @@
 # 01 — Page Audit
 
 **Date:** 7 December 2026
-**Target:** new URL `/service/blockchain-technology-stack`, inner page of the "Why ClickMasters › Our Difference" pillar. Last of its three inner pages.
+**Target:** new URL `/services/blockchain-technology-stack`, inner page of the "Why ClickMasters › Our Difference" pillar. Last of its three inner pages.
 
 ## 1. Before
 

@@ -16,7 +16,7 @@
 | Images | OG falls back to the site-wide `/media/hero.webp`; card image `/assets/concentrated-liquidity.webp` |
 | Sources | None linked |
 | Schema | Service only; no FAQPage, no BreadcrumbList |
-| Inbound links | `/service/defi-development-company` (×2, anchor "concentrated liquidity market making"), `/service/crypto-exchange-development` ("concentrated liquidity market making"), `/service/defi-yield-strategy-optimization` (related card), `/service` listing card |
+| Inbound links | `/services/defi-development-company` (×2, anchor "concentrated liquidity market making"), `/services/crypto-exchange-development` ("concentrated liquidity market making"), `/services/defi-yield-strategy-optimization` (related card), `/services` listing card |
 
 ## Errors in the legacy copy
 

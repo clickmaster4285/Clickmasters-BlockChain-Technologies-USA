@@ -12,4 +12,4 @@ No volume tool connected; priorities estimated from SERP type and intent.
 | lending protocol on Arbitrum | Medium | Intro, implementation table |
 | DeFi lending protocol development cost | Medium | Results, FAQ 5 |
 
-Excluded: "DeFi lending platforms" (lists of protocols, owned by listicles), "how to build a lending protocol" (owned by /service/defi-development-company and /process/defi-protocol-security).
+Excluded: "DeFi lending platforms" (lists of protocols, owned by listicles), "how to build a lending protocol" (owned by /services/defi-development-company and /process/defi-protocol-security).

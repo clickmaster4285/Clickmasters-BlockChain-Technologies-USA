@@ -16,9 +16,9 @@ No keyword tool was connected, so the clusters come from SERP patterns and site 
 
 | Keyword | Owner |
 |---|---|
-| blockchain development quality | `/service/blockchain-quality-outcomes` (pillar) |
-| blockchain development benefits | `/service/blockchain-development-benefits` |
+| blockchain development quality | `/services/blockchain-quality-outcomes` (pillar) |
+| blockchain development benefits | `/services/blockchain-development-benefits` |
 | smart contract audit process | `/process/smart-contract-audit-process` |
 | crypto wallet key management | `/process/crypto-wallet-key-management` |
 | blockchain development cost, ongoing costs | `/cost/blockchain-development-cost` |
-| blockchain technology stack | `/service/blockchain-technology-stack` |
+| blockchain technology stack | `/services/blockchain-technology-stack` |

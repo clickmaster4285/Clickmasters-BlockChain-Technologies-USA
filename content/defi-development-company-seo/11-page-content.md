@@ -3,7 +3,7 @@ PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research, sources and fact-check in 01–07, 06)
 SEO title: DeFi Development Company | Clickmasters
 Meta description: DeFi development company building DEXs, lending markets, ERC-4626 vaults and perps, with risk modeling, independent audits, launch caps and monitoring.
-URL: /service/defi-development-company (unchanged)
+URL: /services/defi-development-company (unchanged)
 Breadcrumb: Home › Services › DeFi Development Company
 Primary keyword: defi development company
 Items marked [CONFIRM] are stripped from the published page by scripts/content-pages/build.mjs; resolve them before relying on the claim.
@@ -32,7 +32,7 @@ This page is for founders, CTOs and protocol leads deciding how to build or exte
 
 DeFi development is more than writing Solidity. A protocol that holds deposits also needs a mechanism specification, price oracles, keepers for liquidations and harvests, an indexer and front end, admin and upgrade controls, monitoring and an incident plan. We scope and build all of it, and say clearly which parts an independent firm audits.
 
-For depth on a single protocol type, see our pages on [perpetuals architecture](/service/defi-perpetuals-architecture), [stablecoin mechanisms](/service/defi-stablecoin-mechanisms), [staking reward distribution](/service/defi-staking-distribution-architecture) and [concentrated liquidity market making](/service/concentrated-liquidity-market-making). For early-stage budgets, see [blockchain development for startups](/service/blockchain-development-startups).
+For depth on a single protocol type, see our pages on [perpetuals architecture](/services/defi-perpetuals-architecture), [stablecoin mechanisms](/services/defi-stablecoin-mechanisms), [staking reward distribution](/services/defi-staking-distribution-architecture) and [concentrated liquidity market making](/services/concentrated-liquidity-market-making). For early-stage budgets, see [blockchain development for startups](/services/blockchain-development-startups).
 
 Clickmasters has built blockchain systems since 2022. On a DeFi project the first deliverable is a written mechanism and risk specification: what the protocol does, which parameters can change and who can change them, which oracles it trusts, and how it behaves when prices drop fast. [CONFIRM: since 2022 is approved positioning; no named DeFi client appears on the site]
 
@@ -55,7 +55,7 @@ Most DeFi protocols reuse audited code. What you may reuse depends on the licens
 | Balancer v3 | GPL-3.0 ([GitHub](https://github.com/balancer/balancer-v3-monorepo)) | Can be forked under GPL |
 | ERC-4626 tokenized vaults | Final Ethereum standard ([EIP-4626](https://eips.ethereum.org/EIPS/eip-4626)) | Use audited implementations; add inflation-attack protection |
 
-Our [DeFi protocol fork analysis](/service/defi-protocol-fork-analysis) page explains how we review a fork before changing it. A fork inherits the original's assumptions about oracles, tokens and chains; when any of those change, the original audit no longer covers it.
+Our [DeFi protocol fork analysis](/services/defi-protocol-fork-analysis) page explains how we review a fork before changing it. A fork inherits the original's assumptions about oracles, tokens and chains; when any of those change, the original audit no longer covers it.
 
 ## How DeFi Protocols Failed in 2025 and 2026
 
@@ -91,7 +91,7 @@ Collateral factors, liquidation bonuses, supply caps and interest-rate curves de
 
 **Constant-product pools** (x·y=k) are the simplest to build, audit and reason about, and suit long-tail token pairs, but they spread liquidity across every possible price, so large trades move the price a lot. **Concentrated liquidity**, as in Uniswap v3, lets liquidity providers allocate capital "within a custom price range" ([Uniswap](https://developers.uniswap.org/concepts/protocol/concentrated-liquidity)), which cuts price impact for the same capital but makes LP positions active: they stop earning when the price leaves the range and need rebalancing. **Stable-swap curves** keep slippage low between assets that should trade near a fixed ratio, such as stablecoins or a liquid staking token and its underlying, but behave badly if the peg breaks.
 
-The design work covers fee tiers or dynamic fees, how LP positions are represented (fungible shares or position NFTs), swap routing across pools, slippage limits and minimum-output checks, and MEV exposure: every swap is visible before it executes, so sandwich attacks and arbitrage take value from users and LPs. No single model suits every market; we pick the curve from the assets, expected trade sizes and who will provide liquidity. Uniswap v4 hooks add dynamic fees, limit orders or custom liquidity logic to the live v4 deployment, and get their own audit scope because hook code has its own failure history. See [concentrated liquidity market making](/service/concentrated-liquidity-market-making), [impermanent loss](/service/defi-impermanent-loss-deep-dive) and [MEV protection](/service/defi-mev-protection).
+The design work covers fee tiers or dynamic fees, how LP positions are represented (fungible shares or position NFTs), swap routing across pools, slippage limits and minimum-output checks, and MEV exposure: every swap is visible before it executes, so sandwich attacks and arbitrage take value from users and LPs. No single model suits every market; we pick the curve from the assets, expected trade sizes and who will provide liquidity. Uniswap v4 hooks add dynamic fees, limit orders or custom liquidity logic to the live v4 deployment, and get their own audit scope because hook code has its own failure history. See [concentrated liquidity market making](/services/concentrated-liquidity-market-making), [impermanent loss](/services/defi-impermanent-loss-deep-dive) and [MEV protection](/services/defi-mev-protection).
 
 ### Lending and borrowing markets
 
@@ -103,27 +103,27 @@ A lending market stays solvent only if every loan can be liquidated before the c
 - **Liquidations.** The liquidation bonus must pay liquidators enough to act in a crash, including gas, without taking so much that borrowers are wiped out; partial liquidation limits how much debt is closed per call.
 - **Oracles and bad debt.** Every collateral price comes from an oracle with staleness and deviation checks; when liquidations fail anyway, a reserve, insurance module or socialisation rule decides who absorbs the loss.
 
-Solvency depends on these economic assumptions and on the code enforcing them exactly. See [liquidation bot architecture](/service/defi-liquidation-bot-architecture) and [blockchain P2P lending platforms](/service/blockchain-p2p-lending-platform).
+Solvency depends on these economic assumptions and on the code enforcing them exactly. See [liquidation bot architecture](/services/defi-liquidation-bot-architecture) and [blockchain P2P lending platforms](/services/blockchain-p2p-lending-platform).
 
 ### ERC-4626 vaults and yield strategies
 
 ERC-4626 is the final Ethereum standard for tokenized vaults, and it advises rounding calculations in the vault's favour ([EIP-4626](https://eips.ethereum.org/EIPS/eip-4626)). Depositors receive shares; the share price rises as strategies earn. We design the deposit and withdrawal flows, share accounting, strategy adapters for each external protocol, allocation limits per strategy, harvest and auto-compounding jobs, rebalancing, and withdrawal queues for when funds are deployed and not instantly available. New vaults use OpenZeppelin's virtual shares and assets, or an initial seed deposit, against the inflation attack on empty vaults ([OpenZeppelin](https://docs.openzeppelin.com/contracts/5.x/erc4626)).
 
-Strategy failure is planned for: if an underlying protocol is paused or exploited, the vault caps its exposure, stops new allocations and lets users exit with what remains. Yield is never guaranteed; it comes from external markets that change. Harvests run through Chainlink CRE workflows, Gelato or keepers we operate. See [yield strategy optimization](/service/defi-yield-strategy-optimization) and [cross-chain yield aggregation](/service/cross-chain-yield-aggregation).
+Strategy failure is planned for: if an underlying protocol is paused or exploited, the vault caps its exposure, stops new allocations and lets users exit with what remains. Yield is never guaranteed; it comes from external markets that change. Harvests run through Chainlink CRE workflows, Gelato or keepers we operate. See [yield strategy optimization](/services/defi-yield-strategy-optimization) and [cross-chain yield aggregation](/services/cross-chain-yield-aggregation).
 
 ### Staking and liquid staking
 
 Single-asset staking, LP-token staking and liquid staking receipt tokens, with reward accounting that stays accurate at any number of stakers (reward-per-share accumulators rather than loops), reward schedules, lock periods and vesting, and clear withdrawal conditions. Parameters that governance may change, such as emission rates, are bounded in the contract.
 
-The common failure is economic, not technical: rewards paid in a newly minted token attract deposits that leave as soon as emissions fall, and the selling pressure lowers the token price that funded the rewards. We model emissions against the protocol's real fee revenue before launch. See [staking reward distribution](/service/defi-staking-distribution-architecture), [veToken governance economics](/service/vetoken-governance-economics) and [DeFi vesting attack vectors](/service/defi-vesting-attack-vectors).
+The common failure is economic, not technical: rewards paid in a newly minted token attract deposits that leave as soon as emissions fall, and the selling pressure lowers the token price that funded the rewards. We model emissions against the protocol's real fee revenue before launch. See [staking reward distribution](/services/defi-staking-distribution-architecture), [veToken governance economics](/services/vetoken-governance-economics) and [DeFi vesting attack vectors](/services/defi-vesting-attack-vectors).
 
 ### Perpetuals and derivatives
 
-Perpetual futures have no expiry, so a **funding rate** paid between longs and shorts keeps the contract price near the **index price** from spot markets. The system tracks positions, margin and a **mark price** for liquidations, enforces initial and maintenance margin, caps open interest per market, and runs a liquidation engine fast enough for leveraged positions. An **insurance fund** absorbs losses when a liquidation cannot close a position in time. Designs range from pool-based perps in the style of GMX v2's isolated GM pools to order books. All of them depend on low-latency pull oracles and on risk controls such as price-impact fees and position limits. Perps for US users raise CFTC questions covered below. See [perpetuals architecture](/service/defi-perpetuals-architecture) and [options protocol architecture](/service/defi-options-protocol-architecture).
+Perpetual futures have no expiry, so a **funding rate** paid between longs and shorts keeps the contract price near the **index price** from spot markets. The system tracks positions, margin and a **mark price** for liquidations, enforces initial and maintenance margin, caps open interest per market, and runs a liquidation engine fast enough for leveraged positions. An **insurance fund** absorbs losses when a liquidation cannot close a position in time. Designs range from pool-based perps in the style of GMX v2's isolated GM pools to order books. All of them depend on low-latency pull oracles and on risk controls such as price-impact fees and position limits. Perps for US users raise CFTC questions covered below. See [perpetuals architecture](/services/defi-perpetuals-architecture) and [options protocol architecture](/services/defi-options-protocol-architecture).
 
 ### Stablecoin mechanisms
 
-Over-collateralized and delta-neutral designs, redemption and peg-defense logic, and stress testing of collateral. Payment stablecoins issued to the public fall under the GENIUS Act. See [stablecoin mechanisms](/service/defi-stablecoin-mechanisms).
+Over-collateralized and delta-neutral designs, redemption and peg-defense logic, and stress testing of collateral. Payment stablecoins issued to the public fall under the GENIUS Act. See [stablecoin mechanisms](/services/defi-stablecoin-mechanisms).
 
 Not sure which of these your first release should be? Our guide on [how to scope a DeFi protocol MVP](/blogs/how-to-scope-a-defi-protocol-mvp) compares AMMs, lending markets and vaults by complexity, dependencies and audit scope.
 
@@ -145,7 +145,7 @@ Teams usually buy custom liquidity protocol development services for one of thre
 
 ### Economic modeling before code
 
-We write the mechanism as a specification first, then simulate it: borrowers, lenders, liquidators, arbitrageurs and price feeds acting under sharp drawdowns, liquidity withdrawals and oracle delays. Gauntlet describes the same agent-based approach for tuning lending parameters against severe shocks ([Gauntlet](https://medium.com/gauntlet-networks/gauntlets-model-methodology-ea150ff0bafd)). The model covers token supply and emissions, fee structure, liquidity incentives, collateral parameters, interest-rate curves, liquidation incentives, reward distribution, which parameters governance can change and within what bounds, and withdrawal limits when liquidity is short. The output is a set of starting parameters, caps and the conditions that should trigger a change. Our [flash loan attack simulation](/service/flash-loan-attack-simulation) page covers one part of this work, and our [DeFi protocol revenue models](/service/defi-protocol-revenue-models) page covers fee design.
+We write the mechanism as a specification first, then simulate it: borrowers, lenders, liquidators, arbitrageurs and price feeds acting under sharp drawdowns, liquidity withdrawals and oracle delays. Gauntlet describes the same agent-based approach for tuning lending parameters against severe shocks ([Gauntlet](https://medium.com/gauntlet-networks/gauntlets-model-methodology-ea150ff0bafd)). The model covers token supply and emissions, fee structure, liquidity incentives, collateral parameters, interest-rate curves, liquidation incentives, reward distribution, which parameters governance can change and within what bounds, and withdrawal limits when liquidity is short. The output is a set of starting parameters, caps and the conditions that should trigger a change. Our [flash loan attack simulation](/services/flash-loan-attack-simulation) page covers one part of this work, and our [DeFi protocol revenue models](/services/defi-protocol-revenue-models) page covers fee design.
 
 **Illustrative example (not a client result):** a market lets users borrow up to 80% of their collateral's value and liquidates at 85%. A borrower at the 80% limit becomes liquidatable after a price drop of about 6% (0.80 ÷ 0.85). If the price falls 20% or more before anyone liquidates, for example in a single oracle update during a crash or while the chain is congested, the collateral is worth less than the debt and the shortfall becomes bad debt. Simulation tests how often that happens under historical and synthetic crashes, and sets caps and parameters so that it is rare and small. A model reduces this risk; it cannot rule out losses or attacks.
 
@@ -155,7 +155,7 @@ Chainlink Data Feeds aggregate market prices from many sources and suit collater
 
 ### MEV and transaction ordering
 
-Swaps and liquidations leak value to searchers if ordering is ignored. Batch auctions, private order flow and slippage limits reduce it; the design depends on who your users are. See [MEV protection architecture](/service/defi-mev-protection).
+Swaps and liquidations leak value to searchers if ordering is ignored. Batch auctions, private order flow and slippage limits reduce it; the design depends on who your users are. See [MEV protection architecture](/services/defi-mev-protection).
 
 ## From Specification to Mainnet, Step by Step
 
@@ -184,7 +184,7 @@ The [DeFi launch checklist](/calculators/defi-launch-checklist) and our guide to
 
 ### Admin keys and upgrades
 
-Admin roles sit in a multisig whose signers use separate hardware devices, with a timelock (commonly 24–72 hours) on upgrades and parameter changes beyond preset bounds, and a guardian that can only pause. OpenZeppelin's TimelockController exists so users can exit before a change takes effect ([OpenZeppelin](https://docs.openzeppelin.com/contracts/5.x/api/governance)). We plan when each power is reduced or removed. See [DeFi protocol upgradeability](/service/defi-protocol-upgradeability).
+Admin roles sit in a multisig whose signers use separate hardware devices, with a timelock (commonly 24–72 hours) on upgrades and parameter changes beyond preset bounds, and a guardian that can only pause. OpenZeppelin's TimelockController exists so users can exit before a change takes effect ([OpenZeppelin](https://docs.openzeppelin.com/contracts/5.x/api/governance)). We plan when each power is reduced or removed. See [DeFi protocol upgradeability](/services/defi-protocol-upgradeability).
 
 ### Launch guardrails
 
@@ -341,7 +341,7 @@ Figures are from our [DeFi development cost guide](/cost/defi-development-cost),
 
 - You want to copy code whose license does not allow it.
 - You want to launch without an independent audit, or with uncapped deposits on day one.
-- You need an exchange that holds customers' funds: see [crypto exchange development](/service/crypto-exchange-development).
+- You need an exchange that holds customers' funds: see [crypto exchange development](/services/crypto-exchange-development).
 - You need a security audit of code someone else wrote: use an audit firm.
 - You want staff rather than a delivery team: see [hiring a DeFi developer](/hire/hire-defi-developer).
 
@@ -360,16 +360,16 @@ Figures are from our [DeFi development cost guide](/cost/defi-development-cost),
 
 ## Related DeFi Services and Guides
 
-- [Smart contract development](/service/smart-contract-development) for non-DeFi contracts and testing practice.
-- [DeFi protocol upgradeability](/service/defi-protocol-upgradeability) for proxy and timelock design.
+- [Smart contract development](/services/smart-contract-development) for non-DeFi contracts and testing practice.
+- [DeFi protocol upgradeability](/services/defi-protocol-upgradeability) for proxy and timelock design.
 - [Illustrative DeFi lending protocol case study](/case-studies/case-study-defi-lending-protocol) for how pre-launch modeling can change parameters.
 - [DeFi tokenomics model template](/templates/defi-tokenomics-modeling-template) for emission and incentive planning.
-- [Blockchain development for startups](/service/blockchain-development-startups) for stage-based budgets.
-- [Blockchain development services](/service/blockchain-development-services) and [blockchain consulting](/service/blockchain-consulting) for wider products and feasibility work.
-- [Web3 development](/service/web3-development-company), [crypto wallet development](/service/crypto-wallet-development) and [crypto payment gateways](/service/crypto-payment-gateway-development) for the apps and payments around a protocol.
-- [Asset tokenization](/service/asset-tokenization-platform) for real-world assets that a protocol may lend against or trade.
-- [DeFi bridge security](/service/defi-bridge-security-advanced) for protocols that move assets across chains.
-- [DeFi stablecoin mechanisms](/service/defi-stablecoin-mechanisms) and [DeFi options protocol architecture](/service/defi-options-protocol-architecture) for specialised mechanisms.
+- [Blockchain development for startups](/services/blockchain-development-startups) for stage-based budgets.
+- [Blockchain development services](/services/blockchain-development-services) and [blockchain consulting](/services/blockchain-consulting) for wider products and feasibility work.
+- [Web3 development](/services/web3-development-company), [crypto wallet development](/services/crypto-wallet-development) and [crypto payment gateways](/services/crypto-payment-gateway-development) for the apps and payments around a protocol.
+- [Asset tokenization](/services/asset-tokenization-platform) for real-world assets that a protocol may lend against or trade.
+- [DeFi bridge security](/services/defi-bridge-security-advanced) for protocols that move assets across chains.
+- [DeFi stablecoin mechanisms](/services/defi-stablecoin-mechanisms) and [DeFi options protocol architecture](/services/defi-options-protocol-architecture) for specialised mechanisms.
 - [How to scope a DeFi protocol MVP](/blogs/how-to-scope-a-defi-protocol-mvp) for choosing what the first release should be.
 
 ## Frequently Asked Questions

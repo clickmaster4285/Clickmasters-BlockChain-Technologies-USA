@@ -31,7 +31,7 @@
 | How do we protect admin keys? | Keys H2, FAQ "Who should hold the admin keys" |
 | What if we are attacked? | Monitoring/IR H2, FAQ "first hour", "Not the right fit" (SEAL 911 first) |
 | Which rules matter? | Compliance table, FAQ "Do you help with compliance?" |
-| How does an engagement run? | Four-step section (same steps as /service/blockchain-consulting) |
+| How does an engagement run? | Four-step section (same steps as /services/blockchain-consulting) |
 
 ## 4. Tone
 

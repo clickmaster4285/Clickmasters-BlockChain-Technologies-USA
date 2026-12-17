@@ -1,6 +1,6 @@
-# /service/blockchain-development-education: Consolidation Package
+# /services/blockchain-development-education: Consolidation Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-education (legacy `slug: "blockchain-development-education"`, `data/services.ts` id 21, ~line 2276; one entry)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-education (legacy `slug: "blockchain-development-education"`, `data/services.ts` id 21, ~line 2276; one entry)
 **Prepared:** 8 December 2026
 **Status:** decision documented. Lightweight package (no content page, no draft). Owner approved 301-redirecting service/industry twins; the redirect, entry retirement and link repointing are applied separately. No file outside this folder was edited.
 
@@ -23,22 +23,22 @@
 
 | From | To | Type |
 |---|---|---|
-| `/service/blockchain-development-education` | `/industries/blockchain-development-education` | 301 |
+| `/services/blockchain-development-education` | `/industries/blockchain-development-education` | 301 |
 
 ```json
-"/service/blockchain-development-education": "/industries/blockchain-development-education"
+"/services/blockchain-development-education": "/industries/blockchain-development-education"
 ```
 
-Add to `config/content-redirects.json` → `redirects`. Sitemap drops it automatically. Retire the `data/services.ts` entry (id 21) so the `/service` listing and related cards stop linking to it.
+Add to `config/content-redirects.json` → `redirects`. Sitemap drops it automatically. Retire the `data/services.ts` entry (id 21) so the `/services` listing and related cards stop linking to it.
 
 ## Inbound links to repoint
 
 | # | File:line | Current | Action |
 |---|---|---|---|
-| 1 | `content/blockchain-development-education-seo/11-page-content.md:249` | "[Education blockchain services overview](/service/blockchain-development-education) for a short summary of the same services." (Related Services, industry page itself) | Self-link after redirect: **remove the item**; rebuild |
+| 1 | `content/blockchain-development-education-seo/11-page-content.md:249` | "[Education blockchain services overview](/services/blockchain-development-education) for a short summary of the same services." (Related Services, industry page itself) | Self-link after redirect: **remove the item**; rebuild |
 | 2 | `data/industries.js:6599` | Same bullet | **Remove the item** |
 | 3 | `data/content-pages/blockchain-development-education.json` | Generated | Rebuild |
-| 4 | `/service` listing, related cards (`lib/related-links.ts`) | Generated from `data/services.ts` | Disappear when entry retired |
+| 4 | `/services` listing, related cards (`lib/related-links.ts`) | Generated from `data/services.ts` | Disappear when entry retired |
 | 5 | Planning docs (file 05 §3) | Markdown | Note only |
 
 Already correct: nav "Education" (`components/landing/nav-config.ts:364` → industry page).

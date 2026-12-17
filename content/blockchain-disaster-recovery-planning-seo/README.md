@@ -1,8 +1,8 @@
 # Blockchain Disaster Recovery Planning (service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-disaster-recovery-planning (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-disaster-recovery-planning (URL unchanged)
 **Prepared:** 9 December 2026
-**Status:** cannibalization decision (distinct from `/service/blockchain-post-launch-support` and the advisory and security pillar, which already links here; no redirect), then the full package. Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (16 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (767/0/0), `check-titles` and `tsc` pass. **Render-checked** on a temporary local dev server (port 3110, stopped afterwards). Not committed or deployed.
+**Status:** cannibalization decision (distinct from `/services/blockchain-post-launch-support` and the advisory and security pillar, which already links here; no redirect), then the full package. Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (16 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (767/0/0), `check-titles` and `tsc` pass. **Render-checked** on a temporary local dev server (port 3110, stopped afterwards). Not committed or deployed.
 
 ## Files
 

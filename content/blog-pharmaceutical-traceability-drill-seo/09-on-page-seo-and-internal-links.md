@@ -7,8 +7,8 @@
 
 | Anchor | Destination | Where |
 |---|---|---|
-| pharmaceutical blockchain development | /service/blockchain-development-pharmaceutical | "Where Blockchain Can Support…" H2 |
-| blockchain solutions for pharmaceutical supply chains | /service/blockchain-development-pharmaceutical | Closing CTA |
+| pharmaceutical blockchain development | /services/blockchain-development-pharmaceutical | "Where Blockchain Can Support…" H2 |
+| blockchain solutions for pharmaceutical supply chains | /services/blockchain-development-pharmaceutical | Closing CTA |
 | DSCSA traceability case study | /case-studies/case-study-supply-chain-blockchain-pharma | Blockchain H2 + Related |
 | Blockchain development for supply chain | /industries/blockchain-development-supply-chain | Related |
 | Blockchain development for healthcare | /industries/blockchain-development-healthcare | Related |

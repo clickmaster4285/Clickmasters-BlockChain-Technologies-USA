@@ -1,6 +1,6 @@
 # Blog: How to Scope a DeFi Protocol MVP — SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/blogs/how-to-scope-a-defi-protocol-mvp (supports /service/defi-development-company)
+**Page:** https://clickmastersblockchaintechnologies.com/blogs/how-to-scope-a-defi-protocol-mvp (supports /services/defi-development-company)
 **Prepared:** 12 December 2026
 **Status:** written, 4 images generated, registered (`pages.mjs`, `data/content-pages/index.ts`, `data/blogs.ts`, title override, `BlogUrls.md`). **Not committed or deployed.**
 

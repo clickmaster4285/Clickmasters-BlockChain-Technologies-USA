@@ -4,7 +4,7 @@
 
 ## 1. Decision: distinct. Keep the URL, rebuild it as a content page
 
-The question was whether `/service/biometric-wallet-authentication` owns a buyer and query set that `/service/crypto-wallet-development`, `/service/hardware-wallet-integration`, `/service/web3-mobile-app-development`, `/service/social-recovery-wallet` and `/service/crypto-wallet-push-notifications` do not. It does, provided the page is the passkey / device-biometric depth page and not a second wallet hub or mobile-app page.
+The question was whether `/services/biometric-wallet-authentication` owns a buyer and query set that `/services/crypto-wallet-development`, `/services/hardware-wallet-integration`, `/services/web3-mobile-app-development`, `/services/social-recovery-wallet` and `/services/crypto-wallet-push-notifications` do not. It does, provided the page is the passkey / device-biometric depth page and not a second wallet hub or mobile-app page.
 
 **Evidence**
 
@@ -14,7 +14,7 @@ The question was whether `/service/biometric-wallet-authentication` owns a buyer
 4. **Not a duplicate of hardware wallet integration** (external signing devices, Ledger/Trezor SDKs, clear signing) or of the legacy social recovery (guardian contracts) and push notification (APNs/FCM) pages: each is linked once for its own topic.
 5. **The legacy copy was the problem, not the intent.** Its contract would not verify a real passkey signature and its chain claim was unsourced (file 01). The rebuild fixes both.
 
-**Decision:** distinct. Full package, registered as a content page at the same URL. Hub linked: `/service/crypto-wallet-development` (3×: "What it covers" table row 2, "Passkeys as Smart Account Signers" intro with the hub plan's anchor "smart account wallet development", Related first item). Head terms kept off: no title, H1 or H2 uses "crypto wallet development", "smart account wallet development", "Web3 mobile app", "embedded wallet development", "hardware wallet integration" or "social recovery wallet"; those phrases appear only as link anchors or in body text. (H2 "Embedded Wallets With Passkey Sign-In" is qualified by "passkey sign-in"; the mobile page's H3 is "Embedded Wallets with Email, Social and Passkey Login" — wording differs and the H2 routes to the mobile page and the partner page.)
+**Decision:** distinct. Full package, registered as a content page at the same URL. Hub linked: `/services/crypto-wallet-development` (3×: "What it covers" table row 2, "Passkeys as Smart Account Signers" intro with the hub plan's anchor "smart account wallet development", Related first item). Head terms kept off: no title, H1 or H2 uses "crypto wallet development", "smart account wallet development", "Web3 mobile app", "embedded wallet development", "hardware wallet integration" or "social recovery wallet"; those phrases appear only as link anchors or in body text. (H2 "Embedded Wallets With Passkey Sign-In" is qualified by "passkey sign-in"; the mobile page's H3 is "Embedded Wallets with Email, Social and Passkey Login" — wording differs and the H2 routes to the mobile page and the partner page.)
 
 **Duplicate in `data/services.ts`:** slug lines 2166 and 2928 are byte-identical. Consistent with earlier packages, the second copy is **not retired** here; recorded for the owner (§5). `data/services.ts` and `config/content-redirects.json` were not edited.
 
@@ -22,25 +22,25 @@ The question was whether `/service/biometric-wallet-authentication` owns a buyer
 
 | URL | Title (8 Dec 2026, from source) | Intent | Overlap | Decision |
 |---|---|---|---|---|
-| `/service/crypto-wallet-development` (registered) | Secure multi-chain crypto wallet development | Wallet hub: custody models, MPC, smart accounts, mobile, security | **Medium** on passkeys (bullets, "note on mobile key protection" P-256 paragraph) | **Hub.** This page goes deeper; links up 3×. Its P-256 paragraph is consistent with this page |
-| `/service/web3-mobile-app-development` (registered) | Web3 mobile app development | iOS/Android dApps and wallets, embedded wallets, Fusaka passkey bullet | Low–medium (one H3 on biometrics; passkey bullet; FAQ on key storage) | Keep. Linked 3× (table, embedded H2, Related). This page does not cover app stores, deep links or WalletConnect |
-| `/service/hardware-wallet-integration` (registered) | Hardware Wallet Integration: Ledger, Trezor and QR Signers | External devices | Low | Linked in "not the right fit" and Related |
-| `/service/social-recovery-wallet` (legacy, `data/services.ts` ~3921) | Social Recovery Wallet Architecture | Guardian recovery | Low–medium (recovery) | Keep; linked from Recovery H2 and Related. Guardians summarized in one list item only |
-| `/service/crypto-wallet-push-notifications` (legacy, ~3977) | Crypto Wallet Push Notifications | APNs/FCM alerts | Low | Linked once (alerts bullet) |
+| `/services/crypto-wallet-development` (registered) | Secure multi-chain crypto wallet development | Wallet hub: custody models, MPC, smart accounts, mobile, security | **Medium** on passkeys (bullets, "note on mobile key protection" P-256 paragraph) | **Hub.** This page goes deeper; links up 3×. Its P-256 paragraph is consistent with this page |
+| `/services/web3-mobile-app-development` (registered) | Web3 mobile app development | iOS/Android dApps and wallets, embedded wallets, Fusaka passkey bullet | Low–medium (one H3 on biometrics; passkey bullet; FAQ on key storage) | Keep. Linked 3× (table, embedded H2, Related). This page does not cover app stores, deep links or WalletConnect |
+| `/services/hardware-wallet-integration` (registered) | Hardware Wallet Integration: Ledger, Trezor and QR Signers | External devices | Low | Linked in "not the right fit" and Related |
+| `/services/social-recovery-wallet` (legacy, `data/services.ts` ~3921) | Social Recovery Wallet Architecture | Guardian recovery | Low–medium (recovery) | Keep; linked from Recovery H2 and Related. Guardians summarized in one list item only |
+| `/services/crypto-wallet-push-notifications` (legacy, ~3977) | Crypto Wallet Push Notifications | APNs/FCM alerts | Low | Linked once (alerts bullet) |
 | `/partners/blockchain-partner-magic-privy` | Magic and Privy Partnerships — Embedded Web3 Wallets | Partner | Low | Linked 3× (table, embedded H2, Related) |
 | `/process/crypto-wallet-key-management`, `/comparison/multisig-vs-hardware-vs-mpc-wallet`, `/comparison/custodial-vs-non-custodial-wallet` | — | Depth | Low | Linked |
-| `/service/crypto-exchange-kyc-aml` (legacy) | KYC/AML pipeline | Identity verification | Low (BIPA context) | Linked once |
+| `/services/crypto-exchange-kyc-aml` (legacy) | KYC/AML pipeline | Identity verification | Low (BIPA context) | Linked once |
 | `/cost/crypto-wallet-development-cost`, `/cost/web3-development-cost` | — | Cost | Low | Three rows quoted, labelled starting points |
 
-## 3. Inbound links to `/service/biometric-wallet-authentication`
+## 3. Inbound links to `/services/biometric-wallet-authentication`
 
 | # | Where | How produced | Anchor | Action |
 |---|---|---|---|---|
-| 1 | `/service/crypto-wallet-development`, "What smart accounts make possible" list (`content/crypto-wallet-development-seo/06-new-crypto-wallet-development-content.md` 251; generated JSON) | Hand-written | biometric wallet authentication | Keep |
+| 1 | `/services/crypto-wallet-development`, "What smart accounts make possible" list (`content/crypto-wallet-development-seo/06-new-crypto-wallet-development-content.md` 251; generated JSON) | Hand-written | biometric wallet authentication | Keep |
 | 2 | Same page, Why ClickMasters (512) | Hand-written | biometric and passkey authentication | Keep |
-| 3 | `/service/web3-mobile-app-development`, H3 "Biometric Authentication That Actually Protects Assets" (`content/web3-mobile-app-seo/05-new-web3-mobile-app-content.md` 260) | Hand-written | biometric wallet authentication | Keep |
+| 3 | `/services/web3-mobile-app-development`, H3 "Biometric Authentication That Actually Protects Assets" (`content/web3-mobile-app-seo/05-new-web3-mobile-app-content.md` 260) | Hand-written | biometric wallet authentication | Keep |
 | 4 | Same page, Related list (493) | Hand-written | Biometric Wallet Authentication | Keep |
-| 5 | `/service` listing and related cards | Generated from `data/services.ts` (legacy title) | Legacy title | Label updates only if cards read content-page titles |
+| 5 | `/services` listing and related cards | Generated from `data/services.ts` (legacy title) | Legacy title | Label updates only if cards read content-page titles |
 | 6 | `md/**`, `data/md-services.js` | Not rendered | — | None |
 
 ## 4. Keyword ownership (wallet cluster)
@@ -48,11 +48,11 @@ The question was whether `/service/biometric-wallet-authentication` owns a buyer
 | Keyword | Owner |
 |---|---|
 | biometric wallet authentication; passkey wallet; passkey smart account; WebAuthn wallet signer; P-256 / secp256r1 verification; RIP-7212; EIP-7951; Face ID / fingerprint crypto wallet; EIP-7702 passkey; synced vs device-bound passkeys for wallets; passkey wallet recovery | **This page** |
-| crypto wallet development; smart account wallet development; MPC wallet; custody models | `/service/crypto-wallet-development` |
-| Web3 mobile app development; embedded wallets (general); mobile wallet UX | `/service/web3-mobile-app-development` |
-| hardware wallet integration; clear signing | `/service/hardware-wallet-integration` |
-| social recovery wallet; guardians | `/service/social-recovery-wallet` |
-| crypto wallet push notifications | `/service/crypto-wallet-push-notifications` |
+| crypto wallet development; smart account wallet development; MPC wallet; custody models | `/services/crypto-wallet-development` |
+| Web3 mobile app development; embedded wallets (general); mobile wallet UX | `/services/web3-mobile-app-development` |
+| hardware wallet integration; clear signing | `/services/hardware-wallet-integration` |
+| social recovery wallet; guardians | `/services/social-recovery-wallet` |
+| crypto wallet push notifications | `/services/crypto-wallet-push-notifications` |
 | Magic / Privy partnership | `/partners/blockchain-partner-magic-privy` |
 | crypto wallet development cost | `/cost/crypto-wallet-development-cost` |
 

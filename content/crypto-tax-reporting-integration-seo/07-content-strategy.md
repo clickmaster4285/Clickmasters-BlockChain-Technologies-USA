@@ -9,10 +9,10 @@ An engineering service page for the people who have to make Form 1099-DA correct
 | Page | Angle |
 |---|---|
 | This page | Tax data engineering: 1099-DA records, wallet-by-wallet lots, exports, reconciliation, withholding and state files |
-| `/service/crypto-payment-gateway-development` | Accepting crypto as payment; PDAP tax notes in one H3 |
-| `/service/crypto-exchange-development` | The exchange platform as a whole |
-| `/service/crypto-exchange-kyc-aml` | Identity at onboarding (where W-9/W-8 are collected) |
-| `/service/crypto-exchange-regulatory-strategy` | Licensing and the wider rule set |
+| `/services/crypto-payment-gateway-development` | Accepting crypto as payment; PDAP tax notes in one H3 |
+| `/services/crypto-exchange-development` | The exchange platform as a whole |
+| `/services/crypto-exchange-kyc-aml` | Identity at onboarding (where W-9/W-8 are collected) |
+| `/services/crypto-exchange-regulatory-strategy` | Licensing and the wider rule set |
 | `/news/defi-regulation-us-2025` | DeFi rule news background |
 
 ## Outline

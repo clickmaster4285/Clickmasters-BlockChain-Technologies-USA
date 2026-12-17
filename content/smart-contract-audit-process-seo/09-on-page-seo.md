@@ -85,7 +85,7 @@ Ten FAQs in §19 address preparation, scope/cost, timeline, tools, terminology, 
 
 ## 9. Conversion recommendations
 
-- Replace "Explore Our Security Services" (→ generic `/service`) with contextual CTAs: preparation checklist (after §4), pre-launch checklist (after §15), strategy call (§20).
+- Replace "Explore Our Security Services" (→ generic `/services`) with contextual CTAs: preparation checklist (after §4), pre-launch checklist (after §15), strategy call (§20).
 - Do not use urgency or fear-based CTAs (e.g., "$6B lost") — the evidence for the figure is absent and it undermines credibility with security-literate readers.
 - If the company launches a dedicated audit-coordination/preparation service page, link it from §20 instead of the generic contact page.
 - Add the "Last reviewed" date and named reviewer — trust signals that matter more here than aggregate claims.

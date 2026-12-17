@@ -13,7 +13,7 @@ Date: 15 Dec 2026. Method: one or two web searches per keyword (result order as 
 
 ## 1. "blockchain development company"
 
-Our pages: `/` (_home.md, ~2,800 body words) and `/service/blockchain-development-services` (~6,650 body words).
+Our pages: `/` (_home.md, ~2,800 body words) and `/services/blockchain-development-services` (~6,650 body words).
 
 ### SERP (observed, 15 Dec 2026, WebSearch tool; two queries: exact keyword, plus "blockchain development company services" in extended mode)
 
@@ -42,7 +42,7 @@ Intent: commercial, mixed. Agency service pages dominate. Directories (Clutch, G
 
 ### Comparison
 
-| Dimension | Competitors | Ours (home + /service/blockchain-development-services) |
+| Dimension | Competitors | Ours (home + /services/blockchain-development-services) |
 |---|---|---|
 | Topics covered | All three cover services grid, process, tech stack, industries, why-us. SoluLab adds "when you need blockchain", compliance frameworks, cost table, engagement models, hire-devs. PixelPlex adds pricing calculator, post-quantum crypto, partner ecosystems. Toptal adds a long "maximizing value" guide (planning, partner choice, stack, challenges). | Service page covers all of these, with deeper fit/no-fit, network-selection, integration and deliverables sections. Home is a lighter overview. |
 | Structure | Long sales pages with many CTAs and accordions. Toptal uses an H2→H5 guide tail. | Service page has a numbered 14-section TOC. Its extract repeats headings at the end, which looks like TOC/nav duplication to check. Home is a standard agency layout. |
@@ -90,7 +90,7 @@ Intent: commercial, mixed. Agency service pages dominate. Directories (Clutch, G
 
 ## 2. "smart contract development services"
 
-Our page: `/service/smart-contract-development` (~6,350 body words).
+Our page: `/services/smart-contract-development` (~6,350 body words).
 
 ### SERP (observed, 15 Dec 2026, WebSearch tool, one query)
 
@@ -153,7 +153,7 @@ Intent: commercial, vendor selection. Clutch takes a large share of the result l
 - Competitor pages were read through WebFetch summaries, not raw HTML. ScienceSoft's two URLs may be duplicates or a redirect; only /smart-contracts-development was read.
 
 
-## 3. "crypto exchange development company" → /service/crypto-exchange-development
+## 3. "crypto exchange development company" → /services/crypto-exchange-development
 
 ### SERP (my own WebSearch, standard mode, 15 Dec 2026; order as returned, not a rank guarantee)
 
@@ -215,7 +215,7 @@ I could not see Cleveroad's process, pricing or FAQ because the fetch truncated.
 
 ---
 
-## 4. "defi development company" → /service/defi-development-company
+## 4. "defi development company" → /services/defi-development-company
 
 ### SERP (my own WebSearch, standard mode, 15 Dec 2026; order as returned)
 
@@ -274,7 +274,7 @@ Others in the results: interexy, sdlccorp, s-pro, aetsoft, sparxitsolutions, wes
 BairesDev returned 403, and LeewayHertz returned nav and footer only. Purrweb was not opened. Fetch output is model-summarised, so headings and numbers may be slightly compressed. Our missing headings and byline status are inferred from the stripped text file, so check the live render. PixelPlex's $23M TVL figure appeared in its menu, not in the case body.
 
 
-## 5. "nft development company" → /service/nft-development-company
+## 5. "nft development company" → /services/nft-development-company
 
 ### SERP (one standard web search, 15 Dec 2026; the tool's order, not verified Google positions)
 | # | URL | Type |
@@ -341,7 +341,7 @@ Observation: the SERP is dominated by agency service pages plus "top N companies
 
 ---
 
-## 6. "asset tokenization platform development" → /service/asset-tokenization-platform
+## 6. "asset tokenization platform development" → /services/asset-tokenization-platform
 
 ### SERP (one standard web search, 15 Dec 2026; tool order)
 | # | URL | Type |
@@ -474,7 +474,7 @@ Intent observation: the SERP is informational/vendor-led ("what platforms exist,
 
 ---
 
-## 8. "web3 development company" → /service/web3-development-company
+## 8. "web3 development company" → /services/web3-development-company
 
 ### SERP (one standard web search, 15 Dec 2026; order as returned)
 | # | URL | Type |

@@ -65,15 +65,15 @@ All eight images have descriptive alt text in `scripts/content-images/pages/bloc
 | 2 | /industries/blockchain-development-government | blockchain development for government | Covers; related | Government-issued credentials |
 | 3 | /comparison/blockchain-customer-identity-management | blockchain customer identity management | Covers; related | Generic SSI/VC intent |
 | 4 | /process/crypto-wallet-key-management | crypto wallet key management | Standards section | Issuer key custody |
-| 5 | /service/hyperledger-fabric-network-setup | Hyperledger Fabric network setup | Platform table | Permissioned option |
+| 5 | /services/hyperledger-fabric-network-setup | Hyperledger Fabric network setup | Platform table | Permissioned option |
 | 6 | /comparison/public-vs-private-blockchain-enterprise | public versus private blockchains for enterprise | Platform section | Decision support |
 | 7 | /cost/enterprise-blockchain-cost | enterprise blockchain cost guide | Cost | Line items |
 | 8 | /cost/smart-contract-development-cost | smart contract development cost guide | Cost | Line items |
-| 9 | /service/smart-contract-development | Smart contract development | Related | Registry and anchoring contracts |
-| 10 | /service/crypto-wallet-development | Crypto wallet development | Related | Learner wallets |
+| 9 | /services/smart-contract-development | Smart contract development | Related | Registry and anchoring contracts |
+| 10 | /services/crypto-wallet-development | Crypto wallet development | Related | Learner wallets |
 | 11 | /process/blockchain-architecture-design | Blockchain architecture design | Related | Platform and governance |
 | 12 | /industries/blockchain-development-healthcare | Blockchain development for healthcare | Related | Provider credentialing, CME context |
-| 13 | /service/blockchain-development-education | Education blockchain services overview | Related | Makes the duplicate's role explicit |
+| 13 | /services/blockchain-development-education | Education blockchain services overview | Related | Makes the duplicate's role explicit |
 | 14 | /industries | All industries we serve | Related | Hub |
 | 15 | /contact | Book a Free Strategy Call; Request an education project assessment | Hero, CTA | Conversion |
 
@@ -84,10 +84,10 @@ All eight images have descriptive alt text in `scripts/content-images/pages/bloc
 | Source page | Anchor | Where |
 |---|---|---|
 | /industries/blockchain-development-hr | issuing verifiable diplomas and transcripts | Credential verification section (when that page is upgraded) |
-| /service/blockchain-development-hr | blockchain development for education | Credential verification section; also remove the "31%" claim |
+| /services/blockchain-development-hr | blockchain development for education | Credential verification section; also remove the "31%" claim |
 | /industries/blockchain-development-government | academic credentials and diplomas | Credentials section |
 | /comparison/blockchain-customer-identity-management | verifiable credentials for education | Verifiable Credentials Architecture section |
-| /service/blockchain-development-education | blockchain development for education | Overview (or 301; file 05 §3) |
+| /services/blockchain-development-education | blockchain development for education | Overview (or 301; file 05 §3) |
 | /industries/blockchain-development-healthcare | continuing education credit records | Provider credentialing paragraph |
 
 ## 7. Schema

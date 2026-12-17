@@ -37,7 +37,7 @@ The commercial SERPs for all of these return the same set of agency pages, so on
 | **SEO title** | DApp Development Services \| Production-Grade UX \| ClickMasters (62 characters) |
 | **Meta description** | DApp development from smart contracts to wallet onboarding. ClickMasters builds decentralized apps with clear transactions, fast data and production-grade UX. (158 characters) |
 | **H1** | DApp Development Services: Decentralized Apps with Production-Grade UX |
-| **URL** | `/service/dapp-development` (currently 404, so it is available) |
+| **URL** | `/services/dapp-development` (currently 404, so it is available) |
 
 ## Content strategy
 

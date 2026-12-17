@@ -15,7 +15,7 @@ No keyword volume or difficulty tool was connected (the Ubersuggest connector ne
 | Intent | Commercial/informational: GPs and their operations teams evaluating how to tokenize a fund, and who can build it |
 | Relevance | Matches the page's angle (fund-side tokenization for PE and VC managers) and the slug's "private equity" |
 | Competition (qualitative) | Explainers, law-firm notes and vendor blogs; no agency page with build detail (02) |
-| Cannibalization | `/service/asset-tokenization-platform` mentions "private equity tokenization" as one asset-class H3 and leaves the vertical without an owner (its 03 §3.4 lists it with no target URL). No other page targets it (05) |
+| Cannibalization | `/services/asset-tokenization-platform` mentions "private equity tokenization" as one asset-class H3 and leaves the vertical without an owner (its 03 §3.4 lists it with no target URL). No other page targets it (05) |
 
 ## Secondary keywords (title, H1, H2s, body)
 
@@ -39,14 +39,14 @@ What is private equity fund tokenization? · Does tokenizing LP interests make a
 
 | Term | Owner |
 |---|---|
-| asset tokenization platform / development company; tokenized fund platform; fund tokenization platform | `/service/asset-tokenization-platform` (pillar) |
+| asset tokenization platform / development company; tokenized fund platform; fund tokenization platform | `/services/asset-tokenization-platform` (pillar) |
 | tokenized funds (money market, treasuries) for asset managers | `/industries/blockchain-development-finance` |
-| multi-tranche tokenization; waterfall distribution smart contract | `/service/asset-tokenization-multi-tranche-architecture` |
-| REIT tokenization | `/service/blockchain-reit-tokenization` |
-| real estate tokenization platform | `/service/real-estate-tokenization-platform` |
-| ESOP tokenization; on-chain cap table; portfolio company cap tables | `/service/employee-stock-option-tokenization-esop` |
-| capital call records; capital call notice verification; family office commitment records | `/service/blockchain-development-company-west-palm-beach` |
-| private credit tokenization | `/service/private-credit-tokenization` (legacy, not linked) |
+| multi-tranche tokenization; waterfall distribution smart contract | `/services/asset-tokenization-multi-tranche-architecture` |
+| REIT tokenization | `/services/blockchain-reit-tokenization` |
+| real estate tokenization platform | `/services/real-estate-tokenization-platform` |
+| ESOP tokenization; on-chain cap table; portfolio company cap tables | `/services/employee-stock-option-tokenization-esop` |
+| capital call records; capital call notice verification; family office commitment records | `/services/blockchain-development-company-west-palm-beach` |
+| private credit tokenization | `/services/private-credit-tokenization` (legacy, not linked) |
 | asset tokenization cost | `/cost/asset-tokenization-cost` |
 | Reg D vs Reg A+ vs Reg CF | `/comparison/regulation-d-vs-regulation-a-plus-vs-cf` |
 | asset tokenization legal structure | `/process/asset-tokenization-legal-structure` |

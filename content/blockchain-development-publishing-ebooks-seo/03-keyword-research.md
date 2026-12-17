@@ -26,13 +26,13 @@ What is blockchain book publishing? · Can I resell an ebook bought as an NFT? �
 | Keyword | Owner |
 |---|---|
 | blockchain for media and entertainment; music, film and TV royalties and rights | `/industries/blockchain-development-media` (linked) |
-| NFT art platform / NFT art marketplace | `/service/nft-art-platform-development` (linked) |
-| NFT development company / NFT marketplace development | `/service/nft-development-company` (linked) |
+| NFT art platform / NFT art marketplace | `/services/nft-art-platform-development` (linked) |
+| NFT development company / NFT marketplace development | `/services/nft-development-company` (linked) |
 | NFT royalties / EIP-2981 mechanics | `/process/nft-royalty-mechanics` (linked) |
 | NFT development cost | `/cost/nft-development-cost` (starting points copied and linked) |
-| NFT royalty enforcement architecture | `/service/nft-royalty-enforcement-architecture` (legacy; not linked) |
+| NFT royalty enforcement architecture | `/services/nft-royalty-enforcement-architecture` (legacy; not linked) |
 | blockchain in education, academic credentials, research timestamps | `/industries/blockchain-development-education` (linked) |
 | NFT vs traditional digital asset | `/comparison/nft-vs-traditional-digital-asset` (not linked; see file 10 §6) |
-| crypto payment gateway | `/service/crypto-payment-gateway-development` (linked) |
+| crypto payment gateway | `/services/crypto-payment-gateway-development` (linked) |
 
 "NFT royalties" is used only in an anchor to its owner; the page uses "author royalty splits" and "resale royalty" so it does not compete with the royalty mechanics page.

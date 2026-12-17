@@ -9,7 +9,7 @@
 | Source | Legacy entry `id: 20, slug: "blockchain-development-agriculture"` in `data/services.ts` (~line 2170–2276). Only one entry for this slug. Not a registered content page |
 | Title | "Blockchain for Agriculture \| Clickmasters" pattern (no entry in `config/title-overrides-2026.ts`) |
 | Meta description | Excerpt-derived: "We build agricultural blockchain solutions: farm-to-table traceability, parametric crop insurance, and commodity trading automation." |
-| Canonical / robots | Self-canonical `/service/blockchain-development-agriculture`; indexable; listed in `sitemap-services.xml` |
+| Canonical / robots | Self-canonical `/services/blockchain-development-agriculture`; indexable; listed in `sitemap-services.xml` |
 | H1 | "Blockchain for Agriculture — Traceability, Crop Insurance, and Commodities" |
 | Body | Featured answer, four H3 groups (Farm-to-Table Traceability, Parametric Crop Insurance, Agricultural Commodity Trading, Sustainability Certification) with bullets, plus the template's generic deliverables / integrations / timeline / quick-estimate blocks. Roughly 300 words of page-specific text |
 | Credibility tags | "Farm-to-table traceability", "Parametric crop insurance", "Commodity trading", "FSMA compliance" |

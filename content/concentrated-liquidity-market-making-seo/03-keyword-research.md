@@ -24,17 +24,17 @@ What is concentrated liquidity market making? · How much more capital efficient
 
 | Keyword | Owner |
 |---|---|
-| DeFi development company / services | `/service/defi-development-company` (pillar; nav "DeFi & Web3 Startups") |
-| DEX development; AMM development; Uniswap v4 hook development (generic) | `/service/defi-development-company` (H3 "AMM DEXs and Uniswap v4 hooks"); exchange builds `/service/crypto-exchange-development` |
-| impermanent loss (what is, formula, calculator) | `/service/defi-impermanent-loss-deep-dive` |
-| MEV protection; sandwich attack protection | `/service/defi-mev-protection` |
-| DeFi yield optimization; yield aggregator | `/service/defi-yield-strategy-optimization`, `/service/cross-chain-yield-aggregation` |
+| DeFi development company / services | `/services/defi-development-company` (pillar; nav "DeFi & Web3 Startups") |
+| DEX development; AMM development; Uniswap v4 hook development (generic) | `/services/defi-development-company` (H3 "AMM DEXs and Uniswap v4 hooks"); exchange builds `/services/crypto-exchange-development` |
+| impermanent loss (what is, formula, calculator) | `/services/defi-impermanent-loss-deep-dive` |
+| MEV protection; sandwich attack protection | `/services/defi-mev-protection` |
+| DeFi yield optimization; yield aggregator | `/services/defi-yield-strategy-optimization`, `/services/cross-chain-yield-aggregation` |
 | DeFi yield calculator; LP APY | `/calculators/defi-yield-calculator` (and no APY targeting at all) |
 | how to launch a token; token launch liquidity steps | `/howto/how-to-launch-a-token` |
 | DeFi development cost; concentrated-liquidity DEX cost | `/cost/defi-development-cost` |
 | hire DeFi developer | `/hire/hire-defi-developer` |
-| flash loan attack simulation | `/service/flash-loan-attack-simulation` |
-| DeFi protocol fork | `/service/defi-protocol-fork-analysis` |
+| flash loan attack simulation | `/services/flash-loan-attack-simulation` |
+| DeFi protocol fork | `/services/defi-protocol-fork-analysis` |
 | CEX vs DEX | `/comparison/centralized-exchange-vs-dex`, `/comparison/crypto-exchange-cex-vs-dex` |
-| exchange market microstructure (order books, spreads) | `/service/crypto-exchange-market-microstructure` |
+| exchange market microstructure (order books, spreads) | `/services/crypto-exchange-market-microstructure` |
 | crypto market making services / market maker for token listing (CEX order books, loans of tokens) | **Not served.** The company does not trade; the page says so |

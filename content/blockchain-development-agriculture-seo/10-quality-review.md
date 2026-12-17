@@ -90,7 +90,7 @@ Not changed: template, route and lib files; any other slug's entry; other packag
 
 ## 7. Unresolved issues
 
-- `/service/blockchain-development-agriculture` duplicates this page's intent and still carries the old FAQs (file 05 §3).
+- `/services/blockchain-development-agriculture` duplicates this page's intent and still carries the old FAQs (file 05 §3).
 - Etherisc/ACRE Africa current status and AgriDigital's current use of blockchain not confirmed.
 - EUDR simplification package contents (May 2026) only seen through secondary summaries.
 - DOJ release read through search summaries (curl blocked).

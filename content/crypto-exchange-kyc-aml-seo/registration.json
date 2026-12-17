@@ -2,7 +2,7 @@
   "key": "crypto-exchange-kyc-aml",
   "source": "crypto-exchange-kyc-aml-seo/11-page-content.md",
   "h1": "Crypto Exchange KYC Integration: Identity Verification and Onboarding",
-  "path": "/service/crypto-exchange-kyc-aml",
+  "path": "/services/crypto-exchange-kyc-aml",
   "navLabel": "Crypto Exchange KYC",
   "kicker": "Crypto Exchange Development",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

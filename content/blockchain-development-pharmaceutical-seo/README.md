@@ -1,6 +1,6 @@
 # Pharmaceutical Blockchain (service page, supply chain and healthcare clusters): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-pharmaceutical (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-pharmaceutical (URL unchanged)
 **Prepared:** 8 December 2026
 **Status:** registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (16 sections, 11 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched; it holds two identical copies of this slug, ~1971 and ~3002). `seo-validate` (721/0/0) and `tsc` pass. **Not render-checked**: the shared dev server on port 3011 returned 500 ("Jest worker…") on the one request allowed; it was not stopped or restarted. Not committed or deployed.
 

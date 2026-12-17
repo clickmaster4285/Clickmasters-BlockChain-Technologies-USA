@@ -6,7 +6,7 @@
 
 - **Demand:** search volume is unavailable (no keyword tool or GSC data connected). Demand is judged by whether the query returns a SERP at all and what kind of page answers it.
 - **SERP:** queries run on 12 Dec 2026 (file 02 §1). For every topic tested, the top results were academic papers, patents or old vendor blogs. That is a content gap: practitioner guides for US buyers are missing.
-- **Cannibalization:** checked against this page, the pillar `/industries/blockchain-development-healthcare`, `/comparison/on-chain-vs-off-chain-storage`, `/case-studies/case-study-clinical-trial-blockchain`, `/service/hyperledger-fabric-network-setup`, `/technologies/hyperledger-development`, `data/blogs.ts` and `BlogUrls.md`. No healthcare blog exists today.
+- **Cannibalization:** checked against this page, the pillar `/industries/blockchain-development-healthcare`, `/comparison/on-chain-vs-off-chain-storage`, `/case-studies/case-study-clinical-trial-blockchain`, `/services/hyperledger-fabric-network-setup`, `/technologies/hyperledger-development`, `data/blogs.ts` and `BlogUrls.md`. No healthcare blog exists today.
 
 ## Recommended articles (priority order)
 

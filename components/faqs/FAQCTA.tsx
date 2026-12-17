@@ -47,7 +47,7 @@ export default function FAQCTA() {
             </Link>
 
             <Link
-              href="/service"
+              href="/services"
               className="inline-flex items-center justify-center rounded-full border border-white/15 bg-white/[0.05] px-5 py-2.5 font-semibold text-slate-200 transition-colors hover:border-amber-light/50 hover:text-amber-light"
             >
               Explore services

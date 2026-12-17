@@ -1,7 +1,7 @@
 # Blog package: WalletConnect Deep Link Testing
 
 - **URL:** /blogs/walletconnect-deep-link-testing
-- **Supports:** /service/web3-mobile-app-development
+- **Supports:** /services/web3-mobile-app-development
 - **Primary keyword:** WalletConnect deep linking
 - **Status:** implemented and validated locally on 16 December 2026. Not committed, pushed or deployed.
 

@@ -9,12 +9,12 @@ Checked 10 December 2026: `data/locations.js` (20 cities; none in Louisiana), `d
 | Candidate | Overlap | Verdict |
 |---|---|---|
 | `/locations/*` | No Louisiana or Shreveport page | No twin |
-| `/service/blockchain-development-company-fort-collins`, `…-huntsville` | Same city-page frame | **Not twins.** Different city and lead use cases (research provenance; part traceability). Linked in Related |
+| `/services/blockchain-development-company-fort-collins`, `…-huntsville` | Same city-page frame | **Not twins.** Different city and lead use cases (research provenance; part traceability). Linked in Related |
 | `/industries/blockchain-development-energy` | Energy blockchain, but its content covers RECs, carbon credits and P2P trading; no royalty content | Owner of "energy blockchain"; linked. Gas royalty records are local depth here, not a head term |
-| `/industries/blockchain-development-healthcare`, `/service/healthcare-data-exchange-blockchain` | Healthcare use cases; consent, record locators, audit trails | Linked; this page covers credentials and consent only as a local section |
+| `/industries/blockchain-development-healthcare`, `/services/healthcare-data-exchange-blockchain` | Healthcare use cases; consent, record locators, audit trails | Linked; this page covers credentials and consent only as a local section |
 | `/industries/blockchain-development-logistics` | Freight networks | Linked |
-| `/service/blockchain-development-healthcare`, `/service/blockchain-development-energy`, `/service/blockchain-energy-solutions` | Already 301 to the industries pages | Not linked (redirects) |
-| `/services/enterprise-blockchain-solutions`, `/process/blockchain-architecture-design`, `/service/blockchain-consulting`, `/service/hyperledger-fabric-network-setup` | Platform, architecture, assessment | Linked; not targeted |
+| `/services/blockchain-development-healthcare`, `/services/blockchain-development-energy`, `/services/blockchain-energy-solutions` | Already 301 to the industries pages | Not linked (redirects) |
+| `/services/enterprise-blockchain-solutions`, `/process/blockchain-architecture-design`, `/services/blockchain-consulting`, `/services/hyperledger-fabric-network-setup` | Platform, architecture, assessment | Linked; not targeted |
 | `/cost/enterprise-blockchain-cost` | Assessment, focused pilot, healthcare records pilot, consortium ranges | Source of labelled starting points |
 | Other `blockchain-development-company-<city>` entries (Augusta, Laredo, …) | Same template, other cities | Not twins; each gets its own package |
 

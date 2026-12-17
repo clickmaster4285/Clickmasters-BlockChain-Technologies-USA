@@ -1,6 +1,6 @@
 # Crypto Exchange KYC (service depth page under Crypto Exchange Development): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/crypto-exchange-kyc-aml (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/crypto-exchange-kyc-aml (URL unchanged)
 **Prepared:** 8 December 2026
 **Status:** cannibalization decision (keep as the KYC / onboarding page, no redirect) followed by the full package. Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (15 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (763/0/0) and `tsc` pass. **Not render-checked**: no dev server was running and none was started. Not committed or deployed.
 
@@ -32,7 +32,7 @@ Images: `scripts/content-images/pages/crypto-exchange-kyc-aml.mjs` → `public/i
 
 ## Key decisions
 
-1. **Distinct, not a redirect** (file 05). This page owns onboarding; `/service/crypto-exchange-aml-compliance` owns monitoring, address screening, Travel Rule and SAR. Onboarding name screening is one step here, with the detail linked to the AML page by anchor.
+1. **Distinct, not a redirect** (file 05). This page owns onboarding; `/services/crypto-exchange-aml-compliance` owns monitoring, address screening, Travel Rule and SAR. Onboarding name screening is one step here, with the detail linked to the AML page by anchor.
 2. **Rules stated by scope:** MSB identity verification sits in the AML program rule (31 CFR 1022.210(d)(1)(i)(A)), with no stand-alone CIP rule; the CDD beneficial ownership rule applies to "covered financial institutions" (1010.605(e)(1) list excludes MSBs), so KYB ownership checks are framed as a risk-based choice to confirm with counsel; NYDFS 200.15(h) and 200.12 (seven years) for New York licensees; BSA records five years (1010.430(d)).
 3. **Freshness:** BOI exemption for US companies (IFR 26 Mar 2025, final 14 Aug 2026), FIN-2026-R001 (13 Feb 2026), CDD NPRM (19 Nov 2026), NIST SP 800-63-4 (July 2025).
 4. **Deepfakes:** FinCEN FIN-2024-Alert004 red flags mapped to controls.

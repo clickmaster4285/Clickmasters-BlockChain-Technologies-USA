@@ -27,11 +27,11 @@ Labels used for qualitative demand:
 
 ## 1. Primary keyword selection
 
-| Candidate | Intent observed in the SERP | Competitors targeting it in title or H1 | Fit with URL `/service/web3-mobile-app-development` | Cannibalization risk on site | Verdict |
+| Candidate | Intent observed in the SERP | Competitors targeting it in title or H1 | Fit with URL `/services/web3-mobile-app-development` | Cannibalization risk on site | Verdict |
 |---|---|---|---|---|---|
 | **web3 mobile app development** | Commercial with an informational layer (agency pages plus guides) | Shakuro, Web3 Marketo, Suffescom (body) | Exact slug match | Low: no other ClickMasters page targets "mobile" | **Selected** |
 | web3 mobile app development company | Commercial ("hire" intent); directories rank | Shakuro | Strong | Low | Secondary. Covered by including "company" in the copy and title variants |
-| web3 app development services | Commercial, but **not mobile-specific** | PixelPlex, Merehead, Toptal, Purrweb | Weak: drops "mobile" | **High**: overlaps /service/web3-development-company | Reject as primary; link to the Web3 development page instead |
+| web3 app development services | Commercial, but **not mobile-specific** | PixelPlex, Merehead, Toptal, Purrweb | Weak: drops "mobile" | **High**: overlaps /services/web3-development-company | Reject as primary; link to the Web3 development page instead |
 | blockchain mobile app development | Commercial, enterprise-leaning | Imaginovation (exact) | Good | Low | Secondary (different audience wording; same intent) |
 
 ### Why "web3 mobile app development"
@@ -39,7 +39,7 @@ Labels used for qualitative demand:
 1. **It matches the URL slug and the current title.** It keeps the relevance signals the page already has, so the URL doesn't need to change.
 2. **The SERP intent matches the page type.** Service pages from specialist agencies (Shakuro, PixelPlex, Merehead) rank for it. Guides also appear, which rewards the deep, explanatory format this content uses.
 3. **It's the broadest phrase that still contains "mobile".** It covers "company", "services", "iOS", "Android" and "dApp" modifiers as natural variations, without competing with ClickMasters' general Web3 page.
-4. **It avoids cannibalization.** "Web3 app development services" belongs to /service/web3-development-company, and "crypto wallet development" belongs to /service/crypto-wallet-development.
+4. **It avoids cannibalization.** "Web3 app development services" belongs to /services/web3-development-company, and "crypto wallet development" belongs to /services/crypto-wallet-development.
 
 ---
 
@@ -63,8 +63,8 @@ Columns: Keyword | Type | Search Intent | Search Volume | Keyword Difficulty | P
 | web3 Android app development | Secondary (platform) | Commercial | Not measured (Niche) | Not measured | P2 | H1 "Android" modifier, framework H3, FAQ |
 | cross-platform web3 app development | Secondary | Commercial / investigational | Not measured (Niche) | Not measured | P2 | H2 "Native vs Cross-Platform Web3 App Development" |
 | mobile blockchain application development | Secondary (variant) | Commercial | Not measured (Niche) | Not measured | P3 | Natural body variant only |
-| web3 app development company | Related; owned by another page | Commercial | Not measured | Not measured | **Do not target** | Use as anchor text to /service/web3-development-company |
-| blockchain app development services | Related; broader | Commercial | Not measured | Not measured | **Do not target** | Link to /service/blockchain-development-services |
+| web3 app development company | Related; owned by another page | Commercial | Not measured | Not measured | **Do not target** | Use as anchor text to /services/web3-development-company |
+| blockchain app development services | Related; broader | Commercial | Not measured | Not measured | **Do not target** | Link to /services/blockchain-development-services |
 
 ### 2.2 Technical and semantic: mobile development
 
@@ -160,13 +160,13 @@ Columns: Keyword | Type | Search Intent | Search Volume | Keyword Difficulty | P
 | Keyword cluster | Owning ClickMasters URL |
 |---|---|
 | web3 mobile app development (+ company / services / iOS / Android / mobile dApp) | **/service/web3-mobile-app-development** (this page) |
-| web3 development / web3 app development company / dApp development | /service/web3-development-company |
-| crypto wallet development / non-custodial wallet | /service/crypto-wallet-development |
-| biometric wallet / passkey authentication (deep) | /service/biometric-wallet-authentication |
-| crypto wallet push notifications (deep) | /service/crypto-wallet-push-notifications |
-| social recovery wallet | /service/social-recovery-wallet |
+| web3 development / web3 app development company / dApp development | /services/web3-development-company |
+| crypto wallet development / non-custodial wallet | /services/crypto-wallet-development |
+| biometric wallet / passkey authentication (deep) | /services/biometric-wallet-authentication |
+| crypto wallet push notifications (deep) | /services/crypto-wallet-push-notifications |
+| social recovery wallet | /services/social-recovery-wallet |
 | web3 / wallet development cost (deep) | /cost/web3-development-cost, /cost/crypto-wallet-development-cost |
-| smart contract development | /service/smart-contract-development |
+| smart contract development | /services/smart-contract-development |
 
 This page should **summarize and link** to the deep pages. It shouldn't repeat their depth.
 

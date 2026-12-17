@@ -51,22 +51,22 @@ const READING_GUIDE = [
 const TOPICS = [
   {
     label: "Blockchain Engineering",
-    href: "/service/blockchain-engineering",
+    href: "/services/blockchain-engineering",
     desc: "Smart contracts, dApps, custom chains and integrations.",
   },
   {
     label: "Web3 and Digital Assets",
-    href: "/service/web3-digital-assets",
+    href: "/services/web3-digital-assets",
     desc: "Tokens, NFTs, wallets, exchanges and DeFi products.",
   },
   {
     label: "Advisory and Security",
-    href: "/service/blockchain-advisory-security",
+    href: "/services/blockchain-advisory-security",
     desc: "Consulting, audits and security reviews.",
   },
   {
     label: "Project Planning",
-    href: "/service/blockchain-project-planning",
+    href: "/services/blockchain-project-planning",
     desc: "Scoping, architecture and roadmap decisions.",
   },
 ];

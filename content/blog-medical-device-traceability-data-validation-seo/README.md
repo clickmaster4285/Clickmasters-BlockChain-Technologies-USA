@@ -1,7 +1,7 @@
 # Blog package: Medical Device Traceability Data Validation
 
 - **URL:** /blogs/medical-device-traceability-data-validation
-- **Supports:** /service/blockchain-medical-device-manufacturer
+- **Supports:** /services/blockchain-medical-device-manufacturer
 - **Primary keyword:** medical device traceability data validation
 - **Status:** implemented and validated locally on 16 December 2026. Not committed, pushed or deployed.
 

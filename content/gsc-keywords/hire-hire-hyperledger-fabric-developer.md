@@ -76,7 +76,7 @@ Whether you hire directly or through a partner, a structured start saves weeks:
 3. **Days 11–20.** First feature or fix through the full path: chaincode change, tests, package, lifecycle approval on the test network, client update.
 4. **Days 21–30.** Ownership of one area (a chaincode module, the CI pipeline or monitoring), with a short written handover note for the rest of the team.
 
-If you are still choosing a platform, our [Ethereum vs Hyperledger Fabric enterprise comparison](/comparison/ethereum-vs-hyperledger-fabric-enterprise) is a useful first read, and our [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) service covers the infrastructure side. To discuss a role or a team, [contact us](/contact).
+If you are still choosing a platform, our [Ethereum vs Hyperledger Fabric enterprise comparison](/comparison/ethereum-vs-hyperledger-fabric-enterprise) is a useful first read, and our [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) service covers the infrastructure side. To discuss a role or a team, [contact us](/contact).
 
 ## FAQ
 

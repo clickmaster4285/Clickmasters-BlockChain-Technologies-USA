@@ -15,7 +15,7 @@
 
 ## Internal links
 
-/contact (×2), /howto/how-to-build-blockchain-loyalty-program, /service/nft-development-company (×2), /industries/blockchain-development-retail, /comparison/erc20-vs-erc721-vs-erc1155, /case-studies/case-study-nft-ticketing-music-festival, /case-studies/case-study-luxury-goods-authentication-blockchain, /example-engagements, /case-studies. All returned 200 on localhost, 4 December 2026.
+/contact (×2), /howto/how-to-build-blockchain-loyalty-program, /services/nft-development-company (×2), /industries/blockchain-development-retail, /comparison/erc20-vs-erc721-vs-erc1155, /case-studies/case-study-nft-ticketing-music-festival, /case-studies/case-study-luxury-goods-authentication-blockchain, /example-engagements, /case-studies. All returned 200 on localhost, 4 December 2026.
 
 External: EIP-1155, Magic docs, Engadget.
 

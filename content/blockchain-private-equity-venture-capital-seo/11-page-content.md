@@ -1,13 +1,13 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: service depth page under /service/asset-tokenization-platform (no nav item). Owns fund-side tokenization for private equity and venture capital managers: tokenized LP interests and feeder vehicles, transfer rules (eligibility, Investment Company Act holder counts, partnership tax trading limits, ERISA), LP onboarding and the fund register, custody and keys. Generic asset tokenization stays on the pillar; investor-side commitment records stay on the West Palm Beach page.
+Page type: service depth page under /services/asset-tokenization-platform (no nav item). Owns fund-side tokenization for private equity and venture capital managers: tokenized LP interests and feeder vehicles, transfer rules (eligibility, Investment Company Act holder counts, partnership tax trading limits, ERISA), LP onboarding and the fund register, custody and keys. Generic asset tokenization stays on the pillar; investor-side commitment records stay on the West Palm Beach page.
 SEO title: Private Equity and VC Fund Tokenization | Clickmasters
 Meta description: Private equity fund tokenization for PE and VC managers: feeder-fund tokens, an LP register your administrator keeps, holder caps and transfer rules.
-URL: /service/blockchain-private-equity-venture-capital
+URL: /services/blockchain-private-equity-venture-capital
 Breadcrumb: Home › Services › PE and VC Fund Tokenization
 Primary keyword: private equity fund tokenization (secondary: tokenized LP interests, blockchain for private equity, blockchain for venture capital funds, venture capital fund tokenization, tokenized feeder fund, tokenized private equity fund, LP register blockchain, fund interest transfer restrictions)
-Not targeted (owned elsewhere): "asset tokenization platform" / "tokenized fund platform" / "fund tokenization platform" (/service/asset-tokenization-platform, pillar), "tokenized funds" / tokenized money market funds and treasuries for asset managers (/industries/blockchain-development-finance), "multi-tranche tokenization" / "waterfall distribution smart contract" (/service/asset-tokenization-multi-tranche-architecture), "REIT tokenization" (/service/blockchain-reit-tokenization), "real estate tokenization platform" (/service/real-estate-tokenization-platform), "ESOP tokenization" / "on-chain cap table" (/service/employee-stock-option-tokenization-esop), capital call records and family office commitment records (/service/blockchain-development-company-west-palm-beach), "private credit tokenization" (/service/private-credit-tokenization, legacy, not linked), "asset tokenization cost" (/cost/asset-tokenization-cost), "Reg D vs Reg A+ vs Reg CF" (/comparison/regulation-d-vs-regulation-a-plus-vs-cf), "asset tokenization legal structure" (/process/asset-tokenization-legal-structure), "hire security token developer" (/hire/hire-security-token-developer).
+Not targeted (owned elsewhere): "asset tokenization platform" / "tokenized fund platform" / "fund tokenization platform" (/services/asset-tokenization-platform, pillar), "tokenized funds" / tokenized money market funds and treasuries for asset managers (/industries/blockchain-development-finance), "multi-tranche tokenization" / "waterfall distribution smart contract" (/services/asset-tokenization-multi-tranche-architecture), "REIT tokenization" (/services/blockchain-reit-tokenization), "real estate tokenization platform" (/services/real-estate-tokenization-platform), "ESOP tokenization" / "on-chain cap table" (/services/employee-stock-option-tokenization-esop), capital call records and family office commitment records (/services/blockchain-development-company-west-palm-beach), "private credit tokenization" (/services/private-credit-tokenization, legacy, not linked), "asset tokenization cost" (/cost/asset-tokenization-cost), "Reg D vs Reg A+ vs Reg CF" (/comparison/regulation-d-vs-regulation-a-plus-vs-cf), "asset tokenization legal structure" (/process/asset-tokenization-legal-structure), "hire security token developer" (/hire/hire-security-token-developer).
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No fund, GP, administrator or platform clients claimed; Hamilton Lane and Securitize are a dated public example with no relationship. Price: labelled starting points copied from /cost/asset-tokenization-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, partnerships, "compliant". Not legal, tax or investment advice; we are not an investment adviser, broker-dealer, transfer agent, fund administrator, custodian or law firm. External facts are dated and sourced (file 06).
 -->
 
@@ -23,7 +23,7 @@ Company claims: approved "since 2022", "1,000+ projects", US focus, one project 
 
 > - **Who this is for:** general partners, CFOs, COOs, general counsel and investor relations leads at private equity and venture capital firms, the fund administrators that keep their registers, and platforms that offer feeder access to private funds.
 > - **The short version:** an LP interest is a restricted security in a fund that usually relies on an Investment Company Act exception, is usually taxed as a partnership, and can only change hands with the GP's consent. A token makes those rules checkable on every transfer. It does not make the interest liquid, and it can put the fund at risk if it lets interests move more freely than the fund documents allow.
-> - **What this page is not:** the general tokenization stack for any asset is on our [asset tokenization platform](/service/asset-tokenization-platform) page; tokenized money market funds and treasuries for asset managers are on [blockchain for financial services](/industries/blockchain-development-finance); senior and junior classes and their payment waterfalls are on [multi-tranche tokenization](/service/asset-tokenization-multi-tranche-architecture).
+> - **What this page is not:** the general tokenization stack for any asset is on our [asset tokenization platform](/services/asset-tokenization-platform) page; tokenized money market funds and treasuries for asset managers are on [blockchain for financial services](/industries/blockchain-development-finance); senior and junior classes and their payment waterfalls are on [multi-tranche tokenization](/services/asset-tokenization-multi-tranche-architecture).
 
 ---
 
@@ -278,7 +278,7 @@ Most of the work in a tokenized fund is not the token. It is the investor file b
 
 The January 2026 SEC staff statement describes two ways a token can relate to the official record: integrated into the master securityholder file, so that moving the token transfers the security, or not integrated, so that the off-chain register stays official and a token transfer is an instruction to update it. A feeder vehicle can start with the second model and move to the first when the administrator and counsel are ready. Under either model, one record is official and everybody knows which.
 
-Distributions follow the same discipline. The administrator calculates each distribution under the partnership agreement; the platform takes a record-date snapshot, pays in cash or stablecoin where the documents allow, and records each payment once. If you want the waterfall itself in code, the patterns are on our [multi-tranche tokenization](/service/asset-tokenization-multi-tranche-architecture) page; for most funds, the administrator's calculation stays the source and the contract records its result.
+Distributions follow the same discipline. The administrator calculates each distribution under the partnership agreement; the platform takes a record-date snapshot, pays in cash or stablecoin where the documents allow, and records each payment once. If you want the waterfall itself in code, the patterns are on our [multi-tranche tokenization](/services/asset-tokenization-multi-tranche-architecture) page; for most funds, the administrator's calculation stays the source and the contract records its result.
 
 ## Venture Capital Funds and SPVs: What Changes
 
@@ -288,7 +288,7 @@ Venture funds and single-deal SPVs raise three points that a buyout fund rarely 
 - **Many small vehicles.** A firm running a dozen SPVs needs one investor file and many registers. We build the investor record once and let each vehicle apply its own eligibility, holder cap and transfer budget.
 - **Plan assets and VCOCs.** A fund that holds plan assets becomes subject to ERISA unless an exception applies. One is the venture capital operating company, which must hold at least half its assets, at cost, in operating companies where it has management rights it actually uses (29 CFR 2510.3-101(d)). That is a counsel decision; the platform tracks benefit plan investors either way.
 
-Cap tables of the portfolio companies themselves are a separate project; see [ESOP tokenization](/service/employee-stock-option-tokenization-esop) for on-chain equity records inside a company.
+Cap tables of the portfolio companies themselves are a separate project; see [ESOP tokenization](/services/employee-stock-option-tokenization-esop) for on-chain equity records inside a company.
 
 ## Custody, Keys and the Adviser
 
@@ -344,7 +344,7 @@ How an engagement runs:
 3. **Build and integration:** contracts, register and reconciliation, onboarding and investor portal, and the links to the administrator, KYC provider, custodian and bank.
 4. **Testing:** a full fund year in a test environment: a first and second close, a transfer that would breach the holder cap, a transfer at death excluded from the budget, an investor whose accreditation lapses, a lost wallet and a distribution on a record date.
 5. **Launch:** contracts are independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** new vehicles, classes and rule changes go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new vehicles, classes and rule changes go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the contracts and admin keys, and the investor data throughout.
 
@@ -354,9 +354,9 @@ Our [asset tokenization cost guide](/cost/asset-tokenization-cost) lists a singl
 
 ## Related
 
-- [Asset tokenization platform](/service/asset-tokenization-platform) for the same stack across real estate, credit and other assets.
-- [Multi-tranche tokenization](/service/asset-tokenization-multi-tranche-architecture) for senior and junior classes and payment waterfalls in code.
-- [REIT tokenization](/service/blockchain-reit-tokenization) for tokenized shares of private and non-traded REITs.
+- [Asset tokenization platform](/services/asset-tokenization-platform) for the same stack across real estate, credit and other assets.
+- [Multi-tranche tokenization](/services/asset-tokenization-multi-tranche-architecture) for senior and junior classes and payment waterfalls in code.
+- [REIT tokenization](/services/blockchain-reit-tokenization) for tokenized shares of private and non-traded REITs.
 - [Blockchain for financial services](/industries/blockchain-development-finance) for tokenized funds, settlement and bank use cases.
 - [Asset tokenization legal structure](/process/asset-tokenization-legal-structure) for how the entity and the token fit together.
 - [Reg D vs Reg A+ vs Reg CF](/comparison/regulation-d-vs-regulation-a-plus-vs-cf) for the offering exemptions in general.

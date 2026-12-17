@@ -4,7 +4,7 @@
 
 | Element | Recommendation | Notes |
 |---|---|---|
-| **URL** | `https://clickmastersblockchaintechnologies.com/service/nft-development-company` | **Keep it as it is.** The slug already contains the exact primary keyword, and the page is indexed and internally linked. |
+| **URL** | `https://clickmastersblockchaintechnologies.com/services/nft-development-company` | **Keep it as it is.** The slug already contains the exact primary keyword, and the page is indexed and internally linked. |
 | **SEO title** (60 characters) | `NFT Development Company \| Custom NFT Services \| ClickMasters` | Primary keyword first, with "custom" and "services" as modifiers. |
 | Alternative title | `NFT Development Company & Services \| ClickMasters` | A/B option for testing in Search Console after 8–12 weeks. |
 | **Meta description** (151 characters) | `NFT development company building ERC-721/1155 contracts, minting sites, marketplaces and utility NFTs for tickets, loyalty and games. Book a free call.` | Covers the service range plus a CTA. No unverifiable claims. |
@@ -65,7 +65,7 @@ H1 NFT Development Company for Tokens That Do Something
 | NFT minting platform development | H3 | 1 |
 | NFT launchpad development | H3 | 1 |
 | enterprise NFT solutions | H3 | 1 |
-| NFT marketplace development | H2 overview, linked down to /service/nft-marketplace-smart-contract | 2. **Not in the title** (cannibalisation guardrail) |
+| NFT marketplace development | H2 overview, linked down to /services/nft-marketplace-smart-contract | 2. **Not in the title** (cannibalisation guardrail) |
 | Semantic terms | ERC-721, ERC-1155, ERC-2981, ERC-721A, soulbound, token URI, metadata, IPFS, pinning, Arweave, on-chain, allowlist, Merkle proof, reveal, VRF, auctions, offers, indexer, embedded wallets, gasless | Used naturally in their sections |
 
 ## 4. Featured snippet and AI overview targets

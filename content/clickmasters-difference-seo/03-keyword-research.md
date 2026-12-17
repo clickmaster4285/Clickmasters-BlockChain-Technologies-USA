@@ -25,9 +25,9 @@
 
 | Keyword | Reserved for | Planned URL |
 |---|---|---|
-| why choose ClickMasters; ClickMasters reviews; best blockchain development company USA | Why Choose ClickMasters | /service/why-choose-clickmasters |
-| blockchain development expertise; blockchain development capabilities | Our Expertise | /service/blockchain-expertise |
-| blockchain technology stack; blockchain tech stack; blockchain development tools and languages | Technology Advantage | /service/blockchain-technology-stack |
+| why choose ClickMasters; ClickMasters reviews; best blockchain development company USA | Why Choose ClickMasters | /services/why-choose-clickmasters |
+| blockchain development expertise; blockchain development capabilities | Our Expertise | /services/blockchain-expertise |
+| blockchain technology stack; blockchain tech stack; blockchain development tools and languages | Technology Advantage | /services/blockchain-technology-stack |
 
 ## 5. Owned elsewhere (do not target here)
 
@@ -39,4 +39,4 @@
 | best blockchain development tools | /listicles/best-blockchain-development-tools |
 | hire blockchain developers | /hire |
 | smart contract audit process | /process/smart-contract-audit-process |
-| blockchain advisory and security services | /service/blockchain-advisory-security |
+| blockchain advisory and security services | /services/blockchain-advisory-security |

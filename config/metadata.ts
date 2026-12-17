@@ -50,7 +50,7 @@ const TITLE_DANGLING =
   /\s+(?:and|or|for|the|of|in|to|with|a|an|on|at|by|from|vs\.?|while|which|that|where|when|how|why|&|—|–|-|:|\|)$/i;
 
 // Listing filter / pagination URLs, e.g. /tools/category/checklist,
-// /glossary/letter/a or /service/page/3.
+// /glossary/letter/a or /services/page/3.
 const LISTING_FILTER_PATH = /^\/[^/]+\/(?:category|letter|search|page)\/[^/]+/i;
 
 export function isListingFilterPath(path: string) {
@@ -184,7 +184,7 @@ const DESCRIPTION_OVERRIDES: Record<string, string> = {
   "/faqs/blockchain-development-consulting-enterprise":
     "Enterprise blockchain consulting: feasibility, platform selection, vendor evaluation and business cases. See deliverables and discuss your requirements.",
   // Handoff copy, trimmed to stay within 155 characters (audit fix, Dec 2026).
-  "/service/blockchain-consulting":
+  "/services/blockchain-consulting":
     "Evaluate blockchain feasibility, compare platforms and review vendors. See consulting deliverables and discuss enterprise requirements with ClickMasters.",
 };
 

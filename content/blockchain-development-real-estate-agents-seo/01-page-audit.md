@@ -1,6 +1,6 @@
 # 01 — Page Audit
 
-**Audited:** 8 December 2026, from source (`data/services.ts`, `config/*`, `lib/related-links.ts` pools) and a first request to the local dev server. The configured address (http://192.168.88.38:3000) serves an unrelated app. A Next.js dev server for this repo was already running on port 3011 (PID 25332, started 15:34 by another session); Next 16 refuses a second dev server in the same directory, so ports 3011 and 3012 could not be started by this package. The first request to `/service/blockchain-development-real-estate-agents` on 3011 returned 200 (body not kept); every later `/service/*` and `/industries/*` request returned 500 ("Failed to generate static paths … Jest worker encountered 2 child process exceptions"; the process held about 10 GB). The legacy render below is therefore described from source and from the legacy template that every unregistered service page uses (see the banks package 01 for that template's blocks).
+**Audited:** 8 December 2026, from source (`data/services.ts`, `config/*`, `lib/related-links.ts` pools) and a first request to the local dev server. The configured address (http://192.168.88.38:3000) serves an unrelated app. A Next.js dev server for this repo was already running on port 3011 (PID 25332, started 15:34 by another session); Next 16 refuses a second dev server in the same directory, so ports 3011 and 3012 could not be started by this package. The first request to `/services/blockchain-development-real-estate-agents` on 3011 returned 200 (body not kept); every later `/services/*` and `/industries/*` request returned 500 ("Failed to generate static paths … Jest worker encountered 2 child process exceptions"; the process held about 10 GB). The legacy render below is therefore described from source and from the legacy template that every unregistered service page uses (see the banks package 01 for that template's blocks).
 
 ## Before
 
@@ -15,7 +15,7 @@
 | Sources | None linked |
 | Schema | Legacy `schema: ["Service", "FAQPage", "BreadcrumbList"]` declared; the legacy template emits Service and BreadcrumbList (banks package 01 found no FAQPage on the same template) |
 | `internalLinks` (unrendered) | `/real-estate-tokenization-platform/`, `/blockchain-real-estate-title/` (no such page), `/enterprise-blockchain-solutions/`, all in the old URL format |
-| Inbound links | No hand-written link from any registered page. Generated only: `/service` listing pages and related-card pools in `lib/related-links.ts` (the real estate industry package 01 ~63 recorded this URL among the template links on the old real estate page) |
+| Inbound links | No hand-written link from any registered page. Generated only: `/services` listing pages and related-card pools in `lib/related-links.ts` (the real estate industry package 01 ~63 recorded this URL among the template links on the old real estate page) |
 | Nav | No nav item |
 
 ## Errors in the legacy copy

@@ -2,7 +2,7 @@
   "key": "blockchain-medical-device-manufacturer",
   "source": "blockchain-medical-device-manufacturer-seo/11-page-content.md",
   "h1": "Blockchain for Medical Device Manufacturers: UDI, Quality Records and Recall Traceability",
-  "path": "/service/blockchain-medical-device-manufacturer",
+  "path": "/services/blockchain-medical-device-manufacturer",
   "navLabel": "Blockchain for Medical Device Manufacturers",
   "kicker": "Medical Device Manufacturers",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

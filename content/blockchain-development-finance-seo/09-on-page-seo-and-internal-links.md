@@ -67,26 +67,26 @@ All destinations are in the live sitemap (`site-urls.txt`, 521 paths) and return
 | # | Destination | Anchor text | Section | Rationale | HTTP |
 |---|---|---|---|---|---|
 | 1 | /industries/blockchain-development-fintech | blockchain development for fintech companies | H2 1 intro; FAQ 12 ("fintech blockchain development") | Routes consumer/startup intent; resolves overlap | 200 |
-| 2 | /service/asset-tokenization-platform | asset tokenization platform development | H3 Tokenized funds | Owner of tokenization platform term | 200 |
-| 3 | /service/crypto-payment-gateway-development | crypto payment gateway development | H3 Wholesale settlement | Owner of merchant/B2B acceptance | 200 |
-| 4 | /service/private-credit-tokenization | private credit tokenization | H3 Private credit | Depth page | 200 |
-| 5 | /service/hyperledger-fabric-network-setup | Hyperledger Fabric network setup | H3 Reconciliation | Permissioned network build | 200 |
-| 6 | /service/defi-development-company | DeFi development | H3 On-chain liquidity | Owner of DeFi term | 200 |
+| 2 | /services/asset-tokenization-platform | asset tokenization platform development | H3 Tokenized funds | Owner of tokenization platform term | 200 |
+| 3 | /services/crypto-payment-gateway-development | crypto payment gateway development | H3 Wholesale settlement | Owner of merchant/B2B acceptance | 200 |
+| 4 | /services/private-credit-tokenization | private credit tokenization | H3 Private credit | Depth page | 200 |
+| 5 | /services/hyperledger-fabric-network-setup | Hyperledger Fabric network setup | H3 Reconciliation | Permissioned network build | 200 |
+| 6 | /services/defi-development-company | DeFi development | H3 On-chain liquidity | Owner of DeFi term | 200 |
 | 7 | /case-studies/case-study-blockchain-settlement-financial-services | illustrative cross-border settlement scenario | After use cases | Worked example, labelled illustrative | 200 |
 | 8 | /comparison/public-vs-private-blockchain-enterprise | public vs private blockchain comparison for enterprises | Platform H2 | Decision support | 200 |
-| 9 | /service/crypto-exchange-kyc-aml | KYC and AML compliance builds | Regulatory H2 | Compliance component depth | 200 |
+| 9 | /services/crypto-exchange-kyc-aml | KYC and AML compliance builds | Regulatory H2 | Compliance component depth | 200 |
 | 10 | /process/smart-contract-audit-process | smart contract audit process | LEDGER stage R; FAQ 11 | Security process evidence | 200 |
 | 11 | /cost/enterprise-blockchain-cost | enterprise blockchain cost guide | Cost H2; FAQ 1 | Budget detail | 200 |
 | 12 | /cost/asset-tokenization-cost | asset tokenization cost guide | Cost H2; Related services | Budget detail | 200 |
-| 13 | /service/blockchain-consulting-banks | blockchain consulting for banks | Related services; FAQ 12 | Bank strategy owner | 200 |
-| 14 | /service/enterprise-blockchain-banking | enterprise blockchain for banking | Related services | Bank network owner | 200 |
+| 13 | /services/blockchain-consulting-banks | blockchain consulting for banks | Related services; FAQ 12 | Bank strategy owner | 200 |
+| 14 | /services/enterprise-blockchain-banking | enterprise blockchain for banking | Related services | Bank network owner | 200 |
 | 15 | /contact | contact our team | FAQ 12 | Conversion | 200 |
 
-15 unique internal links; anchors are descriptive and mostly partial-match. The industry index (`/industries`, 200) is linked by the breadcrumb and site navigation, so no body link is needed. The template's RelatedLinks block also links `/service/blockchain-development-finance`; remove that link if the 301 in file 05 is applied.
+15 unique internal links; anchors are descriptive and mostly partial-match. The industry index (`/industries`, 200) is linked by the breadcrumb and site navigation, so no body link is needed. The template's RelatedLinks block also links `/services/blockchain-development-finance`; remove that link if the 301 in file 05 is applied.
 
 External citations in the body (10): J.P. Morgan Kinexys, FX News Group (Broadridge), rwa.xyz, SEC DTC letter, BIS Agorá, Global Trade Review, iTnews, SEC T+1 release, OCC NR 2025-16, OCC NR 2026-92. Status on 3 Dec 2026: 7 returned 200 to curl; sec.gov (2) and fxnewsgroup.com returned 403 to automated requests (normal bot blocking; pages exist per search index). Replace the FX News Group link with Broadridge's own release when available.
 
-URLs considered and **not** used: `/service/blockchain-development-finance` (cannibalising page, see file 05), `/case-studies/case-study-cross-border-payment-blockchain` (second illustrative case; one is enough), `/news/us-stablecoin-legislation` (not reviewed for currency).
+URLs considered and **not** used: `/services/blockchain-development-finance` (cannibalising page, see file 05), `/case-studies/case-study-cross-border-payment-blockchain` (second illustrative case; one is enough), `/news/us-stablecoin-legislation` (not reviewed for currency).
 
 ## 6. Inbound links to add on other pages
 
@@ -94,10 +94,10 @@ URLs considered and **not** used: `/service/blockchain-development-finance` (can
 |---|---|---|
 | /industries/blockchain-development-fintech | blockchain development for banks and asset managers | Intro or FAQ, to route institutional visitors |
 | /services/enterprise-blockchain-solutions | blockchain development for financial services | "Enterprise Blockchain Use Cases by Industry" section |
-| /service/blockchain-development-services | financial services blockchain development | "Blockchain Applications by Industry" section |
-| /service/asset-tokenization-platform | tokenized funds for asset managers and banks | Asset-classes section |
-| /service/blockchain-consulting-banks | financial services blockchain development | Engagement model, Phase 2 |
-| /service/enterprise-blockchain-banking | blockchain development for financial services | Intro |
+| /services/blockchain-development-services | financial services blockchain development | "Blockchain Applications by Industry" section |
+| /services/asset-tokenization-platform | tokenized funds for asset managers and banks | Asset-classes section |
+| /services/blockchain-consulting-banks | financial services blockchain development | Engagement model, Phase 2 |
+| /services/enterprise-blockchain-banking | blockchain development for financial services | Intro |
 | /cost/enterprise-blockchain-cost | financial services blockchain projects | Use-case cost table row |
 
 ## 7. Schema

@@ -32,7 +32,7 @@ No rankings, indexing or traffic outcomes are promised. Results depend on the si
 |---|---|
 | "Most of the networks we're asked to build are permissioned consortium networks" implied unverified delivery history | Reworded to a market statement: "most multi-company use cases call for…" |
 | "Guarantee that each business event is written exactly once" overstated what queues provide | Reworded: queues plus idempotent design "prevent a business event from being lost or recorded twice" |
-| Parent hub page wasn't linked | Added a link to /service/blockchain-development-services in the services intro |
+| Parent hub page wasn't linked | Added a link to /services/blockchain-development-services in the services intro |
 | Same anchor used twice for the cost guide | FAQ anchor changed to "breakdown of enterprise blockchain costs" |
 | Corda risked appearing as a confirmed service | Paragraph framed as advisory, with a CONFIRM note. Corda is not in the services list or schema. |
 | The current page recommends Besu with IBFT | New copy recommends QBFT, per Besu docs |

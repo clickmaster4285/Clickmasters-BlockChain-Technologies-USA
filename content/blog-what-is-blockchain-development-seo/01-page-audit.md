@@ -9,7 +9,7 @@
 | `/blogs` | **404.** No blog route exists in `app/` (folders: about, case-studies, comparison, cost, faqs, glossary, hire, howto, industries, listicles, locations, news, partners, portfolio, process, resources, service, solution, technologies, templates, tools) |
 | `/blogs/what-is-blockchain-development` | 404. A separate `/blogs` route with its own UI is being built by the site owner; this package supplies content, images and registration only |
 | Any page owning "what is blockchain development" | **None.** Grep of `data/`, `app/`, `config/` for the phrase: 0 hits |
-| Closest existing pages | `/technologies/what-is-blockchain` (owns "what is blockchain"; data/technology.js, dated 2025-06-23); `/service/blockchain-development-services` (commercial); `/process` (lifecycle); `/cost/blockchain-development-cost` (cost); `/resources/blockchain-developer-learning-path` (career learning); `/news/blockchain-development-pricing-faq` (pricing FAQ) |
+| Closest existing pages | `/technologies/what-is-blockchain` (owns "what is blockchain"; data/technology.js, dated 2025-06-23); `/services/blockchain-development-services` (commercial); `/process` (lifecycle); `/cost/blockchain-development-cost` (cost); `/resources/blockchain-developer-learning-path` (career learning); `/news/blockchain-development-pricing-faq` (pricing FAQ) |
 | Pages that expected this post | 17 industry/segment packages target "what is blockchain development for <industry>" in their 09 files (see file 09 §6). With no unmodified definition page, the site had no hub for the head term those variants hang off |
 
 ## 2. Gap

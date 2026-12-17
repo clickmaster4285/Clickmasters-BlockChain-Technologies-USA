@@ -1,6 +1,6 @@
 # GameFi Development Company (core service page, Digital Assets cluster): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/gamefi-development-company (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/gamefi-development-company (URL unchanged)
 **Prepared:** 8 December 2026
 **Status:** registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides added) and built (16 sections, 11 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). Render-checked on the local dev server with 5 original images. Not committed or deployed.
 
@@ -12,7 +12,7 @@
 | `02-competitor-research.md` | 4 queries; competitor types scored (typical ≈ 45, best ≈ 55); gaps |
 | `03-keyword-research.md` | Primary "GameFi development company"; must-not-target list |
 | `04-audience-and-search-intent.md` | Segments; commercial intent with investigational sub-questions |
-| `05-cannibalization-audit.md` | 16 related pages; keep-and-differentiate from the gaming industry page; **301 `/service/hire-gamefi-developer` → `/hire/hire-gamefi-developer`**; merge economy-design into sustainable P2E when upgraded; issues on other pages |
+| `05-cannibalization-audit.md` | 16 related pages; keep-and-differentiate from the gaming industry page; **301 `/services/hire-gamefi-developer` → `/hire/hire-gamefi-developer`**; merge economy-design into sustainable P2E when upgraded; issues on other pages |
 | `06-fact-check-and-evidence.md` | 38 facts with status; claims not used; excluded company claims |
 | `07-content-strategy.md` | Positioning, split with the industry page, outline |
 | **`08-recommended-page-draft.md`** | **Metadata, owner-confirm items, plus a body identical to file 11** |

@@ -4,7 +4,7 @@ Metadata and body are identical to `11-page-content.md` (the build source). Edit
 
 - **SEO title:** Real Estate Tokenization Platform Development | Clickmasters
 - **Meta description:** Real estate tokenization platform development: property SPV tokens, ERC-3643 transfer rules, investor onboarding, rent payouts, registers and exits.
-- **URL:** /service/real-estate-tokenization-platform
+- **URL:** /services/real-estate-tokenization-platform
 - **[CONFIRM] items:** none in the page. Owner confirmations are listed in file 10 §3.
 
 ---
@@ -12,13 +12,13 @@ Metadata and body are identical to `11-page-content.md` (the build source). Edit
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: service depth page under /service/asset-tokenization-platform (no nav item; not a pillar child)
+Page type: service depth page under /services/asset-tokenization-platform (no nav item; not a pillar child)
 SEO title: Real Estate Tokenization Platform Development | Clickmasters
 Meta description: Real estate tokenization platform development: property SPV tokens, ERC-3643 transfer rules, investor onboarding, rent payouts, registers and exits.
-URL: /service/real-estate-tokenization-platform
+URL: /services/real-estate-tokenization-platform
 Breadcrumb: Home › Services › Real Estate Tokenization Platform
 Primary keyword: real estate tokenization platform (secondary: real estate tokenization platform development, build a real estate tokenization platform, property tokenization platform, real estate tokenization software, tokenized rent distribution, ERC-3643 real estate token)
-Not targeted (owned elsewhere): "asset tokenization platform" (/service/asset-tokenization-platform, pillar), "real estate tokenization" as a what-is / is-it-legal query and "blockchain for real estate" (/industries/blockchain-development-real-estate), "how to tokenize real estate" (/howto/how-to-tokenize-real-estate), "asset tokenization cost" / "real estate tokenization cost" (/cost/asset-tokenization-cost), "Reg D vs Reg A+ vs Reg CF" (/comparison/regulation-d-vs-regulation-a-plus-vs-cf), "asset tokenization legal structure" (/process/asset-tokenization-legal-structure), "REIT tokenization" (/service/blockchain-reit-tokenization), "real estate crowdfunding" (/service/blockchain-real-estate-crowdfunding), "multi-tranche tokenization" (/service/asset-tokenization-multi-tranche-architecture), "hire security token developer" (/hire/hire-security-token-developer), "real estate blockchain use cases" (/listicles/best-blockchain-use-cases-real-estate), "proptech blockchain" (/industries/blockchain-development-proptech).
+Not targeted (owned elsewhere): "asset tokenization platform" (/services/asset-tokenization-platform, pillar), "real estate tokenization" as a what-is / is-it-legal query and "blockchain for real estate" (/industries/blockchain-development-real-estate), "how to tokenize real estate" (/howto/how-to-tokenize-real-estate), "asset tokenization cost" / "real estate tokenization cost" (/cost/asset-tokenization-cost), "Reg D vs Reg A+ vs Reg CF" (/comparison/regulation-d-vs-regulation-a-plus-vs-cf), "asset tokenization legal structure" (/process/asset-tokenization-legal-structure), "REIT tokenization" (/services/blockchain-reit-tokenization), "real estate crowdfunding" (/services/blockchain-real-estate-crowdfunding), "multi-tranche tokenization" (/services/asset-tokenization-multi-tranche-architecture), "hire security token developer" (/hire/hire-security-token-developer), "real estate blockchain use cases" (/listicles/best-blockchain-use-cases-real-estate), "proptech blockchain" (/industries/blockchain-development-proptech).
 No [CONFIRM] items are in this file. Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/accounts, independent audit of a frozen commit before launch, four ways to work; Cooley LLP, Fireblocks, Trail of Bits, Certora and OpenZeppelin partnerships (real, /partners). Not used: client names, prices, timelines, SLAs, 24/7, uptime, awards, NDA, fixed price. Not legal, tax or investment advice; we are not a broker-dealer, transfer agent or law firm. External facts are dated and sourced (file 06).
 -->
 
@@ -54,7 +54,7 @@ Every property offering goes through the same lifecycle, and each stage is a par
 | **Secondary transfers** | Peer transfers within the rules, or connectivity to a licensed trading venue | A broker-dealer operating an alternative trading system |
 | **Exit** | Sale or refinancing, final distribution, token redemption and burn, entity wind-down | Sponsor and counsel |
 
-Many tutorials show a single Solidity contract that takes payment and mints tokens in the same call. A production platform is mostly the modules around that contract. The [asset tokenization platform](/service/asset-tokenization-platform) page covers the same stack across funds, private credit and commodities; this page covers what changes when the asset is a building.
+Many tutorials show a single Solidity contract that takes payment and mints tokens in the same call. A production platform is mostly the modules around that contract. The [asset tokenization platform](/services/asset-tokenization-platform) page covers the same stack across funds, private credit and commodities; this page covers what changes when the asset is a building.
 
 ## What Changed in 2025 and 2026
 
@@ -83,7 +83,7 @@ The legal structure is chosen by your counsel, usually with your tax adviser. Ea
 | **LLC per property** | Membership interests in the LLC, represented by tokens | A separate token, document set, register and distribution account per property; holder caps if the LLC is taxed as a partnership |
 | **Series LLC** (where state law allows, for example [Delaware](https://delcode.delaware.gov/title6/c018/sc02/index.html)) | Interests in one series per property under one parent LLC | Series-level segregation of tokens, cash and records, so one property's costs never reach another's investors |
 | **Delaware statutory trust (DST)** | Beneficial interests in a trust, often bought with proceeds from a Section 1031 exchange | IRS [Revenue Ruling 2004-86](https://home.treasury.gov/system/files/136/archive-documents/rr0486.pdf) limits what the trustee can do, including taking new capital after the offering closes. Supply must be fixed at closing, and the admin panel must not offer actions the trust cannot take |
-| **REIT or fund** | Shares or units in a vehicle that holds many properties | Fund-level NAV, dealing cycles and redemptions rather than one property's cash flow. See [REIT tokenization](/service/blockchain-reit-tokenization) and [multi-tranche tokenization contracts](/service/asset-tokenization-multi-tranche-architecture) |
+| **REIT or fund** | Shares or units in a vehicle that holds many properties | Fund-level NAV, dealing cycles and redemptions rather than one property's cash flow. See [REIT tokenization](/services/blockchain-reit-tokenization) and [multi-tranche tokenization contracts](/services/asset-tokenization-multi-tranche-architecture) |
 
 Two holder-count limits come up in almost every property platform, and the previous version of this page mixed them up:
 
@@ -191,16 +191,16 @@ How an engagement runs:
 3. **Build:** contracts, investor and admin portals, onboarding integrations, register, distribution engine and reporting.
 4. **Testing:** rule tests, reconciliation tests and a full dry run of one property from subscription to exit.
 5. **Audit and launch:** independent audit of a frozen commit, then deployment with keys held by you.
-6. **After launch:** new properties, rule changes and regulatory updates; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new properties, rule changes and regulatory updates; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the contracts, the admin keys and the vendor accounts throughout. For budget ranges by scope, see the [asset tokenization cost](/cost/asset-tokenization-cost) guide.
 
 ## Related
 
-- [Asset tokenization platform development](/service/asset-tokenization-platform) for the full multi-asset stack.
+- [Asset tokenization platform development](/services/asset-tokenization-platform) for the full multi-asset stack.
 - [Blockchain development for real estate](/industries/blockchain-development-real-estate) for title, closings and legal background.
 - [How to tokenize real estate](/howto/how-to-tokenize-real-estate) for the sponsor's step-by-step view.
-- [REIT tokenization](/service/blockchain-reit-tokenization) and [real estate crowdfunding on blockchain](/service/blockchain-real-estate-crowdfunding) for those structures.
+- [REIT tokenization](/services/blockchain-reit-tokenization) and [real estate crowdfunding on blockchain](/services/blockchain-real-estate-crowdfunding) for those structures.
 - [Hire a security token developer](/hire/hire-security-token-developer) if you need engineers for an in-house team.
 - [Illustrative real estate tokenization case](/case-studies/case-study-real-estate-tokenization) for a worked scenario.
 

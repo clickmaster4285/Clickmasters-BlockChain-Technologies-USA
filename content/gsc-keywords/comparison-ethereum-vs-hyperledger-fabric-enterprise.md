@@ -81,7 +81,7 @@ Score each line for your project. If most ticks land in one column, the Hyperled
 | Every participant must hold a verified identity | ✓ | |
 | Small internal team, limited ops capacity | | ✓ |
 
-If the columns split evenly, look at private Ethereum on Besu, which keeps Solidity and EVM tooling while running permissioned. Our [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) and [enterprise blockchain solutions](/services/enterprise-blockchain-solutions) teams scope both routes, and the platform-neutral [overview of Ethereum vs Hyperledger](/comparison/ethereum-vs-hyperledger) explains how the project families relate.
+If the columns split evenly, look at private Ethereum on Besu, which keeps Solidity and EVM tooling while running permissioned. Our [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) and [enterprise blockchain solutions](/services/enterprise-blockchain-solutions) teams scope both routes, and the platform-neutral [overview of Ethereum vs Hyperledger](/comparison/ethereum-vs-hyperledger) explains how the project families relate.
 
 ## FAQ
 

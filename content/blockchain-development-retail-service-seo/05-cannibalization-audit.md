@@ -1,6 +1,6 @@
 # 05 — Cannibalization Audit
 
-**Checked:** 8 December 2026 by repo grep (no live crawl) over `app`, `components`, `lib`, `data` (excluding generated `data/content-pages/*.json`), `config`, `content/gsc-keywords` and every `source:` markdown file in `scripts/content-pages/pages.mjs`, for `/service/blockchain-development-retail` followed by `"`, `'`, `)`, `#`, `?` or line end. Compared against `content/blockchain-development-retail-seo/11-page-content.md`.
+**Checked:** 8 December 2026 by repo grep (no live crawl) over `app`, `components`, `lib`, `data` (excluding generated `data/content-pages/*.json`), `config`, `content/gsc-keywords` and every `source:` markdown file in `scripts/content-pages/pages.mjs`, for `/services/blockchain-development-retail` followed by `"`, `'`, `)`, `#`, `?` or line end. Compared against `content/blockchain-development-retail-seo/11-page-content.md`.
 
 ## 1. Decision: not distinct. 301 to the retail industry page
 
@@ -9,27 +9,27 @@
 3. **Legacy-only content is unsourced "documented" figures** (340%, 78%, 31%, ~35%, 0.5% vs 2.9%) and absolute claims ("zero chargeback fraud", "a counterfeit cannot have a matching record") that the industry page explicitly corrects.
 4. **Inbound equity is internal and small**: one self-link from the industry page, a title override, the generated listing and related cards.
 
-**Decision:** 301 `/service/blockchain-development-retail` → `/industries/blockchain-development-retail`.
+**Decision:** 301 `/services/blockchain-development-retail` → `/industries/blockchain-development-retail`.
 
 ## 2. Related pages
 
 | Page | Overlap | Resolution |
 |---|---|---|
 | `/industries/blockchain-development-retail` (registered; nav "Retail"; homepage audience card) | Total | **Redirect target.** Links to this URL from "Related Services for Retail Teams" (§3 row 1) |
-| `/service/crypto-payment-gateway-development` (registered) | Low–medium: checkout | Keep; industry page links it. Its planning file 05 (~23, ~40, ~51) mentions this URL |
+| `/services/crypto-payment-gateway-development` (registered) | Low–medium: checkout | Keep; industry page links it. Its planning file 05 (~23, ~40, ~51) mentions this URL |
 | `/industries/blockchain-for-small-business` | Low: small retailers starting with payments | Keep |
 | `/industries/blockchain-development-supply-chain` | Low: multi-tier traceability | Keep |
 | `/howto/how-to-build-blockchain-loyalty-program` | Low: how-to intent | Keep |
 
-## 3. Inbound links to `/service/blockchain-development-retail`
+## 3. Inbound links to `/services/blockchain-development-retail`
 
 | # | Source | Line | Anchor / form | Replacement |
 |---|---|---|---|---|
 | 1 | `content/blockchain-development-retail-seo/11-page-content.md` (industry page itself) | ~250 | "Retail blockchain services overview" | Self-link after redirect: **remove the item**; rebuild |
 | 2 | `data/industries.js` (legacy retail entry, same bullet) | ~5433 | "Retail blockchain services overview" | **Remove the item** |
 | 3 | `data/content-pages/blockchain-development-retail.json` | generated | same bullet | Rebuild |
-| 4 | `config/title-overrides-2026.ts` | ~471 | key `"/service/blockchain-development-retail"` | **Remove the override** (dead once redirected) |
-| 5 | `/service` listing and paginated pages | generated from `data/services.ts` | — | Disappears when the entry is retired |
+| 4 | `config/title-overrides-2026.ts` | ~471 | key `"/services/blockchain-development-retail"` | **Remove the override** (dead once redirected) |
+| 5 | `/services` listing and paginated pages | generated from `data/services.ts` | — | Disappears when the entry is retired |
 | 6 | Related-card blocks | `lib/related-links.ts` over `data/services.ts` | card | Disappears when the entry is retired |
 
 No old-format `/blockchain-development-retail/` links in `data/services.ts` or `data/industries.js`. Not referenced in `config/description-overrides.ts`, nav, footer, `content/gsc-keywords` or other registered source markdown.
@@ -41,8 +41,8 @@ Planning docs only (note, no action required): `content/blockchain-development-r
 | Keyword | Owner |
 |---|---|
 | blockchain development for retail; blockchain for retail; retail blockchain solutions/services; blockchain product authentication (retail); blockchain loyalty program (commercial); accept crypto in store | `/industries/blockchain-development-retail` |
-| crypto payment gateway development | `/service/crypto-payment-gateway-development` |
-| `/service/blockchain-development-retail` | **None — redirect** |
+| crypto payment gateway development | `/services/crypto-payment-gateway-development` |
+| `/services/blockchain-development-retail` | **None — redirect** |
 
 ## 5. Content gaps
 

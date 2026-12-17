@@ -87,22 +87,6 @@ const nextConfig = {
       ],
     };
   },
-  async redirects() {
-    return [
-      {
-        source: "/services",
-        destination: "/service",
-        permanent: true,
-      },
-      {
-        // Service pages moved to /services/<slug> are served there instead
-        // (lib/moved-service-urls.ts); the old /service/<slug> URL 301s to them.
-        source: "/services/:slug((?!enterprise-blockchain-solutions$)[^/]+)",
-        destination: "/service/:slug",
-        permanent: true,
-      },
-    ];
-  },
   images: {
     remotePatterns: [
       {

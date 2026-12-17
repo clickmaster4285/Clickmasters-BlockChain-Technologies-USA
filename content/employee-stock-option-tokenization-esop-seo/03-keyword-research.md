@@ -25,16 +25,16 @@ What is ESOP tokenization? · Is an ESOP the same as an employee stock option pl
 
 | Keyword | Owner |
 |---|---|
-| asset tokenization platform / company / services | `/service/asset-tokenization-platform` (pillar; links here) |
+| asset tokenization platform / company / services | `/services/asset-tokenization-platform` (pillar; links here) |
 | asset tokenization cost | `/cost/asset-tokenization-cost` (starting points repeated and linked) |
 | asset tokenization legal structure, SPV, Reg D / Reg A+ structuring | `/process/asset-tokenization-legal-structure` |
-| multi-tranche tokenization, waterfalls | `/service/asset-tokenization-multi-tranche-architecture` |
+| multi-tranche tokenization, waterfalls | `/services/asset-tokenization-multi-tranche-architecture` |
 | how to launch a token, tokenomics, team/investor vesting at TGE | `/howto/how-to-launch-a-token` |
-| token vesting attack vectors, vesting contract security | `/service/defi-vesting-attack-vectors` |
+| token vesting attack vectors, vesting contract security | `/services/defi-vesting-attack-vectors` |
 | blockchain for HR, stablecoin payroll, contractor payouts | `/industries/blockchain-development-hr` |
-| blockchain for private equity / VC, fund and portfolio cap tables | `/service/blockchain-private-equity-venture-capital` (legacy; not linked) |
-| blockchain development for startups | `/service/blockchain-development-startups` |
-| real estate tokenization | `/service/real-estate-tokenization-platform` |
+| blockchain for private equity / VC, fund and portfolio cap tables | `/services/blockchain-private-equity-venture-capital` (legacy; not linked) |
+| blockchain development for startups | `/services/blockchain-development-startups` |
+| real estate tokenization | `/services/real-estate-tokenization-platform` |
 | ERISA employee stock ownership plans (retirement trusts) | Not targeted anywhere; explicitly out of scope |
 
 "Token vesting" alone is not used as a head term; the page uses "employee token grants" and "token vesting for employees" so it does not compete with the launch and security pages.

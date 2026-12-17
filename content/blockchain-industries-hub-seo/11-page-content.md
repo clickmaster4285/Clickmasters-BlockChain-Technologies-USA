@@ -51,7 +51,7 @@ Status reflects what the industry guides found in production as of December 2026
 | HR | Work-history verification, contractor payouts | Early or mixed | FCRA, worker classification | [HR](/industries/blockchain-development-hr) |
 | PropTech | Lease records, deposits, building data | Early or mixed | Landlord-tenant law, fair housing | [PropTech](/industries/blockchain-development-proptech) |
 
-If your organization is defined more by its size or model than its sector, for example a startup, a bank or a DeFi team, see [blockchain development by business type](/service/blockchain-development-for-businesses).
+If your organization is defined more by its size or model than its sector, for example a startup, a bank or a DeFi team, see [blockchain development by business type](/services/blockchain-development-for-businesses).
 
 ## The Six Core Industries
 
@@ -63,7 +63,7 @@ Property is where tokenization has moved from talk to regulated pilots. Dubai La
 
 ### Healthcare
 
-Healthcare has more pilots than production networks. The systems that lasted, such as MediLedger in the pharmaceutical supply chain, attached to costs companies already carry, and the National Association of Boards of Pharmacy acquired MediLedger's product verification system for drug-supply-chain compliance ([NABP](https://nabp.pharmacy/news/news-releases/nabp-acquires-patient-safety-tool-from-chronicled-inc/), June 2023). Patient data stays off-chain; the ledger holds consent and access records. See [blockchain development for healthcare](/industries/blockchain-development-healthcare) for consent registries, trial data integrity and HIPAA design, and our page on [blockchain for healthcare data exchange](/service/healthcare-data-exchange-blockchain) for how a consent and audit layer sits beside FHIR and TEFCA.
+Healthcare has more pilots than production networks. The systems that lasted, such as MediLedger in the pharmaceutical supply chain, attached to costs companies already carry, and the National Association of Boards of Pharmacy acquired MediLedger's product verification system for drug-supply-chain compliance ([NABP](https://nabp.pharmacy/news/news-releases/nabp-acquires-patient-safety-tool-from-chronicled-inc/), June 2023). Patient data stays off-chain; the ledger holds consent and access records. See [blockchain development for healthcare](/industries/blockchain-development-healthcare) for consent registries, trial data integrity and HIPAA design, and our page on [blockchain for healthcare data exchange](/services/healthcare-data-exchange-blockchain) for how a consent and audit layer sits beside FHIR and TEFCA.
 
 ### Gaming
 
@@ -146,10 +146,10 @@ Our [blockchain development process](/process) sets out each phase and its exit 
 
 ## Related Services and Guides
 
-- [Blockchain development for businesses](/service/blockchain-development-for-businesses): starting points by business type
+- [Blockchain development for businesses](/services/blockchain-development-for-businesses): starting points by business type
 - [Blockchain solutions by use case](/solution): find the solution by business need
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions): permissioned networks for companies and partners
-- [Blockchain engineering](/service/blockchain-engineering): every engineering track in one overview
+- [Blockchain engineering](/services/blockchain-engineering): every engineering track in one overview
 - [Blockchain case studies](/case-studies): projects by industry and outcome
 - [How blockchain is transforming industries](/blogs/how-blockchain-is-transforming-industries): sector-by-sector analysis
 

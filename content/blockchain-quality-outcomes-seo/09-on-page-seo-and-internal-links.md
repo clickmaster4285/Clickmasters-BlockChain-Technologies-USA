@@ -7,7 +7,7 @@
 | SEO title | Blockchain Development Quality and Outcomes \| Clickmasters | 58 |
 | Meta description | Blockchain development quality you can measure: quality gates from design to launch, the outcome metrics to track, and what support looks like after go-live. | 157 |
 | H1 | Blockchain Development Quality and Outcomes: What Good Looks Like and How to Measure It | 87 |
-| URL | /service/blockchain-quality-outcomes | — |
+| URL | /services/blockchain-quality-outcomes | — |
 | Breadcrumb | Home › Services › Blockchain Quality and Outcomes | — |
 | Kicker / navLabel | Why ClickMasters / Blockchain Quality and Outcomes | — |
 | OG image | /images/blockchain-quality-outcomes/og-blockchain-quality-outcomes.webp | 1200×630 |
@@ -27,14 +27,14 @@ No heading uses a keyword reserved for the inner pages (file 05).
 |---|---|---|
 | **Quality & Outcomes** (heading) | **/service/blockchain-quality-outcomes** | — |
 | Security & Quality Standards | /tools/smart-contract-security-checklist (live) | table + H3 body: "smart contract security checklist" |
-| Client Benefits | /#benefits → later /service/blockchain-development-benefits | table: "Client benefits" |
-| Post-Launch Support | /#process → later /service/blockchain-post-launch-support | table: "Post-launch support" |
+| Client Benefits | /#benefits → later /services/blockchain-development-benefits | table: "Client benefits" |
+| Post-Launch Support | /#process → later /services/blockchain-post-launch-support | table: "Post-launch support" |
 
 **Navigation:** `nav-config.ts` "Quality & Outcomes" group now has `href`.
 
 ## 4. Internal links (14 targets, 12 unique paths, all 200)
 
-/contact; /tools/smart-contract-security-checklist; /#benefits; /#process; /service/blockchain-qa-testing-strategy; /process/smart-contract-audit-process; /process; /service/blockchain-project-planning; /service/blockchain-advisory-security; /case-studies; /example-engagements; /service/clickmasters-difference; /service/blockchain-engineering.
+/contact; /tools/smart-contract-security-checklist; /#benefits; /#process; /services/blockchain-qa-testing-strategy; /process/smart-contract-audit-process; /process; /services/blockchain-project-planning; /services/blockchain-advisory-security; /case-studies; /example-engagements; /services/clickmasters-difference; /services/blockchain-engineering.
 
 **Inbound added:** Related sections of all six sibling pillars (Our Difference, engineering, Web3, advisory, planning, businesses), checked live.
 

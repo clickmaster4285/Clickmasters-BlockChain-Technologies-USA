@@ -66,22 +66,22 @@ const principles = [
 const serviceAreas = [
   {
     label: "Smart contract development",
-    href: "/service/smart-contract-development",
+    href: "/services/smart-contract-development",
     desc: "Contracts with explicit roles, upgrade controls and test coverage for asset-handling logic.",
   },
   {
     label: "DeFi development",
-    href: "/service/defi-development-company",
+    href: "/services/defi-development-company",
     desc: "Lending, AMM, staking and yield protocols, including oracle and liquidation design.",
   },
   {
     label: "Asset tokenization platforms",
-    href: "/service/asset-tokenization-platform",
+    href: "/services/asset-tokenization-platform",
     desc: "Transfer-restricted tokens, investor onboarding and the reporting regulated offerings need.",
   },
   {
     label: "Crypto wallet development",
-    href: "/service/crypto-wallet-development",
+    href: "/services/crypto-wallet-development",
     desc: "Custodial, non-custodial and smart-account wallets with deliberate key-management choices.",
   },
   {
@@ -91,7 +91,7 @@ const serviceAreas = [
   },
   {
     label: "Blockchain consulting",
-    href: "/service/blockchain-consulting",
+    href: "/services/blockchain-consulting",
     desc: "Use-case validation, network selection and cost estimates before development starts.",
   },
 ];
@@ -192,17 +192,17 @@ const faqs = [
 const furtherReading = [
   {
     label: "Why choose ClickMasters",
-    href: "/service/why-choose-clickmasters",
+    href: "/services/why-choose-clickmasters",
     desc: "Seven reasons teams choose us, each with a way to check it.",
   },
   {
     label: "What to expect from a partner",
-    href: "/service/clickmasters-difference",
+    href: "/services/clickmasters-difference",
     desc: "How to compare any blockchain development team, not only us.",
   },
   {
     label: "Our technology stack",
-    href: "/service/blockchain-technology-stack",
+    href: "/services/blockchain-technology-stack",
     desc: "The chains, languages and tools we build with.",
   },
   {

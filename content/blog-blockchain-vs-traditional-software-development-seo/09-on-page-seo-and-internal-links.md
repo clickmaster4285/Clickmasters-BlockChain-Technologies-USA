@@ -28,10 +28,10 @@
 
 | Anchor (exact) | Target | Link 1 (exact) | Link 2 | Rendered total* |
 |---|---|---|---|---|
-| blockchain software development services | /service/blockchain-development-services | Intro | Partner: "blockchain development" | 5 |
-| custom blockchain development solutions | /service/cosmos-sdk-appchain-development | "When Traditional Software…" | Partner: "application-specific chains" | 4 |
-| blockchain application development | /service/web3-mobile-app-development | "Why the Differences Exist" | Partner: "web and mobile apps on top of the chain" | 4 |
-| smart contract development services | /service/smart-contract-development | Security section | Partner: "smart contracts with audit preparation" | 5 |
+| blockchain software development services | /services/blockchain-development-services | Intro | Partner: "blockchain development" | 5 |
+| custom blockchain development solutions | /services/cosmos-sdk-appchain-development | "When Traditional Software…" | Partner: "application-specific chains" | 4 |
+| blockchain application development | /services/web3-mobile-app-development | "Why the Differences Exist" | Partner: "web and mobile apps on top of the chain" | 4 |
+| smart contract development services | /services/smart-contract-development | Security section | Partner: "smart contracts with audit preparation" | 5 |
 | enterprise blockchain development | /services/enterprise-blockchain-solutions | Languages, tools and team | Partner: "permissioned networks for companies and partners" | 5 |
 | blockchain integration services | /process/blockchain-oracle-integration | Deployment and operations | Partner: "connections to ERP, payment and data systems" | 4 |
 
@@ -39,7 +39,7 @@
 
 ## 4. Other internal links (22 unique, all 200)
 
-/blogs/what-is-blockchain-development · /blogs/how-to-choose-the-right-blockchain · /blogs/blockchain-development-cost-factors · /blogs/how-blockchain-is-transforming-industries · /service/blockchain-engineering · /comparison/upgradeable-vs-immutable-smart-contracts · /service/smart-contract-upgrade-patterns · /process/crypto-wallet-key-management · /cost/smart-contract-development-cost · /service/blockchain-qa-testing-strategy · /process/smart-contract-audit-process · /comparison/blockchain-vs-traditional-database · /comparison/solidity-vs-rust-smart-contracts · /cost/blockchain-development-cost · /process · /contact.
+/blogs/what-is-blockchain-development · /blogs/how-to-choose-the-right-blockchain · /blogs/blockchain-development-cost-factors · /blogs/how-blockchain-is-transforming-industries · /services/blockchain-engineering · /comparison/upgradeable-vs-immutable-smart-contracts · /services/smart-contract-upgrade-patterns · /process/crypto-wallet-key-management · /cost/smart-contract-development-cost · /services/blockchain-qa-testing-strategy · /process/smart-contract-audit-process · /comparison/blockchain-vs-traditional-database · /comparison/solidity-vs-rust-smart-contracts · /cost/blockchain-development-cost · /process · /contact.
 
 ## 5. Inbound links
 

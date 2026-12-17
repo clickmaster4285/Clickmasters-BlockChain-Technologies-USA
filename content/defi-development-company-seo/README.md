@@ -1,6 +1,6 @@
 # DeFi Development Company: SEO Content Package
 
-**Page:** /service/defi-development-company
+**Page:** /services/defi-development-company
 **Prepared:** 4 December 2026
 **Status:** Applied to the repository (content page registered, description override updated, images generated). Not built for production, committed or deployed.
 

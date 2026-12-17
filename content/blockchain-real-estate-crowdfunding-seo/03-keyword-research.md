@@ -22,14 +22,14 @@
 
 | Keyword | Owner |
 |---|---|
-| real estate tokenization platform, property tokenization platform, fractional real estate tokens, fractional property ownership | `/service/real-estate-tokenization-platform` |
-| asset tokenization platform / company | `/service/asset-tokenization-platform` |
+| real estate tokenization platform, property tokenization platform, fractional real estate tokens, fractional property ownership | `/services/real-estate-tokenization-platform` |
+| asset tokenization platform / company | `/services/asset-tokenization-platform` |
 | blockchain for real estate, real estate tokenization (what is / is it legal) | `/industries/blockchain-development-real-estate` |
 | how to tokenize real estate | `/howto/how-to-tokenize-real-estate` |
-| REIT tokenization, Regulation A REIT tokens | `/service/blockchain-reit-tokenization` |
-| multi-tranche tokenization, waterfall smart contract | `/service/asset-tokenization-multi-tranche-architecture` |
-| private equity fund tokenization | `/service/blockchain-private-equity-venture-capital` |
-| blockchain for real estate agents / brokers | `/service/blockchain-development-real-estate-agents` |
+| REIT tokenization, Regulation A REIT tokens | `/services/blockchain-reit-tokenization` |
+| multi-tranche tokenization, waterfall smart contract | `/services/asset-tokenization-multi-tranche-architecture` |
+| private equity fund tokenization | `/services/blockchain-private-equity-venture-capital` |
+| blockchain for real estate agents / brokers | `/services/blockchain-development-real-estate-agents` |
 | proptech blockchain | `/industries/blockchain-development-proptech` |
 | asset tokenization cost, real estate tokenization cost | `/cost/asset-tokenization-cost` |
 | Reg D vs Reg A+ vs Reg CF (comparison intent) | `/comparison/regulation-d-vs-regulation-a-plus-vs-cf` |

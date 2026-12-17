@@ -84,22 +84,22 @@ export const resources = [
     services: [
       {
         label: "Blockchain engineering",
-        href: "/service/blockchain-engineering",
+        href: "/services/blockchain-engineering",
         note: "Runtime and node work for custom chains.",
       },
       {
         label: "Smart contract development",
-        href: "/service/smart-contract-development",
+        href: "/services/smart-contract-development",
         note: "Solidity contracts on Polkadot Hub and other EVM targets.",
       },
       {
         label: "Cosmos SDK appchain development",
-        href: "/service/cosmos-sdk-appchain-development",
+        href: "/services/cosmos-sdk-appchain-development",
         note: "The main alternative when comparing appchain frameworks.",
       },
       {
         label: "Blockchain technology stack",
-        href: "/service/blockchain-technology-stack",
+        href: "/services/blockchain-technology-stack",
         note: "Choosing between building a chain and building on one.",
       },
     ],
@@ -234,17 +234,17 @@ export const resources = [
       },
       {
         label: "Hyperledger Fabric network setup",
-        href: "/service/hyperledger-fabric-network-setup",
+        href: "/services/hyperledger-fabric-network-setup",
         note: "CAs, channels, orderers and peers in production.",
       },
       {
         label: "Enterprise blockchain governance",
-        href: "/service/enterprise-blockchain-governance",
+        href: "/services/enterprise-blockchain-governance",
         note: "Consortium membership and change rules.",
       },
       {
         label: "Blockchain consulting",
-        href: "/service/blockchain-consulting",
+        href: "/services/blockchain-consulting",
         note: "Choosing the stack before hiring for it.",
       },
     ],
@@ -839,17 +839,17 @@ export const resources = [
       },
       {
         label: "Enterprise blockchain governance",
-        href: "/service/enterprise-blockchain-governance",
+        href: "/services/enterprise-blockchain-governance",
         note: "Consortium rules built into the network.",
       },
       {
         label: "Enterprise blockchain for banking",
-        href: "/service/enterprise-blockchain-banking",
+        href: "/services/enterprise-blockchain-banking",
         note: "Ledgers for financial institutions.",
       },
       {
         label: "Blockchain consulting for banks",
-        href: "/service/blockchain-consulting-banks",
+        href: "/services/blockchain-consulting-banks",
         note: "Assessing fit before a build.",
       },
     ],
@@ -994,22 +994,22 @@ export const resources = [
     services: [
       {
         label: "Blockchain security advisory",
-        href: "/service/blockchain-advisory-security",
+        href: "/services/blockchain-advisory-security",
         note: "Threat modelling and choosing the right audit format.",
       },
       {
         label: "Blockchain QA and testing strategy",
-        href: "/service/blockchain-qa-testing-strategy",
+        href: "/services/blockchain-qa-testing-strategy",
         note: "Tests and coverage that make an audit efficient.",
       },
       {
         label: "Flash loan attack simulation",
-        href: "/service/flash-loan-attack-simulation",
+        href: "/services/flash-loan-attack-simulation",
         note: "Attack scenarios run before the auditors start.",
       },
       {
         label: "DeFi MEV protection",
-        href: "/service/defi-mev-protection",
+        href: "/services/defi-mev-protection",
         note: "Addressing ordering and front-running risks auditors flag.",
       },
     ],
@@ -1136,22 +1136,22 @@ export const resources = [
     services: [
       {
         label: "Crypto exchange development",
-        href: "/service/crypto-exchange-development",
+        href: "/services/crypto-exchange-development",
         note: "Full exchange builds covering all four specialisms.",
       },
       {
         label: "Exchange market microstructure",
-        href: "/service/crypto-exchange-market-microstructure",
+        href: "/services/crypto-exchange-market-microstructure",
         note: "Order types, fees and matching rules for the engine.",
       },
       {
         label: "Exchange cold storage",
-        href: "/service/crypto-exchange-cold-storage",
+        href: "/services/crypto-exchange-cold-storage",
         note: "Hot, warm and cold wallet design for custody engineers.",
       },
       {
         label: "Institutional exchange features",
-        href: "/service/crypto-exchange-institutional-features",
+        href: "/services/crypto-exchange-institutional-features",
         note: "FIX connectivity, sub-accounts and reporting for institutions.",
       },
     ],
@@ -1266,22 +1266,22 @@ export const resources = [
     services: [
       {
         label: "GameFi development",
-        href: "/service/gamefi-development-company",
+        href: "/services/gamefi-development-company",
         note: "Blockchain games from economy to launch.",
       },
       {
         label: "GameFi smart contract suite",
-        href: "/service/gamefi-smart-contract-suite",
+        href: "/services/gamefi-smart-contract-suite",
         note: "Item, reward and marketplace contracts.",
       },
       {
         label: "Sustainable play-to-earn design",
-        href: "/service/sustainable-play-to-earn-design",
+        href: "/services/sustainable-play-to-earn-design",
         note: "Economies that survive slower growth.",
       },
       {
         label: "NFT game asset royalties",
-        href: "/service/nft-game-asset-royalties",
+        href: "/services/nft-game-asset-royalties",
         note: "Secondary-sale revenue for game items.",
       },
     ],
@@ -1392,22 +1392,22 @@ export const resources = [
     services: [
       {
         label: "Asset tokenization platform",
-        href: "/service/asset-tokenization-platform",
+        href: "/services/asset-tokenization-platform",
         note: "Issuance and investor management for tokenized assets.",
       },
       {
         label: "Real estate tokenization",
-        href: "/service/real-estate-tokenization-platform",
+        href: "/services/real-estate-tokenization-platform",
         note: "Property tokens with transfer restrictions.",
       },
       {
         label: "Private credit tokenization",
-        href: "/service/private-credit-tokenization",
+        href: "/services/private-credit-tokenization",
         note: "Interest distributions and investor records.",
       },
       {
         label: "Multi-tranche tokenization architecture",
-        href: "/service/asset-tokenization-multi-tranche-architecture",
+        href: "/services/asset-tokenization-multi-tranche-architecture",
         note: "Several share classes with different rules.",
       },
     ],
@@ -2066,22 +2066,22 @@ export const resources = [
     services: [
       {
         label: "Blockchain development services",
-        href: "/service/blockchain-development-services",
+        href: "/services/blockchain-development-services",
         note: "End-to-end builds when you need several roles at once.",
       },
       {
         label: "Blockchain project planning",
-        href: "/service/blockchain-project-planning",
+        href: "/services/blockchain-project-planning",
         note: "Defining the work and the roles before anyone is hired.",
       },
       {
         label: "Smart contract development",
-        href: "/service/smart-contract-development",
+        href: "/services/smart-contract-development",
         note: "The most common role projects need first.",
       },
       {
         label: "Blockchain engineering",
-        href: "/service/blockchain-engineering",
+        href: "/services/blockchain-engineering",
         note: "Infrastructure, nodes and integration work beyond contracts.",
       },
     ],
@@ -2204,22 +2204,22 @@ export const resources = [
     services: [
       {
         label: "Smart contract development",
-        href: "/service/smart-contract-development",
+        href: "/services/smart-contract-development",
         note: "Solidity builds with fuzz and invariant tests.",
       },
       {
         label: "Smart contract upgrade patterns",
-        href: "/service/smart-contract-upgrade-patterns",
+        href: "/services/smart-contract-upgrade-patterns",
         note: "Proxy design and storage-layout checks.",
       },
       {
         label: "Smart contract design patterns",
-        href: "/service/smart-contract-design-patterns",
+        href: "/services/smart-contract-design-patterns",
         note: "Access control, pausing and accounting patterns.",
       },
       {
         label: "Blockchain QA and testing strategy",
-        href: "/service/blockchain-qa-testing-strategy",
+        href: "/services/blockchain-qa-testing-strategy",
         note: "Test plans and CI analysis for existing Solidity code.",
       },
     ],
@@ -2372,22 +2372,22 @@ export const resources = [
     services: [
       {
         label: "Smart contract development",
-        href: "/service/smart-contract-development",
+        href: "/services/smart-contract-development",
         note: "Contracts on EVM, Solana and other platforms.",
       },
       {
         label: "Smart contract upgrade patterns",
-        href: "/service/smart-contract-upgrade-patterns",
+        href: "/services/smart-contract-upgrade-patterns",
         note: "Upgrade design, timelocks and storage safety.",
       },
       {
         label: "DeFi protocol upgradeability",
-        href: "/service/defi-protocol-upgradeability",
+        href: "/services/defi-protocol-upgradeability",
         note: "Governed upgrades for protocols holding user funds.",
       },
       {
         label: "Blockchain QA and testing strategy",
-        href: "/service/blockchain-qa-testing-strategy",
+        href: "/services/blockchain-qa-testing-strategy",
         note: "Test suites that prepare contracts for audit.",
       },
     ],
@@ -2503,22 +2503,22 @@ export const resources = [
     services: [
       {
         label: "DeFi development",
-        href: "/service/defi-development-company",
+        href: "/services/defi-development-company",
         note: "Products built on lending, AMM and vault protocols.",
       },
       {
         label: "DeFi yield strategy optimisation",
-        href: "/service/defi-yield-strategy-optimization",
+        href: "/services/defi-yield-strategy-optimization",
         note: "Vault strategies that allocate across protocols.",
       },
       {
         label: "DeFi liquidation bot architecture",
-        href: "/service/defi-liquidation-bot-architecture",
+        href: "/services/defi-liquidation-bot-architecture",
         note: "Keepers that act on positions safely.",
       },
       {
         label: "DeFi MEV protection",
-        href: "/service/defi-mev-protection",
+        href: "/services/defi-mev-protection",
         note: "Protecting users' swaps from front-running.",
       },
     ],
@@ -2634,22 +2634,22 @@ export const resources = [
     services: [
       {
         label: "NFT development",
-        href: "/service/nft-development-company",
+        href: "/services/nft-development-company",
         note: "Collections, editions and mint experiences.",
       },
       {
         label: "NFT marketplace smart contracts",
-        href: "/service/nft-marketplace-smart-contract",
+        href: "/services/nft-marketplace-smart-contract",
         note: "Listings, offers and settlement contracts.",
       },
       {
         label: "NFT royalty enforcement architecture",
-        href: "/service/nft-royalty-enforcement-architecture",
+        href: "/services/nft-royalty-enforcement-architecture",
         note: "Royalty options and their trade-offs.",
       },
       {
         label: "NFT art platform development",
-        href: "/service/nft-art-platform-development",
+        href: "/services/nft-art-platform-development",
         note: "Platforms for artists and curated drops.",
       },
     ],
@@ -2764,22 +2764,22 @@ export const resources = [
     services: [
       {
         label: "dApp development",
-        href: "/service/dapp-development",
+        href: "/services/dapp-development",
         note: "Full-stack decentralized applications.",
       },
       {
         label: "Web3 development",
-        href: "/service/web3-development-company",
+        href: "/services/web3-development-company",
         note: "Web3 products from interface to contracts.",
       },
       {
         label: "Web3 mobile app development",
-        href: "/service/web3-mobile-app-development",
+        href: "/services/web3-mobile-app-development",
         note: "Mobile apps with wallet connection.",
       },
       {
         label: "Crypto wallet development",
-        href: "/service/crypto-wallet-development",
+        href: "/services/crypto-wallet-development",
         note: "Wallet and signing experiences.",
       },
     ],
@@ -2911,7 +2911,7 @@ export const resources = [
     services: [
       {
         label: "Hyperledger Fabric network setup",
-        href: "/service/hyperledger-fabric-network-setup",
+        href: "/services/hyperledger-fabric-network-setup",
         note: "Production networks with CA, ordering and peers.",
       },
       {
@@ -2921,12 +2921,12 @@ export const resources = [
       },
       {
         label: "Blockchain disaster recovery planning",
-        href: "/service/blockchain-disaster-recovery-planning",
+        href: "/services/blockchain-disaster-recovery-planning",
         note: "Backups and restore drills for Fabric nodes.",
       },
       {
         label: "Enterprise blockchain for banking",
-        href: "/service/enterprise-blockchain-banking",
+        href: "/services/enterprise-blockchain-banking",
         note: "Fabric networks for financial institutions.",
       },
     ],
@@ -3040,22 +3040,22 @@ export const resources = [
     services: [
       {
         label: "Smart contract development",
-        href: "/service/smart-contract-development",
+        href: "/services/smart-contract-development",
         note: "Solana programs in Rust and Anchor.",
       },
       {
         label: "DeFi development",
-        href: "/service/defi-development-company",
+        href: "/services/defi-development-company",
         note: "Solana DeFi products and integrations.",
       },
       {
         label: "NFT development",
-        href: "/service/nft-development-company",
+        href: "/services/nft-development-company",
         note: "Solana collections and Token-2022 assets.",
       },
       {
         label: "Crypto wallet development",
-        href: "/service/crypto-wallet-development",
+        href: "/services/crypto-wallet-development",
         note: "Wallet flows for Solana users.",
       },
     ],
@@ -3193,22 +3193,22 @@ export const resources = [
     services: [
       {
         label: "Crypto exchange development",
-        href: "/service/crypto-exchange-development",
+        href: "/services/crypto-exchange-development",
         note: "Dedicated team for the build and launch phases.",
       },
       {
         label: "Exchange regulatory strategy",
-        href: "/service/crypto-exchange-regulatory-strategy",
+        href: "/services/crypto-exchange-regulatory-strategy",
         note: "Turning the licensing plan into engineering scope.",
       },
       {
         label: "Exchange KYC and AML",
-        href: "/service/crypto-exchange-kyc-aml",
+        href: "/services/crypto-exchange-kyc-aml",
         note: "Identity and screening integrations for the compliance workstream.",
       },
       {
         label: "Exchange customer support",
-        href: "/service/crypto-exchange-customer-support",
+        href: "/services/crypto-exchange-customer-support",
         note: "Support tooling the operations team needs at launch.",
       },
     ],
@@ -3401,22 +3401,22 @@ export const resources = [
     services: [
       {
         label: "DeFi stablecoin mechanisms",
-        href: "/service/defi-stablecoin-mechanisms",
+        href: "/services/defi-stablecoin-mechanisms",
         note: "Collateral, peg and redemption design.",
       },
       {
         label: "DeFi perpetuals architecture",
-        href: "/service/defi-perpetuals-architecture",
+        href: "/services/defi-perpetuals-architecture",
         note: "Funding, margin and liquidation engines.",
       },
       {
         label: "DeFi protocol revenue models",
-        href: "/service/defi-protocol-revenue-models",
+        href: "/services/defi-protocol-revenue-models",
         note: "Fee flows that hold up under stress.",
       },
       {
         label: "Flash loan attack simulation",
-        href: "/service/flash-loan-attack-simulation",
+        href: "/services/flash-loan-attack-simulation",
         note: "Testing the mechanism against capital-heavy attacks.",
       },
     ],
@@ -3541,22 +3541,22 @@ export const resources = [
     services: [
       {
         label: "Blockchain development for startups",
-        href: "/service/blockchain-development-startups",
+        href: "/services/blockchain-development-startups",
         note: "Scoped MVP builds for early-stage teams.",
       },
       {
         label: "Blockchain consulting",
-        href: "/service/blockchain-consulting",
+        href: "/services/blockchain-consulting",
         note: "Checking whether the product needs a chain before you hire.",
       },
       {
         label: "Blockchain project planning",
-        href: "/service/blockchain-project-planning",
+        href: "/services/blockchain-project-planning",
         note: "Turning the idea into a specification and release plan.",
       },
       {
         label: "Post-launch support",
-        href: "/service/blockchain-post-launch-support",
+        href: "/services/blockchain-post-launch-support",
         note: "Monitoring and fixes after the first release, before you hire in-house.",
       },
     ],

@@ -63,7 +63,7 @@ Average score 74.9. Howto guides 55-74 (average about 60); industry hub and guid
 - /industries/blockchain-development-education vs /industries/blockchain-development-hr: shared credential standards (W3C VC 2.0, Open Badges 3.0). Scoped as issuer versus employer. Keep both. HR also repeats the Swift 90%/43% statistic from the fintech page.
 - /howto/how-to-write-blockchain-business-case vs /tools/enterprise-blockchain-business-case and /listicles/how-to-evaluate-blockchain-roi: shared intent. Merge candidate (needs evidence): check which page ranks or earns links before deciding. The howto currently has the weakest accuracy of the three.
 - /howto/how-to-start-crypto-exchange vs /cost/crypto-exchange-development-cost: both give cost and timeline for an exchange build, and the figures should be reconciled. Keep both, with the howto carrying the legal path and the cost page the build cost.
-- /howto/how-to-tokenize-real-estate vs /service/real-estate-tokenization-platform and /service/asset-tokenization-platform: informational versus commercial intent. Not a merge.
+- /howto/how-to-tokenize-real-estate vs /services/real-estate-tokenization-platform and /services/asset-tokenization-platform: informational versus commercial intent. Not a merge.
 
 ## Improve, do not remove
 

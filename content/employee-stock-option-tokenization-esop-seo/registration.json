@@ -2,7 +2,7 @@
   "key": "employee-stock-option-tokenization-esop",
   "source": "employee-stock-option-tokenization-esop-seo/11-page-content.md",
   "h1": "Employee Stock Option Tokenization: On-Chain Equity Records, Vesting and Token Grants",
-  "path": "/service/employee-stock-option-tokenization-esop",
+  "path": "/services/employee-stock-option-tokenization-esop",
   "navLabel": "ESOP Tokenization",
   "kicker": "Asset Tokenization",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

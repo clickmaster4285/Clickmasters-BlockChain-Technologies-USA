@@ -1,6 +1,6 @@
 # 01 — Page Audit
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/blockchain-disaster-recovery-planning
+**URL:** https://clickmastersblockchaintechnologies.com/services/blockchain-disaster-recovery-planning
 **Audited:** 9 December 2026, from the source that renders the page (`data/services.ts` entry `blockchain-disaster-recovery-planning`, lines ~2494–2575; one entry, no duplicates). Mirror text in `md/services/03_dao_sports_qa_tax_dr_mobile.md` (from line ~364) and `data/md-services.js` (line ~1564, broken bold markup). No content page was registered, so `app/service/[...slug]` rendered the legacy template.
 
 ## What the live page shows
@@ -24,7 +24,7 @@ About 520 words, most of it a runbook template. No standards (NIST SP 800-34, CS
 
 ## Inbound links
 
-Four live pages already link here as the recovery page: `/service/blockchain-advisory-security` (twice), `/service/blockchain-engineering`, `/solution` (hub card) and `/service/cosmos-sdk-appchain-development`. The page is expected to exist and to cover keys, contracts, infrastructure and data.
+Four live pages already link here as the recovery page: `/services/blockchain-advisory-security` (twice), `/services/blockchain-engineering`, `/solution` (hub card) and `/services/cosmos-sdk-appchain-development`. The page is expected to exist and to cover keys, contracts, infrastructure and data.
 
 ## Errors to correct on the new page
 

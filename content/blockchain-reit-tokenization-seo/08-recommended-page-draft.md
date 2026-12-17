@@ -9,7 +9,7 @@
 | SEO title | REIT Tokenization: Tokenized REIT Shares \| Clickmasters (55 chars, passes the 561px check) |
 | Meta description | REIT tokenization for private and non-traded REITs: share tokens with transfer agent records, 5/50 and 100-holder checks, NAV, distributions, redemptions. (154 chars) |
 | H1 | REIT Tokenization: Tokenized Shares for Private and Non-Traded REITs (68 chars) |
-| URL | /service/blockchain-reit-tokenization (unchanged) |
+| URL | /services/blockchain-reit-tokenization (unchanged) |
 | Breadcrumb | Home › Services › REIT Tokenization |
 | Kicker | Asset Tokenization |
 | OG image | /images/blockchain-reit-tokenization/og-blockchain-reit-tokenization.webp |
@@ -35,7 +35,7 @@
 
 > - **Who this is for:** sponsors, CFOs, general counsel and operations leads at private and non-traded REITs, the fund administrators and transfer agents that serve them, and platforms that offer REIT shares to investors.
 > - **The short version:** a token does not change REIT tax status, but it can break it. The shares still have to be held by 100 or more persons, five or fewer individuals still cannot own more than half by value, and distributions still have to reach 90% of REIT taxable income. The token's job is to make those rules hard to break by accident, and to keep the chain and the transfer agent's register in agreement.
-> - **What this page is not:** tokenizing a single building through an LLC or trust is covered on our [real estate tokenization platform](/service/real-estate-tokenization-platform) page. Senior and junior classes are on [multi-tranche tokenization contracts](/service/asset-tokenization-multi-tranche-architecture).
+> - **What this page is not:** tokenizing a single building through an LLC or trust is covered on our [real estate tokenization platform](/services/real-estate-tokenization-platform) page. Senior and junior classes are on [multi-tranche tokenization contracts](/services/asset-tokenization-multi-tranche-architecture).
 
 ---
 
@@ -282,7 +282,7 @@ How an engagement runs:
 3. **Build and integration:** contracts, register and reconciliation, investor portal, and the links to the transfer agent, administrator, bank and broker-dealers.
 4. **Testing:** a full year in a test environment: seeding in the first REIT year, a December declaration paid in January, an oversubscribed redemption window, a passive limit breach, a lost wallet and a court-ordered transfer.
 5. **Launch:** contracts are independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** new classes, offerings and rule changes go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new classes, offerings and rule changes go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the contracts and admin keys, and the investor data throughout.
 
@@ -292,9 +292,9 @@ Our [asset tokenization cost guide](/cost/asset-tokenization-cost) lists a singl
 
 ## Related
 
-- [Real estate tokenization platform](/service/real-estate-tokenization-platform) for tokenizing a single property through an LLC, series or trust.
-- [Asset tokenization platform](/service/asset-tokenization-platform) for the same stack across funds, credit and other assets.
-- [Multi-tranche tokenization contracts](/service/asset-tokenization-multi-tranche-architecture) for senior and junior classes and their waterfalls.
+- [Real estate tokenization platform](/services/real-estate-tokenization-platform) for tokenizing a single property through an LLC, series or trust.
+- [Asset tokenization platform](/services/asset-tokenization-platform) for the same stack across funds, credit and other assets.
+- [Multi-tranche tokenization contracts](/services/asset-tokenization-multi-tranche-architecture) for senior and junior classes and their waterfalls.
 - [Blockchain for real estate](/industries/blockchain-development-real-estate) for the wider sector.
 - [How to tokenize real estate](/howto/how-to-tokenize-real-estate) for the step-by-step guide.
 - [Asset tokenization legal structure](/process/asset-tokenization-legal-structure) for how the entity and the token fit together.

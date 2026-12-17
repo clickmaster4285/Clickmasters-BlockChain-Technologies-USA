@@ -1,6 +1,6 @@
 # 01 — Page Audit
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/blockchain-p2p-lending-platform
+**URL:** https://clickmastersblockchaintechnologies.com/services/blockchain-p2p-lending-platform
 **Audited:** 9 December 2026, from the source that rendered the page (`data/services.ts` entry `blockchain-p2p-lending-platform`, lines ~3426–3460; the same text in `data/md-services.js` lines 7239–7280 and 8598–8640). No content page was registered, so `app/service/[...slug]` rendered the legacy template.
 
 ## What the live page shows
@@ -32,7 +32,7 @@ One `data/services.ts` entry for this slug (checked). Text duplicated twice in `
 1. Drop the on-chain credit score; explain why credit data stays off a public chain and what replaces it (Reg B reasons, FCRA furnishing).
 2. Replace the contract with a compiled, labelled sketch of something a lending program can actually use: an append-only loan and payment record holding no money or personal data.
 3. Add the US position: notes as securities, state licences, bank partnership law, TILA, ECOA, FCRA, Reg E, FDCPA/Reg F, MLA, all dated and sourced.
-4. Separate the page from DeFi lending (owned by `/service/defi-development-company`).
+4. Separate the page from DeFi lending (owned by `/services/defi-development-company`).
 5. Fix internal links to live URLs.
 
 ## Score before

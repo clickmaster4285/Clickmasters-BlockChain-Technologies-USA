@@ -1,6 +1,6 @@
 # Blockchain Maintenance and Support (inner page of Why ClickMasters › Quality & Outcomes; also How We Work › Maintenance & Support): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-post-launch-support
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-post-launch-support
 **Prepared:** 7 December 2026
 **Status:** registered (`pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (10 sections, 8 FAQs). Both nav items and the pillar table point here, and the PillarLinks card renders. Render-checked on the local dev server, with 5 original images. Not browser-checked, committed or deployed.
 
@@ -24,12 +24,12 @@
 
 ## The map
 
-- **Quality & Outcomes** (pillar) → `/service/blockchain-quality-outcomes`
+- **Quality & Outcomes** (pillar) → `/services/blockchain-quality-outcomes`
   - Security & Quality Standards → `/tools/smart-contract-security-checklist`
-  - Client Benefits → `/service/blockchain-development-benefits`
-  - **Post-Launch Support → `/service/blockchain-post-launch-support`** (this page)
+  - Client Benefits → `/services/blockchain-development-benefits`
+  - **Post-Launch Support → `/services/blockchain-post-launch-support`** (this page)
 - **How We Work › Build, Verify & Support** (renamed from "Build & Verify")
-  - **Maintenance & Support → `/service/blockchain-post-launch-support`** (same page; removed from `PLANNED_NAV_PAGES`)
+  - **Maintenance & Support → `/services/blockchain-post-launch-support`** (same page; removed from `PLANNED_NAV_PAGES`)
 
 ## Metadata
 

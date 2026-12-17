@@ -98,4 +98,4 @@
 
 ## 9. Cannibalization snapshot
 
-See file 05. Key overlaps: `/service/blockchain-development-media` (same intent, sampling FAQ verbatim), `/comparison/blockchain-media-entertainment` (same topics, competing title), `/service/nft-development-company` and `/process/nft-royalty-mechanics` (NFT build and resale royalties).
+See file 05. Key overlaps: `/services/blockchain-development-media` (same intent, sampling FAQ verbatim), `/comparison/blockchain-media-entertainment` (same topics, competing title), `/services/nft-development-company` and `/process/nft-royalty-mechanics` (NFT build and resale royalties).

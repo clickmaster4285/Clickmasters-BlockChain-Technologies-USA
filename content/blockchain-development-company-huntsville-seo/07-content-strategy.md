@@ -19,7 +19,7 @@ A remote, US-wide engineering firm explains, with dated public data, what drives
 
 ## Split from related pages
 
-Supply chain depth stays on `/industries/blockchain-development-supply-chain`; platform depth on enterprise and Hyperledger pages; security depth on `/service/blockchain-advisory-security`. This page gives the Huntsville-specific rules and one worked flow.
+Supply chain depth stays on `/industries/blockchain-development-supply-chain`; platform depth on enterprise and Hyperledger pages; security depth on `/services/blockchain-advisory-security`. This page gives the Huntsville-specific rules and one worked flow.
 
 ## Outline (as built)
 

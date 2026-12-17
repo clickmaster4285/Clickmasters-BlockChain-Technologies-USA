@@ -11,7 +11,7 @@
 | `data/services.ts` | One legacy entry (~line 5494); no oil well, environmental or property record service | No twin |
 | `data/hire.js`, `comparisons.js`, `process.js`, `howtos.js`, `costs.ts`, `blogs.ts` | No Huntington Beach, oil well or environmental record entries | No twin |
 | `scripts/content-pages/pages.mjs` | Sixteen city pages; energy and real estate industry pages; carbon credit case study; none on well records | No twin |
-| `config/content-redirects.json` | No `/service/…huntington-beach` or `/faqs/…huntington-beach` key | Nothing to keep or add (brief: add none) |
+| `config/content-redirects.json` | No `/services/…huntington-beach` or `/faqs/…huntington-beach` key | Nothing to keep or add (brief: add none) |
 
 Grep for "plugg", "idle well", "orphan well", "well abandon" and "CalGEM" across `data/`, `scripts/content-pages/` and `content/` found no page on the subject (only unrelated "pluggable strategy" and "plugged into a standard" text).
 

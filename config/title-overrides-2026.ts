@@ -33,7 +33,7 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/templates": "Blockchain RFP and Project Templates | Clickmasters",
   "/technologies/solana-development":
     "Solana Blockchain Development Services | Clickmasters",
-  "/service/defi-liquidation-bot-architecture":
+  "/services/defi-liquidation-bot-architecture":
     "Best Infrastructure for DeFi Liquidation Bots | Clickmasters",
   "/resources": "Blockchain Implementation Resources | Clickmasters",
   "/resources/blockchain-guides":
@@ -388,29 +388,29 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Smart Contract Audit Preparation Guide | Clickmasters",
   "/resources/top-blockchain-conferences":
     "Top Blockchain Conferences in 2027 | Clickmasters",
-  "/service/asset-tokenization-multi-tranche-architecture":
+  "/services/asset-tokenization-multi-tranche-architecture":
     "Multi-Tranche Tokenization and Waterfalls | Clickmasters",
-  "/service/blockchain-development-sports":
+  "/services/blockchain-development-sports":
     "Blockchain for Sports: Fan Tokens, Ticketing | Clickmasters",
-  "/service/crypto-tax-reporting-integration":
+  "/services/crypto-tax-reporting-integration":
     "Crypto Tax Reporting Integration for 1099-DA | Clickmasters",
-  "/service/blockchain-disaster-recovery-planning":
+  "/services/blockchain-disaster-recovery-planning":
     "Blockchain Disaster Recovery Planning | Clickmasters",
-  "/service/blockchain-medical-device-manufacturer":
+  "/services/blockchain-medical-device-manufacturer":
     "Blockchain for Medical Device Manufacturers | Clickmasters",
-  "/service/blockchain-nonprofit-grant-management":
+  "/services/blockchain-nonprofit-grant-management":
     "Blockchain Grant Management for Nonprofits | Clickmasters",
-  "/service/blockchain-nonprofit-donor-engagement":
+  "/services/blockchain-nonprofit-donor-engagement":
     "Blockchain for Nonprofit Donor Engagement | Clickmasters",
-  "/service/blockchain-political-campaign-finance":
+  "/services/blockchain-political-campaign-finance":
     "Blockchain Campaign Finance Systems | Clickmasters",
-  "/service/blockchain-consulting":
+  "/services/blockchain-consulting":
     "Blockchain Consulting Services | Clickmasters",
-  "/service/blockchain-engineering":
+  "/services/blockchain-engineering":
     "Blockchain Engineering Services, End to End | Clickmasters",
-  "/service/web3-digital-assets":
+  "/services/web3-digital-assets":
     "Web3 & Digital Asset Development Services | Clickmasters",
-  "/service/blockchain-advisory-security":
+  "/services/blockchain-advisory-security":
     "Blockchain Advisory and Security Services | Clickmasters",
   "/blogs/integrate-ledger-trezor-web3-app":
     "How to Integrate Ledger & Trezor in Web3 Apps | Clickmasters",
@@ -448,145 +448,145 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
     "Blockchain vs Traditional Development | Clickmasters",
   "/blogs/how-to-build-a-blockchain-application":
     "How to Build a Blockchain Application | Clickmasters",
-  "/service/blockchain-development-for-businesses":
+  "/services/blockchain-development-for-businesses":
     "Blockchain Development for Businesses | Clickmasters",
-  "/service/blockchain-project-planning":
+  "/services/blockchain-project-planning":
     "Blockchain Project Planning | Clickmasters",
-  "/service/clickmasters-difference":
+  "/services/clickmasters-difference":
     "Choosing a Blockchain Development Partner | Clickmasters",
-  "/service/blockchain-quality-outcomes":
+  "/services/blockchain-quality-outcomes":
     "Blockchain Development Quality and Outcomes | Clickmasters",
-  "/service/why-choose-clickmasters":
+  "/services/why-choose-clickmasters":
     "Why Choose ClickMasters: Reasons to Verify | Clickmasters",
-  "/service/blockchain-expertise":
+  "/services/blockchain-expertise":
     "Blockchain Development Expertise | Clickmasters",
-  "/service/blockchain-technology-stack":
+  "/services/blockchain-technology-stack":
     "Our Blockchain Technology Stack | Clickmasters",
-  "/service/blockchain-development-benefits":
+  "/services/blockchain-development-benefits":
     "Blockchain Development Benefits | Clickmasters",
-  "/service/blockchain-post-launch-support":
+  "/services/blockchain-post-launch-support":
     "Blockchain Maintenance and Support | Clickmasters",
-  "/service/crypto-exchange-aml-compliance":
+  "/services/crypto-exchange-aml-compliance":
     "Crypto Exchange AML Compliance Systems | Clickmasters",
-  "/service/hardware-wallet-integration":
+  "/services/hardware-wallet-integration":
     "Hardware Wallet Integration: Ledger, Trezor | Clickmasters",
-  "/service/real-estate-tokenization-platform":
+  "/services/real-estate-tokenization-platform":
     "Real Estate Tokenization Platform Development | Clickmasters",
-  "/service/concentrated-liquidity-market-making":
+  "/services/concentrated-liquidity-market-making":
     "Concentrated Liquidity Market Making Systems | Clickmasters",
-  "/service/token-burn-mechanisms":
+  "/services/token-burn-mechanisms":
     "Token Burn Mechanisms: Design and Contracts | Clickmasters",
-  "/service/healthcare-data-exchange-blockchain":
+  "/services/healthcare-data-exchange-blockchain":
     "Healthcare Data Exchange Blockchain Solutions | Clickmasters",
-  "/service/gamefi-development-company":
+  "/services/gamefi-development-company":
     "GameFi Development Company and Services | Clickmasters",
-  "/service/crypto-payment-gateway-development":
+  "/services/crypto-payment-gateway-development":
     "Crypto Payment Gateway Development | Clickmasters",
-  "/service/blockchain-consulting-banks":
+  "/services/blockchain-consulting-banks":
     "Blockchain Consulting for Banks | Clickmasters",
-  "/service/blockchain-development-startups":
+  "/services/blockchain-development-startups":
     "Blockchain Development for Startups | Clickmasters",
-  "/service/blockchain-data-marketplace-platform":
+  "/services/blockchain-data-marketplace-platform":
     "Blockchain Data Marketplace Development | Clickmasters",
-  "/service/blockchain-real-estate-crowdfunding":
+  "/services/blockchain-real-estate-crowdfunding":
     "Blockchain Real Estate Crowdfunding Platform | Clickmasters",
-  "/service/blockchain-development-company-augusta":
+  "/services/blockchain-development-company-augusta":
     "Augusta Blockchain Development Company | Clickmasters",
-  "/service/blockchain-development-company-brownsville":
+  "/services/blockchain-development-company-brownsville":
     "Brownsville Blockchain Development Company | Clickmasters",
-  "/service/blockchain-development-company-chattanooga":
+  "/services/blockchain-development-company-chattanooga":
     "Chattanooga Blockchain Development Company | Clickmasters",
-  "/service/blockchain-development-company-columbia-sc":
+  "/services/blockchain-development-company-columbia-sc":
     "Columbia, SC Blockchain Development Company | Clickmasters",
-  "/service/blockchain-development-company-corpus-christi":
+  "/services/blockchain-development-company-corpus-christi":
     "Corpus Christi Blockchain Development Company | Clickmasters",
-  "/service/blockchain-development-company-fort-collins":
+  "/services/blockchain-development-company-fort-collins":
     "Fort Collins Blockchain Development Company | Clickmasters",
-  "/service/blockchain-development-company-fort-lauderdale":
+  "/services/blockchain-development-company-fort-lauderdale":
     "Blockchain Development in Fort Lauderdale, FL | Clickmasters",
-  "/service/blockchain-development-company-fremont":
+  "/services/blockchain-development-company-fremont":
     "Blockchain Development Company in Fremont | Clickmasters",
-  "/service/blockchain-development-company-greensboro":
+  "/services/blockchain-development-company-greensboro":
     "Greensboro Blockchain Development Company | Clickmasters",
-  "/service/blockchain-development-company-huntington-beach":
+  "/services/blockchain-development-company-huntington-beach":
     "Blockchain Development in Huntington Beach | Clickmasters",
-  "/service/blockchain-development-company-huntsville":
+  "/services/blockchain-development-company-huntsville":
     "Huntsville Blockchain Development Company | Clickmasters",
-  "/service/blockchain-development-company-knoxville":
+  "/services/blockchain-development-company-knoxville":
     "Knoxville Blockchain Development Company | Clickmasters",
-  "/service/blockchain-development-company-laredo":
+  "/services/blockchain-development-company-laredo":
     "Laredo Blockchain Development Company | Clickmasters",
-  "/service/blockchain-development-company-ontario-ca":
+  "/services/blockchain-development-company-ontario-ca":
     "Blockchain Development in Ontario, CA | Clickmasters",
-  "/service/blockchain-development-company-savannah":
+  "/services/blockchain-development-company-savannah":
     "Savannah Blockchain Development Company | Clickmasters",
-  "/service/blockchain-development-company-shreveport":
+  "/services/blockchain-development-company-shreveport":
     "Shreveport Blockchain Development Company | Clickmasters",
-  "/service/blockchain-development-company-tallahassee":
+  "/services/blockchain-development-company-tallahassee":
     "Tallahassee Blockchain Development Company | Clickmasters",
-  "/service/blockchain-development-company-west-palm-beach":
+  "/services/blockchain-development-company-west-palm-beach":
     "Blockchain Development in West Palm Beach, FL | Clickmasters",
-  "/service/blockchain-development-company-winston-salem":
+  "/services/blockchain-development-company-winston-salem":
     "Winston-Salem Blockchain Development Company | Clickmasters",
-  "/service/blockchain-development-publishing-ebooks":
+  "/services/blockchain-development-publishing-ebooks":
     "Blockchain Book Publishing: eBooks, Royalties | Clickmasters",
-  "/service/blockchain-development-pharmaceutical":
+  "/services/blockchain-development-pharmaceutical":
     "Pharmaceutical Blockchain for DSCSA & GMP | Clickmasters",
-  "/service/blockchain-development-food-safety":
+  "/services/blockchain-development-food-safety":
     "Food Safety Blockchain for FSMA 204 Records | Clickmasters",
-  "/service/biometric-wallet-authentication":
+  "/services/biometric-wallet-authentication":
     "Biometric Wallet Authentication and Passkeys | Clickmasters",
-  "/service/crypto-exchange-kyc-aml":
+  "/services/crypto-exchange-kyc-aml":
     "Crypto Exchange KYC and Identity Verification | Clickmasters",
-  "/service/blockchain-development-real-estate-agents":
+  "/services/blockchain-development-real-estate-agents":
     "Blockchain for Real Estate Agents & Brokers | Clickmasters",
-  "/service/blockchain-private-equity-venture-capital":
+  "/services/blockchain-private-equity-venture-capital":
     "Private Equity and VC Fund Tokenization | Clickmasters",
-  "/service/blockchain-regenerative-agriculture":
+  "/services/blockchain-regenerative-agriculture":
     "Blockchain for Regenerative Agriculture | Clickmasters",
-  "/service/blockchain-p2p-lending-platform":
+  "/services/blockchain-p2p-lending-platform":
     "Blockchain P2P Lending Platform Development | Clickmasters",
-  "/service/blockchain-reit-tokenization":
+  "/services/blockchain-reit-tokenization":
     "REIT Tokenization: Tokenized REIT Shares | Clickmasters",
-  "/service/crypto-exchange-customer-support":
+  "/services/crypto-exchange-customer-support":
     "Crypto Exchange Customer Support Systems | Clickmasters",
-  "/service/defi-development-company":
+  "/services/defi-development-company":
     "DeFi Development Company | Clickmasters",
   "/process/blockchain-architecture-design":
     "Blockchain Architecture Design Services | Clickmasters",
-  "/service/blockchain-qa-testing-strategy":
+  "/services/blockchain-qa-testing-strategy":
     "Blockchain Testing Services and QA | Clickmasters",
   "/process": "Blockchain Development Process: 6 Phases | Clickmasters",
   "/case-studies": "Blockchain Case Studies and Examples | Clickmasters",
   "/portfolio": "Blockchain Development Portfolio | Clickmasters",
   "/example-engagements":
     "Example Blockchain Engagements and Costs | Clickmasters",
-  "/service/defi-impermanent-loss-deep-dive":
+  "/services/defi-impermanent-loss-deep-dive":
     "Impermanent Loss: Math and Mitigation | Clickmasters",
-  "/service/employee-stock-option-tokenization-esop":
+  "/services/employee-stock-option-tokenization-esop":
     "ESOP Tokenization: On-Chain Options, Vesting | Clickmasters",
-  "/service/enterprise-blockchain-governance":
+  "/services/enterprise-blockchain-governance":
     "Blockchain Consortium Governance | Clickmasters",
-  "/service/nft-development-company": "NFT Development Company | Clickmasters",
-  "/service/sustainable-play-to-earn-design":
+  "/services/nft-development-company": "NFT Development Company | Clickmasters",
+  "/services/sustainable-play-to-earn-design":
     "Sustainable Play-to-Earn Game Design | Clickmasters",
-  "/service/smart-contract-design-patterns":
+  "/services/smart-contract-design-patterns":
     "Smart Contract Design Patterns for Solidity | Clickmasters",
-  "/service/smart-contract-upgrade-patterns":
+  "/services/smart-contract-upgrade-patterns":
     "Smart Contract Upgrade Patterns and Proxies | Clickmasters",
-  "/service/nft-art-platform-development":
+  "/services/nft-art-platform-development":
     "NFT Art Platform Development for Galleries | Clickmasters",
-  "/service/nft-game-asset-royalties":
+  "/services/nft-game-asset-royalties":
     "NFT Royalties for Game Assets and Creators | Clickmasters",
-  "/service/defi-stablecoin-mechanisms":
+  "/services/defi-stablecoin-mechanisms":
     "Stablecoin Mechanisms: Peg Design and Risks | Clickmasters",
-  "/service/social-recovery-wallet":
+  "/services/social-recovery-wallet":
     "Social Recovery Wallet Development | Clickmasters",
-  "/service/crypto-wallet-push-notifications":
+  "/services/crypto-wallet-push-notifications":
     "Crypto Wallet Push Notifications | Clickmasters",
-  "/service/web3-development-company":
+  "/services/web3-development-company":
     "Web3 Development Company | Clickmasters",
-  "/service/web3-mobile-app-development":
+  "/services/web3-mobile-app-development":
     "Web3 Mobile App Development | Clickmasters",
   "/templates/blockchain-consulting-engagement-template":
     "Consulting Engagement Letter Template | Clickmasters",
@@ -617,15 +617,15 @@ export const TITLE_OVERRIDES_2026: Record<string, string> = {
   "/tools/smart-contract-security-checklist":
     "Smart Contract Security Checklist: 60 Checks | Clickmasters",
   "/technologies": "Blockchain Platforms: How to Choose | Clickmasters",
-  "/service/asset-tokenization-platform":
+  "/services/asset-tokenization-platform":
     "Asset Tokenization Platform Development | Clickmasters",
   "/faqs/blockchain-glossary-defi-protocol-architecture":
     "DeFi Protocol Architecture Glossary | Clickmasters",
   "/process/smart-contract-audit-process":
     "Smart Contract Audit Process, Step by Step | Clickmasters",
-  "/service/crypto-exchange-development":
+  "/services/crypto-exchange-development":
     "Crypto Exchange Development Company | Clickmasters",
-  "/service/crypto-wallet-development":
+  "/services/crypto-wallet-development":
     "Secure Multi-Chain Crypto Wallet Development | Clickmasters",
-  "/service/dapp-development": "DApp Development Services | Clickmasters",
+  "/services/dapp-development": "DApp Development Services | Clickmasters",
 };

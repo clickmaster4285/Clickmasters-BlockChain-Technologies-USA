@@ -15,7 +15,7 @@
 
 ## Internal links (all 200 on localhost, 4 Dec 2026)
 
-/contact, /process/smart-contract-audit-process, /service/defi-development-company, /case-studies/case-study-defi-yield-aggregator, /case-studies/case-study-defi-lending-protocol, /howto/how-to-launch-defi-protocol, /process/defi-protocol-security, /example-engagements, /case-studies. In-page anchors: #90-day-results, #what-drove-tvl-growth.
+/contact, /process/smart-contract-audit-process, /services/defi-development-company, /case-studies/case-study-defi-yield-aggregator, /case-studies/case-study-defi-lending-protocol, /howto/how-to-launch-defi-protocol, /process/defi-protocol-security, /example-engagements, /case-studies. In-page anchors: #90-day-results, #what-drove-tvl-growth.
 
 External: EIP-4626 (eips.ethereum.org), OpenZeppelin ERC-4626 docs, Morpho docs.
 

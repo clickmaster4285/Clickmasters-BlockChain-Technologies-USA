@@ -17,7 +17,7 @@ When the indexer is wrong, the chain is still right, and that makes indexer bugs
 - **Errors compound.** A running total built on one bad row stays wrong until someone rebuilds it.
 - **The bug may only appear under conditions that are rare in development**: a reorg, a provider outage, a restart at the wrong moment.
 
-Our [blockchain QA and testing strategy](/service/blockchain-qa-testing-strategy) work treats the indexer as part of the system under test, alongside contracts and the front end. This article explains what that testing looks like for the indexing layer specifically.
+Our [blockchain QA and testing strategy](/services/blockchain-qa-testing-strategy) work treats the indexer as part of the system under test, alongside contracts and the front end. This article explains what that testing looks like for the indexing layer specifically.
 
 ## How a Blockchain Indexing Pipeline Works
 
@@ -58,7 +58,7 @@ The key consequence for testing: **a block number is not a unique identifier for
 How deep a reorg can be depends on the chain:
 
 - **Ethereum (proof of stake)** has a "finalized" checkpoint. [ethereum.org's proof-of-stake page](https://ethereum.org/en/developers/docs/consensus-mechanisms/pos/) explains that a finalized block "cannot be reverted or changed without a majority slashing of stakers". The JSON-RPC block parameter accepts `"safe"` and `"finalized"` tags alongside `"latest"`, so an indexer can choose which head it trusts.
-- **CometBFT-based chains (Cosmos SDK)** have deterministic finality once a block is committed, which is one reason indexers on a [Cosmos SDK appchain](/service/cosmos-sdk-appchain-development) usually do not need reorg rollback in the Ethereum sense. They still need replay, gap and idempotency tests.
+- **CometBFT-based chains (Cosmos SDK)** have deterministic finality once a block is committed, which is one reason indexers on a [Cosmos SDK appchain](/services/cosmos-sdk-appchain-development) usually do not need reorg rollback in the Ethereum sense. They still need replay, gap and idempotency tests.
 - **Layer-2 networks and other chains** each have their own rules. Envio's defaults, for example, set a reorg-handling depth of 200 blocks on most chains and 0 on Arbitrum and OP Mainnet. Treat any depth as a per-chain configuration to verify, not a universal number.
 
 ### Duplicate events
@@ -244,7 +244,7 @@ Reconciliation is the safety net for faults no one tested, including provider-si
 
 ### Test on forks and real history
 
-Synthetic tests miss the shape of real data. Index a slice of real chain history (a busy contract, a block range with known reorgs, a period with contract upgrades) on a staging environment and compare against a trusted reference. The Graph's documentation describes subgraph forking for debugging against real chain data. Fork testing, testnet rehearsal and release gates are covered in our [structured blockchain testing services](/service/blockchain-qa-testing-strategy).
+Synthetic tests miss the shape of real data. Index a slice of real chain history (a busy contract, a block range with known reorgs, a period with contract upgrades) on a staging environment and compare against a trusted reference. The Graph's documentation describes subgraph forking for debugging against real chain data. Fork testing, testnet rehearsal and release gates are covered in our [structured blockchain testing services](/services/blockchain-qa-testing-strategy).
 
 ## Blockchain Indexer Test Case Matrix
 
@@ -342,7 +342,7 @@ Before an indexer serves production traffic, confirm each item with evidence, no
 11. **Side effects gated** on confirmation, or designed with corrections.
 12. **Monitoring and alerts** for head lag, reorgs, gaps, reconciliation mismatches and handler errors.
 
-A complete indexer outage is a disaster recovery question as well as a testing one. Restoring from backup, re-indexing and reconciling are covered under our [blockchain disaster recovery planning](/service/blockchain-disaster-recovery-planning) work. The tests above are what make that recovery path trustworthy.
+A complete indexer outage is a disaster recovery question as well as a testing one. Restoring from backup, re-indexing and reconciling are covered under our [blockchain disaster recovery planning](/services/blockchain-disaster-recovery-planning) work. The tests above are what make that recovery path trustworthy.
 
 ## When to Bring in a Blockchain QA Team
 
@@ -354,7 +354,7 @@ Many teams can implement the tests in this guide themselves. Outside help tends 
 - You are **migrating** between a custom indexer, a subgraph and a hosted framework, and need proof the outputs match.
 - A **production incident** has already shown missing or duplicated data.
 
-Our [blockchain testing team](/service/blockchain-qa-testing-strategy) builds reorg and replay harnesses, fault-injection suites and clean-rebuild comparisons into CI, sets release gates, and delivers an evidence pack with the results. If you are still designing the backend and indexing layer, our [dApp development](/service/dapp-development) team builds subgraphs and custom indexers with these tests from the start.
+Our [blockchain testing team](/services/blockchain-qa-testing-strategy) builds reorg and replay harnesses, fault-injection suites and clean-rebuild comparisons into CI, sets release gates, and delivers an evidence pack with the results. If you are still designing the backend and indexing layer, our [dApp development](/services/dapp-development) team builds subgraphs and custom indexers with these tests from the start.
 
 ## FAQ
 
@@ -394,7 +394,7 @@ No. Monitoring tells you that something has gone wrong in production, often afte
 
 Indexer bugs rarely announce themselves. They show up as a balance that is slightly off, an owner who is out of date, or a payout that ran twice. The fix is a test suite that deliberately reorganises the chain, drops connections, crashes mid-batch and replays history, then proves the database still matches the chain.
 
-We build that suite as part of our blockchain QA and testing work: reorg and replay harnesses, fault injection, clean-rebuild comparison and reconciliation, wired into CI and release gates, with an evidence pack for your team. [Discuss your testing strategy](/service/blockchain-qa-testing-strategy) with us.
+We build that suite as part of our blockchain QA and testing work: reorg and replay harnesses, fault injection, clean-rebuild comparison and reconciliation, wired into CI and release gates, with an evidence pack for your team. [Discuss your testing strategy](/services/blockchain-qa-testing-strategy) with us.
 
 ## Sources
 

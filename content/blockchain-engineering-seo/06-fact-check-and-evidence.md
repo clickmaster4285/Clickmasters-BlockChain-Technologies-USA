@@ -33,7 +33,7 @@ There is no existing page, so §1 of the usual format (live claims) is replaced 
 | 12 | Holesky shut down; Sepolia for applications; Hoodi for validators | [Ethereum Foundation](https://blog.ethereum.org/2025/09/01/holesky-shutdown-announcement) | Opened. Post (1 Sep 2025) ties shutdown to two weeks after Fusaka finalized on Holesky (Fusaka activated on Holesky 1 Oct 2025 per The Block), so mid-October 2025. The diagram labels Sep 2025 as "shutdown announced" | High |
 | 13 | Defender sign-ups closed 30 Jun 2025; shutdown planned 1 Jul 2026 | [OpenZeppelin](https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender) | Re-used | High |
 | 14 | Six-track descriptions (Cosmos SDK + CometBFT + IBC; WalletConnect/embedded wallets; Solidity, Vyper, Rust, Go; Fabric/Besu; Chainlink and Pyth) | Child pages' own copy (`data/content-pages/*.json`) | 5 Dec 2026 | Internal |
-| 15 | Timelines: PoC 3–6 wk; MVP 2–4 mo; production 4–9 mo; enterprise/consortium 6–12+ mo; public appchain 6+ mo | /service/blockchain-development-services; /process; cosmos page | 5 Dec 2026 | Internal; planning ranges, not quotes |
+| 15 | Timelines: PoC 3–6 wk; MVP 2–4 mo; production 4–9 mo; enterprise/consortium 6–12+ mo; public appchain 6+ mo | /services/blockchain-development-services; /process; cosmos page | 5 Dec 2026 | Internal; planning ranges, not quotes |
 | 16 | Six phases with lengths 1–3 wk / 2–8 wk / 3–6 wk / 2–6 mo / 3–10 wk / ongoing | /process hub table | 5 Dec 2026 | Internal, identical |
 
 ## 3. Company prices used (all internal, see file 05 §3)
@@ -41,11 +41,11 @@ There is no existing page, so §1 of the usual format (live claims) is replaced 
 | Figure | Source page |
 |---|---|
 | Architecture review $5K–$15K; sprint $8K–$20K; full design $25K–$60K | /process/blockchain-architecture-design |
-| Single contract $10K–$40K incl. review | /service/blockchain-development-startups (smart contract cost guide rows) |
-| Wallet connection $17K–$40K; iOS + Android app $60K–$140K | /service/web3-mobile-app-development |
-| Testnet MVP $40K–$90K | /service/blockchain-development-startups |
+| Single contract $10K–$40K incl. review | /services/blockchain-development-startups (smart contract cost guide rows) |
+| Wallet connection $17K–$40K; iOS + Android app $60K–$140K | /services/web3-mobile-app-development |
+| Testnet MVP $40K–$90K | /services/blockchain-development-startups |
 | Enterprise pilot $100K–$200K | /cost/enterprise-blockchain-cost (H2) |
-| Testing sprint $12K–$35K, 2–5 weeks | /service/blockchain-qa-testing-strategy |
+| Testing sprint $12K–$35K, 2–5 weeks | /services/blockchain-qa-testing-strategy |
 | Post-launch support from $5K/month | /process ([CONFIRM]) |
 
 ## 4. Claims considered and not used

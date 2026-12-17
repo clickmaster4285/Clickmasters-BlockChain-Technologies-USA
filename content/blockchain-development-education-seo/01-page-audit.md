@@ -99,4 +99,4 @@
 
 ## 9. Cannibalization snapshot
 
-See file 05. Key overlaps: `/service/blockchain-development-education` (same intent, same FAQs verbatim), `/industries/blockchain-development-hr` and `/service/blockchain-development-hr` (employer verification; the HR service page repeats the "31%" claim), `/comparison/blockchain-customer-identity-management` (VC and DID mechanics), `/industries/blockchain-development-government` (government-issued credentials).
+See file 05. Key overlaps: `/services/blockchain-development-education` (same intent, same FAQs verbatim), `/industries/blockchain-development-hr` and `/services/blockchain-development-hr` (employer verification; the HR service page repeats the "31%" claim), `/comparison/blockchain-customer-identity-management` (VC and DID mechanics), `/industries/blockchain-development-government` (government-issued credentials).

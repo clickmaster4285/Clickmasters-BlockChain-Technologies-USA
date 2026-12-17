@@ -2,7 +2,7 @@
   "key": "crypto-wallet-push-notifications",
   "source": "crypto-wallet-push-notifications-seo/11-page-content.md",
   "h1": "Crypto Wallet Push Notifications: Transaction Alerts, Security Alerts and Privacy",
-  "path": "/service/crypto-wallet-push-notifications",
+  "path": "/services/crypto-wallet-push-notifications",
   "navLabel": "Crypto Wallet Push Notifications",
   "kicker": "Wallet Infrastructure",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

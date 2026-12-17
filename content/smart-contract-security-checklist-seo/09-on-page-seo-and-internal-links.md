@@ -23,7 +23,7 @@ Why ClickMasters › Quality & Outcomes (pillar) › **Security & Quality Standa
 
 ## 4. Internal links (9 unique paths, all 200)
 
-/contact; /process/smart-contract-audit-process; /process/crypto-wallet-key-management; /process/defi-protocol-security; /process/cross-chain-bridge-architecture; /service/blockchain-post-launch-support; /service/blockchain-quality-outcomes; /service/blockchain-qa-testing-strategy; /tools/token-launch-checklist.
+/contact; /process/smart-contract-audit-process; /process/crypto-wallet-key-management; /process/defi-protocol-security; /process/cross-chain-bridge-architecture; /services/blockchain-post-launch-support; /services/blockchain-quality-outcomes; /services/blockchain-qa-testing-strategy; /tools/token-launch-checklist.
 
 **Inbound:** nav; pillar table and Related; benefits page Related; audit-process page; QA page; post-launch support (New Features section).
 

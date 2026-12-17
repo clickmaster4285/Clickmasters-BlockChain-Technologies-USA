@@ -3,7 +3,7 @@
 **Target URL:** https://clickmastersblockchaintechnologies.com/solution
 **Inspected:** 2 December 2026. Method:
 - live fetch of the raw HTML (head, JSON-LD, main content and all links extracted with curl and Python);
-- fetches of the homepage, `/service`, `/industries`, `/technologies` and `/case-studies`;
+- fetches of the homepage, `/services`, `/industries`, `/technologies` and `/case-studies`;
 - download and analysis of the services, industries, case-studies, technology and main sitemaps;
 - HTTP status, `<title>`, H1 and canonical checks on about 70 URLs.
 
@@ -28,19 +28,19 @@
 
 ### 1.2 Structure and content (≈700 words)
 
-- Eyebrow "Solutions" → **H1** "Blockchain solutions by use case" → an intro linking to `/service` ("blockchain development services").
+- Eyebrow "Solutions" → **H1** "Blockchain solutions by use case" → an intro linking to `/services` ("blockchain development services").
 - **Eight H2 solution areas.** Each has a description, a "When it fits" sentence, and **two links**:
 
 | H2 | Links |
 |---|---|
-| Smart contracts | /service/smart-contract-development · /service/smart-contract-design-patterns |
-| DeFi protocols | /service/defi-development-company · /service/defi-mev-protection |
-| Asset tokenization | /service/asset-tokenization-platform · /service/private-credit-tokenization |
-| Wallets and crypto payments | /service/crypto-wallet-development · /service/crypto-payment-gateway-development |
-| Crypto exchanges | /service/crypto-exchange-development · /service/crypto-exchange-kyc-aml |
-| Enterprise blockchain | /services/enterprise-blockchain-solutions · /service/hyperledger-fabric-network-setup |
-| Web3 applications and games | /service/web3-development-company · /service/gamefi-development-company |
-| Strategy and consulting | /service/blockchain-consulting · /service/blockchain-development-services |
+| Smart contracts | /services/smart-contract-development · /services/smart-contract-design-patterns |
+| DeFi protocols | /services/defi-development-company · /services/defi-mev-protection |
+| Asset tokenization | /services/asset-tokenization-platform · /services/private-credit-tokenization |
+| Wallets and crypto payments | /services/crypto-wallet-development · /services/crypto-payment-gateway-development |
+| Crypto exchanges | /services/crypto-exchange-development · /services/crypto-exchange-kyc-aml |
+| Enterprise blockchain | /services/enterprise-blockchain-solutions · /services/hyperledger-fabric-network-setup |
+| Web3 applications and games | /services/web3-development-company · /services/gamefi-development-company |
+| Strategy and consulting | /services/blockchain-consulting · /services/blockchain-development-services |
 
 - Two guidance H2s: "Choose the right system boundary" (on-chain vs off-chain; public vs permissioned) and "Make delivery and operations explicit" (acceptance criteria, threat modelling, independent review, handoff).
 - Closing H2 "Not sure which solution fits?" with the CTA "Talk to our team" → `/contact`.
@@ -60,7 +60,7 @@ All 17 linked URLs return HTTP 200.
 | Type | Gap |
 |---|---|
 | **Navigation / UX** | No way to enter by **industry** or by **project stage**. No on-page jump links. Only 2 links per category, while the site has 12 service categories and roughly 116 service pages. NFT development (a top-level service) is missing. Banking routing is missing |
-| **SEO** | The title "Blockchain Solutions Hub" is vague. The page **competes with `/industries`**, whose title is "Blockchain Solutions by Industry", and with the homepage and `/service` for "blockchain solutions". Breadcrumb label "Solutions". No ItemList schema. Not linked from the main body of the homepage (nav targets could not be confirmed) |
+| **SEO** | The title "Blockchain Solutions Hub" is vague. The page **competes with `/industries`**, whose title is "Blockchain Solutions by Industry", and with the homepage and `/services` for "blockchain solutions". Breadcrumb label "Solutions". No ItemList schema. Not linked from the main body of the homepage (nav targets could not be confirmed) |
 | **Content** | No "limitations / when not to use blockchain" section beyond one sentence. No security & audit route. No link to the blockchain-vs-database comparison. No link to technologies |
 | **Conversion** | A single CTA at the bottom. No mid-page CTA. No routing to the consulting page for undecided visitors beyond one link |
 | **Trust** | No evidence layer. That is defensible given the evidence conflicts elsewhere (see §4) |
@@ -70,7 +70,7 @@ All 17 linked URLs return HTTP 200.
 | Hub | URL | Title / H1 | Organising principle | Notes |
 |---|---|---|---|---|
 | Homepage | / | "Blockchain Development Company \| Clickmasters" / "Blockchain Development Company Building Secure, Scalable Web3 Products" | 12 services, 6 industry groups (unlinked), illustrative examples | States "The projects below are illustrative examples, not verified client case studies." |
-| Services directory | /service | "Blockchain & Web3 Development Services" / "What we build — production-ready Web3 systems" | 12 categories with ≈116 services; paginated library ("Showing 24 of 129 services") | Claims: "1,000+ projects since 2022"; "5+ years of production blockchain experience"; "Every contract is tested with 95%+ coverage and independently audited before deployment." One link label mismatch ("Concentrated Liquidity Healthcare Tokenomics" → /service/healthcare-token-burn-mechanisms) |
+| Services directory | /services | "Blockchain & Web3 Development Services" / "What we build — production-ready Web3 systems" | 12 categories with ≈116 services; paginated library ("Showing 24 of 129 services") | Claims: "1,000+ projects since 2022"; "5+ years of production blockchain experience"; "Every contract is tested with 95%+ coverage and independently audited before deployment." One link label mismatch ("Concentrated Liquidity Healthcare Tokenomics" → /services/healthcare-token-burn-mechanisms) |
 | **Industries hub** | /industries | "**Blockchain Solutions by Industry**" / "Blockchain Solutions for Industries" | 18 industry guides, flat grid, paginated (9 per page) | Card badges repeat "[Industry] since 2022", "1,000+ projects" and compliance badges ("FinCEN-aligned AML architecture", "FDA traceability-ready", "HIPAA-aware design", "SEC Reg D compliant", "FDA FSMA compliance"). Stats "18+ Industries covered", "24/7 Technical support" |
 | Technologies | /technologies | "Blockchain Technologies We Use" | 12 platform guides | Dated or unsourced figures ("Solana processes 50,000+ transactions per second", "Polygon processes 65,000 TPS", "Arbitrum … $20B+") |
 | Case studies | /case-studies | "Blockchain Case Studies" | 16–17 case studies with outcome metrics | **No disclaimer**, which conflicts with the homepage statement that examples are not verified client case studies. Stats "$48M Largest TVL result", "94% Cost reduction shown", "0 Critical launch incidents". Some result fields render broken values (e.g., "Result 000 month") |
@@ -78,19 +78,19 @@ All 17 linked URLs return HTTP 200.
 
 ### 2.1 Duplicate industry URL trees (major cannibalization)
 
-Industries exist **both** under `/industries/blockchain-development-*` (article-style guides, dated June 2025) **and** under `/service/blockchain-development-*` or `/service/blockchain-*-solutions` (service-template pages). **Both sets are self-canonical and indexable.**
+Industries exist **both** under `/industries/blockchain-development-*` (article-style guides, dated June 2025) **and** under `/services/blockchain-development-*` or `/services/blockchain-*-solutions` (service-template pages). **Both sets are self-canonical and indexable.**
 
-| Industry | /industries URL (title) | /service URL (title) |
+| Industry | /industries URL (title) | /services URL (title) |
 |---|---|---|
-| Finance | /industries/blockchain-development-finance ("Blockchain Development for Financial Services") | /service/blockchain-development-finance ("Blockchain for Financial Services") |
-| Supply chain | /industries/blockchain-development-supply-chain | /service/blockchain-development-supply-chain |
-| Healthcare | /industries/blockchain-development-healthcare | /service/blockchain-development-healthcare |
-| Real estate | /industries/blockchain-development-real-estate | /service/blockchain-development-real-estate |
-| Insurance | /industries/blockchain-development-insurance | /service/blockchain-insurance-solutions (+ /service/blockchain-development-insurance) |
-| Energy | /industries/blockchain-development-energy | /service/blockchain-energy-solutions (+ /service/blockchain-development-energy) |
-| Government | /industries/blockchain-development-government | /service/blockchain-government-solutions (+ /service/blockchain-development-government) |
-| Small business | /industries/blockchain-for-small-business | /service/blockchain-for-small-business (title "…Use Cases Under $25,000") |
-| Media, retail, agriculture, education, legal, HR | /industries/blockchain-development-* | /service/blockchain-development-* |
+| Finance | /industries/blockchain-development-finance ("Blockchain Development for Financial Services") | /services/blockchain-development-finance ("Blockchain for Financial Services") |
+| Supply chain | /industries/blockchain-development-supply-chain | /services/blockchain-development-supply-chain |
+| Healthcare | /industries/blockchain-development-healthcare | /services/blockchain-development-healthcare |
+| Real estate | /industries/blockchain-development-real-estate | /services/blockchain-development-real-estate |
+| Insurance | /industries/blockchain-development-insurance | /services/blockchain-insurance-solutions (+ /services/blockchain-development-insurance) |
+| Energy | /industries/blockchain-development-energy | /services/blockchain-energy-solutions (+ /services/blockchain-development-energy) |
+| Government | /industries/blockchain-development-government | /services/blockchain-government-solutions (+ /services/blockchain-development-government) |
+| Small business | /industries/blockchain-for-small-business | /services/blockchain-for-small-business (title "…Use Cases Under $25,000") |
+| Media, retail, agriculture, education, legal, HR | /industries/blockchain-development-* | /services/blockchain-development-* |
 
 A sample comparison (supply chain) found different templates but heavily overlapping topics, a near-verbatim FAQ answer, and **conflicting figures** for the same linked pharma case study ("Audit preparation time reduced by 40%" vs "90% Audit Cost Reduction").
 
@@ -102,7 +102,7 @@ Finance, Supply chain, Healthcare, Insurance, Gaming, Energy, Real estate, Retai
 
 ### 2.3 Service inventory relevant to the hub (from sitemap; destinations used are all 200)
 
-Top-level categories (from `/service`): Blockchain development, Smart contracts, DeFi, NFT, Crypto wallets, Crypto exchanges, Enterprise blockchain, Asset tokenization, Web3, GameFi, Blockchain consulting, Crypto payment gateway. Plus: Blockchain QA testing, Blockchain consulting for banks, Blockchain development for startups, many deep technical pages (DeFi mechanisms, exchange operations, tokenization variants, wallets), and the process guide on smart contract audits.
+Top-level categories (from `/services`): Blockchain development, Smart contracts, DeFi, NFT, Crypto wallets, Crypto exchanges, Enterprise blockchain, Asset tokenization, Web3, GameFi, Blockchain consulting, Crypto payment gateway. Plus: Blockchain QA testing, Blockchain consulting for banks, Blockchain development for startups, many deep technical pages (DeFi mechanisms, exchange operations, tokenization variants, wallets), and the process guide on smart contract audits.
 
 **Gap:** the homepage lists "Blockchain Security Audits" as a service, but there is **no audit service page**. The only audit content is the process guide (`/process/smart-contract-audit-process`) and how-tos. See the companion project `smart-contract-audit-process-seo`.
 
@@ -111,7 +111,7 @@ Top-level categories (from `/service`): Blockchain development, Smart contracts,
 | Question | Finding |
 |---|---|
 | Is `/solution` an industry hub? | No. That role belongs to `/industries`. However, `/industries` is titled "Blockchain Solutions by Industry", which pulls "blockchain solutions" intent towards it |
-| Is it a service directory? | No. `/service` is the exhaustive directory (129 services) |
+| Is it a service directory? | No. `/services` is the exhaustive directory (129 services) |
 | Is it a use-case hub? | **Yes, and it should remain the site's problem-led entry point.** It summarises paths and routes visitors to services, industries, consulting and technologies |
 | Recommended role | **The "start here" router**: by business need/use case first, with secondary entry by industry and by project stage, linking out to the owning pages |
 
@@ -131,11 +131,11 @@ Top-level categories (from `/service`): Blockchain development, Smart contracts,
 |---|---|---|---|
 | S1 | "1,000+ projects since 2022"; "[Industry] since 2022"; "11 years" | /service, /industries cards, /technologies, others | No evidence. Needs client confirmation |
 | S2 | Compliance badges ("SEC Reg D compliant", "FDA FSMA compliance", "HIPAA-aware design", "FinCEN-aligned AML architecture", "FDA traceability-ready") | /industries cards | Compliance statements need evidence; "compliant" may overstate. Needs client and legal confirmation |
-| S3 | "Every contract is tested with 95%+ coverage and independently audited before deployment" | /service | Needs client confirmation (conflicts with other site statements) |
+| S3 | "Every contract is tested with 95%+ coverage and independently audited before deployment" | /services | Needs client confirmation (conflicts with other site statements) |
 | S4 | Case-study metrics (e.g., "$15M TVL in 90 Days", "340% Repeat Visit Increase", "90% Audit Cost Reduction") with no disclaimer | /case-studies | **Conflicts with the homepage statement that examples are illustrative, not verified client case studies.** Needs client confirmation of status |
 | S5 | "18+ Industries covered", "24/7 Technical support", "360° product delivery" | /industries | Needs client confirmation |
 | S6 | Platform TPS and TVL figures | /technologies | Dated or unsourced |
-| S7 | Supply-chain ROI ("audit cost reduction of 80–90%", "Payback: 11–14 months") | /service/blockchain-development-supply-chain | Unsourced |
+| S7 | Supply-chain ROI ("audit cost reduction of 80–90%", "Payback: 11–14 months") | /services/blockchain-development-supply-chain | Unsourced |
 | S8 | "Formal verification + 3rd party", "24/7 on-chain alerting" | Homepage | Needs client confirmation |
 
 ## 5. Summary recommendations

@@ -61,7 +61,7 @@
 ### Exclusions (other intents or other owners)
 - **Career and education:** "blockchain engineer salary", "how to become a blockchain engineer", "blockchain engineering course/degree/certification", "blockchain engineer job description". A one-line route to `/hire` covers the job sense only.
 - **Child-page primaries** (file 05): blockchain development services/company; cosmos sdk appchain development / custom blockchain development; web3 mobile app development / blockchain app development; smart contract development services; enterprise blockchain solutions/development; blockchain oracle integration / blockchain integration services; blockchain architecture design; blockchain development process; blockchain platforms.
-- **Sibling pillars:** Web3 / dApp / NFT / wallet / token / exchange / tokenization (→ `/service/web3-digital-assets`); security audits, consulting, compliance (→ `/service/blockchain-advisory-security`).
+- **Sibling pillars:** Web3 / dApp / NFT / wallet / token / exchange / tokenization (→ `/services/web3-digital-assets`); security audits, consulting, compliance (→ `/services/blockchain-advisory-security`).
 - **Core protocol engineering:** Ethereum client development, consensus research, ZK circuits (Nethermind-type buyer).
 - **Cost head terms:** "blockchain development cost" (→ `/cost/blockchain-development-cost`).
 

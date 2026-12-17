@@ -75,7 +75,7 @@ Whichever way you settle QuickNode vs Infura or Alchemy vs Infura, plan the swit
 4. **Move writes last.** Transaction broadcasting and nonce handling should switch only after reads have run cleanly.
 5. **Keep the old provider as a fallback** for at least one release cycle.
 
-If you want us to benchmark providers against your actual traffic, our [Web3 development](/service/web3-development-company) team does this as part of infrastructure reviews, and our [blockchain deployment automation](/faqs/blockchain-deployment-automation) FAQ covers how RPC configuration fits into scripted deployments.
+If you want us to benchmark providers against your actual traffic, our [Web3 development](/services/web3-development-company) team does this as part of infrastructure reviews, and our [blockchain deployment automation](/faqs/blockchain-deployment-automation) FAQ covers how RPC configuration fits into scripted deployments.
 
 ## FAQ
 

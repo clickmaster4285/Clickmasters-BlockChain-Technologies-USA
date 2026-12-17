@@ -27,7 +27,7 @@ Not edited: `data/services.ts` (legacy entry now shadowed), `config/content-redi
 | Title / description | 59 chars / 155 chars |
 | LotBook sketch | TypeScript 5.9.3 `--strict`: 0 errors; run against six cases with expected output (scratch folder outside repo) |
 | IRS PDFs | Notice 2025-33, Notice 2025-7, Notice 2026-20, Rev. Proc. 2024-28 and FR 2026-04431 extracted with pypdf and read (quotes in file 06) |
-| **Render check** | `next dev` on port 3110 (confirmed free; 3001 untouched), stopped afterwards by PID (command line checked for `blockchain tech`), port confirmed free. `GET /service/crypto-tax-reporting-integration` → 200; new title, H1 and description; 14 content H2s in order; one `<main>`, no `id="S:0"`; 1 FAQPage with 10 Questions; 1 BreadcrumbList; OG image is the new file; hero and 3 section images present; code block rendered; legacy strings ("generateTaxExport", "TAX_TREATMENT_GUIDE", "TokenTax", "remains contested", "Tax-Compliant") absent |
+| **Render check** | `next dev` on port 3110 (confirmed free; 3001 untouched), stopped afterwards by PID (command line checked for `blockchain tech`), port confirmed free. `GET /services/crypto-tax-reporting-integration` → 200; new title, H1 and description; 14 content H2s in order; one `<main>`, no `id="S:0"`; 1 FAQPage with 10 Questions; 1 BreadcrumbList; OG image is the new file; hero and 3 section images present; code block rendered; legacy strings ("generateTaxExport", "TAX_TREATMENT_GUIDE", "TokenTax", "remains contested", "Tax-Compliant") absent |
 | Images | Hero, timeline, wallet lots and pipeline inspected at 1920px: no overlaps or clipped text. Wallet diagram corrected once (see §4) |
 | Forbidden claims (generated JSON) | 0: NDA, fixed price/quote/scope, awards, ratings, client names, team size, 24/7, uptime, STRATA. "compliant"/"guarantee": 0 |
 
@@ -69,7 +69,7 @@ Not edited: `data/services.ts` (legacy entry now shadowed), `config/content-redi
 ## 6. Problems found on other pages (not edited)
 
 - **`data/md-services.js` / `md/services/03_dao_sports_qa_tax_dr_mobile.md`:** still hold the legacy tax text (non-compiling export code, tax-treatment table, "Tax-Compliant DeFi Products"). Not rendered at this URL now, but listing cards reading `data/services.ts` may still show the old 89-char title and excerpt.
-- **`/service/crypto-payment-gateway-development`:** says "IRS Notice 2025-33 removed backup withholding penalties for 2025 and 2026 sales". The notice removes the backup withholding *obligation* (and the related penalties) for those years; wording could be tightened. Its 05 file also notes the legacy template here mentioned "OpenZeppelin Defender" — no longer applicable after this page.
+- **`/services/crypto-payment-gateway-development`:** says "IRS Notice 2025-33 removed backup withholding penalties for 2025 and 2026 sales". The notice removes the backup withholding *obligation* (and the related penalties) for those years; wording could be tightened. Its 05 file also notes the legacy template here mentioned "OpenZeppelin Defender" — no longer applicable after this page.
 - **`/news/defi-regulation-us-2025`:** consistent with this page (repeal signed 10 April 2025); could link here for the custodial-broker side (owner approval).
 
 ## 7. Re-verify dates

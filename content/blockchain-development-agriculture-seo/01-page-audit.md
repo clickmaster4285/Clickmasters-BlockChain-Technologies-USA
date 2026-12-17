@@ -97,4 +97,4 @@
 
 ## 9. Cannibalization snapshot
 
-See file 05. Key overlaps: `/service/blockchain-development-agriculture` (same intent, same FAQs verbatim), `/industries/blockchain-development-supply-chain` (FSMA 204, EUDR), `/service/blockchain-regenerative-agriculture` (certification, soil carbon), `/service/blockchain-development-food-safety` (FSMA 204 at food brands), `/industries/blockchain-development-insurance` (parametric).
+See file 05. Key overlaps: `/services/blockchain-development-agriculture` (same intent, same FAQs verbatim), `/industries/blockchain-development-supply-chain` (FSMA 204, EUDR), `/services/blockchain-regenerative-agriculture` (certification, soil carbon), `/services/blockchain-development-food-safety` (FSMA 204 at food brands), `/industries/blockchain-development-insurance` (parametric).

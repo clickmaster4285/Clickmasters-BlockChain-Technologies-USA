@@ -21,7 +21,7 @@ The brief's other "primary" candidates (healthcare blockchain development, healt
 | blockchain healthcare data exchange | Commercial / info | Unavailable | Same as primary | P1 variant | this page | Problems section, body | Word-order variant; no separate page |
 | healthcare blockchain development | Commercial | Unavailable | Agencies + Clutch | P3 here (owned by pillar) | /industries/blockchain-development-healthcare | Only within "Healthcare Blockchain Development Process" H2 | Avoid cannibalizing the pillar |
 | healthcare blockchain solutions | Commercial | Unavailable | Agencies | P3 here | pillar | H2 "Healthcare Blockchain Solutions We Develop" (exchange-scoped) | Same |
-| healthcare blockchain development company / services / software development / consulting | Commercial | Unavailable | Clutch, agencies | Pillar | pillar (consulting: /service/blockchain-consulting) | Not targeted | Broad vendor intent |
+| healthcare blockchain development company / services / software development / consulting | Commercial | Unavailable | Clutch, agencies | Pillar | pillar (consulting: /services/blockchain-consulting) | Not targeted | Broad vendor intent |
 | blockchain healthcare interoperability (solutions) | Commercial / info | Unavailable | Reviews, papers | P2 | this page | "How Blockchain Works Alongside FHIR, HIEs and TEFCA", comparison table | Core differentiator; nobody explains it |
 | blockchain EHR interoperability / integration services | Commercial / info | Unavailable | Reviews | P2 | this page | FHIR gateways H3 ("blockchain EHR integration") | Integration is a buyer concern |
 | FHIR blockchain integration / blockchain and FHIR interoperability | Developer / commercial | Unavailable | FHIRChain, WiraChain papers | P2 | this page | FHIR H3, gateways H3, FAQ | Only papers rank; practical gap |
@@ -51,4 +51,4 @@ Unchanged from v1 except that "healthcare blockchain solutions" and "healthcare 
 
 ## Action for the owner
 
-Connect Ubersuggest (claude.ai connector settings) or export Search Console queries for `/service/healthcare-data-exchange-blockchain` and `/industries/blockchain-development-healthcare` after 4–6 weeks. If GSC shows impressions for broad terms landing here, we can rebalance with a keyword supplement; do not change the primary without data.
+Connect Ubersuggest (claude.ai connector settings) or export Search Console queries for `/services/healthcare-data-exchange-blockchain` and `/industries/blockchain-development-healthcare` after 4–6 weeks. If GSC shows impressions for broad terms landing here, we can rebalance with a keyword supplement; do not change the primary without data.

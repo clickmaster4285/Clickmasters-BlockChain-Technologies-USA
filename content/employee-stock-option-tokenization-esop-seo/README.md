@@ -1,6 +1,6 @@
 # ESOP Tokenization (service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/employee-stock-option-tokenization-esop (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/employee-stock-option-tokenization-esop (URL unchanged)
 **Prepared:** 9 December 2026
 **Status:** cannibalization decision (no twin; the asset tokenization pillar already delegates employee equity here; keep, no redirect), then the full package. Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title override replaced, description added) and built (13 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (779/0/0), `check-titles` and `tsc` pass. **Render-checked** against the repo's already-running dev server on port 3000 (left running). Not committed or deployed.
 
@@ -47,5 +47,5 @@ Services offered (incl. takeover or rescue); no vendor relationships; cost start
 ## Problems found elsewhere
 
 - `/cost/asset-tokenization-cost`: "Illustrative results at 6 months" list and "estimate in 30 minutes" wording need owner review.
-- `/service/defi-vesting-attack-vectors` and `/service/blockchain-private-equity-venture-capital`: legacy pages not yet reviewed.
+- `/services/defi-vesting-attack-vectors` and `/services/blockchain-private-equity-venture-capital`: legacy pages not yet reviewed.
 - `data/md-services.js` and `md/services/05_…esop…md` still hold the legacy ESOP text.

@@ -43,10 +43,10 @@ const SECTION_LABELS: Record<string, string> = {
 const PAGE_LABELS: Record<string, string> = {
   "/faqs/blockchain-development-consulting-enterprise":
     "Enterprise blockchain consulting",
-  "/service/blockchain-consulting": "Blockchain consulting",
+  "/services/blockchain-consulting": "Blockchain consulting",
 };
 
-// Listing filter / pagination segments, e.g. /service/category/defi/page/2
+// Listing filter / pagination segments, e.g. /services/category/defi/page/2
 const FILTER_KEYS = new Set(["category", "letter", "search", "page"]);
 
 const UPPERCASE_WORDS = new Set([
@@ -137,7 +137,7 @@ export function buildBreadcrumbs(pathname: string): BreadcrumbItem[] {
     path: `/${section}`,
   });
 
-  // Catch-all routes (e.g. /service/resources/x) have no page for the
+  // Catch-all routes (e.g. /services/resources/x) have no page for the
   // intermediate segments, so link straight from the section to the leaf.
   if (segments.length > 1) {
     const path = `/${segments.join("/")}`;

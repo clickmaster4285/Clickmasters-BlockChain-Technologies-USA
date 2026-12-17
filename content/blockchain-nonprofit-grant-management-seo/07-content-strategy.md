@@ -9,11 +9,11 @@ A service page for grantmakers and grantees who already run grants in stages and
 | Page | Angle |
 |---|---|
 | This page | Grant operations: tranche releases, restricted funds, funder reports, audit trail, grantee screening |
-| `/service/blockchain-nonprofit-donor-engagement` (later queue item) | **Reserved:** fundraising, donor-facing transparency, impact NFTs, crypto donations and noncash gift rules |
+| `/services/blockchain-nonprofit-donor-engagement` (later queue item) | **Reserved:** fundraising, donor-facing transparency, impact NFTs, crypto donations and noncash gift rules |
 | `/comparison/blockchain-nonprofit-solutions` | Broad overview of donation transparency for nonprofits |
 | `/resources/blockchain-grant-funding` | Getting Web3 grants as a builder |
 | `/industries/blockchain-development-government` | Public sector generally |
-| `/service/smart-contract-development`, `/process/smart-contract-audit-process` | The contract build and audit behind on-chain tranches |
+| `/services/smart-contract-development`, `/process/smart-contract-audit-process` | The contract build and audit behind on-chain tranches |
 
 ## Outline
 

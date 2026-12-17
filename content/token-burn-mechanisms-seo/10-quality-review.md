@@ -44,7 +44,7 @@
 2. **Legal, tax and accounting review:** the SEC points (withdrawn 2019 framework, Release 33-11412, FAQ 2.5 wording), the IRS position ("no guidance that addresses token burns specifically"; CCA 202302011) and the ASU 2023-08 scope sentence should be read by counsel and an accountant before publication. The ASU wording was confirmed only via a Big Four-style summary (RSM) because fasb.org blocks fetch tools.
 3. **Partner framing:** Trail of Bits/Certora as audit firms "such as", Cooley LLP as "how we work with lawyers", OpenZeppelin/Chainlink/Fireblocks as tools. Confirm the wording.
 4. **Re-check on publication:** ETH supply figures (live data; re-read ultrasound.money and regenerate the chart if publication slips), next BNB quarterly burn (expected January 2027), Uniswap v4 protocol-fee status, CLARITY Act, any SEC rule or further FAQ updates.
-5. **Recommended 301:** `/service/healthcare-token-burn-mechanisms` → this URL (file 05 §1).
-6. **Fix the `/service` listing:** `data/services.ts` has two entries for this slug (ids 5 and 8), so the listing links here twice with legacy text (file 05 §5.1).
+5. **Recommended 301:** `/services/healthcare-token-burn-mechanisms` → this URL (file 05 §1).
+6. **Fix the `/services` listing:** `data/services.ts` has two entries for this slug (ids 5 and 8), so the listing links here twice with legacy text (file 05 §5.1).
 7. **Other pages (file 05 §5):** illustrative GameFi case study shows a "+34%" token price "as reported by the client"; two legacy pages compete for "how to launch a token"; legacy burn text in `md/services/`.
 8. Carried over: the style guide still requires an NDA line (owner rejected it).

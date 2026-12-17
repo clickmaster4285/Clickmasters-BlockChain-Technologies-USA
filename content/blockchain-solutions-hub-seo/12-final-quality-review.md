@@ -18,12 +18,12 @@
 | **Search intent** | Matches navigational/commercial routing intent | ✅ | Three entry axes; CTA |
 | | Primary keyword strategy | 🔧 | Depends on retitling `/industries`. Fallback keyword defined |
 | **Taxonomy** | Reflects actual offerings | ✅ / 🏢 | Every category maps to existing service pages; active offering to be confirmed |
-| | Distinct, non-overlapping categories | ✅ | Job labels plus the `/service` category names |
+| | Distinct, non-overlapping categories | ✅ | Job labels plus the `/services` category names |
 | | No invented categories | ✅ | The new "Test, secure and launch" category is backed by the QA service, audit guide, checklist, monitoring and disaster-recovery pages |
 | **Originality and quality** | Original copy | ✅ | Two category descriptions adapt the current page's wording, which is the client's own content |
 | | Balanced, not "blockchain for everything" | ✅ | "Consider alternatives when" on every card, plus a dedicated limitations section |
 | **Cannibalization** | Hub doesn't duplicate service or industry content | ✅ | |
-| | Site-level conflicts | 🔧 | Duplicate industry trees, /industries title, /service vs development-services page, other duplicates (file 10 §4) |
+| | Site-level conflicts | 🔧 | Duplicate industry trees, /industries title, /services vs development-services page, other duplicates (file 10 §4) |
 | **Accuracy of descriptions** | Category descriptions match the destination pages' scope | ✅ | Based on page titles and H1s; detailed scopes not read for every page |
 | | Statements about enterprise networks closing, licensing, personal data | ✅ | Backed by file 05 (TradeLens, we.trade, B3i, Marco Polo; MiCA/FinCEN; EDPB) |
 | **Unsupported claims** | No stats, client results, certifications, guarantees, prices | ✅ | |
@@ -42,12 +42,12 @@
 
 1. **Keyword metrics unavailable.** The primary keyword choice rests on intent and on-site overlap analysis.
 2. **`/industries` competes for "blockchain solutions"** because of its title.
-3. **Duplicate industry pages** exist under `/industries/` and `/service/`, all self-canonical, with conflicting figures (for example, the pharma case-study outcome is stated three different ways).
+3. **Duplicate industry pages** exist under `/industries/` and `/services/`, all self-canonical, with conflicting figures (for example, the pharma case-study outcome is stated three different ways).
 4. **Case-study status conflict.** The homepage calls its examples illustrative and "not verified client case studies", while `/case-studies` presents specific metrics with no disclaimer, and some result fields render broken values.
 5. **Unverified site-wide claims** ("1,000+ projects since 2022", industry compliance badges, "95%+ coverage and independently audited", platform throughput figures) are excluded from the hub but remain elsewhere.
 6. **No security audit service page,** although the homepage lists the service.
 7. **Main-navigation targets** could not be confirmed from the extracted HTML.
-8. **Label mismatch on /service:** "Concentrated Liquidity Healthcare Tokenomics" links to /service/healthcare-token-burn-mechanisms.
+8. **Label mismatch on /service:** "Concentrated Liquidity Healthcare Tokenomics" links to /services/healthcare-token-burn-mechanisms.
 
 ## Approvals required before publishing
 

@@ -4,7 +4,7 @@
 
 | Element | Recommendation | Notes |
 |---|---|---|
-| **URL** | `https://clickmastersblockchaintechnologies.com/service/web3-development-company` | **Keep it as it is.** The slug already contains the primary keyword, and the URL is indexed and linked from many site pages. Changing it would cost link equity for no gain. |
+| **URL** | `https://clickmastersblockchaintechnologies.com/services/web3-development-company` | **Keep it as it is.** The slug already contains the primary keyword, and the URL is indexed and linked from many site pages. Changing it would cost link equity for no gain. |
 | **SEO title** (about 58 characters) | `Web3 Development Company \| Full-Stack dApps \| ClickMasters` | Primary keyword first. "Full-stack dApps" is what sets the page apart and covers the dApp-development intent. |
 | Alternative title | `Web3 Development Company & Services \| ClickMasters` | Use it if testing shows "services" pulls better CTR. Check Search Console queries after 8–12 weeks. |
 | **Meta description** (149 characters) | `Web3 development company building full-stack dApps: smart contracts, wallet integration, indexing and post-launch support. Book a free strategy call.` | Includes the primary keyword, the core services and a CTA. It contains no unverifiable claims. |

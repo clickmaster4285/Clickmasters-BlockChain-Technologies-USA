@@ -46,7 +46,7 @@ Paired closest variant, used in the SEO title: **`enterprise blockchain developm
 
 | Keyword | Intent | Relevance | Volume | KD | Priority | Section |
 |---|---|---|---|---|---|---|
-| enterprise blockchain consulting | Commercial | High | Unavailable | Unavailable | P2 | Services H3 (link to /service/blockchain-consulting to avoid cannibalization) |
+| enterprise blockchain consulting | Commercial | High | Unavailable | Unavailable | P2 | Services H3 (link to /services/blockchain-consulting to avoid cannibalization) |
 | enterprise blockchain implementation | Commercial | High | Unavailable | Unavailable | P2 | Process section, FAQ "how long" |
 | enterprise blockchain integration | Commercial | High | Unavailable | Unavailable | P2 | Services H3, integration H2 |
 | private blockchain development | Commercial | High | Unavailable | Unavailable | P2 | Services H3 |
@@ -71,7 +71,7 @@ Paired closest variant, used in the SEO title: **`enterprise blockchain developm
 | blockchain interoperability | Informational | Low–medium | Unavailable | Unavailable | P3 | "Beyond these platforms" |
 | blockchain infrastructure / node management | Commercial | Medium | Unavailable | Unavailable | P3 | Infrastructure H3, architecture list |
 | blockchain API integration | Commercial | Medium | Unavailable | Unavailable | P3 | Integration patterns |
-| enterprise tokenization | Commercial | Medium | Unavailable | Unavailable | P3 | Tokenization H3. /service/asset-tokenization-platform owns this term. |
+| enterprise tokenization | Commercial | Medium | Unavailable | Unavailable | P3 | Tokenization H3. /services/asset-tokenization-platform owns this term. |
 | QBFT, private data collections, MSP, endorsement policy | Informational (expert) | Supporting entity terms | Unavailable | Unavailable | P3 | Natural use in platform and architecture copy |
 
 ### 2.4 Industry-specific (supporting; mostly owned by child pages)
@@ -80,13 +80,13 @@ These have dedicated pages on the site. The enterprise page should **mention and
 
 | Keyword | Owner page on site (verified live) | Priority here |
 |---|---|---|
-| blockchain for financial services / banking | /service/blockchain-development-finance, /service/enterprise-blockchain-banking | P3 |
-| blockchain for supply chain management | /service/blockchain-development-supply-chain | P3 |
-| blockchain for logistics | /service/blockchain-development-supply-chain (no logistics page verified) | P3 |
-| blockchain for healthcare | /service/blockchain-development-healthcare, /service/healthcare-data-exchange-blockchain | P3 |
-| blockchain for insurance | /service/enterprise-blockchain-insurance, /service/blockchain-insurance-claims-processing | P3 |
-| blockchain for real estate | /service/blockchain-development-real-estate | P3 |
-| blockchain for government | /service/blockchain-government-solutions | P3 |
+| blockchain for financial services / banking | /services/blockchain-development-finance, /services/enterprise-blockchain-banking | P3 |
+| blockchain for supply chain management | /services/blockchain-development-supply-chain | P3 |
+| blockchain for logistics | /services/blockchain-development-supply-chain (no logistics page verified) | P3 |
+| blockchain for healthcare | /services/blockchain-development-healthcare, /services/healthcare-data-exchange-blockchain | P3 |
+| blockchain for insurance | /services/enterprise-blockchain-insurance, /services/blockchain-insurance-claims-processing | P3 |
+| blockchain for real estate | /services/blockchain-development-real-estate | P3 |
+| blockchain for government | /services/blockchain-government-solutions | P3 |
 | blockchain for manufacturing | No verified page | P3. Covered in an H3 without a link |
 | blockchain for trade finance | No verified page | P3. Covered in an H3. **Gap: a possible future page.** |
 
@@ -126,13 +126,13 @@ All industry keywords: intent commercial/mixed, volume and KD unavailable.
 
 | Existing page | Overlapping terms | Recommendation |
 |---|---|---|
-| /service/blockchain-consulting ("Blockchain Consulting Services for Enterprise") | enterprise blockchain consulting | Let the consulting page own "consulting". Enterprise page uses the term once, in an H3, and links there. |
+| /services/blockchain-consulting ("Blockchain Consulting Services for Enterprise") | enterprise blockchain consulting | Let the consulting page own "consulting". Enterprise page uses the term once, in an H3, and links there. |
 | /technologies/hyperledger-development | hyperledger fabric development | That page owns the term. Enterprise page links with descriptive anchor. |
-| /service/hyperledger-fabric-network-setup | fabric network setup/deployment | That page owns it. Linked. |
+| /services/hyperledger-fabric-network-setup | fabric network setup/deployment | That page owns it. Linked. |
 | /hire/hire-enterprise-blockchain-developer | hire enterprise blockchain developer | That page owns the term. Linked once. |
 | /cost/enterprise-blockchain-cost | enterprise blockchain cost | That page owns the term. Enterprise page has a short cost section and links there. **Update its "2025" title.** |
 | /comparison/public-vs-private-blockchain | public vs private blockchain | Enterprise page gives a summary table and links for depth. |
-| /service/blockchain-development-services (hub) | blockchain development | Hub page owns the generic term. Enterprise page is a child. |
+| /services/blockchain-development-services (hub) | blockchain development | Hub page owns the generic term. Enterprise page is a child. |
 
 ---
 

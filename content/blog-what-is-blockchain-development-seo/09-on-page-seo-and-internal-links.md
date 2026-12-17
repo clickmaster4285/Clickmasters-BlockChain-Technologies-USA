@@ -38,10 +38,10 @@ All six commercial targets are linked 3 times. Each has the exact anchor (lowerc
 
 | Anchor (exact) | Target | Link 1 (first) | Link 2 | Link 3 |
 |---|---|---|---|---|
-| blockchain development services | /service/blockchain-development-services | Hero scope paragraph (exact) | H2 "How Much … Costs …" closing paragraph (exact) | H2 "How to Choose a Blockchain Development Partner" handoff (exact) |
-| custom blockchain development | /service/cosmos-sdk-appchain-development | H2 "What Is Blockchain Development?" bullet "A network of your own" (exact) | H3 "Custom blockchain development": "custom chain development" | H2 "Choosing Where…" appchain row: "custom blockchain" |
-| blockchain application development | /service/web3-mobile-app-development | H2 1 bullet "Apps people use" (exact) | H3 "Blockchain application development": "blockchain app development for iOS and Android" | Cost table row: "mobile blockchain app" |
-| smart contract development | /service/smart-contract-development | H2 1 bullet "On-chain rules" (exact) | H2 "How Blockchain Development Works": "smart contract work" | H3 "Smart contract development": "smart contract development" (exact) |
+| blockchain development services | /services/blockchain-development-services | Hero scope paragraph (exact) | H2 "How Much … Costs …" closing paragraph (exact) | H2 "How to Choose a Blockchain Development Partner" handoff (exact) |
+| custom blockchain development | /services/cosmos-sdk-appchain-development | H2 "What Is Blockchain Development?" bullet "A network of your own" (exact) | H3 "Custom blockchain development": "custom chain development" | H2 "Choosing Where…" appchain row: "custom blockchain" |
+| blockchain application development | /services/web3-mobile-app-development | H2 1 bullet "Apps people use" (exact) | H3 "Blockchain application development": "blockchain app development for iOS and Android" | Cost table row: "mobile blockchain app" |
+| smart contract development | /services/smart-contract-development | H2 1 bullet "On-chain rules" (exact) | H2 "How Blockchain Development Works": "smart contract work" | H3 "Smart contract development": "smart contract development" (exact) |
 | enterprise blockchain solutions | /services/enterprise-blockchain-solutions | H2 1 bullet "Shared business networks" (exact) | H3 "Enterprise blockchain development": "enterprise blockchain" | Cost table pilot row (exact) |
 | blockchain integration services | /process/blockchain-oracle-integration | H2 1 bullet "Outside data and systems" (exact) | H2 "How Blockchain Development Works" step 5: "blockchain integration" | H3 "Integration development": "oracle and system integration" |
 
@@ -50,22 +50,22 @@ All six commercial targets are linked 3 times. Each has the exact anchor (lowerc
 | Destination | Count | Anchors / section |
 |---|---|---|
 | The six targets above | 3 each | §4 |
-| /service/blockchain-engineering (pillar hub) | 3 | "blockchain engineering" in H2 1 and partner section; Related |
+| /services/blockchain-engineering (pillar hub) | 3 | "blockchain engineering" in H2 1 and partner section; Related |
 | /process | 3 | "blockchain development process" (process H2); Related; CTA "See how our process works" |
 | /technologies/what-is-blockchain | 2 | "what blockchain is" (H2 1); Related |
 | /process/blockchain-architecture-design | 2 | Process list; Related |
-| /service/blockchain-qa-testing-strategy | 2 | Process list; Related |
+| /services/blockchain-qa-testing-strategy | 2 | Process list; Related |
 | /cost/blockchain-development-cost | 2 | Cost section; Related |
 | /technologies/ethereum-blockchain-development, arbitrum-development, base-blockchain-development, solana-development | 1 each | Network table |
 | /technologies/polygon-blockchain-development | 1 | Stack table |
 | /technologies/cosmos-blockchain-development, /technologies/hyperledger-development | 1 each | Types H3s |
 | /technologies; /comparison/public-vs-private-blockchain | 1 each | Network section |
-| /service/dapp-development; /service/web3-digital-assets; /service/crypto-wallet-development | 1 each | Types H3s |
+| /services/dapp-development; /services/web3-digital-assets; /services/crypto-wallet-development | 1 each | Types H3s |
 | /process/smart-contract-audit-process | 1 | Process list |
 | /hire; /resources/blockchain-developer-learning-path | 1 each | Roles |
-| /process/crypto-wallet-key-management; /service/blockchain-advisory-security | 1 each | Security |
-| /service/blockchain-vs-traditional-database; /service/blockchain-consulting | 1 each | "Do You Need…" |
-| /cost/smart-contract-development-cost; /cost/enterprise-blockchain-cost; /service/blockchain-development-startups; /industries | 1 each | Related |
+| /process/crypto-wallet-key-management; /services/blockchain-advisory-security | 1 each | Security |
+| /services/blockchain-vs-traditional-database; /services/blockchain-consulting | 1 each | "Do You Need…" |
+| /cost/smart-contract-development-cost; /cost/enterprise-blockchain-cost; /services/blockchain-development-startups; /industries | 1 each | Related |
 | /contact | 1 | Closing CTA |
 
 Note: `/technologies/cosmos-blockchain-development` returned one intermittent 500 among four requests on the dev server (others 200).
@@ -74,11 +74,11 @@ Note: `/technologies/cosmos-blockchain-development` returned one intermittent 50
 
 The 17 packages below target "what is blockchain development for <industry>" in a 50–60-word definition (09 files). Each page should link its definition's words "blockchain development" (or a "New to blockchain development? Read our guide" line in Related) to `/blogs/what-is-blockchain-development`:
 
-agriculture, education, energy, fintech, gaming, government, healthcare, HR, insurance, legal, logistics, media, proptech, real estate, retail, supply chain (`/industries/blockchain-development-*`), and `/service/blockchain-development-startups`.
+agriculture, education, energy, fintech, gaming, government, healthcare, HR, insurance, legal, logistics, media, proptech, real estate, retail, supply chain (`/industries/blockchain-development-*`), and `/services/blockchain-development-startups`.
 
 Also recommended:
 - `/technologies/what-is-blockchain` → "how blockchain software is built: what is blockchain development" (next step after the definition).
-- `/service/blockchain-engineering`, `/service/blockchain-development-services`, `/process` → one "beginner's guide" link each in Related.
+- `/services/blockchain-engineering`, `/services/blockchain-development-services`, `/process` → one "beginner's guide" link each in Related.
 - `/resources/blockchain-developer-learning-path` and `/hire` → link for business context.
 - `/glossary` entry "blockchain development" (if one exists or is added) → the post.
 

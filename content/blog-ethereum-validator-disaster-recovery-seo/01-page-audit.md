@@ -1,6 +1,6 @@
-# 01 · Page audit: /service/blockchain-disaster-recovery-planning
+# 01 · Page audit: /services/blockchain-disaster-recovery-planning
 
-Source: `content/blockchain-disaster-recovery-planning-seo/11-page-content.md` (5,336 words), live at /service/blockchain-disaster-recovery-planning.
+Source: `content/blockchain-disaster-recovery-planning-seo/11-page-content.md` (5,336 words), live at /services/blockchain-disaster-recovery-planning.
 
 ## What the service page already covers
 
@@ -17,10 +17,10 @@ Ethereum validator recovery in depth: the architecture, why two signers are slas
 
 | URL from brief | Status | Used instead |
 |---|---|---|
-| /service/blockchain-qa-testing-strategy | 200 | linked |
-| /service/crypto-wallet-key-management | **404** | /process/crypto-wallet-key-management (200) |
-| /service/blockchain-maintenance-support | **404** | /service/blockchain-post-launch-support (200; the DR page itself links it as "blockchain maintenance and support") |
-| /service/blockchain-consulting | 200 | not linked (no natural context) |
+| /services/blockchain-qa-testing-strategy | 200 | linked |
+| /services/crypto-wallet-key-management | **404** | /process/crypto-wallet-key-management (200) |
+| /services/blockchain-maintenance-support | **404** | /services/blockchain-post-launch-support (200; the DR page itself links it as "blockchain maintenance and support") |
+| /services/blockchain-consulting | 200 | not linked (no natural context) |
 
 Also linked: /howto/how-to-set-up-blockchain-monitoring (200).
 

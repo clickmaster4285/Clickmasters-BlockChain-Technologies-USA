@@ -44,26 +44,26 @@ The breadcrumb label "Solutions" is fine.
 | Hub | Role (recommended) | Change needed |
 |---|---|---|
 | **/solution** | Problem-first router: need → industry → stage | This draft |
-| /service | Exhaustive service directory (129 services, 12 categories) | None for the hub. Owner should fix the label mismatch |
-| /industries | Industry guides directory | **Retitle** away from "Blockchain Solutions by Industry". Consolidate the `/service/blockchain-development-[industry]` duplicates |
+| /services | Exhaustive service directory (129 services, 12 categories) | None for the hub. Owner should fix the label mismatch |
+| /industries | Industry guides directory | **Retitle** away from "Blockchain Solutions by Industry". Consolidate the `/services/blockchain-development-[industry]` duplicates |
 | /technologies | Platform guides | None. Refresh dated figures |
 | /case-studies | Examples | **Resolve verified vs illustrative status** before any hub links |
 | Homepage | Company/brand page ("blockchain development company") | Link to /solution from the body (e.g., "Explore solutions by use case") |
 
 **Navigation recommendations:**
 - Use `/solution` as the destination of a main-navigation item such as "Solutions" under "What We Do". Current nav targets could not be confirmed, so this needs developer confirmation.
-- Keep the category names on `/solution` identical to the `/service` category names, such as "Asset Tokenization" and "Crypto Wallet Development", with the job label as the heading. This keeps the vocabulary consistent across the site.
+- Keep the category names on `/solution` identical to the `/services` category names, such as "Asset Tokenization" and "Crypto Wallet Development", with the job label as the heading. This keeps the vocabulary consistent across the site.
 - Use the same industry labels as `/industries`.
 
 ## 5. Crawlability and discoverability
 
 1. **All cards and links are server-rendered `<a href>` elements.** The current page already does this. Don't move the content behind client-side filters or tabs that only render on interaction.
 2. Use descriptive anchors that match the destination's primary term (file 10).
-3. **One URL per topic.** Link to `/industries/*` rather than the duplicate `/service/*` industry URLs.
+3. **One URL per topic.** Link to `/industries/*` rather than the duplicate `/services/*` industry URLs.
 4. Add `/solution` to `sitemap-main.xml` with an accurate `lastmod`. It is already listed there.
 5. Use **ItemList** structured data for the categories (file 11), consistent with the visible list.
-6. About 50 links on one page is acceptable for a hub. Avoid duplicating the full `/service` list.
-7. Add contextual inbound links from the homepage, `/service` and `/industries` (file 10 §3).
+6. About 50 links on one page is acceptable for a hub. Avoid duplicating the full `/services` list.
+7. Add contextual inbound links from the homepage, `/services` and `/industries` (file 10 §3).
 
 ## 6. Images and alt text
 
@@ -96,5 +96,5 @@ Don't repeat "blockchain solutions" in every H3.
 ## 9. CTA recommendations
 
 - Primary: "Talk to our team" (/contact), in the intro (text link) and the closing block.
-- Secondary: "Start with a consulting discussion" (/service/blockchain-consulting) for undecided visitors.
+- Secondary: "Start with a consulting discussion" (/services/blockchain-consulting) for undecided visitors.
 - Don't promise free calls, NDAs, response times or quotes unless the client confirms them.

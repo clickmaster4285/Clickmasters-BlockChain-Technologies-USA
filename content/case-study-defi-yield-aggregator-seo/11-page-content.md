@@ -108,10 +108,10 @@ Modeled figures for this illustrative scenario, six months after launch. APY is 
 
 ## Related Pages
 
-- [DeFi development company](/service/defi-development-company): how we build yield products and other DeFi protocols.
+- [DeFi development company](/services/defi-development-company): how we build yield products and other DeFi protocols.
 - [DeFi protocol launch on Arbitrum](/case-studies/case-study-defi-protocol-launch-arbitrum): an ERC-4626 yield vault that reached $15.2M TVL in 90 days.
 - [DeFi lending protocol case study](/case-studies/case-study-defi-lending-protocol): an economic flaw found by stress testing before launch.
-- [Smart contract development](/service/smart-contract-development): contract design, testing and audit preparation.
+- [Smart contract development](/services/smart-contract-development): contract design, testing and audit preparation.
 - [Example engagements](/example-engagements): scope, team and budget for DeFi builds.
 - [All case studies](/case-studies)
 
@@ -145,4 +145,4 @@ Every four hours, triggered automatically by keepers. Each harvest claims reward
 
 Building a vault or aggregator, or preparing one for audit? Send us your architecture and integrations, and we will tell you where we would look first.
 
-**[Book a Free Strategy Call](/contact)** · [Explore DeFi development](/service/defi-development-company)
+**[Book a Free Strategy Call](/contact)** · [Explore DeFi development](/services/defi-development-company)

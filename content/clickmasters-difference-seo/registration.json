@@ -2,7 +2,7 @@
   "key": "clickmasters-difference",
   "source": "clickmasters-difference-seo/11-page-content.md",
   "h1": "The ClickMasters Difference: What to Expect From a Blockchain Development Partner",
-  "path": "/service/clickmasters-difference",
+  "path": "/services/clickmasters-difference",
   "navLabel": "The ClickMasters Difference",
   "kicker": "Why ClickMasters",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

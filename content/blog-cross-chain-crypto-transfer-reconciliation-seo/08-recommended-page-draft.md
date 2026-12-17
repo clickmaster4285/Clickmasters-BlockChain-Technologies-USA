@@ -17,7 +17,7 @@ Bridges make the break more likely than ordinary wallet transfers do:
 - The destination side can arrive **minutes, hours or days later**, or fail and need a retry.
 - The same customer may make **several similar transfers** close together.
 
-Our [crypto tax reporting integration](/service/crypto-tax-reporting-integration) work builds the ledger, lot engine and reconciliation around this problem. This article goes deeper into one piece of it: linking the two halves of a cross-chain movement so that cost basis and holding history survive the trip.
+Our [crypto tax reporting integration](/services/crypto-tax-reporting-integration) work builds the ledger, lot engine and reconciliation around this problem. This article goes deeper into one piece of it: linking the two halves of a cross-chain movement so that cost basis and holding history survive the trip.
 
 ## Not Every Cross-Chain Movement Is the Same Event
 
@@ -262,7 +262,7 @@ Wrong matches cause predictable damage:
 - **Double match:** one source is linked to two destinations, duplicating lots.
 - **Broken history:** a migration or remapping overwrites asset IDs, and earlier reports can no longer be regenerated.
 
-Each of these flows downstream into forms, exports and customer statements. Reliable cross-chain data is what lets [cost-basis tracking and reconciliation](/service/crypto-tax-reporting-integration) produce numbers the customer and their advisers can trace back to the chain.
+Each of these flows downstream into forms, exports and customer statements. Reliable cross-chain data is what lets [cost-basis tracking and reconciliation](/services/crypto-tax-reporting-integration) produce numbers the customer and their advisers can trace back to the chain.
 
 ## Common Cross-Chain Reconciliation Errors
 
@@ -308,7 +308,7 @@ Each case lists the setup and the condition to simulate, the expected matching d
 | 19 | **Wrong decimals in mapping.** Mapping says 18, contract uses 6 | Any bridge of that token | Amount check fails; review | Alert on rescale mismatch. **Fail:** match confirmed with amounts off by 10^12 |
 | 20 | **Backfill overlaps live ingestion.** Live stream running | Historical backfill imports same range | Each event once; matches unchanged | Row counts equal a clean import. **Fail:** duplicates or re-matching of confirmed transfers |
 
-Matrices like this fit naturally into a [blockchain QA and testing strategy](/service/blockchain-qa-testing-strategy): run them in CI against recorded fixtures for every supported protocol, and again whenever a bridge upgrades its contracts.
+Matrices like this fit naturally into a [blockchain QA and testing strategy](/services/blockchain-qa-testing-strategy): run them in CI against recorded fixtures for every supported protocol, and again whenever a bridge upgrades its contracts.
 
 ## Audit Trails and Monitoring for Crypto Tax Integrations
 
@@ -354,7 +354,7 @@ A high automatic matching rate is not proof of accuracy. Sample confirmed and pr
 
 ## Where ClickMasters Fits
 
-Cross-chain reconciliation is one component of a larger system: ingestion from every chain and venue a customer uses, classification, pricing, the lot engine, forms and exports. We build these as part of [crypto tax reporting integrations](/service/crypto-tax-reporting-integration): the tax data pipeline, transaction matching and asset mapping, cost-basis provenance, review queues and audit trails, built to the classifications your tax advisers set. Exchanges usually add this inside the platform described on our [crypto exchange development](/service/crypto-exchange-development) page, and protocol teams that want clean exports for their users can plan it alongside their [DeFi development](/service/defi-development-company) work.
+Cross-chain reconciliation is one component of a larger system: ingestion from every chain and venue a customer uses, classification, pricing, the lot engine, forms and exports. We build these as part of [crypto tax reporting integrations](/services/crypto-tax-reporting-integration): the tax data pipeline, transaction matching and asset mapping, cost-basis provenance, review queues and audit trails, built to the classifications your tax advisers set. Exchanges usually add this inside the platform described on our [crypto exchange development](/services/crypto-exchange-development) page, and protocol teams that want clean exports for their users can plan it alongside their [DeFi development](/services/defi-development-company) work.
 
 ## Frequently Asked Questions
 
@@ -392,7 +392,7 @@ As new audit entries that reference the original decision and record who made th
 
 ## Plan Your Cross-Chain Reconciliation Build
 
-If your customers bridge assets, your tax data has gaps until both legs are linked with evidence you can defend. We design and build the ingestion, matching, asset mapping, cost-basis provenance, review queues and audit trails that close them, as part of a full tax data pipeline or alongside your existing one. [Plan your tax reporting build](/service/crypto-tax-reporting-integration) with us.
+If your customers bridge assets, your tax data has gaps until both legs are linked with evidence you can defend. We design and build the ingestion, matching, asset mapping, cost-basis provenance, review queues and audit trails that close them, as part of a full tax data pipeline or alongside your existing one. [Plan your tax reporting build](/services/crypto-tax-reporting-integration) with us.
 
 ## Sources
 

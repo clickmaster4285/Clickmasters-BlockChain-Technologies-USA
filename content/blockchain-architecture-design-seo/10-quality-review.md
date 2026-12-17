@@ -23,7 +23,7 @@ The legacy entry in `data/process.js` was not edited: it still feeds the `/proce
 | `build.mjs` | 18 sections, 12 FAQs; `[CONFIRM]` in JSON = 0 |
 | `npx tsc --noEmit -p .` | 0 errors |
 | Forbidden words and British spellings | 0 |
-| Internal links (25 destinations, 29 links) | All 200; all in the sitemap except `/service/dapp-development` |
+| Internal links (25 destinations, 29 links) | All 200; all in the sitemap except `/services/dapp-development` |
 | External citations (26 unique) | 21 return 200 to curl, including the Reown AppKit overview that replaced a 404 (Reown deprecations page). Blocked to automated checks: Clutch, TechCrunch, SEC, The Block ×2 (403). The research agents read these or saw them as dated snippets |
 | Images | 11 generated and inspected; no overlaps |
 | Render check (port 3000) | 200; title, meta and H1 as specified; At a glance; 21 image URLs (incl. srcset); anchor `#the-frame-delivery-method`; 20 H2 / 20 H3; Service, BreadcrumbList ×2, FAQPage (12); `[CONFIRM]` = 0; legacy template blocks gone |
@@ -95,7 +95,7 @@ ScienceSoft keeps the edge on brand and enterprise case studies. QuickNode keeps
 
 ## 7. Unresolved issues
 
-- `/service/dapp-development` is missing from the sitemap.
+- `/services/dapp-development` is missing from the sitemap.
 - The BreadcrumbList is duplicated by the site template.
 - Four upgrade-pattern pages and two on-chain vs off-chain comparisons overlap (file 05 §3).
 - `/process/crypto-wallet-key-management` makes an unsourced "$4.5 billion" claim. `/process/cross-chain-bridge-architecture` leads with 2022 incidents.

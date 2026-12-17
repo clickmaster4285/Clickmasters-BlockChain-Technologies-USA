@@ -1,4 +1,4 @@
-# 01 Page audit: /service/blockchain-medical-device-manufacturer
+# 01 Page audit: /services/blockchain-medical-device-manufacturer
 
 Read in full from content/blockchain-medical-device-manufacturer-seo/11-page-content.md (4,778 words) on 16 Dec 2026.
 

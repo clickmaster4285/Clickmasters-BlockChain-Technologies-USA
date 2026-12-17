@@ -36,5 +36,5 @@
 ## 3. Open issues
 
 1. Add named engineers and verified project history when available (E-E-A-T).
-2. Next and last inner page under Our Difference: Technology Advantage (`/service/blockchain-technology-stack`).
+2. Next and last inner page under Our Difference: Technology Advantage (`/services/blockchain-technology-stack`).
 3. Carried: homepage `Comparison.tsx` NDA and fixed-price rows; `Awards.tsx`; fixed-price scoping; "Independent-style"; 50 vs 60 checklist.

@@ -4,7 +4,7 @@
 
 ## Primary keyword
 
-**NFT royalties for game assets** — matches the slug, the legacy title and the anchor already used by `/service/gamefi-development-company` ("NFT royalties for game assets"). Commercial-investigational intent: studios deciding how to earn on item resales.
+**NFT royalties for game assets** — matches the slug, the legacy title and the anchor already used by `/services/gamefi-development-company` ("NFT royalties for game assets"). Commercial-investigational intent: studios deciding how to earn on item resales.
 
 ## Secondary keywords
 
@@ -25,15 +25,15 @@
 
 | Keyword | Owner |
 |---|---|
-| NFT royalties (generic), EIP-2981 / ERC-2981 explained, NFT royalty enforcement (generic) | `/process/nft-royalty-mechanics` (legacy `/service/nft-royalty-enforcement-architecture` overlaps it; see 05 and 10 §6) |
-| NFT artist royalties, NFT art platform | `/service/nft-art-platform-development` |
-| GameFi development company / services | `/service/gamefi-development-company` |
+| NFT royalties (generic), EIP-2981 / ERC-2981 explained, NFT royalty enforcement (generic) | `/process/nft-royalty-mechanics` (legacy `/services/nft-royalty-enforcement-architecture` overlaps it; see 05 and 10 §6) |
+| NFT artist royalties, NFT art platform | `/services/nft-art-platform-development` |
+| GameFi development company / services | `/services/gamefi-development-company` |
 | blockchain development for gaming; app store and US law in depth | `/industries/blockchain-development-gaming` |
-| play-to-earn game design, P2E tokenomics, faucets and sinks | `/service/sustainable-play-to-earn-design` |
-| NFT marketplace smart contract, auction contract | `/service/nft-marketplace-smart-contract` |
-| GameFi smart contracts | `/service/gamefi-smart-contract-suite` |
+| play-to-earn game design, P2E tokenomics, faucets and sinks | `/services/sustainable-play-to-earn-design` |
+| NFT marketplace smart contract, auction contract | `/services/nft-marketplace-smart-contract` |
+| GameFi smart contracts | `/services/gamefi-smart-contract-suite` |
 | GameFi development cost, NFT development cost | `/cost/gamefi-development-cost`, `/cost/nft-development-cost` |
-| NFT development company | `/service/nft-development-company` |
+| NFT development company | `/services/nft-development-company` |
 | hire GameFi developer | `/hire/hire-gamefi-developer` |
 | GameFi vs traditional gaming | `/comparison/gamefi-vs-traditional-gaming` |
 

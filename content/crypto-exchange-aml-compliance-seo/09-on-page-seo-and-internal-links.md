@@ -7,7 +7,7 @@
 | SEO title | Crypto Exchange AML Compliance Systems \| Clickmasters | 53 |
 | Meta description | Crypto exchange AML compliance systems for US operators: transaction monitoring, OFAC screening, Travel Rule messaging and SAR case management. | 143 |
 | H1 | Crypto Exchange AML Compliance Systems: Monitoring, Screening and Travel Rule | 77 |
-| URL | /service/crypto-exchange-aml-compliance (unchanged) | — |
+| URL | /services/crypto-exchange-aml-compliance (unchanged) | — |
 | Breadcrumb | Home › Services › Crypto Exchange AML Compliance | — |
 | Kicker / navLabel | Crypto Exchange Development / Crypto Exchange AML Compliance | — |
 | OG image | /images/crypto-exchange-aml-compliance/og-crypto-exchange-aml-compliance.webp | 1200×630 |
@@ -29,9 +29,9 @@ Depth page under What We Do › Build › Crypto Exchange Development. No nav it
 
 ## 5. Internal links (14 unique paths in body, all 200 on 8 Dec 2026)
 
-/contact; /service/crypto-exchange-kyc-aml; /service/crypto-exchange-regulatory-strategy; /process/crypto-exchange-matching-engine; /service/crypto-exchange-cold-storage; /process/crypto-wallet-key-management; /tools/blockchain-technical-due-diligence; /process/smart-contract-audit-process; /service/blockchain-post-launch-support; /cost/crypto-exchange-development-cost; /service/crypto-exchange-development; /howto/how-to-start-crypto-exchange; /news/us-stablecoin-legislation; /glossary/regulatory-glossary.
+/contact; /services/crypto-exchange-kyc-aml; /services/crypto-exchange-regulatory-strategy; /process/crypto-exchange-matching-engine; /services/crypto-exchange-cold-storage; /process/crypto-wallet-key-management; /tools/blockchain-technical-due-diligence; /process/smart-contract-audit-process; /services/blockchain-post-launch-support; /cost/crypto-exchange-development-cost; /services/crypto-exchange-development; /howto/how-to-start-crypto-exchange; /news/us-stablecoin-legislation; /glossary/regulatory-glossary.
 
-**Inbound (existing):** `/service/crypto-exchange-development` ("AML compliance architecture"; recommend changing to "crypto exchange AML compliance"); `/industries/blockchain-development-fintech` ×2 ("crypto exchange AML compliance").
+**Inbound (existing):** `/services/crypto-exchange-development` ("AML compliance architecture"; recommend changing to "crypto exchange AML compliance"); `/industries/blockchain-development-fintech` ×2 ("crypto exchange AML compliance").
 
 **External (23):** FinCEN ×3, eCFR ×4, OFAC ×2, Treasury, CSBS, FATF ×2, govinfo, Federal Register ×7, California DFPI, DOJ. Primary sources only.
 

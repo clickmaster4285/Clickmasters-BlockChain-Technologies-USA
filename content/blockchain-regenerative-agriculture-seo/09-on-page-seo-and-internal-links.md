@@ -35,13 +35,13 @@
 | /contact | Book a Free Strategy Call | Hero, closing |
 | /industries/blockchain-development-agriculture | blockchain development for agriculture | Key points, Related |
 | /industries/blockchain-development-energy | blockchain development for energy | Key points, credits section, Related |
-| /service/commodity-tokenization | commodity tokenization | Credits section, Related |
+| /services/commodity-tokenization | commodity tokenization | Credits section, Related |
 | /process/blockchain-oracle-integration | blockchain oracle integration | Ledger section, Related |
 | /tools/blockchain-technical-due-diligence | blockchain technical due diligence | How We Build It |
 | /process/smart-contract-audit-process | smart contract audit process | How We Build It |
-| /service/blockchain-post-launch-support | blockchain maintenance and support | How We Build It |
+| /services/blockchain-post-launch-support | blockchain maintenance and support | How We Build It |
 | /cost/enterprise-blockchain-cost | enterprise blockchain cost guide | Cost |
-| /service/blockchain-development-food-safety | Blockchain for food and beverage companies | Related |
+| /services/blockchain-development-food-safety | Blockchain for food and beverage companies | Related |
 | /industries/blockchain-development-supply-chain | Blockchain development for supply chain | Related |
 | /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
 

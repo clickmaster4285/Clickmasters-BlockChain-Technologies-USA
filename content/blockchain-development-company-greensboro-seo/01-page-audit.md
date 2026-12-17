@@ -1,6 +1,6 @@
 # 01 — Page Audit (legacy)
 
-**Page:** /service/blockchain-development-company-greensboro
+**Page:** /services/blockchain-development-company-greensboro
 **Audited:** 10 December 2026
 
 ## Where the live page comes from

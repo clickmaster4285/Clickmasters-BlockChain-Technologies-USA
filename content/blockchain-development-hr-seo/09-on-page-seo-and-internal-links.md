@@ -44,10 +44,10 @@ See `10-images.md`; eight images with descriptive alt text.
 | 7 | /news/us-stablecoin-legislation | summary of US stablecoin legislation | Regulation |
 | 8 | /cost/enterprise-blockchain-cost | enterprise blockchain cost guide | Cost |
 | 9 | /cost/smart-contract-development-cost | smart contract development cost guide | Cost |
-| 10 | /service/smart-contract-development | Smart contract development | Related |
-| 11 | /service/crypto-wallet-development | Crypto wallet development | Related |
+| 10 | /services/smart-contract-development | Smart contract development | Related |
+| 11 | /services/crypto-wallet-development | Crypto wallet development | Related |
 | 12 | /case-studies/case-study-cross-border-payment-blockchain | Illustrative cross-border payment case study | Related (labelled) |
-| 13 | /service/blockchain-development-hr | HR blockchain services overview | Related |
+| 13 | /services/blockchain-development-hr | HR blockchain services overview | Related |
 | 14 | /industries | All industries we serve | Related |
 | 15 | /contact | Book a Free Strategy Call; Request an HR project assessment | Hero, CTA |
 
@@ -55,7 +55,7 @@ See `10-images.md`; eight images with descriptive alt text.
 
 | Source page | Anchor |
 |---|---|
-| /service/blockchain-development-hr | blockchain development for HR (or 301) — and remove "31% of applicants" |
+| /services/blockchain-development-hr | blockchain development for HR (or 301) — and remove "31% of applicants" |
 | /case-studies/case-study-stablecoin-payroll-protocol | blockchain development for HR and workforce payouts |
 | /case-studies/case-study-cross-border-payment-blockchain | stablecoin contractor payouts |
 | /industries/blockchain-development-education | employer verification and screening (link exists; check anchor) |

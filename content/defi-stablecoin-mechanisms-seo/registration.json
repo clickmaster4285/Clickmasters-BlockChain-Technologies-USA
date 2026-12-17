@@ -2,7 +2,7 @@
   "key": "defi-stablecoin-mechanisms",
   "source": "defi-stablecoin-mechanisms-seo/11-page-content.md",
   "h1": "Stablecoin Mechanisms: How Each Design Holds Its Peg, and How We Build One",
-  "path": "/service/defi-stablecoin-mechanisms",
+  "path": "/services/defi-stablecoin-mechanisms",
   "navLabel": "Stablecoin Mechanisms",
   "kicker": "DeFi Development",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

@@ -16,6 +16,6 @@
 11. How we build it: four ways to work, six steps, ownership, audit.
 12. Related, FAQ (10), CTA.
 
-**Linking:** up to `/service/crypto-wallet-development`; across to the multisig/MPC comparison, custodial comparison, key management, cold storage, Fireblocks partner page, dApp development; down/out to cost, how-to, audit process, due diligence, post-launch support. External links go to vendors, standards bodies, FBI and NIST only.
+**Linking:** up to `/services/crypto-wallet-development`; across to the multisig/MPC comparison, custodial comparison, key management, cold storage, Fireblocks partner page, dApp development; down/out to cost, how-to, audit process, due diligence, post-launch support. External links go to vendors, standards bodies, FBI and NIST only.
 
 **Tone:** plain US English, engineering detail without code dumps (the legacy code block was broken and is now obsolete), measured claims, vendor-neutral.

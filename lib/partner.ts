@@ -245,7 +245,7 @@ function normalizePartner(partner: PartnerEntry): NormalizedPartnerEntry {
       secondaryText:
         normalizeText(partner.cta?.secondaryText) || "Explore Our Services",
 
-      secondaryLink: normalizeText(partner.cta?.secondaryLink) || "/service",
+      secondaryLink: normalizeText(partner.cta?.secondaryLink) || "/services",
     },
   };
 }

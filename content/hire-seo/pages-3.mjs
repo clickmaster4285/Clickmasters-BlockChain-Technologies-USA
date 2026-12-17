@@ -89,9 +89,9 @@ export default [
     ],
     services: [
       { label: "Enterprise blockchain solutions", href: "/services/enterprise-blockchain-solutions", note: "Permissioned networks on Fabric or Besu." },
-      { label: "Hyperledger Fabric network setup", href: "/service/hyperledger-fabric-network-setup", note: "CAs, channels, orderers and peers in production." },
-      { label: "Enterprise blockchain governance", href: "/service/enterprise-blockchain-governance", note: "Consortium membership and change rules." },
-      { label: "Blockchain consulting", href: "/service/blockchain-consulting", note: "Choosing the stack before hiring for it." },
+      { label: "Hyperledger Fabric network setup", href: "/services/hyperledger-fabric-network-setup", note: "CAs, channels, orderers and peers in production." },
+      { label: "Enterprise blockchain governance", href: "/services/enterprise-blockchain-governance", note: "Consortium membership and change rules." },
+      { label: "Blockchain consulting", href: "/services/blockchain-consulting", note: "Choosing the stack before hiring for it." },
     ],
     links: [
       { label: "Hyperledger development", href: "/technologies/hyperledger-development", note: "Technology" },
@@ -219,10 +219,10 @@ export default [
       },
     ],
     services: [
-      { label: "Hyperledger Fabric network setup", href: "/service/hyperledger-fabric-network-setup", note: "Production networks with CA, ordering and peers." },
+      { label: "Hyperledger Fabric network setup", href: "/services/hyperledger-fabric-network-setup", note: "Production networks with CA, ordering and peers." },
       { label: "Enterprise blockchain solutions", href: "/services/enterprise-blockchain-solutions", note: "Chaincode and integration for consortium use cases." },
-      { label: "Blockchain disaster recovery planning", href: "/service/blockchain-disaster-recovery-planning", note: "Backups and restore drills for Fabric nodes." },
-      { label: "Enterprise blockchain for banking", href: "/service/enterprise-blockchain-banking", note: "Fabric networks for financial institutions." },
+      { label: "Blockchain disaster recovery planning", href: "/services/blockchain-disaster-recovery-planning", note: "Backups and restore drills for Fabric nodes." },
+      { label: "Enterprise blockchain for banking", href: "/services/enterprise-blockchain-banking", note: "Fabric networks for financial institutions." },
     ],
     links: [
       { label: "How to set up Hyperledger Fabric", href: "/howto/how-to-set-up-hyperledger-fabric", note: "How-to" },
@@ -336,9 +336,9 @@ export default [
     ],
     services: [
       { label: "Enterprise blockchain solutions", href: "/services/enterprise-blockchain-solutions", note: "Platform selection through production." },
-      { label: "Enterprise blockchain governance", href: "/service/enterprise-blockchain-governance", note: "Consortium rules built into the network." },
-      { label: "Enterprise blockchain for banking", href: "/service/enterprise-blockchain-banking", note: "Ledgers for financial institutions." },
-      { label: "Blockchain consulting for banks", href: "/service/blockchain-consulting-banks", note: "Assessing fit before a build." },
+      { label: "Enterprise blockchain governance", href: "/services/enterprise-blockchain-governance", note: "Consortium rules built into the network." },
+      { label: "Enterprise blockchain for banking", href: "/services/enterprise-blockchain-banking", note: "Ledgers for financial institutions." },
+      { label: "Blockchain consulting for banks", href: "/services/blockchain-consulting-banks", note: "Assessing fit before a build." },
     ],
     links: [
       { label: "Enterprise blockchain vendor evaluation", href: "/resources/enterprise-blockchain-vendor-evaluation", note: "Guide" },
@@ -437,10 +437,10 @@ export default [
       },
     ],
     services: [
-      { label: "Blockchain engineering", href: "/service/blockchain-engineering", note: "Runtime and node work for custom chains." },
-      { label: "Smart contract development", href: "/service/smart-contract-development", note: "Solidity contracts on Polkadot Hub and other EVM targets." },
-      { label: "Cosmos SDK appchain development", href: "/service/cosmos-sdk-appchain-development", note: "The main alternative when comparing appchain frameworks." },
-      { label: "Blockchain technology stack", href: "/service/blockchain-technology-stack", note: "Choosing between building a chain and building on one." },
+      { label: "Blockchain engineering", href: "/services/blockchain-engineering", note: "Runtime and node work for custom chains." },
+      { label: "Smart contract development", href: "/services/smart-contract-development", note: "Solidity contracts on Polkadot Hub and other EVM targets." },
+      { label: "Cosmos SDK appchain development", href: "/services/cosmos-sdk-appchain-development", note: "The main alternative when comparing appchain frameworks." },
+      { label: "Blockchain technology stack", href: "/services/blockchain-technology-stack", note: "Choosing between building a chain and building on one." },
     ],
     links: [
       { label: "Polkadot development", href: "/technologies/polkadot-development", note: "Technology" },
@@ -544,10 +544,10 @@ export default [
       },
     ],
     services: [
-      { label: "Smart contract development", href: "/service/smart-contract-development", note: "Solana programs in Rust and Anchor." },
-      { label: "DeFi development", href: "/service/defi-development-company", note: "Solana DeFi products and integrations." },
-      { label: "NFT development", href: "/service/nft-development-company", note: "Solana collections and Token-2022 assets." },
-      { label: "Crypto wallet development", href: "/service/crypto-wallet-development", note: "Wallet flows for Solana users." },
+      { label: "Smart contract development", href: "/services/smart-contract-development", note: "Solana programs in Rust and Anchor." },
+      { label: "DeFi development", href: "/services/defi-development-company", note: "Solana DeFi products and integrations." },
+      { label: "NFT development", href: "/services/nft-development-company", note: "Solana collections and Token-2022 assets." },
+      { label: "Crypto wallet development", href: "/services/crypto-wallet-development", note: "Wallet flows for Solana users." },
     ],
     links: [
       { label: "Solana development", href: "/technologies/solana-development", note: "Technology" },
@@ -646,10 +646,10 @@ export default [
       },
     ],
     services: [
-      { label: "Asset tokenization platform", href: "/service/asset-tokenization-platform", note: "Issuance and investor management for tokenized assets." },
-      { label: "Real estate tokenization", href: "/service/real-estate-tokenization-platform", note: "Property tokens with transfer restrictions." },
-      { label: "Private credit tokenization", href: "/service/private-credit-tokenization", note: "Interest distributions and investor records." },
-      { label: "Multi-tranche tokenization architecture", href: "/service/asset-tokenization-multi-tranche-architecture", note: "Several share classes with different rules." },
+      { label: "Asset tokenization platform", href: "/services/asset-tokenization-platform", note: "Issuance and investor management for tokenized assets." },
+      { label: "Real estate tokenization", href: "/services/real-estate-tokenization-platform", note: "Property tokens with transfer restrictions." },
+      { label: "Private credit tokenization", href: "/services/private-credit-tokenization", note: "Interest distributions and investor records." },
+      { label: "Multi-tranche tokenization architecture", href: "/services/asset-tokenization-multi-tranche-architecture", note: "Several share classes with different rules." },
     ],
     links: [
       { label: "Legal structure for asset tokenization", href: "/process/asset-tokenization-legal-structure", note: "Process" },

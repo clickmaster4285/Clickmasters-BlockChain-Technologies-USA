@@ -68,10 +68,10 @@
 | base blockchain development | /technologies/base-blockchain-development |
 | bnb chain development | /technologies/bnb-chain-development |
 | avalanche development | /technologies/avalanche-blockchain-development |
-| cosmos sdk development | /technologies/cosmos-blockchain-development (service: /service/cosmos-sdk-appchain-development) |
+| cosmos sdk development | /technologies/cosmos-blockchain-development (service: /services/cosmos-sdk-appchain-development) |
 | immutable x / immutable zkevm development | /technologies/immutable-x-development |
 | polkadot development / substrate | /technologies/polkadot-development |
-| hyperledger fabric development | /technologies/hyperledger-development (service: /service/hyperledger-fabric-network-setup) |
+| hyperledger fabric development | /technologies/hyperledger-development (service: /services/hyperledger-fabric-network-setup) |
 | what is blockchain | /technologies/what-is-blockchain |
 | ethereum vs solana | /comparison/ethereum-vs-solana (duplicate: /comparison/ethereum-vs-solana-dapp) |
 | hyperledger fabric vs ethereum | /comparison/hyperledger-fabric-vs-ethereum (duplicates: /comparison/ethereum-vs-hyperledger, …-enterprise) |
@@ -103,8 +103,8 @@
 | Informational (education) | what is blockchain; blockchain technology explained | /technologies/what-is-blockchain |
 | Platform-specific | [platform] development | Individual guides |
 | Pairwise comparison | X vs Y | /comparison/* |
-| Commercial (build) | blockchain development services; hire blockchain developer | /service/blockchain-development-services; /hire |
-| Commercial (advice) | blockchain consulting services | /service/blockchain-consulting |
+| Commercial (build) | blockchain development services; hire blockchain developer | /services/blockchain-development-services; /hire |
+| Commercial (advice) | blockchain consulting services | /services/blockchain-consulting |
 | Navigational (problems) | blockchain solutions | /solution |
 | Tools | hardhat vs foundry, tools | /tools, /comparison/hardhat-vs-foundry |
 
@@ -117,10 +117,10 @@
 | /technologies/[platform] | [platform] development | generic "blockchain platforms" |
 | /comparison/* pairwise | X vs Y | the generic hub term |
 | /comparison (hub) | blockchain comparisons (all topics) | "blockchain platforms" as title lead |
-| /service/blockchain-development-services | blockchain development services | — |
-| /service/blockchain-consulting | blockchain consulting services | — |
+| /services/blockchain-development-services | blockchain development services | — |
+| /services/blockchain-consulting | blockchain consulting services | — |
 | /solution | blockchain solutions | — |
-| Technology-specific service pages (/service/cosmos-sdk-appchain-development, /service/hyperledger-fabric-network-setup) | specific build services | guide-level "[platform] development" terms. **Overlap with the guides; recommend distinct intents (guide = overview, service = engagement scope)** |
+| Technology-specific service pages (/services/cosmos-sdk-appchain-development, /services/hyperledger-fabric-network-setup) | specific build services | guide-level "[platform] development" terms. **Overlap with the guides; recommend distinct intents (guide = overview, service = engagement scope)** |
 | /tools, /glossary, /resources | tool and reference terms | — |
 
 **Anchor rules:**

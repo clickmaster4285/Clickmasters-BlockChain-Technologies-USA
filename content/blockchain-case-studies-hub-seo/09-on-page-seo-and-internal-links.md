@@ -42,7 +42,7 @@ Render: 1 H1, 13 H2, 21 H3, 20 H4 including template elements. Card titles moved
 
 ## 4. Internal links
 
-27 unique internal destinations in the copy, all 200 on the local server: the 20 case studies (each once in the industry table, some again in the results table), /contact, /process, /service/blockchain-development-services, /service/asset-tokenization-platform, /services/enterprise-blockchain-solutions, /service/defi-development-company, /templates/blockchain-case-study-template. The library adds 20 card links.
+27 unique internal destinations in the copy, all 200 on the local server: the 20 case studies (each once in the industry table, some again in the results table), /contact, /process, /services/blockchain-development-services, /services/asset-tokenization-platform, /services/enterprise-blockchain-solutions, /services/defi-development-company, /templates/blockchain-case-study-template. The library adds 20 card links.
 
 External citations: 11 unique URLs; 10 return 200, ftc.gov returns 404 to scripted requests (bot blocking; URL confirmed by search).
 
@@ -51,7 +51,7 @@ External citations: 11 unique URLs; 10 return 200, ftc.gov returns 404 to script
 | From | Anchor |
 |---|---|
 | Each case study detail page ("Related" area) | all blockchain case studies |
-| /service/blockchain-development-services | blockchain case studies |
+| /services/blockchain-development-services | blockchain case studies |
 | /process (What to Send Us) | case studies |
 | Industry pages that link one study | more blockchain case studies |
 

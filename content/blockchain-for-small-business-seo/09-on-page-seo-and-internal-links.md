@@ -39,10 +39,10 @@ See `10-images.md`; nine images with descriptive alt text.
 | 1 | /industries/blockchain-development-retail | blockchain development for retail | Covers; related |
 | 2 | /industries/blockchain-development-agriculture | blockchain development for agriculture | Covers; related |
 | 3 | /industries/blockchain-development-fintech | blockchain development for fintech | Covers; related |
-| 4 | /service/blockchain-for-small-business | small business blockchain services | Covers (once; see file 05) |
+| 4 | /services/blockchain-for-small-business | small business blockchain services | Covers (once; see file 05) |
 | 5 | /howto/how-to-accept-crypto-payments | how to accept crypto payments | Use case; related |
 | 6 | /listicles/best-crypto-payment-gateways | best crypto payment gateways | Use case |
-| 7 | /service/crypto-payment-gateway-development | custom crypto payment gateway | Use case; related |
+| 7 | /services/crypto-payment-gateway-development | custom crypto payment gateway | Use case; related |
 | 8 | /howto/how-to-build-blockchain-loyalty-program | how to build a blockchain loyalty program | Use case |
 | 9 | /case-studies/case-study-nft-loyalty-program-retail | illustrative NFT loyalty case study | Use case (labelled) |
 | 10 | /industries/blockchain-development-legal | blockchain development for legal services | Use case |
@@ -50,7 +50,7 @@ See `10-images.md`; nine images with descriptive alt text.
 | 12 | /news/us-stablecoin-legislation | summary of US stablecoin legislation | Regulation |
 | 13 | /cost/smart-contract-development-cost | smart contract development cost guide | Cost |
 | 14 | /cost/web3-development-cost | Web3 development cost guide | Cost |
-| 15 | /service/smart-contract-development | smart contract development | Related |
+| 15 | /services/smart-contract-development | smart contract development | Related |
 | 16 | /process/smart-contract-audit-process | smart contract audit process | Related |
 | 17 | /industries | All industries we serve | Related |
 | 18 | /contact | Book a Free Strategy Call; Request a small business fit review | Hero, CTA |
@@ -61,7 +61,7 @@ Not linked: the template "related guides" card for `/case-studies/case-study-cro
 
 | Source page | Anchor |
 |---|---|
-| /service/blockchain-for-small-business | blockchain for small business (decision guide) |
+| /services/blockchain-for-small-business | blockchain for small business (decision guide) |
 | /howto/how-to-accept-crypto-payments | should a small business accept crypto |
 | /howto/how-to-build-blockchain-loyalty-program | loyalty rewards for small businesses |
 | /industries/blockchain-development-retail | owner-run shops and restaurants |

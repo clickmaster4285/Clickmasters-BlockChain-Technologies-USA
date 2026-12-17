@@ -119,7 +119,7 @@ No item is marked verified unless there's evidence for it.
 - The "Software Supports Compliance. It Doesn't Replace It." H3 (the full regulatory paragraph and table)
 - The licensing FAQ
 - The FinCEN "software developer" framing (in research 04)
-- Related site pages: /service/crypto-exchange-regulatory-strategy, /faqs/crypto-exchange-development-faq, and the /service hub card (the "$5,000" SAR threshold and the "FinCEN 1073" Travel Rule citation look wrong)
+- Related site pages: /services/crypto-exchange-regulatory-strategy, /faqs/crypto-exchange-development-faq, and the /services hub card (the "$5,000" SAR threshold and the "FinCEN 1073" Travel Rule citation look wrong)
 
 ## 10. No promises
 

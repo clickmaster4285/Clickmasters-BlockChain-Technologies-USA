@@ -1,6 +1,6 @@
 # 02 — Keyword Research: Web3 Development Company
 
-**Target page:** https://clickmastersblockchaintechnologies.com/service/web3-development-company
+**Target page:** https://clickmastersblockchaintechnologies.com/services/web3-development-company
 **Research date:** 30 Nov 2026
 
 ## How this was researched (read first)
@@ -35,7 +35,7 @@ Volume note: snippets attribute about 135K monthly searches for the head term **
 | web3 application development company | Commercial | High | Not available | Not available | P1 | Hero support copy / services intro |
 | custom web3 development | Commercial (mixed with freelance) | High | Not available | Not available | P2 | Services: "Custom Web3 Product Development" |
 | web3 development agency | Commercial investigation | High | Not available | Not available | P2 | "Why ClickMasters" / FAQ on choosing a partner |
-| web3 consulting services | Commercial (listicles are strong) | Medium: /service/blockchain-consulting exists | Not available | Not available | P2 | Services: "Web3 Consulting and Architecture". Link to the consulting page |
+| web3 consulting services | Commercial (listicles are strong) | Medium: /services/blockchain-consulting exists | Not available | Not available | P2 | Services: "Web3 Consulting and Architecture". Link to the consulting page |
 | full-stack web3 development | Informational / education + freelance | High as a topic (the current page is built around it) | Not available | Not available | P1 (as topic) | H2 "How a Full-Stack Web3 Application Fits Together" |
 | web3 application development | Informational (how-to / stack guides) | High as a topic | Not available | Not available | P2 | What-is section / architecture |
 | web3 platform development | Mixed, leaning informational | Medium | Not available | Not available | P3 | Services intro (one natural mention) |
@@ -44,7 +44,7 @@ Volume note: snippets attribute about 135K monthly searches for the head term **
 | web3 development solutions | Not separately checked (generic modifier) | Low to medium | Not available | Not available | P3 | Avoid forcing it; one mention at most |
 | web3 technology development | Not separately checked | Low | Not available | Not available | Skip | — |
 | hire web3 developers | Transactional (talent marketplaces: Toptal, Arc, Turing, Wellfound) | Different job | Not available | Not available | Link out | Final CTA → /hire/hire-web3-developer |
-| dapp development company | Commercial (clean agency SERP: BairesDev, SCAND, LeewayHertz, Appinventiv…) | Very high | Not available | Not available | P1 here **until** a dedicated page exists | Services H3 "Full-Stack dApp Development". /service/dapp-development returns **404** (see 07) |
+| dapp development company | Commercial (clean agency SERP: BairesDev, SCAND, LeewayHertz, Appinventiv…) | Very high | Not available | Not available | P1 here **until** a dedicated page exists | Services H3 "Full-Stack dApp Development". /services/dapp-development returns **404** (see 07) |
 
 ---
 
@@ -55,7 +55,7 @@ These are mostly informational SERPs dominated by documentation. Use them to bui
 | Cluster | Terms | Observed intent | Section | Priority |
 |---|---|---|---|---|
 | dApps | decentralized applications, dApp development, full-stack dApp development, custom dApp development | Informational (except "company") | What is Web3 development; Services | P1 |
-| Smart contracts | smart contract development, smart contract integration, Solidity development, smart contract testing | Informational/technical (integration); commercial (development, owned by /service/smart-contract-development) | Services; Wallet & contract integration; Security | P1 (integration), link for development |
+| Smart contracts | smart contract development, smart contract integration, Solidity development, smart contract testing | Informational/technical (integration); commercial (development, owned by /services/smart-contract-development) | Services; Wallet & contract integration; Security | P1 (integration), link for development |
 | Frontend | Web3 frontend development, React, Next.js, TypeScript, wagmi, viem | Informational | Architecture; Technologies | P2 |
 | Backend | Web3 backend development, Node.js, APIs, event listeners, webhooks, relayers | Informational | Architecture; Services | P2 |
 | Wallets / auth | Web3 wallet integration, WalletConnect, MetaMask, Sign-In with Ethereum, Web3 authentication, embedded wallets | Informational/technical | Wallet & contract integration | P1 |
@@ -74,15 +74,15 @@ These are mostly informational SERPs dominated by documentation. Use them to bui
 
 | Cluster | Keywords | ClickMasters page (verified 200 on 30 Nov 2026 unless noted) | Treatment on this page |
 |---|---|---|---|
-| dApp development | custom dApp development, decentralized application development, full-stack dApp development | No dedicated page (/service/dapp-development returns 404) | **Own it here** as an H3 |
-| Smart contracts | smart contract integration, Solidity development, smart contract testing | /service/smart-contract-development | Integration covered here, development linked out |
-| DeFi | DeFi development, DeFi platform development, DEX development, lending protocol development | /service/defi-development-company | Short H3 + link (don't compete) |
-| NFT | NFT platform development, NFT marketplace development, NFT smart contracts | /service/nft-development-company, /service/nft-marketplace-smart-contract | Short H3 + link |
-| Wallets | Web3 wallet integration, non-custodial wallet development, multi-chain wallet integration | /service/crypto-wallet-development | **Integration** covered here; **wallet product builds** linked out |
-| DAO | DAO development, DAO governance systems | No service page (/service/dao-development = 404). Supporting: /process/dao-governance-design, /howto/how-to-create-dao | Short H3, link to the process page. **Confirm DAO is an offered service** |
-| Tokenization | token development, asset tokenization, tokenization platform development | /service/asset-tokenization-platform (/service/token-development = 404) | Short H3 + link |
-| GameFi | Web3 gaming | /service/gamefi-development-company | Industries |
-| Mobile | Web3 mobile app development | /service/web3-mobile-app-development | Link; don't compete |
+| dApp development | custom dApp development, decentralized application development, full-stack dApp development | No dedicated page (/services/dapp-development returns 404) | **Own it here** as an H3 |
+| Smart contracts | smart contract integration, Solidity development, smart contract testing | /services/smart-contract-development | Integration covered here, development linked out |
+| DeFi | DeFi development, DeFi platform development, DEX development, lending protocol development | /services/defi-development-company | Short H3 + link (don't compete) |
+| NFT | NFT platform development, NFT marketplace development, NFT smart contracts | /services/nft-development-company, /services/nft-marketplace-smart-contract | Short H3 + link |
+| Wallets | Web3 wallet integration, non-custodial wallet development, multi-chain wallet integration | /services/crypto-wallet-development | **Integration** covered here; **wallet product builds** linked out |
+| DAO | DAO development, DAO governance systems | No service page (/services/dao-development = 404). Supporting: /process/dao-governance-design, /howto/how-to-create-dao | Short H3, link to the process page. **Confirm DAO is an offered service** |
+| Tokenization | token development, asset tokenization, tokenization platform development | /services/asset-tokenization-platform (/services/token-development = 404) | Short H3 + link |
+| GameFi | Web3 gaming | /services/gamefi-development-company | Industries |
+| Mobile | Web3 mobile app development | /services/web3-mobile-app-development | Link; don't compete |
 
 ---
 
@@ -131,10 +131,10 @@ Target density: none. The exact primary phrase should appear about 4–7 times o
 
 ## 8. Cannibalisation guardrails
 
-- **"web3 developers" / "hire web3 developers"** belongs to /hire/hire-web3-developer and /service/hire-web3-full-stack-developer. This page links to them but doesn't target the terms.
-- **"web3 mobile app development"** belongs to /service/web3-mobile-app-development.
+- **"web3 developers" / "hire web3 developers"** belongs to /hire/hire-web3-developer and /services/hire-web3-full-stack-developer. This page links to them but doesn't target the terms.
+- **"web3 mobile app development"** belongs to /services/web3-mobile-app-development.
 - **"smart contract development", "DeFi development", "NFT development", "crypto wallet development", "asset tokenization"** each belong to their own service pages. This page uses those terms as H3 labels with short summaries and a link out.
-- **"blockchain development company"** belongs to the homepage and /service/blockchain-development-services.
+- **"blockchain development company"** belongs to the homepage and /services/blockchain-development-services.
 
 ## Evidence URLs (sample of the observed SERPs)
 

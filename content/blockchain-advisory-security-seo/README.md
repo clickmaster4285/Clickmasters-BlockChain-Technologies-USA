@@ -1,6 +1,6 @@
 # Advisory & Security (Pillar): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-advisory-security (new pillar for the "What We Do › Advisory & Security" nav heading)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-advisory-security (new pillar for the "What We Do › Advisory & Security" nav heading)
 **Prepared:** 5 December 2026
 **Status:** research and copy complete; 9 original images generated; page JSON dry-run built in a scratch directory (18 sections, 12 FAQs, 0 leftover notes, all 7 image headings matched). **Not registered** (`pages.mjs`, `data/content-pages/index.ts` and `config/*` untouched), not built, committed or deployed. `registration.json` holds the entry to register.
 
@@ -34,7 +34,7 @@
 2. **Honest independence:** "We do not audit our own code for launch" — the same position as the audit-process child and both sibling pillars.
 3. **Dated losses with the control that limits each:** CertiK H1 2026 and dashboard (to 4 Dec 2026), TRM, Binance (29 Oct 2026), Bitget, Drift, Kelp DAO.
 4. **Every price copied from a site page;** conflicts between cost guides flagged, not resolved.
-5. **Engagement steps reused from /service/blockchain-consulting;** no invented process or durations.
+5. **Engagement steps reused from /services/blockchain-consulting;** no invented process or durations.
 
 ## SEO score (editorial rubric, /100)
 
@@ -46,7 +46,7 @@
 
 ## To register
 
-Copy `registration.json` into `PAGES` in `scripts/content-pages/pages.mjs` (drop `seoTitleWithSuffix`, informational), add the import/registration in `data/content-pages/index.ts`, run `node scripts/content-pages/build.mjs`, and optionally add title/description overrides. The service route already serves content-only `/service/*` pages.
+Copy `registration.json` into `PAGES` in `scripts/content-pages/pages.mjs` (drop `seoTitleWithSuffix`, informational), add the import/registration in `data/content-pages/index.ts`, run `node scripts/content-pages/build.mjs`, and optionally add title/description overrides. The service route already serves content-only `/services/*` pages.
 
 ## Next steps
 

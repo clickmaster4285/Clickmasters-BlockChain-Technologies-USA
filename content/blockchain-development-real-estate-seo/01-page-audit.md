@@ -60,7 +60,7 @@ The use-case items are H2s that should be H3s under the empty use-case H2.
 
 **CTA:** "Ready to Tokenize Your Real Estate Portfolio?" / "Let's build your SEC-compliant real estate blockchain platform." / Book a Free Strategy Call · Request a Real Estate Blockchain Proposal
 
-**Template links on the live page:** /service/asset-tokenization-platform, /service/blockchain-development-real-estate, /locations/blockchain-development-miami, /cost/asset-tokenization-cost, /service/asset-tokenization-multi-tranche-architecture, /case-studies/case-study-real-estate-tokenization, /case-studies/case-study-tokenized-real-estate-fund, /howto/how-to-tokenize-real-estate, /listicles/best-blockchain-use-cases-real-estate, /faqs/asset-tokenization-faq, /news/rwa-tokenization-market-2025, /service/blockchain-development-real-estate-agents, /service/employee-stock-option-tokenization-esop, /comparison/blockchain-telecom-5g-networks, /locations/blockchain-development-phoenix, /hire/hire-security-token-developer. **No contextual links inside the entry copy.**
+**Template links on the live page:** /services/asset-tokenization-platform, /services/blockchain-development-real-estate, /locations/blockchain-development-miami, /cost/asset-tokenization-cost, /services/asset-tokenization-multi-tranche-architecture, /case-studies/case-study-real-estate-tokenization, /case-studies/case-study-tokenized-real-estate-fund, /howto/how-to-tokenize-real-estate, /listicles/best-blockchain-use-cases-real-estate, /faqs/asset-tokenization-faq, /news/rwa-tokenization-market-2025, /services/blockchain-development-real-estate-agents, /services/employee-stock-option-tokenization-esop, /comparison/blockchain-telecom-5g-networks, /locations/blockchain-development-phoenix, /hire/hire-security-token-developer. **No contextual links inside the entry copy.**
 
 **Word count (entry):** about 560 words including hero, chips, featured answer, sections, case study, 2 FAQs and CTA; about 430 words of body copy.
 
@@ -119,7 +119,7 @@ The use-case items are H2s that should be H3s under the empty use-case H2.
 
 ## 8. Cannibalization summary (detail in file 05)
 
-`/service/blockchain-development-real-estate` ("Blockchain for Real Estate") covers the same three topics with service intent and repeats the illustrative figures (340 investors, 22-day close, 21 days → 48 hours) as facts. `/service/real-estate-tokenization-platform` owns "real estate tokenization platform". `/industries/blockchain-development-proptech` overlaps on "property transaction records" but owns buildings, tenants and property data. No 301 recommended.
+`/services/blockchain-development-real-estate` ("Blockchain for Real Estate") covers the same three topics with service intent and repeats the illustrative figures (340 investors, 22-day close, 21 days → 48 hours) as facts. `/services/real-estate-tokenization-platform` owns "real estate tokenization platform". `/industries/blockchain-development-proptech` overlaps on "property transaction records" but owns buildings, tenants and property data. No 301 recommended.
 
 ## 9. Where every live topic sits in the new page
 

@@ -1,6 +1,6 @@
 # Crypto Payment Gateway Development (core service page, Web3 & Digital Assets cluster): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/crypto-payment-gateway-development (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/crypto-payment-gateway-development (URL unchanged)
 **Prepared:** 8 December 2026
 **Status:** registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides added) and built (16 sections, 12 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). Render-checked on the local dev server with 5 original images. Not committed or deployed.
 

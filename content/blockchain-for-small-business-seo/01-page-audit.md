@@ -52,7 +52,7 @@ The three use cases render as H2s, not as H3s under the empty H2.
 | # | Claim | Status (file 06) | Action |
 |---|---|---|---|
 | 1 | "Delivered blockchain solutions for businesses of every size since 2022"; "1,000+ projects" | Company positioning; no small-business client named | Generalised; [CONFIRM] |
-| 2 | Crypto acceptance costs $15,000–$40,000 | **Contradicts the site:** `/service/blockchain-for-small-business` says "Do not build a crypto payment system" without demand and a compliance plan; hosted processors need no build | Reframed: use a processor first; custom gateway only with volume |
+| 2 | Crypto acceptance costs $15,000–$40,000 | **Contradicts the site:** `/services/blockchain-for-small-business` says "Do not build a crypto payment system" without demand and a compliance plan; hosted processors need no build | Reframed: use a processor first; custom gateway only with volume |
 | 3 | "Processing cost under 0.5% (vs. 2.9% + $0.30 on card)" | See file 06 for processor pricing; card figure is one provider's online rate | Replaced with dated processor pricing |
 | 4 | "Instant settlement. No chargebacks." | Partly: on-chain transfer is final, but processor payout timing varies, and refunds and consumer protection duties remain | Corrected |
 | 5 | "For high average transaction values the fee saving compounds" | Unsupported; depends on how many customers pay in crypto | Removed |

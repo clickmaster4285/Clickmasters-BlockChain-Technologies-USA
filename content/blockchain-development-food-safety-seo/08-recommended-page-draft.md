@@ -9,7 +9,7 @@
 | SEO title | Food Safety Blockchain for FSMA 204 Records \| Clickmasters (58 chars, 550px) |
 | Meta description | Food safety blockchain for FSMA 204: Key Data Elements, traceability lot codes and the 24-hour FDA spreadsheet, shared by processors and distributors. (150 chars) |
 | H1 | Food Safety Blockchain Development: FSMA 204 Traceability Records for Food Companies (84 chars) |
-| URL | /service/blockchain-development-food-safety (unchanged) |
+| URL | /services/blockchain-development-food-safety (unchanged) |
 | Breadcrumb | Home › Services › Food Safety Blockchain |
 | Kicker | Food Companies |
 | OG image | /images/blockchain-development-food-safety/og-blockchain-development-food-safety.webp |
@@ -190,7 +190,7 @@ We work in four ways: advice and specification only, a design phase followed by 
 3. **Design.** Event model per Critical Tracking Event, which fingerprints go on the ledger, who writes them, key management (see [crypto wallet key management](/process/crypto-wallet-key-management)), network governance, and the sortable spreadsheet export.
 4. **Build and test.** Chaincode or contracts and services, tested against your partners' real shipping and receiving data, with a mock 24-hour FDA request.
 5. **Independent audit and pilot.** An independent audit of a frozen commit before launch, for example by [Trail of Bits](/partners/partners-trail-of-bits) or [Certora](/partners/partners-certora), then a pilot with one listed food and two or three partners.
-6. **Handover and support.** You own the code, keys and accounts from the start; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **Handover and support.** You own the code, keys and accounts from the start; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 ## Cost and Timeline
 
@@ -220,7 +220,7 @@ What moves the cost: the number of suppliers and customers and how they send dat
 - [Blockchain development for agriculture](/industries/blockchain-development-agriculture) for harvesting, cooling and initial packing records and the farm map.
 - [Blockchain development for retail](/industries/blockchain-development-retail) for the store's side of recalls, product authentication and consumer-facing product information.
 - [Blockchain development for logistics](/industries/blockchain-development-logistics) for shipment tracking and transport temperature records.
-- [Pharmaceutical blockchain](/service/blockchain-development-pharmaceutical) for DSCSA tracing and verification records.
+- [Pharmaceutical blockchain](/services/blockchain-development-pharmaceutical) for DSCSA tracing and verification records.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks in other sectors.
 - [Smart contract audit process](/process/smart-contract-audit-process) for how contracts and chaincode are reviewed before launch.
 

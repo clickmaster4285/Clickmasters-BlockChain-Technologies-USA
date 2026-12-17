@@ -39,10 +39,10 @@ It integrates the third parties every exchange needs (KYC, analytics, custody, l
 
 | Page | Its job | This page's relationship to it |
 |---|---|---|
-| /service/blockchain-development-services | General blockchain engineering | This page focuses only on trading platforms |
-| /service/crypto-wallet-development | Wallet *products* for end users or institutions | This page covers *exchange* custody operations: tiers, deposits, withdrawals, reconciliation. Links there for wallet products |
-| /service/defi-development-company | DeFi protocols, including DEX depth | A short DEX section here, linking there |
-| /service/smart-contract-development | Contracts generally | Linked from the DEX and hybrid sections |
+| /services/blockchain-development-services | General blockchain engineering | This page focuses only on trading platforms |
+| /services/crypto-wallet-development | Wallet *products* for end users or institutions | This page covers *exchange* custody operations: tiers, deposits, withdrawals, reconciliation. Links there for wallet products |
+| /services/defi-development-company | DeFi protocols, including DEX depth | A short DEX section here, linking there |
+| /services/smart-contract-development | Contracts generally | Linked from the DEX and hybrid sections |
 | /hire/hire-crypto-exchange-developer, /hire/hire-crypto-exchange-engineering-team | Staffing | A "team augmentation" line linking there. This page sells project delivery |
 
 ## 5. Main differentiators

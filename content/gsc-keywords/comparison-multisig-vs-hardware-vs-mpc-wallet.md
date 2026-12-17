@@ -76,7 +76,7 @@ Common names on a shortlist include Fireblocks, Coinbase, BitGo, Copper, Dfns an
 - **Cold reserves:** multisig or MPC, with keys or shares held offline in separate locations.
 - **Consumer wallets:** MPC or passkey-based wallets, so users avoid seed phrases.
 
-Need help applying the MPC vs multisig decision to your own setup? Our [crypto wallet development](/service/crypto-wallet-development) team builds both models, our [hardware wallet integration](/service/hardware-wallet-integration) service covers signer devices, and the custody classification question is explained in [custodial vs non-custodial wallet](/comparison/custodial-vs-non-custodial-wallet).
+Need help applying the MPC vs multisig decision to your own setup? Our [crypto wallet development](/services/crypto-wallet-development) team builds both models, our [hardware wallet integration](/services/hardware-wallet-integration) service covers signer devices, and the custody classification question is explained in [custodial vs non-custodial wallet](/comparison/custodial-vs-non-custodial-wallet).
 
 ## FAQ
 

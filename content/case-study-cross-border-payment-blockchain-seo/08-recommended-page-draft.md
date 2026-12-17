@@ -105,7 +105,7 @@ The saving of $22,600 a month repaid the $18,000 build within the first month. W
 ## Related Pages
 
 - [Blockchain for fintech](/industries/blockchain-development-fintech): payment use cases we build.
-- [Crypto payment gateway development](/service/crypto-payment-gateway-development): payment and payout infrastructure.
+- [Crypto payment gateway development](/services/crypto-payment-gateway-development): payment and payout infrastructure.
 - [Stablecoin payroll case study](/case-studies/case-study-stablecoin-payroll-protocol): 340 contractors in 47 countries paid in one transaction.
 - [Blockchain settlement case study](/case-studies/case-study-blockchain-settlement-financial-services): B2B vendor payments at volume with Hyperledger Fabric and USDC.
 - [Example engagements](/example-engagements): scope and budget for payment projects.

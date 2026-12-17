@@ -23,15 +23,15 @@ What is a real estate tokenization platform? · Does owning a real estate token 
 
 | Keyword | Owner |
 |---|---|
-| asset tokenization platform (development, company, services) | `/service/asset-tokenization-platform` (pillar; nav "Asset Tokenization") |
+| asset tokenization platform (development, company, services) | `/services/asset-tokenization-platform` (pillar; nav "Asset Tokenization") |
 | real estate tokenization (what is it, is it legal); blockchain for real estate; real estate blockchain development | `/industries/blockchain-development-real-estate` (nav "Real Estate") |
 | how to tokenize real estate | `/howto/how-to-tokenize-real-estate` |
 | asset tokenization cost; real estate tokenization cost figures | `/cost/asset-tokenization-cost` |
 | Regulation D vs Regulation A+ vs Regulation CF | `/comparison/regulation-d-vs-regulation-a-plus-vs-cf` |
 | asset tokenization legal structure | `/process/asset-tokenization-legal-structure` |
-| REIT tokenization | `/service/blockchain-reit-tokenization` |
-| real estate crowdfunding (blockchain) | `/service/blockchain-real-estate-crowdfunding` |
-| multi-tranche real estate fund contracts | `/service/asset-tokenization-multi-tranche-architecture` |
+| REIT tokenization | `/services/blockchain-reit-tokenization` |
+| real estate crowdfunding (blockchain) | `/services/blockchain-real-estate-crowdfunding` |
+| multi-tranche real estate fund contracts | `/services/asset-tokenization-multi-tranche-architecture` |
 | hire security token developer | `/hire/hire-security-token-developer` |
 | blockchain real estate use cases | `/listicles/best-blockchain-use-cases-real-estate` |
 | proptech blockchain; lease and rent records | `/industries/blockchain-development-proptech` |

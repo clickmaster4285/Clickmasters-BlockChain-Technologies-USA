@@ -7,7 +7,7 @@ Meta description: Patient consent management on blockchain: the consent record, 
 URL: /blogs/patient-consent-management-blockchain
 Breadcrumb: Home › Blog › Patient Consent Management on Blockchain
 Primary keyword: patient consent management blockchain; secondary: blockchain consent management healthcare, blockchain-based consent management, shared consent registry, dynamic consent blockchain, consent revocation blockchain, FHIR Consent blockchain, smart contract patient consent
-Supports: /service/healthcare-data-exchange-blockchain (keeps "healthcare data exchange blockchain", development and solutions intent). Not targeted: healthcare blockchain development/solutions/company (/industries/blockchain-development-healthcare), on-chain vs off-chain storage (/comparison/on-chain-vs-off-chain-storage), HIPAA blockchain compliance (pillar FAQ).
+Supports: /services/healthcare-data-exchange-blockchain (keeps "healthcare data exchange blockchain", development and solutions intent). Not targeted: healthcare blockchain development/solutions/company (/industries/blockchain-development-healthcare), on-chain vs off-chain storage (/comparison/on-chain-vs-off-chain-storage), HIPAA blockchain compliance (pillar FAQ).
 Author: Clickmasters Blockchain Team · Published 12 December 2026
 Code: TypeScript decision function, type-checked with tsc --strict and 14 assertions passing on Node 24.21 (copies in code/). Company claims: "since 2022" only. No client, deployment, certification or compliance claims. Not legal advice.
 -->
@@ -76,7 +76,7 @@ A consent registry entry is a small, coded fact. It should be possible to evalua
 
 **Record the consent state, not the consent document.** The signed form carries the patient's name, signature and often the reason for the consent, which can itself reveal a diagnosis. It stays with the organization that collected it, as a FHIR Consent resource or a scanned document in its own systems. The ledger stores only a keyed fingerprint, so a member can prove the form is unchanged without anyone being able to recover its contents.
 
-**Use keyed hashes, not plain hashes.** A plain SHA-256 of a medical record number or a date of birth can be reversed by trying every possible value, because the space of such values is small. A keyed hash (for example HMAC-SHA-256 with a key held by the network operator or each member) cannot be reversed without the key. Our [healthcare data exchange blockchain](/service/healthcare-data-exchange-blockchain#what-belongs-on-chain-and-what-must-stay-off-chain) page lists every field that is safe on a ledger and every field that is not.
+**Use keyed hashes, not plain hashes.** A plain SHA-256 of a medical record number or a date of birth can be reversed by trying every possible value, because the space of such values is small. A keyed hash (for example HMAC-SHA-256 with a key held by the network operator or each member) cannot be reversed without the key. Our [healthcare data exchange blockchain](/services/healthcare-data-exchange-blockchain#what-belongs-on-chain-and-what-must-stay-off-chain) page lists every field that is safe on a ledger and every field that is not.
 
 ## How a Shared Consent Registry Works
 
@@ -90,7 +90,7 @@ A shared consent registry has four moving parts: the organizations that collect 
 
 The network rulebook, a legal agreement among the members, decides everything the code cannot: which members may record which scopes, what happens when there is no entry, how a patient revokes at any member, how conflicts are settled, and who may use emergency access. The registry enforces the rulebook; it does not replace it.
 
-We cover the platform choice, the contract and the gateway integration as part of [shared consent registry development](/service/healthcare-data-exchange-blockchain#healthcare-blockchain-solutions-we-develop) for health networks. For a Fabric-based network, the [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) page covers channels, endorsement policies and private data collections.
+We cover the platform choice, the contract and the gateway integration as part of [shared consent registry development](/services/healthcare-data-exchange-blockchain#healthcare-blockchain-solutions-we-develop) for health networks. For a Fabric-based network, the [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) page covers channels, endorsement policies and private data collections.
 
 ## Revocation: What Happens When a Patient Withdraws Consent
 
@@ -254,7 +254,7 @@ Three choices in it are deliberate:
 - **It returns a reason and a version.** Every decision says why, and which consent version it relied on, so the audit log can show it later.
 - **Emergency access does not depend on the ledger.** It is limited to scopes the rulebook names, and it is always flagged.
 
-The ledger side of this, a consent contract with versions, expiry and stale-write protection, is shown on our [healthcare data exchange](/service/healthcare-data-exchange-blockchain#what-belongs-on-chain-and-what-must-stay-off-chain) page. Our [smart contract development](/service/smart-contract-development) team tests and reviews contracts like it before any network relies on them.
+The ledger side of this, a consent contract with versions, expiry and stale-write protection, is shown on our [healthcare data exchange](/services/healthcare-data-exchange-blockchain#what-belongs-on-chain-and-what-must-stay-off-chain) page. Our [smart contract development](/services/smart-contract-development) team tests and reviews contracts like it before any network relies on them.
 
 ## Privacy Traps in Consent Registries
 
@@ -358,10 +358,10 @@ The cost depends on the number of members, the number of release paths each must
 
 ## Related Guides and Services
 
-- [Healthcare data exchange blockchain development](/service/healthcare-data-exchange-blockchain): consent registries, record locators and audit anchoring we build beside FHIR and TEFCA
+- [Healthcare data exchange blockchain development](/services/healthcare-data-exchange-blockchain): consent registries, record locators and audit anchoring we build beside FHIR and TEFCA
 - [Blockchain development for healthcare](/industries/blockchain-development-healthcare): the wider range of healthcare use cases
-- [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup): channels, endorsement policies and private data collections
-- [Smart contract development](/service/smart-contract-development): contracts that are tested and reviewed before a network relies on them
+- [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup): channels, endorsement policies and private data collections
+- [Smart contract development](/services/smart-contract-development): contracts that are tested and reviewed before a network relies on them
 - [On-chain vs off-chain storage](/comparison/on-chain-vs-off-chain-storage): what belongs on a ledger in general
 - [Clinical trial blockchain case study](/case-studies/case-study-clinical-trial-blockchain): consent and data integrity in a research setting
 
@@ -369,6 +369,6 @@ The cost depends on the number of members, the number of release paths each must
 
 Tell us which organizations need to share consent, which consent types you handle, and how records move between members today. A solution architect will tell you whether a shared ledger or a central consent service fits better, and what a first phase would include: the consent data model, the rulebook decisions, the gateway design and a test plan with synthetic patients. We build the software; your counsel decides the legal questions.
 
-**[Book a Free Consultation](/contact)** · [See our healthcare data exchange blockchain services](/service/healthcare-data-exchange-blockchain)
+**[Book a Free Consultation](/contact)** · [See our healthcare data exchange blockchain services](/services/healthcare-data-exchange-blockchain)
 
 *This guide is general technical information, current to 12 December 2026. It is not legal advice; Clickmasters provides software engineering services, and consent rules should be reviewed by your counsel. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*

@@ -7,7 +7,7 @@ Meta description: Tokenized real estate liquidity, with evidence: why property t
 URL: /blogs/tokenized-real-estate-liquidity
 Breadcrumb: Home › Blog › Tokenized Real Estate Liquidity
 Primary keyword: tokenized real estate liquidity; secondary: tokenized real estate secondary market, can you sell tokenized real estate, how to sell real estate tokens, real estate token buyback, real estate token redemption, ATS for tokenized real estate, real estate token lock-up period
-Supports: /service/real-estate-tokenization-platform (keeps "real estate tokenization platform"). Not targeted: "how to tokenize real estate" (/howto), "REIT tokenization" (/service/blockchain-reit-tokenization), "Reg CF" (/service/blockchain-real-estate-crowdfunding), "asset tokenization platform" (pillar).
+Supports: /services/real-estate-tokenization-platform (keeps "real estate tokenization platform"). Not targeted: "how to tokenize real estate" (/howto), "REIT tokenization" (/services/blockchain-reit-tokenization), "Reg CF" (/services/blockchain-real-estate-crowdfunding), "asset tokenization platform" (pillar).
 Author: Clickmasters Blockchain Team · Published 11 December 2026
 Company claims limited to "since 2022". No invented features, statistics, prices or case studies. Buyback numbers are labelled illustrative. Not legal, tax or investment advice; we are not a broker-dealer, transfer agent or law firm.
 -->
@@ -98,7 +98,7 @@ Most investors will use route 1. Design it first, and design it well, because it
 
 ## Designing a Buyback or Redemption Window
 
-A buyback is the most dependable source of liquidity a sponsor can offer, and the most dangerous if it is open-ended. The design choices are the same as for an interval fund or a non-traded REIT redemption plan (our [REIT tokenization](/service/blockchain-reit-tokenization#nav-distributions-and-redemptions) page covers the REIT version):
+A buyback is the most dependable source of liquidity a sponsor can offer, and the most dangerous if it is open-ended. The design choices are the same as for an interval fund or a non-traded REIT redemption plan (our [REIT tokenization](/services/blockchain-reit-tokenization#nav-distributions-and-redemptions) page covers the REIT version):
 
 - **A schedule, not a promise.** Windows open on fixed dates, for example quarterly, not on demand.
 - **A cap.** A maximum number of tokens or a maximum dollar amount per window, sized to the reserve.
@@ -124,7 +124,7 @@ The platform's job is to make each of those numbers traceable: who requested wha
 
 ## Platform Controls That Make Transfers Possible
 
-Whatever exit routes you offer, the same controls sit underneath them. These are the parts of a [real estate tokenization platform](/service/real-estate-tokenization-platform#secondary-transfers-and-liquidity) that decide whether a transfer can happen at all.
+Whatever exit routes you offer, the same controls sit underneath them. These are the parts of a [real estate tokenization platform](/services/real-estate-tokenization-platform#secondary-transfers-and-liquidity) that decide whether a transfer can happen at all.
 
 
 1. **Lock-up dates per purchase.** Each subscription carries its own restriction end date. One date for the whole offering is wrong for anyone who bought later.
@@ -136,7 +136,7 @@ Whatever exit routes you offer, the same controls sit underneath them. These are
 7. **Recovery for lost wallets.** Forced transfers, with a documented reason and an audit trail, let the issuer move tokens from a lost wallet to a new verified wallet of the same investor.
 8. **Exit and wind-down.** Final distribution, redemption and burn of every token, final statements and closure of the investor accounts.
 
-Our [asset tokenization platform](/service/asset-tokenization-platform) page covers the same controls for funds, bonds and other assets.
+Our [asset tokenization platform](/services/asset-tokenization-platform) page covers the same controls for funds, bonds and other assets.
 
 ## Trading Venues, DEXs and the September 2026 SEC Order
 
@@ -224,10 +224,10 @@ Per-purchase lock-up dates, eligibility checks on every transfer, holder-count a
 
 ## Related Guides and Services
 
-- [Real estate tokenization platform development](/service/real-estate-tokenization-platform): investor onboarding, transfer rules, rent payouts, registers and exits
-- [Asset tokenization platform](/service/asset-tokenization-platform): the same building blocks for funds, bonds and other assets
-- [REIT tokenization](/service/blockchain-reit-tokenization): NAV, distributions and redemption plans for tokenized REIT shares
-- [Blockchain real estate crowdfunding](/service/blockchain-real-estate-crowdfunding): Reg CF and Reg A+ platforms, including the one-year resale lock in the token
+- [Real estate tokenization platform development](/services/real-estate-tokenization-platform): investor onboarding, transfer rules, rent payouts, registers and exits
+- [Asset tokenization platform](/services/asset-tokenization-platform): the same building blocks for funds, bonds and other assets
+- [REIT tokenization](/services/blockchain-reit-tokenization): NAV, distributions and redemption plans for tokenized REIT shares
+- [Blockchain real estate crowdfunding](/services/blockchain-real-estate-crowdfunding): Reg CF and Reg A+ platforms, including the one-year resale lock in the token
 - [Regulation D vs Regulation A+ vs Regulation CF](/comparison/regulation-d-vs-regulation-a-plus-vs-cf): how the exemption shapes who can invest and resell
 - [Blockchain development for real estate](/industries/blockchain-development-real-estate): use cases, history and US rules
 - [Asset tokenization cost](/cost/asset-tokenization-cost): what drives the budget for a tokenization build
@@ -236,6 +236,6 @@ Per-purchase lock-up dates, eligibility checks on every transfer, holder-count a
 
 Tell us how your offering is structured, who your investors are and how you expect them to exit. A solution architect will map the lock-ups, eligibility rules, buyback terms and venue integration your platform needs, and show which parts belong in the smart contracts and which stay with your counsel, transfer agent or broker-dealer.
 
-**[Book a Free Strategy Call](/contact)** · [See our real estate tokenization platform services](/service/real-estate-tokenization-platform)
+**[Book a Free Strategy Call](/contact)** · [See our real estate tokenization platform services](/services/real-estate-tokenization-platform)
 
 *This guide is general information, current to 11 December 2026. It is not legal, tax or investment advice. Clickmasters Blockchain Technologies is not a broker-dealer, transfer agent or law firm; your counsel decides the offering structure. Building blockchain systems since 2022.*

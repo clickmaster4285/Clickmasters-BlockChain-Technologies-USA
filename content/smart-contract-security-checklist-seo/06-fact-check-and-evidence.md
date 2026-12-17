@@ -14,4 +14,4 @@ Not used: OWASP's own incident figures (122 incidents, ~$905.4M). They appeared 
 
 ## Company claims
 
-"Since 2022" and "1,000+ projects" (approved). "The same checks we run before every independent audit" and "we run it as part of every build": consistent with the pillar's quality gates and the homepage's "Security built in" benefit. Independent audit policy. "We can run it on existing code as a pre-audit review" is a capability statement in line with `/service/blockchain-advisory-security`.
+"Since 2022" and "1,000+ projects" (approved). "The same checks we run before every independent audit" and "we run it as part of every build": consistent with the pillar's quality gates and the homepage's "Security built in" benefit. Independent audit policy. "We can run it on existing code as a pre-audit review" is a capability statement in line with `/services/blockchain-advisory-security`.

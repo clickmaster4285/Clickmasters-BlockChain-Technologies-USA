@@ -1,7 +1,7 @@
 # Blog package: Ethereum Validator Disaster Recovery
 
 - **URL:** /blogs/ethereum-validator-disaster-recovery
-- **Supports:** /service/blockchain-disaster-recovery-planning
+- **Supports:** /services/blockchain-disaster-recovery-planning
 - **Primary keyword:** ethereum validator disaster recovery
 - **Status:** implemented and validated locally on 16 December 2026. Not committed, pushed or deployed.
 
@@ -34,7 +34,7 @@
 
 ## Owner decisions
 
-1. **Brief URLs that 404:** /service/crypto-wallet-key-management (used /process/crypto-wallet-key-management) and /service/blockchain-maintenance-support (used /service/blockchain-post-launch-support).
+1. **Brief URLs that 404:** /services/crypto-wallet-key-management (used /process/crypto-wallet-key-management) and /services/blockchain-maintenance-support (used /services/blockchain-post-launch-support).
 2. **No FAQPage:** questions sit under "Common Questions About Validator Recovery", which the template does not mark up as FAQ.
 3. **Inbound links** added 16 Dec 2026 at the owner's request: DR page validator-keys row and Related list.
 4. **Client commands** must be rechecked when clients release breaking CLI changes; versions are named in the article.

@@ -1,6 +1,6 @@
 # 01 — Current Page Audit
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-qa-testing-strategy
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-qa-testing-strategy
 **Audited:** 4 December 2026, local render of this repository (port 3000) and the legacy entry in `data/services.ts` (slug `blockchain-qa-testing-strategy`, source `md/services/03_dao_sports_qa_tax_dr_mobile.md`).
 
 ## 1. Live metadata and technical state
@@ -10,14 +10,14 @@
 | `<title>` | Blockchain Quality Assurance Testing \| Clickmasters | 51 chars; generated from the entry; no override in `config/title-overrides-2026.ts`; misses "services" and "smart contract testing" |
 | Meta description | Blockchain Quality Assurance Testing — Comprehensive Test Strategy for Smart Contracts | The legacy title reused as the description (86 chars); no benefit, scope or offer; no override in `config/description-overrides.ts` |
 | H1 | Blockchain Quality Assurance Testing | Exact but generic; no service qualifier |
-| URL | /service/blockchain-qa-testing-strategy | Keep (linked from the mega menu and five content pages) |
+| URL | /services/blockchain-qa-testing-strategy | Keep (linked from the mega menu and five content pages) |
 | Breadcrumb | Home › Services › (legacy title) | Long |
 | Canonical | Self | OK |
 | Schema | Organization, WebSite, BreadcrumbList, Service, FAQPage (1 question) | Thin FAQPage |
 | OG image | `/media/hero.webp` (site default) | No page-specific image; 2 `<img>` in total, both template |
 | Template | Legacy service template: "Technical deliverables", "Integrations", "Timeline" (Discovery / Build / Launch), "Quick estimate", "Focus Areas", "Project Details", related cards | Template blocks are generic to every legacy service page |
 | Navigation | Mega menu "Testing & Security Review", desc "Test strategy and staged security review." | Main entry point |
-| Inbound content links | `/process/blockchain-oracle-integration`, `/service/blockchain-solutions` (×2), `/service/cosmos-sdk-appchain-development`, `/service/dapp-development`, `/process/smart-contract-audit-process` | Good base; anchors "blockchain QA testing", "blockchain QA and testing strategy" |
+| Inbound content links | `/process/blockchain-oracle-integration`, `/services/blockchain-solutions` (×2), `/services/cosmos-sdk-appchain-development`, `/services/dapp-development`, `/process/smart-contract-audit-process` | Good base; anchors "blockchain QA testing", "blockchain QA and testing strategy" |
 
 ## 2. Heading tree (live)
 

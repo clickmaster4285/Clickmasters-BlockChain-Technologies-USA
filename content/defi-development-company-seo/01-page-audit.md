@@ -1,6 +1,6 @@
 # 01 — Current Page Audit
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/defi-development-company
+**Page:** https://clickmastersblockchaintechnologies.com/services/defi-development-company
 **Audited:** 4 December 2026, local render of this repository (port 3000) and the entry in `data/services.ts` (id 3, slug `defi-development-company`).
 
 ## 1. Live metadata and technical state
@@ -10,7 +10,7 @@
 | `<title>` | DeFi Development Company \| Clickmasters | 39 chars; from `config/title-overrides-2026.ts`; keyword first; keep |
 | Meta description | DeFi protocol development: AMM DEXs, lending, yield aggregators and staking, with economic modeling, security audits and post-launch monitoring. | 144 chars; from `config/description-overrides.ts`; accurate but generic |
 | H1 | DeFi Development — AMM, Lending, Yield, and Perpetuals Protocols | Missing "company"; dash style; acceptable |
-| URL | /service/defi-development-company | Keep |
+| URL | /services/defi-development-company | Keep |
 | Breadcrumb | Home › Services › Defi Development Company | "Defi" casing from slug |
 | Schema | Organization, WebSite, BreadcrumbList, Service, FAQPage (2 questions) | Thin FAQPage |
 | Template | Legacy service template (no content page registered) | Adds generic "Technical deliverables", "Integrations" (names OpenZeppelin Defender), "Timeline" (Build 3–8 weeks), "Quick estimate" |

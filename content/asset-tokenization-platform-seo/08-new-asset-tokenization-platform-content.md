@@ -1,6 +1,6 @@
 <!--
 EDITOR NOTES (remove before publishing)
-URL: https://clickmastersblockchaintechnologies.com/service/asset-tokenization-platform (unchanged)
+URL: https://clickmastersblockchaintechnologies.com/services/asset-tokenization-platform (unchanged)
 SEO title: Asset Tokenization Platform Development Company | ClickMasters
 Meta description: Asset tokenization platform development for real estate, funds, private credit and other RWAs: ERC-3643 tokens, investor onboarding, registers and payouts.
 Primary keyword: asset tokenization platform development
@@ -110,7 +110,7 @@ Lock-ups and investor-type rules mirror the offering exemption. In the US, for e
 
 Remember that a token can't fix problems with the building itself. Property management, title and local code compliance still decide investor outcomes.
 
-Platforms for REIT structures and crowdfunded property offerings have their own variants; see [REIT tokenization](/service/blockchain-reit-tokenization) and [real estate crowdfunding on blockchain](/service/blockchain-real-estate-crowdfunding). For property-specific architecture, see our [real estate tokenization platform](/service/real-estate-tokenization-platform) page.
+Platforms for REIT structures and crowdfunded property offerings have their own variants; see [REIT tokenization](/services/blockchain-reit-tokenization) and [real estate crowdfunding on blockchain](/services/blockchain-real-estate-crowdfunding). For property-specific architecture, see our [real estate tokenization platform](/services/real-estate-tokenization-platform) page.
 
 ### Private Equity, Venture and Fund Interests
 
@@ -121,7 +121,7 @@ Fund tokenization involves workflows that real estate doesn't have:
 - **Holder-count and investor-type limits.** In the US these come from Investment Company Act exemptions such as the 100-holder limit under section 3(c)(1) or the qualified-purchaser requirement under 3(c)(7). A transferable token that ignores them can push a fund over the limit. <!-- [LEGAL REVIEW] -->
 - **NAV publication** from the fund administrator, through a signed update or an oracle feed, with sanity bounds.
 
-Equity in operating companies, including employee equity, follows similar cap-table logic. See [ESOP tokenization](/service/employee-stock-option-tokenization-esop).
+Equity in operating companies, including employee equity, follows similar cap-table logic. See [ESOP tokenization](/services/employee-stock-option-tokenization-esop).
 
 ### Private Credit and Debt
 
@@ -132,7 +132,7 @@ A debt token is defined by its cash-flow schedule. The platform needs:
 - **tranches.** Senior, mezzanine and junior interests are modelled either as partitions of one token or as separate tokens, with waterfall payments calculated off-chain and paid by a distribution contract;
 - **servicer data feeds** for loan performance, from a data room or oracle.
 
-For credit-specific architecture, see [private credit tokenization](/service/private-credit-tokenization). For tranche contract design, see our [multi-tranche tokenization architecture](/service/asset-tokenization-multi-tranche-architecture).
+For credit-specific architecture, see [private credit tokenization](/services/private-credit-tokenization). For tranche contract design, see our [multi-tranche tokenization architecture](/services/asset-tokenization-multi-tranche-architecture).
 
 ### Commodities and Precious Metals
 
@@ -142,7 +142,7 @@ A commodity token is credible only if its supply matches the reserve. The platfo
 - runs a **physical redemption workflow**: eligibility check, minimum quantity, burn, delivery instruction;
 - handles storage and custody fees as on-chain fees or periodic adjustments.
 
-Whether a commodity token is a security, a commodity or a payment instrument depends on its structure and jurisdiction. That's for counsel to decide before the token is designed. <!-- [LEGAL REVIEW] --> See [commodity tokenization](/service/commodity-tokenization) for gold and environmental-asset architectures.
+Whether a commodity token is a security, a commodity or a payment instrument depends on its structure and jurisdiction. That's for counsel to decide before the token is designed. <!-- [LEGAL REVIEW] --> See [commodity tokenization](/services/commodity-tokenization) for gold and environmental-asset architectures.
 
 ### Infrastructure and Renewable Energy
 
@@ -190,7 +190,7 @@ Issuance turns the approved asset configuration into deployed, audited contracts
 - **Decide on upgradeability early.** Proxies let you fix bugs and adapt to rule changes, but they add administrative risk. We document the trade-off with you; see [upgradeable vs immutable smart contracts](/comparison/upgradeable-vs-immutable-smart-contracts).
 - **Supply rules.** Supply may be fixed per offering, minted against subscriptions, or capped by proof of reserve.
 
-Contract work follows our [smart contract development](/service/smart-contract-development) practice.
+Contract work follows our [smart contract development](/services/smart-contract-development) practice.
 
 ---
 
@@ -252,7 +252,7 @@ We integrate the providers you or your licensed partners choose; we don't pick t
 - **Reuse.** Shared identity registries let a verified investor hold multiple assets without repeating KYC, subject to each offering's rules.
 - **Data protection.** Store personal data in a region and system that meets your data-protection obligations, and keep it off-chain.
 
-We have built a similar compliance architecture for trading platforms; see [KYC/AML pipeline design](/service/crypto-exchange-kyc-aml).
+We have built a similar compliance architecture for trading platforms; see [KYC/AML pipeline design](/services/crypto-exchange-kyc-aml).
 
 ---
 
@@ -363,7 +363,7 @@ Two separate key problems need separate answers: **the issuer's administrative k
 - Holding assets on behalf of investors is a regulated activity in most jurisdictions. We integrate with custodians; ClickMasters doesn't take custody. <!-- [LEGAL REVIEW] -->
 - If investors use smart accounts, the identity registry must register each smart-account address.
 
-Related reading: [crypto wallet key management](/process/crypto-wallet-key-management) · [multisig vs MPC wallets](/comparison/multisig-vs-hardware-vs-mpc-wallet) · [crypto wallet development](/service/crypto-wallet-development).
+Related reading: [crypto wallet key management](/process/crypto-wallet-key-management) · [multisig vs MPC wallets](/comparison/multisig-vs-hardware-vs-mpc-wallet) · [crypto wallet development](/services/crypto-wallet-development).
 
 ---
 
@@ -388,7 +388,7 @@ Being able to transfer a token doesn't make it liquid. Tokenized securities stay
 - **Rules enforced at token level as well as venue level:** the venue applies market-conduct rules, and the token still checks every holder. The venue's own contracts must be allow-listed holders.
 - Issuer-controlled **transfer-request workflows** for assets that need approval before a transfer.
 
-We don't operate trading venues and can't promise liquidity. For exchange-grade matching and settlement engineering, see [crypto exchange development](/service/crypto-exchange-development).
+We don't operate trading venues and can't promise liquidity. For exchange-grade matching and settlement engineering, see [crypto exchange development](/services/crypto-exchange-development).
 
 ---
 
@@ -643,7 +643,7 @@ Our asset tokenization services run in phases. Each phase produces something you
 
   <!-- [CONFIRM] all five terms are current (homepage, 30 Nov 2026). -->
 
-We also provide [blockchain consulting](/service/blockchain-consulting) for teams that need an architecture and feasibility assessment before committing to a build. To compare tokenization approaches with other options, see our [comparison guides](/comparison). If you already have a platform team and need specialists to join it, you can [hire security token developers](/hire/hire-security-token-developer).
+We also provide [blockchain consulting](/services/blockchain-consulting) for teams that need an architecture and feasibility assessment before committing to a build. To compare tokenization approaches with other options, see our [comparison guides](/comparison). If you already have a platform team and need specialists to join it, you can [hire security token developers](/hire/hire-security-token-developer).
 
 ---
 

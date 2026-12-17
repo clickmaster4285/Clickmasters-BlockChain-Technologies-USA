@@ -77,22 +77,22 @@
     "services": [
       {
         "label": "Crypto Exchange Regulatory Strategy",
-        "href": "/service/crypto-exchange-regulatory-strategy",
+        "href": "/services/crypto-exchange-regulatory-strategy",
         "reason": "Maps BitLicense or trust-charter requirements to product scope before architecture is fixed."
       },
       {
         "label": "Crypto Exchange Cold Storage",
-        "href": "/service/crypto-exchange-cold-storage",
+        "href": "/services/crypto-exchange-cold-storage",
         "reason": "Custody design that follows NYDFS's 2025 guidance on segregating customer virtual currency."
       },
       {
         "label": "Real Estate Tokenization Platform",
-        "href": "/service/real-estate-tokenization-platform",
+        "href": "/services/real-estate-tokenization-platform",
         "reason": "Fractional property interests with investor eligibility checks and automated distributions."
       },
       {
         "label": "Crypto Exchange AML Compliance",
-        "href": "/service/crypto-exchange-aml-compliance",
+        "href": "/services/crypto-exchange-aml-compliance",
         "reason": "Transaction monitoring and blockchain-analytics integration of the kind NYDFS guidance expects."
       }
     ],
@@ -182,22 +182,22 @@
     "services": [
       {
         "label": "DeFi Development",
-        "href": "/service/defi-development-company",
+        "href": "/services/defi-development-company",
         "reason": "Protocol mechanics and economic testing for teams whose core product is on-chain."
       },
       {
         "label": "Smart Contract Development",
-        "href": "/service/smart-contract-development",
+        "href": "/services/smart-contract-development",
         "reason": "Audit-ready contracts with the test coverage reviewers expect before mainnet."
       },
       {
         "label": "Crypto Wallet Development",
-        "href": "/service/crypto-wallet-development",
+        "href": "/services/crypto-wallet-development",
         "reason": "Custodial or non-custodial designs, chosen with DFAL's custody scope in mind."
       },
       {
         "label": "Crypto Exchange Regulatory Strategy",
-        "href": "/service/crypto-exchange-regulatory-strategy",
+        "href": "/services/crypto-exchange-regulatory-strategy",
         "reason": "Works out whether a product is DFAL-licensable before you commit to a launch date."
       }
     ],
@@ -215,7 +215,7 @@
       {
         "kind": "Service",
         "label": "Web3 development",
-        "href": "/service/web3-development-company"
+        "href": "/services/web3-development-company"
       }
     ],
     "cta": {
@@ -297,7 +297,7 @@
     "services": [
       {
         "label": "Commodity Tokenization",
-        "href": "/service/commodity-tokenization",
+        "href": "/services/commodity-tokenization",
         "reason": "Tokens linked to warehouse receipts and custody attestations for physical commodities."
       },
       {
@@ -307,12 +307,12 @@
       },
       {
         "label": "Hyperledger Fabric Network Setup",
-        "href": "/service/hyperledger-fabric-network-setup",
+        "href": "/services/hyperledger-fabric-network-setup",
         "reason": "Private channels for logistics and supply-chain partners who should not see each other's data."
       },
       {
         "label": "Crypto Exchange KYC/AML",
-        "href": "/service/crypto-exchange-kyc-aml",
+        "href": "/services/crypto-exchange-kyc-aml",
         "reason": "Onboarding and monitoring controls to prepare for IDFPR registration under the new Act."
       }
     ],
@@ -402,22 +402,22 @@
     "services": [
       {
         "label": "Crypto Payment Gateway Development",
-        "href": "/service/crypto-payment-gateway-development",
+        "href": "/services/crypto-payment-gateway-development",
         "reason": "Stablecoin collection and payout flows for US–Latin America transfers."
       },
       {
         "label": "Real Estate Tokenization Platform",
-        "href": "/service/real-estate-tokenization-platform",
+        "href": "/services/real-estate-tokenization-platform",
         "reason": "Property offerings with eligibility checks for domestic and international investors."
       },
       {
         "label": "Crypto Exchange AML Compliance",
-        "href": "/service/crypto-exchange-aml-compliance",
+        "href": "/services/crypto-exchange-aml-compliance",
         "reason": "Screening and monitoring that a Chapter 560 licence application will be asked about."
       },
       {
         "label": "Crypto Wallet Development",
-        "href": "/service/crypto-wallet-development",
+        "href": "/services/crypto-wallet-development",
         "reason": "Wallets for recipients who may never have used crypto, with simple recovery."
       }
     ],
@@ -507,22 +507,22 @@
     "services": [
       {
         "label": "Blockchain Development for Startups",
-        "href": "/service/blockchain-development-startups",
+        "href": "/services/blockchain-development-startups",
         "reason": "MVP scopes sized for seed-stage budgets, with a path to audit."
       },
       {
         "label": "Crypto Exchange Cold Storage",
-        "href": "/service/crypto-exchange-cold-storage",
+        "href": "/services/crypto-exchange-cold-storage",
         "reason": "Segregated custody and reserve tracking of the kind chapter 160 expects."
       },
       {
         "label": "Crypto Payment Gateway Development",
-        "href": "/service/crypto-payment-gateway-development",
+        "href": "/services/crypto-payment-gateway-development",
         "reason": "Stablecoin payment features designed around SM-1037's licensing line."
       },
       {
         "label": "Web3 Development",
-        "href": "/service/web3-development-company",
+        "href": "/services/web3-development-company",
         "reason": "Wallet and token features added to an existing SaaS product."
       }
     ],
@@ -608,22 +608,22 @@
     "services": [
       {
         "label": "NFT Royalty Enforcement Architecture",
-        "href": "/service/nft-royalty-enforcement-architecture",
+        "href": "/services/nft-royalty-enforcement-architecture",
         "reason": "Royalty logic that survives resales across marketplaces."
       },
       {
         "label": "NFT Game Asset Royalties",
-        "href": "/service/nft-game-asset-royalties",
+        "href": "/services/nft-game-asset-royalties",
         "reason": "Studio-controlled item economies with creator payouts."
       },
       {
         "label": "Web3 Mobile App Development",
-        "href": "/service/web3-mobile-app-development",
+        "href": "/services/web3-mobile-app-development",
         "reason": "Fan apps with embedded wallets and sponsored transactions."
       },
       {
         "label": "GameFi Development",
-        "href": "/service/gamefi-development-company",
+        "href": "/services/gamefi-development-company",
         "reason": "Game economies designed so tokens don't become the product."
       }
     ],
@@ -717,7 +717,7 @@
     "services": [
       {
         "label": "Hyperledger Fabric Network Setup",
-        "href": "/service/hyperledger-fabric-network-setup",
+        "href": "/services/hyperledger-fabric-network-setup",
         "reason": "Self-hosted permissioned networks in your own AWS or Azure account."
       },
       {
@@ -727,12 +727,12 @@
       },
       {
         "label": "Blockchain Disaster Recovery Planning",
-        "href": "/service/blockchain-disaster-recovery-planning",
+        "href": "/services/blockchain-disaster-recovery-planning",
         "reason": "Runbooks and key recovery for ledgers your operations team will own."
       },
       {
         "label": "Crypto Wallet Development",
-        "href": "/service/crypto-wallet-development",
+        "href": "/services/crypto-wallet-development",
         "reason": "Wallet features designed around DFI's virtual currency rules."
       }
     ],
@@ -826,22 +826,22 @@
     "services": [
       {
         "label": "Asset Tokenization Platform",
-        "href": "/service/asset-tokenization-platform",
+        "href": "/services/asset-tokenization-platform",
         "reason": "Tokenized fund shares reconciled with transfer agent records."
       },
       {
         "label": "Healthcare Data Exchange Blockchain",
-        "href": "/service/healthcare-data-exchange-blockchain",
+        "href": "/services/healthcare-data-exchange-blockchain",
         "reason": "Integrity and consent records with protected data kept off-chain."
       },
       {
         "label": "Blockchain for Pharmaceutical Companies",
-        "href": "/service/blockchain-development-pharmaceutical",
+        "href": "/services/blockchain-development-pharmaceutical",
         "reason": "Supply-chain records for the region's life-sciences manufacturers."
       },
       {
         "label": "Crypto Exchange Regulatory Strategy",
-        "href": "/service/crypto-exchange-regulatory-strategy",
+        "href": "/services/crypto-exchange-regulatory-strategy",
         "reason": "Product scoping against Massachusetts chapter 169B."
       }
     ],
@@ -937,7 +937,7 @@
     "services": [
       {
         "label": "Commodity Tokenization",
-        "href": "/service/commodity-tokenization",
+        "href": "/services/commodity-tokenization",
         "reason": "Resource and production interests represented with clear ownership records."
       },
       {
@@ -947,12 +947,12 @@
       },
       {
         "label": "Blockchain Consulting",
-        "href": "/service/blockchain-consulting",
+        "href": "/services/blockchain-consulting",
         "reason": "Re-checking older plans against Colorado's 2024–2025 legal changes."
       },
       {
         "label": "Crypto Exchange Regulatory Strategy",
-        "href": "/service/crypto-exchange-regulatory-strategy",
+        "href": "/services/crypto-exchange-regulatory-strategy",
         "reason": "Scoping payment features against the MTMA and the December 2025 guidance."
       }
     ],
@@ -1047,12 +1047,12 @@
     "services": [
       {
         "label": "Smart Contract Development",
-        "href": "/service/smart-contract-development",
+        "href": "/services/smart-contract-development",
         "reason": "Contract terms in code, drafted alongside the legal agreement A.R.S. 44-7061 recognises."
       },
       {
         "label": "Real Estate Tokenization Platform",
-        "href": "/service/real-estate-tokenization-platform",
+        "href": "/services/real-estate-tokenization-platform",
         "reason": "Property interests and escrow logic with recorded release conditions."
       },
       {
@@ -1062,7 +1062,7 @@
       },
       {
         "label": "Blockchain Development for Startups",
-        "href": "/service/blockchain-development-startups",
+        "href": "/services/blockchain-development-startups",
         "reason": "MVPs scoped to fit a sandbox test period."
       }
     ],

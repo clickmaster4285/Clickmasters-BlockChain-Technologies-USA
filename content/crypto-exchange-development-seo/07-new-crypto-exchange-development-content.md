@@ -1,7 +1,7 @@
 # Crypto Exchange Development — New Service Page Content
 
 > **Editor's notes (delete before publishing)**
-> - URL: `/service/crypto-exchange-development`. It stays the same.
+> - URL: `/services/crypto-exchange-development`. It stays the same.
 > - SEO metadata is in `08-on-page-seo.md`. Schema is in `10-schema-recommendations.md`.
 > - `[CONFIRM: …]` marks a capability or company claim ClickMasters must confirm, edit or remove. Nothing inside those brackets is verified.
 > - `[LEGAL REVIEW]` marks regulatory wording that qualified counsel must review before publishing. The wording follows `04` Part G.
@@ -59,7 +59,7 @@ A DEX executes trades through smart contracts. Users keep their own assets and s
 - **Automated market makers (AMMs):** constant-product, concentrated-liquidity and stable-asset pool designs.
 - **The surrounding product:** routing, the frontend, analytics and liquidity-provider dashboards.
 
-Every DEX trade is a public blockchain transaction. That makes contract security, gas costs and MEV protection central to the design. Pool, router and settlement contracts are built with our [smart contract development](/service/smart-contract-development) practices. For protocol-level work, see [DeFi development](/service/defi-development-company) and [concentrated liquidity market making](/service/concentrated-liquidity-market-making).
+Every DEX trade is a public blockchain transaction. That makes contract security, gas costs and MEV protection central to the design. Pool, router and settlement contracts are built with our [smart contract development](/services/smart-contract-development) practices. For protocol-level work, see [DeFi development](/services/defi-development-company) and [concentrated liquidity market making](/services/concentrated-liquidity-market-making).
 
 ### Hybrid Exchange Development
 
@@ -81,7 +81,7 @@ Institutional desks need different tools from retail exchanges:
 - FIX connectivity
 - detailed reporting
 
-See our [institutional exchange features](/service/crypto-exchange-institutional-features).
+See our [institutional exchange features](/services/crypto-exchange-institutional-features).
 [CONFIRM: OTC/RFQ delivery experience.]
 
 ### Comparing Exchange Models
@@ -192,7 +192,7 @@ Custody is where exchanges are most often attacked. The technology choices matte
 - **Warm wallets** need policy checks or human approval, and top up the hot wallet.
 - **Cold storage** is offline. Signing requires a deliberate, multi-person procedure. Most assets live here.
 
-We design how funds move between tiers, how much each tier holds, and what triggers a rebalance. See [crypto exchange cold storage](/service/crypto-exchange-cold-storage).
+We design how funds move between tiers, how much each tier holds, and what triggers a rebalance. See [crypto exchange cold storage](/services/crypto-exchange-cold-storage).
 
 ### MPC, HSM and Multisignature Controls
 
@@ -236,7 +236,7 @@ These controls sit around the pipeline:
 ### Building Wallet Software vs Operating Custody
 
 Building wallet infrastructure is engineering. **Holding customer assets as a business** is a regulated activity in many jurisdictions. Many operators use a regulated custodian for some or all assets, and keep in-house wallets for operational float. We help you design either approach. The custody authorisation decision belongs to you and your counsel.
-For standalone wallet products, see [crypto wallet development](/service/crypto-wallet-development).
+For standalone wallet products, see [crypto wallet development](/services/crypto-wallet-development).
 
 ---
 
@@ -264,7 +264,7 @@ Derivatives aren't a feature you switch on in a spot exchange. They need a separ
 - **Funding rates** for perpetual contracts, which keep the contract price anchored to the underlying asset.
 - Position limits, open-interest caps and risk dashboards.
 
-These products also raise significant regulatory questions (see below). For on-chain perpetuals, see [DeFi perpetuals architecture](/service/defi-perpetuals-architecture).
+These products also raise significant regulatory questions (see below). For on-chain perpetuals, see [DeFi perpetuals architecture](/services/defi-perpetuals-architecture).
 [CONFIRM: centralized derivatives exchange delivery experience.]
 
 ### Market Surveillance
@@ -284,7 +284,7 @@ What we build:
 - **Hedging tools** for operators who internalise customer flow.
 - **Liquidity dashboards:** spread, depth at set distances from the mid-price, slippage for reference order sizes, and maker uptime.
 
-What you arrange: market-maker agreements (often with retainers or performance terms), your own trading capital where applicable, and accounts at external venues. A development company can't guarantee trading volume or order-book depth, and you should be wary of any that says it can. See [exchange market microstructure](/service/crypto-exchange-market-microstructure) for fee, tick and liquidity design.
+What you arrange: market-maker agreements (often with retainers or performance terms), your own trading capital where applicable, and accounts at external venues. A development company can't guarantee trading volume or order-book depth, and you should be wary of any that says it can. See [exchange market microstructure](/services/crypto-exchange-market-microstructure) for fee, tick and liquidity design.
 
 ---
 
@@ -301,7 +301,7 @@ Algorithmic traders, market makers and institutional clients judge an exchange b
 - **Client order IDs**, so traders can safely retry without creating duplicate orders.
 - **Versioning and documentation**, plus a sandbox environment where traders can test integrations.
 
-Integrations typically include identity and analytics providers, custody providers, blockchain node or RPC services, fiat on-ramps and payment gateways, market-data and charting tools, and liquidity sources. For payments, see [crypto payment gateway development](/service/crypto-payment-gateway-development).
+Integrations typically include identity and analytics providers, custody providers, blockchain node or RPC services, fiat on-ramps and payment gateways, market-data and charting tools, and liquidity sources. For payments, see [crypto payment gateway development](/services/crypto-payment-gateway-development).
 
 ---
 
@@ -309,7 +309,7 @@ Integrations typically include identity and analytics providers, custody provide
 
 **Trading interfaces.** Real-time order books and trade feeds, candlestick charts, order entry that validates before it submits, open orders, balances and portfolio value, and transaction history. Deposit and withdrawal screens show confirmation progress. Trading speed depends as much on how efficiently the interface processes high-frequency updates as on the backend, so we throttle and batch rendering to keep the screen responsive in volatile markets. The interface never shows a fill until the engine confirms it.
 
-**Mobile apps.** iOS and Android trading apps with biometric re-authentication for sensitive actions, push notifications for fills and deposits, and a layout designed for one-handed use. See [Web3 mobile app development](/service/web3-mobile-app-development).
+**Mobile apps.** iOS and Android trading apps with biometric re-authentication for sensitive actions, push notifications for fills and deposits, and a layout designed for one-handed use. See [Web3 mobile app development](/services/web3-mobile-app-development).
 
 **Onboarding and account security.** Guided identity verification, multi-factor authentication and passkeys, device management, API key management, and withdrawal address allowlists.
 
@@ -368,7 +368,7 @@ Your exchange will need tools that support customer due diligence and anti-money
 
 We can work with established providers. Examples include identity providers such as Jumio, Sumsub or Onfido, blockchain analytics such as Chainalysis, TRM Labs or Elliptic, and Travel Rule networks. These are integration options, not endorsements.
 [CONFIRM: which providers ClickMasters has integrated. The current page names Jumio and Chainalysis.]
-See [crypto exchange KYC/AML integration](/service/crypto-exchange-kyc-aml) and [AML compliance architecture](/service/crypto-exchange-aml-compliance), and read [how exchanges detect suspicious activity](/blogs/crypto-aml-red-flags) for the red flags those monitoring rules are built from.
+See [crypto exchange KYC/AML integration](/services/crypto-exchange-kyc-aml) and [AML compliance architecture](/services/crypto-exchange-aml-compliance), and read [how exchanges detect suspicious activity](/blogs/crypto-aml-red-flags) for the red flags those monitoring rules are built from.
 
 ### Software Supports Compliance. It Doesn't Replace It.
 
@@ -397,9 +397,9 @@ Integrating a KYC provider doesn't make an exchange compliant. Compliance is the
 - **European Union.** Crypto-asset service providers need authorisation under MiCA. The last national transitional periods ended on 1 July 2026, and some member states ended theirs earlier ([ESMA](https://www.esma.europa.eu/sites/default/files/2026-06/ESMA75-113276571-1710_Public_Statement_MiCA_transitional_period_ends.pdf)).
 - **Elsewhere.** The UK, Singapore, Dubai and Hong Kong each run their own licensing regimes.
 
-Regulation is changing quickly. US federal market-structure legislation (the CLARITY Act) passed the House in July 2025 but had not been enacted as of December 2026. ClickMasters isn't a law firm, an exchange operator or a licensed financial institution, and nothing on this page is legal advice. Get qualified legal and compliance advice for your jurisdictions before you launch. See our [crypto exchange regulatory strategy](/service/crypto-exchange-regulatory-strategy) page for planning considerations.
+Regulation is changing quickly. US federal market-structure legislation (the CLARITY Act) passed the House in July 2025 but had not been enacted as of December 2026. ClickMasters isn't a law firm, an exchange operator or a licensed financial institution, and nothing on this page is legal advice. Get qualified legal and compliance advice for your jurisdictions before you launch. See our [crypto exchange regulatory strategy](/services/crypto-exchange-regulatory-strategy) page for planning considerations.
 
-**[Discuss Your Exchange Architecture](/contact)** · [Crypto exchange regulatory strategy](/service/crypto-exchange-regulatory-strategy)
+**[Discuss Your Exchange Architecture](/contact)** · [Crypto exchange regulatory strategy](/services/crypto-exchange-regulatory-strategy)
 
 ---
 
@@ -424,7 +424,7 @@ A middle path is also common: use proven components or a licensed core where it 
 
 [IMAGE: An 8-stage process timeline.]
 
-**1. Discovery and requirements.** Your business model, target markets and users, the assets and products you'll offer, your custody approach and your operating model. We also identify the decisions your legal and compliance advisers need to make early, because they affect the architecture. If you're still validating the business case, this can start as a [blockchain consulting](/service/blockchain-consulting) engagement.
+**1. Discovery and requirements.** Your business model, target markets and users, the assets and products you'll offer, your custody approach and your operating model. We also identify the decisions your legal and compliance advisers need to make early, because they affect the architecture. If you're still validating the business case, this can start as a [blockchain consulting](/services/blockchain-consulting) engagement.
 
 **2. Exchange architecture.** We choose the exchange model and define components, data flows, the custody design and wallet tiers, the ledger model, integrations, and performance and availability targets. We document trust assumptions and threats.
 

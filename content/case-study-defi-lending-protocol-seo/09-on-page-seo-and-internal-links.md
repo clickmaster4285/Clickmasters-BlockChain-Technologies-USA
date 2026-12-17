@@ -15,7 +15,7 @@
 
 ## Internal links
 
-/contact, /process/smart-contract-audit-process, /service/defi-development-company, /process/defi-protocol-security, /case-studies/case-study-defi-yield-aggregator, /example-engagements, /case-studies.
+/contact, /process/smart-contract-audit-process, /services/defi-development-company, /process/defi-protocol-security, /case-studies/case-study-defi-yield-aggregator, /example-engagements, /case-studies.
 
 External: Whiterabbit (Medium), Gudgeon et al. (ar5iv), Qin et al. (arXiv).
 

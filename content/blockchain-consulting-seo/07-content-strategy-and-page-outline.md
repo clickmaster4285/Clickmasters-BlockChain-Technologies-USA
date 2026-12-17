@@ -136,8 +136,8 @@ Exclude: glossary questions ("What is blockchain?"); invented durations or price
 | /howto/how-to-write-blockchain-business-case | writing a blockchain business case | PoC/planning |
 | /howto/how-to-write-blockchain-technical-specification | technical specification | Roadmap |
 | /process/smart-contract-audit-process | smart contract audit process | Security |
-| /service/blockchain-consulting-banks | blockchain consulting for banks | Audience note |
-| /service/blockchain-development-services | blockchain development services | Consulting vs development |
+| /services/blockchain-consulting-banks | blockchain consulting for banks | Audience note |
+| /services/blockchain-development-services | blockchain development services | Consulting vs development |
 | /services/enterprise-blockchain-solutions | enterprise blockchain implementation | Consulting vs development |
 | /industries/blockchain-development-supply-chain | supply chain blockchain projects | Sample (optional) |
 | /contact | request a consulting discussion | CTAs |

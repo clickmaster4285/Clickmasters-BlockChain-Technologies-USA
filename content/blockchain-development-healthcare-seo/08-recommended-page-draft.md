@@ -84,7 +84,7 @@ Each use case lists the mechanism and what changes for operations. Results depen
 
 ### Patient consent registry and record locator
 
-Mechanism: each organization records a patient's consent decisions as entries on a permissioned ledger: who may access which categories of record, for which purpose, and until when. The entry holds a pseudonymous patient identifier, scope codes and a version, while the signed consent form stays with the organization that collected it. A record locator lists which member holds records for that identifier, and the records themselves are retrieved over FHIR APIs from the holder's own systems. Outcome: every member checks the same, current consent state before releasing data, and revocations take effect across the network at once. This suits consents that HIPAA alone does not settle, such as substance use disorder records under 42 CFR Part 2 and state-law consents for sensitive data. Our page on [healthcare data exchange blockchain](/service/healthcare-data-exchange-blockchain) covers how a consent layer sits beside TEFCA exchange.
+Mechanism: each organization records a patient's consent decisions as entries on a permissioned ledger: who may access which categories of record, for which purpose, and until when. The entry holds a pseudonymous patient identifier, scope codes and a version, while the signed consent form stays with the organization that collected it. A record locator lists which member holds records for that identifier, and the records themselves are retrieved over FHIR APIs from the holder's own systems. Outcome: every member checks the same, current consent state before releasing data, and revocations take effect across the network at once. This suits consents that HIPAA alone does not settle, such as substance use disorder records under 42 CFR Part 2 and state-law consents for sensitive data. Our page on [healthcare data exchange blockchain](/services/healthcare-data-exchange-blockchain) covers how a consent layer sits beside TEFCA exchange.
 
 ### Cross-organization access audit trails
 
@@ -112,7 +112,7 @@ Mechanism: product identifiers, verification responses and changes of ownership 
 
 ### Medical device and manufacturing quality records
 
-Mechanism: device identifiers, lot records, batch release decisions and quality certificates are fingerprinted and shared with distributors, contract manufacturers or notified parties. Outcome: a partner can confirm that a batch record or certificate has not changed since release. See [blockchain for medical device manufacturers](/service/blockchain-medical-device-manufacturer) and [blockchain for pharmaceutical manufacturers](/service/blockchain-development-pharmaceutical) for the manufacturing detail.
+Mechanism: device identifiers, lot records, batch release decisions and quality certificates are fingerprinted and shared with distributors, contract manufacturers or notified parties. Outcome: a partner can confirm that a batch record or certificate has not changed since release. See [blockchain for medical device manufacturers](/services/blockchain-medical-device-manufacturer) and [blockchain for pharmaceutical manufacturers](/services/blockchain-development-pharmaceutical) for the manufacturing detail.
 
 ## Reference Architecture: What Goes On-Chain and What Stays Off-Chain
 
@@ -151,7 +151,7 @@ There is no default chain for healthcare. The choice follows from who the partic
 
 | Option | Model | Good fit | Watch-outs |
 |---|---|---|---|
-| Hyperledger Fabric | Permissioned; known members; channels and private data collections | Consent registries, access audit and trial networks among named organizations. Private data can be purged from peers, although its hash stays on the channel ledger | Members must agree who runs and pays for nodes. Fewer developers than EVM chains. See our [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) |
+| Hyperledger Fabric | Permissioned; known members; channels and private data collections | Consent registries, access audit and trial networks among named organizations. Private data can be purged from peers, although its hash stays on the channel ledger | Members must agree who runs and pays for nodes. Fewer developers than EVM chains. See our [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) |
 | Hyperledger Besu (permissioned) | Permissioned Ethereum-compatible network | Teams that want Solidity tooling and an option to anchor to public Ethereum later | Confidential data must live off-chain; check privacy features against the current release before relying on them |
 | Public chain anchoring | Fingerprints posted to a public network | Proving that a trial protocol or document existed at a given time, to anyone, without joining a network | Never post PHI or guessable hashes. Public records are permanent and visible to everyone |
 | No ledger | Database with a signed, append-only audit log, or an existing HIE or TEFCA connection | One trusted operator, or an exchange that already covers the need | Participants must trust the operator. Usually cheaper and faster, and often the right answer |
@@ -256,8 +256,8 @@ We recommend against a ledger in these situations, and we say so in the Fit Asse
 
 ## Related Services for Healthcare Teams
 
-- [Blockchain for healthcare services](/service/blockchain-development-healthcare): an overview of our healthcare engagements and deliverables.
-- [Blockchain consulting](/service/blockchain-consulting): use-case selection, business cases and member workshops before any build.
+- [Blockchain for healthcare services](/services/blockchain-development-healthcare): an overview of our healthcare engagements and deliverables.
+- [Blockchain consulting](/services/blockchain-consulting): use-case selection, business cases and member workshops before any build.
 - [On-chain vs off-chain storage](/comparison/on-chain-vs-off-chain-storage): how to decide what belongs on a ledger.
 - [Enterprise blockchain vendor evaluation](/resources/enterprise-blockchain-vendor-evaluation): questions to ask any healthcare blockchain vendor, including us.
 

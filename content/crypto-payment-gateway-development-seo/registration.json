@@ -2,7 +2,7 @@
   "key": "crypto-payment-gateway-development",
   "source": "crypto-payment-gateway-development-seo/11-page-content.md",
   "h1": "Crypto Payment Gateway Development: Stablecoin Checkout, Settlement and Reconciliation",
-  "path": "/service/crypto-payment-gateway-development",
+  "path": "/services/crypto-payment-gateway-development",
   "navLabel": "Crypto Payment Gateway Development",
   "kicker": "Payments",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

@@ -1,6 +1,6 @@
 # NFT Development Company: SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/nft-development-company. The URL stays the same.
+**Page:** https://clickmastersblockchaintechnologies.com/services/nft-development-company. The URL stays the same.
 **Prepared:** 30 Nov 2026
 **Status:** Ready for review. Nothing has been published, and the live site hasn't been changed.
 
@@ -42,7 +42,7 @@
    - onboarding for non-crypto users (embedded wallets, gasless claiming)
    - marketplace architecture (signed orders, indexer, moderation)
    - current network names
-4. **Avoid cannibalisation.** The marketplace and generative sections link down to `/service/nft-marketplace-smart-contract` and `/service/nft-art-platform-development` instead of competing with them.
+4. **Avoid cannibalisation.** The marketplace and generative sections link down to `/services/nft-marketplace-smart-contract` and `/services/nft-art-platform-development` instead of competing with them.
 5. **Don't invent numbers.** The live page's "OpenSea clone" price ranges, its contradictory timelines, the unverified "zero gas fees" claim and the reference to Defender (which has been sunset) are all removed.
 
 ## Company information to confirm (10 `[CONFIRM]` markers in 06)

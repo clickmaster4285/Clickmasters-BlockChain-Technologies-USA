@@ -7,7 +7,7 @@
 | Title | Stablecoin Mechanisms: Peg Design and Risks \| Clickmasters (58 chars) | `config/title-overrides-2026.ts`, `pages.mjs` meta.title |
 | Description | Stablecoin mechanisms for builders: reserve-backed, CDP, delta-neutral and algorithmic designs, how each holds its peg, how each has failed, and US rules. (154 chars) | `config/description-overrides.ts`, `pages.mjs` |
 | H1 | Stablecoin Mechanisms: How Each Design Holds Its Peg, and How We Build One | `pages.mjs` h1 and file 11 |
-| Canonical | /service/defi-stablecoin-mechanisms | Route default |
+| Canonical | /services/defi-stablecoin-mechanisms | Route default |
 | OG image | og-defi-stablecoin-mechanisms.webp (1200×630) | `pages.mjs` og |
 
 ## Heading tree
@@ -32,17 +32,17 @@
 
 | Anchor | Destination | Section |
 |---|---|---|
-| crypto payment gateway development | /service/crypto-payment-gateway-development | Reserve-backed, routing table, Related |
+| crypto payment gateway development | /services/crypto-payment-gateway-development | Reserve-backed, routing table, Related |
 | blockchain oracle integration | /process/blockchain-oracle-integration | Mint check, Related |
 | GENIUS Act explainer | /news/us-stablecoin-legislation | Rules, Related |
-| blockchain consulting for banks | /service/blockchain-consulting-banks | Rules |
-| DeFi development | /service/defi-development-company | Routing table, Related |
+| blockchain consulting for banks | /services/blockchain-consulting-banks | Rules |
+| DeFi development | /services/defi-development-company | Routing table, Related |
 | blockchain technical due diligence | /tools/blockchain-technical-due-diligence | How We Build It |
 | smart contract audit process | /process/smart-contract-audit-process | How We Build It |
-| blockchain maintenance and support | /service/blockchain-post-launch-support | How We Build It |
+| blockchain maintenance and support | /services/blockchain-post-launch-support | How We Build It |
 | DeFi development cost guide | /cost/defi-development-cost | Cost |
-| Web3 and digital asset development | /service/web3-digital-assets | Related |
-| Smart contract upgrade patterns | /service/smart-contract-upgrade-patterns | Related |
+| Web3 and digital asset development | /services/web3-digital-assets | Related |
+| Smart contract upgrade patterns | /services/smart-contract-upgrade-patterns | Related |
 | CBDC vs stablecoin | /comparison/cbdc-vs-stablecoin | Related |
 | Book a Free Strategy Call | /contact | Hero, closing |
 
@@ -50,7 +50,7 @@ Not linked: `/case-studies/case-study-stablecoin-payroll-protocol` and `/case-st
 
 ## Inbound
 
-Existing: `/service/defi-development-company` (2), `/service/web3-digital-assets`, `/solution`. Suggested (not applied): crypto payment gateway page and the GENIUS Act news page (file 05 §4).
+Existing: `/services/defi-development-company` (2), `/services/web3-digital-assets`, `/solution`. Suggested (not applied): crypto payment gateway page and the GENIUS Act news page (file 05 §4).
 
 ## Schema
 

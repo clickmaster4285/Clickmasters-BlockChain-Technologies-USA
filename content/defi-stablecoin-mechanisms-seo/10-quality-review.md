@@ -27,7 +27,7 @@ Not edited: `data/services.ts` (legacy entry now shadowed), `config/content-redi
 | Title / description | 58 chars / 154 chars |
 | MintGuard sketch | solc 0.8.28 + OpenZeppelin Contracts 5.4.0: 0 errors, 0 warnings (scratch folder outside repo) |
 | GENIUS Act text | Enrolled bill read on govinfo: Sec. 2, 3, 4, 11, 13, 14, 17, 20 |
-| **Render check** | No dev server for this repo was running on port 3000, so a temporary `next dev` was started on 3110 and stopped afterwards by PID (port confirmed free). `GET /service/defi-stablecoin-mechanisms` → 200; new title, H1 and description; 15 content H2s in order plus template blocks; one `<main>`, no `id="S:0"`; 1 FAQPage with 10 Questions; 1 BreadcrumbList; OG image is the new file; hero and 3 section images present; code block rendered; anchor `#the-five-stablecoin-designs-compared` present; legacy strings ("BUIDL", "72 hours", "66%", "proven reliability", "USDY", `/stablecoin-development/`) absent |
+| **Render check** | No dev server for this repo was running on port 3000, so a temporary `next dev` was started on 3110 and stopped afterwards by PID (port confirmed free). `GET /services/defi-stablecoin-mechanisms` → 200; new title, H1 and description; 15 content H2s in order plus template blocks; one `<main>`, no `id="S:0"`; 1 FAQPage with 10 Questions; 1 BreadcrumbList; OG image is the new file; hero and 3 section images present; code block rendered; anchor `#the-five-stablecoin-designs-compared` present; legacy strings ("BUIDL", "72 hours", "66%", "proven reliability", "USDY", `/stablecoin-development/`) absent |
 | Images | Hero, peg loop, design table and failure timeline inspected at 1920px: no overlaps or clipped text. Timeline title changed from "Every depeg broke…" to "What each stablecoin failure taught" (Liquity's 2025 case was not a depeg) |
 | Forbidden claims (generated JSON and HTML) | 0: NDA, fixed price, awards, ratings, client names, team size, 24/7, uptime, STRATA, "compliant", "guaranteed" |
 
@@ -71,9 +71,9 @@ Not edited: `data/services.ts` (legacy entry now shadowed), `config/content-redi
 - **`/case-studies/case-study-stablecoin-payroll-protocol`** ("$418K Saved a Year") and **`/case-studies/case-study-defi-lending-protocol`** ("$48M TVL, Zero Bad Debt"): headline results with no "illustrative" label in their file 11. If not real, approved client results, they need the label. Not linked from this page.
 - **`/news/us-stablecoin-legislation`**: still says the Act "takes effect at the earlier of 18 months … or 120 days"; does not give 18 January 2027 or mention the OCC final rule of 21 October 2026.
 - **`data/hire.js`** (~line 1143, `/hire/hire-defi-developer`): "Top DeFi protocols by TVL in 2025" with unsourced TVL figures (MakerDAO $8B+, Ethena $3B+, etc.).
-- **`md/services/05_…stablecoin.md`, `md/services/03_stablecoin_mechanisms.md`, `data/md-services.js`**: still hold the legacy text (BUIDL claim, USDe as RWA). Not rendered here; `/service` listing cards from `data/services.ts` may still show the old title and excerpt.
+- **`md/services/05_…stablecoin.md`, `md/services/03_stablecoin_mechanisms.md`, `data/md-services.js`**: still hold the legacy text (BUIDL claim, USDe as RWA). Not rendered here; `/services` listing cards from `data/services.ts` may still show the old title and excerpt.
 - **`content/blockchain-development-hr-seo/03-keyword-research.md` line 113** assigns "stablecoin development" to a page that does not exist; update after the owner decision.
-- **`/service/blockchain-consulting-banks`** dates the Fed proposal 24 September 2026; Davis Polk cites 29 September 2026 (likely press release vs Federal Register date). Worth checking.
+- **`/services/blockchain-consulting-banks`** dates the Fed proposal 24 September 2026; Davis Polk cites 29 September 2026 (likely press release vs Federal Register date). Worth checking.
 
 ## 7. Re-verify dates
 

@@ -1,6 +1,6 @@
 # 02 — Keyword Research: Crypto Exchange Development
 
-**Target page:** https://clickmastersblockchaintechnologies.com/service/crypto-exchange-development
+**Target page:** https://clickmastersblockchaintechnologies.com/services/crypto-exchange-development
 **Research date:** 30 Nov 2026
 
 ## How this research was done
@@ -44,7 +44,7 @@ These figures are citable. They can be used in the page copy as long as they're 
 | Keyword | Observed intent | Volume | KD | Priority | Section in 07 |
 |---|---|---|---|---|---|
 | centralized exchange development / CEX development | Commercial (dedicated vendor pages) | Not available | Not available | P1 | H3 "Centralized Exchange (CEX) Development" |
-| decentralized exchange development / DEX development | Commercial (focused on AMMs and smart contracts) | Not available | Not available | P2 here. Deep coverage belongs to /service/defi-development-company | H3 + link |
+| decentralized exchange development / DEX development | Commercial (focused on AMMs and smart contracts) | Not available | Not available | P2 here. Deep coverage belongs to /services/defi-development-company | H3 + link |
 | hybrid crypto exchange development | Mostly thin UGC and guides, so it's **an easy gap to fill** | Not available | Not available | P1 | H3 |
 | P2P crypto exchange development | Mixed (escrow, disputes) | Not available | Not available | P2 | H3, with `[CONFIRM]` |
 | white label crypto exchange (development/software) | Software directories and product listicles (Capterra, G2, BeInCrypto) | Not available | Not available | P2. Owned by /comparison/crypto-exchange-white-label-vs-custom | H2 "Custom vs White-Label" |
@@ -84,14 +84,14 @@ These figures are citable. They can be used in the page copy as long as they're 
 | how does a crypto exchange matching engine work | Technical | Matching H2 + FAQ | /process/crypto-exchange-matching-engine |
 | CEX vs DEX development / centralized vs decentralized exchange | Comparison | Exchange models table + FAQ | /comparison/crypto-exchange-cex-vs-dex |
 | what features does a crypto exchange need | Commercial investigation | Architecture H2 + FAQ | Main page |
-| how to secure a crypto exchange | Informational | Security H2 + FAQ | /service/crypto-exchange-cold-storage |
+| how to secure a crypto exchange | Informational | Security H2 + FAQ | /services/crypto-exchange-cold-storage |
 | what is needed to launch a cryptocurrency exchange | Informational | FAQ (software vs licences vs liquidity vs banking) | /howto/how-to-start-crypto-exchange |
 | how crypto exchange wallets work | Informational | Wallets H2 | Main page |
-| how to get liquidity for a crypto exchange | Commercial investigation | Liquidity H2 + FAQ | /service/crypto-exchange-market-microstructure |
+| how to get liquidity for a crypto exchange | Commercial investigation | Liquidity H2 + FAQ | /services/crypto-exchange-market-microstructure |
 | what is white label crypto exchange software | Informational | Custom vs white-label H2 + FAQ | /comparison/crypto-exchange-white-label-vs-custom |
 | how to build a P2P crypto exchange | Informational | P2P H3 | Main page |
 | what is a hybrid crypto exchange | Informational | Hybrid H3 | Main page |
-| what licenses are required to operate a crypto exchange | Informational / legal | FAQ (accurate, non-legal framing) | /service/crypto-exchange-regulatory-strategy |
+| what licenses are required to operate a crypto exchange | Informational / legal | FAQ (accurate, non-legal framing) | /services/crypto-exchange-regulatory-strategy |
 
 ## 5. Search intent groups
 
@@ -131,15 +131,15 @@ Use the exact primary phrase about 5–7 times. Don't aim for a keyword density.
 | /comparison/crypto-exchange-white-label-vs-custom | white label vs custom, white label crypto exchange | One H2 + link |
 | /comparison/crypto-exchange-cex-vs-dex **and** /comparison/centralized-exchange-vs-dex | CEX vs DEX | ⚠ **The two pages target the same intent.** Merge them with a 301 redirect, or split them clearly by audience (builders vs traders) |
 | /process/crypto-exchange-matching-engine | matching engine, trading engine | Summary + link |
-| /service/crypto-exchange-kyc-aml **and** /service/crypto-exchange-aml-compliance | KYC/AML integration vs AML programme / KYT / Travel Rule | ⚠ They overlap. Sharpen the split |
-| /service/crypto-exchange-cold-storage | exchange cold storage, MPC/HSM custody | Wallet summary + link |
-| /service/crypto-exchange-regulatory-strategy | crypto exchange licence, MiCA CASP, MSB, BitLicense | Licensing FAQ + link |
-| /service/crypto-exchange-institutional-features | institutional exchange, OTC/RFQ, FIX, sub-accounts | Short mention + link |
-| /service/crypto-exchange-market-microstructure | exchange liquidity, market making, fee and tick design | Liquidity H2 + link |
-| /service/defi-development-company | DEX development, AMM | DEX H3 + link |
-| /service/defi-perpetuals-architecture | on-chain perpetuals | Derivatives H3 link |
-| /service/crypto-wallet-development | crypto wallet development (wallet products) | Link from the wallets H2. This page covers *exchange* custody operations, not wallet apps |
-| /service/blockchain-development-services | blockchain development services | Link from the intro or "related" block only |
+| /services/crypto-exchange-kyc-aml **and** /services/crypto-exchange-aml-compliance | KYC/AML integration vs AML programme / KYT / Travel Rule | ⚠ They overlap. Sharpen the split |
+| /services/crypto-exchange-cold-storage | exchange cold storage, MPC/HSM custody | Wallet summary + link |
+| /services/crypto-exchange-regulatory-strategy | crypto exchange licence, MiCA CASP, MSB, BitLicense | Licensing FAQ + link |
+| /services/crypto-exchange-institutional-features | institutional exchange, OTC/RFQ, FIX, sub-accounts | Short mention + link |
+| /services/crypto-exchange-market-microstructure | exchange liquidity, market making, fee and tick design | Liquidity H2 + link |
+| /services/defi-development-company | DEX development, AMM | DEX H3 + link |
+| /services/defi-perpetuals-architecture | on-chain perpetuals | Derivatives H3 link |
+| /services/crypto-wallet-development | crypto wallet development (wallet products) | Link from the wallets H2. This page covers *exchange* custody operations, not wallet apps |
+| /services/blockchain-development-services | blockchain development services | Link from the intro or "related" block only |
 
 ## 8. Competitor keyword opportunities
 

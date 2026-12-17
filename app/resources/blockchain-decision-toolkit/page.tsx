@@ -110,7 +110,7 @@ export default function BlockchainDecisionToolkitPage() {
         },
         {
           label: "Project planning service",
-          href: "/service/blockchain-project-planning",
+          href: "/services/blockchain-project-planning",
           desc: "Have our architects scope and price the project with you.",
         },
         {

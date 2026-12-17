@@ -7,7 +7,7 @@
 | Title | Social Recovery Wallet Development \| Clickmasters | 49 chars; `check-titles` 0 over 60 / 0 over 561px |
 | Description | Social recovery wallet development: guardians who can replace a lost key but not spend, recovery delays, Safe and ERC-7579 modules, and EIP-7702 limits. | 152 chars |
 | H1 | Social Recovery Wallet Development: Guardians, Recovery Delays and Smart Accounts | Primary keyword first |
-| URL | /service/social-recovery-wallet | Unchanged |
+| URL | /services/social-recovery-wallet | Unchanged |
 | Canonical / OG | Page path; `og-social-recovery-wallet.webp` (1200×630) | Render-checked |
 
 ## Heading tree (content H2s as rendered)
@@ -34,16 +34,16 @@ Primary keyword placement: title, H1, meta, first sentence, H2 1–2, FAQ 1, ima
 
 | Destination | Anchor(s) | Where |
 |---|---|---|
-| /service/crypto-wallet-development | crypto wallet development services; Crypto wallet development | Key points; Related |
-| /service/biometric-wallet-authentication | biometric wallet authentication; Biometric wallet authentication | Key points; Passkeys H2; Related |
-| /service/hardware-wallet-integration | hardware wallet integration | Passkeys H2; Related |
-| /service/crypto-wallet-push-notifications | crypto wallet push notifications | Delay H2 |
-| /service/web3-mobile-app-development | Web3 mobile app development | Related |
+| /services/crypto-wallet-development | crypto wallet development services; Crypto wallet development | Key points; Related |
+| /services/biometric-wallet-authentication | biometric wallet authentication; Biometric wallet authentication | Key points; Passkeys H2; Related |
+| /services/hardware-wallet-integration | hardware wallet integration | Passkeys H2; Related |
+| /services/crypto-wallet-push-notifications | crypto wallet push notifications | Delay H2 |
+| /services/web3-mobile-app-development | Web3 mobile app development | Related |
 | /process/crypto-wallet-key-management | Crypto wallet key management | Related |
 | /comparison/multisig-vs-hardware-vs-mpc-wallet | Multisig vs hardware vs MPC wallet | Related |
 | /comparison/custodial-vs-non-custodial-wallet | Custodial vs non-custodial wallet | Related |
 | /process/smart-contract-audit-process | smart contract audit process | How We Build It |
-| /service/blockchain-post-launch-support | blockchain maintenance and support | How We Build It |
+| /services/blockchain-post-launch-support | blockchain maintenance and support | How We Build It |
 | /tools/blockchain-technical-due-diligence | blockchain technical due diligence | How We Build It |
 | /cost/web3-development-cost | Web3 development cost | Cost |
 | /cost/crypto-wallet-development-cost | Crypto wallet development cost | Cost |

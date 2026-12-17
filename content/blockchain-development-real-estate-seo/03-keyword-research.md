@@ -8,14 +8,14 @@
 
 - Exact match to the slug, the live title and the H1; the page already ranks-eligible for it.
 - SERP intent is mixed informational/commercial with few vendor pages and an IBM page that now redirects, so a current, sourced page has an opening.
-- Service-level phrasing ("real estate blockchain development company", "blockchain for real estate services") stays with `/service/blockchain-development-real-estate` (file 05).
+- Service-level phrasing ("real estate blockchain development company", "blockchain for real estate services") stays with `/services/blockchain-development-real-estate` (file 05).
 
 ## 2. Secondary keywords
 
 | Keyword | Intent | Business relevance | Section | Role |
 |---|---|---|---|---|
 | blockchain in real estate | Informational | High | Intro, transaction table, pilots | Secondary |
-| real estate tokenization | Informational/commercial | High (shared with `/service/real-estate-tokenization-platform`) | Tokenization use case, offering steps, exemption table | Secondary; link to the service page for "platform" |
+| real estate tokenization | Informational/commercial | High (shared with `/services/real-estate-tokenization-platform`) | Tokenization use case, offering steps, exemption table | Secondary; link to the service page for "platform" |
 | blockchain title transfer / blockchain property title | Informational, legal | High; no vendor ranks | Title use case, failure mode 1, FAQ 3 | Secondary |
 | smart contract real estate escrow | Informational/commercial | High; thin SERP | Escrow use case, RESPA section, FAQ 5 | Secondary |
 | tokenized real estate SEC regulations / is real estate tokenization legal | Informational | High | Exemption table, FAQ 4 and 6 | Secondary |
@@ -63,11 +63,11 @@ The primary phrase appears 6 times in about 5,900 words (title, H1, definition, 
 
 | Keyword | Owner |
 |---|---|
-| real estate tokenization platform (development) | `/service/real-estate-tokenization-platform` |
-| asset tokenization platform | `/service/asset-tokenization-platform` |
+| real estate tokenization platform (development) | `/services/real-estate-tokenization-platform` |
+| asset tokenization platform | `/services/asset-tokenization-platform` |
 | asset tokenization cost | `/cost/asset-tokenization-cost` |
 | how to tokenize real estate | `/howto/how-to-tokenize-real-estate` |
-| REIT tokenization | `/service/blockchain-reit-tokenization` |
-| real estate crowdfunding blockchain | `/service/blockchain-real-estate-crowdfunding` |
+| REIT tokenization | `/services/blockchain-reit-tokenization` |
+| real estate crowdfunding blockchain | `/services/blockchain-real-estate-crowdfunding` |
 | proptech blockchain, smart building, tenant credentials | `/industries/blockchain-development-proptech` |
-| blockchain for real estate agents | `/service/blockchain-development-real-estate-agents` |
+| blockchain for real estate agents | `/services/blockchain-development-real-estate-agents` |

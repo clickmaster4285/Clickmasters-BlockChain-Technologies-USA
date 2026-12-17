@@ -32,7 +32,7 @@ const CAPABILITIES = [
     ],
     link: {
       label: "Blockchain consulting",
-      href: "/service/blockchain-consulting",
+      href: "/services/blockchain-consulting",
     },
   },
   {
@@ -46,7 +46,7 @@ const CAPABILITIES = [
     ],
     link: {
       label: "Smart contract development",
-      href: "/service/smart-contract-development",
+      href: "/services/smart-contract-development",
     },
   },
   {
@@ -74,7 +74,7 @@ const CAPABILITIES = [
     ],
     link: {
       label: "Web3 development",
-      href: "/service/web3-development-company",
+      href: "/services/web3-development-company",
     },
   },
 ];

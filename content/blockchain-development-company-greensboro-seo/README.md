@@ -1,6 +1,6 @@
 # Blockchain Development Company, Greensboro (city service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-company-greensboro (URL unchanged; no `/faqs/…greensboro` redirect exists)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-company-greensboro (URL unchanged; no `/faqs/…greensboro` redirect exists)
 **Prepared:** 10 December 2026
 **Status:** cannibalization decision (no `/locations`, `/industries` or `/hire` twin; keep as the Greensboro city page, no redirect), then the full package. Twelfth city page and the first in North Carolina (Winston-Salem, in the same Piedmont Triad, comes next); follows the City page pattern in `content/blockchain-development-company-fort-collins-seo/10-quality-review.md` §8 plus the Huntsville, Shreveport, Laredo, Corpus Christi, Knoxville, Chattanooga, Tallahassee, Fort Lauderdale, Augusta and West Palm Beach additions (three more in this package's `10-quality-review.md` §8, rules 40–42). Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (13 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (803/0/0), `check-titles` and `tsc` pass. **Render-checked** on a dev server started on port 3110 and stopped afterwards. No commit, push or deploy; git index untouched.
 

@@ -51,7 +51,7 @@ Access notes: oecd.org, theblock.co, nxp.com, axios.com and congress.gov return 
 | N23 | GS1 US Sunrise 2027: POS scanners able to read 2D barcodes by end of 2027 | GS1 US — https://www.gs1us.org/industries-and-insights/by-topic/sunrise-2027 | Verified |
 | N24 | NTAG 424 DNA produces a tap-unique authenticated message (SUN) | NXP product page and brochure (vendor) | Verified (vendor); page says "makes copying much harder" and "no tag is impossible to attack" |
 | N25 | CCPA treats unique identifiers linked to a person as personal information | Cal. Civ. Code 1798.140 (CCPA definitions); oag.ca.gov timed out to curl | Verified (statutory definition); stated generally |
-| N26 | Cost ranges: custom gateway from $15,000 ($40k–$80k mid); Web3 integration from $15,000 ($30k–$60k); enterprise pilot from $80,000; white-label marketplace from $40,000 ($60k–$90k); ERC-1155 contract incl. audit $20k–$40k, 5–9 weeks | Style guide §5–6; `/cost/nft-development-cost` (reviewed Dec 2026); `/service/crypto-payment-gateway-development` (1–2% plugin fees) | Verified against site sources |
+| N26 | Cost ranges: custom gateway from $15,000 ($40k–$80k mid); Web3 integration from $15,000 ($30k–$60k); enterprise pilot from $80,000; white-label marketplace from $40,000 ($60k–$90k); ERC-1155 contract incl. audit $20k–$40k, 5–9 weeks | Style guide §5–6; `/cost/nft-development-cost` (reviewed Dec 2026); `/services/crypto-payment-gateway-development` (1–2% plugin fees) | Verified against site sources |
 | N27 | Assessment from $15,000; loyalty build 8–16 weeks; CART method stages and weeks | Not on site cost pages | [CONFIRM] |
 
 ## 3. Claims deliberately not used

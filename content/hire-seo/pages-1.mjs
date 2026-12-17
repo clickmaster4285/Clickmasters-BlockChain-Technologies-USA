@@ -129,22 +129,22 @@ export default [
     services: [
       {
         label: "Blockchain development services",
-        href: "/service/blockchain-development-services",
+        href: "/services/blockchain-development-services",
         note: "End-to-end builds when you need several roles at once.",
       },
       {
         label: "Blockchain project planning",
-        href: "/service/blockchain-project-planning",
+        href: "/services/blockchain-project-planning",
         note: "Defining the work and the roles before anyone is hired.",
       },
       {
         label: "Smart contract development",
-        href: "/service/smart-contract-development",
+        href: "/services/smart-contract-development",
         note: "The most common role projects need first.",
       },
       {
         label: "Blockchain engineering",
-        href: "/service/blockchain-engineering",
+        href: "/services/blockchain-engineering",
         note: "Infrastructure, nodes and integration work beyond contracts.",
       },
     ],
@@ -272,22 +272,22 @@ export default [
     services: [
       {
         label: "Blockchain development for startups",
-        href: "/service/blockchain-development-startups",
+        href: "/services/blockchain-development-startups",
         note: "Scoped MVP builds for early-stage teams.",
       },
       {
         label: "Blockchain consulting",
-        href: "/service/blockchain-consulting",
+        href: "/services/blockchain-consulting",
         note: "Checking whether the product needs a chain before you hire.",
       },
       {
         label: "Blockchain project planning",
-        href: "/service/blockchain-project-planning",
+        href: "/services/blockchain-project-planning",
         note: "Turning the idea into a specification and release plan.",
       },
       {
         label: "Post-launch support",
-        href: "/service/blockchain-post-launch-support",
+        href: "/services/blockchain-post-launch-support",
         note: "Monitoring and fixes after the first release, before you hire in-house.",
       },
     ],
@@ -410,22 +410,22 @@ export default [
     services: [
       {
         label: "Crypto exchange development",
-        href: "/service/crypto-exchange-development",
+        href: "/services/crypto-exchange-development",
         note: "Full exchange builds covering all four specialisms.",
       },
       {
         label: "Exchange market microstructure",
-        href: "/service/crypto-exchange-market-microstructure",
+        href: "/services/crypto-exchange-market-microstructure",
         note: "Order types, fees and matching rules for the engine.",
       },
       {
         label: "Exchange cold storage",
-        href: "/service/crypto-exchange-cold-storage",
+        href: "/services/crypto-exchange-cold-storage",
         note: "Hot, warm and cold wallet design for custody engineers.",
       },
       {
         label: "Institutional exchange features",
-        href: "/service/crypto-exchange-institutional-features",
+        href: "/services/crypto-exchange-institutional-features",
         note: "FIX connectivity, sub-accounts and reporting for institutions.",
       },
     ],
@@ -555,22 +555,22 @@ export default [
     services: [
       {
         label: "Crypto exchange development",
-        href: "/service/crypto-exchange-development",
+        href: "/services/crypto-exchange-development",
         note: "Dedicated team for the build and launch phases.",
       },
       {
         label: "Exchange regulatory strategy",
-        href: "/service/crypto-exchange-regulatory-strategy",
+        href: "/services/crypto-exchange-regulatory-strategy",
         note: "Turning the licensing plan into engineering scope.",
       },
       {
         label: "Exchange KYC and AML",
-        href: "/service/crypto-exchange-kyc-aml",
+        href: "/services/crypto-exchange-kyc-aml",
         note: "Identity and screening integrations for the compliance workstream.",
       },
       {
         label: "Exchange customer support",
-        href: "/service/crypto-exchange-customer-support",
+        href: "/services/crypto-exchange-customer-support",
         note: "Support tooling the operations team needs at launch.",
       },
     ],

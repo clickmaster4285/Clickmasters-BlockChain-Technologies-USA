@@ -68,7 +68,7 @@ For the Hardhat vs Foundry question in 2026, our default is:
 - **Existing Hardhat project that works:** stay on Hardhat 3, and add Foundry for fuzz and invariant tests on the riskiest contracts.
 - **Product team, mostly TypeScript:** Hardhat, with Solidity tests for the core contracts.
 
-If you want a second opinion on your setup, our [smart contract development](/service/smart-contract-development) team reviews toolchains as part of every engagement, and our [blockchain QA and testing strategy](/service/blockchain-qa-testing-strategy) page shows how we structure fuzz and invariant suites before an audit.
+If you want a second opinion on your setup, our [smart contract development](/services/smart-contract-development) team reviews toolchains as part of every engagement, and our [blockchain QA and testing strategy](/services/blockchain-qa-testing-strategy) page shows how we structure fuzz and invariant suites before an audit.
 
 ## FAQ
 

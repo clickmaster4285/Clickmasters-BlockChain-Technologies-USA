@@ -38,8 +38,8 @@ See `10-images.md`; eight images with descriptive alt text.
 |---|---|---|---|
 | 1 | /industries/blockchain-development-government | blockchain development for government | Covers; related |
 | 2 | /industries/blockchain-development-real-estate | blockchain development for real estate | Covers; related |
-| 3 | /service/smart-contract-development | smart contract development | Covers; related |
-| 4 | /service/blockchain-development-legal | legal blockchain development services | Covers (once; see file 05) |
+| 3 | /services/smart-contract-development | smart contract development | Covers; related |
+| 4 | /services/blockchain-development-legal | legal blockchain development services | Covers (once; see file 05) |
 | 5 | /case-studies/case-study-smart-contract-escrow-real-estate | illustrative real estate escrow case study | Use case (labelled) |
 | 6 | /listicles/how-daos-work | how DAOs work | Use case |
 | 7 | /howto/how-to-create-dao | how to create a DAO | Use case |
@@ -49,7 +49,7 @@ See `10-images.md`; eight images with descriptive alt text.
 | 11 | /cost/smart-contract-development-cost | smart contract development cost guide | Cost |
 | 12 | /cost/enterprise-blockchain-cost | enterprise blockchain cost guide | Cost |
 | 13 | /process/smart-contract-audit-process | smart contract audit process | Related |
-| 14 | /service/hire-dao-governance-consultant | DAO governance consultants | Related |
+| 14 | /services/hire-dao-governance-consultant | DAO governance consultants | Related |
 | 15 | /templates/blockchain-legal-glossary | blockchain legal glossary | Related |
 | 16 | /industries | All industries we serve | Related |
 | 17 | /contact | Book a Free Strategy Call; Request a legal project assessment | Hero, CTA |
@@ -64,7 +64,7 @@ Not linked: `/partners/partners-blockchain-legal-counsel` (names a real law firm
 | /process/dao-governance-design | matching governance contracts to a DAO LLC or DUNA |
 | /process/asset-tokenization-legal-structure | blockchain development for legal services |
 | /templates/blockchain-legal-glossary | blockchain for law firms |
-| /service/blockchain-development-legal | blockchain development for legal services (or 301, file 05) |
+| /services/blockchain-development-legal | blockchain development for legal services (or 301, file 05) |
 | /industries/blockchain-development-government, /industries/blockchain-development-real-estate | legal records and escrow |
 
 ## 7. Schema

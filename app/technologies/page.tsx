@@ -145,7 +145,7 @@ export default function TechnologiesPage() {
                   </Link>
 
                   <Link
-                    href="/service"
+                    href="/services"
                     className="inline-flex min-h-12 items-center justify-center rounded-xl border border-white/[0.1] bg-white/[0.025] px-6 text-sm font-black text-text-primary transition-all duration-300 hover:border-amber-base/40 hover:bg-amber-base/[0.07] hover:text-amber-base"
                   >
                     Explore our services

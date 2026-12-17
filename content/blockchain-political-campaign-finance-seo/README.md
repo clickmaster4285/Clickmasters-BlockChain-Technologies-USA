@@ -1,6 +1,6 @@
 # Blockchain for Political Campaign Finance (service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-political-campaign-finance (URL unchanged)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-political-campaign-finance (URL unchanged)
 **Prepared:** 9 December 2026
 **Status:** cannibalization decision (distinct from `/industries/blockchain-development-government`, which covers agencies and election offices and builds no voting systems; no voting or campaign finance pages elsewhere; charity crypto donations live on the nonprofit donor engagement page; keep, no redirect), then the full package. Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (16 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (770/0/0), `check-titles` and `tsc` pass. **Render-checked** on a temporary local dev server (port 3110, stopped afterwards). Not committed or deployed. Strictly nonpartisan; not legal advice.
 

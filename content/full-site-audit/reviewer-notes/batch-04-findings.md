@@ -37,7 +37,7 @@ Other unverifiable statistics: "60-80% drop-off" and "78% vs 30-40% industry" (w
 - /faqs/blockchain-glossary-defi-protocol-architecture vs /glossary/defi-protocol-terms-glossary (and /news/blockchain-glossary-protocol-level): same audience and term space; a glossary living under /faqs.
 - /glossary/regulatory-glossary vs /glossary/enterprise-regulatory-glossary (22.5% content overlap, both US-regulatory terms) plus /templates/blockchain-legal-glossary.
 - /glossary/blockchain-glossary-essential vs /templates/blockchain-glossary ("Top 100 Blockchain Glossary Terms").
-- /faqs/blockchain-development-consulting-enterprise vs /service/blockchain-consulting (13.7% shared); acceptable as FAQ but monitor.
+- /faqs/blockchain-development-consulting-enterprise vs /services/blockchain-consulting (13.7% shared); acceptable as FAQ but monitor.
 - /hire/hire-crypto-exchange-developer vs /hire/hire-crypto-exchange-engineering-team: distinct angles (roles vs phases) - keep, cross-link clearly.
 - FAQ topic pages (NFT, crypto exchange, asset tokenization, enterprise) partly duplicate cost and how-to pages on the same topics; differentiate by depth rather than merging.
 

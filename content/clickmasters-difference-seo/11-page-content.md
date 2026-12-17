@@ -4,7 +4,7 @@ Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: pillar hub for the "Why ClickMasters › Our Difference" nav heading
 SEO title: Blockchain Development Partner: How We Differ | Clickmasters
 Meta description: What sets a blockchain development partner apart: engineers who write the code, security in every step, tools picked per project and one accountable team.
-URL: /service/clickmasters-difference
+URL: /services/clickmasters-difference
 Breadcrumb: Home › Services › The ClickMasters Difference
 Primary keyword: blockchain development partner
 Reserved for the inner pages (not targeted here): "why choose ClickMasters" (Why Choose ClickMasters), "blockchain development expertise" (Our Expertise), "blockchain technology stack" (Technology Advantage). See file 05.
@@ -33,9 +33,9 @@ Our difference comes down to three things. Each has its own page with the detail
 
 | Area | What it means in practice | What you can check | Detail |
 |---|---|---|---|
-| How we deliver | Engineers and architects own the work; one project lead from discovery to support | Who is named on the proposal; who you speak to after launch | [Why choose ClickMasters](/service/why-choose-clickmasters) |
-| What we can build | Planning, smart contracts, security readiness, Web3 apps and infrastructure | Comparable past work, decision records, code samples | [Blockchain development expertise](/service/blockchain-expertise) |
-| What we build with | Established chains, languages, audited libraries and test tools, chosen per project | Why each tool was picked for your case | [Blockchain technology stack](/service/blockchain-technology-stack) |
+| How we deliver | Engineers and architects own the work; one project lead from discovery to support | Who is named on the proposal; who you speak to after launch | [Why choose ClickMasters](/services/why-choose-clickmasters) |
+| What we can build | Planning, smart contracts, security readiness, Web3 apps and infrastructure | Comparable past work, decision records, code samples | [Blockchain development expertise](/services/blockchain-expertise) |
+| What we build with | Established chains, languages, audited libraries and test tools, chosen per project | Why each tool was picked for your case | [Blockchain technology stack](/services/blockchain-technology-stack) |
 
 ### How we deliver
 
@@ -43,7 +43,7 @@ Our team is made of blockchain engineers and architects, not generalist develope
 
 ### What we can build
 
-Our work covers four connected areas: product planning and architecture, smart contract engineering, security and audit readiness, and the Web3 applications and infrastructure that make contracts usable. The [blockchain engineering](/service/blockchain-engineering) pillar lists every engineering service; [Web3 and digital assets](/service/web3-digital-assets) covers tokens, NFTs, wallets and DeFi.
+Our work covers four connected areas: product planning and architecture, smart contract engineering, security and audit readiness, and the Web3 applications and infrastructure that make contracts usable. The [blockchain engineering](/services/blockchain-engineering) pillar lists every engineering service; [Web3 and digital assets](/services/web3-digital-assets) covers tokens, NFTs, wallets and DeFi.
 
 ### What we build with
 
@@ -68,7 +68,7 @@ The order of these rows matters. In the first half of 2026, CertiK counted $1.32
 
 A blockchain contract is hard to change once it holds value, so the people who design it need to have done it before. On our projects, engineers and architects take part from the first scoping call, not only after a sale is agreed.
 
-- **Architecture before code.** We decide what belongs on-chain, choose the network and model running costs before development starts, so scope and budget hold. See [blockchain project planning](/service/blockchain-project-planning).
+- **Architecture before code.** We decide what belongs on-chain, choose the network and model running costs before development starts, so scope and budget hold. See [blockchain project planning](/services/blockchain-project-planning).
 - **Explicit permissions and upgrades.** Every contract has a written permission model and a decision on whether it is upgradeable or immutable, made on day one.
 - **Documented, gas-aware code.** Code is written to established standards so your team, or another team, can maintain it.
 
@@ -85,7 +85,7 @@ How security runs through our process:
 3. **Audit readiness:** documented code and test results an independent auditor can review efficiently, then fixes.
 4. **Launch:** staged release with limits and monitoring for the first weeks.
 
-We prepare code for an independent audit; we do not present our own review as one. Our [smart contract audit process](/process/smart-contract-audit-process) explains the steps, and [blockchain advisory and security](/service/blockchain-advisory-security) covers reviews, key management and incident response. Our free [smart contract security checklist](/tools/smart-contract-security-checklist) lists what we check before launch.
+We prepare code for an independent audit; we do not present our own review as one. Our [smart contract audit process](/process/smart-contract-audit-process) explains the steps, and [blockchain advisory and security](/services/blockchain-advisory-security) covers reviews, key management and incident response. Our free [smart contract security checklist](/tools/smart-contract-security-checklist) lists what we check before launch.
 
 ## Tools Chosen for the Job, Not by Habit
 
@@ -116,11 +116,11 @@ Our [10 questions to ask before hiring a blockchain development firm](/listicles
 
 ## Related
 
-- [Blockchain engineering](/service/blockchain-engineering) for everything we build.
-- [Blockchain quality and outcomes](/service/blockchain-quality-outcomes) for the quality gates, outcome measures and post-launch support we work to.
-- [Blockchain advisory and security](/service/blockchain-advisory-security) for security reviews, keys and incident response.
-- [Blockchain project planning](/service/blockchain-project-planning) for the work before code.
-- [Blockchain development for businesses](/service/blockchain-development-for-businesses) for startups, enterprises and financial firms.
+- [Blockchain engineering](/services/blockchain-engineering) for everything we build.
+- [Blockchain quality and outcomes](/services/blockchain-quality-outcomes) for the quality gates, outcome measures and post-launch support we work to.
+- [Blockchain advisory and security](/services/blockchain-advisory-security) for security reviews, keys and incident response.
+- [Blockchain project planning](/services/blockchain-project-planning) for the work before code.
+- [Blockchain development for businesses](/services/blockchain-development-for-businesses) for startups, enterprises and financial firms.
 - [Blockchain solutions by industry](/industries) for sector-specific work.
 - [Best blockchain development companies](/listicles/best-blockchain-development-companies) for a wider market view.
 

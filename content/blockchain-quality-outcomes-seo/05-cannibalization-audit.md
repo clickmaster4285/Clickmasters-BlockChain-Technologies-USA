@@ -7,8 +7,8 @@ The pillar targets "blockchain development quality" only. It summarizes the thre
 | Child (nav) | Link now | Link after inner page is built | Anchor reserved |
 |---|---|---|---|
 | Security & Quality Standards | /tools/smart-contract-security-checklist ("Smart contract security checklist") | Same (already a real page) | "smart contract security checklist" |
-| Client Benefits | **Live 7 Dec 2026:** /service/blockchain-development-benefits ("Blockchain development benefits") | — | "blockchain development benefits" |
-| Post-Launch Support | /#process ("Post-launch support") | /service/blockchain-post-launch-support | "blockchain maintenance and support" |
+| Client Benefits | **Live 7 Dec 2026:** /services/blockchain-development-benefits ("Blockchain development benefits") | — | "blockchain development benefits" |
+| Post-Launch Support | /#process ("Post-launch support") | /services/blockchain-post-launch-support | "blockchain maintenance and support" |
 
 **Guardrails kept on this page:** no reserved phrase appears in the title, H1, H2s or H3s. H3s are neutral ("Standards before launch", "Results for your business", "Support after go-live"). The checklist tool is the only live child; it is linked with its own keyword.
 
@@ -18,12 +18,12 @@ The pillar targets "blockchain development quality" only. It summarizes the thre
 
 | Page | Overlap | Resolution |
 |---|---|---|
-| /service/blockchain-qa-testing-strategy | Testing | Pillar defines gates and outcomes; links there for test methods ("blockchain testing services") |
+| /services/blockchain-qa-testing-strategy | Testing | Pillar defines gates and outcomes; links there for test methods ("blockchain testing services") |
 | /process/smart-contract-audit-process | Audit gate | Linked, not repeated |
-| /service/blockchain-advisory-security | Incident response, keys | Pillar gives the reasons; links there for depth |
-| /service/clickmasters-difference | Security steps (design → launch) | Difference page covers how we work; this page covers acceptance criteria and measures. Cross-linked both ways |
+| /services/blockchain-advisory-security | Incident response, keys | Pillar gives the reasons; links there for depth |
+| /services/clickmasters-difference | Security steps (design → launch) | Difference page covers how we work; this page covers acceptance criteria and measures. Cross-linked both ways |
 | /process | Phases | Gates sit inside the process; linked |
-| **Planned "How We Work › Maintenance & Support"** (`PLANNED_NAV_PAGES`) | Same topic as the Post-Launch Support inner page | **Build one page** (`/service/blockchain-post-launch-support`) and point both nav items at it. Two pages would split the same keyword |
+| **Planned "How We Work › Maintenance & Support"** (`PLANNED_NAV_PAGES`) | Same topic as the Post-Launch Support inner page | **Build one page** (`/services/blockchain-post-launch-support`) and point both nav items at it. Two pages would split the same keyword |
 
 ## 3. Prices on the page, traced
 
@@ -41,7 +41,7 @@ No Clickmasters prices are quoted.
 
 ## Update 7 Dec 2026: Post-Launch Support live
 
-The table link now reads `[Blockchain maintenance and support](/service/blockchain-post-launch-support)`. That page also serves How We Work › Maintenance & Support (group renamed "Build, Verify & Support"). All three Quality & Outcomes children are now real pages.
+The table link now reads `[Blockchain maintenance and support](/services/blockchain-post-launch-support)`. That page also serves How We Work › Maintenance & Support (group renamed "Build, Verify & Support"). All three Quality & Outcomes children are now real pages.
 
 ## Update 7 Dec 2026: Security & Quality Standards set up
 

@@ -1,6 +1,6 @@
 **DOCUMENT: Web3 Mobile App Development — New Service Page Content (page copy begins at the H1 below)**
 
-**Target URL:** https://clickmastersblockchaintechnologies.com/service/web3-mobile-app-development (unchanged)
+**Target URL:** https://clickmastersblockchaintechnologies.com/services/web3-mobile-app-development (unchanged)
 **Primary keyword:** web3 mobile app development
 **SEO title (60 chars):** Web3 Mobile App Development for iOS & Android | ClickMasters
 **Meta description (150 chars):** Web3 mobile app development for iOS and Android: wallet connection, embedded wallets, smart contract integration and secure signing. Book a free call.
@@ -73,25 +73,25 @@ Mobile front ends for protocols and on-chain products: DEX and swap interfaces, 
 
 If the product *is* the wallet (it holds keys, signs, and shows balances across chains), the security and compliance work goes much deeper. We build non-custodial mobile wallets with secure key storage, recovery, multi-chain support and WalletConnect support so users can connect to other dApps.
 
-→ link: /service/crypto-wallet-development (anchor: "crypto wallet development")
+→ link: /services/crypto-wallet-development (anchor: "crypto wallet development")
 
 ### DeFi Mobile App Development
 
 DeFi on a phone mostly comes down to information design and careful signing. We build apps that show positions, yields and health factors from indexed data. Users get warnings before a risky action, such as a loan approaching its liquidation threshold. Swaps, deposits and withdrawals are built as transactions with simulated outcomes shown before the user signs. Integrations can target existing protocols or your own contracts.
 
-→ link: /service/defi-development-company (anchor: "DeFi protocol development")
+→ link: /services/defi-development-company (anchor: "DeFi protocol development")
 
 ### NFT Mobile App Development
 
 Galleries that load quickly, minting flows, and marketplace front ends for ERC-721 and ERC-1155 assets. Metadata is resolved from IPFS or Arweave and cached through a CDN so images don't stall on slow gateways. We also handle the App Store rules on NFTs (more below), which affect where purchase buttons can appear and what NFT ownership is allowed to unlock.
 
-→ link: /service/nft-development-company (anchor: "NFT development")
+→ link: /services/nft-development-company (anchor: "NFT development")
 
 ### Crypto Payments in Mobile Apps
 
 Stablecoin checkout, wallet-to-wallet transfers, QR payment requests, payment links and merchant flows. Payment status is confirmed by the backend before an order is fulfilled. Where users need to buy crypto first, we integrate a fiat on-ramp provider that meets your compliance needs.
 
-→ link: /service/crypto-payment-gateway-development (anchor: "crypto payment gateway")
+→ link: /services/crypto-payment-gateway-development (anchor: "crypto payment gateway")
 
 ---
 
@@ -130,7 +130,7 @@ Two blockchain changes make mobile onboarding much easier than it was a few year
 
 These features are EVM-specific. On Solana we use different tools to reach similar results, such as fee payers for sponsored transactions.
 
-→ link: /service/social-recovery-wallet (anchor: "social recovery wallets")
+→ link: /services/social-recovery-wallet (anchor: "social recovery wallets")
 
 ### Which Wallet Model Fits Your App?
 
@@ -174,7 +174,7 @@ The app caches results and shows when data was last updated, so users always kno
 
 We integrate the mobile app with your existing contracts or with contracts we develop: token standards (ERC-20, ERC-721, ERC-1155), staking, escrow, governance and marketplace logic. Typed contract bindings generated from ABIs keep the app, backend and contracts in sync when a contract changes. Before we connect anything to mainnet, we test it against local forks and public testnets.
 
-→ link: /service/smart-contract-development (anchor: "smart contract development")
+→ link: /services/smart-contract-development (anchor: "smart contract development")
 
 ### Multi-Chain Mobile Applications
 
@@ -201,7 +201,7 @@ Most production Web3 apps need a backend, even though the core logic is decentra
 - **Off-chain data.** Profiles, media, search, analytics and anything personal stay off-chain, because data on a public chain can't be deleted.
 - **Webhooks and reconciliation** for payments and orders, so business systems act only on confirmed transactions.
 
-→ link: /service/crypto-wallet-push-notifications (anchor: "push notifications for crypto wallets")
+→ link: /services/crypto-wallet-push-notifications (anchor: "push notifications for crypto wallets")
 
 ---
 
@@ -233,7 +233,7 @@ Native development gives direct access to platform security (Keychain, Secure En
 | Access to secure hardware | Through native modules | Through plugins | Direct |
 | Best fit | Mobile dApps, DeFi and NFT front ends | Brand-led consumer apps | Wallets, security-critical signing |
 
-→ link: /service/web3-development-company (anchor: "full-stack Web3 development")
+→ link: /services/web3-development-company (anchor: "full-stack Web3 development")
 
 ---
 
@@ -257,7 +257,7 @@ Where the chain supports it, a passkey-controlled smart account removes the expo
 
 Biometrics should guard specific actions: unlocking the key, approving a large transfer, viewing a recovery phrase, changing security settings. They shouldn't just be a lock screen on app launch. We bind biometric checks to keys with platform APIs (LocalAuthentication with Keychain access control on iOS, BiometricPrompt with auth-bound Keystore keys on Android). We also design fallbacks for when the user's biometrics change.
 
-→ link: /service/biometric-wallet-authentication (anchor: "biometric wallet authentication")
+→ link: /services/biometric-wallet-authentication (anchor: "biometric wallet authentication")
 
 ### Mobile App Hardening
 
@@ -394,8 +394,8 @@ Some costs sit outside the development budget, and we itemize each one in your p
 - **DAOs and communities:** proposal feeds, mobile voting, token-gated access.
 - **Enterprises:** asset tokenization and verifiable credentials delivered to employees' or customers' phones.
 
-→ link: /service/gamefi-development-company (anchor: "GameFi development")
-→ link: /service/asset-tokenization-platform (anchor: "asset tokenization platforms")
+→ link: /services/gamefi-development-company (anchor: "GameFi development")
+→ link: /services/asset-tokenization-platform (anchor: "asset tokenization platforms")
 → link: /industries
 
 ---
@@ -486,11 +486,11 @@ Bring your idea, an existing app or a half-finished dApp. In a free 30-minute st
 ---
 
 ### Related Services *(on-page block)*
-- Crypto Wallet Development → /service/crypto-wallet-development
-- Web3 Development → /service/web3-development-company
-- Smart Contract Development → /service/smart-contract-development
-- DeFi Development → /service/defi-development-company
-- Biometric Wallet Authentication → /service/biometric-wallet-authentication
+- Crypto Wallet Development → /services/crypto-wallet-development
+- Web3 Development → /services/web3-development-company
+- Smart Contract Development → /services/smart-contract-development
+- DeFi Development → /services/defi-development-company
+- Biometric Wallet Authentication → /services/biometric-wallet-authentication
 
 ### Related Guides *(on-page block)*
 - How to Add Blockchain to an Existing App → /howto/how-to-add-blockchain-to-existing-app

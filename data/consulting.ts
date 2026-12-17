@@ -1,7 +1,7 @@
 /**
  * Content for the blockchain consulting enquiry journey:
  *   - /faqs/blockchain-development-consulting-enterprise  (supporting buyer guide)
- *   - /service/blockchain-consulting                      (commercial landing page)
+ *   - /services/blockchain-consulting                      (commercial landing page)
  *
  * Source: "Blockchain consulting: developer implementation handoff" (11 Nov 2026).
  *
@@ -13,7 +13,7 @@
 
 export const CONSULTING_FAQ_PATH =
   "/faqs/blockchain-development-consulting-enterprise";
-export const CONSULTING_SERVICE_PATH = "/service/blockchain-consulting";
+export const CONSULTING_SERVICE_PATH = "/services/blockchain-consulting";
 
 export type TextItem = { title: string; description: string };
 export type QA = { question: string; answer: string };

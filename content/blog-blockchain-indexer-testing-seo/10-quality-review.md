@@ -13,7 +13,7 @@ All checks were run locally on 16 December 2026 against a production build (`npx
 | H1 / H2 / H3 | Rendered HTML | 1 H1 (83 chars); 16 H2 including template sections; 31 H3 |
 | JSON-LD | Rendered HTML | Organization, WebSite, BreadcrumbList, BlogPosting (headline 83 chars), FAQPage (8 Q&A) |
 | Tables and code | Rendered HTML | 5 tables (component table + 4 matrix tables, 22 scenarios); sql, bash and ts code blocks |
-| Internal links | curl every internal href on the page | All 200 (including /service/blockchain-qa-testing-strategy, /service/blockchain-disaster-recovery-planning, /service/dapp-development, /service/cosmos-sdk-appchain-development, /blogs/nft-marketplace-architecture, /howto/how-to-set-up-blockchain-monitoring) |
+| Internal links | curl every internal href on the page | All 200 (including /services/blockchain-qa-testing-strategy, /services/blockchain-disaster-recovery-planning, /services/dapp-development, /services/cosmos-sdk-appchain-development, /blogs/nft-marketplace-architecture, /howto/how-to-set-up-blockchain-monitoring) |
 | External sources | curl with browser user agent | All 10 source URLs 200 |
 | Images | curl all 13 files in public/images/blogs/blockchain-indexer-testing/ | All 200 |
 | Sitemap / listing | /sitemap-blogs.xml, /blogs | URL present in both |

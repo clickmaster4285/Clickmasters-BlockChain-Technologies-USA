@@ -60,7 +60,7 @@ All eight images have descriptive alt text in `scripts/content-images/pages/bloc
 
 | # | Destination | Anchor | Section | Rationale |
 |---|---|---|---|---|
-| 1 | /service/nft-development-company | NFT development company | Covers; fan passes H3; related | NFT build owner |
+| 1 | /services/nft-development-company | NFT development company | Covers; fan passes H3; related | NFT build owner |
 | 2 | /process/nft-royalty-mechanics | NFT royalty mechanics | Covers; failure mode 3 | Resale royalties owner |
 | 3 | /industries/blockchain-development-gaming | blockchain development for gaming | Covers; related | Game assets |
 | 4 | /comparison/ipfs-vs-arweave-vs-on-chain-nft | IPFS vs Arweave vs on-chain storage | Failure mode 3 | Media storage |
@@ -70,12 +70,12 @@ All eight images have descriptive alt text in `scripts/content-images/pages/bloc
 | 8 | /news/us-stablecoin-legislation | summary of US stablecoin legislation | Regulation | GENIUS Act detail |
 | 9 | /cost/nft-development-cost | NFT development cost guide | Cost | Line items |
 | 10 | /cost/smart-contract-development-cost | smart contract development cost guide | Cost | Line items |
-| 11 | /service/nft-royalty-enforcement-architecture | NFT royalty enforcement architecture | Related | Technical owner |
-| 12 | /service/asset-tokenization-platform | Asset tokenization platform | Related | Royalty interests under exemptions |
-| 13 | /service/smart-contract-development | Smart contract development | Related | Split logic |
-| 14 | /service/crypto-wallet-development | Crypto wallet development | Related | Fan and payee wallets |
+| 11 | /services/nft-royalty-enforcement-architecture | NFT royalty enforcement architecture | Related | Technical owner |
+| 12 | /services/asset-tokenization-platform | Asset tokenization platform | Related | Royalty interests under exemptions |
+| 13 | /services/smart-contract-development | Smart contract development | Related | Split logic |
+| 14 | /services/crypto-wallet-development | Crypto wallet development | Related | Fan and payee wallets |
 | 15 | /comparison/blockchain-media-entertainment | Blockchain for media rights and royalties | Related | Makes the comparison page's role explicit |
-| 16 | /service/blockchain-development-media | Media blockchain services overview | Related | Makes the duplicate's role explicit |
+| 16 | /services/blockchain-development-media | Media blockchain services overview | Related | Makes the duplicate's role explicit |
 | 17 | /industries | All industries we serve | Related | Hub |
 | 18 | /contact | Book a Free Strategy Call; Request a media project assessment | Hero, CTA | Conversion |
 
@@ -83,9 +83,9 @@ All eight images have descriptive alt text in `scripts/content-images/pages/bloc
 
 | Source page | Anchor | Where |
 |---|---|---|
-| /service/blockchain-development-media | blockchain development for media and entertainment | Overview (or 301; file 05 §3) |
+| /services/blockchain-development-media | blockchain development for media and entertainment | Overview (or 301; file 05 §3) |
 | /comparison/blockchain-media-entertainment | media and entertainment blockchain development | Intro; remove unsourced market sizes (file 05 §4) |
-| /service/nft-development-company | fan passes and ticketing for media companies | Use cases |
+| /services/nft-development-company | fan passes and ticketing for media companies | Use cases |
 | /process/nft-royalty-mechanics | music royalty splits (not NFT resale royalties) | Intro, to separate the two meanings |
 | /case-studies/case-study-nft-ticketing-music-festival | blockchain development for media and entertainment | Related links |
 | /industries/blockchain-development-gaming | media and entertainment rights and royalties | Related industries |

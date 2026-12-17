@@ -27,8 +27,8 @@
 | Keyword | Reserved for | URL |
 |---|---|---|
 | smart contract security checklist; pre-audit checklist; audit readiness checklist | Security & Quality Standards | /tools/smart-contract-security-checklist (live). If a separate standards page is built: "blockchain security standards" |
-| benefits of blockchain development; blockchain development benefits; benefits of hiring a blockchain development company | Client Benefits | planned /service/blockchain-development-benefits |
-| blockchain maintenance and support; post-launch blockchain support; smart contract monitoring | Post-Launch Support | planned /service/blockchain-post-launch-support |
+| benefits of blockchain development; blockchain development benefits; benefits of hiring a blockchain development company | Client Benefits | planned /services/blockchain-development-benefits |
+| blockchain maintenance and support; post-launch blockchain support; smart contract monitoring | Post-Launch Support | planned /services/blockchain-post-launch-support |
 
 "Pre-audit checklist" appears in body text as a generic noun (gate 3, deliverables, FAQ) but never as a heading or link anchor. The only anchor to the tool is its own keyword, "smart contract security checklist".
 
@@ -36,8 +36,8 @@
 
 | Keyword | Owner |
 |---|---|
-| blockchain testing services; blockchain QA | /service/blockchain-qa-testing-strategy |
+| blockchain testing services; blockchain QA | /services/blockchain-qa-testing-strategy |
 | smart contract audit process | /process/smart-contract-audit-process |
-| blockchain security services; incident response | /service/blockchain-advisory-security |
+| blockchain security services; incident response | /services/blockchain-advisory-security |
 | blockchain development process | /process |
-| blockchain development partner | /service/clickmasters-difference |
+| blockchain development partner | /services/clickmasters-difference |

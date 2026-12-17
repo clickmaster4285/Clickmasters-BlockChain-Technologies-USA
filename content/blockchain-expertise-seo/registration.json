@@ -2,7 +2,7 @@
   "key": "blockchain-expertise",
   "source": "blockchain-expertise-seo/11-page-content.md",
   "h1": "Our Blockchain Development Expertise: Hard Problems We Know How to Solve",
-  "path": "/service/blockchain-expertise",
+  "path": "/services/blockchain-expertise",
   "navLabel": "Blockchain Development Expertise",
   "kicker": "Why ClickMasters",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

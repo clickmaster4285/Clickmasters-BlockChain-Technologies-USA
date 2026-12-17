@@ -9,7 +9,7 @@
 | SEO title | Blockchain for Sports: Fan Tokens, Ticketing \| Clickmasters (59 chars, passes the 561px check) |
 | Meta description | Blockchain for sports teams and leagues: fan tokens, digital tickets, collectibles and memorabilia records, built around 2026 SEC, FTC and ticketing rules. (155 chars) |
 | H1 | Blockchain for Sports Teams and Leagues: Fan Tokens, Ticketing and Collectibles (79 chars) |
-| URL | /service/blockchain-development-sports (unchanged) |
+| URL | /services/blockchain-development-sports (unchanged) |
 | Breadcrumb | Home › Services › Blockchain for Sports |
 | Kicker | Industry Solutions |
 | OG image | /images/blockchain-development-sports/og-blockchain-development-sports.webp |
@@ -35,7 +35,7 @@
 
 > - **Who this is for:** digital, ticketing, partnerships and technology leads at teams, leagues, athletic departments, venues, and the agencies and platforms that work for them.
 > - **The short version:** in March 2026 the SEC and CFTC said fan tokens and digital collectibles are generally not securities. That opens the door, but only for products sold as access and fandom, never as investments. Ticketing has its own rules on prices, bots and transfers. The engineering decides whether the product stays on the right side of both.
-> - **What this page is not:** sports betting, fantasy contests for cash and prediction markets are regulated as wagering or derivatives and are not covered here. General NFT contract work is on our [NFT development company](/service/nft-development-company) page.
+> - **What this page is not:** sports betting, fantasy contests for cash and prediction markets are regulated as wagering or derivatives and are not covered here. General NFT contract work is on our [NFT development company](/services/nft-development-company) page.
 
 ---
 
@@ -88,7 +88,7 @@ A fan token is a token a club or league issues to its supporters. Holders vote o
 | Voting | Non-binding questions the club chooses to put to fans | Control over the business presented as ownership |
 | Fractions | Whole tokens | Fractions of a valuable collectible sold to many buyers |
 
-Sports team equity is different: tokenized shares in a team are securities and need registration or an exemption. Socios.com and Securitize announced a separate product for that in September 2026. If that is what you need, start with our [asset tokenization platform](/service/asset-tokenization-platform) page.
+Sports team equity is different: tokenized shares in a team are securities and need registration or an exemption. Socios.com and Securitize announced a separate product for that in September 2026. If that is what you need, start with our [asset tokenization platform](/services/asset-tokenization-platform) page.
 
 ### Fan polls that count each vote once
 
@@ -160,7 +160,7 @@ Two things to know before using this pattern. Holders of an ERC20Votes token mus
 
 A blockchain ticket is a token in the fan's account that records who holds the seat and what they may do with it. The fan sees a normal ticket in the team app. The design is about control without surprises:
 
-1. **Primary sale:** the fan buys in the team app or the ticketing partner's flow, sees the all-in price, and receives the ticket in an account created with an email or phone login. Wallets are created behind that login; passkeys can secure it, as on our [biometric wallet authentication](/service/biometric-wallet-authentication) page.
+1. **Primary sale:** the fan buys in the team app or the ticketing partner's flow, sees the all-in price, and receives the ticket in an account created with an email or phone login. Wallets are created behind that login; passkeys can secure it, as on our [biometric wallet authentication](/services/biometric-wallet-authentication) page.
 2. **Holding:** the token carries the seat, the event and the transfer rules for that event. Personal data stays off-chain.
 3. **Transfer and resale:** transfers go through the club's own marketplace or approved partners, with the price cap, fees and resale window your counsel approves for each venue state. Open marketplaces can ignore royalty signals such as ERC-2981, so rules are enforced in the transfer itself, not requested; our [NFT royalty mechanics](/process/nft-royalty-mechanics) page explains the difference.
 4. **Entry:** the app shows a rotating code generated from the current ticket record, so a screenshot or a sold-on copy does not get in.
@@ -231,7 +231,7 @@ How an engagement runs:
 3. **Build and integration:** contracts, the app flow, the marketplace and the links to ticketing, payments and the CRM.
 4. **Testing:** game-day load, bot purchase attempts, transfers that break the rules, lost phones, refunds and chargebacks.
 5. **Launch:** contracts are independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** new seasons, events and rule changes go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new seasons, events and rule changes go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the contracts and admin keys, and the fan data throughout.
 
@@ -241,13 +241,13 @@ Our [NFT development cost guide](/cost/nft-development-cost) lists a single audi
 
 ## Related
 
-- [NFT development company](/service/nft-development-company) for the contract work behind tickets, collectibles and passes.
+- [NFT development company](/services/nft-development-company) for the contract work behind tickets, collectibles and passes.
 - [Blockchain for media and entertainment](/industries/blockchain-development-media) for music, film and live events outside sports.
 - [Blockchain for gaming](/industries/blockchain-development-gaming) for game economies and in-game items.
-- [GameFi development company](/service/gamefi-development-company) for fantasy and game products built on collectibles.
+- [GameFi development company](/services/gamefi-development-company) for fantasy and game products built on collectibles.
 - [NFT royalty mechanics](/process/nft-royalty-mechanics) for how resale fees are enforced or ignored.
 - [How to build a blockchain loyalty program](/howto/how-to-build-blockchain-loyalty-program) for points and rewards.
-- [Asset tokenization platform](/service/asset-tokenization-platform) for regulated team equity or revenue tokens.
+- [Asset tokenization platform](/services/asset-tokenization-platform) for regulated team equity or revenue tokens.
 
 ## FAQ
 

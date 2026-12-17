@@ -9,7 +9,7 @@
 | SEO title | Huntsville Blockchain Development Company \| Clickmasters (56 chars, passes the 561px check) |
 | Meta description | Remote blockchain development for Huntsville aerospace, defense supplier and research teams: part traceability, CUI kept off-chain, no local office. (148 chars) |
 | H1 | Blockchain Development Company for Huntsville: Part Traceability, Test Records and Controlled-Data Design |
-| URL | /service/blockchain-development-company-huntsville (unchanged; /faqs/blockchain-development-company-huntsville 301s here) |
+| URL | /services/blockchain-development-company-huntsville (unchanged; /faqs/blockchain-development-company-huntsville 301s here) |
 | Breadcrumb | Home › Services › Blockchain Development in Huntsville |
 | Kicker | Huntsville, Alabama |
 | OG image | /images/blockchain-development-company-huntsville/og-blockchain-development-company-huntsville.webp |
@@ -178,10 +178,10 @@ How an engagement runs:
 
 1. **Discovery:** the companies involved, the records they exchange, who verifies what, and what your security office and counsel have decided.
 2. **Use case assessment:** whether a shared ledger is worth it compared with a portal or database; written either way.
-3. **Specification:** data map and on-chain field list, platform choice (usually a permissioned network such as [Hyperledger Fabric](/service/hyperledger-fabric-network-setup) or a private EVM network), hosting in an environment your program approves, governance rules and integrations.
+3. **Specification:** data map and on-chain field list, platform choice (usually a permissioned network such as [Hyperledger Fabric](/services/hyperledger-fabric-network-setup) or a private EVM network), hosting in an environment your program approves, governance rules and integrations.
 4. **Pilot build:** one part family or one test process with a small set of suppliers, synthetic data first, then real data loaded by your team.
 5. **Launch:** smart contract code is independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** new suppliers, new record types and rule changes go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new suppliers, new record types and rule changes go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, keys, data and cloud accounts throughout.
 
@@ -194,9 +194,9 @@ Our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) lists a
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks in depth.
 - [Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for supplier networks beyond aerospace and defense.
 - [Blockchain development for government](/industries/blockchain-development-government) for public-sector records.
-- [Blockchain advisory and security](/service/blockchain-advisory-security) for key handling and security reviews.
-- [Blockchain consulting](/service/blockchain-consulting) for a use case assessment on its own.
-- [Blockchain development in Fort Collins](/service/blockchain-development-company-fort-collins) for research provenance and manufacturer records in Colorado.
+- [Blockchain advisory and security](/services/blockchain-advisory-security) for key handling and security reviews.
+- [Blockchain consulting](/services/blockchain-consulting) for a use case assessment on its own.
+- [Blockchain development in Fort Collins](/services/blockchain-development-company-fort-collins) for research provenance and manufacturer records in Colorado.
 - [Enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) for pilot and network ranges.
 
 ## FAQ

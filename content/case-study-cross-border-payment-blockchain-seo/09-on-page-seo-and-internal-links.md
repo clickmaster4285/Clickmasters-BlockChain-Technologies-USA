@@ -15,7 +15,7 @@
 
 ## Internal links (all 200 on localhost, 4 Dec 2026)
 
-/contact (×3), /industries/blockchain-development-fintech (×2), /service/crypto-payment-gateway-development, /case-studies/case-study-stablecoin-payroll-protocol, /case-studies/case-study-blockchain-settlement-financial-services, /example-engagements, /case-studies.
+/contact (×3), /industries/blockchain-development-fintech (×2), /services/crypto-payment-gateway-development, /case-studies/case-study-stablecoin-payroll-protocol, /case-studies/case-study-blockchain-settlement-financial-services, /example-engagements, /case-studies.
 
 External: FSB targets, BusinessWorld (BSP data), Polygon docs, Coins.ph press release, FinCEN FIN-2019-G001, Deel (BSP Circular 1108), IRS Form W-8BEN, Cornell LII 12 U.S.C. 5901.
 

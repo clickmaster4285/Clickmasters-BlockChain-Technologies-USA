@@ -32,7 +32,7 @@
 | Limitations | **Oracle dependence:** a contract is only as reliable as its external inputs. **Immutability vs upgrades:** ethereum.org notes immutability "may be a drawback" because bugs can't simply be patched; proxy upgrade patterns add complexity and admin-key trust (https://ethereum.org/developers/docs/smart-contracts/upgrading/). **Code is not law:** the SEC's 2017 DAO report found DAO tokens were securities (https://www.sec.gov/news/press-release/2017-131), and the legal treatment of exploits remains unsettled (Mango Markets ruling, May 2025; appeal outcome not found) |
 | When a database may be better | One trusted operator or a regulated escrow agent already exists; rules change often or need human discretion. A workflow engine with audit logs is simpler |
 | Considerations | OWASP SC Top 10 2026 (SC01 Access Control first); independent audits; multisig and timelocks for admin keys; oracle redundancy; legal enforceability; pause functions |
-| Best ClickMasters destination | /service/smart-contract-development (security route: /process/smart-contract-audit-process) |
+| Best ClickMasters destination | /services/smart-contract-development (security route: /process/smart-contract-audit-process) |
 
 ## 2. DeFi protocols
 
@@ -43,7 +43,7 @@
 | Limitations | **Loss data (Chainalysis):** "over $3.4 billion" stolen from January to early December 2025, including Bybit (~$1.5bn), which was a **centralised exchange**, not DeFi. Chainalysis says DeFi hack losses "remained suppressed" in 2024–25 but gives no DeFi-specific dollar figure. **Do not call $3.4bn "DeFi losses".** (https://www.chainalysis.com/blog/crypto-hacking-stolen-funds-2026/, High). Other risks: oracle and flash-loan manipulation, liquidation cascades, governance attacks, bridge risk (Ronin ~$625m, Mar 2022) |
 | When a non-blockchain approach may be better | Regulated lending or trading for identified customers, where licensed intermediaries give recourse, KYC and reversibility |
 | Regulatory touchpoints | EU MiCA Recital 22 excludes services provided "in a fully decentralised manner without any intermediary" but leaves the term undefined (EBA/ESMA Art. 142 report, Jan 2025); FATF 2025 and 2026 targeted updates flag DeFi and stablecoin illicit use; US IRS DeFi broker rule repealed (signed 10 Apr 2025) (Med–High) |
-| Best destination | /service/defi-development-company (+ /process/defi-protocol-security) |
+| Best destination | /services/defi-development-company (+ /process/defi-protocol-security) |
 
 ## 3. Asset tokenization
 
@@ -55,7 +55,7 @@
 | Regulator views | **FSB (22 Oct 2024):** tokenisation does "not currently pose a material risk to financial stability" given low adoption; vulnerabilities include liquidity mismatch, leverage, interconnectedness and operational fragility (https://www.fsb.org/2024/10/the-financial-stability-implications-of-tokenisation/). **IOSCO final report (Nov 2025):** impact "evolutionary rather than revolutionary"; DLT doesn't change how a product is regulated (https://www.iosco.org/library/pubdocs/pdf/IOSCOPD809.pdf). **BIS Annual Economic Report 2025, Ch. III:** proposes a tokenised unified ledger (https://www.bis.org/publ/arpdf/ar2025e3.htm). **SEC staff statement on tokenized securities (28 Jan 2026):** on-chain format does not change how securities law applies (https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826) |
 | When a non-blockchain approach may be better | The asset still needs off-chain legal transfer (land registries); the investor base is small and known; there is no on-chain cash leg. Modernised transfer-agent or CSD systems can capture much of the efficiency |
 | Considerations | Legal link between token and asset; custody; transfer restrictions and KYC; NAV and oracle feeds; redemption liquidity; smart-contract risk; **qualified securities counsel** |
-| Best destination | /service/asset-tokenization-platform |
+| Best destination | /services/asset-tokenization-platform |
 
 ## 4. Wallets and crypto payments
 
@@ -66,7 +66,7 @@
 | Limitations | Key management: non-custodial puts loss and phishing risk on the user, while custodial adds counterparty risk. EIP-7702 delegation abuse: Wintermute reported >80% of delegations pointed to "sweeper" contracts (Jun 2025; Med). Volatility and stablecoin depegs |
 | Regulation | US **GENIUS Act** signed 18 Jul 2025 (reserve, BSA and no-yield provisions); per the OCC, the Act and OCC rule take effect 18 Jan 2027 (High; see the consulting project file 05). EU MiCA e-money tokens (Title IV) |
 | When a non-blockchain approach may be better | Domestic payments where instant-payment systems exist (FedNow, SEPA Instant, UPI, Pix) or where chargebacks and consumer protection matter |
-| Best destination | /service/crypto-wallet-development · /service/crypto-payment-gateway-development |
+| Best destination | /services/crypto-wallet-development · /services/crypto-payment-gateway-development |
 
 ## 5. Crypto exchanges
 
@@ -77,7 +77,7 @@
 | Custody and reserves | PCAOB investor advisory (Mar 2023): proof-of-reserve reports are not audits; they omit liabilities and are point-in-time (https://pcaobus.org/resources/information-for-investors/investor-advisories/investor-advisory-exercise-caution-with-third-party-verification-proof-of-reserve-reports) |
 | Failures | FTX collapse (Nov 2022; founder sentenced 28 Mar 2024); Bybit theft ~$1.5bn (Feb 2025; operational/supply-chain compromise) |
 | When a non-blockchain approach may be better | A CEX's order book is already a conventional database. A DEX adds value mainly for self-custody and permissionless listing, at the cost of MEV and contract risk |
-| Best destination | /service/crypto-exchange-development (+ /service/crypto-exchange-kyc-aml) |
+| Best destination | /services/crypto-exchange-development (+ /services/crypto-exchange-kyc-aml) |
 
 ## 6. Enterprise / permissioned blockchain (shared records)
 
@@ -99,7 +99,7 @@
 | Evidence | **Axie Infinity:** daily active users peaked ~2.72m (Nov 2021) and fell to ~1.48m by Mar 2022; the Ronin bridge hack (~$625m) was attributed to Lazarus. **NFT market:** CryptoSlam put 2025 sales at ~$5.63bn, ~37% below 2024; DappRadar uses a different methodology, so don't compare the two (Med) |
 | Limitations | Play-to-earn economies that depend on new-player inflows proved unstable; bridge security; IP rights vs token ownership; possible securities or gambling classification |
 | When a database may be better | In-game items in a single publisher's game: a server database is cheaper, faster and easier to moderate |
-| Best destination | /service/web3-development-company · /service/nft-development-company · /service/gamefi-development-company |
+| Best destination | /services/web3-development-company · /services/nft-development-company · /services/gamefi-development-company |
 
 ## 8. Strategy and consulting
 
@@ -107,7 +107,7 @@
 |---|---|
 | Problem | Uncertainty about whether, where and how blockchain fits |
 | Approach | Feasibility tests (§0), network-type choice, platform criteria, vendor review (see companion project `blockchain-consulting-seo`) |
-| Best destination | /service/blockchain-consulting (banks: /service/blockchain-consulting-banks) |
+| Best destination | /services/blockchain-consulting (banks: /services/blockchain-consulting-banks) |
 
 ## 9. Security, testing and launch readiness
 
@@ -115,7 +115,7 @@
 |---|---|
 | Problem | Code and keys controlling value; failures are often irreversible |
 | Evidence | OWASP SC Top 10 2026; audits do not guarantee safety (ethereum.org; SEAL Frameworks). Large losses also come from key and infrastructure compromise (Ronin 2022, Bybit 2025) (see companion project `smart-contract-audit-process-seo`) |
-| Best destination | /service/blockchain-qa-testing-strategy · /process/smart-contract-audit-process · /tools/smart-contract-security-checklist |
+| Best destination | /services/blockchain-qa-testing-strategy · /process/smart-contract-audit-process · /tools/smart-contract-security-checklist |
 
 ## 10. Sector notes (for industry routing; brief)
 

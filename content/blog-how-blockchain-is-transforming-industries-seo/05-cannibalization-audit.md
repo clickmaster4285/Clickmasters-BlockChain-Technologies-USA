@@ -16,7 +16,7 @@
 | /case-studies hub | blockchain case studies; includes "What Public Blockchain Deployments Show" and "Blockchain Projects That Failed, and Why" | **Medium** on failures | Post's failure list is short (four bullets + mistakes) and sourced independently; linked once as "illustrative case studies" in the partner H2 |
 | /blogs/what-is-blockchain-development | what is blockchain development | Low | Linked in hero and Related; no definitions repeated |
 | /blogs/how-to-choose-the-right-blockchain | how to choose the right blockchain | Low–medium (its "Matching Business Use Cases to Platform Types" table) | Post's comparison table has different columns (industry → main use case → maturity → typical build) and no platform shortlist. Linked from patterns H2 and Related |
-| /service/blockchain-engineering (pillar), /service/web3-digital-assets (pillar) | their own titles | Low | Linked from H2 1 and Related |
+| /services/blockchain-engineering (pillar), /services/web3-digital-assets (pillar) | their own titles | Low | Linked from H2 1 and Related |
 | /cost, /cost/blockchain-development-cost, /cost/enterprise-blockchain-cost, /process | cost and process terms | Low | Figures copied (§4), linked in cost table and FAQ context |
 | Six service/process targets | their commercial terms | Low (link only) | Exact anchors once each, varied anchors on repeats; none in title, H1, meta or any heading |
 
@@ -59,7 +59,7 @@ Integration's share of project cost is **not** stated on the post, to avoid the 
 
 1. **/process internal conflict** (unchanged from the previous blog): "Six Phases" gives PoC 3–6 weeks; "How Long" gives PoC 4–10 weeks. The post uses the phase table.
 2. **Integration share of enterprise cost**: /cost/blockchain-development-cost says 25–40%; /cost/enterprise-blockchain-cost says 30–50%. Not used on the post.
-3. **Enterprise pilot timeline**: 12–18 weeks (/cost/enterprise-blockchain-cost) vs 12–20 weeks (/service/blockchain-engineering, per previous audit) and "12/16–20/24 weeks" in the finance industry package. Post uses 12–18 and cites the cost guide.
+3. **Enterprise pilot timeline**: 12–18 weeks (/cost/enterprise-blockchain-cost) vs 12–20 weeks (/services/blockchain-engineering, per previous audit) and "12/16–20/24 weeks" in the finance industry package. Post uses 12–18 and cites the cost guide.
 4. **Kinexys volume figures differ across site pages**: "$1B+ processed daily" (/comparison/blockchain-use-cases-proven-roi), "$2B+ daily on average" (/listicles/best-blockchain-use-cases-enterprise), vs J.P. Morgan's own ">$7 billion average daily" and ">$4 trillion since inception" (JPMC 2025 data, opened 5 Dec 2026). The post uses J.P. Morgan's figures. The comparison and listicle should be updated.
 5. **Aura Blockchain Consortium**: "80M+ products from 50+ brands" (supply chain and enterprise listicles) vs "40m+ (2024)" in the retail package's verified evidence. Not used on the post.
 6. **Case studies framing**: /case-studies meta says "Blockchain case studies from 20 client projects in 11 industries". The brief requires site case studies to be described as illustrative; the post does so ("illustrative case studies … not independently verified results"). Owner should align the hub wording.

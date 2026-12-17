@@ -6,7 +6,7 @@
 
 | Page | Live title | Intent | Overlap with this page |
 |---|---|---|---|
-| `/service/blockchain-development-legal` | Blockchain for Legal \| Clickmasters | Legal service summary | **High: duplicate.** Same uses (escrow, notarization, evidence, IP); repeats "21-day closing → 48 hours documented" (no source; file 06) |
+| `/services/blockchain-development-legal` | Blockchain for Legal \| Clickmasters | Legal service summary | **High: duplicate.** Same uses (escrow, notarization, evidence, IP); repeats "21-day closing → 48 hours documented" (no source; file 06) |
 | `/process/dao-governance-design` | (process page) | DAO governance design | Medium: governance mechanics; linked |
 | `/howto/how-to-create-dao`, `/listicles/how-daos-work` | DAO guides | Informational | Medium for DAO legal structure queries; linked |
 | `/process/asset-tokenization-legal-structure` | Asset Tokenization Legal Structure \| Clickmasters | Tokenization legal structuring | Low–medium; linked |
@@ -27,7 +27,7 @@
 | tokenization legal structure | Tokenization process page | Link |
 | crypto lawyer / crypto regulation news | Not targeted | — |
 
-## 3. The duplicate `/service/blockchain-development-legal`
+## 3. The duplicate `/services/blockchain-development-legal`
 
 - Same intent; carries "21-day closing → 48 hours documented" with no source, and FAQs on enforceability and timestamps that this page now answers in more depth.
 - **Recommendation (not actioned):** retitle toward service intent ("Legal Blockchain Development Services"), remove the "21-day → 48 hours" claim, or 301 to this page after checking Search Console. This page links to it once.

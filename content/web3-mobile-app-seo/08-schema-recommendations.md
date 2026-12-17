@@ -32,23 +32,23 @@ This replaces only the page-level Service + WebPage + FAQPage. The site-wide Org
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/web3-mobile-app-development#webpage",
-      "url": "https://clickmastersblockchaintechnologies.com/service/web3-mobile-app-development",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/web3-mobile-app-development#webpage",
+      "url": "https://clickmastersblockchaintechnologies.com/services/web3-mobile-app-development",
       "name": "Web3 Mobile App Development for iOS & Android | ClickMasters",
       "description": "Web3 mobile app development for iOS and Android: wallet connection, embedded wallets, smart contract integration and secure signing. Book a free call.",
       "isPartOf": { "@id": "https://clickmastersblockchaintechnologies.com/#website" },
-      "about": { "@id": "https://clickmastersblockchaintechnologies.com/service/web3-mobile-app-development#service" },
+      "about": { "@id": "https://clickmastersblockchaintechnologies.com/services/web3-mobile-app-development#service" },
       "inLanguage": "en-US",
       "dateModified": "2026-11-26"
     },
     {
       "@type": "Service",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/web3-mobile-app-development#service",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/web3-mobile-app-development#service",
       "name": "Web3 Mobile App Development",
       "alternateName": ["Blockchain Mobile App Development", "Mobile dApp Development"],
       "serviceType": "Web3 mobile application development",
       "description": "Design and development of iOS and Android applications with Web3 functionality, including WalletConnect and embedded wallet integration, smart contract integration, multi-chain support, secure key management, backend indexing and push notifications, and App Store and Google Play readiness.",
-      "url": "https://clickmastersblockchaintechnologies.com/service/web3-mobile-app-development",
+      "url": "https://clickmastersblockchaintechnologies.com/services/web3-mobile-app-development",
       "provider": { "@id": "https://clickmastersblockchaintechnologies.com/#organization" },
       "areaServed": { "@type": "Country", "name": "United States" },
       "audience": {
@@ -71,7 +71,7 @@ This replaces only the page-level Service + WebPage + FAQPage. The site-wide Org
     },
     {
       "@type": "FAQPage",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/web3-mobile-app-development#faq",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/web3-mobile-app-development#faq",
       "mainEntity": [
         {
           "@type": "Question",

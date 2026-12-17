@@ -7,13 +7,13 @@
 | Page | Live title | Intent | Overlap with this page |
 |---|---|---|---|
 | `/industries/blockchain-development-supply-chain` | Blockchain Development for Supply Chain \| Clickmasters | Multi-tier product traceability (FSMA 204, DSCSA, UFLPA, EUDR), TradeLens history, pharma cold chain | **Medium.** Already says twice that "shipment tracking, freight documents and carrier compliance" belong to this page and links here. Owns TradeLens as a status row and FAQ |
-| `/service/blockchain-development-supply-chain` | (service page) | Supply chain service summary | Low–medium: traceability, not freight |
+| `/services/blockchain-development-supply-chain` | (service page) | Supply chain service summary | Low–medium: traceability, not freight |
 | `/listicles/best-blockchain-use-cases-supply-chain` | (listicle) | Informational | Low |
 | `/calculators/supply-chain-blockchain-roi-calculator` | (calculator) | ROI tool | Low: useful supporting link |
 | `/industries/blockchain-development-fintech` | (industry page, not yet upgraded) | Payments, lending | Low: freight payment and factoring overlap at the edges |
 | `/case-studies/case-study-cross-border-payment-blockchain` | (case study) | Payments | Low |
 
-There is **no** `/service/blockchain-development-logistics` page, so unlike the other industries there is no duplicate service page to resolve.
+There is **no** `/services/blockchain-development-logistics` page, so unlike the other industries there is no duplicate service page to resolve.
 
 ## 2. Keyword-to-page ownership
 

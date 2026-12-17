@@ -1,6 +1,6 @@
 # Smart Contract Development Services — SEO Audit and Changes (12 December 2026)
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/smart-contract-development
+**Page:** https://clickmastersblockchaintechnologies.com/services/smart-contract-development
 **Source:** `content/smart-contract-development-seo/05-new-smart-contract-development-content.md` (registered in `scripts/content-pages/pages.mjs`, key `smart-contract-development`)
 **Supporting blog:** /blogs/smart-contract-admin-keys-multisig-governance (package `content/blog-smart-contract-admin-keys-multisig-governance-seo/`)
 **Status:** changes made locally, build passes. Not committed or deployed.
@@ -9,7 +9,7 @@
 
 - Title "Smart Contract Development Services | Clickmasters", self-referencing canonical, one H1 ("Smart Contract Development Services for Products That Hold Real Value"), Service + BreadcrumbList + FAQPage schema. The live page matched the repository source.
 - **Bug:** six bracketed bold phrases (e.g. `**[DeFi development services]**`) were meant as internal links but the content build converts bracket-only bold text to `/contact` links. Readers clicking "DeFi development services", "NFT development", "enterprise blockchain", "tokenization", "wallet development" and "cost guide" landed on the contact page.
-- The `data/services.ts` card excerpt (used on /service listing cards and related-link cards) claimed "95%+ test coverage and independent audit"; the legacy credibility list claimed "1,000+ contracts delivered". Neither is evidenced.
+- The `data/services.ts` card excerpt (used on /services listing cards and related-link cards) claimed "95%+ test coverage and independent audit"; the legacy credibility list claimed "1,000+ contracts delivered". Neither is evidenced.
 - The page had no list of what a client receives, and did not separate development deliverables from audit deliverables.
 - A keyword-stuffed paragraph in "How to Choose a Smart Contract Development Company" repeated service terms without adding information.
 - IP wording ("You own everything we deliver… no lock-in"; FAQ "Who owns the smart contract code? You do.") was unqualified.

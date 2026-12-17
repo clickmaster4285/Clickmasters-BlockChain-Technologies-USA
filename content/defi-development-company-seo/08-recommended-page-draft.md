@@ -6,7 +6,7 @@ This is the full page draft. Its body is identical to `11-page-content.md`, whic
 
 | Field | Value |
 |---|---|
-| URL | /service/defi-development-company (unchanged) |
+| URL | /services/defi-development-company (unchanged) |
 | SEO title (39 chars) | DeFi Development Company \| Clickmasters |
 | Meta description (151 chars) | DeFi development company building DEXs, lending markets, ERC-4626 vaults and perps, with risk modeling, independent audits, launch caps and monitoring. |
 | H1 (57 chars) | DeFi Development Company: DEXs, Lending, Vaults and Perps |
@@ -50,7 +50,7 @@ This page is for founders, CTOs and protocol leads deciding how to build or exte
 
 The previous version of this page listed protocol types and two FAQs with prices that disagreed with each other ($80,000–$180,000 in one place and $120,000–$260,000 in another for a single protocol). Prices now match our [DeFi development cost guide](/cost/defi-development-cost). Three references were out of date. "Chainlink TWAP" mixed up two kinds of oracle. GMX's GLP pool model has been retired, and its v1 contracts were exploited in July 2025. Chainlink Automation, named for vault harvesting, was deprecated in mid-2026 in favor of Chainlink's CRE workflows ([Chainlink](https://docs.chain.link/cre/reference/cla-migration-ts)).
 
-For depth on a single protocol type, see our pages on [perpetuals architecture](/service/defi-perpetuals-architecture), [stablecoin mechanisms](/service/defi-stablecoin-mechanisms), [staking reward distribution](/service/defi-staking-distribution-architecture) and [concentrated liquidity market making](/service/concentrated-liquidity-market-making). For early-stage budgets, see [blockchain development for startups](/service/blockchain-development-startups).
+For depth on a single protocol type, see our pages on [perpetuals architecture](/services/defi-perpetuals-architecture), [stablecoin mechanisms](/services/defi-stablecoin-mechanisms), [staking reward distribution](/services/defi-staking-distribution-architecture) and [concentrated liquidity market making](/services/concentrated-liquidity-market-making). For early-stage budgets, see [blockchain development for startups](/services/blockchain-development-startups).
 
 Clickmasters has built blockchain systems since 2022 across 1,000+ projects. On a DeFi project the first deliverable is a written mechanism and risk specification: what the protocol does, which parameters can change and who can change them, which oracles it trusts, and how it behaves when prices drop fast. [CONFIRM: since 2022 and 1,000+ projects are approved positioning; no named DeFi client appears on the site]
 
@@ -73,7 +73,7 @@ Most DeFi protocols reuse audited code. What you may reuse depends on the licens
 | Balancer v3 | GPL-3.0 ([GitHub](https://github.com/balancer/balancer-v3-monorepo)) | Can be forked under GPL |
 | ERC-4626 tokenized vaults | Final Ethereum standard ([EIP-4626](https://eips.ethereum.org/EIPS/eip-4626)) | Use audited implementations; add inflation-attack protection |
 
-Our [DeFi protocol fork analysis](/service/defi-protocol-fork-analysis) page explains how we review a fork before changing it. A fork inherits the original's assumptions about oracles, tokens and chains; when any of those change, the original audit no longer covers it.
+Our [DeFi protocol fork analysis](/services/defi-protocol-fork-analysis) page explains how we review a fork before changing it. A fork inherits the original's assumptions about oracles, tokens and chains; when any of those change, the original audit no longer covers it.
 
 ## How DeFi Protocols Failed in 2025 and 2026
 
@@ -107,33 +107,33 @@ Collateral factors, liquidation bonuses, supply caps and interest-rate curves de
 
 ### AMM DEXs and Uniswap v4 hooks
 
-Constant-product and concentrated-liquidity AMMs, stable-swap pools in clean-room code, and Uniswap v4 hooks for dynamic fees, limit orders or custom liquidity logic. Hooks get their own audit scope because they have their own failure history. See [concentrated liquidity market making](/service/concentrated-liquidity-market-making) and [MEV protection](/service/defi-mev-protection).
+Constant-product and concentrated-liquidity AMMs, stable-swap pools in clean-room code, and Uniswap v4 hooks for dynamic fees, limit orders or custom liquidity logic. Hooks get their own audit scope because they have their own failure history. See [concentrated liquidity market making](/services/concentrated-liquidity-market-making) and [MEV protection](/services/defi-mev-protection).
 
 ### Lending and borrowing markets
 
-Over-collateralized markets with isolated or pooled risk, kinked interest-rate curves, liquidation engines and keepers, supply and borrow caps, and bad-debt handling. Built from scratch or as permitted forks. See [liquidation bot architecture](/service/defi-liquidation-bot-architecture).
+Over-collateralized markets with isolated or pooled risk, kinked interest-rate curves, liquidation engines and keepers, supply and borrow caps, and bad-debt handling. Built from scratch or as permitted forks. See [liquidation bot architecture](/services/defi-liquidation-bot-architecture).
 
 ### ERC-4626 vaults and yield strategies
 
-Vaults with pluggable strategies, harvest and rebalance jobs, withdrawal queues and inflation-attack protection. Harvests run through Chainlink CRE workflows, Gelato or keepers we operate. See [yield strategy optimization](/service/defi-yield-strategy-optimization).
+Vaults with pluggable strategies, harvest and rebalance jobs, withdrawal queues and inflation-attack protection. Harvests run through Chainlink CRE workflows, Gelato or keepers we operate. See [yield strategy optimization](/services/defi-yield-strategy-optimization).
 
 ### Staking and liquid staking
 
-Single-asset and LP staking, reward distribution that stays accurate at scale, and liquid staking receipt tokens. See [staking reward distribution](/service/defi-staking-distribution-architecture).
+Single-asset and LP staking, reward distribution that stays accurate at scale, and liquid staking receipt tokens. See [staking reward distribution](/services/defi-staking-distribution-architecture).
 
 ### Perpetuals and derivatives
 
-Pool-based perps in the style of GMX v2's isolated GM pools, or order-book designs, with low-latency pull oracles, funding rates, open-interest caps and liquidation engines. Perps for US users raise CFTC questions covered below. See [perpetuals architecture](/service/defi-perpetuals-architecture).
+Pool-based perps in the style of GMX v2's isolated GM pools, or order-book designs, with low-latency pull oracles, funding rates, open-interest caps and liquidation engines. Perps for US users raise CFTC questions covered below. See [perpetuals architecture](/services/defi-perpetuals-architecture).
 
 ### Stablecoin mechanisms
 
-Over-collateralized and delta-neutral designs, redemption and peg-defense logic, and stress testing of collateral. Payment stablecoins issued to the public fall under the GENIUS Act. See [stablecoin mechanisms](/service/defi-stablecoin-mechanisms).
+Over-collateralized and delta-neutral designs, redemption and peg-defense logic, and stress testing of collateral. Payment stablecoins issued to the public fall under the GENIUS Act. See [stablecoin mechanisms](/services/defi-stablecoin-mechanisms).
 
 ## Mechanism Design, Oracles and Simulation
 
 ### Economic modeling before code
 
-We write the mechanism as a specification first, then simulate it: borrowers, lenders, liquidators, arbitrageurs and price feeds acting under sharp drawdowns, liquidity withdrawals and oracle delays. Gauntlet describes the same agent-based approach for tuning lending parameters against severe shocks ([Gauntlet](https://medium.com/gauntlet-networks/gauntlets-model-methodology-ea150ff0bafd)). The output is a set of starting parameters, caps and the conditions that should trigger a change. Our [flash loan attack simulation](/service/flash-loan-attack-simulation) page covers one part of this work.
+We write the mechanism as a specification first, then simulate it: borrowers, lenders, liquidators, arbitrageurs and price feeds acting under sharp drawdowns, liquidity withdrawals and oracle delays. Gauntlet describes the same agent-based approach for tuning lending parameters against severe shocks ([Gauntlet](https://medium.com/gauntlet-networks/gauntlets-model-methodology-ea150ff0bafd)). The output is a set of starting parameters, caps and the conditions that should trigger a change. Our [flash loan attack simulation](/services/flash-loan-attack-simulation) page covers one part of this work.
 
 ### Oracle design
 
@@ -141,7 +141,7 @@ Chainlink Data Feeds aggregate market prices from many sources and suit collater
 
 ### MEV and transaction ordering
 
-Swaps and liquidations leak value to searchers if ordering is ignored. Batch auctions, private order flow and slippage limits reduce it; the design depends on who your users are. See [MEV protection architecture](/service/defi-mev-protection).
+Swaps and liquidations leak value to searchers if ordering is ignored. Batch auctions, private order flow and slippage limits reduce it; the design depends on who your users are. See [MEV protection architecture](/services/defi-mev-protection).
 
 ## From Specification to Mainnet, Step by Step
 
@@ -170,7 +170,7 @@ The [DeFi launch checklist](/calculators/defi-launch-checklist) and our guide to
 
 ### Admin keys and upgrades
 
-Admin roles sit in a multisig whose signers use separate hardware devices, with a timelock (commonly 24–72 hours) on upgrades and parameter changes beyond preset bounds, and a guardian that can only pause. OpenZeppelin's TimelockController exists so users can exit before a change takes effect ([OpenZeppelin](https://docs.openzeppelin.com/contracts/5.x/api/governance)). We plan when each power is reduced or removed. See [DeFi protocol upgradeability](/service/defi-protocol-upgradeability).
+Admin roles sit in a multisig whose signers use separate hardware devices, with a timelock (commonly 24–72 hours) on upgrades and parameter changes beyond preset bounds, and a guardian that can only pause. OpenZeppelin's TimelockController exists so users can exit before a change takes effect ([OpenZeppelin](https://docs.openzeppelin.com/contracts/5.x/api/governance)). We plan when each power is reduced or removed. See [DeFi protocol upgradeability](/services/defi-protocol-upgradeability).
 
 ### Launch guardrails
 
@@ -264,7 +264,7 @@ Running costs are separate: oracle and keeper fees, node and indexing providers,
 
 - You want to copy code whose license does not allow it.
 - You want to launch without an independent audit, or with uncapped deposits on day one.
-- You need an exchange that holds customers' funds: see [crypto exchange development](/service/crypto-exchange-development).
+- You need an exchange that holds customers' funds: see [crypto exchange development](/services/crypto-exchange-development).
 - You need a security audit of code someone else wrote: use an audit firm.
 - You want staff rather than a delivery team: see [hiring a DeFi developer](/hire/hire-defi-developer).
 
@@ -283,11 +283,11 @@ Running costs are separate: oracle and keeper fees, node and indexing providers,
 
 ## Related DeFi Services and Guides
 
-- [Smart contract development](/service/smart-contract-development) for non-DeFi contracts and testing practice.
-- [DeFi protocol upgradeability](/service/defi-protocol-upgradeability) for proxy and timelock design.
+- [Smart contract development](/services/smart-contract-development) for non-DeFi contracts and testing practice.
+- [DeFi protocol upgradeability](/services/defi-protocol-upgradeability) for proxy and timelock design.
 - [Illustrative DeFi lending protocol case study](/case-studies/case-study-defi-lending-protocol) for how pre-launch modeling can change parameters.
 - [DeFi tokenomics model template](/templates/defi-tokenomics-modeling-template) for emission and incentive planning.
-- [Blockchain development for startups](/service/blockchain-development-startups) for stage-based budgets.
+- [Blockchain development for startups](/services/blockchain-development-startups) for stage-based budgets.
 
 ## Frequently Asked Questions
 

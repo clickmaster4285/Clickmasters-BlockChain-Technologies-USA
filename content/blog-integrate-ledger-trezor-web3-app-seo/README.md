@@ -1,6 +1,6 @@
 # Blog: How to Integrate Ledger and Trezor Into a Web3 App — SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/blogs/integrate-ledger-trezor-web3-app (supports /service/hardware-wallet-integration)
+**Page:** https://clickmastersblockchaintechnologies.com/blogs/integrate-ledger-trezor-web3-app (supports /services/hardware-wallet-integration)
 **Prepared:** 11 December 2026
 **Status:** written, 5 images generated, registered (`pages.mjs`, `data/content-pages/index.ts`, `data/blogs.ts`, title override), built and checked locally on :3110. Not committed or deployed.
 

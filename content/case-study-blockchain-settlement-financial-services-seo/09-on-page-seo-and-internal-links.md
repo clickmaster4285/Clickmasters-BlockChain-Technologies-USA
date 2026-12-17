@@ -21,7 +21,7 @@ External: Swift press release, FSB targets, LF Decentralized Trust (Fabric), Pol
 
 ## Inbound (recommended)
 
-/case-studies hub; /portfolio; /industries/blockchain-development-finance; /service/enterprise-blockchain-banking; the payroll and Philippines case studies (both link here in their new versions).
+/case-studies hub; /portfolio; /industries/blockchain-development-finance; /services/enterprise-blockchain-banking; the payroll and Philippines case studies (both link here in their new versions).
 
 ## Schema
 

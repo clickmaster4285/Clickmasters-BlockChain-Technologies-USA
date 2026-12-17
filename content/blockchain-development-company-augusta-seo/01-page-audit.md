@@ -1,18 +1,18 @@
 # 01 — Page Audit (legacy)
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-company-augusta
+**URL:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-company-augusta
 **Audited:** 10 December 2026, before the content page was registered.
 
 ## Where the legacy page came from
 
 | Source | Location | Notes |
 |---|---|---|
-| `data/services.ts` | One entry, `slug: "blockchain-development-company-augusta"` (~lines 4031–4123) | Rendered by the `/service/[slug]` template. No duplicate entry. Now shadowed by the content page; not edited. Confirmed to mean **Augusta, Georgia** (title "Augusta, Georgia"; Fort Gordon, Savannah River Site, Plant Vogtle), not Augusta, Maine |
+| `data/services.ts` | One entry, `slug: "blockchain-development-company-augusta"` (~lines 4031–4123) | Rendered by the `/services/[slug]` template. No duplicate entry. Now shadowed by the content page; not edited. Confirmed to mean **Augusta, Georgia** (title "Augusta, Georgia"; Fort Gordon, Savannah River Site, Plant Vogtle), not Augusta, Maine |
 | `data/md-services.js` | Two copies (~lines 2948 and 3704) | Mirror of the markdown source; not routed |
 | `md/services/04_final_enterprise_deep_dives.md` (~line 25), `md/services/06_final_58.md` (~line 25) | Same H1; intro: "Augusta hosts Fort Eisenhower (formerly Fort Gordon) — the US Army's Cyber Center of Excellence ... demand for threat intelligence sharing, supply chain security, and classified information management blockchain applications" | Source text only |
 | `config/title-overrides-2026.ts` | "Blockchain Development Company in Augusta \| Clickmasters" | Replaced |
 | `config/description-overrides.ts` | No entry | Added |
-| `config/content-redirects.json` (line 36) | `/faqs/blockchain-development-company-augusta` → `/service/blockchain-development-company-augusta` | **Kept** (target is this live URL) |
+| `config/content-redirects.json` (line 36) | `/faqs/blockchain-development-company-augusta` → `/services/blockchain-development-company-augusta` | **Kept** (target is this live URL) |
 
 ## Legacy state
 

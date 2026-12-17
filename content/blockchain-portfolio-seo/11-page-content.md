@@ -34,7 +34,7 @@ Each product type has its own hard problem. The table shows what that problem is
 |---|---|---|---|
 | DeFi protocols | Liquidation and oracle safety, economic modeling, audits | Solidity, Foundry, Chainlink, Arbitrum | [Lending protocol](/case-studies/case-study-defi-lending-protocol), [yield aggregator](/case-studies/case-study-defi-yield-aggregator), [vault launch](/case-studies/case-study-defi-protocol-launch-arbitrum) |
 | NFT platforms | Minting cost, royalties, resale rules | ERC-721, ERC-1155, ERC-2981, Polygon | [Festival ticketing](/case-studies/case-study-nft-ticketing-music-festival), [retail loyalty](/case-studies/case-study-nft-loyalty-program-retail), [luxury goods authentication](/case-studies/case-study-luxury-goods-authentication-blockchain) |
-| Wallets | Key generation, signing, recovery, multi-chain support | React Native, hardware wallet SDKs, EVM and Solana | [Crypto wallet development](/service/crypto-wallet-development) |
+| Wallets | Key generation, signing, recovery, multi-chain support | React Native, hardware wallet SDKs, EVM and Solana | [Crypto wallet development](/services/crypto-wallet-development) |
 | DAO and governance | Voting rules, timelocks, treasury controls | OpenZeppelin Governor, timelock, Safe multisig | [Token launch and DAO](/case-studies/case-study-token-launch-dao-governance) |
 | Tokenization platforms | Investor eligibility, transfer restrictions, distributions | ERC-1400 / ERC-3643 style tokens, KYC providers | [Tokenized fund](/case-studies/case-study-tokenized-real-estate-fund), [real estate tokenization](/case-studies/case-study-real-estate-tokenization), [carbon credits](/case-studies/case-study-carbon-credit-tokenization) |
 | Payment rails | Stablecoin settlement, payouts, reconciliation | USDC, Polygon, batch payout contracts | [US–Philippines payments](/case-studies/case-study-cross-border-payment-blockchain), [contractor payroll](/case-studies/case-study-stablecoin-payroll-protocol) |
@@ -98,7 +98,7 @@ We choose the network in the architecture phase, from the users, assets and trus
 
 ## How Every Portfolio Project Is Delivered
 
-Every project in this portfolio follows the same [six-phase development process](/process): discovery, architecture and threat modeling, an optional proof of concept, build and test, independent audit and staged launch, then operations. Contracts that hold value go through property-based testing and an independent audit before mainnet. See [blockchain testing services](/service/blockchain-qa-testing-strategy) and the [smart contract audit process](/process/smart-contract-audit-process).
+Every project in this portfolio follows the same [six-phase development process](/process): discovery, architecture and threat modeling, an optional proof of concept, build and test, independent audit and staged launch, then operations. Contracts that hold value go through property-based testing and an independent audit before mainnet. See [blockchain testing services](/services/blockchain-qa-testing-strategy) and the [smart contract audit process](/process/smart-contract-audit-process).
 
 ## How to Evaluate a Blockchain Portfolio
 
@@ -116,7 +116,7 @@ Ask us the same questions; the answers depend on what each client agrees to shar
 
 - [Blockchain case studies](/case-studies): 20 illustrative scenarios, with public deployments and failures.
 - [Example engagements](/example-engagements): scope, team, timeline and budget for typical projects.
-- [Blockchain development services](/service/blockchain-development-services): the full service.
+- [Blockchain development services](/services/blockchain-development-services): the full service.
 - [Hire blockchain developers](/hire): dedicated developers and teams.
 
 ## Frequently Asked Questions

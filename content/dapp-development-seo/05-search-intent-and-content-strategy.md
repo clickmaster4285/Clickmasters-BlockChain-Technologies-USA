@@ -12,7 +12,7 @@
 | Main conversion goal | Book a free 30-minute strategy call (existing site CTA → /contact) |
 | Secondary conversions | Read cost guides (/cost); explore related service pages; contact via form with Project type = Other/DeFi/NFT/DAO etc. |
 | Unique positioning | **Decentralized apps with production-grade UX.** ClickMasters builds the contracts *and* the product experience around them: wallet onboarding, clear transactions, resilient error handling, fast indexed data, accessible and mobile-ready interfaces |
-| Recommended URL | `/service/dapp-development` (currently returns 404, so it is available; matches the site's `/service/...` pattern) |
+| Recommended URL | `/services/dapp-development` (currently returns 404, so it is available; matches the site's `/services/...` pattern) |
 
 ---
 
@@ -105,7 +105,7 @@ From `01-competitor-research.md`:
 
 ## 6. Keyword cannibalization risk
 
-`/service/web3-development-company` currently has the H1 "Web3 Development — Full-Stack dApps, Subgraphs, and Wallet Integration". It overlaps with the new DApp page.
+`/services/web3-development-company` currently has the H1 "Web3 Development — Full-Stack dApps, Subgraphs, and Wallet Integration". It overlaps with the new DApp page.
 
 **Recommendation (for ClickMasters to decide; no live URL changes are made here):**
 - **New DApp page:** owns "DApp development / DApp development services / company / decentralized application development". Its scope is end-to-end DApp product delivery with a UX focus.

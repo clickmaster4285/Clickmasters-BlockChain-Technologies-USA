@@ -25,7 +25,7 @@ crypto payment gateway · best crypto payment processor for accepting usdc · be
 
 ## Owned by other pages (not targeted here)
 
-- crypto payment gateway development / build a crypto payment gateway → /service/crypto-payment-gateway-development
+- crypto payment gateway development / build a crypto payment gateway → /services/crypto-payment-gateway-development
 - how to accept crypto payments → /howto/how-to-accept-crypto-payments
 - crypto payment gateway FAQ topics → /faqs/crypto-payment-gateway-faq
 

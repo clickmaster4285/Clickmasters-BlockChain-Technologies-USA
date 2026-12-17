@@ -27,7 +27,7 @@ Not edited: `data/services.ts` (legacy entry now shadowed), `config/content-redi
 | Title / description | 59 chars / 148 chars |
 | TokenGrantVesting sketch | solc 0.8.28 + OpenZeppelin Contracts 5.4.0: 0 errors, 0 warnings (scratch folder outside repo) |
 | Legacy contract | Fails to compile (`IERC20`, then `onlyHRAdmin` undeclared) |
-| **Render check** | The repo's own `next dev` was already running on port 3000 (parent command line `next dev` in `D:\blockchain tech`), so the check ran against it and it was left running; no server was started or stopped. `GET /service/employee-stock-option-tokenization-esop` → 200; new title, description and H1; 11 content H2s in order; one `<main>`, no `id="S:0"`; 1 FAQPage with 10 Questions; 1 BreadcrumbList; OG image is the new file; hero and 3 section images present; code block rendered; hero anchor resolves. Legacy strings ("TokenizedESOPGrant" code, "notoriously opaque", "Token-Based Equity Vesting Contract", old title) absent; `onlyHRAdmin` appears only in the sentence explaining why the old contract failed |
+| **Render check** | The repo's own `next dev` was already running on port 3000 (parent command line `next dev` in `D:\blockchain tech`), so the check ran against it and it was left running; no server was started or stopped. `GET /services/employee-stock-option-tokenization-esop` → 200; new title, description and H1; 11 content H2s in order; one `<main>`, no `id="S:0"`; 1 FAQPage with 10 Questions; 1 BreadcrumbList; OG image is the new file; hero and 3 section images present; code block rendered; hero anchor resolves. Legacy strings ("TokenizedESOPGrant" code, "notoriously opaque", "Token-Based Equity Vesting Contract", old title) absent; `onlyHRAdmin` appears only in the sentence explaining why the old contract failed |
 | Images | Hero, on/off-chain table, exercise flow and token grant chart inspected at 1920px: no overlaps or clipped text (exercise-flow boxes shortened after first render) |
 | Forbidden claims (file 11) | 0: NDA, fixed price/quote/scope, awards, ratings, client names, team size, 24/7, uptime, STRATA, "compliant", "guarantee" |
 
@@ -66,8 +66,8 @@ Not edited: `data/services.ts` (legacy entry now shadowed), `config/content-redi
 ## 6. Problems found on other pages (not edited)
 
 - **`/cost/asset-tokenization-cost`** (`data/costs.ts`): "Get a scoped tokenization platform estimate in 30 minutes" and "Every smart contract independently audited before deployment" sit close to the claim rules; the illustrative case study is labelled, but its "Illustrative results at 6 months" list ($12M raised, 470 investors) could read as real results. Owner review.
-- **`/service/defi-vesting-attack-vectors`** (legacy `data/services.ts`): linked from this page for vesting security; not yet given a package, so its content has not been fact-checked.
-- **`/service/blockchain-private-equity-venture-capital`** (legacy): mentions "portfolio company token cap table management"; not reviewed, not linked.
+- **`/services/defi-vesting-attack-vectors`** (legacy `data/services.ts`): linked from this page for vesting security; not yet given a package, so its content has not been fact-checked.
+- **`/services/blockchain-private-equity-venture-capital`** (legacy): mentions "portfolio company token cap table management"; not reviewed, not linked.
 - **`data/md-services.js` / `md/services/05_design_patterns_database_nft_art_esop_publishing.md`**: still hold the legacy ESOP text and contract. Not rendered at this URL now, but listing cards that read `data/services.ts` may still show the old title.
 
 ## 7. Re-verify dates

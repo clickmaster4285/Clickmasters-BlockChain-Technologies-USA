@@ -15,7 +15,7 @@
 | FAQs | One: whether Code4rena / audit-competition participation means a candidate is ready to hire |
 | Sources | None |
 | `internalLinks` (not rendered) | `/blockchain-development-services/`, `/smart-contract-development/`, `/how-to-choose-blockchain-development-company/` |
-| Page type | A hiring guide (how to vet, what to pay) under `/service/`. No ClickMasters offer. It is a `/hire/*` guide in the wrong folder, with the same slug as the existing `/hire/` guide |
+| Page type | A hiring guide (how to vet, what to pay) under `/services/`. No ClickMasters offer. It is a `/hire/*` guide in the wrong folder, with the same slug as the existing `/hire/` guide |
 
 ## Claims in the legacy copy
 
@@ -38,10 +38,10 @@ No NDA, fixed-price, award, client-name or 24/7 claims.
 | Head term "hire Solidity developer" | `/hire/hire-solidity-developer` (title "Hire Solidity Developer — Expert Ethereum Smart Contract Development"; description override `config/description-overrides.ts` 153–154 "…the skills to test, the security experience to look for, and how to evaluate candidates"; second slot in `lib/hire.ts` featured list, line 407; linked from the `/hire` hub as "Solidity developers", `content/hire-page-seo/07-new-hire-page-content.md` 64) |
 | Junior vs senior skills, what to pay | `/hire/hire-solidity-developer` "The Solidity Skills That Separate Junior from Senior", rates featured answer |
 | Interview questions | `/hire/hire-smart-contract-developer` "Technical Interview Questions (EVM/Solidity)" |
-| Building contracts as a project | `/service/smart-contract-development` (registered) |
+| Building contracts as a project | `/services/smart-contract-development` (registered) |
 
 Every topic except the three-stage vetting structure is covered elsewhere. Legacy-only content is that structure (useful, optional for the target) plus unsourced, conflicting pay figures.
 
 ## Decision
 
-Not distinct (file 05). 301 to `/hire/hire-solidity-developer`, same pattern as `/service/hire-gamefi-developer` and `/service/hire-web3-full-stack-developer`. Remove the `data/services.ts` entry. Owner applies; nothing outside this folder edited.
+Not distinct (file 05). 301 to `/hire/hire-solidity-developer`, same pattern as `/services/hire-gamefi-developer` and `/services/hire-web3-full-stack-developer`. Remove the `data/services.ts` entry. Owner applies; nothing outside this folder edited.

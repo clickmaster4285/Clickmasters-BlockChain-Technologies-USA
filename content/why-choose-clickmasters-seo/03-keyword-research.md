@@ -26,7 +26,7 @@
 |---|---|
 | ClickMasters reviews | No verified reviews or ratings exist on the site. Revisit when a verified third-party profile can be cited |
 | best blockchain development company USA | No verified US entity or address (About page TODO) |
-| blockchain development partner | Pillar (/service/clickmasters-difference) |
+| blockchain development partner | Pillar (/services/clickmasters-difference) |
 | blockchain development company | Homepage |
 | hire blockchain developers | /hire |
 | questions to ask before hiring a blockchain firm | /listicles/questions-before-hiring-blockchain-firm |

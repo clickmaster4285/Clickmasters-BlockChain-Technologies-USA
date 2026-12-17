@@ -15,7 +15,7 @@
 | FAQs | One: "Can't we just use append-only logging with a traditional database?" (recommends PostgreSQL immutable audit tables and AWS QLDB) |
 | Sources | None |
 | `internalLinks` (not rendered) | `/how-to-evaluate-blockchain-use-case/`, `/enterprise-blockchain-solutions/`, `/blockchain-consulting/` (old URL format) |
-| Page type | An informational comparison ("blockchain vs database") under `/service/`. No ClickMasters offer, scope or process. It is a `/comparison/*` article in the wrong folder, and the `/comparison/` twin uses the **same slug** |
+| Page type | An informational comparison ("blockchain vs database") under `/services/`. No ClickMasters offer, scope or process. It is a `/comparison/*` article in the wrong folder, and the `/comparison/` twin uses the **same slug** |
 
 ## Claims in the legacy copy
 
@@ -39,7 +39,7 @@ No NDA, fixed-price, award, client-name or 24/7 claims on the legacy page.
 | Head term "blockchain vs traditional database"; "when to use blockchain over a database" | `/comparison/blockchain-vs-traditional-database` (title override "Blockchain vs Database: When Each Fits \| Clickmasters", `config/title-overrides-2026.ts` 128; description override `config/description-overrides.ts` 393; `lib/comparison-topics.ts` 102 lists it as the answer to "Blockchain or a regular database?") |
 | Same decision as a longer guide | `/comparison/blockchain-vs-traditional-database-comprehensive` (title override 130) |
 | Software-lifecycle angle, GDPR, speed, fees | `/blogs/blockchain-vs-traditional-software-development` (registered; already links the comparison page at source line 129) |
-| "Should we use blockchain at all?" as a service | `/service/blockchain-consulting` |
+| "Should we use blockchain at all?" as a service | `/services/blockchain-consulting` |
 
 Every topic is covered elsewhere. Legacy-only content is unmarked prices, an overstated throughput figure and a recommendation of a discontinued AWS product.
 

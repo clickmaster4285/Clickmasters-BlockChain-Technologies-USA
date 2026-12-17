@@ -10,7 +10,7 @@
 | `npm run test:seo` | 1,114 passed, 0 failed, 0 warnings |
 | Live page (local `next start`) | 200; one H1; title "Blockchain Governance Framework for Banks \| Clickmasters"; meta 153 chars; canonical self; robots index, follow |
 | JSON-LD | Organization, WebSite, BreadcrumbList, BlogPosting, FAQPage (6) |
-| Internal links | 53 unique, all 200; 5 links to /service/blockchain-consulting-banks |
+| Internal links | 53 unique, all 200; 5 links to /services/blockchain-consulting-banks |
 | Images | 17 files, all 200; 4 on-page images with alt text; OG 1200×630 |
 | Listing and sitemap | Present on /blogs and /sitemap-blogs.xml |
 | External sources | 14 links 200; eur-lex returns 202 (bot challenge, link valid) |

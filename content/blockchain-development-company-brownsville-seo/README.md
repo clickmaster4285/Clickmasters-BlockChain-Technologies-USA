@@ -1,6 +1,6 @@
 # Blockchain Development Company, Brownsville (city service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-company-brownsville (URL unchanged; no `/faqs/…brownsville` redirect exists, none added)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-company-brownsville (URL unchanged; no `/faqs/…brownsville` redirect exists, none added)
 **Prepared:** 10 December 2026
 **Status:** cannibalization decision (no `/locations`, `/industries` or `/hire` twin; keep as the Brownsville, Texas city page, no redirect), then the full package. Sixteenth city page and the third in Texas (after Laredo and Corpus Christi); follows the City page pattern in `content/blockchain-development-company-fort-collins-seo/10-quality-review.md` §8 plus the Huntsville through Savannah additions (three more in this package's `10-quality-review.md` §8, rules 52–54). Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (13 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (807/0/0), `check-titles` and `tsc` pass. **Render-checked** on a dev server started on port 3110 and stopped afterwards. No commit, push or deploy; git index untouched.
 

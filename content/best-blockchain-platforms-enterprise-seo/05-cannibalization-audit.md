@@ -13,7 +13,7 @@ Checked 11 December 2026: `data/*.js|ts`, registered content pages, `config/cont
 | /listicles/best-blockchain-use-cases-enterprise | enterprise use cases | Low | Linked from the industry section intro |
 | /resources/enterprise-blockchain-vendor-evaluation | vendor evaluation | Medium (old supplement had a vendor-question section) | Vendor section shortened to a type table + link out |
 | /cost/enterprise-blockchain-cost | enterprise blockchain cost | Medium | Cost H2 copies two labelled rows and links out; no new figures |
-| /hire/hire-hyperledger-developer, /technologies/hyperledger-development, /howto/how-to-set-up-hyperledger-fabric, /service/hyperledger-fabric-network-setup | Hyperledger hire / development / setup | Low | Linked from the Fabric profile, not targeted |
+| /hire/hire-hyperledger-developer, /technologies/hyperledger-development, /howto/how-to-set-up-hyperledger-fabric, /services/hyperledger-fabric-network-setup | Hyperledger hire / development / setup | Low | Linked from the Fabric profile, not targeted |
 | /process/enterprise-blockchain-governance | governance process | Low | Linked from the governance criterion |
 
 ## Fabric vs Besu

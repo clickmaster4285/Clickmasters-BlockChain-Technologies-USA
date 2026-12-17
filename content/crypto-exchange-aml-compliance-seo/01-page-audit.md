@@ -14,7 +14,7 @@
 | Dated | "2025-06-23", byline "ClickMasters Team" |
 | Images | One generic `/assets/aml-compliance.webp` |
 | Sources | None linked |
-| Inbound links | `/service/crypto-exchange-development` ("AML compliance architecture"), `/industries/blockchain-development-fintech` (×2, "crypto exchange AML compliance"), `data/industries.js` |
+| Inbound links | `/services/crypto-exchange-development` ("AML compliance architecture"), `/industries/blockchain-development-fintech` (×2, "crypto exchange AML compliance"), `data/industries.js` |
 
 ## Errors in the legacy copy
 

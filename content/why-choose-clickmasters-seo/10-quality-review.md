@@ -39,4 +39,4 @@
 2. Delete `components/landing/Awards.tsx` (unverified awards; not rendered).
 3. Fill the About page TODO (entity, address, team) so this page can add a "Who you will work with" section.
 4. Carried: "fixed-price scoping" decision; homepage "Independent-style" wording; nav "50-point" vs tool "60 checks".
-5. Next inner pages under Our Difference: Our Expertise (`/service/blockchain-expertise`), Technology Advantage (`/service/blockchain-technology-stack`).
+5. Next inner pages under Our Difference: Our Expertise (`/services/blockchain-expertise`), Technology Advantage (`/services/blockchain-technology-stack`).

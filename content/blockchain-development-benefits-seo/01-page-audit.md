@@ -1,7 +1,7 @@
 # 01 — Page Audit
 
 **Date:** 7 December 2026
-**Target:** new URL `/service/blockchain-development-benefits`, inner page of the "Why ClickMasters › Quality & Outcomes" pillar (`/service/blockchain-quality-outcomes`).
+**Target:** new URL `/services/blockchain-development-benefits`, inner page of the "Why ClickMasters › Quality & Outcomes" pillar (`/services/blockchain-quality-outcomes`).
 
 ## 1. Before
 

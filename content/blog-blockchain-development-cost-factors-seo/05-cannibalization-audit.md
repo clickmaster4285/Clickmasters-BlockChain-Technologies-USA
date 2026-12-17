@@ -14,7 +14,7 @@
 | `/calculators/blockchain-development-cost-estimator` | Interactive estimate | Linked in the checklist and closing CTA |
 | `/calculators/blockchain-gas-calculator`, `/listicles/how-to-calculate-blockchain-gas-costs` | Gas | Linked from the gas row of the running-cost section |
 | `/howto/how-to-choose-blockchain-development-company` | Vendor selection | Linked from the checklist (compare quotes) |
-| `/process`, `/process/blockchain-architecture-design`, `/process/smart-contract-audit-process`, `/service/blockchain-qa-testing-strategy` | Phases, architecture, audit, testing | Linked where the cost-cutting tactics mention each |
+| `/process`, `/process/blockchain-architecture-design`, `/process/smart-contract-audit-process`, `/services/blockchain-qa-testing-strategy` | Phases, architecture, audit, testing | Linked where the cost-cutting tactics mention each |
 | Six service pages (user anchors) | Commercial targets | See file 09 §3 |
 | Three blogs | Cluster | Cross-linked in Related; "how to choose the right blockchain" linked from the chain factor |
 

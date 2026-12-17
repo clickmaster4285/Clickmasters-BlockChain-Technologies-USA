@@ -7,7 +7,7 @@
 | SEO title | Blockchain Engineering Services, End to End \| Clickmasters | 58 chars; `meta.title` in `registration.json` is the 43-char version without the suffix (the startups entry follows the same pattern). Add to `config/title-overrides-2026.ts` if the site requires overrides for content pages |
 | Meta description | Blockchain engineering services from architecture to operations: smart contracts, custom chains, apps, enterprise networks and integrations. | 140 chars; add to `config/description-overrides.ts` if used for content pages |
 | H1 | Blockchain Engineering Services: From Architecture to Production | 64 chars; primary keyword first |
-| URL | /service/blockchain-engineering | New; matches nav `href` in the working tree |
+| URL | /services/blockchain-engineering | New; matches nav `href` in the working tree |
 | OG image | /images/blockchain-engineering/og-blockchain-engineering.webp | 1200×630 WebP |
 | Breadcrumb | Home › Services › Blockchain Engineering | From `registration.json` breadcrumb + navLabel |
 | Navigation | "What We Do › Blockchain Engineering" group heading → this URL | Already in uncommitted `nav-config.ts` |
@@ -40,28 +40,28 @@ See `10-images.md`: hero, eight section diagrams and the OG image.
 
 | # | Destination | Anchor | Section |
 |---|---|---|---|
-| 1 | /service/blockchain-development-services | Blockchain development services | Terms table; router; track H3 (×2) |
-| 2 | /service/cosmos-sdk-appchain-development | Custom blockchain development with Cosmos SDK; Cosmos SDK appchain development | Terms; router; track H3 |
+| 1 | /services/blockchain-development-services | Blockchain development services | Terms table; router; track H3 (×2) |
+| 2 | /services/cosmos-sdk-appchain-development | Custom blockchain development with Cosmos SDK; Cosmos SDK appchain development | Terms; router; track H3 |
 | 3 | /hire | Hire blockchain developers | Terms table; ways to work |
-| 4 | /service/web3-mobile-app-development | Web3 mobile app development | Router; track H3; layers |
-| 5 | /service/smart-contract-development | Smart contract development services | Router; track H3; layers |
+| 4 | /services/web3-mobile-app-development | Web3 mobile app development | Router; track H3; layers |
+| 5 | /services/smart-contract-development | Smart contract development services | Router; track H3; layers |
 | 6 | /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Router; track H3 |
 | 7 | /process/blockchain-oracle-integration | Blockchain oracle integration | Router; track H3; layers |
-| 8 | /service/blockchain-consulting | blockchain consulting | Router note; FAQ 5 |
-| 9 | /service/blockchain-vs-traditional-database | when to use blockchain over a database | Router note |
-| 10 | /service/dapp-development | dApp development | App track H3 |
+| 8 | /services/blockchain-consulting | blockchain consulting | Router note; FAQ 5 |
+| 9 | /services/blockchain-vs-traditional-database | when to use blockchain over a database | Router note |
+| 10 | /services/dapp-development | dApp development | App track H3 |
 | 11 | /technologies | Blockchain platforms compared; blockchain platforms hub | Layers; platform |
 | 12 | /process/blockchain-architecture-design | Blockchain architecture design; architecture design | Layers; on/off-chain H3; lifecycle; related |
 | 13 | /process/smart-contract-audit-process | Smart contract audit process | Layers; security |
 | 14 | /process/crypto-wallet-key-management | crypto wallet key management | Keys H3 |
 | 15 | /comparison/ethereum-vs-hyperledger-fabric-enterprise | Ethereum vs Hyperledger Fabric comparison | Platform |
 | 16 | /process | blockchain development process | Lifecycle; related |
-| 17 | /service/blockchain-qa-testing-strategy | blockchain QA and testing services | Lifecycle; related |
-| 18 | /service/blockchain-disaster-recovery-planning | blockchain disaster recovery planning | Operations |
+| 17 | /services/blockchain-qa-testing-strategy | blockchain QA and testing services | Lifecycle; related |
+| 18 | /services/blockchain-disaster-recovery-planning | blockchain disaster recovery planning | Operations |
 | 19 | /cost/blockchain-development-cost | blockchain development cost guide | Costs |
 | 20 | /cost/smart-contract-development-cost | smart contract development cost guide | Costs |
 | 21 | /cost/enterprise-blockchain-cost | enterprise blockchain cost guide | Costs |
-| 22 | /service/blockchain-development-startups | blockchain development for startups | Ways to work |
+| 22 | /services/blockchain-development-startups | blockchain development for startups | Ways to work |
 | 23 | /listicles/top-smart-contract-auditors | smart contract auditors | Not the right fit |
 | 24 | /process/cross-chain-bridge-architecture | Cross-chain bridge architecture | Related |
 | 25 | /process/blockchain-consensus-mechanisms | Blockchain consensus mechanisms | Related |
@@ -69,19 +69,19 @@ See `10-images.md`: hero, eight section diagrams and the OG image.
 | 27 | /case-studies | Illustrative blockchain case studies | Related (labeled illustrative) |
 | 28 | /contact | Book a Free Strategy Call; Request an architecture review | Hero, CTA |
 
-All six child pages are linked at least three times. Not linked: `/service/complete-blockchain-services-overview` (legacy overview, file 05), the two sibling pillars (not live yet).
+All six child pages are linked at least three times. Not linked: `/services/complete-blockchain-services-overview` (legacy overview, file 05), the two sibling pillars (not live yet).
 
 ## 6. Inbound links to add (not edited in this task)
 
 | Source page | Anchor |
 |---|---|
 | Each of the six child pages (Related section or intro) | blockchain engineering services (all tracks) |
-| /service/blockchain-development-services ("Ways to work" or intro) | blockchain engineering, end to end |
+| /services/blockchain-development-services ("Ways to work" or intro) | blockchain engineering, end to end |
 | /process (intro) | blockchain engineering lifecycle |
 | /process/blockchain-architecture-design (layers section) | the six blockchain engineering tracks |
 | /technologies (how to choose) | blockchain engineering services |
-| /service (index) and /service/complete-blockchain-services-overview | Blockchain Engineering (pillar card) |
-| Sibling pillars /service/web3-digital-assets and /service/blockchain-advisory-security, once live | blockchain engineering; and add reciprocal links from this page's Related section |
+| /services (index) and /services/complete-blockchain-services-overview | Blockchain Engineering (pillar card) |
+| Sibling pillars /services/web3-digital-assets and /services/blockchain-advisory-security, once live | blockchain engineering; and add reciprocal links from this page's Related section |
 
 ## 7. Schema
 

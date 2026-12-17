@@ -193,7 +193,7 @@ export function Hero() {
               </span>
             </Link>
             <Link
-              href="/service"
+              href="/services"
               className="group inline-flex h-12 items-center gap-2 rounded-full border border-white/[0.15] px-6 text-sm font-semibold text-slate-200 outline-none transition-colors hover:border-white/[0.3] hover:text-white focus-visible:ring-2 focus-visible:ring-amber-light"
             >
               View Our Services

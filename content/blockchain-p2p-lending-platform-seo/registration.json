@@ -2,7 +2,7 @@
   "key": "blockchain-p2p-lending-platform",
   "source": "blockchain-p2p-lending-platform-seo/11-page-content.md",
   "h1": "Blockchain P2P Lending Platform Development: Matching, Loan Notes, Servicing and Collections",
-  "path": "/service/blockchain-p2p-lending-platform",
+  "path": "/services/blockchain-p2p-lending-platform",
   "navLabel": "P2P Lending Platform Development",
   "kicker": "Industry Solutions",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

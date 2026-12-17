@@ -1,4 +1,4 @@
-# 01 Page audit: /service/blockchain-nonprofit-grant-management
+# 01 Page audit: /services/blockchain-nonprofit-grant-management
 
 Read in full from content/blockchain-nonprofit-grant-management-seo/11-page-content.md (4,544 words) on 16 Dec 2026.
 - SEO title "Blockchain Grant Management for Nonprofits | Clickmasters"; H1 "Blockchain for Nonprofit Grant Management: Tranches, Restricted Funds and Audit Trails"; primary keyword "blockchain grant management".

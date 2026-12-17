@@ -1,6 +1,6 @@
 # Blockchain Development Company, Augusta (city service page): SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-company-augusta (URL unchanged; the existing `/faqs/blockchain-development-company-augusta` 301 is kept)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-company-augusta (URL unchanged; the existing `/faqs/blockchain-development-company-augusta` 301 is kept)
 **Prepared:** 10 December 2026
 **Status:** cannibalization decision (no `/locations`, `/industries` or `/hire` twin; keep as the Augusta, Georgia city page, no new redirect), then the full package. Tenth city page and first in Georgia; follows the City page pattern in `content/blockchain-development-company-fort-collins-seo/10-quality-review.md` §8 plus rules 11–33 from the later packages (three more in this package's `10-quality-review.md` §8). Registered (`scripts/content-pages/pages.mjs`, `data/content-pages/index.ts`, title and description overrides) and built (13 sections, 10 FAQs), replacing the legacy `data/services.ts` entry at the same URL (that file is untouched). `seo-validate --static` (798/0/0), `check-titles` and `tsc` pass. **Render-checked** on a dev server started on port 3110 and stopped afterwards. Not committed or deployed.
 

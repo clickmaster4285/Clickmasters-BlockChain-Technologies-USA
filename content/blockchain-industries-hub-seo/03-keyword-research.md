@@ -32,4 +32,4 @@ Each child's "blockchain development for <industry>" keyword. The six core indus
 |---|---|
 | how blockchain is transforming industries | `/blogs/how-blockchain-is-transforming-industries` (linked twice) |
 | blockchain solutions (by use case) | `/solution` |
-| blockchain development for businesses / by business type | `/service/blockchain-development-for-businesses` |
+| blockchain development for businesses / by business type | `/services/blockchain-development-for-businesses` |

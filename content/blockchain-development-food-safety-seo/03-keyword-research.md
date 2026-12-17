@@ -2,7 +2,7 @@
 
 **No volumes or difficulty:** no keyword tool was authorized (Ubersuggest needs authorization in claude.ai connector settings). Priorities are editorial estimates from SERP make-up (file 02), the URL slug, the legacy title and the site's ownership maps:
 
-- Supply chain hub package: "FSMA 204 blockchain / FSMA 204 traceability technology" is supporting there, "deeper owner: `/service/blockchain-development-food-safety`" (`content/blockchain-development-supply-chain-seo/03-keyword-research.md` ~31; its 05 ~29 "FSMA 204 blockchain (food-company depth)").
+- Supply chain hub package: "FSMA 204 blockchain / FSMA 204 traceability technology" is supporting there, "deeper owner: `/services/blockchain-development-food-safety`" (`content/blockchain-development-supply-chain-seo/03-keyword-research.md` ~31; its 05 ~29 "FSMA 204 blockchain (food-company depth)").
 - Agriculture hub package: farm-level FSMA 204 is owned there; "FSMA 204 for food brands" → this URL (its 05 ~25–27); "FSMA 204 blockchain" head term → supply chain and this URL (its 03 ~57). The same file lists "farm traceability blockchain / food traceability blockchain" as an agriculture High term (~20): conflict, resolved below.
 - Supply chain service and agriculture service (lightweight) packages: "FSMA 204 blockchain; food traceability blockchain (food-company depth)" → this URL.
 - Pharmaceutical package: "food traceability blockchain; FSMA 204 records" → this URL.
@@ -43,7 +43,7 @@ No GSC keyword file exists for this URL in `content/gsc-keywords/`.
 | blockchain development for retail; retail blockchain; product authentication; product passports | `/industries/blockchain-development-retail` (hub; linked 3×) |
 | transport cold chain | `/industries/blockchain-development-logistics` |
 | coffee traceability case study | `/case-studies/case-study-supply-chain-transparency-coffee` (not linked) |
-| pharmaceutical blockchain; DSCSA depth | `/service/blockchain-development-pharmaceutical` |
+| pharmaceutical blockchain; DSCSA depth | `/services/blockchain-development-pharmaceutical` |
 | enterprise blockchain cost | `/cost/enterprise-blockchain-cost` |
 
 ## Question set (PAA-style, inferred)

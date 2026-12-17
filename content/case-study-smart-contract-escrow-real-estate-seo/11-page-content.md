@@ -106,7 +106,7 @@ Modeled figures for this illustrative scenario. The prior-year figures cover 12 
 
 ## Related Pages
 
-- [Smart contract development](/service/smart-contract-development): how we design and build contracts like this one.
+- [Smart contract development](/services/smart-contract-development): how we design and build contracts like this one.
 - [Blockchain for PropTech](/industries/blockchain-development-proptech): where blockchain fits in property technology.
 - [Blockchain for real estate](/industries/blockchain-development-real-estate)
 - [Smart contract audit process](/process/smart-contract-audit-process): how contracts are reviewed before launch.
@@ -144,4 +144,4 @@ $92,000, covering the smart contract, the multi-party confirmation interface, wa
 
 Running closings, escrow or title work and want fewer handoffs? Tell us your transaction flow and the parties involved, and we will show you which conditions can move on-chain.
 
-**[Book a Free Strategy Call](/contact)** · [Explore smart contract development](/service/smart-contract-development)
+**[Book a Free Strategy Call](/contact)** · [Explore smart contract development](/services/smart-contract-development)

@@ -15,7 +15,7 @@
 
 ## Internal links
 
-/contact (×2), /service/nft-development-company (×2), /industries/blockchain-development-retail, /industries/blockchain-development-supply-chain, /case-studies/case-study-manufacturing-supply-chain-blockchain, /case-studies/case-study-nft-loyalty-program-retail, /case-studies/case-study-nft-ticketing-music-festival, /example-engagements, /case-studies. All returned 200 on localhost, 4 December 2026.
+/contact (×2), /services/nft-development-company (×2), /industries/blockchain-development-retail, /industries/blockchain-development-supply-chain, /case-studies/case-study-manufacturing-supply-chain-blockchain, /case-studies/case-study-nft-loyalty-program-retail, /case-studies/case-study-nft-ticketing-music-festival, /example-engagements, /case-studies. All returned 200 on localhost, 4 December 2026.
 
 External: Global Finance (OECD–EUIPO), EIP-721, Glossy, European Commission.
 

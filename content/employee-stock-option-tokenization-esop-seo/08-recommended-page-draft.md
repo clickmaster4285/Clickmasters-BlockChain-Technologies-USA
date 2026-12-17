@@ -9,7 +9,7 @@
 | SEO title | ESOP Tokenization: On-Chain Options, Vesting \| Clickmasters (59 chars, passes the 561px check) |
 | Meta description | ESOP tokenization for US companies: on-chain stock ledgers, option and RSU records, vesting and token grants, built around Rule 701, 409A and 83(b). (148 chars) |
 | H1 | Employee Stock Option Tokenization: On-Chain Equity Records, Vesting and Token Grants (85 chars) |
-| URL | /service/employee-stock-option-tokenization-esop (unchanged) |
+| URL | /services/employee-stock-option-tokenization-esop (unchanged) |
 | Breadcrumb | Home › Services › ESOP Tokenization |
 | Kicker | Asset Tokenization |
 | OG image | /images/employee-stock-option-tokenization-esop/og-employee-stock-option-tokenization-esop.webp |
@@ -204,7 +204,7 @@ contract TokenGrantVesting is AccessControl {
 }
 ```
 
-A production version also needs a way to change the beneficiary wallet when an employee loses keys, tax withholding at release, a pause, and events your payroll system reads to report each release as wages. The admin role should sit with a multisig, not one person. The sketch compiles with Solidity 0.8.28 and OpenZeppelin Contracts 5.4.0; it is illustrative, not tested or audited. For the attacks production vesting contracts face, see [token vesting attack vectors](/service/defi-vesting-attack-vectors).
+A production version also needs a way to change the beneficiary wallet when an employee loses keys, tax withholding at release, a pause, and events your payroll system reads to report each release as wages. The admin role should sit with a multisig, not one person. The sketch compiles with Solidity 0.8.28 and OpenZeppelin Contracts 5.4.0; it is illustrative, not tested or audited. For the attacks production vesting contracts face, see [token vesting attack vectors](/services/defi-vesting-attack-vectors).
 
 ## Transfer Restrictions and Secondary Sales
 
@@ -213,7 +213,7 @@ Employees often ask whether a token means they can sell. Usually not yet. Shares
 - **Default deny:** transfers are blocked unless a rule allows them: a company-approved tender offer, a sale under a named exemption, a transfer to a trust or family member the plan permits.
 - **Holding periods:** computed from the acquisition date recorded at exercise, so a Rule 144 resale cannot be approved early.
 - **Right of first refusal:** a proposed sale opens a window for the company (and, if the bylaws say so, other holders) before the buyer is recorded.
-- **Approved buyers only:** where a sale is allowed, the buyer's identity and eligibility checks run before the transfer, as on our [crypto exchange KYC and AML](/service/crypto-exchange-kyc-aml) page.
+- **Approved buyers only:** where a sale is allowed, the buyer's identity and eligibility checks run before the transfer, as on our [crypto exchange KYC and AML](/services/crypto-exchange-kyc-aml) page.
 
 Where a company wants regular liquidity for employees, the usual route is a company-run tender offer or a sale through a regulated platform, and the ledger records the result. Building an open market for private company shares is a broker-dealer and trading-venue question for counsel, not a feature to switch on.
 
@@ -256,7 +256,7 @@ How an engagement runs:
 3. **Build and integration:** contracts, portal, payroll and cap table connections, and daily reconciliation.
 4. **Migration and testing:** the existing cap table loaded and reconciled share by share; tests for terminations, accelerations, lost wallets, blocked transfers and a full exercise.
 5. **Launch:** contracts are independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** new grants, plan amendments and financing rounds go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new grants, plan amendments and financing rounds go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the contracts and admin keys, and the equity data throughout.
 
@@ -266,13 +266,13 @@ Our [asset tokenization cost guide](/cost/asset-tokenization-cost) lists develop
 
 ## Related
 
-- [Asset tokenization platform](/service/asset-tokenization-platform) for tokenized funds, real estate and other investor-facing securities.
+- [Asset tokenization platform](/services/asset-tokenization-platform) for tokenized funds, real estate and other investor-facing securities.
 - [Asset tokenization legal structure](/process/asset-tokenization-legal-structure) for how offerings and SPVs are set up.
 - [Asset tokenization cost](/cost/asset-tokenization-cost) for the full price ranges.
 - [How to launch a token](/howto/how-to-launch-a-token) for tokenomics and vesting for team and investor allocations at launch.
-- [Token vesting attack vectors](/service/defi-vesting-attack-vectors) for the security patterns vesting contracts need.
+- [Token vesting attack vectors](/services/defi-vesting-attack-vectors) for the security patterns vesting contracts need.
 - [Blockchain for HR](/industries/blockchain-development-hr) for stablecoin pay and verified work records.
-- [Blockchain development for startups](/service/blockchain-development-startups) for the wider build, from MVP to launch.
+- [Blockchain development for startups](/services/blockchain-development-startups) for the wider build, from MVP to launch.
 
 ## FAQ
 

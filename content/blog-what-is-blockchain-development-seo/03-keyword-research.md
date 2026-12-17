@@ -49,10 +49,10 @@
 
 | Phrase | Owner |
 |---|---|
-| blockchain development services / company | /service/blockchain-development-services |
-| custom blockchain development | /service/cosmos-sdk-appchain-development |
-| blockchain application development / blockchain app development | /service/web3-mobile-app-development |
-| smart contract development (services) | /service/smart-contract-development |
+| blockchain development services / company | /services/blockchain-development-services |
+| custom blockchain development | /services/cosmos-sdk-appchain-development |
+| blockchain application development / blockchain app development | /services/web3-mobile-app-development |
+| smart contract development (services) | /services/smart-contract-development |
 | enterprise blockchain solutions | /services/enterprise-blockchain-solutions |
 | blockchain integration services | /process/blockchain-oracle-integration |
 | what is blockchain | /technologies/what-is-blockchain |

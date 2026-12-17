@@ -8,11 +8,11 @@ The engineers who decide which key a user's Face ID should release, and build th
 
 | Neighbour | It owns | This page |
 |---|---|---|
-| `/service/crypto-wallet-development` (hub) | Custody models, MPC, smart accounts in general, multi-chain wallets | Passkey and device-biometric depth; links up 3× |
-| `/service/web3-mobile-app-development` | Mobile app delivery, embedded wallets in general, WalletConnect, app stores | The authentication layer only; links 3× |
-| `/service/hardware-wallet-integration` | External signing devices | Linked as the alternative for users who hold devices |
-| `/service/social-recovery-wallet` (legacy) | Guardian contracts | One recovery bullet with a link |
-| `/service/crypto-wallet-push-notifications` (legacy) | Alerts infrastructure | One bullet with a link |
+| `/services/crypto-wallet-development` (hub) | Custody models, MPC, smart accounts in general, multi-chain wallets | Passkey and device-biometric depth; links up 3× |
+| `/services/web3-mobile-app-development` | Mobile app delivery, embedded wallets in general, WalletConnect, app stores | The authentication layer only; links 3× |
+| `/services/hardware-wallet-integration` | External signing devices | Linked as the alternative for users who hold devices |
+| `/services/social-recovery-wallet` (legacy) | Guardian contracts | One recovery bullet with a link |
+| `/services/crypto-wallet-push-notifications` (legacy) | Alerts infrastructure | One bullet with a link |
 | `/partners/blockchain-partner-magic-privy` | Partnership | Embedded H2 states what each provider's passkey feature does |
 
 ## Outline

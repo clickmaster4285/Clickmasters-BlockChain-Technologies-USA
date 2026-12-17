@@ -4,8 +4,8 @@
 
 | Page | Primary | Relationship |
 |---|---|---|
-| /service/clickmasters-difference (pillar) | blockchain development partner | Parent. Linked from this page with "what to expect from a blockchain development partner" and in Related; the pillar now links here with "Why choose ClickMasters" |
-| /service/why-choose-clickmasters | why choose ClickMasters | This page |
+| /services/clickmasters-difference (pillar) | blockchain development partner | Parent. Linked from this page with "what to expect from a blockchain development partner" and in Related; the pillar now links here with "Why choose ClickMasters" |
+| /services/why-choose-clickmasters | why choose ClickMasters | This page |
 | / (homepage) | blockchain development company | Homepage section `#why-choose-us` remains as a summary |
 
 ## 2. Overlap checked
@@ -13,14 +13,14 @@
 | Page | Overlap | Resolution |
 |---|---|---|
 | Pillar | Delivery points, evidence checklist | Pillar = how to judge any partner; this page = why us, with checks. The pillar's evidence list is linked, not repeated |
-| /service/blockchain-engineering | "Ways to work", "Not the right fit", vendor comparison table | Ways to work and fit list reused (site policy). This page compares against **alternatives** (freelancers, outsourcers, audit firms, in-house), not against "a typical vendor", so the tables differ |
+| /services/blockchain-engineering | "Ways to work", "Not the right fit", vendor comparison table | Ways to work and fit list reused (site policy). This page compares against **alternatives** (freelancers, outsourcers, audit firms, in-house), not against "a typical vendor", so the tables differ |
 | /hire | Engineers | Linked once as an alternative |
 | /listicles/top-smart-contract-auditors | Audit firms | Linked for "audit of code someone else wrote" |
 
 ## 3. Nav and pillar changes made
 
-- `nav-config.ts`: "Why Choose ClickMasters" href `/#why-choose-us` → `/service/why-choose-clickmasters`. Section overview link ("Why teams choose us" → `/#why-choose-us`) unchanged.
-- Pillar table: `[Why teams choose us](/#why-choose-us)` → `[Why choose ClickMasters](/service/why-choose-clickmasters)` (files 08 and 11, rebuilt).
+- `nav-config.ts`: "Why Choose ClickMasters" href `/#why-choose-us` → `/services/why-choose-clickmasters`. Section overview link ("Why teams choose us" → `/#why-choose-us`) unchanged.
+- Pillar table: `[Why teams choose us](/#why-choose-us)` → `[Why choose ClickMasters](/services/why-choose-clickmasters)` (files 08 and 11, rebuilt).
 - PillarLinks now renders "Why ClickMasters · Our Difference" on this page (checked).
 
 ## 4. Prices

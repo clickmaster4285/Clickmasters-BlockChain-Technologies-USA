@@ -269,7 +269,7 @@ What the contract can check is narrow but valuable:
 - total claims do not exceed the funded amount;
 - the right roles proposed and approved.
 
-What it cannot check is whether the loan data behind those figures was accurate. That depends on the validation pipeline, the people who approve it and the governance in the deal documents. Our [multi-tranche tokenization architecture](/service/asset-tokenization-multi-tranche-architecture) describes the proposal, approval and claim side of this design. If inputs reach a contract through a signed feed instead, the same limit applies: an [oracle integration](/process/blockchain-oracle-integration) moves trust in a data source onto the chain; it does not create it.
+What it cannot check is whether the loan data behind those figures was accurate. That depends on the validation pipeline, the people who approve it and the governance in the deal documents. Our [multi-tranche tokenization architecture](/services/asset-tokenization-multi-tranche-architecture) describes the proposal, approval and claim side of this design. If inputs reach a contract through a signed feed instead, the same limit applies: an [oracle integration](/process/blockchain-oracle-integration) moves trust in a data source onto the chain; it does not create it.
 
 ## Loan Tape Validation Test Matrix
 
@@ -364,7 +364,7 @@ The approved, versioned data package goes to the off-chain waterfall model. The 
 
 A tokenized private credit structure needs three working layers: servicing data that has been validated and reconciled, a calculation that can be reproduced from an approved package, and on-chain distribution that pays only the approved figures. Most attention goes to the last layer. Most payment errors start in the first.
 
-We design and build the systems that connect these layers: ingestion and validation pipelines, exception and approval workflows, versioned data packages and the contracts that pay against them. See how this fits our [tokenized private-credit waterfall architecture](/service/asset-tokenization-multi-tranche-architecture), or the wider [asset tokenization platform](/service/asset-tokenization-platform) for onboarding, registers and investor dashboards. If you are reviewing a platform someone else built, our [blockchain technical due diligence checklist](/tools/blockchain-technical-due-diligence) and [smart contract security checklist](/tools/smart-contract-security-checklist) cover the code and controls side.
+We design and build the systems that connect these layers: ingestion and validation pipelines, exception and approval workflows, versioned data packages and the contracts that pay against them. See how this fits our [tokenized private-credit waterfall architecture](/services/asset-tokenization-multi-tranche-architecture), or the wider [asset tokenization platform](/services/asset-tokenization-platform) for onboarding, registers and investor dashboards. If you are reviewing a platform someone else built, our [blockchain technical due diligence checklist](/tools/blockchain-technical-due-diligence) and [smart contract security checklist](/tools/smart-contract-security-checklist) cover the code and controls side.
 
 ## Sources
 

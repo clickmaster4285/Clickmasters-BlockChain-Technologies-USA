@@ -58,19 +58,19 @@ Hero plus 7 section diagrams and an OG image in `public/images/blockchain-develo
 | Destination | Section |
 |---|---|
 | /contact | Hero, CTA |
-| /service/blockchain-development-services | Phase table, timeline, related |
-| /service/blockchain-consulting | Phase 1, related |
+| /services/blockchain-development-services | Phase table, timeline, related |
+| /services/blockchain-consulting | Phase 1, related |
 | /howto/how-to-write-blockchain-business-case | Phase 1 |
 | /process/blockchain-architecture-design | Phase 2, cost |
 | /process/crypto-wallet-key-management | Phase 2, project type |
 | /process/blockchain-consensus-mechanisms | Phase 2, project type |
 | /process/blockchain-oracle-integration | Phase 2, project type |
 | /process/cross-chain-bridge-architecture | Phase 2, project type |
-| /service/blockchain-qa-testing-strategy | Phase 4, cost, related |
-| /service/smart-contract-development | Phase 4 |
+| /services/blockchain-qa-testing-strategy | Phase 4, cost, related |
+| /services/smart-contract-development | Phase 4 |
 | /process/smart-contract-audit-process | Phase 5, CTA |
 | /resources/smart-contract-audit-preparation | Phase 5 |
-| /service/smart-contract-upgrade-patterns | Phase 6 |
+| /services/smart-contract-upgrade-patterns | Phase 6 |
 | /process/defi-protocol-security | Security, project type |
 | /cost/blockchain-development-cost | Cost |
 | /calculators | Cost |
@@ -80,7 +80,7 @@ Hero plus 7 section diagrams and an OG image in `public/images/blockchain-develo
 | /process/dao-governance-design | Project type |
 | /process/nft-royalty-mechanics | Project type |
 | /howto/how-to-choose-blockchain-development-company | What to send |
-| /service/blockchain-development-startups | Related |
+| /services/blockchain-development-startups | Related |
 | /hire/hire-smart-contract-auditor | Related |
 | /howto/how-to-write-blockchain-technical-specification | Related |
 
@@ -90,9 +90,9 @@ Hero plus 7 section diagrams and an OG image in `public/images/blockchain-develo
 
 | From | Anchor |
 |---|---|
-| /service/blockchain-development-services ("For more detail … visit our process") | Change anchor "our process" → "blockchain development process" |
+| /services/blockchain-development-services ("For more detail … visit our process") | Change anchor "our process" → "blockchain development process" |
 | Homepage Process section | Keep "See our full development process"; consider "six phases" copy |
-| /service/blockchain-development-startups (step-by-step section) | blockchain development process |
+| /services/blockchain-development-startups (step-by-step section) | blockchain development process |
 | /cost/blockchain-development-cost | cost of each development phase |
 | /howto/how-to-build-web3-app | blockchain development process |
 

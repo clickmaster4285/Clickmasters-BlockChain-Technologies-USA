@@ -4,15 +4,15 @@
 
 | Item | Value | Check |
 |---|---|---|
-| URL | /service/healthcare-data-exchange-blockchain | Unchanged; HTTP 200; no redirect added |
+| URL | /services/healthcare-data-exchange-blockchain | Unchanged; HTTP 200; no redirect added |
 | Title | Healthcare Data Exchange Blockchain Solutions \| Clickmasters | 60 chars, 560px (limit 561px); `npm run check:titles` does not flag it |
 | Meta description | Healthcare data exchange blockchain development: consent registries, record locators and tamper-evident audit logs beside FHIR and TEFCA. No PHI on-chain. | 154 chars (validator limit 155) |
 | H1 | Healthcare Data Exchange Blockchain Development | One H1 |
-| Canonical | https://clickmastersblockchaintechnologies.com/service/healthcare-data-exchange-blockchain | Self |
+| Canonical | https://clickmastersblockchaintechnologies.com/services/healthcare-data-exchange-blockchain | Self |
 | Robots | index, follow | In sitemap (content-page registry) |
 | OG image | /images/healthcare-data-exchange-blockchain/og-healthcare-data-exchange-blockchain.webp | 1200×630 |
 | Breadcrumb | Home › Services › Healthcare Data Exchange Blockchain | BreadcrumbList rendered |
-| Listing card (`/service`, related cards) | Title "Healthcare Data Exchange Blockchain Development"; new excerpt | Updated in `data/services.ts` |
+| Listing card (`/services`, related cards) | Title "Healthcare Data Exchange Blockchain Development"; new excerpt | Updated in `data/services.ts` |
 
 Brief suggestions not adopted: title "Healthcare Blockchain Development for Data Exchange | Clickmasters" (624px, truncates; leads with the pillar's head term); 181-character description (over limit).
 
@@ -66,23 +66,23 @@ Organization, WebSite, Service, BreadcrumbList, FAQPage (11 questions, all visib
 |---|---|---|---|---|
 | /industries/blockchain-development-healthcare | Blockchain development for healthcare | Related | Existing | Parent pillar |
 | /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related | Existing | Broader service |
-| /service/hyperledger-fabric-network-setup | Hyperledger Fabric network setup | Related | Existing | Platform service |
+| /services/hyperledger-fabric-network-setup | Hyperledger Fabric network setup | Related | Existing | Platform service |
 | /technologies/hyperledger-development | Hyperledger development | Platforms H2, decision 3 | **New** | Fabric option |
 | /comparison/hyperledger-fabric-vs-ethereum | Hyperledger Fabric vs Ethereum | Platforms H2 | Existing | Platform choice |
-| /service/smart-contract-development | smart contract development | After the code sketch | **New** | Contracts/chaincode work |
+| /services/smart-contract-development | smart contract development | After the code sketch | **New** | Contracts/chaincode work |
 | /comparison/on-chain-vs-off-chain-storage | on-chain vs off-chain storage comparison | On-chain H2 | Existing (moved) | General data-split guide |
 | /process/enterprise-blockchain-governance | enterprise blockchain governance process | Network governance H3 | Existing | Rulebook |
 | /process/crypto-wallet-key-management | key management | Decisions list | Existing | Member keys |
 | /process/smart-contract-audit-process | smart contract audit process | LEDGER "Examine" | Existing | Security review |
-| /service/blockchain-post-launch-support | blockchain maintenance and support | LEDGER "Run" | Existing | Operations |
+| /services/blockchain-post-launch-support | blockchain maintenance and support | LEDGER "Run" | Existing | Operations |
 | /tools/blockchain-technical-due-diligence | technical due diligence review | Engagement types | Existing | Rescue work |
 | /cost/enterprise-blockchain-cost | enterprise blockchain cost guide | Process, cost FAQ | Existing | Budget |
 | /case-studies/case-study-clinical-trial-blockchain | Clinical trial data on blockchain | Related | Existing | Illustrative healthcare case |
-| /service/blockchain-medical-device-manufacturer | Blockchain for medical device manufacturers | Related | **New** | Sibling healthcare page |
-| /service/blockchain-development-pharmaceutical | pharmaceutical blockchain development | Related | **New** | Sibling healthcare page |
+| /services/blockchain-medical-device-manufacturer | Blockchain for medical device manufacturers | Related | **New** | Sibling healthcare page |
+| /services/blockchain-development-pharmaceutical | pharmaceutical blockchain development | Related | **New** | Sibling healthcare page |
 | /industries/blockchain-development-supply-chain | blockchain development for supply chain | Deployments (DSCSA) | Existing | DSCSA owner |
 | /resources/enterprise-blockchain-vendor-evaluation | Enterprise blockchain vendor evaluation | Related | Existing | Buyer questions |
-| /service/blockchain-consulting | Blockchain consulting | Related | Existing | Fit assessment |
+| /services/blockchain-consulting | Blockchain consulting | Related | Existing | Fit assessment |
 | /partners/partners-aws-blockchain, -trail-of-bits, -certora, -blockchain-legal-counsel | AWS, Trail of Bits, Certora, Cooley LLP | LEDGER table / process | Existing | Confirmed partnerships |
 
 62 unique internal hrefs on the rendered page (body + template chrome), all 200.
@@ -93,7 +93,7 @@ Organization, WebSite, Service, BreadcrumbList, FAQPage (11 questions, all visib
 |---|---|---|---|
 | /industries/blockchain-development-healthcare | healthcare data exchange blockchain | Consent use case | Existing |
 | /services/enterprise-blockchain-solutions | healthcare data exchange on blockchain | Body | Existing |
-| /service/blockchain-development-pharmaceutical, /service/blockchain-medical-device-manufacturer, /service/blockchain-data-marketplace-platform, 4 city pages | various | Body | Existing |
+| /services/blockchain-development-pharmaceutical, /services/blockchain-medical-device-manufacturer, /services/blockchain-data-marketplace-platform, 4 city pages | various | Body | Existing |
 | /case-studies/case-study-clinical-trial-blockchain | Healthcare data exchange ledgers | Related pages list | **New** |
 | /listicles/best-blockchain-platforms-enterprise | healthcare data exchange blockchain | Healthcare H3 ("for consent registries and record locators on Fabric or a permissioned EVM network") | **New** |
 | /industries (industries hub) | blockchain for healthcare data exchange | Healthcare H3 | **New** |
@@ -101,8 +101,8 @@ Organization, WebSite, Service, BreadcrumbList, FAQPage (11 questions, all visib
 
 ### Not linked, and why
 
-- `/comparison/on-chain-vs-off-chain-storage`, `/service/hyperledger-fabric-network-setup`, `/process/enterprise-blockchain-governance`, `/technologies/hyperledger-development`: legacy templates (`data/*.js`, `data/services.ts`) render plain text; no inline link possible without a template change. The automatic related-links module already scores this page as a topical neighbour.
+- `/comparison/on-chain-vs-off-chain-storage`, `/services/hyperledger-fabric-network-setup`, `/process/enterprise-blockchain-governance`, `/technologies/hyperledger-development`: legacy templates (`data/*.js`, `data/services.ts`) render plain text; no inline link possible without a template change. The automatic related-links module already scores this page as a topical neighbour.
 - `/hire/top-blockchain-use-cases-healthcare`: 404 (file 05).
 - Proposed blog articles (file 12): do not exist yet; no URLs invented.
 
-No orphan risk: the page has 11+ contextual inbound links plus related-card links and the `/service` listing.
+No orphan risk: the page has 11+ contextual inbound links plus related-card links and the `/services` listing.

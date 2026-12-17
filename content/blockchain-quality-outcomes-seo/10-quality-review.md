@@ -47,6 +47,6 @@ Others: agency QA pages 50–58; agency support pages 45–52; benefits articles
 
 ## Update 7 Dec 2026
 
-Post-Launch Support is live at `/service/blockchain-post-launch-support` (score 86). The pillar table links it with the reserved anchor. The Quality & Outcomes group is complete.
+Post-Launch Support is live at `/services/blockchain-post-launch-support` (score 86). The pillar table links it with the reserved anchor. The Quality & Outcomes group is complete.
 
 Security & Quality Standards (`/tools/smart-contract-security-checklist`) has been rebuilt as a content page (score 86), and the nav description is fixed to 60. That resolves open issue 3 above. All three children now have full packages.

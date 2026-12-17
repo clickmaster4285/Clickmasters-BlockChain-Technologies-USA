@@ -80,8 +80,8 @@ Exact-match primary keyword appears in title, meta, H1, definition, first H2 and
 | Keyword | Owner |
 |---|---|
 | DSCSA blockchain, pharmaceutical traceability | `/industries/blockchain-development-supply-chain` |
-| healthcare data exchange TEFCA blockchain (service intent) | `/service/healthcare-data-exchange-blockchain` |
-| GMP / CMC blockchain, pharma manufacturing data integrity | `/service/blockchain-development-pharmaceutical` |
-| medical device UDI blockchain | `/service/blockchain-medical-device-manufacturer` |
+| healthcare data exchange TEFCA blockchain (service intent) | `/services/healthcare-data-exchange-blockchain` |
+| GMP / CMC blockchain, pharma manufacturing data integrity | `/services/blockchain-development-pharmaceutical` |
+| medical device UDI blockchain | `/services/blockchain-medical-device-manufacturer` |
 | insurance claims blockchain, parametric insurance | `/industries/blockchain-development-insurance` |
-| health data token, healthcare tokenomics | Not targeted (no verified offering; see file 05 on `/service/healthcare-token-burn-mechanisms`) |
+| health data token, healthcare tokenomics | Not targeted (no verified offering; see file 05 on `/services/healthcare-token-burn-mechanisms`) |

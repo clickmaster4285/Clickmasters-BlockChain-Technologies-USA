@@ -1,6 +1,6 @@
 # 01 — Page Audit (legacy)
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/employee-stock-option-tokenization-esop
+**URL:** https://clickmastersblockchaintechnologies.com/services/employee-stock-option-tokenization-esop
 **Audited:** 9 December 2026
 
 ## Where the legacy page came from
@@ -12,7 +12,7 @@
 | `data/md-services.js` (slug `design_patterns_database_nft_art_esop_publishing`, line ~2135) | Same H1, intro and FAQ |
 | `config/title-overrides-2026.ts` | Existing override "ESOP Tokenization Smart Contracts \| Clickmasters" (replaced) |
 | `config/description-overrides.ts` | None (added) |
-| Inbound | `/service/asset-tokenization-platform` (pillar) links here with the anchor "ESOP tokenization" |
+| Inbound | `/services/asset-tokenization-platform` (pillar) links here with the anchor "ESOP tokenization" |
 
 Approximate length: ~230 words of prose plus ~70 lines of code.
 
@@ -30,7 +30,7 @@ Approximate length: ~230 words of prose plus ~70 lines of code.
 | 8 | FAQ says Rule 701 applies "provided the company meets size thresholds". The limits are on the amount sold in 12 months ($1M / 15% of assets / 15% of class), not on company size | Inaccurate |
 | 9 | "ESOP" used for an option plan without noting that in US law ESOP means an ERISA employee stock ownership plan (IRC 4975(e)(7)) | Ambiguity |
 | 10 | "Startup employee stock options are notoriously opaque and difficult to value" — unsourced generalisation | Unsourced |
-| 11 | `internalLinks`: `/token-vesting-lockup-contracts/` (no such page: **dead**), `/asset-tokenization-platform/` and `/industries/blockchain-development-hr/` (old-style paths without `/service/`; live equivalents exist) | Dead / legacy links |
+| 11 | `internalLinks`: `/token-vesting-lockup-contracts/` (no such page: **dead**), `/asset-tokenization-platform/` and `/industries/blockchain-development-hr/` (old-style paths without `/services/`; live equivalents exist) | Dead / legacy links |
 | 12 | Title 66 chars before the brand suffix; no meta description | On-page |
 | 13 | Schema list claims FAQPage with only one question; no images; no CTA beyond a generic button | Thin |
 

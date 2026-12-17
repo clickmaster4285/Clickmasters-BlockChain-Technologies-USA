@@ -1,6 +1,6 @@
-# /service/blockchain-insurance-claims-processing: Consolidation Package
+# /services/blockchain-insurance-claims-processing: Consolidation Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-insurance-claims-processing (legacy `slug: "blockchain-insurance-claims-processing"`, `data/services.ts` 2652–2689; single entry)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-insurance-claims-processing (legacy `slug: "blockchain-insurance-claims-processing"`, `data/services.ts` 2652–2689; single entry)
 **Prepared:** 8 December 2026
 **Status:** decision documented. **Lightweight package** (no content page, no draft). Nothing registered, no redirect added; no file outside this folder edited. The owner applies the redirect.
 
@@ -25,13 +25,13 @@
 
 | From | To | Type |
 |---|---|---|
-| `/service/blockchain-insurance-claims-processing` | `/industries/blockchain-development-insurance` | 301 |
+| `/services/blockchain-insurance-claims-processing` | `/industries/blockchain-development-insurance` | 301 |
 
 ```json
-"/service/blockchain-insurance-claims-processing": "/industries/blockchain-development-insurance"
+"/services/blockchain-insurance-claims-processing": "/industries/blockchain-development-insurance"
 ```
 
-Add to `config/content-redirects.json` → `redirects`. The target is not a key in that file (checked 8 December 2026; it appears only as a value, lines 53 and 58), so one hop via `middleware.ts`; the sitemap drops the source via `lib/sitemap.ts`. Type the leading `/` in an editor, not through Git Bash argument expansion. Delete the `data/services.ts` entry (2652–2689) so the `/service` listing and related cards stop linking to it.
+Add to `config/content-redirects.json` → `redirects`. The target is not a key in that file (checked 8 December 2026; it appears only as a value, lines 53 and 58), so one hop via `middleware.ts`; the sitemap drops the source via `lib/sitemap.ts`. Type the leading `/` in an editor, not through Git Bash argument expansion. Delete the `data/services.ts` entry (2652–2689) so the `/services` listing and related cards stop linking to it.
 
 ## How many `services.ts` entries?
 
@@ -39,21 +39,21 @@ One. `grep -c 'slug: "blockchain-insurance-claims-processing"' data/services.ts`
 
 ## Internal links to repoint
 
-Grep scope: `app`, `components`, `lib`, `config`, `data` (excluding generated `data/content-pages/*.json`), `middleware.ts`, `content/gsc-keywords`, and every `source:` markdown in `scripts/content-pages/pages.mjs`, for `/service/blockchain-insurance-claims-processing` followed by `"`, `'`, `)`, `#`, `?` or line end.
+Grep scope: `app`, `components`, `lib`, `config`, `data` (excluding generated `data/content-pages/*.json`), `middleware.ts`, `content/gsc-keywords`, and every `source:` markdown in `scripts/content-pages/pages.mjs`, for `/services/blockchain-insurance-claims-processing` followed by `"`, `'`, `)`, `#`, `?` or line end.
 
 | # | File | Line | Current (verbatim) | Replacement |
 |---|---|---|---|---|
-| 1 | `content/blockchain-development-insurance-seo/11-page-content.md` (**target page itself: remove the item**) | 83 | Full line: `Mechanism: when one carrier pays its policyholder and recovers from the at-fault party's insurer, both carriers record the demand, the agreed amount and the settlement on a shared ledger, and net settlements replace individual checks. Outcome: fewer paper checks and reconciliation items. State Farm and USAA have run this in production since 2021. The value depends on how many carriers you subrogate against join, which is why our [insurance claims processing service](/service/blockchain-insurance-claims-processing) starts with a counterparty map.` | The line is the whole subrogation paragraph, so remove only the link. Old substring: `which is why our [insurance claims processing service](/service/blockchain-insurance-claims-processing) starts with a counterparty map.` → new: `which is why a subrogation project starts with a counterparty map.` Then `node scripts/content-pages/build.mjs` |
+| 1 | `content/blockchain-development-insurance-seo/11-page-content.md` (**target page itself: remove the item**) | 83 | Full line: `Mechanism: when one carrier pays its policyholder and recovers from the at-fault party's insurer, both carriers record the demand, the agreed amount and the settlement on a shared ledger, and net settlements replace individual checks. Outcome: fewer paper checks and reconciliation items. State Farm and USAA have run this in production since 2021. The value depends on how many carriers you subrogate against join, which is why our [insurance claims processing service](/services/blockchain-insurance-claims-processing) starts with a counterparty map.` | The line is the whole subrogation paragraph, so remove only the link. Old substring: `which is why our [insurance claims processing service](/services/blockchain-insurance-claims-processing) starts with a counterparty map.` → new: `which is why a subrogation project starts with a counterparty map.` Then `node scripts/content-pages/build.mjs` |
 | 2 | `data/content-pages/blockchain-development-insurance.json` | generated | same link | Regenerated by row 1's rebuild |
-| 3 | `content/enterprise-blockchain-solutions-seo/05-new-enterprise-blockchain-content.md` | 275 | `[insurance claims processing on blockchain](/service/blockchain-insurance-claims-processing)` | `[blockchain development for insurance](/industries/blockchain-development-insurance)`. That page does not link the industry page yet. Rebuild |
+| 3 | `content/enterprise-blockchain-solutions-seo/05-new-enterprise-blockchain-content.md` | 275 | `[insurance claims processing on blockchain](/services/blockchain-insurance-claims-processing)` | `[blockchain development for insurance](/industries/blockchain-development-insurance)`. That page does not link the industry page yet. Rebuild |
 | 4 | `data/content-pages/enterprise-blockchain-solutions.json` | generated | same link | Regenerated by row 3's rebuild |
-| 5 | `data/industries.js` (insurance industry entry; the registered content page renders instead) | 2083 | Full line: `        text: "Mechanism: when one carrier pays its policyholder and recovers from the at-fault party's insurer, both carriers record the demand, the agreed amount and the settlement on a shared ledger, and net settlements replace individual checks. Outcome: fewer paper checks and reconciliation items. State Farm and USAA have run this in production since 2021. The value depends on how many carriers you subrogate against join, which is why our [insurance claims processing service](/service/blockchain-insurance-claims-processing) starts with a counterparty map."` | Same substring edit as row 1: `which is why our [insurance claims processing service](/service/blockchain-insurance-claims-processing) starts with a counterparty map.` → `which is why a subrogation project starts with a counterparty map.` |
+| 5 | `data/industries.js` (insurance industry entry; the registered content page renders instead) | 2083 | Full line: `        text: "Mechanism: when one carrier pays its policyholder and recovers from the at-fault party's insurer, both carriers record the demand, the agreed amount and the settlement on a shared ledger, and net settlements replace individual checks. Outcome: fewer paper checks and reconciliation items. State Farm and USAA have run this in production since 2021. The value depends on how many carriers you subrogate against join, which is why our [insurance claims processing service](/services/blockchain-insurance-claims-processing) starts with a counterparty map."` | Same substring edit as row 1: `which is why our [insurance claims processing service](/services/blockchain-insurance-claims-processing) starts with a counterparty map.` → `which is why a subrogation project starts with a counterparty map.` |
 | 6 | `data/services.ts` entry | 2652–2689 | the page | Delete |
-| 7 | `/service` listing, related cards | generated | — | Disappear when the entry is removed |
+| 7 | `/services` listing, related cards | generated | — | Disappear when the entry is removed |
 
 Nothing in `app`, `components`, `lib`, `middleware.ts`, `config` or `content/gsc-keywords` links this URL.
 
-**Title / description overrides:** none for `/service/blockchain-insurance-claims-processing` in `config/title-overrides-2026.ts` or `config/description-overrides.ts`. The target has both: title "Blockchain Development for Insurance \| Clickmasters" (`config/title-overrides-2026.ts` 289–290) and description "Blockchain development for insurance: parametric products, claims data exchange, subrogation and reinsurance records, mapped to state, NAIC and OFAC rules." (`config/description-overrides.ts` 201–202).
+**Title / description overrides:** none for `/services/blockchain-insurance-claims-processing` in `config/title-overrides-2026.ts` or `config/description-overrides.ts`. The target has both: title "Blockchain Development for Insurance \| Clickmasters" (`config/title-overrides-2026.ts` 289–290) and description "Blockchain development for insurance: parametric products, claims data exchange, subrogation and reinsurance records, mapped to state, NAIC and OFAC rules." (`config/description-overrides.ts` 201–202).
 
 **Old-style unrendered `internalLinks` (`"/blockchain-insurance-claims-processing/"`):** none in other `data/services.ts` entries; only the entry's own `url:` (2656). The entry's own `internalLinks` (`/industries/blockchain-development-insurance/`, `/enterprise-blockchain-solutions/`, `/smart-contract-development/`) go with it. `data/md-services.js` 5316 and 6637 hold copies of the legacy H1 (not imported; note only).
 
@@ -63,5 +63,5 @@ None required. Optional: one sentence in the subrogation H3 that the ledger reco
 
 ## Owner notes
 
-- After this, `/service/enterprise-blockchain-insurance` (`data/services.ts` 7943) is the last unaudited insurance twin; it is linked right next to this URL on the enterprise solutions page (row 3).
+- After this, `/services/enterprise-blockchain-insurance` (`data/services.ts` 7943) is the last unaudited insurance twin; it is linked right next to this URL on the enterprise solutions page (row 3).
 - Render check: not run. Nothing here changes rendered output.

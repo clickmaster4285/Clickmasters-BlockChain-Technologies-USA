@@ -248,7 +248,7 @@ What a ledger cannot do:
 - make an incorrect allocation compliant;
 - guarantee that an uploaded invoice is genuine.
 
-Payroll details, employee information, vendor bank details and confidential documents stay in your authorized systems. Only hashes and minimal metadata, such as an allocation batch ID, period, amounts per grant if the members agree to share them, and approver roles, belong on a ledger, and a permissioned ledger shared only with the funders and auditors involved is the usual choice. Personal or confidential financial data should never be published on a public blockchain. Our page on [blockchain grant management for nonprofits](/service/blockchain-nonprofit-grant-management) explains how tranche releases, restricted funds and funder reports use the same record.
+Payroll details, employee information, vendor bank details and confidential documents stay in your authorized systems. Only hashes and minimal metadata, such as an allocation batch ID, period, amounts per grant if the members agree to share them, and approver roles, belong on a ledger, and a permissioned ledger shared only with the funders and auditors involved is the usual choice. Personal or confidential financial data should never be published on a public blockchain. Our page on [blockchain grant management for nonprofits](/services/blockchain-nonprofit-grant-management) explains how tranche releases, restricted funds and funder reports use the same record.
 
 ## Design an Audit-Ready Allocation Record
 
@@ -272,7 +272,7 @@ Whether or not you use a ledger, each allocation should produce a record an audi
 | Approval timestamp | Date and time of approval |
 | Correction or reversal reference | Blank, or the ID of the entry this one corrects |
 
-Kept in your grants system, this record answers most audit questions about a shared cost in one place. If a ledger is used, only the record's hash, the evidence hashes and the approval events need to be anchored. An auditor given access to the documents can recompute the hashes and confirm that nothing changed after approval, while other network members see nothing confidential. Our [nonprofit blockchain grant tracking](/service/blockchain-nonprofit-grant-management) work builds the allocation record into the same signed history as tranches and restricted-fund releases.
+Kept in your grants system, this record answers most audit questions about a shared cost in one place. If a ledger is used, only the record's hash, the evidence hashes and the approval events need to be anchored. An auditor given access to the documents can recompute the hashes and confirm that nothing changed after approval, while other network members see nothing confidential. Our [nonprofit blockchain grant tracking](/services/blockchain-nonprofit-grant-management) work builds the allocation record into the same signed history as tranches and restricted-fund releases.
 
 ## Implementation Checklist
 
@@ -333,13 +333,13 @@ We build grant finance systems that connect to the accounting and grants softwar
 
 Related reading:
 
-- [Enterprise blockchain governance](/service/enterprise-blockchain-governance) for ledgers shared by several funders, including how members are added and removed.
+- [Enterprise blockchain governance](/services/enterprise-blockchain-governance) for ledgers shared by several funders, including how members are added and removed.
 - [Smart contract admin keys and multisig governance](/blogs/smart-contract-admin-keys-multisig-governance) for keeping approval keys separated.
 - [Blockchain for nonprofits](/comparison/blockchain-nonprofit-solutions) for an overview of donation transparency and impact reporting.
 
 ## Plan Your Grant Allocation and Audit Trail
 
-Tell us how many grants you run, which costs you share across them, which systems hold your books and grants, and what your last audit or funder review asked for. In a free strategy call, a solution architect will help you work out what to fix in the allocation process first and whether a shared audit trail would add anything for your funders. **[See how we build blockchain-based grant expense audit trails](/service/blockchain-nonprofit-grant-management)**
+Tell us how many grants you run, which costs you share across them, which systems hold your books and grants, and what your last audit or funder review asked for. In a free strategy call, a solution architect will help you work out what to fix in the allocation process first and whether a shared audit trail would add anything for your funders. **[See how we build blockchain-based grant expense audit trails](/services/blockchain-nonprofit-grant-management)**
 
 ## Sources
 

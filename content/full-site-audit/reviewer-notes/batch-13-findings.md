@@ -1,4 +1,4 @@
-# Batch 13 findings (14 /service pages, audited 15 Dec 2026)
+# Batch 13 findings (14 /services pages, audited 15 Dec 2026)
 
 Scores (total/100): west-palm-beach 70, winston-salem 74, food-safety 86, for-businesses 71, pharmaceutical 86, publishing-ebooks 84, real-estate-agents 83, development-services 70, sports 81, startups 77, disaster-recovery-planning 88, blockchain-engineering 74, blockchain-expertise 66, medical-device-manufacturer 86. Average 78.3. No web searches used; all fact checks are reviewer knowledge, and post-2025 events are marked unverified.
 
@@ -8,7 +8,7 @@ The batch splits into four groups.
 
 1. **Regulation-led vertical pages** (food safety, pharmaceutical, medical device, real estate agents, publishing, sports). These are the strongest pages in the batch. Each opens with what the law actually requires, says plainly that blockchain is not required, tabulates what goes on-chain and off-chain, and includes a "when blockchain is not the right fit" section. Statutory citations (21 CFR Part 1 Subpart S, DSCSA 360eee, 21 CFR 806/803, 17 U.S.C. 109, RESPA s.8, FTC 16 CFR 464) check out against my knowledge. The Solidity sketches are labelled illustrative and are sound designs. The weaknesses are shared (see below).
 2. **Local city pages** (West Palm Beach, Winston-Salem). They are 5,500-6,000 words and the same engine produces both: BLS/QCEW local data, a niche use case, "federal and state rules", "how to compare companies", a cost table and a FAQ. They are candid ("we have no office"). But a searcher for "blockchain development company West Palm Beach" gets a deep dive into fund commitment records, which satisfies only a small slice of local-commercial intent. They share 30-34% of 5-grams with sibling city pages. Section numbering skips "10" in the TOC.
-3. **Generic hub/overview pages** (development-services, blockchain-engineering, for-businesses, expertise). They are accurate but generic. They have little original evidence, and several overlap each other heavily. Of these, only `/service/blockchain-development-services` and `/service/blockchain-engineering` are a near-twin pair.
+3. **Generic hub/overview pages** (development-services, blockchain-engineering, for-businesses, expertise). They are accurate but generic. They have little original evidence, and several overlap each other heavily. Of these, only `/services/blockchain-development-services` and `/services/blockchain-engineering` are a near-twin pair.
 4. **Advisory depth page** (disaster-recovery-planning). The best page in the batch: a specific, sourced incident record with correct dates and a standards map.
 
 ## Critical and high-impact issues
@@ -30,8 +30,8 @@ The batch splits into four groups.
    - Why it matters: the owner-confirmed fact is 1,000+ projects company-wide, not 1,000+ blockchain projects. The for-businesses sentence also implies delivery for every named client type.
    - Fix: use the wording already on the city pages: "ClickMasters has built software since 2022 and delivered 1,000+ projects."
 3. **Unsupported engagement and experience claims.**
-   - `/service/blockchain-development-startups`: "We can discuss part-payment in equity or token warrants for some pre-seed teams" (not a corroborated engagement model); "In our experience about a third of startup enquiries end with a smaller on-chain scope" (unverifiable).
-   - `/service/blockchain-expertise`: the sector table claims "What we build" in six sectors with no evidence.
+   - `/services/blockchain-development-startups`: "We can discuss part-payment in equity or token warrants for some pre-seed teams" (not a corroborated engagement model); "In our experience about a third of startup enquiries end with a smaller on-chain scope" (unverifiable).
+   - `/services/blockchain-expertise`: the sector table claims "What we build" in six sectors with no evidence.
    - Site-wide CTA "Book a Free Strategy Call" appears on every page in this batch ("free" consultations not corroborated).
    - Fix: remove or substantiate; label any scenario as illustrative.
 4. **Unverifiable 2026 statistics and events** (unverified by me; verify against sources before keeping).
@@ -59,15 +59,15 @@ The batch splits into four groups.
 
 ## Cannibalization / merge candidates (evidence)
 
-- **`/service/blockchain-development-services` vs `/service/blockchain-engineering` (high; merge candidate, needs evidence).**
+- **`/services/blockchain-development-services` vs `/services/blockchain-engineering` (high; merge candidate, needs evidence).**
   - Both target "blockchain development/engineering services" and carry the same sections: service list, stack/layers, lifecycle, security, cost drivers and engagement models, and FAQs on the same questions.
   - Each links to the other as the "full overview". The engineering page itself says "engineering is the umbrella and development is one of six tracks". That is a semantic, not an intent, distinction.
   - Check ranking/impressions in GSC before consolidating. Consider keeping engineering as the hub and turning development-services into the "build a product" track, or the reverse.
 - **West Palm Beach vs Fort Lauderdale; Winston-Salem vs Greensboro (medium).**
   - They share 30-34% of 5-grams; each city page keeps a distinct vertical use case. They compete only if the local query is generic.
   - Differentiate the intros.
-- **`/service/blockchain-development-for-businesses` vs `/service/blockchain-development-startups` and `/industries` (medium).** A hub plus a child with an overlapping "blockchain for startups" query. The child page is far more complete.
-- **`/service/blockchain-expertise` vs `/service/clickmasters-difference`, `/service/why-choose-clickmasters`, `/service/blockchain-quality-outcomes` (medium).** Same "why trust us" intent spread across four pages.
+- **`/services/blockchain-development-for-businesses` vs `/services/blockchain-development-startups` and `/industries` (medium).** A hub plus a child with an overlapping "blockchain for startups" query. The child page is far more complete.
+- **`/services/blockchain-expertise` vs `/services/clickmasters-difference`, `/services/why-choose-clickmasters`, `/services/blockchain-quality-outcomes` (medium).** Same "why trust us" intent spread across four pages.
 - **Vertical pages (pharma, food, device, real estate agents vs `/industries/...`) (low).** Each states a boundary with its industry hub. Keep.
 
 ## Pages to improve rather than remove

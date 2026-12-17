@@ -2,7 +2,7 @@
   "key": "blockchain-data-marketplace-platform",
   "source": "blockchain-data-marketplace-platform-seo/11-page-content.md",
   "h1": "Blockchain Data Marketplace Development: Dataset Licences, Payments and Compute-to-Data",
-  "path": "/service/blockchain-data-marketplace-platform",
+  "path": "/services/blockchain-data-marketplace-platform",
   "navLabel": "Blockchain Data Marketplace",
   "kicker": "Enterprise Blockchain",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

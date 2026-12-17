@@ -7,7 +7,7 @@ Meta description: What a blockchain property record proves, what still needs a t
 URL: /blogs/blockchain-property-records
 Breadcrumb: Home › Blog › Blockchain Property Records
 Primary keyword: blockchain property records; secondary: blockchain property verification, blockchain title verification, verify property documents with blockchain, real estate document verification, property document fraud, blockchain vs title search
-Supports: /service/blockchain-development-real-estate-agents (keeps "blockchain for real estate agents"). Not targeted: "blockchain development for real estate" / deed and title on blockchain for recorders and title companies (/industries/blockchain-development-real-estate), tokenization (/service/real-estate-tokenization-platform, /howto/how-to-tokenize-real-estate), smart contract escrow (/case-studies/case-study-smart-contract-escrow-real-estate)
+Supports: /services/blockchain-development-real-estate-agents (keeps "blockchain for real estate agents"). Not targeted: "blockchain development for real estate" / deed and title on blockchain for recorders and title companies (/industries/blockchain-development-real-estate), tokenization (/services/real-estate-tokenization-platform, /howto/how-to-tokenize-real-estate), smart contract escrow (/case-studies/case-study-smart-contract-escrow-real-estate)
 Not legal advice. No fabricated statistics; every external figure is dated and sourced (file 06).
 Author: Clickmasters Blockchain Team · Published 16 December 2026
 -->
@@ -127,7 +127,7 @@ A verification layer is only useful if agents never have to think about it. In p
 - **CRM, document and listing systems.** Hashes are calculated where documents are stored; the CRM only needs a status and a link. Listing data stays in the MLS under its rules; the brokerage registers its own listing agreements and disclosures.
 - **Title and escrow providers.** They can check incoming documents through a verification page or API, if they agree to. Their systems and the county record remain authoritative.
 
-Integration scope depends on what each vendor's API and contract allow, which should be confirmed before any build begins. Our [blockchain development for real estate agents](/service/blockchain-development-real-estate-agents) service covers how we design these records around transaction platforms, e-signature tools and the rules your MLS and state set.
+Integration scope depends on what each vendor's API and contract allow, which should be confirmed before any build begins. Our [blockchain development for real estate agents](/services/blockchain-development-real-estate-agents) service covers how we design these records around transaction platforms, e-signature tools and the rules your MLS and state set.
 
 ## What a Blockchain Property Verification System Needs
 
@@ -219,13 +219,13 @@ It can be evidence that a document existed and has not changed, but it is not a 
 
 ## Related Guides and Services
 
-- [Blockchain for real estate agents and brokerages](/service/blockchain-development-real-estate-agents): earnest money records, signed wire instructions, agreement trails and commission splits
+- [Blockchain for real estate agents and brokerages](/services/blockchain-development-real-estate-agents): earnest money records, signed wire instructions, agreement trails and commission splits
 - [Blockchain development for real estate](/industries/blockchain-development-real-estate): deed and title records, tokenization and closing settlement for title companies, sponsors and recorders
 - [Smart contract escrow for real estate](/case-studies/case-study-smart-contract-escrow-real-estate): a closing workflow case study
 - [Does your business need blockchain?](/blogs/does-my-business-need-blockchain): a feasibility checklist
 
 ## Build a Verification Layer for Your Brokerage
 
-If your brokerage handles high volumes of documents across many parties, a tamper-evident record of document versions and transaction milestones can shorten disputes and strengthen file reviews, without changing who verifies ownership. We design [custom property verification systems](/service/blockchain-development-real-estate-agents) that connect to the transaction and e-signature platforms you already use.
+If your brokerage handles high volumes of documents across many parties, a tamper-evident record of document versions and transaction milestones can shorten disputes and strengthen file reviews, without changing who verifies ownership. We design [custom property verification systems](/services/blockchain-development-real-estate-agents) that connect to the transaction and e-signature platforms you already use.
 
 **[Discuss Your Project](/contact)**

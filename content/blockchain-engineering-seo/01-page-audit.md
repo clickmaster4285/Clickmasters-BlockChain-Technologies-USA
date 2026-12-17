@@ -1,17 +1,17 @@
 # 01 — Page Audit (Gap Audit: No Existing Page)
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/blockchain-engineering (new)
+**Page:** https://clickmastersblockchaintechnologies.com/services/blockchain-engineering (new)
 **Audited:** 5 December 2026, against this repository and the local dev server (port 3000).
 
 ## 1. Current state
 
 | Item | Finding | Assessment |
 |---|---|---|
-| URL `/service/blockchain-engineering` | **404** on the local server (5 Dec 2026). No entry in `data/services.ts`, no content page in `scripts/content-pages/pages.mjs` | The page does not exist |
-| Nav heading "Blockchain Engineering" | In the committed `components/landing/nav-config.ts` the group heading was **plain text**: it linked nowhere. The working tree (uncommitted, by the coordinator) adds `href: "/service/blockchain-engineering"` to the group and a `MenuGroup.href` type; `Navbar.tsx` renders the heading as a link when `href` is set | Until this page is registered, the new heading link points at a 404 |
-| Route | `app/service/[...slug]/page.tsx` `generateStaticParams` already adds content-page paths under `/service/` that have no `data/services.ts` entry ("What We Do pillar hubs") | Registering the content page is enough to serve the URL; no new route needed |
-| Section side card | "What We Do" summary: "Blockchain engineering from first smart contract to enterprise-grade networks, built security-first." `overview` links to `/service` ("View all services") | The phrase is already the site's framing for this menu; no page explains it |
-| Sitemap / internal links | No page on the site links to `/service/blockchain-engineering` | Inbound links needed (file 09 §6) |
+| URL `/services/blockchain-engineering` | **404** on the local server (5 Dec 2026). No entry in `data/services.ts`, no content page in `scripts/content-pages/pages.mjs` | The page does not exist |
+| Nav heading "Blockchain Engineering" | In the committed `components/landing/nav-config.ts` the group heading was **plain text**: it linked nowhere. The working tree (uncommitted, by the coordinator) adds `href: "/services/blockchain-engineering"` to the group and a `MenuGroup.href` type; `Navbar.tsx` renders the heading as a link when `href` is set | Until this page is registered, the new heading link points at a 404 |
+| Route | `app/service/[...slug]/page.tsx` `generateStaticParams` already adds content-page paths under `/services/` that have no `data/services.ts` entry ("What We Do pillar hubs") | Registering the content page is enough to serve the URL; no new route needed |
+| Section side card | "What We Do" summary: "Blockchain engineering from first smart contract to enterprise-grade networks, built security-first." `overview` links to `/services` ("View all services") | The phrase is already the site's framing for this menu; no page explains it |
+| Sitemap / internal links | No page on the site links to `/services/blockchain-engineering` | Inbound links needed (file 09 §6) |
 
 ## 2. What exists under the heading (child pages)
 
@@ -19,14 +19,14 @@ All six children are registered content pages with full copy (checked in `data/c
 
 | Nav label | URL | H1 (live) | Meta title | FAQs | Published prices |
 |---|---|---|---|---|---|
-| Blockchain Development | /service/blockchain-development-services | Blockchain Development Services | Blockchain Development Services for Business | 13 | None; timelines PoC 3–6 wk, MVP 2–4 mo, production 4–9 mo, enterprise 6–12+ mo |
-| Custom Blockchain Development | /service/cosmos-sdk-appchain-development | Cosmos SDK Appchain Development Services | Cosmos SDK Appchain Development Services | 17 | None; public PoS appchain usually 6+ months |
-| Blockchain App Development | /service/web3-mobile-app-development | Web3 Mobile App Development Services for iOS and Android | Web3 Mobile App Development for iOS & Android | 12 | $17K–$40K wallet integration; $60K–$140K app; wallets $47K–$165K |
-| Smart Contract Development | /service/smart-contract-development | Smart Contract Development Services for Products That Hold Real Value | Smart Contract Development Services | 13 | None; dev + test 3–8 weeks; links cost guide |
+| Blockchain Development | /services/blockchain-development-services | Blockchain Development Services | Blockchain Development Services for Business | 13 | None; timelines PoC 3–6 wk, MVP 2–4 mo, production 4–9 mo, enterprise 6–12+ mo |
+| Custom Blockchain Development | /services/cosmos-sdk-appchain-development | Cosmos SDK Appchain Development Services | Cosmos SDK Appchain Development Services | 17 | None; public PoS appchain usually 6+ months |
+| Blockchain App Development | /services/web3-mobile-app-development | Web3 Mobile App Development Services for iOS and Android | Web3 Mobile App Development for iOS & Android | 12 | $17K–$40K wallet integration; $60K–$140K app; wallets $47K–$165K |
+| Smart Contract Development | /services/smart-contract-development | Smart Contract Development Services for Products That Hold Real Value | Smart Contract Development Services | 13 | None; dev + test 3–8 weeks; links cost guide |
 | Enterprise Blockchain Development | /services/enterprise-blockchain-solutions | Enterprise Blockchain Solutions for Business Processes That Cross Company Lines | Enterprise Blockchain Solutions & Development | 14 | None; links enterprise cost guide |
 | Blockchain Integration | /process/blockchain-oracle-integration | Blockchain Oracle Integration Services for Smart Contracts That Depend on Real-World Data | Blockchain Oracle Integration Services | 14 | None; fixed quote after discovery |
 
-Adjacent pages the pillar should route to: `/process/blockchain-architecture-design` (architecture pricing $5K–$60K), `/process` (six-phase process hub with phase prices), `/service/blockchain-qa-testing-strategy` (testing sprint $12K–$35K), `/technologies` (platform hub), `/solution` (use-case hub), `/service/blockchain-consulting`, `/cost/*` guides, `/hire`.
+Adjacent pages the pillar should route to: `/process/blockchain-architecture-design` (architecture pricing $5K–$60K), `/process` (six-phase process hub with phase prices), `/services/blockchain-qa-testing-strategy` (testing sprint $12K–$35K), `/technologies` (platform hub), `/solution` (use-case hub), `/services/blockchain-consulting`, `/cost/*` guides, `/hire`.
 
 ## 3. What is missing
 
@@ -39,8 +39,8 @@ Adjacent pages the pillar should route to: `/process/blockchain-architecture-des
 
 ## 4. Overlap risks found during the audit
 
-- `/service/complete-blockchain-services-overview` (legacy `data/services.ts` entry, "An overview of our blockchain services…") is a generic all-services overview. It overlaps the `/service` index more than this pillar, but it is a third "hub-like" page; see file 05.
-- `/service/blockchain-development-services` already describes itself as "a blockchain development company that designs, builds and runs blockchain software" and carries a process and cost section. The pillar must not compete for "blockchain development services/company".
+- `/services/complete-blockchain-services-overview` (legacy `data/services.ts` entry, "An overview of our blockchain services…") is a generic all-services overview. It overlaps the `/services` index more than this pillar, but it is a third "hub-like" page; see file 05.
+- `/services/blockchain-development-services` already describes itself as "a blockchain development company that designs, builds and runs blockchain software" and carries a process and cost section. The pillar must not compete for "blockchain development services/company".
 
 ## 5. Keep / fix / build
 

@@ -99,7 +99,7 @@ Modeled figures for this illustrative scenario, 90 days after launch, compared w
 ## Related Pages
 
 - [How to build a blockchain loyalty program](/howto/how-to-build-blockchain-loyalty-program): token design step by step.
-- [NFT development company](/service/nft-development-company): how we build NFT systems.
+- [NFT development company](/services/nft-development-company): how we build NFT systems.
 - [Blockchain development for retail](/industries/blockchain-development-retail): loyalty, authentication and checkout.
 - [ERC-20 vs ERC-721 vs ERC-1155](/comparison/erc20-vs-erc721-vs-erc1155): which token standard fits.
 - [NFT ticketing for a music festival](/case-studies/case-study-nft-ticketing-music-festival): resale caps and royalties on ERC-1155.
@@ -136,4 +136,4 @@ Yes. A white-label version of this system, with the pre-built contract and POS A
 
 Paying for a points platform that customers ignore? Tell us your locations, POS system and current redemption rate, and we will tell you whether tokenized tiers would pay back for you.
 
-**[Book a Free Strategy Call](/contact)** · [Explore NFT development](/service/nft-development-company)
+**[Book a Free Strategy Call](/contact)** · [Explore NFT development](/services/nft-development-company)

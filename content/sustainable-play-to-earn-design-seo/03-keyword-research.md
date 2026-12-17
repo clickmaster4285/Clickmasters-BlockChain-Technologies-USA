@@ -27,17 +27,17 @@
 
 | Keyword | Owner |
 |---|---|
-| GameFi development company / GameFi development services | `/service/gamefi-development-company` |
+| GameFi development company / GameFi development services | `/services/gamefi-development-company` |
 | blockchain development for gaming; blockchain gaming use cases; blockchain game regulations in depth | `/industries/blockchain-development-gaming` |
 | GameFi vs traditional gaming | `/comparison/gamefi-vs-traditional-gaming` |
 | GameFi development cost | `/cost/gamefi-development-cost` |
-| GameFi smart contracts; tournament / crafting contracts | `/service/gamefi-smart-contract-suite` |
-| token burn mechanisms | `/service/token-burn-mechanisms` |
+| GameFi smart contracts; tournament / crafting contracts | `/services/gamefi-smart-contract-suite` |
+| token burn mechanisms | `/services/token-burn-mechanisms` |
 | token economics simulator | `/calculators/token-economics-simulator` |
 | GameFi tokenomics case study | `/case-studies/case-study-gamefi-tokenomics-bear-market` |
 | what is GameFi (definitions) | `/faqs/gamefi-development-faq` |
 | hire GameFi developer | `/hire/hire-gamefi-developer` |
-| NFT royalties for game assets | `/service/nft-game-asset-royalties` |
+| NFT royalties for game assets | `/services/nft-game-asset-royalties` |
 | Chainlink VRF integration | `/howto/how-to-integrate-chainlink-vrf` |
 
 "Blockchain gaming" as a head term is deliberately not used in the title, H1 or H2s.

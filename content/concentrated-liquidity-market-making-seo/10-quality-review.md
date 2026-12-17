@@ -43,6 +43,6 @@
 2. **Legal review:** the US section (dealer rule history, the September 2026 order's scope, CLARITY status, Gotbit case, CFTC settlements, "managing other people's money" questions) should be read by counsel before publication.
 3. **Partner framing:** Trail of Bits/Certora as "the kind of review we plan for", Cooley LLP as "how we work with lawyers", Chainlink/Fireblocks/Alchemy/OpenZeppelin as tools. Confirm the wording.
 4. **Re-check on publication:** v4 protocol fee activation (secondary reports say late July 2026; not stated), Aero token migration status, CLARITY Act, any final SEC rule on crypto assets (proposed 18 Aug 2026), Gamma's status (no primary source found; not stated).
-5. **Fix the `/service` listing:** `data/services.ts` has two entries for this slug (ids 4 and 7) with the legacy title and the unconditioned "4,000x" excerpt (file 05 §5.1).
+5. **Fix the `/services` listing:** `data/services.ts` has two entries for this slug (ids 4 and 7) with the legacy title and the unconditioned "4,000x" excerpt (file 05 §5.1).
 6. **Other pages (file 05 §5):** "Stablecoin pairs (no IL)" on the impermanent loss page; stale unsourced "Mid-2025" yield tables on the DeFi yield calculator; legacy text in `data/md-services.js`; duplicate `token-burn-mechanisms` entries.
 7. Carried over: the style guide still requires an NDA line (owner rejected it).

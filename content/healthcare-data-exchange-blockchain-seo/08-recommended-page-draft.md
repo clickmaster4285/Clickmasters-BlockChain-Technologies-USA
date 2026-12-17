@@ -5,7 +5,7 @@ Metadata and body are identical to `11-page-content.md` (the build source). Edit
 - **SEO title:** Healthcare Data Exchange Blockchain Solutions | Clickmasters (560px)
 - **Meta description (154):** Healthcare data exchange blockchain development: consent registries, record locators and tamper-evident audit logs beside FHIR and TEFCA. No PHI on-chain.
 - **H1:** Healthcare Data Exchange Blockchain Development
-- **URL:** /service/healthcare-data-exchange-blockchain (unchanged)
+- **URL:** /services/healthcare-data-exchange-blockchain (unchanged)
 - **[CONFIRM] items:** none in the page. Owner confirmations are listed in file 10 §4.
 
 ---
@@ -16,10 +16,10 @@ Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06). Re
 Page type: service depth page under the healthcare industry page (no nav item; nav "Healthcare" points to /industries/blockchain-development-healthcare, which links here with the exact anchor)
 SEO title: Healthcare Data Exchange Blockchain Solutions | Clickmasters (560px; "Development | Clickmasters" is 595px and truncates)
 Meta description: Healthcare data exchange blockchain development: consent registries, record locators and tamper-evident audit logs beside FHIR and TEFCA. No PHI on-chain.
-URL: /service/healthcare-data-exchange-blockchain (unchanged)
+URL: /services/healthcare-data-exchange-blockchain (unchanged)
 Breadcrumb: Home › Services › Healthcare Data Exchange Blockchain
 Primary keyword: healthcare data exchange blockchain (development). Secondary: blockchain healthcare data exchange, blockchain healthcare interoperability, FHIR blockchain integration, blockchain healthcare consent management / patient consent management blockchain, healthcare consent registry, blockchain record locator, blockchain healthcare audit trail, tamper-evident healthcare audit logs, healthcare data integrity blockchain, blockchain EHR integration.
-Not targeted (owned elsewhere): "blockchain development for healthcare" / "healthcare blockchain development company" / "healthcare blockchain solutions" (broad) / healthcare blockchain cost / "is blockchain HIPAA compliant" / "can PHI be stored on a blockchain" (/industries/blockchain-development-healthcare); clinical trials (/case-studies/case-study-clinical-trial-blockchain); DSCSA (/industries/blockchain-development-supply-chain); pharma (/service/blockchain-development-pharmaceutical); medical devices (/service/blockchain-medical-device-manufacturer); Fabric setup (/service/hyperledger-fabric-network-setup); consortium governance (/process/enterprise-blockchain-governance); on-chain vs off-chain storage in general (/comparison/on-chain-vs-off-chain-storage); enterprise blockchain cost (/cost/enterprise-blockchain-cost).
+Not targeted (owned elsewhere): "blockchain development for healthcare" / "healthcare blockchain development company" / "healthcare blockchain solutions" (broad) / healthcare blockchain cost / "is blockchain HIPAA compliant" / "can PHI be stored on a blockchain" (/industries/blockchain-development-healthcare); clinical trials (/case-studies/case-study-clinical-trial-blockchain); DSCSA (/industries/blockchain-development-supply-chain); pharma (/services/blockchain-development-pharmaceutical); medical devices (/services/blockchain-medical-device-manufacturer); Fabric setup (/services/hyperledger-fabric-network-setup); consortium governance (/process/enterprise-blockchain-governance); on-chain vs off-chain storage in general (/comparison/on-chain-vs-off-chain-storage); enterprise blockchain cost (/cost/enterprise-blockchain-cost).
 Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/accounts, four ways to work; Trail of Bits, Certora, Cooley LLP and AWS partnerships (real, /partners). No healthcare client, deployment or outcome is claimed. Not used: client names, prices, timelines, BAAs signed by us, "HIPAA-compliant" as a product property, 24/7, uptime, awards, NDA, fixed price. Not legal advice. External facts are dated and sourced (file 06). The Solidity sketch compiles on solc 0.8.28 with OpenZeppelin Contracts 5.4.0 (12 Dec 2026); it has not been audited or unit-tested.
 -->
 
@@ -290,7 +290,7 @@ What the sketch shows, and what it leaves to you:
 - **Not covered here:** which members may record which scopes, how conflicting decisions are resolved, and key rotation. Those belong in the rulebook, and some may be enforced in a later version of the contract.
 - **Privacy:** `private` does not make the mapping confidential. Every node can read every entry, which is why the key is a keyed pseudonym and the form is only a fingerprint.
 
-On Hyperledger Fabric the same logic is chaincode, and membership comes from the network's certificate authorities instead of `AccessControl`. We write and test contracts and chaincode under our [smart contract development](/service/smart-contract-development) practice.
+On Hyperledger Fabric the same logic is chaincode, and membership comes from the network's certificate authorities instead of `AccessControl`. We write and test contracts and chaincode under our [smart contract development](/services/smart-contract-development) practice.
 
 ## Blockchain Platforms for Healthcare Data Exchange
 
@@ -394,7 +394,7 @@ We run every engagement through LEDGER, a six-stage method. Each stage ends with
 | **D**esign the network and rulebook | Platform, identifiers, consent vocabulary, node ownership, cost sharing and member exit, reviewed with your privacy officer and counsel | Network rulebook and solution architecture |
 | **G**ateways and contracts | Build the consent registry, record locator or audit anchoring service, the contracts or chaincode, and the FHIR gateways, tested with synthetic data on infrastructure such as [AWS](/partners/partners-aws-blockchain) | Tested release and integration test report |
 | **E**xamine | Coordinate an independent smart contract review of a frozen commit through firms such as [Trail of Bits](/partners/partners-trail-of-bits) or [Certora](/partners/partners-certora), a privacy review of every field written on-chain, and a mock access request and revocation; see our [smart contract audit process](/process/smart-contract-audit-process) | Review findings and fixes, launch runbook |
-| **R**un and support | Deployment, monitoring, member onboarding and rule changes through the network's governance; see [blockchain maintenance and support](/service/blockchain-post-launch-support) | Monitoring dashboards and an operations handbook |
+| **R**un and support | Deployment, monitoring, member onboarding and rule changes through the network's governance; see [blockchain maintenance and support](/services/blockchain-post-launch-support) | Monitoring dashboards and an operations handbook |
 
 Where you want outside counsel involved, we work with law firms such as [Cooley LLP](/partners/partners-blockchain-legal-counsel); your own healthcare counsel decides the HIPAA, Part 2 and state-law questions. One project lead runs your engagement from discovery to launch, and you choose how to work with us:
 
@@ -426,11 +426,11 @@ Clickmasters has built blockchain systems since 2022 across 1,000+ projects. Tha
 
 - [Blockchain development for healthcare](/industries/blockchain-development-healthcare) for every healthcare use case, platform choice and cost range.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for shared ledgers between organizations in any industry.
-- [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) if your members choose Fabric.
+- [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) if your members choose Fabric.
 - [Clinical trial data on blockchain](/case-studies/case-study-clinical-trial-blockchain), an illustrative case study of fingerprinting trial records.
-- [Blockchain for medical device manufacturers](/service/blockchain-medical-device-manufacturer) and [pharmaceutical blockchain development](/service/blockchain-development-pharmaceutical) for the manufacturing side of healthcare.
+- [Blockchain for medical device manufacturers](/services/blockchain-medical-device-manufacturer) and [pharmaceutical blockchain development](/services/blockchain-development-pharmaceutical) for the manufacturing side of healthcare.
 - [Enterprise blockchain vendor evaluation](/resources/enterprise-blockchain-vendor-evaluation) for questions to ask any vendor, including us.
-- [Blockchain consulting](/service/blockchain-consulting) for a fit assessment before any build.
+- [Blockchain consulting](/services/blockchain-consulting) for a fit assessment before any build.
 
 ## Frequently Asked Questions
 

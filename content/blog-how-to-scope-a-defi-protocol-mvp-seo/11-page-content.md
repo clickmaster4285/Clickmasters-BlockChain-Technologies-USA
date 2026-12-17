@@ -7,7 +7,7 @@ Meta description: How to scope a DeFi protocol MVP: choose between an AMM, lendi
 URL: /blogs/how-to-scope-a-defi-protocol-mvp
 Breadcrumb: Home › Blog › How to Scope a DeFi Protocol MVP
 Primary keyword: DeFi protocol MVP; secondary: DeFi MVP, scope a DeFi protocol, AMM vs lending protocol, yield vault MVP, DeFi MVP checklist, DeFi protocol scoping
-Supports: /service/defi-development-company (keeps "DeFi development company / services / protocol development"). Not targeted: build phases (/howto/how-to-build-defi-protocol-step-by-step), launch timeline (/howto/how-to-launch-defi-protocol), cost (/cost/defi-development-cost), generic scope templates (/templates/technical-scope-document-template).
+Supports: /services/defi-development-company (keeps "DeFi development company / services / protocol development"). Not targeted: build phases (/howto/how-to-build-defi-protocol-step-by-step), launch timeline (/howto/how-to-launch-defi-protocol), cost (/cost/defi-development-cost), generic scope templates (/templates/technical-scope-document-template).
 Author: Clickmasters Blockchain Team · Published 12 December 2026
 Company claims: none. No TVL, returns, user counts or industry statistics. Comparisons are qualitative. Not financial, legal or investment advice.
 -->
@@ -91,7 +91,7 @@ ERC-4626 is the standard interface for tokenized vaults, and it recommends that 
 
 **Staking** suits a protocol that already has a token with a reason to hold it, or one that needs to reward a specific behaviour such as providing liquidity. Technically it is one of the simpler builds. The risk is economic: rewards paid from new emissions attract deposits that leave when emissions fall. Scope staking only once you can say what real revenue will fund the rewards.
 
-**Perpetuals** are among the most demanding DeFi products. They need low-latency oracles, funding rates, margin and liquidation engines that work in seconds, open-interest limits, an insurance fund and constant risk management. In the US they also raise questions with the CFTC. A perps MVP is still possible, but it is rarely the cheapest or fastest first product; see our [perpetuals architecture](/service/defi-perpetuals-architecture) page before scoping one.
+**Perpetuals** are among the most demanding DeFi products. They need low-latency oracles, funding rates, margin and liquidation engines that work in seconds, open-interest limits, an insurance fund and constant risk management. In the US they also raise questions with the CFTC. A perps MVP is still possible, but it is rarely the cheapest or fastest first product; see our [perpetuals architecture](/services/defi-perpetuals-architecture) page before scoping one.
 
 ## Comparing Protocol Complexity and Infrastructure Needs
 
@@ -214,7 +214,7 @@ No. Many protocols launch without one. A token adds legal questions, an emission
 
 ### How long does it take to build a DeFi MVP?
 
-It depends on the mechanism and how much code is reused. Our [DeFi development company](/service/defi-development-company) page gives timeline ranges by protocol type, and the [DeFi development cost guide](/cost/defi-development-cost) covers budgets.
+It depends on the mechanism and how much code is reused. Our [DeFi development company](/services/defi-development-company) page gives timeline ranges by protocol type, and the [DeFi development cost guide](/cost/defi-development-cost) covers budgets.
 
 ### What should be left out of the first release?
 
@@ -231,18 +231,18 @@ Additional chains, long-tail collateral, on-chain governance, emission-funded in
 
 ## Related Guides and Services
 
-- [DeFi development company](/service/defi-development-company): protocol design, build, independent audit and guarded launch
-- [DeFi protocol fork analysis](/service/defi-protocol-fork-analysis): reviewing a fork before you change it
-- [Liquidation bot architecture](/service/defi-liquidation-bot-architecture): keeping a lending market solvent
-- [Yield strategy optimization](/service/defi-yield-strategy-optimization): strategy design for vaults
-- [Impermanent loss](/service/defi-impermanent-loss-deep-dive): what liquidity providers risk
-- [Flash loan attack simulation](/service/flash-loan-attack-simulation): testing economic attacks before launch
+- [DeFi development company](/services/defi-development-company): protocol design, build, independent audit and guarded launch
+- [DeFi protocol fork analysis](/services/defi-protocol-fork-analysis): reviewing a fork before you change it
+- [Liquidation bot architecture](/services/defi-liquidation-bot-architecture): keeping a lending market solvent
+- [Yield strategy optimization](/services/defi-yield-strategy-optimization): strategy design for vaults
+- [Impermanent loss](/services/defi-impermanent-loss-deep-dive): what liquidity providers risk
+- [Flash loan attack simulation](/services/flash-loan-attack-simulation): testing economic attacks before launch
 - [How to build a DeFi protocol step by step](/howto/how-to-build-defi-protocol-step-by-step): the build phases after scoping
 
 ## Scope Your DeFi Protocol With Us
 
 Send us the financial function you want to build and the assets involved. We will reply with our view on which mechanism fits, what the first release should include and leave out, the dependencies and audit scope that come with it, and a phased estimate.
 
-**[Book a Scoping Call](/contact)** · [See our DeFi development services](/service/defi-development-company)
+**[Book a Scoping Call](/contact)** · [See our DeFi development services](/services/defi-development-company)
 
 *This guide is general information, current to 12 December 2026. It is not financial, legal or investment advice.*

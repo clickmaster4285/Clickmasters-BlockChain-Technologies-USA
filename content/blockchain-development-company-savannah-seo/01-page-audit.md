@@ -1,6 +1,6 @@
 # 01 — Page Audit (legacy)
 
-**Page:** /service/blockchain-development-company-savannah
+**Page:** /services/blockchain-development-company-savannah
 **Audited:** 10 December 2026
 
 ## Where the live page comes from

@@ -55,7 +55,7 @@ About 25 H2s, with use-case sub-items flattened to H2 and template cards adding 
 - **CTA:** "Book a Free Strategy Call" / "Request a Financial Services Blockchain Proposal"; 3 steps incl. NDA.
 - **Credibility strip:** "Financial services since 2022", "1,000+ projects", "FinCEN-aligned AML architecture", "Hyperledger Fabric, private Ethereum, Quorum".
 - **Images:** one hero SVG (`/assets/finance-industry.svg`), alt text = full entry title (long, keyword-repeating). Related cards reuse their titles as alt.
-- **Internal links in body:** none. All internal links (57 unique paths) come from site navigation, footer, related-industry cards and the `RelatedLinks` component (e.g. `/service/blockchain-development-finance`, `/service/asset-tokenization-platform`, `/news/institutional-defi-2025`, `/listicles/blockchain-partner-law-firms`).
+- **Internal links in body:** none. All internal links (57 unique paths) come from site navigation, footer, related-industry cards and the `RelatedLinks` component (e.g. `/services/blockchain-development-finance`, `/services/asset-tokenization-platform`, `/news/institutional-defi-2025`, `/listicles/blockchain-partner-law-firms`).
 - **Structured data (live):** Organization, WebSite, BreadcrumbList (3 items; last label "Blockchain Development Finance"), FAQPage (3 Q&As). No Service or WebPage node.
 
 ## 5. Claims inventory (detail and evidence in file 06)
@@ -96,7 +96,7 @@ About 25 H2s, with use-case sub-items flattened to H2 and template cards adding 
 4. No architecture, platform-choice, cost/timeline, process or "not a fit" content, all of which buyers ask about.
 5. Zero contextual internal links in the body.
 6. Heading hierarchy flattened (sub-items as H2).
-7. Overlaps heavily with `/service/blockchain-development-finance` (near-identical title and the same "10 business days → 4 minutes" claim). See file 05.
+7. Overlaps heavily with `/services/blockchain-development-finance` (near-identical title and the same "10 business days → 4 minutes" claim). See file 05.
 
 ## 8. Opportunities
 

@@ -41,7 +41,7 @@ Fifteen H2s, of which nine are card titles. No H3s.
 
 ## 4. What the page does not do
 
-1. **No process.** The homepage links here with "See our full development process", and `/service/blockchain-development-services` ends its six-phase section with "For more detail on how projects run day to day, visit our process". Both send users to a list of articles with no phases, deliverables, gates, durations or costs.
+1. **No process.** The homepage links here with "See our full development process", and `/services/blockchain-development-services` ends its six-phase section with "For more detail on how projects run day to day, visit our process". Both send users to a list of articles with no phases, deliverables, gates, durations or costs.
 2. **No guidance on which guide to read.** The four categories do not map to a buyer's stage or project type.
 3. **No FAQs, no sources, no dates on the hub itself.**
 4. **Stale card copy for rewritten guides.** Three guides were rewritten as content pages (audit process, architecture design, oracle integration), but their cards still show the old `data/process.js` titles and excerpts:

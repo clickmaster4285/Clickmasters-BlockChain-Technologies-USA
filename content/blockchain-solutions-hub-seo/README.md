@@ -24,7 +24,7 @@
 
 - **ClickMasters site:**
   - Raw HTML of `/solution`.
-  - Homepage, `/service`, `/industries`, `/technologies` and `/case-studies`.
+  - Homepage, `/services`, `/industries`, `/technologies` and `/case-studies`.
   - The services, industries, case-study, technology and main sitemaps.
   - About 70 URLs checked for status, title, H1 and canonical.
   - A soft-404 test.
@@ -76,7 +76,7 @@
   - jump links;
   - about 50 verified links, one URL per topic.
 - Exclude all statistics, case-study metrics and company counts until they are verified.
-- Add inbound links from the homepage, `/service`, `/industries`, consulting, development and comparison pages.
+- Add inbound links from the homepage, `/services`, `/industries`, consulting, development and comparison pages.
 
 ## Claims requiring confirmation
 

@@ -64,18 +64,18 @@ All eight images have descriptive alt text (file `10-images.md`). The primary ke
 |---|---|---|---|---|
 | 1 | Failure mode 2 | /process/blockchain-oracle-integration | oracle integration process | How meter/registry data reaches a ledger |
 | 2 | REC use case | /comparison/erc20-vs-erc721-vs-erc1155 | ERC-20 vs ERC-721 vs ERC-1155 comparison | Token standard choice |
-| 3 | Carbon use case | /service/commodity-tokenization | commodity tokenization service | Carbon/REC token mechanics owner |
+| 3 | Carbon use case | /services/commodity-tokenization | commodity tokenization service | Carbon/REC token mechanics owner |
 | 4 | Architecture | /comparison/blockchain-oracle-comparison | blockchain oracle comparison | Data feeds |
-| 5 | Platform table | /service/hyperledger-fabric-network-setup | Hyperledger Fabric network setup | Permissioned option |
+| 5 | Platform table | /services/hyperledger-fabric-network-setup | Hyperledger Fabric network setup | Permissioned option |
 | 6 | Platform table | /comparison/public-vs-private-vs-consortium-blockchain | public vs private vs consortium blockchain | Decision support |
 | 7 | Method | /process/smart-contract-audit-process | smart contract audit process | Review stage |
 | 8 | Cost | /cost/enterprise-blockchain-cost | enterprise blockchain cost guide | Cost detail |
 | 9 | Cost | /cost/asset-tokenization-cost | asset tokenization cost guide | Cost detail |
 | 10 | Comparison | /case-studies/case-study-carbon-credit-tokenization | illustrative carbon credit tokenization case study | Discloses the label |
-| 11 | Related | /service/blockchain-development-energy | Blockchain for energy service | Service page (distinct anchor) |
-| 12 | Related | /service/blockchain-energy-solutions | Blockchain development for energy companies | Service page |
-| 13 | Related | /service/commodity-tokenization | Commodity tokenization | Repeat in related list |
-| 14 | Related | /service/asset-tokenization-platform | Asset tokenization platform | Issuance |
+| 11 | Related | /services/blockchain-development-energy | Blockchain for energy service | Service page (distinct anchor) |
+| 12 | Related | /services/blockchain-energy-solutions | Blockchain development for energy companies | Service page |
+| 13 | Related | /services/commodity-tokenization | Commodity tokenization | Repeat in related list |
+| 14 | Related | /services/asset-tokenization-platform | Asset tokenization platform | Issuance |
 | 15 | Related | /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Consortium networks |
 | 16 | Related | /process/enterprise-blockchain-governance | Enterprise blockchain governance | Consortium rules |
 | 17 | Related | /industries/blockchain-development-agriculture | Blockchain development for agriculture | Soil carbon sibling |
@@ -88,9 +88,9 @@ All eight images have descriptive alt text (file `10-images.md`). The primary ke
 
 | Source page | Anchor | Placement |
 |---|---|---|
-| /service/blockchain-development-energy | blockchain development for energy: registries, hourly matching and US rules | Intro or FAQ on P2P regulation |
-| /service/blockchain-energy-solutions | energy industry guide | Below the FERC FAQ |
-| /service/commodity-tokenization | REC and carbon registry rules for energy companies | REC token section |
+| /services/blockchain-development-energy | blockchain development for energy: registries, hourly matching and US rules | Intro or FAQ on P2P regulation |
+| /services/blockchain-energy-solutions | energy industry guide | Below the FERC FAQ |
+| /services/commodity-tokenization | REC and carbon registry rules for energy companies | REC token section |
 | /locations/blockchain-development-houston | blockchain development for energy | Energy section |
 | /case-studies/case-study-carbon-credit-tokenization | energy and carbon blockchain guide | Related list |
 | /industries | Energy card (already present) | — |

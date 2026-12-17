@@ -7,7 +7,7 @@
 | Title | DeFi Development Company \| Clickmasters | 39 chars; existing override in `config/title-overrides-2026.ts` kept (same as the rendered title) |
 | Meta description | DeFi development company building DEXs, lending markets, ERC-4626 vaults and perps, with risk modeling, independent audits, launch caps and monitoring. | 151 chars; updated in `config/description-overrides.ts` and in the `pages.mjs` entry |
 | H1 | DeFi Development Company: DEXs, Lending, Vaults and Perps | 57 chars; primary keyword first |
-| URL | /service/defi-development-company | Unchanged |
+| URL | /services/defi-development-company | Unchanged |
 | Canonical | Self | Site template |
 | Breadcrumb | Home › Services › DeFi Development | From the `pages.mjs` entry |
 | OG image | /images/defi-development-company/og-defi-development-company.webp | 1200×630 |
@@ -87,26 +87,26 @@ The hero and eight section images use the alt text in `scripts/content-images/pa
 |---|---|---|
 | /contact | Book a Free Strategy Call ×2; Request a DeFi architecture review | Hero; CTA |
 | /cost/defi-development-cost | DeFi development cost guide ×2 | Services intro; cost section |
-| /service/defi-perpetuals-architecture | perpetuals architecture ×2 | Intro; Perpetuals H3 |
-| /service/defi-stablecoin-mechanisms | stablecoin mechanisms ×2 | Intro; Stablecoin H3 |
-| /service/defi-staking-distribution-architecture | staking reward distribution ×2 | Intro; Staking H3 |
-| /service/concentrated-liquidity-market-making | concentrated liquidity market making ×2 | Intro; AMM H3 |
-| /service/blockchain-development-startups | blockchain development for startups ×2 | Intro; Related |
-| /service/defi-protocol-fork-analysis | DeFi protocol fork analysis | License section |
-| /service/defi-mev-protection | MEV protection; MEV protection architecture | AMM H3; MEV H3 |
-| /service/defi-liquidation-bot-architecture | liquidation bot architecture | Lending H3 |
-| /service/defi-yield-strategy-optimization | yield strategy optimization | Vaults H3 |
-| /service/flash-loan-attack-simulation | flash loan attack simulation | Economic modeling H3 |
+| /services/defi-perpetuals-architecture | perpetuals architecture ×2 | Intro; Perpetuals H3 |
+| /services/defi-stablecoin-mechanisms | stablecoin mechanisms ×2 | Intro; Stablecoin H3 |
+| /services/defi-staking-distribution-architecture | staking reward distribution ×2 | Intro; Staking H3 |
+| /services/concentrated-liquidity-market-making | concentrated liquidity market making ×2 | Intro; AMM H3 |
+| /services/blockchain-development-startups | blockchain development for startups ×2 | Intro; Related |
+| /services/defi-protocol-fork-analysis | DeFi protocol fork analysis | License section |
+| /services/defi-mev-protection | MEV protection; MEV protection architecture | AMM H3; MEV H3 |
+| /services/defi-liquidation-bot-architecture | liquidation bot architecture | Lending H3 |
+| /services/defi-yield-strategy-optimization | yield strategy optimization | Vaults H3 |
+| /services/flash-loan-attack-simulation | flash loan attack simulation | Economic modeling H3 |
 | /process/blockchain-oracle-integration | blockchain oracle integration | Oracle H3 |
 | /calculators/defi-launch-checklist | DeFi launch checklist | Launch steps |
 | /howto/how-to-build-defi-protocol-step-by-step | building a DeFi protocol step by step | Launch steps |
-| /service/defi-protocol-upgradeability | DeFi protocol upgradeability ×2 | Admin keys H3; Related |
+| /services/defi-protocol-upgradeability | DeFi protocol upgradeability ×2 | Admin keys H3; Related |
 | /process/smart-contract-audit-process | smart contract audit process | Security |
 | /news/us-stablecoin-legislation | GENIUS Act explainer | Stablecoins H3 |
 | /news/defi-regulation-us-2025 | DeFi regulation in the US | Stablecoins H3 |
-| /service/crypto-exchange-development | crypto exchange development | Not the right fit |
+| /services/crypto-exchange-development | crypto exchange development | Not the right fit |
 | /hire/hire-defi-developer | hiring a DeFi developer | Not the right fit |
-| /service/smart-contract-development | Smart contract development | Related |
+| /services/smart-contract-development | Smart contract development | Related |
 | /case-studies/case-study-defi-lending-protocol | Illustrative DeFi lending protocol case study | Related |
 | /templates/defi-tokenomics-modeling-template | DeFi tokenomics model template | Related |
 
@@ -121,7 +121,7 @@ The hero and eight section images use the alt text in `scripts/content-images/pa
 | /howto/how-to-build-defi-protocol-step-by-step, /calculators/defi-launch-checklist | DeFi protocol development | Informational to commercial path |
 | Each DeFi deep-dive service page (perps, stablecoin, staking, CL market making, liquidation bots, MEV, upgradeability, fork analysis, flash-loan simulation) | DeFi development company | Hub-and-spoke |
 | /hire/hire-defi-developer | DeFi development team | Hire vs delivery team |
-| /service/smart-contract-development | DeFi protocols | Related service |
+| /services/smart-contract-development | DeFi protocols | Related service |
 
 ## 7. Schema
 

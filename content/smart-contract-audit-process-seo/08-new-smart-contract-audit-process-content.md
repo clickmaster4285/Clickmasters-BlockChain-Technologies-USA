@@ -271,7 +271,7 @@ Code can do exactly what it was written to do and still be exploitable. Economic
 - **Incentive alignment.** Can liquidators, keepers or LPs profit by acting against the protocol?
 - **Parameter sensitivity.** Which parameters, at which values, turn a safe design unsafe?
 
-Reusing heavily reviewed designs with unchanged math reduces the need for new economic work. Novel mechanisms increase it. For DeFi-specific attack patterns, see the [DeFi protocol security guide](https://clickmastersblockchaintechnologies.com/process/defi-protocol-security). For testing these scenarios before an audit, see [flash loan attack simulation](https://clickmastersblockchaintechnologies.com/service/flash-loan-attack-simulation).
+Reusing heavily reviewed designs with unchanged math reduces the need for new economic work. Novel mechanisms increase it. For DeFi-specific attack patterns, see the [DeFi protocol security guide](https://clickmastersblockchaintechnologies.com/process/defi-protocol-security). For testing these scenarios before an audit, see [flash loan attack simulation](https://clickmastersblockchaintechnologies.com/services/flash-loan-attack-simulation).
 
 ---
 
@@ -429,7 +429,7 @@ The Bybit incident is the clearest recent example of why signing procedures belo
 ## 16. After deployment: keeping security current
 
 - **Monitor continuously.** On-chain monitoring detects attacks in progress and configuration changes. If you used OpenZeppelin Defender, note that its hosted service was sunset in 2026, with open-source Monitor and Relayer tools named as successors. See [how to set up blockchain monitoring and alerting](https://clickmastersblockchaintechnologies.com/howto/how-to-set-up-blockchain-monitoring).
-- **Review every upgrade.** Treat each upgrade as new code. Review the diff, validate storage-layout compatibility, test against forked state and execute through the timelock. The [upgrade patterns decision guide](https://clickmastersblockchaintechnologies.com/service/smart-contract-upgrade-patterns) covers the trade-offs between proxy approaches.
+- **Review every upgrade.** Treat each upgrade as new code. Review the diff, validate storage-layout compatibility, test against forked state and execute through the timelock. The [upgrade patterns decision guide](https://clickmastersblockchaintechnologies.com/services/smart-contract-upgrade-patterns) covers the trade-offs between proxy approaches.
 - **Keep the bounty live and in scope** as contracts change.
 - **Rehearse incident response** and update contacts.
 - **Re-assess when the environment changes.** New integrations, new chains, oracle changes, or a large increase in value locked can turn an acceptable assumption into an unacceptable one.
@@ -517,8 +517,8 @@ No. Launch readiness also requires verified deployment, secure key management, a
 
 ClickMasters works on the engineering around an independent audit. We help teams get code ready for review, respond to findings, and put deployment controls in place before launch:
 
-- **Before the audit:** specification and architecture documentation, test strategy, fuzz and fork testing through [blockchain QA testing](https://clickmastersblockchaintechnologies.com/service/blockchain-qa-testing-strategy), and scope preparation with the [project scope template](https://clickmastersblockchaintechnologies.com/templates/blockchain-scope-document-template).
-- **During remediation:** implementing and regression-testing fixes in line with auditor recommendations, as part of [smart contract development](https://clickmastersblockchaintechnologies.com/service/smart-contract-development).
+- **Before the audit:** specification and architecture documentation, test strategy, fuzz and fork testing through [blockchain QA testing](https://clickmastersblockchaintechnologies.com/services/blockchain-qa-testing-strategy), and scope preparation with the [project scope template](https://clickmastersblockchaintechnologies.com/templates/blockchain-scope-document-template).
+- **During remediation:** implementing and regression-testing fixes in line with auditor recommendations, as part of [smart contract development](https://clickmastersblockchaintechnologies.com/services/smart-contract-development).
 - **Before and after launch:** deployment verification, role and multisig configuration, timelocks, and monitoring.
 
 An independent audit should be carried out by a party that did not write the code. [Book a strategy call](https://clickmastersblockchaintechnologies.com/contact) to plan your audit preparation and launch readiness.

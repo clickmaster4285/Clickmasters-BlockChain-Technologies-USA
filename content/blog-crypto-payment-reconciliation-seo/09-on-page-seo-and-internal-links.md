@@ -8,9 +8,9 @@
 ## Internal links (all 200 on the local production build)
 | Anchor | Target |
 |---|---|
-| crypto payment gateway development · blockchain payment infrastructure · custom crypto payment gateway · cryptocurrency payment processing · related list | /service/crypto-payment-gateway-development |
-| crypto tax reporting integration · related list | /service/crypto-tax-reporting-integration |
-| crypto wallet development · related list | /service/crypto-wallet-development |
+| crypto payment gateway development · blockchain payment infrastructure · custom crypto payment gateway · cryptocurrency payment processing · related list | /services/crypto-payment-gateway-development |
+| crypto tax reporting integration · related list | /services/crypto-tax-reporting-integration |
+| crypto wallet development · related list | /services/crypto-wallet-development |
 | best crypto payment gateways · related list | /listicles/best-crypto-payment-gateways |
 | how to accept crypto payments · related list | /howto/how-to-accept-crypto-payments |
 | Blockchain development cost (related) | /cost/blockchain-development-cost |

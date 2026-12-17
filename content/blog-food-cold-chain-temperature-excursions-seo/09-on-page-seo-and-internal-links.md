@@ -16,8 +16,8 @@ The brief asks not to add FAQ schema automatically. Google's Search Central docu
 ## Internal links (all verified 200 on the local build)
 | Anchor | Target | Location |
 |---|---|---|
-| blockchain-based food traceability systems | /service/blockchain-development-food-safety | Linking Temperature Records to Lots |
-| food safety blockchain development | /service/blockchain-development-food-safety | Conclusion |
+| blockchain-based food traceability systems | /services/blockchain-development-food-safety | Linking Temperature Records to Lots |
+| food safety blockchain development | /services/blockchain-development-food-safety | Conclusion |
 | blockchain development for logistics | /industries/blockchain-development-logistics | Where IoT, EPCIS and a Shared Ledger Fit |
 | blockchain oracle integration | /process/blockchain-oracle-integration | Same section |
 | Blockchain development for supply chain | /industries/blockchain-development-supply-chain | Related |

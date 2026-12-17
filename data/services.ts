@@ -5036,7 +5036,7 @@ const rawServices: RawService[] = [
   {
     title: "Blockchain Content Library",
     slug: "resources/blockchain-content-library",
-    url: "/service/resources/blockchain-content-library/",
+    url: "/services/resources/blockchain-content-library/",
     schema: ["Article", "BreadcrumbList"],
     internalLinks: [
       "/blockchain-development-services/",

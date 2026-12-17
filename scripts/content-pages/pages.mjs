@@ -9,12 +9,12 @@ export const PAGES = [
     source:
       "blockchain-development-services/new-blockchain-development-content.md",
     h1: "Blockchain Development Services",
-    path: "/service/blockchain-development-services",
+    path: "/services/blockchain-development-services",
     navLabel: "Blockchain Development",
     kicker: "Blockchain Engineering",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Blockchain Development Services for Business",
@@ -60,12 +60,12 @@ export const PAGES = [
     key: "cosmos-sdk-appchain-development",
     source: "cosmos-sdk-appchain-seo/05-new-cosmos-appchain-content.md",
     h1: "Cosmos SDK Appchain Development Services",
-    path: "/service/cosmos-sdk-appchain-development",
+    path: "/services/cosmos-sdk-appchain-development",
     navLabel: "Custom Blockchain Development",
     kicker: "Custom Blockchain Development",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Cosmos SDK Appchain Development Services",
@@ -129,12 +129,12 @@ export const PAGES = [
     key: "web3-mobile-app-development",
     source: "web3-mobile-app-seo/05-new-web3-mobile-app-content.md",
     h1: "Web3 Mobile App Development Services",
-    path: "/service/web3-mobile-app-development",
+    path: "/services/web3-mobile-app-development",
     navLabel: "Blockchain App Development",
     kicker: "Blockchain App Development",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Web3 Mobile App Development for iOS & Android",
@@ -192,12 +192,12 @@ export const PAGES = [
     source:
       "smart-contract-development-seo/05-new-smart-contract-development-content.md",
     h1: "Smart Contract Development Services",
-    path: "/service/smart-contract-development",
+    path: "/services/smart-contract-development",
     navLabel: "Smart Contract Development",
     kicker: "Smart Contract Development",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Smart Contract Development Services",
@@ -260,7 +260,7 @@ export const PAGES = [
     kicker: "Enterprise Blockchain Development",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Enterprise Blockchain Solutions & Development",
@@ -366,7 +366,7 @@ export const PAGES = [
     source:
       "web3-development-company-seo/05-new-web3-development-company-content.md",
     h1: "Web3 Development Company for Products",
-    path: "/service/web3-development-company",
+    path: "/services/web3-development-company",
     navLabel: "Web3 Development",
     kicker: "Web3 Development",
     breadcrumb: [
@@ -376,7 +376,7 @@ export const PAGES = [
       },
       {
         name: "Services",
-        path: "/service",
+        path: "/services",
       },
     ],
     meta: {
@@ -437,7 +437,7 @@ export const PAGES = [
     key: "dapp-development",
     source: "dapp-development-seo/06-new-dapp-development-content.md",
     h1: "DApp Development Services",
-    path: "/service/dapp-development",
+    path: "/services/dapp-development",
     navLabel: "DApp Development",
     kicker: "DApp Development",
     breadcrumb: [
@@ -447,7 +447,7 @@ export const PAGES = [
       },
       {
         name: "Services",
-        path: "/service",
+        path: "/services",
       },
     ],
     meta: {
@@ -509,7 +509,7 @@ export const PAGES = [
     source:
       "nft-development-company-seo/06-new-nft-development-company-content.md",
     h1: "NFT Development Company for Tokens",
-    path: "/service/nft-development-company",
+    path: "/services/nft-development-company",
     navLabel: "NFT Development",
     kicker: "NFT Development",
     breadcrumb: [
@@ -519,7 +519,7 @@ export const PAGES = [
       },
       {
         name: "Services",
-        path: "/service",
+        path: "/services",
       },
     ],
     meta: {
@@ -587,7 +587,7 @@ export const PAGES = [
     source:
       "crypto-wallet-development-seo/06-new-crypto-wallet-development-content.md",
     h1: "Crypto Wallet Development",
-    path: "/service/crypto-wallet-development",
+    path: "/services/crypto-wallet-development",
     navLabel: "Crypto Wallet Development",
     kicker: "Crypto Wallet Development",
     breadcrumb: [
@@ -597,7 +597,7 @@ export const PAGES = [
       },
       {
         name: "Services",
-        path: "/service",
+        path: "/services",
       },
     ],
     meta: {
@@ -734,7 +734,7 @@ export const PAGES = [
     source:
       "crypto-exchange-development-seo/07-new-crypto-exchange-development-content.md",
     h1: "Crypto Exchange Development Company for Secure Trading Platforms",
-    path: "/service/crypto-exchange-development",
+    path: "/services/crypto-exchange-development",
     navLabel: "Crypto Exchange Development",
     kicker: "Crypto Exchange Development",
     breadcrumb: [
@@ -744,7 +744,7 @@ export const PAGES = [
       },
       {
         name: "Services",
-        path: "/service",
+        path: "/services",
       },
     ],
     meta: {
@@ -808,7 +808,7 @@ export const PAGES = [
     source:
       "asset-tokenization-platform-seo/08-new-asset-tokenization-platform-content.md",
     h1: "Asset Tokenization Platform Development Company",
-    path: "/service/asset-tokenization-platform",
+    path: "/services/asset-tokenization-platform",
     navLabel: "Asset Tokenization",
     kicker: "Asset Tokenization",
     breadcrumb: [
@@ -818,7 +818,7 @@ export const PAGES = [
       },
       {
         name: "Services",
-        path: "/service",
+        path: "/services",
       },
     ],
     meta: {
@@ -923,7 +923,7 @@ export const PAGES = [
     key: "blockchain-consulting",
     source: "blockchain-consulting-seo/08-new-blockchain-consulting-page-content.md",
     h1: "Blockchain Consulting Services for Feasibility",
-    path: "/service/blockchain-consulting",
+    path: "/services/blockchain-consulting",
     navLabel: "Blockchain Consulting",
     kicker: "Blockchain Consulting",
     breadcrumb: [
@@ -933,7 +933,7 @@ export const PAGES = [
       },
       {
         name: "Services",
-        path: "/service"
+        path: "/services"
       }
     ],
     meta: {
@@ -2130,12 +2130,12 @@ export const PAGES = [
     key: "blockchain-development-startups",
     source: "blockchain-development-startups-seo/11-page-content.md",
     h1: "Blockchain Development for Startups: From MVP to Mainnet",
-    path: "/service/blockchain-development-startups",
+    path: "/services/blockchain-development-startups",
     navLabel: "Startups",
     kicker: "Blockchain Development for Startups",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Blockchain Development for Startups",
@@ -2200,12 +2200,12 @@ export const PAGES = [
     key: "defi-development-company",
     source: "defi-development-company-seo/11-page-content.md",
     h1: "DeFi Development Company: DEXs, Lending, Vaults and Perps",
-    path: "/service/defi-development-company",
+    path: "/services/defi-development-company",
     navLabel: "DeFi Development",
     kicker: "DeFi Development Company",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "DeFi Development Company",
@@ -2335,12 +2335,12 @@ export const PAGES = [
     key: "blockchain-qa-testing-strategy",
     source: "blockchain-qa-testing-strategy-seo/11-page-content.md",
     h1: "Blockchain QA and Testing Services for Smart Contracts and dApps",
-    path: "/service/blockchain-qa-testing-strategy",
+    path: "/services/blockchain-qa-testing-strategy",
     navLabel: "QA and Testing",
     kicker: "Blockchain QA and Testing",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Blockchain Testing Services and QA",
@@ -3354,12 +3354,12 @@ export const PAGES = [
     key: "blockchain-engineering",
     source: "blockchain-engineering-seo/11-page-content.md",
     h1: "Blockchain Engineering Services: From Architecture to Production",
-    path: "/service/blockchain-engineering",
+    path: "/services/blockchain-engineering",
     navLabel: "Blockchain Engineering",
     kicker: "Blockchain Engineering",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Blockchain Engineering Services, End to End",
@@ -3419,12 +3419,12 @@ export const PAGES = [
     key: "web3-digital-assets",
     source: "web3-digital-assets-seo/11-page-content.md",
     h1: "Web3 Digital Asset Development: Tokens, Wallets, NFTs and Tokenization",
-    path: "/service/web3-digital-assets",
+    path: "/services/web3-digital-assets",
     navLabel: "Web3 & Digital Assets",
     kicker: "Web3 & Digital Assets",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Web3 & Digital Asset Development Services",
@@ -3479,12 +3479,12 @@ export const PAGES = [
     key: "blockchain-advisory-security",
     source: "blockchain-advisory-security-seo/11-page-content.md",
     h1: "Blockchain Advisory and Security: Strategy, Audits, Keys and Response",
-    path: "/service/blockchain-advisory-security",
+    path: "/services/blockchain-advisory-security",
     navLabel: "Advisory & Security",
     kicker: "Advisory & Security",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Blockchain Advisory and Security Services",
@@ -5021,12 +5021,12 @@ export const PAGES = [
     key: "blockchain-development-for-businesses",
     source: "blockchain-development-for-businesses-seo/11-page-content.md",
     h1: "Blockchain Development for Businesses: From Startups to Enterprises",
-    path: "/service/blockchain-development-for-businesses",
+    path: "/services/blockchain-development-for-businesses",
     navLabel: "Blockchain for Businesses",
     kicker: "By Business Type",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Blockchain Development for Businesses",
@@ -5123,12 +5123,12 @@ export const PAGES = [
     key: "blockchain-project-planning",
     source: "blockchain-project-planning-seo/11-page-content.md",
     h1: "Blockchain Project Planning: From Idea to a Build-Ready Plan",
-    path: "/service/blockchain-project-planning",
+    path: "/services/blockchain-project-planning",
     navLabel: "Blockchain Project Planning",
     kicker: "How We Work",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Blockchain Project Planning",
@@ -5178,12 +5178,12 @@ export const PAGES = [
     key: "clickmasters-difference",
     source: "clickmasters-difference-seo/11-page-content.md",
     h1: "The ClickMasters Difference: What to Expect From a Blockchain Partner",
-    path: "/service/clickmasters-difference",
+    path: "/services/clickmasters-difference",
     navLabel: "The ClickMasters Difference",
     kicker: "Why ClickMasters",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Blockchain Development Partner: How We Differ",
@@ -5223,12 +5223,12 @@ export const PAGES = [
     key: "blockchain-quality-outcomes",
     source: "blockchain-quality-outcomes-seo/11-page-content.md",
     h1: "Blockchain Development Quality and Outcomes: How to Measure Them",
-    path: "/service/blockchain-quality-outcomes",
+    path: "/services/blockchain-quality-outcomes",
     navLabel: "Blockchain Quality and Outcomes",
     kicker: "Why ClickMasters",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Blockchain Development Quality and Outcomes",
@@ -5268,12 +5268,12 @@ export const PAGES = [
     key: "why-choose-clickmasters",
     source: "why-choose-clickmasters-seo/11-page-content.md",
     h1: "Why Choose ClickMasters for Blockchain Development",
-    path: "/service/why-choose-clickmasters",
+    path: "/services/why-choose-clickmasters",
     navLabel: "Why Choose ClickMasters",
     kicker: "Why ClickMasters",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Why Choose ClickMasters: Reasons to Verify",
@@ -5308,12 +5308,12 @@ export const PAGES = [
     key: "blockchain-expertise",
     source: "blockchain-expertise-seo/11-page-content.md",
     h1: "Our Blockchain Development Expertise: Hard Problems We Solve",
-    path: "/service/blockchain-expertise",
+    path: "/services/blockchain-expertise",
     navLabel: "Blockchain Development Expertise",
     kicker: "Why ClickMasters",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Blockchain Development Expertise",
@@ -5348,12 +5348,12 @@ export const PAGES = [
     key: "blockchain-technology-stack",
     source: "blockchain-technology-stack-seo/11-page-content.md",
     h1: "Our Blockchain Technology Stack: What We Build With and Why",
-    path: "/service/blockchain-technology-stack",
+    path: "/services/blockchain-technology-stack",
     navLabel: "Blockchain Technology Stack",
     kicker: "Why ClickMasters",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Our Blockchain Technology Stack",
@@ -5388,12 +5388,12 @@ export const PAGES = [
     key: "blockchain-development-benefits",
     source: "blockchain-development-benefits-seo/11-page-content.md",
     h1: "Blockchain Development Benefits: What a Specialist Team Changes",
-    path: "/service/blockchain-development-benefits",
+    path: "/services/blockchain-development-benefits",
     navLabel: "Blockchain Development Benefits",
     kicker: "Why ClickMasters",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Blockchain Development Benefits",
@@ -5428,12 +5428,12 @@ export const PAGES = [
     key: "blockchain-post-launch-support",
     source: "blockchain-post-launch-support-seo/11-page-content.md",
     h1: "Blockchain Maintenance and Support: What Happens After Launch",
-    path: "/service/blockchain-post-launch-support",
+    path: "/services/blockchain-post-launch-support",
     navLabel: "Blockchain Maintenance and Support",
     kicker: "Why ClickMasters",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Blockchain Maintenance and Support",
@@ -5468,12 +5468,12 @@ export const PAGES = [
     key: "crypto-exchange-aml-compliance",
     source: "crypto-exchange-aml-compliance-seo/11-page-content.md",
     h1: "Crypto Exchange AML Compliance Systems: Monitoring, Screening and Travel Rule",
-    path: "/service/crypto-exchange-aml-compliance",
+    path: "/services/crypto-exchange-aml-compliance",
     navLabel: "Crypto Exchange AML Compliance",
     kicker: "Crypto Exchange Development",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Crypto Exchange AML Compliance Systems",
@@ -5543,12 +5543,12 @@ export const PAGES = [
     key: "hardware-wallet-integration",
     source: "hardware-wallet-integration-seo/11-page-content.md",
     h1: "Hardware Wallet Integration: Ledger, Trezor and QR Signers, With Clear Signing",
-    path: "/service/hardware-wallet-integration",
+    path: "/services/hardware-wallet-integration",
     navLabel: "Hardware Wallet Integration",
     kicker: "Crypto Wallet Development",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Hardware Wallet Integration: Ledger, Trezor",
@@ -5583,12 +5583,12 @@ export const PAGES = [
     key: "real-estate-tokenization-platform",
     source: "real-estate-tokenization-platform-seo/11-page-content.md",
     h1: "Real Estate Tokenization Platform Development: SPVs, Investors and Rent Payouts",
-    path: "/service/real-estate-tokenization-platform",
+    path: "/services/real-estate-tokenization-platform",
     navLabel: "Real Estate Tokenization Platform",
     kicker: "Asset Tokenization",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Real Estate Tokenization Platform Development",
@@ -5623,12 +5623,12 @@ export const PAGES = [
     key: "concentrated-liquidity-market-making",
     source: "concentrated-liquidity-market-making-seo/11-page-content.md",
     h1: "Concentrated Liquidity Market Making: Range Strategies, LP Vaults and v4 Hooks",
-    path: "/service/concentrated-liquidity-market-making",
+    path: "/services/concentrated-liquidity-market-making",
     navLabel: "Concentrated Liquidity Market Making",
     kicker: "DeFi Development",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Concentrated Liquidity Market Making Systems",
@@ -5663,12 +5663,12 @@ export const PAGES = [
     key: "token-burn-mechanisms",
     source: "token-burn-mechanisms-seo/11-page-content.md",
     h1: "Token Burn Mechanisms: Fee Burns, Buyback-and-Burn and Burn Contracts",
-    path: "/service/token-burn-mechanisms",
+    path: "/services/token-burn-mechanisms",
     navLabel: "Token Burn Mechanisms",
     kicker: "Token Development",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Token Burn Mechanisms: Design and Contracts",
@@ -5703,12 +5703,12 @@ export const PAGES = [
     key: "healthcare-data-exchange-blockchain",
     source: "healthcare-data-exchange-blockchain-seo/11-page-content.md",
     h1: "Healthcare Data Exchange Blockchain Development",
-    path: "/service/healthcare-data-exchange-blockchain",
+    path: "/services/healthcare-data-exchange-blockchain",
     navLabel: "Healthcare Data Exchange Blockchain",
     kicker: "Healthcare",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Healthcare Data Exchange Blockchain Solutions",
@@ -5748,12 +5748,12 @@ export const PAGES = [
     key: "gamefi-development-company",
     source: "gamefi-development-company-seo/11-page-content.md",
     h1: "GameFi Development Company: Game Economies, Item Contracts and Player Wallets",
-    path: "/service/gamefi-development-company",
+    path: "/services/gamefi-development-company",
     navLabel: "GameFi Development Company",
     kicker: "GameFi",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "GameFi Development Company and Services",
@@ -5788,12 +5788,12 @@ export const PAGES = [
     key: "crypto-payment-gateway-development",
     source: "crypto-payment-gateway-development-seo/11-page-content.md",
     h1: "Crypto Payment Gateway Development: Stablecoin Checkout, Settlement and Reconciliation",
-    path: "/service/crypto-payment-gateway-development",
+    path: "/services/crypto-payment-gateway-development",
     navLabel: "Crypto Payment Gateway Development",
     kicker: "Payments",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Crypto Payment Gateway Development",
@@ -5828,12 +5828,12 @@ export const PAGES = [
     key: "blockchain-consulting-banks",
     source: "blockchain-consulting-banks-seo/11-page-content.md",
     h1: "Blockchain Consulting for Banks: Digital Asset Strategy, Permissions and Vendor Choice",
-    path: "/service/blockchain-consulting-banks",
+    path: "/services/blockchain-consulting-banks",
     navLabel: "Blockchain Consulting for Banks",
     kicker: "Banking",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Blockchain Consulting for Banks",
@@ -5868,12 +5868,12 @@ export const PAGES = [
     key: "blockchain-development-real-estate-agents",
     source: "blockchain-development-real-estate-agents-seo/11-page-content.md",
     h1: "Blockchain for Real Estate Agents and Brokerages: Earnest Money, Wire Safety and Deal Records",
-    path: "/service/blockchain-development-real-estate-agents",
+    path: "/services/blockchain-development-real-estate-agents",
     navLabel: "Blockchain for Real Estate Agents",
     kicker: "Real Estate Brokerages",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Blockchain for Real Estate Agents & Brokers",
@@ -5908,12 +5908,12 @@ export const PAGES = [
     key: "blockchain-development-pharmaceutical",
     source: "blockchain-development-pharmaceutical-seo/11-page-content.md",
     h1: "Pharmaceutical Blockchain Development: DSCSA Tracing, Product Verification and GMP Records",
-    path: "/service/blockchain-development-pharmaceutical",
+    path: "/services/blockchain-development-pharmaceutical",
     navLabel: "Pharmaceutical Blockchain",
     kicker: "Pharmaceutical Companies",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Pharmaceutical Blockchain for DSCSA & GMP",
@@ -5948,12 +5948,12 @@ export const PAGES = [
     key: "blockchain-development-food-safety",
     source: "blockchain-development-food-safety-seo/11-page-content.md",
     h1: "Food Safety Blockchain Development: FSMA 204 Traceability Records for Food Companies",
-    path: "/service/blockchain-development-food-safety",
+    path: "/services/blockchain-development-food-safety",
     navLabel: "Food Safety Blockchain",
     kicker: "Food Companies",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Food Safety Blockchain for FSMA 204 Records",
@@ -5988,12 +5988,12 @@ export const PAGES = [
     key: "biometric-wallet-authentication",
     source: "biometric-wallet-authentication-seo/11-page-content.md",
     h1: "Biometric Wallet Authentication: Passkeys, Face ID and P-256 Smart Account Signers",
-    path: "/service/biometric-wallet-authentication",
+    path: "/services/biometric-wallet-authentication",
     navLabel: "Biometric Wallet Authentication",
     kicker: "Wallet Security",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Biometric Wallet Authentication and Passkeys",
@@ -6028,12 +6028,12 @@ export const PAGES = [
     key: "crypto-exchange-kyc-aml",
     source: "crypto-exchange-kyc-aml-seo/11-page-content.md",
     h1: "Crypto Exchange KYC Integration: Identity Verification and Onboarding",
-    path: "/service/crypto-exchange-kyc-aml",
+    path: "/services/crypto-exchange-kyc-aml",
     navLabel: "Crypto Exchange KYC",
     kicker: "Crypto Exchange Development",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Crypto Exchange KYC and Identity Verification",
@@ -6068,12 +6068,12 @@ export const PAGES = [
     key: "asset-tokenization-multi-tranche-architecture",
     source: "asset-tokenization-multi-tranche-architecture-seo/11-page-content.md",
     h1: "Multi-Tranche Tokenization: Waterfall Smart Contract Architecture",
-    path: "/service/asset-tokenization-multi-tranche-architecture",
+    path: "/services/asset-tokenization-multi-tranche-architecture",
     navLabel: "Multi-Tranche Tokenization",
     kicker: "Asset Tokenization",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Multi-Tranche Tokenization and Waterfalls",
@@ -6108,12 +6108,12 @@ export const PAGES = [
     key: "blockchain-development-sports",
     source: "blockchain-development-sports-seo/11-page-content.md",
     h1: "Blockchain for Sports Teams and Leagues: Fan Tokens, Ticketing and Collectibles",
-    path: "/service/blockchain-development-sports",
+    path: "/services/blockchain-development-sports",
     navLabel: "Blockchain for Sports",
     kicker: "Industry Solutions",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Blockchain for Sports: Fan Tokens, Ticketing",
@@ -6148,12 +6148,12 @@ export const PAGES = [
     key: "crypto-tax-reporting-integration",
     source: "crypto-tax-reporting-integration-seo/11-page-content.md",
     h1: "Crypto Tax Reporting Integration: Form 1099-DA, Cost Basis and Reconciliation",
-    path: "/service/crypto-tax-reporting-integration",
+    path: "/services/crypto-tax-reporting-integration",
     navLabel: "Crypto Tax Reporting Integration",
     kicker: "Crypto Exchange Development",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Crypto Tax Reporting Integration for 1099-DA",
@@ -6188,12 +6188,12 @@ export const PAGES = [
     key: "blockchain-disaster-recovery-planning",
     source: "blockchain-disaster-recovery-planning-seo/11-page-content.md",
     h1: "Blockchain Disaster Recovery Planning: Keys, Nodes, Contracts and Drills",
-    path: "/service/blockchain-disaster-recovery-planning",
+    path: "/services/blockchain-disaster-recovery-planning",
     navLabel: "Blockchain Disaster Recovery Planning",
     kicker: "Advisory & Security",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Blockchain Disaster Recovery Planning",
@@ -6228,12 +6228,12 @@ export const PAGES = [
     key: "blockchain-medical-device-manufacturer",
     source: "blockchain-medical-device-manufacturer-seo/11-page-content.md",
     h1: "Blockchain for Medical Device Manufacturers: UDI, Quality Records and Recall Traceability",
-    path: "/service/blockchain-medical-device-manufacturer",
+    path: "/services/blockchain-medical-device-manufacturer",
     navLabel: "Blockchain for Medical Device Manufacturers",
     kicker: "Medical Device Manufacturers",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Blockchain for Medical Device Manufacturers",
@@ -6268,12 +6268,12 @@ export const PAGES = [
     key: "blockchain-nonprofit-grant-management",
     source: "blockchain-nonprofit-grant-management-seo/11-page-content.md",
     h1: "Blockchain for Nonprofit Grant Management: Tranches, Restricted Funds and Audit Trails",
-    path: "/service/blockchain-nonprofit-grant-management",
+    path: "/services/blockchain-nonprofit-grant-management",
     navLabel: "Blockchain Grant Management",
     kicker: "Industry Solutions",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Blockchain Grant Management for Nonprofits",
@@ -6308,12 +6308,12 @@ export const PAGES = [
     key: "blockchain-political-campaign-finance",
     source: "blockchain-political-campaign-finance-seo/11-page-content.md",
     h1: "Blockchain for Political Campaign Finance: Crypto Contributions, Limits and Reporting",
-    path: "/service/blockchain-political-campaign-finance",
+    path: "/services/blockchain-political-campaign-finance",
     navLabel: "Blockchain Campaign Finance",
     kicker: "Industry Solutions",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Blockchain Campaign Finance Systems",
@@ -6348,12 +6348,12 @@ export const PAGES = [
     key: "sustainable-play-to-earn-design",
     source: "sustainable-play-to-earn-design-seo/11-page-content.md",
     h1: "Sustainable Play-to-Earn Game Design: Reward Budgets, Sinks and Tokenomics That Last",
-    path: "/service/sustainable-play-to-earn-design",
+    path: "/services/sustainable-play-to-earn-design",
     navLabel: "Sustainable Play-to-Earn Design",
     kicker: "GameFi",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Sustainable Play-to-Earn Game Design",
@@ -6388,12 +6388,12 @@ export const PAGES = [
     key: "smart-contract-design-patterns",
     source: "smart-contract-design-patterns-seo/11-page-content.md",
     h1: "Smart Contract Design Patterns: Access Control, Reentrancy, Upgrades and Oracles",
-    path: "/service/smart-contract-design-patterns",
+    path: "/services/smart-contract-design-patterns",
     navLabel: "Smart Contract Design Patterns",
     kicker: "Smart Contract Development",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Smart Contract Design Patterns for Solidity",
@@ -6428,12 +6428,12 @@ export const PAGES = [
     key: "nft-art-platform-development",
     source: "nft-art-platform-development-seo/11-page-content.md",
     h1: "NFT Art Platform Development for Artists, Galleries and Museums",
-    path: "/service/nft-art-platform-development",
+    path: "/services/nft-art-platform-development",
     navLabel: "NFT Art Platform Development",
     kicker: "NFT Development",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "NFT Art Platform Development for Galleries",
@@ -6468,12 +6468,12 @@ export const PAGES = [
     key: "smart-contract-upgrade-patterns",
     source: "smart-contract-upgrade-patterns-seo/11-page-content.md",
     h1: "Smart Contract Upgrade Patterns: UUPS, Transparent, Beacon and Diamond Proxies",
-    path: "/service/smart-contract-upgrade-patterns",
+    path: "/services/smart-contract-upgrade-patterns",
     navLabel: "Smart Contract Upgrade Patterns",
     kicker: "Smart Contract Development",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Smart Contract Upgrade Patterns and Proxies",
@@ -6508,12 +6508,12 @@ export const PAGES = [
     key: "employee-stock-option-tokenization-esop",
     source: "employee-stock-option-tokenization-esop-seo/11-page-content.md",
     h1: "Employee Stock Option Tokenization: On-Chain Equity Records, Vesting and Token Grants",
-    path: "/service/employee-stock-option-tokenization-esop",
+    path: "/services/employee-stock-option-tokenization-esop",
     navLabel: "ESOP Tokenization",
     kicker: "Asset Tokenization",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "ESOP Tokenization: On-Chain Options, Vesting",
@@ -6548,12 +6548,12 @@ export const PAGES = [
     key: "blockchain-development-publishing-ebooks",
     source: "blockchain-development-publishing-ebooks-seo/11-page-content.md",
     h1: "Blockchain Development for Book Publishing: eBook Licences, Author Royalties and Rights Records",
-    path: "/service/blockchain-development-publishing-ebooks",
+    path: "/services/blockchain-development-publishing-ebooks",
     navLabel: "Blockchain for Book Publishing",
     kicker: "Industry Solutions",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Blockchain Book Publishing: eBooks, Royalties",
@@ -6588,12 +6588,12 @@ export const PAGES = [
     key: "blockchain-nonprofit-donor-engagement",
     source: "blockchain-nonprofit-donor-engagement-seo/11-page-content.md",
     h1: "Blockchain for Nonprofit Donor Engagement: Crypto Donations, Receipts and Impact Updates",
-    path: "/service/blockchain-nonprofit-donor-engagement",
+    path: "/services/blockchain-nonprofit-donor-engagement",
     navLabel: "Blockchain Donor Engagement",
     kicker: "Industry Solutions",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Blockchain for Nonprofit Donor Engagement",
@@ -6628,12 +6628,12 @@ export const PAGES = [
     key: "blockchain-regenerative-agriculture",
     source: "blockchain-regenerative-agriculture-seo/11-page-content.md",
     h1: "Blockchain for Regenerative Agriculture: Practice Verification, Soil Carbon MRV and Credits",
-    path: "/service/blockchain-regenerative-agriculture",
+    path: "/services/blockchain-regenerative-agriculture",
     navLabel: "Blockchain for Regenerative Agriculture",
     kicker: "Industry Solutions",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Blockchain for Regenerative Agriculture",
@@ -6668,12 +6668,12 @@ export const PAGES = [
     key: "blockchain-p2p-lending-platform",
     source: "blockchain-p2p-lending-platform-seo/11-page-content.md",
     h1: "Blockchain P2P Lending Platform Development: Matching, Loan Notes, Servicing and Collections",
-    path: "/service/blockchain-p2p-lending-platform",
+    path: "/services/blockchain-p2p-lending-platform",
     navLabel: "P2P Lending Platform Development",
     kicker: "Industry Solutions",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Blockchain P2P Lending Platform Development",
@@ -6708,12 +6708,12 @@ export const PAGES = [
     key: "blockchain-reit-tokenization",
     source: "blockchain-reit-tokenization-seo/11-page-content.md",
     h1: "REIT Tokenization: Tokenized Shares for Private and Non-Traded REITs",
-    path: "/service/blockchain-reit-tokenization",
+    path: "/services/blockchain-reit-tokenization",
     navLabel: "REIT Tokenization",
     kicker: "Asset Tokenization",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "REIT Tokenization: Tokenized REIT Shares",
@@ -6748,12 +6748,12 @@ export const PAGES = [
     key: "nft-game-asset-royalties",
     source: "nft-game-asset-royalties-seo/11-page-content.md",
     h1: "NFT Royalties for Game Assets: In-Game Markets, Creator Shares and ERC-2981",
-    path: "/service/nft-game-asset-royalties",
+    path: "/services/nft-game-asset-royalties",
     navLabel: "NFT Royalties for Game Assets",
     kicker: "GameFi",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "NFT Royalties for Game Assets and Creators",
@@ -6788,12 +6788,12 @@ export const PAGES = [
     key: "defi-stablecoin-mechanisms",
     source: "defi-stablecoin-mechanisms-seo/11-page-content.md",
     h1: "Stablecoin Mechanisms: How Each Design Holds Its Peg, and How We Build One",
-    path: "/service/defi-stablecoin-mechanisms",
+    path: "/services/defi-stablecoin-mechanisms",
     navLabel: "Stablecoin Mechanisms",
     kicker: "DeFi Development",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Stablecoin Mechanisms: Peg Design and Risks",
@@ -6828,12 +6828,12 @@ export const PAGES = [
     key: "social-recovery-wallet",
     source: "social-recovery-wallet-seo/11-page-content.md",
     h1: "Social Recovery Wallet Development: Guardians, Recovery Delays and Smart Accounts",
-    path: "/service/social-recovery-wallet",
+    path: "/services/social-recovery-wallet",
     navLabel: "Social Recovery Wallet",
     kicker: "Wallet Security",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Social Recovery Wallet Development",
@@ -6868,12 +6868,12 @@ export const PAGES = [
     key: "crypto-wallet-push-notifications",
     source: "crypto-wallet-push-notifications-seo/11-page-content.md",
     h1: "Crypto Wallet Push Notifications: Transaction Alerts, Security Alerts and Privacy",
-    path: "/service/crypto-wallet-push-notifications",
+    path: "/services/crypto-wallet-push-notifications",
     navLabel: "Crypto Wallet Push Notifications",
     kicker: "Wallet Infrastructure",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Crypto Wallet Push Notifications",
@@ -6908,12 +6908,12 @@ export const PAGES = [
     key: "blockchain-development-company-fort-collins",
     source: "blockchain-development-company-fort-collins-seo/11-page-content.md",
     h1: "Blockchain Development Company for Fort Collins: Research, Manufacturing and Agtech Records",
-    path: "/service/blockchain-development-company-fort-collins",
+    path: "/services/blockchain-development-company-fort-collins",
     navLabel: "Blockchain Development in Fort Collins",
     kicker: "Fort Collins, Colorado",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Fort Collins Blockchain Development Company",
@@ -6947,12 +6947,12 @@ export const PAGES = [
     key: "blockchain-development-company-huntsville",
     source: "blockchain-development-company-huntsville-seo/11-page-content.md",
     h1: "Blockchain Development Company for Huntsville: Part Traceability, Test Records and Controlled-Data Design",
-    path: "/service/blockchain-development-company-huntsville",
+    path: "/services/blockchain-development-company-huntsville",
     navLabel: "Blockchain Development in Huntsville",
     kicker: "Huntsville, Alabama",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Huntsville Blockchain Development Company",
@@ -6986,12 +6986,12 @@ export const PAGES = [
     key: "blockchain-development-company-shreveport",
     source: "blockchain-development-company-shreveport-seo/11-page-content.md",
     h1: "Blockchain Development Company for Shreveport-Bossier: Gas Royalty Records, Healthcare Credentials and Freight Custody",
-    path: "/service/blockchain-development-company-shreveport",
+    path: "/services/blockchain-development-company-shreveport",
     navLabel: "Blockchain Development in Shreveport",
     kicker: "Shreveport, Louisiana",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Shreveport Blockchain Development Company",
@@ -7025,12 +7025,12 @@ export const PAGES = [
     key: "blockchain-development-company-laredo",
     source: "blockchain-development-company-laredo-seo/11-page-content.md",
     h1: "Blockchain Development Company for Laredo: Cross-Border Shipment Records, USMCA Origin Files and Freight Settlement",
-    path: "/service/blockchain-development-company-laredo",
+    path: "/services/blockchain-development-company-laredo",
     navLabel: "Blockchain Development in Laredo",
     kicker: "Laredo, Texas",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Laredo Blockchain Development Company",
@@ -7064,12 +7064,12 @@ export const PAGES = [
     key: "blockchain-development-company-corpus-christi",
     source: "blockchain-development-company-corpus-christi-seo/11-page-content.md",
     h1: "Blockchain Development Company for Corpus Christi: Export Cargo Records, Inspection Evidence and LNG Methane Data",
-    path: "/service/blockchain-development-company-corpus-christi",
+    path: "/services/blockchain-development-company-corpus-christi",
     navLabel: "Blockchain Development in Corpus Christi",
     kicker: "Corpus Christi, Texas",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Corpus Christi Blockchain Development Company",
@@ -7103,12 +7103,12 @@ export const PAGES = [
     key: "blockchain-development-company-knoxville",
     source: "blockchain-development-company-knoxville-seo/11-page-content.md",
     h1: "Blockchain Development Company for Knoxville: Nuclear Supplier Quality Records, Dedication Evidence and Defect Notice Trails",
-    path: "/service/blockchain-development-company-knoxville",
+    path: "/services/blockchain-development-company-knoxville",
     navLabel: "Blockchain Development in Knoxville",
     kicker: "Knoxville, Tennessee",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Knoxville Blockchain Development Company",
@@ -7142,12 +7142,12 @@ export const PAGES = [
     key: "blockchain-development-company-chattanooga",
     source: "blockchain-development-company-chattanooga-seo/11-page-content.md",
     h1: "Blockchain Development Company for Chattanooga: Freight Claim Records, Delivery Exceptions and Salvage Trails",
-    path: "/service/blockchain-development-company-chattanooga",
+    path: "/services/blockchain-development-company-chattanooga",
     navLabel: "Blockchain Development in Chattanooga",
     kicker: "Chattanooga, Tennessee",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Chattanooga Blockchain Development Company",
@@ -7181,12 +7181,12 @@ export const PAGES = [
     key: "blockchain-development-company-tallahassee",
     source: "blockchain-development-company-tallahassee-seo/11-page-content.md",
     h1: "Blockchain Development Company for Tallahassee: Contractor Public Records, Request Trails and End-of-Contract Transfers",
-    path: "/service/blockchain-development-company-tallahassee",
+    path: "/services/blockchain-development-company-tallahassee",
     navLabel: "Blockchain Development in Tallahassee",
     kicker: "Tallahassee, Florida",
     breadcrumb: [
       { name: "Home", path: "/" },
-      { name: "Services", path: "/service" },
+      { name: "Services", path: "/services" },
     ],
     meta: {
       title: "Tallahassee Blockchain Development Company",
@@ -7220,7 +7220,7 @@ export const PAGES = [
     key: "blockchain-development-company-fort-lauderdale",
     source: "blockchain-development-company-fort-lauderdale-seo/11-page-content.md",
     h1: "Blockchain Development Company for Fort Lauderdale: Vessel Records From Listing to Closing, With Liens, Surveys and Refits",
-    path: "/service/blockchain-development-company-fort-lauderdale",
+    path: "/services/blockchain-development-company-fort-lauderdale",
     navLabel: "Blockchain Development in Fort Lauderdale",
     kicker: "Fort Lauderdale, Florida",
     breadcrumb: [
@@ -7230,7 +7230,7 @@ export const PAGES = [
       },
       {
         name: "Services",
-        path: "/service"
+        path: "/services"
       }
     ],
     meta: {
@@ -7265,7 +7265,7 @@ export const PAGES = [
     key: "blockchain-development-company-augusta",
     source: "blockchain-development-company-augusta-seo/11-page-content.md",
     h1: "Blockchain Development Company for Augusta: Security Incident Records From First Alert to Breach Notice",
-    path: "/service/blockchain-development-company-augusta",
+    path: "/services/blockchain-development-company-augusta",
     navLabel: "Blockchain Development in Augusta",
     kicker: "Augusta, Georgia",
     breadcrumb: [
@@ -7275,7 +7275,7 @@ export const PAGES = [
       },
       {
         name: "Services",
-        path: "/service"
+        path: "/services"
       }
     ],
     meta: {
@@ -7310,7 +7310,7 @@ export const PAGES = [
     key: "blockchain-development-company-west-palm-beach",
     source: "blockchain-development-company-west-palm-beach-seo/11-page-content.md",
     h1: "Blockchain Development Company for West Palm Beach: One Record per Fund Commitment, From Capital Call to Distribution",
-    path: "/service/blockchain-development-company-west-palm-beach",
+    path: "/services/blockchain-development-company-west-palm-beach",
     navLabel: "Blockchain Development in West Palm Beach",
     kicker: "West Palm Beach, Florida",
     breadcrumb: [
@@ -7320,7 +7320,7 @@ export const PAGES = [
       },
       {
         name: "Services",
-        path: "/service"
+        path: "/services"
       }
     ],
     meta: {
@@ -7355,7 +7355,7 @@ export const PAGES = [
     key: "blockchain-private-equity-venture-capital",
     source: "blockchain-private-equity-venture-capital-seo/11-page-content.md",
     h1: "Private Equity and Venture Capital Fund Tokenization: LP Interests, Feeder Vehicles and Transfer Rules",
-    path: "/service/blockchain-private-equity-venture-capital",
+    path: "/services/blockchain-private-equity-venture-capital",
     navLabel: "PE and VC Fund Tokenization",
     kicker: "Asset Tokenization",
     breadcrumb: [
@@ -7365,7 +7365,7 @@ export const PAGES = [
       },
       {
         name: "Services",
-        path: "/service"
+        path: "/services"
       }
     ],
     meta: {
@@ -7400,7 +7400,7 @@ export const PAGES = [
     key: "blockchain-data-marketplace-platform",
     source: "blockchain-data-marketplace-platform-seo/11-page-content.md",
     h1: "Blockchain Data Marketplace Development: Dataset Licences, Payments and Compute-to-Data",
-    path: "/service/blockchain-data-marketplace-platform",
+    path: "/services/blockchain-data-marketplace-platform",
     navLabel: "Blockchain Data Marketplace",
     kicker: "Enterprise Blockchain",
     breadcrumb: [
@@ -7410,7 +7410,7 @@ export const PAGES = [
       },
       {
         name: "Services",
-        path: "/service"
+        path: "/services"
       }
     ],
     meta: {
@@ -7445,7 +7445,7 @@ export const PAGES = [
     key: "blockchain-real-estate-crowdfunding",
     source: "blockchain-real-estate-crowdfunding-seo/11-page-content.md",
     h1: "Blockchain Real Estate Crowdfunding: Reg CF and Reg A+ Platforms With On-Chain Investor Records",
-    path: "/service/blockchain-real-estate-crowdfunding",
+    path: "/services/blockchain-real-estate-crowdfunding",
     navLabel: "Real Estate Crowdfunding on Blockchain",
     kicker: "Asset Tokenization",
     breadcrumb: [
@@ -7455,7 +7455,7 @@ export const PAGES = [
       },
       {
         name: "Services",
-        path: "/service"
+        path: "/services"
       }
     ],
     meta: {
@@ -7490,7 +7490,7 @@ export const PAGES = [
     key: "blockchain-development-company-greensboro",
     source: "blockchain-development-company-greensboro-seo/11-page-content.md",
     "h1": "Blockchain Development Company for Greensboro: One Record per Fiber Claim, From Yarn Lot to Garment Label",
-    path: "/service/blockchain-development-company-greensboro",
+    path: "/services/blockchain-development-company-greensboro",
     navLabel: "Blockchain Development in Greensboro",
     kicker: "Greensboro, North Carolina",
     breadcrumb: [
@@ -7500,7 +7500,7 @@ export const PAGES = [
       },
       {
         name: "Services",
-        path: "/service"
+        path: "/services"
       }
     ],
     meta: {
@@ -7535,7 +7535,7 @@ export const PAGES = [
     key: "blockchain-development-company-winston-salem",
     source: "blockchain-development-company-winston-salem-seo/11-page-content.md",
     "h1": "Blockchain Development Company for Winston-Salem: One Record per Research Specimen, From Signed Consent to Last Aliquot",
-    path: "/service/blockchain-development-company-winston-salem",
+    path: "/services/blockchain-development-company-winston-salem",
     navLabel: "Blockchain Development in Winston-Salem",
     kicker: "Winston-Salem, North Carolina",
     breadcrumb: [
@@ -7545,7 +7545,7 @@ export const PAGES = [
       },
       {
         name: "Services",
-        path: "/service"
+        path: "/services"
       }
     ],
     meta: {
@@ -7580,7 +7580,7 @@ export const PAGES = [
     key: "blockchain-development-company-columbia-sc",
     source: "blockchain-development-company-columbia-sc-seo/11-page-content.md",
     "h1": "Blockchain Development Company for Columbia, SC: Third-Party Administrator Records, From Premium Received to Claim Paid",
-    path: "/service/blockchain-development-company-columbia-sc",
+    path: "/services/blockchain-development-company-columbia-sc",
     navLabel: "Blockchain Development in Columbia, SC",
     kicker: "Columbia, South Carolina",
     breadcrumb: [
@@ -7590,7 +7590,7 @@ export const PAGES = [
       },
       {
         name: "Services",
-        path: "/service"
+        path: "/services"
       }
     ],
     meta: {
@@ -7625,7 +7625,7 @@ export const PAGES = [
     key: "blockchain-development-company-savannah",
     source: "blockchain-development-company-savannah-seo/11-page-content.md",
     "h1": "Blockchain Development Company for Savannah: Container Demurrage and Detention Records, From Free Time to Invoice Dispute",
-    path: "/service/blockchain-development-company-savannah",
+    path: "/services/blockchain-development-company-savannah",
     navLabel: "Blockchain Development in Savannah",
     kicker: "Savannah, Georgia",
     breadcrumb: [
@@ -7635,7 +7635,7 @@ export const PAGES = [
       },
       {
         name: "Services",
-        path: "/service"
+        path: "/services"
       }
     ],
     meta: {
@@ -7670,7 +7670,7 @@ export const PAGES = [
     key: "blockchain-development-company-brownsville",
     source: "blockchain-development-company-brownsville-seo/11-page-content.md",
     "h1": "Blockchain Development Company for Brownsville: Ship Recycling Records, From Hazardous Materials to Scrap Steel Sale",
-    path: "/service/blockchain-development-company-brownsville",
+    path: "/services/blockchain-development-company-brownsville",
     navLabel: "Blockchain Development in Brownsville",
     kicker: "Brownsville, Texas",
     breadcrumb: [
@@ -7680,7 +7680,7 @@ export const PAGES = [
       },
       {
         name: "Services",
-        path: "/service"
+        path: "/services"
       }
     ],
     meta: {
@@ -7715,7 +7715,7 @@ export const PAGES = [
     key: "blockchain-development-company-huntington-beach",
     source: "blockchain-development-company-huntington-beach-seo/11-page-content.md",
     "h1": "Blockchain Development Company for Huntington Beach: Old Oil Well Records, From Plugging to Building Over the Site",
-    path: "/service/blockchain-development-company-huntington-beach",
+    path: "/services/blockchain-development-company-huntington-beach",
     navLabel: "Blockchain Development in Huntington Beach",
     kicker: "Huntington Beach, California",
     breadcrumb: [
@@ -7725,7 +7725,7 @@ export const PAGES = [
       },
       {
         name: "Services",
-        path: "/service"
+        path: "/services"
       }
     ],
     meta: {

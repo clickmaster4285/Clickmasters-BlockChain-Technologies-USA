@@ -121,7 +121,7 @@ The average check was $10,989, nearly 11 times the minimum: the $1,000 floor let
 
 ## Related Pages
 
-- [Asset tokenization platform](/service/asset-tokenization-platform): how we build security token platforms.
+- [Asset tokenization platform](/services/asset-tokenization-platform): how we build security token platforms.
 - [Asset tokenization legal structure](/process/asset-tokenization-legal-structure): SPVs, exemptions and transfer rules.
 - [How to tokenize real estate](/howto/how-to-tokenize-real-estate): the steps from property to token.
 - [Real estate tokenization case study](/case-studies/case-study-real-estate-tokenization): a $5M mixed-use property, 340 investors in 22 days.
@@ -159,4 +159,4 @@ $85,000 for development and $35,000 for legal work, over 18 weeks. See [example 
 
 Planning to tokenize a property or a fund? Tell us the asset, the raise and the investors you want to reach, and we will outline the structure and build plan.
 
-**[Book a Free Strategy Call](/contact)** · [Explore asset tokenization](/service/asset-tokenization-platform)
+**[Book a Free Strategy Call](/contact)** · [Explore asset tokenization](/services/asset-tokenization-platform)

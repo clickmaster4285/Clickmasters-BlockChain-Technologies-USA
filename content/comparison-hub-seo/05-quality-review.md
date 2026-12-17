@@ -7,7 +7,7 @@
 | Check | Result |
 |---|---|
 | seo-validate --static | 808 passed, 0 failed, 0 warnings |
-| check-titles | 0 duplicate, 0 missing, 0 over 60 chars. 5 over 561px, all /service city pages and none from this change |
+| check-titles | 0 duplicate, 0 missing, 0 over 60 chars. 5 over 561px, all /services city pages and none from this change |
 | tsc --noEmit | Clean |
 | eslint (page.tsx, comparison-topics.ts) | 0 errors. 1 warning about `generateMetadata` (fast-refresh), which existed before this change |
 | next build | Success |

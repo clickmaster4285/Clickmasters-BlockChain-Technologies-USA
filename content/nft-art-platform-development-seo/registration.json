@@ -2,7 +2,7 @@
   "key": "nft-art-platform-development",
   "source": "nft-art-platform-development-seo/11-page-content.md",
   "h1": "NFT Art Platform Development for Artists, Galleries and Museums",
-  "path": "/service/nft-art-platform-development",
+  "path": "/services/nft-art-platform-development",
   "navLabel": "NFT Art Platform Development",
   "kicker": "NFT Development",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

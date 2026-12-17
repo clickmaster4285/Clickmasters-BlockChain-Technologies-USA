@@ -2,7 +2,7 @@
   "key": "crypto-exchange-aml-compliance",
   "source": "crypto-exchange-aml-compliance-seo/11-page-content.md",
   "h1": "Crypto Exchange AML Compliance Systems: Monitoring, Screening and Travel Rule",
-  "path": "/service/crypto-exchange-aml-compliance",
+  "path": "/services/crypto-exchange-aml-compliance",
   "navLabel": "Crypto Exchange AML Compliance",
   "kicker": "Crypto Exchange Development",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

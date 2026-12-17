@@ -9,7 +9,7 @@
 | SEO title | Crypto Wallet Push Notifications \| Clickmasters (47 chars, passes the 561px check) |
 | Meta description | Crypto wallet push notifications: on-chain event monitoring, APNs and FCM delivery, reorg-safe transaction alerts, security alerts and private payloads. (152 chars) |
 | H1 | Crypto Wallet Push Notifications: Transaction Alerts, Security Alerts and Privacy |
-| URL | /service/crypto-wallet-push-notifications (unchanged) |
+| URL | /services/crypto-wallet-push-notifications (unchanged) |
 | Breadcrumb | Home › Services › Crypto Wallet Push Notifications |
 | Kicker | Wallet Infrastructure |
 | OG image | /images/crypto-wallet-push-notifications/og-crypto-wallet-push-notifications.webp |
@@ -37,7 +37,7 @@
 
 > - **Who this is for:** product and engineering leads at self-custody wallets, fintech and consumer apps with a wallet inside, and teams whose current alerts are late, duplicated or missing.
 > - **The short version:** watch the chain on a server, decide per alert type when a transaction counts as real, send a short alert that names no amounts or addresses, and fill in the details on the device. Keep the address-to-device table as private as the keys.
-> - **What this page is not:** a guide to building the whole wallet (see our [crypto wallet development services](/service/crypto-wallet-development)) or to monitoring a protocol's own contracts (see [how to set up blockchain monitoring](/howto/how-to-set-up-blockchain-monitoring)). Nothing here is legal advice.
+> - **What this page is not:** a guide to building the whole wallet (see our [crypto wallet development services](/services/crypto-wallet-development)) or to monitoring a protocol's own contracts (see [how to set up blockchain monitoring](/howto/how-to-set-up-blockchain-monitoring)). Nothing here is legal advice.
 
 ---
 
@@ -60,7 +60,7 @@ A transfer alert then runs in four steps:
 3. The push sender sends each of their devices a short alert.
 4. The app fetches the transaction details from your API and shows them once the user opens it.
 
-The same pipeline carries security alerts from your own contracts, for example a recovery started on a [social recovery wallet](/service/social-recovery-wallet), where a delay protects the owner only if the alert reaches them.
+The same pipeline carries security alerts from your own contracts, for example a recovery started on a [social recovery wallet](/services/social-recovery-wallet), where a delay protects the owner only if the alert reaches them.
 
 ## Which Alerts a Wallet Should Send
 
@@ -276,7 +276,7 @@ How an engagement runs:
 3. **Build and integration:** watcher or webhook integration, processor, queue, push sender, app handlers and permission flow.
 4. **Testing:** reorgs on a test network, duplicate and out-of-order webhooks, dead registrations, permission refusals, poisoning transfers, and users with many devices and addresses.
 5. **Launch:** gradual rollout with delivery and error dashboards. If the work adds or changes smart contract events, that contract code is independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** platform changes such as the FCM move to installation IDs, provider changes and new chains go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** platform changes such as the FCM move to installation IDs, provider changes and new chains go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the push credentials and the notification data throughout.
 
@@ -292,12 +292,12 @@ Notifications are one part of such a build. Adding or fixing them in an existing
 
 ## Related
 
-- [Crypto wallet development](/service/crypto-wallet-development) for the full wallet build.
-- [Web3 mobile app development](/service/web3-mobile-app-development) for the iOS and Android app around the wallet.
-- [Social recovery wallet](/service/social-recovery-wallet) for guardian recovery, whose delay depends on alerts.
-- [Biometric wallet authentication](/service/biometric-wallet-authentication) for passkey signers and new-device sign-in.
+- [Crypto wallet development](/services/crypto-wallet-development) for the full wallet build.
+- [Web3 mobile app development](/services/web3-mobile-app-development) for the iOS and Android app around the wallet.
+- [Social recovery wallet](/services/social-recovery-wallet) for guardian recovery, whose delay depends on alerts.
+- [Biometric wallet authentication](/services/biometric-wallet-authentication) for passkey signers and new-device sign-in.
 - [How to set up blockchain monitoring](/howto/how-to-set-up-blockchain-monitoring) for monitoring your own contracts as an operator.
-- [Blockchain maintenance and support](/service/blockchain-post-launch-support) for running the system after launch.
+- [Blockchain maintenance and support](/services/blockchain-post-launch-support) for running the system after launch.
 - [Custodial vs non-custodial wallet](/comparison/custodial-vs-non-custodial-wallet) for the custody choice behind the wallet.
 
 ## FAQ

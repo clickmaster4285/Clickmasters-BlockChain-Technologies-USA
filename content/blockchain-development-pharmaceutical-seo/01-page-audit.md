@@ -1,6 +1,6 @@
 # 01 — Page Audit
 
-**Audited:** 8 December 2026, from source (`data/services.ts`, `config/*`, `lib/related-links.ts` pools) and one request to the local dev server. The shared dev server on port 3011 (started by another session) returned **500** for `/service/blockchain-development-pharmaceutical` ("Jest worker encountered 2 child process exceptions, exceeding retry limit"), as it does for other `/service/*` paths. Per instructions the server was neither stopped nor restarted, so the legacy render is described from source and from the generic legacy service template (see the banks package 01 for that template's blocks).
+**Audited:** 8 December 2026, from source (`data/services.ts`, `config/*`, `lib/related-links.ts` pools) and one request to the local dev server. The shared dev server on port 3011 (started by another session) returned **500** for `/services/blockchain-development-pharmaceutical` ("Jest worker encountered 2 child process exceptions, exceeding retry limit"), as it does for other `/services/*` paths. Per instructions the server was neither stopped nor restarted, so the legacy render is described from source and from the generic legacy service template (see the banks package 01 for that template's blocks).
 
 ## Before
 
@@ -16,7 +16,7 @@
 | Sources | None linked |
 | Schema | Legacy `schema: ["Service", "FAQPage", "BreadcrumbList"]` declared; the template emits Service and BreadcrumbList |
 | `internalLinks` (unrendered) | `/enterprise-blockchain-pharmaceutical/` (no such page), `/enterprise-blockchain-solutions/`, `/blockchain-regulatory-compliance-us/` (no such page), all in the old URL format |
-| Inbound links | Hand-written: `/industries/blockchain-development-supply-chain` (DSCSA use case H3, "blockchain for pharmaceutical manufacturers") and `/industries/blockchain-development-healthcare` (device and manufacturing quality H3). Generated: `/service` listings and related-card pools |
+| Inbound links | Hand-written: `/industries/blockchain-development-supply-chain` (DSCSA use case H3, "blockchain for pharmaceutical manufacturers") and `/industries/blockchain-development-healthcare` (device and manufacturing quality H3). Generated: `/services` listings and related-card pools |
 | Nav | No nav item |
 
 ## Errors in the legacy copy

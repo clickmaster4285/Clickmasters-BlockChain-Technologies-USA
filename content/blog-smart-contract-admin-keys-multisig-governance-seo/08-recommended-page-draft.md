@@ -7,7 +7,7 @@ Meta description: Who should hold smart contract admin keys: privileged roles, m
 URL: /blogs/smart-contract-admin-keys-multisig-governance
 Breadcrumb: Home › Blog › Smart Contract Admin Keys and Multisig Governance
 Primary keyword: smart contract admin keys; secondary: multisig governance smart contracts, smart contract multisig, admin key management smart contract, timelock smart contract, smart contract access control, multisig threshold, proxy admin key, pause guardian
-Supports: /service/smart-contract-development (keeps "smart contract development services" commercial intent). Not targeted: multisig vs hardware vs MPC custody (/comparison/multisig-vs-hardware-vs-mpc-wallet), exchange key management (/process/crypto-wallet-key-management), upgrade patterns (/service/smart-contract-upgrade-patterns), DAO governance (/process/dao-governance-design).
+Supports: /services/smart-contract-development (keeps "smart contract development services" commercial intent). Not targeted: multisig vs hardware vs MPC custody (/comparison/multisig-vs-hardware-vs-mpc-wallet), exchange key management (/process/crypto-wallet-key-management), upgrade patterns (/services/smart-contract-upgrade-patterns), DAO governance (/process/dao-governance-design).
 Author: Clickmasters Blockchain Team · Published 12 December 2026
 Company claims: none. No unsourced statistics. Example configurations are labelled as starting points, not recommendations for every project. Not legal or security advice for a specific system.
 -->
@@ -131,7 +131,7 @@ If contracts are upgradeable, the account that can upgrade them can replace all 
 - **Transparent proxies** use a separate `ProxyAdmin` contract. Its owner holds upgrade authority and should be your timelock or high-threshold multisig, not the deployer.
 - **Storage layout** must stay compatible between versions. ERC-7201 namespaced storage reduces collision risk; run storage-layout checks before every upgrade.
 
-Rehearse each upgrade on a fork of mainnet, with the actual multisig transaction, before signers approve it. Our guide to [smart contract upgrade patterns](/service/smart-contract-upgrade-patterns) covers the options, and [upgradeable vs immutable smart contracts](/comparison/upgradeable-vs-immutable-smart-contracts) covers when to avoid upgradeability altogether.
+Rehearse each upgrade on a fork of mainnet, with the actual multisig transaction, before signers approve it. Our guide to [smart contract upgrade patterns](/services/smart-contract-upgrade-patterns) covers the options, and [upgradeable vs immutable smart contracts](/comparison/upgradeable-vs-immutable-smart-contracts) covers when to avoid upgradeability altogether.
 
 ## Signer Security: Devices, Verification and EIP-7702
 
@@ -262,9 +262,9 @@ Only when no parameter will ever need to change, the contracts have been audited
 
 ## Related Guides and Services
 
-- [Smart contract development services](/service/smart-contract-development): contracts, testing, admin-role design and audit preparation
+- [Smart contract development services](/services/smart-contract-development): contracts, testing, admin-role design and audit preparation
 - [Multisig vs hardware vs MPC wallets](/comparison/multisig-vs-hardware-vs-mpc-wallet): choosing custody for treasury and signer keys
-- [Smart contract upgrade patterns](/service/smart-contract-upgrade-patterns): proxies, storage layout and upgrade procedures
+- [Smart contract upgrade patterns](/services/smart-contract-upgrade-patterns): proxies, storage layout and upgrade procedures
 - [DAO governance design](/process/dao-governance-design): when on-chain governance should take over admin powers
 - [Smart contract security checklist](/tools/smart-contract-security-checklist): wider pre-launch security checks
 - [Smart contract audit process](/process/smart-contract-audit-process): what an independent audit covers
@@ -273,6 +273,6 @@ Only when no parameter will ever need to change, the contracts have been audited
 
 We design admin roles, multisig and timelock setups as part of our smart contract engagements, and hand them over with a documented, on-chain-verified record. If you are preparing a launch or want a second view on contracts that are already live, send us the details.
 
-**[Book a Scoping Call](/contact)** · [See our smart contract development services](/service/smart-contract-development)
+**[Book a Scoping Call](/contact)** · [See our smart contract development services](/services/smart-contract-development)
 
 *This guide is general information, current to 12 December 2026. It is not security, legal or financial advice for a specific system.*

@@ -93,7 +93,7 @@ The tools that help developers simulate blockchain payment failures are forked-m
 | RPC timeout or wrong data | Proxy between app and node that delays, errors or returns stale blocks |
 | Oracle stale or manipulated price | Foundry `vm.mockCall` on the price feed |
 
-So, which tools help developers simulate blockchain payment failures end to end? In our projects: Foundry for contract-level cases, an Anvil fork driven by the back-end test suite for integration cases, and Tenderly to replay a real failed transaction step by step. Our [blockchain QA and testing strategy](/service/blockchain-qa-testing-strategy) page shows how these fit into a full test plan.
+So, which tools help developers simulate blockchain payment failures end to end? In our projects: Foundry for contract-level cases, an Anvil fork driven by the back-end test suite for integration cases, and Tenderly to replay a real failed transaction step by step. Our [blockchain QA and testing strategy](/services/blockchain-qa-testing-strategy) page shows how these fit into a full test plan.
 
 ## What platform is best for token fundamentals for a developer?
 
@@ -130,7 +130,7 @@ Questions we ask before adding any of the blockchain tools to a client stack:
 
 We also drop blockchain dev tools that fail those questions, even popular ones. In the end, the best blockchain development tools for your team are the ones it can run, debug and replace without help. Swapping blockchain tools mid-project is possible, but it costs a sprint or more, so the choice deserves an hour of thought up front.
 
-For the framework choice itself, see our [Hardhat vs Foundry comparison](/comparison/hardhat-vs-foundry). If you want us to review your blockchain tools and pipeline, our [smart contract development](/service/smart-contract-development) team does a toolchain review in the first week of every engagement.
+For the framework choice itself, see our [Hardhat vs Foundry comparison](/comparison/hardhat-vs-foundry). If you want us to review your blockchain tools and pipeline, our [smart contract development](/services/smart-contract-development) team does a toolchain review in the first week of every engagement.
 
 ## FAQ
 

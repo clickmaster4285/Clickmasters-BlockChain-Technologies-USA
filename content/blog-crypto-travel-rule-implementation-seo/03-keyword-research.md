@@ -4,7 +4,7 @@ No search volumes, difficulty, CPC or ranking data: no keyword tool was configur
 
 ## Primary
 
-- **crypto Travel Rule implementation.** Used in the title tag, H1, slug, intro, image titles and closing. Chosen over "crypto Travel Rule compliance" because the SERP for "compliance" is regulatory primers and vendor pages, and because "Travel Rule compliance for crypto exchanges" is already a secondary keyword of /service/crypto-exchange-aml-compliance.
+- **crypto Travel Rule implementation.** Used in the title tag, H1, slug, intro, image titles and closing. Chosen over "crypto Travel Rule compliance" because the SERP for "compliance" is regulatory primers and vendor pages, and because "Travel Rule compliance for crypto exchanges" is already a secondary keyword of /services/crypto-exchange-aml-compliance.
 
 ## Supporting
 

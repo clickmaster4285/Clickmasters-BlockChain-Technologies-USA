@@ -10,7 +10,7 @@
 | Duplicate entries | None. The slug appears once in `data/services.ts` |
 | Title | `config/title-overrides-2026.ts` ~463: "Blockchain for HR: Credentials & Payroll \| Clickmasters" |
 | Meta description | Excerpt-derived: "We build HR blockchain solutions: credential verification, global payroll, benefits automation, and employee onboarding." |
-| Canonical / robots | Self-canonical `/service/blockchain-development-hr`; indexable; in `sitemap-services.xml` |
+| Canonical / robots | Self-canonical `/services/blockchain-development-hr`; indexable; in `sitemap-services.xml` |
 | H1 | "Blockchain for HR — Credential Verification, Payroll, and Benefits" |
 | Body | Featured answer, four H3 groups with bullets (Credential Verification, Global Payroll (USDC), Benefits Automation, Employee Onboarding), template deliverables / integrations / timeline / quick-estimate blocks. About 250 words of page-specific text |
 | FAQs | "Is USDC payroll legal in the US?" and "Can we verify a job applicant's credentials on blockchain instantly?" — both asked word for word on the industry page |

@@ -335,14 +335,14 @@ Yes. ETHDenver moved from February to 24–25 March at the Colorado Convention C
 - [Enterprise blockchain FAQ](/faqs/enterprise-blockchain-faq): the questions boards ask after the conference
 - [Best blockchain developer resources](/listicles/best-blockchain-developer-resources): learning paths for the developers you send
 - [Hire blockchain developers](/hire/hire-blockchain-developer): roles and screening questions
-- [Asset tokenization platform development](/service/asset-tokenization-platform): for teams coming back from institutional events
-- [Smart contract development](/service/smart-contract-development) and [DeFi development](/service/defi-development-company): building what you scoped at a developer event
-- [Blockchain consulting](/service/blockchain-consulting): an independent second opinion before you sign
+- [Asset tokenization platform development](/services/asset-tokenization-platform): for teams coming back from institutional events
+- [Smart contract development](/services/smart-contract-development) and [DeFi development](/services/defi-development-company): building what you scoped at a developer event
+- [Blockchain consulting](/services/blockchain-consulting): an independent second opinion before you sign
 
 ## Plan Your Blockchain Project Before the Conference
 
 Going to a conference with a scoped idea gets better conversations. Book a 30-minute call with a solution architect: tell us your use case and constraints, and we will help you turn it into a one-page brief and a shortlist of questions for the vendors and partners you plan to meet. You get a written scope and estimate if you decide to build.
 
-**[Book a Free Strategy Call](/contact)** · [See our blockchain development services](/service/blockchain-development-services)
+**[Book a Free Strategy Call](/contact)** · [See our blockchain development services](/services/blockchain-development-services)
 
 *This guide is general information, last reviewed 11 December 2026. Event dates, venues and formats are set by the organizers and can change; always confirm on the official site before booking. ClickMasters is not affiliated with, and does not organize, any event listed. Clickmasters Blockchain Technologies, building blockchain systems since 2022.*

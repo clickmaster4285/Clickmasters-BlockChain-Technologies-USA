@@ -27,12 +27,12 @@ Emitted by the existing templates (nothing changed globally):
 
 | Target | Anchor(s) | Where |
 |---|---|---|
-| /service/blockchain-qa-testing-strategy | "blockchain QA and testing strategy"; "structured blockchain testing services"; "blockchain testing team"; "Discuss your testing strategy" | Why it matters; forks H3; When to bring in a QA team; CTA |
+| /services/blockchain-qa-testing-strategy | "blockchain QA and testing strategy"; "structured blockchain testing services"; "blockchain testing team"; "Discuss your testing strategy" | Why it matters; forks H3; When to bring in a QA team; CTA |
 | /blogs/nft-marketplace-architecture | "NFT marketplace architecture" | Pipeline section (design reference) |
-| /service/cosmos-sdk-appchain-development | "Cosmos SDK appchain" | Reorg finality bullet |
+| /services/cosmos-sdk-appchain-development | "Cosmos SDK appchain" | Reorg finality bullet |
 | /howto/how-to-set-up-blockchain-monitoring | "monitoring setup guide" | Monitoring section |
-| /service/blockchain-disaster-recovery-planning | "blockchain disaster recovery planning" | After the checklist |
-| /service/dapp-development | "dApp development" | When to bring in a QA team |
+| /services/blockchain-disaster-recovery-planning | "blockchain disaster recovery planning" | After the checklist |
+| /services/dapp-development | "dApp development" | When to bring in a QA team |
 
 The four anchors to the QA page are all different. Blog card service links: Blockchain QA and Testing, DApp Development.
 
@@ -40,6 +40,6 @@ The four anchors to the QA page are all different. Blog card service links: Bloc
 
 Service-page edits were outside this brief, so no inbound links were added. Candidates:
 
-1. /service/blockchain-qa-testing-strategy, in "Related Services and Guides": "[Testing blockchain indexers for reorgs and replay](/blogs/blockchain-indexer-testing)".
+1. /services/blockchain-qa-testing-strategy, in "Related Services and Guides": "[Testing blockchain indexers for reorgs and replay](/blogs/blockchain-indexer-testing)".
 2. /blogs/nft-marketplace-architecture, in "Chain Reorganisations and Confirmation Handling": a sentence pointing to the testing guide.
-3. /service/blockchain-disaster-recovery-planning, in the row about re-indexing from the chain.
+3. /services/blockchain-disaster-recovery-planning, in the row about re-indexing from the chain.

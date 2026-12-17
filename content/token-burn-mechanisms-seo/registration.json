@@ -2,7 +2,7 @@
   "key": "token-burn-mechanisms",
   "source": "token-burn-mechanisms-seo/11-page-content.md",
   "h1": "Token Burn Mechanisms: Fee Burns, Buyback-and-Burn and Burn Contracts",
-  "path": "/service/token-burn-mechanisms",
+  "path": "/services/token-burn-mechanisms",
   "navLabel": "Token Burn Mechanisms",
   "kicker": "Token Development",
   "breadcrumb": [
@@ -12,7 +12,7 @@
     },
     {
       "name": "Services",
-      "path": "/service"
+      "path": "/services"
     }
   ],
   "meta": {

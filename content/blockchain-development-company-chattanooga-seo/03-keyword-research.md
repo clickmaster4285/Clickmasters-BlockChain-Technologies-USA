@@ -21,16 +21,16 @@
 | Term | Owner |
 |---|---|
 | blockchain development for logistics; tender-to-payment, proof of delivery, carrier vetting, freight invoice audit, double brokering | /industries/blockchain-development-logistics |
-| blockchain development for insurance; insurance claims processing, subrogation between insurers | /industries/blockchain-development-insurance (also the 301 target of /service/blockchain-insurance-claims-processing) |
+| blockchain development for insurance; insurance claims processing, subrogation between insurers | /industries/blockchain-development-insurance (also the 301 target of /services/blockchain-insurance-claims-processing) |
 | blockchain development for supply chain | /industries/blockchain-development-supply-chain |
 | blockchain development for energy; smart grid, energy trading, municipal utilities | /industries/blockchain-development-energy |
 | enterprise blockchain solutions | /services/enterprise-blockchain-solutions |
 | blockchain architecture design | /process/blockchain-architecture-design |
-| blockchain consulting | /service/blockchain-consulting |
+| blockchain consulting | /services/blockchain-consulting |
 | enterprise blockchain cost | /cost/enterprise-blockchain-cost |
 | blockchain development Nashville; statewide "blockchain development Tennessee" | /locations/blockchain-development-nashville (not linked; see Knoxville 10 §6) |
-| nuclear supplier quality records, heat numbers, Part 21 | /service/blockchain-development-company-knoxville |
-| cross-border load records, freight settlement, accessorials | /service/blockchain-development-company-laredo |
+| nuclear supplier quality records, heat numbers, Part 21 | /services/blockchain-development-company-knoxville |
+| cross-border load records, freight settlement, accessorials | /services/blockchain-development-company-laredo |
 | research provenance; part traceability; royalty statements; export cargo records | Fort Collins, Huntsville, Shreveport, Corpus Christi city pages |
 
 ## Overlap with other city pages (rule 24: split by record)

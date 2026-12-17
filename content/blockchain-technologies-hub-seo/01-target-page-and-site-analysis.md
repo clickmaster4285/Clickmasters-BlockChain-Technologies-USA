@@ -27,7 +27,7 @@
 
 - Eyebrow "Blockchain Technology Stack".
 - **H1** "Technologies behind production-ready Web3 products."
-- Intro, then CTAs "Discuss your technology stack" (/contact) and "Explore our services" (/service). Stat "12 Technology guides".
+- Intro, then CTAs "Discuss your technology stack" (/contact) and "Explore our services" (/services). Stat "12 Technology guides".
 - Four value H2s: Security, Scalability, Maintainability, Interoperability. One generic sentence each.
 - H2 "The right technology for every blockchain product", followed by **12 cards** labelled "Technology 01–12". Each card is an **H2** with one or two sentences and an "Explore X" link.
 - Closing H2 "Unsure which technology fits your product?" with CTA "Book a free strategy call" (/contact).
@@ -104,10 +104,10 @@
 | Page | URL (all 200) | Relationship to hub |
 |---|---|---|
 | Technology comparisons (16) | /comparison/layer1-vs-layer2-blockchain; /comparison/optimistic-rollup-vs-zk-rollup; /comparison/arbitrum-vs-optimism-vs-base; /comparison/zksync-vs-arbitrum-vs-optimism; /comparison/zksync-vs-polygon-zkevm-vs-scroll; /comparison/ethereum-vs-solana (+ -dapp duplicate); /comparison/hyperledger-fabric-vs-ethereum (+ 2 duplicates); /comparison/hyperledger-vs-corda; /comparison/hedera-vs-solana-vs-avalanche; /comparison/ethereum-vs-bitcoin; /comparison/solidity-vs-rust-smart-contracts; /comparison/solidity-vs-vyper; /comparison/hardhat-vs-foundry; /comparison/public-vs-private-vs-consortium-blockchain | **Not linked from the hub.** These are the natural "compare side by side" destinations. Three L2 comparisons have "2025" in their titles |
-| Technology services | /service/cosmos-sdk-appchain-development; /service/hyperledger-fabric-network-setup | Link from the relevant cards as "next step" |
-| Hire pages | /hire/hire-solana-developer; /hire/hire-solidity-developer; /hire/hire-polkadot-developer; /hire/hire-hyperledger-developer; /hire/hire-hyperledger-fabric-developer (+ /service/hire-solidity-developer duplicate) | Optional next-step links |
-| Consulting | /service/blockchain-consulting | Route for undecided visitors |
-| Development | /service/blockchain-development-services | Route for build-ready visitors |
+| Technology services | /services/cosmos-sdk-appchain-development; /services/hyperledger-fabric-network-setup | Link from the relevant cards as "next step" |
+| Hire pages | /hire/hire-solana-developer; /hire/hire-solidity-developer; /hire/hire-polkadot-developer; /hire/hire-hyperledger-developer; /hire/hire-hyperledger-fabric-developer (+ /services/hire-solidity-developer duplicate) | Optional next-step links |
+| Consulting | /services/blockchain-consulting | Route for undecided visitors |
+| Development | /services/blockchain-development-services | Route for build-ready visitors |
 | Solutions hub | /solution | Problem-first routing; cross-link |
 | Architecture | /process/blockchain-architecture-design | Next step after choosing |
 | Bridges | /process/cross-chain-bridge-architecture | Interoperability context |

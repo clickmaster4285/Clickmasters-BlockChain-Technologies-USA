@@ -47,11 +47,11 @@
 | Point in the article | Natural mention | Verified basis |
 |---|---|---|
 | Tokenomics | Link to the tokenomics audit template and the "hire a tokenomics designer" guide | Pages exist (200) |
-| Smart contract build | ClickMasters builds token, vesting, distribution, staking and governance contracts | /service/smart-contract-development (token section verified) |
+| Smart contract build | ClickMasters builds token, vesting, distribution, staking and governance contracts | /services/smart-contract-development (token section verified) |
 | Security | Internal testing before an external audit; guidance on choosing auditors | Cost guide describes the internal review layers; /hire/hire-smart-contract-auditor exists. **ClickMasters is not presented as an auditor** |
-| Vesting risks | Vesting attack vectors page | /service/defi-vesting-attack-vectors (200) |
+| Vesting risks | Vesting attack vectors page | /services/defi-vesting-attack-vectors (200) |
 | Launchpad | Launchpad build guide | /howto/how-to-build-token-launchpad (200) |
-| DeFi / tokenization | Service pages | /service/defi-development-company; /service/asset-tokenization-platform |
+| DeFi / tokenization | Service pages | /services/defi-development-company; /services/asset-tokenization-platform |
 | Closing section | "How ClickMasters can help" with a strategy-call CTA | /contact |
 
 **Do not claim:**

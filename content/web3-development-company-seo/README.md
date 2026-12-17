@@ -1,6 +1,6 @@
 # Web3 Development Company: SEO Content Package
 
-**Page:** https://clickmastersblockchaintechnologies.com/service/web3-development-company. Keep the URL as it is.
+**Page:** https://clickmastersblockchaintechnologies.com/services/web3-development-company. Keep the URL as it is.
 **Prepared:** 30 Nov 2026
 **Status:** ready for review. Nothing has been published or changed on the live site.
 
@@ -51,6 +51,6 @@ All `[CONFIRM]` placeholders in `05` are filled with draft copy based on what Cl
 ## Also worth knowing
 
 - **Remove from the live page:** "OpenZeppelin Defender" (sunset), the conflicting quick-estimate and timeline blocks, and duplicate related-link blocks. Details are in 06 §8.
-- **Site gaps:** `/service/dapp-development`, `/service/token-development` and `/service/dao-development` return 404, yet the homepage refers to them. A dedicated dApp development page would be a strong next page to build.
+- **Site gaps:** `/services/dapp-development`, `/services/token-development` and `/services/dao-development` return 404, yet the homepage refers to them. A dedicated dApp development page would be a strong next page to build.
 - **Getting keyword volumes:** authorise the Ubersuggest connector in claude.ai connector settings, or use Keyword Planner, Ahrefs or Semrush, then fill the "Not available" cells in 02.
 - **No ranking or traffic outcomes are promised.**

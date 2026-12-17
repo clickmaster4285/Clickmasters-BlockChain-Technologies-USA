@@ -7,7 +7,7 @@
 | Title | Blockchain Campaign Finance Systems \| Clickmasters (50 chars) | `config/title-overrides-2026.ts`, `pages.mjs` meta.title |
 | Description | Blockchain campaign finance systems for US campaigns, PACs and vendors: crypto contributions, contributor checks, limits, aggregation and FEC reporting. (152 chars) | `config/description-overrides.ts`, `pages.mjs` |
 | H1 | Blockchain for Political Campaign Finance: Crypto Contributions, Limits and Reporting | `pages.mjs` h1 and file 11 |
-| Canonical | /service/blockchain-political-campaign-finance | Route default |
+| Canonical | /services/blockchain-political-campaign-finance | Route default |
 | OG image | og-blockchain-political-campaign-finance.webp (1200×630) | `pages.mjs` og |
 
 ## Heading tree (rendered, checked on a local dev server, 9 Dec 2026)
@@ -36,17 +36,17 @@
 | Anchor | Destination | Section |
 |---|---|---|
 | blockchain for government | /industries/blockchain-development-government | Key points, Related |
-| nonprofit donor engagement / Blockchain for nonprofit donor engagement | /service/blockchain-nonprofit-donor-engagement | Key points, Related |
+| nonprofit donor engagement / Blockchain for nonprofit donor engagement | /services/blockchain-nonprofit-donor-engagement | Key points, Related |
 | how to accept crypto payments | /howto/how-to-accept-crypto-payments | Key points |
-| crypto AML compliance | /service/crypto-exchange-aml-compliance | Prohibited sources, Related |
+| crypto AML compliance | /services/crypto-exchange-aml-compliance | Prohibited sources, Related |
 | wallet key management | /process/crypto-wallet-key-management | Ledger options, Related |
 | blockchain technical due diligence | /tools/blockchain-technical-due-diligence | How We Build It |
 | integrating blockchain with an existing business | /howto/how-to-integrate-blockchain-existing-business | How We Build It |
-| crypto payment gateway / Crypto payment gateway development | /service/crypto-payment-gateway-development | How We Build It, Related |
-| blockchain maintenance and support | /service/blockchain-post-launch-support | How We Build It |
+| crypto payment gateway / Crypto payment gateway development | /services/crypto-payment-gateway-development | How We Build It, Related |
+| blockchain maintenance and support | /services/blockchain-post-launch-support | How We Build It |
 | Enterprise blockchain cost guide | /cost/enterprise-blockchain-cost | Cost |
-| Crypto exchange KYC | /service/crypto-exchange-kyc-aml | Related |
-| Crypto tax reporting integration | /service/crypto-tax-reporting-integration | Related |
+| Crypto exchange KYC | /services/crypto-exchange-kyc-aml | Related |
+| Crypto tax reporting integration | /services/crypto-tax-reporting-integration | Related |
 | Book a Free Strategy Call | /contact | Hero, closing |
 
 13 distinct destinations; all exist (`seo-validate --static`: 770 passed, 0 failed). The two dead legacy links (`/enterprise-blockchain-solutions/`, `/blockchain-development-services/`) are gone.
@@ -61,7 +61,7 @@ FEC: AO 2014-02, bitcoin contributions guidance, liquidating bitcoins guidance, 
 |---|---|---|
 | /industries/blockchain-development-government | blockchain campaign finance | Readers looking for "elections" may mean campaigns |
 | /howto/how-to-accept-crypto-payments | crypto campaign contributions | One line: political committees follow election law |
-| /service/blockchain-nonprofit-donor-engagement (when rewritten) | political contributions | "Not for political contributions" pointer |
+| /services/blockchain-nonprofit-donor-engagement (when rewritten) | political contributions | "Not for political contributions" pointer |
 
 ## Schema
 

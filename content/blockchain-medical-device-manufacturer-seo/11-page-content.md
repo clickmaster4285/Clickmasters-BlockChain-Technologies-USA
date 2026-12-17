@@ -1,13 +1,13 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: service page (medical device depth page in the healthcare and supply chain clusters). /industries/blockchain-development-healthcare is the healthcare hub and already links here as the page for "medical device and manufacturing quality records"; /service/blockchain-development-pharmaceutical owns DSCSA and drug tracing; /industries/blockchain-development-supply-chain owns cross-industry traceability; /service/healthcare-data-exchange-blockchain owns patient data exchange. All four packages list "medical device blockchain / UDI" as owned by this URL.
+Page type: service page (medical device depth page in the healthcare and supply chain clusters). /industries/blockchain-development-healthcare is the healthcare hub and already links here as the page for "medical device and manufacturing quality records"; /services/blockchain-development-pharmaceutical owns DSCSA and drug tracing; /industries/blockchain-development-supply-chain owns cross-industry traceability; /services/healthcare-data-exchange-blockchain owns patient data exchange. All four packages list "medical device blockchain / UDI" as owned by this URL.
 SEO title: Blockchain for Medical Device Manufacturers | Clickmasters
 Meta description: Blockchain for medical device manufacturers: UDI and lot records shared with partners, recall and complaint tracing, supplier provenance and SBOM records.
-URL: /service/blockchain-medical-device-manufacturer
+URL: /services/blockchain-medical-device-manufacturer
 Breadcrumb: Home › Services › Blockchain for Medical Device Manufacturers
 Primary keyword: blockchain for medical device manufacturers (secondary: medical device blockchain, UDI blockchain, medical device traceability blockchain, medical device recall traceability, medical device supplier traceability, component provenance for medical devices, SBOM records for cyber devices, QMSR records integrity)
-Not targeted (owned elsewhere): "blockchain development for healthcare" / "healthcare blockchain" / clinical trial records (/industries/blockchain-development-healthcare), "pharmaceutical blockchain" / DSCSA / EPCIS drug tracing (/service/blockchain-development-pharmaceutical), "supply chain blockchain" / FSMA 204 / UFLPA (/industries/blockchain-development-supply-chain), healthcare data exchange / FHIR / TEFCA (/service/healthcare-data-exchange-blockchain), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost), "Hyperledger Fabric network setup" (/service/hyperledger-fabric-network-setup), medical device regulatory consulting (not offered).
+Not targeted (owned elsewhere): "blockchain development for healthcare" / "healthcare blockchain" / clinical trial records (/industries/blockchain-development-healthcare), "pharmaceutical blockchain" / DSCSA / EPCIS drug tracing (/services/blockchain-development-pharmaceutical), "supply chain blockchain" / FSMA 204 / UFLPA (/industries/blockchain-development-supply-chain), healthcare data exchange / FHIR / TEFCA (/services/healthcare-data-exchange-blockchain), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost), "Hyperledger Fabric network setup" (/services/hyperledger-fabric-network-setup), medical device regulatory consulting (not offered).
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch (smart contract code only), four ways to work, written scope and estimate after a first call. No device clients, manufacturers or hospitals claimed; named programs are public examples with no relationship. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not regulatory, legal or medical advice; ClickMasters is an engineering firm. External facts are dated and sourced (file 06).
 -->
 
@@ -23,7 +23,7 @@ Company claims: approved "since 2022", "1,000+ projects", US focus, one project 
 
 > - **Who this is for:** quality, regulatory, supply chain, IT and product security leads at device manufacturers, contract manufacturers, component suppliers and distributors.
 > - **The short version:** the FDA requires a unique device identifier (UDI) on device labels and a GUDID entry for each model, but not blockchain. Since 2 February 2026 the Quality Management System Regulation (QMSR) requires the UDI in complaint, servicing and device records. A ledger helps when those records cross company lines and someone later needs to prove what was released, shipped or patched.
-> - **What this page is not:** drug tracing under DSCSA (see our [pharmaceutical blockchain](/service/blockchain-development-pharmaceutical) page; DSCSA covers prescription drugs, not devices), patient data exchange, or regulatory submissions.
+> - **What this page is not:** drug tracing under DSCSA (see our [pharmaceutical blockchain](/services/blockchain-development-pharmaceutical) page; DSCSA covers prescription drugs, not devices), patient data exchange, or regulatory submissions.
 
 ---
 
@@ -264,10 +264,10 @@ How an engagement runs:
 
 1. **Discovery:** which records cross company lines, which partners would sign their own, which systems hold them today, and what a recall or audit currently costs you in time.
 2. **Specification:** each shared record type, its owner, its key format and retention, written down with your quality and regulatory leads.
-3. **Network and contracts:** a permissioned network such as [Hyperledger Fabric](/service/hyperledger-fabric-network-setup) or a private EVM chain, or anchoring to a public chain when partners will not run nodes.
+3. **Network and contracts:** a permissioned network such as [Hyperledger Fabric](/services/hyperledger-fabric-network-setup) or a private EVM chain, or anchoring to a public chain when partners will not run nodes.
 4. **Integration:** connectors to your QMS, ERP, MES and build systems, and partner onboarding with their own signing keys.
 5. **Validation and testing:** a mock recall from a supplier notice to a list of affected units, record corrections, key loss and partner exit. Smart contract code is independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** new partners, record types and software releases go through the same change control; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new partners, record types and software releases go through the same change control; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the keys, the data and every account throughout.
 
@@ -287,11 +287,11 @@ What moves the cost: how many partners sign records, how many systems connect (Q
 ## Related
 
 - [Blockchain development for healthcare](/industries/blockchain-development-healthcare), the hub for consent, access audit trails and clinical trial records.
-- [Pharmaceutical blockchain](/service/blockchain-development-pharmaceutical) for DSCSA tracing, product verification and GMP records.
+- [Pharmaceutical blockchain](/services/blockchain-development-pharmaceutical) for DSCSA tracing, product verification and GMP records.
 - [Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for product traceability across industries.
-- [Healthcare data exchange blockchain](/service/healthcare-data-exchange-blockchain) for consent and audit records alongside FHIR exchange.
+- [Healthcare data exchange blockchain](/services/healthcare-data-exchange-blockchain) for consent and audit records alongside FHIR exchange.
 - [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks outside life sciences.
-- [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) for the network layer.
+- [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) for the network layer.
 - [Validating device traceability data before blockchain integration](/blogs/medical-device-traceability-data-validation) for UDI, supplier lot, genealogy and distribution checks.
 
 ## FAQ

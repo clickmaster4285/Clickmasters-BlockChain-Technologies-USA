@@ -19,11 +19,11 @@
 | Term | Owner |
 |---|---|
 | healthcare blockchain development; patient consent registry; access audit trails; clinical trial data integrity | /industries/blockchain-development-healthcare |
-| health data exchange, FHIR, TEFCA, record locator | /service/healthcare-data-exchange-blockchain |
-| DSCSA, drug traceability, clinical trial supply, GMP batch records | /service/blockchain-development-pharmaceutical |
-| UDI, device quality and recall records | /service/blockchain-medical-device-manufacturer |
+| health data exchange, FHIR, TEFCA, record locator | /services/healthcare-data-exchange-blockchain |
+| DSCSA, drug traceability, clinical trial supply, GMP batch records | /services/blockchain-development-pharmaceutical |
+| UDI, device quality and recall records | /services/blockchain-medical-device-manufacturer |
 | Part 11 audit trail for a clinical database | /case-studies/case-study-clinical-trial-blockchain (illustrative; not linked) |
-| bank blockchain, settlement, tokenized deposits | /service/blockchain-consulting-banks, /industries/blockchain-development-finance |
+| bank blockchain, settlement, tokenized deposits | /services/blockchain-consulting-banks, /industries/blockchain-development-finance |
 | textile and apparel records | Greensboro |
 | research dataset provenance | Fort Collins |
 | security incident records | Augusta |

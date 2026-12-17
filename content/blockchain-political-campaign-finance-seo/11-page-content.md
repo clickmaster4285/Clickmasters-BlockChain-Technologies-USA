@@ -4,10 +4,10 @@ Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
 Page type: service page (no nav item). Campaign finance systems for US federal and state campaign committees, PACs, and the payment processors, fundraising platforms and compliance software vendors that serve them: accepting crypto contributions, contributor identification, limits and aggregation, prohibited-source checks, reporting and the audit trail. Strictly nonpartisan: no parties, candidates or political positions. Sits beside /industries/blockchain-development-government (public agencies and election offices; no voting systems) and links to payment, KYC/AML, key management and integration pages.
 SEO title: Blockchain Campaign Finance Systems | Clickmasters
 Meta description: Blockchain campaign finance systems for US campaigns, PACs and vendors: crypto contributions, contributor checks, limits, aggregation and FEC reporting.
-URL: /service/blockchain-political-campaign-finance
+URL: /services/blockchain-political-campaign-finance
 Breadcrumb: Home › Services › Blockchain Campaign Finance
 Primary keyword: blockchain campaign finance (secondary: crypto campaign contributions, cryptocurrency political contributions, bitcoin campaign contributions FEC, crypto PAC contributions, campaign contribution limits aggregation, contributor identification, FEC in-kind crypto reporting, campaign finance compliance system)
-Not targeted (owned elsewhere): "blockchain for government", election records and "blockchain voting" (/industries/blockchain-development-government; we do not build voting systems), "accept crypto payments" for businesses (/howto/how-to-accept-crypto-payments), "crypto payment gateway development" (/service/crypto-payment-gateway-development), "crypto KYC" (/service/crypto-exchange-kyc-aml), "crypto AML compliance" (/service/crypto-exchange-aml-compliance), crypto donations to charities and nonprofit donor engagement (/service/blockchain-nonprofit-donor-engagement), "crypto tax reporting" (/service/crypto-tax-reporting-integration), wallet key management (/process/crypto-wallet-key-management), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost).
+Not targeted (owned elsewhere): "blockchain for government", election records and "blockchain voting" (/industries/blockchain-development-government; we do not build voting systems), "accept crypto payments" for businesses (/howto/how-to-accept-crypto-payments), "crypto payment gateway development" (/services/crypto-payment-gateway-development), "crypto KYC" (/services/crypto-exchange-kyc-aml), "crypto AML compliance" (/services/crypto-exchange-aml-compliance), crypto donations to charities and nonprofit donor engagement (/services/blockchain-nonprofit-donor-engagement), "crypto tax reporting" (/services/crypto-tax-reporting-integration), wallet key management (/process/crypto-wallet-key-management), "enterprise blockchain cost" (/cost/enterprise-blockchain-cost).
 Company claims: approved "since 2022", "1,000+ projects", one project lead, client owns code/keys/data/accounts, four ways to work, written scope and estimate after a first call. No campaigns, committees, parties or vendors claimed as clients; no vendor named. Price: labelled starting points copied from /cost/enterprise-blockchain-cost. Not legal advice; the committee's treasurer and counsel decide. External facts are dated and sourced (file 06). No code sample (the legacy contract did not compile and is not replaced).
 -->
 
@@ -23,7 +23,7 @@ Company claims: approved "since 2022", "1,000+ projects", one project lead, clie
 
 > - **Who this is for:** treasurers, compliance leads and engineering teams at federal and state campaign committees and PACs, and the payment processors, fundraising platforms and compliance software vendors that handle contributions for them.
 > - **The short version:** a crypto contribution is still a contribution. The same identification, limits, source bans and deadlines apply, valued in dollars at the moment it arrives. Most committees are best served by a processor that collects contributor details and converts to dollars at once. A ledger earns its place in proving what was received and when, not as a replacement for the report you file.
-> - **What this page is not:** we do not build voting systems; election records for public agencies are covered on our [blockchain for government](/industries/blockchain-development-government) page. Crypto donations to charities are on our [nonprofit donor engagement](/service/blockchain-nonprofit-donor-engagement) page, and crypto payments for businesses in our guide on [how to accept crypto payments](/howto/how-to-accept-crypto-payments).
+> - **What this page is not:** we do not build voting systems; election records for public agencies are covered on our [blockchain for government](/industries/blockchain-development-government) page. Crypto donations to charities are on our [nonprofit donor engagement](/services/blockchain-nonprofit-donor-engagement) page, and crypto payments for businesses in our guide on [how to accept crypto payments](/howto/how-to-accept-crypto-payments).
 
 ---
 
@@ -112,7 +112,7 @@ The treasurer decides whether a contribution is legal. The system makes sure eve
 | Sanctions | Deposit addresses and their recent sources screened against OFAC's list; [OFAC notes](https://ofac.treasury.gov/faqs/562) that the addresses it lists are not likely to be exhaustive |
 | Untraceable funds | Deposits through mixing services or privacy tools flagged for review |
 
-A contribution that cannot be tied to an identified, eligible person does not pass these checks; your counsel decides whether to return it. Our [crypto AML compliance](/service/crypto-exchange-aml-compliance) page covers wallet screening tools in more depth.
+A contribution that cannot be tied to an identified, eligible person does not pass these checks; your counsel decides whether to return it. Our [crypto AML compliance](/services/crypto-exchange-aml-compliance) page covers wallet screening tools in more depth.
 
 ## Reporting and the Audit Trail
 
@@ -182,10 +182,10 @@ How an engagement runs:
 
 1. **Discovery:** which committees and jurisdictions, which channels you take money through, which processor and compliance software you use, and what your treasurer and counsel require.
 2. **Specification:** every limit, threshold, attestation and check written down with its source and owner, reviewed by your treasurer and counsel.
-3. **Build:** the contribution flow, connectors to your processor and compliance software, and the audit trail, using the patterns in our guide to [integrating blockchain with an existing business](/howto/how-to-integrate-blockchain-existing-business). For crypto acceptance itself we use the same building blocks as our [crypto payment gateway](/service/crypto-payment-gateway-development) work.
+3. **Build:** the contribution flow, connectors to your processor and compliance software, and the audit trail, using the patterns in our guide to [integrating blockchain with an existing business](/howto/how-to-integrate-blockchain-existing-business). For crypto acceptance itself we use the same building blocks as our [crypto payment gateway](/services/crypto-payment-gateway-development) work.
 4. **Testing:** contributions across every channel from one person, an over-limit gift, a foreign indicator, a refund, a redesignation, a price swing between receipt and sale, and a lost key.
 5. **Launch:** a dry run of a full reporting period with your treasurer before real contributions arrive.
-6. **After launch:** new limits each cycle, new jurisdictions and rule changes go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new limits each cycle, new jurisdictions and rule changes go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the keys, the data and every account throughout.
 
@@ -203,12 +203,12 @@ You get a written scope and estimate after a first call.
 ## Related
 
 - [Blockchain for government](/industries/blockchain-development-government) for public agencies and election offices.
-- [Crypto payment gateway development](/service/crypto-payment-gateway-development) for processors that accept digital assets.
-- [Crypto exchange KYC](/service/crypto-exchange-kyc-aml) for identity verification flows.
-- [Crypto AML compliance](/service/crypto-exchange-aml-compliance) for wallet screening and transaction monitoring.
+- [Crypto payment gateway development](/services/crypto-payment-gateway-development) for processors that accept digital assets.
+- [Crypto exchange KYC](/services/crypto-exchange-kyc-aml) for identity verification flows.
+- [Crypto AML compliance](/services/crypto-exchange-aml-compliance) for wallet screening and transaction monitoring.
 - [Wallet key management](/process/crypto-wallet-key-management) for multisig and recovery design.
-- [Crypto tax reporting integration](/service/crypto-tax-reporting-integration) for the broker reporting side of digital assets.
-- [Blockchain for nonprofit donor engagement](/service/blockchain-nonprofit-donor-engagement) for crypto donations to charities.
+- [Crypto tax reporting integration](/services/crypto-tax-reporting-integration) for the broker reporting side of digital assets.
+- [Blockchain for nonprofit donor engagement](/services/blockchain-nonprofit-donor-engagement) for crypto donations to charities.
 
 ## FAQ
 

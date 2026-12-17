@@ -1,6 +1,6 @@
 # 01 — Page Audit (legacy page)
 
-**URL:** https://clickmastersblockchaintechnologies.com/service/blockchain-development-company-west-palm-beach
+**URL:** https://clickmastersblockchaintechnologies.com/services/blockchain-development-company-west-palm-beach
 **Audited:** 10 December 2026
 **Legacy source:** `data/services.ts`, entry `slug: "blockchain-development-company-west-palm-beach"` (~line 4768; one entry only). Text copies (not routed): `data/md-services.js` ×2 (~lines 2996 and 3752), `md/services/04_final_enterprise_deep_dives.md` (~line 121), `md/services/06_final_58.md` (~line 121), `md/faq_hubs/04_final_faq_news_resources.md` (~line 121).
 **Redirects:** no `/faqs/blockchain-development-company-west-palm-beach` entry in `config/content-redirects.json`; nothing to keep.
@@ -21,7 +21,7 @@
 | 3 | `LocalBusiness` schema requested | entry | High (rule 3); not emitted by the content page template |
 | 4 | "any secondary trading still needs a compliant venue such as a registered alternative trading system" | FAQ 3 | High: "-compliant" wording (rule 12) |
 | 5 | "since Elliott Management moved its headquarters here, a shift the county now markets as Wall Street South" | Section 1 | Medium: names a private firm without EDGAR check or "no relationship"; causal claim unsourced. "Wall Street South" is verified as the Business Development Board's trademark (file 06) and is now attributed |
-| 6 | Lead is tokenized LP interests, Reg D 506(c) offerings, distribution waterfalls, on-chain cap tables | Sections 1–2 | High: tokenized-fund marketing; overlaps `/service/asset-tokenization-platform` and the legacy `/service/blockchain-private-equity-venture-capital` page; securities claims ("Most tokenized fund interests are securities sold under an exemption such as Reg D") stated as general fact |
+| 6 | Lead is tokenized LP interests, Reg D 506(c) offerings, distribution waterfalls, on-chain cap tables | Sections 1–2 | High: tokenized-fund marketing; overlaps `/services/asset-tokenization-platform` and the legacy `/services/blockchain-private-equity-venture-capital` page; securities claims ("Most tokenized fund interests are securities sold under an exemption such as Reg D") stated as general fact |
 | 7 | "Qualified custodian and MPC wallet options compared side by side"; "custody workflows" | Section 3, description | Medium: reads as offering custody design for client assets; boundary not stated |
 | 8 | Cost FAQ: "$15,000 to $30,000 … between $100,000 and $160,000" for a "financial settlement" pilot, "indicative" | FAQ 2 | Medium: unlinked; $160,000 is not a published bound (the cost page's focused pilot is $100,000–$200,000) |
 | 9 | "Immutable audit trails for SEC exams and investor requests" | Section 3 | Medium: implies regulatory acceptance |

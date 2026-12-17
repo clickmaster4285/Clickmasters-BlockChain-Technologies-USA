@@ -2,7 +2,7 @@
 
 ## Target service page
 
-- **URL:** /service/blockchain-qa-testing-strategy
+- **URL:** /services/blockchain-qa-testing-strategy
 - **Source:** content/blockchain-qa-testing-strategy-seo/11-page-content.md (about 4,070 words)
 - **Title:** Blockchain Testing Services and QA | Clickmasters
 - **H1:** Blockchain QA and Testing Services for Smart Contracts and dApps
@@ -19,9 +19,9 @@ The service page never mentions indexers, reorgs, subgraphs, event replay or off
 
 | Page | Relevant content | Use |
 |---|---|---|
-| /service/blockchain-disaster-recovery-planning | Indexers rebuilt from the chain; "re-index from the chain and reconcile"; halts, finality loss and reorgs | Linked at the boundary: recovery is DR, proving it works is testing |
-| /service/dapp-development | "Web3 Backend Development and Indexing" (subgraphs or custom indexers) | Linked as the build team; blog service card |
-| /service/cosmos-sdk-appchain-development | CometBFT finality is deterministic once a block is committed | Linked as the non-Ethereum finality contrast |
+| /services/blockchain-disaster-recovery-planning | Indexers rebuilt from the chain; "re-index from the chain and reconcile"; halts, finality loss and reorgs | Linked at the boundary: recovery is DR, proving it works is testing |
+| /services/dapp-development | "Web3 Backend Development and Indexing" (subgraphs or custom indexers) | Linked as the build team; blog service card |
+| /services/cosmos-sdk-appchain-development | CometBFT finality is deterministic once a block is committed | Linked as the non-Ethereum finality contrast |
 | /blogs/nft-marketplace-architecture | H2s on indexers and reorg handling (design principles) | Linked as the design reference |
 | /howto/how-to-set-up-blockchain-monitoring | Monitoring and alerting | Linked from the monitoring section (the QA page also links it) |
 

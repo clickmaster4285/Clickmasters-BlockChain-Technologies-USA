@@ -7,7 +7,7 @@
 | SEO title | Our Blockchain Technology Stack \| Clickmasters | 46 |
 | Meta description | Our blockchain technology stack: the networks, contract languages, standards and infrastructure we build with, why we choose each, and how we keep it current. | 158 |
 | H1 | Our Blockchain Technology Stack: What We Build With and Why | 59 |
-| URL | /service/blockchain-technology-stack | — |
+| URL | /services/blockchain-technology-stack | — |
 | Breadcrumb | Home › Services › Blockchain Technology Stack | — |
 | Kicker / navLabel | Why ClickMasters / Blockchain Technology Stack | — |
 | OG image | /images/blockchain-technology-stack/og-blockchain-technology-stack.webp | 1200×630 |
@@ -23,7 +23,7 @@ Why ClickMasters › Our Difference (pillar) › **Technology Advantage** (this 
 
 ## 4. Internal links (19 unique paths, all 200)
 
-/contact; /technologies; /technologies/ethereum-blockchain-development; /technologies/solana-development; /technologies/arbitrum-development; /technologies/base-blockchain-development; /technologies/hyperledger-development; /comparison/hardhat-vs-foundry; /comparison/ethereum-vs-solana; /blogs/how-to-choose-the-right-blockchain; /service/blockchain-expertise; /service/blockchain-quality-outcomes; /service/web3-digital-assets; /services/enterprise-blockchain-solutions; /service/smart-contract-development; /service/cosmos-sdk-appchain-development; /service/clickmasters-difference; /service/why-choose-clickmasters; /listicles/best-blockchain-development-tools.
+/contact; /technologies; /technologies/ethereum-blockchain-development; /technologies/solana-development; /technologies/arbitrum-development; /technologies/base-blockchain-development; /technologies/hyperledger-development; /comparison/hardhat-vs-foundry; /comparison/ethereum-vs-solana; /blogs/how-to-choose-the-right-blockchain; /services/blockchain-expertise; /services/blockchain-quality-outcomes; /services/web3-digital-assets; /services/enterprise-blockchain-solutions; /services/smart-contract-development; /services/cosmos-sdk-appchain-development; /services/clickmasters-difference; /services/why-choose-clickmasters; /listicles/best-blockchain-development-tools.
 
 External (5, all 200): Ethereum Foundation (Pectra, Fusaka), OpenZeppelin, ERC-4337, ERC-3643.
 

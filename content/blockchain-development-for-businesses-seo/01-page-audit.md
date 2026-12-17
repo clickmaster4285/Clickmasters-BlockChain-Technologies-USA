@@ -8,11 +8,11 @@
 
 | Child (nav label) | URL | Primary keyword | Has prices |
 |---|---|---|---|
-| Startups & Entrepreneurs | /service/blockchain-development-startups | blockchain development for startups | Yes |
+| Startups & Entrepreneurs | /services/blockchain-development-startups | blockchain development for startups | Yes |
 | Enterprise Businesses | /services/enterprise-blockchain-solutions | enterprise blockchain solutions | No (links to /cost/enterprise-blockchain-cost) |
 | Financial Institutions | /industries/blockchain-development-finance | blockchain development for financial services | Yes |
 | FinTech Companies | /industries/blockchain-development-fintech | blockchain development for fintech | Yes |
-| DeFi & Web3 Startups | /service/defi-development-company | defi development company | Yes |
+| DeFi & Web3 Startups | /services/defi-development-company | defi development company | Yes |
 | Small Businesses | /industries/blockchain-for-small-business | blockchain for small business | Yes |
 
 ## Gaps
@@ -24,4 +24,4 @@
 
 ## Route
 
-A content-only `/industries/<slug>` would 404: `app/industries/[slug]` sets `dynamicParams = false` and only pre-renders `data/industries.js` slugs. `/service/[...slug]` already serves content-only pillars, so the page lives at **/service/blockchain-development-for-businesses**, next to the three "What We Do" pillars.
+A content-only `/industries/<slug>` would 404: `app/industries/[slug]` sets `dynamicParams = false` and only pre-renders `data/industries.js` slugs. `/services/[...slug]` already serves content-only pillars, so the page lives at **/service/blockchain-development-for-businesses**, next to the three "What We Do" pillars.

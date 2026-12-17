@@ -147,7 +147,7 @@ A credential that no verifier can read does not help a graduate. We use the open
 |---|---|---|
 | No blockchain: signed verifiable credentials with web-hosted keys and status lists | A single institution issuing diplomas, transcripts or badges that employers check | Usually the cheapest and quickest. Verification depends on the institution keeping its keys and status list online |
 | Public chain anchoring (Blockcerts on Bitcoin or Ethereum; a document store contract as in OpenCerts) | Institutions that want an independent, public record that a batch was issued and not changed | Only fingerprints go public; plan network fees and what happens if the chain or method changes |
-| Permissioned ledger shared by several institutions (for example Hyperledger Fabric) | A state system, consortium or professional body that needs a shared issuer registry and status service | Needs a governance agreement and someone to run nodes; see our [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) |
+| Permissioned ledger shared by several institutions (for example Hyperledger Fabric) | A state system, consortium or professional body that needs a shared issuer registry and status service | Needs a governance agreement and someone to run nodes; see our [Hyperledger Fabric network setup](/services/hyperledger-fabric-network-setup) |
 | Join an existing network | Schools in a national or regional program, such as an EU network or a state learning and employment record pilot | Integrate rather than build; check the network's governance, costs and data terms |
 | Buy a credential platform (for example Hyland Credentials, Credly or Parchment) | Institutions that want issuance without building software | Check exportability, standard support and what happens to credentials if you leave |
 
@@ -242,8 +242,8 @@ Running costs are separate: hosting and monitoring, key management services, any
 - [Blockchain development for HR](/industries/blockchain-development-hr) for employer-side credential checks and hiring workflows.
 - [Blockchain development for government](/industries/blockchain-development-government) for licences, IDs and public-sector records.
 - [Blockchain customer identity management](/comparison/blockchain-customer-identity-management) for self-sovereign identity and verifiable credential patterns.
-- [Smart contract development](/service/smart-contract-development) for issuer registries and anchoring contracts.
-- [Crypto wallet development](/service/crypto-wallet-development) for learner wallet apps.
+- [Smart contract development](/services/smart-contract-development) for issuer registries and anchoring contracts.
+- [Crypto wallet development](/services/crypto-wallet-development) for learner wallet apps.
 - [Blockchain architecture design](/process/blockchain-architecture-design) for platform and governance choices.
 - [Blockchain development for healthcare](/industries/blockchain-development-healthcare) for provider credentialing and clinical records.
 - [All industries we serve](/industries).

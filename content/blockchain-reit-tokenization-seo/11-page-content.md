@@ -1,13 +1,13 @@
 <!--
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research in 01–07; fact-check in 06)
-Page type: service depth page under /service/asset-tokenization-platform (no nav item). Owns tokenized shares of REITs (private, Regulation A and non-traded): REIT ownership tests in the token, transfer agent records, NAV, distributions and redemptions. Property-level tokenization stays on /service/real-estate-tokenization-platform.
+Page type: service depth page under /services/asset-tokenization-platform (no nav item). Owns tokenized shares of REITs (private, Regulation A and non-traded): REIT ownership tests in the token, transfer agent records, NAV, distributions and redemptions. Property-level tokenization stays on /services/real-estate-tokenization-platform.
 SEO title: REIT Tokenization: Tokenized REIT Shares | Clickmasters
 Meta description: REIT tokenization for private and non-traded REITs: share tokens with transfer agent records, 5/50 and 100-holder checks, NAV, distributions, redemptions.
-URL: /service/blockchain-reit-tokenization
+URL: /services/blockchain-reit-tokenization
 Breadcrumb: Home › Services › REIT Tokenization
 Primary keyword: REIT tokenization (secondary: tokenized REIT, tokenized REIT shares, blockchain REIT, private REIT tokenization, non-traded REIT tokenization, tokenized real estate fund shares, REIT transfer agent blockchain, REIT ownership limit smart contract)
-Not targeted (owned elsewhere): "real estate tokenization platform" / "property tokenization" (/service/real-estate-tokenization-platform), "asset tokenization platform" (/service/asset-tokenization-platform, pillar), "blockchain for real estate" / "real estate tokenization" what-is (/industries/blockchain-development-real-estate), "how to tokenize real estate" (/howto/how-to-tokenize-real-estate), "multi-tranche tokenization" (/service/asset-tokenization-multi-tranche-architecture), "asset tokenization cost" / "real estate tokenization cost" (/cost/asset-tokenization-cost), "Reg D vs Reg A+ vs Reg CF" (/comparison/regulation-d-vs-regulation-a-plus-vs-cf), "asset tokenization legal structure" (/process/asset-tokenization-legal-structure), "real estate crowdfunding" (/service/blockchain-real-estate-crowdfunding), "blockchain for real estate agents" (/service/blockchain-development-real-estate-agents), "hire security token developer" (/hire/hire-security-token-developer).
+Not targeted (owned elsewhere): "real estate tokenization platform" / "property tokenization" (/services/real-estate-tokenization-platform), "asset tokenization platform" (/services/asset-tokenization-platform, pillar), "blockchain for real estate" / "real estate tokenization" what-is (/industries/blockchain-development-real-estate), "how to tokenize real estate" (/howto/how-to-tokenize-real-estate), "multi-tranche tokenization" (/services/asset-tokenization-multi-tranche-architecture), "asset tokenization cost" / "real estate tokenization cost" (/cost/asset-tokenization-cost), "Reg D vs Reg A+ vs Reg CF" (/comparison/regulation-d-vs-regulation-a-plus-vs-cf), "asset tokenization legal structure" (/process/asset-tokenization-legal-structure), "real estate crowdfunding" (/services/blockchain-real-estate-crowdfunding), "blockchain for real estate agents" (/services/blockchain-development-real-estate-agents), "hire security token developer" (/hire/hire-security-token-developer).
 Company claims: approved "since 2022", "1,000+ projects", US focus, one project lead, client owns code/keys/data/accounts, independent audit of a frozen commit before launch, four ways to work, written scope and estimate after a first call. No REIT clients claimed; Aspen Digital and BREIT are dated public examples with no relationship. Price: labelled starting points copied from /cost/asset-tokenization-cost. Not used: client names, NDA, fixed price, 24/7, uptime, awards, partnerships, "compliant". Not legal, tax or investment advice; we are not a transfer agent, broker-dealer, fund administrator, valuation firm or law firm. External facts are dated and sourced (file 06).
 -->
 
@@ -23,7 +23,7 @@ Company claims: approved "since 2022", "1,000+ projects", US focus, one project 
 
 > - **Who this is for:** sponsors, CFOs, general counsel and operations leads at private and non-traded REITs, the fund administrators and transfer agents that serve them, and platforms that offer REIT shares to investors.
 > - **The short version:** a token does not change REIT tax status, but it can break it. The shares still have to be held by 100 or more persons, five or fewer individuals still cannot own more than half by value, and distributions still have to reach 90% of REIT taxable income. The token's job is to make those rules hard to break by accident, and to keep the chain and the transfer agent's register in agreement.
-> - **What this page is not:** tokenizing a single building through an LLC or trust is covered on our [real estate tokenization platform](/service/real-estate-tokenization-platform) page. Senior and junior classes are on [multi-tranche tokenization contracts](/service/asset-tokenization-multi-tranche-architecture).
+> - **What this page is not:** tokenizing a single building through an LLC or trust is covered on our [real estate tokenization platform](/services/real-estate-tokenization-platform) page. Senior and junior classes are on [multi-tranche tokenization contracts](/services/asset-tokenization-multi-tranche-architecture).
 
 ---
 
@@ -270,7 +270,7 @@ How an engagement runs:
 3. **Build and integration:** contracts, register and reconciliation, investor portal, and the links to the transfer agent, administrator, bank and broker-dealers.
 4. **Testing:** a full year in a test environment: seeding in the first REIT year, a December declaration paid in January, an oversubscribed redemption window, a passive limit breach, a lost wallet and a court-ordered transfer.
 5. **Launch:** contracts are independently audited on a frozen commit before launch; see our [smart contract audit process](/process/smart-contract-audit-process).
-6. **After launch:** new classes, offerings and rule changes go through the same review; see [blockchain maintenance and support](/service/blockchain-post-launch-support).
+6. **After launch:** new classes, offerings and rule changes go through the same review; see [blockchain maintenance and support](/services/blockchain-post-launch-support).
 
 You own the code, the contracts and admin keys, and the investor data throughout.
 
@@ -280,9 +280,9 @@ Our [asset tokenization cost guide](/cost/asset-tokenization-cost) lists a singl
 
 ## Related
 
-- [Real estate tokenization platform](/service/real-estate-tokenization-platform) for tokenizing a single property through an LLC, series or trust.
-- [Asset tokenization platform](/service/asset-tokenization-platform) for the same stack across funds, credit and other assets.
-- [Multi-tranche tokenization contracts](/service/asset-tokenization-multi-tranche-architecture) for senior and junior classes and their waterfalls.
+- [Real estate tokenization platform](/services/real-estate-tokenization-platform) for tokenizing a single property through an LLC, series or trust.
+- [Asset tokenization platform](/services/asset-tokenization-platform) for the same stack across funds, credit and other assets.
+- [Multi-tranche tokenization contracts](/services/asset-tokenization-multi-tranche-architecture) for senior and junior classes and their waterfalls.
 - [Blockchain for real estate](/industries/blockchain-development-real-estate) for the wider sector.
 - [How to tokenize real estate](/howto/how-to-tokenize-real-estate) for the step-by-step guide.
 - [Asset tokenization legal structure](/process/asset-tokenization-legal-structure) for how the entity and the token fit together.

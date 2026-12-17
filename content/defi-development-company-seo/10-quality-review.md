@@ -87,7 +87,7 @@ Featured answer "$80,000–$180,000 single protocol; $300,000–$500,000 suite";
 
 - `/faqs/defi-development-faq` still says "$150,000–$400,000 minimum production protocol" (file 05 §3).
 - `/hire/hire-defi-developer` ("$3.8B/year") and `/process/defi-protocol-security` ("$6B") carry unsourced loss figures.
-- Duplicate pages: `/service/defi-stablecoin-mechanisms` vs `/service/defi-stablecoin-mechanics`, and the two "how to build a DeFi protocol" how-tos.
+- Duplicate pages: `/services/defi-stablecoin-mechanisms` vs `/services/defi-stablecoin-mechanics`, and the two "how to build a DeFi protocol" how-tos.
 - Duplicate BreadcrumbList (site template).
 - Tectonic's loss in the incident table has no inline citation (source in file 06, The Block, 8 Sep 2026).
 - Other content pages (media, government, HR, fintech alt texts in `pages.mjs`) still use the British "licence"; site-wide consistency decision needed.

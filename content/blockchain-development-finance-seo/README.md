@@ -39,7 +39,7 @@ The compliance-first engineering partner for regulated financial institutions (b
 
 1. The current page leads with a **wrong statistic** (Deloitte "2024, 76%" is a 2021 figure about digital assets vs fiat), three unsourced figures, an unverified "T+3 to same-session" client claim, and a case study whose source page is labelled "illustrative… not verified client results" with different numbers.
 2. No competitor reviewed covers current US regulation, cost ranges, architecture, platform choice or failure cases. Those are the page's differentiators.
-3. **Cannibalization:** `/service/blockchain-development-finance` targets the same intent with a near-identical title and repeats the unverified case-study claim. Recommend a 301 to the industry page or repositioning. The live meta description (from `config/description-overrides.ts`) mentions "fintechs" and overlaps the fintech page.
+3. **Cannibalization:** `/services/blockchain-development-finance` targets the same intent with a near-identical title and repeats the unverified case-study claim. Recommend a 301 to the industry page or repositioning. The live meta description (from `config/description-overrides.ts`) mentions "fintechs" and overlaps the fintech page.
 4. "Since 2022" and "1,000+ projects" are not stated on the homepage, About page or Organization schema.
 
 ## Most important content changes
@@ -70,7 +70,7 @@ See file 10 §5–6. Top items: "since 2022" / "1,000+ projects"; audit-before-p
 
 1. Company confirms or removes the `[CONFIRM]` items (file 10 §5).
 2. Update `config/description-overrides.ts` for this URL to the new meta description.
-3. Decide on `/service/blockchain-development-finance` (301 or reposition) and remove its unverified claim.
+3. Decide on `/services/blockchain-development-finance` (301 or reposition) and remove its unverified claim.
 4. Add Service/WebPage schema, fix the breadcrumb label, replace the SVG OG image.
 5. Add the inbound links in file 09 §6.
 6. Review the rendered page locally, then build and deploy through the normal process.
