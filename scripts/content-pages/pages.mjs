@@ -130,16 +130,16 @@ export const PAGES = [
     source: "web3-mobile-app-seo/05-new-web3-mobile-app-content.md",
     h1: "Web3 Mobile App Development Services",
     path: "/services/web3-mobile-app-development",
-    navLabel: "Blockchain App Development",
+    navLabel: "Web3 Mobile App Development",
     kicker: "Blockchain App Development",
     breadcrumb: [
       { name: "Home", path: "/" },
       { name: "Services", path: "/services" },
     ],
     meta: {
-      title: "Web3 Mobile App Development for iOS & Android",
+      title: "Web3 Mobile App Development Company",
       description:
-        "Web3 mobile app development for iOS and Android: wallet connection, embedded wallets, smart contract integration and secure signing. Book a free call.",
+        "Web3 mobile app development for iOS and Android: wallet integration, smart contracts, multi-chain support and clear transaction signing. Book a free call.",
     },
     imageDir: "web3-mobile-app",
     og: "og-web3-mobile-app-development.webp",

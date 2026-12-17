@@ -90,3 +90,22 @@
 5. Build trust assets: real Web3 mobile case studies with store links, Clutch/GoodFirms reviews, and a named technical reviewer.
 6. Fill in keyword metrics with a keyword tool. After launch, check Search Console for cannibalization against the Web3 development and wallet pages.
 7. Review the page's technical content every quarter, because SDK and product names change often.
+
+## Optimisation pass, 17 Dec 2026
+- **Rendering bugs fixed:** the generator stripped `[VERIFY …]` / `[PLACEHOLDER …]` notes but left their backticks, so the live page showed literal "``" in 4 paragraphs and 2 technology-table cells. The notes are now `> [VERIFY …]` / `> [EDITOR NOTE …]` blockquotes, which the generator drops whole. Duplicate list numbers ("1 1") were fixed in the shared `components/content-page/Blocks.tsx` (already committed).
+- **Internal links:** the 20-odd `→ link:` instructions had never been turned into links (only one contextual body link rendered). 22 contextual links now point to existing routes, all returning 200 on a production build.
+- **Metadata:** title "Web3 Mobile App Development Company | Clickmasters" (503px), set in pages.mjs and in config/title-overrides-2026.ts. New 154-character description. The breadcrumb's last item now reads "Web3 Mobile App Development" instead of "Blockchain App Development".
+- **Facts corrected** (checked against official sources on 17 Dec 2026):
+  - Google Play's Financial Features declaration applies to all apps, not just crypto apps.
+  - Apple's NFT rule now explains the US storefront and StoreKit External Purchase Link Entitlement exceptions.
+  - EIP-7702 is described as wallet-controlled delegation, not a full ERC-4337 account.
+  - EIP-7951 only verifies signatures, so the account and SDK must support P-256.
+  - Android hardware keys: Curve25519 signing on Android 13+ in the TEE, never secp256k1, and StrongBox supports P-256 only.
+  - Base Account is now documented by Coinbase Developer Platform as the Coinbase Wallet SDK.
+  - Link Mode is EVM-only and needs one-click sign-in.
+  - React Native 0.82+ runs on the New Architecture only.
+  - OWASP Mobile Top 10 is the 2024 edition.
+- **Claims softened:** "integration experience with" five embedded-wallet providers became "the providers we evaluate include". "An independent third-party audit before mainnet" became a recommendation commissioned separately. The page now separates engineering tests, internal review, security assessment and independent audit.
+- **Cost:** the WalletConnect timeline was corrected from 3–6 to 4–8 weeks to match /cost/crypto-wallet-development-cost. The page now says the wallet rows include an estimated audit fee, as the guide does. Prices are unchanged.
+- **Structure:** "Smart Accounts, Gas Sponsorship and Passkey Wallets" is now its own H2. Without the split, the wallet section was 7,171px on mobile and its heading never revealed. Added FAQs on passkeys and on custodial vs non-custodial wallets.
+- **Still open:** the VERIFY notes on native Swift/Kotlin delivery, embedded-wallet providers actually shipped, the audit policy and partner names, and the 10–16 week mobile-app timeline; the proof block.
