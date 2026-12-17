@@ -1,6 +1,6 @@
 # Enterprise Blockchain Solutions — SEO and accuracy audit, 12 December 2026
 
-Target (unchanged): https://clickmastersblockchaintechnologies.com/service/enterprise-blockchain-solutions
+Target (unchanged): https://clickmastersblockchaintechnologies.com/services/enterprise-blockchain-solutions
 Source: 05-new-enterprise-blockchain-content.md → data/content-pages/enterprise-blockchain-solutions.json (registered in scripts/content-pages/pages.mjs)
 
 ## 1. Where the outdated content came from
@@ -102,7 +102,7 @@ Source: 05-new-enterprise-blockchain-content.md → data/content-pages/enterpris
 |---|---|---|---|
 | Service page, suitability | /blogs/enterprise-blockchain-proof-of-concept | enterprise blockchain proof of concept | Supporting guide for unclear cases |
 | Service page, Why ClickMasters | /case-studies/case-study-blockchain-settlement-financial-services | financial settlement network example | Labelled illustrative architecture example |
-| Blog | /service/enterprise-blockchain-solutions (×3) | enterprise blockchain solutions / development / services | Parent service |
+| Blog | /services/enterprise-blockchain-solutions (×3) | enterprise blockchain solutions / development / services | Parent service |
 | Blog | governance, cost guide, DB comparison, Ethereum vs Fabric, Fabric setup how-to, integration how-to, business case how-to, choose-company blog | Descriptive anchors | Specialist ownership |
 
 The page's existing links (governance, Fabric setup, banking, insurance, DB comparison, public vs private, Ethereum vs Fabric, cost guide, process) were all kept. /service/blockchain-integration and /service/enterprise-blockchain-insurance aren't routes; the page uses /industries/blockchain-development-insurance and its own #integration section.

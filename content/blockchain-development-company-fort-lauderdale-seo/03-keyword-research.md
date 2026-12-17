@@ -29,7 +29,7 @@
 | contractor public records requests | Tallahassee city page |
 | research provenance; part traceability; royalty statements; heat-number records | Fort Collins, Huntsville, Shreveport, Knoxville city pages |
 | blockchain development for finance; lending and settlement in general | /industries/blockchain-development-finance |
-| enterprise blockchain solutions | /service/enterprise-blockchain-solutions |
+| enterprise blockchain solutions | /services/enterprise-blockchain-solutions |
 | blockchain consulting | /service/blockchain-consulting |
 | blockchain architecture design | /process/blockchain-architecture-design |
 | enterprise blockchain cost | /cost/enterprise-blockchain-cost |

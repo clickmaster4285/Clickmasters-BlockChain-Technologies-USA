@@ -30,7 +30,7 @@ The question was whether `/service/blockchain-development-food-safety` owns a bu
 | `/case-studies/case-study-supply-chain-transparency-coffee` (registered) | "Specialty Coffee Supply Chain Transparency: Single-Origin Traceability on Polygon and a $3–5/lb Wholesale Premium" | Case study, consumer origin QR | Low | Not linked (illustrative notice pending; premium claims) |
 | `/service/blockchain-development-pharmaceutical` (registered 8 Dec 2026) | "Pharmaceutical Blockchain Development: DSCSA Tracing…" | DSCSA | None | Linked in Related; it already links here |
 | `/service/blockchain-development-supply-chain`, `/service/blockchain-development-agriculture`, `/service/blockchain-development-retail` (legacy) | — | Duplicates of the hubs | — | Already decided 301 → hubs in their lightweight packages; not linked |
-| `/service/enterprise-blockchain-solutions`, `/technologies/hyperledger-development`, `/comparison/hyperledger-fabric-vs-ethereum`, `/comparison/blockchain-vs-traditional-database`, `/process/enterprise-blockchain-governance`, `/process/crypto-wallet-key-management`, `/process/smart-contract-audit-process`, `/service/blockchain-post-launch-support` | — | Depth / process | Low | Linked |
+| `/services/enterprise-blockchain-solutions`, `/technologies/hyperledger-development`, `/comparison/hyperledger-fabric-vs-ethereum`, `/comparison/blockchain-vs-traditional-database`, `/process/enterprise-blockchain-governance`, `/process/crypto-wallet-key-management`, `/process/smart-contract-audit-process`, `/service/blockchain-post-launch-support` | — | Depth / process | Low | Linked |
 | `/cost/enterprise-blockchain-cost` | — | Cost | Low | Four rows quoted and linked |
 
 ## 3. Inbound links to `/service/blockchain-development-food-safety`

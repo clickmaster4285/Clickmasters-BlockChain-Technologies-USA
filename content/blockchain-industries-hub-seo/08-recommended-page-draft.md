@@ -160,7 +160,7 @@ Our [blockchain development process](/process) sets out each phase and its exit 
 
 - [Blockchain development for businesses](/service/blockchain-development-for-businesses): starting points by business type
 - [Blockchain solutions by use case](/solution): find the solution by business need
-- [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions): permissioned networks for companies and partners
+- [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions): permissioned networks for companies and partners
 - [Blockchain engineering](/service/blockchain-engineering): every engineering track in one overview
 - [Blockchain case studies](/case-studies): projects by industry and outcome
 - [How blockchain is transforming industries](/blogs/how-blockchain-is-transforming-industries): sector-by-sector analysis

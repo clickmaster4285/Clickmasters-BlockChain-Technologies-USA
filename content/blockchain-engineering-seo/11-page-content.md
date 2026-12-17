@@ -54,7 +54,7 @@ Each track below has its own detailed page. Use this table to find yours, then r
 | Run your own chain with its own fees, validators and rules | Custom blockchain development | [Cosmos SDK appchain development](/service/cosmos-sdk-appchain-development) |
 | Put wallets and on-chain assets in an iOS or Android app | Blockchain app development | [Web3 mobile app development](/service/web3-mobile-app-development) |
 | Write or fix the on-chain logic that holds value | Smart contract development | [Smart contract development services](/service/smart-contract-development) |
-| Share one record across companies, suppliers or regulators | Enterprise blockchain development | [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions) |
+| Share one record across companies, suppliers or regulators | Enterprise blockchain development | [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) |
 | Connect contracts to prices, APIs, ERP or other systems | Blockchain integration | [Blockchain oracle integration](/process/blockchain-oracle-integration) |
 
 If you are not sure any of these fit, start with [blockchain consulting](/service/blockchain-consulting) or our guide to [when to use blockchain over a database](/comparison/blockchain-vs-traditional-database). Sometimes the right answer is a conventional system, and we will say so.
@@ -77,7 +77,7 @@ The on-chain logic in Solidity, Vyper, Rust or Go: tokens, DeFi, NFTs, governanc
 
 ### Enterprise blockchain development
 
-Permissioned networks for processes that cross company lines, such as trade settlement, supplier records or claims, on Hyperledger Fabric, Besu and similar ledgers. Most of the effort sits outside the ledger: partner onboarding, governance agreements, identity, privacy and ERP integration. Our cost guide treats a $100,000–$200,000 pilot as the usual entry point. See [enterprise blockchain solutions](/service/enterprise-blockchain-solutions).
+Permissioned networks for processes that cross company lines, such as trade settlement, supplier records or claims, on Hyperledger Fabric, Besu and similar ledgers. Most of the effort sits outside the ledger: partner onboarding, governance agreements, identity, privacy and ERP integration. Our cost guide treats a $100,000–$200,000 pilot as the usual entry point. See [enterprise blockchain solutions](/services/enterprise-blockchain-solutions).
 
 ### Blockchain integration
 

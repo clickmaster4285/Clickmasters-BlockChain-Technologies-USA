@@ -50,7 +50,7 @@ Uses only visible facts: the URLs and labels in the file 08 draft. Each ItemList
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Decide whether blockchain fits — Strategy and consulting", "url": "https://clickmastersblockchaintechnologies.com/service/blockchain-consulting" },
         { "@type": "ListItem", "position": 2, "name": "Automate agreements between parties — Smart contracts", "url": "https://clickmastersblockchaintechnologies.com/service/smart-contract-development" },
-        { "@type": "ListItem", "position": 3, "name": "Share trusted records across organizations — Enterprise blockchain", "url": "https://clickmastersblockchaintechnologies.com/service/enterprise-blockchain-solutions" },
+        { "@type": "ListItem", "position": 3, "name": "Share trusted records across organizations — Enterprise blockchain", "url": "https://clickmastersblockchaintechnologies.com/services/enterprise-blockchain-solutions" },
         { "@type": "ListItem", "position": 4, "name": "Tokenize real-world assets — Asset tokenization", "url": "https://clickmastersblockchaintechnologies.com/service/asset-tokenization-platform" },
         { "@type": "ListItem", "position": 5, "name": "Hold, send and accept digital assets — Wallets and crypto payments", "url": "https://clickmastersblockchaintechnologies.com/service/crypto-wallet-development" },
         { "@type": "ListItem", "position": 6, "name": "Build decentralized financial products — DeFi protocols", "url": "https://clickmastersblockchaintechnologies.com/service/defi-development-company" },

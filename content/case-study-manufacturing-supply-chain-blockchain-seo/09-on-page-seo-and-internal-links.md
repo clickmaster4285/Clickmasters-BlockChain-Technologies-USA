@@ -15,7 +15,7 @@
 
 ## Internal links (all 200 on localhost, 4 Dec 2026)
 
-/contact, /process/enterprise-blockchain-governance, /service/enterprise-blockchain-solutions, /industries/blockchain-development-supply-chain, /industries/blockchain-development-logistics, /case-studies/case-study-supply-chain-blockchain-pharma, /case-studies/case-study-supply-chain-transparency-coffee, /example-engagements, /case-studies.
+/contact, /process/enterprise-blockchain-governance, /services/enterprise-blockchain-solutions, /industries/blockchain-development-supply-chain, /industries/blockchain-development-logistics, /case-studies/case-study-supply-chain-blockchain-pharma, /case-studies/case-study-supply-chain-transparency-coffee, /example-engagements, /case-studies.
 
 External: Fabric private data docs, Fordchain (Purdue).
 

@@ -249,7 +249,7 @@ These are ClickMasters planning estimates, not market prices or quotes, and they
 
 Platform stewards (LF Decentralized Trust, R3, Digital Asset and the Canton Foundation) maintain the software. Managed providers such as Oracle Blockchain Platform and Kaleido host nodes; check which platforms and versions they support today. Systems integrators and development firms design, build and integrate the network. Custody and key-management vendors secure the keys. ClickMasters has no commercial relationship with LF Decentralized Trust, R3, Digital Asset, the Canton Foundation, Consensys, DTCC, Oracle or Kaleido.
 
-Our [enterprise blockchain vendor evaluation](/resources/enterprise-blockchain-vendor-evaluation) lists the questions to ask each kind of vendor. If you want a team to design and build the network, see our [enterprise blockchain solutions](/service/enterprise-blockchain-solutions); for governance rules between members, see [enterprise blockchain governance](/process/enterprise-blockchain-governance).
+Our [enterprise blockchain vendor evaluation](/resources/enterprise-blockchain-vendor-evaluation) lists the questions to ask each kind of vendor. If you want a team to design and build the network, see our [enterprise blockchain solutions](/services/enterprise-blockchain-solutions); for governance rules between members, see [enterprise blockchain governance](/process/enterprise-blockchain-governance).
 
 ## Frequently Asked Questions
 

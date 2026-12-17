@@ -366,7 +366,7 @@ Figures are from our [DeFi development cost guide](/cost/defi-development-cost),
 - [DeFi tokenomics model template](/templates/defi-tokenomics-modeling-template) for emission and incentive planning.
 - [Blockchain development for startups](/service/blockchain-development-startups) for stage-based budgets.
 - [Blockchain development services](/service/blockchain-development-services) and [blockchain consulting](/service/blockchain-consulting) for wider products and feasibility work.
-- [Web3 development](/service/web3-development-company), [crypto wallet development](/service/crypto-wallet-development) and [crypto payment gateways](/service/crypto-payment-gateway) for the apps and payments around a protocol.
+- [Web3 development](/service/web3-development-company), [crypto wallet development](/service/crypto-wallet-development) and [crypto payment gateways](/service/crypto-payment-gateway-development) for the apps and payments around a protocol.
 - [Asset tokenization](/service/asset-tokenization-platform) for real-world assets that a protocol may lend against or trade.
 - [DeFi bridge security](/service/defi-bridge-security-advanced) for protocols that move assets across chains.
 - [DeFi stablecoin mechanisms](/service/defi-stablecoin-mechanisms) and [DeFi options protocol architecture](/service/defi-options-protocol-architecture) for specialised mechanisms.

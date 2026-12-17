@@ -15,7 +15,7 @@ Base: `https://clickmastersblockchaintechnologies.com`
 | 2 | /service/hardware-wallet-dapp-integration | hardware wallet integration for dApps | Services → Wallet Integration | A DApp-specific sub-service |
 | 3 | /service/defi-development-company | DeFi development | Services → DeFi DApp Development | Protocol-level DeFi page |
 | 4 | /service/nft-development-company | NFT development services | Services → NFT DApp Development | Category depth |
-| 5 | /service/enterprise-blockchain-solutions | enterprise blockchain solutions | Services → Enterprise DApp Development | Permissioned networks, ERP integration |
+| 5 | /services/enterprise-blockchain-solutions | enterprise blockchain solutions | Services → Enterprise DApp Development | Permissioned networks, ERP integration |
 | 6 | /service/cosmos-sdk-appchain-development | Cosmos SDK appchains | Services → Multi-Chain DApp Development | Natural next step for products that outgrow shared chains |
 | 7 | /service/web3-mobile-app-development | Web3 mobile app development | Services → Mobile DApp Development | Mobile DApp detail |
 | 8 | /partners/blockchain-partner-chainlink | Chainlink price feeds, VRF and Automation | Architecture table → Oracles | Oracle integration (no standalone oracle service page exists; `/service/blockchain-oracle-integration` returns 404) |

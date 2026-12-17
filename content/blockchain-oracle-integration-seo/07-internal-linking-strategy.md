@@ -25,7 +25,7 @@ Base: `https://clickmastersblockchaintechnologies.com`
 | 15 | /service/blockchain-development-supply-chain | blockchain for supply chain | Supply chain use case | IoT oracles |
 | 16 | /service/gamefi-development-company | GameFi development | Gaming use case | VRF |
 | 17 | /process/cross-chain-bridge-architecture | cross-chain bridge architecture guide | Cross-chain use case | Sibling process guide |
-| 18 | /service/enterprise-blockchain-solutions | enterprise blockchain solutions | Enterprise use case | Permissioned chains |
+| 18 | /services/enterprise-blockchain-solutions | enterprise blockchain solutions | Enterprise use case | Permissioned chains |
 | 19 | /process/smart-contract-audit-process | smart contract audit process | Security section | Audit readiness |
 | 20 | /cost/smart-contract-development-cost | smart contract development cost guide | Cost section | Budget context (note: page is "2025", so update it) |
 | 21 | /service/smart-contract-development | smart contracts | Why ClickMasters | Core service |

@@ -35,7 +35,7 @@ The slug drops "from-scratch" to stay short; the H1 keeps the user's full title.
 | custom blockchain development | /service/cosmos-sdk-appchain-development | Step 2 | "application-specific chains" | 4 |
 | Web3 mobile app development | /service/web3-mobile-app-development | Step 6 | "mobile apps for blockchain products" | 4 |
 | smart contract development services | /service/smart-contract-development | Step 4 | "smart contracts and audit preparation" | 5 |
-| enterprise blockchain solutions | /service/enterprise-blockchain-solutions | Step 2 | "permissioned networks for companies" | 5 |
+| enterprise blockchain solutions | /services/enterprise-blockchain-solutions | Step 2 | "permissioned networks for companies" | 5 |
 | blockchain oracle integration | /process/blockchain-oracle-integration | Step 3 | "oracles and integrations with existing systems" | 4 |
 
 *Including the "Services in this guide" rail and site navigation, measured on the local build, 5 Dec 2026. Each exact anchor text was matched once in the rendered HTML.

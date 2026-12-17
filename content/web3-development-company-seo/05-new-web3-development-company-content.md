@@ -278,7 +278,7 @@ A shared, tamper-evident record across companies that don't fully trust each oth
 Consent records, credential verification and audit trails, with patient data itself kept off-chain. *Watch for:* privacy regulation, which almost always rules out putting health data on a public chain.
 
 **Enterprise applications.**
-Multi-party reconciliation, document notarization and shared audit logs. These are often better served by a permissioned network or hybrid design. See [enterprise blockchain solutions](/service/enterprise-blockchain-solutions).
+Multi-party reconciliation, document notarization and shared audit logs. These are often better served by a permissioned network or hybrid design. See [enterprise blockchain solutions](/services/enterprise-blockchain-solutions).
 
 **Decentralized identity.**
 Users carry verifiable credentials and wallet-based identity between apps instead of creating new accounts everywhere. *Watch for:* standards that are still maturing, and the need for privacy-preserving designs.

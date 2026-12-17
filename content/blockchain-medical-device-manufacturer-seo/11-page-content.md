@@ -290,7 +290,7 @@ What moves the cost: how many partners sign records, how many systems connect (Q
 - [Pharmaceutical blockchain](/service/blockchain-development-pharmaceutical) for DSCSA tracing, product verification and GMP records.
 - [Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for product traceability across industries.
 - [Healthcare data exchange blockchain](/service/healthcare-data-exchange-blockchain) for consent and audit records alongside FHIR exchange.
-- [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions) for permissioned networks outside life sciences.
+- [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks outside life sciences.
 - [Hyperledger Fabric network setup](/service/hyperledger-fabric-network-setup) for the network layer.
 - [Validating device traceability data before blockchain integration](/blogs/medical-device-traceability-data-validation) for UDI, supplier lot, genealogy and distribution checks.
 

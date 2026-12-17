@@ -37,7 +37,7 @@
 | blockchain development for agriculture | /industries/blockchain-development-agriculture | Food, Related |
 | blockchain for regenerative agriculture | /service/blockchain-regenerative-agriculture | Food |
 | blockchain development for energy | /industries/blockchain-development-energy | Related |
-| enterprise blockchain solutions | /service/enterprise-blockchain-solutions | Related |
+| enterprise blockchain solutions | /services/enterprise-blockchain-solutions | Related |
 | blockchain consulting | /service/blockchain-consulting | Related |
 | blockchain technical due diligence | /tools/blockchain-technical-due-diligence | How We Build It |
 | smart contract audit process | /process/smart-contract-audit-process | How We Build It |

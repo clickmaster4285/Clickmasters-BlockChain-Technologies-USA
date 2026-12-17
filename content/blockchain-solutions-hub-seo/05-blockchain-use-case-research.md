@@ -89,7 +89,7 @@
 | Positive data point | Walmart 2018 pilot: mango trace time from ~7 days to 2.2 seconds (House testimony, 14 Feb 2018). It was a pilot, and much of the gain came from digitised data capture (Med) |
 | When a database may be better | **Usually** when a dominant party or neutral operator exists. A shared database, API-based data exchange (e.g., GS1 EPCIS) or signed append-only logs can provide traceability without consensus overhead |
 | Considerations | Consortium governance, partner onboarding, node hosting, managed-service exit plans, data privacy (EDPB) |
-| Best destination | /service/enterprise-blockchain-solutions (+ industry pages) |
+| Best destination | /services/enterprise-blockchain-solutions (+ industry pages) |
 
 ## 7. Web3 applications, NFTs and games
 

@@ -11,7 +11,7 @@
 | /service/smart-contract-development | smart contract development services | Low | Exact anchor in H2 1 and types H3; "smart contract work" in how-it-works. One paragraph only |
 | /service/web3-mobile-app-development | web3 mobile app development; nav "Blockchain App Development" | Low | Exact anchor "blockchain application development" in H2 1; variants in types H3 and cost table |
 | /service/cosmos-sdk-appchain-development | cosmos sdk appchain development; nav "Custom Blockchain Development" | Low | Exact anchor in H2 1; variants in types H3 and network table |
-| /service/enterprise-blockchain-solutions | enterprise blockchain solutions | Low | Exact anchor in H2 1 and cost table; variant in types H3 |
+| /services/enterprise-blockchain-solutions | enterprise blockchain solutions | Low | Exact anchor in H2 1 and cost table; variant in types H3 |
 | /process/blockchain-oracle-integration | blockchain oracle integration; nav "Blockchain Integration" | Low | Exact anchor "blockchain integration services" in H2 1; variants in how-it-works and types H3 |
 | /process | blockchain development process | **Medium** | Post has a process H2 at overview level: phase table (question + length) and one line per phase. Phase outputs, exit gates and phase prices stay on /process; exact-anchor link "blockchain development process" |
 | /cost/blockchain-development-cost | blockchain development cost | **Medium** | Overview table of seven scoped ranges and five planning lengths; links "blockchain development cost guide" for budgets by project type. No cost drivers deep-dive, no build-vs-buy, no proposal checklist |

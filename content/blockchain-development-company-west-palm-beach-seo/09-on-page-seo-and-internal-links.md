@@ -46,7 +46,7 @@
 | /industries/blockchain-development-finance | Related |
 | /service/asset-tokenization-platform | Related, FAQ 7 |
 | /industries/blockchain-development-legal | Related |
-| /service/enterprise-blockchain-solutions | Related |
+| /services/enterprise-blockchain-solutions | Related |
 | /service/blockchain-consulting | Related |
 | Ten city pages (Fort Lauderdale, Tallahassee, Augusta, Chattanooga, Knoxville, Corpus Christi, Laredo, Shreveport, Huntsville, Fort Collins) | Related |
 

@@ -23,7 +23,7 @@
 | 7 | Section 3 | "Pharmacies and distributors can also use shared ledgers to exchange DSCSA tracing data" | Owned by `/service/blockchain-development-pharmaceutical`; removed |
 | 8 | Sections 2–3 | Research data integrity, consent logs, access logs, DSCSA and clinician credentials in one short page | Template-like; overlaps the healthcare industry page (consent registry, access audit, trial data integrity), Fort Collins (research provenance) and pharma (DSCSA) (rules 5, 24) |
 | 9 | Section 2 | "data that sponsors and the FDA expect to be attributable and unaltered" | Unsourced paraphrase; not used |
-| 10 | `internalLinks` | `/blockchain-development-healthcare/`, `/enterprise-blockchain-solutions/` | Trailing-slash, non-canonical, not rendered (live pages are `/industries/blockchain-development-healthcare` and `/service/enterprise-blockchain-solutions`) |
+| 10 | `internalLinks` | `/blockchain-development-healthcare/`, `/enterprise-blockchain-solutions/` | Trailing-slash, non-canonical, not rendered (live pages are `/industries/blockchain-development-healthcare` and `/services/enterprise-blockchain-solutions`) |
 | 11 | `md/locations/06_…` ~line 265–269 | "Truist Financial … Now one of the largest US banks"; Atrium "running clinical trials across oncology, neurology, and cardiology"; `/blockchain-development-pharmaceutical/`, `/blockchain-development-finance/` trailing-slash links | Unsourced superlative and claims; not used |
 | 12 | Whole page | No dated sources, no state or federal rules table, no "not legal advice" | E-E-A-T gap |
 

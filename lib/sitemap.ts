@@ -298,6 +298,8 @@ export const SITEMAP_NAMES = ["main", ...ROUTES.map((r) => r.name)];
 
 /** Section a static page belongs to, e.g. "/service" → "services"; else "main". */
 function sectionOf(staticPath: string): string {
+  // Service pages moved to /services/<slug> (lib/moved-service-urls.ts).
+  if (staticPath.startsWith("/services/")) return "services";
   const base = ROUTES.find(
     (r) => r.pattern.slice(0, r.pattern.indexOf("/[")) === staticPath,
   );

@@ -42,7 +42,7 @@ Each target is linked 2–3 times; the exact anchor (lowercase, mid-sentence) ap
 | custom blockchain development | /service/cosmos-sdk-appchain-development | H2 1, item 4 (automation) | H3 Gaming: "application-specific chain" | — | 2 |
 | blockchain app development services | /service/web3-mobile-app-development | H2 1, item 2 (programmable assets) | H3 Retail: "wallet-based mobile apps" | Partner H2: "blockchain application development" | 3 |
 | smart contract development solutions | /service/smart-contract-development | H2 1, item 4 (automation) | H3 Insurance: "smart contract development" | H2 "What It Takes…": "smart contract work" | 3 |
-| enterprise blockchain solutions | /service/enterprise-blockchain-solutions | H2 1, item 1 (shared record) | H3 Supply Chain: "enterprise blockchain" | Partner H2: "permissioned ledger work" | 3 |
+| enterprise blockchain solutions | /services/enterprise-blockchain-solutions | H2 1, item 1 (shared record) | H3 Supply Chain: "enterprise blockchain" | Partner H2: "permissioned ledger work" | 3 |
 | blockchain integration with existing systems | /process/blockchain-oracle-integration | H2 1, closing paragraph | H2 "What It Takes…": "oracle and ERP integration" | Mistakes #3: "blockchain integration" | 3 |
 
 None of the six phrases is in the title, H1, meta description or any H2/H3.
@@ -92,7 +92,7 @@ None of the six phrases is in the title, H1, meta description or any H2/H3.
     "Blockchain across 17 industries in December 2026: what works, what is still a pilot, what failed, with dated examples, a comparison table and build costs.",
   services: [
     { label: "Blockchain Development", href: "/service/blockchain-development-services", desc: "Industry systems built end to end." },
-    { label: "Enterprise Blockchain Solutions", href: "/service/enterprise-blockchain-solutions", desc: "Shared ledgers for companies that work together." },
+    { label: "Enterprise Blockchain Solutions", href: "/services/enterprise-blockchain-solutions", desc: "Shared ledgers for companies that work together." },
     { label: "Smart Contract Development", href: "/service/smart-contract-development", desc: "Business rules as audited code." },
     { label: "Blockchain App Development", href: "/service/web3-mobile-app-development", desc: "Wallet-based apps for customers and staff." },
     { label: "Custom Blockchain Development", href: "/service/cosmos-sdk-appchain-development", desc: "An application-specific chain with its own rules." },

@@ -132,11 +132,11 @@
     "/dex-liquidity-mining-calculator": "/calculators/defi-yield-calculator",
     "/dex-order-book-architecture": "/process/crypto-exchange-matching-engine",
     "/eip-4626-vault-deep-dive": "/service/defi-yield-strategy-optimization",
-    "/enterprise-blockchain-architecture": "/service/enterprise-blockchain-solutions",
+    "/enterprise-blockchain-architecture": "/services/enterprise-blockchain-solutions",
     "/enterprise-blockchain-cost": "/cost/enterprise-blockchain-cost",
     "/enterprise-blockchain-governance": "/process/enterprise-blockchain-governance",
     "/enterprise-blockchain-retail": "/industries/blockchain-development-retail",
-    "/enterprise-blockchain-solutions": "/service/enterprise-blockchain-solutions",
+    "/enterprise-blockchain-solutions": "/services/enterprise-blockchain-solutions",
     "/erc-4337-account-abstraction-implementation": "/service/crypto-wallet-development",
     "/erc-4337-smart-account-development": "/service/crypto-wallet-development",
     "/ethereum-blockchain-development": "/technologies/ethereum-blockchain-development",
@@ -197,7 +197,7 @@
     "/service/blockchain-platform-development": "/service/blockchain-development-services",
     "/service/blockchain-security-audits": "/process/smart-contract-audit-process",
     "/service/custom-blockchain-development": "/service/blockchain-development-services",
-    "/service/enterprise-blockchain-development": "/service/enterprise-blockchain-solutions",
+    "/service/enterprise-blockchain-development": "/services/enterprise-blockchain-solutions",
     "/service/nft-marketplace-development": "/service/nft-marketplace-smart-contract",
     "/service/token-development": "/service/web3-digital-assets",
     "/service/web3-development": "/service/web3-development-company",
@@ -230,6 +230,7 @@
     "/web3-application-architecture": "/service/dapp-development",
     "/web3-development-company": "/service/web3-development-company",
     "/web3-development-cost": "/cost/web3-development-cost",
-    "/what-is-blockchain": "/technologies/what-is-blockchain"
+    "/what-is-blockchain": "/technologies/what-is-blockchain",
+    "/service/enterprise-blockchain-solutions": "/services/enterprise-blockchain-solutions"
   }
 }

@@ -19,7 +19,7 @@ SC page = `/service/smart-contract-development`
 | SC page | /service/blockchain-development-services | blockchain development services | Related services | Link up to the parent topic |
 | SC page | /service/defi-development-company | DeFi development services | DeFi H3, last line | Hand off the broader DeFi intent and avoid cannibalization |
 | SC page | /service/nft-development-company | NFT development services | NFT H3, last line | Same, for NFT |
-| SC page | /service/enterprise-blockchain-solutions | enterprise blockchain solutions | Enterprise H3 | Topical cluster |
+| SC page | /services/enterprise-blockchain-solutions | enterprise blockchain solutions | Enterprise H3 | Topical cluster |
 | SC page | /service/web3-development-company | Web3 development company | Related services | Cluster |
 | SC page | /service/asset-tokenization-platform | asset tokenization platform development | Related services | RWA intent hand-off |
 | SC page | /service/crypto-wallet-development | crypto wallet development | Account abstraction H3 (add: "…or a full **crypto wallet development** project") | Cluster |
@@ -56,7 +56,7 @@ Keep the total contextual links on the page at roughly 15–20. Put the rest in 
 | /service/defi-development-company | SC page | DeFi smart contract development | Section on protocol contracts | Two-way cluster link |
 | /service/nft-development-company | SC page | NFT smart contracts | Section on minting/marketplace | Cluster |
 | /service/crypto-wallet-development | SC page | smart account contracts | Account abstraction mention | Cluster |
-| /service/enterprise-blockchain-solutions | SC page | enterprise smart contract development | Workflow automation section | Cluster |
+| /services/enterprise-blockchain-solutions | SC page | enterprise smart contract development | Workflow automation section | Cluster |
 | /service/asset-tokenization-platform | SC page | tokenization smart contracts | Token contract section | Cluster |
 | /cost/smart-contract-development-cost | SC page | our smart contract development company | Closing CTA | Cost page → money page |
 | /hire/hire-smart-contract-developer | SC page | full-service smart contract development | "Prefer a managed project?" line | Cross-intent |

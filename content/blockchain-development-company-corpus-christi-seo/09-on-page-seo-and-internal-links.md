@@ -39,7 +39,7 @@
 | /industries/blockchain-development-logistics | blockchain development for logistics | Cargo H2, Related |
 | /industries/blockchain-development-energy | blockchain development for energy | LNG H2, Related |
 | /service/commodity-tokenization | commodity tokenization | FAQ 8, Related |
-| /service/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
+| /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
 | /service/blockchain-consulting | Blockchain consulting | Related |
 | /service/hyperledger-fabric-network-setup | Hyperledger Fabric | How We Build It |
 | /process/blockchain-architecture-design | blockchain architecture design | How We Build It |

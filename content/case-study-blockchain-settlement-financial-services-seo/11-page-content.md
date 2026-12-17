@@ -109,7 +109,7 @@ The new costs are real and recurring: $132,000 a year for compliance tooling and
 
 ## Related Pages
 
-- [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions): how we build permissioned networks for finance teams.
+- [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions): how we build permissioned networks for finance teams.
 - [Hyperledger development](/technologies/hyperledger-development): Fabric networks, chaincode and integration.
 - [Blockchain for finance](/industries/blockchain-development-finance): use cases across banking and financial services.
 - [Stablecoin contractor payroll case study](/case-studies/case-study-stablecoin-payroll-protocol): 340 contractors paid in USDC in one transaction.
@@ -146,4 +146,4 @@ In this project, $84,000 a year for network infrastructure and $48,000 for AML a
 
 Paying suppliers abroad at volume? Send us your payment count, corridors and current costs, and we will show you where the saving would come from and what it would cost to build.
 
-**[Book a Free Strategy Call](/contact)** · [Explore enterprise blockchain solutions](/service/enterprise-blockchain-solutions)
+**[Book a Free Strategy Call](/contact)** · [Explore enterprise blockchain solutions](/services/enterprise-blockchain-solutions)

@@ -110,7 +110,7 @@
 | /service/complete-blockchain-services-overview | blockchain consulting and development (combined overview) | "blockchain consulting services" as title lead. **Recommend** retitling to "Blockchain Services Overview" or consolidating. |
 | /comparison/blockchain-vs-traditional-database | blockchain vs database | consulting terms. **Recommend** making this the single canonical among the three near-duplicates. |
 | /faqs/blockchain-development-consulting-enterprise | what does enterprise blockchain consulting include (FAQ) | Currently duplicates target page content (same sample assessment). **Recommend** reducing to a short FAQ answer that links to the target, or 301 to target. |
-| /service/enterprise-blockchain-solutions | enterprise blockchain solutions / development | consulting |
+| /services/enterprise-blockchain-solutions | enterprise blockchain solutions / development | consulting |
 | /comparison/public-vs-private-vs-consortium-blockchain | public vs private vs consortium blockchain | — |
 | /resources/enterprise-blockchain-vendor-evaluation | blockchain vendor evaluation framework | — |
 | Industry pages (/industries/blockchain-development-*) | blockchain development for [industry] | consulting head terms |

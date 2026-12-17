@@ -46,7 +46,7 @@
 | /cost/enterprise-blockchain-cost | Cost and Related |
 | /industries/blockchain-development-real-estate | Related (owner of title and property terms) |
 | /industries/blockchain-development-energy | Related (owner of energy certificate and carbon terms) |
-| /service/enterprise-blockchain-solutions | Related |
+| /services/enterprise-blockchain-solutions | Related |
 | /service/blockchain-consulting | Related |
 | 16 city pages (Shreveport, Corpus Christi, Brownsville … Fort Collins) | Related; the two oil-and-gas-adjacent pages first |
 

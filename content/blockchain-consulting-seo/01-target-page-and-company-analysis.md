@@ -102,7 +102,7 @@ No links to platform comparisons, architecture, technical specification, enterpr
 | /faqs/blockchain-development-consulting-enterprise | "What Does Enterprise Blockchain Consulting Include?" | **Repeats the target page's fictional sample assessment and form**, plus five deliverables named differently (feasibility recommendation, platform decision matrix, build/buy comparison, vendor evaluation, executive decision brief) | **High cannibalization** — same topic, duplicated sample. Deliverable names are inconsistent with the target page. |
 | /comparison/blockchain-vs-traditional-database (+ /comparison/…-comprehensive, /service/blockchain-vs-traditional-database) | Blockchain vs database decision guides | Three near-duplicates; conflicting PostgreSQL throughput claims ("hundreds of thousands" vs "millions" TPS); TPS table; FAQ price "$30,000–$100,000" | Owns "blockchain vs database". Target should summarise and link to **one** canonical version. |
 | /service/blockchain-development-services | "Blockchain Development Services" | Development pillar | Owns implementation intent. |
-| /service/enterprise-blockchain-solutions | "Enterprise Blockchain Solutions for Business Processes That Cross Company Lines" | Permissioned/consortium networks, ERP integration | Owns enterprise implementation; link from architecture/platform sections. |
+| /services/enterprise-blockchain-solutions | "Enterprise Blockchain Solutions for Business Processes That Cross Company Lines" | Permissioned/consortium networks, ERP integration | Owns enterprise implementation; link from architecture/platform sections. |
 | /process/blockchain-architecture-design | Architecture design process | Four-layer architecture; "1,000+ projects since 2022" | Link for architecture depth. |
 | /comparison/public-vs-private-blockchain, /comparison/public-vs-private-vs-consortium-blockchain | Network-type comparisons | Cost claims ("$80,000–$200,000", "$250,000–$700,000") | Link one for network-type depth. |
 | /comparison/hyperledger-fabric-vs-ethereum, /comparison/ethereum-vs-solana | Platform comparisons | Platform specifics (some figures dated "2025") | Link for platform depth. |
@@ -130,7 +130,7 @@ No links to platform comparisons, architecture, technical specification, enterpr
 | Technical due diligence | What it covers (if confirmed) | — |
 | Security and audit planning | Brief | /process/smart-contract-audit-process |
 | Business case / ROI | Brief; no ROI claims | /howto/how-to-write-blockchain-business-case |
-| Implementation | Excluded; one-line pointer | /service/blockchain-development-services, /service/enterprise-blockchain-solutions |
+| Implementation | Excluded; one-line pointer | /service/blockchain-development-services, /services/enterprise-blockchain-solutions |
 | Banking / digital-asset strategy for banks | Route only | /service/blockchain-consulting-banks |
 | Costs of building | Not covered | /cost/blockchain-development-cost |
 | Regulation | Non-advisory: identify when counsel is needed | — |

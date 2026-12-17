@@ -24,7 +24,7 @@
 | blockchain development for healthcare | /industries/blockchain-development-healthcare |
 | healthcare data exchange blockchain | /service/healthcare-data-exchange-blockchain |
 | blockchain development for logistics | /industries/blockchain-development-logistics |
-| enterprise blockchain solutions | /service/enterprise-blockchain-solutions |
+| enterprise blockchain solutions | /services/enterprise-blockchain-solutions |
 | blockchain architecture design | /process/blockchain-architecture-design |
 | blockchain consulting | /service/blockchain-consulting |
 | enterprise blockchain cost | /cost/enterprise-blockchain-cost |

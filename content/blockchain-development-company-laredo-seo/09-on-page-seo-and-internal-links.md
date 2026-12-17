@@ -44,7 +44,7 @@
 | smart contract audit process | /process/smart-contract-audit-process |
 | blockchain maintenance and support | /service/blockchain-post-launch-support |
 | enterprise blockchain cost guide (×2) | /cost/enterprise-blockchain-cost |
-| Enterprise blockchain solutions | /service/enterprise-blockchain-solutions |
+| Enterprise blockchain solutions | /services/enterprise-blockchain-solutions |
 | Blockchain consulting | /service/blockchain-consulting |
 | Blockchain development in Shreveport / in Huntsville / in Fort Collins | /service/blockchain-development-company-shreveport, …-huntsville, …-fort-collins |
 

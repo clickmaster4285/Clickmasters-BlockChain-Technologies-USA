@@ -15,7 +15,7 @@
 
 ## Internal links (all 200 on localhost, 4 Dec 2026)
 
-/contact (×3), /service/enterprise-blockchain-solutions (×2), /technologies/hyperledger-development, /industries/blockchain-development-finance, /case-studies/case-study-stablecoin-payroll-protocol, /case-studies/case-study-cross-border-payment-blockchain, /case-studies.
+/contact (×3), /services/enterprise-blockchain-solutions (×2), /technologies/hyperledger-development, /industries/blockchain-development-finance, /case-studies/case-study-stablecoin-payroll-protocol, /case-studies/case-study-cross-border-payment-blockchain, /case-studies.
 
 External: Swift press release, FSB targets, LF Decentralized Trust (Fabric), Polygon docs, FinCEN FIN-2019-G001, eCFR 31 CFR 1010.100, Cornell LII 12 U.S.C. 5901.
 

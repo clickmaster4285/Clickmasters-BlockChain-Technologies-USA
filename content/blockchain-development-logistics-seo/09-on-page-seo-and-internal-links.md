@@ -65,7 +65,7 @@ All eight images have descriptive alt text in `scripts/content-images/pages/bloc
 | 10 | /service/blockchain-development-supply-chain | Supply chain blockchain services | Related |
 | 11 | /service/smart-contract-development | Smart contract development | Related |
 | 12 | /process/blockchain-architecture-design | Blockchain architecture design | Related |
-| 13 | /service/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
+| 13 | /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
 | 14 | /case-studies/case-study-cross-border-payment-blockchain | Illustrative cross-border payment case study | Related (labelled) |
 | 15 | /industries | All industries we serve | Related |
 | 16 | /contact | Book a Free Strategy Call; Request a logistics project assessment | Hero, CTA |

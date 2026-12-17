@@ -15,7 +15,7 @@
 
 ## Internal links (all 200 on localhost, 4 Dec 2026)
 
-/contact, /industries/blockchain-development-government, /service/enterprise-blockchain-solutions, /process/enterprise-blockchain-governance, /case-studies/case-study-clinical-trial-blockchain, /example-engagements, /case-studies.
+/contact, /industries/blockchain-development-government, /services/enterprise-blockchain-solutions, /process/enterprise-blockchain-governance, /case-studies/case-study-clinical-trial-blockchain, /example-engagements, /case-studies.
 
 External: WEF (Colombia pilot), Hyperledger Fabric ledger docs, Arizona HB 2417 (azleg.gov).
 

@@ -74,7 +74,7 @@ Access and governance · privacy model · finality and performance against the a
 | **Canton Network** | Privacy-preserving network; Global Synchronizer governed by the Global Synchronizer Foundation (Linux Foundation-supported) since Jul 2024; Goldman Sachs, HKFMI and Moody's joined Mar 2025. Other partnership reports are secondary only. | Med |
 
 **Site consistency issues found:**
-- `/service/enterprise-blockchain-solutions` says "Fabric v2.5 remains the long-term support release" — **consistent with verified facts.**
+- `/services/enterprise-blockchain-solutions` says "Fabric v2.5 remains the long-term support release" — **consistent with verified facts.**
 - The same page claims "Amazon Managed Blockchain stopped accepting new customers in October 2026". **Verified:** AWS documentation says AMB "will no longer accept new customers beginning October 29, 2026"; existing customers can use it until 29 Sep 2027; AWS offers Fabric users migration options including moving "to an AWS database" if "you no longer require a blockchain" — https://docs.aws.amazon.com/managed-blockchain/latest/hyperledger-fabric-dev/managed-blockchain-end-of-support.html (High).
 - Comparison pages quote fixed TPS figures (Ethereum "15–30", Polygon "65,000", Solana "50,000+") and PostgreSQL figures that conflict between pages. Throughput depends on workload, configuration and layer. **Recommend replacing them with workload-based guidance.**
 

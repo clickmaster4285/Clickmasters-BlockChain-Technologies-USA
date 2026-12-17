@@ -43,7 +43,7 @@
 | /cost/enterprise-blockchain-cost | enterprise blockchain cost guide | Cost |
 | /service/blockchain-development-food-safety | Blockchain for food and beverage companies | Related |
 | /industries/blockchain-development-supply-chain | Blockchain development for supply chain | Related |
-| /service/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
+| /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
 
 Anchors avoid other pages' head terms where possible ("tokenization" appears only as the commodity page's own name).
 

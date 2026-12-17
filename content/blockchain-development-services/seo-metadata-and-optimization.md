@@ -132,7 +132,7 @@ Use JSON-LD in the `<head>`. **Don't add `aggregateRating` or `review` markup** 
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Smart Contract Development", "url": "https://clickmastersblockchaintechnologies.com/service/smart-contract-development" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "dApp Development" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Web3 Development", "url": "https://clickmastersblockchaintechnologies.com/service/web3-development-company" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Enterprise Blockchain Development", "url": "https://clickmastersblockchaintechnologies.com/service/enterprise-blockchain-solutions" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Enterprise Blockchain Development", "url": "https://clickmastersblockchaintechnologies.com/services/enterprise-blockchain-solutions" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Blockchain Consulting", "url": "https://clickmastersblockchaintechnologies.com/service/blockchain-consulting" } },
       { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Blockchain Integration" } }
     ]

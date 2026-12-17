@@ -16,7 +16,7 @@ Checked 10 December 2026: `data/locations.js` (Georgia has only `/locations/bloc
 | `/service/blockchain-development-company-knoxville` | Commercial nuclear supplier records (rule 24) | **Not a twin**; this page leaves nuclear out and points there once |
 | `/service/blockchain-development-company-huntsville` | Defense-adjacent city; no-clearance boundary | Not a twin (part traceability). Linked in Related |
 | Other city pages (Fort Collins, Shreveport, Laredo, Corpus Christi, Chattanooga, Tallahassee, Fort Lauderdale) | Same frame | Not twins; four linked in Related |
-| `/service/enterprise-blockchain-solutions`, `/process/blockchain-architecture-design`, `/service/blockchain-consulting`, `/service/hyperledger-fabric-network-setup` | Platform, architecture, assessment | Linked; not targeted |
+| `/services/enterprise-blockchain-solutions`, `/process/blockchain-architecture-design`, `/service/blockchain-consulting`, `/service/hyperledger-fabric-network-setup` | Platform, architecture, assessment | Linked; not targeted |
 | `/cost/enterprise-blockchain-cost` | Assessment, focused pilot, integration add-ons | Source of labelled starting points |
 
 No `/industries`, `/hire` or `/locations` page targets Augusta, so the 301 pattern does not apply.

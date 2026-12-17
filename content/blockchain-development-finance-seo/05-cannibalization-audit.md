@@ -10,7 +10,7 @@
 | /service/blockchain-development-finance | Blockchain for Financial Services \| Clickmasters | Blockchain for Financial Services | Service-template page; same topics (settlement, compliance, tokenization, DeFi) and the same "10 business days → 4 minutes, $1.2M" claim in its featured answer |
 | /industries/blockchain-development-fintech | Blockchain Development for FinTech \| Clickmasters | Blockchain Development for FinTech Companies | Fintech companies: payment rails, lending integration, compliance automation |
 | /service/blockchain-development-services | Blockchain Development Services for Business \| Clickmasters | Blockchain Development Services | General service pillar |
-| /service/enterprise-blockchain-solutions | Enterprise Blockchain Solutions & Development \| Clickmasters | Enterprise Blockchain Solutions for Business Processes That Cross Company Lines | Enterprise pillar: Fabric/Besu networks, ERP integration |
+| /services/enterprise-blockchain-solutions | Enterprise Blockchain Solutions & Development \| Clickmasters | Enterprise Blockchain Solutions for Business Processes That Cross Company Lines | Enterprise pillar: Fabric/Besu networks, ERP integration |
 | /service/enterprise-blockchain-banking | Enterprise Blockchain for Banking \| Clickmasters | Enterprise Blockchain for Banking | Three bank use cases: intraday liquidity, LC trade finance, correspondent settlement |
 | /service/blockchain-consulting-banks | Blockchain Consulting for Banks \| Clickmasters | Blockchain Consulting for Banks | Bank strategy and phased engagement model |
 | /service/defi-development-company | DeFi Development Company \| Clickmasters | DeFi Development — AMM, Lending, Yield, and Perpetuals Protocols | DeFi protocols |
@@ -31,7 +31,7 @@ All return HTTP 200 and self-canonicalise.
 | blockchain for financial services | Contested with /service/blockchain-development-finance | See §4 |
 | fintech blockchain development; blockchain for fintech startups | /industries/blockchain-development-fintech | One sentence + link; FAQ 12 routes visitors |
 | blockchain development services / company | /service/blockchain-development-services (and homepage) | Do not target |
-| enterprise blockchain solutions / Hyperledger network | /service/enterprise-blockchain-solutions, /service/hyperledger-fabric-network-setup | Platform table + link |
+| enterprise blockchain solutions / Hyperledger network | /services/enterprise-blockchain-solutions, /service/hyperledger-fabric-network-setup | Platform table + link |
 | blockchain for banks (strategy/consulting) | /service/blockchain-consulting-banks | Related-services link |
 | enterprise blockchain for banking (permissioned bank networks) | /service/enterprise-blockchain-banking | Related-services link; this page stays broader (asset managers, capital markets, payments) |
 | asset tokenization platform | /service/asset-tokenization-platform | One H3 + link |
@@ -61,7 +61,7 @@ All return HTTP 200 and self-canonicalise.
 ### 3.3 /service/enterprise-blockchain-banking and /service/blockchain-consulting-banks — moderate overlap
 - These own bank-only implementation and bank strategy intent. The finance page is the broader industry entry point (banks + asset managers + capital markets + payments infrastructure) and links to both in "Related Services for Financial Institutions". No consolidation recommended. Note: `/service/enterprise-blockchain-banking` repeats a correspondent-settlement use case; it should not be expanded into finance-page territory.
 
-### 3.4 /service/enterprise-blockchain-solutions, /service/blockchain-development-services — low overlap
+### 3.4 /services/enterprise-blockchain-solutions, /service/blockchain-development-services — low overlap
 - Pillars. The finance page links to the Fabric network page and comparison guide instead; no head-term competition. Recommend that both pillars link to the finance page from their "by industry" sections (see file 09).
 
 ### 3.5 DeFi, tokenization, gateway, private credit — low overlap

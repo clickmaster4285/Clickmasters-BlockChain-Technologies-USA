@@ -6,7 +6,7 @@ Meta description: How to plan an enterprise blockchain proof of concept: scope, 
 URL: /blogs/enterprise-blockchain-proof-of-concept
 Breadcrumb: Home › Blog › Enterprise Blockchain Proof of Concept
 Primary keyword: enterprise blockchain proof of concept; secondary: blockchain PoC, blockchain pilot success criteria, blockchain PoC checklist, blockchain go/no-go decision
-Supports: /service/enterprise-blockchain-solutions. Not targeted: business case writing (/howto/how-to-write-blockchain-business-case), integration how-to (/howto/how-to-integrate-blockchain-existing-business), Fabric setup (/howto/how-to-set-up-hyperledger-fabric), vendor choice (/blogs/how-to-choose-a-blockchain-development-company), governance (/service/enterprise-blockchain-governance).
+Supports: /services/enterprise-blockchain-solutions. Not targeted: business case writing (/howto/how-to-write-blockchain-business-case), integration how-to (/howto/how-to-integrate-blockchain-existing-business), Fabric setup (/howto/how-to-set-up-hyperledger-fabric), vendor choice (/blogs/how-to-choose-a-blockchain-development-company), governance (/service/enterprise-blockchain-governance).
 Author: Clickmasters Blockchain Team · Published 12 December 2026
 Company claims: none. No benchmarks, savings, client names or outcomes.
 -->
@@ -294,7 +294,7 @@ That's a valid and useful result. Record the evidence and consider a shared data
 
 ## Related Guides and Services
 
-- [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions): permissioned networks, integration and operations
+- [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions): permissioned networks, integration and operations
 - [How to write a blockchain business case](/howto/how-to-write-blockchain-business-case): turning PoC evidence into an investment case
 - [Enterprise blockchain governance](/service/enterprise-blockchain-governance): consortium rules and membership
 - [Enterprise blockchain cost guide](/cost/enterprise-blockchain-cost): what pilots and production networks cost
@@ -302,8 +302,8 @@ That's a valid and useful result. Record the evidence and consider a shared data
 
 ## Plan Your PoC With Us
 
-Tell us the process, the organizations involved and the systems that must stay in the loop. We'll help you decide whether a PoC is the right next step, which questions it should answer, and how to define the criteria for the go/no-go decision. Our [enterprise blockchain development](/service/enterprise-blockchain-solutions) team covers the work from feasibility to production.
+Tell us the process, the organizations involved and the systems that must stay in the loop. We'll help you decide whether a PoC is the right next step, which questions it should answer, and how to define the criteria for the go/no-go decision. Our [enterprise blockchain development](/services/enterprise-blockchain-solutions) team covers the work from feasibility to production.
 
-**[Discuss Your Proof of Concept](/contact)** · [See our enterprise blockchain services](/service/enterprise-blockchain-solutions)
+**[Discuss Your Proof of Concept](/contact)** · [See our enterprise blockchain services](/services/enterprise-blockchain-solutions)
 
 *This guide is general information, current to 12 December 2026.*

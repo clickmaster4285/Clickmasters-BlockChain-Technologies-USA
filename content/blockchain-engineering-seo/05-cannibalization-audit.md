@@ -10,7 +10,7 @@
 | /service/cosmos-sdk-appchain-development | Cosmos SDK Appchain Development Services | cosmos sdk appchain development | Low; nav calls it "Custom Blockchain Development" | Pillar uses "custom blockchain development" only as a track label and anchor; one H3 summary |
 | /service/web3-mobile-app-development | Web3 Mobile App Development for iOS & Android | web3 mobile app development | Low; nav "Blockchain App Development" | One H3; prices quoted from the page, not expanded |
 | /service/smart-contract-development | Smart Contract Development Services | smart contract development services | Low | One H3; links with the exact anchor |
-| /service/enterprise-blockchain-solutions | Enterprise Blockchain Solutions & Development | enterprise blockchain solutions | Low–medium (platform choice) | One H3 and one platform-table row; Fabric detail kept to two dated facts |
+| /services/enterprise-blockchain-solutions | Enterprise Blockchain Solutions & Development | enterprise blockchain solutions | Low–medium (platform choice) | One H3 and one platform-table row; Fabric detail kept to two dated facts |
 | /process/blockchain-oracle-integration | Blockchain Oracle Integration Services | blockchain oracle integration | Low; nav "Blockchain Integration" | One H3; no oracle-provider comparison on the pillar |
 | /process/blockchain-architecture-design | Blockchain Architecture Design Services | blockchain architecture design | **Medium** (layers, keys, on/off-chain) | Pillar shows layers as a map with owners and links; data placement and keys are two short H3s that send readers to the architecture page; prices copied exactly |
 | /process (process hub) | Blockchain Development Process: 6 Phases | blockchain development process | **Medium** (lifecycle) | Pillar's lifecycle uses the same six phases and lengths, names it "engineering lifecycle", and links to `/process` for detail; does not repeat phase costs except in the cost table |
@@ -33,7 +33,7 @@
 | custom blockchain development; cosmos sdk appchain development | /service/cosmos-sdk-appchain-development | Link |
 | blockchain app development; web3 mobile app development | /service/web3-mobile-app-development | Link |
 | smart contract development (services) | /service/smart-contract-development | Link |
-| enterprise blockchain development / solutions | /service/enterprise-blockchain-solutions | Link |
+| enterprise blockchain development / solutions | /services/enterprise-blockchain-solutions | Link |
 | blockchain integration; blockchain oracle integration | /process/blockchain-oracle-integration | Link |
 | blockchain architecture design | /process/blockchain-architecture-design | Link from layers and lifecycle |
 | blockchain development process / phases | /process | Link; lifecycle summarised only |

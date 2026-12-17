@@ -16,7 +16,7 @@ Checked 10 December 2026: `data/locations.js` (Tennessee has only `/locations/bl
 | `/service/blockchain-development-company-laredo` | Freight; load record; freight settlement | **Not a twin**: Laredo's record is the cross-border load and its invoice; this page's record is the claim after loss or damage. Linked in Related |
 | `/service/blockchain-development-company-knoxville` | Tennessee rules rows | Not a twin (nuclear supplier records). Shares re-checked Tennessee rows. Linked in Related |
 | Other city pages (Fort Collins, Huntsville, Shreveport, Corpus Christi) | Same frame | Not twins; linked in Related |
-| `/service/enterprise-blockchain-solutions`, `/process/blockchain-architecture-design`, `/service/blockchain-consulting`, `/service/hyperledger-fabric-network-setup` | Platform, architecture, assessment | Linked; not targeted |
+| `/services/enterprise-blockchain-solutions`, `/process/blockchain-architecture-design`, `/service/blockchain-consulting`, `/service/hyperledger-fabric-network-setup` | Platform, architecture, assessment | Linked; not targeted |
 | `/cost/enterprise-blockchain-cost` | Assessment, focused pilot, consortium, integration add-ons | Source of labelled starting points |
 
 No `/industries`, `/hire` or `/locations` page targets Chattanooga, so the 301 pattern does not apply.

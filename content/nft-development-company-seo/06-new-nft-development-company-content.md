@@ -91,7 +91,7 @@ Customers can join with an email login, with no crypto wallet setup required.
 
 ### Enterprise NFT Solutions
 
-We build certificates, credentials, authentication records and digital ownership systems that integrate with your existing CRM, e-commerce or identity systems. Where tokens shouldn't be resold, as with credentials, we use non-transferable ("soulbound") designs. See also [enterprise blockchain solutions](/service/enterprise-blockchain-solutions).
+We build certificates, credentials, authentication records and digital ownership systems that integrate with your existing CRM, e-commerce or identity systems. Where tokens shouldn't be resold, as with credentials, we use non-transferable ("soulbound") designs. See also [enterprise blockchain solutions](/services/enterprise-blockchain-solutions).
 
 ### NFT Gaming Assets
 

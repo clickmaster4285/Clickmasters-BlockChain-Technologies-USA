@@ -58,7 +58,7 @@ export const blogs: BlogMeta[] = [
       },
       {
         label: "Enterprise Blockchain Solutions",
-        href: "/service/enterprise-blockchain-solutions",
+        href: "/services/enterprise-blockchain-solutions",
         desc: "Permissioned networks for companies and partners.",
       },
       {
@@ -99,7 +99,7 @@ export const blogs: BlogMeta[] = [
       },
       {
         label: "Enterprise Blockchain Development",
-        href: "/service/enterprise-blockchain-solutions",
+        href: "/services/enterprise-blockchain-solutions",
         desc: "Permissioned networks for companies and partners.",
       },
       {
@@ -140,7 +140,7 @@ export const blogs: BlogMeta[] = [
       },
       {
         label: "Enterprise Blockchain Development",
-        href: "/service/enterprise-blockchain-solutions",
+        href: "/services/enterprise-blockchain-solutions",
         desc: "Permissioned networks scoped around integration.",
       },
       {
@@ -181,7 +181,7 @@ export const blogs: BlogMeta[] = [
       },
       {
         label: "Enterprise Blockchain Development",
-        href: "/service/enterprise-blockchain-solutions",
+        href: "/services/enterprise-blockchain-solutions",
         desc: "Shared ledgers for industry networks.",
       },
       {
@@ -222,7 +222,7 @@ export const blogs: BlogMeta[] = [
       },
       {
         label: "Enterprise Blockchain Development",
-        href: "/service/enterprise-blockchain-solutions",
+        href: "/services/enterprise-blockchain-solutions",
         desc: "Permissioned ledgers for business networks.",
       },
       {
@@ -263,7 +263,7 @@ export const blogs: BlogMeta[] = [
       },
       {
         label: "Enterprise Blockchain Solutions",
-        href: "/service/enterprise-blockchain-solutions",
+        href: "/services/enterprise-blockchain-solutions",
         desc: "Permissioned networks for known organizations.",
       },
       {
@@ -574,7 +574,7 @@ export const blogs: BlogMeta[] = [
     services: [
       {
         label: "Enterprise Blockchain Solutions",
-        href: "/service/enterprise-blockchain-solutions",
+        href: "/services/enterprise-blockchain-solutions",
         desc: "Permissioned networks, integration and operations.",
       },
       {
@@ -688,7 +688,7 @@ export const blogs: BlogMeta[] = [
       },
       {
         label: "Enterprise Blockchain Solutions",
-        href: "/service/enterprise-blockchain-solutions",
+        href: "/services/enterprise-blockchain-solutions",
         desc: "Permissioned and hybrid systems for organisations.",
       },
     ],

@@ -46,7 +46,7 @@ Rationale:
 | blockchain solutions by use case | Hub | Navigational/commercial | Unavailable | Unavailable | H1 |
 | blockchain use cases | Use case | Informational | Unavailable | Unavailable | Intro / H2 |
 | blockchain business solutions | Head variant | Mixed | Unavailable | Unavailable | Intro |
-| enterprise blockchain solutions | Category | Commercial | Unavailable | Unavailable | **Link anchor only** (owned by /service/enterprise-blockchain-solutions) |
+| enterprise blockchain solutions | Category | Commercial | Unavailable | Unavailable | **Link anchor only** (owned by /services/enterprise-blockchain-solutions) |
 | smart contract solutions | Category | Commercial | Unavailable | Unavailable | Category card |
 | DeFi solutions | Category | Commercial | Unavailable | Unavailable | Category card |
 | asset tokenization solutions | Category | Commercial | Unavailable | Unavailable | Category card |
@@ -83,7 +83,7 @@ These belong to the industry and service pages. The hub mentions each once, in c
 | Commercial (service) | blockchain development services; smart contract development; DeFi development; NFT development; crypto wallet development; crypto exchange development; asset tokenization platform; Web3 development; GameFi development; crypto payment gateway | /service/* |
 | Commercial (consulting) | blockchain consulting services | /service/blockchain-consulting |
 | Commercial (banking) | blockchain consulting for banks | /service/blockchain-consulting-banks |
-| Commercial (enterprise) | enterprise blockchain solutions | /service/enterprise-blockchain-solutions |
+| Commercial (enterprise) | enterprise blockchain solutions | /services/enterprise-blockchain-solutions |
 | Industry | blockchain for [industry]; blockchain development for [industry] | /industries/* (after consolidation) |
 | Technology | [platform] development | /technologies/* |
 | Informational | blockchain vs database; public vs private | /comparison/* |
@@ -99,7 +99,7 @@ These belong to the industry and service pages. The hub mentions each once, in c
 | /service/blockchain-development-services | blockchain development services | — (**Note:** the directory /service and this page both target "blockchain development services"; owner should differentiate) |
 | /service/blockchain-consulting | blockchain consulting services | blockchain solutions |
 | /service/blockchain-consulting-banks | blockchain consulting for banks | — |
-| /service/enterprise-blockchain-solutions | enterprise blockchain solutions | blockchain solutions (generic) |
+| /services/enterprise-blockchain-solutions | enterprise blockchain solutions | blockchain solutions (generic) |
 | /industries | blockchain for industries / industry guides (**recommend retitle**) | "Blockchain Solutions" as title lead |
 | /industries/* | blockchain for [industry] | — |
 | /service/blockchain-development-[industry] duplicates | — | **Consolidate** into /industries/* (or vice versa) |

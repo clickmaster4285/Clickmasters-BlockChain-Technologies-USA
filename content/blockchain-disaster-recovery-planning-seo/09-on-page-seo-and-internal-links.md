@@ -49,7 +49,7 @@
 | DeFi development cost guide | /cost/defi-development-cost | Cost |
 | Blockchain advisory and security | /service/blockchain-advisory-security | Related |
 | Smart contract audit process | /process/smart-contract-audit-process | Related |
-| Enterprise blockchain solutions | /service/enterprise-blockchain-solutions | Related |
+| Enterprise blockchain solutions | /services/enterprise-blockchain-solutions | Related |
 | Book a Free Strategy Call | /contact | Hero, closing |
 
 All destinations exist (`seo-validate --static`: 767 passed, 0 failed). Dead legacy links (`/hyperledger-fabric-development/`, `/tools/blockchain-incident-response/`, legacy-path `/enterprise-blockchain-solutions/`) are gone.

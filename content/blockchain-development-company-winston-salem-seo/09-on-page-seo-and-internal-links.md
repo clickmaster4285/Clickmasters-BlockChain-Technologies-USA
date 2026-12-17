@@ -48,7 +48,7 @@
 | /service/healthcare-data-exchange-blockchain | Related |
 | /service/blockchain-development-pharmaceutical | Related |
 | /service/blockchain-medical-device-manufacturer | Related |
-| /service/enterprise-blockchain-solutions | Related |
+| /services/enterprise-blockchain-solutions | Related |
 | /service/blockchain-consulting | Related |
 | Eleven other city pages (West Palm Beach, Augusta, Fort Lauderdale, Tallahassee, Chattanooga, Knoxville, Corpus Christi, Laredo, Shreveport, Huntsville, Fort Collins) | Related |
 

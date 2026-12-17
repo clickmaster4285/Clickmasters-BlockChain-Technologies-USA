@@ -229,7 +229,7 @@ export const resources = [
     services: [
       {
         label: "Enterprise blockchain solutions",
-        href: "/service/enterprise-blockchain-solutions",
+        href: "/services/enterprise-blockchain-solutions",
         note: "Permissioned networks on Fabric or Besu.",
       },
       {
@@ -834,7 +834,7 @@ export const resources = [
     services: [
       {
         label: "Enterprise blockchain solutions",
-        href: "/service/enterprise-blockchain-solutions",
+        href: "/services/enterprise-blockchain-solutions",
         note: "Platform selection through production.",
       },
       {
@@ -2916,7 +2916,7 @@ export const resources = [
       },
       {
         label: "Enterprise blockchain solutions",
-        href: "/service/enterprise-blockchain-solutions",
+        href: "/services/enterprise-blockchain-solutions",
         note: "Chaincode and integration for consortium use cases.",
       },
       {

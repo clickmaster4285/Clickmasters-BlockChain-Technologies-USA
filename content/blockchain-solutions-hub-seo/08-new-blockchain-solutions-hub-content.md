@@ -58,7 +58,7 @@ Permissioned ledgers give a group of organizations a shared, auditable record wh
 - **Fits when:** several organizations must trust the same record, none of them should own it outright, and the partners are willing to take part.
 - **Consider alternatives when:** one organization can reasonably operate a shared database or data-exchange service for everyone. Several industry networks have closed because participation never reached critical mass.
 
-[Enterprise blockchain solutions](https://clickmastersblockchaintechnologies.com/service/enterprise-blockchain-solutions) · [Hyperledger Fabric network setup](https://clickmastersblockchaintechnologies.com/service/hyperledger-fabric-network-setup) · [Enterprise blockchain governance](https://clickmastersblockchaintechnologies.com/service/enterprise-blockchain-governance)
+[Enterprise blockchain solutions](https://clickmastersblockchaintechnologies.com/services/enterprise-blockchain-solutions) · [Hyperledger Fabric network setup](https://clickmastersblockchaintechnologies.com/service/hyperledger-fabric-network-setup) · [Enterprise blockchain governance](https://clickmastersblockchaintechnologies.com/service/enterprise-blockchain-governance)
 
 ### Tokenize real-world assets
 *Asset tokenization*

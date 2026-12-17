@@ -106,7 +106,7 @@ The remaining 7.5 complaints a year are mostly about evaluation and scoring, whi
 ## Related Pages
 
 - [Blockchain development for government](/industries/blockchain-development-government): where ledgers fit in public-sector work.
-- [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions): permissioned networks like this one.
+- [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions): permissioned networks like this one.
 - [Enterprise blockchain governance](/process/enterprise-blockchain-governance): who runs nodes, who decides, and how members join.
 - [Clinical trial blockchain case study](/case-studies/case-study-clinical-trial-blockchain): an audit trail an administrator could no longer alter.
 - [Example engagements](/example-engagements): typical scope and budget for a permissioned network.
@@ -142,4 +142,4 @@ No. It proves what was submitted and when, and who opened it. It cannot detect b
 
 Running a procurement office, audit function or public registry where records get disputed? Tell us which disputes cost you the most, and we will tell you what a shared ledger could and could not prove.
 
-**[Book a Free Strategy Call](/contact)** · [Explore enterprise blockchain solutions](/service/enterprise-blockchain-solutions)
+**[Book a Free Strategy Call](/contact)** · [Explore enterprise blockchain solutions](/services/enterprise-blockchain-solutions)

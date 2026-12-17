@@ -194,7 +194,7 @@ Our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) lists a
 - [Blockchain development for logistics](/industries/blockchain-development-logistics) for freight documents, truckload flows and payments across the US.
 - [Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for product traceability across supplier tiers.
 - [Crypto payment gateway development](/service/crypto-payment-gateway-development) for payment products.
-- [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions) for permissioned networks.
+- [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks.
 - [Blockchain consulting](/service/blockchain-consulting) for a use case assessment on its own.
 - [Blockchain development in Shreveport](/service/blockchain-development-company-shreveport), [in Huntsville](/service/blockchain-development-company-huntsville) and [in Fort Collins](/service/blockchain-development-company-fort-collins) for other city pages.
 - [Enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) for pilot and network ranges.

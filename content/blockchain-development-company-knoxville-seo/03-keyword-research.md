@@ -22,7 +22,7 @@
 |---|---|
 | blockchain development for energy; RECs, grid data, energy trading | /industries/blockchain-development-energy |
 | blockchain development for supply chain | /industries/blockchain-development-supply-chain |
-| enterprise blockchain solutions | /service/enterprise-blockchain-solutions |
+| enterprise blockchain solutions | /services/enterprise-blockchain-solutions |
 | blockchain architecture design | /process/blockchain-architecture-design |
 | blockchain consulting | /service/blockchain-consulting |
 | enterprise blockchain cost | /cost/enterprise-blockchain-cost |

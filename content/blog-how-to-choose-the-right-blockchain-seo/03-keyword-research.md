@@ -58,7 +58,7 @@
 | custom blockchain networks / development | /service/cosmos-sdk-appchain-development |
 | blockchain application development | /service/web3-mobile-app-development |
 | smart contract development services | /service/smart-contract-development |
-| enterprise blockchain development / solutions | /service/enterprise-blockchain-solutions |
+| enterprise blockchain development / solutions | /services/enterprise-blockchain-solutions |
 | blockchain integration solutions / services | /process/blockchain-oracle-integration |
 | what is blockchain development | /blogs/what-is-blockchain-development |
 

@@ -32,7 +32,7 @@ The page was already strong: about 6,100 words, an honest "when blockchain is no
 | blockchain development services | Commercial: agency service pages (Toptal, ScienceSoft, Innowise, Webkul, Yalantis, Redwerk, DevTeam.Space, Appinventiv) plus Clutch lists | **This page** (primary) |
 | blockchain development company | Commercial | This page (secondary); city pages own "<city> blockchain development company" |
 | custom blockchain development, blockchain software development, blockchain application development | Commercial | This page (H3s) |
-| enterprise blockchain development / private blockchain development | Commercial | /service/enterprise-blockchain-solutions (this page links) |
+| enterprise blockchain development / private blockchain development | Commercial | /services/enterprise-blockchain-solutions (this page links) |
 | blockchain consulting services | Commercial | /service/blockchain-consulting |
 | smart contract development services | Transactional | /service/smart-contract-development |
 | dApp development services | Transactional | /service/dapp-development |

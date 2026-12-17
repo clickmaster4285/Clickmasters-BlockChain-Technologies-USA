@@ -14,7 +14,7 @@ Checked 10 December 2026: `data/locations.js` (20 cities; none in Louisiana), `d
 | `/industries/blockchain-development-healthcare`, `/service/healthcare-data-exchange-blockchain` | Healthcare use cases; consent, record locators, audit trails | Linked; this page covers credentials and consent only as a local section |
 | `/industries/blockchain-development-logistics` | Freight networks | Linked |
 | `/service/blockchain-development-healthcare`, `/service/blockchain-development-energy`, `/service/blockchain-energy-solutions` | Already 301 to the industries pages | Not linked (redirects) |
-| `/service/enterprise-blockchain-solutions`, `/process/blockchain-architecture-design`, `/service/blockchain-consulting`, `/service/hyperledger-fabric-network-setup` | Platform, architecture, assessment | Linked; not targeted |
+| `/services/enterprise-blockchain-solutions`, `/process/blockchain-architecture-design`, `/service/blockchain-consulting`, `/service/hyperledger-fabric-network-setup` | Platform, architecture, assessment | Linked; not targeted |
 | `/cost/enterprise-blockchain-cost` | Assessment, focused pilot, healthcare records pilot, consortium ranges | Source of labelled starting points |
 | Other `blockchain-development-company-<city>` entries (Augusta, Laredo, …) | Same template, other cities | Not twins; each gets its own package |
 

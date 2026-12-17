@@ -39,7 +39,7 @@
 | /industries/blockchain-development-logistics | blockchain development for logistics | Economy table, Related |
 | /service/asset-tokenization-platform | Asset tokenization platform / asset tokenization platform | Related, FAQ 7 |
 | /industries/blockchain-development-finance | Blockchain development for finance | Related |
-| /service/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
+| /services/enterprise-blockchain-solutions | Enterprise blockchain solutions | Related |
 | /service/blockchain-consulting | Blockchain consulting | Related |
 | /service/hyperledger-fabric-network-setup | Hyperledger Fabric | How We Build It |
 | /process/blockchain-architecture-design | blockchain architecture design | How We Build It |

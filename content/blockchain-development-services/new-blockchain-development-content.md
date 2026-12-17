@@ -127,7 +127,7 @@ Explore our [Web3 development services](/service/web3-development-company) for t
 
 Enterprise projects bring different priorities: known participants, data privacy, integration with identity providers, auditability for regulators, and governance across organizations that may also be competitors. We design permissioned networks where each participant sees only the data they're entitled to, and where joining, leaving and upgrading follow rules everyone has agreed in advance.
 
-This is usually what teams mean when they look for a private blockchain development company: a network that only approved organizations can join and read. Common enterprise patterns we build include multi-party document and workflow tracking, inter-company settlement, provenance records and tamper-evident audit trails. Our [enterprise blockchain solutions](/service/enterprise-blockchain-solutions) page covers this in detail.
+This is usually what teams mean when they look for a private blockchain development company: a network that only approved organizations can join and read. Common enterprise patterns we build include multi-party document and workflow tracking, inter-company settlement, provenance records and tamper-evident audit trails. Our [enterprise blockchain solutions](/services/enterprise-blockchain-solutions) page covers this in detail.
 
 ### Blockchain Consulting and Architecture
 

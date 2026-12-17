@@ -15,7 +15,7 @@
 
 ## Internal links (all 200 on localhost, 4 Dec 2026)
 
-/contact, /process/enterprise-blockchain-governance, /service/enterprise-blockchain-solutions, /industries/blockchain-development-healthcare, /industries/blockchain-development-supply-chain, /case-studies/case-study-manufacturing-supply-chain-blockchain, /case-studies/case-study-supply-chain-transparency-coffee, /case-studies.
+/contact, /process/enterprise-blockchain-governance, /services/enterprise-blockchain-solutions, /industries/blockchain-development-healthcare, /industries/blockchain-development-supply-chain, /case-studies/case-study-manufacturing-supply-chain-blockchain, /case-studies/case-study-supply-chain-transparency-coffee, /case-studies.
 
 External: govinfo (21 U.S.C. 360eee-1), FDA stabilization alert, FDA exemption letter, FDA exemptions page, Fabric ordering docs.
 

@@ -45,7 +45,7 @@
 | /cost/enterprise-blockchain-cost | Cost (twice) and Related |
 | /industries/blockchain-development-supply-chain | Related (owner of traceability head terms) |
 | /industries/blockchain-development-logistics | Related |
-| /service/enterprise-blockchain-solutions | Related |
+| /services/enterprise-blockchain-solutions | Related |
 | /service/blockchain-consulting | Related |
 | 15 city pages (Corpus Christi, Laredo, Savannah … Fort Collins) | Related; the two Texas pages first |
 

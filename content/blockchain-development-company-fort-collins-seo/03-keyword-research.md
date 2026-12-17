@@ -26,7 +26,7 @@
 | blockchain development for supply chain | `/industries/blockchain-development-supply-chain` |
 | food safety blockchain, FSMA 204 blockchain, FDA sortable spreadsheet | `/service/blockchain-development-food-safety` |
 | blockchain for regenerative agriculture, soil carbon MRV | `/service/blockchain-regenerative-agriculture` |
-| enterprise blockchain solutions, Hyperledger Fabric | `/service/enterprise-blockchain-solutions` |
+| enterprise blockchain solutions, Hyperledger Fabric | `/services/enterprise-blockchain-solutions` |
 | enterprise blockchain cost | `/cost/enterprise-blockchain-cost` |
 | blockchain consulting | `/service/blockchain-consulting` |
 

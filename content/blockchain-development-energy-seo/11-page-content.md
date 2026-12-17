@@ -269,7 +269,7 @@ For a worked example, see our [illustrative carbon credit tokenization case stud
 
 - [Commodity tokenization](/service/commodity-tokenization): carbon credits, RECs and physical commodities with custody and reserves.
 - [Asset tokenization platform](/service/asset-tokenization-platform): issuance, investor onboarding and transfer controls.
-- [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions): permissioned networks for utilities and consortia.
+- [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions): permissioned networks for utilities and consortia.
 - [Enterprise blockchain governance](/process/enterprise-blockchain-governance): node operators, voting and dispute rules for a consortium.
 - [Blockchain development for agriculture](/industries/blockchain-development-agriculture): soil carbon and supply data for farms and food companies.
 - [Blockchain development in Houston](/locations/blockchain-development-houston): local delivery for Texas energy companies.

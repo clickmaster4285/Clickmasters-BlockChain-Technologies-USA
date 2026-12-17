@@ -15,7 +15,7 @@
 
 ## Internal links (all 200 on localhost, 4 Dec 2026)
 
-/contact, /industries/blockchain-development-healthcare, /service/enterprise-blockchain-solutions, /process/enterprise-blockchain-governance, /case-studies/case-study-blockchain-government-procurement, /example-engagements, /case-studies.
+/contact, /industries/blockchain-development-healthcare, /services/enterprise-blockchain-solutions, /process/enterprise-blockchain-governance, /case-studies/case-study-blockchain-government-procurement, /example-engagements, /case-studies.
 
 External: eCFR § 11.10, Cornell LII §§ 11.50 and 11.200, FDA October 2024 clinical-investigations Q&A guidance.
 

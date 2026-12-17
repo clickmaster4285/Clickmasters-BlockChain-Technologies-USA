@@ -205,7 +205,7 @@ What moves the cost: the number of trading partners and their EPCIS versions, ho
 - [Healthcare data exchange blockchain](/service/healthcare-data-exchange-blockchain) for consent and audit records alongside FHIR and TEFCA exchange.
 - [Blockchain for medical device manufacturers](/service/blockchain-medical-device-manufacturer) for UDI and device quality records.
 - [Blockchain for food safety](/service/blockchain-development-food-safety) for FSMA 204 traceability records.
-- [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions) for permissioned networks outside life sciences.
+- [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks outside life sciences.
 - [Smart contract audit process](/process/smart-contract-audit-process) for how contracts and chaincode are reviewed before launch.
 
 ## FAQ

@@ -14,7 +14,7 @@ Checked 10 December 2026: `data/locations.js` (20 cities; Texas has Austin, Dall
 | `/industries/blockchain-development-supply-chain` | Product traceability across tiers | Owner; linked from the origin section |
 | `/service/blockchain-development-supply-chain` | 301 to the industries page | Not linked (redirect) |
 | `/service/crypto-payment-gateway-development` | Payment products | Linked from the settlement section; not targeted |
-| `/service/enterprise-blockchain-solutions`, `/process/blockchain-architecture-design`, `/service/blockchain-consulting`, `/service/hyperledger-fabric-network-setup` | Platform, architecture, assessment | Linked; not targeted |
+| `/services/enterprise-blockchain-solutions`, `/process/blockchain-architecture-design`, `/service/blockchain-consulting`, `/service/hyperledger-fabric-network-setup` | Platform, architecture, assessment | Linked; not targeted |
 | `/cost/enterprise-blockchain-cost` | Assessment, supply chain traceability pilot, trade finance pilot, consortium, integration add-ons | Source of labelled starting points |
 | `/case-studies/case-study-cross-border-payment-blockchain` | Payments case study | Not linked (case studies are illustrative; avoids implying local work) |
 | Other `blockchain-development-company-<city>` entries (Augusta, Corpus Christi, …) | Same template, other cities | Not twins; each gets its own package |

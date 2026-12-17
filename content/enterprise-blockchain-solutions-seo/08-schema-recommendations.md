@@ -53,22 +53,22 @@ Place it in a single `<script type="application/ld+json">` in the page `<head>` 
     },
     {
       "@type": "WebPage",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/enterprise-blockchain-solutions#webpage",
-      "url": "https://clickmastersblockchaintechnologies.com/service/enterprise-blockchain-solutions",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/enterprise-blockchain-solutions#webpage",
+      "url": "https://clickmastersblockchaintechnologies.com/services/enterprise-blockchain-solutions",
       "name": "Enterprise Blockchain Solutions & Development | ClickMasters",
       "description": "Enterprise blockchain solutions for multi-party processes: consulting, Hyperledger Fabric and Besu networks, ERP integration, security and operations.",
       "isPartOf": { "@id": "https://clickmastersblockchaintechnologies.com/#website" },
-      "about": { "@id": "https://clickmastersblockchaintechnologies.com/service/enterprise-blockchain-solutions#service" },
-      "breadcrumb": { "@id": "https://clickmastersblockchaintechnologies.com/service/enterprise-blockchain-solutions#breadcrumb" },
+      "about": { "@id": "https://clickmastersblockchaintechnologies.com/services/enterprise-blockchain-solutions#service" },
+      "breadcrumb": { "@id": "https://clickmastersblockchaintechnologies.com/services/enterprise-blockchain-solutions#breadcrumb" },
       "inLanguage": "en-US"
     },
     {
       "@type": "Service",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/enterprise-blockchain-solutions#service",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/enterprise-blockchain-solutions#service",
       "name": "Enterprise Blockchain Solutions",
       "serviceType": "Enterprise blockchain development",
       "description": "Consulting, architecture, development, integration and operation of permissioned and consortium blockchain networks on Hyperledger Fabric and Hyperledger Besu, connected to ERP, CRM, payment and legacy systems.",
-      "url": "https://clickmastersblockchaintechnologies.com/service/enterprise-blockchain-solutions",
+      "url": "https://clickmastersblockchaintechnologies.com/services/enterprise-blockchain-solutions",
       "provider": { "@id": "https://clickmastersblockchaintechnologies.com/#organization" },
       "areaServed": "Worldwide",
       "audience": {
@@ -91,7 +91,7 @@ Place it in a single `<script type="application/ld+json">` in the page `<head>` 
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://clickmastersblockchaintechnologies.com/service/enterprise-blockchain-solutions#breadcrumb",
+      "@id": "https://clickmastersblockchaintechnologies.com/services/enterprise-blockchain-solutions#breadcrumb",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://clickmastersblockchaintechnologies.com/" },
         { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://clickmastersblockchaintechnologies.com/service" },

@@ -136,7 +136,7 @@ Case study library grid
 - [Blockchain development process](/process): the six phases behind these projects.
 - [Blockchain development services](/service/blockchain-development-services): what we build.
 - [Asset tokenization platform](/service/asset-tokenization-platform): the real estate and fund studies.
-- [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions): the Fabric supply chain, government and healthcare studies.
+- [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions): the Fabric supply chain, government and healthcare studies.
 - [DeFi development](/service/defi-development-company): the lending, vault and token launch studies.
 - [Blockchain case study template](/templates/blockchain-case-study-template): a structure for writing up your own project.
 

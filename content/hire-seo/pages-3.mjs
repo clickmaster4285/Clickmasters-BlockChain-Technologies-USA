@@ -88,7 +88,7 @@ export default [
       },
     ],
     services: [
-      { label: "Enterprise blockchain solutions", href: "/service/enterprise-blockchain-solutions", note: "Permissioned networks on Fabric or Besu." },
+      { label: "Enterprise blockchain solutions", href: "/services/enterprise-blockchain-solutions", note: "Permissioned networks on Fabric or Besu." },
       { label: "Hyperledger Fabric network setup", href: "/service/hyperledger-fabric-network-setup", note: "CAs, channels, orderers and peers in production." },
       { label: "Enterprise blockchain governance", href: "/service/enterprise-blockchain-governance", note: "Consortium membership and change rules." },
       { label: "Blockchain consulting", href: "/service/blockchain-consulting", note: "Choosing the stack before hiring for it." },
@@ -220,7 +220,7 @@ export default [
     ],
     services: [
       { label: "Hyperledger Fabric network setup", href: "/service/hyperledger-fabric-network-setup", note: "Production networks with CA, ordering and peers." },
-      { label: "Enterprise blockchain solutions", href: "/service/enterprise-blockchain-solutions", note: "Chaincode and integration for consortium use cases." },
+      { label: "Enterprise blockchain solutions", href: "/services/enterprise-blockchain-solutions", note: "Chaincode and integration for consortium use cases." },
       { label: "Blockchain disaster recovery planning", href: "/service/blockchain-disaster-recovery-planning", note: "Backups and restore drills for Fabric nodes." },
       { label: "Enterprise blockchain for banking", href: "/service/enterprise-blockchain-banking", note: "Fabric networks for financial institutions." },
     ],
@@ -335,7 +335,7 @@ export default [
       },
     ],
     services: [
-      { label: "Enterprise blockchain solutions", href: "/service/enterprise-blockchain-solutions", note: "Platform selection through production." },
+      { label: "Enterprise blockchain solutions", href: "/services/enterprise-blockchain-solutions", note: "Platform selection through production." },
       { label: "Enterprise blockchain governance", href: "/service/enterprise-blockchain-governance", note: "Consortium rules built into the network." },
       { label: "Enterprise blockchain for banking", href: "/service/enterprise-blockchain-banking", note: "Ledgers for financial institutions." },
       { label: "Blockchain consulting for banks", href: "/service/blockchain-consulting-banks", note: "Assessing fit before a build." },

@@ -24,7 +24,7 @@
 | blockchain development for insurance; insurance claims processing, subrogation between insurers | /industries/blockchain-development-insurance (also the 301 target of /service/blockchain-insurance-claims-processing) |
 | blockchain development for supply chain | /industries/blockchain-development-supply-chain |
 | blockchain development for energy; smart grid, energy trading, municipal utilities | /industries/blockchain-development-energy |
-| enterprise blockchain solutions | /service/enterprise-blockchain-solutions |
+| enterprise blockchain solutions | /services/enterprise-blockchain-solutions |
 | blockchain architecture design | /process/blockchain-architecture-design |
 | blockchain consulting | /service/blockchain-consulting |
 | enterprise blockchain cost | /cost/enterprise-blockchain-cost |

@@ -187,7 +187,7 @@ Our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) lists a
 
 - [Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for traceability in other industries.
 - [Blockchain development for energy](/industries/blockchain-development-energy) for energy certificates, grid data and energy trading.
-- [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions) for permissioned networks.
+- [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks.
 - [Blockchain consulting](/service/blockchain-consulting) for a use case assessment on its own.
 - [Blockchain development in Huntsville](/service/blockchain-development-company-huntsville), [in Fort Collins](/service/blockchain-development-company-fort-collins), [in Shreveport](/service/blockchain-development-company-shreveport), [in Laredo](/service/blockchain-development-company-laredo) and [in Corpus Christi](/service/blockchain-development-company-corpus-christi) for other city pages.
 - [Enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) for pilot and network ranges.

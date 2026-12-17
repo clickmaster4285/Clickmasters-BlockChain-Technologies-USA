@@ -191,7 +191,7 @@ Our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) lists a
 - [Blockchain development for healthcare](/industries/blockchain-development-healthcare) for healthcare use cases in depth.
 - [Healthcare data exchange blockchain](/service/healthcare-data-exchange-blockchain) for consent, record locators and audit trails.
 - [Blockchain development for logistics](/industries/blockchain-development-logistics) for freight and shipment networks.
-- [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions) for permissioned networks.
+- [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned networks.
 - [Blockchain consulting](/service/blockchain-consulting) for a use case assessment on its own.
 - [Blockchain development in Huntsville](/service/blockchain-development-company-huntsville) and [in Fort Collins](/service/blockchain-development-company-fort-collins) for other city pages.
 - [Enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) for pilot and network ranges.

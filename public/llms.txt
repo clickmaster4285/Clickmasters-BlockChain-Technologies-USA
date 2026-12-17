@@ -14,7 +14,7 @@ The case studies on this site are illustrative scenarios with modeled figures, n
 - [Crypto exchange development](https://clickmastersblockchaintechnologies.com/service/crypto-exchange-development): centralized and decentralized exchange platforms
 - [NFT development](https://clickmastersblockchaintechnologies.com/service/nft-development-company): NFT contracts, marketplaces and minting
 - [Asset tokenization platforms](https://clickmastersblockchaintechnologies.com/service/asset-tokenization-platform): permissioned security tokens (ERC-3643) and RWA platforms
-- [Enterprise blockchain solutions](https://clickmastersblockchaintechnologies.com/service/enterprise-blockchain-solutions): permissioned networks such as Hyperledger Fabric
+- [Enterprise blockchain solutions](https://clickmastersblockchaintechnologies.com/services/enterprise-blockchain-solutions): permissioned networks such as Hyperledger Fabric
 - [Web3 development](https://clickmastersblockchaintechnologies.com/service/web3-development-company): full-stack Web3 applications
 - [Blockchain consulting](https://clickmastersblockchaintechnologies.com/service/blockchain-consulting): feasibility, platform selection and vendor review
 - [Post-launch support](https://clickmastersblockchaintechnologies.com/service/blockchain-post-launch-support): monitoring, maintenance and upgrades

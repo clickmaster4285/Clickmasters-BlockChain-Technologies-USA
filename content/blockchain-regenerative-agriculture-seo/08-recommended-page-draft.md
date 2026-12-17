@@ -257,7 +257,7 @@ Our [enterprise blockchain cost guide](/cost/enterprise-blockchain-cost) lists a
 - [Blockchain for food and beverage companies](/service/blockchain-development-food-safety) for FSMA traceability and product claims.
 - [Blockchain development for supply chain](/industries/blockchain-development-supply-chain) for multi-tier supplier records.
 - [Blockchain oracle integration](/process/blockchain-oracle-integration) for lab, sensor and satellite data feeds.
-- [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions) for permissioned ledgers shared between companies.
+- [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for permissioned ledgers shared between companies.
 
 ## FAQ
 

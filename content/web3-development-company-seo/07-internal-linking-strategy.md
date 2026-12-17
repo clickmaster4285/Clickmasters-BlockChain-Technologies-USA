@@ -37,7 +37,7 @@
 | 21 | /comparison/ipfs-vs-arweave-vs-on-chain-nft | 200 | compare storage options | Technologies table | Topic depth |
 | 22 | /technologies | 200 | blockchain technologies we work with | End of the technologies section | Hub |
 | 23 | /service/gamefi-development-company | 200 | GameFi development | Industries: Gaming | Vertical cluster |
-| 24 | /service/enterprise-blockchain-solutions | 200 | enterprise blockchain solutions | Industries: Enterprise | Service cluster |
+| 24 | /services/enterprise-blockchain-solutions | 200 | enterprise blockchain solutions | Industries: Enterprise | Service cluster |
 | 25 | /process/smart-contract-audit-process | 200 | smart contract audit process | Security: audits | Security depth |
 | 26 | /comparison/upgradeable-vs-immutable-smart-contracts | 200 | upgradeable or immutable | Security: secure design | Decision support |
 | 27 | /comparison/smart-contract-vulnerabilities | 200 | smart contract vulnerabilities | Security: vulnerability classes | Security depth |

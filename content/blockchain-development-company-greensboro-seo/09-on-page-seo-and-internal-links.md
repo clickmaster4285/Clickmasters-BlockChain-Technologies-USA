@@ -45,7 +45,7 @@
 | /cost/enterprise-blockchain-cost | Cost, Related |
 | /industries/blockchain-development-supply-chain | Related |
 | /industries/blockchain-development-retail | Related |
-| /service/enterprise-blockchain-solutions | Related |
+| /services/enterprise-blockchain-solutions | Related |
 | /service/blockchain-consulting | Related |
 | Eleven city pages (West Palm Beach, Augusta, Fort Lauderdale, Tallahassee, Chattanooga, Knoxville, Corpus Christi, Laredo, Shreveport, Huntsville, Fort Collins) | Related |
 

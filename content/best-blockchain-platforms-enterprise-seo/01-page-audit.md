@@ -34,7 +34,7 @@ GSC (from the brief): 271 impressions, 0 clicks. No per-query export is in the r
 | 4 | Decision matrix with unsupported ✅/⚠️ ratings ("Developer pool: Largest / Smallest"). | Medium |
 | 5 | Unsourced cost and time figures in body ("$80,000 … $150,000–$200,000 … above $300,000", "12–20 week pilot"). | High |
 | 6 | Forbidden claims: "24/7 support" (x2), "fixed pilot scope", "fixed-scope engagement"; experience claims "platforms we evaluate on client projects", "in our projects". | High |
-| 7 | Keyword stuffing: "enterprise blockchain service" ~15 times, a phrase owned by /service/enterprise-blockchain-solutions. | Medium |
+| 7 | Keyword stuffing: "enterprise blockchain service" ~15 times, a phrase owned by /services/enterprise-blockchain-solutions. | Medium |
 | 8 | Amazon Managed Blockchain date and other managed-service claims need verification (file 06). | Medium |
 | 9 | Only one inbound contextual link (the "how to choose a blockchain" blog). | Medium |
 

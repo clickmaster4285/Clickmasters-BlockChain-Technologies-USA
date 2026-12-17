@@ -7,7 +7,7 @@ Meta description: Fabric, Besu, Corda, Canton and Ethereum L2s compared on priva
 URL: /listicles/best-blockchain-platforms-enterprise (unchanged)
 Breadcrumb: Home › Listicles › Best Enterprise Blockchain Platforms
 Primary keyword: best enterprise blockchain platforms (secondary: enterprise blockchain platforms, top enterprise blockchain platforms, best blockchain platforms for enterprise, enterprise blockchain comparison, permissioned blockchain platforms, Hyperledger Fabric vs Besu, enterprise blockchain software)
-Not targeted (owned elsewhere): enterprise blockchain solutions/service/development (/service/enterprise-blockchain-solutions), enterprise blockchain cost (/cost/enterprise-blockchain-cost), Ethereum vs Hyperledger (/comparison/ethereum-vs-hyperledger), Hyperledger vs Corda (/comparison/hyperledger-vs-corda), public vs private blockchain (/comparison/public-vs-private-blockchain-enterprise), how to choose a blockchain (/blogs/how-to-choose-the-right-blockchain)
+Not targeted (owned elsewhere): enterprise blockchain solutions/service/development (/services/enterprise-blockchain-solutions), enterprise blockchain cost (/cost/enterprise-blockchain-cost), Ethereum vs Hyperledger (/comparison/ethereum-vs-hyperledger), Hyperledger vs Corda (/comparison/hyperledger-vs-corda), public vs private blockchain (/comparison/public-vs-private-blockchain-enterprise), how to choose a blockchain (/blogs/how-to-choose-the-right-blockchain)
 Author: Clickmasters Blockchain Team · Published 28 November 2026 · Updated 11 December 2026
 Company claims: approved "since 2022" and "1,000+ projects" only. No testing or benchmarking is claimed. Prices are copied, labelled, from /cost/enterprise-blockchain-cost. Every platform fact is dated and sourced in file 06.
 -->
@@ -270,7 +270,7 @@ Enterprise blockchain services fall into four groups: platform support from the 
 
 Platform stewards (LF Decentralized Trust, R3, Digital Asset and the Canton Foundation) maintain the software. Managed providers such as Oracle Blockchain Platform and Kaleido host nodes; check which platforms and versions they support today. Systems integrators and development firms design, build and integrate the network. Custody and key-management vendors secure the keys. ClickMasters has no commercial relationship with LF Decentralized Trust, R3, Digital Asset, the Canton Foundation, Consensys, DTCC, Oracle or Kaleido.
 
-Our [enterprise blockchain vendor evaluation](/resources/enterprise-blockchain-vendor-evaluation) lists the questions to ask each kind of vendor. If you want enterprise blockchain services from a team that will design and build the network, see our [enterprise blockchain solutions](/service/enterprise-blockchain-solutions); for governance rules between members, see [enterprise blockchain governance](/process/enterprise-blockchain-governance).
+Our [enterprise blockchain vendor evaluation](/resources/enterprise-blockchain-vendor-evaluation) lists the questions to ask each kind of vendor. If you want enterprise blockchain services from a team that will design and build the network, see our [enterprise blockchain solutions](/services/enterprise-blockchain-solutions); for governance rules between members, see [enterprise blockchain governance](/process/enterprise-blockchain-governance).
 
 ## Frequently Asked Questions
 

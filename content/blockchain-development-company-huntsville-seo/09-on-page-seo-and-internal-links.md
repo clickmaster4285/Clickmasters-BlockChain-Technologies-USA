@@ -39,7 +39,7 @@
 | smart contract audit process | /process/smart-contract-audit-process | How We Build It |
 | blockchain maintenance and support | /service/blockchain-post-launch-support | How We Build It |
 | enterprise blockchain cost guide | /cost/enterprise-blockchain-cost | Cost, Related |
-| Enterprise blockchain solutions | /service/enterprise-blockchain-solutions | Related |
+| Enterprise blockchain solutions | /services/enterprise-blockchain-solutions | Related |
 | Blockchain development for government | /industries/blockchain-development-government | Related |
 | Blockchain advisory and security | /service/blockchain-advisory-security | Related |
 | Blockchain consulting | /service/blockchain-consulting | Related |

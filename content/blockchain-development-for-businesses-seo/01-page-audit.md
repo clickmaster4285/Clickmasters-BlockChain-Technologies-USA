@@ -9,7 +9,7 @@
 | Child (nav label) | URL | Primary keyword | Has prices |
 |---|---|---|---|
 | Startups & Entrepreneurs | /service/blockchain-development-startups | blockchain development for startups | Yes |
-| Enterprise Businesses | /service/enterprise-blockchain-solutions | enterprise blockchain solutions | No (links to /cost/enterprise-blockchain-cost) |
+| Enterprise Businesses | /services/enterprise-blockchain-solutions | enterprise blockchain solutions | No (links to /cost/enterprise-blockchain-cost) |
 | Financial Institutions | /industries/blockchain-development-finance | blockchain development for financial services | Yes |
 | FinTech Companies | /industries/blockchain-development-fintech | blockchain development for fintech | Yes |
 | DeFi & Web3 Startups | /service/defi-development-company | defi development company | Yes |

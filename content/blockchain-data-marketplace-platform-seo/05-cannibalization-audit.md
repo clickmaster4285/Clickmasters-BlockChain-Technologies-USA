@@ -15,7 +15,7 @@ No live page targets "blockchain data marketplace" with the same intent. The nea
 | `/process/blockchain-oracle-integration` (registered); `/comparison/blockchain-oracle-comparison`, `/comparison/chainlink-vs-band-vs-pyth` | Bringing outside data into contracts | Low. "Data" in a different sense (price and event feeds) | One pointer link to the process page |
 | `/comparison/on-chain-vs-off-chain-storage`, `/comparison/ipfs-vs-arweave-vs-on-chain-nft` | Where to store data | Low. This page uses off-chain storage | One pointer link to on-chain vs off-chain |
 | `/comparison/blockchain-vs-traditional-database` | When a ledger beats a database | Low. Used in "When a Blockchain Is the Wrong Tool" | Linked once |
-| `/service/enterprise-blockchain-solutions` (registered) | Enterprise permissioned networks generally | Low. Consortium data sharing is one use | Linked (Related) as the parent |
+| `/services/enterprise-blockchain-solutions` (registered) | Enterprise permissioned networks generally | Low. Consortium data sharing is one use | Linked (Related) as the parent |
 | `/service/hyperledger-fabric-network-setup`, `/process/enterprise-blockchain-governance` | Fabric setup; consortium governance | Low | Linked once each |
 | `/comparison/blockchain-customer-identity-management` | Self-sovereign identity | Low (legacy page linked it with a dead flat path) | Not linked (identity is not part of this page's scope) |
 | `/service/nft-development-company` | NFT marketplaces | Low. "Marketplace" shared, different asset | Not targeted; not linked |
@@ -32,4 +32,4 @@ Duplicate entries: only one `data/services.ts` entry for the slug (~line 4897). 
 
 ## Inbound links
 
-No page links here in copy today (only the template's related cards). Recommended (not applied; other pages are not edited): `/service/enterprise-blockchain-solutions` use-case list → this page ("blockchain data marketplace"); `/comparison/on-chain-vs-off-chain-storage` → this page where it discusses selling access to off-chain data.
+No page links here in copy today (only the template's related cards). Recommended (not applied; other pages are not edited): `/services/enterprise-blockchain-solutions` use-case list → this page ("blockchain data marketplace"); `/comparison/on-chain-vs-off-chain-storage` → this page where it discusses selling access to off-chain data.

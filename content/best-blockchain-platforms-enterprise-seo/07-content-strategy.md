@@ -23,7 +23,7 @@ The only page in the SERP sample that (a) says what *kind* of thing each option 
 
 Kept and rewritten: "is blockchain right" test (now the database note and a mistake), selection criteria (now the method), stack layers, vendor types, five-year operating cost advice, governance checklist (now covered by the governance link and FAQ), migration warning (mistakes list).
 
-Dropped: service-deliverables sections (belong to /service/enterprise-blockchain-solutions), roadmap steps (belong to /process), duplicate FAQs.
+Dropped: service-deliverables sections (belong to /services/enterprise-blockchain-solutions), roadmap steps (belong to /process), duplicate FAQs.
 
 ## E-E-A-T
 

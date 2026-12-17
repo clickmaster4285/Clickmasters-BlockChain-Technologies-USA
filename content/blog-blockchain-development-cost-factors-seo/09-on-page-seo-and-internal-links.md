@@ -33,7 +33,7 @@
 | custom blockchain development services | /service/cosmos-sdk-appchain-development | Factors H2, "Chain choice" paragraph | Partner H2: "application-specific chains" | 4 |
 | blockchain app development | /service/web3-mobile-app-development | Budget H2, layer 3 | Partner H2: "web and mobile apps for blockchain products" | 4 |
 | smart contract development services | /service/smart-contract-development | Budget H2, layer 2 | Partner H2: "smart contract development" | 5 |
-| enterprise blockchain development solutions | /service/enterprise-blockchain-solutions | Budget H2, closing paragraph | Partner H2: "permissioned networks for companies" | 5 |
+| enterprise blockchain development solutions | /services/enterprise-blockchain-solutions | Budget H2, closing paragraph | Partner H2: "permissioned networks for companies" | 5 |
 | blockchain integration solutions | /process/blockchain-oracle-integration | Budget H2, layer 4 | Partner H2: "ERP, oracle and data integrations" | 4 |
 
 *Rendered count on 5 Dec 2026 including the "Services in this guide" rail and site navigation.

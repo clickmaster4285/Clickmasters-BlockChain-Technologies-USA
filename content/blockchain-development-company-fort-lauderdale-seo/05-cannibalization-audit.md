@@ -15,7 +15,7 @@ Checked 10 December 2026: `data/locations.js` (20 slugs; Florida has only `/loca
 | Corpus Christi city page | Port cargo records (crude, LNG) | Not a twin; Port Everglades cargo and fuel appear here only as economy facts |
 | Tallahassee city page | Florida rules rows | Not a twin; Florida rows reused after re-check, ch. 119 dropped (rule 19) |
 | Other city pages | Same frame | Not twins; linked in Related |
-| `/service/enterprise-blockchain-solutions`, `/process/blockchain-architecture-design`, `/service/blockchain-consulting`, `/service/hyperledger-fabric-network-setup` | Platform, architecture, assessment | Linked; not targeted |
+| `/services/enterprise-blockchain-solutions`, `/process/blockchain-architecture-design`, `/service/blockchain-consulting`, `/service/hyperledger-fabric-network-setup` | Platform, architecture, assessment | Linked; not targeted |
 | `/cost/enterprise-blockchain-cost` | Assessment, focused pilot, consortium, integration add-ons | Source of labelled starting points |
 
 No `/industries`, `/hire` or `/locations` page targets Fort Lauderdale, so the 301 pattern does not apply.

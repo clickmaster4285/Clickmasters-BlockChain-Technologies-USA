@@ -388,7 +388,7 @@ const locations = [
       },
       {
         label: "Enterprise Blockchain Solutions",
-        href: "/service/enterprise-blockchain-solutions",
+        href: "/services/enterprise-blockchain-solutions",
         reason:
           "Permissioned post-trade and reconciliation ledgers for known counterparties.",
       },
@@ -921,7 +921,7 @@ const locations = [
       },
       {
         label: "Enterprise Blockchain Solutions",
-        href: "/service/enterprise-blockchain-solutions",
+        href: "/services/enterprise-blockchain-solutions",
         reason: "Shared records for supplier and logistics networks.",
       },
       {
@@ -1190,7 +1190,7 @@ const locations = [
       },
       {
         label: "Enterprise Blockchain Solutions",
-        href: "/service/enterprise-blockchain-solutions",
+        href: "/services/enterprise-blockchain-solutions",
         reason: "Shared records for operators, suppliers and buyers.",
       },
       {
@@ -1333,7 +1333,7 @@ const locations = [
       },
       {
         label: "Enterprise Blockchain Solutions",
-        href: "/service/enterprise-blockchain-solutions",
+        href: "/services/enterprise-blockchain-solutions",
         reason:
           "Provenance records shared across manufacturing supplier tiers.",
       },
@@ -1466,7 +1466,7 @@ const locations = [
       },
       {
         label: "Enterprise Blockchain Solutions",
-        href: "/service/enterprise-blockchain-solutions",
+        href: "/services/enterprise-blockchain-solutions",
         reason: "Claims and reinsurance records shared between carriers.",
       },
       {
@@ -1598,7 +1598,7 @@ const locations = [
       },
       {
         label: "Enterprise Blockchain Solutions",
-        href: "/service/enterprise-blockchain-solutions",
+        href: "/services/enterprise-blockchain-solutions",
         reason:
           "Custody records shared across shippers, carriers and warehouses.",
       },
@@ -2249,7 +2249,7 @@ const locations = [
     services: [
       {
         label: "Enterprise Blockchain Solutions",
-        href: "/service/enterprise-blockchain-solutions",
+        href: "/services/enterprise-blockchain-solutions",
         reason: "Provenance records shared across manufacturing suppliers.",
       },
       {
@@ -2385,7 +2385,7 @@ const locations = [
     services: [
       {
         label: "Enterprise Blockchain Solutions",
-        href: "/service/enterprise-blockchain-solutions",
+        href: "/services/enterprise-blockchain-solutions",
         reason:
           "Multi-tier traceability ledgers that connect to supplier ERP systems.",
       },
@@ -2521,7 +2521,7 @@ const locations = [
       },
       {
         label: "Enterprise Blockchain Solutions",
-        href: "/service/enterprise-blockchain-solutions",
+        href: "/services/enterprise-blockchain-solutions",
         reason: "Custody handoffs between carriers, hubs and warehouses.",
       },
       {

@@ -85,7 +85,7 @@ The same six benefits matter in a different order depending on who you are:
 | Business type | Benefits that matter most | Why | Guide |
 |---|---|---|---|
 | Startup | Faster time to production; lower long-term cost | Limited runway; an MVP that doesn't need rebuilding at scale | [Blockchain development for startups](/service/blockchain-development-startups) |
-| Enterprise | Compliance-aware engineering; integration; support | ERP and identity systems, audit trails, long service life | [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions) |
+| Enterprise | Compliance-aware engineering; integration; support | ERP and identity systems, audit trails, long service life | [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions) |
 | Bank, fintech or payments firm | Compliance; security | Licensing, reserves, custody and regulator expectations | [Blockchain development for businesses](/service/blockchain-development-for-businesses) |
 | DeFi or Web3 team | Security; support after launch | Code holds funds directly; attacks arrive after launch | [Web3 and digital assets](/service/web3-digital-assets) |
 

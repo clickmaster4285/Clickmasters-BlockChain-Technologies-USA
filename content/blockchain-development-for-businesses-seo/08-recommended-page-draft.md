@@ -44,7 +44,7 @@ Start with the row that describes you. Each guide covers use cases, regulation, 
 | Business type | What usually comes first | Typical starting point | Guide |
 |---|---|---|---|
 | Startups and entrepreneurs | A testnet MVP that proves one on-chain idea | $40,000–$90,000, 8–14 weeks | [Startups](/service/blockchain-development-startups) |
-| Enterprise businesses | A use-case assessment, then a permissioned pilot | Assessment $15,000–$30,000, 2–4 weeks | [Enterprise](/service/enterprise-blockchain-solutions) |
+| Enterprise businesses | A use-case assessment, then a permissioned pilot | Assessment $15,000–$30,000, 2–4 weeks | [Enterprise](/services/enterprise-blockchain-solutions) |
 | Financial institutions | Regulatory mapping, then a tokenization or settlement pilot | Assessment $15,000–$30,000, 2–4 weeks | [Financial services](/industries/blockchain-development-finance) |
 | FinTech companies | Stablecoin pay-ins, payouts or a payment gateway | Gateway from $15,000, 10–14 weeks | [FinTech](/industries/blockchain-development-fintech) |
 | DeFi and Web3 startups | One audited protocol with launch caps | Staking contract $25,000–$50,000, 8–12 weeks | [DeFi](/service/defi-development-company) |
@@ -60,7 +60,7 @@ A startup's main risk is building something nobody needs, so the first goal is t
 
 ### Enterprise businesses
 
-Enterprises use blockchain when several companies must share one trusted record, such as supply-chain events, trade documents or inter-company settlements, and no single party should own it. The usual choice is a permissioned network such as Hyperledger Fabric or Besu, connected to ERP and finance systems. Integration is where most of the effort goes: in EY-Parthenon's 2026 survey, 76% of corporates rated connectivity to ERP, treasury and banking platforms as very important or critical ([EY](https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/financial-services/documents/ey-gl-blockchain-based-payments-survey-10-2026.pdf), October 2026). See our [enterprise blockchain solutions](/service/enterprise-blockchain-solutions) for architecture, governance and integration. Our [enterprise cost guide](/cost/enterprise-blockchain-cost) puts a focused pilot at $100,000–$200,000 including audit, over 12–18 weeks.
+Enterprises use blockchain when several companies must share one trusted record, such as supply-chain events, trade documents or inter-company settlements, and no single party should own it. The usual choice is a permissioned network such as Hyperledger Fabric or Besu, connected to ERP and finance systems. Integration is where most of the effort goes: in EY-Parthenon's 2026 survey, 76% of corporates rated connectivity to ERP, treasury and banking platforms as very important or critical ([EY](https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/financial-services/documents/ey-gl-blockchain-based-payments-survey-10-2026.pdf), October 2026). See our [enterprise blockchain solutions](/services/enterprise-blockchain-solutions) for architecture, governance and integration. Our [enterprise cost guide](/cost/enterprise-blockchain-cost) puts a focused pilot at $100,000–$200,000 including audit, over 12–18 weeks.
 
 ### Financial institutions
 

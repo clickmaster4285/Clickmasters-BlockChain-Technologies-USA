@@ -105,7 +105,7 @@ The client puts the annual saving at $252,000. Lower audit cost accounts for $72
 
 ## Related Pages
 
-- [Enterprise blockchain solutions](/service/enterprise-blockchain-solutions): how we build permissioned networks.
+- [Enterprise blockchain solutions](/services/enterprise-blockchain-solutions): how we build permissioned networks.
 - [Supply chain blockchain development](/industries/blockchain-development-supply-chain): traceability use cases.
 - [Blockchain for logistics](/industries/blockchain-development-logistics): custody and shipment records.
 - [Pharma DSCSA traceability case study](/case-studies/case-study-supply-chain-blockchain-pharma): lot-level drug tracing on Fabric.
@@ -142,4 +142,4 @@ There is no fixed number. It starts to pay when a recall or audit depends on rec
 
 Facing recall deadlines with supplier data spread across email and PDFs? Tell us how many suppliers and customers are involved, and we will show you what a shared component record would look like.
 
-**[Book a Free Strategy Call](/contact)** · [Explore enterprise blockchain](/service/enterprise-blockchain-solutions)
+**[Book a Free Strategy Call](/contact)** · [Explore enterprise blockchain](/services/enterprise-blockchain-solutions)

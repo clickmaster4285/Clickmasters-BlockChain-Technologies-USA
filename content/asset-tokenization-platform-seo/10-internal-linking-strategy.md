@@ -33,7 +33,7 @@
 | 16 | /service/crypto-exchange-development | 200 | crypto exchange development | Secondary-Market Infrastructure | Matching/settlement engineering |
 | 17 | /process/smart-contract-audit-process | 200 (1st run) | smart contract audit process | Security | Security depth |
 | 18 | /resources/smart-contract-audit-preparation | 200 | audit preparation checklist | Security | Security depth |
-| 19 | /service/enterprise-blockchain-solutions | 200 | enterprise blockchain solutions | Blockchain Selection | Permissioned networks |
+| 19 | /services/enterprise-blockchain-solutions | 200 | enterprise blockchain solutions | Blockchain Selection | Permissioned networks |
 | 20 | /service/blockchain-consulting | 200 | blockchain consulting | Why Work With ClickMasters | Pre-build assessment |
 | 21 | /hire/hire-security-token-developer | 200 (2nd retry) | hire security token developers | Why Work With ClickMasters | Catches staff-augmentation intent |
 
