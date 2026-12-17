@@ -58,6 +58,16 @@ Building one is not the same as wrapping a website in an app. A production Web3 
 
 ## Web3 Mobile App Development Services
 
+The five kinds of Web3 mobile product differ most in who holds the keys:
+
+| Product type | Who holds the keys | How we usually deliver it |
+|---|---|---|
+| Mobile dApp connecting to external wallets | The user's own wallet app | A standalone project, or part of a protocol build |
+| Mobile crypto wallet | Your app, on the user's device | A standalone project with the deepest security scope |
+| Existing app with Web3 features added | Usually an embedded wallet or the user's wallet | An integration project on your current app |
+| App with embedded wallets | The user, through a wallet provider's key system | An add-on within a larger app project |
+| Multi-chain app | Any of the above, per network | A design decision across the whole project |
+
 ### Custom Web3 Mobile Application Development
 
 New products built from scratch: product discovery, mobile architecture, wallet model, smart contract integration, UI/UX, backend and indexing, testing and store submission. Use this when the blockchain is central to the product, for example a non-custodial trading app, a tokenized loyalty program or an on-chain game companion app. **You receive** an architecture document, a wallet and custody recommendation, tested iOS and Android builds, the backend services, and store-ready submissions.
@@ -138,7 +148,7 @@ Account changes on Ethereum and other EVM networks make mobile onboarding much e
 
 - **Smart accounts (ERC-4337).** A smart contract account is a programmable wallet. Your app can **sponsor network fees** through a paymaster, so a new user can mint or claim without first buying ETH. It can **batch** steps into one approval (for example, "approve and swap" becomes a single tap). It can also add **spending limits and session keys** for games and frequent small actions.
 - **EIP-7702 delegation.** Live on Ethereum since the Pectra upgrade on 7 May 2025, EIP-7702 lets an existing externally owned account (EOA) point to smart contract code, so the same address can batch calls or use sponsored transactions. It doesn't turn every wallet into a full ERC-4337 smart account. The original key keeps full control, the user's wallet decides which delegate contracts it allows, and apps can't request a delegation directly; they ask the wallet for features such as batched calls (ERC-5792). Delegating to a malicious contract would hand over the account, so we treat delegation as wallet territory and design a fallback for wallets that don't support it.
-- **Passkey-controlled accounts.** Ethereum's Fusaka upgrade (3 December 2025) added a P-256 signature verification precompile (EIP-7951); many Layer 2 networks already offered the same function under RIP-7212. That makes it cheap for a contract to check the P-256 signatures produced by passkeys and by iPhone and Android secure hardware. The precompile only verifies signatures: the account has to be a smart account built to accept a P-256 signer, and the wallet or SDK has to support that signing flow. With both in place, the signing key never leaves the phone's secure hardware and is unlocked with Face ID or a fingerprint, with no seed phrase to write down.
+- **Passkey-controlled accounts.** Ethereum's Fusaka upgrade (3 December 2025) added a P-256 signature verification precompile (EIP-7951); many Layer 2 networks already offered the same function under RIP-7212. That makes it cheap for a contract to check the P-256 signatures produced by passkeys and by iPhone and Android secure hardware. The precompile only verifies signatures: the account has to be a smart account built to accept a P-256 signer, and the wallet or SDK has to support that signing flow. With both in place, users approve actions with Face ID or a fingerprint and have no seed phrase to write down. Whether the passkey stays on one device depends on the authenticator: device-bound credentials stay in that phone's secure hardware, while synced passkeys (iCloud Keychain, Google Password Manager) are copied, end-to-end encrypted, to the user's other devices. That choice changes recovery and risk, so we decide it with you.
 
 These features are EVM-specific. On Solana we use different tools to reach similar results, such as fee payers for sponsored transactions. For guardian-based recovery on smart accounts, see [social recovery wallets](/services/social-recovery-wallet).
 
@@ -167,7 +177,7 @@ Many crypto losses start with a user approving something they couldn't read. On 
 - **Approvals called out.** Approvals are limited to the amount needed where the product allows, and unlimited approvals are flagged in plain words before the user signs.
 - **Simulation before signing.** The app previews the expected outcome, such as tokens out, tokens in and approvals granted. A simulation reflects the chain's state at that moment; the real result can differ if prices, balances or contract state change before the transaction is included, so the preview is labelled as an estimate.
 - **Fees in plain money.** Network fees are estimated from current conditions (EIP-1559 base and priority fees on EVM chains) and shown in the user's currency before they approve.
-- **Honest status.** Every transaction moves through visible states: *awaiting signature → submitted → confirmed*, or *failed*, *dropped* or *replaced* (after a speed-up or cancel), with retry or speed-up options. The app guards against sending the same transaction twice. We never show "Success" just because a transaction was broadcast.
+- **Honest status.** Every transaction moves through visible states: *awaiting signature → submitted → confirmed*, or *failed*, *dropped* or *replaced* (after a speed-up or cancel), with retry or speed-up options. The app guards against sending the same transaction twice. We never show "Success" just because a transaction was broadcast. When a transaction counts as confirmed or final depends on the network and the transaction type, so each chain gets its own rule.
 - **Sign-in with a wallet.** Where the app has accounts, we implement Sign-In with Ethereum (EIP-4361): a one-time signed message with a nonce and expiry, verified by your backend. Smart-account users are supported through EIP-1271, where the account contract itself confirms whether a signature is valid.
 
 ---
@@ -197,7 +207,7 @@ We integrate the mobile app with your existing contracts or with contracts we de
 
 Supporting several networks means more than adding RPC URLs. We design multi-chain apps so that:
 
-- each network has its own configuration (contract addresses, confirmation rules, explorer links and fee tokens), so adding a chain is a configuration change, not a rewrite
+- each network has its own configuration (contract addresses, confirmation rules, explorer links and fee tokens), so adding another EVM network is mostly configuration and testing. A chain with different signing, contracts or wallet support, such as Solana next to EVM, still needs real engineering
 - accounts and chains are identified with chain-agnostic standards (CAIP-2 and CAIP-10), which current wallet SDKs use for multi-chain sessions
 - users always see which network they are on, and the app asks the wallet to switch networks instead of failing silently
 - EVM and Solana code paths are separated where their signing and data models differ
@@ -228,7 +238,7 @@ There isn't one right framework for every Web3 app. The best choice depends on h
 
 ### React Native Web3 Development
 
-React Native has the broadest Web3 SDK support of any mobile framework. That includes viem and wagmi, Reown AppKit, MetaMask Connect and most embedded-wallet providers. Teams that also run a TypeScript web dApp can share contract bindings, validation and business logic across web and mobile. Since React Native 0.82, apps run only on the New Architecture, so every native module a Web3 library depends on must support it. We handle the setup Web3 libraries need, such as secure random number polyfills and native crypto modules, so cryptographic work doesn't slow the interface. It is often our starting recommendation for mobile dApps, but the wallet model and signing requirements decide.
+React Native has wide Web3 SDK support: viem and wagmi run in it, and Reown AppKit, MetaMask Connect and many embedded-wallet providers publish React Native SDKs. Teams that also run a TypeScript web dApp can share contract bindings, validation and business logic across web and mobile. Since React Native 0.82, apps run only on the New Architecture, so every native module a Web3 library depends on must support it. We handle the setup Web3 libraries need, such as secure random number polyfills and native crypto modules, so cryptographic work doesn't slow the interface. It is often our starting recommendation for mobile dApps, but the wallet model and signing requirements decide.
 
 ### Flutter Web3 Development
 
@@ -236,7 +246,7 @@ Flutter is a strong choice for highly branded, animation-heavy interfaces with o
 
 ### Native iOS (Swift, SwiftUI) and Android (Kotlin, Jetpack Compose)
 
-Native development gives direct access to platform security (Keychain, Secure Enclave, Android Keystore and StrongBox), passkeys, widgets and the best runtime performance. It is the safer choice for wallets and other key-holding apps. On Android it is also the natural fit for Solana Mobile Wallet Adapter and Seed Vault integration. The trade-off is two codebases to build and maintain.
+Native development gives direct access to platform security (Keychain, Secure Enclave, Android Keystore and StrongBox), passkeys, widgets and the best runtime performance. That direct control suits wallets and other key-holding apps, though native code isn't secure by itself; the key design and testing are what matter. On Android it is also the natural fit for Solana Mobile Wallet Adapter and Seed Vault integration. The trade-off is two codebases to build and maintain.
 
 > [VERIFY: confirm in-house native Swift and Kotlin delivery capability. The website currently lists React Native and Flutter. If native work is limited to native modules inside React Native/Flutter apps, reword this section to say so.]
 
@@ -244,7 +254,7 @@ Native development gives direct access to platform security (Keychain, Secure En
 
 | | React Native | Flutter | Native (Swift / Kotlin) |
 |---|---|---|---|
-| Web3 SDK coverage | Broadest | Moderate | Good (WalletConnect, platform crypto) |
+| Web3 SDK coverage | Wide (TypeScript libraries) | Narrower | Good (WalletConnect, platform crypto) |
 | Embedded wallet SDKs | Most providers | Fewer providers | Several providers |
 | Code shared with web dApp | High (TypeScript) | Low | None |
 | Access to secure hardware | Through native modules | Through plugins | Direct |
@@ -262,13 +272,22 @@ No framework is best for every product. If the mobile app is one part of a large
 
 Wallet security is often described inaccurately. The iPhone's Secure Enclave creates and uses only **P-256** keys. Android's hardware-backed Keystore supports a set of algorithms that depends on the device: StrongBox chips support P-256 but not the curves blockchains use, and Curve25519 signing is only available in the TEE on Android 13 and later. Neither platform supports secp256k1, the curve Ethereum uses, and Solana's Ed25519 keys can't be held in hardware consistently across the phones your users own. So a wallet's blockchain key usually can't be stored *inside* that hardware directly.
 
+Four different things get called "the key", and it helps to keep them apart:
+
+- **The wallet's private key** signs blockchain transactions (secp256k1 on Ethereum, Ed25519 on Solana).
+- **An encryption key** in the phone's secure hardware protects the wallet key while it is stored.
+- **A passkey credential** proves who the user is to an app or provider.
+- **A smart account with passkey authorization** accepts the passkey's own P-256 signature as permission to act, on networks that can verify it.
+
+What the hardware supports, how biometric checks work, whether credentials sync and whether keys can be exported all depend on the device, the platform, the authenticator and the implementation, so we test on the devices your users actually own.
+
 When an app holds a self-custody key, we use the pattern Apple and Google intend for this case:
 
 1. The wallet key is encrypted with a key that never leaves the device's secure hardware.
 2. The encrypted key is stored in the iOS Keychain or with an Android Keystore-protected key. It is marked **device-only**, so it isn't copied to backups or other devices.
 3. Decryption requires a fresh Face ID, Touch ID or fingerprint check that is tied to the key itself, not a simple yes/no check that a compromised device could skip.
 
-Where the network and the account design support it, a passkey-controlled smart account removes the exported key entirely, because the signing key never leaves the secure hardware.
+Where the network and the account design support it, a passkey-controlled smart account removes the separate wallet key entirely: the passkey itself authorizes actions.
 
 Recovery is a separate decision, and non-custodial wallets don't all use the same model: a seed phrase the user backs up, an encrypted cloud backup, MPC key shares or smart-account guardians. Each trades convenience against risk differently, and we document the one you choose. Our [crypto wallet key management](/process/crypto-wallet-key-management) process covers key generation, storage and rotation in more depth.
 
@@ -401,7 +420,7 @@ Cost depends mostly on four things: the **wallet model** (connecting external wa
 | Mobile app (iOS + Android) for an existing Web3 product | $60,000 – $140,000 | 10–16 weeks |
 | Non-custodial mobile wallet, single chain | $47,000 – $92,000 | 10–16 weeks |
 | Non-custodial mobile wallet, multi-chain | $78,000 – $165,000 | 14–22 weeks |
-| Social-login / embedded wallet add-on | $8,000 – $20,000 | Included in the build timeline |
+| Social-login / embedded wallet add-on | $8,000 – $20,000 (separate development cost) | Usually fits within the main build schedule |
 
 As in the cost guides, the WalletConnect and wallet rows include an estimate of an independent audit firm's fee, which the firm quotes directly; the mobile app and embedded-wallet rows are development only. Your estimate depends on the wallet architecture, number of chains, security requirements, framework and integration work.
 
@@ -412,6 +431,8 @@ Some costs sit outside the development budget, and we itemize each one in your p
 - **RPC and indexing plans:** these grow with your user count.
 - **Gas sponsorship:** if you pay users' network fees, this is an ongoing operating cost that depends on the network and transaction volume.
 - **App store developer accounts:** Apple and Google charge their own account fees.
+- **Hosting and infrastructure:** backend servers, databases and monitoring.
+- **Ongoing maintenance:** SDK, OS and store-policy updates after launch, under a support plan if you choose one.
 
 > [VERIFY: figures match /cost/crypto-wallet-development-cost and /cost/web3-development-cost as of 17 Dec 2026; the WalletConnect timeline was corrected from 3–6 to the guide's 4–8 weeks. The 10–16 week timeline for a mobile app for an existing Web3 product is not stated in either guide; confirm it.]
 
@@ -475,7 +496,7 @@ There are two main ways. With an **external wallet**, the app sends a connection
 
 ### How are private keys secured in a mobile app?
 
-For self-custody wallets, the key is encrypted with a key held in the phone's secure hardware (Secure Enclave on iPhone, Keystore or StrongBox on Android). It is stored as device-only, and decryption requires a fresh biometric check. Embedded wallets may instead split keys across parties (MPC) or use passkey-controlled smart accounts where the signing key never leaves secure hardware. A mobile dApp that connects to an external wallet never holds the user's key at all.
+For self-custody wallets, the key is encrypted with a key held in the phone's secure hardware (Secure Enclave on iPhone, Keystore or StrongBox on Android). It is stored as device-only, and decryption requires a fresh biometric check. Embedded wallets may instead split keys across parties (MPC) or use passkey-controlled smart accounts, where the passkey itself authorizes actions. A mobile dApp that connects to an external wallet never holds the user's key at all.
 
 ### Should I use Flutter or React Native for a Web3 mobile app?
 
@@ -503,7 +524,7 @@ They approve many, but there are firm rules. Apple requires wallet apps to come 
 
 ### Which blockchains can a Web3 mobile app support?
 
-Most commonly Ethereum and EVM networks such as Arbitrum, Base, Optimism, Polygon, Avalanche and BNB Chain, plus Solana. A well-designed app treats each network as configuration, so new chains can be added later without rewriting the app.
+Most commonly Ethereum and EVM networks such as Arbitrum, Base, Optimism, Polygon, Avalanche and BNB Chain, plus Solana. A well-designed app keeps each network's settings in configuration, so adding another EVM network is mostly configuration and testing; a chain with a different signing model or wallet ecosystem needs more engineering.
 
 ### Can a Web3 mobile app support passkeys?
 

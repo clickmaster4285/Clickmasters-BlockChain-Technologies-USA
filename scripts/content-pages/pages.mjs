@@ -10,16 +10,16 @@ export const PAGES = [
       "blockchain-development-services/new-blockchain-development-content.md",
     h1: "Blockchain Development Services",
     path: "/services/blockchain-development-services",
-    navLabel: "Blockchain Development",
+    navLabel: "Blockchain Development Services",
     kicker: "Blockchain Engineering",
     breadcrumb: [
       { name: "Home", path: "/" },
       { name: "Services", path: "/services" },
     ],
     meta: {
-      title: "Blockchain Development Services for Business",
+      title: "Blockchain Development Services",
       description:
-        "End-to-end blockchain development services: feasibility, architecture, smart contracts, dApps, integrations, security testing and post-launch operations.",
+        "Blockchain development services: smart contracts, dApps, enterprise networks, backend integrations and secure infrastructure, from architecture to launch.",
     },
     imageDir: "blockchain-development-services",
     hero: {
