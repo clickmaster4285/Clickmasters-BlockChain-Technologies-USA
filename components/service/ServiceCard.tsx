@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { motion, useReducedMotion } from "framer-motion";
 import type { Service } from "@/data/services";
+import { servicePath } from "@/lib/moved-service-urls";
 
 export default function ServiceCard({
   service,
@@ -15,7 +16,7 @@ export default function ServiceCard({
   const shouldReduce = useReducedMotion();
   return (
     <Link
-      href={`/service/${service.slug}`}
+      href={servicePath(service.slug)}
       aria-label={`Open ${service.title} service page`}
       className="group block h-full rounded-2xl focus:outline-none focus-visible:ring focus-visible:ring-amber-base"
     >
