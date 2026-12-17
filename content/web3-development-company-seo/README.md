@@ -54,3 +54,14 @@ All `[CONFIRM]` placeholders in `05` are filled with draft copy based on what Cl
 - **Site gaps:** `/services/dapp-development`, `/services/token-development` and `/services/dao-development` return 404, yet the homepage refers to them. A dedicated dApp development page would be a strong next page to build.
 - **Getting keyword volumes:** authorise the Ubersuggest connector in claude.ai connector settings, or use Keyword Planner, Ahrefs or Semrush, then fill the "Not available" cells in 02.
 - **No ranking or traffic outcomes are promised.**
+
+## Improvement pass, 17 Dec 2026
+
+- Title: "Full-Stack Web3 Development Company | Clickmasters" (pages.mjs + config/title-overrides-2026.ts). The brief's "Web3 Development Company | Full-Stack Web3 Services" plus the brand suffix would be 66 characters. Description unchanged (the suggested one is 167 characters).
+- Technical: ERC-4337 roles (UserOperation, bundler, EntryPoint, paymaster; features depend on implementation); EIP-7702 (EOA key keeps full authority, not multisig-level protection, safety depends on delegate code); SIWE checks (domain/URI, single-use server nonce, chain ID, issued-at/expiry, ECDSA or ERC-1271, expiring session); IPFS pinning vs Arweave model, contracts store CID/URI/hash; Ethereum no longer "maximum security"; Solana "usually Rust, often Anchor"; EVM chains differ operationally; multi-chain = separate addresses/RPC/liquidity/oracles/multisigs; L2 sequencer and upgrade keys.
+- Claims: peer review "by default"; audit positioning (recommended, separate firm, not automatic, priced by firm; we audit other teams' code); support only under a written plan; multisig qualified; "same team stays involved" softened.
+- New sections: "What You Receive From a Web3 Development Engagement" and "Ways to Work With Us". Post-launch step expanded. New FAQ on independent audits.
+- Proof: proof strip with owner-confirmed company facts; case studies labelled "illustrative scenarios, not client results" (all four, including the Web3 login news article, are labelled illustrative on the site).
+- Link to /services/dapp-development added (keyword owner for dApp development). Final CTA: "Discuss Your Web3 Product Architecture" + free 30-minute call.
+
+Open for the owner: real client-approved Web3 projects to replace the illustrative scenarios; support response times if you want them published.

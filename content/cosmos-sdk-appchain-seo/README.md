@@ -53,3 +53,17 @@
 - **Anchor fix:** "Cosmos blockchain development company" linked to the generic /services/blockchain-development-services page. It now reads "blockchain development company".
 - **Shared fix (components/content-page/Blocks.tsx):** ordered-list badge numbers were real DOM text, so snippets and copy-paste read "1Threat modelling". The number is now drawn by CSS (`data-n` + `::before`, `aria-hidden`). It looks the same on every content page.
 - **Still open, owner input needed:** see the EDITOR NOTE blocks at lines 24, 404, 451, 480, 503, 543 and 559 of 05 (they do not render).
+
+## Second pass, 17 Dec 2026
+
+- Audit positioning made consistent (hero, security step 7, engagement table, cost table, Why Choose, new FAQ "Is an independent audit included?"): independent audit recommended, done by a separate firm, not automatically included, priced by the firm; ClickMasters audits code written by other teams.
+- Added how a transaction moves through the app (ante handler, message routing, message server, keeper, events) and "the SDK is a framework, not a ready-made chain".
+- CometBFT: finality qualified by the one-third fault assumption; liveness added (halts rather than forks if >1/3 offline).
+- CosmWasm / Cosmos EVM: stated neither is included by default. IBC: stated applications are not switched on automatically and both sides must support them.
+- Interchain Security: softened to "Gaia v27 disabled new consumer chains; a later upgrade removes the module once remaining consumers offboard" (full removal not confirmed as shipped on 17 Dec 2026).
+- Proof strip with owner-confirmed company facts added to Why Choose (company-wide, not Cosmos-specific). Stale "with an engineer" editor note removed.
+- Title and description unchanged.
+
+Still open for the owner: Cosmos audit partners, support tiers, engagement models, pricing vs /technologies/cosmos-blockchain-development ($200,000–$500,000+), a real Cosmos case study.
+
+- Pricing aligned 17 Dec 2026: cost section and cost FAQ now use the figure already published on /technologies/cosmos-blockchain-development ($200,000–$500,000+ for design, build and launch); audit fees stated as agreed separately. Pricing editor note removed.

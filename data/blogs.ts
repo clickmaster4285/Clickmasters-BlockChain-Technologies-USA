@@ -1070,6 +1070,58 @@ export const blogs: BlogMeta[] = [
       },
     ],
   },
+  {
+    slug: "enterprise-blockchain-integration",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-17",
+    readMinutes: 19,
+    excerpt:
+      "How to connect ERP, CRM and legacy systems to a shared ledger: integration layers, finality states, sync, reconciliation, and when not to use blockchain.",
+    services: [
+      {
+        label: "Enterprise Blockchain Solutions",
+        href: "/services/enterprise-blockchain-solutions",
+        desc: "Permissioned networks and ERP, CRM and legacy integration.",
+      },
+      {
+        label: "Blockchain Development Services",
+        href: "/services/blockchain-development-services",
+        desc: "Custom contracts, middleware and application logic.",
+      },
+      {
+        label: "Blockchain for Businesses",
+        href: "/services/blockchain-development-for-businesses",
+        desc: "How the approach differs by type of organization.",
+      },
+    ],
+  },
+  {
+    slug: "ethereum-account-abstraction-erc-4337",
+    category: "Guides",
+    author: "Clickmasters Blockchain Team",
+    datePublished: "2026-12-17",
+    readMinutes: 18,
+    excerpt:
+      "How ERC-4337 smart accounts, UserOperations, bundlers, the EntryPoint and paymasters work, who pays when operations fail, and how EIP-7702 differs.",
+    services: [
+      {
+        label: "Smart Contract Development",
+        href: "/services/smart-contract-development",
+        desc: "Account contracts, validation logic and paymasters.",
+      },
+      {
+        label: "DApp Development",
+        href: "/services/dapp-development",
+        desc: "Smart account onboarding and transaction flows.",
+      },
+      {
+        label: "Crypto Wallet Development",
+        href: "/services/crypto-wallet-development",
+        desc: "Smart account wallets, signers and recovery.",
+      },
+    ],
+  },
 ];
 
 export const getBlogBySlug = (slug: string) =>

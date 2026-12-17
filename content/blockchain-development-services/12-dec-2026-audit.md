@@ -150,3 +150,21 @@ Canonicals, robots meta and schema on the other two domains could not be read (t
   - Repository ownership now follows "as set out in the project agreement".
   - Monitoring and runbooks are delivered "when post-launch support is in scope".
 - **Keyword phrasing:** removed the forced phrases "DAO / private / Cosmos blockchain development company".
+
+## Gap pass against the master improvement brief, 17 Dec 2026
+
+Applied to new-blockchain-development-content.md (regenerated JSON):
+
+- Hero intro names custom and permissioned networks and dApps.
+- Private, permissioned, consortium and hybrid networks defined separately; added an "operating burden" poor-fit case and the deciding questions (writers, verifiers, privacy, volume, regulation, operator).
+- Proxy upgrade patterns (transparent/UUPS, storage layout, upgrade key) and DAO governance design (proposal rights, vote counting, quorum, timelock, treasury limits, execution, vote-borrowing attacks).
+- Integration rules split into event idempotency, request idempotency, controlled transaction submission (nonces, contract-level duplicate checks) and tracking of pending/dropped/replaced/reorged transactions.
+- Multisig in Security by Design no longer absolute (threshold, signer independence, no bypassing role). Deployment verification added to testing.
+- Network table: Besu is EVM-compatible, Fabric uses chaincode. Stack: Cosmos SDK/CometBFT row, Go for Cosmos SDK modules.
+- Business benefits rewritten with the conditions each depends on.
+- Cost factors: number of chains, backend scope, third-party service fees. Stage table and text say "indicative, not delivery commitments". Cost FAQ notes audits are priced separately.
+- New FAQ: "Does every project need an independent audit?" (15 FAQs).
+
+Kept unchanged on purpose: title brand casing "| Clickmasters" (global suffix, changing it affects every page); meta description (the brief's 196-character suggestion would truncate in search results; the current 154-character one covers the same terms).
+
+Still needs owner confirmation: proof slot (logos, case studies, ratings), "Working with US teams" wording, and that peer review, key handling and repository terms are standard in every contract.

@@ -12,7 +12,7 @@ Notes for the web team:
 
 # Blockchain Development Services
 
-ClickMasters provides end-to-end blockchain development services for businesses, from feasibility and architecture to smart contracts, applications, integrations, deployment and ongoing operations. As a blockchain development company working with startups, fintech teams and enterprises, we write the smart contracts, the backend services that talk to the chain, the web and mobile apps your users touch, and the integrations that connect it all to the systems you already run.
+ClickMasters provides end-to-end blockchain development services for businesses, from feasibility and architecture to custom and permissioned networks, smart contracts, dApps, integrations, deployment and ongoing operations. As a blockchain development company working with startups, fintech teams and enterprises, we write the smart contracts, the backend services that talk to the chain, the web and mobile apps your users touch, and the integrations that connect it all to the systems you already run.
 
 Before any of that, we help you settle the question that decides whether a project succeeds: does this product actually need a blockchain, and if it does, which kind?
 
@@ -49,7 +49,7 @@ Our blockchain development services are built around getting those early decisio
 
 ## When Blockchain Is the Right Choice, and When It Isn't
 
-A blockchain is a shared ledger where changes are signed, ordered and hard to alter after the fact. Who controls it depends on the type. On a **public blockchain** such as Ethereum or Solana, anyone can read and transact, and an open set of validators secures the network. A **private or permissioned network** limits who can validate, write and read to approved organizations, and a **consortium network** is a permissioned network governed jointly by its members. **Hybrid architectures** combine the two. Governance, validator permissions and how easily history can be changed differ across these types, so "tamper-evident" means something different on each. That property is valuable in some situations and expensive overhead in others. We would rather tell you that in the first call than six months into a build.
+A blockchain is a shared ledger where changes are signed, ordered and hard to alter after the fact. Who controls it depends on the type. On a **public blockchain** such as Ethereum or Solana, anyone can read and transact, and an open set of validators secures the network. A **permissioned network** limits who can validate, write and read to approved participants. A **private network** is a permissioned network run by a single organization, which controls membership and validation itself, so it gives tamper evidence across that organization's systems rather than independent verification by outsiders. A **consortium network** is a permissioned network governed jointly by several organizations, each usually running its own nodes. **Hybrid architectures** combine public and permissioned components, for example settling ownership on a public chain while keeping business data private. Governance, validator permissions and how easily history can be changed differ across these types, so "tamper-evident" means something different on each. That property is valuable in some situations and expensive overhead in others. We would rather tell you that in the first call than six months into a build.
 
 **Blockchain is usually a strong fit when:**
 
@@ -64,7 +64,10 @@ A blockchain is a shared ledger where changes are signed, ordered and hard to al
 - **One organization owns all the data and is the only party writing to it.** A well-designed database with audit logging will be faster and cheaper, and easier to change.
 - **Records must be edited or deleted.** Personal data subject to erasure rights is the classic case. You can design around this by keeping data off-chain and anchoring only hashes on-chain, but if that is all the system does, the blockchain may add little.
 - **You need very high-frequency, low-value writes** where response time matters more than independent verification.
+- **Nobody is ready to operate it.** A blockchain system needs key management, monitoring, upgrade governance and incident response for as long as it runs. If that work has no owner, the added risk usually outweighs the benefit.
 - **The main reason for "blockchain" in the plan is marketing.** Users rarely care which database you use. They care whether the product is better.
+
+Between the two lists sit the questions that settle most cases: how many organizations write to the record, who needs to verify it independently, what must stay private, how many transactions a day you expect, which regulations apply to the data and assets, and who will run the system after launch.
 
 If you're unsure which side of the line your idea sits on, that is a normal starting point. Our [blockchain consulting](/services/blockchain-consulting) work often begins with exactly this assessment, and we've written a plain-language comparison of [blockchain vs. a traditional database](/comparison/blockchain-vs-traditional-database).
 
@@ -97,7 +100,7 @@ On-chain code is often the smallest part of a blockchain product. Around it sits
 
 Our blockchain software development work includes:
 
-- **Backend services** in Node.js with REST and GraphQL APIs, built to handle the realities of blockchains: pending transactions, chain reorganizations, RPC outages and retries. Retries must not repeat a business action, such as crediting an account twice, and must not submit the same transfer twice; transaction nonces and contract-level checks prevent the on-chain side of that.
+- **Backend services** in Node.js with REST and GraphQL APIs, built to handle the realities of blockchains: pending transactions, chain reorganizations, RPC outages and retries. Retries are designed so they can't repeat a business action or send a second transfer (see the integration rules below).
 - **Indexing and data layers** using The Graph, PostgreSQL and Redis, so dashboards and search stay fast without querying the chain on every page load.
 - **Web applications** in React and Next.js, and **mobile apps** in React Native or Flutter.
 - **Wallet connection and transaction UX** that explains what users are signing, shows clear pending and confirmed states, and recovers gracefully when something fails.
@@ -113,7 +116,7 @@ Smart contracts hold the rules and often the money, so we treat them as the high
 
 Typical work includes fungible tokens (ERC-20), NFTs and multi-token contracts (ERC-721, ERC-1155) with on-chain royalty information (ERC-2981), smart contract wallets using account abstraction (ERC-4337), escrow, vesting, staking, governance and marketplace logic. Newer proposals such as token-bound accounts (ERC-6551, still in Review status) are used only after we have weighed the risk of a standard that may change.
 
-Every contract gets a deliberate upgrade decision: immutable, upgradeable behind a proxy, or modular with replaceable components. Each choice changes how much users must trust you, so we document it. For a deeper look, see our dedicated [smart contract development services](/services/smart-contract-development), and use our [smart contract security checklist](/tools/smart-contract-security-checklist) to review any contract before launch.
+Every contract gets a deliberate upgrade decision: immutable, upgradeable behind a proxy (such as the transparent or UUPS patterns, where storage layout must stay compatible across versions and the upgrade key becomes one of the most sensitive keys in the system), or modular with replaceable components. Each choice changes how much users must trust you, so we document it. For a deeper look, see our dedicated [smart contract development services](/services/smart-contract-development), and use our [smart contract security checklist](/tools/smart-contract-security-checklist) to review any contract before launch.
 
 ### Decentralized Application (dApp) Development
 
@@ -123,7 +126,7 @@ That includes wallet onboarding (including embedded and smart contract wallets f
 
 ### Web3 Product Development
 
-Web3 products put ownership and participation at the center: token-gated communities, DAO governance, creator platforms, on-chain loyalty and reputation systems. Success depends as much on incentive design and onboarding as on code, so we work through token flows, governance rules and abuse scenarios with you before building them. If you are planning a DAO, ask any development partner how proposals, quorum and treasury permissions will be tested before launch.
+Web3 products put ownership and participation at the center: token-gated communities, DAO governance, creator platforms, on-chain loyalty and reputation systems. Success depends as much on incentive design and onboarding as on code, so we work through token flows, governance rules and abuse scenarios with you before building them. For a DAO, that means deciding who can propose, how votes are counted (token-weighted, delegated or one member, one vote), quorum and timelock rules, who controls the treasury and within what limits, and how an approved proposal is executed on-chain. We test those rules against known governance attacks, such as borrowing tokens to swing a vote, before launch.
 
 Explore our [Web3 development services](/services/web3-development-company) for the full scope.
 
@@ -150,7 +153,10 @@ A blockchain that doesn't connect to your existing systems becomes one more silo
 Good integration on a blockchain has specific requirements:
 
 - **Match confirmation thresholds to the risk.** How long to wait before acting depends on the network's finality, the transaction's value and what the business action is. A low-value notification can act on inclusion; shipping goods or crediting a large deposit should wait until a reorganization is no longer a realistic risk.
-- **Make every event handler idempotent,** so a retried or re-delivered event never creates a duplicate payment or record in your systems. Idempotency protects your off-chain records; preventing a duplicate on-chain transfer is a separate job, handled by nonce management on the sending side and checks in the contract.
+- **Make event processing idempotent.** Each handler is keyed on the transaction hash and log index, so an event delivered twice, or replayed after a restart or chain reorganization, never creates a duplicate payment or record.
+- **Make business requests idempotent.** An idempotency key on each request means a retried API call can't credit an account or ship an order twice.
+- **Control transaction submission.** One sender per signing account manages nonces, so a retry after a timeout rebroadcasts or replaces the same transaction instead of sending a second one. Where a duplicate would be costly, the contract also rejects a repeated payment or order ID. Idempotency on its own protects your off-chain records; it doesn't stop a second on-chain transfer.
+- **Track uncertain transactions to a final state.** A submitted transaction can stay pending, be dropped, be replaced or be reorganized out of the chain. The backend records each one, keeps checking the chain, and marks the business action complete only once the transaction meets the agreed confirmation threshold.
 - **Reconcile continuously** between on-chain state and your system of record, and alert someone when they diverge.
 - **Keep signing keys out of application servers,** using hardware-backed or managed key services with tight permissions.
 - **Treat oracles and bridges as part of your trust model.** An oracle feed or a cross-chain bridge can fail or be attacked independently of your contracts, so we document what each one is trusted to do, add sanity checks and limits, and plan what the system does when one misbehaves.
@@ -189,7 +195,7 @@ The network you choose sets your transaction costs, how fast transactions become
 | **Ethereum Layer 2 rollups** | Arbitrum, Optimism, Base | Consumer apps, payments, marketplaces and DeFi that need low fees and Ethereum compatibility | Security leans on Ethereum but adds sequencer, upgrade-key and bridge assumptions that differ per rollup; check each one's maturity stage on ETHBEAT (formerly L2BEAT). A transaction is ordered by the rollup's sequencer within seconds, published to Ethereum later, and settled on Ethereum after that. On optimistic rollups such as Arbitrum and OP Stack chains, withdrawals through the rollup's own bridge wait out a challenge period, about seven days on the major rollups (each sets its own); third-party liquidity providers can pay out sooner for a fee |
 | **Other EVM networks** | Polygon, Avalanche | Products that want EVM tooling with a specific ecosystem, fee profile or the option of dedicated blockspace (e.g. Avalanche L1s) | Different security and decentralization profiles per network. Dedicated chains mean running or incentivizing validators |
 | **Solana** | Solana | High-throughput consumer apps, trading and payments where low latency and very low fees are central | Non-EVM: programs are written in Rust with a different account model, so tooling and audit expertise differ from Ethereum. Fees and confirmation times vary with network load |
-| **Permissioned / enterprise ledgers** | Hyperledger Fabric, Hyperledger Besu (LF Decentralized Trust projects) | Consortiums and regulated workflows with known participants and strict data privacy needs | No public network effects or liquidity. You operate the network, finality depends on the consensus you configure, and trust depends on consortium governance and who runs validators |
+| **Permissioned / enterprise ledgers** | Hyperledger Fabric, Hyperledger Besu (LF Decentralized Trust projects) | Consortiums and regulated workflows with known participants and strict data privacy needs | No public network effects or liquidity. You operate the network, finality depends on the consensus you configure, and trust depends on consortium governance and who runs validators. Besu is EVM-compatible, so Solidity tooling carries over; Fabric is non-EVM and uses chaincode |
 
 **How we make the call with you:**
 
@@ -213,11 +219,12 @@ We pick tools for reliability and auditability. Mature, widely reviewed tooling 
 
 | Layer | Technologies | Why it matters |
 |---|---|---|
-| Smart contract languages | Solidity, Vyper, Rust, Go | Solidity and Vyper for EVM networks (including Hyperledger Besu), Rust for Solana, Go (or Java and JavaScript) for Hyperledger Fabric chaincode |
+| Smart contract languages | Solidity, Vyper, Rust, Go | Solidity and Vyper for EVM networks (including Hyperledger Besu), Rust for Solana, Go for Cosmos SDK modules and Hyperledger Fabric chaincode (Fabric also supports Java and JavaScript) |
 | Development and testing | Hardhat, Foundry, OpenZeppelin | Fast compile-test cycles, fuzz and invariant testing, forked-mainnet tests, reviewed contract libraries |
 | Token and account standards | ERC-20, ERC-721, ERC-1155, ERC-2981, ERC-4337 | Interoperability with existing wallets, marketplaces and tools |
 | Chain access | viem, Ethers.js, Alchemy, Infura, self-hosted nodes | Reliable reads and writes, with fallback providers so one outage doesn't take your app down |
 | Data and indexing | The Graph, PostgreSQL, Redis, GraphQL | Fast queries over on-chain history without hammering RPC endpoints |
+| Application-specific chains | Cosmos SDK, CometBFT | A dedicated chain with its own validators, fees and governance, when contracts on a shared network can't meet the product's needs. See [Cosmos SDK appchain development](/services/cosmos-sdk-appchain-development) |
 | Decentralized storage | IPFS | Content-addressed storage for metadata and documents |
 | Applications | React, Next.js, Node.js, React Native, Flutter | Web and mobile front ends and backend services |
 | Infrastructure and delivery | Docker, AWS, GitHub Actions | Reproducible environments, automated testing and controlled deployments |
@@ -302,7 +309,7 @@ No honest team can promise a contract is unhackable. What we can do is shrink th
 
 - **Threat modelling** for every contract system: who could profit from breaking it, and how.
 - **Minimal privileged roles.** Every admin power is documented, justified and, where possible, removed.
-- **Multisig wallets and timelocks** on sensitive actions, so no single compromised key can drain or reconfigure the system, and users get notice before major changes.
+- **Multisig wallets and timelocks** on sensitive actions. A multisig protects you only if its threshold is sensible, its signers are independent people using separately secured devices, and no other admin role can bypass it. A timelock gives users notice before major changes take effect.
 - **Scoped emergency controls** (such as pausing specific functions) with clear rules about who can trigger them.
 - **Deliberate upgrade strategy,** with the trust implications explained to you and, where appropriate, to your users.
 
@@ -320,6 +327,7 @@ No honest team can promise a contract is unhackable. What we can do is shrink th
 - **Forked-mainnet testing** against real deployed protocols and real token behavior.
 - **Static analysis** in the CI pipeline to flag risky patterns automatically.
 - **End-to-end tests** of signing flows, error states and wallet interactions in the front end.
+- **Deployment verification:** after each deployment, source code is verified on the block explorer and a script checks that addresses, roles, parameters and proxy settings match the approved plan.
 
 ### Internal Review and Independent Audits
 
@@ -387,16 +395,16 @@ Browse [all industries we serve](/industries) for sector-specific guidance.
 
 ## What Blockchain Changes for Your Business
 
-When it's the right fit, blockchain delivers benefits that come from how it works, not from the label:
+When it's the right fit, blockchain can deliver the benefits below. Each comes from how it works, not from the label, and each depends on conditions:
 
-- **Less reconciliation.** Parties read from one shared ledger instead of comparing separate copies, which cuts the time and disputes that come with matching records.
-- **Faster, final settlement.** Assets can change hands and reach finality in seconds to minutes, depending on the network, instead of waiting for batch processes and intermediaries.
-- **A verifiable audit trail.** Every change is signed and ordered, and independent parties can check the history themselves.
-- **Rules that enforce themselves.** Escrow, royalties, vesting and collateral requirements run exactly as written, without manual processing.
-- **New products and markets.** Fractional ownership, programmable money, 24/7 global transfers and assets that work across platforms open business models that are hard to build any other way.
-- **Ownership your users can verify.** Customers can hold assets directly and see the rules that govern them, which builds trust that's hard to earn otherwise.
+- **Less reconciliation,** when your counterparties actually write to and read from the same ledger. If only one party adopts it, everyone else still reconciles as before.
+- **Faster settlement,** when both sides of the exchange are on-chain. Transfers can reach finality in seconds to minutes, depending on the network; any step through bank rails, custodians or manual approval still takes as long as it does today.
+- **A verifiable audit trail.** Every change is signed and ordered. On a public network anyone can check the history; on a permissioned network only participants can, and the trail is as independent as the parties running validators.
+- **Rules that enforce themselves.** Escrow, royalties, vesting and collateral requirements run as written without manual processing. So does a mistake in those rules, until the contract is paused or upgraded.
+- **New products and markets.** Fractional ownership, programmable money, 24/7 global transfers and assets that work across platforms open business models that are hard to build any other way, subject to the regulations that apply to those assets.
+- **Ownership your users can verify,** when customers hold their own keys and the contract rules are public.
 
-It's equally important to know what blockchain *doesn't* do. It doesn't make bad data accurate. It doesn't replace legal agreements. And it doesn't reduce costs automatically. Those gains depend on design, adoption by your counterparties and sensible operating choices, which is why we look at the business case as closely as the code.
+It's equally important to know what blockchain *doesn't* do. It doesn't make bad data accurate. It doesn't replace legal agreements. And it doesn't reduce costs automatically: running nodes, managing keys and commissioning audits have their own costs. These are technical capabilities; whether they become lower costs or faster cash cycles depends on design, adoption by your counterparties and sensible operating choices, which is why we look at the business case as closely as the code.
 
 ---
 
@@ -406,14 +414,15 @@ Every blockchain project is priced on its scope, so any honest estimate starts w
 
 - **Number and complexity of smart contracts:** a single token contract and a multi-contract lending protocol are different projects.
 - **Value at risk:** more value means deeper testing, more review and a more extensive independent audit.
-- **Network choice:** some ecosystems have more mature tooling and auditor availability than others. A custom or permissioned network adds infrastructure and governance work.
-- **Number of user-facing surfaces:** web, mobile, admin console and partner portals each add design and engineering time.
+- **Network choice and number of chains:** some ecosystems have more mature tooling and auditor availability than others, and each additional chain adds deployment, testing and monitoring work. A custom or permissioned network adds infrastructure and governance work.
+- **Backend and user-facing scope:** indexers, APIs and relayers, plus web, mobile, admin and partner portals, each add design and engineering time.
 - **Integrations:** every connection to an ERP, banking system, KYC provider or oracle adds build and testing effort.
 - **Compliance features:** allowlists, transfer restrictions, screening and reporting.
 - **Independent external audits:** recommended for value-bearing contracts, priced separately by the audit firm based on code size and complexity, and often booked weeks ahead, so we plan for them early.
+- **Infrastructure and third-party services:** RPC providers, indexing, key management services and KYC vendors charge their own fees, separate from development.
 - **Post-launch operations:** monitoring, infrastructure and ongoing development.
 
-**Typical scope stages (planning guide only):**
+**Typical scope stages (indicative planning estimates, not delivery commitments):**
 
 | Stage | What it answers | Typical contents | Common duration |
 |---|---|---|---|
@@ -423,7 +432,7 @@ Every blockchain project is priced on its scope, so any honest estimate starts w
 | Production platform | Can it scale and operate safely? | Full feature set, integrations, independent audit (commissioned separately), monitoring, runbooks | 4–9 months |
 | Enterprise or consortium network | Can multiple organizations run it together? | Permissioned network, governance, identity integration, multi-party onboarding | 6–12+ months |
 
-These ranges reflect common project shapes across the industry, not a quote. Your estimate comes after discovery, broken down by phase so you can see what each part costs. For more detail, see our [blockchain development cost guide](/cost/blockchain-development-cost), the [factors that drive blockchain development cost](/blogs/blockchain-development-cost-factors) and our [project calculators](/calculators).
+These ranges reflect common project shapes across the industry. They are not a quote or a delivery commitment. Your estimate comes after discovery, broken down by phase so you can see what each part costs. For more detail, see our [blockchain development cost guide](/cost/blockchain-development-cost), the [factors that drive blockchain development cost](/blogs/blockchain-development-cost-factors) and our [project calculators](/calculators).
 
 **[Get a scoped estimate for your project →](/contact)**
 
@@ -456,7 +465,30 @@ These ranges reflect common project shapes across the industry, not a quote. You
 
 **Working with US teams.** We work with US startups and enterprises, and plan meetings, reviews and launch windows around your time zone.
 
-<!-- [PROOF SLOT: Insert verified client logos, named case studies, review-platform ratings or audit reports here once confirmed. Don't publish unverified figures. See final-quality-review.md.] -->
+> - **Founded in 2022,** with 1,000+ projects delivered across blockchain, Web3 and software.
+> - **Free 30-minute strategy call** to talk through your idea, network options and risks.
+> - **NDA signed before the first meeting,** so you can share the details that matter.
+> - **Written recommendation after scoping,** including "don't build this on-chain" when that's the honest answer.
+
+<!-- [PROOF SLOT: real proof only. Do not publish invented clients, figures or quotes.
+CASE STUDY TEMPLATE: copy, fill in with a real project, then remove the comment markers.
+An anonymised description ("a US fintech startup") is fine if the project is real and the client agreed.
+
+### Case Study: [Client or anonymised description]
+
+**The problem:** [What the client needed and why it mattered, 1–2 sentences.]
+
+**What we built:** [Contracts, apps, integrations. Network used.]
+
+**Result:** [Only outcomes you can verify, e.g. launch date, audited by (firm), live contract address.]
+
+[Link to the full case study page, if one exists.]
+
+TESTIMONIAL (only with the client's written permission):
+> "[Exact quote]" — [Name, role, company]
+
+LOGOS / RATINGS: add only logos you have permission to show and ratings linked to the live review profile.
+] -->
 
 ---
 
@@ -468,7 +500,7 @@ Blockchain development services cover everything needed to take a blockchain pro
 
 ### How much does blockchain development cost?
 
-Cost depends mainly on the number and complexity of smart contracts, how much value they'll hold, the network, the number of apps and integrations, compliance features, and whether an independent audit is needed. A focused proof of concept costs a small fraction of a production platform or an enterprise consortium network. We give a phased estimate after discovery, so you can see exactly what each stage costs before committing to the next.
+Cost depends mainly on the number and complexity of smart contracts, how much value they'll hold, the network, the number of apps and integrations, compliance features, and whether an independent audit is needed. A focused proof of concept costs a small fraction of a production platform or an enterprise consortium network. An independent audit, where one is commissioned, is priced separately by the audit firm. We give a phased estimate after discovery, so you can see exactly what each stage costs before committing to the next.
 
 ### How long does it take to build a blockchain application?
 
@@ -493,6 +525,10 @@ Yes. Most business value comes from that integration. We build services that lis
 ### How do you make smart contracts secure?
 
 Security runs through the whole project: threat modelling during design, minimal admin powers protected by multisig wallets and timelocks, reviewed libraries, fuzz and invariant testing, forked-mainnet tests, static analysis in CI, peer review, a recommended independent external audit for value-bearing contracts (we don't audit our own code), and on-chain monitoring after launch. No team can guarantee a contract can't be exploited, but this approach greatly reduces both the likelihood and the impact of failures.
+
+### Does every project need an independent audit?
+
+No. An independent audit isn't automatically included in our development engagements. We recommend one for any contract that will hold meaningful value or control user assets, because a team shouldn't audit its own code. Lower-risk work, such as a testnet proof of concept or contracts with no value at risk, may rely on internal testing and peer review instead. Where an audit is commissioned, the audit firm prices it separately, and we prepare the code for it and fix the findings. We also audit contracts written by other teams.
 
 ### How is sensitive or personal data handled on a blockchain?
 

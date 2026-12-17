@@ -2,7 +2,7 @@
 PAGE METADATA (for implementation — not visible copy)
 Source: 08-recommended-page-draft.md (research, sources and fact-check in 01–07, 06)
 SEO title: DeFi Development Company | Clickmasters
-Meta description: DeFi development company building DEXs, lending markets, ERC-4626 vaults and perps, with risk modeling, independent audits, launch caps and monitoring.
+Meta description: DeFi development company building DEXs, lending markets, ERC-4626 vaults and perps, with risk modeling, audit-ready code, launch caps and monitoring.
 URL: /services/defi-development-company (unchanged)
 Breadcrumb: Home › Services › DeFi Development Company
 Primary keyword: defi development company
@@ -11,18 +11,18 @@ Items marked [CONFIRM] are stripped from the published page by scripts/content-p
 
 # DeFi Development Company: DEXs, Lending, Vaults and Perps
 
-**We design, build and launch DeFi protocols that hold real money: AMM exchanges and Uniswap v4 hooks, lending markets, ERC-4626 yield vaults, liquid staking, perpetuals and stablecoin mechanisms.** Every build starts with the economics and the admin-key design, is reviewed by an independent third-party audit firm before mainnet, and launches with caps that rise as the protocol proves itself. [See what you receive](#what-you-receive).
+**We design, build and launch DeFi protocols that hold real money: AMM exchanges and Uniswap v4 hooks, lending markets, ERC-4626 yield vaults, liquid staking, perpetuals and stablecoin mechanisms.** Every build starts with the economics and the admin-key design, is prepared for review by an independent audit firm before mainnet, and launches with caps that rise as the protocol proves itself. [See what you receive](#what-you-receive).
 
 **[Book a Free Strategy Call](/contact)** · [See how we deliver](#the-capital-delivery-method)
 
-- Building blockchain systems since 2022 [CONFIRM]
+- Founded in 2022, with 1,000+ projects delivered across blockchain, Web3 and software
 - Risk parameters simulated before code
-- Independent third-party audit before mainnet
+- Independent audit recommended before mainnet, by a separate firm
 - Code, admin keys and accounts handed to your team
 
 > - **What it is:** DeFi development is the design, smart contract engineering, testing, audit and launch of financial protocols such as exchanges, lending markets, vaults and derivatives that run on public blockchains without a company holding users' funds.
 > - **Who it is for:** DeFi founders and protocol teams, fintechs adding on-chain yield or trading, and DAOs extending or migrating a live protocol.
-> - **Key trade-off:** forking audited code is faster and cheaper than building from scratch, but licenses, inherited assumptions and your own changes still carry risk. Most single protocols cost $90,000–$290,000 including audit and take 16–28 weeks; a full suite starts around $400,000.
+> - **Key trade-off:** forking audited code is faster and cheaper than building from scratch, but licenses, inherited assumptions and your own changes still carry risk. Most single protocols need a budget of $90,000–$290,000, including a typical independent audit fee, and take 16–28 weeks; a full suite starts around $400,000.
 
 ---
 
@@ -32,9 +32,11 @@ This page is for founders, CTOs and protocol leads deciding how to build or exte
 
 DeFi development is more than writing Solidity. A protocol that holds deposits also needs a mechanism specification, price oracles, keepers for liquidations and harvests, an indexer and front end, admin and upgrade controls, monitoring and an incident plan. We scope and build all of it, and say clearly which parts an independent firm audits.
 
+DeFi protocols carry smart contract, economic, market, oracle, liquidity and governance risk. Our work reduces those risks and makes the remaining ones visible; it cannot remove them, and nothing we build guarantees yield, liquidity or returns. We provide protocol engineering, not legal, tax or investment advice.
+
 For depth on a single protocol type, see our pages on [perpetuals architecture](/services/defi-perpetuals-architecture), [stablecoin mechanisms](/services/defi-stablecoin-mechanisms), [staking reward distribution](/services/defi-staking-distribution-architecture) and [concentrated liquidity market making](/services/concentrated-liquidity-market-making). For early-stage budgets, see [blockchain development for startups](/services/blockchain-development-startups).
 
-Clickmasters has built blockchain systems since 2022. On a DeFi project the first deliverable is a written mechanism and risk specification: what the protocol does, which parameters can change and who can change them, which oracles it trusts, and how it behaves when prices drop fast. [CONFIRM: since 2022 is approved positioning; no named DeFi client appears on the site]
+On a DeFi project the first deliverable is a written mechanism and risk specification: what the protocol does, which parameters can change and who can change them, which oracles it trusts, and how it behaves when prices drop fast.
 
 ## The DeFi Market in December 2026
 
@@ -203,7 +205,7 @@ New markets open with low caps, isolated collateral and rate limits on withdrawa
 | Admin tooling | Multisig signing, timelock queues, parameter changes | Safe multisig, TimelockController, internal dashboards |
 | Deployment | Repeatable, reviewed releases | Version-controlled Foundry or Hardhat scripts, verified source on block explorers |
 
-Not every provider supports every chain, so the stack is settled during architecture. Where you already run infrastructure, we integrate with it rather than replace it.
+Not every provider supports every chain, so the stack is settled during architecture. Where you already run infrastructure, we integrate with it rather than replace it. The user-facing application around the protocol (wallet onboarding, transaction states, indexing and error recovery) is covered in more depth on our [DApp development](/services/dapp-development) page.
 
 ## Choosing a Chain for a DeFi Protocol
 
@@ -248,7 +250,7 @@ No test suite, audit or simulation guarantees that a protocol cannot be exploite
 
 The audit market changed in 2026: Code4rena announced its wind-down in May, while Sherlock and Cantina continue to run contests, and Certora's prover has been open source since February 2025. Some protocols also adopt the Security Alliance's Safe Harbor, which sets terms for white-hat rescues during an active exploit. Our [smart contract audit process](/process/smart-contract-audit-process) page explains how to prepare.
 
-**How the audit works with us.** We run internal reviews throughout the build, but an internal review is not an audit, and we do not audit our own code for launch. An independent audit firm, with no part in writing the code, reviews a frozen commit against an agreed scope. We prepare the audit package (specification, threat model, invariants, admin powers table and known limitations), help you choose and schedule the firm, and answer its questions. The firm classifies findings by severity; we fix them, and the firm reviews the fixes and issues its final report, which is its document, not ours. Formal verification of critical maths is done with specialist tools or firms where the risk justifies it. Whatever remains after the audit is residual risk, and we document it so you can decide on caps, bounties and insurance. [CONFIRM: whether the client or Clickmasters contracts the audit firm]
+**How the audit works with us.** We run internal reviews throughout the build, but an internal review is not an audit, and we do not audit our own code for launch. An independent audit firm, with no part in writing the code, reviews a frozen commit against an agreed scope. We prepare the audit package (specification, threat model, invariants, admin powers table and known limitations), help you choose and schedule the firm, and answer its questions. The firm classifies findings by severity; we fix them, and the firm reviews the fixes and issues its final report, which is its document, not ours. Formal verification of critical maths is done with specialist tools or firms where the risk justifies it. Whatever remains after the audit is residual risk, and we document it so you can decide on caps, bounties and insurance. The audit isn't automatically part of a development engagement: it is agreed with you, and the audit firm quotes and prices it. We also audit smart contracts written by other teams; we don't audit our own.
 
 ## US Regulatory and Legal Requirements
 
@@ -314,9 +316,9 @@ Stage lengths overlap in practice, and small protocols compress them, which is w
 
 ## Cost and Timeline Ranges
 
-Figures are from our [DeFi development cost guide](/cost/defi-development-cost), reviewed December 2026. They include an independent audit with economic attack review. They are starting points, not quotes.
+Figures are from our [DeFi development cost guide](/cost/defi-development-cost), reviewed December 2026. They are planning budgets that include a typical independent audit fee with economic attack review; the audit firm quotes its own fee, so that part can move. They are starting points, not quotes.
 
-| Protocol type | Total including audit | Typical timeline |
+| Protocol type | Planning budget, including a typical audit fee | Typical timeline |
 |---|---|---|
 | Staking contract (single asset) | $25,000–$50,000 | 8–12 weeks |
 | Simple liquidity pool | $48,000–$90,000 | 10–16 weeks |
@@ -329,7 +331,7 @@ Figures are from our [DeFi development cost guide](/cost/defi-development-cost),
 | Stablecoin protocol (collateral-backed) | $220,000–$420,000 | 26–38 weeks |
 | Full DeFi suite (DEX, lending and staking) | $400,000–$680,000+ | 36–52 weeks |
 
-**What the ranges include:** the mechanism specification and economic modelling, smart contracts, test suites, internal review, deployment, and an independent audit with economic attack review. **Priced separately:** a web front end (typically $40,000–$100,000) and indexer setup (typically $10,000–$25,000), per our cost guide. **Not included:** legal and compliance advice, running costs (oracle and keeper fees, node and indexing providers, monitoring, bug bounty rewards, re-audits and risk management) and post-launch maintenance. A permitted fork of audited code with small changes usually sits toward the lower end of a range; new mechanisms and custom maths toward the upper end. A paid discovery stage turns these ranges into a fixed estimate for your scope. [CONFIRM: inclusions and ranges against current quotes]
+**What the ranges include:** the mechanism specification and economic modelling, smart contracts, test suites, internal review, deployment, and an allowance for an independent audit with economic attack review, which the audit firm prices. **Priced separately:** a web front end (typically $40,000–$100,000) and indexer setup (typically $10,000–$25,000), per our cost guide. **Not included:** legal and compliance advice, running costs (oracle and keeper fees, node and indexing providers, monitoring, bug bounty rewards, re-audits and risk management) and post-launch maintenance. A permitted fork of audited code with small changes usually sits toward the lower end of a range; new mechanisms and custom maths toward the upper end. A paid discovery stage turns these ranges into a fixed estimate for your scope.
 
 - Build from scratch, permitted fork or integration
 - Amount of new maths and custom logic
@@ -342,7 +344,7 @@ Figures are from our [DeFi development cost guide](/cost/defi-development-cost),
 - You want to copy code whose license does not allow it.
 - You want to launch without an independent audit, or with uncapped deposits on day one.
 - You need an exchange that holds customers' funds: see [crypto exchange development](/services/crypto-exchange-development).
-- You need a security audit of code someone else wrote: use an audit firm.
+- You want us to audit a protocol we built ourselves: that review should come from a separate firm. We do audit contracts written by other teams; see our [smart contract audit process](/process/smart-contract-audit-process).
 - You want staff rather than a delivery team: see [hiring a DeFi developer](/hire/hire-defi-developer).
 
 ## Clickmasters Compared With a Typical DeFi Vendor
@@ -353,14 +355,15 @@ Figures are from our [DeFi development cost guide](/cost/defi-development-cost),
 | Economics | Parameters copied from another protocol | Parameters simulated under stress, with caps and change triggers |
 | Oracles | One feed, no checks | Feeds chosen per use, with staleness, deviation and pause checks |
 | Admin keys | Single deployer or small hot multisig | Hardware-signer multisig, timelock, pause-only guardian |
-| Security | One audit, sometimes in-house | Independent audit, re-audits, contest where justified, bounty |
+| Security | One audit, sometimes in-house | Independent audit by a separate firm recommended and prepared for; re-audits, contest where justified, bounty |
 | Launch | Open on day one | Caps and rate limits raised as evidence grows |
-| Prices | One headline figure | Ranges by protocol type, audit included |
+| Prices | One headline figure | Ranges by protocol type, with a typical audit fee shown in the budget |
 | Sources | Undated loss statistics | Dated incidents and sources; illustrative case studies labelled as such |
 
 ## Related DeFi Services and Guides
 
 - [Smart contract development](/services/smart-contract-development) for non-DeFi contracts and testing practice.
+- [DApp development](/services/dapp-development) for the full application layer: wallets, transaction states, indexing and backend.
 - [DeFi protocol upgradeability](/services/defi-protocol-upgradeability) for proxy and timelock design.
 - [Illustrative DeFi lending protocol case study](/case-studies/case-study-defi-lending-protocol) for how pre-launch modeling can change parameters.
 - [DeFi tokenomics model template](/templates/defi-tokenomics-modeling-template) for emission and incentive planning.
@@ -376,7 +379,7 @@ Figures are from our [DeFi development cost guide](/cost/defi-development-cost),
 
 ### How much does it cost to build a DeFi protocol?
 
-Including an independent audit, a constant-product DEX typically costs $90,000–$180,000, a concentrated-liquidity DEX $150,000–$290,000, a basic lending protocol $120,000–$230,000 and a full suite $400,000–$680,000 or more. Running costs such as oracles, keepers, monitoring and bounties come on top.
+As planning budgets that include a typical independent audit fee, a constant-product DEX typically costs $90,000–$180,000, a concentrated-liquidity DEX $150,000–$290,000, a basic lending protocol $120,000–$230,000 and a full suite $400,000–$680,000 or more. Running costs such as oracles, keepers, monitoring and bounties come on top.
 
 ### How long does it take to build a DeFi protocol?
 
@@ -388,7 +391,7 @@ Fork when the license allows it and your changes are small, because you inherit 
 
 ### How many audits does a DeFi protocol need?
 
-At least one independent audit of a frozen commit before mainnet, plus a review of the fixes and a re-audit for each major change. Larger protocols add a public audit contest, formal verification of critical maths and a bug bounty from launch. Most DeFi audits cost $25,000–$100,000.
+At least one independent audit of a frozen commit before mainnet, plus a review of the fixes and a re-audit for each major change. Larger protocols add a public audit contest, formal verification of critical maths and a bug bounty from launch. Most DeFi audits cost $25,000–$100,000, quoted by the audit firm.
 
 ### How do you test a DeFi protocol before launch?
 
@@ -416,7 +419,7 @@ Yes. Hooks let you add dynamic fees, custom curves or order types to pools on th
 
 ### What do custom liquidity protocol development services cost?
 
-Custom liquidity protocol development services follow the same ranges as a single protocol: most builds cost $90,000–$290,000 including audit and take 16–28 weeks, depending on the curve, the number of pool types and the audit scope. A Uniswap v4 hook on existing pools sits at the lower end; a new AMM with its own liquidity manager sits at the upper end.
+Custom liquidity protocol development services follow the same ranges as a single protocol: most builds need a budget of $90,000–$290,000, including a typical audit fee, and take 16–28 weeks, depending on the curve, the number of pool types and the audit scope. A Uniswap v4 hook on existing pools sits at the lower end; a new AMM with its own liquidity manager sits at the upper end.
 
 ### Do you build liquidity protocols for stablecoins and LSTs?
 
@@ -424,7 +427,7 @@ Yes. Stable-swap curves for pegged assets and pools for liquid staking tokens ar
 
 ### Do you perform the independent audit yourselves?
 
-No. We run internal reviews, testing and economic simulation during the build and prepare the audit package, but the independent audit is done by a separate audit firm with no part in writing the code. We fix its findings and it reviews the fixes before launch. An audit reduces risk; it does not guarantee that a protocol cannot be exploited.
+No. We run internal reviews, testing and economic simulation during the build and prepare the audit package, but the independent audit is done by a separate audit firm with no part in writing the code. It isn't automatically included: it is agreed with you and priced by the firm. We fix its findings and it reviews the fixes before launch. An audit reduces risk; it does not guarantee that a protocol cannot be exploited. We do audit contracts written by other teams.
 
 ### Who owns the code and the admin keys?
 
@@ -440,11 +443,11 @@ Budget for oracle and keeper fees, node and indexing providers, monitoring and o
 
 ### Do you offer ongoing risk management after launch?
 
-Yes. We monitor positions, oracles and admin actions, propose parameter and cap changes from updated simulations, and coordinate re-audits and incident response. [CONFIRM: scope and pricing of post-launch risk management]
+It can be agreed as a separate, optional agreement after launch. That work can cover monitoring positions, oracles and admin actions, proposing parameter and cap changes from updated simulations, and coordinating re-audits and incident response. The agreement states what's covered; we don't promise response times outside it.
 
 ---
 
-## Discuss Your DeFi Protocol
+## Plan Your DeFi Protocol
 
 Book a 30-minute call with a protocol architect. Here is what happens next:
 

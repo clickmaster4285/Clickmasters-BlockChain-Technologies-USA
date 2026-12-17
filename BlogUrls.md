@@ -50,3 +50,5 @@ https://clickmastersblockchaintechnologies.com/blogs/walletconnect-deep-link-tes
 https://clickmastersblockchaintechnologies.com/blogs/medical-device-traceability-data-validation
 https://clickmastersblockchaintechnologies.com/blogs/nonprofit-grant-cost-allocation
 https://clickmastersblockchaintechnologies.com/blogs/concentrated-liquidity-strategy-backtesting
+https://clickmastersblockchaintechnologies.com/blogs/enterprise-blockchain-integration
+https://clickmastersblockchaintechnologies.com/blogs/ethereum-account-abstraction-erc-4337

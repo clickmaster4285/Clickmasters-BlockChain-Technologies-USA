@@ -16,10 +16,10 @@ The result is a DApp that behaves like a production product. Users understand wh
 
 **[Book a Free Strategy Call](/contact)** · [See how we build](#our-dapp-development-process)
 
-- You own the code, keys and accounts
+- Code, keys and accounts handed to your team
 - Written scope and estimate
 - One accountable project lead
-- Support after launch
+- Post-launch support under a written plan
 
 > - **What we build:** smart contracts plus the Web3 frontend and backend around them, with wallet onboarding, transaction feedback, error recovery and fast on-chain data.
 > - **Who it is for:** teams launching a decentralized app for real users, who need to understand what they're signing, see what happened, and recover when something fails.
@@ -112,7 +112,7 @@ We integrate:
 - embedded wallets with email, social or passkey login
 - hardware wallets such as Ledger and Trezor
 
-Where it suits the product, we use ERC-4337 smart accounts and paymasters for sponsored gas, and EIP-7702 for batching on existing wallets. See also [hardware wallet integration for dApps](/services/hardware-wallet-integration), and our guide on [how to integrate Ledger and Trezor into a Web3 app](/blogs/integrate-ledger-trezor-web3-app) for the developer view.
+Where it suits the product, we use ERC-4337 smart accounts and paymasters for sponsored gas, and EIP-7702 for batching on existing wallets. With EIP-7702 the wallet's original key keeps full control, so the delegated code needs the same scrutiny as any contract holding funds. See also [hardware wallet integration for dApps](/services/hardware-wallet-integration), and our guide on [how to integrate Ledger and Trezor into a Web3 app](/blogs/integrate-ledger-trezor-web3-app) for the developer view.
 
 ### DeFi DApp Development
 
@@ -182,10 +182,13 @@ Every on-chain action moves through a predictable series of states, and the inte
 | Cancelled | A neutral note that nothing was sent, and a way to try again |
 | Pending | The transaction hash, an explorer link and elapsed time, and the reassurance that it's safe to leave the page |
 | Taking longer than usual | An explanation that network fees may have risen, with guidance on speeding it up from the wallet |
+| Replaced | If the user speeds up or cancels in their wallet, the transaction hash changes; the app follows the replacement and shows its real outcome |
 | Confirmed | The outcome in plain words ("You received 120 USDC") and the next step |
 | Failed | The reason in plain language, the fee that was spent, and how to fix it |
 
 Before the wallet opens, we **simulate the transaction**. If it would fail because of an insufficient balance, an expired sale or a slippage limit, the user learns that immediately, without paying a fee to find out.
+
+"Confirmed" also needs a definition per network. A transaction can be included in a block and still be reorganized out on some chains, and on a rollup, confirmation on the layer 2 comes well before finality on Ethereum. We decide how many confirmations each action waits for, and high-value actions wait for the stronger guarantee.
 
 Token approvals default to the exact amount needed. Pending transactions survive a page refresh. Transaction history uses readable labels ("Deposited 2 ETH to Vault"), not raw function names.
 
@@ -193,7 +196,7 @@ Token approvals default to the exact amount needed. Pending transactions survive
 
 - **Wrong network:** we detect it, explain which network is needed and why, and offer one-click switching. If the network isn't in the wallet yet, we offer to add it.
 - **Wallet disconnected or account switched:** the page stays readable, balances refresh, and a clear reconnect prompt appears. No blank screens.
-- **RPC provider failure:** the app falls back to a second provider automatically. If data may be stale, it says so.
+- **RPC provider failure:** the app falls back to a second provider automatically. Providers can briefly disagree about the latest block, so reads that must match are pinned to one block. If data may be stale, the app says so.
 - **Not enough gas token:** detected before signing, with guidance on what to do.
 
 Every error message answers three questions: what happened, whether any funds moved, and what to do next.
@@ -266,13 +269,32 @@ Getting this boundary right is one of the biggest decisions in DApp architecture
 
 ---
 
+## How Decentralized Is Your DApp? The Off-Chain Dependencies
+
+A DApp isn't fully decentralized just because it talks to a blockchain. The contracts may be public and unstoppable while everything users touch runs through services someone operates. That's often the right trade-off, but users and investors should know where the trust actually sits. During architecture we list every dependency and decide, case by case, how much to reduce it.
+
+| Component | Who users are trusting | What can go wrong | How we reduce the dependency |
+|---|---|---|---|
+| Smart contracts | Whoever holds the upgrade and admin keys | A key holder changes the rules or pauses funds | Multisig and timelock on admin powers, a published admin-powers table, or immutability where that serves users better |
+| RPC provider | The node operator that answers reads and relays transactions | Rate limits, outages, stale or inconsistent data between providers, blocked requests | More than one provider with failover, reads pinned to a block where consistency matters, self-hosted nodes where justified |
+| Indexer | Whoever runs the subgraph or indexing database | Lists and histories lag or show wrong data | Sync-status checks, live chain reads for balances and allowances at signing time, The Graph's decentralized network or a self-hosted indexer |
+| Frontend hosting | The domain, DNS and hosting provider | A hijacked domain serves a malicious interface; a takedown removes access | Locked-down DNS and deployment access, a strict content security policy, and optional IPFS-hosted releases (gateways are themselves third parties) |
+| Backend APIs | Your company's servers | Off-chain logic changes silently or goes offline | Keeping backends out of the path that moves funds; anything that settles value is checked on-chain |
+| Embedded wallet provider | The key-management service behind email or social login | Lost access if the provider fails; custody depends on its model | Choosing providers with key export and recovery options, and offering external wallets alongside |
+| Paymaster and bundler | The service sponsoring gas or relaying smart-account operations | Sponsorship stops or the bundler is unavailable | Letting users fall back to paying their own fees, and supporting more than one bundler where possible |
+| Oracles | The data provider behind prices or randomness | Stale or manipulated data | Freshness and deviation checks on every read, with a safe fallback or pause |
+
+The output is a short dependency statement you can share with users: what is enforced on-chain, what depends on your operations, and what depends on third parties.
+
+---
+
 ## Choosing a Blockchain Network for Your DApp
 
 There is no single best blockchain for DApp development. The right network depends on where your users and liquidity already are, how often they transact, what fees they'll tolerate, and the security model your application needs. These are the networks we work with and the trade-offs we discuss with clients:
 
 | Network | Best suited to | Trade-offs to weigh |
 |---|---|---|
-| [Ethereum](/technologies/ethereum-blockchain-development) | High-value settlement, deep liquidity, maximum decentralization | Highest fees; slower UX for frequent actions |
+| [Ethereum](/technologies/ethereum-blockchain-development) | High-value settlement, deep liquidity, the most established security record | Highest fees; slower UX for frequent actions |
 | [Arbitrum](/technologies/arbitrum-development) | DeFi and DApps that want Ethereum security at lower cost | Rollup withdrawal delays to Ethereum; sequencer dependence |
 | Optimism | Consumer and DeFi apps in the OP Stack ecosystem | Similar rollup trade-offs |
 | [Base](/technologies/base-blockchain-development) | Consumer applications close to Coinbase's user base | Sequencer currently operated by Coinbase |
@@ -341,7 +363,7 @@ Our approach to test coverage is detailed in our [blockchain QA and testing stra
 
 ### Reviews and audits
 
-Every DApp goes through internal code and security review. That review is not a substitute for an independent audit. For contracts that hold significant value, we prepare the codebase for audit and coordinate with an independent audit firm. **[CONFIRM: whether ClickMasters names preferred audit partners]**
+Every DApp goes through internal code and security review. That review is not a substitute for an independent audit. For contracts that hold significant value, we recommend an independent audit firm, prepare the codebase for it and fix the findings. The audit isn't automatically included: it is agreed with you and priced by the audit firm. We also audit smart contracts written by other teams; see our [smart contract audit process](/process/smart-contract-audit-process).
 
 ### Monitoring after launch
 
@@ -385,6 +407,25 @@ Stages 4 to 6 often overlap. Frontend work starts against contract interfaces wh
 
 ---
 
+## What You Receive From a DApp Development Engagement
+
+The exact list is written into the statement of work and depends on the agreed scope.
+
+| Deliverable | What it contains |
+|---|---|
+| Product scope and UX state map | User journeys, wallet and onboarding plan, and every transaction state the interface must handle |
+| Architecture and dependency statement | On-chain/off-chain split, networks, RPC, indexer, hosting and third-party dependencies, and who is trusted for what |
+| Smart contract source and tests | Contracts in your repository with unit, fuzz, invariant and fork tests, gas reports and an admin-powers table |
+| Frontend application | Web (and mobile, where in scope) interface with wallet connection, simulation, transaction tracking and error recovery |
+| Backend and indexing | APIs, indexers or subgraphs, workers and integrations, with their deployment configuration |
+| Test reports | Contract test results, end-to-end tests across wallets and networks, and failure-path checks |
+| Deployment records | Scripts, verified contract addresses and the hand-over of admin roles to your multisig |
+| Audit-ready package, where an audit is commissioned | Frozen scope, specification and known limitations for the independent audit firm |
+| Monitoring and runbooks | Alerts for contracts, RPC and indexer health, error tracking, and incident procedures |
+| Hand-over documentation | Operating, upgrade and maintenance notes so another team can run the DApp |
+
+---
+
 ## DApp Development Cost and Timelines
 
 Every DApp is scoped individually, so we don't quote prices before discovery. The main factors that drive cost and timeline:
@@ -397,7 +438,7 @@ Every DApp is scoped individually, so we don't quote prices before discovery. Th
 - **Security requirements:** depth of testing, and whether an independent audit is needed.
 - **Compliance needs:** for example KYC or transfer restrictions on tokenized assets.
 
-After discovery, you receive a written scope and estimate for the agreed work. For indicative ranges across project types, see our [blockchain development cost guides](/cost). **[CONFIRM: whether to publish DApp-specific cost and timeline ranges here]**
+After discovery, you receive a written scope and estimate for the agreed work. For indicative ranges across project types, see our [blockchain development cost guides](/cost).
 
 ---
 
@@ -407,11 +448,15 @@ After discovery, you receive a written scope and estimate for the agreed work. F
 - **UX treated as engineering.** Transaction states, error recovery, wallet onboarding and performance are planned from discovery and tested before launch, not left to the end.
 - **Written scope and estimate after discovery.** You see the scope and the estimate before development begins.
 - **One accountable project lead.** A single point of contact owns delivery from kickoff to launch.
-- **You own what we build.** The code, keys and accounts are yours.
+- **Your team controls the result.** Code goes to your repository and admin roles to your multisig; ownership terms are set out in the project agreement.
 - **Honest security language.** We separate internal review from independent audits, and we don't make promises no engineer can keep.
-- **Support after launch.** Monitoring, maintenance and upgrades keep your DApp working as networks and wallets evolve.
+- **Support after launch, in writing.** Monitoring, maintenance and upgrades are available under a separate agreement that states what's covered, so your DApp keeps working as networks and wallets change.
 
-**[CONFIRM: add verifiable proof here if available — named DApp case studies, client testimonials, third-party review profiles or partner program memberships. Do not publish unverified figures.]**
+> - **Founded in 2022,** with 1,000+ projects delivered across blockchain, Web3 and software.
+> - **Free 30-minute strategy call** to talk through your users, network options and architecture.
+> - **Written scope and estimate** after discovery, including "keep this off-chain" when that's the honest answer.
+
+<!-- [PROOF SLOT: add only verifiable DApp case studies, client-approved testimonials or review profiles. Do not publish illustrative work as client results.] -->
 
 Need extra engineering capacity on an existing team? You can also [hire Web3 full-stack developers](/hire/hire-web3-developer).
 
@@ -432,16 +477,19 @@ The user connects a wallet and takes an action. The DApp prepares a transaction,
 A traditional application runs its logic on servers its operator controls and can change at will. A DApp runs key logic in smart contracts that execute the same way for everyone, with results anyone can verify. DApps use wallets for identity, charge network fees for writes and take longer to confirm actions, which is why careful UX design matters.
 
 ### What services does a DApp development company provide?
-Typically: product and UX design, smart contract development, frontend and backend development, wallet integration, blockchain indexing, testing and security review, deployment, and ongoing maintenance. ClickMasters provides all of these, and coordinates independent audits where a project needs one.
+Typically: product and UX design, smart contract development, frontend and backend development, wallet integration, blockchain indexing, testing and security review, deployment, and ongoing maintenance. ClickMasters provides all of these. Where a project needs an independent audit, we prepare the code and work with the audit firm, which prices the audit separately.
 
 ### How much does DApp development cost?
 It depends on contract complexity, the number of networks, wallet requirements, off-chain services, mobile platforms and security needs. A focused DApp with a few contract interactions costs far less than a multi-chain financial protocol. We provide a written scope and estimate after discovery, and our [cost guides](/cost) show indicative ranges.
 
 ### How long does it take to build a DApp?
-Timelines depend on scope. A focused DApp with wallet connection and basic contract interactions can be built in weeks. Complex protocols with indexing, multiple networks and independent audits take several months. You'll receive a timeline with your scope after discovery. **[CONFIRM: optionally add ClickMasters' published ranges]**
+Timelines depend on scope. A focused DApp with wallet connection and basic contract interactions can be built in weeks. Complex protocols with indexing, multiple networks and independent audits take several months. You'll receive a timeline with your scope after discovery.
 
 ### Which blockchain is best for DApp development?
-There is no universal best choice. Ethereum offers the deepest ecosystem and strongest decentralization, but higher fees. Layer 2 networks such as Arbitrum, Optimism and Base offer Ethereum compatibility at lower cost. Solana suits high-throughput applications. Permissioned networks suit enterprise consortia. We recommend a network based on your users, transaction patterns and security needs.
+There is no universal best choice. Ethereum offers the deepest ecosystem and the most established security record, but higher fees. Layer 2 networks such as Arbitrum, Optimism and Base offer Ethereum compatibility at lower cost. Solana suits high-throughput applications. Permissioned networks suit enterprise consortia. We recommend a network based on your users, transaction patterns and security needs.
+
+### Is a DApp fully decentralized?
+Not automatically. The contracts may run on a public blockchain while the interface, RPC access, indexer, backend and wallet provider are run by companies. That can be the right trade-off, but it should be deliberate. We document which parts are enforced on-chain and which depend on operators, and reduce the dependencies that matter most, for example with fallback RPC providers, a self-hosted indexer or a multisig and timelock on admin powers.
 
 ### Do DApps require smart contracts?
 On programmable blockchains, yes: smart contracts hold the rules and state that make the application decentralized. A DApp may use contracts you deploy, existing protocol contracts, or both. Not every feature needs a contract, though. Many parts of a DApp run off-chain.
@@ -482,7 +530,7 @@ Yes. Wallet SDKs, network upgrades, RPC providers and frontend dependencies chan
 
 ---
 
-## Let's Build a DApp People Actually Use
+## Discuss Your DApp Requirements
 
 Tell us what you're building: the users, the network you're considering and the problem the DApp should solve. In a free 30-minute strategy call, we'll give you a candid assessment of architecture, timeline and cost, including whether a DApp is the right approach at all.
 

@@ -812,7 +812,7 @@ export const technologies = [
       {
         question: "What does a Cosmos appchain build cost?",
         answer:
-          "Cosmos appchain design, development, and launch: $200,000–$500,000+. CosmWasm contract development: $40,000–$120,000 including audit.",
+          "Cosmos appchain design, development, and launch: $200,000–$500,000+. CosmWasm contract development: $40,000–$120,000, including a typical independent audit fee, which the audit firm quotes separately.",
       },
     ],
     cta: {

@@ -16,16 +16,14 @@
 
 Your protocol has outgrown shared block space. You need control of transaction ordering, fees, validator economics and upgrades, which a smart contract on someone else's chain cannot give you. **ClickMasters provides Cosmos SDK appchain development** from the first architecture decision to a running mainnet. We design the custom modules, consensus parameters, token economics, IBC connections and validator infrastructure, and we support the chain after launch.
 
-Our Cosmos SDK developers build on the current, supported Cosmos stack: the Cosmos SDK, CometBFT consensus, IBC (including IBC v2 connections to Ethereum), and CosmWasm development or Cosmos EVM where you need smart contracts. We also tell you plainly when an appchain is the wrong choice.
+Our Cosmos SDK developers build on the current, supported Cosmos stack: the Cosmos SDK, CometBFT consensus, IBC (including IBC v2 connections to Ethereum), and CosmWasm development or Cosmos EVM where you need smart contracts. The SDK is a framework, not a ready-made chain: the modules, parameters, economics and infrastructure all have to be designed, built and tested for your product. We also tell you plainly when an appchain is the wrong choice.
 
 **[Book a Cosmos Appchain Architecture Review →](/contact)**
 *Free 30-minute strategy call. NDA signed before the first meeting.*
 
-> **[EDITOR NOTE — remove before publishing]:** The site already offers "Free 30-min strategy call. NDA signed before the first meeting." Confirm that the person on this call is an engineer before keeping "with an engineer". Otherwise use "Free 30-minute strategy call."
-
 > - **What you get:** a sovereign, application-specific blockchain built with the Cosmos SDK, with your own business logic, fee model, governance and validator set.
 > - **Who it's for:** DeFi and trading protocols, payment and stablecoin networks, tokenisation platforms, enterprises that need a permissioned ledger, and Web3 products with high throughput or custom economics.
-> - **What we deliver:** architecture specification, custom Go modules, chain configuration and genesis, IBC integration, an optional smart contract layer, test suites, security review and audit coordination, testnet and mainnet launch, infrastructure runbooks and upgrade support.
+> - **What we deliver:** architecture specification, custom Go modules, chain configuration and genesis, IBC integration, an optional smart contract layer, test suites, internal security review and preparation for an independent audit, testnet and mainnet launch, infrastructure runbooks and upgrade support.
 
 ---
 
@@ -95,9 +93,12 @@ These four names are often confused. The split shows what you build, what you co
 
 **The application layer: Cosmos SDK.** The Cosmos SDK is an open-source Go framework for the chain's *application*, the state machine that decides what each transaction does. A chain is a set of **modules**. Each module owns part of the state and exposes the messages that can change it. Accounts, balances, staking and governance come ready-made; your product logic lives in custom modules beside them. Everything compiles into one node binary that validators run.
 
+**How a transaction moves through the application.** A signed transaction carries one or more messages. The ante handler first checks signatures, fees and gas. Each message is then routed to the module that owns it, whose message server validates it and calls that module's **keeper**. The keeper is the only code allowed to read and write the module's part of the state, and other modules reach that state only through the keeper methods they are given. State changes are committed at the end of the block, and the module emits events that indexers and frontends read.
+
 **The consensus layer: CometBFT.** CometBFT, the maintained fork of Tendermint Core, gets validators to agree on transaction order and produce blocks.
 - **Safety:** the chain stays safe while validators controlling **less than one-third of voting power** are faulty.
-- **Finality:** a block is final once more than two-thirds of voting power commits it. There are no reorganisations to wait out.
+- **Finality:** a block is final once more than two-thirds of voting power commits it. While that one-third fault assumption holds, there are no reorganisations to wait out.
+- **Liveness:** if validators holding more than one-third of voting power go offline, the chain stops producing blocks until enough return. It halts rather than forks, which is why validator diversity and incident runbooks matter.
 
 The application and CometBFT communicate through **ABCI 2.0**, which gives your application a say in block construction:
 - **PrepareProposal:** the proposer builds a block.
@@ -114,7 +115,7 @@ The application and CometBFT communicate through **ABCI 2.0**, which gives your 
 | Cosmos SDK | Go framework for the chain's application logic | Which modules to use and which to build |
 | CometBFT | Consensus and networking engine | Validator set size, block timing, mempool strategy |
 | IBC (ibc-go) | Cross-chain messaging protocol | Which chains to connect, which IBC applications to enable |
-| CosmWasm / Cosmos EVM | Optional smart contract environments, added as modules | Whether third parties deploy contracts, and in which language |
+| CosmWasm / Cosmos EVM | Optional smart contract environments, added as modules. Neither is included by default | Whether third parties deploy contracts, and in which language |
 | Cosmos Hub | One chain in the ecosystem | Whether to connect to it (optional) |
 
 ---
@@ -191,7 +192,7 @@ Who secures your chain is the most important economic decision you will make. Th
 | **Proof of authority (permissioned)** | Known, authorised organisations run validators | Consortia, regulated assets, enterprise ledgers | Trust rests on participants' identities and agreements; Enterprise PoA module needs a commercial licence |
 | **External security services** | Economic security borrowed from another network (for example Bitcoin-staking protocols built on Cosmos) | Teams wanting extra security without a large validator set | Newer designs; extra integration and dependency risk; evaluated case by case |
 
-**Interchain Security is no longer an option on the Cosmos Hub.** In 2026 Hub governance disabled the creation of new consumer chains (Gaia v27) and started removing the Interchain Security module, with the last consumer chains moving to their own security models. Some vendor pages still advertise "replicated security" or "consumer chains". Treat those as out of date.
+**Interchain Security is no longer an option for new chains on the Cosmos Hub.** Hub governance approved removing it: the Gaia v27 upgrade disabled the creation of new consumer chains, and a later upgrade removes the module once the remaining consumer chains have moved to their own security models. Some vendor pages still advertise "replicated security" or "consumer chains" from the Hub. Treat those as out of date.
 
 For most public appchains the realistic choice is sovereign proof of stake. That is why the validator strategy and the token model must be designed together.
 
@@ -200,6 +201,8 @@ For most public appchains the realistic choice is sovereign proof of stake. That
 ## IBC Integration Services: Connecting Your Appchain
 
 IBC is the main reason teams choose Cosmos over a standalone chain. Done well, it gives your chain access to assets, users and services on other networks without a custodial bridge. Done carelessly, it brings new failure modes, such as expired clients, stuck packets and unlimited inflows during an exploit. Our IBC integration services cover both sides.
+
+IBC isn't switched on automatically. Each IBC application, such as token transfers, Interchain Accounts or a middleware, has to be wired into the chain, both chains on a route must support it, and clients, connections, channels and relayers must be set up and maintained.
 
 ### How IBC works, in brief
 
@@ -254,7 +257,7 @@ For other interoperability patterns, see our [cross-chain bridge architecture](/
 
 ## CosmWasm Development and Cosmos EVM: Choosing a Smart Contract Layer
 
-You can run a Cosmos appchain without smart contracts, and many of the best-known chains keep core logic in native modules. A contract environment makes sense when you want third-party developers, faster iteration or an existing contract codebase.
+You can run a Cosmos appchain without smart contracts, and many of the best-known chains keep core logic in native modules. A contract environment makes sense when you want third-party developers, faster iteration or an existing contract codebase. Neither CosmWasm nor Cosmos EVM comes with the SDK by default: each has to be integrated, configured and kept on a compatible version, and running both on one chain is possible but adds upgrade and security work.
 
 | | Native SDK modules (Go) | CosmWasm (Rust → Wasm) | Cosmos EVM (Solidity) |
 |---|---|---|---|
@@ -393,7 +396,7 @@ A bug in a smart contract can drain that contract. A bug in a chain module can *
 4. **Multi-chain end-to-end tests.** Containerised networks run your chain, its counterparties and relayers together. They test transfers, timeouts, ICA flows and upgrades before anything reaches a public network.
 5. **Fuzzing** of message handlers and encoding paths.
 6. **Determinism and upgrade rehearsal.** We confirm that every node reaches the same state, and we rehearse every upgrade on a copy of real chain state.
-7. **Internal security review**, then **independent external audit** of custom modules and contracts before mainnet, with every finding tracked to remediation.
+7. **Internal security review**, then an **independent external audit**, which we recommend for custom modules and contracts before mainnet. A team shouldn't audit its own code, so we don't: the audit is done by a separate firm, isn't automatically included in every engagement, and is priced by that firm. We prepare the audit package and track every finding to remediation. We also audit Cosmos and smart contract code written by other teams.
 8. **Launch controls:**
    - rate limits on IBC channels
    - conservative governance thresholds
@@ -488,7 +491,7 @@ This example shows how the pieces combine. It is not a client case study.
 | **1. Discovery & feasibility** | Validate the appchain decision; map requirements, constraints and compliance needs | Feasibility memo, option comparison, budget range |
 | **2. Architecture & specification** | Module design, security and fee models, IBC plan, validator strategy, threat model | Architecture specification, module specs, parameter sheet |
 | **3. Build** | Custom modules, chain configuration, contract layer, IBC integration, tooling | Source code, tests, devnets, developer docs |
-| **4. Security & testing** | Simulation, multi-chain tests, internal review, external audit, remediation | Test and audit reports, fixes |
+| **4. Security & testing** | Simulation, multi-chain tests, internal review; independent external audit where commissioned (recommended, priced separately); remediation | Test reports, internal review notes, audit report and fixes where an audit is commissioned |
 | **5. Testnet → mainnet** | The launch playbook above | Running testnet, genesis, live mainnet, runbooks |
 | **6. Operate & evolve** | Monitoring, incidents, upgrades, new features | Dashboards, upgrade handlers, support |
 
@@ -515,7 +518,7 @@ Each appchain is scoped individually. The cost depends far more on *what the cha
 | Interoperability | ICS-20 transfers to a few Cosmos chains | ICA/ICQ workflows, IBC v2 to Ethereum, several relayer routes |
 | Security model | Permissioned (PoA), small known validator set | Public PoS with an incentivised testnet and broad onboarding |
 | Tokenomics | Fixed supply or default inflation | Custom issuance, vesting, fee routing, simulations |
-| Security assurance | Internal review plus one audit | Several audits; formal review of economic logic |
+| Security assurance | Internal review plus one independent audit (priced separately by the audit firm) | Several independent audits; formal review of economic logic |
 | Post-launch scope | Handover with runbooks | Managed infrastructure, relayers and on-call support |
 
 **Indicative timelines** (planning estimates, not a record of past projects):
@@ -524,7 +527,7 @@ Each appchain is scoped individually. The cost depends far more on *what the cha
 |---|---|
 | Discovery & architecture | 2–4 weeks |
 | Core build (modules, configuration, integrations) | 8–16 weeks |
-| Security review & external audit | 3–6 weeks (audit-firm availability varies) |
+| Security review & independent audit (if commissioned) | 3–6 weeks (audit-firm availability varies) |
 | Public testnet | 4–8 weeks |
 | Genesis ceremony & mainnet launch | 1–3 weeks |
 
@@ -538,9 +541,9 @@ A focused permissioned chain can reach production in a few months. A public proo
 - audits of future upgrades
 - engineering support
 
-Our [blockchain development cost guide](/cost/blockchain-development-cost) covers the wider picture.
+**Budget range.** As a planning range, designing, building and launching a Cosmos appchain typically costs **$200,000–$500,000+**. A focused permissioned chain with standard modules sits toward the lower end; a public proof-of-stake chain with custom economics, a smart contract layer and several IBC routes sits toward the upper end or beyond. Independent audit fees are quoted by the audit firm and agreed separately. Your actual estimate follows discovery, broken down by phase.
 
-> **[EDITOR NOTE — remove before publishing]:** Insert ClickMasters' real pricing approach here, either fixed-price discovery plus phase estimates or indicative budget bands. **It must agree with the figure already published on /technologies/cosmos-blockchain-development ("Cosmos appchain design, development, and launch: $200,000–$500,000+").** Update one page or the other so they don't contradict each other. For reference, competitor pages publish about $30K–$300K+ for standard builds (01-competitor-research.md §4d). Publish no figure ClickMasters will not honour.
+Our [blockchain development cost guide](/cost/blockchain-development-cost) covers the wider picture.
 
 **[Get a scoped estimate for your appchain →](/contact)**
 
@@ -552,9 +555,14 @@ Choosing a partner for Cosmos SDK appchain development means choosing who will m
 - **Engineering-first advice.** We start by asking whether you need a chain at all. We document the trade-offs so your team can defend the decision to investors, regulators or your board.
 - **Built on the current stack.** We target supported release lines of the SDK, CometBFT, IBC, CosmWasm and Cosmos EVM, and we track deprecations and retracted releases. Your chain won't launch on software that is about to lose security support.
 - **Full lifecycle in one team.** Architecture, Go modules, smart contracts, economics, infrastructure, launch and operations. You don't have to integrate four vendors at the riskiest moment of the project.
-- **Security as a process.** Threat modelling, simulation, multi-chain testing, independent audits and conservative launch controls.
+- **Security as a process.** Threat modelling, simulation, multi-chain testing, conservative launch controls, and a recommended independent audit by a separate firm for the code we write.
 - **Broader blockchain depth.** As a [blockchain development company](/services/blockchain-development-services) that also delivers EVM, DeFi, wallet and enterprise systems, we can help when your appchain must reach Ethereum-based users and products.
 - **You own what we build.** Specifications, source code, runbooks and operational procedures are documented and handed over, so your team can run the chain without depending on us.
+
+> - **Founded in 2022,** with 1,000+ projects delivered across blockchain, Web3 and software.
+> - **Free 30-minute strategy call** to talk through your appchain idea, security model and IBC routes.
+> - **NDA signed before the first meeting,** so you can share protocol details.
+> - **Written architecture recommendation,** including "stay on an existing chain" when that's the honest answer.
 
 > **[EDITOR NOTE — remove before publishing]:** Verified evidence will carry the most weight in this section. Competitors claim "50+ chains" without naming one, so specific, checkable facts will set ClickMasters apart. Supply any of the following that are **true and publishable**:
 > 1. Cosmos SDK, CosmWasm, IBC or Cosmos EVM projects delivered (client or anonymised description, chain ID or explorer link, scope, outcome).
@@ -564,7 +572,7 @@ Choosing a partner for Cosmos SDK appchain development means choosing who will m
 > 5. Clutch, GoodFirms or similar profile links.
 > 6. Audit partners that cover Cosmos code.
 >
-> Confirm that the "You own what we build" bullet matches ClickMasters' standard contract terms. **Do not reuse the "1,000+ projects" or "since 2022" claims on this page.** They conflict with the homepage's "illustrative examples" disclaimers and are unrelated to Cosmos.
+> Confirm that the "You own what we build" bullet matches ClickMasters' standard contract terms. "Founded 2022" and "1,000+ projects" are owner-confirmed company facts (Dec 2026); keep them worded as company-wide, never as Cosmos-specific delivery counts.
 
 ---
 
@@ -604,10 +612,13 @@ Native modules suit core, performance-critical protocol logic. CosmWasm suits an
 In CosmWasm, a contract with an admin can be migrated to new code, and the admin can be a multisig, governance or no one at all. In Cosmos EVM, upgrades use proxy patterns. Native modules change only through a governance-approved chain upgrade. We agree the control model with you before deployment.
 
 ### How much does it cost to build a Cosmos appchain?
-It depends on the number and complexity of custom modules, any smart contract layer, the number of IBC connections, the security model, audit scope and post-launch support. We provide a scoped estimate after a short discovery phase. Also budget for ongoing validator incentives, infrastructure and relaying.
+As a planning range, designing, building and launching a Cosmos appchain typically costs $200,000–$500,000+. Where a project falls depends on the number and complexity of custom modules, any smart contract layer, the number of IBC connections, the security model and post-launch support; independent audit fees are agreed separately with the audit firm. We provide a scoped estimate after a short discovery phase. Also budget for ongoing validator incentives, infrastructure and relaying.
 
 ### How long does Cosmos SDK development take?
 A focused permissioned chain can reach production in a few months. A public proof-of-stake appchain with custom economics, contracts and several IBC connections usually takes six months or more, including audits and a public testnet.
+
+### Is an independent audit included?
+Not automatically. We recommend an independent audit of custom modules and smart contracts before mainnet, carried out by a separate firm because a team shouldn't audit its own code. It is agreed in writing and priced by the audit firm; we prepare the code and documentation and fix the findings. We also audit Cosmos and smart contract code that other teams have written.
 
 ### What happens if the chain halts?
 Validators coordinate to fix the cause, usually through a patched binary and an agreed restart. That is why incident runbooks, validator communication channels and rehearsed emergency upgrades are part of our launch work, not an afterthought.

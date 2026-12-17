@@ -139,7 +139,7 @@ export const DESCRIPTION_OVERRIDES_2026: Record<string, string> = {
 
   /* Services, hire, technologies ------------------------------------- */
   "/services/defi-development-company":
-    "DeFi development company building DEXs, lending markets, ERC-4626 vaults and perps, with risk modeling, independent audits, launch caps and monitoring.",
+    "DeFi development company building DEXs, lending markets, ERC-4626 vaults and perps, with risk modeling, audit-ready code, launch caps and monitoring.",
   "/process/blockchain-architecture-design":
     "Blockchain architecture design for production: chain choice, data placement, keys, upgrades, indexing and RPC, with decision records and a threat model.",
   "/services/blockchain-qa-testing-strategy":
